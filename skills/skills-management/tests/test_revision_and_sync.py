@@ -689,6 +689,35 @@ enabled = false
         self.assertLess(cb["total_chars"], 200)
         self.assertEqual(cb["warnings"], [])
 
+    def test_codex_legacy_skills_dir_scanned_and_system_excluded(self):
+        codex_skills = self.home / ".codex" / "skills"
+        system_dir = codex_skills / ".system"
+        system_dir.mkdir(parents=True)
+        _make_skill(system_dir, "imagegen", "imagegen", desc="System bundled skill")
+        _make_skill(codex_skills, "legacy-skill", "legacy-skill", desc="Legacy codex skill")
+        (codex_skills / "broken-legacy").symlink_to(self.base / "does-not-exist", target_is_directory=True)
+        ghost_dir = codex_skills / "ghost-legacy"
+        ghost_dir.mkdir()
+        (ghost_dir / "notes.txt").write_text("leftover", encoding="utf-8")
+
+        roots = skill_topology.discover_roots(scope="global", cwd=self.base, home=self.home, agents_filter=["codex"])
+        entries, _ = skill_topology.scan_topology(roots, home=self.home, cwd=self.base)
+        names = {e.name for e in entries}
+        self.assertIn("legacy-skill", names)
+        self.assertIn("broken-legacy", names)
+        self.assertIn("ghost-legacy", names)
+        self.assertNotIn("imagegen", names)
+        self.assertNotIn(".system", names)
+
+        budgets = skill_topology.compute_agent_context_budgets(entries, ["codex"], home=self.home)
+        self.assertEqual(budgets["codex"]["skill_count"], 1)
+
+        plan = sync_skills.build_plan(home=self.home, cwd=self.base, prune_broken=True)
+        ops_by_path = {Path(op["path"]).name: op["op"] for op in plan["ops"]}
+        self.assertEqual(ops_by_path.get("broken-legacy"), "remove_symlink")
+        self.assertEqual(ops_by_path.get("ghost-legacy"), "quarantine_dir")
+        self.assertNotIn(".system", ops_by_path)
+
 
 class ManualInvocationModeTests(unittest.TestCase):
     def setUp(self):

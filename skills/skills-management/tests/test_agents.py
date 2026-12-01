@@ -140,6 +140,17 @@ class ExtraDirsTests(unittest.TestCase):
             audit_skill_duplicates.add_root(roots, legacy, "agent-user")
             self.assertEqual([path for path, _ in roots.values()], [real])
 
+    def test_codex_includes_legacy_skills_dir_and_honors_codex_home(self):
+        dirs = agents.get_all_global_skills_dirs("codex")
+        self.assertEqual(dirs[0], Path.home() / ".agents" / "skills")
+        self.assertIn(Path.home() / ".codex" / "skills", dirs)
+        with tempfile.TemporaryDirectory() as tmp:
+            fake_codex = Path(tmp) / "custom-codex"
+            with patch.dict(os.environ, {"CODEX_HOME": str(fake_codex)}):
+                custom_dirs = agents.get_all_global_skills_dirs("codex")
+                self.assertEqual(custom_dirs[0], Path.home() / ".agents" / "skills")
+                self.assertIn(fake_codex / "skills", custom_dirs)
+
 
 if __name__ == "__main__":
     unittest.main()
