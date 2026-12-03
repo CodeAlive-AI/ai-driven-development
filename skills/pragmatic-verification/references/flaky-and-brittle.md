@@ -41,6 +41,7 @@ new requirement, not because the test is in the way.
 | Wall-clock expectations ("two ticks within 35 ms") | Waiting on an event so that the order is causal |
 | Network and provider | A controlled response in the main suite, a separate live check |
 | Ports, files, processes | Unique resources and guaranteed release |
+| First run of an executable the test just wrote (a stub on `PATH`, a generated script) | Run no file the test wrote, or write it once per suite: macOS scans a new executable on its first exec through a machine-wide queue, so beside other such tests the first run waits seconds |
 | Visual comparison | Stable sizes, fonts, data, animations and baseline |
 | A race in the product | A real fix of synchronization or atomicity |
 
@@ -55,7 +56,10 @@ new requirement, not because the test is in the way.
 ## Order of investigation
 
 1. Keep the first failure: version, conditions, inputs, assertion, trace, logs, identifiers.
-2. Form a hypothesis and repeat the run to test it.
+2. Form a hypothesis and repeat the run to test it. Time each step under the conditions of the
+   failure, not in a quiet solo run: a test that fails only beside other suites has to be measured
+   beside them. When only the first run of something is slow and repeats are fast, look for a
+   first-use cost: an OS scan of a new file, a cold cache, a runtime's first start.
 3. Tell apart a product defect, a test defect, polluted state, an external failure and an
    infrastructure problem.
 4. Fix the cause, reproduce the significant condition and confirm the fix.
@@ -84,6 +88,13 @@ new requirement, not because the test is in the way.
 
 **What to do:**
 
+- Before restructuring tests for speed, see where the runner's time goes (environment setup,
+  import, transform, the tests themselves) and try runner settings that keep per-file isolation,
+  such as worker threads instead of processes. Turning isolation off trades correctness for speed:
+  module mocks and module state from one file reach the next.
+- Prove a speed-up with something that does not depend on the machine's load. On a shared host one
+  run of the same code can vary by a quarter, more than most optimisations save. Count the work
+  (modules transformed, environments created, processes started), or compare many interleaved runs.
 - For each heavy check choose one action: keep, simplify, move to a fitting level, replace, or
   delete after checking the remaining risk. Do not delete a heavy test only for its duration, and
   do not rewrite the whole suite for a new classification.

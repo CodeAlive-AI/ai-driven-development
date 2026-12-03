@@ -37,5 +37,15 @@ repository's existing tools win. These are defaults for a role that nothing fill
 - **Retries:** a test that passes on retry is flaky. Keep a trace of the first failure.
 - **Mocked modules:** mocking the module under test, or its immediate collaborators inside the
   same feature, leaves a test in which only mocks run.
+- **Vitest 5:** the Duration breakdown and its hints show where time goes, and `vitest doctor`
+  measures other pools and settings on the suite itself. For jsdom, `threads` is usually cheaper
+  than `forks` with the same isolation; after changing the pool, confirm that guard setup files
+  and `execArgv` still take effect in the worker. The transformed-module cache on disk is on by
+  default: a plugin whose output depends on environment variables (coverage, instrumentation)
+  needs its own cache key, and a disposable tree such as an exported commit should turn the cache
+  off (`VITEST_FS_MODULE_CACHE=false`) or it grows without bound. `--repeats=N` reproduces a
+  suspected flake and is never a way to pass. `--lastFailed` and `--sinceLastRun` shorten a local
+  loop in one checkout: the first `--sinceLastRun` run covers its whole scope, and files a test
+  reads through `fs` are not tracked, so neither replaces a gate's own selection.
 - **Snapshots:** large component snapshots pin markup nobody promised. Keep them small, or assert
   the roles and the text.
