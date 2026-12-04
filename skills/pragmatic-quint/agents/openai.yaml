@@ -1,8 +1,9 @@
 interface:
   display_name: Pragmatic Quint
-  short_description: Recover Quint models and audit their reliability value
-  default_prompt: Use $pragmatic-quint to audit this codebase, recover models for
-    promising components, and assess where Quint adds value beyond simpler checks.
+  short_description: Formal models with Quint, only where they beat a simpler check
+  default_prompt: Use $pragmatic-quint to decide whether this behaviour has an ordering
+    question worth a Quint model; if it does, recover the model from the code, check it
+    and replay what it finds against the real code.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
@@ -11,4 +12,4 @@ policy:
   - codex
   - api
   - atlas
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false

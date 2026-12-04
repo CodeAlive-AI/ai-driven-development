@@ -1,39 +1,32 @@
-# Quint toolchain and evidence boundaries
+# Toolchain
 
-Reference check: 2026-12-02. Read this before choosing or changing executable checks. Match primary documentation to the project's pinned versions; this reference does not establish that any tool ran in the target project.
+Checked on 2026-12-04 with Quint 0.35.0, Node 24, Java 21, Apalache 0.62.4 on macOS. Versions
+move: match the project's pins, and read `--help` of the installed tool before relying on a
+flag. Every command and flag is documented in `../upstream/quint-lang/guidelines/cli.md`.
 
-## Start with the smallest toolchain
+## Contents
 
-Reuse existing project commands and dependencies. For a new pilot, start with Quint typechecking and a small reproducible simulation to check that the model expresses the scenario. Add a checker only when its exploration answers the pilot's question. Assessment alone needs no installation. During authorized implementation, add only required, pinned tools; do not install the whole ecosystem or silently upgrade existing tooling.
+1. What it costs
+2. Install and smoke-check
+3. Which command answers which question
+4. Practical notes
+5. Primary sources
 
-| Component | Use |
-| --- | --- |
-| Quint language and CLI | Express and execute the model; select properties, tests, traces and checker mode. |
-| Apalache | Symbolic bounded checking; separately supported inductive obligations. |
-| TLC | Explicit exploration when the model's reachable state space is finite and tractable. |
-| Official Quint skills | Optional language/modeling guidance, including source-code intake and model review. Reuse authoring help without delegating adoption decisions to it. |
-| Quint Studio | Optional component discovery, model/check/reproduce workflow, transition-coverage evidence and stale-model review. The standalone skill does not require Studio. |
-| Official Quint Connect | Rust model-based testing. It is not a drop-in TypeScript driver. |
-| Community TypeScript connector | Optional trace generation/replay infrastructure; validate compatibility and real state/effect assertions in the pilot. |
+## What it costs
 
-Other editors or workflow helpers are optional. Introduce one only to remove an observed obstacle in this boundary.
+| Step | Measured |
+|---|---|
+| Install the CLI into scratch space with npm | 5 s, 42 MB |
+| First `quint test` or `quint run` | Downloads the Rust evaluator once, a few seconds |
+| First `quint verify` | Downloads Apalache, 188 MB; 64 s cold |
+| Simulation, 5,000 samples of a 110-line model | 0.3 s |
+| TLC, 10^2 to 10^6 states | 4 to 12 s wall, of which the JVM start is about 3 s |
+| Writing a 100 to 200 line model from read code | 15 to 30 minutes for an agent |
 
-## Reuse Studio and authoring guidance selectively
+Screening and reading need no installation. Reuse the project's own Quint when it has one.
+Otherwise install into scratch space, pinned, and leave the project untouched.
 
-Studio publicly documents component selection, code-derived models, property checking, code-grounded counterexample reproduction, and change-aware maintenance. Use that workflow as a reference; do not claim to reproduce its undisclosed ranking algorithm or internal procedures. Reuse available Studio artifacts only with their source revision, assumptions and actual results; component recommendations and inferred properties still need the audit's evidence review. Do not install Studio just to reverse-engineer a model.
-
-The current official `quint-modeling` skill has code-intake and review guides in the Quint repository. Apply their modeling techniques while retaining this task's authorization, property provenance and evidence limits. An extracted specification does not automatically become an accepted requirement. Existing LLM Kit tooling can remain useful when already compatible with the project.
-
-## Inspect commands before running them
-
-1. Resolve the project's pinned executable and inspect `--version`, `run --help` and `verify --help`. Read current official documentation for an unfamiliar option; the CLI manual includes prospective features.
-2. Select the model module, initialization, transition relation and exact properties. Record domain/depth limits, seed/sample count, simulator/checker backend, timeout and tool versions. Check that a wrapper does not disable the intended properties.
-3. Run the smallest useful check, inspect diagnostics and actual property/witness outcomes, fix modeling or harness errors, then repeat within the pilot budget. A zero exit code alone does not establish non-vacuity: some observation searches warn when the target is unreachable.
-4. Retain the command, model revision, result and reproducer. Keep infrastructure errors separate from property violations.
-
-## Optional clean-environment smoke check
-
-Use an existing project pin when available. For an isolated pilot without pins, this example was exercised with Node 24.22, Quint 0.35.0 and Java 21 with Apalache 0.62.4. It uses a writable scratch directory and keeps tooling outside the target project. Set `PRAGMATIC_QUINT_DIR` to the skill directory first.
+## Install and smoke-check
 
 ```bash
 quint_pilot=$(mktemp -d)
@@ -41,14 +34,16 @@ export QUINT_HOME="$quint_pilot/quint-cache"
 npm install --prefix "$quint_pilot" --cache "$quint_pilot/npm-cache" \
   --no-audit --no-fund --ignore-scripts --save-exact @informalsystems/quint@0.35.0
 quint_cli="$quint_pilot/node_modules/.bin/quint"
-smoke_model="$PRAGMATIC_QUINT_DIR/assets/checker-smoke.qnt"
+smoke_model="$PRAGMATIC_QUINT_DIR/assets/checker-smoke.qnt"   # this skill's directory
 "$quint_cli" --version
 "$quint_cli" typecheck "$smoke_model"
 "$quint_cli" test "$smoke_model" --backend typescript
 "$quint_cli" run "$smoke_model" --backend typescript --seed 0x1234 --max-steps 2 --invariant staysAtZero
 ```
 
-The final command intentionally exits 1 and should show `phase` changing from 0 to 1 with `Invariant violated`. A download error, parse error or different failure does not count. The test command should report one passing witness. For a finite-state pilot that needs TLC with this Quint version, prepare its pinned Apalache distribution first. From the scratch directory run the following commands in order:
+The last command must exit 1 with `Invariant violated` and `phase` going from 0 to 1. A
+download error, a parse error or any other failure does not count as the expected red. For the
+checkers, from the scratch directory:
 
 ```bash
 cd "$quint_pilot"
@@ -58,32 +53,64 @@ cd "$quint_pilot"
   --invariant phaseIsKnown --verbosity 4
 ```
 
-The Apalache command checks the two-step bound and downloads the distribution containing TLC. Expect TLC to finish with two distinct states and an empty queue. On a managed Node 24 machine where HTTPS works with the system client but Node reports `fetch failed`, confirm the approved proxy and CA are configured. Apply `NODE_OPTIONS='--use-env-proxy --use-system-ca'` to the Quint download invocation and retain TLS verification. Serialize cold verifier starts that use the same Apalache endpoint. If the port is occupied, choose a free local `--server-endpoint` for the current run. Use simulation alone when it answers the question or the verifier is unavailable, and report the weaker coverage.
+The first downloads the distribution that also contains TLC. Expect TLC to end with two
+distinct states and an empty queue.
 
-The official MBT page illustrates `quint run <model.qnt> --mbt --n-traces=<n> --out-itf=<path>`. Its older Rust walkthrough is deprecated in favor of Quint Connect. Treat this as a trace-generation pattern, not a current recipe for every language or version. Inspect the installed tool's output before implementing a driver: initialization, at least one meaningful non-initial action, and nondeterministic choices must decode as intended. Nested action selection and simulator versions can affect trace metadata.
+## Which command answers which question
 
-Distinguish the simulator's `typescript`/`rust` backend from verification backends such as `apalache`/`tlc` and from the application's implementation language. Decode ITF integers, sets, maps and tagged values losslessly; JavaScript `number` cannot represent every modeled integer.
+| Question | Command | Read the answer as |
+|---|---|---|
+| Is the model well formed? | `quint typecheck m.qnt` | Syntax and types only |
+| Do my scenarios behave? | `quint test m.qnt` | Each `run ...Test` passed or failed |
+| Can the model do real work? | `quint run m.qnt --witnesses delivered retried` | Each witness seen in N of M traces; 0 means dead |
+| Is there a quick counterexample? | `quint run m.qnt --step stepGuarded --invariants p1 p2 --max-samples 5000 --max-steps 20` | A trace, or "no violation in these samples" |
+| Can it ever happen, in this finite model? | `quint verify m.qnt --backend tlc --step stepGuarded --invariant p1,p2 --verbosity 4` | A shortest trace, or the count of distinct states with an empty queue |
+| Can it happen within k steps, with large or symbolic domains? | `quint verify m.qnt --backend apalache --max-steps k --invariant p1` | A trace, or no violation up to depth k |
+| Does it hold for every size? | Inductive invariants, or `--backend veil` | `../upstream/quint-verification/GUIDE.md` |
 
-## Name the evidence precisely
+The usual order is typecheck, test, witnesses, simulation, then TLC. Simulation finds shallow
+violations in milliseconds, but its silence means little: the default is 20 steps per trace,
+and real interleavings have needed 26 to 57. When the model is finite, run TLC before
+concluding anything in either direction. It takes seconds and returns the shortest trace.
 
-| Method | Permitted conclusion when completed successfully |
-| --- | --- |
-| Random simulation | No violation was found in the recorded samples and bounds. |
-| Bounded checking | No violation exists within the checked depth and modeled domains/assumptions. |
-| Completed finite-state exploration | The selected properties hold over the explored finite model, subject to the checker configuration. Larger domains and source-code conformance remain separate. |
-| Checked inductive obligations | The invariant holds for the encoded transition system when initiation, preservation and any implication obligation all succeed under the stated assumptions. This is not ordinary bounded checking. |
-| Implementation trace replay | The observed implementation matched the selected model observations on the executed traces. This is not a complete refinement proof. |
+## Practical notes
 
-Verify temporal-property support for the exact backend and formula; explicit fairness assumptions and finite successful traces are different evidence. Treat timeouts, solver unknown, unsupported expressions, malformed/empty trace batches and harness failures as **inconclusive** for the intended claim. An explicit failed property is a violation. Do not narrow domains, disable assertions or fall back to an unpinned executable to turn a failure into a pass.
+- **Run checkers from scratch space.** `quint verify` writes `_apalache-out/` into the current
+  directory.
+- **TLC needs a finite model.** Bound every domain and counter. The line to look for is
+  `N distinct states found, 0 states left on queue`, shown at `--verbosity 4`.
+- **Apalache's bounded check is slow on interleavings.** In a field report on application
+  code it did not reach the races at 8 steps in one to two minutes and gave no answer at 14 to
+  40 steps in several minutes, where TLC found each one in 12 to 16 s. Keep it for large or
+  symbolic domains.
+- **TLC prints the trace in TLA+ notation,** each state labelled with the action that led to
+  it and its arguments. Simulation prints Quint states without action names; add `--mbt` to
+  get `mbt::actionTaken` and the nondeterministic picks in every state.
+- **Reproduce a simulation** with the seed it prints: `--seed=0x4e --backend=rust`.
+- **`--invariants a b` and `--invariant a,b`** both select several properties. TLC joins them
+  into one and reports a failure as `Invariant q_inv is violated`, without the Quint name.
+  When one fails, rerun each alone to see which hold.
+- **`quint test` repeats a `run` that has a nondeterministic step** up to 10,000 times
+  (`--max-samples`) and runs a deterministic one once. `passed 10000 test(s)` is one scenario
+  sampled, not that many scenarios. A `run` meant as one fixed path fixes its choices.
+- **Simulator backend** (`typescript` or `rust`) is unrelated to the verification backend
+  (`apalache`, `tlc`, `veil`) and to the language of the application.
+- **Do not run cold verifier starts in parallel** on one machine; they share a server port. If
+  the port is taken, pass a free `--server-endpoint`.
+- **Behind a proxy,** if Node reports `fetch failed` while the system client works, set
+  `NODE_OPTIONS='--use-env-proxy --use-system-ca'` for the download. Keep TLS verification on.
+- **Never fall back to an unpinned `npx quint`** to get past a failure.
 
 ## Primary sources
 
-- [Quint repository](https://github.com/quint-co/quint), [CLI](https://quint.sh/docs/quint), [properties and witnesses](https://quint.sh/docs/checking-properties), [model checkers](https://quint.sh/docs/model-checkers).
-- [Model-based testing and trace validation](https://quint.sh/docs/model-based-testing), [ITF format](https://apalache-mc.org/docs/adr/015adr-trace.html).
-- [Official modeling skill](https://github.com/quint-co/quint/blob/main/skills/quint-modeling/SKILL.md), [code intake](https://github.com/quint-co/quint/blob/main/skills/quint-modeling/guidelines/from-code.md), [model review](https://github.com/quint-co/quint/blob/main/skills/quint-modeling/guidelines/review.md).
-- [Studio workflow and onboarding](https://quint.sh/studio/onboarding), [Studio overview](https://quint.sh/), [LLM Kit](https://github.com/quint-co/quint-llm-kit).
-- [Official Rust connector](https://github.com/quint-co/quint-connect), [community TypeScript connector](https://github.com/dearlordylord/quint-connect-ts).
-- [fast-check command models](https://fast-check.dev/docs/advanced/model-based-testing/), [controlled scheduling](https://fast-check.dev/docs/advanced/race-conditions/).
-- [Next.js data/security boundaries](https://nextjs.org/docs/app/guides/data-security), [Git log semantics](https://git-scm.com/docs/git-log), [mutation equivalence](https://stryker-mutator.io/docs/mutation-testing-elements/equivalent-mutants/).
-
-Recheck version-sensitive claims when implementation depends on them. Vendor case-study speedups are not an estimate of this project's return.
+- [Quint repository](https://github.com/quint-co/quint), [CLI manual](https://quint-lang.org/docs/quint),
+  [model checkers](https://quint-lang.org/docs/model-checkers)
+- [Model-based testing](https://quint-lang.org/docs/model-based-testing),
+  [ITF trace format](https://apalache-mc.org/docs/adr/015adr-trace.html)
+- [quint-connect (Rust)](https://github.com/quint-co/quint-connect),
+  [quint-connect-ts (community)](https://github.com/dearlordylord/quint-connect-ts)
+- [quint-llm-kit](https://github.com/quint-co/quint-llm-kit): a container image with MCP
+  servers for the Quint docs and language server. Not needed here: its guides overlap with
+  `../upstream/`, and its authors describe it as not thoroughly evaluated.
+- [Field report: Quint and TLC on application code](https://github.com/sequelcore/tesota/issues/539),
+  October 2026: checker timings, trace lengths, and what the model missed.
