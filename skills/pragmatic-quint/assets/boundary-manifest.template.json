@@ -1,0 +1,75 @@
+{
+  "schema_version": 3,
+  "status": "template",
+  "boundary": null,
+  "adoption": [
+    {
+      "decision": null,
+      "use": null,
+      "lifecycle": null,
+      "rationale": null
+    }
+  ],
+  "reviewed_at": null,
+  "revisions": {
+    "model": null,
+    "implementation": null,
+    "working_tree_diff": null
+  },
+  "paths": {
+    "code": [],
+    "schemas_and_migrations": [],
+    "shared_dependencies": [],
+    "models_and_imports": [],
+    "adapters": [],
+    "regression_traces": [],
+    "runtime_and_check_configuration": []
+  },
+  "properties": [
+    {
+      "id": null,
+      "statement": null,
+      "authority": null,
+      "check_ids": [],
+      "role": null,
+      "provenance": []
+    }
+  ],
+  "assumptions": [],
+  "atomicity_and_interleaving_boundaries": [],
+  "abstraction_limits": [],
+  "projection_and_checkpoints": null,
+  "action_mapping": null,
+  "negative_action_checks": [],
+  "isolation_and_concurrency_controls": [],
+  "telemetry_contract_if_used": null,
+  "baseline": null,
+  "checks": [
+    {
+      "id": null,
+      "subject": null,
+      "method": null,
+      "command": null,
+      "tool_versions": {},
+      "bounds_and_assumptions": null,
+      "success_condition": null,
+      "runtime_budget_seconds": null,
+      "failure_artifacts": [],
+      "blocking": false
+    }
+  ],
+  "evidence_ids": [],
+  "maintenance_budget": null,
+  "owner_or_review_route": null,
+  "reevaluation_triggers": [],
+  "known_gaps": [],
+  "model_role": null,
+  "model_source_correspondence": [],
+  "benefit_assessment": {
+    "status": null,
+    "contribution": null,
+    "first_discovery_source": null,
+    "baseline_timing_and_result": null,
+    "retention_choice": null
+  }
+}

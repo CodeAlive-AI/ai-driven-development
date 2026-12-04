@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent_Skills-Collection-blueviolet?style=for-the-badge" alt="Agent Skills Collection">
-  <img src="https://img.shields.io/badge/Skills-22-blue?style=for-the-badge" alt="22 Skills">
+  <img src="https://img.shields.io/badge/Skills-23-blue?style=for-the-badge" alt="23 Skills">
   <img src="https://img.shields.io/badge/Hooks-1-yellow?style=for-the-badge" alt="1 Hook">
   <img src="https://img.shields.io/badge/Agents-12+-orange?style=for-the-badge" alt="12+ Agents">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  An umbrella collection of 22 skills + 1 hook that work across <strong>Claude Code, Codex CLI, OpenCode, Cursor, Gemini CLI, Antigravity</strong>, and any other agent that supports the <a href="https://agentskills.io">Agent Skills</a> standard.
+  An umbrella collection of 23 skills + 1 hook that work across <strong>Claude Code, Codex CLI, OpenCode, Cursor, Gemini CLI, Antigravity</strong>, and any other agent that supports the <a href="https://agentskills.io">Agent Skills</a> standard.
 </p>
 
 ---
@@ -30,7 +30,7 @@
 **Via Skills CLI** (recommended — works in 12+ agents):
 
 ```bash
-# Install all 22 skills
+# Install all 23 skills
 npx skills add CodeAlive-AI/ai-driven-development
 
 # Or pick a single skill
@@ -62,7 +62,7 @@ Meta-skills that let AI coding agents configure themselves. No more editing conf
 | [agentic-readiness](skills/agentic-readiness/) | Audit and improve repositories for Codex/Codex App, Claude Code, and OpenCode, including `AGENTS.md`/`CLAUDE.md` discovery and routing |
 | [installing-cli-tools](skills/installing-cli-tools/) | Install, upgrade, authenticate, verify, and roll back developer CLIs while keeping tokens and API keys out of chat, logs, shell history, startup files, and repositories |
 
-### Engineering practices (11)
+### Engineering practices (12)
 
 Disciplined approaches that improve how agents and humans collaborate on code.
 
@@ -75,6 +75,7 @@ Disciplined approaches that improve how agents and humans collaborate on code.
 | [fpf-problem-solving](skills/fpf-problem-solving/) | First Principles Framework — a transdisciplinary "operating system for thought", with all 36 domain frameworks (strategy, goals/OKR, research, decision design, systems engineering and more) stored locally. Decompose cross-domain problems, audit conclusions, apply a named pattern such as F.19 or GOALS.7, and reason rigorously about complex systems. Based on Anatoly Levenchuk's [FPF Library](https://github.com/ailev/FPF) |
 | [bug-fix-protocol](skills/bug-fix-protocol/) | 8-step bug-fix protocol. Treats every production bug as **two** failures (the code defect + the testing system that allowed it through) and enforces a step-8 audit that closes the gap |
 | [pragmatic-verification](skills/pragmatic-verification/) | Language-agnostic playbook for thoughtful tests and checks: which cases go to unit, integration, contract or e2e, when to mock, how to avoid redundant, self-confirming, brittle and flaky tests, and which QA scenarios to run through browser, computer or phone use. Also audits an existing project's tests and gates: parallel workers on a cheaper model scan, the auditor verifies their claims and ranks concrete fixes |
+| [pragmatic-quint](skills/pragmatic-quint/) | Decides where a [Quint](https://quint.sh) formal model earns its cost and where a simpler check is enough. Recovers an as-is model from code, discovers and challenges candidate invariants, runs one bounded pilot against a credible cheaper baseline, connects a model to real code (conformance) and maintains existing models. Keeps current behaviour, hypotheses and accepted requirements apart; "no Quint" is a valid outcome. Stack agnostic, with TypeScript/Next.js guidance; takes state and ordering questions delegated by `pragmatic-verification` |
 | [plan-mode](skills/plan-mode/) | Planning gate for any project change. Investigate context → analyse the task → surface ambiguities, contradictions, risks, and blockers → ask focused questions → produce an evidence-based, step-by-step plan → implement **only after explicit approval**, then validate. Compact always-on `SKILL.md` + full `PROTOCOL.md` |
 | [investigating-repository-history](skills/investigating-repository-history/) | Reconstruct historical intent before risky edits. Local `git blame`/`log` + GitHub PR/review evidence (via `gh`, never direct API), with squash/rebase/cherry-pick/rename/revert anomaly handling, decision-atom extraction, and confidence-scored output — produces a cited history note instead of guessing |
 | [refactoring-csharp](skills/refactoring-csharp/) | One-shot Roslyn contract for renaming C# symbols from `file + 1-based line + oldName`, with dry-run preview, safe file moves for supported named types, and explicit error codes |
@@ -152,6 +153,7 @@ ai-driven-development/
 │   ├── maintaining-windows-health/
 │   ├── plan-mode/
 │   ├── pragmatic-architecture/
+│   ├── pragmatic-quint/
 │   ├── pragmatic-verification/
 │   ├── prompt-engineering/
 │   ├── refactoring-csharp/
