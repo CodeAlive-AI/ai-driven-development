@@ -7,6 +7,7 @@ when testing a database, concurrency, a migration or an external service.
 
 - [Vocabulary](#vocabulary)
 - [Selection algorithm](#selection-algorithm)
+- [Level and scenario source are separate choices](#level-and-scenario-source-are-separate-choices)
 - [Checks that are not tests](#checks-that-are-not-tests)
 - [Test doubles: purpose first](#test-doubles-purpose-first)
 - [Defaults and the gap each double leaves](#defaults-and-the-gap-each-double-leaves)
@@ -46,6 +47,21 @@ Use the repository's own vocabulary where it differs.
 
 Going up a level is justified by a new observable mechanism: a real transaction, routing,
 configuration, browser behaviour.
+
+## Level and scenario source are separate choices
+
+Where a check executes and how its scenarios are chosen are independent. The level is the
+smallest boundary that keeps the failure mechanism. The scenario source is a concrete example,
+generated inputs, stateful commands, a controlled schedule or a separate model. Decide the level
+first.
+
+- A generator does not make up for a missing real dependency. A thousand generated inputs
+  against an in-memory fake say nothing about the database's constraints.
+- A scheduler controls only what is wired to it. fast-check's scheduler, for example, decides
+  when a wrapped promise resolves, while the wrapped call itself starts at once, so it does not
+  order the side effects that the call begins.
+- A model explores orders of the events it was given. A step the model fused into one action
+  cannot be interrupted in it, whatever the code does.
 
 ## Checks that are not tests
 
@@ -153,7 +169,9 @@ When a substitute carries real weight in the proof, answer five questions:
   confirms neither.
 - Assert the state after the operations finish: number of objects, status, no doubled external
   effect.
-- One schedule does not prove the absence of all races. Choose the schedule that matches the risk.
+- One schedule does not prove the absence of all races. Choose the schedule that matches the
+  risk. When the rule depends on combinations nobody can list, see "When examples are not
+  enough" in `case-design.md`.
 
 ## Migrations
 

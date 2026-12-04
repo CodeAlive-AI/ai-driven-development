@@ -76,6 +76,13 @@ The economic question: how much does the new test reduce risk compared with the 
 held, and what do its run, its diagnosis and its upkeep cost? A critical requirement is not waived
 on cost. Improve the design of the check, or declare a blocker.
 
+The same holds for a stronger technique: add generated inputs, a controlled schedule or a
+separate model only for a named material uncertainty that the present checks leave. A spent
+budget does not turn an unverified claim into a verified one: the status stays as it is, with
+the reason. A model result is entered in the same evidence table as any other check, with its
+assumptions, its bounds and how its actions correspond to the code, and it does not verify the
+implementation. Use no separate report form for it.
+
 ## Statuses
 
 | Status | Meaning |
@@ -100,6 +107,11 @@ again against the final scope.
 - **Limits:** another agent's opinion is not an independent oracle, because agents can share one
   wrong assumption. The verdict rests on the requirement, an executable check and an observed
   result. The number of agreeing models adds nothing.
+- **A change that must preserve behaviour:** ask the reviewer to find a difference between the
+  old version and the new one, not to confirm that there is none. A finding is an executable
+  test that passes on the old version and fails on the new one, repeatedly, without detecting
+  which version it runs against. Give this pass the strongest model available: the reviewer's
+  strength decides far more than the wording of its brief.
 - **Severity:** before assigning it, read enough surrounding code, call sites, guards and tests to
   establish that the condition is reachable. A diff hunk alone does not establish impact.
 - **Safety:** a read-only reviewer does not modify the shared working tree.

@@ -8,7 +8,7 @@ repository's existing tools win. These are defaults for a role that nothing fill
 | Runner and case tables | Vitest or Jest, `test.each` | Use the one already configured |
 | Component tests | Testing Library | `getByRole` first; `userEvent`, not `fireEvent`, for typing |
 | Network stubbing | MSW | Set `onUnhandledRequest: 'error'`; model multi-stage lifecycles |
-| Property-based | fast-check | Constrain arbitraries rather than filter |
+| Property-based | fast-check | Constrain arbitraries rather than filter; `fc.commands` for histories of operations; `fc.scheduler` orders promise resolution only, the wrapped call starts at once |
 | Browser and e2e | Playwright | Role locators and auto-retrying assertions; see `ui-automation.md` |
 | Real database and services | Testcontainers for Node, or services the repository provides | Real migrations, isolated data |
 | Time | Fake timers of the runner, an injected clock | Set `TZ` before the process starts: Node caches the zone |

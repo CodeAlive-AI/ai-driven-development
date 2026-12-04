@@ -43,7 +43,8 @@ expose another user's data.
 2. **Name the oracle.** Say where each correct result comes from: a requirement, an agreed
    example, a standard, an invariant, a hand-computed small case. "What the code returns now"
    is a characterization test and is labelled as one. Derive cases from the requirement first and
-   read the implementation second.
+   read the implementation second. When behaviour must not change, the old version is the
+   requirement and the oracle (`test-quality.md`).
 3. **Check what exists.** Adding, strengthening, merging and deleting are equal options. Extend an
    existing case table before writing a new test. A new test names the promise it protects, the
    realistic defect that turns it red, and what existing checks miss.
@@ -66,12 +67,13 @@ expose another user's data.
 
 | Possible defect | Check | What must be real |
 |---|---|---|
-| Formula, rule, state transition | Unit, or property-based for many inputs and a clear property | The logic itself |
+| Formula, rule, state transition | Unit; generated inputs or stateful commands when examples cannot cover them | The logic itself |
 | SQL, constraints, transactions, migrations | Integration | A production-compatible engine and the real schema |
 | HTTP contract, routing, validation, serialization | Integration through the public boundary | Router, validator, serializer |
 | Access to another user's data | Integration through the server with two users | Authorization and ownership |
 | Reaction to a failing dependency | Injected failure at the adapter | The reaction code; the adapter is verified separately |
-| Race, retry, duplicate delivery | Integration with controlled overlap | Storage uniqueness and atomicity |
+| A specific race, retry or duplicate delivery | Integration with controlled order | Storage uniqueness and atomicity |
+| A rule over combinations of states, retries, failures and recovery | A bounded model through `pragmatic-quint`, then its counterexample replayed as a test | The replay; a model alone verifies no code |
 | Form logic, handlers, error display | Component test driven by user events | The UI tree; the network may be stubbed |
 | Layout, focus, navigation, cookies, files | Real browser | The browser mechanism in question |
 | Wiring of the whole chain | A few e2e routes ending in a meaningful observation | Everything on the route |
@@ -79,6 +81,8 @@ expose another user's data.
 
 Each business branch has one home. A higher level adds only a new boundary or failure mechanism
 and never replays the unit table through the browser. The pyramid is a cost guide, not a quota.
+How scenarios are chosen (examples, generated inputs, a controlled schedule, a separate model) is
+a separate choice from the level: add the next one only for a named uncertainty.
 
 ## Never do this
 
@@ -102,7 +106,7 @@ Read a reference only when its trigger applies.
 
 | Read | When |
 |---|---|
-| [case-design.md](references/case-design.md) | Turning a requirement into cases: boundaries, states, sequences, combinations; pruning a matrix |
+| [case-design.md](references/case-design.md) | Turning a requirement into cases: boundaries, states, sequences, combinations; pruning a matrix; examples are not enough |
 | [levels-and-doubles.md](references/levels-and-doubles.md) | Choosing a level, mock or real; databases, concurrency, migrations, external services |
 | [test-quality.md](references/test-quality.md) | Writing or reviewing test code; a weak or self-confirming test; a test at odds with the task; a changed runner, fixture, skip or snapshot; a rewrite or migration that must keep behaviour |
 | [ui-automation.md](references/ui-automation.md) | Writing a permanent component, browser or e2e test |

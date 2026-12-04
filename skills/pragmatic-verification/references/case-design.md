@@ -10,6 +10,7 @@ Read when turning a requirement into concrete cases, or when a case matrix keeps
 - [Sequences and failure points](#sequences-and-failure-points)
 - [Two matrices, never multiplied](#two-matrices-never-multiplied)
 - [Properties and metamorphic relations](#properties-and-metamorphic-relations)
+- [When examples are not enough](#when-examples-are-not-enough)
 - [Justify inclusion and omission](#justify-inclusion-and-omission)
 - [Worked example: a shipping threshold](#worked-example-a-shipping-threshold)
 
@@ -43,6 +44,9 @@ Read when turning a requirement into concrete cases, or when a case matrix keeps
 | Several conditions decide the outcome | Decision table | Each feasible combination with its outcome; infeasible ones marked with the reason | Grows fast; collapse conditions that do not matter in a row |
 | Outcome depends on earlier actions | State transition model | Each allowed transition, each forbidden transition rejected, the important sequences | Visiting every state does not cover every transition |
 | Many independent configuration factors | Combinatorial selection, pairwise or higher | A set with a stated coverage strength | Pairwise misses defects that need three factors |
+| Many orders of operations on one stateful component | Stateful generated commands against a simple reference | Sequences nobody wrote by hand, shrunk to a short failing one | One process and one thread unless a scheduler is wired in |
+| The result depends on which operation completes first | Controlled schedule: a barrier, a deterministic scheduler, a controlled clock | The chosen interleavings, reproducibly | Controls only what is wired to it |
+| A rule over combinations of states, retries, failures and recovery | A separate model | Every order of the modelled events within bounds, and the shortest one that breaks the rule | Says nothing about the code until replayed on it |
 | Behaviour not yet understood | Exploratory session | Observations, new hypotheses, a corrected model | Not a regression asset by itself |
 
 Naming a technique in a plan adds nothing. The reason it fits the behaviour does.
@@ -140,6 +144,43 @@ meaning of the task: sorting keeps the same multiset of elements and orders them
 
 A cluster of example tests around one predicate is often one property. One rule may have
 examples, a property and an integration scenario when each targets a different failure mechanism.
+
+## When examples are not enough
+
+Every step beyond concrete examples has to answer one question: *what uncertainty does it remove
+that the examples leave?*
+
+| Uncertainty that remains | Next technique |
+|---|---|
+| Too many inputs to pick representatives | Generated inputs with a property |
+| Too many orders of operations on one component | Stateful generated commands |
+| The result depends on which of two operations completes first | A controlled schedule |
+| Several actors, retries, failures and recovery, and nobody can list the schedules | A separate model |
+
+This is a choice of the next check, not a ladder: go straight to the one that fits, and stop
+when no named uncertainty is left. None of them replaces a real dependency, see
+`levels-and-doubles.md`.
+
+**Before a model, read.** Write down the actors, the points where another actor can run in
+between (an `await`, the end of a transaction, an external call, a process death) and the
+failure outcomes of each external effect: failed before it, happened but the answer was lost,
+timed out, repeated. This reading finds most ordering defects by itself, and those go straight
+to a fix and an ordinary regression test.
+
+**Then write the threshold sentence:**
+
+> Need to find out whether property X can be violated under events Y. A separate model allows
+> exploring Z, which the selected direct checks do not establish.
+
+If the sentence cannot be written, stay with direct checks. If it can, reuse a model the project
+already has, in whatever formalism, or hand the sentence to the `pragmatic-quint` skill for a
+bounded one. That skill is manual by default and may be absent from the skill list: then read
+`SKILL.md` in the `pragmatic-quint` folder next to this skill's folder. Check that the code has
+the seams to replay a schedule: an injectable clock, separately callable steps, a failpoint.
+Without them a model finding cannot become a test.
+
+A model result enters the plan as one more observation, with its assumptions and bounds. It
+verifies the model. The implementation is verified by the counterexample replayed against it.
 
 ## Justify inclusion and omission
 

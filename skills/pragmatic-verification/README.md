@@ -22,7 +22,9 @@ in the right amount. Language-agnostic; stack tooling lives in separate referenc
 2. **A catalogue of testing techniques** the agent can bring into a project when they fit:
    boundary and state models, property-based and metamorphic tests, contract tests, real-engine
    database tests, controlled clocks and failure injection, exploratory passes. The goal is a
-   balance of test kinds that suits the project, not more tests.
+   balance of test kinds that suits the project, not more tests. For a rule that depends on
+   combinations of retries, failures and recovery it hands a bounded question to
+   [pragmatic-quint](../pragmatic-quint/).
 3. **An audit of a project's whole verification system:** tests, gates, CI, flaky and slow
    suites. Parallel workers on a cheaper model scan, the auditor verifies their claims and ranks
    concrete improvements. On an existing project this is a good place to start.

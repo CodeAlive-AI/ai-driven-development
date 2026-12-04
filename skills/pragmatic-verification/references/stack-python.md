@@ -6,7 +6,7 @@ for a role that nothing fills yet.
 | Role | Common choice | Notes |
 |---|---|---|
 | Runner and case tables | pytest, `pytest.mark.parametrize` | Parametrize with lists, not sets: parallel workers need the same collection order |
-| Property-based | Hypothesis | Prefer constrained strategies to `.filter` and `assume`; pin a found failure with `@example` |
+| Property-based | Hypothesis | Prefer constrained strategies to `.filter` and `assume`; pin a found failure with `@example`; `RuleBasedStateMachine` for histories of operations |
 | HTTP stubbing | `respx` for httpx, `responses` for requests, or a local stub server | Make unmatched requests fail |
 | Real database and services | Testcontainers, or services the repository already provides | Apply the real migrations; a schema or database per worker |
 | Time | An injected clock; `time-machine` or `freezegun` when injection is not possible | Pin a non-UTC zone when the zone matters |

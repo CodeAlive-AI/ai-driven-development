@@ -49,15 +49,33 @@ characterizes existing behaviour. It does not show the behaviour is correct.
 **The old version as the oracle.** When behaviour must not change (a migration, a rewrite, a
 library swap, an optimization, a refactoring across many files), the previous version is the
 cheapest honest oracle. Run both on the same inputs: generated ones, a sample of production
-traffic or a real corpus, not only the few examples a person would write. Normalize what does not
-matter, such as key order, whitespace, timestamps and generated ids. Keep a list of approved
-differences, each with its reason. Every other difference is a defect or an unannounced change of
-contract.
+traffic or a real corpus, not only the few examples a person would write, and not only the
+inputs used while making the new version pass. Normalize what does not matter, such as key
+order, whitespace, timestamps and generated ids. Keep a list of approved differences, each with
+its reason. Every other difference is a defect or an unannounced change of contract.
 
 - Without normalization the comparison fails on noise and gets switched off.
 - Without the approved list an intended change gets "fixed" back.
 - Both versions must see the same environment: data, clock, configuration, dependency versions.
-- Equal outputs prove sameness, not correctness: a defect the old version had is kept.
+- Equal outputs prove sameness, not correctness: a defect the old version had is kept. Fixing
+  one on the way is an approved difference, with its reason.
+- The old behaviour is the requirement here, so cases come from the old version and its users
+  first and from the new code second.
+- When the old version is costly to run (another operating system, a frozen binary), record its
+  outputs once, with the build and the inputs that produced them, and compare against the
+  recording.
+- Compare effects, not only answers: stored state, messages and events sent, files written,
+  errors and their shape. Two versions can return the same response and write different rows.
+- Aim inputs at what the old stack did without being asked: parsing and coercion of
+  parameters, content negotiation, routing, error bodies, what is left on disk. The new code
+  rarely states this behaviour, so tests written from the new code miss it.
+
+**"Migrated" is a second claim.** Tests cannot show that a migration happened: the untouched
+repository passes all of them, and so does a wrapper around the old implementation. Say what
+must be gone and what must be in use, and check it mechanically: a repeatable search or
+inventory of the old API with the agreed exceptions, the resolved dependency tree and the
+built artefact rather than the declaration. Compare the list of tests and the number executed
+before and after, so that a green run is not the result of tests that no longer run.
 
 ## Writing the test
 
@@ -124,14 +142,15 @@ Expected values can stay the same while the test stops running or stops noticing
 check that silently verifies nothing has this shape:
 
 1. Its success path can be reached without doing the work: a skip branch, an early return, a zero
-   denominator, an empty scope.
+   denominator, an empty scope, an assertion that no execution reaches.
 2. Absence is reported as health: "0 found, pass", "24 skipped" under a green total.
 3. The change that disabled it looked unrelated.
 4. Nothing tests the check itself.
 
 - **A check must be able to say it is off.** An empty scope may pass. An unexecuted scope may not.
 - **Read the summary line:** how many ran, how many were skipped, and whether the result was
-  produced by this run or carried over from a cache.
+  produced by this run or carried over from a cache. An exit status of 0 or the absence of the
+  word "failed" is not a pass.
 - **New or changed runner, gate or selector:** show once that a known wrong result is reported as
   a failure.
 - **A change is not judged only by checks it changed.** When the same change edits the code and a
