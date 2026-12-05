@@ -32,6 +32,9 @@ fragile, prepare the code so the change becomes easy, then make it.
   counterexample for every promise at risk.
 - **Compares against the simplest admissible alternative**, so extra machinery has to earn its
   place.
+- **Weighs a finding before it moves the design:** is it true at the source, does it touch a
+  promise, is the obstacle fixed or ours to change, and does the preferred option pass the same
+  test.
 - **Plans the path of change:** the preparatory steps that make the change easy, in a safe order.
 
 ## Contents

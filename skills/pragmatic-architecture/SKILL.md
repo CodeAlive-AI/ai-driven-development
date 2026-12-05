@@ -72,15 +72,17 @@ fact changes.
 5. **Put each guarantee where its violation is controlled.** For every promise a signal touches:
    the outcome that must not happen, the shortest sequence of events that would produce it (a
    second writer, a lost response, a crash between two steps, an old version still running), the
-   mechanism that forbids that sequence and who owns it, the assumptions it rests on. An
-   operation with an outside effect has four outcomes: done, failed without effect, partly done,
-   unknown to the caller. A timeout is the fourth, not the second. *Output: property cards.* See
-   `failure-and-recovery.md`.
+   mechanism that forbids that sequence and who owns it, the assumptions it rests on. A
+   mechanism borrowed from a platform (a flag, an API, a guarantee of a tool) is an assumption
+   until read at its source for the version in use. An operation with an outside effect has
+   four outcomes: done, failed without effect, partly done, unknown to the caller. A timeout is
+   the fourth, not the second. *Output: property cards.* See `failure-and-recovery.md`.
 6. **Compare with the simplest admissible alternative** on the same scenarios, the direct change
    and the current design included. Ask "why not substantially simpler?" and "what does this make
-   harder?". No quota of alternatives and no scores. A trade-off gives up a preference, never a
-   must: relaxing a must, even for the minutes of a rollout, is the user's decision. *Output:
-   chose A over B because Y, accepting Z.*
+   harder?". No quota of alternatives and no scores. Weigh each fact that separates the options
+   (below) before it decides. A trade-off gives up a preference, never a must: relaxing a must,
+   even for the minutes of a rollout, is the user's decision. *Output: chose A over B because Y,
+   accepting Z.*
 7. **Prepare, then change.** Pick the smallest preparation that makes the change easy; it may be
    none. Keep structure changes and behaviour changes in separate steps, each leaving the system
    working. Design the path as well as the end state: versions that coexist, half-migrated data,
@@ -91,12 +93,36 @@ fact changes.
    (`pragmatic-verification`). Stop when more analysis no longer changes the choice or the
    accepted risk. *Output: the design record.*
 
+## Weigh a finding before it moves the design
+
+A fact found on the way (a limit of a platform, a defect, a blocker, a reviewer's objection)
+feels heavier than everything nobody has looked at yet. Before it changes the choice, the design
+or a requirement, ask four things of it:
+
+1. **True?** Read at the primary source, for the version in use, by you. A claim someone relays,
+   or one made against an option by whoever prefers its rival, is a lead.
+2. **Does it matter?** Name the promise or scenario it touches and whether it crosses the bound,
+   or the cost it changes and by how much. A fact that does neither decides nothing.
+3. **Fixed, or ours to change?** A limit of the outside world (a platform, a law, a contract
+   others own) is a constraint, once the known way round it has been looked for. A property of
+   our own code, plan or tooling is a cost: price the change, its verification and its upkeep.
+4. **The same for every option?** Put the same test to each alternative, the one you prefer
+   first. A defect found in one option and never looked for in the others is not a difference
+   between them.
+
+Then compare what removing the obstacle costs with what yielding to it gives up. Yield a
+preference. A must, a part of the agreed scope or a protection is the user's to give up, however
+the change is labelled. Before dropping a mechanism to clear an obstacle, name the promise it
+served and show the promise still holds without it. An earlier choice earns no credit either:
+when the requirements change, it competes again as one option.
+
 ## Design record
 
 A direct change needs none. A real choice needs one sentence: "Need X under C. Must keep I. Chose
 A over B because Y, accepting Z. Verify by P. Revisit when R." Anchor it in the code at hand:
 where the change lands, what a caller no longer has to know after the preparation, and the
-scenario that shows the must still holds. A promise at risk needs a card:
+scenario that shows the must still holds. When Y is a fact that separates the options, say where
+you read or tested it. A promise at risk needs a card:
 
 ```text
 Property        the observable promise and the outcome that must not happen
@@ -123,6 +149,8 @@ mechanism was built for proves little: `Limits` names the one it was not built f
 - Call a revert or a feature flag a rollback once data or an outside effect has changed.
 - Replace or relax a requirement yourself because it is awkward to build. Propose it; the user
   decides.
+- Let the latest finding decide unweighed: reject an option for a defect not looked for in the
+  option kept, or drop a mechanism without naming the promise it served.
 - Add a layer, option, extension point or mechanism that cannot name the outcome it prevents or
   the confirmed change it makes cheaper.
 

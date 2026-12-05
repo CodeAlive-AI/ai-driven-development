@@ -81,6 +81,7 @@ Each entry gives the mechanism the study explains.
 | Zhou et al., "FoundationDB" (SIGMOD 2021) | Testability designed in; lifecycle and recovery as architectural dependencies |
 | Hawblitzel et al., "IronFleet" (SOSP 2015) | Always say what was checked, against which specification, under which assumptions |
 | Alvaro et al., "Lineage-driven Fault Injection" (SIGMOD 2015) | Start from a successful outcome and search for the failures that remove it; several paths are not proof of independence |
+| Amos Tversky, Daniel Kahneman, "Judgment under Uncertainty: Heuristics and Biases" (1974); Charles Lord, Mark Lepper, Elizabeth Preston, "Considering the Opposite" (1984) | A finding is weighed before it moves the design: what was just found, and what was decided first, weigh more than they should; putting the same test to the preferred option corrects it |
 | Wang et al., "Are 'Solved Issues' in SWE-bench Really Solved Correctly?" (ICSE 2026); Yu et al., "UTBoost" (ACL 2025) | An accepted agent patch can still be wrong; the acceptance procedure itself needs checking |
 
 ## Sources of the moves
