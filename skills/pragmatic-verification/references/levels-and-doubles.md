@@ -1,7 +1,8 @@
 # Levels and test doubles: where to check and what must be real
 
-Read when deciding between unit, integration, contract and e2e, when about to mock something, or
-when testing a database, concurrency, a migration or an external service.
+Read when deciding between unit, integration, contract and e2e, when about to mock something,
+when testing a database, concurrency, a migration or an external service, or when an existing
+test could run at a cheaper level.
 
 ## Contents
 
@@ -16,6 +17,7 @@ when testing a database, concurrency, a migration or an external service.
 - [Concurrency and idempotency](#concurrency-and-idempotency)
 - [Migrations](#migrations)
 - [External services and contracts](#external-services-and-contracts)
+- [Moving an existing test to a cheaper level](#moving-an-existing-test-to-a-cheaper-level)
 - [Worked example: autosave](#worked-example-autosave)
 
 ## Vocabulary
@@ -197,6 +199,55 @@ Separate the business reaction to a response from the technical compatibility of
 - **Contract tests:** a verified message contract does not prove that the order was written or
   the side effect delivered. Without provider verification it holds only the consumer's
   assumptions.
+
+## Moving an existing test to a cheaper level
+
+A test moves down when the boundary it drops is not where its defect lives, and the wiring across
+that boundary is still crossed by a check that stays. Judge the defect the test guards, not the
+folder it sits in: level labels predict little about which defects a test finds.
+
+**Four questions:**
+
+1. Which defect turns the test red, by mechanism? Use "Where each defect is caught" in `SKILL.md`.
+2. Which boundaries does it cross that the lower level will not: browser, router and middleware
+   order, validation, serialization, authorization, the database engine, a broker, another
+   service, configuration and start-up wiring?
+3. For each dropped boundary: would a defect in it turn this test red? If so, which test that
+   stays turns red for it? Name that test, or keep one case at the upper level.
+4. Can the lower test take the same inputs and the same expected values? The old test is the
+   oracle. When the lower test needs the production code restructured first, it is a proposal
+   with a cost, not a move.
+
+| Shape at the upper level | Move to | Lossless when | Stays above |
+|---|---|---|---|
+| Many variants of one rule through the browser, the API or e2e | A unit table | The variants differ only in domain data and share one route | One case per distinct route, response shape and kind of input the boundary itself treats differently (a fraction, an empty list, text in another script): usually one accepted, one refused |
+| Browser e2e whose assertion is a server outcome | Integration through the public API | The interface holds no logic for that outcome | One route per user flow that ends in the durable result; the form's own logic in a component test |
+| Browser test of form logic against a stubbed backend | Component test with the real UI tree | The claim has no layout, focus, navigation, cookie, file or browser API in it | Those claims, in a real browser: a simulated DOM has no layout and no navigation |
+| A test in an integration or e2e harness where everything is doubled | Unit or component, in the fast runner | Always: nothing real ran | Nothing. If no test crosses the real boundary at all, report the gap |
+| Integration test with a real database that asserts a computed value | Unit test of the logic | The database only carries data in and out: no query, constraint, transaction, mapping or migration in the claim | One persistence test per query and mapping, on the production engine |
+| Many HTTP tests that differ in a domain branch | A unit table | Each status and each error shape keeps one HTTP case | Routing, validation, serialization, status mapping: one case each |
+| Multi-service e2e that asserts message compatibility | Narrow integration against a double, plus a contract test | The double is verified against the provider | Side effects and behaviour across services, since a contract checks shape only; a few routes run after deploy |
+| The whole application started per test for one module | The same level with a narrower start | The mechanism sits inside the module's boundary | One start-up test per deployable: it finds wiring and configuration errors |
+
+**Never moves down,** because the level is the mechanism: SQL, constraints, transactions and
+migrations; authorization through the server with two users; a specific race or redelivery on
+real storage; routing, validation and serialization at the public boundary, once per shape;
+layout, focus and navigation; configuration and start-up wiring; a platform feature. Replacing a
+real dependency with a mock is not a move down. It is a different test.
+
+**Proof, in this order:**
+
+1. Write the lower test with the old inputs and expected values, and see it pass.
+2. Break the rule once in an isolated copy. The old test and the new one both go red for that
+   reason. If only one does, they are not the same check.
+3. Break what the old test crossed and the new one does not: a route, a mapping, a missing
+   registration, and the boundary's own handling of the input that moved (a fraction truncated
+   on the way in). A test that stays above goes red for each. A case that stays only shows the
+   route is there says nothing about how the route reads this kind of input.
+4. Only then delete the upper cases, and run both levels in the gates that block.
+
+Seeded faults do not reach configuration, environment, another version's data or load. When that
+is what the upper test guards, it stays where it is.
 
 ## Worked example: autosave
 

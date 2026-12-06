@@ -14,6 +14,7 @@ role that nothing fills yet.
 | Fuzzing and properties | Native fuzzing with `go test -fuzz`, `rapid` | Keep the found inputs in the corpus |
 | Golden files | A small file with an `-update` flag | Review every update of the file |
 | Sensitivity probe | A mutation tool scoped to the changed packages, or a manual break | Read survivors |
+| Coverage per test, for a Thanos pass | Compile once per package: `go test -c -cover -coverpkg=./... -o pkg.test ./pkg`. Then, from the package directory, per test or subtest: `pkg.test -test.run '^TestX$/^row$' -test.coverprofile=TestX/row.out` | Then `suite_overlap.py import go-cover-dir`: the path under the directory is the test id. Take the names from a `go test -json` run, with regex characters escaped. A test behind a build tag does not run here: off on this platform, not dead |
 
 ## Useful flags
 

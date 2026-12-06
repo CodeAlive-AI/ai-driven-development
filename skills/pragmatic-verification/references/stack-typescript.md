@@ -14,6 +14,8 @@ repository's existing tools win. These are defaults for a role that nothing fill
 | Time | Fake timers of the runner, an injected clock | Set `TZ` before the process starts: Node caches the zone |
 | API contract | Pact JS, OpenAPI validation | Message compatibility is not behaviour |
 | Sensitivity probe | StrykerJS scoped with `--mutate` to changed files | Run only related tests per mutant, or it runs the whole suite each time |
+| Kills per test, for a Thanos pass | StrykerJS with `coverageAnalysis: perTest`, `disableBail` and the JSON reporter | Without `disableBail` a mutant's run stops at the first failing test. `perTest` records which tests cover a mutant, not which code a test runs. Then `suite_overlap.py import mutation-report` |
+| Coverage per test file, for a Thanos pass | One test file alone with the `lcov` coverage reporter, one tracefile per file | Then `suite_overlap.py import lcov-dir`. The sets are per file: they compare files, never cases or rows. Without a recorder per case, report coverage per case as not measured |
 | Static | `tsc --noEmit`, ESLint | A type check is not a behaviour test |
 
 ## Traps

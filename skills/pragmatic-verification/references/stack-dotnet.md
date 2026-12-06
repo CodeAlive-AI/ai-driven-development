@@ -17,6 +17,7 @@ These are defaults for a role that nothing fills yet.
 | UI | Playwright for .NET; bUnit for Blazor components | See `ui-automation.md` |
 | API contract | PactNet | Needs provider verification to mean anything |
 | Sensitivity probe | Stryker.NET with diff scoping | Read survivors; do not chase a percentage |
+| Kills per test, for a Thanos pass | Stryker.NET with `disable-bail` and the JSON reporter | Without it a mutant's run stops at the first failing test. Check that the report lists the tests per mutant before `suite_overlap.py import mutation-report` |
 
 ## Traps
 

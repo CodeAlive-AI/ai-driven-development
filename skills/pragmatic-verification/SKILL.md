@@ -1,6 +1,6 @@
 ---
 name: pragmatic-verification
-description: "Deliberate testing and verification for agent-driven development: which checks deserve unit, integration, contract, e2e or a QA pass through browser, computer or phone use, when to mock, and how to avoid redundant, self-confirming, brittle or flaky tests. Use when planning or building a feature, fixing a bug, writing, reviewing or pruning tests, repairing failing, flaky or slow tests, auditing a project's tests and gates, or deciding whether a task is done. Not for tool syntax, load testing, security audits or LLM output evals."
+description: "Deliberate testing and verification for agent-driven development: which checks deserve unit, integration, contract, e2e or a QA pass through browser, computer or phone use, when to mock, and how to avoid redundant, self-confirming, brittle or flaky tests. Use when planning or building a feature, fixing a bug, writing, reviewing or pruning tests, repairing failing, flaky or slow tests, auditing a project's tests and gates, purging a bloated suite as a whole (Thanos mode: cut low-value and duplicate tests, move tests to a cheaper level), or deciding whether a task is done. Not for tool syntax, load testing, security audits or LLM output evals."
 ---
 
 # Pragmatic Verification
@@ -100,6 +100,21 @@ a separate choice from the level: add the next one only for a named uncertainty.
 - Weaken an expectation, skip, matcher, fixture, test discovery or the run command to get green.
   A red check means the code, the test or the specification is wrong. Find out which.
 
+## Thanos mode: purge a bloated suite
+
+Explicit only: enter it when the user names it ("Thanos", "snap the suite") or asks to cut a
+project's tests down as a whole. It replaces the route and ends in a cut list: what to delete,
+what to merge, what to move to a cheaper level. Nothing is deleted before the owner agrees. Read
+[thanos.md](references/thanos.md) first.
+
+- **Tools measure, models judge.** Coverage per test, seeded faults, clones and history aim the
+  reading, veto a cut and prove a batch. They never authorize a cut. Workers read every case and
+  give it a verdict: keep, delete, merge, move, gap or unsure.
+- **No witness, no cut.** A cut names the surviving check that turns red for the same defect, or
+  the class that says nothing was protected. Cuts are proven as a batch against what remains.
+- **Cost is never the reason,** and there is no quota. A test that checks nothing over a promise
+  that matters is a gap to repair, not a saving.
+
 ## What to read when
 
 Read a reference only when its trigger applies.
@@ -107,13 +122,14 @@ Read a reference only when its trigger applies.
 | Read | When |
 |---|---|
 | [case-design.md](references/case-design.md) | Turning a requirement into cases: boundaries, states, sequences, combinations; pruning a matrix; examples are not enough |
-| [levels-and-doubles.md](references/levels-and-doubles.md) | Choosing a level, mock or real; databases, concurrency, migrations, external services |
+| [levels-and-doubles.md](references/levels-and-doubles.md) | Choosing a level, mock or real; databases, concurrency, migrations, external services; moving an existing test to a cheaper level |
 | [test-quality.md](references/test-quality.md) | Writing or reviewing test code; a weak or self-confirming test; a test at odds with the task; a changed runner, fixture, skip or snapshot; a rewrite or migration that must keep behaviour |
 | [ui-automation.md](references/ui-automation.md) | Writing a permanent component, browser or e2e test |
 | [exploratory-qa.md](references/exploratory-qa.md) | Planning or doing a pass through the running product by browser, computer or phone use |
 | [flaky-and-brittle.md](references/flaky-and-brittle.md) | A test is intermittent or breaks on refactoring; a slow suite |
 | [evidence-and-closeout.md](references/evidence-and-closeout.md) | Deciding whether to stop; review findings; a failure that looks pre-existing; the final report |
 | [suite-audit.md](references/suite-audit.md), [suite-audit-worker.md](references/suite-audit-worker.md) | Auditing an existing project's tests and gates, not one change |
+| [thanos.md](references/thanos.md), [thanos-signals.md](references/thanos-signals.md), [thanos-worker.md](references/thanos-worker.md) | Thanos mode: purging a whole suite of low-value and duplicate tests and moving tests to a cheaper level. Start with `thanos.md`. Scripts: `suite_overlap.py` (set algebra over coverage per test and seeded faults), `thanos_gate.py` (receipts and the witness graph over worker records) |
 | [llm-features.md](references/llm-features.md) | The product itself calls an LLM at runtime |
 | [sources.md](references/sources.md) | The authority behind a rule is needed |
 

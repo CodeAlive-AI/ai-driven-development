@@ -279,6 +279,9 @@ Rank by what a defect would cost, using damage, plausibility and recovery cost:
   trigger, check, the incident behind it.
 - **Three to seven recommendations.** No "rewrite the suite", and no deletion of a heavy test
   for its duration alone.
+- **Bloat across the suite.** When duplicates, trivia and misplaced levels repeat through most
+  shards, recommend a Thanos pass (`thanos.md`) instead of a sweep per finding. The audit does
+  not start it.
 - **Noise is dropped** and creates no backlog entry: naming and layout preferences, "too few
   tests" or "low coverage" alone, near-duplicates on different sides of a boundary, call
   assertions where the call is the promise, fakes that only feed data, unreachable conditions,

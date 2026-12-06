@@ -9,6 +9,7 @@ skill are a synthesis: not every instruction belongs to a single author.
 - [Test design and other schools](#test-design-and-other-schools)
 - [Test analysis and case design](#test-analysis-and-case-design)
 - [Real boundaries and strength of checks](#real-boundaries-and-strength-of-checks)
+- [Suite reduction and level moves](#suite-reduction-and-level-moves)
 - [UI, reliability and exploratory QA](#ui-reliability-and-exploratory-qa)
 - [AI-assisted development](#ai-assisted-development)
 
@@ -54,6 +55,26 @@ skill are a synthesis: not every instruction belongs to a single author.
 - Koen Claessen and John Hughes, [QuickCheck](https://www.cs.tufts.edu/comp/150FP/archive/john-hughes/quick.pdf), ICFP 2000. Properties and the limits of input distribution.
 - Petrović, Fraser, Ivanković and Just, [Practical Mutation Testing at Scale](https://research.google/pubs/practical-mutation-testing-at-scale-a-view-from-google/), 2021. Mutating changed code and filtering unhelpful mutants.
 - OWASP, [Testing for Bypassing Authorization Schema](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema/). Horizontal and vertical access checks.
+
+## Suite reduction and level moves
+
+Behind Thanos mode. The numbers come from the studied projects and set no universal rate.
+
+- Koochakzadeh and Garousi, [A Tester-Assisted Methodology for Test Redundancy Detection](https://doi.org/10.1155/2010/932686), Advances in Software Engineering, 2010. Coverage called 54 of 82 tests redundant; inspection confirmed 11.
+- Rothermel, Harrold, Ostrin and Hong, [An Empirical Study of the Effects of Minimization on the Fault Detection Capabilities of Test Suites](https://doi.org/10.1109/ICSM.1998.738487), ICSM 1998. Minimizing a suite by coverage can cost much of its fault detection.
+- Shi, Gyori, Gligoric, Zaytsev and Marinov, [Balancing Trade-Offs in Test-Suite Reduction](https://mir.cs.illinois.edu/gyori/pubs/fse14reduction.pdf), FSE 2014. Reduction that keeps statement coverage removed 62.9% of tests on average and lost up to 20.5% of killed mutants.
+- Shi, Gyori, Mahmood, Zhao and Marinov, [Evaluating Test-Suite Reduction in Real Software Evolution](https://mir.cs.illinois.edu/gyori/pubs/issta18.pdf), ISSTA 2018. On 1,478 failed builds of 32 projects, suites reduced by coverage missed 21.3% to 26.1% of the failures, and suites reduced by killed mutants 10.5% to 13.1%.
+- Bhatta, Kendemah and Jha, [Understanding Test Deletion in Java Applications](https://hifromajay.github.io/papers/msr25.pdf), MSR 2025. Of 24,431 tests that developers deleted, 91.4% were obsolete, 7% redundant and 1.6% failing; deleting a fifth of the redundant ones reduced coverage or mutation score.
+- Schuler and Zeller, [Checked coverage: an indicator for oracle quality](https://www.st.cs.uni-saarland.de/publications/files/schuler-stvr-2013.pdf), STVR 2013. Suites with every check removed still detected 54% of the mutants the full suites detected: a test with no assertion is not a test that cannot fail.
+- Niedermayr, Juergens and Wagner, [Will My Tests Tell Me If I Break This Code?](https://arxiv.org/abs/1611.07163), 2016, and Vera-Pérez, Danglot, Monperrus and Baudry, [A Comprehensive Study of Pseudo-tested Methods](https://arxiv.org/abs/1807.05030), 2019. Covered methods whose whole body can be removed with no test failing.
+- Memon and co-authors, [Taming Google-Scale Continuous Testing](https://research.google/pubs/taming-google-scale-continuous-testing/), ICSE-SEIP 2017. 91.3% of test targets never failed in the studied history: a quiet history is the normal case and proves nothing about value.
+- Petrović, Ivanković, Fraser and Just, [Does mutation testing improve testing practices?](https://arxiv.org/abs/2103.07189), ICSE 2021. Seeded faults are coupled with real high-priority bugs.
+- Mike Wacker, [Just Say No to More End-to-End Tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html), Google Testing Blog, 2015, and Software Engineering at Google, [Larger Testing](https://abseil.io/resources/swe-book/html/ch14.html). What a large test costs and what only a large test can show.
+- Martin Fowler, [IntegrationTest](https://martinfowler.com/bliki/IntegrationTest.html), [SubcutaneousTest](https://martinfowler.com/bliki/SubcutaneousTest.html) and [ContractTest](https://martinfowler.com/bliki/ContractTest.html); Toby Clemson, [Testing Strategies in a Microservice Architecture](https://martinfowler.com/articles/microservice-testing/fallback.html). Narrow integration tests, tests below the UI and contract tests as the cheaper homes for what broad tests carry.
+- GitLab, [Testing levels](https://docs.gitlab.com/development/testing_guide/testing_levels/). One project's written rules for which level a test belongs to.
+- Nubank, [Why We Killed Our End-to-End Test Suite](https://building.nu.com/why-we-killed-our-end-to-end-test-suite/). One company's move from end-to-end tests to contract and narrow tests.
+- pingdotgg/t3code, pull requests [#49319](https://github.com/pingdotgg/t3code/pull/49319) and [#22557](https://github.com/pingdotgg/t3code/pull/22557), 2026. A public purge by batches of models against one rubric: 38,122 tests cut to 17,231, two review passes that restored 87, no measurement per cut, and a suite that had more than doubled since the purge six weeks before. The case study behind the gate, the over-cut review and the fix at the cause.
+- Tool behaviour the measurements depend on: coverage.py, [no-sysmon-context](https://coverage.readthedocs.io/en/7.18.0/messages.html#warning-no-sysmon-context); StrykerJS, [configuration](https://stryker-mutator.io/docs/stryker-js/configuration/) (`coverageAnalysis`, `disableBail`); PIT, [Maven quick start](https://pitest.org/quickstart/maven/) (`fullMutationMatrix`).
 
 ## UI, reliability and exploratory QA
 

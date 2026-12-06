@@ -16,6 +16,7 @@ defaults for a role that nothing fills yet.
 | Structural rules | ArchUnit | For structural requirements only |
 | Browser | Playwright for Java, Selenium | See `ui-automation.md` |
 | Sensitivity probe | PIT, scoped to the changed classes | Read survivors; do not chase a percentage |
+| Kills per test, for a Thanos pass | PIT with `fullMutationMatrix` and XML output | Without it PIT reports the first killing test only. PIT calls the option partially supported: check the output on a small scope first |
 
 ## Traps
 

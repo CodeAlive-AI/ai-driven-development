@@ -97,7 +97,9 @@ new requirement, not because the test is in the way.
   (modules transformed, environments created, processes started), or compare many interleaved runs.
 - For each heavy check choose one action: keep, simplify, move to a fitting level, replace, or
   delete after checking the remaining risk. Do not delete a heavy test only for its duration, and
-  do not rewrite the whole suite for a new classification.
+  do not rewrite the whole suite for a new classification. A move down has to be shown lossless:
+  "Moving an existing test to a cheaper level" in `levels-and-doubles.md`. For a cut across the
+  whole suite the user turns on Thanos mode (`thanos.md`).
 - Separate the fast local loop, the required checks of a change and the rarer checks of a real
   environment. This is no licence to push critical checks to a nightly run: when a change touches
   that risk, they run before acceptance.

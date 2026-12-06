@@ -15,6 +15,7 @@ for a role that nothing fills yet.
 | API contract | Schemathesis for OpenAPI, `pact-python` | Schema conformance is not behaviour |
 | Browser | Playwright for Python | See `ui-automation.md` |
 | Sensitivity probe | mutmut or cosmic-ray, scoped to the changed modules | Check how the tool reports survivors; see below |
+| Coverage per test, for a Thanos pass | coverage.py contexts: `pytest --cov-context=test` with pytest-cov | Set `COVERAGE_CORE=ctrace`: the `sysmon` core, the default on recent Python, credits a line to the first test only and warns `no-sysmon-context`. Then `suite_overlap.py import coverage-py` |
 
 ## Traps
 
