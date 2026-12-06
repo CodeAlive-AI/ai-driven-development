@@ -127,6 +127,409 @@ class InstrumentChecks(Workspace):
         self.assertNotIn("warning", shared.stderr)
 
 
+# Three levels. U* are unit tests of the fee rule, A* go through the API, E* through the browser.
+# fee:1 and fee:2 are run by unit tests; fee:3 by no unit test. route:* and err:1 are the API's
+# own code, ui:1 the browser's. X1 has no level, C1 has a level outside the order: nobody
+# knows whether they sit below the API cases whose code they run.
+LEVEL_COVER = [
+    {"test": "U1", "units": ["fee:1"]},
+    {"test": "U2", "units": ["fee:1", "fee:2"]},
+    {"test": "A1", "units": ["route:1", "route:2", "fee:1"]},
+    {"test": "A2", "units": ["route:1", "route:2", "fee:1", "fee:2"]},
+    {"test": "A3", "units": ["route:1", "route:2", "fee:1", "fee:3"]},
+    {"test": "A4", "units": ["route:1", "err:1"]},
+    {"test": "A5", "units": ["fee:1", "fee:2"]},
+    {"test": "A6", "units": ["fee:1"]},
+    {"test": "A8", "units": ["route:1", "err:2"]},
+    {"test": "E1", "units": ["ui:1", "route:1", "route:2", "fee:1"]},
+    {"test": "E2", "units": ["ui:1", "route:1", "fee:1", "fee:2"]},
+    {"test": "X1", "units": ["err:1"]},
+    {"test": "C1", "units": ["route:2"]},
+]
+LEVELS = [
+    {"test": "U*", "level": "unit"},
+    {"test": "A*", "level": "integration"},
+    {"test": "E*", "level": "e2e"},
+    {"test": "C1", "level": "smoke"},
+]
+LEVEL_FIELDS = {"below_units", "above_units", "above_files", "same_above_as", "same_above_as_n", "same_above_seconds"}
+
+
+class FactsAcrossLevels(Workspace):
+    def setUp(self):
+        super().setUp()
+        self.cover = self.write("cover.jsonl", LEVEL_COVER)
+        self.levels = self.write("levels.jsonl", LEVELS)
+        self.by_test = self.facts("--cover", self.cover, "--levels", self.levels)
+
+    def test_upper_case_splits_into_code_run_below_and_code_run_only_at_its_level(self):
+        a1 = self.by_test["A1"]
+        self.assertEqual(a1["level"], "integration")
+        self.assertEqual((a1["below_units"], a1["above_units"]), (1, 2))
+        self.assertEqual(a1["above_files"], {"route": 2})
+        a2 = self.by_test["A2"]
+        self.assertEqual((a2["below_units"], a2["above_units"]), (2, 2))
+
+    def test_cases_with_one_remainder_are_grouped_though_they_ran_different_code(self):
+        self.assertEqual(self.by_test["A1"]["same_above_as"], ["A2"])
+        self.assertEqual(self.by_test["A2"]["same_above_as"], ["A1"])
+        self.assertEqual(self.by_test["A1"]["same_above_as_n"], 1)
+        self.assertIn("same-above", self.by_test["A1"]["flags"])
+        # Their full sets differ (A2 also runs fee:2), so they are not one signature.
+        self.assertNotIn("same_as", self.by_test["A1"])
+
+    def test_branch_no_lower_test_runs_stays_in_the_remainder(self):
+        a3 = self.by_test["A3"]
+        self.assertEqual((a3["below_units"], a3["above_units"]), (1, 3))
+        self.assertEqual(a3["above_files"], {"route": 2, "fee": 1})
+        self.assertNotIn("same_above_as", a3)
+        self.assertNotIn("same-above", a3["flags"])
+
+    def test_case_with_nothing_run_below_says_so(self):
+        a8 = self.by_test["A8"]
+        self.assertEqual((a8["below_units"], a8["above_units"]), (0, 2))
+        self.assertIn("nothing-below", a8["flags"])
+        self.assertNotIn("below-unknown", a8["flags"])
+        self.assertNotIn("nothing-below", self.by_test["A1"]["flags"])
+
+    def test_empty_remainder_is_flagged_and_never_a_group(self):
+        for name, below in (("A5", 2), ("A6", 1)):
+            record = self.by_test[name]
+            self.assertEqual((record["below_units"], record["above_units"]), (below, 0))
+            self.assertIn("nothing-above", record["flags"])
+            self.assertNotIn("same_above_as", record)
+            self.assertNotIn("above_files", record)
+        self.assertNotIn("nothing-above", self.by_test["A1"]["flags"])
+
+    def test_upper_case_that_ran_no_measured_code_gets_neither_flag(self):
+        cover = self.write("cover.jsonl", LEVEL_COVER + [{"test": "A7", "units": []}])
+        a7 = self.facts("--cover", cover, "--levels", self.levels)["A7"]
+        self.assertEqual((a7["below_units"], a7["above_units"]), (0, 0))
+        self.assertEqual(a7["flags"], ["no-measured-code"])
+
+    def test_files_of_the_remainder_are_listed_largest_first(self):
+        by_test = self.facts("--cover", self.cover, "--levels", self.levels, "--sample", "1")
+        self.assertEqual(by_test["A3"]["above_files"], {"route": 2})
+
+    def test_every_lower_level_counts_and_groups_stay_inside_one_level(self):
+        e1, e2 = self.by_test["E1"], self.by_test["E2"]
+        # route:* is run by the API cases, fee:* by unit tests: only ui:1 is the browser's own.
+        self.assertEqual((e1["below_units"], e1["above_units"]), (3, 1))
+        self.assertEqual((e2["below_units"], e2["above_units"]), (3, 1))
+        self.assertEqual(e1["same_above_as"], ["E2"])
+        self.assertEqual(e1["above_files"], {"ui": 1})
+
+    def test_lowest_level_gets_no_fact_about_the_cases_above_it(self):
+        u1 = self.by_test["U1"]
+        self.assertEqual(u1["level"], "unit")
+        self.assertEqual(LEVEL_FIELDS & set(u1), set())
+        self.assertEqual({"same-above", "nothing-above", "nothing-below"} & set(u1["flags"]), set())
+
+    def test_case_without_a_level_is_flagged_and_stands_for_no_lower_test(self):
+        x1 = self.by_test["X1"]
+        self.assertNotIn("level", x1)
+        self.assertIn("no-level", x1["flags"])
+        self.assertEqual(LEVEL_FIELDS & set(x1), set())
+        # X1 runs err:1 too, yet A4 keeps it in its remainder, marked: X1 may sit below.
+        a4 = self.by_test["A4"]
+        self.assertEqual((a4["below_units"], a4["above_units"]), (0, 2))
+        self.assertIn("below-unknown", a4["flags"])
+        # Whether a lower test runs any of A4's code is not known, so it is not claimed.
+        self.assertNotIn("nothing-below", a4["flags"])
+
+    def test_level_outside_the_order_is_named_and_not_compared(self):
+        c1 = self.by_test["C1"]
+        self.assertEqual(c1["level"], "smoke")
+        self.assertEqual(LEVEL_FIELDS & set(c1), set())
+        self.assertNotIn("no-level", c1["flags"])
+        # C1 runs route:2 too, yet it is not a lower level for A1: the group stands, marked.
+        a1 = self.by_test["A1"]
+        self.assertEqual(a1["above_units"], 2)
+        self.assertEqual(a1["same_above_as"], ["A2"])
+        self.assertIn("below-unknown", a1["flags"])
+        self.assertNotIn("below-unknown", self.by_test["E1"]["flags"])
+
+    def test_counts_per_level_are_printed(self):
+        result = self.run_script("facts", "--cover", self.cover, "--levels", self.levels)
+        self.assertIn("levels: unit: 2, integration: 7, e2e: 2; tests with no level: 1\n", result.stderr)
+        self.assertIn("levels outside --level-order, not compared: smoke: 1\n", result.stderr)
+        # A level may have any name, "none" too: it is then a level outside the order.
+        levels = self.write("none.jsonl", LEVELS[:3] + [{"test": "X1", "level": "none"}])
+        result = self.run_script("facts", "--cover", self.cover, "--levels", levels)
+        self.assertIn("e2e: 2; tests with no level: 1\n", result.stderr)
+        self.assertIn("not compared: none: 1\n", result.stderr)
+
+    def test_record_of_no_test_in_the_run_stands_for_no_lower_test(self):
+        # A stale record of a unit test that the runner did not execute.
+        records = [{"test": name, "units": ["fee:1"]} for name in ("U1", "A1", "A9")]
+        cover = self.write("stale.jsonl", records)
+        by_test = self.facts("--cover", cover, "--levels", self.levels, "--tests", self.write("tests.txt", "A1\n"))
+        a1 = by_test["A1"]
+        self.assertEqual((a1["below_units"], a1["above_units"]), (0, 1))
+        self.assertIn("below-unknown", a1["flags"])
+        self.assertEqual({"nothing-above", "nothing-below"} & set(a1["flags"]), set())
+        # A record of no test has no remainder of its own either.
+        self.assertEqual(LEVEL_FIELDS & set(by_test["A9"]), set())
+        self.assertNotIn("same_above_as", a1)
+        # With U1 in the run, A1 ran nothing of its own.
+        a1 = self.facts("--cover", cover, "--levels", self.levels)["A1"]
+        self.assertEqual((a1["below_units"], a1["above_units"]), (1, 0))
+        self.assertIn("nothing-above", a1["flags"])
+
+    def test_card_never_names_a_case_of_a_higher_level(self):
+        # A6 ran exactly what U1 ran, and A1, A5 and E1 ran more. Only the upper cases are told.
+        u1 = self.by_test["U1"]
+        self.assertNotIn("same_as", u1)
+        self.assertEqual(u1["subsumed_by"], ["U2"])
+        self.assertEqual({entry["test"] for entry in u1.get("near", ())} - {"U2"}, set())
+        self.assertEqual(self.by_test["A6"]["same_as"], ["U1"])
+        self.assertEqual(self.by_test["A6"]["subsumed_by"][:2], ["A5", "U2"])
+        for name, record in self.by_test.items():
+            named = record.get("same_as", []) + record.get("subsumed_by", [])
+            named += [entry["test"] for entry in record.get("near", ())]
+            if name.startswith("A"):
+                self.assertEqual([other for other in named if other.startswith("E")], [], name)
+        # Without levels the script cannot tell a level: U1 and A6 are one signature.
+        self.assertEqual(self.facts("--cover", self.cover)["U1"]["same_as"], ["A6"])
+
+    def test_case_with_no_rank_and_a_case_with_one_never_name_each_other(self):
+        # X2 has no level: it may be a browser test, so the unit test is not told about it.
+        records = [("U1", ["fee:1"]), ("X1", ["fee:1"]), ("X2", ["fee:1", "ui:1"]), ("C1", ["fee:1", "ui:1", "ui:2"])]
+        cover = self.write("mixed.jsonl", [{"test": name, "units": units} for name, units in records])
+        by_test = self.facts("--cover", cover, "--levels", self.levels)
+        for field in ("same_as", "subsumed_by", "near"):
+            self.assertNotIn(field, by_test["U1"], field)
+        # Cases with no rank are still compared with each other, a level outside the order included.
+        self.assertNotIn("same_as", by_test["X1"])
+        self.assertEqual(by_test["X1"]["subsumed_by"], ["X2", "C1"])
+        self.assertEqual(by_test["X2"]["subsumed_by"], ["C1"])
+
+    def test_levels_joined_in_the_order_share_a_rank(self):
+        cover = self.write(
+            "peers.jsonl",
+            [
+                {"test": "U1", "units": ["fee:1"]},
+                {"test": "A1", "units": ["route:1", "fee:1"]},
+                {"test": "C1", "units": ["route:1", "fee:1"]},
+                {"test": "E1", "units": ["ui:1", "route:1"]},
+            ],
+        )
+        levels = self.write("peers-levels.jsonl", LEVELS[:3] + [{"test": "C1", "level": "contract"}])
+        # By default a contract test is a peer of an integration test: neither is below the other.
+        result = self.run_script("facts", "--cover", cover, "--levels", levels)
+        by_test = {json.loads(line)["test"]: json.loads(line) for line in result.stdout.splitlines()}
+        for name, other in (("A1", "C1"), ("C1", "A1")):
+            self.assertEqual((by_test[name]["below_units"], by_test[name]["above_units"]), (1, 1))
+            self.assertEqual(by_test[name]["same_above_as"], [other])
+        self.assertEqual((by_test["E1"]["below_units"], by_test["E1"]["above_units"]), (1, 1))
+        self.assertIn("levels: unit: 1, integration: 1, contract: 1, e2e: 1\n", result.stderr)
+        # With contract named below integration, the API case ran nothing of its own.
+        by_test = self.facts("--cover", cover, "--levels", levels, "--level-order", "unit,contract,integration,e2e")
+        self.assertIn("nothing-above", by_test["A1"]["flags"])
+        self.assertEqual((by_test["C1"]["below_units"], by_test["C1"]["above_units"]), (1, 1))
+
+    def test_group_of_many_is_sampled_and_counted(self):
+        cover = self.write(
+            "three.jsonl",
+            [
+                {"test": "U1", "units": ["fee:1"]},
+                {"test": "U2", "units": ["fee:1", "fee:2"]},
+                {"test": "A1", "units": ["route:1", "fee:1"]},
+                {"test": "A2", "units": ["route:1", "fee:2"]},
+                {"test": "A3", "units": ["route:1", "fee:1", "fee:2"]},
+            ],
+        )
+        cost = self.write("cost.jsonl", [{"test": name, "seconds": n} for name, n in (("A1", 1), ("A2", 2), ("A3", 4))])
+        a1 = self.facts("--cover", cover, "--levels", self.levels, "--cost", cost, "--sample", "1")["A1"]
+        self.assertEqual(a1["same_above_as"], ["A2"])
+        self.assertEqual(a1["same_above_as_n"], 2)
+        self.assertEqual(a1["same_above_seconds"], 7.0)
+
+    def test_order_of_levels_is_the_callers(self):
+        # With the API below the unit tests, A* are the lowest level and U* sit above them.
+        by_test = self.facts("--cover", self.cover, "--levels", self.levels, "--level-order", "integration,unit,e2e")
+        self.assertEqual(LEVEL_FIELDS & set(by_test["A1"]), set())
+        self.assertEqual((by_test["U1"]["below_units"], by_test["U1"]["above_units"]), (1, 0))
+
+    def test_exact_id_wins_over_a_prefix_and_the_longest_prefix_wins(self):
+        levels = self.write(
+            "nested.jsonl",
+            [
+                {"test": "tests/*", "level": "unit"},
+                {"test": "tests/api/*", "level": "integration"},
+                {"test": "tests/api/test_fee.py::test_helper", "level": "unit"},
+            ],
+        )
+        cover = self.write(
+            "nested-cover.jsonl",
+            [
+                {"test": "tests/test_fee.py::test_tier", "units": ["fee:1"]},
+                {"test": "tests/api/test_fee.py::test_post", "units": ["fee:1", "route:1"]},
+                {"test": "tests/api/test_fee.py::test_helper", "units": ["fee:1"]},
+            ],
+        )
+        by_test = self.facts("--cover", cover, "--levels", levels)
+        self.assertEqual(by_test["tests/test_fee.py::test_tier"]["level"], "unit")
+        self.assertEqual(by_test["tests/api/test_fee.py::test_post"]["level"], "integration")
+        self.assertEqual(by_test["tests/api/test_fee.py::test_helper"]["level"], "unit")
+
+    def test_group_cost_is_the_sum_when_every_member_has_a_cost(self):
+        cost = self.write("cost.jsonl", [{"test": "A1", "seconds": 2.0}, {"test": "A2", "seconds": 3.5},
+                                         {"test": "E1", "seconds": 40}])
+        by_test = self.facts("--cover", self.cover, "--levels", self.levels, "--cost", cost)
+        self.assertEqual(by_test["A1"]["same_above_seconds"], 5.5)
+        self.assertEqual(by_test["A2"]["same_above_seconds"], 5.5)
+        # E2 has no recorded cost: the group's cost is unknown, not 40.
+        self.assertNotIn("same_above_seconds", by_test["E1"])
+
+    def test_upper_case_missing_from_the_matrix_is_not_measured(self):
+        by_test = self.facts(
+            "--cover", self.cover, "--levels", self.levels, "--tests",
+            self.write("tests.txt", "".join(record["test"] + "\n" for record in LEVEL_COVER) + "E9\n"),
+        )
+        e9 = by_test["E9"]
+        self.assertEqual(e9["level"], "e2e")
+        self.assertEqual(e9["flags"], ["not-in-cover"])
+        self.assertEqual(LEVEL_FIELDS & set(e9), set())
+
+    def test_levels_that_share_no_unit_draw_a_warning(self):
+        # What two runners that name one file differently produce.
+        cover = self.write(
+            "renamed.jsonl",
+            [{"test": "U1", "units": ["src/fee.py:1"]}, {"test": "A1", "units": ["/app/src/fee.py:1", "/app/api.py:3"]}],
+        )
+        result = self.run_script("facts", "--cover", cover, "--levels", self.levels)
+        self.assertIn("names files the same way", result.stderr)
+        fine = self.run_script("facts", "--cover", self.cover, "--levels", self.levels)
+        self.assertNotIn("names files the same way", fine.stderr)
+
+    def test_lower_level_with_no_coverage_is_said_aloud(self):
+        # With no measured test below it, a level has nothing to share a unit with.
+        alone = self.write("alone.jsonl", [{"test": "A1", "units": ["route:1"]}, {"test": "A2", "units": ["route:2"]}])
+        quiet = self.run_script("facts", "--cover", alone, "--levels", self.levels)
+        self.assertNotIn("names files the same way", quiet.stderr)
+        self.assertIn("integration: no test of a lower level ran measured code", quiet.stderr)
+        fine = self.run_script("facts", "--cover", self.cover, "--levels", self.levels)
+        self.assertNotIn("no test of a lower level", fine.stderr)
+        # Unit tests ran and the recorder has nothing for them: what they run is unknown.
+        tests = self.write("tests.txt", "A1\nA2\nU1\nU2\n")
+        blind = self.run_script("facts", "--cover", alone, "--levels", self.levels, "--tests", tests)
+        self.assertIn("tests with no coverage record sit below measured cases (unit: 2)", blind.stderr)
+        self.assertNotIn("no coverage record sit below", quiet.stderr)
+        # Cases that ran no measured code have no remainder to be smaller.
+        empty = self.write("empty.jsonl", [{"test": "A1", "units": []}, {"test": "A2", "units": []}])
+        self.assertNotIn(
+            "no coverage record sit below",
+            self.run_script("facts", "--cover", empty, "--levels", self.levels, "--tests", tests).stderr,
+        )
+        # A missing record at the top hides nothing from the cases below it.
+        top = self.write("top.txt", "A1\nA2\nE9\n")
+        self.assertNotIn(
+            "no coverage record sit below",
+            self.run_script("facts", "--cover", alone, "--levels", self.levels, "--tests", top).stderr,
+        )
+
+    def test_code_that_every_case_of_a_level_runs_is_reported_as_its_floor(self):
+        # init:1 runs when any test binary starts: the unit test runs it too.
+        cover = self.write(
+            "floor.jsonl",
+            [
+                {"test": "U1", "units": ["init:1", "fee:1"]},
+                {"test": "A1", "units": ["init:1", "route:1"]},
+                {"test": "A2", "units": ["init:1", "route:1", "fee:1"]},
+                {"test": "A3", "units": ["init:1", "route:1", "route:2"]},
+            ],
+        )
+        result = self.run_script("facts", "--cover", cover, "--levels", self.levels)
+        self.assertIn("integration: 2 units are run by every case of the level, 1 of them also below", result.stderr)
+        records = {json.loads(line)["test"]: json.loads(line) for line in result.stdout.splitlines()}
+        # The fact stays raw: A1 shares only the start-up unit with the level below.
+        self.assertEqual(records["A1"]["below_units"], 1)
+        self.assertNotIn("nothing-below", records["A1"]["flags"])
+        # Two cases of one route share the route itself: too few to call anything a floor.
+        quiet = self.run_script("facts", "--cover", self.cover, "--levels", self.levels)
+        self.assertNotIn("run by every case", quiet.stderr)
+
+    def test_whole_run_of_a_lower_suite_counts_below_and_is_no_test(self):
+        # The level below needs only its union: here the unit suite was recorded as one run.
+        upper = [record for record in LEVEL_COVER if not record["test"].startswith("U")]
+        cover = self.write("upper.jsonl", upper)
+        runs = self.write("runs.jsonl", [{"test": "unit-suite", "units": ["fee:1", "fee:2", "fee:9"]}])
+        levels = self.write("levels.jsonl", LEVELS + [{"test": "unit-suite", "level": "unit"}])
+        tests = self.write("tests.txt", "".join(record["test"] + "\n" for record in upper))
+        arguments = ("--cover", cover, "--levels", levels, "--tests", tests)
+        result = self.run_script("facts", *arguments, "--suite-cover", runs)
+        by_test = {json.loads(line)["test"]: json.loads(line) for line in result.stdout.splitlines()}
+        for name in ("A1", "A2", "A3", "A4", "A5", "E1"):
+            for field in ("below_units", "above_units"):
+                self.assertEqual(by_test[name][field], self.by_test[name][field], (name, field))
+        self.assertEqual(by_test["A1"]["same_above_as"], ["A2"])
+        self.assertIn("whole runs counted below: unit: 1\n", result.stderr)
+        self.assertNotIn("no test of a lower level", result.stderr)
+        # The run is no test: it gets no record and changes no fact of another kind.
+        self.assertNotIn("unit-suite", by_test)
+        for name, record in self.facts(*arguments).items():
+            for field in ("units", "unique_units", "same_as", "subsumed_by", "near"):
+                self.assertEqual(by_test[name].get(field), record.get(field), (name, field))
+            self.assertNotIn("not-in-run", by_test[name]["flags"])
+
+    def test_without_levels_nothing_about_levels_is_reported(self):
+        by_test = self.facts("--cover", self.cover)
+        for record in by_test.values():
+            self.assertEqual((LEVEL_FIELDS | {"level"}) & set(record), set())
+            self.assertNotIn("no-level", record["flags"])
+
+    def test_wrong_level_input_is_a_usage_error(self):
+        cases = {
+            "everything": [{"test": "*", "level": "unit"}],
+            "two levels for one id": [{"test": "A1", "level": "unit"}, {"test": "A1", "level": "e2e"}],
+            "two levels for one prefix": [{"test": "A*", "level": "unit"}, {"test": "A*", "level": "e2e"}],
+            "no level": [{"test": "A1"}],
+            "level not text": [{"test": "A1", "level": 2}],
+        }
+        for name, records in cases.items():
+            with self.subTest(name):
+                result = self.run_script("facts", "--cover", self.cover, "--levels", self.write("bad.jsonl", records))
+                self.assertEqual(result.returncode, 2, result.stdout)
+        orders = {
+            "repeated": "unit,unit,e2e",
+            "one level": "unit",
+            "empty name": "unit,,e2e",
+            "empty": "",
+            "repeated in a rank": "unit,integration=unit",
+            "empty peer": "unit,integration=,e2e",
+            "one rank": "unit=integration",
+        }
+        for name, order in orders.items():
+            with self.subTest(name):
+                result = self.run_script("facts", "--cover", self.cover, "--levels", self.levels, "--level-order", order)
+                self.assertEqual(result.returncode, 2, result.stdout)
+        alone = self.run_script("facts", "--cover", self.cover, "--level-order", "unit,e2e")
+        self.assertEqual(alone.returncode, 2)
+        self.assertIn("--levels", alone.stderr)
+        # A remainder is a set of coverage units: kills alone cannot give one.
+        no_cover = self.run_script("facts", "--kills", self.write("kills.jsonl", KILLS), "--levels", self.levels)
+        self.assertEqual(no_cover.returncode, 2, no_cover.stdout)
+        self.assertIn("--cover", no_cover.stderr)
+        # An option given empty is a mistake of the caller's shell, not a run without levels.
+        self.assertEqual(self.run_script("facts", "--cover", self.cover, "--levels", "").returncode, 2)
+        # A whole run is placed by the levels file, or it is refused.
+        runs = self.write("runs.jsonl", [{"test": "unit-suite", "units": ["fee:1"]}])
+        outside = self.write("outside.jsonl", LEVELS + [{"test": "unit-suite", "level": "smoke"}])
+        for name, levels in {"no level": self.levels, "outside": outside}.items():
+            with self.subTest(name):
+                result = self.run_script("facts", "--cover", self.cover, "--levels", levels, "--suite-cover", runs)
+                self.assertEqual(result.returncode, 2, result.stdout)
+                self.assertIn("unit-suite", result.stderr)
+        both = self.write("both.jsonl", [{"test": "U1", "units": ["fee:1"]}])
+        result = self.run_script("facts", "--cover", self.cover, "--levels", self.levels, "--suite-cover", both)
+        self.assertEqual(result.returncode, 2, result.stdout)
+        self.assertIn("is also a test", result.stderr)
+        orphan = self.run_script("facts", "--cover", self.cover, "--suite-cover", runs)
+        self.assertEqual(orphan.returncode, 2)
+        self.assertIn("--levels", orphan.stderr)
+
+
 class FactsFromKills(Workspace):
     def test_complete_matrix_names_sole_killers_and_tests_that_kill_nothing(self):
         by_test = self.facts(

@@ -12,6 +12,7 @@ number proves, how to check the instrument, how to run `scripts/suite_overlap.py
 - [suite_overlap.py](#suite_overlappy)
 - [When a signal and a verdict disagree](#when-a-signal-and-a-verdict-disagree)
 - [Worked example: three rows, one signature](#worked-example-three-rows-one-signature)
+- [Worked example: five API cases, one remainder](#worked-example-five-api-cases-one-remainder)
 - [Without the tools](#without-the-tools)
 
 ## What a signal may do
@@ -55,6 +56,7 @@ pass: it is a list with more "not verified" in it.
 | Duration and setup share | 1 | Where the time goes | Value | Aim: reading order, move candidates |
 | Real dependencies touched per test: statements, requests, files, processes | 1 | Zero in an integration harness: nothing real runs there | That a touched dependency matters to the claim | Aim for moves; veto: a mocked witness does not replace a real run |
 | Coverage per case: unique units, signature, subsumption, neighbours | 2 | A unit has one runner; two cases ran different code | That equal code run means an equal promise checked | Veto: a unique unit, or a different signature against "redundant row". Aim: neighbours, equal signatures |
+| Remainder above the lower levels: the code an upper-level case runs that no lower-level test runs, and the upper cases with the same remainder | 2 | Two upper cases ran the same code of their own level; a case runs wiring that no other case runs | That a lower test checks what it runs; that the boundary treats two inputs alike | Aim: a `rule-table` candidate. Veto: wiring only this case runs |
 | Detected faults per test | 3 | This test detects this fault; it is the only one | Anything about faults nobody seeded: races, file-system and wire semantics, configuration | Veto: sole detector. Aim: detects nothing. Prove: survival diff |
 | Gate selection: the jobs, platforms and tags that run a test | 0 | A witness runs in a blocking gate; a test off here runs elsewhere | | Veto |
 
@@ -89,6 +91,12 @@ any fact from it:
 8. **Missing, crashed, timed-out and flaky outcomes are unknown for a test.** Never "detected",
    never "not detected". A timed-out mutant counts as detected by the suite and for or against
    no single test. A kills line with neither killers nor a status is unknown too.
+9. **Levels meet in one matrix.** Every runner's records name a file and a line the same way. A
+   file that the unit run calls `src/fee.ts` and the API run calls `/app/dist/fee.js` never
+   meets itself, and every upper case then seems to share nothing with the tests below: `facts`
+   warns when a whole level does. An upper case is recorded in the process where the product
+   code runs. A record taken in the test runner while the server runs elsewhere holds test
+   code only.
 
 ## suite_overlap.py
 
@@ -106,6 +114,11 @@ suite_overlap.py import mutation-report mutation.json > kills.jsonl   # Stryker-
 # command below, and --all-killers when the run reported every failing test.
 suite_overlap.py facts --cover cover.jsonl --tests executed.txt > facts.jsonl
 
+# With tests at several levels: per upper case, the code that no lower level runs.
+# --suite-cover: a lower suite recorded as one run, where it has no recorder per case.
+suite_overlap.py facts --cover cover.jsonl --tests executed.txt --levels levels.jsonl \
+  --suite-cover unit-run.jsonl --cost cost.jsonl > facts.jsonl
+
 # What removing these cases would lose; exit status 1 on a loss or on anything unmeasured.
 suite_overlap.py delta --cut removed.txt --cover cover.jsonl --tests executed.txt --accept accepted.txt
 
@@ -119,6 +132,7 @@ lines:
 ```json
 {"test": "tests/test_fee.py::test_free[100]", "units": ["pkg/fee.py:2", "pkg/fee.py:4"]}
 {"mutant": "pkg/fee.py:4:>=:17", "status": "Killed", "covered_by": ["…"], "killed_by": ["…"]}
+{"test": "tests/api/*", "level": "integration"}
 ```
 
 - A unit is whatever was recorded: a line, a branch, a function. Branches separate cases that
@@ -132,6 +146,24 @@ lines:
   write `"status": "Survived"`: with neither, the outcome is unknown.
 - Test ids must be the same strings in every file. Rename them when two tools name tests
   differently.
+- A levels line names one test, or every test with a prefix when the id ends in `*`. An exact
+  id wins over a prefix and a longer prefix over a shorter one. A bare `*` is refused: name a
+  prefix. A level is what the test crosses, not the folder it sits in: take it from the
+  harness, from what it starts and what is real there.
+- `--level-order` lists the levels from the lowest up, and `=` joins levels of one rank. The
+  default is `unit,component,integration=contract,e2e`, the ranks `thanos_gate.py` uses.
+  Levels of one rank are peers: neither is below the other.
+- A test with no level, or with a level outside the order, is compared with nothing and
+  counts as no lower test. So does a record that is `not-in-run`. Nobody knows whether such a
+  record sits below: an upper case that shares code of its remainder with one is flagged
+  `below-unknown`. Give every test a level before reading remainders.
+- The matrices of several runners are joined by concatenating them. The level below needs only
+  its union. Where the lower suite has no recorder per case, record its whole run once and
+  give that record to `--suite-cover`, with a name and a level in the levels file. A whole
+  run counts as code run at its level and is no test: it gets no facts, and it stays out of
+  `cover.jsonl`, where it would take every unique unit from the tests it covers. It lowers
+  remainders only: `unique_units` and `delta` still count tests, so an upper case may be
+  `nothing-above` and `unique-unit` at once, and a cut of it lists units to accept by name.
 
 `facts` gives, per case:
 
@@ -147,9 +179,44 @@ lines:
 | `sole_kills`, `sole-killer` | Faults only this case detects, with `--all-killers` | Keep, unless the coordinator reads the mutant as trivial |
 | `kills-nothing` | Covers seeded faults and detects none, with `--all-killers` | Strong for a unit test of logic: its checks do not bind. Weak for a test whose value is wiring |
 
+With `--levels`, a case above the lowest level also gets:
+
+| Field or flag | Meaning | What to do with it |
+|---|---|---|
+| `below_units`, `above_units` | Its units that some lower-level test also runs, and its units that none does: the remainder | Read `above_files`, the files of the remainder. Routes, mappings and queries are wiring. A line of the rule's own module is logic that no lower test runs |
+| `same_above_as`, `same-above` | Cases of the same rank with exactly this remainder. `same_above_seconds` is what the group costs per run, when every member has a cost | A `rule-table` candidate: the cases ran the same code of their level and differ, if at all, in code that lower tests run. Compare their inputs with what the boundary itself does to them |
+| `nothing-below` | No lower-level test runs any of its code | Nothing below to carry the case: wiring, or logic with no lower test. Judge it at its own level |
+| `nothing-above` | Every unit it runs is run at a lower level too | Nothing of its own level ran: a `fake-height` candidate. Or the recorder missed the process where the code ran, or the case ran start-up code only. Check which |
+| `below-unknown` | Part of its remainder is also run by a record that has no place among the levels: no level, a level outside the order, or `not-in-run` | The remainder may be smaller, and `nothing-below` is not claimed. Place that record and run `facts` again |
+| `no-level` | The levels file names no level for it | Unknown. Add the entry |
+
+Every test with a level carries it in `level`. A case of the lowest rank, and one whose level
+is outside the order, has no other level field.
+
+- **One direction only.** A lower test gets no fact about the cases above it. That a wide test
+  also runs a function says nothing about whether anything checks it there, so a unit test is
+  never nominated because an upper case runs its code. With `--levels` the same holds for
+  `same_as`, `subsumed_by` and `near`: they never name a case of a higher level, and a case
+  with no rank and a case with one never name each other. Without `--levels` the script
+  knows no level, and a wider test among them is no witness for a narrower one below it.
+- **Start-up code counts as run below.** What every process runs when it starts is shared with
+  every test. `facts` prints, per level with more than two cases that ran measured code, how
+  many units every case runs and how many of those are also run below. Where that floor is start-up code, a case
+  whose `below_units` equals it shares nothing else with the tests below: read it as
+  `nothing-below`, though the flag is absent. A case that runs the floor alone comes out as
+  `nothing-above` and is no `fake-height` candidate. Put the floor into the brief's project
+  notes.
+- **Missing coverage below is said on stderr.** `facts` warns when tests of a lower level have
+  no record, and says so when no test of a lower level ran measured code: the remainders
+  above are then upper bounds, and a `nothing-below` shows what was not recorded.
+- **A remainder is as fine as its units.** With functions as units, an accepted and a refused
+  request share one remainder.
+- **An upper case that is not in the matrix has no remainder.** Report it as not measured,
+  and nominate there by reading.
+
 The counts are complete and the lists are samples: `unique_sample`, `sole_kill_sample`,
-`same_as`, `subsumed_by` and `near` show a few (`--sample`, `--near`), with `same_as_n` and
-`subsumed_by_n` for the totals.
+`same_as`, `subsumed_by`, `same_above_as`, `above_files` and `near` show a few (`--sample`,
+`--near`), with `same_as_n`, `subsumed_by_n` and `same_above_as_n` for the totals.
 
 `delta` answers for a whole list at once, from the baseline matrices and without a re-run. Give
 it deletions, merges and moves together. It names the units that lose every runner
@@ -189,6 +256,11 @@ do not run together is what the new lower test must cover or what has to stay ab
 | `keep` | Subsumed, detects nothing, no guard mark | Second look by the coordinator: a missed `no-oracle` or twin |
 | `keep` in an integration harness | No real dependency touched | A `fake-height` candidate |
 | `move` | A real dependency the claim is about is touched | Not a move |
+| `move` | The moved cases run code of their level that no case in `stays` runs (`delta` loses a unit above) | That wiring loses its last test. One of the moved cases stays |
+| `move` | `nothing-below`, or a `below_units` at the start-up floor | No lower test runs this code. The move means new lower tests, and it holds only where the logic can be called without the boundary and without doubles for its own collaborators. Otherwise keep |
+| `move`, or `delete` as `fake-height` | `below-unknown`, or a stderr warning of missing coverage below | The remainder is not measured. Place the record or record the lower suite, then run `facts` again |
+| `move` or `delete` of all but one case of a `same-above` group | The cases reach the boundary by different inputs: a flag and an environment variable, a body and a header, a whole number and a fraction | Coverage does not tell them apart. One case stays per kind of input. The probe breaks the hand-off of one input: only its own cases go red |
+| `keep` for every case of a costly `same-above` group | The cases differ only in code that lower tests run | Second look by the coordinator: a missed `rule-table` |
 | `dead-subject` | Coverage shows the code is run by product routes, or it reads stored or legacy data | Not dead |
 
 Settle a conflict by reading the test, the witness and the code, then by the smallest probe that
@@ -208,8 +280,33 @@ express and the empty order.
   Row 100 stays, and so does one interior row: with 100 alone, `== 100` passes. A cut by
   signature alone would have kept any one of the three.
 
+## Worked example: five API cases, one remainder
+
+`POST /checkout` returns the shipping fee. The API cases send the totals 50, 100, 120 and 500,
+and one sends 99.5. A unit table covers `fee` on both sides of 100.
+
+- **Signal.** All five run the same route, validation and mapping, and unit tests run every
+  line of `fee` they reach: one remainder, `same-above`.
+- **Reading.** 50, 100, 120 and 500 differ in the branch of `fee` only. 99.5 is another kind
+  of input: the request parser decides what a fraction becomes, and no line of it depends on
+  the value.
+- **Probe.** The boundary of `fee` written wrong: the unit rows go red, and so does the API
+  case that stays. The parser made to truncate: only the 99.5 case goes red.
+- **Verdict.** 100, 120 and 500 move as `rule-table`. The unit table already holds the
+  boundary and a value on each side, so nothing new is written below, and they go once the
+  proof holds. 50 stays for the route and 99.5 for the parser. A cut by remainder alone would
+  have kept any one of the five.
+
+In a trial on a Go command-line tool, 239 cases of the command layer gave 26 groups with one
+remainder. In 22 the cases had run exactly the same code, so `same_as` named them already.
+The other four held no move. Three paired a flag with an environment variable that carried
+the same value into one rule: with the hand-off of either one broken, only its own cases
+went red, and no lower test did. Every group cost under a second per run.
+
 ## Without the tools
 
+- **No coverage per case at an upper level.** The remainder is not measured there. Nominate
+  `rule-table` by reading: cases of one route that differ in domain data.
 - **No coverage per case.** Nominate neighbours by imports, called symbols and clones. Then
   measure only what was proposed: run a case and its claimed witness under coverage, two small
   runs, and compare. For the batch, compare the suite's total coverage before and after the cut

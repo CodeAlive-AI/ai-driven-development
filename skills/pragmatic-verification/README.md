@@ -37,10 +37,11 @@ in the right amount. Language-agnostic; stack tooling lives in separate referenc
    that turns red for the same defect, a test that checks nothing over a promise that matters is
    reported as a gap instead of a saving, and nothing is deleted before the owner agrees. Two
    bundled scripts keep the mechanical part out of the models' hands. `suite_overlap.py` does
-   the set algebra for any stack: code only one test runs, tests with the same coverage, sole
-   detectors of a seeded fault, what a whole cut list would lose without a re-run, and what a
-   named witness does not run or detect. `thanos_gate.py` checks the workers' records: a
-   verdict for every case, quotes that exist, witnesses that are not cut themselves.
+   the set algebra for any stack: code only one test runs, tests with the same coverage,
+   upper-level cases that ran the same code beyond what lower-level tests run, sole detectors
+   of a seeded fault, what a whole cut list would lose without a re-run, and what a named
+   witness does not run or detect. `thanos_gate.py` checks the workers' records: a verdict for
+   every case, quotes that exist, witnesses that are not cut themselves.
 
 ## When to use it
 

@@ -10,6 +10,7 @@ Standard library only, Python 3.9+.
   suite_overlap.py import coverage-py .coverage [--branches]   > cover.jsonl
   suite_overlap.py import mutation-report mutation.json        > kills.jsonl
   suite_overlap.py facts --cover cover.jsonl [--kills kills.jsonl] [--cost cost.jsonl]
+                         [--levels levels.jsonl [--suite-cover runs.jsonl]]
   suite_overlap.py delta --cut cut.txt --cover cover.jsonl [--kills kills.jsonl]
   suite_overlap.py witness --pairs records/*.jsonl --cover cover.jsonl [--kills kills.jsonl]
 
@@ -27,6 +28,13 @@ Normalized inputs, one JSON object per line:
          A record with killers and no status is Killed. One with neither is unknown: say
          "Survived" for a fault that every test let through.
   cost   {"test": "<id>", "seconds": 1.25}
+  levels {"test": "<id>", "level": "integration"}
+         The id may end in "*" to name every test with that prefix. An exact id wins over a
+         prefix, and a longer prefix over a shorter one. --level-order lists the levels from
+         the lowest up, and names joined by "=" share a rank. A test with no level, or with a
+         level outside the order, is compared with nothing and stands for no lower test.
+  suite-cover  cover records of whole runs (a lower suite recorded as one run), each named in
+         levels. A run counts as code run at its level and is no test: it gets no facts.
   cut, accept, only, tests: one id per line, or {"test": "<id>"} / {"tests": ["<id>", ...]}.
          An accept entry is a unit, a mutant, or a cut test known not to run (skipped, off
          on this platform). It may end in "*" to accept every name with that prefix.
@@ -51,6 +59,8 @@ from collections import Counter, defaultdict
 # detected for the suite and never for or against one test.
 DETECTED = {"Killed", "Timeout"}
 CONCLUSIVE = {"Killed", "Survived"}
+# The ranks thanos_gate.py gives the same level names.
+DEFAULT_LEVEL_ORDER = "unit,component,integration=contract,e2e"
 
 
 def die(message):
@@ -197,6 +207,42 @@ def load_cost(path):
     return cost
 
 
+def load_levels(path):
+    """The level each entry names: exact ids, and prefixes with the longest first."""
+    exact, prefixes = {}, {}
+    for number, record in read_jsonl(path):
+        where = f"{path}:{number}"
+        test = name_of(record, where, "test")
+        level = name_of(record, where, "level")
+        if test == "*":
+            die(f"{where}: an entry of \"*\" alone gives every test one level: name a prefix")
+        table, key = (prefixes, test[:-1]) if test.endswith("*") else (exact, test)
+        if table.setdefault(key, level) != level:
+            die(f"{where}: \"{test}\" already has the level \"{table[key]}\"")
+    return exact, sorted(prefixes.items(), key=lambda item: (-len(item[0]), item[0]))
+
+
+def level_of(test, exact, prefixes):
+    if test in exact:
+        return exact[test]
+    for prefix, level in prefixes:
+        if test.startswith(prefix):
+            return level
+    return None
+
+
+def level_order(text):
+    """Ranks from the lowest up. Names joined by "=" share a rank."""
+    ranks = [[name.strip() for name in part.split("=")] for part in text.split(",")]
+    names = [name for rank in ranks for name in rank]
+    if len(ranks) < 2 or not all(names) or len(set(names)) != len(names):
+        die(
+            "--level-order needs two or more ranks, the lowest first, every level named once: "
+            f"{DEFAULT_LEVEL_ORDER}"
+        )
+    return ranks
+
+
 def unit_file(unit):
     """The file part of a unit id: src/a.py:12, C:\\src\\a.cs:12:3, src/a.py::name."""
     if "::" in unit:
@@ -216,6 +262,11 @@ def command_facts(args):
     cost = load_cost(args.cost) if args.cost else {}
     if not args.cover and not args.kills:
         die("facts needs --cover, --kills or both")
+    for option in ("level_order", "suite_cover"):
+        if getattr(args, option) is not None and args.levels is None:
+            die(f"--{option.replace('_', '-')} needs --levels")
+    if args.levels is not None and not args.cover:
+        die("--levels needs --cover")
 
     sets = cover.sets
     inverted = cover.inverted()
@@ -247,6 +298,17 @@ def command_facts(args):
     names |= executed
     only = set(read_ids(args.only)) if args.only else None
     summary = Counter()
+    across, rank = across_levels(args, names, cover, cost, executed) if args.levels is not None else (None, {})
+
+    def nameable(test, other):
+        # With levels, a card never names a case of a higher level: that a wider test runs
+        # the same code is no reason to look at the narrower one. A case with no rank may be
+        # that wider test, so it and a case with a rank never name each other.
+        mine, theirs = rank.get(test), rank.get(other)
+        if mine is None or theirs is None:
+            return mine is theirs
+        return theirs <= mine
+
     out = open(args.out, "w", encoding="utf-8") if args.out else sys.stdout
 
     for test in sorted(names):
@@ -254,18 +316,27 @@ def command_facts(args):
         flags = []
         if test in cost:
             record["seconds"] = round(cost[test], 3)
+        if across:
+            fields, level_flags = across(test)
+            record.update(fields)
+            flags += level_flags
 
         if test in sets:
             bucket = sets[test]
             unique = sorted(cover.units[i] for i in bucket if fanout[i] == 1)
-            same = sorted(t for t in signatures.get(frozenset(bucket), ()) if t != test)
+            same = sorted(
+                other for other in signatures.get(frozenset(bucket), ()) if other != test and nameable(test, other)
+            )
             supersets = []
             if bucket:
                 rarest = min(bucket, key=fanout.__getitem__)
                 supersets = [
                     other
                     for other in inverted[rarest]
-                    if other != test and len(sets[other]) > len(bucket) and bucket <= sets[other]
+                    if other != test
+                    and len(sets[other]) > len(bucket)
+                    and bucket <= sets[other]
+                    and nameable(test, other)
                 ]
                 supersets.sort(key=lambda other: (len(sets[other]), other))
             record["units"] = len(bucket)
@@ -278,7 +349,7 @@ def command_facts(args):
             if supersets:
                 record["subsumed_by"] = supersets[:3]
                 record["subsumed_by_n"] = len(supersets)
-            near = nearest(test, sets, inverted, fanout, ubiquitous_from, args)
+            near = nearest(test, sets, inverted, fanout, ubiquitous_from, args, nameable)
             if near:
                 record["near"] = near
             if args.tests and test not in executed:
@@ -332,7 +403,146 @@ def command_facts(args):
     return 0
 
 
-def nearest(test, sets, inverted, fanout, ubiquitous_from, args):
+def across_levels(args, names, cover, cost, executed):
+    """What each case above the lowest rank runs that no test of a lower rank runs.
+
+    One direction only, on purpose: a lower test gets no fact about the cases above it. That a
+    wide test also executes a function says nothing about whether anything checks it there.
+    """
+    ranks = level_order(args.level_order if args.level_order is not None else DEFAULT_LEVEL_ORDER)
+    position = {name: index for index, rank in enumerate(ranks) for name in rank}
+    exact, prefixes = load_levels(args.levels)
+    level = {test: level_of(test, exact, prefixes) for test in names}
+    rank = {test: position[name] for test, name in level.items() if name in position}
+    sets = cover.sets
+
+    # The lowest rank at which each unit is run. A record counts when it has a rank and
+    # stands for a test of this run. What any other record runs may or may not be below.
+    lowest = [None] * len(cover.units)
+    measured = set()
+    unplaced = set()
+
+    def lower(index, mine):
+        if lowest[index] is None or mine < lowest[index]:
+            lowest[index] = mine
+
+    placed = []
+    for test, bucket in sets.items():
+        if test not in rank or (args.tests and test not in executed):
+            unplaced.update(bucket)
+            continue
+        placed.append(test)
+        if bucket:
+            measured.add(rank[test])
+        for index in bucket:
+            lower(index, rank[test])
+
+    runs = Counter()
+    for number, record in read_jsonl(args.suite_cover) if args.suite_cover is not None else ():
+        where = f"{args.suite_cover}:{number}"
+        name = name_of(record, where, "test")
+        units = strings(record.get("units"), where, "units")
+        its = level_of(name, exact, prefixes)
+        if name in names:
+            die(f"{where}: \"{name}\" is also a test in the other inputs: a whole run is no test")
+        if its not in position:
+            die(f"{where}: the levels file gives \"{name}\" no level of --level-order")
+        runs[its] += 1
+        if units:
+            measured.add(position[its])
+        for unit in units:
+            if unit in cover.unit_index:
+                lower(cover.unit_index[unit], position[its])
+
+    above, groups = {}, defaultdict(list)
+    for test in placed:
+        mine = rank[test]
+        if mine == 0:
+            continue
+        above[test] = frozenset(index for index in sets[test] if lowest[index] == mine)
+        groups[(mine, above[test])].append(test)
+
+    def say(message):
+        print(f"suite_overlap facts: {message}", file=sys.stderr)
+
+    counts = Counter(level.values())
+    parts = [f"{name}: {counts[name]}" for name in position if counts[name]]
+    say("levels: " + ", ".join(parts) + (f"; tests with no level: {counts[None]}" if counts[None] else ""))
+    outside = sorted(name for name in counts if name is not None and name not in position)
+    if outside:
+        listed = ", ".join(f"{name}: {counts[name]}" for name in outside)
+        say(f"levels outside --level-order, not compared: {listed}")
+    if runs:
+        say("whole runs counted below: " + ", ".join(f"{name}: {runs[name]}" for name in position if runs[name]))
+    top = max((rank[test] for test in above if sets[test]), default=0)
+    blind = Counter(level[test] for test in names if test in rank and test not in sets and rank[test] < top)
+    if blind:
+        listed = ", ".join(f"{name}: {blind[name]}" for name in position if blind[name])
+        say(
+            f"warning: tests with no coverage record sit below measured cases ({listed}). "
+            "A remainder above them may be smaller than reported."
+        )
+    for index, names_of_rank in enumerate(ranks):
+        mine = [test for test in above if rank[test] == index and sets[test]]
+        if not mine:
+            continue
+        label = "/".join(name for name in names_of_rank if counts[name])
+        if not any(other < index for other in measured):
+            say(f"{label}: no test of a lower level ran measured code, so below_units is 0 for every case.")
+        elif all(len(above[test]) == len(sets[test]) for test in mine):
+            say(
+                f"warning: no {label} case runs a unit that a lower level runs. "
+                "Check that every runner names files the same way."
+            )
+        if len(mine) > 2:
+            # What every case of a level runs tells no two of them apart. In a level of many
+            # different cases it is start-up code; two cases of one route share the route.
+            floor = set.intersection(*(sets[test] for test in mine))
+            shared = sum(1 for unit in floor if lowest[unit] < index)
+            if shared:
+                say(
+                    f"{label}: {len(floor)} units are run by every case of the level, {shared} of "
+                    f"them also below. Where they are start-up code, a below_units of {shared} "
+                    "shares nothing else with the tests below."
+                )
+
+    def facts_of(test):
+        fields, flags = {}, []
+        if level[test] is None:
+            return fields, ["no-level"]
+        fields["level"] = level[test]
+        if test not in above:
+            return fields, flags
+        bucket, rest = sets[test], above[test]
+        # A record with no rank, or of no test in this run, runs part of the remainder:
+        # that part may be run below after all.
+        unsure = not unplaced.isdisjoint(rest)
+        fields["below_units"] = len(bucket) - len(rest)
+        fields["above_units"] = len(rest)
+        if rest:
+            by_file = Counter(unit_file(cover.units[index]) for index in rest)
+            top_files = sorted(by_file.items(), key=lambda item: (-item[1], item[0]))
+            fields["above_files"] = dict(top_files[: args.sample])
+            group = groups[(rank[test], rest)]
+            same = sorted(other for other in group if other != test)
+            if same:
+                fields["same_above_as"] = same[: args.sample]
+                fields["same_above_as_n"] = len(same)
+                if all(member in cost for member in group):
+                    fields["same_above_seconds"] = round(sum(cost[member] for member in group), 3)
+                flags.append("same-above")
+            if unsure:
+                flags.append("below-unknown")
+        elif bucket:
+            flags.append("nothing-above")
+        if bucket and len(rest) == len(bucket) and not unsure:
+            flags.append("nothing-below")
+        return fields, flags
+
+    return facts_of, rank
+
+
+def nearest(test, sets, inverted, fanout, ubiquitous_from, args, nameable):
     """Tests that share rare units with this one, by Jaccard over non-ubiquitous units."""
     bucket = sets[test]
     if not bucket or args.near <= 0:
@@ -341,7 +551,7 @@ def nearest(test, sets, inverted, fanout, ubiquitous_from, args):
     for index in bucket:
         if fanout[index] <= args.fanout:
             for other in inverted[index]:
-                if other != test:
+                if other != test and nameable(test, other):
                     shared[other] += 1
     mine = {i for i in bucket if fanout[i] <= ubiquitous_from}
     if not mine:
@@ -744,6 +954,18 @@ def main(argv=None):
     facts.add_argument("--cover", help="cover JSONL")
     facts.add_argument("--kills", help="kills JSONL")
     facts.add_argument("--cost", help="cost JSONL")
+    facts.add_argument(
+        "--levels",
+        help="levels JSONL: adds, per case above the lowest level, the code no lower level runs",
+    )
+    facts.add_argument(
+        "--level-order",
+        help=f"levels from the lowest up, \"=\" joins levels of one rank (default {DEFAULT_LEVEL_ORDER})",
+    )
+    facts.add_argument(
+        "--suite-cover",
+        help="cover JSONL of whole runs, named in --levels: code run at their level, by no single test",
+    )
     facts.add_argument(
         "--tests", help="ids of every executed test: exposes tests with no record and records with no test"
     )

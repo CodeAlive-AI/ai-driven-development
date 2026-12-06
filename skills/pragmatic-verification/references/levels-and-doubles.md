@@ -215,12 +215,22 @@ folder it sits in: level labels predict little about which defects a test finds.
 3. For each dropped boundary: would a defect in it turn this test red? If so, which test that
    stays turns red for it? Name that test, or keep one case at the upper level.
 4. Can the lower test take the same inputs and the same expected values? The old test is the
-   oracle. When the lower test needs the production code restructured first, it is a proposal
-   with a cost, not a move.
+   oracle. The lower test calls the logic through its own public entry. When it needs the
+   production code restructured first, or doubles for the code's own collaborators, it is a
+   proposal with a cost, not a move.
+
+**What a move buys and costs.** It buys run time, stability and a failure that points at the
+rule. It costs some freedom to restructure: a test through the public boundary survives any
+change behind it. Cases that are fast and stable where they are stay there.
+
+**An area that is all wiring has nothing to move.** Where a service reads, maps and writes with
+little logic of its own, the tests through its public boundary are the right ones, and unit
+tests would only pin the internals. Variants of one request are then judged at their own
+level, as twins and redundant rows.
 
 | Shape at the upper level | Move to | Lossless when | Stays above |
 |---|---|---|---|
-| Many variants of one rule through the browser, the API or e2e | A unit table | The variants differ only in domain data and share one route | One case per distinct route, response shape and kind of input the boundary itself treats differently (a fraction, an empty list, text in another script): usually one accepted, one refused |
+| Many variants of one rule through the browser, the API or e2e | A unit table | The variants differ only in domain data and share one route | One case per distinct route, response shape and kind of input the boundary itself treats differently (a fraction, an empty list, text in another script; a flag and an environment variable): usually one accepted, on the longest route through every real dependency of the scenario, and one refused |
 | Browser e2e whose assertion is a server outcome | Integration through the public API | The interface holds no logic for that outcome | One route per user flow that ends in the durable result; the form's own logic in a component test |
 | Browser test of form logic against a stubbed backend | Component test with the real UI tree | The claim has no layout, focus, navigation, cookie, file or browser API in it | Those claims, in a real browser: a simulated DOM has no layout and no navigation |
 | A test in an integration or e2e harness where everything is doubled | Unit or component, in the fast runner | Always: nothing real ran | Nothing. If no test crosses the real boundary at all, report the gap |
@@ -248,6 +258,10 @@ real dependency with a mock is not a move down. It is a different test.
 
 Seeded faults do not reach configuration, environment, another version's data or load. When that
 is what the upper test guards, it stays where it is.
+
+With coverage per case at both levels, `suite_overlap.py facts --levels` names the upper cases
+that ran the same code of their own level (`thanos-signals.md`). It nominates. The four
+questions and the proof decide.
 
 ## Worked example: autosave
 

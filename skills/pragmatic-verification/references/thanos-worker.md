@@ -60,6 +60,11 @@ reading. It never decides.
 | `same_as` | Cases that ran exactly the same code | One class of input, or a boundary and an interior value: compare the values with the conditions in the code |
 | `subsumed_by` | Cases that ran all of this one's code and more | A candidate witness. Compare what each asserts |
 | `unique_units` | Code only this case runs | A cut leaves it unexecuted. Say in `why` what that code is |
+| `below_units`, `above_units`, `above_files` | For a case above the lowest level: how much of its code lower-level tests also run, how much none does, and the files of that remainder | A remainder of routes, mappings and queries is wiring. A remainder in the rule's own module is logic that no lower test runs |
+| `same_above_as` | Cases of the same rank (levels the project treats as peers, such as integration and contract, share one) with exactly the same remainder | They crossed the same wiring: a `rule-table` candidate. Whether they bring the boundary different kinds of input is yours to read |
+| `nothing-below` | No lower test runs any of its code | Nothing below to carry it. Not a `move` unless the logic can be called without the boundary |
+| `nothing-above` | Everything it ran is also run at a lower level | A `fake-height` candidate, or a recorder that missed a process, or a case that ran only the start-up code the project notes name: say which in `why` |
+| `below-unknown` | Part of its remainder is also run by a record with no place among the levels: no level, a level outside the order, or no test of this run | The remainder may be smaller. Read the case as not measured across levels |
 | `sole_kills` | Seeded faults only this case detects | Keep |
 | `kills-nothing` | Runs code with seeded faults and detects none | Its checks may not bind. Read the assertions |
 | `real` | Real dependencies the case touched: database, network, files, processes | Zero in an integration harness points to `fake-height`. A witness must touch at least these |
@@ -176,12 +181,19 @@ the code is trivial, otherwise `gap`.
 - **`implementation-pin`** A private method, internal state or internal structure is tested
   directly, and a test through the public boundary covers the same promise.
 
-**Cheaper below.** The verdict is `move`.
+**Cheaper below.** The verdict is `move`. A move to a unit test (`rule-table`, `carrier`)
+lands on the logic's own public entry, with the old inputs and expected values.
+Not: a rule that sits in a handler among queries and calls, so that a unit test would need
+doubles for them. Not: an area that is all wiring, with no logic to call. Both are a `keep`,
+with the reason in `why`.
 
 - **`rule-table`** Many variants of one business rule run through an integration, browser or
   e2e test and differ only in domain data. `stays`: one case per distinct route, response
   shape and kind of input that the boundary itself handles differently (a fraction, an empty
-  list, text in another script), usually one accepted and one refused.
+  list, text in another script), usually one accepted and one refused. The accepted case that
+  stays is the one on the longest route, through every real dependency of the scenario.
+  Not: cases that bring one value by different inputs of the boundary: a flag and an
+  environment variable, a body and a header. Each hand-off keeps its case.
 - **`fake-height`** The test sits in an integration or e2e harness, and everything it touches is
   mocked or stubbed. Nothing real is lost below.
 - **`carrier`** A real database, HTTP stack or browser only carries data in and out, and the

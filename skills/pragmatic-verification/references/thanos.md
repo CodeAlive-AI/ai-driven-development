@@ -100,6 +100,9 @@ Plan: <no workers | about N worker runs>, guarded cuts reviewed by <model>.
 - **Reading order.** Expensive cases are judged one by one, most costly first. Cheap ones are cut
   by class. On a large project read every suspect the signals nominate, every costly case and a
   stated sample of the rest, and widen where the sample shows cuts.
+- **A move has to pay.** Its gain is run time, stability and a failure that points at the rule.
+  Rank move candidates by what their cases cost per run and by their flake records. Cases
+  that are fast and stable where they are stay there: list them as kept, not as moves.
 - **The manifest is the reviewed scope.** Workers and the gate get the cases that are read, in
   whole files. A case outside the manifest was not read: it cannot be cut, and the report gives
   both counts ("Read: n of m").
@@ -133,7 +136,9 @@ For a guarded case:
 **Card.** One record of facts per case, built by tools from the evidence table: identity, level,
 guard marks, real dependencies touched, the nearest cases by executed code, cases with the same
 signature, units only this case runs, faults only this case detects, static shape, and history:
-the commit that brought the case, with its subject and the first lines of its body.
+the commit that brought the case, with its subject and the first lines of its body. With tests
+at several levels and coverage per case, a case above the lowest level also carries how much
+of its code lower tests run, and the cases that share the rest (`thanos-signals.md`).
 
 - Facts only: no score, no suggested verdict, nothing ranked "likely redundant". A cheap model
   given a score stops reading the code.
@@ -202,9 +207,10 @@ suite_overlap.py delta --cut removed.txt --cover cover.jsonl --tests executed.tx
 4. **Predicted loss.** `suite_overlap.py delta` over deletions, merges and moves together: the
    units and seeded faults that would lose their last test, and the cases that hold them. For a
    move this shows what the upper cases that stay still run. A unit that only the moved cases
-   ran belongs to the lower test: accept it by name now, and measure again once that test
-   exists. Exit 0 means that every removed case was measured and nothing measured is lost, in
-   the matrices the report says it checked.
+   ran is either logic or wiring. Logic belongs to the lower test: accept it by name now, and
+   measure again once that test exists. Wiring (a route, a mapping, a query) keeps one of the
+   moved cases above. Exit 0 means that every removed case was measured and nothing measured is
+   lost, in the matrices the report says it checked.
 5. **Orphans.** Production symbols left with no direct test: each one is trivial, said so by
    name, or a gap.
 6. **Conflicts.** Every row of "When a signal and a verdict disagree" in `thanos-signals.md` that
@@ -352,6 +358,9 @@ Only on the owner's yes, class by class as approved.
 | Rows are cut as "the same branch" while a condition in the code names their value | A value the code names is a boundary. Every row cut is reviewed, and the witness probe seeds the slip |
 | A row that replays a fixed bug is cut because today's code treats it like its neighbours | History per row, with the commit's body. The probe puts the old bug back |
 | A move or a merge is applied as a deletion | Replacement first, shown to fail; `delta` covers moves; identities are compared after |
+| Upper cases with one remainder are cut to one, and they brought the boundary different inputs | Equal code run nominates. One case stays per kind of input, and the probe breaks each hand-off |
+| A unit test is cut because a wider test runs its code | Code run is not a check. The remainder is measured upward only, and with levels given no fact names a case of a higher level |
+| A rule is moved down into a test that mocks the code's own collaborators | A move lands on the logic's public entry. Otherwise the case stays, with the cost of separating the code noted |
 | A whole-suite coverage file among the per-test ones stands as a test that survives every cut | `--tests` with the runner's own list fails the check |
 | "Exotic" input that a real client or an attacker sends | Reachability decides, not rarity |
 | A reader of old data is cut as dead because nothing writes that data now | Migrations, decoders and handlers for older clients are not dead subjects |
