@@ -103,7 +103,7 @@ Suppose evidence now establishes that mobile deployment is unavailable in the re
 
 The following entries illustrate advice and inquiry with different stopping points. Use the index or search for another question. The [Architectural Reference](01-decision-design-principles-framework-architectural-reference.md) and its [Architectural Rationale](06-psda-reference-5---why-retain-this-connected-language.md) explain how the contributions fit together. If you ask an agent for help with a passage, ask for an explanation of what it lets you do in ordinary language.
 
-If the useful future contribution is unsettled, the [C.40.OCN opportunity construction (FPF C.40.OCN:1)](../../sections/09-part-c---kernel-extension-specifications/111-c-40-ocn---construct-a-bounded-opportunity.md#c40ocn1---problem-frame) can help construct a possibility and identify its next question. The performer can finish that inquiry for its own use. Where a distinct performer is to recommend a direction to a recipient, use the [advising profile](37-development-direction-advising.md) or the second example below.
+If the useful future contribution is unsettled, the [C.40.OCN opportunity construction (FPF C.40.OCN:1)](../../sections/09-part-c---kernel-extension-specifications/112-c-40-ocn---construct-a-bounded-opportunity.md#c40ocn1---problem-frame) can help construct a possibility and identify its next question. The performer can finish that inquiry for its own use. Where a distinct performer is to recommend a direction to a recipient, use the [advising profile](37-development-direction-advising.md) or the second example below.
 
 ### PSDA-CARD-01 — Turn a contested situation into a usable recommendation
 

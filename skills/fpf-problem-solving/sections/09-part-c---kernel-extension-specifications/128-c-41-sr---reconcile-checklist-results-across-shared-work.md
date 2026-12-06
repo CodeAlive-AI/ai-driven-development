@@ -62,7 +62,7 @@ Where the case can reveal something the fixed questions miss, prompt a short exc
 
 #### C.41.SR:4.3 - Recover after change or interruption
 
-When a room, description, tool, subject or intended use changes, identify which earlier claim consumed that premise. Follow the reliance to the shared conclusion. [FPF A.15.10](../07-cluster-a-v---constitutional-principles-of-the-kernel/25-a-15-10---resume-work.md) supplies changed-premise recovery; [C.41.UA](126-c-41-ua---use-a-checklist-to-answer-questions-and-act-on-the.md) supplies the affected answers.
+When a room, description, tool, subject or intended use changes, identify which earlier claim consumed that premise. Follow the reliance to the shared conclusion. [FPF A.15.10](../07-cluster-a-v---constitutional-principles-of-the-kernel/25-a-15-10---resume-work.md) supplies changed-premise recovery; [C.41.UA](127-c-41-ua---use-a-checklist-to-answer-questions-and-act-on-the.md) supplies the affected answers.
 
 Retain the historical account. Reuse unaffected observations where their basis remains sufficient. A continuation after interruption consumes this account of current questions and grounds, not only a remembered set of colours.
 
@@ -106,7 +106,7 @@ For an importer, parser checks and storage checks can both pass locally while th
 
 A rented-room workshop combines projection, card exercises and participant coordination. The technician uses a venue tool, the facilitator a materials workspace, and the organizer a session calendar. The team is uncertain whether “readable on screen” can be judged reliably at the technician's desk.
 
-When local answers exist but their support for the session is unclear, [C.41.SR](127-c-41-sr---reconcile-checklist-results-across-shared-work.md) first connects them to the shared result and exposes missing or conflicting contributions. Follow the return that answers the difficulty. In this case, uncertain projection checking calls for qualification before reliance on its verdict.
+When local answers exist but their support for the session is unclear, [C.41.SR](128-c-41-sr---reconcile-checklist-results-across-shared-work.md) first connects them to the shared result and exposes missing or conflicting contributions. Follow the return that answers the difficulty. In this case, uncertain projection checking calls for qualification before reliance on its verdict.
 
 > **Mantra — from local answers to a shared result:** Name the shared result. For each contribution, recover the subject, question, conditions and grounds behind its answer. Reuse what is adequate; qualify uncertain checks and obtain what is missing. Ask what the whole still needs and whether the contributions can combine. Return a missing performer or resource to coordination, an unanswered subject question to the needed observation or interpretation, and incompatible claims to those who can resolve them. After change, retain unaffected grounds and reconsider dependent questions; after interruption, recover these distinct next moves. Use a conversation or an existing view when enough; record more only for a concrete later reliance.
 

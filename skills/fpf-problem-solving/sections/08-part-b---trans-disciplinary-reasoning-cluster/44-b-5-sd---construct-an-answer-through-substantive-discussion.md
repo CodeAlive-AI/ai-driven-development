@@ -186,7 +186,7 @@ LDR.1 obtains capable participants and the conditions for their contributions. L
 
 [B.5.RA](29-b-5-ra---recover-an-argument-for-use.md) recovers and examines the relevant argument; [B.5.RR](30-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md) revises the affected reasoning after a changed premise or question. Their results supply the argument contributions used in sections 4.3 and 4.5.
 
-FPF [C.39](../09-part-c---kernel-extension-specifications/97-c-39---find-and-develop-a-way-to-obtain-a-result.md) supplies the general development of a way to obtain a result when an operation or connection is missing. C.11.DUA appraises the further inquiry and its receiving value. C.28 supplies causal reasoning when the intended conclusion is causal.
+FPF [C.39](../09-part-c---kernel-extension-specifications/98-c-39---find-and-develop-a-way-to-obtain-a-result.md) supplies the general development of a way to obtain a result when an operation or connection is missing. C.11.DUA appraises the further inquiry and its receiving value. C.28 supplies causal reasoning when the intended conclusion is causal.
 
 The subject practice supplies the needed Method and its applicability conditions. Engineering configuration, strategy, human learning and corporate decisions retain their different methods and acceptance conditions. C.41.OF may supply an execution aid.
 

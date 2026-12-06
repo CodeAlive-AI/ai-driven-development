@@ -103,7 +103,7 @@ Evolutionary-architecture sources often say "fitness function". Recover the oper
 | Trade-off pressure | Improving one architecture characteristic can worsen another. |
 | Automation value | Frequent automated evals reveal drift early, but their results can be overread. |
 | Error prevention | Some eval operations are tests, yet error checking must not replace variant comparison. |
-| Evolution | A useful eval can expire when the source-currentness relation, environment, declared holon-level ref, or scale window changes. |
+| Evolution | A useful eval can expire when the source-currentness relation, environment, identified constituent or encompassing whole, or the scale window changes. |
 
 ### C.32.ACE:4 - Solution
 

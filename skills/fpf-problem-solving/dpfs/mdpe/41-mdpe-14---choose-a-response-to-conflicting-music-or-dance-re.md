@@ -181,7 +181,7 @@ If none of these relations matters to the question, use ordinary comparison.
 
 #### MDPE.14:3.3 - Use the residual frame when the conflict crosses declared scopes
 
-Use `C.30.ILC` when the conflict is an architecture residual across named holon levels or declared scopes of the described whole or whole family, and a selected structure carries or relates those scopes. After that residual is recovered, use `C.32.MLAO` if residual-reducing architecture candidates are needed. In that branch:
+Use `C.30.ILC` when the conflict is an architecture residual across named composition scales or declared scopes of the described whole or whole family, and a selected structure carries or relates those scopes. After that residual is recovered, use `C.32.MLAO` if residual-reducing architecture candidates are needed. In that branch:
 
 - identify the remaining conflict and the affected holons or declared scopes,
 - name the selected structures and architecture characteristics,

@@ -14,7 +14,7 @@
 
 [REL]: ../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/05-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md
 [PER]: ../../../sections/05-part-a---kernel-architecture-cluster/17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md
-[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/82-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
+[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/83-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
 [EW]: ../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md
 [OPS]: ../ops/_index.md
 [OCE]: ../oce/_index.md

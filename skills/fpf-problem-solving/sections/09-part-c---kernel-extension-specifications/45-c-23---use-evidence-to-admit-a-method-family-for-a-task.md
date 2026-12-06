@@ -1,4 +1,5 @@
-## C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)
+## C.23 - Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)
+
 
 > **Status:** Stable
 
@@ -10,7 +11,7 @@
 
 ### C.23:1 - Problem frame
 
-**Use this when** a G.5 selector must admit, restrict or refuse a registered MethodFamily for a declared TaskSignature and use. Apply executable rules to typed descriptors and the applicable evidence, retaining the branch and its grounds. Family maturity is evidence about that bounded admission use; an admission threshold belongs to a G.4 AcceptanceClause.
+**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. Apply the rule to the facts and evidence for that task. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
 
 An ordinary application of a sufficient domain Method needs no MethodFamily admission record. Use C.11 for a local choice when no selector-facing family admission is required.
 
@@ -21,14 +22,14 @@ Unstructured “readiness” stories and undisciplined evidence lead to:
 * (i) **Illicit scalarisation** across mixed scale types,
 * (ii) ambiguous gating conditions that a dispatcher cannot apply,
 * (iii) reuse after the family, evidence profile, claim scope, qualification window, or comparison basis changed, or reliance on an unstated source-local, kind, or plane relation, and
-* (iv) Immature families entering production.
+* (iv) a family entering production on the strength of tests that covered a different use.
 
 We need a **notation‑independent LOG layer** whose **executable rules** use **TaskSignature (S2)** + **EvidenceProfiles** to return *admit / degrade / abstain*, retaining relation losses and any justified assurance consequences under R4.
 
 ### C.23:3 - Forces
 
 * **Pluralism vs. dispatchability.** Competing Traditions expose different invariants; selection must compare **without semantic flattening**.
-* **Maturity vs. opportunity.** Open‑ended exploration (E/E‑LOG) must coexist with **run‑safe** exploitation; *immature ≠ forbidden* → provide safe **degrade** paths.
+* **Opportunity and operating risk.** A limited trial may be permissible while evidence for production use is still missing. Specify the trial conditions, budget and guards.
 * **Unknowns (tri‑state).** Missing or `unknown` values in live S2 fields must propagate to *Degrade(mode)* (including *sandbox*) or *Abstain*; no silent coercions.
 * **Meaning and implementation.** Keep the family, its description, rule and evaluation result distinct. A particular notation or software implementation must preserve the same admission conditions.
 
@@ -37,7 +38,7 @@ We need a **notation‑independent LOG layer** whose **executable rules** use **
 #### C.23:4.1 - Objects & heads (LEX/I‑D‑S)
 
 - **`MethodFamily`** (registered in G.5) carries **Eligibility** and artefact identity.
-- **`MaturityCard`** (this pattern) carries evidence‑aware maturity.
+- **`MethodFamily.AdmissionEvidenceDescription`** states what the evidence establishes about a family for a particular use (§4.3). A rule can cite the evidence directly. Publish a separate description when a recipient needs to cite or reuse that account.
 - **`SoS‑LOG.Rule`** (this pattern) is an executable rule schema.
 
 Evaluating a rule returns one of `{Admit | Degrade(mode) | Abstain}` for a `(TaskSignature, MethodFamily)` pair.
@@ -75,7 +76,7 @@ Failure of any ⇒ `Abstain` with reasons.
 - (a) S2 satisfies **Eligibility** predicates of *f* (tri‑state aware),
 - (b) the exact **EvidenceProfile minima** referenced by Acceptance/Flows for *f* are met for the declared claim scope and selected slices, qualification window, and intended selector use (post R0),
 - (c) all relevant **CAL.AcceptanceClauses** (G.4) evaluate to true under lawful CHR comparisons,
-- (d) any **maturity gating** (e.g., a floor on Maturity rungs) is expressed as an **AcceptanceClause** and referenced here by id (no acceptance thresholds inside LOG).
+- (d) any evidence condition used as an admission threshold, including the requirement to meet a class in a contractually specified external scheme, is expressed as a G.4 **AcceptanceClause** and referenced here by id.
 
 *LOG never sets acceptance thresholds; its rules use and cite Acceptance verdicts.*
 
@@ -103,7 +104,7 @@ A changed registry row, evidence profile, claim scope, qualification window, or 
 
 Evidence used by a branch retains the lane tags (TA/VA/LA) and freshness windows required by its CG-Spec.MinimalEvidence and EvidenceProfile; missing requirements remain explicit gaps under §4.2.1.
 
-Cite **Bridge ids + loss notes** when the branch relies on a Bridge; the decision is **SCR‑visible**. When **G.6 EvidenceGraph** is present, also **publish EvidenceGraph path id(s)** for the branch (admit/degrade/abstain). **A branch verdict is not its own evidence basis**.
+When the decision relies on a Bridge, cite its id and loss notes and make the decision visible in SCR. Identify the A.10 source, the finding the branch used and where the reader can find it. If a G.6 graph already identifies that evidence, cite its `PathId` or `PathSliceId`. A direct source can suffice. Cite the grounds that led to the branch verdict.
 
 **R6 — Retention, source and selector outcome.** Resolve `PortfolioMode` under G.5 `CC-G5.23`; it governs retention of exploration evidence. After `Admit`, a QD archive may supply candidates to G.5, but the archive remains a source. The emitted outcome follows G.5:4.4b–4.4e, with its result family when applicable, exact members, ordering and basis. Retaining an archive supplies neither a new result family nor a QD requirement.
 
@@ -142,45 +143,28 @@ Distinguish these situations for each affected entry:
 | A live S2 value is the admitted `unknown` | Retain that value under its C.22 value rule and cite the family branch that handles it. | `unknown` remains the supplied value; U2/R2 govern the branch. |
 | An evaluated predicate or AcceptanceClause returned `false` | Cite the predicate or clause, its result, and the basis of that evaluation. | Retain the computed `false`; apply R3 or the declared CAL failure behavior as appropriate. |
 
-These descriptions qualify report entries; they do not extend the S2 value sets, the closed maturity rungs, or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
+These descriptions qualify report entries; they do not extend the S2 value sets or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
 
-**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, maturity `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Do not insert L0 or `false` to fill those result positions. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep a previously established maturity result if it is applicable and used.
+**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
 
-`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and any consumed maturity results. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
+`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
 
-#### C.23:4.3 - Maturity ladder (poset, not a scalar; Description, not Spec)
 
-When a maturity judgement is established for an admission use, publish or cite its editioned **`MaturityCardDescription`** for the exact evaluated `MethodFamily`, G.5 registry edition, evidence profile, claim scope and selected slices, qualification window, and intended admission use (UTS enum ids; scale kind = ordinal; reference plane declared).
+#### C.23:4.3 - Evidence for the intended use
 
-Here L0–L4 name maturity rungs for the evidence about a registered family. For example, *maturity L2 (Replicated)* identifies independent replication under the stated conditions. A *model abstraction level L2* identifies what a disciplinary model specifies (B.5.MR:4.3). A replication can test a claim at any model abstraction level.
+What do you need to know about this method family to admit it for the proposed task? Identify the family members and tasks covered, the conditions under which the claim holds and the result the user needs. Record the exact G.5 family row edition, evidence profile, claim scope and selected slices, qualification window and intended use. Give the editions of the source and method, the applicable evidence lanes (TA/VA/LA), freshness windows and reference plane. Cite the source directly, or use `AdmissionEvidenceRef` to cite an applicable `MethodFamily.AdmissionEvidenceDescription`. R5 gives the requirements for the A.10 source and any G.6 evidence path.
 
-Cite an existing card when its judgement remains applicable. If no applicable judgement is available at an early stop, report that state under §4.2.1 without creating a card or assigning a rung.
+Choose evidence for the claim. A worked example can show that a procedure was carried out for its stated inputs. If two independent evaluators repeat it on those inputs and obtain the specified result, their findings support reproducibility there. Transfer to other inputs needs grounds covering the relevant variation. Repeated wins or parity on severe community benchmarks support the reported comparison within its tested conditions. One group can establish that comparison while leaving independent replication open. When the comparison relies on an F.9 Bridge, identify its direction and loss under R4.
 
-Do not embed acceptance thresholds here; an admission floor remains a G.4 AcceptanceClause cited by R1.
+Keep the original readings and what they qualify. A measured error, a rate with its denominator, a proven bound, an observed handover failure, and a reviewer’s reasoned finding can each decide a different condition. Where several findings bear on one claim, preserve their dependencies. For a QD archive, a claim about stability or improvement uses the applicable insertion and distance definitions, illumination measure and controlled budget. For an open-ended generator, a claim about transfer uses the tested environments and EnvironmentValidityRegion. Require only the tests the claim or its governing clause calls for.
 
-* **L0 — Anecdotal.** Claims exist; lanes sparse; examples ad‑hoc.
-* **L1 — Worked‑Examples.** Multiple **worked examples** with lane tags and **Scope slices** declared; *no replication yet*.
-* **L2 — Replicated.** Identify the independent repetitions and the claim each tests. Two independent evaluators can repeat the procedure on the same material under the same conditions. A claim about transfer to other bearers or conditions needs evidence covering that variation. State the claim scope, slices, source and method editions, qualification and decay windows, and the applicable lane separation.
-* **L3 — Benchmark‑Severe.** Repeated wins or parity on **community baselines** or **severe tests**. Declare any F.9 Bridge on which this comparison relies, with its loss notes.
+A G.4 AcceptanceClause may require a class under an external scheme. Identify what was assessed, the scheme and its edition, how the class was assigned or certified, who or what it covers, its period of validity and the class required. An applicable certificate can settle the contractual classification question. For a claim about performance in service, check what the evidence establishes about that performance. For “at least”, compare the assessed class with the required class in the direction defined by the scheme. The requirement is met if the assessed class equals or exceeds the required one. Known incomparability fails that test. If the comparison is still unknown, follow the clause’s rule for uncertainty.
 
-*Optional rung (for QD/OEE‑heavy families; ordinal, closed enum):*
-* **L4 — QD‑Hardened.** For an active QD use, establish archive stability under the declared **InsertionPolicy/DistanceDef** editions and reproducible **IlluminationSummary** improvements under controlled budgets. For an OEE generator, establish severe tests of its **EnvironmentValidityRegion**. An OEE use without QD does not acquire QD archive or illumination requirements; retain the exact branch and evidence behind the rung.
-
-**Norms.**
-
-**M1.** The ladder is **lane‑aware** (TA/VA/LA) and **freshness‑aware**; it is **not** a global numeric score. Declare **Scale kind=ordinal** and the **closed enumeration** of rungs; register the enum at **UTS** (twin labels; editioned).
-
-**M2.** Transitions **MUST** be justified by **EvidenceGraph** paths (once G.6 is available) and published at UTS; missing anchors ⇒ no advance.
-
-**M3.** A maturity floor used for admission belongs in a G.4 AcceptanceClause. Cite its policy edition, scope, qualification window and verdict. For a floor of “at least L2”, apply the order declared for those rungs under G.8:4.5. A larger numeral alone cannot establish precedence. If the policy requires independent replication, check the evidence for replication or an applicable rule that entails it. Repeated wins by one group on severe benchmarks can support a benchmark claim while leaving independent replication unestablished.
-
-**M4.** Declare the MaturityCard reference plane. If an admission decision relies on a relation to another plane, cite that exact obtaining plane relation, its direction and loss, and the applicable policy edition; any loss assessment or assurance penalty follows R4.
-
-> *Rationale note.* Treating maturity as a **poset** aligns with B.3's requirement for lawful comparisons and avoids **scalarisation across ordinal/ratio** scales; assurance calculations follow R4; maturity and admission retain their separate rules.
+For example, paying a team for favorable benchmark counts can reward repeating the same easy cases. For a decision about service on changed inputs, examine results or a warranted transfer argument covering those inputs. Where a single existing test already settles the actual condition, use it. The decision can be complete today. Reopen the affected claim if the work, evidence, conditions or governing clause change, including after the highest class in an external scheme has been recorded. Neither the team’s development priorities nor an organization’s overall capability follow from a method-family admission.
 
 #### C.23:4.4 - Unknowns & Shift classes (tri‑state discipline)
 
-**U1. (LEX).** Enumerations for `Degrade(mode)` and Maturity rungs **MUST** be declared as **closed value sets** and **registered at UTS** (twin labels). **Lexical SD** (**E.10**) applies.
+**U1. (LEX).** Declare the closed value set for `Degrade(mode)` and register it at UTS (twin labels). Cite any external classification with its own source edition and value meanings. **Lexical SD** (**E.10**) applies.
 
 **U2.** A live S2 characteristic or predicate admits `unknown` only when its C.22 value rule permits it; `unknown` **MUST** map to a branch (`Degrade` or `Abstain`) declared on the **family** (no coercions). Each branch publishes a **branch‑id** and (where used) a `mode` from a **closed enum** registered at **UTS**.
 
@@ -188,11 +172,11 @@ Do not embed acceptance thresholds here; an admission floor remains a G.4 Accept
 
 #### C.23:4.5 - Publication & wiring
 
-**W1.** Register the SoS-LOG rule ids. Publish or cite a `MaturityCardDescription` for an established maturity judgement under §4.3; use §4.2.1 when an early stop leaves that judgement unavailable. RSCR tests cover `Admit`, `Degrade`, `Abstain`, and unknown paths, including early reports with missing bases or unperformed judgements. Relation and loss-policy ids appear only where a branch relies on them.
+**W1.** Register the SoS-LOG rule ids. Cite the evidence supporting each relied-on claim under §4.3. When a reusable account is needed, publish or cite its `AdmissionEvidenceRef`. Use §4.2.1 when an early stop leaves a judgement unavailable. RSCR tests cover `Admit`, `Degrade`, `Abstain`, and unknown paths, including early reports with missing bases or unperformed judgements. Relation and loss-policy ids appear only where a branch relies on them.
 
 **W2. Admissibility Ledger.** Publish an editioned `AdmissibilityLedger`. Each selector-facing row identifies the exact `MethodFamilyId`, G.5 registry edition, TaskSignature, RuleId and rule edition, intended admission use, claim scope, qualification window, decisive branch, and decision result.
 
-Record its MaturityRung, EvidenceProfile, AcceptanceClause and policy references, verdicts, evidence paths, DominanceRegime, and PortfolioMode according to §4.2.1: retain established or applicable reused values and explain any required but unresolved reference or unperformed judgement. An explanation of a missing or unperformed result accompanies its unfilled value position; it is not a substitute verdict or rung.
+Record its evidence findings, EvidenceProfile, AcceptanceClause and policy references, verdicts, evidence paths, DominanceRegime, and PortfolioMode according to §4.2.1: retain established or applicable reused values and explain any required but unresolved reference or unperformed judgement. An explanation of a missing or unperformed result accompanies its unfilled value position; it is not a finding or verdict.
 
 Include obtaining relation and loss-policy ids only when used, and G.6 path ids under R5's condition. UTS registers the row vocabulary; the ledger records the admission result and its basis.
 
@@ -212,7 +196,7 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 *Rules.*
 
-- `Implicit‑BDF`: with `Jacobian_sparsity=high`, its declared unknown-handling branch permits `Degrade(probe-only)` under exploration policy `EE-ODE-1` and Acceptance-bound guards `Probe-ODE-1`. An applicable L3 maturity judgement remains cited. If later observations establish `stiff?=true` and `Hamiltonian=false`, and the complete R1 basis for the intended use holds, that new input can receive `Admit`; the original unknown is not silently converted to true.
+- `Implicit‑BDF`: with `Jacobian_sparsity=high`, its declared unknown-handling branch permits `Degrade(probe-only)` under exploration policy `EE-ODE-1` and Acceptance-bound guards `Probe-ODE-1`. The report retains the benchmark result for the tested inputs. It leaves stiffness on the present input open. If later observations establish `stiff?=true` and `Hamiltonian=false`, and the complete R1 basis for the intended use holds, that new input can receive `Admit`; the original unknown is not silently converted to true.
 - `Explicit‑RK`: requires `stiff?=false` for ordinary use. Its declared unknown branch permits `Degrade(sandbox)` after R0 and eligibility are checked for that bounded use.
 - `Symplectic`: requires `Hamiltonian=true`; its declared branch for the live `unknown` returns `Abstain`, without reporting a false Hamiltonian judgement.
 
@@ -228,9 +212,9 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 *Rules.*
 
-- `MILP`: **Eligibility** requires `convex_relaxation=available`; the cited L3 MaturityCard edition names the registered family, evidence profile, benchmark basis, claim scope, qualification window, and intended selector use ⇒ `Admit`.
-- `Constraint‑Programming`: **MaturityCard**=`L2`; the ordinal `service_level≥B` Acceptance predicate is met. Baseline parity is an additional CAL condition, not a missing R0 minimum in this example. Its declared failure behavior permits `Degrade(scope-narrow)` while parity is unresolved, after R0 and eligibility pass for the narrowed use. If that parity basis were required by R0, the result would be `Abstain`.
-- `Heuristic meta‑search`: **MaturityCard**=`L1`. The applicable AcceptanceClause and family failure policy decide between a permitted `Degrade(sandbox)` branch and `Abstain`; L1 alone supplies neither outcome.
+- `MILP`: **Eligibility** requires `convex_relaxation=available`. The cited benchmark establishes the performance condition on the task types covered by this family row. With the remaining stipulated R1 conditions met, the result is `Admit`.
+- `Constraint‑Programming`: independent evaluators reproduced the stated result, and the ordinal `service_level≥B` Acceptance predicate is met. Baseline parity is an additional CAL condition, not a missing R0 minimum in this example. Its declared failure behavior permits `Degrade(scope-narrow)` while parity is unresolved, after R0 and eligibility pass for the narrowed use. If that parity basis were required by R0, the result would be `Abstain`.
+- `Heuristic meta‑search`: worked examples show success on the illustrated tasks. The applicable AcceptanceClause and family failure policy decide between a permitted `Degrade(sandbox)` branch and `Abstain` for the proposed use.
 
 *Using these results.* Hand the dispatcher the admission decision and permitted conditions for each family. `Degrade(sandbox)` establishes eligibility under the stated trial conditions. Establish the authorization and resources the trial needs before committing to run it. To report that the trial occurred, use evidence of its actual performance. Before selecting it for ordinary work, establish its eligibility for that use. A shortlist can retain alternatives eligible for the same intended use. To claim that a member is non-dominated, compare performance on cost and service under the stated order and common conditions (C.18:4.4). The admission results above provide no such comparison.
 
@@ -253,21 +237,21 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 ### C.23:6 - Bias‑Annotation
 
-Maturity is evidence-relative: a rung established for one family, scope and use does not establish suitability for another. A declared bounded exploration branch can remain useful below an exploitation floor, while keeping its own prerequisites and limits.
+Evidence established for one family, scope and use can leave suitability for another open. A declared bounded exploration branch can remain useful when the production requirements are unmet, while keeping its own prerequisites and limits.
 
 ### C.23:7 - Conformance Checklist (normative)
 
 | ID           | Requirement                                                                                                                                                                                | Purpose                                       |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- |
-| **CC-C23.1** | An established or reused maturity judgement SHALL be cited through an editioned `MaturityCard` naming the exact family and registry edition, evidence profile, claim scope, qualification window, intended use, rung justification, A.10 anchors, and freshness windows. An early stop with no applicable judgement SHALL report that state under §4.2.1 without inventing a card or rung. Cite a relation and loss note only when the admission claim relies on it. | Makes established maturity auditable and keeps an unperformed judgement distinct from L0. |
+| **CC-C23.1** | Each established or reused finding on which a decision relies SHALL identify its claim, family and registry edition, evidence profile, scope, qualification window, intended use, A.10 sources and applicable freshness conditions. These can be cited directly or through an editioned `AdmissionEvidenceRef`. An early stop SHALL report missing or unevaluated grounds under §4.2.1. Cite a relation and loss note only when the admission claim relies on it. | Makes the actual grounds of the decision auditable. |
 | **CC-C23.2** | Each `AdmissibilityLedger` row MUST identify the exact MethodFamilyId and registry edition, S2, rule edition, intended use, claim scope, qualification window, decisive branch, and decision result. It MUST retain the consulted policy editions, established or applicable reused Eligibility, CG-Spec, evidence-profile and Acceptance results, and Γ-fold contributors where used; required missing bases and unperformed judgements are reported under §4.2.1. The A.10 source basis and any G.6 path ids follow R5; relation and loss-policy ids appear only when relied on. | Keeps the premises of each actual branch reconstructable, including early refusal. |
-| **CC‑C23.3** | Enumerations used by the rules (**Degrade(mode)**; Maturity rungs) **SHALL** be **closed** and **UTS‑registered** (twin labels). | |
+| **CC‑C23.3** | The rule's **Degrade(mode)** values **SHALL** form a closed UTS-registered enumeration with twin labels. | Preserves branch meanings across consumers. |
 | **CC‑C23.4** | **Unknowns** in live S2 fields **SHALL** map to `Degrade(mode)` (including `sandbox`) or `Abstain` with explicit **branch‑ids**; no `unknown→0/false` coercions.                                                          | Tri‑state discipline.                          |
 | **CC-C23.5** | If a branch relies on an F.9 Bridge, kind relation, or plane relation, it MUST cite that exact obtaining relation, direction, what meaning is preserved and what is lost, receiving use, and applicable loss policy; loss assessment and any assurance penalty follow R4. A changed family, evidence profile, claim scope, qualification window, or use is not by itself a crossing. | Keeps relation, loss, assurance and admission claims separate. |
-| **CC‑C23.6** | **No acceptance thresholds** in CHR or Maturity; acceptance thresholds **live only** in **AcceptanceClauses** (G.4).                                                                                             | Separation of concerns.                       |
-| **CC‑C23.7** | `MaturityCard` **SHALL NOT** be turned into a global scalar; treat as **poset**; any ordering **MUST** be lawful over CHR types.                                                           | Forbids cross‑scale scalarisation.            |
+| **CC‑C23.6** | Admission thresholds **SHALL** be defined in **AcceptanceClauses** (G.4). | Keeps an observation or classification separate from the policy that uses it. |
+| **CC‑C23.7** | A comparison **SHALL** use the comparison rule applicable to its evidence or external classification. Different evidence findings can be jointly relevant without a common order. | Preserves admissible comparisons. |
 | **CC‑C23.8** | Publish to **UTS** with twin labels. Run **GateCrossing visibility checks** only for a cited crossing of a selected **E.18** transformation-flow structure. Require **CrossingBundle** attestation only when the named receiving use needs it; apply **E.18/F.9/F.17/E.17** under their respective current uses. Apply **LanePurity** and **Lexical SD** (**E.10**); use GateChecks/GateProfile (**A.21**) only when a named gate decision is current. | Publication & crossing visibility. |
-| **CC‑C23.9** | All enumerations (e.g., `Degrade(mode)`, Maturity rungs) **SHALL** declare a **closed value set** and **Scale kind**, and be registered at UTS.                          | Avoids lexical drift; lawful typing.          |
+| **CC‑C23.9** | Any classification consumed by a rule **SHALL** retain its value meanings, applicable scale and defining edition. | Permits valid reuse of a source-local class. |
 | **CC‑C23.10** | **RSCR tests** cover negative/refusal paths (illegal CHR ops; CG‑Spec gate fail; Bridge missing when relied on; **Φ table/policy‑id missing** when that penalty policy is used; **Lexical SD violations (E.10)**); ensure **branch coverage** (Admit/Degrade/Abstain, unknown). | |
 | **CC‑C23.11** | For an active QD use, **R0.QD MUST** pass: lawful **CharacteristicSpaceRef** (coordinates typed, dimension sufficient for the declared descriptor and comparison rules, planes declared where interpretation or the receiving contract requires them), **ArchiveConfig** (topology, resolution, K, `InsertionPolicyRef`, editioned `DistanceDef`) and **EmitterPolicyRef**. Evidence retention or set-valued selection alone does not activate this gate. | QD requirements apply to the actual QD use. |
 | **CC‑C23.12** | **DominanceRegime** **SHALL** default to `ParetoOnly`; switching to `ParetoPlusIllumination` **MUST** be authorised by **CAL** and cited by id in SCR.                                    | Prevents implicit scalarisation.              |
@@ -278,12 +262,12 @@ Maturity is evidence-relative: a rung established for one family, scope and use 
 ### C.23:8 - Consequences
 
 * **Explainable admission.** Every *Admit/Degrade/Abstain* is backed by **anchored** evidence and explicit unknown handling (selector reports are SCR‑linked).
-* **Run‑safe pluralism.** Multiple families can co‑exist with **policy‑governed** exploration (E/E‑LOG) and maturity‑aware gating.
+* **Run‑safe pluralism.** Multiple families can co‑exist with **policy‑governed** exploration (E/E‑LOG) and evidence requirements specific to each use.
 * **Cross-Tradition reuse.** The account identifies the obtaining relation, its limitations, and any justified assurance penalty under R4.
 
 ### C.23:9 - Rationale
 
-For a named admission-assurance claim, B.3 requires each of **F**, **G**, and **R** that the use consumes to have a declared bearer, meaning, and scale. Claim scope and selected USM slices remain explicit; **WLNK** and **Φ(CL)** are used only under an applicable, calibrated aggregation or loss rule. Evidence-typed maturity rungs preserve the declared ordinal distinctions and admissible comparisons.
+For a named admission-assurance claim, B.3 requires each of **F**, **G**, and **R** that the use consumes to have a declared bearer, meaning, and scale. Claim scope and selected USM slices remain explicit; **WLNK** and **Φ(CL)** are used only under an applicable, calibrated aggregation or loss rule. Numeric readings keep their scales, and reported classifications keep the comparison rule of their source.
 
 Separately, locally declared **DesignRunTag** values retain their temporal predicates and C.27 adequacy conditions; cite a **GateCrossing** only when the selected E.18 transformation-flow structure contains it.
 
@@ -291,10 +275,10 @@ Separately, locally declared **DesignRunTag** values retain their temporal predi
 
 **Builds on:** **G.5** (selector consumes these rules), **G.4** (Acceptance & EvidenceProfiles), **C.22** (S2 typing), **C.18 NQD‑CAL**, **C.19 E/E‑LOG**, **B.3** (named assurance claims and declared aggregation, including WLNK only when applicable), **A.10** (evidence basis) and **E.10** (naming). **G.6** supplies EvidenceGraph paths when used; **E.18** applies when a selected structural crossing is current.
 
-**Publishes to:** **UTS** (MaturityCards, rule ids), **SCR/RSCR** (branch coverage; parity hooks).
+**Publishes to:** **UTS** (rule ids and any separately published admission evidence), **SCR/RSCR** (branch coverage; parity hooks).
 
-**Constrains:** **G.8** (LOG Bundling must cite MaturityCards), **G.9** (parity harness draws baselines per rung), **G.11** (refresh windows per rung & decay), **G.5** (Open‑Ended Family mode for GeneratorFamily).
+**Constrains:** **G.8** (package the rules and evidence used), **G.9** (justify the chosen baselines), **G.11** (refresh affected claims when their sources or applicability change), **G.5** (Open‑Ended Family mode for GeneratorFamily).
 
-**Outcome.** **Admissibility logic** for MethodFamilies combines LOG shells, the maturity poset, degrade modes, and publication requirements with CG‑Spec legality rules, CHR guard‑macros, and CAL acceptance mechanics.
+**Outcome.** For a registered method family and a particular task, the selector can report which use it admits, restricts or declines and why. The SoS-LOG branch uses the applicable CG-Spec conditions, CHR guards and CAL acceptance clauses. Its record identifies the evidence and any restriction, including a permitted `Degrade` mode.
 
 ### C.23:End

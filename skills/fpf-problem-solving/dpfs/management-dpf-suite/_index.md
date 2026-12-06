@@ -78,7 +78,7 @@ A manager may perform a method when capable or obtain its result from another co
 
 A development undertaking may need strategy, participation, time, funding and authority as well as learning or research. This Suite helps arrange those conditions. It does not equate everyday operations, implementing a known practice or one organizational change with open-ended development.
 
-Use [Core's connected development method (C.40.OD)](../../sections/09-part-c---kernel-extension-specifications/120-c-40-od---construct-and-continue-open-ended-development.md) when acquired capability should open further attainable problems and the means to continue. An office, distributed responsibility at workplaces, an external provider and AI-assisted arrangements are alternatives to examine from the required methods and conditions.
+Use [Core's connected development method (C.40.OD)](../../sections/09-part-c---kernel-extension-specifications/121-c-40-od---construct-and-continue-open-ended-development.md) when acquired capability should open further attainable problems and the means to continue. An office, distributed responsibility at workplaces, an external provider and AI-assisted arrangements are alternatives to examine from the required methods and conditions.
 
 ## Reading, use and reuse
 

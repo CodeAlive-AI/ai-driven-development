@@ -159,7 +159,7 @@ Each entry can finish the question it answers. If you also need to choose where 
 
 Each entry can finish the question it answers. If you also need to choose where to start, identify the result still missing. To establish what a publication actually contains, compare its text with the allocation. Grouping the entries in an explanation leaves open which Methods are constituents of a particular whole.
 
-**Make the comparison.** [C.37.CF](94-c-37-cf---compare-content-and-form-changes.md) separates
+**Make the comparison.** [C.37.CF](95-c-37-cf---compare-content-and-form-changes.md) separates
 the available contrasts. B selects and rewrites content from A; A against B does not isolate a layout effect.
 C rearranges B's selected claims while retaining its common conditions. B against C can therefore address that
 presentation difference. The full E.8.ML account remains available for conditions or questions beyond this

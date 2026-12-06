@@ -117,7 +117,7 @@ DashboardSlice := <
 2. **Fix use, scope, and windows.** Name IntendedUse and ClaimScope. Add a `TargetSliceRef` only when the computation or publication consumes it, and state its relation to the scope.
 3. **Check replay identity.** For every coordinate, resolve the C.21 `DHCReplayBasis`: Characteristic, Scale, Unit when current, `DHCMethodRef.edition`, the Method used, MethodDescription edition when used, model or calibration pins when used, time or population basis, and any active distance or definition-set edition.
 4. **Choose the comparison branch.** Directly comparable C.16 readings need no Bridge. When the comparison uses a relation between distinct local senses, cite the obtaining F.9 relation, observed loss, and a separate affirmative bounded-use claim naming direction, use rule, and loss tolerance, with the current supporting reliance required by F.9. Add reference-plane routing only when the use crosses reference planes; cite its exact basis, and assess any numerical assurance consequence under the applicable B.3 model for the named use.
-5. **Choose panels for the receiving use.** Portfolio, QD, open-ended, maturity, SoTA, shipping, and advanced-view fields appear only through their extension blocks.
+5. **Choose panels for the receiving use.** Portfolio, QD, open-ended, method-family admission evidence, SoTA, shipping, and advanced-view fields appear only through their extension blocks.
 
 **Stage B — Construct or update content**
 
@@ -182,14 +182,15 @@ DashboardSlice := <
 
 
 
-##### G.12:4.9.5 - `G.12:Ext.MaturityLadderPanel` — maturity view
+
+##### G.12:4.9.5 - `G.12:Ext.AdmissionEvidencePanel` — evidence for a method-family decision
 
 
-* `PatternScopeId`: `G.12:Ext.MaturityLadderPanel`
+* `PatternScopeId`: `G.12:Ext.AdmissionEvidencePanel`
 * `GPatternExtensionKind`: `DisciplineSpecific`
 * `GoverningPatternId`: `G.8`
-* Conditional values: `MaturityCardRef`, `MaturityRungId?`, and evidence-path refs when the displayed rung relies on them.
-* Adds `RSCRTriggerKindId.MaturityRungChange` only for a refresh-wired view.
+* Conditional values: the finding, its scope, the decision that uses it, and its source or evidence path. Cite `AdmissionEvidenceRef[]?` when the findings have been published as separate descriptions.
+* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a change can affect the decision. A change of display alone leaves the decision in force.
 
 
 
@@ -233,7 +234,7 @@ An embedding, prediction, change-point, or drift panel needs its selected method
 | `CC-G12-7` | Rows and slices are view-only representations. They introduce no new objective, scalar winner, evidence, acceptance, or authority. |
 | `CC-G12-8` | Public names and E.24.PUB publication are conditional and separate; local dashboards need neither. |
 | `CC-G12-9` | Refresh telemetry appears only for a named maintenance receiver and identifies the exact affected slice and changed pins. |
-| `CC-G12-10` | Optional panel fields appear only with their extension and preserve the source pattern's set, archive, maturity, transfer, shipping, or palette semantics. |
+| `CC-G12-10` | Optional panel fields appear only with their extension and preserve the source pattern's set, archive, admission evidence, transfer, shipping, or palette semantics. |
 | `CC-G12-11` | The effective G.Core obligations are expanded by value; nil-elided or unused branches are not made mandatory. |
 
 ### G.12:7 — Bias-Annotation

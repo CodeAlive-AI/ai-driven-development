@@ -911,7 +911,7 @@ These comparisons suggest two useful questions: which conditions matter to the r
 | Independent parallel support | **SpanUnion** | Union of independently supported areas | omitting an essential shared premise |
 | Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | intersecting the input of one stage with the output of another before relating them |
 | Scope edits                     | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**  | —                    | implicit widening                                     |
-| Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail and kind abstraction tier** | **D / AT** | establish scope separately from either annotation |
+| Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail of the description and intended treatment of the kind** | **D / AT** | establish scope separately from either annotation |
 
 **Naming rationale:**
 

@@ -109,7 +109,7 @@ C.32.ACS supplies the project criteria set and scale rows. It does not create th
 | Force | Tension |
 |---|---|
 | Catalogue breadth vs project attention | Many quality names are available, but a project needs a small criteria set for the next improvement cycle. |
-| Holon recurrence vs bearer rebinding | Characteristic heads can recur across holon families or declared holon levels, but each project row must bind the project bearer and scale. |
+| Holon recurrence vs bearer rebinding | Characteristic heads can recur across kinds of holon and scales of composition. Each project row identifies the actual bearer and the measurement scale for its characteristic. |
 | Optimization indicator vs guardrail | A row can drive optimization, protect against loss, or only provide context. These uses must not collapse. |
 | Architecture characteristic vs function | Functional adequacy constrains synthesis, but functional characteristics are not architecture criteria by name. |
 | Q-Bundle richness vs row use | Composite quality families belong to C.25, while ACS admits rows or slots for architecture work. |

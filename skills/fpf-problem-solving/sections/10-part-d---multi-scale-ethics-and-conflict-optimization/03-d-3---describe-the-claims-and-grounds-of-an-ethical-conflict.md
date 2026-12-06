@@ -1,4 +1,4 @@
-## D.3 - Describe an Ethical Conflict Across Levels or Scopes
+## D.3 - Describe the Claims and Grounds of an Ethical Conflict
 
 > **Type:** D-family ethical conflict-description pattern
 > **Status:** Stable
@@ -29,7 +29,7 @@ An ethical conflict is often argued before it is described. The affected objects
 | Force | Tension |
 | --- | --- |
 | Conflict description vs. decision use | Make the sides and their tension inspectable for mediation or decision use under D.4. |
-| Level and scope plurality vs. fixed ladder | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
+| Different grounds for a consequence | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
 | Conflict vs. description | A narrative, table, graph, or formal expression can describe the conflict but is not the situation, claims, harms, or relations it describes. |
 | First result vs. reusable precision | The first result needs connected sides and a tension statement; later reuse may need an identified episteme and typed supporting relations. |
 | Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. Responsibility needs its direct predicate and participants; no score, label, collection name, or assignment supplies it. |
@@ -54,7 +54,7 @@ A short working note can be sufficient. Develop a more elaborate description onl
 
 #### D.3:2.2 - Reusable conflict description
 
-Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `InterlevelEthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
+Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `EthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
 
 Apply the C.2.1 identity test:
 
@@ -67,7 +67,7 @@ Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies 
 Use this content shape when a reusable record helps:
 
 ```text
-InterlevelEthicalConflictDescription — C.2.1 identity:
+EthicalConflictDescription — C.2.1 identity:
   entityOfConcernRef
   claimGraph:
     descriptionClaimScopeRef?
@@ -75,7 +75,7 @@ InterlevelEthicalConflictDescription — C.2.1 identity:
       - sideId
         ethicalClaim: plain statement that identifies the claim; add a ClaimAddress only when reusing an existing claim
         affectedEntityRef
-        declaredLevelRelationRef?
+        effectBearingRelationRef?
         sideClaimScopeRef?
         affectedWorkExtentRef?
         valuePremise
@@ -129,7 +129,7 @@ An episteme is ethically current when its claim content, source use, publication
 
 | Do this in D.3 | Do not do this in D.3 |
 | --- | --- |
-| Derive the declared levels and scopes from the case. | Impose a fixed moral ladder. |
+| Identify each affected party and trace how the proposed action reaches it. | Impose a fixed moral ladder. |
 | Connect every side's claim, affected entity, scope, value frame, consequence, and horizon. | Present flat bags of entities, values, evidence, and relations as if their connections were obvious. |
 | Keep the conflict description, the situation it describes, and its narrative, table, graph, form, carrier, and publication separate. | Treat a file or diagram as the conflict, or treat description content as proof that a direct relation obtains. |
 | Add Method, Work, assignment, classification, evidence use, agency, responsibility, publication, assurance, causal, or architecture detail only when current. | Require assurance-like apparatus before the first map exists. |
@@ -153,7 +153,7 @@ Tension: performing the plan would advance Side A by enabling the harm named in 
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 
-This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `InterlevelEthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
+This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `EthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
 
 If the account relies on a particular consulting Work, use A.13 and A.15.1 to establish that occurrence and its performer at the claimed scale. Evidence of a change affecting residents can already support the conflict description when its individual author is unknown. Add F.6 only if the note must also identify the assignment under which that Work was performed. Add agency or relation detail only when that claim changes the account, using its pattern and preserving its affirmative, negative, conditional or unresolved result.
 

@@ -1,4 +1,4 @@
-## Perform several levels of work through one action
+## How one action contributes to encompassing work
 
 While adding an amount to a customer's running total, an agent can be calculating that total and preparing the report that contains it. These are related descriptions of the work being performed through the action. The report can still be unfinished. Earlier data collection supplies an input; it need not be taking place during the addition.
 

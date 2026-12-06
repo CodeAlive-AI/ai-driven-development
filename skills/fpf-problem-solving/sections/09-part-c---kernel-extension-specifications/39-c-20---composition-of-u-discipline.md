@@ -406,7 +406,7 @@ Scale compliance, B.3's requirement for an applicable domain model and stated as
 - B.2 for a separately current whole-reidentification question.
 - C.3 for project-local breadth and tradition classifications.
 - C.22 for selector-facing problem typing and TaskSignature assignment.
-- C.23 for MethodFamily evidence and maturity.
+- C.23 for evidence used in a MethodFamily admission.
 - E.10 for lexical precision.
 - F.17/F.18 for local-sense term publication and durable naming.
 

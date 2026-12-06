@@ -87,7 +87,7 @@ Practitioners can write and test a coherent proposed Method without pretending t
 
 The EC-417 project proposes `C-EC-Release-v2` as a whole for safety-relevant release coordination.
 
-Under A, the team waits for signed supplier evidence before integrating the software. Under B2, it integrates from a versioned provisional edition, reconciles it with signed evidence before safety closure, and assigns most preparation of the changes between the editions to the supplier-configuration role to keep the safety engineer within the peak limit. [C.32.MWA.PP §5.3](../09-part-c---kernel-extension-specifications/83-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) gives the timing and capacity comparison. A can be selected only before integration; recovery R is used when closure fails after early B2 integration.
+Under A, the team waits for signed supplier evidence before integrating the software. Under B2, it integrates from a versioned provisional edition, reconciles it with signed evidence before safety closure, and assigns most preparation of the changes between the editions to the supplier-configuration role to keep the safety engineer within the peak limit. [C.32.MWA.PP §5.3](../09-part-c---kernel-extension-specifications/84-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) gives the timing and capacity comparison. A can be selected only before integration; recovery R is used when closure fails after early B2 integration.
 
 The proposed account states:
 

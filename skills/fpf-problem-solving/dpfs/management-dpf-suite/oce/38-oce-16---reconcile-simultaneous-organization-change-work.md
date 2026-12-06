@@ -214,8 +214,8 @@ Reopen the addition when an adequate answer becomes available, its full burden c
 
 ### OCE.16:12 - Relations
 
-- [FPF C.32.MWA.PP](../../../sections/09-part-c---kernel-extension-specifications/83-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md) owns Method and candidate-account co-use comparison, including relation-only arrangements with unchanged Methods. OCE.16 supplies a qualified cross-change input and per-change return.
-- [FPF C.32.MWA](../../../sections/09-part-c---kernel-extension-specifications/82-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md) owns prospective practice-architecture synthesis after relevant structures and subjects are selected.
+- [FPF C.32.MWA.PP](../../../sections/09-part-c---kernel-extension-specifications/84-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md) owns Method and candidate-account co-use comparison, including relation-only arrangements with unchanged Methods. OCE.16 supplies a qualified cross-change input and per-change return.
+- [FPF C.32.MWA](../../../sections/09-part-c---kernel-extension-specifications/83-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md) owns prospective practice-architecture synthesis after relevant structures and subjects are selected.
 - [OCE.4](26-oce-4---design-an-organization-s-contribution-architecture.md), OCE.5, and [OCE.6](28-oce-6---establish-holder-assignments-and-enabling-relations.md) own contribution-design, position, assignment, and enabling-relation results. [OCE.7](29-oce-7---coordinate-product-or-service-and-organization-archi.md) owns paired product/service and organization architecture decisions.
 - [OCE.8](30-oce-8---compare-human-ai-robotic-and-provider-arrangements-f.md) owns whole same-result arrangement comparison and its comparison, recommendation or authorized decision on selection, probe, rejection or redirection.
 - OCE.15 supplies a compatible named-use Method/repertoire result. OCE.16 does not repair or admit it.

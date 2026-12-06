@@ -64,8 +64,8 @@ The pattern bodies state the adopted contribution and comparison. These locators
 [EW]: ../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md
 [CHOICE]: ../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md
 [DUA]: ../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md
-[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/82-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
-[CULT]: ../../../sections/09-part-c---kernel-extension-specifications/91-c-36---cultural-evolution-and-cultural-evolution-engineering.md
+[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/83-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
+[CULT]: ../../../sections/09-part-c---kernel-extension-specifications/92-c-36---cultural-evolution-and-cultural-evolution-engineering.md
 [FPF]: https://github.com/ailev/FPF
 [CFA-WC]: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/working-capital-and-liquidity
 [CFA-CAPITAL]: https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/capital-investments-and-capital-allocation

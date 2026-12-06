@@ -217,6 +217,6 @@ Source return: [David Spinks, The Business of Belonging (2021)](https://www.wile
 - **Uses and returns to CB.1:** the contribution, participation terms and serious alternatives. Failure to obtain the central contribution reopens that choice.
 - **Uses [OCE.2 (OCE.2:4)](../oce/24-oce-2---recover-current-organization-work-and-arrangement.md#oce24---solution)** when a relied-on organisational contribution, access or decision relation needs evidence. The participants' actual commitments remain separate from organisation labels.
 - **Uses [HCD.5:4 and HCD.6](../../human-capability-engineering-dpf-suite/hcd/21-hcd-5---select-human-capability-development-methods.md#hcd54---solution)** when the intended contribution includes a person’s learning or representative practice.
-- **Uses [FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/91-c-36---cultural-evolution-and-cultural-evolution-engineering.md)** when the next question concerns how an exchanged practice is transmitted, retained, selected or renewed. Preserving a case is one possible contribution to that larger work.
+- **Uses [FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/92-c-36---cultural-evolution-and-cultural-evolution-engineering.md)** when the next question concerns how an exchanged practice is transmitted, retained, selected or renewed. Preserving a case is one possible contribution to that larger work.
 
 ### CB.2:End

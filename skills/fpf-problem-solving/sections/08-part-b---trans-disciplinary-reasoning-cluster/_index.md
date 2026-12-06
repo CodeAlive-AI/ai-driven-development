@@ -33,7 +33,7 @@
 - [B.5.RA - Recover an Argument for Use](29-b-5-ra---recover-an-argument-for-use.md) (389 lines) — Normativity: Normative unless marked informative
 - [B.5.RR - Revise Reasoning After a Premise or Question Changes](30-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md) (186 lines) — Normativity: Normative unless marked informative
 - [B.5.FM - Construct a Model for the Question](31-b-5-fm---construct-a-model-for-the-question.md) (262 lines) — Normativity: Normative unless marked informative
-- [B.5.MR - Compare Models by Refinement and Abstraction](32-b-5-mr---compare-models-by-refinement-and-abstraction.md) (133 lines) — Use this when you need a model to determine something left open by another model, or need an abstraction that leaves some determinations open while retaining a useful conclusion. The practical...
+- [B.5.MR - Compare Models by Refinement and Abstraction](32-b-5-mr---compare-models-by-refinement-and-abstraction.md) (137 lines) — Use this when you need a model to determine something left open by another model, or need an abstraction that leaves some determinations open while retaining a useful conclusion. The practical...
 - [B.5.TU - Construct a Use of an Unfamiliar Theory](33-b-5-tu---construct-a-use-of-an-unfamiliar-theory.md) (202 lines) — Type: Method-description pattern
 - [B.5.TC - Compare Theoretical Accounts for a Question](34-b-5-tc---compare-theoretical-accounts-for-a-question.md) (204 lines) — Type: Method-description pattern
 - [B.5.QD - Develop a Question from a Result or Construction](35-b-5-qd---develop-a-question-from-a-result-or-construction.md) (222 lines) — Type: Method-description pattern

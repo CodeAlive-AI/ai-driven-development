@@ -57,7 +57,7 @@ Return a supported selection with its grounds and conditions, or identify the un
 
 #### MKT.9:4.4 - Obtain a missing service configuration when selection is insufficient
 
-To develop an offering with [SYSE.8](../../engineering-dpf-suite/syse/29-syse-8---develop-an-integrated-offering-and-provider-concept.md), start from the receiving activity, needed result, differences between customers, constraints and candidate provider contributions. Use a suitable design already available, construct a feasible arrangement yourself or commission one. Where several methods or allocations must be combined, use [FPF C.32.MWA.PP](../../../sections/09-part-c---kernel-extension-specifications/83-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md) to compare their actual relationships, simultaneous work and burdens.
+To develop an offering with [SYSE.8](../../engineering-dpf-suite/syse/29-syse-8---develop-an-integrated-offering-and-provider-concept.md), start from the receiving activity, needed result, differences between customers, constraints and candidate provider contributions. Use a suitable design already available, construct a feasible arrangement yourself or commission one. Where several methods or allocations must be combined, use [FPF C.32.MWA.PP](../../../sections/09-part-c---kernel-extension-specifications/84-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md) to compare their actual relationships, simultaneous work and burdens.
 
 For a reusable service, work out how its provider will deliver it. Use what is already available and establish what still has to be arranged.
 

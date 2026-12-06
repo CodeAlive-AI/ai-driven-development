@@ -160,7 +160,7 @@ The [full EC-417 application](../04-first-principles-framework-architectural-ref
 
 In the constructed EC-417 case, the team must release a controller firmware and harness change on `D0`. Its software-integration slot is `D-21`, but signed supplier pinout evidence is expected at `D-8`. The present question is which proposed way to coordinate that release is worth pursuing under the current constraints.
 
-[C.32.MWA.PP §5.3](83-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) supplies the timing and capacity comparison:
+[C.32.MWA.PP §5.3](84-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) supplies the timing and capacity comparison:
 
 | Alternative | Proposed way of working | Consequence for this decision |
 | --- | --- | --- |

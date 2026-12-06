@@ -101,7 +101,7 @@ Identify the work and method relevant to the question. For a proposal, describe 
 - who performs the Work, which other participants support it, and which material or descriptions are used;
 - a reusable Method from its MethodDescription and from dated Work;
 - performance Work from engineering or inquiry Work that changes or studies the practice;
-- simultaneous contribution at several holonic scales from a temporal or logical unfolding inside one Method;
+- simultaneous contribution at several composition scales from a temporal or logical unfolding inside one Method;
 - capability-development Work from later Work in which capability is exercised; and
 - enabling or build-the-builder Work from the performance it later enables.
 

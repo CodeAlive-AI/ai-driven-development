@@ -27,7 +27,7 @@
 - [E.8.ECSPF - Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification](23-e-8-ecspf---author-an-fpf-pattern-from-an-accepted-evaluatio.md) (265 lines) — Type: Authoring method pattern
 - [E.9 - Design-Rationale Record (DRR) for FPF Content Decisions](24-e-9---design-rationale-record-for-fpf-content-decisions.md) (366 lines) — Type: Governance and authoring pattern
 - [E.9.DA - Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)](25-e-9-da---evaluate-a-drr-for-its-declared-authoring-use.md) (464 lines) — Use E.9.DA to judge whether a particular version of a DRR can support a declared FPF authoring use. The use can be pattern drafting, host amendment, distribution across selected loci, carrying an...
-- [E.10 - Unified Lexical Rules for FPF](26-e-10---unified-lexical-rules-for-fpf.md) (1765 lines) — Type: Part E lexical-governance pattern
+- [E.10 - Unified Lexical Rules for FPF](26-e-10---unified-lexical-rules-for-fpf.md) (1766 lines) — Type: Part E lexical-governance pattern
 - [E.10.LRN - Recover What “Learning” Means in This Claim](27-e-10-lrn---recover-what-learning-means-in-this-claim.md) (220 lines) — Type: lexical and ontological precision restoration (E)
 - [E.10.INT - Recovering What Interest or Curiosity Means Here](28-e-10-int---recovering-what-interest-or-curiosity-means-here.md) (174 lines) — Type: lexical and ontological precision restoration (E)
 - [E.10.DEV - Recovering What Development or Evolution Means in the Current Claim](29-e-10-dev---recovering-what-development-or-evolution-means-in.md) (230 lines) — Type: Part E precision-restoration pattern

@@ -74,7 +74,7 @@ HolonAggregationClaim@Context:
   partRelationRefs:
   constructionBasisRef?
   selectedStructureRef?
-  wholeLevelCharacteristicRefs?
+  wholeCharacteristicRefs?
   assuranceGroundingRef?
   neighboringNonPartRelationRefs?
   mathLensOrRepresentationRef?
