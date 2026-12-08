@@ -236,11 +236,11 @@ Result after that premise:
 
 #### F.14:10.3 - SLO compliance labels
 
-Candidate family: `Compliant`, `AtRisk`, `Grace`, `Breached`, `Waived`.
+A service display proposes the labels `Compliant`, `AtRisk`, `Grace`, `Breached` and `Waived`. Ask what changes when a displayed value changes. Suppose the same operator keeps the same assignment while the display records whether a service has met its target or whether the customer granted a waiver.
 
 Result:
 
-* These are not system-role-kind names.
+* On those meanings the labels concern the service, its evaluation or a policy decision. To interpret one, identify the target and the rule under which that value applies.
 * F.10 recovers status family, status value, status window, confidence, or deontic or policy use.
 * Presentation labels may stay local or be named by the direct status pattern. They do not become a system-role kind, `SystemRoleKindDescription`, or relation structure among system-role kinds.
 

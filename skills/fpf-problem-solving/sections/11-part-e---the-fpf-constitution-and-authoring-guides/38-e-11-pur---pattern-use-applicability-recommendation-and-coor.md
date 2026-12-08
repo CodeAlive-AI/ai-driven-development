@@ -98,7 +98,7 @@ When an actual Problem is relied on, cite one current C.22.PFR `ProblematicForRe
 
 #### E.11.PUR:4.2 - Recommendation
 
-Recover the result the recipient needs and the decision for which advice is due. Compare what the present work can already supply, a sufficient single use, and combinations that could meet that need. For a combination, establish that the contributions can be obtained and used together under the receiving conditions. Include shared work once and count demands that compete for the same time, evidence or people. C.11.DUA helps when the worth of the advice or its interaction with other changes is unclear. C.11.CRC supports a comparison when the contribution of a use depends on what else is available.
+Recover the result the recipient needs and the decision for which advice is due. Compare what the present work can already supply, a sufficient single use, and combinations that could meet that need. For a combination, establish that the contributions can be obtained and used together under the receiving conditions. Include shared work once and count demands that compete for the same time, evidence or performers. C.11.DUA helps when the worth of the advice or its interaction with other changes is unclear. C.11.CRC supports a comparison when the contribution of a use depends on what else is available.
 
 Applicability can coexist with no worthwhile recommendation now. In that case, finish without selecting a pattern use or materializing a positive recommendation; give a short reason only when the current question or later reliance needs it.
 
@@ -253,7 +253,7 @@ A changed closure can change readiness without changing the prospective dependen
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
    Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result before requiring another use.
-8. Return the applicability judgement, recommendation, reused result or coordination to the person who needs it. When that is what they asked for, the work can finish here. If a wider commission remains, apply the result in that work and obtain the remaining contributions. When a premise is missing, distinguish the work it prevents from work that can proceed.
+8. Return the applicability judgement, recommendation, reused result or coordination to its intended recipient in a form that recipient can use. When that is what the recipient asked for, the work can finish here. If a wider commission remains, apply the result in that work and obtain the remaining contributions. When a premise is missing, distinguish the work it prevents from work that can proceed.
 
    If proceeding without a new use serves best, existing obligations remain in force. A separate refusal document is unnecessary.
 

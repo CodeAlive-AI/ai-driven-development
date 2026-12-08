@@ -62,7 +62,7 @@ Steps 3–10 locate the grounds for the claim at issue. A supported finding can 
 | dependency | source, correspondence, identity, composition, mapping, realization or interface premise consumed |
 | coverage | examined cases and matching earlier results; material unexamined or unresolved premises, distinguished from passing ones |
 | use disposition | supported local failure or gap, or positive result with its conditions and full load-bearing coverage; excluded subset and hard stops |
-| continuation | repairs or direct-owner returns, focused retest, affected consumers, reopen condition |
+| continuation | what needs repair, who can supply a missing decision or source finding, which uses are affected and what to retest when a condition changes |
 
 #### SIE.10:4.3 - What Changes in Practice
 
@@ -101,9 +101,9 @@ After repair, a positive conclusion for that receiving use needs the corrected i
 
 | Lens | Likely drift | Repair |
 | --- | --- | --- |
-| Governance | The validation team is treated as release, quality, safety, or business authority. | State the semantic conclusion and return the owning decision with its conditions. |
+| Governance | The validation team is treated as the authority for release, quality, safety or a business decision. | Give the semantic conclusion and its conditions to whoever is authorized to make the remaining decision. |
 | Architecture | Available automated tests define all validation layers. | Add qualified semantic, identity, authority, and receiving-work evidence where automation cannot decide. |
-| Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim at its layer and keep the whole-use composition explicit. |
+| Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim against the evidence it calls for, then establish which claims the receiving decision needs together. |
 | Pragmatics | A decisive failure still triggers every layer test. | Finish the bounded failure with sufficient evidence; require full load-bearing coverage for a positive whole-use or permitted subset claim. |
 | Didactics | A score invites compensation across hard stops. | Use categorical layer dispositions with evidence and state that stops are non-compensatory. |
 
@@ -122,7 +122,7 @@ Apply the checks to the conclusion claimed. For a positive result, cover each lo
 - [ ] The evidence covers the features of receiving Work that determine the claim. A claim about an actual performance has evidence of its occurrence, and any newly commissioned trial was performed.
 - [ ] The positive, boundary, negative, unlike or changed-source cases selected address failure modes left open by the other evidence.
 - [ ] Whole-use disposition is pass, narrow, unresolved, or stop with no score-based compensation of hard stops.
-- [ ] Repairs, direct-owner returns, focused retests, affected consumers, and reopen conditions are explicit.
+- [ ] A reader can identify who can correct a defect or supply the decision or source finding needed, which uses depend on it and what change calls for which checks.
 - [ ] No external release, acceptance, authorization, effect, or universal correctness claim is implied.
 
 ### SIE.10:8 - Common Anti-Patterns and How to Avoid Them
@@ -145,7 +145,9 @@ The cost is several kinds of evidence and collaboration with domain and receivin
 
 ### SIE.10:10 - Rationale
 
-Semantic integration is a claim chain. Different links require different evidence, and the receiver depends on their composition. Layered validation keeps the scope of each test result explicit. A positive conclusion requires support for every load-bearing premise of the claimed whole use or contract-permitted subset.
+Semantic integration can bring several claims together. In this validation programme, a layer groups checks by the question they answer, such as which item a record identifies or what a reported value means. Some checks depend on the result of another. Others can supply independent grounds for the same receiving decision. A positive conclusion requires support for every load-bearing premise of the claimed whole use or contract-permitted subset.
+
+An analyst can explain the difference in a handover. “Sensor 4” on one worksheet identifies the probe at the return line. On another it identifies the probe at the inlet. Knowing that both readings use degrees Celsius settles the **unit correspondence**. To use their difference as the change over time at one site, the analyst also needs **referent correspondence**. Both readings would have to concern that site at the respective times under comparable measurement conditions. For a change over time, use readings from the same site. If the inlet and return readings were taken together under the specified conditions, their difference instead gives the temperature drop across that circuit.
 
 ### SIE.10:11 - SoTA-Echoing
 
@@ -159,7 +161,7 @@ The best-known line combines constraint validation, ontology-alignment evaluatio
 | [OAEI 2025 results](https://oaei.ontologymatching.org/2025/results/) | adapt | Provide alignment-evaluation tasks and evidence; a local correspondence set still needs evidence for its intended use. |
 | one conformance gate or aggregate score | reject as sufficient | Unlike layers and hard stops must remain separately visible before a whole-use conclusion. |
 
-Reopen when a relied-on source, model, identifier, correspondence, composition, mapping, realization, interface, quality threshold, or receiving workflow changes; when new evidence defeats a layer; or when a representative case exposes an untested load-bearing obligation.
+Reopen when a relied-on source, model, identifier, correspondence, composition, mapping, realization, interface, quality threshold, or receiving workflow changes; when new evidence defeats a claim used in one of those checks; or when a representative case exposes an untested load-bearing obligation.
 
 ### SIE.10:12 - Relations
 

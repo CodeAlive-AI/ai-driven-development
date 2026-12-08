@@ -9,7 +9,7 @@
 
 ### A.6.1:1 - Problem frame
 
-An engineer needs a reusable declaration of operations, their typed argument and result positions, the laws they preserve, and the conditions under which an operation is admitted. The declared operation family may be used for physical modeling, clinical calculation, selection, normalization, or another named engineering use.
+When different applications rely on one family of operations, declare the typed argument and result positions, the laws the operations preserve and the conditions under which each is admitted. Physical modeling, clinical calculation, selection and normalization can each require a declaration of this kind.
 
 Use this pattern when the working question is:
 
@@ -19,7 +19,7 @@ Use this pattern when the working question is:
 
 The episteme and the declared operation family remain distinct: the episteme carries the declaration, while `EntityOfConcernRef` identifies the family.
 
-**Primary working reader and concern.** The reader is an engineer who needs to reuse or compare an operation declaration without confusing it with the method that uses it, the entity that realizes it, the work that evaluates it, or a publication that presents it.
+**Primary working reader and concern.** When reusing or comparing an operation declaration, identify what the declaration itself fixes. The method that uses it, the entity that realizes it, the work that evaluates it and a publication that presents it each support different claims.
 
 The first useful move is to name the declared operation family, its `SubjectKind`, and its family-level `RangedValueKind`, then state its `OperationAlgebra`, `LawSet`, `AdmissibilityConditions`, and Applicability. Add a family-level `ResultKind` only when one distinct result kind is current.
 
@@ -429,7 +429,7 @@ An engineer states, "this conversion is admitted only for values in the calibrat
 
 #### A.6.1:5.7 - Recognition evaluation: Pump #37
 
-A project repeatedly evaluates the A.1 holon-recognition criterion. In ordinary language, one bounded evaluation act applies the selected criterion to Pump #37 and returns `true`, `false`, or `unknown`.
+How can a project reuse a recognition rule when the evidence for a particular candidate may be incomplete? Separate what the operation always takes and returns from the candidate, evidence and result of this application. In this case one bounded evaluation act applies the selected A.1 holon-recognition criterion to Pump #37 and returns `true`, `false`, or `unknown`.
 
 For this replay, resolving `HolonRecognitionMechanism-E1_Ref` under its effective reference scheme returns mechanism episteme `HolonRecognitionMechanism-E1`; neither label nor suffix establishes an edition relation. That episteme has `SubjectKind = U.Entity`, `RangedValueKind = RecognitionJudgmentValue`, no separate `ResultKind`, and operation `recognizeAdmittedHolonCandidate`.
 
@@ -457,7 +457,7 @@ For the worked case, `Pump37RecognitionApplication-2026-07-21T100000Z` designate
 
 A required fastening-relation fact could not be resolved during this act, so the bound values could determine neither satisfaction nor failure. The act returned `unknown`; the extent of `recognitionJudgmentReturned(Pump37RecognitionApplication-2026-07-21T100000Z, unknown)` is the terminal return event at 10:00:04 and does not begin earlier.
 
-The application did occur; Pump #37's world-side satisfaction or failure did not change; and `unknown` is not an admission refusal.
+The evaluation record establishes that the application returned `unknown` at 10:00:04. To settle Pump #37’s classification for the required time, recover the fastening facts at that time and apply the recognition criterion. A work-admission decision can then use that result under its own rule.
 
 If the project also claims dated classification Work, recover each performer under A.13 and establish Work admission under A.15.1. Use F.6 through the same obtaining A.13 assignment only when this claim or its receiving use needs precise assignment-bound attribution. Missing or failed F.6 alone leaves independently admitted Work intact; recheck an admission premise only when the same finding questions it.
 

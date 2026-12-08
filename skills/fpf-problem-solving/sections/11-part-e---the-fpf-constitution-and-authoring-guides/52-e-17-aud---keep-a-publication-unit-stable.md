@@ -6,7 +6,7 @@
 
 ### E.17.AUD:1 - Problem frame
 
-Use this pattern when a person or an agent is meant to interpret a note, memo, sheet, table, screen or short section as one unit, and a change of subject, publication move or boundary with a decision, gate, work or reliance claim goes unmarked. A validator asked only whether the material meets a syntax rule can finish with that finding. To report what the intended reader understood, use evidence showing how that reader interpreted the content.
+Use this pattern when the intended reader needs to interpret a note, memo, sheet, table, screen or short section as one unit, and a change of subject, publication move or boundary with a decision, gate, work or reliance claim goes unmarked. A validator asked only whether the material meets a syntax rule can finish with that finding. To report what the intended reader understood, use evidence showing how that reader interpreted the content.
 
 A typical case starts with one bounded architecture or status question and ends by sounding like rollout, approval, assignment, or assurance. One reviewer wants to repair a vague word, another wants to rewrite the whole unit, and a third sees a comparison or explanation problem. Before they patch different defects, identify the bounded publication unit and its current interpretation.
 

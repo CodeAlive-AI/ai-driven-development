@@ -8,7 +8,7 @@
 - **DocID:** `FPF` within **FPF Library**.
 - **Status:** Normative Core, eternal alpha: already used in working projects and development programs, while still evolving.
 
-Begin with a working question or a worthwhile occasion to examine ordinary work; FPF helps make the reasoning explicit enough to review and improve.
+Begin with a working question or a worthwhile occasion to examine ordinary work. FPF helps make the reasoning explicit enough to review and improve. When choosing who can do a job, establish what the recipient needs, what discretion and access the performer will need, and which arrangements can supply them. A.15.8 compares performing arrangements and A.13 explains when a System qualifies as an agent in a particular assignment.
 
 Before selecting framework guidance, read and apply [Using FPF Library](../../library/USING-FPF.md). It explains how to search the Table of Contents and available publications, then read and apply the relevant pattern. If a reading test explicitly limits the reader to an isolated excerpt, use only the materials supplied for that test.
 

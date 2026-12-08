@@ -375,10 +375,7 @@ Guidance (informative):
 
 #### A.6.B:8.1 - Tell (universal rule)
 
-Decomposing every normative statement into atomic claims, classifying each under
-exactly one quadrant of the Boundary Norm Square, and expressing cross‑quadrant
-dependencies by claim ID or canonical location rather than paraphrase supports
-later boundary evolution and audit.
+When a rule changes, the reader must be able to find which other claims relied on it. Break each normative statement into claims that can be assessed separately. Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim needs one from another quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
 
 #### A.6.B:8.2 - Show #1: Effect signature vs handler (post‑2015 effect systems)
 

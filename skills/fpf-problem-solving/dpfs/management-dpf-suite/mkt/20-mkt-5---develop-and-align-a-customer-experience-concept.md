@@ -31,7 +31,7 @@ Develop a specific concept from the customer's context, connect it to the whole 
 
 #### MKT.5:4.1 - Recover the customer's wider activity and relevant expectations
 
-Start before the provider's first contact. Ask what the person is trying to accomplish, what other activities compete for attention, what preparation and other services are involved, and what happens after this contribution. Recover the conditions that could change the concept: urgency, access, prior experience, uncertainty, the need for independence or help, and the consequences of failure. Investigate these as practical differences, not demographic stereotypes.
+Start before the provider's first contact. Ask what the customer is trying to accomplish, which other activities compete for attention or resources, what preparation and other services are involved, and what happens after this contribution. Recover the conditions that could change the concept: urgency, access, prior experience, uncertainty, the need for independence or help, and the consequences of failure. Investigate these as practical differences, not demographic stereotypes.
 
 Use qualified existing evidence where it is sufficient. [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) can help resolve a consequential unknown about activity, expectations or experience. Specify whose account, which occasion and what time of recall it concerns. A survey after a whole service can answer a different question from a report during one encounter; neither automatically reconstructs the other.
 

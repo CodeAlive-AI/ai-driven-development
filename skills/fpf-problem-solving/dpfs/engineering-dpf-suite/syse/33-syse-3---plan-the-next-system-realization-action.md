@@ -135,7 +135,7 @@ Use these six working questions to classify the first gap:
 | Which prior change makes the transformer or means available? | Open one recursive realization branch for that System, capability, Method, tool, or platform contribution. |
 | Does the proposed architecture still have an admissible realization? | If no branch remains, name the `C.32` candidate, architecture decision, or linked use-and-system concept that the failure requires the practitioner to reopen. |
 
-When a branch is unsupported, identify the decision it prevents. When each branch appears supported, try them together: can the same people, means, permissions and inputs be used when each dependent operation needs them? A discrepancy between branches can determine the next action even when neither has an internal gap. Use a sufficient existing arrangement when it resolves that question.
+When a branch is unsupported, identify the decision it prevents. When each branch appears supported, try them together: can the available performers, equipment, permissions and inputs support the operations together at the times each needs them? A discrepancy between branches can determine the next action even when neither has an internal gap. Use a sufficient existing arrangement when it resolves that question.
 
 #### SYSE.3:4.4 - Recurse only when the next action depends on it
 

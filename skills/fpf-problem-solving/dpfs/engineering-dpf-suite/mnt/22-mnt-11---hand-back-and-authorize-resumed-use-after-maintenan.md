@@ -29,7 +29,7 @@ Obtain certification or independent returns when the equipment, contract, rule o
 
 Resolve remaining limitations through the applicable decision. Some defects or unfinished work permit a defined restricted use; others prevent the intended operation. The restriction must be technically supported, permitted and practically maintainable by the receiving operation. If no such basis exists, return the unmet condition rather than relabelling the state as temporary permission.
 
-Transfer control so that maintenance and operation know who controls the next state change. Communicate the configuration and conditions that change the receiver's action, using the existing hand-back arrangement. One person may hold both responsibilities, but the evidence and decisions remain distinguishable.
+Transfer control so that maintenance and operation know who controls the next state change. Communicate the configuration and conditions that change the receiver's action, using the existing hand-back arrangement. If the same agent holds both responsibilities, identify which decision it makes in each role and the evidence for that decision.
 
 Determine which event makes each release effective under the governing terms. An authorized standing decision may permit a specified duty once its recorded conditions hold. Another handover may require receipt of a certificate or a fresh decision by a named authority. For a service shared by several receivers, determine whether a single authorized representative can act for all or whether distinct decisions are required. Establish each event needed for the claim by the relevant deadline. To report that service actually resumed, obtain evidence of operation in the released state.
 

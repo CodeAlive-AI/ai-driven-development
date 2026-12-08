@@ -5,7 +5,7 @@
 
 ### IS.7:1 - Problem frame
 
-Use this Method when a practice’s usefulness depends on the interaction between the proposed operations, their performers, the people affected and conditions in or beyond the receiving organization. Establish what that interaction permits. If a change is needed, help the responsible parties adapt the practice, its support or its setting while retaining the evidence and limits of the change.
+Use this Method when a practice’s usefulness depends on the interaction between the proposed operations, their performers, the parties affected and conditions in or beyond the receiving organization. Establish what that interaction permits. If a change is needed, help the responsible parties adapt the practice, its support or its setting while retaining the evidence and limits of the change.
 
 A supported explanation of one consequential interaction can answer the question. If a response is needed, identify a workable one or the condition that prevents it. Use a suitable established implementation procedure directly. If the substantive practice or its safety basis is unavailable, obtain the needed professional contribution or identify the dependent work that cannot proceed.
 

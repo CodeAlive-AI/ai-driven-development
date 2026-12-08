@@ -38,7 +38,7 @@ Preserve viable value while respecting time, cash urgency, claimant differences 
 #### FIN.22:4.1 - Establish what must be kept alive, and until when
 
 
-Begin with the debtor's immediate payments and the time available to make a different route possible. FIN.2 supplies the dated cash need; FIN.12 supplies binding conditions, affected actions and remedy deadlines. Identify essential operations, people, assets and relationships that would be lost if funding stopped. A valuation of future recoveries is unusable as a survival plan if the debtor cannot reach the date at which they arise.
+Begin with the debtor's immediate payments and the time available to make a different route possible. FIN.2 supplies the dated cash need; FIN.12 supplies binding conditions, affected actions and remedy deadlines. Identify essential operations, the parties capable of performing them, assets and relationships that would be lost if funding stopped. A valuation of future recoveries is unusable as a survival plan if the debtor cannot reach the date at which they arise.
 
 Keep an immediate stabilization action distinct from the eventual restructuring. A short agreed extension or interim facility may buy time to investigate and negotiate; it does not establish that the business is viable. Include its price, security, consents and fallback if the wider plan fails. An assumption of continued supply or creditor forbearance needs grounds that cover the proposed period. Obtain applicable legal advice about duties, procedure and authority when those determine the available action.
 

@@ -209,7 +209,7 @@ An inaccessible or unsearched surface is not established unaffected. Reopen loca
 
 ### A.10.1:5 - Archetypal Grounding
 
-**Tell.** A source change matters through a claim that a receiving use relied on. Search finds candidates; the practitioner applies the subject rule to determine whether a result or action can change. The following constructed cases use named subject patterns; their stated project facts and results are illustrative.
+A source change matters through a claim that a receiving use relied on. Search finds candidates; the practitioner applies the subject rule to determine whether a result or action can change. The following constructed cases use named subject patterns; their stated project facts and results are illustrative.
 
 #### A.10.1:5.1 - Show: Sensor-Calibration Range
 

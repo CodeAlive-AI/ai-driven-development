@@ -168,25 +168,16 @@ the report. If someone is considering another performance, identify the conditio
 
 #### MDPE.5:4.1 - *The Call*: a human–AI choral medium
 
-In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The
-choirs sang shared musical material, and the project team recorded them using its protocol. The recordings contributed to a dataset for bespoke
-models. The spatial audio installation used those models to make a human–AI choral experience available to visitors. An account of this
-production traces how the singing, recording and model training contributed to the installation.
+How did a joint musical production make a choral experience available to exhibition visitors? Follow the sound and its transformations through the contributions the artists and producers combined. In *The Call*, Holly Herndon and Mat Dryhurst and their collaborators worked with fifteen UK community choirs. The choirs sang shared musical material. The project team recorded them under its protocol, used the recordings in a dataset for bespoke models, and used the models in the spatial audio installation. A live choral performance, its recording and the sound a visitor encountered each played a different part in that production.
 
 The choirs’ performances, their recordings, the dataset, the trained models and the exhibition are identifiable results. The project account can establish their roles in this case.
 Comparative cost, recognition of a style, a production method’s wider applicability and cultural continuation each require evidence about those questions.
 
 #### MDPE.5:4.2 - `TYMYLYS`: a modern-Dance production
 
-The NDT production of *Tell Your Mom You Love Your Skin* combined a guest choreographer and design team, dancers,
-costume and technical capabilities, suppliers, venue, final rehearsal, film, archive, and touring constraints.
-Costume and hanging wooden elements had to meet aesthetic, movement, material, robustness, and transport needs.
-Final rehearsal integrated light, sound, stage, and Dance before the premiere.
+A production director examining a dance premiere can ask what the dancers could enact and the spectators could encounter only once several contributions worked together. For the NDT production of *Tell Your Mom You Love Your Skin*, choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors brought different parts to the stage. The costumes and hanging wooden elements had to serve the work’s aesthetic and movement requirements, withstand use and travel to the next venue. The final rehearsal brought light, sound, stage and dance together before the premiere.
 
-The choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors supplied different parts of the
-production. The question here is how their combined work affected what the dancers could enact and what spectators could encounter. The
-company’s film and archive document aspects of the production. Critics’ reviews and the artistic director’s judgement provide material
-for MDPE.12 when the question concerns observation or evaluation. Touring, organization and operations retain their own requirements.
+The company’s film and archive document parts of that production. A critic’s review or the artistic director’s judgement can support a different inquiry into the resulting performance (MDPE.12). Suppliers, venue, touring, organization and operations each retain their own requirements.
 
 #### MDPE.5:4.3 - A social-dance integration trial
 
@@ -247,10 +238,7 @@ Evidence of listening or recognition concerns what recipients actually did.
 
 #### MDPE.5:4.6 - Shimon and its development team
 
-When Shimon autonomously continues a composition and plays its marimba under the supported
-conditions, the robot performs that bounded music work. People configure it, organize and
-operate the concert and choose later changes to the practice. Producing, curating or selecting
-later performances depends on the contributions and authority of whoever does that work.
+For the production account, credit Shimon with the marimba performance described in [MDPE.3:4.2](27-mdpe-3---configure-and-coordinate-a-music-or-dance-performin.md#mdpe342---shimon-marimba-control-gesture-and-people) and the team with configuring the instrument and producing the concert. When deciding whom to approach for another event, establish who can book the act and authorize use of that configuration.
 
 #### MDPE.5:4.7 - Direct-Method stop
 

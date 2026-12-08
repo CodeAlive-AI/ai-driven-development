@@ -274,7 +274,7 @@ The separate exercise relation shows which grant the Work exercised; exercise al
 
 In a discretionary Zone 8 case, `PlantSafetyDecisionAssignment` is a declared `U.SystemRoleAssignment` species. Occurrence `SafetyDirector-3@EmergencyShift` has admitted System `SafetyDirector-3` as holder, and that System performs `CalibrationConflictDecisionWork-8` under the assignment. The separately obtaining `PlantEmergencyExceptionAuthority-8` relation authorizes that decision, and current `CalibrationConflictResolutionResult-8` selects the prohibition claim for the stated scope and window. Only then is the finding `settledByDecisionResult`.
 
-A second Zone 8 request that merely names the Safety Director but has no dated decision Work or current result remains `unresolved`. A visible permit and green readiness tile cannot repair either gap. If no calibration Work occurs, the permission is neither exercised nor violated.
+The second Zone 8 request names the Safety Director and shows that the equipment is ready. To settle the conflict, obtain the director’s decision for this zone and window. Until that decision is available the result is `unresolved`. If the service window closes with no calibration Work, the grant went unused for that window.
 
 ### A.2.8.PER:6 - Bias-Annotation
 

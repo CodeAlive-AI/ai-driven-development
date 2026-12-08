@@ -129,6 +129,8 @@ When several exact already grounded members must be declared for one selector-fa
 
 #### HCD.16:5.1 - A constructed E27 repertoire decision
 
+Use E27’s review exercises to decide which development method the team can already rely on and which proposed change still needs a trial.
+
 The E27 repertoire, its stipulated Method and candidate statuses, and the observations in this case are constructed.
 
 For the bounded 2026-Q4 development use, stipulate one admitted `Trace-and-Specialist-Return Method-E27` for developing source/configuration tracing and appropriate specialist return. Its learner attempts a representative review task, traces the claims to the supplied sources/configuration and returns a question to a qualified specialist when the case crosses the stated boundary. A provider gives criterion-bearing feedback; the learner corrects or justifies the response and retries the affected contribution on a changed case. These practice and feedback operations constitute the stipulated development Method; the review operation is the target being practised. Preserve it as admitted only inside the example. Also stipulate two status-preserved candidate accounts: `Cue-Led-Correction Candidate-E27` and `Counter-Hypothesis-First Candidate-E27`. Their names and derivation do not admit Methods or establish variants.

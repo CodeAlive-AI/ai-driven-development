@@ -24,7 +24,7 @@ The problem is to examine both the criterion and the means of checking it before
 | --- | --- |
 | Useful coverage and cheap proxies | Test the consequential distinction rather than the easiest correlated signal. |
 | Improvement speed and qualification cost | Start with a discriminating counterexample; expand only for the intended reliance. |
-| Human judgement and executable checks | Use the means capable of observing the relevant property; neither is universally superior. |
+| Judgement and executable checks | Select the means that can distinguish the property in question. A person or a qualified technical system may make an interpretive judgement within its demonstrated scope. |
 | Aggregate evaluation and individual failures | Inspect the cases that could defeat the intended use. |
 | Stable reuse and changing models or tools | Bound the qualification and identify what would reopen it. |
 
@@ -44,7 +44,7 @@ Separate two uncertainties. A criterion can faithfully express the description w
 
 A cheap indirect signal can justify further examination without certifying the larger result when it passes. An obsolete edition label on the card box can prompt inspection of its contents; a current label alone does not establish that every card was replaced.
 
-Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If people can satisfy the visible signal while bypassing the substantive work, examine whether the signal remains informative for the intended use.
+Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If the visible signal can be produced while bypassing the substantive work, examine whether it remains informative for the intended use.
 
 #### C.41.QC:4.2 - Construct a discriminating challenge
 
@@ -158,7 +158,7 @@ The Method can replace an attractive but uninformative check with a defensible, 
 
 Qualification is triggered when the adequacy of criteria or checking means becomes uncertain. Folding it into every ordinary use wastes effort; omitting it from design lets repeated unsupported answers accumulate.
 
-An applicable prior qualification can settle the uncertainty. Otherwise begin with a concrete difference and scale the evidence to the intended reliance, using direct executable tests of the property or competent human judgement as appropriate.
+An applicable prior qualification can settle the uncertainty. Otherwise begin with a concrete difference and scale the evidence to the intended reliance, using a direct executable test, an appropriately qualified evaluator, or the combination needed to settle the question. For a person’s own experience or a judgement reserved to an identified participant, obtain that participant’s contribution.
 
 ### C.41.QC:11 - SoTA-Echoing
 

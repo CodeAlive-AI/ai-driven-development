@@ -190,7 +190,7 @@ For replay, make the plan item, criterion, input facts, result and reliance wind
 
 **Before:** “The source posture is good.”
 
-**After:** “This review uses edition E7 for decision question Q. Reconsider that choice if the question or the source content needed to answer it changes.”
+**After:** “We need to qualify a TS-2 cold start at −15 °C. The ordinary compensation range in edition E2 included that temperature. The current E3 range starts at −10 °C. For this release, use the calibration evidence for the particular unit at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
 
 When the decision relies on a claim from E7, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 

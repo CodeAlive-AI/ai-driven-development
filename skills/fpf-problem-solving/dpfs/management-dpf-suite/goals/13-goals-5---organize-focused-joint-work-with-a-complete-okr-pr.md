@@ -11,7 +11,7 @@ The intended users are leaders, teams and supporting practitioners able to obtai
 
 ### GOALS.5:2 - Problem
 
-Copying an objective template is easy. Making the selected changes happen together requires useful goals, adequate KRs, shared capacity, truthful reporting, response decisions and people able to use the practice. An organization can display an extensive OKR tree while concealing priorities, resource conflicts and unfinished results. Conversely, insisting that every useful piece of work become an OKR can burden adequate service and learning.
+Copying an objective template is easy. Making the selected changes happen together requires useful goals, adequate KRs, shared capacity, truthful reporting, response decisions and agents able to apply the practice under the agreed mandates. An organization can display an extensive OKR tree while concealing priorities, resource conflicts and unfinished results. Conversely, insisting that every useful piece of work become an OKR can burden adequate service and learning.
 
 ### GOALS.5:3 - Forces
 

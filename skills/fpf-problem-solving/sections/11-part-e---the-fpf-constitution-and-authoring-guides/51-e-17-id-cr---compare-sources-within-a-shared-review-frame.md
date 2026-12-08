@@ -4,7 +4,7 @@
 
 **Plain-name.** Bounded source comparison under a shared review frame.
 
-**Use this when.** A team needs a small note, comparison sheet, or guided aid to compare available source epistemes or source publications. The unit should make one bounded contrast or a small set of contrast rows available for inspection, keep their shared review frame visible, and leave downstream claims and effects to the work that establishes them.
+**Use this when.** You need a small note, comparison sheet, or guided aid to compare available source epistemes or source publications. The unit should make one bounded contrast or a small set of contrast rows available for inspection, keep their shared review frame visible, and leave downstream claims and effects to the work that establishes them.
 
 **First-minute working moment.** A team has two or more source-pinned notes, sheets, views, or review aids on the table. They need one comparison unit for their review: two design options for one release, two methods for one task family, two vendor bulletins for one control scope, two research syntheses for one uncertainty question, or two programme strategies for one initiative. The note compares the sources. Action selection, approval, ontology repair and wider control of the work remain separate. A comparison can settle which option meets an agreed criterion. Use the governing decision rule for a commissioned choice, and establish who is entitled to make or approve it when that matters.
 
@@ -399,15 +399,14 @@ Make the ordinary minimum recoverable for the current comparison unit; if the bo
 
 #### E.17.ID.CR:5.1 - One comparison unit
 
-`ComparativeReviewUnit` applies when a team prepares one stated, bounded comparison over source epistemes or source publications with already declared references, while any stronger crossed claim remains outside until the governing pattern for that claim is named.
+`ComparativeReviewUnit` applies when you prepare one stated, bounded comparison over source epistemes or source publications with already declared references, while any stronger crossed claim remains outside until the governing pattern for that claim is named.
 Keep the unit small enough for a reviewer to recover the shared review frame, the same `EntityOfConcernRef` when the compared sources describe the same entity, the declared comparison criterion, the blocked downstream claim or effect, and the boundary trigger that would end interpretation.
 
 #### E.17.ID.CR:5.2 - Same service episode
 
-**Source slice.** Two pinned operating notes describe the same service episode from different operational responsibilities.
-One note has its source reference in the maintenance log, the other in the continuity dashboard for the same declared episode and the same `EntityOfConcernRef`.
+**Source slice.** Two pinned notes concern service episode S-17 and use the same clock. The maintenance log M-17 records a manual reset at 09:05 and a restart at 09:08. The continuity note C-17 records 12 queued items at 09:05 and 20 at 09:08. The reviewer asks which note dates the intervention and which establishes the recorded change in the queue over that interval.
 
-**Comparative review unit.** `Under the declared comparison criterion, the maintenance note foregrounds operator-induced variance, while the continuity note foregrounds buffer-sensitive drift; each view exposes a blind spot in the other without granting direct substitution.`
+**Comparative review unit.** `M-17 dates the reset. C-17 supplies both readings, so it supports an increase of eight queued items over those three minutes. Reading the two notes together puts the reset at the start of that interval.`
 
 **Why this stays here.**
 - source relation and source references are explicit;
@@ -418,10 +417,9 @@ One note has its source reference in the maintenance log, the other in the conti
 
 #### E.17.ID.CR:5.3 - Two analytic renderings
 
-**Source slice.** Two pinned analytic renderings over the same evidence set are already available for review.
-One rendering is a `SourceLinkedExplanationReconstruction` on a `TechCard` face; the other is a compact comparison sheet that preserves the same evidence set and the same described operational episode.
+**Source slice.** Two pinned renderings draw on the same records of episode S-17. The `SourceLinkedExplanationReconstruction` on the `TechCard` gives the recorded effort for two recovery actions: one operator spent four minutes on isolation, a second spent six on restoration. The comparison sheet records that the isolation check finished before restoration began. The reviewer needs the combined operator effort on the two actions and their recorded order.
 
-**Comparative review unit.** `For maintenance reviewers, the reconstruction foregrounds operator load more than the comparison sheet, while the comparison sheet foregrounds recovery sequencing more than the reconstruction; this difference is useful for review, but it is not yet a design recommendation or an action-selection claim.`
+**Comparative review unit.** `The TechCard gives ten operator-minutes across these two actions. The sheet establishes that isolation preceded restoration.`
 
 **Why this stays here.**
 - the base-case governing patterns remain identifiable;
@@ -481,49 +479,31 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Comparative review unit.** `For release review, A describes a rollback path conditional on modifying the adapter, while B leaves rollback unassessed. B supplies a two-engineer-day implementation estimate; A supplies no estimate. These source statements do not establish which option has lower total effort or risk. If the next decision needs that comparison, obtain the missing estimates and rollback assessment on a compatible basis.`
 
-**Working-boundary use.** The shared review frame, bounded contrast and boundary with outside work are all explicit. The comparison therefore remains primary.
 
-Why it stays here:
-- the same planned release remains the `EntityOfConcernRef`;
-- one bounded comparative lift is made explicit for a declared review task;
-- the unit helps design discussion without selecting an action or granting approval.
 
 ##### E.17.ID.CR:5.4.6 - Compliance and release-review comparison case
 
-**Source slice.** An internal control checklist and a vendor compliance bulletin are already available for the same release candidate and the same declared control scope.
+**Source slice.** The release reviewer needs two answers about the same candidate. Does it return the agreed status when the sender repeats a request? Can the previous release read the records this candidate wrote? The vendor bulletin quotes a test in which a repeated request returned that status. The internal checklist records a rehearsal in which the previous release read three records written by the candidate.
 
-**Comparative review unit.** `For release review, the vendor bulletin foregrounds protocol conformance more than rollback evidence, while the internal checklist foregrounds rollback evidence more than protocol conformance; this comparison helps frame the review, but it is not yet a release gate or equivalence claim.`
+**Comparative review unit.** For the repeat-request question, the reviewer can cite the bulletin’s test. For recovery of those three records, the checklist supplies an observation. If the agreement includes other record formats, check which of those the earlier release can read.
 
-**Working-boundary use.** Under release or compliance pressure the comparison unit remains stable. The review concerns its bounded contrast, with no need for local wording repair or `PublicationUnit` stabilization.
 
-Why it stays here:
-- the comparison criterion is explicit and bounded to one review task;
-- the source references remain visible and the same release candidate stays in view;
-- the review unit helps an engineer-manager see the difference in emphasis without giving the comparison authority over the release gate.
 
 ##### E.17.ID.CR:5.4.6.a - Research-review comparison case
 
-**Source slice.** Two already available research syntheses discuss the same measured phenomenon and the same declared evidence slice.
-One synthesis foregrounds variance decomposition limits more; the other foregrounds protocol repeatability more.
+**Source slice.** A researcher is preparing a replication of a study of musicians’ timing. Two syntheses discuss the same takes by the same players. The first reports a pooled spread in entry times and says its analysis did not separate differences between players from differences between takes by one player. The second gives the starting cue, tempo and rule for locating the first note on the common recording.
 
-**Comparative review unit.** `For method review, the first synthesis foregrounds variance decomposition limits more than the second, while the second foregrounds protocol repeatability more than the first; this asymmetry helps frame the discussion, but it is not yet a method choice or a claim that one synthesis is globally better.`
+**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player so that variation within one player can be estimated separately.
 
-Why it stays here:
-- the same measured phenomenon remains the `EntityOfConcernRef`;
-- the comparative lift is bounded to one review task;
-- the unit helps research discussion without selecting an action or reframing the ontology.
+
 
 ##### E.17.ID.CR:5.4.6.b - Program and cultural-review comparison case
 
-**Source slice.** Two already available programme briefs discuss the same continuing initiative and the same declared participation scope.
-One foregrounds continuity of community engagement more; the other foregrounds short-term event visibility more.
+**Source slice.** Partners of a four-concert series want to know how many returning residents opened the invitation on opening night. Both briefs cover the same 60 enrolled residents. The attendance brief records that 24 attended at least two concerts. The publicity brief records that 48 opened the invitation. The briefs give group totals only.
 
-**Comparative review unit.** `For programme review, the first brief foregrounds participation continuity more than the second, while the second foregrounds short-term visibility more than the first; this comparison helps frame the discussion, but it is not yet a funding, curation, or programme-direction decision.`
+**Comparative review unit.** At most 12 residents left the invitation unopened. Even if all 12 returned for another concert, at least 12 of the 24 returning residents opened it. As many as 24 could have opened it. The partners can already report that at least half of the returning group opened the invitation. An exact count would require matching the two groups.
 
-Why it stays here:
-- the same initiative remains the `EntityOfConcernRef`;
-- the comparison criterion is explicit for one declared review task;
-- the unit helps programme discussion without giving the comparison authority to decide.
+
 
 ##### E.17.ID.CR:5.4.6.c - Exogenous-change stop-and-reopen case
 
@@ -552,9 +532,9 @@ Why it still stays here:
 
 ##### E.17.ID.CR:5.4.6.e - Functional versus constructive-description comparison
 
-**Source slice.** A functional-description publication and a constructive publication or product-description publication describe the same pumping skid. The functional description foregrounds flow relation and method-selection relation; the constructive description foregrounds module composition and installed equipment.
+**Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** `For design review, the functional description foregrounds what the skid is supposed to do in the declared flow relation, while the constructive description foregrounds what parts are present. This contrast helps the engineer keep function and construction separate, but it is not a module-equivalence claim, a performed-work record, or a gate decision.`
+**Comparative review unit.** For the maintenance review, take the required cleaning duty from the first document and the identities of the installed filters and valves from the second. Can the operator isolate one housing while water still flows through the other to the outlet? Trace the permitted valve settings and connected pipework on the applicable installation. Two filters in the equipment list are compatible with several connections. The review note can identify the missing flow path for the designer to establish.
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -564,9 +544,9 @@ Why it stays here:
 
 ##### E.17.ID.CR:5.4.6.f - Method-option comparison without method choice
 
-**Source slice.** Two method descriptions are already pinned for the same fabrication task. One foregrounds lower setup cost; the other foregrounds tighter result-measurement discipline.
+**Source slice.** The reviewer has two descriptions for the same bore-finishing task. M-1 quotes a setup cost of EUR 60 per lot. M-2 specifies a final measurement with a justified error bound of ±0.02 mm under the stated conditions. M-1 gives no final measurement rule and M-2 gives no setup price.
 
-**Comparative review unit.** `For method review, the description of method M-1 foregrounds lower setup cost more, while the description of method M-2 foregrounds tighter result-measurement discipline more. This comparison helps prepare method discussion; method choice, a work plan, and evidence that either method has been performed remain outside it.`
+**Comparative review unit.** To quote the setup cost, the estimator can use M-1’s figure for its stated lot. To check the dimensional requirement of 10.00 ±0.05 mm, the inspector can use M-2’s rule under its stated conditions. A reading of 10.00 mm then places the diameter in [9.98, 10.02] mm, wholly within tolerance. For a choice based on both cost and inspection, obtain M-2’s setup price and M-1’s way of establishing the finished diameter.
 
 Why it stays here:
 - the reviewed source epistemes are pinned;

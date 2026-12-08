@@ -8,7 +8,7 @@
 
 ### A.6.RCD:0 - Use This When
 
-Use this pattern when an engineer can name the participant referents and the claim, check, decision, or continuation that is blocked, but no current direct relation states the needed relation-bearing claim.
+Use this pattern when you can identify the participants and the conclusion or action that depends on their relation, but the available direct predicates cannot express the claim you need.
 
 Typical first-minute situations are:
 
@@ -23,7 +23,7 @@ Typical first-minute situations are:
 
 **What goes wrong if missed.** A team either leaves the claim as vague connective prose or promotes a formula, query, graph path, definition, or convenient name into ontology. The first loses replayable meaning. The second invents relation kinds without an obtaining law or occurrence identity.
 
-**What this buys.** The engineer gets the lightest sufficient result: an existing direct relation, a local compound claim, reusable predicate-definition content with an optional separately admitted derived relation kind, or an irreducible primitive relation kind. The ontology grows only when the receiving use needs occurrence semantics that claim content alone cannot supply.
+**What this buys.** You can stop with an existing direct relation or a local compound claim when that settles the question. Reuse may call for a predicate definition, possibly accompanied by a separately admitted derived relation kind. A primitive relation kind requires grounds for its irreducibility. The ontology grows only when the receiving use needs occurrence semantics that claim content alone cannot supply.
 
 **Ordinary non-use boundary.** Do not use this pattern when a current direct predicate can already state the needed affirmative, negative, or rule-qualified modal claim; write that claim using the predicate's pattern and stop. A negative, hypothetical, forecast, or rule-qualified modal claim needs no obtaining relation occurrence. If the predicate and its applicability rule exist but the attempted positive result cannot be stated, use the three-way boundary below: `factually unsupported` only when the available case basis is sufficient to apply the positive test and that test fails; `missing-information` when a fact needed to decide that test is unavailable. Do not use A.6.RCD for wording-only cleanup, mathematical-lens adequacy, naming, evidence, assurance, or publication questions. `E.10`, `C.29`, `F.18`, `A.10`, `B.3`, and `E.17` supply the relevant definitions or tests.
 
@@ -247,7 +247,7 @@ Stop at the first disposition that closes the named receiving use. Use this patt
 
 #### A.6.RCD:5.1 - Promise-content fulfilment: use the existing direct A.2.3 predicate
 
-**Situation.** `PromiseContent_Housing42_v3` says that housing `Housing_42` must be delivered to `AssemblyCell_B` during `Interval_42`, satisfy `OutcomeSpec_Housing42_v3`, and satisfy the acceptance predicate in `AcceptanceSpec_Housing42_v3`. The delivery work is the independently identified `U.Work` occurrence `Work_DeliverHousing42`; it is not the delivered entity, the post-delivery state, the evaluation, or the acceptance result.
+**Situation.** To judge whether a delivery fulfilled a particular promise, begin with the promise that governed this work. What facts about the delivered item satisfy its outcome and acceptance conditions? Evidence that the item was already in the right place can leave open whether this work delivered it under that promise. Here `PromiseContent_Housing42_v3` says that housing `Housing_42` must be delivered to `AssemblyCell_B` during `Interval_42`, satisfy `OutcomeSpec_Housing42_v3`, and satisfy the acceptance predicate in `AcceptanceSpec_Housing42_v3`. The delivery work is the independently identified `U.Work` occurrence `Work_DeliverHousing42`; it is not the delivered entity, the post-delivery state, the evaluation, or the acceptance result.
 
 **A.2.3 predicate and required subset.** A.2.3 already supplies the direct predicate `fulfilsPromiseContent(W, SC)`, so disposition 1 is available. For this promise-content edition, the necessary and sufficient world-side subset is:
 

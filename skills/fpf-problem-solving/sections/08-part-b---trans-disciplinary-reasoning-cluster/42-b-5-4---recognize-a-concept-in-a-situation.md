@@ -44,7 +44,7 @@ To judge what a reader can do, recover which choice the work left to them. A rea
 
 #### B.5.4:5.1 - Glare from water
 
-You want to reduce glare in an image. Identify air, water, an interface patch, incoming light and the direction from that patch to the camera. Draw the local normal and incidence plane.
+You want to reduce the reflected glare in a photograph of water using a polarizing filter. What could make the filter transmit less of the light from the bright patch? The filter distinguishes polarization directions. To find the polarization of the reflected light, trace the light reaching the camera back to that patch. The reflection rule uses the incident direction and the orientation of the reflecting surface there. Identify the air–water interface, draw its local normal and use the incoming ray and that normal to locate the incidence plane. Check the direction from the patch to the camera against the reflected ray.
 
 For unpolarized illumination of a smooth dielectric interface at Brewster incidence, reflected light is polarized perpendicular to that plane. To minimize the reflection from that patch, turn the camera filter’s pass axis perpendicular to the reflected polarization. This is the domain relation supplied by [Feynman, I.33, §33-4](https://www.feynmanlectures.caltech.edu/I_33.html#Ch33-S4).
 
@@ -56,7 +56,7 @@ A laboratory must place three tests in two simultaneous-run slots. Its operating
 
 Represent tests by vertices and a pairwise inability to share a slot by an edge. The operating conditions imply edges AB and BC. The construction in [B.5:5.1][fpf-b5-5-1-ref] produces slots {A,C} and \{B\}; reading the result back means that neither exclusive resource is double-booked.
 
-Now change the conditions: A and C also require the same observer throughout a run. The observer can provide the required observation for only one of those tests at a time. This adds edge AC. The triangle needs three slots under these conditions; two-colouring no longer supplies an arrangement.
+Now change the conditions: A and C also require the same observer throughout a run. As the shared resource able to observe only one of A and C at a time, the observer rules out putting those two tests in one slot. The graph therefore gains edge AC. The triangle needs three slots under these conditions; two-colouring no longer supplies an arrangement.
 
 Consider instead three tests with independent fixtures whose shared resource is a 5 A supply. Each draws 2 A. Any pair can run together, but all three exceed the supply's capacity. A graph with no pairwise conflict edges loses that group constraint. Retain the currents and the slot-wise capacity inequality when constructing the arrangement.
 

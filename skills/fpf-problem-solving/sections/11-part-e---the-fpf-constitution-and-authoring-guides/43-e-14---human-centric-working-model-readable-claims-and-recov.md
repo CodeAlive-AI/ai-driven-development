@@ -36,13 +36,11 @@ Teams need **one shared Working-Model** to make timely decisions. Historically, 
 * **Jargon.** Teams use different terms for one shared Working-Model value, slash labels, and partly overlapping terminology.
 * **Excessive formality.** The model becomes too formal for day-to-day design and review.
 
-Both failure modes create friction between two audiences:
-(1) **working users** (engineers, programme managers, policy owners) who need a **small, stable Working-Model text**, and
-(2) **assurance authors** (ontologists, methodologists, auditors) who need to inspect the basis and limits of the Working-Model claims.
+Two uses of the same account create different reading needs. Someone making a decision needs a **small, stable Working-Model text**. Someone checking a claim needs access to its basis and limits. One person may need both while working through a single decision.
 
-Give the two audiences a shared working text and access to its assurance:
+Support both uses with a shared working text and access to its assurance:
 
-* A **Working-Model layer**: curated kinds and relations expressed in plain terms, with simple human rules for using them.
+* A **Working-Model layer**: curated kinds and relations expressed in plain terms, with rules a human reader can readily apply.
 * An **Assurance stack** beneath it — **Mapping**, **Logical**, **Constructive**, and **Empirical** when needed — that keeps arguments and accounts recoverable without crowding the Working-Model narrative.
 
 This arrangement supports the framework's unification principle: keep the Working-Model small and its foundations rigorous. Constructional mereology uses `sum`, `set`, and `slice` to make independently grounded assembly, collection, and aspect facts inspectable. Those forms do not create a relation occurrence or decide whole identity. The Kernel stays minimal and meta-only.
@@ -56,13 +54,13 @@ Publish one human-facing Working-Model with its assurance available underneath.
 ### E.14:3 - Forces
 
 1. **Cognitive economy vs. semantic precision.**
-   Managers and engineers must navigate with a handful of names and relations; assurance authors must still check that each name has one intended model value, each relation claim has the required world-side basis, and identity conditions are explicit.
+   A reader making a decision needs the few names and relations that affect it. A reader examining its grounds must be able to establish what each name denotes, what makes each relation claim true and how the participants are identified.
 
 2. **Speed of change vs. guarantees.**
    The Working-Model must accommodate revision; support must be updated or its limits exposed before a use that depends on it.
 
 3. **Parsimony vs. expressivity.**
-   The Working‑Model should **not proliferate relation types or ad‑hoc categories**; fine‑grained distinctions live in the Assurance layers and are shown **only when they materially change a decision**.
+   Keep the working relation vocabulary small enough for the decision. An inspection planner who has established that pump P17 is an installed component of skid S2 includes P17 when the commission covers all installed skid components. If acceptance also depends on the specified mounting, show the fastening and inspection evidence in the supporting assurance account. The fastening connects the equipment. The account gives the planner grounds for relying on that connection.
 
 4. **Downward grounding vs. upward contamination.**
    Present the readable claim before its needed Mapping, Logical, Constructive, or Empirical support. Assurance notation and record structure do not dictate the Working-Model's wording or layout. If support defeats or narrows the claim, revise that claim under its direct governing rule and make the change visible.
@@ -82,7 +80,7 @@ Keep the target assertion, its EntityOfConcern and its scope recoverable in both
 
 If the pattern distinguishes an EntityOfConcern, the interpretive or operational move applied to that object, and the wider review or work process around it, the text should distinguish them explicitly instead of changing nouns as though the object, move and work were interchangeable.
 
-Begin the Working-Model text in the subject domain. If a pattern is meant to help with a review, design, cultural, research, or operational problem, the recognition text should open from that problem-owning moment before internal taxonomy or package architecture.
+Open the Working-Model text at the difficulty its reader must resolve. A colleague asked for a particular reading can go straight to the instrument and occasion. When the pattern teaches a judgement across fields, give the reader the question that selects what to investigate. For instance, to decide whether a reported value applies to an item now in use, first ask which item and conditions the report actually covers and what could have changed since the observation. That tells a reader in an unfamiliar practice what to look for before the local identification, records and changes are known. A brief opening incident can make the difficulty recognizable. Follow it into the general reasoning as soon as the question is clear. Introduce the taxonomy or package organization where readers need it to use the argument.
 
 If a broader umbrella and a narrower working branch are both live, say plainly what each names, what object is being discussed, what move the reader makes, and what wider work remains outside.
 
@@ -278,7 +276,7 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 #### E.14:6.3 - Pump-vibration measurement: short recognition, exact assurance underneath
 
-**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` A maintenance reader can use that bounded statement and stop before the machinery below. It does not by itself say the pump passes a maintenance criterion, that work may start, or that any gate or permission is current.
+**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
 
 **Assurance text.** This worked slice elects empirical assurance for a current reliance question.
 
@@ -408,7 +406,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 ### E.14:11 - Rationale
 
-**Why Working-Model is canonical.** FPF privileges **human-oriented relations** as the primary language and working representation for thinking and communication. This satisfies didactic primacy while preserving conceptual integrity: formal work serves the human layer. The canonical template and style principles make that choice part of ordinary writing while preserving notational independence.
+**Why Working-Model is canonical.** For a publication people need to understand, FPF gives **human-oriented relations** primacy in the Working-Model. The supporting reasoning makes the published claim open to examination. A deployed checker can use a structured expression of the same claim. When the work uses both expressions, preserve their correspondence. The canonical template and style principles make that choice part of ordinary writing while preserving notational independence.
 
 **Why grounding is presented underneath the claim.** The direct claim stands on the pattern that defines or tests it. When assurance is current, Mapping, Logical, Constructive, and Empirical support sits beneath that claim, and the applicable profile or requirement says what must be declared.
 

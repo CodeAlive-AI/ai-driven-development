@@ -23,7 +23,7 @@ Framework and method links open readable text on fpf.tools or Markdown sources i
 | How can production or service be arranged, and current work meet its promises? | [Operations Management](ops/_index.md); use [Organization Administration](adm/_index.md) for permissions, provision and obligations. |
 | Which differences can we serve on this order, and which require changing the offering family or how we deliver it? | [Manage client variation and develop repeatable offerings (CUST.1)](cust/14-cust-1---manage-client-variation-and-develop-repeatable-offe.md). Use the methods for family membership, delivery or transition separately when one of those decisions completes the order. |
 | How do we connect hiring, pay, employee voice, protection and work transitions? | [Human Resource Management (HRM)](hrm/_index.md). |
-| Who chooses a person’s contribution or a group’s direction? Which work must participants carry out together, and what will let it continue? | [Leadership](ldr/_index.md) and [Community Management](cb/_index.md), for personal initiative, voluntary joint work, a binding decision where one is called for, or a practice the participants must develop together. |
+| Who can choose a contribution or decide a group’s direction? Which work must participants carry out together, and what will let it continue? | [Leadership](ldr/_index.md) and [Community Management](cb/_index.md), for personal initiative, voluntary joint work, a binding decision where one is called for, or a practice the participants must develop together. |
 | Must the allocation of roles or capabilities change, or does the change require a corporate governing act? | [Organization Change Engineering](oce/_index.md) for the work arrangement. [CGOV.14](cgov/24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) for a change in the corporation’s governing powers or instruments. |
 | Should we retain, replace or retire an asset, and who may authorize that decision? | [Engineering Asset Management](eam/_index.md) for the service, options and shared constraints. [Corporate Governance](cgov/_index.md) for the power and acts needed to commit the corporation. |
 
@@ -41,7 +41,7 @@ The **[operational mantra (OPS.23)](ops/28-ops-23---connect-operational-reasonin
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Strategy (STR)](str/_index.md) · [Markdown](str/_index.md) | Find a worthwhile direction; compare options, capabilities, investments and business models; revise commitments when conditions change. | 18 | 0.558 |
+| [Strategy (STR)](str/_index.md) · [Markdown](str/_index.md) | Find a worthwhile direction; compare options, capabilities, investments and business models; revise commitments when conditions change. | 18 | 0.559 |
 | [Goal Construction and Regulation (GOALS)](goals/_index.md) | Construct worthwhile goals and achievement evidence, coordinate their pursuit and revise the practice; complete OKR/CFR and human and AI applications. | 9 | 0.165 |
 | [Operations Management (OPS)](ops/_index.md) · [Markdown](ops/_index.md) | Understand, construct and revise operating arrangements; manage work, provision, service and improvement under the undertaking's conditions. | 29 | 1.018 |
 | [Organization Administration (ADM)](adm/_index.md) · [Markdown](adm/_index.md) | Make requests, permissions, obligations, provision, records and provider coordination effective without unnecessary burden. | 15 | 0.315 |
@@ -49,11 +49,11 @@ The **[operational mantra (OPS.23)](ops/28-ops-23---connect-operational-reasonin
 | [Management Accounting (MA)](ma/_index.md) · [Markdown](ma/_index.md) | Explain costs, capacity and economic consequences; forecast outcomes; develop activity designs from economic requirements and arrange how accounting information is used. | 10 | 0.223 |
 | [Corporate Finance (FIN)](fin/_index.md) · [Markdown](fin/_index.md) | Understand financial relations, construct financing terms and group arrangements, and compare value, liquidity, capital uses and exposure. | 23 | 0.659 |
 | [Marketing (MKT)](mkt/_index.md) · [Markdown](mkt/_index.md) | Connect customer inquiry, offers, advertising, acquisition, distribution and use; construct workable provision and revise it from experience. | 14 | 0.437 |
-| [Customization and Productization Management (CUST)](cust/_index.md) · [Markdown](cust/_index.md) | Handle client differences while developing repeatable offerings, delivery and compatible transitions for existing clients. | 8 | 0.189 |
-| [Engineering Asset Management (EAM)](eam/_index.md) · [Markdown](eam/_index.md) | Compare use, renewal, replacement and other asset changes over time, including shared risk, cost and capacity. | 16 | 0.270 |
+| [Customization and Productization Management (CUST)](cust/_index.md) · [Markdown](cust/_index.md) | Handle client differences while developing repeatable offerings, delivery and compatible transitions for existing clients. | 8 | 0.190 |
+| [Engineering Asset Management (EAM)](eam/_index.md) · [Markdown](eam/_index.md) | Compare use, renewal, replacement and other asset changes over time, including shared risk, cost and capacity. | 16 | 0.271 |
 | [Leadership (LDR)](ldr/_index.md) · [Markdown](ldr/_index.md) | Direct personal action; develop joint direction, participation and responsibility; obtain feasible contributions and first useful work. | 4 | 0.200 |
-| [Community Management (CB)](cb/_index.md) · [Markdown](cb/_index.md) | Develop useful participation, relationships, shared practices and contributions in organizations or voluntary communities. | 16 | 0.551 |
-| [Organization Change Engineering (OCE)](oce/_index.md) · [Markdown](oce/_index.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.782 |
+| [Community Management (CB)](cb/_index.md) · [Markdown](cb/_index.md) | Develop useful participation, relationships, shared practices and contributions in organizations or voluntary communities. | 16 | 0.552 |
+| [Organization Change Engineering (OCE)](oce/_index.md) · [Markdown](oce/_index.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.783 |
 | [Human Resource Management (HRM)](hrm/_index.md) | Construct and revise workforce conditions, assessment and selection, reward, voice, protection and continuing participation. | 5 | 0.145 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.

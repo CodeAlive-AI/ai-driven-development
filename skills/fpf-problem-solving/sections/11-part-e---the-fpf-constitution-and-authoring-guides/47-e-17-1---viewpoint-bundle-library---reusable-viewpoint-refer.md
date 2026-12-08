@@ -183,6 +183,8 @@ In FPF, an author can instruct a project to use an already defined viewpoint fam
 
 **Governance account: hypothetical family shape.** A project could bind local references for risk, control, compliance, and operations viewpoints in one catalogue declaration. The labels alone are not references or P editions. This example becomes reusable only after that project supplies complete `<G_L, K_L, R_L>`, bindings, and one ordinary family designator.
 
+For example, the S2 maintenance catalogue fixes two editions, one viewpoint for identifying equipment and one for tracing its service connections. Its local declaration S2-Maintenance resolves each reference to its specified edition. A second writer can therefore import S2-Maintenance as the same viewpoint family when requesting a parts account and a connections account of the skid. A neighbouring plant uses the same two headings but its connections viewpoint covers electrical feeds only. Matching the headings would leave the service connections in the second request unspecified. Whether either supplied account conforms still depends on its actual content.
+
 ### E.17.1:6 - Bias-Annotation
 
 After a recurring family-level use is established, the pattern favours reusing the catalogue and discourages teams from silently recreating the same family under local labels. For a one-off selection, keep the references local. The catalogue cost is justified only when reuse, comparison, or maintenance changes a named practitioner action.
@@ -361,6 +363,8 @@ A project may likewise consider local variables `r_theory`, `r_experiment`, `r_i
 #### E.17.1:15.4 - Cross-family description relation positions
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
+
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. To find the specified order, follow the design view to its local catalogue and declaration. To find the rule cited for rescheduling, follow the governance view to its own catalogue. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 
 ### E.17.1:16 - Authoring and Review Guidance
 

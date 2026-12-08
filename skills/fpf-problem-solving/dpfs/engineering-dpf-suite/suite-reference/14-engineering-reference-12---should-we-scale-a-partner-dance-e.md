@@ -2,7 +2,7 @@
 
 A salsa team has an exciting rehearsed showcase and is considering a larger festival slot. The intended use is social dance among unfamiliar partners.
 
-**Use [MDPE.7](../../mdpe/46-mdpe-7---choose-the-next-music-or-dance-development-work.md) to choose the team's next development work.** State the decision, the people entitled to make it, useful alternatives, criteria, constraints and evidence. The showcase gives evidence about rehearsed performance. For the larger slot, establish whether the team can sustain social dance with unfamiliar partners at the proposed size. Earlier work under comparable conditions may already answer that question. Identify the remaining uncertainty before commissioning a trial.
+**Use [MDPE.7](../../mdpe/46-mdpe-7---choose-the-next-music-or-dance-development-work.md) to choose the team's next development work.** State the decision, who is entitled to make it, useful alternatives, criteria, constraints and evidence. The showcase gives evidence about rehearsed performance. For the larger slot, establish whether the team can sustain social dance with unfamiliar partners at the proposed size. Earlier work under comparable conditions may already answer that question. Identify the remaining uncertainty before commissioning a trial.
 
 The [social dance and live music worked application (MDPE.Application:1)](../../mdpe/48-mdpe-application-1---a-constructed-social-dance-and-live-mus.md) combines characterization, practice architecture, support testing, observation and choice. Its team selects an unfamiliar-partner trial and defers the larger slot. The one-month duration belongs to that example's circumstances.
 

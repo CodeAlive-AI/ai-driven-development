@@ -77,11 +77,11 @@ For a higher `CD` reading, identify what the relevant scale anchor adds (:4.2). 
 An ordinary PatternID in `governingPatternRef` locates the FPF rule relevant to the closure claim. Use a separate `relationFunctionClaimRef` for its exact defining or constraining `ClaimGraph` only when admissible interpretation, comparison, migration, publication, or reuse depends on that exact rule identity (`E.10`, `E.4.PFR`). Use `authoritySourceRef` when a non-pattern source carries the relevant authority.
 
 ### C.2.5:5 - Archetypal Grounding
-**Tell.** Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
+Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-**Show (System).** An incident cue can be routed to rollback while remaining reopenable if new evidence arrives.
+An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
-**Show (Episteme).** A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
+A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 
 ### C.2.5:6 - Bias-Annotation
 Explicit closure takes description work; it makes the remaining rivals and grounds of fixation recoverable.
@@ -118,10 +118,10 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-An operator rule may be only moderate in `AE` but high in `CD` because policy already fixes the next step under the current horizon. This shows why closure is governance-facing, not merely stylistic.
+The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
 
 #### C.2.5:13.3 - Reopen case
-A route may move from `CD4` back to `CD2` when counter-evidence appears. Make the counter-evidence and changed scope of closure recoverable; use `A.16.2` when the publication must be revised.
+The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
 
 ### C.2.5:14 - Authoring and Review Guidance
 

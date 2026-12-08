@@ -181,7 +181,7 @@ When a source label such as “process” or “model” leaves the asserted rel
 
 #### A.3.3:5.1 - Reactor control
 
-A reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
+Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
 For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6. A control policy can determine the input from the observed state. Two policies that differ only outside the conditions of this run can supply the same command throughout it. For a forecast, use the input or policy assumed in the model. To decide which policy the controller applied, use evidence that distinguishes its application in that run. Selecting and describing the policy uses the Method contributions in :4.3.
 
@@ -189,11 +189,11 @@ If the question concerns an actual regeneration of the catalyst bed, recover tha
 
 #### A.3.3:5.2 - Reliability and operations
 
-A service platform models backlog, arrival rate and incident recovery with a queueing or birth-death model. Compare its predicted behavior with the stipulated service objective under the model's operating assumptions. If that comparison is used for a release decision, apply :4.6.
+A service team asks whether the queue can stay at or below 20 requests. There are 18 at the start of the next interval, ten more are due to arrive and the server can complete at most five during it. The backlog at the end will be at least 23. This balance already rules out the requested bound. A question about the probability of exceeding 20 under uncertain demand needs an arrival and service model.
 
 #### A.3.3:5.3 - Evolutionary architecture
 
-An architecture group tracks latency, coupling, operational cost, and change lead time across releases. An episteme about that architecture can be `U.Dynamics` when its `ClaimGraph` declares a state space over those characteristics and a discrete-time transition map as the transition law.
+An architecture group tracks latency, coupling, operational cost, and change lead time across releases. To predict the effect of the next release, ask how the proposed change enters the transition. Two releases can start with the same four readings and make different architectural changes. If the model predicts the same successor for both, establish why those differences leave the requested prediction unchanged, or include the relevant change as an input. An episteme about that architecture can be `U.Dynamics` when its `ClaimGraph` declares the state space and the discrete-time transition law. Its usefulness for this forecast depends on that law and its assumptions.
 
 #### A.3.3:5.4 - Knowledge dynamics
 
@@ -201,7 +201,7 @@ A claim portfolio uses belief, evidence weight, source currentness, and contesta
 
 #### A.3.3:5.5 - Natural physical evolution
 
-A `U.Dynamics` episteme can model the Moon's motion around Earth using an orbital state space and transition law.
+To predict where the Moon will be the following night, an astronomer using a two-body model specifies its position and velocity relative to Earth at the initial epoch. The same initial position with the opposite tangential velocity leads to motion in the opposite direction. Timed observations or an applicable ephemeris supply the velocity information the forecast needs.
 
 #### A.3.3:5.6 - When the observed total is not enough to predict
 
@@ -211,9 +211,7 @@ A team wants to predict how much of two removable substances will remain after t
 
 The instrument reports only their total, `y_n = a_n + b_n`. The model's state is `(a_n, b_n)`; its observation relation maps that pair to the total. The states `(1, 0)` and `(0, 1)` both give `y_0 = 1 kg`, but their next totals are `1/2 kg` and `1/4 kg`. No deterministic law using only the current total can reproduce the next total for every admitted state.
 
-Retain the two masses when they are available. If only totals are observed, two successive exact readings recover the composition in this model: solve `a_0 + b_0 = y_0` and `a_0/2 + b_0/4 = y_1`, giving `a_0 = 4y_1 - y_0` and `b_0 = 2y_0 - 4y_1`. These masses must be nonnegative.
-
-Substitution into the next-cycle law gives `y_2 = (3/4)y_1 - (1/8)y_0`; the same recurrence applies at every later cycle. The prediction now uses one previous total as well as the current one. Equivalently, take that pair of totals as the predictive state.
+If both masses are known, update them separately. Two successive exact total readings can also recover their mixture because the two substances have different retention factors. [A.3.3.PI:5.1](34-a-3-3-pi---retain-the-information-needed-for-prediction.md#a33pi51---recover-a-treatment-forecast-from-component-masses-or-a-short-history) derives that reconstruction, the recurrence for the next total and its sensitivity to reading error.
 
 If only the initial total is available, the model gives a range: for integer `n ≥ 0`, `y_0/4^n ≤ y_n ≤ y_0/2^n`. Each extreme is attained by putting all the initial mass in one substance. Use this range when it answers the working question; otherwise identify the composition information needed for a narrower answer and decide whether to obtain it. If the two substances instead have the same known retention factor `r` with `0 ≤ r ≤ 1`, the total alone obeys `y_(n+1) = r y_n`. Thus whether aggregation preserves the needed law depends on the modeled operations.
 

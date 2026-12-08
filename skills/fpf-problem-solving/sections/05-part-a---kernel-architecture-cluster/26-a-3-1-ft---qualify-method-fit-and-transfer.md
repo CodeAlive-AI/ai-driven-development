@@ -107,7 +107,7 @@ If the reviewer had changed the reusable operation from unit normalization to an
 
 ### A.3.1.FT:5 - Archetypal Grounding - SSFD Situation Boundaries
 
-The SSFD workplace evidence supplies varied actual-project reports and a decision-relevant unlike-situation probe. Project 11 concerns functional analysis of a new by-wire steering system and reports 48 failure modes, 44 requirements and design rules, 44 individual-system test cases, and 33 overall-system requirements and test cases. Project 32 reports difficulty representing the relation between a closed-loop sensor and controller.
+To find out how far a result travels, first state the claim you wish to carry to another project. Which difference between the projects could make it false? If the claim concerns representing interactions, look for a kind of interaction that the original application did not have to represent. The SSFD workplace reports supply such a comparison. Project 11 concerns functional analysis of a new by-wire steering system and reports 48 failure modes, 44 requirements and design rules, 44 individual-system test cases, and 33 overall-system requirements and test cases. Project 32 reports difficulty representing the relation between a closed-loop sensor and controller.
 
 Use Project 11 as a source situation only after the SSFD Method or candidate status, relevant Work evidence, performer and capability facts, support conditions, and relied-on claim are recovered. Use Project 32 as a discriminating unlike situation because the closed-loop relation can challenge a representation or applicability claim. Do not infer that Project 11 preceded Project 32, that the same performers and capabilities were present, or that a difficulty establishes whole-Method failure.
 

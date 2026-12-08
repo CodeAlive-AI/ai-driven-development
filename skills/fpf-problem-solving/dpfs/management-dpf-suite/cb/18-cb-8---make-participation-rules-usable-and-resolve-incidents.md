@@ -52,7 +52,7 @@ Retain adequate existing rules. Revise an unclear or ineffective rule through th
 
 #### CB.8:4.2 - Provide a workable receiving and decision route
 
-Identify who receives a concern, what that person can do immediately and who may make a consequential decision. State how someone can report a problem privately and how urgent problems are routed while the usual receiver is absent. Give a realistic response window.
+Identify who receives a concern, what action the receiver can take immediately and who may make a consequential decision. Give participants a private reporting route and an alternative for urgent reports when the usual receiver is unavailable. Give a realistic response window.
 
 Test access from the position of a person who has been excluded, has left the venue or does not use the main platform. A route outside the restricted space can be essential. State who sees a report and the practical limits of confidentiality before inviting sensitive details.
 
@@ -90,7 +90,7 @@ Choose the response from the difficulty, seriousness, recurrence and foreseeable
 
 Consider whether a support or design defect contributed. An inaccessible posting rule, an unclear boundary between critique and personal comment, or an overloaded channel may need a repair alongside any individual response. A communication difficulty alone is not evidence of hostile intent.
 
-Explain the decision to the people concerned. State the conduct or uncertainty on which it rests, the rule and scope, what changes now, how long a restriction lasts or what condition ends it, and how review can be requested. Give practical instructions for continuing permitted participation where that remains possible.
+Explain the decision to the affected participants. State the conduct or uncertainty on which it rests, the rule and scope, what changes now, how long a restriction lasts or what condition ends it, and how review can be requested. Give practical instructions for continuing permitted participation where that remains possible.
 
 Use direct conversation when it can help and the people concerned can take part freely. Do not make a person confront the subject of their complaint as the price of receiving a response. A written exchange, an intermediary or separate conversations may be more workable. Choose the form that preserves the needed account and usable participation.
 
@@ -98,15 +98,15 @@ Make the selected response effective. Confirm the actual change to access, event
 
 #### CB.8:4.5 - Make appeal and correction possible
 
-Offer a review route proportionate to the decision's consequence. Explain the grounds that can change it, such as relevant new facts, mistaken application of a rule, an excessive response or a conflict in the original judgement. Provide the person with enough reason to formulate the request and a route they can still reach.
+Offer a review route proportionate to the decision's consequence. Explain the grounds that can change it, such as relevant new facts, mistaken application of a rule, an excessive response or a conflict in the original judgement. Give each party entitled to seek review enough information to formulate its request and a route it can still reach.
 
 Have the challenge examined by a reviewer with the authority and ability to reconsider the case. For a consequential disputed judgement, obtain a reviewer independent of the challenged decision-maker. The original moderator can supply the reasoning and evidence behind the decision. If the review arrangement is missing or contested, use CB.13 to establish who can review the case.
 
 Compare the decision with the relevant rule, facts and protected interests. The outcome may retain, change or reverse it, or return a missing inquiry. Explain the result and any further review route available. Repeated identical submissions need not reopen settled facts indefinitely; a material new fact or a newly established conflict can reopen the affected question.
 
-Correct what the mistake changed. Restore appropriate access, remove an unsupported public implication, revise an incorrect record and inform the people who relied on it. Restoring a post does not require redisclosing private material; provide a corrected permitted version when necessary.
+Correct what the mistake changed. Restore appropriate access, remove an unsupported public implication, revise an incorrect record and notify those who relied on it, using a channel they can act on. Restoring a post does not require redisclosing private material; provide a corrected permitted version when necessary.
 
-Where return after a justified restriction is offered, agree the next expected conduct and support from the participation problem that led to it. Apply the agreed condition for return. A time-limited restriction may expire of its own accord. For a technical access change or a return conditional on specified conduct, establish the change or conduct on which the person’s next action depends. Retain the original reason where it still holds; a useful return need not reverse the earlier judgement. If access ends, state the scope and settle remaining practical matters through the applicable arrangements.
+Where return after a justified restriction is offered, agree the next expected conduct and support from the participation problem that led to it. Apply the agreed condition for return. A time-limited restriction may expire of its own accord. For a technical access change or a return conditional on specified conduct, establish the change or conduct on which the affected participant’s next action depends. Retain the original reason where it still holds; a useful return need not reverse the earlier judgement. If access ends, state the scope and settle remaining practical matters through the applicable arrangements.
 
 #### CB.8:4.6 - Learn from cases without making the case public
 

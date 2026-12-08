@@ -102,6 +102,8 @@ For a design, determine the effect of boundary events admitted by the interface 
 
 #### CAD.2:5.1 - A held reference
 
+A planner updates the actuator’s reference less often than its feedback loop runs. Use the jump between two held references to derive how much tracking error the interface must allow.
+
 For the constructed plant $x_{k+1}=x_k+u_k$, choose
 
 $$
@@ -114,13 +116,13 @@ $$
 e_{j+1,0}=a^Ne_{j,0}-\Delta r_j.
 $$
 
-For $|\Delta r_j|\leq\delta$, the interval $|e|\leq E$ is invariant at block starts if
+To check a proposed tracking tolerance $E$ for every reference jump $|\Delta r_j|\leq\delta$, start with an error of at most $E$ at the current block start. At the next block start the old error contributes at most $a^N E$ and the new jump contributes at most $\delta$. The interval is therefore invariant if
 
 $$
-E\geq a^NE+\delta,\quad\text{hence}\quad E=\frac{\delta}{1-a^N}.
+a^N E+\delta\leq E,\qquad\text{equivalently}\qquad E\geq E_{\min}=\frac{\delta}{1-a^N}.
 $$
 
-It also bounds intermediate fast instants because $|a|\leq1$. The initialization condition is $|e_{0,0}|\leq E$. With $N=4,\delta=0.1$, $E=8/75$. The reference jump, not instability of the fast law, determines this worst-case envelope.
+Here $a=1/2$. The fast steps between jumps contract the error, so this check covers them too, provided $|e_{0,0}|\leq E$. With $N=4$ and $\delta=0.1$, the least radius meeting the inequality is $8/75$. A tolerance of $0.12$ also passes with an initial error within that tolerance.
 
 #### CAD.2:5.2 - A continuous reference segment
 

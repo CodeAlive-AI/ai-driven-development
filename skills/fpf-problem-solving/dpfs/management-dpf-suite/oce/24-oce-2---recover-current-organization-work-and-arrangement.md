@@ -158,7 +158,7 @@ The account records sampled occurrences and source windows. Organization capabil
 - [ ] Contribution supply, information use, material transfer, decision, service provision, access, and coordination remain distinct.
 - [ ] A position claim has an establishment/continuation basis, or only its separately supported neighboring facts are recorded.
 - [ ] Job title, position, system-role kind, holder, assignment, capability, responsibility, participation, and authority remain distinct.
-- [ ] The grounds establish the authority or access that the decision relies on at the relevant place and time. Evidence that a qualified duty officer was available can settle an availability question while leaving the officer's identity open. Identify the participant when assigning a particular action or adjudicating that person's authority.
+- [ ] The grounds establish the authority or access that the decision relies on at the relevant place and time. Evidence that a qualified duty officer was available can settle an availability question while leaving the officer's identity open. Identify the participant when assigning a particular action or determining the scope of that participant's authority.
 - [ ] Formal/observed differences have explicit status and are not judged by mismatch alone.
 - [ ] An unresolved difference is retained with its competing explanations or missing basis; further inquiry is justified by what it could add to the finding or decision.
 - [ ] The account answers its question or states the consequential gap. Where a design depends on the account, it identifies the applicable constraints.

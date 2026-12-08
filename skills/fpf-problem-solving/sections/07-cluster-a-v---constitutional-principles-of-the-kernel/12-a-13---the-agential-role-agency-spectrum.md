@@ -53,6 +53,8 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 3. an occurrence of a directly declared `U.SystemRoleAssignment` species that assigns that kind to the holder and actually obtains; and
 4. any claim scope, working situation, and time window needed by the intended use, kept separate from the assignment's identity.
 
+To find a candidate, ask what outcome the holder must be able to pursue, which choices it must make and under what conditions. Look for a System in the actual arrangement that can do that. It may be a person, a deployed AI service, a robot, a department or an outside provider. An arrangement can meet the requirement through several contributors. Claim a single collective holder when the collective itself meets the System and local kind criteria. A file of instructions can supply a method to a performer, and a tool can enable the action. Identify the System that actually pursues the outcome when claiming agency.
+
 This keeps a useful ordinary word without creating a universal `Agent` or `AgentialRole` kind. Classification by the local kind does not establish an assignment or performed Work. An episteme cannot be this assignment’s holder because the holder must be a `U.System`. Support each core fact under its own criterion, using characteristic results when that criterion requires them. A characteristic-only claim about an admitted System need not add an assignment.
 
 #### A.13:4.2 - Local Agential System-Role Kinds and Their Specializations
@@ -114,7 +116,7 @@ A local mapping may cover only the profiles needed for its communication use. St
 
 ### A.13:5 - Archetypal Grounding
 
-Start with the controller: “Thermostat_Model_T800 holds T800-home-heating-assignment as HomeHeatingController for household-temperature control.” In this constructed case, Thermostat_Model_T800 identifies one installed unit, admitted as a System, in House-H1 from 08:00 to 12:00 on Day-D.
+Which system can provide the action in question, and what establishes that this system holds the assignment here? Look for the local criterion for doing the job and the conditions under which it is assigned. A device can retain the ability to control heating after the household has given the job to another unit. With those distinctions in mind, consider the claim “Thermostat_Model_T800 holds T800-home-heating-assignment as HomeHeatingController for household-temperature control.” In this constructed case, Thermostat_Model_T800 identifies one installed unit, admitted as a System, in House-H1 from 08:00 to 12:00 on Day-D.
 
 The local HomeHeatingController criterion is the ability to read the household temperature and selected set-point, command heating below the set-point and stop heating at or above it. The stipulated device behavior satisfies that criterion at the selected 21 °C set-point. The directly declared HomeHeatingAssignment species assigns a qualifying System to that kind when the household controller designation and enabled control connection obtain; both hold for T800 in that household and window.
 
@@ -139,9 +141,9 @@ The same ontology works for a thermostat, a predictive controller, a learning Sy
 
 #### A.13:5.1 - Construct a measured profile for a calibration use
 
-Consider one installed `SensorArray-S7`, admitted as a System. This constructed case supplies its local `IndustrialProcessAdaptiveController` criterion and obtaining assignment: S7 detects deviation from a reference signal, selects a permitted offset update or stops calibration on an invalid input, and has the designation and enabled connection for that control. Those premises establish the agency core. The additional question is what its bench profile shows and whether calibration reaches residual error at most 0.1 °C within three minutes.
+To decide whether calibration will meet a deadline, start with the residual error allowed at that time. Which readings, update rule and uncertainty bound could establish it? Identify control and assignment separately when you also need to attribute the actions. Consider one installed `SensorArray-S7`, admitted as a System. This constructed case supplies its local `IndustrialProcessAdaptiveController` criterion and obtaining assignment: S7 detects deviation from a reference signal, selects a permitted offset update or stops calibration on an invalid input, and has the designation and enabled connection for that control. Those premises establish the agency core. The additional question is what its bench profile shows and whether calibration reaches residual error at most 0.1 °C within three minutes.
 
-The measurement definitions and observations below are stipulated case inputs. The internal sensor model is `z = r + b`, where z is the raw indication, r the reference value and b the estimated offset. The reference relation establishes a constant raw offset `z - r = 0.6 °C` for this test. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and commits the new offset once per minute:
+The measurement definitions and observations below are stipulated case inputs. The raw indication is `z` and the reference value is `r`. Their observed difference `z - r` is a constant 0.6 °C for this test. The controller stores an estimate `b` of that offset and predicts the indication as `z_hat = r + b`. Its current residual is the observed difference minus the stored estimate, `z - r - b`. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and commits the new offset once per minute:
 
 `b_next = b + 0.5 * (z - r - b)`.
 

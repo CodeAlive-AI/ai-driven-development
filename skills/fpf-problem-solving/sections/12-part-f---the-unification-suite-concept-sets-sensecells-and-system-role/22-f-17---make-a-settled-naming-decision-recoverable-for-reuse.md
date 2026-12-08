@@ -536,7 +536,7 @@ Do not create a public F.17 row for `ModelExpressionCoherencePredicate`: that la
 
 #### F.17:12.4f - Viewpoint, view, and conformance-relation public rows
 
-Use three separate rows for the different receiver needs below. E.24.UK admits `U.Viewpoint` and `U.View` as same-individual dependent kinds under `U.Episteme`; E.17.0 defines their positive membership predicates and `EpistemeViewpointConformanceRelation`.
+The term sheet serves three different lookups. For the rules a description must follow, look up the name for the viewpoint. For the kind of description that meets those rules, look up the name for a view. To cite what has to hold between a particular description and a particular viewpoint, a reader needs the name of the conformance relation. The three rows identify the corresponding kinds. A judgement that a particular description qualifies also requires applying the rules to it. E.24.UK admits `U.Viewpoint` and `U.View` as same-individual dependent kinds under `U.Episteme`; E.17.0 defines their positive membership predicates and `EpistemeViewpointConformanceRelation`.
 
 Stable Core citation and typed-reference use justify the rows. Retain the existing Tech designations under F.14 rather than creating a synonym family; establish membership, relation obtaining and publication through their separate governing rules.
 
@@ -1161,5 +1161,7 @@ Constrains: every public, Core-facing, durable, or cross-local term row that cit
 ### F.17:17 - Didactic distillation
 
 Recover the governed value and settle only the name needed for the use. If readers need a durable route, make a row that leads back to the naming decision, exact local sense and defining rules. Revisit the row and its dependent uses when those grounds change; establish publication availability separately.
+
+When a name evokes a familiar picture, record which interpretation led to its selection and which competing reading would change the recipient’s work. For *holon scale*, extent is a useful cue. Membership in a particular whole still needs grounds. A reader looking up the name should be able to get back to those grounds even if the system is represented in a table.
 
 ### F.17:End

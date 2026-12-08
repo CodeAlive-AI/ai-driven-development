@@ -111,11 +111,7 @@ Use `evidenceReturnLoci[]` to say where later evidence, deduction, probe design,
 
 ### B.5.2:5 - Archetypal Grounding
 
-**Tell.** Abduction develops candidate conjectures from an admissible prompt through generation, consideration of serious alternatives and plausibility comparison.
-
-**Show (System).** An operations team sees a recurring latency spike that existing explanations do not cover. They publish an `AnomalyStatement`, compare rival causes against current telemetry and mechanism knowledge, and retain a qualified prime conjecture. They name a possible discriminating probe.
-
-**Show (Episteme).** A research group notices that two accepted results no longer fit together under one framing. It publishes a `ProbeCuePrompt`, enumerates several rival explanatory reframings, rejects the ones that fail scope fit or yield no interpretable implication, deduction or possible discriminating contrast, and advances one candidate explanation as the next working hypothesis.
+What makes one conjecture worth pursuing? In §15.1 follow one slow request to see which observed delay the storage and queueing explanations share. In §15.3 compare what the job-mix explanation predicts with the reported change in mean duration.
 
 ### B.5.2:6 - Bias-Annotation
 
@@ -271,19 +267,15 @@ Candidate hypotheses include:
 - it is caused by composition gradients,
 - or it is an effect of one measurement regime.
 
-The geometry explanation is the prime conjecture because it fits more of the initial observations and suggests a clearer discriminating experiment. Keep the composition and measurement rivals visible. The possible experiment can inform a separate research choice; its description neither funds it nor makes it mandatory. Long-horizon research can be worthwhile on its declared contribution, without treating the conjecture as an established thermal-performance result.
+In the trial, smooth and ribbed specimens from each of two batches ran at the same heating power and airflow. In both batches the ribbed specimens ran cooler, on the contact sensor as well as the infrared camera. A larger exposed area could account for that ordering across batches and instruments. A difference between batch averages or a camera-only artefact cannot account for it alone. A composition gradient produced by ribbing is still a rival. The group can compare specimens with the same surface geometry and different measured gradients if distinguishing these explanations serves the next research decision.
 
 #### B.5.2:15.3 - Probe-driven theory repair
 
-A theory-maintenance group identifies a probe-worthy mismatch between two accepted claims. The prompt species is `ProbeCuePrompt`: *what changed assumption would allow these two claims to coexist without contradiction?*
+A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In matched trials the short jobs still take 2 minutes and the long jobs 10. Which assumption in a model that treats the mean as a property of the equipment should the group reconsider? This is its `ProbeCuePrompt`.
 
-The candidate set includes:
+The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
 
-- hidden scope restriction on the first claim,
-- mistaken invariance assumption in the second,
-- and a more general missing mediating construct.
-
-Suppose the mediating construct accounts for both claims within their warranted scopes, while the scope-restriction and invariance alternatives each explain only one side of the mismatch. On those stated grounds, retain it as the prime hypothesis. Keep the scope-restriction rival available for comparison if later deductions expose a failure in that account; revise the preference when the new grounds warrant it.
+The mix can reconcile the two observations and the booking notes support the direction of change. Retain it as the working conjecture. Counts by class and start-to-finish times from the two reporting periods would distinguish that account from a production delay missed by the trials.
 
 ### B.5.2:16 - Authoring and Review Guidance
 

@@ -101,13 +101,13 @@ The world-side occurrence `run-2025-08-08-T14:03` is independently admitted unde
 The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted under `U.Work` through A.13/A.15.1 with `LeanServer` as performer and an actual `enactsMethod` relation to `CheckAndReviseLeanProof@Lean`. If the receiving use also needs attribution under the same `U.SystemRoleAssignment` occurrence, cite its obtaining F.6 `performedUnderAssignment` relation. `proof_tactic.lean`, any exact MethodDescription edition, the theorem episteme, carrier or episteme change, and the check log remain separately governed. An exact evidence-use relation may use the log to support a receiving claim; production by the performer does not itself confer evidence status or support.
 
 #### A.3:6.3 - Reflexive maintenance — “calibrates itself”
-When the calibration controller and sensor suite are independently grounded as distinct internal positions, split into **Regulator** (acting position) and **Regulated** (changed position), cite the exact interaction and independently obtaining relations involving any claimed Work occurrence, and cite the evidence-use relation supporting each relied-on claim.
+A technician needs to know what the instrument changes when it “calibrates itself.” In this instrument, the sensor receives a known reference input. Its controller compares the indicated value with the reference and stores the resulting offset for later readings. The controller performs the correction; the offset used to interpret subsequent sensor readings is what changes.
 
 #### A.3:6.4 - Joint or non-separable physical participation
 A tide-related change of seawater can be one independently grounded `A.3.4` transformation. Moon–Earth–ocean gravitational coupling, joint dynamics, and causal participation are recovered through their direct relation, dynamics, interaction, and causality owners. Coupling or a minimal physical-agentivity reading alone does not make the Moon a holder of `TransformerRole@Context` and does not create `U.Work`. Use `C.26` only if a residual probe-, frame-, order-, incompatible-read-, or no-faithful-export lens issue remains.
 
 #### A.3:6.5 - Reflexive work — scratching oneself
-For a work-on-oneself claim, the containing holon is the person, the acting position is the grounded neural-control/right-arm subsystem, and the changed position is the grounded left-hand tissue or state. The exact `U.SystemRoleAssignment`, applicable method, dated work, work-to-change facts, and `A.3.4` occurrence remain separate. Selecting these already grounded subholons uses A.14/C.13; it is not an MHT unless the person as a whole is reidentified under B.2.
+A person scratches the back of their left hand with the right index finger. Asked who acted, an observer can name the person. To explain the local change, follow the movement and contact: the right finger presses and displaces skin on the left hand. The finger and the skin are parts of the person; displacement is a change in the skin. The person remains the same throughout.
 
 ### A.3:7 - Conformance Checklist (normative)
 

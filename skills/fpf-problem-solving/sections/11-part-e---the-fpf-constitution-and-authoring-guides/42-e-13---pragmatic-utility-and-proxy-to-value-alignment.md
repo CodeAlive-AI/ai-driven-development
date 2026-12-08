@@ -100,7 +100,7 @@ A proxy can be harmless as an orientation cue and dangerous as a target. State h
 | Measure | Reports one declared characteristic under `C.16`. | Treated as the whole objective. |
 | Decision driver | Informs a choice under the applicable decision rule. | The proxy displaces the intended objective or protected qualities in the choice. |
 | Target | Work is optimized to move the proxy. | Goodhart pressure. |
-| Incentive | People or agents are rewarded for the proxy. | Behavioral distortion and gaming. |
+| Incentive | The reward for a person, a team or a deployed agent follows the proxy. | Behavioral distortion and gaming. |
 | Gate or release argument | Passage depends on the proxy. | Proxy becomes authority. |
 | Reputation or status signal | People, teams, models, or patterns are ranked by the proxy. | Surrogation and status gaming. |
 | Repair target | The object is changed to raise a coordinate or score. | Apparatus is added instead of value. |
@@ -146,6 +146,8 @@ When the proxy has displaced the value, choose one or more of these repairs:
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
 | Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Keep throughput as a measure; add protected qualities and a value slice for delivered usable output. |
+
+Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace what happened to the units.
 
 ### E.13:6 - Bias-Annotation
 

@@ -55,7 +55,7 @@ When familiar recall yields an unsuitable result, locate the discrepancy. The mi
 
 ### SOM.4:5 - Archetypal Grounding
 
-A writer can hold a pen securely and guide a stroke but pauses to check grip, wrist and forearm in turn. The writer starts with a familiar short mark in which hold and guidance work together, attends to how the combination develops and tries to recall it for another mark. Across attempts the writer and an observer can examine different details. The finished mark shows whether the ink line is unbroken. The writer could have paused with the pen on the paper and resumed from the same point. To judge whether this stroke kept moving, use an observation of its progress through the interval where the pause could occur.
+A writer can hold a pen securely and guide a stroke but pauses to check grip, wrist and forearm in turn. The writer starts with a familiar short mark in which hold and guidance work together, attends to how the combination develops and tries to recall it for another mark. Across attempts the writer and an observer can examine different details. The writer can explain, “This unbroken mark shows that I left no gap, so it meets the line requirement. I could still have paused with the pen on the paper. To tell whether I kept it moving, watch the pen tip while I draw through this part.” An observation of the movement through that interval or a suitable recording can answer the question about the stroke.
 
 If the stroke requires a transition in forearm support, successful short marks under fixed support leave that transition untested. Use SOM.5 to construct it when learning the transition is the task. Shortening the movement helps only if the reduced task retains the relation that matters.
 

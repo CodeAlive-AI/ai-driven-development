@@ -176,7 +176,7 @@ Check the full contents and complete returned sections, including their children
 
 #### E.11.DSG:4.3 - Keep lookup Work and the answer separate
 
-A person, team, or assisting System may use one Reference edition while doing lookup Work. Ordinary use alone does not establish a Method, assignment, operation application, evidence, or authority. Identify those objects only when the claim needs their direct rules.
+An agent doing lookup Work may use a Reference edition directly or with assistance. Ordinary use alone does not establish a Method, assignment, operation application, evidence, or authority. Identify those objects only when the claim needs their direct rules.
 
 An ordinary answer may remain readable conversation. Persist one only when review, reuse, publication, or later reliance needs an addressable result.
 

@@ -30,7 +30,7 @@ Distribution makes the offering obtainable where, when and on the conditions tha
 
 Say what a channel carries or makes possible. The route by which somebody encounters a claim can differ from the route through which they buy and receive the contribution. One platform can provide both; one retailer can advertise, sell, hold stock and support use. Establish which functions the intermediary performs. The provider and a merchant intermediary have one exchange; the intermediary and its customer can have another. Each exchange needs its own offer, feasible performance and grounds for interpreting observations.
 
-These functions need not become separate departments, firms or levels of a system. One person can perform several, and several organisations can supply one. Decide that arrangement from the required results, authority, capability, timing and conflicts in the work. Marketing also depends on engineering, economics, operations, learning and community practice. Their contributions retain their own objects and conditions; commercial importance does not turn their Methods into sales techniques.
+These functions need not become separate departments, firms or levels of a system. One agent can perform several functions. Several providers can also share a function. Decide that arrangement from the required results, authority, capability, timing and conflicts in the work. Marketing also depends on engineering, economics, operations, learning and community practice. Their contributions retain their own objects and conditions; commercial importance does not turn their Methods into sales techniques.
 
 ### MKT.Reference:1.3 - Ground knowledge and change ways of working
 

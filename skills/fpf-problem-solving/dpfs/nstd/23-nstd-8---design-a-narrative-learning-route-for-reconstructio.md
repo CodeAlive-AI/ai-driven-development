@@ -39,6 +39,8 @@ A topic heading can tell learners which method to use. Success inside that block
 
 Design the transition the learner needs and connect it to its next use. If learners must interpret unfamiliar material, teach them how to develop and compare interpretations through NSTD.9. When independent selection is the aim, leave that choice to them and give them an opportunity to use feedback on their reasoning. For story construction, use NSTD.10. A workable scene under fixed premises may fulfil the assignment. Let learners revise the scene under a changed premise when that is part of what they must learn. A narrative lesson on a proof or technical method takes its operations and criteria from that subject.
 
+When a narrative teaches reasoning, the reader needs to encounter a question while its answer is still open. A story that gives a professional the right answer first can leave a newcomer guessing which idea prompted the search, which objects to inspect and how the evidence decided the issue. For a course on making commitments, a scene could open with a planner asked to promise two deliveries. Let the planner consider how the two jobs fit together, ask which operations need the same loading bay and trace when it is occupied. A feasible joint schedule supports both dates under its assumptions. Two schedules each using the bay during the same hour cannot jointly justify them. At a later point give the reader a different commission before identifying its common difficulty: can a music school promise two rehearsals that afternoon? The reader can investigate who or what each rehearsal actually requires, consider whether either time can move and explain what would warrant the promise. The author’s choice is where in the sequence to reveal the shared dependency. The music school’s staffing and timetable supply the grounds for its own answer. [E.7, showing how a practitioner finds the relevant things and relations](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
+
 A course team may want a note connecting several lessons, comparing versions or keeping their source relations traceable. Use the fields its work needs.
 
 ```text
@@ -140,13 +142,13 @@ For improvement across runs, use a suitable NSTD.6 assessment of the affected ve
 #### NSTD.8:5.1 - Worked learning route: FPF onboarding
 
 
-A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action.
+A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action. One opening scene can make *EntityOfConcern* useful in dialogue. A resident tells a technician, “Does this test sheet go with the valve we installed?” To a fellow resident she gives the reasoning: “The serial number makes the removed valve the subject of the pressure claim on this sheet. To accept the replacement, I’ll look up the test of the valve we fitted.” The technician can answer the practical question. The fellow resident can take the same question about subject and evidence to another project. When the story itself named the relevant category, the next exercise can show what the learner does with it; a fresh, unlabelled question leaves its selection to the learner.
 
 ```text
 LearningNarrativeRoute@FPFOnboarding:
   learnerUse: select and apply one FPF pattern under the conditions of a new case
   sourceArchitectureRef: the pattern language, its organization of source patterns, and the collected FPF publication
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - `EntityOfConcern`
     - problem frame
     - forces
@@ -167,15 +169,15 @@ LearningNarrativeRoute@FPFOnboarding:
   interleavingPlanRefs:
     - return to `EntityOfConcern` after forces, solution, and quality checks
     - mix cases requiring a choice among the newly introduced and earlier methods
-    - revisit source-return boundary in examples from at least two domains
+    - use cases from at least two fields to decide when the lesson's account gives enough grounds and when the original source is needed
   spacingOrRetrievalScheduleRefs:
     - short delayed retrieval at the start of the next session
     - choose among neighbouring methods after intervening material
     - final transfer task with no block label
   reconstructionTasks:
-    - name the source pattern section behind each story beat
+    - identify which passage of the pattern supports each step of the story
     - choose the governing pattern for a new case and use it to produce the result the case calls for
-    - state one source-return condition
+    - name a question for which the story would send you back to its source and say what you would check there
   useOfEngagement: the failed-use story introduces the problem. A claim about an actual failure needs its own basis.
   evaluationRouteRef: `NSTD.6` learning-route rows
   improvementLoopInputRef: `E.23` when a comparison identifies a worthwhile improvement
@@ -214,7 +216,7 @@ The team could retain the topic map and teach the choice through the following s
 LearningNarrativeRoute@NarrativeMethodsForEngineering:
   learnerUse: engineer selects and applies narrative methods to explain different project situations
   sourceArchitectureRef: NSTD topic map and source pattern bodies
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - selected source structure
     - ordering rule
     - viewpoint and agency split
@@ -228,12 +230,12 @@ LearningNarrativeRoute@NarrativeMethodsForEngineering:
     - different project failure requiring ordering repair
     - return to first failure and add viewpoint risk
     - choose a narrative method in a mixed exercise and use it to repair or explain the engineering account
-    - delayed retrieval of source-return boundaries
+    - at a later session, recall when the explanation itself was sufficient and when the original source had to be consulted
     - produce an explanation of an unfamiliar engineering case using the method the learner selects
   interleavingPlanRefs:
     - once an earlier method is familiar, mix it with a current method when learners need to distinguish them
     - adjacent failure modes are compared side by side
-    - examples rotate across FPF seminar, architecture explanation, homotopy explanation, generated carrier, and live commentary
+    - use material from an FPF seminar, an architecture explanation, a homotopy lesson, an automatically generated account and live commentary
   spacingOrRetrievalScheduleRefs:
     - after the first session, open a later session with an unlabelled retrieval task on an earlier case
     - recall the object of concern, needed source and appropriate method at increasing delays
@@ -248,11 +250,13 @@ The NSTD topic map remains available for lookup. Returning to the methods under 
 
 #### NSTD.8:5.3 - Worked learning route: homotopy explanation
 
+A teacher of topology wants learners to use a drawing to discover what a mathematical claim depends on. When should the lesson introduce the definition of a permitted deformation? Begin with the drawing while the question is open. Before asking for a conclusion, give learners the definition and a way to use it to distinguish two spaces. The following lesson plan records that teaching choice.
+
 
 ```text
 LearningNarrativeRoute@HomotopyIntro:
   learnerUse: learner distinguishes intuitive deformation picture from formal definition and proof boundary
-  sourceSpineRefs:
+  sourceRelationsNeeded:
     - topological space
     - path
     - homotopy relation under constraints
@@ -274,7 +278,7 @@ LearningNarrativeRoute@HomotopyIntro:
   evaluationRouteRef: `NSTD.6` rows for ordering, language-state precision, and source return
 ```
 
-For example, draw a loop winding once around a missing point in the plane. Ask whether a continuous deformation inside that space can shrink the loop to a point. Its winding around the missing point prevents this. Fill the point back in and the loop can contract in the full plane. A learner who remembers the drawing can be asked which change in the allowed space changes the answer and why. The formal result supplies the criterion for judging their explanation.
+Draw a loop winding once around a missing point in the plane. Can it shrink continuously to a point while every stage stays inside that space? Its winding number about the missing point is nonzero. This number stays constant during any permitted deformation, while a constant loop has winding number zero. In the full plane the missing point is available again and contraction is possible. The teacher can now use the same drawing to ask which change in the allowed space changes the answer and why. A learner who gives the mathematical reason has done more than recognized the picture.
 
 
 
@@ -290,7 +294,9 @@ One short course uses an FPF seminar, a franchise continuation and a homotopy ex
 | 3 | Homotopy explanation | NSTD.2, NSTD.5, NSTD.6 | Which step needs a definition or proof beyond what the analogy supplies? |
 | 4 | Live commentary | NSTD.3, NSTD.6, G.11 | Which claims are supported now, and which would change with a later observation or official correction? |
 
-When learners see the method names, their explanations can show how they use those methods. To assess independent selection and repair in a new situation, give the new case without its method names or an equivalent cue. Ask them to choose, explain the relevant condition and make the repair. Record what help the task allowed and what they used.
+The four rows are the instructor’s plan. A displayed method name, or a prompt asking specifically for a definition or a source, has already directed part of the search. Use such a prompt while teaching the operation. Later, after work on a different subject, open an episode with what the recipient actually needs: “Can we publish this account of how the concert ended?” Leave the editor’s choice open. Give access to the recording, programme and accounts of participants without marking one as decisive. Ask how the learner would start and what they would look for. A question about who could observe the ending can guide the search towards the witness’s location and the limits of the recording. If the accounts instead agree about the ending and differ about why it happened, another inquiry may be appropriate. Have the learner revise the passage on the grounds they find.
+
+Return again later, this time with a reader who cannot follow a construction in a new technical manual. Give the learner access to the parts of the manual and the people involved. They decide whether to investigate the order of the steps, a missing relation, a change of viewpoint or some other difficulty. The author can then compare the chosen inquiry, the evidence sought and the resulting repair. Credit an independently selected approach only on those occasions where the topic, the materials presented and the facilitator’s words left the choice to the learner. HCD.10:4.4 guides the spacing of these opportunities. [E.7, grounding a transferable judgement](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
 
 
 

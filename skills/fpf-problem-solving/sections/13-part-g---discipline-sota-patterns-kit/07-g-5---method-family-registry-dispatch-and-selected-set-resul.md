@@ -55,7 +55,7 @@ A prior C.11 choice, C.19 pool-policy result, C.24 next action or another govern
 
 #### G.5:0.5 - Minimum ordinary slice and bounded non-use
 
-**Situation.** A pump-maintenance team has two already admitted A.3.1 Methods, `ThresholdTrendReviewMethod-E2` and `SpectralResidualReviewMethod-E1`, behind the exact project-local selector rows `<ThresholdTrendReview-local, R3>` and `<SpectralResidualReview-local, R2>`. These are `MethodFamilyRowRef` values: each fixes its row edition, exact `MethodRef[]`, and declared grouping basis `PumpTriageCandidateGrouping-E1`. The same `TaskSignatureRef=PumpVibrationTriage-T1` and effective reference scheme apply to both. The task signature requires a 24-hour series input and a 30-minute review budget, and both declared Method interfaces meet those constraints. No G.4 CAL gate is current in this ordinary case, so `TaskMapRef` is absent. No admitted comparator justifies ordering one above the other. The live `G.5` question is now how to surface that admissible set, not which pump action a decision-maker should choose.
+**Situation.** A maintenance planner asks which vibration-review methods meet the task conditions. To answer, test the candidates against the conditions. A preference between the survivors would need an additional ground. In this project the pump-maintenance team has two already admitted A.3.1 Methods, `ThresholdTrendReviewMethod-E2` and `SpectralResidualReviewMethod-E1`, behind the exact project-local selector rows `<ThresholdTrendReview-local, R3>` and `<SpectralResidualReview-local, R2>`. These are `MethodFamilyRowRef` values: each fixes its row edition, exact `MethodRef[]`, and declared grouping basis `PumpTriageCandidateGrouping-E1`. The same `TaskSignatureRef=PumpVibrationTriage-T1` and effective reference scheme apply to both. The task signature requires a 24-hour series input and a 30-minute review budget, and both declared Method interfaces meet those constraints. No G.4 CAL gate is current in this ordinary case, so `TaskMapRef` is absent. Each method therefore qualifies on the given basis, and no admitted comparator orders them. Hand the planner both alternatives with the conditions for using them.
 
 
 The minimum truthful result is:
@@ -99,7 +99,7 @@ SelectorOutcome(
 
 #### G.5:0.6 - Reuse a local grouping, then register it publicly when needed
 
-The pump team in §0.5 already dispatches through R3 and R2. That unordered shortlist requires no new row. If the grouping of both Methods must recur across triage runs, the team can define:
+A handoff can name the retained alternatives using their existing rows. Define a grouping of its own when later selections need to reuse that membership or its selection basis. The pump team in §0.5 can hand over R3 and R2 as an unordered shortlist. For recurring triage runs it can define:
 
 ```text
 MethodFamilyRowRef = <PumpReviewCandidates-local, R1>
@@ -287,7 +287,7 @@ The profile should therefore cite one `AdaptationSignatureRef` or equivalent pin
 
 Admission rule for `SpecialistHandoff`: use that handoff kind only when the truthful declared result is one heterogeneous handoff bundle whose members occupy different specialization positions that still need to travel together. Do not use it when a `SetResultOutcome` with `Shortlist`, `RankedShortlist`, or `JointUseSet`, or a `HandoffOutcome` with another admitted handoff kind, already states the result more precisely.
 
-When the declared task family is heterogeneous, the selector may return one `SpecialistHandoff`, one other narrowed handoff plan, or one `SetResultOutcome` with an admitted `SetResultFamily` that preserves rival specialists rather than declaring a single winner without grounds. Low-human-overlap candidates remain admissible only when the profile, evidence basis, and policy constraints are explicit.
+When the declared task family is heterogeneous, the selector may return one `SpecialistHandoff`, one other narrowed handoff plan, or one `SetResultOutcome` with an admitted `SetResultFamily` that preserves rival specialists rather than declaring a single winner without grounds. Apply the same task profile, evidence and policy conditions to candidates whether their way of working is familiar in human practice or differs from it. When the comparison itself concerns overlap with a human practice, establish the reference set and correspondence under C.22:5.2.1.
 
 **S4 — `Composition and fallbacks` templates (design‑time).**
 A library of composition shapes—`preconditioner -> solver -> verifier`, cascades, and meta-selectors—remains available **as design-time templates**, admissibility-checked and pinned. A template is a description or policy-bound arrangement for possible composition; its existence, diagram order, registry placement, or selection does not create a Method, `methodPartOf` occurrence, obtaining relation, or selected Structure.
@@ -606,31 +606,31 @@ A simulation-only Method cites `simulationResultRef` inside its support componen
 
 ### G.5:5 - Archetypal Grounding
 
-**Tell (archetype).**
+
 The selector-bearing **System** selects among rival families under the declared measurement, crossing and evidence conditions. When a result **Episteme** is needed, it keeps the comparison basis, audit pins and refresh conditions recoverable. A joint-use declaration states that all its named members are included for its stated use. Describing them as alternatives would leave any one of them optional.
 
-**Show 1 (multi-Tradition dispatch; unordered shortlist).**
+**When the surviving alternatives have no justified ranking.**
 A `CG-Frame` includes multiple decision-theoretic families with different admissibility assumptions. Evidence for some CHR traits is incomplete.
 The selector-bearing System registers the families (S1), then runs `Select` (S3) on a pinned `TaskSignatureRef`. Eligibility is tri-state; missing minimal-evidence pins require abstention for some families. Among remaining candidates, only a partial order is admissible, so the selector emits one `Shortlist` with explicit `basisPins` instead of inventing one scalar winner. No shadow acceptance logic appears in the selector; it consumes pinned acceptance and admissibility records.
 
-**Show 2 (specialist handoff; ranked result).**
+**When a recipient needs and can justify a ranking.**
 A bounded-specialization comparison keeps two method families live under a pinned admissible comparator that orders them, and downstream handoff needs that ordering.
 Declare one `RankedShortlist` with that ordering and comparator among its basis pins, `ShortlistId` when public identity is needed, and handoff-facing `nextUse`. If no admissible comparator supplies an order, retain an unordered `Shortlist`; the request for a ranked handoff does not establish one.
 
-**Show 3 (no admissible survivor; abstain or escalation).**
+**When the selection cannot proceed.**
 In this frame, one admissibility gate and one minimal-evidence gate fail at the same time.
 The failed gates block selection. Report the blocking pins and the next downstream-use boundary. Abstain, or escalate when a further inquiry or action is justified. An unexplained empty shortlist would hide the difference between this stop and an admitted selection that returned an empty set under its criteria.
 
-**Show 4 (complementary framework editions; unordered joint use).**
+**When the task needs all the named editions together.**
 A training cohort needs `FPF@C`, `Domain@D`, and `Local@L` together. The editions are already identified under their own edition rules; they are not Method candidates or registry rows. An accepted cohort decision supplies the exact members and basis. `G.5-6 DeclareSetResult` emits one unordered `JointUseSet` with one keyed entry per edition, the named cohort-review use, inclusion conditions, and sufficient top-level basis pins. Direct dependencies and pairwise compatibility claims remain with E.4.PFR; publication and access remain with E.17/E.24.PUB and the applicable access-carrier pattern. The G.5 result declares membership but does not perform the choice, make those neighboring claims obtain, or create a contribution relation.
 
-**Show 5 (support-sensitive Method eligibility).**
+**When additional evidence conditions determine a Method’s eligibility.**
 
 Keep the exact admitted Methods, row editions, and grouping basis from §0.5. In a gated variant, the matching G.4 task map makes `AC_InputConditionGate-E1` from G.4 §5 applicable to `ThresholdTrendReviewMethod-E2`. Consume that clause's value and threshold rather than define either in G.5. For the two-condition case there, the returned `fail` excludes that row from the assurance-gated set. Replacing its joint probability with minimum would wrongly retain it. An otherwise admissible row stays in the set under its own declared eligibility basis; if none survives, return the existing abstain or escalation outcome.
 
 If the dependence model is missing, use the clause's `unknown` branch rather than pass by a high F. In the ordinary, non-assurance question of §0.5, both grounded rows still form the unordered `Shortlist`. A formal proof, a limited complementary study, and an overlapping contrary result can remain separate support with their limitations; neither weak additional evidence nor the absence of an unjustified common score automatically removes a Method. A defeated necessary premise still changes the eligibility that actually relies on it.
 
-**Show 6 (one calibrated correspondence, two receiving uses).**
+**Why the same correspondence can serve one use and fail another.**
 
 Use G.7 §4.5's `VehicleTransportOrder` row from C.3.3 to select among independently admitted Methods for a transport review. The task's applicability comparison uses only the preserved transport/passenger order and explicitly ignores propulsion. When receiving admissibility, fresh target classification of the subject vehicles, the bounded comparison conditions and matching reliance pass, that row can support Method eligibility under the task's other rules. Keep those premises with the result.
 

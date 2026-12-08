@@ -179,12 +179,13 @@ you conclude (F.19, C.11.DUA) and bring it back to the original question (C.39.Q
 
 `PATTERN-INDEX.md` maps every ID to its file (generated). `sections/` is the Core, one folder per Part with
 an `_index.md`; `dpfs/` the frameworks (`dpfs/_index.md` catalogue, Suite and framework `_index.md`
-entries); `library/USING-FPF.md` the upstream rules for references, editions and citations.
+entries); `library/USING-FPF.md` the upstream rules for references, editions and citations;
+`library/CHANGELOG.md` the upstream changes by date.
 
 ## Attribution and license
 
 Adapted from the *FPF Library* by Anatoly Levenchuk ([ailev/FPF](https://github.com/ailev/FPF), upstream
-commit `36dfaa5ca9a938db2e62bcd6253bc5d1f2426264`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+commit `4d41bbdc142b072a3c0d57bd3ada09f3f6e63333`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 split into section files with generated indexes and local links; routing and Map C (a paraphrase of
 Anatoly Levenchuk's cheatsheet of frequently used patterns) added. Not endorsed by the FPF author. Full
 notice and the list of changes: [README.md](README.md#license). Skill packaging and scripts: MIT.

@@ -2,12 +2,12 @@
 
 > **Status:** Stable
 
-**Tag.** architectural pattern; *generator chassis* (design‑time kit / authoring scaffold)
+**Purpose.** Prepare a reusable kit for generating candidates and specifying how to select or return them. Its six linked cards let another user recover the task, the sources of candidates, the selection basis and the result to hand over.
 **Normativity.** normative, except sections explicitly marked *informative*
 **Stage.** *design‑time* authoring of a generator‑kit with a *run‑time* execution façade (policy‑governed; edition‑aware)
 **Primary output.** Publish the six cards `M1…M6` as a reusable CG‑Frame kit. The versioned **kit manifest**, identified by `CGKitId`, binds all six by their card ids.
 **Primary hooks.** see **§12 Relations** (notably `G.Core`, `G.0`, `G.2`, `G.5`, `G.10`, `G.11`)
-**Working‑model first (informative).** prefer working models and didactic micro‑examples; escalate to formal harnesses only when risk warrants (per E.8).
+**Working model.** Explain how the kit answers the user’s selection question. Show a particular run where it makes the connection between the rules and the returned candidates easier to see. Use a formal check when the decision, risk or terms of the order require it (E.8).
 
 
 **Start here when.** You are authoring a reusable generator, selector, or set-result scaffold rather than a one-off plan, one-off comparison, or tool-specific method recipe. For a single declaration of agreed members, use G.5:4.4b directly.
@@ -15,7 +15,7 @@
 
 **Neighboring FPF patterns.** Use `G.2` for the local SoTA set, `G.5` for governed set-return selection, `G.10` for shipping surfaces, `G.11` for refresh wiring, and `F.17` when the result must also land on a human-facing UTS surface.
 
-**Use another pattern when.** For a one-off governed comparison, use `A.19.CPM` to compare an admitted profile pair under an explicit comparator, with `G.0` for comparison legality; use `G.5` for a shortlist. For project alignment, use `A.15`. When authoring a kit, make the chassis and its bindings explicit before choosing implementation tooling.
+**Use another pattern when.** For a one-off governed comparison, use `A.19.CPM` to compare an admitted profile pair under an explicit comparator, with `G.0` for comparison legality; use `G.5` for a shortlist. For project alignment, use `A.15`. When authoring a kit, establish which declarations and results each card needs from the others before choosing tools to implement it.
 
 ### G.1:1 - Problem frame
 
@@ -28,7 +28,7 @@ You are authoring a **CG‑Frame** and want a **repeatable scaffold** that conne
 * **publication‑ready bindings** into Part‑F artefacts (UTS rows, Name Cards, RSCR tests, worked examples),
 * and **refresh readiness** (telemetry hooks + RSCR wiring).
 
-The chassis connects the cards. The following patterns define their methods and payloads.
+A later user must be able to follow a given selection from its source material and candidates to the applicable rules and the result that was issued. The kit, called a *chassis* below, records the connections among its six cards. The methods and the content of each card come from their governing patterns.
 
 * harvesting semantics are governed by `G.2`,
 * selection/dispatch semantics are governed by `G.5`,
@@ -38,13 +38,13 @@ The chassis connects the cards. The following patterns define their methods and 
 
 ### G.1:2 - Problem
 
-Without the connections supplied by the chassis, a CG-Frame kit can have the following gaps:
+If the kit leaves these connections implicit, the recipient may have no grounds for one of the following decisions:
 
 * **Unscoped SoTA inputs.** A reader cannot reconstruct which sources belong to the local set.
 * **Generation is ad‑hoc**: variant candidates are emitted without a stable trace of why/when/how.
 * **Selection is opaque**: eligibility/acceptance and assurance are not pinned to explicit surfaces.
 * **Outputs are hard to reuse.** The kit lacks the bindings needed to hand them on to UTS, RoleDescription, Concept‑Sets or RSCR.
-* **No kit‑level snapshot**: the scaffold lacks a versioned manifest, so downstream can’t reliably cite “which chassis edition” was used.
+* **No kit‑level snapshot**: without a versioned manifest, a later user cannot reliably identify the combination of cards used for the selection.
 * **Refresh is unplanned**: there is no canonical wiring from edits/telemetry/decay to RSCR causes along the P2W path.
 
 ### G.1:3 - Forces
@@ -383,9 +383,9 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 ### G.1:5 - Archetypal Grounding — Tell–Show–Show (informative)
 
-**Tell.** Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards make that design reusable and let a reader reconstruct the sources, candidates and decision for a completed use. The manifest identifies the cards of the kit edition.
+Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards make that design reusable and let a reader reconstruct the sources, candidates and decision for a completed use. The manifest identifies the cards of the kit edition.
 
-**Show A (R&D decisions about digitizing originals).** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
+**Which procedures can be used to digitize these originals?** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
 
 * **M1:** state the decision, the physical collection under consideration, the deadline and the local information the selection requires, including the relevant handling condition. Pin the comparison specifications and reference plane.
 * **M2:** maintain the qualified handling rule and the sources that support each procedure’s claimed capabilities. Record the edition and applicability of each source in the SoTA set under `G.2`.
@@ -394,7 +394,9 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 * **M5:** index the reusable CHR/CAL/LOG and UTS contributions and the tests that depend on them.
 * **M6:** identify which selections to revisit if the handling rule changes or a procedure gains a qualified new capability. Use the refresh triggers from `G.11`.
 
-**Show B (clinical operations; safety‑first acceptability).**
+**Which protocols meet this ward’s evidence rule?**
+
+Which candidate protocols may the clinical team shortlist for review under the stated evidence rule? Suppose two candidates meet the other eligibility requirements. The rule requires validation with the kind of measurement available on this ward. A's documented validation covers that kind. B was validated using a different kind of measurement. Shortlist A. Keep B in the candidate pool, where evidence connecting the two measurements could make it eligible for a later review.
 
 * **M1:** scope a CG‑Frame around dose adjustment decisions; pin legality and evidence minima explicitly.
 * **M2:** harvest SoTA models and safety constraints as a reconstructible set (governed by `G.2`).

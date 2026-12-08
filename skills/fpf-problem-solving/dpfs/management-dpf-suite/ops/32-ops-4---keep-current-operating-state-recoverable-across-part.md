@@ -133,7 +133,7 @@ The next coordinator cannot open the raw field source. The handoff therefore inc
 ### OPS.4:7 - Conformance Checklist
 
 - [ ] The account begins from named participants, decisions/actions, horizons, and useful stops.
-- [ ] Each relied-on view identifies the subject and meaning of its claims. For a claim about a whole, its population, time and construction support the conclusion. Individual subjects, commitments and relations are recoverable by the people whose decisions depend on them.
+- [ ] Each relied-on view identifies the subject and meaning of its claims. For a claim about a whole, its population, time and construction support the conclusion. Individual subjects, commitments and relations are recoverable by those whose decisions depend on them.
 - [ ] Each current claim states content, scheme, time/horizon, conditions, evidence/provenance, uncertainty, and receiving action.
 - [ ] Observation, prediction, plan, record, decision, and world-state claims remain distinct.
 - [ ] Disagreements, missing observations, stale evidence, and specialist returns remain visible with their decision reach.

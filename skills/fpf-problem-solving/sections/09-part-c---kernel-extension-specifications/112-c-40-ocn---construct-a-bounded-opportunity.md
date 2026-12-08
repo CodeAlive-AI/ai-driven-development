@@ -130,7 +130,7 @@ Identify the premises whose absence would block the proposed transition or chang
 
 Use those results through the [A.15.9 result-acquisition Method](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md); do not perform an unqualified diagnosis or invent a supplier's answer. Inspect adequate existing results and retain the useful conditional opportunity. Select a new request only when its obtainable contribution warrants the complete acquisition burden for this inquiry.
 
-For each material transition, state the starting condition, the proposed change, the enabling premises, the evidence and uncertainty, and what could prevent completion within the horizon. Keep the joint condition visible: two individually feasible steps may compete for the same person's time, data access or budget. A chain is not feasible merely because each box sounds feasible.
+For each material transition, state the starting condition, the proposed change, the enabling premises, the evidence and uncertainty, and what could prevent completion within the horizon. Keep the joint condition visible: two individually feasible steps may compete for the same performer's time, data access or budget. A chain is not feasible merely because each box sounds feasible.
 
 Use the strongest supported wording:
 

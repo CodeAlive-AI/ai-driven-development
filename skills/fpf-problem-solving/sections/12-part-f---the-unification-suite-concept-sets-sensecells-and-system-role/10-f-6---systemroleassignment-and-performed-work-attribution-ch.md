@@ -238,6 +238,8 @@ The combined basis is not an A.15.1 membership test. A missing F.6 relation alon
 
 #### F.6:7.1 - Robot Inspection
 
+Use the inspection to distinguish who acted from the assignment under which that particular work was performed. Matching the robot and the shift locates candidate assignments. Here the case specifies which assignment governed the inspection. In another case, the work instruction, a record of the inspection or other evidence may establish that connection.
+
 `MaintenanceInspectionAssignment` is a declared species under `U.SystemRoleAssignment`. Its participants include a `HolderSystemSlot` for the assigned System and a local `AssignedSystemRoleKindSlot` whose value is an `InspectorSystemRole`. Its rule applies within the Plant A maintenance scheme and says that the fixed holder is assigned under that kind to supply the inspection contribution; one occurrence is the maximal uninterrupted interval for which that rule stays true for the same participants.
 
 ```text

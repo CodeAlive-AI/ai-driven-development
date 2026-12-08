@@ -133,7 +133,7 @@ For this worked example, define the operational requirement as follows: a qualif
 
 ##### FPF.Reference:16.5.4.2 - Compare proposed ways to meet the need
 
-The nightly windows require 56 hours of coverage per week. Qualified members of the internal team have 12 hours available without conflicting with their other assignments. No night assignment has been established. Even if the owner assigns those 12 hours and verifies the required response, another 44 hours still need staff.
+The nightly windows require 56 hours of coverage per week. Qualified members of the internal team have 12 hours available without conflicting with their other assignments. No night assignment has been established. Even if the owner assigns those 12 hours and verifies the required response, the other 44 hours still need qualified coverage.
 
 Assume an external provider offers all 56 hours for 600 units per week, within a budget of 800. The proposed service includes a qualified operator and replacement coverage. For the declared incident class, its proposed serial bounds are 0.5 minutes for alarm delivery, 1 minute for the operator to take responsibility for the incident, 1.5 minutes for diagnosis and 1 minute to start mitigation. Their sum is 4 minutes. These are offer terms to verify, not observed performance.
 

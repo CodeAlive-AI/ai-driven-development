@@ -87,14 +87,14 @@ Use this optional six-row aid when the receiving use needs an inspectable compar
 
 | Row | Question |
 | --- | --- |
-| Source passage or account | Which source is being shortened, and how can a person authorized to check the comparison recover it? |
+| Source passage or account | Which source is being shortened, and how can the authorized reviewer retrieve it? |
 | Shorter candidate | What shorter wording or account is offered now? |
 | Present use and must-retain distinctions | Who will use it for what, and which distinctions, qualifiers, alternatives, uncertainty, or scope must survive for that use? |
 | Loss or unsupported addition | What detail, qualifier, alternative, uncertainty, scope, evidence path, relation, recoverability, or representation factor was omitted, weakened, aggregated, or redacted; and what, if anything, did the candidate add or strengthen beyond what the source supports—for example a number, classification, temporal statement, approval status, causal claim, modal claim, or authority claim? |
 | Non-admissible downstream use | What downstream claim, effect, work, or reliance use is not admissible from this candidate alone? |
 | Return trigger | What demand forces comparison with the source, re-expansion, or use of the pattern that supplies the needed stronger claim? |
 
-When a card is useful, keep it with the candidate and identify the source so that the person responsible for checking the comparison can recover it under the applicable access conditions.
+When a card is useful, keep it with the candidate and identify the source so that the reviewer can retrieve the source under the applicable access conditions. If the review is delegated, establish whether access covers the delegate and the actual receiving environment.
 
 If no required distinction was lost, no claim was added or strengthened beyond what the source licenses, the non-use boundary is clear, and the return remains cheap, stop. Do not create another durable coarsening object or an identity dossier solely for local orientation.
 
@@ -105,7 +105,7 @@ If the candidate must travel independently or the content identity changes the r
 Before using the shorter candidate, ask:
 
 1. What is the present reader’s use, and which distinctions must this candidate retain for it? If how the author produced it is itself in question, establish that history from evidence of the work.
-2. Are the distinctions needed for the receiving use preserved? Can the person responsible for checking the comparison reach the source by a permitted route? For a recipient using an authorized extract, establish what that extract and its stated grounds support.
+2. Are the distinctions needed for the receiving use preserved? Can the assigned reviewer reach the source by a permitted route? For a recipient using an authorized extract, establish what that extract and its stated grounds support.
 3. Which omissions or weakenings could change what a reader may infer, decide or do in the intended uses? Is every surviving claim supported by the source under the stated conditions? Check any added number, classification, temporal, causal, modal or authority claim that could strengthen the result.
 4. Are the supported use and any required source return clear, with any explicit exclusion justified under F.19:4?
 5. Are the source material, candidate content, publication occurrence, form, carrier, Work, evidence, assurance, authority, and gate claim kept separate whenever one of those distinctions is current?
@@ -192,7 +192,7 @@ Neighboring guidance may cite CSC when controlled loss, narrower use, and source
 
 #### A.6.3.CSC:4.7 - Well-formedness constraints
 
-**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for a person who must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. For exact endpoint identity or a construction that will travel independently, establish the corresponding conditions under §4.3.
+**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for whoever must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. For exact endpoint identity or a construction that will travel independently, establish the corresponding conditions under §4.3.
 
 **Well-formedness constraint CSC-WF-1 (exact controlled-coarsening construction).** An exact or independently reused CSC account is well formed only when it identifies `X`, `Y`, and `c : X -> Y`; the same EntityOfConcern; one declared narrower admissible use; controlled loss; and one visible return to `X`, established source relations, or the pattern that supplies the needed definition, constraint, test, or method. Identify the claim-bearing whole under C.2.1; a model, graph, state representation or selected set qualifies only when it satisfies those conditions. Keep its publication, form and carrier separate. An open corpus, folder, topic or search cluster alone does not identify either endpoint.
 
@@ -202,11 +202,11 @@ Neighboring guidance may cite CSC when controlled loss, narrower use, and source
 
 ### A.6.3.CSC:5 - Archetypal Grounding
 
-**Tell.** Controlled semantic coarsening begins by comparing a shorter candidate with its source for the present use: it must neither lose a needed distinction nor add or strengthen anything the source does not support, while the effect of material loss, the limits on use and the return to source remain visible. When the result must travel independently or endpoint or construction identity matters to the receiving use, the exact account is `c : X -> Y` under same EntityOfConcern, declared loss, narrower use, prohibited strengthening, and return.
+Controlled semantic coarsening begins by comparing a shorter candidate with its source for the present use: it must neither lose a needed distinction nor add or strengthen anything the source does not support, while the effect of material loss, the limits on use and the return to source remain visible. When the result must travel independently or endpoint or construction identity matters to the receiving use, the exact account is `c : X -> Y` under same EntityOfConcern, declared loss, narrower use, prohibited strengthening, and return.
 
-**Show (System).** Incident episteme `IR-42-X` contains trace, confidence-band, and alternative-branch claims. Orientation episteme `IR-42-Manager-Y` carries a controlled subset. Use a dashboard tile exposing `Y` for planning orientation. For release approval, audit closure, causal justification, or a Work order, return to `X` and apply the evidence, Work, or gate rule that governs that use; for an authority-looking claim, select the matching A.6 `A6-AW-*` row and follow its direct subject pattern.
+**Briefing about a system incident.** Incident episteme `IR-42-X` contains trace, confidence-band, and alternative-branch claims. Orientation episteme `IR-42-Manager-Y` carries a controlled subset. If the planner only needs to locate the incident already selected for discussion, a dashboard tile exposing `Y` can suffice. If the planner must choose which explanation to investigate, establish whether omitted alternatives or their uncertainty could change that choice. For release approval, audit closure, causal justification, or a Work order, return to `X` and apply the evidence, Work, or gate rule that governs that use; for an authority-looking claim, select the matching A.6 `A6-AW-*` row and follow its direct subject pattern.
 
-**Show (Episteme).** Research-review episteme `ResearchReview-X` is used to construct retrieval episteme `RiskHandle-Y`. The visible handle is a form. Use it only to retrieve `X`; consult `X` for the evidence, alternatives, and source relations omitted from `Y`.
+**Finding a research review from a shorter entry.** Research-review episteme `ResearchReview-X` is used to construct retrieval episteme `RiskHandle-Y`. The visible handle is a form. Use it only to retrieve `X`; consult `X` for the evidence, alternatives, and source relations omitted from `Y`.
 
 #### A.6.3.CSC:5.1 - Worked slices
 
@@ -216,7 +216,7 @@ A variant that keeps all three conditions but adds `therefore release is approve
 
 Keep the faithful candidate with its linked source and discard the invented approval. The local comparison gives the team the release conditions. If the decision also requires a trace to the exact source edition, identify `X`, `Y`, and `c` and add the source, work, evidence, gate, or assurance relations required for that decision.
 
-**Manager orientation summary.** Source episteme `IR-42-X` states trace, confidence-band, alternative-branch, and incident claims about incident `IR-42` under its effective incident-analysis scheme. Coarsened episteme `IR-42-Manager-Y` states the narrower cache-failover orientation claim about the same incident under its effective briefing scheme. `ManagerCoarsening : X -> Y` preserves the leading-concern claim, drops confidence bands and alternatives, and returns to `X`. A dashboard tile and its carrier expose `Y`.
+**Manager orientation summary.** Source episteme `IR-42-X` states trace, confidence-band, alternative-branch, and incident claims about incident `IR-42` under its effective incident-analysis scheme. Coarsened episteme `IR-42-Manager-Y` states the narrower cache-failover orientation claim about the same incident under its effective briefing scheme. For reporting which concern the source identifies as leading, `ManagerCoarsening : X -> Y` retains that claim with its original strength, omits confidence bands and alternatives, and points back to `X`. If omitting the uncertainty would turn a tentative lead into an established cause, retain the qualification in `Y`. A manager choosing between the alternatives also needs the distinctions on which that choice depends. A dashboard tile and its carrier expose `Y`.
 
 **Redacted partner note.** Source episteme `IncidentDisclosure-X` and receiving episteme `PartnerDisclosure-Y` concern the same incident. Their declared coarsening omits actor identity and trace path for bounded disclosure, preserves coordination claims, and returns to `X` or the authority destination. The note form, redaction layout, and carrier are not either episteme.
 
@@ -247,7 +247,7 @@ A check is retained only if it changes the next admissible use, blocks a concret
 | **CC-CSC-2 (Exact construction when material).** | The same trigger requires `c : X -> Y` with same EntityOfConcern, claim construction, endpoint-scheme relation, preservation, controlled loss, prohibited strengthening, applicability, and return. | Makes a load-bearing coarsening claim testable without making the formal account the ordinary entrance. |
 | **CC-CSC-3 (Admissible use).** | The ordinary candidate names its present use; `Y` has one stated narrower admissible use. | Keeps convenience from becoming broad authority. |
 | **CC-CSC-4 (Non-admissible use).** | The use boundary is clear. Where a proposed stronger use needs lost distinctions or additional support, its limiting condition remains explicit; express the boundary under `F.19:4`. | Blocks authority laundering. |
-| **CC-CSC-5 (Return).** | For ordinary use, a person who needs to verify the comparison can recover its source directly or through an authorized route under the applicable access and timing conditions. An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
+| **CC-CSC-5 (Return).** | For ordinary use, the intended verifier can recover the source directly or through an authorized route under the applicable access and timing conditions. An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
 | **CC-CSC-6 (Neighbor separation).** | Work, additional source epistemes, correspondence, representation, mathematical-lens use under C.29, viewpoint/`U.View`, grounding, publication occurrence, form, carrier, audience, and bounded use remain separate and use their own definitions, tests, or methods when current. | Prevents a filled coarsening card from becoming an omnibus ontology. |
 | **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Exact endpoint and construction identity open only when independent transfer or the receiving use makes them material. | Preserves usability without deleting the exact branch. |
 

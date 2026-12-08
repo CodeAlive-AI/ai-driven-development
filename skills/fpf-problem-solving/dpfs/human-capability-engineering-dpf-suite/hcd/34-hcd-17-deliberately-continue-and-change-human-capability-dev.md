@@ -123,6 +123,8 @@ If a needed status, work occurrence, relation, participant, observation, authori
 
 #### HCD.17:5.1 - A constructed E27 cultural-continuation branch
 
+E27 may learn to challenge a plausible impact claim. To find out whether the teaching practice continues across the provider group, trace what the other trainers take up.
+
 This hypothetical example concerns CapabilityDevelopmentTeam-E27, its trainers and Engineer-E27. The participants, records and decisions are stipulated.
 
 The provider group prepares release-review practitioners in the stipulated 2026-Q4 period. The intended learner contribution is to generate and test a configuration counter-hypothesis before accepting plausible wrong AI output, while preserving source tracing, critical-error detection, justified action or refusal and specialist returns. The cultural question concerns how **other trainers take up the teaching practice** used to develop that contribution.

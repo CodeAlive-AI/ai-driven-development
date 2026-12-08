@@ -44,7 +44,7 @@ Determine what users still need and what has changed. Compare feasible arrangeme
 
 Name the concrete trigger and its timing. A sponsor may withdraw funding at the end of a period; a host may stop volunteering next month; members may want different activities. Separate what is already decided from a proposal, concern or unexplained drop in participation.
 
-Recover the affected arrangement. Which work will stop or change? Who relies on it? Which resource, access or authority will disappear? Ask both the people doing visible activity and those obtaining quieter benefits, including independent users of maintained material.
+Recover the affected arrangement. Which work will stop or change? Who relies on it? Which resource, access or authority will disappear? Trace the change with those who contribute visibly and those who rely on the result, including independent users of maintained material.
 
 Distinguish control over components. A platform owner can decide what it provides; an organiser can end their own contribution; an authorised community body can decide matters within its mandate. Independent participants still decide what they are willing and able to do together. Use CB.13 when the collective decision arrangement itself is missing or disputed.
 
@@ -75,7 +75,7 @@ Construct alternatives that answer the change at hand. The following forms have 
 | Separate into different arrangements | Each group can operate its chosen contribution, and any remaining shared resource or mandate has workable terms. |
 | End the organised activity | Current obligations are settled and worthwhile reusable contributions have an appropriate destination or a clear ending. |
 
-Compare benefit, burden, timing and transition loss with the people affected. Include retaining the arrangement when its difficulty can be repaired. Include ending when no worthwhile and feasible continuation is available. Growth, retention of every participant and a larger institution are not universal completion conditions.
+Compare benefit, burden, timing and transition loss with the parties affected. Include retaining the arrangement when its difficulty can be repaired. Include ending when no worthwhile and feasible continuation is available. Growth, retention of every participant and a larger institution are not universal completion conditions.
 
 Separate a promising alternative from a provided one. A person interested in taking over may still lack time, capability or resource permission. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed support ends, revise what you can offer and tell people relying on it. For an existing commitment, establish what the parties can still deliver and use the terms of the agreement to settle any change.
 

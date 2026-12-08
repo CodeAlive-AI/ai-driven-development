@@ -213,7 +213,7 @@ Compare a literal account or another viewpoint when the comparison helps. For th
 #### NSTD.4:5.4 - FPF owner teaching
 
 
-Viewpoint selects and highlights structure for a use. An architect's view, a narrator's voice and a protagonist's function can help recover different aspects of the same case. When a real agency, assignment, capability or responsibility claim matters, recover that claim separately under its applicable definition.
+When editing a narrative, ask what the chosen viewpoint lets the audience see and what would support a claim about who acted. An architect can describe a design trade-off, a narrator can bring one participant's experience into view, and a fictional protagonist can make a choice under the story's premises. If the account attributes a real decision, responsibility or capability to someone, identify the role or assignment at issue and the evidence for that attribution.
 
 “The architecture wants to reduce coupling” may express a criterion favouring fewer dependencies at an accepted cost. For a claim about the choice, identify who decided under the relevant authority and what they chose. Under A.2.1 an assignment relates its holder System to the assigned local role kind within its stated scope. The decision record can establish which option was selected.
 
@@ -314,7 +314,7 @@ In both versions, choose the intended relationship, use the expressions relevant
 
 #### NSTD.4:5.6 - Unlike entry: make a new fictional narrator
 
-A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Two trials use the same event:
+A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Both drafts begin with the discovery. The second lets the guard’s next actions reveal how the discovery feels.
 
 > An unexpected key was discovered at 02:10. Its origin remained unknown.
 

@@ -238,7 +238,7 @@ Assess the answer against the source result and evidence it uses. A filmed perfo
 
 | Benefit | Cost or caution |
 | --- | --- |
-| Shared labels no longer decide receiving use. | The team must identify the actual bearer, relation, and changed condition. |
+| Shared labels no longer decide receiving use. | Identify the actual bearer, relation, and changed condition before relying on the shared label. |
 | Useful source and receiving alternatives can both survive through branching. | Branches add maintenance, description, teaching, and comparison cost. |
 | Established domain practice can supply an adaptation, design or lesson directly. | Use MDPE.6 where a question remains about applying the result under changed conditions. |
 | A well-chosen observation can prevent a costly mistake. | Obtaining it takes time and can displace work. Reuse an adequate existing result. |

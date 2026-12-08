@@ -359,7 +359,7 @@ Also reopen when an entry cue, summary, dashboard, retrieval snippet, or source 
 
 **Questions:** What does the note let the reader do? Does the sentence claim evidence, authority, gate passage, work permission, or assurance?
 
-**Result:** It only helps navigation. Rewrite: “The note helps the reader find section 4.2.” The recovered function is ordinary reader help. No FPF kind, relation, compact row, or full check is needed. Stop after the sentence.
+The wording alone leaves the kind of help open. Here the note appears beside a contents list and points a reader seeking the definition directly to section 4.2. Write “The note helps the reader find section 4.2.” That gives the reader the navigation help this passage promises.
 
 #### C.2.P:5.0.2 - Mixed case: display and decision
 
@@ -389,7 +389,7 @@ Also reopen when an entry cue, summary, dashboard, retrieval snippet, or source 
 - project-side publication: dashboards, explanations, cards, documents, front-ends, rendered files, and generated summaries used around evidence, work, gates, decisions, assurance, or methods;
 - external source-expression clarification: seminar fragments, papers, reviews, standards, and tool outputs being clarified before possible FPF use.
 
-In all three situations the same invariant holds: before accepting the wording as current FPF text, recover the distinction between source wording and current FPF wording, claim-bearing episteme, publication construction, carrier-relation construction, relation-like slice, the applicable neighboring pattern for any non-C.2.P field, and remaining reader use.
+For a project reader deciding whether a screen authorizes launch, use the display-and-decision case above. For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
 
 ### C.2.P:6 - Bias-Annotation
 

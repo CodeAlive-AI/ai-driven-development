@@ -282,7 +282,7 @@ Amal uses the new cue explanation, and Noor and Li produce mutually readable res
 
 #### MDPE.15:5.6 - When the domain method answers the question
 
-Use an existing result or the appropriate domain method directly when it answers the question about the selected change, work performed, observed result or remaining limit. Use this comparison when it matters whether one of these has been mistaken for another. Investigate a later effect or cultural question only when that is needed.
+In [the preceding lesson](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1555---teaching-change-test-performance-under-changed-conditions), Amal’s observation of Noor and Li answers who practised together when Teo was absent. If that is the school’s question, Amal can report the pair directly.
 
 ### MDPE.15:6 - Bias Annotation
 

@@ -153,9 +153,7 @@ Different dry and wet rates are one hypothesis. A suitable field comparison coul
 
 #### RMP.8:5.2 - Correct the same historical event
 
-Several later accounts claim that a public protest prompted the decision to close a factory. They share one retrospective memoir. An authenticated record dates that decision before the protest.
-
-The dated record rules out the protest as the cause of the earlier decision. Retain the supported chronology and leave the cause open. Any effect on later implementation is a separate question.
+Use the chronology established in [RMP.7:5.4](37-rmp-7---synthesize-a-research-evidence-corpus.md#rmp754---shared-memoir-and-contrary-chronology). The authenticated decision predates the protest, and the later histories draw on one memoir.
 
 A museum description attributes the decision to the protest. The editor responsible receives the corrected chronology, its source and the remaining causal limit. The correction concerns the decision to close. The timing and cause of the physical closure need their own evidence. Restrict protected detail to permitted uses and identify what an outside reader can authenticate from the public summary.
 

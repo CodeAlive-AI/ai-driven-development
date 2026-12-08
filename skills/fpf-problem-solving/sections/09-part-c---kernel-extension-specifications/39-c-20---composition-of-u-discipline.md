@@ -256,6 +256,8 @@ The examples distinguish the field candidate from a system, episteme and the rel
 
 #### C.20:5.1 - Safety engineering as a positive construction
 
+A reader finds a body of safety guidance, a hazard-analysis practice and a practice for learning from incidents. Do they participate in one discipline? To investigate a field, trace a working judgement back to the knowledge it draws on and then trace a finding forward to the practice that can revise that knowledge. Look for a coupling that helps constitute and sustain the field. A list of relevant documents and teams gives places to look.
+
 Suppose `SafetyEngineering-SE` is one exact field candidate. C.2.1 independently identifies `HazardCausalityCanon-v5` as a claim-bearing episteme. A.3.1 independently identifies `HazardAnalysisMethod-v4` and `IncidentLearningMethod-v2` as reusable Methods. None is a C.20 part yet.
 
 The field assembly makes these exact contributions current:

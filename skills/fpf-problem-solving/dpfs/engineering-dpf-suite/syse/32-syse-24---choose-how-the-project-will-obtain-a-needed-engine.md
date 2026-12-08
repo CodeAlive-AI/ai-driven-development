@@ -394,7 +394,7 @@ lawful `ChoiceResult`: choose an arrangement or retained tie-set now, reject the
 reroute to a named unresolved question.
 
 Locate a probe at a consequence that can change the decision. Describe the observations it can discriminate,
-the continuation under each, its people, means, access, authority, cost, elapsed time, and stopping limit. A
+the continuation under each, its performers, means, access, authority, cost, elapsed time, and stopping limit. A
 probe whose possible observations leave the same next action unchanged adds no decision value for this
 question. A probe can also be inappropriate when its result would arrive after the last useful commitment.
 Use the `C.11` choice inputs rather than treating this observation alone as a complete worth calculation.

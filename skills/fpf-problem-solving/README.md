@@ -58,7 +58,7 @@ PATTERN-INDEX.md    every DocID and PatternID → local file (generated)
 sections/           FPF Core: one folder per part, one file per pattern; _index.md lists the files
 dpfs/               domain frameworks: dpfs/<suite>/<docid>/ or dpfs/<docid>/
   management-dpf-suite/goals/_index.md   practical entries, contents with keywords, file list
-library/            Library readme, USING-FPF.md, LICENSING.md, Library Architectural Reference
+library/            Library readme, CHANGELOG.md, USING-FPF.md, LICENSING.md, Library Architectural Reference
 scripts/            split_spec.py (regenerate), find_pattern.py (resolve), check_skill.py (validate)
 ```
 
@@ -118,7 +118,7 @@ change: unresolved IDs, unmapped frameworks, counts, the upstream commit. See
 
 Skill packaging and scripts: MIT. Adapted from the *FPF Library* by Anatoly Levenchuk — *First
 Principles Framework (FPF)* Core, its domain frameworks and Library documents —
-[ailev/FPF](https://github.com/ailev/FPF), upstream commit `36dfaa5ca9a938db2e62bcd6253bc5d1f2426264`.
+[ailev/FPF](https://github.com/ailev/FPF), upstream commit `4d41bbdc142b072a3c0d57bd3ada09f3f6e63333`.
 The Library text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the
 [upstream licensing scope](https://github.com/ailev/FPF/blob/main/LICENSING.md). Changes: the
 publications were split into section files with generated navigation indexes, their links were rewritten

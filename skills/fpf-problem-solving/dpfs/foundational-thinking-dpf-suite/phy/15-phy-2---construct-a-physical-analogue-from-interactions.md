@@ -138,23 +138,9 @@ Build a simple source in thought: independently driven shuttles on a line move a
 
 The motion supplies a useful qualitative consequence. Starting at x=0, a shuttle travels path length `u*t` in elapsed time t; reversals can only reduce its distance from the start. Thus `abs(x(t)) <= u*t`. Reaching a point at distance d requires at least time `d/u`. An ideal diffusion law with positive diffusivity instead assigns positive probability beyond every finite distance at every positive time. These are different predictions even when their long-time spreading agrees. An arrival before `d/u` would contradict the proposed bounded-speed target mechanism under its stated speed and preparation. Whether an earliest-arrival observation would discriminate the mechanisms also depends on its resolution and on the probability predicted for such arrivals. The bound follows from the source motion. Its application to the particles depends on the proposed target mechanism.
 
-For a small interval dt, reversal has probability `lambda*dt` to first order. If p_plus and p_minus are the position densities of right-moving and left-moving shuttles, transport and exchange between the two states give:
+Release all the shuttles at the origin on an unbounded line, equally likely to start in either direction. The mean position stays zero. Let X be a shuttle’s position, S its direction (+1 or −1), and M(t) its mean squared displacement. Between reversals the shuttle moves at `dX/dt=u*S`. Thus `M′=2*u*E[X*S]`: spreading depends on how far the shuttles have gone and which way they now travel.
 
-~~~text
-partial_t p_plus  = -u*partial_x p_plus  - lambda*p_plus + lambda*p_minus
-partial_t p_minus = +u*partial_x p_minus + lambda*p_plus - lambda*p_minus.
-~~~
-
-The total density is `p=p_plus+p_minus` and the flux is `j=u*(p_plus-p_minus)`. Adding and subtracting the equations yields:
-
-~~~text
-partial_t p = -partial_x j
-partial_t j = -u^2*partial_x p - 2*lambda*j.
-~~~
-
-Direction is the additional state that lets the source retain motion between changes. Omitting it too early would erase the short-time effect under investigation.
-
-Release all shuttles at x=0 with equal probabilities of the two directions, on an unbounded line. The mean position stays zero. Multiplying the equations by x and `x^2` and integrating, with vanishing boundary terms, gives for the mean-square displacement M(t):
+Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the density and current from the same motion.
 
 ~~~text
 M''(t) + 2*lambda*M'(t) = 2*u^2

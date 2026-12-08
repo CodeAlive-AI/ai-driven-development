@@ -161,13 +161,13 @@ Steps 1-6 restore the overloaded local lexical head; step 7 classifies what the 
 
 ### E.17.AUD.LHR:4 - Quick worked-slice starter
 
-When you need a starting sentence, choose an example that fits the working situation:
+What needs clarifying in this sentence for the reader’s task? Start with the supported answer to that question. Here are three examples in which the author has checked the stated facts.
 
-| Working moment | Starter sentence |
+| What the reader needs to recover | Possible wording |
 | --- | --- |
-| Architecture note | `This note is one review publication unit about the proposed service boundary, not yet about rollout work.` |
-| Operations review | `This review unit is about the incident episode and its timing contrast, not yet about action approval.` |
-| Semio-heavy paragraph | `This paragraph is about the comparative review unit, not the wider architecture strategy.` |
+| A designer needs the proposed boundary between accepting a booking and fulfilling it. | “In the proposed design the booking service validates the request. The warehouse handles fulfillment.” |
+| An operator needs to know how long after the stop the controller restarted. | “The incident log records the stop at 09:05 and the restart at 09:08, three minutes later.” |
+| A colleague comparing two descriptions needs to know where to find who can release the item. | “The procedure identifies the supervisor who may release the item. The diagram shows the inspection and leaves release authority unspecified.” |
 
 Use these starters only as local examples. If outside observations or downstream constraints change what the sentence can claim, reassess the affected claim under the applicable FPF pattern or project-side basis. A new answer can still address the same question. The starter does not set the first step of a fixed flow.
 
@@ -249,9 +249,9 @@ Local repair:
 - carried move = make one bounded contrast visible over already available source epistemes or publications;
 - outside work = rollout choice or approval.
 
-Recover the declared safety criterion and source-backed contrast through `E.17.ID.CR`. If either is missing, leave the contrast unresolved and return to its sources; the repaired head alone establishes no comparison result. Once both are recoverable, the repaired sentence can say:
+Recover the declared safety criterion and source-backed contrast through `E.17.ID.CR`. If either is missing, leave the contrast unresolved and return to its sources; the repaired head alone establishes no comparison result. Suppose the review concerns guarding an accessible stretch of moving belt. Read what each design specifies for that stretch. If the first drawing specifies a fixed guard and the second specifies an open belt there, the repaired sentence can give the contrast directly:
 
-`This comparison note shows how the pinned descriptions differ on the declared safety criterion; it does not by itself establish overall safety or approve rollout.`
+`Design A specifies a fixed guard over the accessible stretch of belt. Design B leaves that stretch exposed.`
 
 **Recovery reading.** Finish the local repair here. Use `E.17.ID.CR` for the remaining bounded contrast over the now-stable unit.
 

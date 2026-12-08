@@ -5,7 +5,7 @@
 
 ### KCAE.DELIVER:1 - Problem frame
 
-**Use this when** a found contribution must cross to another person, model call, tool or later occasion, and its source conditions may not survive that crossing. A brief search excerpt is enough to choose what to open; it may be insufficient to use the method safely or explain its result.
+**Use this when** a found contribution must reach another recipient or remain usable on a later occasion, and its source conditions may not survive that crossing. A brief search excerpt is enough to choose what to open; it may be insufficient to use the method safely or explain its result.
 
 Give the reader the material, context and access needed for the intended contribution. When the reader already has and understands a sufficient source, use it directly without building a packet. Do not require exhaustive source delivery when a bounded result with recoverable grounds meets the receiving use.
 

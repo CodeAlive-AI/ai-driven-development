@@ -81,11 +81,11 @@ The anchors are a starter set. A local use may refine them, but it shall keep th
 Raising `AE` requires additional recoverable anchors, participants, actions, conditions, bounds, or stable receiving-use structure appropriate to the current branch. Lowering `AE` is admissible under `A.16.2` when a prior articulation proves over-committed, misleading, or routed to the wrong branch.
 
 ### C.2.4:5 - Archetypal Grounding
-**Tell.** “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
+“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-**Show (System).** An operator alert cue grounded in a disturbance trace may be stabilized as a candidate intervention cue before the intended intervention and its conditions are fully stated.
+On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
 
-**Show (Episteme).** A research note may name a contrast and exemplars before it has a fully articulated claim.
+A research note may name a contrast and exemplars before it has a fully articulated claim.
 
 ### C.2.4:6 - Bias-Annotation
 The pattern legitimizes early cues. The counter-bias is explicit: low `AE` never licenses hidden semantics or unreviewable leaps.

@@ -130,14 +130,14 @@ These tensions recur when choosing how to support future changes.
 
 ### SYSE.23:4 - Solution
 
-Classify the current claims before deciding what should change. Recover the obtaining structures of the project system-of-interest and builder arrangement, including genuine
-levels where they matter. Keep their non-holonic relations separate from temporal Work structure. Specify possible-future structures separately, compare materially different
+Classify the current claims before deciding what should change. Recover the obtaining structures of the project system-of-interest and builder arrangement, including the relevant parts and wholes
+within each. Keep their non-holonic relations separate from temporal Work structure. Specify possible-future structures separately, compare materially different
 investments against the current arrangement, and return one replayable architecture `ChoiceResult` whose later
 consequences can be observed.
 
 **Local mantra.** For an expected change, identify the claim that matters to the choice: an architecture characteristic,
 capability limit, change-Work result or resource, joint-arrangement constraint, or suspected contribution. Several
-views show genuine levels, dependencies between the project system-of-interest and builder arrangement, and Work order or overlap without
+views can show how the product and its builders are composed, which builder supplies which result, and which Work occurrences precede or overlap others, without
 merging them. Compare retaining the incumbent with changes to the project, the builder arrangement or both on one current
 basis. Record the bounded choice. If Agents later carry out an authorized change, their Work can supply observations.
 
@@ -630,7 +630,7 @@ relate the project system-of-interest and family to builder and enabling Systems
 evidence, and consequences for named affected Systems. Use those relations to decide whether to retain the present arrangement
 or change a selected structure for that family of future changes.
 
-The pattern keeps builder Work separate from Work on the project system-of-interest and retains genuine levels.
+The pattern distinguishes work on the product from work that creates or develops its builders. When a decision needs more than one scale, name the part and whole within each system involved.
 It can use a constructive part–whole view of either System, a family-membership view, a builder-dependency view, the composition of a Method, and the composition and timing of the Work because these answer different concerns. Each view
 states its `EntityOfConcern` and relations. Correspondences and contribution claims among views need their own
 basis.

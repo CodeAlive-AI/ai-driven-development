@@ -6,7 +6,7 @@
 
 ### B.1.2:0 - Use This When
 
-Use this pattern when an engineering decision about a system whole depends on several independently grounded claims: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or whole-level characteristics. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
+Use this pattern when deciding what belongs to a system, where its boundary lies or what an assembly can do requires several independently grounded claims about the same whole: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or whole-level characteristics. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
 
 Typical moments:
 
@@ -20,7 +20,7 @@ Typical moments:
 
 **What goes wrong if missed.** A reader may infer components and containment from placement in a diagram, treat a functional element as a physical part, or mistake an external transformation or measurement relation for parthood. A coordination record then appears to establish facts that each need grounds.
 
-**What this buys.** The practitioner can combine the results needed for one engineering aggregation decision while retaining each claim's grounds and use conditions.
+**What this buys.** The practitioner can decide which constituents form the assembly, which relationships cross its boundary and which conclusions about the whole their combination supports.
 
 **Not this pattern when.**
 
@@ -131,7 +131,7 @@ The power grid, maintenance crew, telemetry dashboard, and supplier are not skid
 
 **Coordination result.** In an illustrative component-inventory case, skid S is already recognized under A.1. Inspection and assembly evidence have established the A.14 component relations of pump P, frame F, valve V and controller C to S, with the C.13 assembly basis. The inventory is complete for this example. A documented electrical-supply relation has grid G as source and S as receiver; dashboard D is an episteme describing S. These independently supplied facts are the inputs to the decision, not conclusions inferred from the drawing.
 
-For the question “Which of these objects belongs in S's component inventory?”, B.1.2 returns P, F, V and C, retaining each part relation's basis. G remains an external supply participant and D remains a description. The inventory establishes no total mass, reliability or safe-isolation conclusion: each would need its characteristic rule or decision basis. If inspection instead leaves V's part relation unresolved, return the three established components and that gap; do not present the inventory as complete. Changed assembly or supply facts reopen the affected result.
+Because inspection and the assembly record identify P, F, V and C as components of skid S, its inventory lists all four with the basis for each entry. G remains an external supply participant and D remains a description. The inventory establishes no total mass, reliability or safe-isolation conclusion: each would need its characteristic rule or decision basis. If inspection instead leaves V's part relation unresolved, return the three established components and that gap; do not present the inventory as complete. Changed assembly or supply facts reopen the affected result.
 
 #### B.1.2:5.2 - Resistor In A Circuit
 
@@ -143,7 +143,7 @@ A BIM model, asset register, dashboard, or digital twin may describe the built a
 
 #### B.1.2:5.4 - Lathe And Workpiece
 
-The lathe can change the workpiece through a bounded transformation and work occurrence. Those facts do not make the workpiece a lathe component or make the lathe the larger whole containing it. Use A.3.4, A.15.1, A.12, and the crossing or participation pattern; use part-whole only when a relation independently obtains.
+For the change a lathe produces in the workpiece, see A.1:5.4. For a parts inventory, use the assembly evidence as in B.1.2:5.1.
 
 ### B.1.2:5.5 - Bias-Annotation
 
@@ -197,7 +197,7 @@ Costs:
 
 ### B.1.2:9 - Rationale
 
-An engineering decision may depend on several relations involving the same system. Drawing them inside one box can obscure which objects are parts and which participate through other relations. B.1.2 coordinates the independently grounded results and selects an A.22 structure only when their joint organization changes the decision.
+A decision about a system may depend on several relations involving the same participants. A service provider can take part in the operation of an organization while remaining outside the organization. Drawing them inside one box can obscure which objects are parts and which participate through other relations. B.1.2 coordinates the independently grounded results and selects an A.22 structure only when their joint organization changes the decision.
 
 ### B.1.2:10 - SoTA-Echoing
 

@@ -75,7 +75,7 @@ or MDPE.1 to clarify it. A commission for one work can be completed by its direc
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
-For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances share people or equipment, check the conditions under which they must work together. Trace the conditions for reuse when the question concerns recurrence.
+For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. Trace the conditions for reuse when the question concerns recurrence.
 
 | Architecture concern | Practical question |
 | --- | --- |

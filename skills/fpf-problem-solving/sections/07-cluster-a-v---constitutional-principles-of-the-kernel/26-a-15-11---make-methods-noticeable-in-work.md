@@ -6,7 +6,7 @@
 
 ### A.15.11:1 - Problem frame
 
-Use this pattern when a useful way of working repeatedly goes unused because the practitioner or agent does not recognize an occasion for it. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
+Use this pattern when a useful way of working repeatedly goes unused because the intended practitioner does not recognize an occasion for it. The practitioner may be a person or another capable System. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
 
 A colleague can know how to compare alternatives yet estimate a proposed addition without asking whether it is worth making. An assistant can retrieve an applicable method when asked while never offering it at the moment it would help. A learner can recognize a difficulty after a teacher points it out but overlook it during the whole task.
 
@@ -30,7 +30,7 @@ Prompting creates its own problem. Frequent recommendations interrupt work, cons
 
 | Need | Difficulty |
 | --- | --- |
-| Reach the work before a query exists | The person who would benefit may not see a reason to search. |
+| Reach the work before a query exists | A recipient can encounter the working situation without recognizing a reason to search. |
 | Show applicability | A shared word or resemblance can hide different conditions. |
 | Preserve the encompassing task | A locally attractive improvement can displace more valuable work. |
 | Support learning | Giving the answer can help this attempt without developing later use. |
@@ -87,7 +87,7 @@ Choose timing that preserves the work. An explanation during a difficult movemen
 
 Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
 
-When a person cannot discern the relation, recover what the recipient needs. An adequate answer, a clearer cue or help from another participant may meet the immediate commission. When the recipient needs to recognize the relation themselves, establish whether they can do so with the information and aids permitted in their work. If the distinguishing feature is missing from their view, make it accessible. If the ability needs developing, choose the kind of learning the person needs. An explanation may supply a missing distinction. A demonstration may show what to look for. Arrange practice when needed or commissioned. Where recognition is established but execution is unavailable, identify the missing capability, resource or supporting contribution. E.23.CDI frames capability development for that work.
+When the recipient cannot discern the relation, establish what their work requires. An adequate answer, a clearer cue or help from another participant may meet the immediate commission. When the recipient needs to recognize the relation themselves, establish whether they can do so with the information and aids permitted in their work. If the distinguishing feature is missing from their view, make it accessible. If the ability needs developing, choose a way suited to its bearer. For a person, an explanation can supply a missing distinction and a demonstration can show what to look for. Arrange practice when needed or commissioned. For a deployed agent, compare what information reaches the running system in each case and whether its selection policy can use the distinguishing feature. A change to instructions or routing needs evidence on the intended work before attributing a capability gain. Where recognition is established but execution is unavailable, identify the missing capability, resource or supporting contribution. E.23.CDI frames capability development for that work.
 
 Keep the action proportionate to the present need. Sometimes a colleague's answer is enough. Sometimes the recipient needs a reusable method or practice across changed conditions. Introducing a method does not by itself choose between those purposes.
 
@@ -171,7 +171,7 @@ The checklist remains useful for its selected condition; it is not enlarged into
 
 ### A.15.11:6 - Bias-Annotation
 
-The person arranging a cue has a candidate method in mind and can mistake its uptake for success. Retain cases where the appropriate outcome is to dismiss the method or continue with a simpler answer.
+A designer or recommendation service can optimize uptake of its proposed method while missing the outcome that matters to the recipient. Retain cases where the appropriate outcome is to dismiss the method or continue with a simpler answer.
 
 Institutional authority and repeated prompting can make an optional suggestion feel compulsory. State optionality where it affects the recipient's choice. A method supplier's wish for adoption does not establish value for the work.
 

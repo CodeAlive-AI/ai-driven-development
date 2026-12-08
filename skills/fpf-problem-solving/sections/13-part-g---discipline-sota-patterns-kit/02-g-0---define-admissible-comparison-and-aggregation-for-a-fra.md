@@ -179,7 +179,7 @@ Begin with the receiving question and the available material: the task or decisi
 
 ##### G.0:4.5.1 - Obtain the comparison basis
 
-1. **Recover the decision and its conditions.** Use C.39.RQ:4.1 to work backward from what the recipient must decide or explain using this comparison, and forward from what each proposed way can supply. If the decision concerns work done by other people, follow it through to the result those people need. Inspect the request, relevant commitments or rules, and the descriptions of actual use. For each consequential success or failure, ask which property of the subject makes that difference. Recover a binding limit from its applicable requirement or authorized allocation; an observed value establishes performance under its conditions, not the limit the receiver must accept. Where two uses need different conditions, retain distinct scope slices.
+1. **Recover the decision and its conditions.** Use C.39.RQ:4.1 to work backward from what the recipient must decide or explain using this comparison, and forward from what each proposed way can supply. If the decision affects work performed elsewhere, follow it to the result its recipients need and the conditions in which they can use it. Inspect the request, relevant commitments or rules, and the descriptions of actual use. For each consequential success or failure, ask which property of the subject makes that difference. Recover a binding limit from its applicable requirement or authorized allocation; an observed value establishes performance under its conditions, not the limit the receiver must accept. Where two uses need different conditions, retain distinct scope slices.
 
    **Choose what to compare.** An editor asks for help with a publisher's catalogue index. Find out what the editor must decide. To choose an index for this edition, compare how the entries in each candidate index lead readers to the material they need. To explain the effort spent on past editions, examine the work performed and the resources it used. To recommend a method for later editions, compare what each method can deliver under the conditions those editions allow. When the editor needs several of these results, identify which work produced each index and how the method was used wherever the conclusion relies on those connections. A commission that already establishes the subjects and an applicable comparison rule can proceed directly to comparing them.
 
@@ -277,11 +277,11 @@ All blocks below are `GPatternExtension` modules (PatternScopeId; not new Patter
 
 #### G.0:5.1 - Archetype 1: System comparability under mixed evidence and unit constraints
 
-**Tell.** Two laboratories each test a candidate electric drive on the same specified duty cycle. They want to rank the two drives by energy efficiency. One reports electrical energy in kWh, the other in MJ. The useful output for this comparison is mechanical work delivered at the shaft. Some records are incomplete.
+Two laboratories each test a candidate electric drive on the same specified duty cycle. They want to rank the two drives by energy efficiency. One reports electrical energy in kWh, the other in MJ. The useful output for this comparison is mechanical work delivered at the shaft. Some records are incomplete.
 
-**Show (failure without CG‑Spec).** The team averages an ordinal safety rating, mixes units (“kWh” vs “MJ”), and silently treats missing lanes as zeros. Cross-lab reuse also leaves any differences in measurement meaning and their effects unexplained.
+The team averages an ordinal safety rating, mixes units (“kWh” vs “MJ”), and silently treats missing lanes as zeros. Cross-lab reuse also leaves any differences in measurement meaning and their effects unexplained.
 
-**Show (repair with CG‑Spec).** Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
+Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
 
 A conformant `CG‑Spec`:
 
@@ -293,11 +293,11 @@ A conformant `CG‑Spec`:
 
 #### G.0:5.2 - Archetype 2: Epistemic comparability for selected-set publication across traditions
 
-**Tell.** A team selects an R&D set using multiple evaluation traditions: safety assurance, cost models, and readiness heuristics.
+A team selects an R&D set using multiple evaluation traditions: safety assurance, cost models, and readiness heuristics.
 
-**Show (failure without CG‑Spec).** The team collapses partial orders into a single score, hides the threshold policy in code, and cannot explain why cross-tradition penalties changed between runs.
+The team collapses partial orders into a single score, hides the threshold policy in code, and cannot explain why cross-tradition penalties changed between runs.
 
-**Show (repair with CG‑Spec).** A conformant `CG‑Spec`:
+A conformant `CG‑Spec`:
 
 * defines a comparator bundle for the decision. If safety assurance sets an eligibility condition, apply the declared policy before comparing eligible sets on cost and readiness. When one eligible set is cheaper and another readier, Pareto comparison alone can leave both available. Use a priority between the characteristics only when the decision policy gives it. Otherwise, return the trade-off to the chooser,
 * pins `CNSpecRef.edition` and the editioned segments (`ComparatorSetRef.edition`, `SCPRef.edition`, `MinimalEvidenceRef.edition`),

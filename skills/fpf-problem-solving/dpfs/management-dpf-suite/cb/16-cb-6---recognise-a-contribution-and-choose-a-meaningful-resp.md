@@ -55,7 +55,7 @@ Decide whether the present need is to make the contribution's effect visible, co
 
 Begin with the least elaborate response that fits. A private message explaining a concrete use may be more valuable than a generic public accolade. Returning a recipient's permitted account of what changed can give the contributor information that the organiser could not supply alone.
 
-For a public acknowledgement or offered opportunity, establish the terms that apply to the people, material and audience involved. An existing preference, agreement or authorised representative can settle the decision within its scope. Ask the person when the choice is theirs and still open. They may welcome a named example, prefer collective credit or decline publicity. If an award itself grants access under its terms, establish what the recipient can obtain and when.
+For a public acknowledgement or offered opportunity, establish the terms that apply to the contributors, material and audience involved. An existing preference, agreement or authorised representative can settle the decision within its scope. When the choice remains open, ask the party entitled to make it. They may welcome a named example, prefer collective credit or decline publicity. If an award itself grants access under its terms, establish what the recipient can obtain and when.
 
 People can contribute because they enjoy the activity, because they value its outcome, because they accept a responsibility or because provision is paid. A fitting response does not require the organiser to declare one motive authentic and the others defective. Ask whether the response respects the person's choice and helps them understand their contribution.
 
@@ -69,9 +69,9 @@ The options below are examples.
 | --- | --- | --- |
 | Specific acknowledgement and returned use | Name the contribution, explain a supported effect and let the recipient respond or correct the account. | The effect is unknown, the wording misattributes joint work, or the person prefers a different audience. |
 | Agreed credit or public recognition | Describe what the person supplied, obtain the relevant consent and use an audience for whom the account has meaning. | Visibility exposes protected material, creates an unwanted association or overstates the person's qualification. |
-| A useful connection | Establish why both parties might benefit, obtain their agreement and prepare the introduction around a real question. | The other person is unavailable, does not wish to participate or cannot supply the expected help. |
+| A useful connection | Establish why both parties might benefit, obtain their agreement and prepare the introduction around a real question. | The other party is unavailable, does not wish to participate or cannot supply the expected help. |
 | Access to a useful activity or resource | State what is offered, obtain the provider's commitment and make the participation and selection conditions understandable. | The person lacks needed preparation, the resource is unavailable or the selection would remove access someone is already entitled to. |
-| A material benefit | Choose something the person can use, explain any terms and provide it without an unannounced obligation. | Receipt creates expense, unsuitable conditions, disclosure or a burden greater than its value. |
+| A material benefit | Choose something the recipient can use, explain any terms and provide it without an unannounced obligation. | Receipt creates expense, unsuitable conditions, disclosure or a burden greater than its value. |
 
 A badge or title can carry an accurate statement, such as contribution to a particular resource. Make its meaning recoverable. If it is likely to be read as assessed professional competence or decision authority, either obtain that separate basis or change the description.
 
@@ -157,7 +157,7 @@ A fitting response establishes:
 
 - what the contributor supplied and the supported account of its value;
 - the purpose and audience of recognition;
-- a form the person can accept;
+- a form the recipient can accept;
 - feasible provision of any offered benefit;
 - proportionate criteria and correction where opportunities depend on them;
 - a way to change an unwanted, misleading or distorting response.

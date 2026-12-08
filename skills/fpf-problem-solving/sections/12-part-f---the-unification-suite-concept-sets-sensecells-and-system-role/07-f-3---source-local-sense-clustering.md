@@ -158,7 +158,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 **Process (workflow graph).** Claim: a graph of flow nodes and sequence flows that specifies orchestration among participants. Supporting expressions may include *process*, *process model*, and *business process* where the cited passages use them for the diagram. Counterexample: “this process took five minutes” describes an occurrence, not this design claim.
 
-**Event (node).** Claim: a typed diagram node marking starts, ends, or intermediates. Counterexample: “the outage event happened at 13:05” describes an occurrence.
+**Event (node).** If the passage uses *event* for a typed node marking a start, end or intermediate occurrence in a diagram, keep that meaning separate from a statement about what happened. “The outage event happened at 13:05” tells the reader when an occurrence took place. The two uses call for different answers even if the diagram depicts that outage.
 
 #### F.3:12.2 - PROV-O
 
@@ -190,7 +190,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.6 - IEC 61131-3
 
-**Task.** In the cited usage a task is a cyclic or event-driven runtime unit that invokes programs. Identify the configured task when the question concerns its schedule, an activation when the question concerns one trigger, and the particular program execution when asking what work occurred. The same task can invoke a program many times.
+**Task.** Check the applicable IEC 61131-3 edition and clause for the relation between the configured task and the programs it invokes. A cyclic task’s configured period can answer a scheduling question; an event-driven task has a trigger to identify. To report a particular execution, identify the activation and the program run it invoked. The same task can invoke a program many times.
 
 ### F.3:13 - Reasoning about a local-sense cluster
 

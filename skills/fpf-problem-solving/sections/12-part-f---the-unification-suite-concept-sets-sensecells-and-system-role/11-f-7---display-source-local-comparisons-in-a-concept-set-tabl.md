@@ -119,6 +119,8 @@ For a teaching contrast, the relation column may say **none asserted** and the c
 
 #### F.7:9.2 - (b) Measurement comparison
 
+Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time for completed requests in that hour** to 200 ms. The monitor reports 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. The longer waits could put the mean on either side of 200 ms. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
+
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -167,6 +169,8 @@ Section 11.1 supplies exact source bases for one contrast row. Sections 11.2–1
 Performed-Work attribution remains an A.15.1 and F.6 claim about actual Work and system-role assignment. The table supplies neither.
 
 #### F.7:11.3 - Measured value and target
+
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, let n requests complete with that 180 ms mean and m time out. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit if n is at least 90m. Knowing that ratio or a bound that settles the inequality is enough to decide acceptance.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |

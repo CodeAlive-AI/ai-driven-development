@@ -126,7 +126,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A GAN training run is optimization Work over generator and discriminator parameters under a declared objective and data basis. The run, trained model editions, generated samples, benchmark results, and a deployed system's capability are separate. Calling all five “what the network learned” loses the decision-relevant boundaries.
+A print studio retrains its image generator and discriminator on its poster set. That run is optimization Work on the two sets of parameters under the training objective. The studio identifies the saved generator edition by its architecture, weights and preprocessing and notes which edition produced the prints. The reviewer can judge those prints. To report that the new edition gives better small lettering than the previous one, compare prints from the two editions on the same held-out lettering task and print settings. Record that benchmark result with its settings. The training loss tells the studio how the optimization run fared on its objective. For a live order, use the print comparison if the service reproduces its conditions. If the renderer has changed, a proof from the current setup lets the studio judge the lettering the customer will receive.
 
 #### E.10.LRN:5.3 - Variational inference
 

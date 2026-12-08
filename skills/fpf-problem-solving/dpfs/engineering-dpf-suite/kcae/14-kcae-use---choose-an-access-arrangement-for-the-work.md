@@ -21,7 +21,7 @@ Frequent similar requests reward preparation; rare novel requests reward flexibl
 
 Ask who will use the result, for which action, with which resources and under whose authority. Read an agreed request or procedure, or observe or reconstruct an episode when what happened matters. Identify a difference that would change the action or the grounds the recipient needs. For example, today's retry advice follows the governing edition and destination configuration. An explanation of an old incident may need the edition then available. When designing for a class of requests, vary those circumstances over the promised uses. Work back from the differing actions to the source units, relationships and reader support that must be available in each. One governing rule can settle several uses when its conditions hold throughout.
 
-Separate the contribution supplied by access from the later domain operation. An access system may return a governing clause and comparison evidence; a qualified domain engineer still approves an equipment change. If the user expects the system to perform that approval, the arrangement needs the relevant capability and authority, not merely a better source link. For each result, establish whether a person, software or a coordinated combination will supply it.
+Separate the contribution supplied by access from the later domain operation. An access system may return a governing clause and comparison evidence; a qualified domain engineer still approves an equipment change. If the user expects the system to perform that approval, the arrangement needs the relevant capability and authority, not merely a better source link. For each result, identify its provider and any contributors whose capability or authority it relies on.
 
 #### KCAE.USE:4.2 - Establish the source and authority boundary
 
@@ -54,6 +54,8 @@ Use a break-even calculation only for commensurable quantities. Suppose A costs 
 The result identifies the chosen or proposed arrangement, first usable result, any alternative needed to justify the selection, unknown premises and observations that would change the choice. Feed source requirements to KCAE.SOURCE, discovery requirements to KCAE.INDEX, delivery capability to KCAE.DELIVER and adoption questions to KCAE.EVAL. One concise account can carry this design basis across the requests in the workload.
 
 ### KCAE.USE:5 - Archetypal Grounding
+
+To choose a way of searching CedarBench’s support material, compare the kinds of questions each arrangement can answer with the rules on where its records may be processed.
 
 CedarBench receives repeated unfamiliar-language support requests over a large corpus. Persistent full-body semantic retrieval is selected for comparison from that workload, alongside lexical and exact routes. The installed protocol remains local; only public text and an authorized abstract query may leave the organization. In a second use, an analyst asks which of three known documents was available during an earlier incident. A dated release register that covers the analyst's access conditions can settle which editions were available. Read the relevant edition to establish what it said. To determine which edition the analyst actually used, look for evidence of that use. The same source collection supports two different access choices because the receiving operation changed.
 

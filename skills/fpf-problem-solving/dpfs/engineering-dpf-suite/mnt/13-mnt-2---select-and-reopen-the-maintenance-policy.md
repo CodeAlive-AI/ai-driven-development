@@ -104,7 +104,7 @@ Now change only corrective cost to 3. The rates become `0.5`, `2.5/7`, approxima
 
 #### MNT.2:5.2 - Construct a condition-response timing candidate
 
-In a constructed case the warning is at least 8 hours and the subsequent response takes at most 5 hours, including its allowance. With observations every 4 hours, suppose an admissible history has a 4-hour wait, a 5-hour response and an 8-hour warning. Completion takes 9 hours on that history, so this policy cannot guarantee a timely response. With observations every 2 hours the corresponding upper bound is `2 + 5 = 7` hours, sufficient throughout the stated range. Compare the burden of more frequent observation with the cost of shortening the response.
+A maintenance planner must set an observation interval that leaves time to intervene. In this example at least 8 hours elapse between the first detectable condition and unacceptable functioning. After the condition is observed, the response takes at most 5 hours including its allowance. With observations every 4 hours, suppose one possible history combines a 4-hour wait, a 5-hour response and only 8 hours of warning. The response finishes an hour late. With observations every 2 hours, even the upper bound `2 + 5 = 7` hours falls within the warning throughout the stated range. The planner can compare more frequent observation with shortening the response.
 
 Keeping the four-hour schedule can also be justified under different operating conditions. Suppose the only possible pairs of wait and response are (4, 4) and (3, 5) hours. Both finish in 8 hours, although the separate maxima still sum to 9. Conversely, if the two-hour policy can incur a 6.5-hour response after a full 2-hour wait with only 8 hours of warning, that history defeats its earlier guarantee. A revised upper estimate of 6.5 hours alone leaves that question open. Reconsider sampling, support or another permitted policy using the histories the equipment and service arrangement admit. The applicable operating permission still governs use.
 
@@ -123,7 +123,7 @@ To examine improvement of the estimating rule, take two equally common condition
 
 B has the larger prediction error. With B’s estimates, the common rule selects the more useful response in the second group. Comparing the consequences therefore favours B for this use; it does not establish B as the better probability model for other uses. The probabilities supplying this examination are stipulated model inputs, not information assumed available during a real intervention.
 
-If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both arrangements now have a mean model cost of 32. These costs are calculated for the stated service conditions.
+If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both forecasting variants now lead to a mean cost of 32, while replacing on day 1 would cost 45 in either group. These costs are calculated for the stated service conditions.
 
 ### MNT.2:6 - Bias-Annotation
 

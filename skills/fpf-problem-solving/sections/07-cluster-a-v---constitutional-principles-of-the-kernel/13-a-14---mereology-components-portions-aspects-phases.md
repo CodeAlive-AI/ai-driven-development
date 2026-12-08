@@ -180,8 +180,8 @@ Two identity tests apply before relying on a trace. The same listed constituents
 | Relation | Physical or engineering-design example | Text, publication, or episteme example or boundary |
 | --- | --- | --- |
 | **PortionOf** | 50 L from the 200 L fuel stock in Tank-A, under one volume measure and its stated conditions. | Text on pages 1–10 of one 120-page expression under fixed pagination, with the text span and whole independently established as holons. Token count is a separate measure. |
-| **ComponentOf** | Impeller ComponentOf PumpUnit. | The printed region occupied by Figure 2, independently identified as a physical part of the poster. |
-| **ConstituentOf** | Control law ConstituentOf Controller Design. | Lemma A ConstituentOf Theorem Proof. |
+| **ComponentOf** | Impeller I37 is a component of Pump #37 because it is coupled to the shaft inside the casing and moves water through the assembled pump. A matching impeller on the shelf is a spare for this pump. | The printed region occupied by Figure 2, independently identified as a physical part of the poster. |
+| **ConstituentOf** | In this controller’s design model, the specified speed-correction law maps measured speed error to the drive command. The law is a constituent of the model because its command derivation incorporates that mapping. To establish what the installed controller calculated, identify the implementation and inputs it actually used. | In this proof that `n(n+1)` is even for every integer `n`, the first step establishes the local lemma that one of two consecutive integers is even. The final step uses that lemma to show that their product is even. The lemma as established here is a constituent of this proof. |
 | **AspectOf** | ThermalEnvelope-7 AspectOf Reactor-7 under the thermal-boundary rule; `A.14:5.3` shows the bearer, enclosure, occurrence, identity, preservation, and ending conditions. | A selected view, concern, heading, or projection of an episteme is not AspectOf. Use this relation only if a bearer-dependent structural aspect, facet rule, occurrence, and aspect identity are independently established. |
 | **PhaseOf** | PumpUnit-3 before calibration, with the same holon identity. | One unchanged theorem episteme restricted to a proper interval while its C.2.1 identity remains fixed. |
 | **Collection belonging** | “Vehicle 12 belongs to Fleet North under its registration rule.” The rule supplies beginning, ending, recurrence and history; the claim establishes neither holonhood nor parthood. | The same discipline applies to collections of epistemes. A listing establishes belonging only when the collection's rule makes that act constitutive and its conditions hold. |
@@ -297,7 +297,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 - **Member as component.** A person, team, document, or object belongs to a collection and is then counted as structurally integrated.
 - **Aspect by label.** A Characteristic, concern, viewpoint, view, projection, partition, heading, dashboard slice, or time window is called an aspect and entered into a part tree. Recover the claim; require the full AspectOf occurrence when structural parthood is intended.
 - **System-role expression as part.** A local kind, assignment, or relation position is put into a part tree instead of using its direct pattern.
-- **Method as part.** A Method, recipe, or algorithm is treated as a structural component instead of using Method, MethodDescription, Work, or transformation patterns.
+- **Method composition mistaken for equipment assembly.** A torque check can be a submethod of a wheel-fitting Method when that procedure requires the check before releasing the wheel. The wheel is a physical component of the vehicle after installation. Use A.3.1 and B.1.5 for the reusable action and its composition, A.15.1 for the check actually performed and A.3.2 for the written procedure.
 - **Portion without measure.** Some fuel, data, time, or text is named as a portion without measure kind, unit, boundary, and additivity conditions.
 - **Phase as replacement or lineage.** Another episteme, version label, or Work segment is treated as PhaseOf without applying C.2.1 or A.15.1.
 - **Diagram or trace as relation.** The presence or form of a breakdown, graph, table or trace is taken as proof of parthood or identity. Inspect its content and the applicable relation and identity rules; the content may supply grounds, while the representation alone establishes no occurrence.
@@ -311,7 +311,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 3. Does every AspectOf name the aspect, bearer, facet rule, occurrence, and identity rule—and avoid replacing a Characteristic, view, projection, partition, or time window?
 4. Is every PhaseOf a proper interval of one continuing holon rather than another episteme or Work occurrence?
 5. Does every collection claim use its own belongs-to rule without inferring or prohibiting a separate part relation?
-6. Are local system-role kinds, assignments, Methods, Work, views, and traces kept outside the part tree unless an independently admitted entity and direct part relation are current?
+6. Which entity and part relation does this tree represent? For a vehicle component, identify its physical assembly. For a submethod or a part of performed Work, establish its contribution under the appropriate Method- or Work-composition rule. For a role, assignment, view or trace, establish any claimed parthood independently.
 
 ### A.14:12 - Consequences
 

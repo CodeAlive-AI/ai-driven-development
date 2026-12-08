@@ -134,7 +134,7 @@ E.23.CDI:4.2.1 uses the Method-relative profile to choose learning or provision 
 
 #### C.2.8:5.1 - Architecture account in prose and a diagram
 
-A service account states:
+For a service engineer tracing dependencies, does adding a diagram make the same four architecture claims easier to recover? Compare the expressions against what the engineer must recover. The prose states:
 
 > The API returns “stored” only after the Store confirms a durable write. Reports read a Replica updated from Store and may lag by five minutes. A synchronous report query to Store was rejected because report bursts must not delay request writes. If required report freshness becomes one second, reconsider the replica update design.
 

@@ -177,14 +177,7 @@ A continuation can present scenes for suspense. Establish what the chosen events
 
 A scientific account can build tension around a failed attempt, a surprising measurement and a revised hypothesis. If the explanation remains uncertain, keep the unresolved alternative in view. Identify the calculations, proposed mechanisms and experimental observations needed to check the resulting claims.
 
-An architecture explanation can be repaired as follows.
-
-1. Initial symptom: "The team first tried A, then B, and finally discovered the right architecture."
-2. Identify the inference the sentence invites. It treats the last design in time as the right one.
-3. Recover the relevant candidates, criteria, rejected alternatives and the decision basis or operating observations that actually exist.
-4. Present the problem, alternatives and trade-off. Use a separate sequence if the implementation order matters.
-5. Identify consequential omissions, such as a lower-level exception or an alternative outside the chosen scope.
-6. Refer to the architecture description, candidate comparison or decision record for the particular structure, trade-off or authorized decision the reader needs.
+For the repair in [NSTD.2:5.2](17-nstd-2---choose-a-narrative-order-that-keeps-needed-source-r.md#nstd252---before-and-after-repair-architecture-order), the decision record supplies what the teams accepted. A maintainer investigating a delayed request may instead need the client’s exception path and the order of the deployed calls. Use that sequence for the incident account and keep the design trade-off available for the question about the choice.
 
 For a mathematics lesson, the corresponding revision might run as follows.
 

@@ -12,7 +12,7 @@
 
 **What this buys.** A sufficient statement of the opportunity, prompt, claim or question, with the participants, conditions and subject rule needed for its use. An unresolved rule or fact is returned as a gap. An ordinary sentence can be the complete result.
 
-**First useful move.** Recover what the speaker means in this use. Compare the live alternatives—for example, an available physical action, detection of that opportunity, an operator prompt, or a proposed inquiry. State the supported interpretation or the question that distinguishes the remaining alternatives. Apply the recovered subject rule before asserting its result.
+**First useful move.** Recover which claim or question the wording conveys in this use. Compare the live alternatives—for example, an available physical action, detection of that opportunity, an operator prompt, or a proposed inquiry. State the supported interpretation or the question that distinguishes the remaining alternatives. Apply the recovered subject rule before asserting its result.
 
 **Not this pattern when.** If the claim and its subject are already clear, use that subject pattern directly—for example, for a Method, MethodDescription, WorkPlan, actual Work, ability, duty, gate, evidence, evaluation or publication. A sufficient existing sentence needs no further recovery note.
 
@@ -403,11 +403,11 @@ Once the result identifies an authority, relation, Method, WorkPlan, Work, gate 
 
 ### A.6.A:5 - Archetypal Grounding
 
-#### A.6.A:5.1 - Tell
+#### A.6.A:5.1 - Which action or inquiry does the sentence suggest?
 
 Read an affordance-like sentence as a question about its intended meaning. The result can be an ordinary supported claim, a proposed action, an inquiry question, or a gap. Keep the subject conditions that make that result usable. An optional record can express the result but does not give different subjects one obtaining predicate.
 
-#### A.6.A:5.2 - Show (System case)
+#### A.6.A:5.2 - Does the alarm warrant a rollback?
 
 **Draft:** “The alarm calls for rollback.”
 
@@ -433,7 +433,7 @@ When that subject rule and the evidence support the claim, return the qualified 
 
 With the same robot, grip, clearance, reach and door facts, changing PS4 can change detection without changing the physical opportunity. Changing an operator cue can likewise change what the operator notices. Withdrawing the description changes its availability; it does not close the door or remove the opportunity. A different, information-constituted relation must be assessed under its own predicate rather than inferred from this physical case.
 
-#### A.6.A:5.3 - Show (Episteme case)
+#### A.6.A:5.3 - When a problem statement leads to a new question
 
 **Draft:** “This problem asks for a better question.”
 

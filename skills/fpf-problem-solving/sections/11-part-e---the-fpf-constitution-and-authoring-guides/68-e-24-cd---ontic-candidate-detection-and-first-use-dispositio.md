@@ -122,7 +122,7 @@ When the subject pattern clearly closes the case, stop there. Repeated words, se
 
 #### E.24.CD:4.4 - State one result and stop
 
-A disposition for one claim can be reported in one sentence. If the person asked only which pattern governs it, naming the pattern and the decisive fact is sufficient. For a question about a practice, return what applying that pattern establishes for the practice, including a connection still to be made when the local result supplies one premise.
+A disposition for one claim can be reported in one sentence. If the request asks only which pattern governs it, naming the pattern and the decisive fact is sufficient. For a question about a practice, return what applying that pattern establishes for the practice, including a connection still to be made when the local result supplies one premise.
 
 > For `<work or decision>`, apply `<subject pattern>` to `<exact subject or claim>` because `<decisive fact>`; next, `<action or stop>`.
 
@@ -322,7 +322,7 @@ Costs:
 
 ### E.24.CD:10 - Rationale
 
-Ontic candidates rarely arrive as pure ontology. They appear through the forms people use: project tables, cards, schemas, diagrams, source packets, draft rows, examples, and repeated words. Those forms reveal working concerns, but they do not decide what exists, what relation obtains, or what FPF kind is needed.
+Ontic candidates rarely arrive as pure ontology. Look for them in project tables, cards, schemas, diagrams, source packets, draft rows, examples, and repeated words. Those forms reveal working concerns, but they do not decide what exists, what relation obtains, or what FPF kind is needed.
 
 The first-use disposition identifies where a particular claim can be settled. The original commission determines whether that identification finishes the work or supplies part of a wider explanation or design.
 

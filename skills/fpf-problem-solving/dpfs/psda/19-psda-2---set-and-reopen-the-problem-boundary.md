@@ -151,7 +151,7 @@ A laboratory test claim already has a declared `U.ClaimScope` with population, c
 
 An analyst and a maintenance lead already share the formulation “why are the authorized pump checks late?” Their immediate clarification is whether to examine this week's check queue or expand into redesigning the whole maintenance organization. The available queue and assignment facts support the first cut. The analyst describes the scope as “this week's authorized checks, their staffing and access dependencies, and the late returns.” This scope answers the local question.
 
-A later board asks whether the same result establishes readiness for the flood season. Now the exclusion of uncompleted seasonal checks can change its decision. The returned scope must retain that those checks were outside the weekly lateness inquiry and that their readiness remains unestablished. The board needs the seasonal check result before relying on a readiness claim. The weekly scope remains suitable for the lateness inquiry. Establish seasonal readiness and authority to operate from their respective grounds.
+The board later asks whether the district is ready for flood season. Apply its readiness rule to the seasonal checks left outside the weekly inquiry. If all checks were due yesterday and one was still undone, the completion condition failed. For a future deadline, use the outstanding work and the time available if the board wants a forecast. If readiness depends on the outcome of a completed check, use its recorded outcome. The weekly inquiry can still explain the delays it covered. Authority to operate comes from the applicable authorization rule.
 
 ### PSDA.2:6 - Bias-Annotation
 

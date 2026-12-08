@@ -318,6 +318,8 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 
 ##### G.10:4.7.1 - Worked publication slice
 
+The planner in §7 needs to distinguish the methods returned for this task from trials that the review merely reports. Which candidates did the selector admit, and which collection supplied them? Publish the two alternatives as the shortlist and link it to its supporting collection. The third method appears there as an archived trial. This gives the planner the candidates to consider when scheduling the work.
+
 - If the visible surface is one tradition front under the declared `Q`, publish `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, and identify the palette it was derived from with `basePaletteRef=SoTAPaletteDescriptionId`. Publish `selectorOutcomeKind` only when a G.5 selector outcome is also shipped, and `setResultFamily` only for its `SetResultOutcome` branch.
 - If one shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.
 - If that same shortlisted surface is emitted as one stable public object, also publish `shortlistId=<...>` so a receiver can identify the shortlist by that token.
@@ -359,7 +361,11 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 A team working within a CG-Frame ships QD archive results (for example, from MAP-Elites-class or CMA-ME-class methods), a declared selector outcome derived from them, and generator-family results (for example, from POET-class environment generation). The shipped `SoTA‑Pack(Core)` cites the CHR/CAL packs and records the QD/OEE extension-required pins through the extension blocks so downstream parity and refresh can locate the affected `PathSliceId`s and reconsider their dependent uses.
 
 **Episteme‑plane (synthesis shipping).**
-A team working within a CG‑Frame ships a pluralistic set of admissible methods supported by a literature review and synthesis pack. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
+A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method records score entries and one records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. To hear an improvised note the singer adds to the written part, choose the room recording and check where to place the microphone so it picks up the singer.
+
+To make a review of this kind useful in another rehearsal, publish which methods were admitted and what each can preserve. Score entry and a room recording remain options for documenting the rehearsal even though only the recording serves the manager’s immediate listening purpose. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
+
+For the G.5 pump review, name the two methods the selector actually returned: ThresholdTrendReview and SpectralResidualReview. Both meet the 24-hour series and 30-minute review constraints, and the comparison supplies no order between them. This answers the planner’s question about eligibility. If the planner is to assign a method to Friday’s job, check which eligible method can be provided in the available slot and apply any agreed choice rule. Either can be selected if both fit and the choice is entrusted to the planner. An archived trial of a third method can travel in the same pack as supporting material. Readers can inspect the trial there. To offer that method for the job, establish that it also meets the applicable selection rule. To require two methods together, recover an actual joint-use decision.
 
 ### G.10:8 - Conformance checklist (CC‑G10)
 

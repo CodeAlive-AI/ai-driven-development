@@ -110,7 +110,7 @@ When checking the Bridge or bounded-use claim requires the source episteme or so
 
 #### F.9.1:5.1 - Local rename inside one bounded use
 
-The Bridge obtains between the two local senses. The separate affirmative claim says that one operational label can serve as a near-renaming of the other for this glossary. A `localRename` stance can make that reading quick to recognize. It establishes neither cross-local identity nor unrestricted replacement outside the stated use.
+See the `localRename` row in [F.9.1:4.3](14-f-9-1---bridge-stance-note-clarify-a-bounded-use.md#f9143---starter-stance-vocabulary).
 
 #### F.9.1:5.2 - Operational reading of a control cue
 

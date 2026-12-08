@@ -8,7 +8,7 @@
 
 Use this pattern when wording such as `emergence`, `emergent`, `synergy`, `higher-level property`, `meta-system`, `meta-epistemic`, `meta-functional`, `MHT`, `MET`, `MFT`, `promotion`, `post*`, or collection words mixed with those terms could be pointing to several different FPF objects.
 
-**First useful move.** Recover what the speaker means to establish and what the recipient needs to do with it. Write the claim in terms of its subject, the change or relation at issue, and the conditions under which it would hold. One phrase may join several claims. Preserve the connection between them when the recipient needs it.
+**First useful move.** Recover what the wording is offered to establish and what the recipient needs to do with it. Write the claim in terms of its subject, the change or relation at issue, and the conditions under which it would hold. One phrase may join several claims. Preserve the connection between them when the recipient needs it.
 
 B.2.P is selected only when the source wording hides one of these recurring questions:
 
@@ -68,7 +68,7 @@ Read the complete natural span with F.19 and E.10's compact cues. If an emergenc
 2. **Object and scope.** Which whole, constituent, group or relation is the claim about? Work back from the recipient's decision to the distinctions that matter. A fleet may be a set of vessels for a count, an organized service for a delivery, or the subject of a model whose resolution has changed. For a claim linking these, establish how particular vessels contribute to the service and how the model represents that contribution. A class of vessels and an assembly of vessels require different grounds.
 3. **Claim.** Which fact is claimed about construction, identity, capability, a characteristic value, evidence, publication or representation? Is the change confined to the wording? Keep the subject fixed and vary the report, then keep the reported result fixed and vary its source or organization. Use any difference that changes the intended conclusion to choose what the replacement must distinguish. Mark a consequence derived under design assumptions as conditional.
 4. **Subject pattern.** Which pattern defines or constrains that object and claim without using `emergence` as a substitute?
-5. **Disposition.** Give the supported reading or readings. When several readings lead to the same action, give that result at its warranted scope. If the commission asks which reading the speaker intended, identify the words, facts or clarification that distinguish it. Open B.2 for a remaining identity question. Where the wording joins several supported claims, return their connection to the receiving decision.
+5. **Disposition.** Give the supported reading or readings. When several readings lead to the same action, give that result at its warranted scope. If the commission asks which reading was intended, use the source wording, facts or clarification that distinguish the readings. Open B.2 for a remaining identity question. Where the wording joins several supported claims, return their connection to the receiving decision.
 
 Retain the source phrase beside the recovered claim and replacement only when that comparison is needed.
 
@@ -127,6 +127,8 @@ Use each pattern for its corresponding claim. A C.13 collection construction doe
 
 Treat source labels and short forms as recognition cues until the thing or claim and its pattern are identified.
 
+Older texts use *BOSC* for signs that a change may call for a different whole. Boundary, objective, supervision and changes in what a whole can do can raise that question. To decide it, use B.2:4.1–4.2 and the candidate’s identity grounds. To ask whether a particular entity is a holon in the first place, use A.1:4.2. An objective or a supervisor is relevant when the claim concerns the organization that supplies it. A surveyor can identify a stretch of a path without attributing an objective or supervision to the path.
+
 - `MET` may point to a claim that the candidate new whole is an episteme, source-title wording, episteme morphing, publication synthesis, or a source-only phrase. Identify the claim before use.
 - `MFT` may point to capability and functioning whole reidentification, a functional-structure view, function-like wording, method and work collapse, or source-only phrase. Recover before use.
 - `promotion` may hide whole reidentification, status change, release, gate, publication, or project process wording. Recover before use.
@@ -138,7 +140,7 @@ Do not treat the source label as a subject-pattern locator merely because it is 
 
 #### B.2.P:5.1 - "The Fleet Emerged As A New Actor"
 
-Start with the decision in which the phrase was used. A harbour office asking how many vessels are on its eligible list can use the membership rule and a complete register. For a threshold, a sufficient bound may settle it. For an order to carry two cargoes on the same tide, trace each cargo to feasible vessels, loading work, shared berth time and who may assign it. The number of vessels can stay fixed while a change in control of the berth changes whether both deliveries can be promised. Confirmed access, terms and capacity can support that promise before either delivery occurs. A statement that the fleet became a new acting whole also needs its construction and continuity grounds. Recover the claims the particular wording makes:
+Start with the decision in which the phrase was used. Using the harbour register as the complete list of eligible vessels, the office can count those vessels under the applicable eligibility rule. For a threshold, a sufficient bound may settle it. For an order to carry two cargoes on the same tide, trace each cargo to feasible vessels, loading work, shared berth time and who may assign it. The number of vessels can stay fixed while a change in control of the berth changes whether both deliveries can be promised. Confirmed access, terms and capacity can support that promise before either delivery occurs. A statement that the fleet became a new acting whole also needs its construction and continuity grounds. Recover the claims the particular wording makes:
 
 - Is "fleet" a membership set, collection-as-whole, acting collective system, or the candidate new system named by an MHT claim?
 - Does the agency wording name an admitted System, an agency-relevant characteristic or threshold, a local system-role kind, a separate System-classification judgment, an obtaining assignment, or only ordinary prose? Recover these independently: the characteristic can obtain without an assignment and the System may participate passively. Send unresolved claim-bearing “role” wording through `E.10.ROLE`.

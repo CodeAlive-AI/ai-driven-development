@@ -297,9 +297,9 @@ The practical payoff is visible at each stop. In a current staffing report, keep
 
 #### A.6.REL:5.2 - Hypothetical installed-part boundary
 
-`Bearing_B isPartOf Pump_P` may be a readable source claim, but current A.14 does not supply an `InstalledPart` relation kind, installed-part participant meanings, an installed-part obtaining predicate, or its same-versus-new-occurrence rule. Names such as `InstalledPartRelationSignature`, `InstalledPartSlot`, and `AssemblyWholeSlot` are therefore hypothetical candidates, not current declarations. Do not use them to claim conformance or an individuated installed-part occurrence.
+A maintenance engineer asks whether bearing B is a component of pump P now. Inspection finds B seated in the pump housing and supporting its shaft. Under A.14 these connections establish the present `ComponentOf(B,P)` claim. A matching bearing in stores can replace B later.
 
-An installed-part identity judgement needs a direct subject pattern that supplies those meanings, obtaining conditions and identity rule. A.6.REL supplies none of them. Keep the physical entities, installation Work and proposed part-relation claim identifiable, and stop before claiming an individuated installed-part occurrence. Add a description, designator or representation only when the receiving use needs it.
+A different question is whether removing B and then installing it again counts as one installation episode or two. Use the plant’s rule for its maintenance history. If removal closes an episode, a recorded removal followed by a fresh installation gives two episodes with the same bearing and pump. A.14's present component claim and the names of the two parts leave that historical rule to the plant.
 
 #### A.6.REL:5.3 - Formal reduced case
 

@@ -49,7 +49,7 @@ For a small noncritical fan with an unambiguous tag, known function and a curren
 
 ### MNT.1:6 - Bias-Annotation
 
-Equipment registers favour named, owned assets. Shared utilities, contractor access, operators and people affected by loss of service can be less visible. Follow the consequence and the allocation of control when it changes the question, even if the relevant party has no row in the maintenance database.
+Equipment registers favour named, owned assets. Shared utilities, contractor access, operators and other parties affected by loss of service can be less visible. Follow the consequence and the allocation of control when it changes the question, even if the relevant party has no row in the maintenance database.
 
 ### MNT.1:7 - Conformance Checklist
 

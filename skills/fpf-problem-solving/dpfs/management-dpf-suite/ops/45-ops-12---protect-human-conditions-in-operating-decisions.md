@@ -57,7 +57,7 @@ Begin with alternatives that reduce unnecessary demands or change the operating 
 | --- | --- | --- |
 | Collection or coordination work has no current use. | Remove or simplify the unnecessary work after checking its receiving decision, assurance and recovery use. | Retain the information or action that a real consumer still needs. |
 | Admitted demand exceeds supported service. | Limit new admissions, change scope or renegotiate the service time. | Preserve existing commitments until the authorized parties revise them. |
-| One person must serve incompatible duties. | Provide qualified relief, separate the duties or change their timing. | The relief must have the capability, assignment and support the receiving task requires. |
+| One performer has been assigned duties it cannot carry out together. | Provide qualified relief, separate the duties or change their timing. | The relief must have the capability, assignment and support the receiving task requires. |
 | Rework and handovers create repeated interruptions. | Repair the input, handover or support arrangement that creates the interruption. | Keep consequential exceptions visible and ensure that someone can handle them. |
 | A changed task exceeds current capability. | Compare changing the task, supplying support and developing capability. Obtain the capability result if the chosen arrangement relies on it. | A training proposal must fit the actual learning need and available time. |
 

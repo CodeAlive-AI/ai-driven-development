@@ -278,7 +278,7 @@ The bundle form makes it possible to distinguish "the measurement fell short" fr
 
 #### C.25:15.2 - Resilience family
 
-Resilience is almost never one scalar. It commonly binds together:
+Suppose the service owner needs to know whether one restoration met the promised time. Identify the service interruption, the agreed start and end events and the time limit. Their timestamps can settle that question. If the promise also specifies which data must be recovered, a timely restart from yesterday's data may still fail it. Read the promise to determine which of these contributors belong in the broader claim:
 
 - disruption scenario scope,
 - observed restoration measures, such as mean time to restore under a declared observation protocol, and the recovered data point,

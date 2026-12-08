@@ -130,7 +130,7 @@ E = (L1*j1^2+L2*j2^2+C1*v1^2+C2*v2^2)/2,
 E_dot = -R1*j1^2-R2*j2^2.
 ~~~
 
-One millisecond into the new mode gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A; both diodes still conduct. The implementation below uses the closed form on each of these two segments and locates the event by a bracketed root. Its chosen bracket contains the first crossing for these initial data.
+One millisecond after the switch the closed form gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A. Both diode currents are positive throughout that millisecond. In this mode each current equals its positive capacitance times `V_dot`. The derivative is positive at restart and at the reported endpoint. Between them it is a sum of two exponentials with distinct real exponents. Dividing by one exponential leaves a constant plus a monotone exponential term. It therefore stays positive between the endpoints. The implementation below uses the closed form on each segment and brackets the first crossing for these initial data.
 
 When the R/L ratios change, return to the joint equations for V,j1,j2 and choose a numerical solution or a new reduction. The displayed scalar closed form uses the equal ratios. The mode equations and continuity argument remain available. A changed connection that instantaneously ties unequal capacitor voltages can instead require a charge-transfer impulse or a model of the intervening resistance. Use the equations of that new connection to determine it.
 

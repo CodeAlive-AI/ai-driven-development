@@ -81,7 +81,7 @@ positions:            0 1 2 3 4 5 6 7
 
 The onsets are 0, 3 and 6. Their cyclic gaps are 3, 3 and 2, including the return from 6 to the next cycle’s 0. The three gaps differ by at most one pulse. For other onset and pulse counts, use the repeated-distribution algorithm in chapter 21 or an already established seed. The two sharing steps here derive this particular pattern.
 
-The seed strikes at 6, where the other instrument needs a clear cue. Advance every onset by two pulses modulo 8. Positions 0, 3 and 6 become 2, 5 and 0. In cycle order they are 0, 2 and 5, with gaps 2, 3 and 3. Both placements have three attacks with the same cyclic spacing and an attack at the fixed origin. Only the shifted placement has no new attack at 6. A ringing stroke at 5 could still sound through the cue. Damping that stroke can change what sounds at 6 while leaving all three onsets in place.
+The seed strikes at 6, where the other instrument needs a clear cue. Add two to each onset position modulo 8, keeping the accompaniment’s pulse 0 fixed. Positions 0, 3 and 6 become 2, 5 and 0. In cycle order they are 0, 2 and 5, with gaps 2, 3 and 3. Both placements have three attacks with the same cyclic spacing and an attack at the fixed origin. Only the shifted placement has no new attack at 6. A ringing stroke at 5 could still sound through the cue. Damping that stroke can change what sounds at 6 while leaving all three onsets in place.
 
 #### MDPE.30:5.2 - Turn the onsets into actual hand and sound parts
 

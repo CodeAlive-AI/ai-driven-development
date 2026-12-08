@@ -116,6 +116,8 @@ All three calculations concern current load under the stated absence of an S-to-
 
 #### C.28.MR:5.2 - Change a display or a supply command
 
+An operator asks what would happen to load power if the voltage shown at the console were changed from 12 to 6. Two operations fit that wording. Locate the mechanism actually replaced and follow its consequences through the mechanisms left in force. An edit to a readout changes what the operator sees. A command to the supply can change what the load receives. The distinction tells the investigator to inspect what the interface controls before calculating either result.
+
 Consider an ideal regulated supply and a resistive load. C is the command in volts, V the delivered voltage, D the displayed voltage, R a fixed resistance, I the load current and W its power. In the operating region being modeled,
 
 `C=12 V; V=C; D=V; R=6 ohm; I=V/R; W=V I.`

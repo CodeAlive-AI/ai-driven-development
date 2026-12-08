@@ -322,7 +322,7 @@ Use the questions below where they bear on the portfolio result the recipient re
 - Can a participant explain the next useful result of each selected undertaking and distinguish its scientific, product, capability or cultural grounds where those differ?
 - For each dependency, can a participant identify the receiving operation, result, qualification and time, and any substitution or recovery required by the promised conditions?
 - Where support arrangements are compared, does the account include the work of producing a shared or separate result, its use by each receiver and the costs of maintenance, coordination or recovery that matter under the proposed terms?
-- Does the resource account count each supplying effort once and each application effort where it occurs or is expected, and each scarce bearer in the relevant windows? Can the people or agents who control the choices respond in time to every demand covered by the promise?
+- Does the resource account count each supplying effort once and each application effort where it occurs or is expected, and each scarce bearer in the relevant windows? Can the agents that control the choices respond in time to every demand covered by the promise?
 - Are payments, capacity, assigned costs, permissions and accepted commitments kept distinct?
 - Does the comparison preserve protected conditions, meaningful scales, uncertainty and displaced work? For a decision already made, does it identify the trade-off its holder accepted?
 - Can a recipient identify what may start under current authority, what is proposed and which condition still blocks work?

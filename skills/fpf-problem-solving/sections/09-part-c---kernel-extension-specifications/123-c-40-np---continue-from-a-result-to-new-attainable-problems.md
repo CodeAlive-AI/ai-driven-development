@@ -54,7 +54,7 @@ When the changed position exposes several costly or previously unattainable ways
 
 When development is intended to become ordinary practice, identify what must be reconstructed and used by further carriers. The object is not necessarily a fixed procedure. It can include ways of noticing difficulties, disputing formulations, obtaining professional help, constructing a transition and reopening the question after success.
 
-Use C.36/C.36.RP to distinguish generation, transmission, reconstruction, use, selection and retention. Use C.36.MC for the bounded cultural claim and its receiving construction. Where the continuation relies on distributed participation, obtain the contributions, usable occasions, access, support and agreements that make another carrier able and willing to act and return a useful result. Retain their voluntary limits and shared demands. The applicable organizing and subject practices supply those mechanisms; a communication campaign does not establish their results.
+Use C.36/C.36.RP to distinguish generation, transmission, reconstruction, use, selection and retention. Use C.36.MC for the bounded cultural claim and its receiving construction. Where the continuation relies on distributed participation, establish what each carrier can contribute and return with the available occasions, access and support, accounting for shared demands. An applicable assignment can establish who is to perform assigned work. Independent carriers may use an openly available method on their own initiative under its terms. If a promised result depends on a voluntary contribution, establish that the participant is willing and able to make it on the agreed terms, or keep the plan conditional on that contribution. The applicable organizing and subject practices supply those mechanisms; a communication campaign does not establish their results.
 
 A workplace, association, customer community and population of independent practitioners expose different constraints. Organizational membership may support some work assignments; participation in a community or receipt of a public text does not confer the same authority. Independent carriers can use and develop the practice without a shared meeting, employer or provider.
 
@@ -78,7 +78,7 @@ In this constructed case, two integration leads repeatedly promise delivery befo
 
 The first undertaking has succeeded within its declared scope: the leads can distinguish adequate existing premises from a consequential unknown. Its adviser account allocated two hours to incumbent support, two to a joint construction and one to each lead’s individual case, totaling six hours per week.
 
-After the first projects work, the lead reviews a newcomer's planned integration. The newcomer has copied the visible lesson as “always run a discovery trial”. He proposes a week of replay on a feed whose operative premises are already adequately supported. Asked what result would change his action, he can name no such distinction. The previous successful project concealed a new limitation: the organization transmits the exercise more readily than the judgement that made the exercise worthwhile.
+After the first projects work, the lead reviews a newcomer's planned integration. The newcomer has copied the visible lesson as “always run a discovery trial”. He proposes a week of replay on a feed whose operative premises are already adequately supported. Asked what result would change his action, he can name no such distinction. For this feed, the lead can rely on the checked premises and keep the proposed week available for other work.
 
 The lead now identifies a further problem herself. How can another person reconstruct and dispute the reason for an inquiry, without either copying a ritual or requiring the original adviser to authorize every case? This is harder than making her own commitment: another carrier must recognize the distinction under different preparation and conditions, and the working arrangement must permit a justified disagreement. It is attainable because the first development supplied contrasting cases, an explained construction and a lead able to examine its limits.
 
@@ -111,8 +111,9 @@ A successful exercise can anchor the next undertaking, while a programme owner c
 - The prior result and its qualification are stated.
 - An attainable continuation is grounded in the changed starting position and a supported next contribution; a retained possibility keeps any unresolved condition explicit.
 - Any selected continuation is worthwhile relative to its complete burden and retained obligations.
+- When the undertaking credits a participant with framing a problem, establish that contribution. For a claim that the agent has begun to direct its further development, identify the problem it chose, the work it initiated and the help it used.
 - Reuse, transfer and improvement of the developing means remain distinct.
-- Independent carriers retain their own ends and consent.
+- Preserve the independent carriers’ purposes and terms of participation. Obtain their consent where participation requires it.
 - Changed criteria do not silently rewrite the earlier comparison.
 - The return permits a justified stop and makes no claim of infinite future performance.
 

@@ -143,7 +143,7 @@ Evidence linkage remains with B.3 evidence and assurance subject patterns; proof
 
 ### B.3.5:6 - Archetypal Grounding - Running example
 
-> **Story.** A refinery team publishes `:PumpA ut:ComponentOf :Skid12`.
+> An engineer wants to know whether PumpA belongs on the list of components installed in Skid12. An auditor wants to inspect the grounds for including it. The refinery team publishes `:PumpA ut:ComponentOf :Skid12`. What does that relation assert, and what would let the auditor check that it holds?
 
 **Optional local wording.** The team’s glossary uses “assembly component of” for A.14 `ComponentOf`, with the component first and its containing whole second. It can state “In this assembly glossary, ‘assembly component of’ is an alias of `ut:ComponentOf` as defined in A.14.” This one declaration lets readers recover the relation intended by “PumpA is an assembly component of Skid12.” Whether PumpA satisfies that rule is examined in the account below.
 
@@ -161,7 +161,7 @@ Suppose a later inventory glossary widens that phrase to include uninstalled spa
 Because the assertion is linked to the construction account required by its elected branch, authors set `tv:validationMode=axiomatic`. The account makes the relation's basis inspectable. B.3.3 considers the grounding and its currentness for the receiving claim and use.
 
 * **Contrast (epistemic).**
-When the same team asserts `:MassFlowRepresentation RepresentationOf :FlowModel`, they declare `validationMode=postulate` and attach a calibration dataset instead of a Γₘ trace. Judge that empirical basis for the claimed representation and receiving use; the declared mode alone does not establish lower confidence. Under B.3.4, a changed configuration, calibration qualification or other relevant premise can reopen the claim. The dataset's age alone does not defeat still-applicable support.
+The team also publishes `:MassFlowRepresentation RepresentationOf :FlowModel`. The diagram legend binds its arrow and displayed quantity to the mass-flow variable of this edition of `:FlowModel`. The reviewer can check that correspondence against the model. If the engineer also needs to know the accuracy of the displayed flow at a stated operating point, the calibration results for the installed meter and configuration bear on that further claim. Record the applicable validation mode for each claim covered by the profile. A configuration change can reopen the measurement conclusion while the legend still expresses the same model variable.
 
 Result: **one** visible relation for engineers, a grounding reference and a validation-mode declaration for reviewers.
 

@@ -200,6 +200,8 @@ This witness is local to `ConservativeRetextualization`. It does not replace the
 ### A.6.3.CR:5 - Archetypal Grounding
 
 #### A.6.3.CR:5.1 - Same-EntityOfConcern report rewrite
+
+Compare the latency note with the report to see what a rewrite must preserve for two readers: one reports a threshold crossing, the other chooses a cause to investigate.
 **Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. Two low-confidence hypotheses remain open.`
 
 **Published report slice.** `Evening-batch latency for Service S exceeded the threshold. Source pins: Trace T-44, Dashboard D-17. Low-confidence hypotheses are omitted here and remain in the pinned source note.`

@@ -238,7 +238,7 @@ A review finds few published PSM applications in a region. The corpus can help l
 
 If the only task is to correct a source locator, use the direct source or publication guidance. If the only question is which available Method fits tomorrow's engagement, use `PSDA.4`. Neither requires a cultural intervention.
 
-A non-cultural population or lineage does not become a deciding Agent because it changes over time. Return that subject question to its direct practice. A researcher may separately choose an authorized intervention with its own scientific and governance basis; that does not turn the observed population into the recipient or chooser of advice.
+
 
 #### PSDA.18:5.4 - Continue a supported practice
 

@@ -798,7 +798,7 @@ When cross-view correspondence, consistency, realization, trace, or change impac
 
 ### C.2.1:9 - Archetypal Grounding — Worked Cases
 
-These cases ground the pattern in practice; only a case that names an obtaining `EpistemeEmpiricalGroundingRelation` asserts empirical grounding.
+Across these cases, ask what someone wants to learn about an account. To tell whether the account has changed, compare what it claims, what the claims concern and how they are interpreted. To judge which of those claims can be checked against observation, trace each claimed connection to the observation that bears on it. The examples below use `EpistemeEmpiricalGroundingRelation` where they establish such coverage for a specified set of empirical claims.
 
 #### C.2.1:9.1 - Physical engineering
 

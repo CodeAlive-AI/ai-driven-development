@@ -159,7 +159,7 @@ The arrangement can support reliance when the contributions, permissions and ter
 | Failure | Better move |
 | --- | --- |
 | Count a grant as complete provision | Recover the qualified work, access and timing that the money still needs to obtain. |
-| Treat donated time as unlimited | Agree a contribution and its limit with the person who will perform it. |
+| Treat donated time as unlimited | Agree a contribution and its limit with the agent undertaking the work. |
 | Promise every department a different benefit from one organiser | Reconcile the receiving results and provide the work each requires. |
 | Use gratitude to carry a continuing service deficit | Obtain cover or establish what the agreement provides for when the service falls short. |
 | Count an allocated cost reduction as spendable cash | Obtain the actual capacity and payment consequences through the applicable MA and OPS methods. |

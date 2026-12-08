@@ -144,7 +144,7 @@ Schedule a living refresh only for a high-value claim likely to change and only 
 
 ### E.15:5 - Archetypal Grounding
 
-**Tell.** Change the smallest semantic unit that solves the problem, but judge continuity at the scale where a reader or consumer could be harmed.
+Change the smallest semantic unit that solves the problem, but judge continuity at the scale where a reader or consumer could be harmed.
 
 #### E.15:5.1 - Typo with no semantic reach
 

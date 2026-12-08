@@ -71,7 +71,7 @@ Reuse a sufficient decision-support engagement frame supplied through PSDA.11. S
 
 State the horizon over which consequences will be compared and the point by which the next answer is needed. These times can differ. A four-day preparation can serve a twelve-month direction question.
 
-Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same people.
+Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same performers at the same time.
 
 Include the current contribution that must continue during transition, relevant resource or exposure limits and serious exclusions. Explain exclusions that affect how the answer can be used. “This question concerns one segment because the remaining product lines have different contracts” is more useful than “out of scope” without explanation.
 

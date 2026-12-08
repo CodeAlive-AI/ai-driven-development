@@ -11,7 +11,7 @@ Use FPF when more explicit distinctions or connections would help keep the work 
 
 When the task is small, feedback is fast and cheap, the vocabulary is stable, the decision will not be reused or audited, and a quick answer is enough, use that answer directly. Use only the framework guidance the question needs.
 
-FPF can help people who need to keep work understandable across boundaries, including:
+People, organizations and technical agents can use FPF to keep reasoning understandable across work boundaries. Examples of users include:
 
 - engineers and systems engineers working with complex products or operations;
 - researchers building claims for inspection or reuse by others;
@@ -24,6 +24,7 @@ Examples of use include:
 1. Human-only: use it as a writing and review discipline for meetings, notes, decisions, and technical documents.
 2. Mixed team: use it to keep specialists, managers, safety leads, and AI assistants aligned around the same work.
 3. AI-assisted: attach or index the specification, ask for plain-language project help first, and use pattern names only when they make the answer easier to check.
+4. A provider commissioned to check a catalogue can authorize its deployed service to accept entries that meet an agreed rule. Give the service the rule and access to the evidence. Decide under the terms of the commission who can resolve the exceptions. Use the actual run to establish which entries the service checked.
 
 FPF can help with the evidence and decision questions that remain as AI becomes more capable. AI can generate fluent options quickly, but projects still need to decide what counts as evidence, which option is being compared, who may rely on an answer, when a claim is stale, what remains a guess, and what work is authorized. FPF helps make those boundaries explicit before the answer is used.
 

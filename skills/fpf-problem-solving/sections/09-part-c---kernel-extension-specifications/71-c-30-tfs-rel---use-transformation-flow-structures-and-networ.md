@@ -169,6 +169,8 @@ Keep the same three branches used by C.30.ASV:
 
 A `FunctionalElementClaim` is a bounded C.2.1 claim about one selected functional structure. Its bearer or candidate-bearer locus, capability, port, allocation, transformation, and correspondence refs retain their direct owners. A graph-shaped expression, path, valuation, required-effect statement, or flow packet is therefore not the functional element by default.
 
+A process engineer can group functions by what they transform: mixing ingredients, converting meter pulses into a volume, or selecting a valve command using that volume. A process-flow view can show the mixture delivered to a filler. A signal-flow view can show the computed volume delivered both to a display and to the control rule. To rely on either connection, identify the producer, the recipient and the material or value that passes. To infer control, establish how that rule can change the command and how it reaches the valve (C.43). Two recipients of the same volume need have no ordering between them. A description of the signal path becomes an input to performed work if, for example, a technician actually uses it to configure that route.
+
 ```text
 FunctionTransformationFlowRelationNote:
 functionalStructureViewRef:
@@ -366,7 +368,7 @@ Admissible repair results are the following alternatives:
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | A practitioner sees one TFS or several connected TFSs and wants to use that flow structure in an architecture question. C.30.TFS-REL makes them name the TFS or network and architecture locus; for a network, distinguish an actual containing-holon relation, a bounded single-holon claim, or an explicit inter-holon use. The result is one usable trace or a stop. |
-| Show: `U.System` | A software system, plant, AI agent, neural network, vehicle, or supply chain may have transformation-flow structure. A diagram or mathematical description can inform architecture reasoning about that structure without carrying the required-effect, actual-transformation, or other non-flow claims named in `C.30.TFS-REL:4.3`. |
+| Show: `U.System` | A software system, plant, AI agent, neural network, vehicle, or supply chain may have transformation-flow structure. A diagram or mathematical description can inform architecture reasoning about that structure without carrying the required-effect, actual-transformation, or other non-flow claims named in `C.30.TFS-REL:4.3`. During a repair, a drawing showing machining feeding assembly helps the planner ask which bushing is available. If an accepted bushing from stock can be used for this order, machining another blank is no longer a prerequisite for this assembly. Whether the jobs can run together also depends on the performers, tools and other inputs each needs. |
 | Show: `U.Episteme` | For a mathematical graph description, generated relation graph, code-agent probe output, neural-network diagram, dashboard, or architecture note, distinguish the description episteme from its representation or publication; E.17.0 governs whether that episteme is a view. The episteme can support the transformation-flow use only when E.18 TFS or E.18.NET network, the selected network architecture branch when applicable, edition/plane/context pins, correspondence, any relied-on row locator, hidden relation-structure return condition, and admissible use are recoverable. |
 
 ### C.30.TFS-REL:6 - Bias-Annotation

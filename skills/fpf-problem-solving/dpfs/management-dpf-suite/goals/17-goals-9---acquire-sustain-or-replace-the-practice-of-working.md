@@ -5,7 +5,7 @@
 
 ### GOALS.9:1 - Problem frame
 
-**Use this when** people or an organization need to acquire or sustain a goal practice, repeated failures persist, or the present practice should change or end. The result depends on the decision at hand. For a proposed launch, establish how the participants could provide the practice. For an appointment, establish the contribution available under the intended conditions. For a report that the practice has continued, use evidence of its use in the period claimed.
+**Use this when** the agents responsible for the work need to establish or sustain a goal practice, repeated failures persist, or the present practice should change or end. The result depends on the decision at hand. For a proposed launch, establish how the participants could provide the practice. For an appointment, establish the contribution available under the intended conditions. For a report that the practice has continued, use evidence of its use in the period claimed.
 
 If competent participants supply the needed result under current conditions, use that contribution. Add an intervention only for a contribution that is missing.
 

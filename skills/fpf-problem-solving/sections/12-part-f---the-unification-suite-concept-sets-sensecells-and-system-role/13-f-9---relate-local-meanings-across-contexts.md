@@ -304,7 +304,7 @@ Sections 12.1–12.4 are application sketches. Their external source labels and 
 
 #### F.9:12.1 - Service target and monitoring observation
 
-A service team resolves two exact cells: the ITIL sense of an availability target and the SOSA sense of an availability observation. Profile `P-SLO-OBS-v2` states a `Measurement-evidence-for` semantic relation: the observation sense concerns a measured availability quantity relevant to the target sense, while observation and target remain different kinds of claim. The profile names the endpoint readings, direction of the semantic relation, applicability to the cited editions, Boolean condition, and required quantity-definition dependency. Current meanings satisfy it, so Bridge `b-slo-obs` obtains.
+Suppose a service team has recovered the source-local meanings of an availability target and an availability observation from the ITIL and SOSA passages it uses. The question is whether the quantity observed bears on that target and under which conditions a value can be compared with it. Profile `P-SLO-OBS-v2` states a `Measurement-evidence-for` semantic relation: the observation sense concerns a measured availability quantity relevant to the target sense, while observation and target remain different kinds of claim. The profile names the endpoint readings, direction of the semantic relation, applicability to the cited editions, Boolean condition, and required quantity-definition dependency. In the sketch, assume the two meanings satisfy that condition, so Bridge `b-slo-obs` obtains. To reach that conclusion for a real service, test the condition against its definitions of the target and the quantity observed.
 
 The team next proposes use `u-slo-check`: compare one observation result with the target. Direction `d-slo` is observation-to-target; rule `r-slo` requires the same quantity kind, aligned windows, and the stated unit conversion; tolerance `t-slo` permits the named rounding loss but no quantity-kind change. A C.2.1 claim with EntityOfConcern `b-slo-obs` states affirmative polarity for `<u-slo-check,d-slo,r-slo,t-slo>`.
 
@@ -334,7 +334,7 @@ A contradicted relation invariant makes the Bridge predicate false; a use-specif
 
 #### F.9:12.4 - Setpoint versus service target
 
-`CTRL:setpoint` and `ITIL:target` can both be described as a "target", but usually have only `Partial-overlap` or are `Disjoint` under the exact readings. A proposed substitution in a control calculation receives a negative bounded-use claim because its rule and tolerance cannot preserve the physical-reference meaning. A didactic comparison may receive a different affirmative claim. Neither claim changes which Bridge obtains.
+Suppose the controller’s `setpoint` gives a physical reference value for this control calculation and the service `target` specifies a fraction of requests to be completed on time. Both are called a “target”. Recover and compare the two meanings to determine whether the stated profile warrants `Partial-overlap` or `Disjoint`. The service fraction supplies no physical reference value for that calculation, so a claim that it can be substituted on those terms is negative. A didactic comparison may receive a different affirmative claim. Neither claim changes which Bridge obtains.
 
 ### F.9:13 - Common Anti-Patterns and How to Avoid Them
 
@@ -525,11 +525,11 @@ A question about two meanings can finish with their relation. For a proposed use
 
 #### F.9:19.1 - Tell
 
-A Bridge is an actual semantic relation, not a synonym claim or enactment edge. Its profile says what correspondence holds. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
+When two practices use different terms, establish which meanings correspond and which differences remain. FPF calls the established semantic relation a Bridge. Its profile says what the correspondence preserves. Use it for synonymy only when the meanings justify that particular relation. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
 
 #### F.9:19.2 - Show: service lane
 
-The observation sense can bear a semantic relation to the target sense without being the target status. The team then states and warrants one comparison use; status and acceptance remain separate claims.
+The service team in §12.1 wants to compare an availability observation with its target. It checks that both use the same quantity, that the windows align and that conversion and rounding preserve the distinction the comparison needs. These grounds let it use this observation for the comparison. Whether the target was met depends on the observed value and the target criterion. Acceptance requires the act or rule that gives that result its effect.
 
 #### F.9:19.3 - Show: access-control lane
 
@@ -546,7 +546,7 @@ An actual card can package the relation claim, bounded-use claim, evidence path,
 * **Architecture bias.** Typed relation profiles can look heavier than synonym prose. The five-part script begins with the practical action and introduces exact terms only where they stop a real overread.
 * **Ontology and episteme bias.** F.9 resists global meaning claims and keeps claims separate from their subject. Explicit Bridges permit practical cross-context comparison.
 * **Pragmatic bias.** Conservative separation can feel slower than reusing a mapping table. A fixed Bridge can support many independently stated uses without being reidentified.
-* **Didactic bias.** An explanation using only internal nouns can obscure the action. Every use starts by saying what a person will do, what rule they will follow, and what result would make them stop.
+* **Didactic bias.** An explanation using only internal nouns can obscure the action. For a proposed use, explain the action the receiving participant can take, the applicable rule and the result that would make it stop. For example, a registry service can compare terms within its authorized mapping and refer an unresolved meaning to a reviewer.
 
 ### F.9:21 - Conformance Checklist
 
@@ -632,6 +632,6 @@ A reader can test bridge integrity with eight questions:
 7. If someone says the use happened, is the actual Work, assertion, publication, relation, operation application, or other object recovered under its own pattern?
 8. Does any card remain optional packaging rather than the source of relation truth, permission, or occurrence?
 
-For wording such as *same*, *equivalent*, *align* or *map*, begin with what the speaker says matches and for what purpose. When the claim concerns meanings, recover the senses and test the proposed Bridge. When it concerns compatible designs, a performed action or another subject relation, establish that relation under its own conditions. Check a bounded use, its reliance and any required authorization when the recipient depends on them.
+For wording such as *same*, *equivalent*, *align* or *map*, begin with what the source claims to match and for what purpose. When the claim concerns meanings, recover the senses and test the proposed Bridge. When it concerns compatible designs, a performed action or another subject relation, establish that relation under its own conditions. Check a bounded use, its reliance and any required authorization when the recipient depends on them.
 
 ### F.9:End

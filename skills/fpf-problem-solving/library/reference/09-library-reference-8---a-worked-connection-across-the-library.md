@@ -1,6 +1,6 @@
 ## Library.Reference:8 - A worked connection across the Library
 
-The following constructed case illustrates how these contributions fit together.
+When a client needs an answer now and wants its staff to handle future questions independently, compare each proposed arrangement against both uses. Which judgement can a specialist supply today? Which judgement must the staff eventually be able to make, and what support will they have? In the following case several laboratories also need the same specialist before their reporting deadlines.
 
 Three materials laboratories must decide how to report instrument measurements for a new class of samples. Their calculation works within its validated range, but results for the new class disagree. The directors want dependable reports for the tests due this week and a way for their own practitioners to investigate future unfamiliar cases independently. They are considering better access to sources, an external specialist, a shared office and local support. Which arrangement can provide both results?
 

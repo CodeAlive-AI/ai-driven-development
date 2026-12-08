@@ -117,6 +117,8 @@ Start from the explanation's subject relation. Use cases that expose the relatio
 
 Retain the learner's attempt, including a useful partial solution. In the later explanation, ask the learner to locate what their attempt captured, what another case exposed, and how the explained relation handles that case. A correct early solution can also be extended and connected to the explanation. Then give a fresh task that needs the relation, with assistance suited to the claim being observed.
 
+When teaching a way of thinking across domains, model the judgement in the language of the work. Put the object, its general type or role, and the local reason for the next action in one inference. Then show how to put the resulting question to a colleague in terms they use. HCD.6.1:4.2.1 works this move through a flight test. After the explanation, invite the learner to use it on an open question in their own project. Their field can supply different objects, names and evidence.
+
 For a learner who can follow a worked solution, an alternative is to supply its reasoning and ask the learner to explain why each consequential step is needed, test it against the contrasts and identify where a simpler rule fails. Both preparations lead into the later explanation and practice. Compare the whole arrangements, including material preparation, learner effort, available guidance and feedback. Select from the learner's entry evidence and available support; a harder preliminary task has no inherent advantage.
 
 If neither preparation is accessible, restore the limiting prerequisite or support. If the relation is already reliably used, address the remaining execution or coordination difficulty without repeating this preparation. Bound exploration so that time and help remain for explanation and correction. If the changed route exceeds the remaining allowance, revise the plan or obtain a new allocation.
@@ -202,6 +204,8 @@ Identify the relation the person must notice and act on, which help is legitimat
 
 #### HCD.6:5.1 - Pump Explanation and a Pressure Change
 
+The pump measurements supply material for designing a learning sequence. Compare what the teacher demonstrates about energy per unit volume with the choice of a discriminating observation the learner must make.
+
 The stipulated demonstration begins with a pump delivering 100 m³/h at 400 kPa and 20 kW. After a controller change, measured flow remains 100 m³/h and power becomes 22.4 kW, while comparable pressure data are absent. The worked explanation calculates the 12% rise in energy per volume and keeps resistance, regulation efficiency, and measurement error as rivals.
 
 The task supplies the domain comparison: at the same flow and previous efficiency, increased pressure requires greater power; reduced regulation efficiency can also increase electrical demand. A pressure value near 448 kPa would support increased resistance under those conditions, while a value near 400 kPa would direct attention toward regulation efficiency. Neither value establishes a unique cause by itself.
@@ -214,6 +218,8 @@ The learner must use the calculation to explain which causes remain plausible an
 
 #### HCD.6:5.2 - Ticket Load after Duplicate Removal
 
+When designing practice, choose something the learner can initially keep fixed, then change a condition that makes the old answer unsafe to reuse. In the help desk below, the teacher first lets the learner distinguish messages from the requests they represent. Next the teacher changes who needs the answer. A daily capacity decision can use an upper bound, while a coordinator allocating exact effort needs the actual count.
+
 Four people each have six active-processing hours per day. Incoming records rise from 50 to 80 and each distinct request takes 18 minutes. The initial worked case shows that 50 and 80 distinct requests require 15 and 24 person-hours. The queue can grow at the same per-request processing time, so growth alone does not establish lower individual productivity.
 
 In a stipulated variation, the 80 records include 20 duplicate messages attached to existing requests, leaving 60 distinct requests. The target action is to recognize that the unit of account changed before calculating 18 person-hours of active processing.
@@ -222,11 +228,13 @@ Now leave the duplicate count unknown and ask whether the day's requests fit the
 
 Change the receiving use to an allocation that needs the exact active-processing load of these requests. The upper bound no longer supplies that quantity. Stipulate an authorized existing request view and five minutes of available coordinator time to open it, resolve the duplicate labels and check the total. Correcting the allocation warrants that obtainable burden. Obtain the count for this use; until it is available, retain the upper bound with the exact allocation unresolved. If the view supplies 60 distinct requests, the processing load is 18 person-hours. Count the five coordinator minutes separately from the 18 person-hours of processing.
 
-These cases distinguish a changed unit, a sufficient bound and a receiving use that needs another quantity. A new practice case can vary the count, its availability or the receiving use to expose those differences.
+For an exercise in choosing a concept, give the learner a different job before naming a counting rule. An archivist must reserve shelf space for material delivered in several boxes. The packing lists may repeat a catalogue entry. What could the archivist count, what would they inspect, and when could they make the reservation? Two copies of the same book may occupy space twice. Two entries for one copy do not. An upper bound on the combined width can settle a sufficient-space question even before duplicates are resolved. Use the learner’s explanation to see which objects and which receiving decision guided the count. Give the worked reasoning after an independent attempt if that choice is being assessed. [E.7, grounding the reasoning in a practitioner’s decision](../../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
 
 #### HCD.6:5.3 - FW7 Refusal and FW8 Continuation
 
-The first engineering case supplies a vendor report for FW7 while the intended release configuration requires HW3/FW8/SCHED2. The correct action is to identify the mismatch and withhold that use. A correct financial calculation does not make the FW7 report applicable to FW8.
+A practice designer wants to find out whether a learner can recognise when an earlier refusal still applies. Keep the release decision open. Give the learner evidence for a different configuration, then evidence for the intended configuration. Once that evidence applies, vary the resources for the remaining work. The responses now distinguish checking the evidence from simply remembering which answer was previously correct.
+
+The first engineering case supplies a vendor report for FW7 while the intended release configuration requires HW3/FW8/SCHED2. The correct action is to identify the mismatch and withhold that use.
 
 The varied case supplies a report for HW3/FW8/SCHED2, confirms mandatory checks, and leaves 24 test hours. Ten changes in three homogeneous batches require 23 hours. The person can propose ten of the twelve requested changes. If ten are accepted and the other two stay open, identify the work that carries over. Repeating the earlier refusal is now wrong because compatible evidence is present. When available time falls to 22 hours, promising ten changes becomes unsupported again.
 
@@ -341,7 +349,7 @@ This section addresses task design for a named person or a future audience under
 - [ ] The domain facts and success criteria have a qualified basis or are explicitly stipulated for the teaching case. Conditions of actual use, including hazards and specialist authorization, have grounds suited to that use.
 - [ ] The task is sufficiently whole for the target action but omits complexity that changes neither action nor interpretation.
 - [ ] The result recipient, required work product, and use or conclusion it must support are identifiable. Include any subsequent operation that depends on it.
-- [ ] For each material contribution, the task identifies what the learner, other people and tools supply, and which environmental conditions, permissions or authority the task requires.
+- [ ] For each material contribution, the task identifies what the human learner contributes, what other agents carry out and what the permitted tools supply, and which environmental conditions, permissions or authority the task requires.
 - [ ] Permitted help is stated before each attempt, and answer-bearing cues are removed only where the target requires it.
 - [ ] When a demonstration or worked explanation is used, it exposes the action or reasoning needed. The task gives the learner an opportunity to use that help and the practitioner a way to observe the learner’s response.
 - [ ] Help and repetition fit the practice purpose. To judge recognition or selection, establish what the learner chose while the choice was open. Use a changed condition when adaptation is at issue or a remembered answer could explain the response. Suitable earlier work can supply the observation.

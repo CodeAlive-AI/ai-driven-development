@@ -108,6 +108,6 @@ A.3.1.DR, A.3.1.QM, C.32.MWA.PP and A.3.1.FT supply recovery, qualification, arc
 
 ### KCAE.COMPOSE:12 - Relations
 
-KCAE.ASSESS supplies qualified contributions. KCAE.SEARCH can find a source or an alternative already documented in the corpus. When the work needs a new observation or a grant of permission, obtain it from someone able to make the observation or grant that permission. KCAE.DELIVER carries the selected whole to its recipient. KCAE.MEMORY retains conditional links; KCAE.CHANGE reopens dependent links. C.39 supplies the general construction and repair of connected contributions. E.11.PUR governs coordination when the contributions are FPF patterns; CMP.4 supports computational search where its exclusions can be justified.
+KCAE.ASSESS supplies qualified contributions. KCAE.SEARCH can find a source or an alternative already documented in the corpus. When the work needs a new observation, find a source able to make it. When it needs permission, obtain the decision from the party empowered to grant it. KCAE.DELIVER carries the selected whole to its recipient. KCAE.MEMORY retains conditional links; KCAE.CHANGE reopens dependent links. C.39 supplies the general construction and repair of connected contributions. E.11.PUR governs coordination when the contributions are FPF patterns; CMP.4 supports computational search where its exclusions can be justified.
 
 ### KCAE.COMPOSE:End

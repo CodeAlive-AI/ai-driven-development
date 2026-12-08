@@ -116,9 +116,9 @@ If you provide that help, save the learner's reasoning before correcting it. The
 | Wrong sum with the relevant stock state correctly identified | Locate the arithmetic error or offer a calculator while leaving the state question visible | Recalculate and explain whether the decision changes |
 | An unobserved action is treated as established | Ask for its support in the record; explain the difference between a record and a candidate explanation using that claim | Qualify the claim and retain a meaningful alternative |
 | A new proposal is attributed to the earlier employee | Ask which parts come from observation and which respond to new conditions | Explain the proposal's origin and limits |
-| The answer names an outcome such as agreement without an action that produces it | Ask what the next person must obtain and which action changes the relevant state | Construct that transition and follow it through the data |
+| The answer names an outcome such as agreement without an action that produces it | Ask what the next performer must obtain and which action changes the relevant state | Construct that transition and follow it through the data |
 | Warehouse reservation is copied into editorial checking | Show which subject conditions differ and ask what the next editorial action needs | Construct a way of qualifying reuse of a check |
-| A coherent proposal lacks time, access or authority | Retain the proposal and identify the missing support | Narrow the promise, choose an available alternative or return the precise question to the person who can decide it |
+| A coherent proposal lacks time, access or authority | Retain the proposal and identify the missing support | Narrow the promise, choose an available alternative or return the precise question to the party entitled to decide it |
 
 Where several explanations of an error remain plausible, ask the learner to explain the reasoning before attributing a recurring difficulty. After a full demonstration, repeating that answer does not show independent recovery; choose other suitable material for that question. A correct answer reached with help remains a result obtained with that help.
 

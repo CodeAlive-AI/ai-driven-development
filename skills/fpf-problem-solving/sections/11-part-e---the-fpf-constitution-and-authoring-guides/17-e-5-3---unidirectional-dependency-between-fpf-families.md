@@ -42,6 +42,8 @@ The acyclicity rule applies within each family as well as across families. Befor
 
 ### E.5.3:5 - Archetypal Grounding (System / Episteme)
 
+Follow the pump boundary rule and the assurance score from their definitions to a checker and a tutorial. Which decisions can a reader still make if a tool disappears, and when does the particular exercise require its result?
+
 | Family | `U.System` illustration | `U.Episteme` illustration |
 |-------|------------------------|---------------------------|
 | Core | Definition of `U.System` and boundary invariant. | Definition of F‑G‑R assurance components. |

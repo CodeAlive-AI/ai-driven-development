@@ -6,7 +6,7 @@
 
 ### C.32.ACS:1 - Problem frame
 
-Use this pattern when a project must turn architecture-characteristic pressure into a small project criteria set for architecture improvement, candidate synthesis, residual optimization, and later eval work.
+Use this pattern when a project needs to decide which characteristics of a proposed architecture can rule it out, which distinguish the qualifying choices, and what an improvement must preserve. The resulting criteria guide development and comparison of candidates and later evaluation.
 
 Primary working reader: an architect or architecture-responsible practitioner turning broad quality names into project criteria rows for the next improvement cycle.
 
@@ -192,7 +192,7 @@ The row prepares improvement work. It does not carry a claim outside its declare
 
 **AI-agent architecture.** Suppose a service helps archivists answer from the applicable edition of a rule before their decision deadline. Freshness and timely retrieval can then affect the same answer. If the commissioner also wants local policy owners to correct an obsolete routing rule, evaluate that ability in the configurations proposed for use. Keep observability or rollback as design options until a required use or constraint gives them a role in comparison. For a reading from a single benchmark run, state what was evaluated, the scale, the workload and what the reading can establish. A comparison across designs also depends on the operating conditions that must correspond for that comparison.
 
-**Team and assignment architecture.** A hospital escalation team starts from coordination load, accountability clarity, decision latency, evidence custody, substitutability among local system-role kinds, and continuity of assignment occurrences and their holder Systems. ACS creates separate criteria because A.2.7 can compare or relate local kinds but does not substitute holders. The kind-substitutability row binds the exact local kind-relation structure and predicate; the assignment-continuity row binds the exact assignment occurrences, holder Systems, and continuity predicate. ACS marks decision latency, accountability clarity, and evidence custody as optimization indicators, keeps patient-safety loss and assignment-continuity loss as guardrails, and leaves staffing choice to the receiving decision pattern.
+**Team and assignment architecture.** Suppose a hospital commissions a comparison of arrangements for escalation. It wants timely decisions, a clear account of who is responsible and traceable custody of the supporting evidence, subject to its safety and coverage requirements. Would allowing a different role kind affect coverage, or would replacing a particular holder affect continuity of an existing assignment? Those questions concern different objects and can have different answers. ACS creates separate criteria because A.2.7 can compare or relate local kinds but does not substitute holders. The kind-substitutability row binds the exact local kind-relation structure and predicate; the assignment-continuity row binds the exact assignment occurrences, holder Systems, and continuity predicate. If the remit calls for improving decision time, accountability clarity and evidence custody while preserving patient safety and the required assignment continuity, use the first three as comparison or improvement criteria and the latter two as guardrails. Apply the resulting criteria to staffing alternatives when that choice is commissioned.
 
 ### C.32.ACS:6 - Kind and Receiving-Claim Boundary
 

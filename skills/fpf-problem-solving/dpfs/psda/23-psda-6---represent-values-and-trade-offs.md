@@ -37,7 +37,7 @@ Identify the concerns and objectives the comparison is meant to represent. Organ
 
 #### PSDA.6:4.1 - Recover whose concern changes the comparison
 
-Identify the subject, affected people or Systems, configuration, horizon and receiving question. A compatible `PSDA.12` account may establish attributed concerns, duties, interests, missing voices or limits of representation. Establish any value transformation or authority to combine preferences on its own grounds.
+Identify the subject, affected systems, including people whose interests are at stake, configuration, horizon and receiving question. A compatible `PSDA.12` account may establish attributed concerns, duties, interests, missing voices or limits of representation. Establish any value transformation or authority to combine preferences on its own grounds.
 
 For each material concern, establish who expresses it or bears its consequences and under which conditions. Where representation or governing force depends on an assignment, role classification or authority relation, use evidence that the relation holds. A title such as resident, manager or expert identifies a possible contribution without establishing a mandate.
 

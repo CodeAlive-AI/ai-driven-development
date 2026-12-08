@@ -312,13 +312,9 @@ If the score changes a cell’s duration or replaces sound with a rest, read its
 
 #### MDPE.12:4.4 - Institutional visibility versus actual practice
 
-Suppose official standards, university courses, and professional press repeatedly name one engineering Method,
-while project teams are observed using other Methods and reporting compliance in the official vocabulary. Or
-suppose academic Dance literature is dominated by ballet while adult social-dance events are much more common in
-everyday practice. The two source sets describe different cultural processes.
+A dance researcher wants to know which practices are common among adult social dancers in a particular city and season. Choose observations that can answer that question. If most of the dance literature the researcher can obtain concerns ballet, the count describes what that literature covers. Observations at a suitable range of social events can establish which forms people actually practise there. To infer how common they are across the city, examine which dancers and events those observations could miss. A grounded expert estimate may serve a decision when a population study is impractical. Give its sources, population and uncertainty.
 
-Use records suited to the population and period. Sparse documentation of an informal practice can leave its prevalence unknown. When a
-large prevalence study is infeasible and an estimate will serve the purpose, identify the expert’s sources, population and uncertainty.
+The same distinction arises in engineering. A method may appear repeatedly in standards, university courses and the professional press. Project teams may use another method while describing compliance in the official vocabulary. To investigate use, examine the operations they actually performed. To investigate institutional visibility, the standards and courses themselves are relevant evidence.
 
 #### MDPE.12:4.5 - `TYMYLYS`: occurrence, reviews, and process judgement
 
@@ -358,7 +354,7 @@ comparison through MDPE.12 can help when the remaining question requires connect
 | Who observed and who performed? | A dancer’s report, an instrument trace and a software classification are assigned the same role. | Identify the contribution of each relevant performer, partner, listener, teacher, judge, sensor or processing system. |
 | Direct Methods remain primary | The pattern becomes a universal evaluation Method. | Use Music, Dance, sensing, field, historical, and recognition Methods for their results. |
 | Does the representation preserve the needed structure? | Onset positions are used to infer a continuous gesture or weight arrival. | Identify the feature or relation the operation requires and choose a representation that preserves it. For a timing comparison, specify the event being timed. |
-| Do the values support the proposed comparison? | An average hides differences in criteria or scale. | Compare like measurements and preserve relevant trade-offs, limits, vetoes and distributions. |
+| Do the values support the proposed comparison? | Ask what the mean is to answer. Two dances can have the same mean panel score and differ on a required timing minimum. | For the mean on an agreed common scale, use the individual scores and the stated weighting. For the timing minimum, compare the timing scores with the threshold. Obtain the scores or scale correspondence that the requested calculation needs. |
 | Does the evidence cover actual use? | Press coverage, a curriculum, attendance or views are taken as prevalence. | Identify the recorded publication, access or performance and its population and period. Give the basis and uncertainty for any broader inference. |
 | Is further evidence worth obtaining for this use? | An estimate is presented as an established fact, or an expensive decision automatically triggers more research. | State what the evidence supports and respect any binding conditions. Obtain further evidence when its attainable contribution warrants its cost and delay. For an action, use a bounded judgement where adequate, narrow the action or stop (`C.11.DUA`). |
 | Who may act on the comparison? | An evidential conclusion is treated as authority to act. | Give the findings when they answer the question. Where a decision follows, establish the relevant authority, consent and ethical conditions for the action. |

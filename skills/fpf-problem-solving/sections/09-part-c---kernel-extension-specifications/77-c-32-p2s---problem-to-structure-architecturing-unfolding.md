@@ -193,7 +193,7 @@ A distinct usable machine or component supply can have its own product SoI under
 
 Several products can constrain one creator decision. Preserve the relevant demands, shared capacity and authorized limits instead of choosing whichever product makes the preferred option look best.
 
-Compare creator-architecture alternatives by the capability they can provide under those conditions, including the required Methods, people, means, access, cooperation and authority. Carry material gains and losses through to C.32.PAD and to the acceptance of the promised local result.
+Compare creator-architecture alternatives by the capability they can provide under those conditions, including the Methods, performers, equipment, access, cooperation and authority each alternative requires. Carry material gains and losses through to C.32.PAD and to the acceptance of the promised local result.
 
 For example, acquiring equipment, preparing its operators and establishing a workshop's production capability have different completion grounds. Suitable evidence can establish a bounded capability before every future product is used; uncertainty about the later product effect remains explicit. Research may instead finish with a supported answer or a reason to stop the proposed development.
 

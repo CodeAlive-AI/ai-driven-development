@@ -271,7 +271,7 @@ The mounting transformation changes the frame-to-pump and frame-to-motor attachm
 
 No current FPF relation in this case says that the mounting, wiring, fluid-connection, and configuration changes compose one transformation. Keep all four changes and stop before a part or whole-transformation claim. The result from `4.2.1` is `missing transformation-composition governor`; a proposed local compound claim also lacks an admitted derivation substrate.
 
-Positive A.1 classification on that basis stops as well, because no accepted composition result supplies a whole candidate and all six constructive components required by A.1. The point at which a separate PumpSkid 7 identity rule first becomes true remains an entity-identity inception question; production completion, commissioning work, evidence, acceptance, and any B.2 whole-reidentification claim also remain separate.
+A claim that the four changes form one compound transformation still needs the composition rule in §4.2.1. To decide whether PumpSkid 7 now exists as an assembled unit, use the product’s own identity rule. If it requires the specified mounts, terminal connections and sealed flanges to be in place together, inspect those connections on the same assembly. Their condition can settle the unit’s identity even while the composition of the four changes is open. A dated completion, commissioning or acceptance claim uses the conditions for that further result.
 
 ### A.3.4:6 - Bias-Annotation
 

@@ -180,11 +180,11 @@ A trajectory may later cross a viewpoint or context boundary. When that happens:
 `A.16.0` only makes those entry points explicit. It establishes no current reliance, authorization, or receiving use. When those questions are live, apply triggered `A.10` or `B.3` for reliance, the pattern that directly constrains the receiving action for authorization, and evidence of the receiving Work or publication for occurrence. No bundled record is required when those questions are not live.
 
 ### A.16.0:5 - Archetypal Grounding
-**Tell.** A language-state trajectory account is an optional, lineage-aware account of episteme editions and their publication history, with declared position claims, move kinds, losses, and the next applicable pattern or use.
+A language-state trajectory account is an optional, lineage-aware account of episteme editions and their publication history, with declared position claims, move kinds, losses, and the next applicable pattern or use.
 
-**Show (System).** A service disturbance is a system-side phenomenon, not a trajectory lineage member. It grounds an alerting episteme lineage. One stabilized cue pack may first keep two routes live in one `RoutedCueSet`; record a fork only after distinct successor epistemes and their independently established fork links are identified.
+**From a service disturbance to competing investigation routes.** A service disturbance is a system-side phenomenon, not a trajectory lineage member. It grounds an alerting episteme lineage. One stabilized cue pack may first keep two routes live in one `RoutedCueSet`; record a fork only after distinct successor epistemes and their independently established fork links are identified.
 
-**Show (Episteme).** A model-vs-observation discrepancy is a witness-lane tension, not the positioned episteme edition or its lineage. Once the discrepancy is preserved in a cue pack, one branch may express the selected edition in a typed prompt form and later formalize it; if the claims change, identify another episteme and assert continuation only when its relation obtains. Another branch may reopen or retire if the provisional route proves unsupported.
+**What changes when an investigator revises an explanation?** A model-vs-observation discrepancy is a witness-lane tension, not the positioned episteme edition or its lineage. Once the discrepancy is preserved in a cue pack, one branch may express the selected edition in a typed prompt form and later formalize it; if the claims change, identify another episteme and assert continuation only when its relation obtains. Another branch may reopen or retire if the provisional route proves unsupported.
 
 #### A.16.0:5.1 - Five identity and use cases
 
@@ -271,7 +271,7 @@ A route-bearing comparative note may move through a seam publication and only la
 
 ### A.16.0:14 - Filled history: a restart incident loses its scope
 
-This constructed incident concerns `CheckoutSystem-17`. All three notes below use `Incident17Scheme`, which fixes the System name, trace identifiers and time interpretation. History account H17 has source episteme S0 as its EntityOfConcern; the notes it describes have the checkout System as theirs.
+A later briefing recommends adding capacity. Can the next shift rely on the original incident to justify that recommendation? Compare what was actually observed, for how long, and which explanations were still open with what the briefing now claims. Separately check which note it used if the question includes where the conclusion came from. This constructed incident concerns `CheckoutSystem-17`. All three notes below use `Incident17Scheme`, which fixes the System name, trace identifiers and time interpretation. History account H17 has source episteme S0 as its EntityOfConcern; the notes it describes have the checkout System as theirs.
 
 The local incident-edition rule permits a note to continue S0 only if it uses S0, retains that System and scheme, preserves the reported observation window and observations, and explicitly marks any changed diagnosis or next question. It allows a diagnosis to be withdrawn or a question added; a scope-dropping summary fails the continuation condition. This is the applicable C.2.1 rule for this example, not a rule inferred from the filenames.
 

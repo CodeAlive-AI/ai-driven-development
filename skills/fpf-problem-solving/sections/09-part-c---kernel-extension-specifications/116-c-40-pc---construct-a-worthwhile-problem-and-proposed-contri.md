@@ -43,7 +43,7 @@ Write a small, source-qualified account of why a change could be worth pursuing 
 
 Name the subject of the proposed change, the prospective receiver, the later Work or use, the horizon, and the relevant conditions. Ask what result is currently inadequate or unavailable, what happens if nothing changes, and which evidence or participant account supports that description.
 
-Use qualified evidence about actual Work or receiving demand when it exists. A receiver's report can establish their stated concern; its causal explanation, scale, representativeness, and effects on others may still need qualification. Do not infer organization-wide demand from one person's preference.
+Use qualified evidence about actual Work or receiving demand when it exists. A receiver's report can establish their stated concern; its causal explanation, scale, representativeness, and effects on others may still need qualification. To infer organization-wide demand from one receiver's preference, establish why it represents the organization.
 
 If the inquiry cannot yet identify a receiving situation, use C.40.OI or C.40.NU to recover a worthwhile next question. When usable material and an available operation permit a revealing local change, their C.40 entry lets that inquiry proceed before its future application is settled. A use suggested by the result is then a problem hypothesis to examine here. Keep an unknown receiver explicit; do not invent a customer to complete the account.
 
@@ -129,7 +129,7 @@ First establish what the group wants to know. If it needs a conclusion for this 
 ### C.40.PC:6 - Bias-Annotation
 
 - **Solution-first framing:** the supposed problem contains the technology or intervention it is meant to justify.
-- **Receiver-preference inflation:** one person's interest is treated as established demand at another scale.
+- **Receiver-preference inflation:** one receiver's interest is treated as established demand at another scale.
 - **Benefit inflation:** an inspectable intermediate contribution is described as a guaranteed downstream improvement.
 - **Supplier authority:** an offer is taken as evidence of need, capability, or fulfilment.
 - **Commercial projection:** a research or community contribution is forced into a sales promise.

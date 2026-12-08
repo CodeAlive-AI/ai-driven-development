@@ -6,7 +6,7 @@
 
 ### SYSE.54:1 - Problem frame
 
-Use this pattern when people involved in the same service or product describe incompatible accounts of what
+Use this pattern when participants in the same service or product describe incompatible accounts of what
 happens, why it happens and what should happen next. An equipment dispatcher sees a confirmed booking,
 maintenance sees an unavailable kit, and a software developer sees an updated row. An engineering team needs
 the shared behaviour and its unresolved conditions before it can improve the use or design its support.
@@ -69,7 +69,7 @@ operations can repeat as the account changes; the selected depth determines whic
 Choose among three EventStorming purposes. **Big Picture** locates important disagreements across a domain or business line. **Process Modelling** explains a selected behaviour, its alternatives and the decisions responsible for them. **Software Design** asks how state, consistency and interface boundaries can support that behaviour. These choices concern different questions. Within any of them, choose which events, parts of the work and timing or state distinctions the answer needs. A single transition can matter to a domain-wide decision. A common rule can settle a local software question.
 
 State the practical question and initial scope, the current or proposed situation, and the decision or learning
-that would make the session useful. Invite the people who know the consequential perspectives, including
+that would make the session useful. Obtain the consequential perspectives from the participants who hold them, including
 those handling exceptions or receiving the result. A representative cannot fill an unknown fact by agreement.
 Record the missing perspective and obtain it before relying on the affected claim. Arrange an account that everyone can follow and correct. A participant can edit the board directly or dictate an entry, hear or inspect what was recorded and correct it. Give remote participants the same opportunity to contribute and challenge the account. Provide direct editing when their task requires it.
 

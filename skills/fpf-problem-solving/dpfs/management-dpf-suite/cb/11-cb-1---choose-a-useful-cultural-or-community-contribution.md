@@ -39,7 +39,7 @@ Start with the use the offer must support. A single request may end with a usabl
 
 #### CB.1:4.1 - Recover the situation from people's work and experience
 
-Ask a person who might use the arrangement to describe a recent relevant occasion. What were they trying to do or experience? What happened? Where did they turn, what did they receive, and what remained difficult? For an opportunity without a recent occurrence, retain the proposed situation as a hypothesis and say what makes it worth exploring.
+Recover a recent occasion from a prospective participant, directly or through a representative or a work record that can answer the question. For an account of someone’s experience, ask whose experience the account describes. What were they trying to do or experience? What happened? Where did they turn, what did they receive, and what remained difficult? For an opportunity without a recent occurrence, retain the proposed situation as a hypothesis and say what makes it worth exploring.
 
 Follow the detail that can change the proposal. A repairer saying “I need a community” may need help interpreting an unusual observation. Another may already know the diagnostic method but lack access to equipment data. A third may want colleagues with whom uncertainty can be discussed without embarrassment. These situations support different contributions even when all three people use the same occupational label.
 

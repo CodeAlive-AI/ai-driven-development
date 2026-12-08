@@ -64,7 +64,7 @@ Use the operation and guard declarations below for eligibility and bindings. Aud
 * **Scope note:** A.6.1 governs this declaration's operations, arguments, results, application identities and laws. An A.15.2 plan can select its editions; typed filling under A.15.3 is needed only for an independently declared receiving position. Application bindings are governed below. Indicatorization returns S; its guard and audit remain separate from GateDecision/GateLog.
 * **IntensionHeader:** `id = UINDM`, `version = 1.0.0`, `status = stable`.
 * **IntensionRef:** `UINDM.IntensionRef` (canonical target for the suite member named in `A.19.CHR:4.2`).
-* **Tell.** Policy‑bound indicatorization: select an indicator subset over an existing `DeclaredCharacteristicSpace` under `CN‑Spec.indicator_policy`.
+* **Operation.** Policy‑bound indicatorization: select an indicator subset over an existing `DeclaredCharacteristicSpace` under `CN‑Spec.indicator_policy`.
 * **Purpose:** freeze a policy‑bound indicator subset early so downstream CHR mechanisms can assume a declared indicator profile (or `degrade/abstain`) rather than silently “choosing indicators” inside scoring/comparison/selection.
 * **Imports:** `A.19.CN (CN‑Spec.indicator_policy)`, `A.6.1 (operation declarations and actual bindings)`, `A.19.CHR:4.2.1 (CHR SlotKind Lexicon)`, and (when evidence‑gated) `G.0 (CG‑Spec.MinimalEvidence)`.
 * **SubjectBlock:**
@@ -170,7 +170,7 @@ UINDM selects basis positions. A projection to those positions retains their coo
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 
-A program manager maintains a `DeclaredCharacteristicSpace` for manufacturing sites, including ~30 characteristics (quality, safety, cost, throughput, sustainability).
+A program manager maintains a `DeclaredCharacteristicSpace` for manufacturing sites, including ~30 characteristics (quality, safety, cost, throughput, sustainability). Which readings belong on the weekly executive dashboard? Look up the indicator policy for that use and resolve each selection to a position and its Scale. A missing weekly observation raises a different question: what does the policy allow the manager to report about that position?
 
 * The CN‑Spec’s `indicator_policy` for the “weekly executive dashboard” selects a subset:
   `{DefectRate, IncidentRate, UnitCost, LeadTime, EnergyPerUnit, OnTimeDelivery}`.

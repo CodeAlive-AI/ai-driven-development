@@ -37,7 +37,7 @@ Establish which decision is still open and what the buyer has already done. For 
 
 Define the attainable alternatives, including continuing the current way, another supplier, a narrower contribution and no action now. Investigate the reason for uncertainty when it can change the next move. [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) supplies a choice-history inquiry when the reported obstacle is not yet understood.
 
-If a reseller, agent or platform participates, establish the actual counterpart for this acquisition and who can make the consequential commitment. Separate the intermediary's upstream decision from the final customer's choice. A person able to change a placement or collect payment may lack authority to change delivery, activation or support. Obtain the competent party's answer through MKT.11 before presenting a negotiated condition as available.
+If a reseller, agent or platform participates, establish the actual counterpart for this acquisition and who can make the consequential commitment. Separate the intermediary's upstream decision from the final customer's choice. An intermediary able to change a placement or collect payment may lack authority to change delivery, activation or support. Obtain the competent party's answer through MKT.11 before presenting a negotiated condition as available.
 
 #### MKT.4:4.2 - Locate the condition that changes the next choice
 
@@ -183,7 +183,7 @@ A conversion target can encourage treating informed refusal as failure or hiding
 - Negotiable packages distinguish aspiration, discretion and acceptability, and their contributions remain jointly available.
 - Consequential terms, effort, timing and limits are understandable before the action that relies on them.
 - A trial has a question, bounded arrangement, end and honest continuation or refusal.
-- The next action is attainable. For a decision to decline or defer, the person making it can act on the answer. For an order that has taken effect, its terms reach the people responsible for provision.
+- The next action is attainable. For a decision to decline or defer, the party entitled to make that decision can act on the answer. For an order that has taken effect, its terms reach the parties responsible for delivery.
 - Changed conditions reopen the dependent choice without erasing unaffected work or existing obligations.
 
 ### MKT.4:8 - Common Anti-Patterns and How to Avoid Them

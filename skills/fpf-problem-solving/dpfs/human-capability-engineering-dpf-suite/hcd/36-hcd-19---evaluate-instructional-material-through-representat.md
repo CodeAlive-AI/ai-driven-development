@@ -156,7 +156,7 @@ For one person's interrupted report, the first response was:
 
 The reader explained that it brought the active/elapsed distinction and person-time meaning from prior knowledge. M0 supplied the intervals and start-to-handoff wording; its uninterrupted example could not distinguish the two quantities.
 
-The supported diagnosis is a material defect despite reader success. The central instruction assigns elapsed turnaround to a question about consumed effort. The subject criterion identifies the defect directly; the observed response shows expert correction of it. Neither observation establishes how a less-prepared human would perform.
+The criterion asks how much of the person’s time the report consumed. Following M0’s instruction would charge the whole 180 minutes to the report, including the two hours spent on the incident. The prepared reader supplied the missing distinction. The evaluator can return the instruction for repair.
 
 The repair M1 states that active effort sums the intervals in which the named person works on the task, while elapsed turnaround runs from first start to handoff. It distinguishes person, task, active intervals, person-time, first start and handoff in the record. It works the interrupted example and gives the rule for comparing available and consumed person-time across people. A worked concurrent-person comparison is still missing.
 
@@ -164,15 +164,15 @@ The repair M1 states that active effort sums the intervals in which the named pe
 
 After the first answer had been preserved, the reader received a teacher’s question about which intervals contained the person’s active work and whether two assigned tasks could consume the same minute of that person’s effort. The reader then received M1 with the numerical answer to the interrupted example.
 
-Its answer remained correct. It identified what M1 now supplied and declined to claim a learning gain: the distinction was already present in its first response, and the worked example supplied the same case's numbers. The result is a supported walkthrough of the repair.
+With M1 the reader could point to the rule for adding active intervals. Its first response had already distinguished active work from elapsed time. The teacher then drew attention to the intervals, and M1 gave the numbers for the same case. This pass established what the repair put into the handout.
 
 The later task changed the population. A worked on X from 09:00 to 10:00; B worked on Y from 09:00 to 11:00. Both were available from 09:00 to 11:00, and A did no other work in the remaining hour. The material and calculator remained available; no additional teacher cue was supplied.
 
 The reader returned 1 person-hour for X, 2 for Y, 3 consumed person-hours in total, 4 available person-hours, and a 2-hour clock window. It compared 3 with 4 and identified M1’s rule for the population denominator. The reader applied that rule to numbers the worked example had not supplied.
 
-The changed case distinguishes adding person-hours across two people from limiting the total to one elapsed interval. It supplies bounded evidence that this prepared reader used the repaired rule on a new population condition. It does not show novice learning, delayed retention, experienced burden, or a causal advantage over another explanation.
+Here the choice of denominator matters. The two people together had four person-hours available during two clock hours. The prepared reader used M1 to compare three person-hours of work with those four available. This calculation shows how the rule supplied by M1 applies to a different group.
 
-C.2.8 makes the structural interpretation precise. M0's correct first answer does not show that M0 expressed the active-effort distinction: the prepared reader supplied the correction. M1 makes corrected relations available, but the teacher cue and same-case answer intervene before its use. The later population task supports recovery with M1 at that changed condition; it does not increase an amount at the initial condition. These facts qualify the structural question without replacing the profile's material-use and repair values or establishing new learning.
+For the C.2.8 comparison, keep the conditions of each result with it. On the first task the reader drew on prior knowledge. On the repeated task the teacher had supplied a cue and M1 included the answer. On the two-person task the reader used M1 with fresh numbers and no further cue. The observation extends the range of situations in which this reader used the rule. The evaluation profile retains its separate judgements about the handout and its repair. Claims about novice learning, delayed retention, reader burden or the advantage of one explanation over another would require evidence of those outcomes.
 
 #### HCD.19:5.3 - Return a complete disposition without inventing a complete success
 

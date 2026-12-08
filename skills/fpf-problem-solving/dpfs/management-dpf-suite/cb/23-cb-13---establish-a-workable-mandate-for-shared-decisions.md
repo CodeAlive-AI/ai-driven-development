@@ -42,7 +42,7 @@ For a question about a current mandate, apply its governing basis to the subject
 
 Name the intended common result and decisions needed to obtain it. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
 
-Identify whose work, resources, access or accepted commitments each decision would change. Include people who supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
+Identify whose work, resources, access or accepted commitments each decision would change. Include the parties that supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
 
 Distinguish a community preference from a separate permission or professional judgement. A group can prefer a venue while its owner determines whether it is available. Members can choose a service aim while a qualified provider determines whether a particular promised performance is supportable. When the decision needs permission or a professional judgement, use one that already applies or obtain it from the rights holder or qualified provider, respectively.
 
@@ -83,7 +83,7 @@ Specify the mandate's subject, limits and term. A representative may have discre
 
 Give representatives a feasible way to obtain concerns and return reasons. Ask for relevant differences and minority positions. Where people decline to share a view or cannot be reached, preserve that limitation. Being affected and being represented through the established arrangement remain different facts.
 
-Provide a means to replace or recall the representative under an intelligible rule. State who can initiate it, who decides, how the person can respond and what happens to current work during a vacancy. A recall procedure that no eligible person can reach adds little practical control.
+Provide a means to replace or recall the representative under an intelligible rule. State who can initiate it, who decides, how the representative can respond and what happens to current work during a vacancy. A recall procedure that eligible participants cannot reach adds little practical control.
 
 For local autonomy, state the decisions retained by each group and the specific matters delegated to the common body. Provide a route for overlapping effects: a shared resource, a claim made in all groups' names or an activity that changes another group's commitments. Bring the affected groups into that question without requiring central approval of every unrelated local choice.
 

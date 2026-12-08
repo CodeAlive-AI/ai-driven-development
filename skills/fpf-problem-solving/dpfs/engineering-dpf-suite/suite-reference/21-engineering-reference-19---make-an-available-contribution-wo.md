@@ -332,9 +332,9 @@ The case may end with direct help when construction and maintenance cost more th
 
 ### Engineering.Reference:19.10 - Available continuations when an agent has a usable procedure
 
-**Which continuations meet their stated conditions in this case?** Test Continue, Obtain and Repair using the formal branch of [FPF A.22.CGUS](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/50-a-22-cgus---which-continuations-are-available-constraint-gov.md) for an illustrative agent task. An ordinary task can stop with the preceding explanation; this unit makes the structural and case distinctions replayable.
+**What can the agent do next with the procedure it already has?** An engineer needs to distinguish three possibilities. The agent may be able to apply the procedure now (**Continue**), request confirmation of which edition applies (**Obtain**), or construct and test a change to a controller that repeatedly mishandles the reply (**Repair**). More than one may be available. Use the formal branch of [FPF A.22.CGUS](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/50-a-22-cgus---which-continuations-are-available-constraint-gov.md) when you need to reproduce the judgement as the case facts change. The preceding account suffices for a task that only needs the ordinary explanation.
 
-Call the selected structure **G** within this unit. Its identity is the following constituent set, four obtaining descriptive relations, three applied constraints and selection-use frame. The permitted descriptive action is to display availability and the first missing or defeated condition. Stop when that question is answered; obtain a missing case fact from its stated supplier. The display neither executes nor authorizes a continuation.
+The model below, **G**, holds the task, proposed actions, four relations between their descriptions and three constraints fixed while the evidence varies. Its tables identify the constituent set and the intended use that define G. Read them to determine which actions are available and where a condition first fails or lacks support. When a missing fact matters, the table points to the source that could supply it. Deciding to act, obtaining authorization and carrying out the action are further uses.
 
 
 #### Engineering.Reference:19.10.1 - Constituents and local loci

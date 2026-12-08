@@ -141,8 +141,6 @@ A different change works: over the rational numbers, define `inv(0)=0` and `inv(
 
 For a use involving the equation `x*y=x*z`, cancellation still requires `x!=0`. At `x=0`, all rational y,z satisfy the equation. A calculation using total reciprocal notation must retain that condition or inspect the zero case.
 
-The total reciprocal is consistent with rational arithmetic. Its inverse law still applies only at nonzero inputs.
-
 ### MATH.22:6 - Bias-Annotation
 
 Familiar structures can make their extra laws feel unavoidable. The permutation and partial-order cases expose assumptions that integers with addition or a single numerical scale can conceal.

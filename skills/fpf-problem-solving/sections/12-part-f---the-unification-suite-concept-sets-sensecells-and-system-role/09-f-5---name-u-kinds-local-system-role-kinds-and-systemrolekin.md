@@ -125,7 +125,7 @@ Choose a Tech designation for durable reuse. Add a Plain designation when a stat
 | Plain designation | Short teaching phrase or sentence | Must point to the same value without widening the sense. |
 | Symbol or source abbreviation | Optional local notation or lineage spelling | Informative only; it is not another selected Tech or Plain designation. |
 
-For a concrete local system-role kind, the Tech designation normally ends in `...SystemRole`, for example `ReviewerSystemRole` or `PumpInspectorSystemRole`. The Plain designation may remain ordinary, for example “reviewer” or “pump inspector”, when the named practice and criterion make the intended kind clear. Add “system role” only when it distinguishes the intended meaning from a plausible alternative. The compound does not imply non-human technical systems, kind admission, candidate classification, assignment, agency, capability, Method, or Work.
+For a concrete local system-role kind, the Tech designation normally ends in `...SystemRole`, for example `ReviewerSystemRole` or `PumpInspectorSystemRole`. The Plain designation may remain ordinary, for example “reviewer” or “pump inspector”, when the named practice and criterion make the intended kind clear. Add “system role” only when it distinguishes the intended meaning from a plausible alternative. The compound identifies the type of designation. Use the local criterion to decide whether a human, organizational or technical candidate qualifies. Kind admission, classification of a particular candidate, assignment, agency, capability, Method and Work each require their own grounds.
 
 For the description episteme, name the description rather than the described kind: `PumpInspectorSystemRoleKindDescription` may have Plain designation “description of the pump-inspector system-role kind”. `SystemRoleKindDescription` identifies the construction; `Kind` identifies the EntityOfConcern and `Description` already identifies the episteme.
 
@@ -172,7 +172,7 @@ Select the name only after recovery. A cleaner string is not a repair if it hide
 
 #### F.5:5.1 - Public or Cross-Local Kind Name
 
-A Concept-Set row compares SOSA `Observation`, metrology *measurement result*, ML practice *metric reading*, and a dashboard value exported for comparison. The row is a comparison and evidence surface, not admission or identity of a common result value.
+What could readers safely call a “reading” across several practices? First identify what each proposed name would designate and which of its properties the next user relies on. A Concept-Set row places SOSA `Observation`, metrology *measurement result*, ML practice *metric reading* and an exported dashboard value together for inspection. To choose a common name the editor still needs an established common subject and the conditions under which it can be used.
 
 Keep the objects with the rules that establish them. Pump 14 was measured before the reading was recorded, but this naming example does not identify a dated Work occurrence. If a use needs that occurrence, recover its exact actual performer through A.13 and admit it independently under A.15.1. Attribute it under F.6 only when that use also consumes precise assignment-bound attribution.
 
@@ -196,7 +196,7 @@ The kind label helps readers recover the kind; the description episteme describe
 
 #### F.5:5.3 - Evidence Use Is Not a System-Role Name
 
-Source text may say `ModelFitEvidenceRole`. This naming example does not identify the model-fit evaluation as a dated Work occurrence. It uses three objects: `ModelFitResult_2026-07-15T09-22Z` is a separately constituted domain-local result episteme; `ModelFitTargetClaim-v5` is the target claim; and `ModelFitRunTrace_2026-07-15` is the provenance record. G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
+Suppose a report says `ModelFitEvidenceRole`. What needs a name here: the result, the claim it bears on, the evidence use linking them, or the history of that result? Follow the report from the result it cites to the conclusion the reader must assess. In this example the relevant source information identifies three objects: `ModelFitResult_2026-07-15T09-22Z` is a separately constituted domain-local result episteme; `ModelFitTargetClaim-v5` is the target claim; and `ModelFitRunTrace_2026-07-15` is the provenance record. G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
 
 Keep any operation-result binding, result-episteme inception claim, evidence use, provenance, and current assurance claim separate, and apply the rule that defines or tests each relation.
 

@@ -282,7 +282,7 @@ Use `B.2.4` when capability or functioning changes raise a whole-reidentificatio
 
 #### B.2:5.4 - Lathe And Workpiece
 
-A lathe transforms a workpiece. That is transformation and work, not MHT and not parthood. B.2 becomes current when changes in the manufacturing arrangement raise a consequential question about retaining or reidentifying the existing whole.
+On the machining order, the lathe cuts the workpiece to the specified profile. The run record identifies the turning Method used on this piece, and measurements before and after the cut establish its change in shape. These facts support both the performed Work and the transformation it produced. A mark found on a clamped piece, without that history, leaves open how it arose. B.2 becomes current when changes in the manufacturing arrangement raise a consequential question about retaining or reidentifying the existing whole.
 
 If the comparison establishes that a new whole is needed, recover the proposed candidate—for example, a production cell with constituents, obtaining coordination and supervision relations, a governed assembly, an objective, a whole-level capability, and its reidentification rule—and show why the earlier arrangement cannot meet the receiving use while retaining its identity.
 

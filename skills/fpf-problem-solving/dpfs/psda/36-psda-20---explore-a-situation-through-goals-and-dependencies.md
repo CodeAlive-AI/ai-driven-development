@@ -41,7 +41,7 @@ The car-park case follows the inquiry through a staffing conflict and a revised 
 
 #### PSDA.20:4.1 - Let the question determine what to model
 
-Identify what the inquiry needs to explain or support. Follow the result from the person or service that needs it to the work or outside provision on which it depends. Open a contribution when two ways of supplying it could change the answer, its grounds or the permissible action. Stop at a supplier's qualified result when it settles the commissioned question. If a specific performance was promised, establish whether it was carried out. Use existing records, relevant accounts and observations that establish the operating conditions. For a participant’s intention or experienced burden, use an attributable account or ask when needed and feasible. State any material gap. Participation in building the model may help correct it. To report agreement with a proposal, use evidence of the relevant response.
+Identify what the inquiry needs to explain or support. Follow the result from the recipient that needs it to the work or outside provision on which it depends. Open a contribution when two ways of supplying it could change the answer, its grounds or the permissible action. Stop at a supplier's qualified result when it settles the commissioned question. If a specific performance was promised, establish whether it was carried out. Use existing records, relevant accounts and observations that establish the operating conditions. For a participant’s intention or experienced burden, use an attributable account or ask when needed and feasible. State any material gap. Participation in building the model may help correct it. To report agreement with a proposal, use evidence of the relevant response.
 
 Consider a car park whose unreliable sensors sometimes send drivers towards occupied floors. Attendants walk the floors and correct the displayed counts. Management proposes replacing the entire system, since the sensors cannot simply be exchanged in the current design. The inquiry asks, **Does replacement address the service difficulty better than continuing manual correction?** This is an adaptation of the parking exercise in the [iStar tutorial, slide 57](https://zenodo.org/records/10637477/files/iStar-tutorial-online.pdf?download=1). The following participants, conditions and judgements are constructed for this walkthrough.
 
@@ -158,7 +158,7 @@ The car-park trial records that timely guidance and desk coverage were both supp
 
 #### PSDA.20:5.2 - A sufficient direct answer
 
-The archive already has a current, qualified answer covering the exact approved excerpts, languages, access route and opening period. The remaining task is to apply the settled publication instruction. Use that answer and the responsible publishing practice. The existing answer supplies the necessary basis for that action.
+The editor’s immediate task is to post the ten existing bilingual excerpts. Their permissions and the archive’s publication instruction cover those versions on the website during the opening period. The editor can publish that batch directly.
 
 ### PSDA.20:6 - Bias-Annotation
 

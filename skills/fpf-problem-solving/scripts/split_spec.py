@@ -11,7 +11,7 @@ Usage (from anywhere):
 Writes into --out:
   sections/         FPF Core (FPF-Spec.md): one folder per H1, one file per H2
   dpfs/             Domain Principle Frameworks: one folder per framework (by DocID), one file per H2
-  library/          Library Readme, USING-FPF.md, LICENSING.md and the Library Architectural Reference
+  library/          Library Readme, changelog, USING-FPF.md, LICENSING.md and the Library Architectural Reference
   PATTERN-INDEX.md  every DocID and PatternID mapped to its local file
 
 Links between publications (in-document anchors, relative paths, GitHub blob links and
@@ -45,6 +45,7 @@ ROOT_FILES = {
     "FPF-Spec.md": ("core", "sections"),
     "FPF-LIBRARY-REFERENCE.md": ("framework", "library/reference"),
     "Readme.md": ("verbatim", "library/_index.md"),
+    "CHANGELOG.md": ("verbatim", "library/CHANGELOG.md"),
     "USING-FPF.md": ("verbatim", "library/USING-FPF.md"),
     "LICENSING.md": ("verbatim", "library/LICENSING.md"),
 }

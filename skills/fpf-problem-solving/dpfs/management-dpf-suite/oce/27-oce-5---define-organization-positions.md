@@ -133,7 +133,7 @@ The result supplied to `OCE.6` contains the position, eligible kinds, expected c
 | Setting | Reusable move | Required return or changed content |
 | --- | --- | --- |
 | public-hospital emergency flow | Define a clinical coordination or acceptance position from the hospital's applicable statutory and governance basis and its contribution | Clinical authority, licensure, labor agreement, shift assignment, privacy, and patient-safety conditions remain separate and can block assignment |
-| distributed standards association | Define an editorial-chair or treasurer position from bylaws, member decision, expected contribution, eligibility, term, and continuation rules | Election, volunteer availability, employer permission, financial authority, publication access, and actual Work remain separate; no executive hierarchy is assumed |
+| distributed standards association | Establish which organizational position the design needs for payments. Suppose the bylaws already establish an elected treasurer with a one-year term. The design can refer to that continuing position through a change of incumbent. If the bylaws instead empower the members to create such a position, look for their establishing decision. If it has yet to be made, the proposed position is still to be established. | Filling an established position, granting payment authority and providing account access are further acts. To authorize this payment, consult the treasurer's actual mandate and amount limit. |
 
 ### OCE.5:6 - Bias-Annotation
 

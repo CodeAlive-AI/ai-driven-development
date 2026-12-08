@@ -164,7 +164,7 @@ Where the comparison is approximate, derive the error relation for the needed op
 
 #### C.29.1:4.6 - Return a sufficient result or repair the failed correspondence
 
-Return the conclusion together with the assumptions that change its use. A short calculation can contain the complete transfer. When another person or later use needs to recover the reasoning, preserve the source result, correspondence, comparison and conclusion in the smallest adequate form. C.29:4.4 supplies recording options when a receiving use calls for them.
+Return the conclusion together with the assumptions that change its use. A short calculation can contain the complete transfer. When a recipient or a later use needs to recover the reasoning, preserve the source result, correspondence, comparison and conclusion in the smallest adequate form. C.29:4.4 supplies recording options when a receiving use calls for them.
 
 If the comparison fails, use the failure to choose the next construction.
 

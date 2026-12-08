@@ -103,7 +103,7 @@ Practitioners stop asking whether a position is “filled” as if that settled 
 
 ### OCE.6:5 - Archetypal Grounding -- PumpWorks Assignment and Access
 
-`PW-ReleaseEvidenceIntegrationPosition` exists and is vacant. PumpWorks considers `Engineer-E27`, an actual System classified under `SystemsIntegrationEngineerSystemRole`, for the recurring release-evidence integration contribution.
+Can the engineer prepare the release evidence during the booked rig window, and who can accept it? The organization designer starts with the work the release team needs, then checks the arrangements that could make it possible. Filling a position settles who holds it from an effective date. The engineer also needs usable access during the work, the capability to integrate the evidence and a route to the people authorized to accept it and release the result. At PumpWorks the position `PW-ReleaseEvidenceIntegrationPosition` is vacant, and the proposed holder is `Engineer-E27`, classified under `SystemsIntegrationEngineerSystemRole`.
 
 The organization declares `PumpWorksReleaseIntegrationAppointment <: U.SystemRoleAssignment`. Its required participants are the holder System, one assigned role-kind value from the PumpWorks integration-role domain, and the actual `PW-ReleaseEvidenceIntegrationPosition`. Its predicate requires an effective appointment decision issued under the named PumpWorks staffing authority, an in-force position, fixed participants, the required holder acceptance, and no current suspension. One occurrence is the maximal uninterrupted interval during which that predicate remains true for those participants.
 
@@ -130,7 +130,7 @@ The result supplied to `OCE.9` contains one effective assignment, one effective 
 | Setting | Reusable move | Required return or changed content |
 | --- | --- | --- |
 | public-hospital emergency flow | Use the applicable appointment or shift-assignment species, or define it if it is missing, recover licensed holder, clinical authority, access, equipment, and current interval | Statutory authority, licensure, labor, fatigue, privacy, safety, and bed/equipment availability can each block entry; verify the required conditions from their current evidence rather than the HR roster alone |
-| distributed standards association | Use an applicable bylaw- or election-sensitive assignment species, or define it if needed for a volunteer position and recover publication, ballot, repository, and financial access | Employer assignments, volunteer acceptance, elected term, member authority, several time zones, and employer permission remain separate; no executive staffing predicate is imported |
+| distributed standards association | Can the new editorial chair open this ballot? Assume the bylaws give that task to the elected chair. The members elected this volunteer for the current term, the volunteer accepted, and the appointment is effective. Those facts establish who holds the assignment. | The publication service still grants ballot-opening rights only to the predecessor. The new chair can arrange transfer of the permission or another authorized way to open the ballot. |
 
 ### OCE.6:6 - Bias-Annotation
 

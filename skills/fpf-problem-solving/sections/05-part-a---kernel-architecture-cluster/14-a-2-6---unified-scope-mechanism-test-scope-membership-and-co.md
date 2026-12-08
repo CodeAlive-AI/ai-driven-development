@@ -563,7 +563,7 @@ Do not write implicit “latest.” Do not add a time selector merely to complet
 
 #### A.2.6:11.1 - Claim-scope membership boundary
 
-Claim-bearing episteme `E_adhesive` states that Adhesive X retains at least 85 percent tensile strength on Al6061 for two hours at 120-150 °C under rig edition `Calib-v3`. It designates claim scope `G_adhesive`.
+Claim-bearing episteme `E_adhesive` states that Adhesive X retains at least 85 percent tensile strength on Al6061 throughout a two-hour hold at 120-150 °C, including the 90-minute point, under rig edition `Calib-v3`. It designates claim scope `G_adhesive`.
 
 * `slice_in = {substrate=Al6061, temp=140°C, dwell=90min, rig=Calib-v3}`. `member(slice_in, G_adhesive)` is true.
 * `slice_out = {substrate=Al6061, temp=160°C, dwell=90min, rig=Calib-v3}`. Membership is false; the attempted use stops.
@@ -575,7 +575,7 @@ The same `G_adhesive` may participate in two independently governed model-applic
 
 #### A.2.6:11.2 - Translation only when local senses require it
 
-An assembly use expresses temperature through an exact local calibration sense different from the laboratory sense used in `G_adhesive`. F.9 Bridge `B-lab-assembly-temp` obtains between those two cells under its calibration-correspondence profile; the profile contains no translation-use rule or loss tolerance.
+To use a limit established in another practice, ask which possible source values correspond to the target observation and which of them the receiving decision must cover. If acceptance requires every such value to lie within the supported range, a target reading qualifies only when its entire corresponding set lies inside that range. Here the two practices measure temperature. An assembly use expresses temperature through an exact local calibration sense different from the laboratory sense used in `G_adhesive`. F.9 Bridge `B-lab-assembly-temp` obtains between those two cells under its calibration-correspondence profile; the profile contains no translation-use rule or loss tolerance.
 
 Separate C.2.1 claim `C-adhesive-scope-translation` has that Bridge as EntityOfConcern and affirmative polarity. Its content names use `translate G_adhesive for the assembly membership check`, direction laboratory-to-assembly, the calibration rule for mapping the source interval, and tolerance `no selector-meaning loss and at most 2 °C boundary uncertainty`.
 
@@ -590,6 +590,8 @@ These are assumptions of this example; a boundary-uncertainty limit alone does n
 If the receiving use merely uses another designation for the same sense under an ordinary resolvable reference scheme, introduce no Bridge, use claim, or translation.
 
 #### A.2.6:11.3 - Capability: robotic weld Work scope
+
+A decision to rely on a capability can turn on two different questions. Do the conditions of the proposed job fall within those covered by the capability claim? Is the evidence still qualified for this decision at the time it is made? Inspect the job for the first question and the applicable qualification rule for the second. In this welding example an unchanged job can receive a different reliance decision as its certificate ages.
 
 * **Context:** `RobotCell‑Weld@2026`.
 * **Holder and ability claim:** `WeldRobot_3`; `WeldAbilityClaim` states that this System can weld seam W at bead width 2.5 ± 0.3 mm and cycle ≤ 12 s under the conditions below.
@@ -611,6 +613,8 @@ Controller certificate age does not change Work-scope membership in this case. W
 
 #### A.2.6:11.5 - Parallel support (SpanUnion) in a safety case
 
+Which situations does at least one line of evidence cover, and could one shared error undermine both lines? To answer the first question, find a warranted basis for each case on which the user relies. To assess independence, trace the sources on which those grounds depend. In the braking example, surface and speed delimit the cases, and the calibration records matter to the independence question.
+
 * **Line L1:** tests on **dry asphalt** support braking property; scope `S1={surface=dry, speed≤50 km/h}`.
 * **Line L2:** simulations for **wet asphalt**; scope `S2={surface=wet, speed≤40 km/h}`.
 * **Independence basis:** partition `P-braking` identifies complete disjoint essential-component sets for this braking claim: L1 uses `DryTrackTestRecord` and `DryRigCalibration`; L2 uses `WetBrakeModel`, `WetValidationRecord`, and `WetRigCalibration`.
@@ -620,6 +624,8 @@ Controller certificate age does not change Work-scope membership in this case. W
 If both lines rely on `CalibrationRecord-Q`, establish that its calibration is valid for each claimed range and that the respective test and simulation warrant the braking property there. Those grounds can establish the property on dry asphalt up to 50 km/h and wet asphalt up to 40 km/h by cases. They leave wet asphalt at 45 km/h outside the supported area. A defect in the shared calibration may undermine both conclusions. The disjointness required for P-UNION fails even when this ordinary coverage argument succeeds.
 
 #### A.2.6:11.6 - ML model deployment with different local feature senses
+
+Can an evaluation made in one setting support a decision in another? Identify what was evaluated, which conditions its result depends on and what the target changes. A translation of an input can preserve its interpretation while the computation using that input changes. Here both the feature sense and the pipeline named by the target differ from those in the training evaluation.
 
 * **Model claim:** “AUC >= 0.92 on cohort K, pipeline P, feature sense `Training.F`.”
 * **Claim scope:** `{cohort=K, pipeline=P, exactLocalSense=Training.F}`. No `gammaTime` selector is present because this example does not claim that model applicability changes with the slice time.
@@ -632,7 +638,7 @@ If both lines rely on `CalibrationRecord-Q`, establish that its calibration is v
   * **Window and stop:** the 180-day window runs from `2026-07-25` through `2027-01-21` and closes earlier if pipeline `P` or `P-prime`, either feature-sense edition, or the tested mapped subset changes. If a record, carrier, or edge is missing or stale, the window closes, or a named dependency changes, stop before translation and set `RelianceDisposition=reopen`; otherwise `RelianceDisposition=pass` applies only to this bounded use.
   * **Boundary:** the path supports neither feature-kind substitution, a target outside the tested subset, material release or assurance, nor a claim that deployment occurred. No assurance claim is made; a material release use stays with its direct release rule, and an actual assurance claim uses B.3.
 * **Guard:** bind `translatedScope := deriveTranslatedScope(G, B-training-device-feature, C-device-feature-scope-translation, ProductReferenceScheme)`, then evaluate `evaluateMembership(TargetSlice, translatedScope, InterpretationBasis)`; separately require the chosen formality predicate. The translated scope covers only the tested mapped subset.
-* **Outcome:** admit only a target slice in the returned subset; otherwise return false or unknown according to the returned scope and available evaluation input.
+* **Outcome:** admit only a target slice in the returned subset after checking every relevant selector, including the pipeline. A justified mapping from `Training.F` to `Device.F-prime` establishes only the feature part. If the claim requires pipeline P and P-prime falls outside that condition, the target is outside the translated scope. If the question is whether P-prime also attains the performance bound, look for grounds that it preserves the relevant scoring behavior on the specified cohort or for an evaluation of P-prime. Until those grounds are available, the training result leaves that performance question open.
 
 ### A.2.6:12 - Bias-Annotation
 
@@ -696,6 +702,8 @@ A correct USM use makes scope checks reproducible: every judgment names an exact
 * **Prepare needed translations.** When the receiving use needs a translation, establish the F.9 Bridge, then state the proposed use with its direction, mapping rule, tolerated loss and evidence plan. Establish the §7.5 reliance condition before using the mapping.
 
 #### A.2.6:16.3 - Minimal DSL snippet for scope blocks (illustrative)
+
+In the adhesive test, compare the temperature and hold time covered by the claim with the rule about the age of evidence used to assess it. They constrain different decisions.
 
 ```
 claimScope:

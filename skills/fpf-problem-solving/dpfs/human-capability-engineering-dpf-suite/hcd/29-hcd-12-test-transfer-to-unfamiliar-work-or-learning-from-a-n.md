@@ -45,6 +45,8 @@ Preserve the target requirement or state how it has changed. If the new task req
 
 Choose a task the person has not rehearsed in the aspect being tested, or use evidence from a suitable unfamiliar task already performed. Identify the changed condition, which response it should alter or preserve, the criterion and the permitted means. Check whether copying the old answer, refusing indiscriminately or guessing could satisfy the criterion.
 
+When testing the ability to bring a transdisciplinary distinction into unfamiliar work, record who chose the object and its type. “Treat the instrument as a measuring system” supplies a classification the learner can then use well. To observe whether they choose a useful classification themselves, give them a genuine unresolved question and the information normally accessible on the project. Look at what they identify, where they seek grounds, and which practical answer follows. An alternative defensible classification can support the same decision. If the brief itself specifies the distinction, credit its application and keep independent choice open.
+
 Where the work requires both action and restraint, include sufficient-evidence and insufficient-evidence cases. A useful small comparison may be one condition that supports action and another that changes its limit. For a broader claim, establish coverage of the material variation it includes.
 
 Keep irrelevant difficulty stable where feasible and identify any residual difference that affects the inference. If both the tool and the work problem change, either explain why that combined condition is the intended question or separate the changes enough to interpret failure.

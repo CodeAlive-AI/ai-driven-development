@@ -106,7 +106,7 @@ Return the total, bound or identified missing contribution with the quantity, bo
 
 #### C.29.BB:5.1 - A transfer line changes which balance answers the tank question
 
-Use a constant-density liquid, measured by volume in litres. At the start, tank A holds 30 L and tank B holds 10 L. Over the interval, an external supply adds 12 L to A, and an external outlet removes 7 L from B.
+The operator asks how much liquid the two tanks contain when a delivery ends. Before looking up meter totals, draw the boundary around what the operator wants counted. If the connecting line can itself hold liquid, crossing from a tank into the line is different from arriving at the other tank. A second request for everything in the installation would put that same line inside the boundary. Use a constant-density liquid and measure volume in litres. At the start, tank A holds 30 L and tank B holds 10 L. During the delivery an external supply adds 12 L to A and an external outlet removes 7 L from B.
 
 First suppose the line transfers 15 L from A to B with no change in its liquid content. Then
 

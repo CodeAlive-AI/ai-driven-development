@@ -153,7 +153,7 @@ The subject criteria are stipulated before an attempt: active effort sums the na
 | Concurrent people | A works on X 09:00–10:00; B works on Y 09:00–11:00; both are available 09:00–11:00. Return consumed effort 3 person-hours, available effort 4 person-hours, and elapsed window 2 hours. Compare 3 with 4, not 3 with 2. |
 | Correction and continuation | Preserve the first report answer, then ask which intervals contain report work and which belong to the incident. Ask the reader to correct or defend the answer and apply the distinction to the concurrent-people task. A repeated answer without a reason does not show that feedback enabled correction. |
 
-The interruption separates report effort from turnaround. The concurrent case separates person-time from elapsed duration. Both distinctions are required by the handout’s stated promise.
+After an attempt, the teacher might explain, “The incident from 09:30 to 11:30 falls inside the report’s turnaround. Because those 120 minutes were incident work, I count them against the incident when I total this person’s effort.” For the concurrent case the teacher can ask, “Whose work are you counting from 09:00 to 10:00?” A’s hour on X and B’s hour on Y together contribute two person-hours during the same clock hour. The handout promises to teach both distinctions.
 
 Time-use S1 selects six characteristics on the profile’s ordinal repair/use scale, with higher values better for this use. Its local rule requires evidence of at least 4 on every selected property for a supported-use conclusion. A high value elsewhere cannot offset a failed requirement. Missing evidence leaves supported use unestablished. Identify the supported results and the missing evidence. An existing observation or an attainable, worthwhile controlled probe may supply it. An established failure of one necessary property already rules out this use if none of the permitted sources or help supplies the missing contribution. A commission to evaluate all six properties still requires a disposition for each.
 
@@ -180,7 +180,7 @@ One adequate **constructed** arrangement combines M1 with a worked concurrent co
 
 The claim “this reader will retain the distinction independently next month” concerns a person. S1 returns an outside-use finding. Assess retention under HCD.13 if it is the question.
 
-Inspection identifies the defective rule in M0. The corrected definition in M1 resolves that defect. Explanatory and feedback adequacy under S1 need evidence of a reader working under the stated conditions. A claim that a person learned the distinction needs evidence about that person’s change.
+[HCD.19:5](36-hcd-19---evaluate-instructional-material-through-representat.md#hcd195---archetypal-grounding) applies this specification to the actual answers and the help the reader received.
 
 ### HCD.18:6 - Bias-Annotation
 

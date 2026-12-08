@@ -55,7 +55,7 @@ Separate a one-time mistake, a method defect and a recurring way of using the me
 #### FIN.20:4.3 - Recover how the variants are learned and selected
 
 
-When the decision depends on how participants acquire the operation, trace the practice they encounter. They may copy a colleague's working file, imitate what succeeds in a meeting, follow a provider's default or learn from a worked case. Actual instructions and records of use can establish that path. Ask the people involved when their account is needed to resolve the difference between the written policy and the practice being copied.
+When the decision depends on how participants acquire the operation, trace the practice they encounter. They may copy a colleague's working file, imitate what succeeds in a meeting, follow a provider's default or learn from a worked case. Actual instructions and records of use can establish that path. Ask the actual participants when their account is needed to resolve the difference between the written policy and the practice being copied.
 
 Identify what makes one variant acceptable or attractive. A forecast that reveals an unwelcome funding need may be praised for early warning, ignored because it creates work, or changed because its author is judged against the target. A local variant can spread because it is quicker even if it omits a condition important to the receiver. A cumbersome but legitimate control can also motivate workarounds. Recover the actual selection pressure before choosing another reminder or template.
 

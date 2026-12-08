@@ -6,7 +6,7 @@
 
 ### C.41.SR:1 - Problem frame
 
-**Use this when** several people or agents rely on local checklist answers to conduct shared work, one person combines several such contributions, or a change may have invalidated those answers. A technician's equipment list, a facilitator's material list and an organizer's summary can all be green while the session lacks a usable exercise.
+**Use this when** several participants rely on local checklist answers to conduct shared work, one performer combines several such contributions, or a change may have invalidated those answers. A technician's equipment list, a facilitator's material list and an organizer's summary can all be green while the session lacks a usable exercise.
 
 This Method establishes which local answers support a stated shared conclusion, what remains unresolved, and which reliance changes after a new premise. Start by naming the shared result and the local claim someone is about to use.
 
@@ -34,7 +34,7 @@ B.1.5 governs a Method-composition claim, and A.15.10 governs changed-premise re
 
 #### C.41.SR:4.1 - Recover the shared question and contributing claims
 
-Identify the result or next action that consumes answers from the contributing work, whether performed by different participants or by the same person. Recover for each relevant claim its subject, description or criterion, observation conditions and grounds. Translate local labels by their meaning: one person's “ready” can mean powered equipment; another's can mean content suitable for participants.
+Identify the result or next action that consumes answers from the contributing work, whether performed by different participants or by one participant. Recover for each relevant claim its subject, description or criterion, observation conditions and grounds. Recover the meaning of each local label. A projector can report “ready” when it has power. A facilitator can use the same label for content suitable for participants.
 
 Keep the operating subject, its condition, an observation and a record of it distinct. Recover the small shared account needed for this reliance: which result and occasion the claims concern, their sources and conditions, what changed, what remains unknown and who needs the answer in time. Retain a record only when later use needs it, with enough meaning and currentness to recover the relied-on claim. Keep people or technical systems performing work distinct from descriptions, materials and observations used in it.
 
@@ -46,11 +46,11 @@ Preserve a small connection rather than merging all local lists. It may be enoug
 
 Choose the communication arrangement for its consumers. An exchange can suffice when the participants can settle the shared question now. Use an existing operating view when later participants need to recover the subjects, grounds and changes. Add a separate retained account only for a consequential reliance that neither the exchange nor that view can support. Include updates and reconciliation between copies in its cost.
 
-In a progress conversation or report, examine what is absent as well as what is stated. If materials are discussed but participant preparation has disappeared from view, ask what is known, who can supply grounds, and who can carry out any chosen follow-up. An omission does not itself establish failure or concealment. A person accepting a contribution does not thereby demonstrate the capability to make it. Arrange a worthwhile return to the other consequential questions while attention is concentrated on an urgent problem; choose the occasion from the work rather than imposing a universal reporting interval.
+In a progress conversation or report, examine what is absent as well as what is stated. If materials are discussed but participant preparation has disappeared from view, ask what is known, who can supply grounds, and who can carry out any chosen follow-up. An omission does not itself establish failure or concealment. If a receiver accepts an answer, credit it with that acceptance. To assess its ability to produce the answer, examine its own performance under the support conditions that matter. Arrange a worthwhile return to the other consequential questions while attention is concentrated on an urgent problem; choose the occasion from the work rather than imposing a universal reporting interval.
 
 #### C.41.SR:4.2 - Test how the contributions support the whole
 
-Start with the decision about the whole and its acceptance conditions. Which conditions must all hold, which alternatives are allowed, and what has to work at the connection between contributions? Establish which conditions the local answers cover for the same configuration and occasion, including the availability of intermediate results and the joint demands on time, people and resources. If those grounds settle the shared question, give the answer and its grounds to whoever makes the decision. An established failure of a required condition can settle the question in the negative. If one admissible alternative fails, judge the others on their own grounds. If the question remains open, identify what would settle it. Participants may need to interpret an observation, obtain a missing one, agree on a handover or allocate a resource. Tell the decision maker what the available answers already establish.
+Start with the decision about the whole and its acceptance conditions. Which conditions must all hold, which alternatives are allowed, and what has to work at the connection between contributions? Establish which conditions the local answers cover for the same configuration and occasion, including the availability of intermediate results and the joint demands on time, performers and other resources. If those grounds settle the shared question, give the answer and its grounds to whoever makes the decision. An established failure of a required condition can settle the question in the negative. If one admissible alternative fails, judge the others on their own grounds. If the question remains open, identify what would settle it. Participants may need to interpret an observation, obtain a missing one, agree on a handover or allocate a resource. Tell the decision maker what the available answers already establish.
 
 Name the relevant relation instead of inferring it from a checklist's nesting. A supplier can enable work; a schedule allowance can affect its feasibility; a model can describe the subject; one observation can support several conclusions. Identify the facts it supplies to each. Two records derived from the same observation count as one source when independent confirmation matters. For a physical part–whole claim, identify the part and the whole in the work itself. Recover what a changed local condition changes for each consuming claim.
 
@@ -58,7 +58,7 @@ The construction of an encompassing Method determines which local Methods it adm
 
 Separate three kinds of gap. A missing performer or resource returns to enabling and coordination work. An unknown subject condition returns to an observation or judgement. A conflict between claims first calls for comparing their subjects, meanings, times and grounds; if those match, investigate the substantive disagreement. Do not resolve a conflict by averaging labels or accepting the newest entry.
 
-Where the case can reveal something the fixed questions miss, prompt a short exchange among the people whose contributions interact. Before the workshop, ask what has changed, what each participant is concerned about, and what the others need to know. A technician may report an unfamiliar connection; a facilitator may reveal that one participant cannot use the planned materials. Recover the consequence, the needed judgement and any chosen follow-up. Holding the conversation does not establish that the concern was resolved. Leave competent local choices with those able to make them while communicating changes that affect another contribution.
+Where the case can reveal something the fixed questions miss, obtain information about the case from the participants whose contributions interact. The appropriate means can be a short discussion or a service reporting a changed condition to the party that needs it. Before the workshop, ask what has changed, what each participant is concerned about, and what the others need to know. A technician may report an unfamiliar connection; a facilitator may reveal that one participant cannot use the planned materials. Recover the consequence, the needed judgement and any chosen follow-up. Holding the conversation does not establish that the concern was resolved. Leave competent local choices with those able to make them while communicating changes that affect another contribution.
 
 #### C.41.SR:4.3 - Recover after change or interruption
 
@@ -126,7 +126,7 @@ The route uses all six Checklist Methods because this constructed case has uncer
 
 ### C.41.SR:6 - Bias-Annotation
 
-A shared view often reflects what the coordinator can see. Local work or a participant's uncertainty can disappear during aggregation. Allow the person supplying an observation to correct its shared interpretation.
+A shared view often reflects what the coordinator can see. Local work or a participant's uncertainty can disappear during aggregation. Keep the interpretation traceable to the observation. Give its supplier a way to correct a mistaken reading. For an instrument reading, retain access to the observation and the settings needed to check the interpretation.
 
 A central record can also shift maintenance work to whoever has the least authority to refuse it. Include that burden when deciding how much reconciliation is useful.
 

@@ -8,7 +8,7 @@
 
 Use this when obtaining a needed result consumes work or time that might be avoided, but a local cut, faster operation or new tool could lose something the whole undertaking needs. A team repeatedly rebuilds reports after source changes. A service spends more time waiting for decisions than processing requests. A learner can obtain an answer instantly but needs to acquire the ability to produce and challenge it.
 
-The working reader is a practitioner responsible for improving a way of obtaining a result, with access to the people and knowledge needed to judge that result. The subject is the **change to the whole way of obtaining it**: what can cease, what must remain, what changes the troublesome condition, and how the change reaches subsequent work.
+The working reader is a practitioner responsible for improving a way of obtaining a result, with access to the knowledge and contributions needed to judge that result. The subject is the **change to the whole way of obtaining it**: what can cease, what must remain, what changes the troublesome condition, and how the change reaches subsequent work.
 
 **First useful move.** Take one costly occurrence or proposed saving. Follow it to the result and receiving use it serves. Distinguish a contribution that is no longer needed from a needed contribution obtained with avoidable effort. This can already justify retaining an activity, removing an unnecessary duplicate, or identifying the condition a change must address.
 

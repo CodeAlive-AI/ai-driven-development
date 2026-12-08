@@ -266,6 +266,8 @@ When claims come from different source schemes or corpora, do not compare by mat
 
 ### C.17:9 - Worked cases
 
+Before choosing a score, ask what would distinguish the answers the recipient needs. A comparison with a design corpus may establish that an arrangement differs from earlier ones. A comparison of two assemblies under the same shop conditions may establish a gain for the shop. Admission for production can also depend on a tooling restriction. Look for the comparison and evidence each of these questions calls for. One design can have a result on one of them while another remains open.
+
 #### C.17:9.1 - Pump design: stop early or open the measurement branch
 
 Identify `P-22` as the exact design episteme. Compared with the admitted five-year pump-design set, its inspected split-clamp arrangement is a supported difference. Assembly evidence supports shorter assembly than the current shop design P-11, and the candidate must not require new tooling. The cited comparison uses the same assembly task and conditions. State what was inspected and the limit of that support. A second shop asking the same question can use the supported conclusion when its assembly conditions and comparison basis match.
@@ -288,7 +290,7 @@ The result therefore supports a latency gain but leaves the design ineligible fo
 
 #### C.17:9.3 - Health analytics
 
-For `Cardio-Readmit-H4`, the held-out AUROC is `0.79` against a `0.75` baseline under the frozen test set, clearing the declared uplift threshold of `0.03`. The model card, held-out plot, and evaluation Work support that local Use-Value result. No receiving-use pilot has yet been performed at Hospital B, so Transferability there remains unsupported. Use the local result for the applicable pool or choice question, but leave the target-hospital claim open until pilot evidence exists. Use an F.9 Bridge only if the two hospitals' reference schemes require one.
+The development group asks whether `Cardio-Readmit-H4` improved on its baseline in the original evaluation. On the same frozen test set, the held-out AUROC is `0.79` against `0.75`, clearing the declared uplift threshold of `0.03`. The model card, held-out plot and evaluation Work support that local Use-Value result. Hospital B asks a further question about performance there. Identify the population, definition of the outcome and conditions on which the original comparison depends, then establish what connects them to Hospital B. The case supplies the original test and no receiving-use pilot or other grounds for that transfer. Report the local result now. A justified correspondence or a suitable local test could support the receiving claim. Use an F.9 Bridge when the hospitals' reference schemes require one.
 
 #### C.17:9.4 - Product reframing
 
@@ -314,7 +316,7 @@ The corpus, neighbour report, model calibration and derivation evidence support 
 
 #### C.17:10.1 - Optional one-page comparison brief
 
-When several people must reuse the same comparison, publish one short view containing only the fields they need:
+When the same comparison must be reused, publish one short view containing the fields its recipients need:
 
 - the working question, bearer, intended use, and stop;
 - the finite corpus or reference set, inclusion rule, source editions, and window;

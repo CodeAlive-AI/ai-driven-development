@@ -122,7 +122,7 @@ Stop following references when the needed contribution and its conditions are su
 PatternUseRelianceProfileValue = ordinaryBounded | relianceBearing
 ```
 
-In `ordinaryBounded` use, the subject, practical question, inspected pattern, useful result or blocker in ordinary language, and stop or return remain recoverable in conversation. State a relative object, exact kind, predicate, pattern locator, `ClaimGraph`, or category-correct direct basis only when it distinguishes the result from a nearby value. No candidate basis, fit record, flow-position record, provenance note, closure record, or receiver is required.
+In `ordinaryBounded` use, the subject, practical question, inspected pattern, useful result or blocker in ordinary language, and stop or return remain recoverable in the current work, for example in the working conversation. State a relative object, exact kind, predicate, pattern locator, `ClaimGraph`, or category-correct direct basis only when it distinguishes the result from a nearby value. No candidate basis, fit record, flow-position record, provenance note, closure record, or receiver is required.
 
 In `relianceBearing` use, materialize only the distinctions that the named reliance will use. Another reader may need a candidate basis and rationale. Automation may need an exact result kind, predicate, pattern locator, `ClaimGraph`, relative object, and category-correct basis. Delayed review may need a descriptive flow position and a separate later-use disposition.
 
@@ -514,7 +514,7 @@ The continuable-work description says what project work can proceed from this st
 
 #### E.11.PUA:4.8 - Replay and currentness
 
-For immediate `ordinaryBounded` use, recover from the conversation the working subject and question, the direct pattern inspected, the useful result, honest interim entity, or blocker, and the stop or return. Recover a relative-object kind, exact predicate, pattern locator, `ClaimGraph`, or category-correct direct basis only when it changes the truth, distinguishes a nearby value, or is needed by a named reliance. Do not reconstruct a candidate dossier, flow position, or receiver merely to replay a cheap local use.
+For immediate `ordinaryBounded` use, recover from the current work the subject and question, the direct pattern inspected, the useful result, honest interim entity, or blocker, and the stop or return. Recover a relative-object kind, exact predicate, pattern locator, `ClaimGraph`, or category-correct direct basis only when it changes the truth, distinguishes a nearby value, or is needed by a named reliance. Do not reconstruct a candidate dossier, flow position, or receiver merely to replay a cheap local use.
 
 When a named later use relies on fuller replay, recover the exact EntityOfConcern, effective reference scheme, practical question, selected direct pattern and edition-pinned `Solution`, expected result kind and pattern locator, descriptive flow position, relative object, category-correct direct basis, grounded actual or honest interim entity, any separately current later-use disposition, and stop or return boundary from the support epistemes materialized for that reliance. Add claim scope, project work, model-use structure, qualification window, receiver, or another working condition only through its exact neighboring relation when that relation changes the replayed use.
 
@@ -578,9 +578,9 @@ If the clinically relevant state existed before the current pattern use, state w
 
 #### E.11.PUA:5.3a - Learned capability and assessment remain separate
 
-For a precise teaching-performer claim, first recover every performer's A.13 core and let A.15.1 independently admit the dated teaching Work; add F.6 only when exact assignment-bound attribution through the same obtaining assignment is current. Use the applicable educational pattern for the educational claim.
+A supervisor needs to know whether a colleague can now carry out a task unaided. Start with what the colleague will have to do, under which conditions and with what help. Look for an occasion on which the colleague's own performance could establish that ability. To establish who taught the lesson, use A.13 and A.15.1 for the performers and the dated teaching Work. Use F.6 if the claim also concerns performance under a particular assignment.
 
-A later assessment episteme may support a claim that the learner demonstrated a bounded capability or skill only when an applicable educational, assessment, evidence-use, or subject predicate establishes that claim. The capability and the assessment episteme remain distinct.
+A later assessment report can supply evidence of what the colleague did. Suppose it records that the colleague found a discrepancy and explained its cause, unaided, on a representative task. A suitable assessment under the intended working conditions can support the supervisor’s judgement about present capability. For the further claim that the colleague learned this during the course, compare the earlier capability under sufficiently similar conditions. If the colleague could already do it, the same successful assessment is compatible with no gain in that ability. E.10.LRN:5.1 develops this distinction. Use the applicable educational and evidence rules for the claim the supervisor actually needs.
 
 A completed lesson, assessment plan, or filled record cannot occupy the learned-capability position by itself; if no applicable capability predicate is available, return `missing-governor` rather than a generic learning result.
 

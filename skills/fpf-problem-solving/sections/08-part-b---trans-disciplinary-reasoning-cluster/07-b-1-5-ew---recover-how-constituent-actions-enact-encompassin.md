@@ -44,6 +44,10 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
 
+For example, “Yesterday's selection of sampling points was part of the sampling operation, which in turn was part of receiving the shipment.” Sampling here is one performed operation, both encompassing work for the selection and a constituent of the receipt. If an earlier selection record was reused, date the original work and identify what the receiving crew actually did. The same written record can support a new decision without the earlier action being performed again.
+
+A receiver can explain the evidence too. “For yesterday’s receipt we were assigned to choose the sampling locations and draw the samples there as part of the on-site acceptance operation. Our work record describes us carrying out those two actions on that assignment. This is why the choice of locations belongs to yesterday’s sampling work. If the same crew had prepared the same map earlier that morning on a separate survey order, then merely used that map to accept the shipment, producing the map would belong to the survey. Using it would belong to the receipt.” Both histories could give the receiver exactly the same list of locations. To distinguish them, establish when and for which job the locations were chosen.
+
 For an actual occurrence, this connection must concern the performed work. Merely intending to obtain a later benefit is insufficient. A contribution can constitute part of an ongoing attempt even when that attempt fails; successful completion is a further question.
 
 Distinguish three possibilities where they change your answer:
@@ -103,7 +107,7 @@ The selected Work structure here connects the performed movement, coordinated fi
 
 #### B.1.5.EW:5.2 - An update within a running calculation
 
-An analyst is totaling accepted observations as part of preparing a report. The algorithm maintains a running sum. On reading the next value, adding it to the accumulator is a constituent of computing the total; computing that total is part of the report preparation currently under way. The addition, computation and report preparation do not incur three copies of that minute of work.
+An analyst is totaling accepted observations as part of preparing a report. The algorithm maintains a running sum. On reading the next value, adding it to the accumulator is a constituent of computing the total; computing that total is part of the report preparation currently under way. Because this minute of addition forms part of computing the total within the current report preparation, those descriptions account for one minute of work.
 
 The addition is correct over the supplied numbers. The report, however, requires excluding duplicate observations. If duplicate detection is missing, more precise addition cannot repair the report. If every intermediate sum must count only accepted observations, apply the eligibility rule before each affected update. If the report promises a final total, documented reconciliation of duplicates before delivery can also give the required result. In the running-sum algorithm each new addition consumes the previous accumulator.
 

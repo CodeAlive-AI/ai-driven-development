@@ -113,6 +113,8 @@ Use C.37.CF when the question becomes whether the revised content or its form im
 
 ### C.37.MP:5 - Archetypal Grounding - EC-417 Method Material for Four Uses
 
+Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal. Start each account with the action its recipient must take. Work back to the instruction, comparison or evidence that could support that action, then trace the premises the accounts share. This is how to discover the rows of a profile for a different method.
+
 The EC-417 team holds candidate whole `C-EC-Release-v2`, its current candidate-account edition, and trial WorkPlan `WP-EC417-B2-Trial-1`. A.3.2.DE has supplied the bounded claims needed for the proposed B2 trial: purpose, A/B/B2/R alternatives, evidence entry, Work order, allocations, authority, confidentiality, recovery, and stops. C.37.MP does not admit the candidate as a Method or turn the WorkPlan into Work.
 
 The four proposed uses have the following claim groups. Their subject and reliance results do not fill the missing receiving decisions:

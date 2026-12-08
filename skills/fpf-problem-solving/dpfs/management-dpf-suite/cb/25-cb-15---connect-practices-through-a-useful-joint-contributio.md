@@ -156,7 +156,7 @@ The first route account remains useful even if the larger project is deferred.
 
 #### CB.15:5.4 - An answer can finish the connection
 
-An organiser asks a neighbouring club how to make its registration instructions clearer. The club supplies a permitted example and explains the relevant choice. The organiser adapts it and returns the useful result. The small connection has met its purpose and ends there.
+In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, the groups can close the exchange. They can decide separately whether another collection needs help with its register.
 
 ### CB.15:6 - Bias-Annotation
 

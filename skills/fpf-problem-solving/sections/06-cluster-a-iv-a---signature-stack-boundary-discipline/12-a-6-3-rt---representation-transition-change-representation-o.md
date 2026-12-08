@@ -283,7 +283,7 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 #### A.6.3.RT:5.2 - Positive later-specific table-to-diagram occurrence
 
-For this identity-and-obtaining illustration, take the stated endpoint, scheme, model-use, Work and binding facts as hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
+What would establish that someone actually turned a particular table into the particular diagram before you? Matching connection claims can establish agreement even when two people prepared the representations independently. To establish the transition, identify the work that used this table to produce this diagram and relate the two ways of reading the connections for the intended use. The endpoint, scheme, model-use, Work and binding facts below are hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
 
 Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
 

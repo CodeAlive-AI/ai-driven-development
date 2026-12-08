@@ -14,7 +14,7 @@ A robot can follow a target accurately and still receive a target that exceeds i
 
 **What this buys.** The reader obtains comparable control arrangements, the mechanism by which each could obtain the intended result, their conditions and costs, and a reason to retain, select or revise an arrangement. A result can be a simpler incumbent, a bounded proposal, a qualified technical construction, or a finding that the requested outcome is unavailable under the supplied conditions.
 
-The broad subject is functional organization: how contributions combine to obtain a whole result. This pattern develops its **control-architecture branch**. It constructs the organization of observation, decision and intervention, including coordination needed between controllers or participants. It does not presume a hierarchy, three layers, different update rates, or a correspondence between one function and one physical part. Layered and multirate control are important alternatives within this question.
+The broad subject is functional organization: how contributions combine to obtain a whole result. This pattern develops its **control-architecture branch**. It constructs the organization of observation, decision and intervention, including coordination needed between controllers or participants. A designer can propose functional layers to distribute control responsibilities or choose an undivided controller. An analyst describing the incumbent can group observation and decision functions in a model for comparison. To establish the division in operation, recover which participants actually supply and use each contribution. Layered and multirate control are important alternatives within this question.
 
 The primary working reader is an architect, engineer or operations practitioner who can explain the relevant work and obtain the subject knowledge needed for its consequential claims. The common method requires reasoning about dependencies, time and conditions. A numerical stability or safety claim additionally requires the appropriate control-engineering competence and model.
 
@@ -96,7 +96,9 @@ Internal simulation and actual intervention supply different returns. A simulate
 
 #### C.32.LCA:4.4 - Derive a division of decisions from the whole dependence
 
-Start with a feasible incumbent or a whole-problem account, not a fixed number of layers. Ask which decisions need which observations, available actions, resources and time. Group decisions when their strong interaction makes separate choice costly or unreliable. Separate them when different information or response demands make one undivided computation or authorization path impractical.
+Start with a feasible incumbent or an account of the whole control problem. A division into layers drawn in a model can become a design alternative when the proposed participants can realize it. Ask which decisions need which observations, available actions, resources and time. Group decisions when their strong interaction makes separate choice costly or unreliable. Separate them when different information or response demands make one undivided computation or authorization path impractical.
+
+Determine the scales of control before proposing functional layers. A brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
 
 For every proposed separation, recover the dependence it removes from local consideration. Suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
 
@@ -109,6 +111,8 @@ The same question applies to planning and tracking. A planner that ignores actua
 Recover functional contributions before assigning their bearers. Estimating state, choosing among goals, constructing a trajectory or work plan, correcting a deviation and handling an exception can each contribute without requiring a separate module, department or person. State the effect each must obtain, the inputs and initial conditions it needs, and the conditions it must preserve.
 
 Then associate each contribution with a possible System or participant and the means through which that effect could be obtained. One bearer can carry several contributions; several bearers can cooperate in one contribution. Keep existence, capability, access and proposed allocation as separate claims.
+
+A proposed observation layer can group the functions that combine readings into estimates for two regulators. This identifies the contribution both regulators need. To say **who supplies the estimates**, identify the proposed estimator in the design, or trace who actually produced the estimates in the installation. A department can commission an external estimating service, supply that service with readings, and retain the decision that uses the estimates. To place a supervisory decision in relation to both regulators, specify which setting each regulator must respect and how the setting reaches it. The two regulators can each regulate a separate load; a shared supervisor alone gives no precedence between them. Compare a central setting with local decisions coordinated by an exchange when the design brief leaves this choice open.
 
 Construct the cooperation in both directions. Work back from the required intervention to the decision, information and means that make it possible. Follow each missing intermediate result to a possible producer.
 
@@ -136,7 +140,7 @@ A command or reference governor adjusts the requested input to an already qualif
 
 Use **C.32** to develop the candidate palette when several structures change together. For an identified conflict across scopes, **C.32.MLAO** helps generate alternatives that reduce it while exposing the burden moved elsewhere. Bring those candidates back to the information, timing and joint-condition construction here.
 
-A policy in a lower control layer need not be less accurate than a decision in an upper control layer. Rapid tracking accuracy, predictive accuracy, semantic understanding, search quality and adaptability are different characteristics. Compare the required characteristics under the resource conditions. A rule such as “strategy is slow” is a possible arrangement, not a substitute for that comparison.
+For a planner supplying targets and a regulator tracking them, assess prediction error where it affects the target and tracking accuracy where it affects the resulting motion. Other functions may call for semantic understanding, search quality or adaptability. Compare the required characteristics under the resource conditions. A rule such as “strategy is slow” is a possible arrangement, not a substitute for that comparison.
 
 #### C.32.LCA:4.6 - Construct the exchange that makes the parts work together
 
@@ -196,7 +200,7 @@ Failure to find such a pair does not establish sufficiency. The timing-summary t
 
 Choose an observation or decision rhythm from how rapidly a consequential difference can develop and how long a useful response takes. Periodic checking, event-triggered messages and prediction of an approaching limit are alternatives. An event trigger needs an obtainable detector and a response route; otherwise “notify on exception” supplies no timing result.
 
-Separate update period, end-to-end latency and prediction horizon. A planner can update slowly while predicting far ahead; a fast controller can use a delayed estimate. Changing one quantity may change model error, computation, communication load or the available response. Recompute the affected dependence rather than assuming that more frequent updates are better.
+A station planner that revises its target every five minutes for the next hour has a five-minute update period and a one-hour planning horizon. For the pump regulator, measure the age of the pressure reading when the command is applied. For the station response deadline, identify the triggering event and the required physical response. C.43:4.5 works through a pressure crossing and drive deceleration with specified sampling and command-update intervals. Changing one quantity may change model error, computation, communication load or the available response. Recompute the affected dependence rather than assuming that more frequent updates are better.
 
 Before the next update, specify what the current action may do and why that continuation remains acceptable. If a premise can fail sooner than a response can arrive, obtain a local protective action, shorten the exposure, change the observation or reduce the promised operating region. A monitoring arrangement cannot protect a condition it notices only after the last useful action.
 
@@ -339,7 +343,7 @@ Similarly, a team can retain an adequate allocation when a new report does not c
 
 ### C.32.LCA:6 - Bias-Annotation
 
-The method can overfavor engineered, measurable interactions. Human participants can contest the goal, decline a request or hold interests that the model omitted. Recover what they have committed to and their protected conditions before treating a proposed arrangement as available.
+The method can overfavor engineered, measurable interactions. Participants can have grounds to contest the goal or decline a request. For example, a person may have interests the model omitted, and a supplier may already be committed elsewhere. Recover the relevant commitments and protected conditions before treating a proposed arrangement as available.
 
 A layered picture can overfavor hierarchy. Shared resources, peers, external suppliers and overlapping authority may require coordination without one superior controller. Examine the actual influence and decision rights.
 

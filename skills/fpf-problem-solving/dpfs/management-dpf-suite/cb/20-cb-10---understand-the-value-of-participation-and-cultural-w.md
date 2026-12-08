@@ -161,7 +161,7 @@ A walking group exists partly for companionship. Members describe feeling welcom
 
 #### CB.10:5.5 - Sufficient evidence for an ordinary decision
 
-A host needs a room for the next meeting. Confirmed attendance and the venue's capacity answer the booking question. The host uses them without starting a value investigation. If attendance remains high while people report that the meeting is unhelpful, that different decision reopens this pattern.
+To decide whether an available room seats the confirmed participants, the host can compare the headcount with the room’s capacity. If attendance remains high while people report that the meeting is unhelpful, ask what they wanted from it and what they obtained.
 
 ### CB.10:6 - Bias-Annotation
 
@@ -176,7 +176,7 @@ For the intended decision, check that:
 - The available accounts, observations or records establish the connections that matter for the receiver’s decision, at the extent claimed.
 - Useful contrary observations, burdens and unsuccessful uses are included where they can change the judgement.
 - Reports, observed occurrences, contribution explanations and causal claims retain their different evidence requirements.
-- A recommendation reaches the person who can use it. When the change is to be tried or introduced, its permissions, people and resources are available.
+- A recommendation reaches the intended decision maker. When the change is to be tried or introduced, its permissions, people and resources are available.
 - The recipient obtains the commissioned finding. Where people contributed accounts, give them the agreed return. Further collection has a reason.
 
 A coherent local account can support a bounded improvement. A broader claim needs evidence with the corresponding reach.

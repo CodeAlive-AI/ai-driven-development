@@ -120,11 +120,7 @@ A later qualified deployment result can narrow the arrival range and change the 
 
 #### PSDA.7:5.2 - Development evidence with three different limits
 
-For a ninety-day organization recommendation, suppose the adviser has an immediate human assessment, a queue model for the current team, and an offline AI benchmark. Each can inform a different bounded claim.
-
-The human assessment does not establish retention or transfer to later service Work. The queue model does not establish the performance of a reallocated or mixed arrangement without its staffing and interaction premises. The benchmark does not establish current-version service reliability under the operating distribution and oversight arrangement.
-
-Identify the separate questions about representative later work, service in the changed staffing arrangement and the version used under operating conditions. Seek a missing result if its attainable contribution to the recommendation or its grounds warrants the burden. Keep the three evidence limits separate.
+Suppose a service is considering moving one of its two responders to oversight of a new detector for ninety days. A skills assessment records which incidents each responder diagnosed with the handbook. A queue model estimates waits with both responders on calls. An offline benchmark records which alerts the tested detector missed. Use the queue estimate as the baseline. To estimate waits on the proposed rota, account for the calls that still need a person and the time the responder would spend checking alerts. If the existing model and observations cover that workload, compare the two waits. Otherwise report the baseline and identify the missing arrival or handling-time estimate. If the recommendation also relies on unaided diagnosis later in service or on a different detector version, check the evidence for that skill or version.
 
 #### PSDA.7:5.3 - A bounded input to SensorCo's strategic commitment
 

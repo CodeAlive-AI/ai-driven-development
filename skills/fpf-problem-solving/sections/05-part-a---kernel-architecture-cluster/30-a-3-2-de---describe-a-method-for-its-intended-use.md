@@ -110,7 +110,7 @@ The receiving-use check asks the reader to recover that calculation and return f
 
 #### A.3.2.DE:5.4 - Explain the Basis of a Professional Judgment
 
-A stakeholder map can keep the same boxes and labels while the way of constructing and using it changes. In this constructed case, an admitted contact-planning Method includes people who hold the approval or supply roles needed to arrange a rollout. A proposed child account instead asks whether a new shift-handover routine covers the work of the people who produce and use the handover information. Its author cannot explain that change merely by adding "be inclusive" to the old instruction.
+A stakeholder map can keep the same boxes and labels while the way of constructing and using it changes. In this constructed case, an admitted contact-planning Method directs the facilitator to include whoever holds the approval or supply roles needed for a rollout. A proposed child account asks whether a new shift-handover routine covers the work of those who produce and use the handover information. A service producing a shift report can be a necessary source even when it has no authority to approve the rollout. Its author cannot explain that change merely by adding "be inclusive" to the old instruction.
 
 The receiving use is a facilitator's preparation of a handover review. Available inputs are the proposed routine, the two-shift role roster, the information each role's holders supply or need, and the known limits of those accounts. The author writes the proposed instruction:
 

@@ -55,7 +55,7 @@ If a volunteer is also the contractor, the two relations still differ. The perso
 
 #### ECO.8:5.2 - Local water agreements share a wider constraint
 
-Two canal groups allocate within their areas. Each local rule can be feasible while their combined withdrawals exceed the common supply. That joint limit can answer a question about present feasibility. If a workable arrangement is required, connect the allocations through the physical limit and a decision the parties can carry out.
+Two canal groups each have a local limit of 60 m³ for the morning. They draw from the same 100 m³, and water supplied to one group is unavailable to the other that morning. Can the agreements be honoured together? If each group has been promised its full allowance on request, two requests for 60 would require 120 m³. If 60 is a ceiling and a joint dispatcher can allocate the shared water, 60 and 40 satisfy both local limits. To judge the agreements, establish what delivery each group can claim and who can decide the split when both request 60.
 
 ### ECO.8:6 - Bias-Annotation
 

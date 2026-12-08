@@ -82,7 +82,7 @@ The board needs to know which evidence could reach it before renewed considerati
 
 In a separate hypothetical continuation, the board authorizes the access study. The qualified result establishes that the specified mobile deployment is unavailable during the required flood period. This changes the feasibility premise of the earlier comparison.
 
-The fixed-pump performance claim still applies to its original conditions. The earlier F/M comparison can explain the earlier advice. For a present investment recommendation, revisit the mobile deployment and its consequences. Assistance, staging and other unresolved questions retain their status. A newly identified affected group could change the service under consideration and require the team to reopen the boundary.
+Set aside this mobile deployment for the required flood period. Its unavailability rules it out on that schedule. The earlier F/M calculation can still explain the advice given under the earlier access assumption, and the fixed-pump result remains usable for its stated conditions. A differently located or timed mobile deployment would be a revised option. Before recommending an investment, the board still needs to deal with reachable assistance and the staged option. A newly identified affected group could also change the service under consideration.
 
 The follow-up identifies the consequence for the board’s decision. If the planned observation had been missed, the team could report what remained unknown about access during the flood window.
 

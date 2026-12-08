@@ -118,7 +118,7 @@ Reopen only the affected contribution, support, transition, comparison, or downs
 
 This constructed case concerns Mira's four-month exploration of useful engineering-review Work. The case assumes permitted example packages and a maximum of two inquiry hours per week. The stipulated review record identifies recurring delays from missing outside-practice premises. Her current ability to recognize those missing premises in representative Work is unknown. Independent acceptance, confidentiality, and sustainable workload remain protected.
 
-One lead is “learn A.15.9.” The direction instead cites the complete [A.15.9 body](../03-first-principles-framework-readme/_index.md) and recovers its contribution:
+Where does a reviewer's decision stall? In this case another practice holds a premise the reviewer needs. The delay could arise because the result is hard to obtain or because the reviewer cannot tell which result would settle the question. Those possibilities suggest different directions for Mira's work. To develop the second, look for a way to recognize a missing premise, find an adequate existing answer and decide when a further request is worth its cost. [A.15.9, Use or Request a Bounded Result from Another Practice](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) supplies these operations. Recover its contribution to the actual review:
 
 | Contribution position | What Mira would need to recognize or do in later Work |
 | --- | --- |

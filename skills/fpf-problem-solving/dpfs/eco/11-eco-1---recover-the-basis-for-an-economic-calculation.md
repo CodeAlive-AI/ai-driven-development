@@ -55,13 +55,13 @@ The 40 credits can still be used for their scheduling purpose. Use euro terms fo
 
 #### ECO.1:5.2 - A choice without a market quotation
 
-Suppose a community can repair either of two paths with the same available volunteer time but has no defensible money value for the two improvements. It can compare access needs and the repairs each path allows. That comparison can support a choice. A financial-return claim would require a basis for valuing the outcomes in money.
+For a choice based on access, use the comparison of consequences in [ECO.1:4.3](11-eco-1---recover-the-basis-for-an-economic-calculation.md#eco143---return-the-comparison-that-the-grounds-support). If the community has two workable repairs and no agreed preference between their effects, take the access consequences to the people entitled to choose.
 
 #### ECO.1:5.3 - A useful marginal value inside a model
 
 A workshop has ten usable machine-hours and demand for up to twelve identical one-hour jobs. Each completed job contributes €30 after the other relevant variable costs; the remaining inputs and commitments permit any of these jobs. The model's best contribution rises from €300 at ten hours to €330 at eleven and €360 at twelve. A thirteenth hour adds nothing under that demand limit.
 
-Each of the next two usable hours adds €30 in this model. If a matching hour is available at €20, the added job contributes €10 after that purchase. The model does not supply an hour or an operator. Keep the conditional comparison where that answers the question. Recalculate the affected margin if demand, job mix or a required complement changes.
+Each of the next two usable hours adds €30 in this model. If the workshop can buy a matching hour for €20 and staff it, the extra job contributes €10 after the purchase. Recalculate that margin if demand, the job mix or the available inputs change.
 
 ### ECO.1:6 - Bias-Annotation
 

@@ -49,7 +49,7 @@ A binding evidence or protection condition remains in force. Its merits may warr
 
 #### STR.7:4.3 - Preserve the alternative being displaced
 
-Name the serious rival to experimenting now. It may be continued operation, a smaller investigation or another use of the same people or resources. State what is forgone, delayed or made harder to recover.
+Name the serious rival to experimenting now. It may be continued operation, a smaller investigation or another use of the same performers or shared resources. State what is forgone, delayed or made harder to recover.
 
 Keep retention separate from testing. Preserving a short account of an unchosen direction is different from paying to retain its capability, contract or interface. STR.6 supplies the retention reason and exercise conditions; STR.9 can compare the resulting flexibility. A stepping stone can remain untested until its next contribution warrants work.
 

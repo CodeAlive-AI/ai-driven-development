@@ -246,9 +246,7 @@ If inspection admission also needs `InspectionReady`, A.2.5 tests `InspectionShi
 
 #### A.6.5:5.2 - Hypothetical physical-assembly boundary
 
-`Bearing_B isPartOf Pump_P` may remain a readable source claim, but current A.14 supplies no generic or installed-part occurrence-identity rule based on removal, reinstallation, installation interval, or installation work. `PartHolonSlot`, `WholeHolonSlot`, and their RefKinds are therefore only a hypothetical declaration candidate until an accepted direct part-relation pattern states the participant meanings, predicate, applicability, and same-versus-new-occurrence rule. Do not claim current conformance or an individuated part-relation occurrence from this sketch.
-
-Conditional on such a future declaration, changing a proposed part designation from `Bearing_B_Ref` to `Bearing_C_Ref` could be ValueKind-compatible while the direct relation remains false because current case facts do not satisfy its predicate. Until that parthood relation is defined, keep the bearings, pump, installation work, proposed part relation, assertion, designations, and representation separate. The counterexample demonstrates that typed substitution cannot create obtaining; it does not supply the missing parthood settlement.
+The maintenance form accepts the reference of any bearing in its bearing position. Both B, seated in pump P and supporting its shaft, and the matching spare C on the shelf satisfy that type. Substituting C in the claim “B is a component of P” changes its truth: under A.14 the installed B is integrated in P, while C is in stores. If the historian also needs to distinguish removal and reinstallation of B, recover the episode rule in the maintenance record as in A.6.REL:5.2.
 
 #### A.6.5:5.3 - Episteme fields are not relation participants by table shape
 

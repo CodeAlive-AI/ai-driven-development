@@ -27,7 +27,7 @@ A System exercising delegated autonomy must stay within declared safety, risk, r
 | **Creativity vs Safety**       | Exploration autonomy vs hard constraints and override duties             |
 | **Locality vs Comparability**  | A budget stays bound to its claim, working situation, scope, window, policy, and override rule. A scheduled action check uses the actual holders, assignments and authority. A Work reference appears only when performance independently qualifies under A.15.1. |
 | **Simplicity vs Auditability** | Lightweight authoring vs ledger‑grade evidence                           |
-| **Autonomy vs SoD**            | Helpful self‑action vs separation‑of‑duties and human‑in‑the‑loop points |
+| **Autonomy vs SoD**            | Useful delegated action, separation of duties and the points where a particular decision must return to its authorized holder |
 
 #### E.16:3.1 - Bias-Annotation
 
@@ -195,7 +195,7 @@ If no **ScaleLensPolicy** is declared, selection remains **neutral** with respec
 
 ### E.16:5 - Archetypal grounding (human-centric)
 
-**Show-A (enactment-bound mobile robot).**
+**Show-A (enactment-bound mobile robot).** Which warehouse navigation run must stop when its action budget runs out, and who may override it? Follow the budget on this robot’s current work and the separate authority to pause or resume that work.
 The autonomy claim names navigation Method `Navigate_v3`. Its enactment-bound budget names `NavigatorSystemRole` as the consumer kind, robot `Robot_R7` as holder, assignment `R7-NavigatorAssignment-2026`, and the current warehouse-navigation Work item. It also names the warehouse policy, ClaimScope and shift window, `FloorSupervisorSystemRole` as the override-authority kind, supervisor System `Mina`, her exact assignment, and the independently obtaining authority relation for pause and resume Work.
 
 The declared A.2.7 relation is `NavigatorSupervisorIncompatibility`; its predicate prohibits the same System from holding both assignments for the same navigation Work during overlapping windows. The gate resolves both A.2.1 assignments and their holders and admits the override path because the actual pair does not match that prohibited case and the independent authority relation is current. The budget then supplies `action_tokens=10 k steps/day`, `risk_bands={maxSpeed <= 1.2 m/s, minDist >= 0.5 m}`, and `resource_caps={battery >= 20%}`. Ledger entries decrement the action budget and record distance checks. Depletion stops autonomous movement.

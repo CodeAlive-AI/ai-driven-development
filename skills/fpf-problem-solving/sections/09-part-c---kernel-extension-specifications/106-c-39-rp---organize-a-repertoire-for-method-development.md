@@ -96,7 +96,9 @@ Teams stop searching a repository as though every file were a reusable Method. T
 
 ### C.39.RP:5 - Archetypal Grounding — EC-417 Release-Evidence Repertoire
 
-The EC-417 project needs a repertoire for a Method-relation comparison around one safety-relevant controller release. The relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for the named receiving result. The following identifiers and editions are local scenario records; they are not population evidence.
+The EC-417 project must compare ways of coordinating evidence for a controller release. How should the team find the methods that belong in its repertoire? Start from the result the release decision consumes. Follow one decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
+
+The resulting relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for this release. The identifiers and editions below are local scenario records.
 
 | Subject and status | Claim-bearing basis and edition | Supported relations or lineage | Use limit or missing position |
 | --- | --- | --- | --- |

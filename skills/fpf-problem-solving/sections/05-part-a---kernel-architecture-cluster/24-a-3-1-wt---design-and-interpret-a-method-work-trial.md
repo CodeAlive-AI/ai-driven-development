@@ -87,7 +87,7 @@ Keep these distinctions in the account and its referenced records. A table is us
 
 #### A.3.1.WT:4.3 - What Changes in Practice
 
-The trial designer can deliver a feasible way to distinguish the alternatives before a trial date. The person reporting a performance can point to the actual Work, the admitted Methods it enacted, the conditions under which it took place, and the later question each observation can answer.
+The trial designer can deliver a feasible way to distinguish the alternatives before a trial date. A report about a performance identifies the actual Work, the admitted Methods it enacted, the conditions under which it took place, and the later question each observation can answer.
 
 A failed or incomplete occurrence remains useful. It can expose a description defect, a representation difficulty, a missing support relation, a capability condition, or a situation boundary without being inflated into a universal verdict on the Method.
 
@@ -133,9 +133,7 @@ The useful A.3.1.WT result is therefore not “SSFD works”. It is a set of rep
 
 The [full EC-417 application](../04-first-principles-framework-architectural-reference/16-fpf-reference-16---big-fpf-storylines.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-In `EC-417`, the three-release statement remains a WorkPlan. The three named-user retrieval, tailoring, and selection-support occurrences from A.15.8.MS establish only those support tasks; they do not perform a release or enact the candidate whole `C-EC-Release-v2`.
-
-For a release trial, apply §4.1(6–9) to the release's own occurrence, support, evidence and authority facts. The observed support tasks do not supply that release Work; until its basis is recovered, return `missing-performed-work`. Even after a release is admitted, keep `C-EC-Release-v2` as a candidate and send the occurrence evidence to the selected A.3.1.CC, A.3.1.FT or C.11.MV question.
+The three EC-417 records document retrieval, tailoring and selection support. They can serve as a baseline for those tasks. A later trial report must identify the release that actually took place and which method the team followed.
 
 ### A.3.1.WT:6 - Bias-Annotation
 

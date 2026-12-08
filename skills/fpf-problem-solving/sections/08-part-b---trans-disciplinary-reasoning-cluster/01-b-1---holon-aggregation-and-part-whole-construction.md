@@ -82,7 +82,7 @@ HolonAggregationClaim@Context:
 
 This claim frame identifies the objects, relations, and qualifications needed to rely on the aggregation claim. Include optional fields when they change that claim or its use.
 
-When the arrangement is yours to find, start with what could change the answer. Hold a constituent fixed and change where or how the whole uses it. Hold the reported whole result fixed and change how the constituents produced it. Follow a part or enclosing whole as far as one of those changes affects the requested decision or its grounds. Choose that extent separately for the system, Method, Work or episteme involved. Connect them through the actual relation the answer uses, such as a Work enacting a Method or a record about that Work. At each relevant scale, consider any admissible arrangements the proposed model treats alike. Recover a missing difference if they require different answers. An established rule that covers the remaining possibilities gives a stopping point.
+When you have to choose the model, find the condition the whole must meet and what is already known about it. For the skid in B.1:5.1, the carrier’s dispatch limit calls for the assembled mass. A certified gross mass can settle that question at once. The lifting engineer needs the load at each support. Use the assembly drawing to locate the components and supports, then use the applicable load balance to find or bound the support reactions. A layout change can now test the simplification: moving the pump leaves the gross mass unchanged but may alter a support reaction. If a maintenance decision also depends on how the skid was assembled, identify the prescribed Method and the actual assembly Work independently, and use the inspection record for the installed arrangement it documents. Follow each composition only as far as the receiving decision needs its contribution.
 
 Use:
 
@@ -155,11 +155,11 @@ A pump skid can be a `U.System` holon whose parts include pumps, valves, control
 
 B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries whole-level characteristics such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
-For dispatch under a specified mass limit for the assembled skid, its certified gross mass can settle that condition. A certified load or applicable bound for each lifting point can settle a question about those loads. To derive them from the assembly, account for the mass distribution, supports and loading conditions. Moving a pump can preserve gross mass while changing those loads. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
+For dispatch under a specified mass limit for the assembled skid, its certified gross mass can settle that condition. A certified load or applicable bound for each lifting point can settle a question about those loads. To derive them from the assembly, account for the mass distribution, supports and loading conditions. Moving a pump, a constituent of the assembled skid, can leave its gross mass within the dispatch limit while changing the load on a lifting point. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
 
 #### B.1:5.2 - Evidence Corpus
 
-A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness, bias exposure, or evidential diversity may be collection-level characteristics without settling that stronger question.
+A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness and evidential diversity can already describe the collection. To see what integrating claims adds, ask what a reader can establish from their connection. Suppose two studies report 20 and 30 distinct visitors to two exhibitions. An editor who knows only those counts cannot tell how many people visited at least one exhibition. If a third source establishes that nobody visited both, a synthesis can establish the total of 50 for the two exhibitions. That inference uses a relation between the two sets of visitors. Recognition of the synthesis as a holon also requires the other A.1 conditions.
 
 The corpus does not become an acting system. A review board, running review tool, or research team may instead be admitted as a System. If the current claim says only that it takes part in ordinary review or analysis, state the participation relation and stop there.
 
@@ -169,9 +169,7 @@ A short B.1 sentence may omit an unused assignment identifier only when every re
 
 #### B.1:5.3 - Method With Steps
 
-A machining method has ordered steps and parameters. Those steps are method relation or method-description material. They do not prove that a performed machining run occurred, nor that the run had the same parts.
-
-Use B.1.5 to establish Method composition. If the recipient needs to develop the composition from an intended use, B.1.5.CM explains how to choose the contributions and organize them. Use C.29 when a separate mathematical representation-choice, transfer or reliance question remains unresolved. If the current claim is the run, use A.15.1.
+For the steps a machining method prescribes, use B.1.5. For the operations completed on this workpiece, use the job record and A.15.1. B.1.5.CM develops the step organization from the required result.
 
 ### B.1:6 - Bias-Annotation
 

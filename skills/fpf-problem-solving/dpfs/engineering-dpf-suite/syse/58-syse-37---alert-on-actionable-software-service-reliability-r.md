@@ -35,7 +35,7 @@ Identify the user task and the condition that merits action. Distinguish budget 
 
 Recover the qualified observation and response basis; for budget-risk alerting, include the applicable objective and response policy. Determine how much loss may occur before a useful response is no longer possible, including measurement delay, notification, acknowledgement, diagnosis and mitigation time.
 
-Choose an interrupting notification, ordinary work item or observation-only signal according to that response need. Identify the person or mechanism responsible for the response and the action they are authorized and able to take. If nobody can receive or perform the response, return that missing capability instead of declaring the alert operational.
+Choose an interrupting notification, ordinary work item or observation-only signal according to that response need. Identify the agent assigned to respond, how it receives the notification and which action it can take within its authority. Where a device carries out a fixed response, identify the mechanism and the condition that triggers it. If nobody can receive or perform the response, return that missing capability instead of declaring the alert operational.
 
 #### SYSE.37:4.2 - Derive a budget-risk rule on the right basis
 

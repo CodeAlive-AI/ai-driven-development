@@ -73,6 +73,8 @@ If the exchange ends with a gap, report the established part and the missing inp
 
 ### EXD.4:5 - Archetypal Grounding
 
+The two groups give the listener and the explainer a way to change the conversation. A request about a mean across individuals calls for one explanation. A report that weights branches equally calls for another.
+
 In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals.
 
 | Contribution | What it changes or establishes |
@@ -93,7 +95,7 @@ In advisory work, a recipient might say, “I understand why the assignment fits
 
 An engineer explains that a proposed service reduces response time from eight minutes to five. A colleague replies: “You keep treating my objection as resistance to speed. I need somebody available throughout the night.” The comparison of response times does not answer that staffing concern.
 
-Take up the correction the colleague supplied. “You need continuous overnight coverage. The two response times leave open whether somebody is available throughout the night.” For a coverage decision, explain what service the colleague needs and use evidence about the people and arrangements that could provide the overnight presence requested. If the question concerns how the five minutes were measured, use the actual conditions of that measurement.
+Take up the correction the colleague supplied. “You need someone available throughout the night. Let’s look at who can take the call during each shift and at the handover.” Compare the coverage the colleague needs with the duty arrangement. That gives the colleague a way to accept the coverage, identify a gap or ask for a different arrangement.
 
 ### EXD.4:6 - Bias-Annotation
 

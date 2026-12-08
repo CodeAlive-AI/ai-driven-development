@@ -83,7 +83,7 @@ For a service working under agreed terms, establish what it undertakes and which
 
 Use evidence appropriate to the contribution. A potential host can work through a representative session; a prospective moderator can explain how they would respond to a difficult case; a maintenance organiser can show how they obtain and return a correction. Assess the needed work, rather than using visible enthusiasm or friendship as its proxy.
 
-Select preparation and support from the gaps revealed. One person may need the local access procedure, another practice in giving a brief, and another a qualified colleague for a domain judgement. A person who can welcome members need not be able to teach the practice or decide a complaint. Obtain those separate contributions where needed.
+Select preparation and support from the gaps revealed. One person may need the local access procedure, another practice in giving a brief, and another a qualified colleague for a domain judgement. A participant able to welcome members need not be able to teach the practice or decide a complaint. Obtain those separate contributions where needed.
 
 Make selection understandable when several people seek a role. State the work criteria, who selects, how relevant conflicts are handled and how an unsuccessful applicant can obtain a useful explanation. Keep the inquiry proportionate: a small voluntary hosting task may need one working conversation, while a role with consequential decisions requires the relevant mandate and preparation.
 
@@ -196,9 +196,9 @@ For an ordinary next contribution, ask:
 - Why is the proposed organiser suitable and willing, and what preparation, if any, is needed?
 - Are their authority, access, time and help sufficient for the next occasion?
 - Which choices are local, and where does an unresolved exception go?
-- What establishes that the assigned people can carry the agreed responsibilities with the available support? For a claim about a performed episode, what organising work did they actually do?
+- What establishes that the designated organizers can carry the agreed responsibilities with the available support? For a claim about a performed episode, what organising work did they actually do?
 - If a temporary participant group is used, can it confer, act within its scope and return a useful response before its assignment ends?
-- Can the people carrying the work meet the continuing commitment, including after a required handover? If it changed, what gave that change effect?
+- Can those responsible for the work meet the continuing commitment, including after a required handover? If it changed, what gave that change effect?
 
 A stronger claim about professional competence, influence or cultural continuation requires evidence appropriate to that claim. The ordinary result here is the obtained organising contribution and its supported next use.
 

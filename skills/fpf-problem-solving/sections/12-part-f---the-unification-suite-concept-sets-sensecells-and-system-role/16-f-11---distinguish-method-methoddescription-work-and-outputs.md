@@ -153,13 +153,13 @@ For each dated Work named here and in §11, take independent A.13/A.15.1 admissi
 #### F.11:11.1 - ML service rollout
 
 * **Method:** canary deployment strategy.
-* **MethodDescription:** the versioned canary plan with traffic slices and rollback rules.
+* **MethodDescription:** CanaryGuide-v3 specifies traffic slices and the reusable rollback rule. Tuesday's WorkPlan selects that edition and reserves a rollout window.
 * **Work:** two dated canary deployment occurrences.
 * **Outputs:** traffic-shifting commands, if material to the claim.
 * **Agency:** the deploying System and its A.13 core, including the exact local agential kind, classification and obtaining assignment, are part of the independent Work-admission premise. Add F.6 only for a precise attribution through that same assignment. Any responsibility claim keeps its own governor.
 * **Evidence:** latency and error-rate observations about the Work; the plan’s approval is separate.
 
-If the reader asks which rollback is prescribed, the applicable plan can settle it. To explain whether one rollout used the other’s traffic decision, connect the first decision to the traffic allocated in the second occurrence. Both deployments can use the same approved plan even when they operate independently. F.12 evaluates the service promise from outcomes in its stated window.
+For Tuesday's release the engineer uses CanaryGuide-v3 as the description of the prescribed method because the plan selects that edition. If the guide prescribes restoring the prior traffic share when a declared threshold is crossed, the engineer can settle what Tuesday's procedure required. To establish whether rollback occurred, check that rollout's observations and traffic allocation. A second rollout may reuse its traffic decision if that decision actually determines the later allocation. Both deployments can also use the same guide independently. F.12 evaluates the service promise from outcomes in its stated window.
 
 #### F.11:11.2 - Industrial furnace control
 

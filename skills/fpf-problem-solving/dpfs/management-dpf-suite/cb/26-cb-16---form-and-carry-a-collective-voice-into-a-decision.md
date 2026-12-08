@@ -52,7 +52,7 @@ If the decision is already closed, establish what can still change: implementati
 
 #### CB.16:4.2 - Recover positions and affected differences
 
-Define whose position is needed for this contribution. Use actual membership and constituency arrangements where they exist. Include people affected by the proposed action even when they do not attend ordinary meetings. CB.1 and OCE.2 help recover missing participants and different interests.
+Define whose position is needed for this contribution. Use actual membership and constituency arrangements where they exist. Include the interests of those affected by the proposed action, even when they have no representative at ordinary meetings. CB.1 and OCE.2 help recover missing participants and different interests.
 
 Provide enough of the proposal and its consequences for people to respond. Ask for the change they want, the case or reason behind it, what they can accept and what would make the proposal unworkable. Choose accessible routes and timing proportionate to the decision; one open meeting may not reach dispersed or less confident contributors.
 

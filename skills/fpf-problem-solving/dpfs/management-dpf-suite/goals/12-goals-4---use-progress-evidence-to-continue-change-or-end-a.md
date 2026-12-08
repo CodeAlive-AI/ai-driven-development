@@ -70,7 +70,7 @@ Visible targets can focus attention away from people who bear the cost or from o
 
 ### GOALS.4:7 - Conformance Checklist
 
-- Does the observation establish the commissioned result? Where action is still needed, can the person responsible receive and use the observation in time?
+- Does the observation establish the commissioned result? Where action is still needed, can the agent responsible receive and use the observation in time to act?
 - When an explanation is needed, does the evidence distinguish the grounds that matter to it or to the ensuing action?
 - Where a choice of continuation remains, what distinguishes the feasible courses under current conditions, other goals and outstanding commitments?
 - Is a pause, completion, cancellation or revised promise reported with its actual meaning?

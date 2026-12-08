@@ -158,11 +158,15 @@ A typed receiving guard first determines whether the same kind continues or a di
 
 #### C.3.3:9.1 - Vehicle → TransportUnit (manufacturing)
 
+A catalogue editor is importing a factory's vehicle classifications. Two catalogue queries may depend on different distinctions. Can a query over transport units include entries classified as passenger transport units? Can the same import distinguish units by battery health? For each question, trace the receiving distinction back to the source definition and look for the relation that preserves it.
+
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
 The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
 
 A candidate is first checked for admissibility and, if admissible, then classified by the receiving declaration; source classification is not copied. If the receiving claim also relies on an independently established scope translation, that relation's consequence remains separate from the kind-bridge consequence; the kind-bridge consequence leaves F and G unchanged.
+
+The preserved subkind relation lets the editor include receiving passenger transport units in a query over transport units. Two source entries with different battery health can have the same receiving classification. For a query that depends on battery health, the editor needs a source that retains that distinction.
 
 #### C.3.3:9.2 - Same AuthenticatedRequest kind across services — no bridge
 

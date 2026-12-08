@@ -434,7 +434,7 @@ A transitional ascription can be elaborated as its interpretation becomes cleare
 
 #### C.16.Q:5.1 - Tell
 
-If a draft uses *quality* for an FPF-governed claim without a recoverable sense, make that sense explicit.
+When a draft says that *quality* improved, what improved for whom, and what comparison would establish it? Identify the subject and the property at issue before choosing the FPF terms for the claim.
 
 **A completed ordinary repair.** An architecture team is deciding which edition of a description supplies the dependency information it needs. Its report says “architecture quality improved.” Both describe the same system and serve the same three decision questions. AD1 supplies the required dependency information for two questions; AD2 supplies it for all three. The same coverage rule is applied to both descriptions. The supported statement is: “AD2 supplies the dependency information for all three declared decision questions; AD1 supplied it for two.” This can finish the wording repair. If the commission instead concerns the system's availability or security, report this finding about the description and identify the evidence still needed for the system claim. If the decision questions change, compare both descriptions against the new question set before repeating the improvement claim.
 A conforming rewrite publishes either the form for one known endpoint or one explicit `qualityTermAscription(...)` transitional record with bearer, one `QualitySense`, effective ReferenceScheme, its probe/model frame and its A.19.CPM frame or `none`, the assessing system when attributed, a separate `U.ViewpointRef`, ClaimScope, admissible normal form, `endpointPatternLocator` or endpoint source relation, and explicit boundaries among result claim, witnesses, evidence use, empirical grounding, Bridge, bounded-use claim, optional Card, and optional stance note.
@@ -448,6 +448,8 @@ The examples stipulate their named objects and source relations. Each non-`none`
 A named result claim is not assessment work, witness refs do not establish an A.10 evidence-provenance path, and neither witnesses nor a result label establish the grounding relation cited beside them. In the model and architecture improvement examples, the cited result claim asserts the improvement under its named comparison frame; the ascription record refers to that claim.
 
 **Draft:** “The model quality improved.”
+
+What must the reader be able to choose on the strength of this sentence? A developer choosing a representation may need the model to distinguish two kinds of input that its earlier version confused. An operator choosing a deployment may need a policy using that model to control the process more reliably. The first question directs an investigator to a probe of the representation and a comparable baseline. The second directs them to the behaviour of the policy and model together under the intended operating conditions. Find out which comparison the claim actually describes before filling either record.
 
 **Repair A — latent representation line**
 ```text

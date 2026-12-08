@@ -170,7 +170,7 @@ Do not put the threshold into the local system-role-kind name.
 
 #### A.2.2:6.1 - Manufacturing Cell
 
-This constructed example states the robot's ability separately from its assignment:
+Can the assigned robot make the seam this particular job needs? Find the conditions and tolerance of the job, then ask what the evidence establishes for that robot in those conditions. The shift assignment answers who is designated. It leaves the achievable tolerance open. This is the capability statement available in the constructed case:
 
 ```text
 CapabilityStatement:
@@ -199,7 +199,7 @@ Dispatch the phrase by claim: use A.2.2 only for the bounded ability; A.3.1 for 
 
 Assignment and capability still do not prove execution. If `InspectionWork-17` occurs, A.13 first recovers `Robot-7` as the actual performer through obtaining `InspectionAssignment-17`, and A.15.1 independently admits the Work.
 
-Because this example expressly states assignment-bound attribution, F.6 afterward establishes `performedUnderAssignment(InspectionWork-17, InspectionAssignment-17)` through that same assignment; F.6 identifies neither assignment nor performer, and failed attribution leaves the Work intact. The Work occurrence separately stands in `enactsMethod(InspectionWork-17, TurbineInspection@Maintenance-2026)`.
+The dispatch assigns this turbine inspection to Robot-7 under InspectionAssignment-17. The execution log ties InspectionWork-17 to that dispatch. These facts establish `performedUnderAssignment(InspectionWork-17, InspectionAssignment-17)` through that same assignment; F.6 identifies neither assignment nor performer, and failed attribution leaves the Work intact. The Work occurrence separately stands in `enactsMethod(InspectionWork-17, TurbineInspection@Maintenance-2026)`.
 
 #### A.2.2:6.2 - Software Service as Deployed System
 

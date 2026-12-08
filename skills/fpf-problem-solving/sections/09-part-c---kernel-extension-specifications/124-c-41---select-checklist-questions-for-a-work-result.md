@@ -21,15 +21,15 @@ Skilled work can fail through a small omission, a forgotten conversation or an a
 
 This family offers six Methods. **Selection** establishes which questions are worth carrying. **Construction** preserves those questions in a reusable template. **Fitting** arranges a usable occasion and access to truthful answers. **Use** obtains answers and informs action. **Reconciliation** connects local answers with the shared result. **Qualification** tests whether proposed criteria and checking means distinguish what matters.
 
-Choose the Method whose inputs are available and whose result you need. Selection starts from a working problem and descriptions of the result; construction needs selected questions; fitting needs a template and a work arrangement. To use the checklist, interpret its questions for the subject and occasion. Reconcile local answers when people rely on them together; qualify a criterion or checking means when its grounds are uncertain. An existing adequate result can supply any of these inputs.
+Choose the Method whose inputs are available and whose result you need. Selection starts from a working problem and descriptions of the result; construction needs selected questions; fitting needs a template and a work arrangement. To use the checklist, interpret its questions for the subject and occasion. Reconcile local answers when participants rely on them together; qualify a criterion or checking means when its grounds are uncertain. An existing adequate result can supply any of these inputs.
 
 A direct skilled question, conversation or observation can finish a simple use without a maintained list. The two connected cases in [C.41:5.1](124-c-41---select-checklist-questions-for-a-work-result.md#c4151---from-a-recurring-omission-to-a-useful-aid) and [C.41.SR:5.1](128-c-41-sr---reconcile-checklist-results-across-shared-work.md#c41sr51---shared-work-with-uncertain-criteria-and-changed-premises) show conditional combinations, not six compulsory phases.
 
 #### C.41:0.2 - Subjects, descriptions and useful characteristics
 
-A team can describe a seminar set as twenty readable cards with wording v2, assembled for delivery. The cards have characteristics. The description says something about those characteristics. The team also assumes that a set with those characteristics will serve its exercise. Comparing cards with the description, testing that usefulness assumption, and deciding what to change are different activities.
+What does a positive checklist answer establish? Compare the work result with the characteristic the question actually tests. To infer that the result will serve its user, establish why that characteristic matters for the intended use. For example, a seminar team can verify that all twenty cards with wording v2 were assembled for delivery. Readability and usefulness in the exercise require their own grounds. What to change depends on which check exposed the difficulty.
 
-A mismatch can reveal a defect in the cards, a mistaken description or an unsuitable intended use. It supplies information for that decision; it does not impose a duty to change the cards. Legislative requirements, when applicable, retain their source and applicability. They are not the general meaning of a checklist criterion.
+When the result differs from its description, examine the item, the description and the intended use. A mismatch helps locate the problem. Whether the cards, their description or the exercise should change depends on that diagnosis and on the commitments in force. Legislative requirements, when applicable, retain their source and applicability. They are not the general meaning of a checklist criterion.
 
 A criterion here is the condition or distinction used to interpret an answer. “All twenty described cards are present” and “The wording matches v2” are examples. Their grounds and useful coverage remain open to examination. Some questions use direct observation; others consume an already competent result or a reasoned judgement. Neither a blank field nor a plausible answer supplies missing evidence.
 
@@ -51,17 +51,17 @@ For a recurring omission, select a useful question set with C.41, express it wit
 
 For shared work with uncertain criteria, use C.41.QC to challenge those criteria and checking means. C.41 retains the useful coverage; C.41.TF and C.41.OF give participants workable local views. C.41.UA supplies local answers. C.41.SR tests their combined use, locates gaps and reopens affected reliance when premises change. Several Methods can be active within the same larger performance; an earlier result is needed only where another action consumes it.
 
-One centralized checklist can be sufficient when everyone has the relevant access and it adds little burden. Separate local lists can be sufficient when their uses are independent. Where people rely on one another, this family keeps the useful local arrangements and connects only the shared claims that affect work. The cost is maintaining those connections. Use the simpler arrangement when it gives the same practical result.
+One centralized checklist can be sufficient when everyone has the relevant access and it adds little burden. Separate local lists can be sufficient when their uses are independent. Where participants rely on one another, this family keeps the useful local arrangements and connects only the shared claims that affect work. The cost is maintaining those connections. Use the simpler arrangement when it gives the same practical result.
 
 #### C.41:0.5 - Judging use and learning from it
 
-Across this family, ask whether the important work questions are covered, their meanings survive the chosen forms, people can answer at the right occasion, the answers have adequate grounds, shared conclusions follow from the contributions supplied, and uncertain criteria have been challenged. Inherit adequate answers from prior use; revisit the part changed by new evidence or conditions. Each pattern's Conformance Checklist makes its own contribution inspectable.
+Across this family, ask whether the important work questions are covered, their meanings survive the chosen forms, the intended participants can answer when the work calls for it, the answers have adequate grounds, shared conclusions follow from the contributions supplied, and uncertain criteria have been challenged. Inherit adequate answers from prior use; revisit the part changed by new evidence or conditions. Each pattern's Conformance Checklist makes its own contribution inspectable.
 
 Recognition begins with the ordinary situations in §0.1 and the Problem frames. Assurance comes from examining the questions, observations, mappings, counterexamples and consequences in the later sections.
 
 **What does a filled checklist establish?** Read the existing answers and their grounds before asking for another check. If they meet the acceptance conditions for this delivery, the recipient can act on them. A completed checklist can express a model of one delivery (L0). Its template may embody the team's model of a repeatable local check (L1). When the commission is to develop a disciplinary model of what to check (L2) using the transdisciplinary model of question selection here (L3), show which conditions of the discipline's work matter to the decision and how the chosen questions reveal them. A filled form can also carry that reasoning if its author records the design choice. When the assignment is to use an approved question set, the performer can take it as given. To credit the performer with applying the checklist, establish what they interpreted, checked or decided. A supplied measurement can support the performer's own judgement about whether this delivery meets the limit. Credit source selection when the performer made that choice. To credit them with selecting the questions, identify which choices the brief, form or helper supplied and which the performer made and justified. An earlier selection or a change the performer made to the form can supply that evidence.
 
-The constructed examples here illustrate reasoning and possible use. They do not report measured effectiveness. Human-use studies and AI evaluation studies inform the Methods under the limits in [C.41:11](124-c-41---select-checklist-questions-for-a-work-result.md#c4111---sota-echoing) and the supplying patterns' SoTA-Echoing sections. Practical adoption depends on capabilities, access, working conditions and the result people value.
+The constructed examples here illustrate reasoning and possible use. They do not report measured effectiveness. Human-use studies and AI evaluation studies inform the Methods under the limits in [C.41:11](124-c-41---select-checklist-questions-for-a-work-result.md#c4111---sota-echoing) and the supplying patterns' SoTA-Echoing sections. Practical adoption depends on capabilities, access, working conditions and the result the intended users need.
 
 The arrangement favors visible, discussable omissions. It can underrepresent tacit expertise, unusual events and concerns that people cannot safely voice. Keep open inquiry alongside the selected questions. Watch for time displaced from the work, repeated uninterpretable answers, prefilled records and harmful reliance on a narrow pass. Use those observations to change or remove the aid.
 
@@ -75,7 +75,7 @@ The source line combines the supplied Methodology manuscript's checklist practic
 
 **Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. An organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
 
-The Method selects a bounded question set for a stated use. Start with the result people are trying to obtain and one consequential omission. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
+The Method selects a bounded question set for a stated use. Start with the intended work result and one omission that can prevent it. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
 
 Use a direct question when that settles the immediate difficulty. Use domain inquiry when nobody yet knows what characteristics would serve the work. Selection can reveal that missing contribution, but cannot replace it.
 
@@ -188,7 +188,7 @@ The worked route uses C.41, C.41.TF, C.41.OF and C.41.UA with the trial, worth a
 
 ### C.41:6 - Bias-Annotation
 
-Selection reflects the experience of those asked. Frequent, visible failures can crowd out rare consequential ones, and the person creating the list may never see the costs borne by its user. Include relevant practitioners and people consuming the result. Ask what their work reveals that the proposed questions miss.
+Selection reflects the experience of those asked. Frequent, visible failures can crowd out rare consequential ones. Whoever prepares the list may lack evidence of the costs its users bear. Examine the work of the relevant practitioners and recipients, including what happens when they use the result. What do their actions or reports reveal that the proposed questions miss?
 
 A generated list reflects its prompt, examples and model as well as the task. Treat its fluency as help in proposing questions, not grounds for coverage.
 

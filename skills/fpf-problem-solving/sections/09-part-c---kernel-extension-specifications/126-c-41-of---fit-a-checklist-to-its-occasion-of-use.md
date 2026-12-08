@@ -83,9 +83,9 @@ These are constructed arrangements. In practice, judge their expected benefit an
 
 ### C.41.OF:6 - Bias-Annotation
 
-The person introducing the list can mistake resistance for indifference. Non-use may be a rational response to poor timing, inaccessible information or repeated low-value work. Conversely, convenient local use can conceal burdens moved to a coordinator.
+Whoever introduces the list can mistake resistance for indifference. Non-use may be a rational response to poor timing, inaccessible information or repeated low-value work. Conversely, convenient local use can conceal burdens moved to a coordinator.
 
-When a trial is needed, include the people and tools that will bear those costs. A successful assisted demonstration does not establish routine independent use or broad cultural adoption.
+When a trial is needed, include the affected participants and the tools whose use contributes to those costs. A successful assisted demonstration does not establish routine independent use or broad cultural adoption.
 
 ### C.41.OF:7 - Conformance Checklist
 

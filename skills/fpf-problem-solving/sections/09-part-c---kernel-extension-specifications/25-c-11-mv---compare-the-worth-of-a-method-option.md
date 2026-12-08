@@ -96,7 +96,7 @@ Ordinary prose or an existing comparison can carry this content. Use the table t
 
 #### C.11.MV:4.3 - What Changes in Practice
 
-Teams stop asking whether a Method is “best” in the abstract. They can see what it changes in the receiving practice, what it demands from people and Systems, which side effects and opportunities matter, what the evidence reaches, and why several alternatives may remain.
+Teams stop asking whether a Method is “best” in the abstract. They can see what it changes in the receiving practice, what time, capabilities and resources it demands from the participants, which side effects and opportunities matter, what the evidence reaches, and why several alternatives may remain.
 
 This also makes stopping constructive. A `stop` can protect scarce Work or avoid an unrecoverable commitment while retaining the evidence and conditions needed to reopen the decision later.
 
@@ -122,7 +122,7 @@ In this constructed case the team holds the review decision, has the reviewer an
 
 This result covers the stated conditions through D30. For a later reliance, use A.10.1 to identify which premises remain applicable and which qualification, condition or evidence gap needs renewal. A real expiry still limits use; new field investigation is selected for its useful obtainable answer, not merely because the date advanced.
 
-This result does not show that `ALT-M` is universally superior or caused every correct decision. It demonstrates why lower burden alone cannot compensate for the current release stop. The merits of that stop are a separate question when they are disputed; use §4.5 for that appraisal.
+If the release stop itself is disputed, appraise it under §4.5.
 
 ##### C.11.MV:4.4.1 - An Adequate Choice Before the Review Window Closes
 

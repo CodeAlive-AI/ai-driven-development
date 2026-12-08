@@ -100,7 +100,7 @@ Recording A contains attacks at 0.02, 0.52, 1.20, 1.52 and 2.02 seconds. Inspect
 
 All five attacks in recording B match. Their signed deviations are −0.04, 0.03, −0.02, 0.04 and −0.01 seconds, giving a mean absolute deviation of 0.028 seconds. A’s mean of 0.02 seconds covers four matched attacks. B meets the complete-sequence criterion. A misses it.
 
-Under this rule, B satisfies the five-attack requirement and A does not. If selecting a recording for that requirement, retain B. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
+Select B for this five-attack passage. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
 
 **An ambiguous correspondence.** Another fragment requires attacks at 0 and 0.12 seconds and allows a deviation of 0.10 seconds. The recording contains one confirmed attack at 0.06 seconds. It falls inside both windows and can satisfy only one expectation. The fragment fails the two-attack requirement. For a repeat of the whole fragment, that is sufficient. If the correction depends on which action was omitted, inspect an identifiable sound or movement in the recording. Where it gives no distinction, report the unresolved match.
 

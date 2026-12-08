@@ -29,7 +29,7 @@ For that note, name the effective reference scheme: it must resolve the question
 
 ### F.1:2 - Problem
 
-The following problems can arise when people search without a guiding question or omit a source cut that the work needs.
+The following problems can arise when a search lacks a guiding question or the work proceeds without the source cut it needs.
 
 1. **Word drift.** Familiar terms silently change meaning across sources and editions.
 2. **Canon lock.** One influential standard is mistaken for the whole answer.
@@ -231,17 +231,17 @@ For source selection:
 
 ##### F.1:5.1.1 - Role assignment, performed work, sensing, and execution
 
-Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose exact claims change the receiving question.
+Suppose a reviewer asks first which task the workflow design assigns to a participant, then who performed yesterday’s task. The workflow declaration can settle the first question. For the second question, establish who performed that activity from its execution record, direct observation or another suitable source. Retain a sensing or permission source only if a separate observation or authorization claim needs it. Candidate sources include BPMN 2.0 (designed workflow structures), PROV-O (performed activities and provenance), ITIL 4 (service vocabulary), ODRL 2.2 (permissions, prohibitions, and duties), SOSA/SSN (observations and results), and IEC 61131-3 (control-program execution). Retain only those whose exact claims change the receiving question.
 
 The cut keeps false friends visible: a BPMN participant is not an RBAC role; a PROV activity is not a BPMN process; an SOSA observation is an act, not a status; an ITIL incident is not automatically a plant fault. F.1 exposes these source roles but does not settle their relations.
 
 ##### F.1:5.1.2 - Methods, types, and measurement
 
-SPEM 2.0 or ISO 24744 may change the reading of Method and MethodDescription; OWL 2 and formal concept analysis may change kind reasoning; SOSA/SSN and ISO 80000-1 may change measurement and quantity claims. The cut preserves the source-fixed differences rather than making *method*, *concept*, or *measurement* globally uniform.
+Which sources would help decide whether two reported durations can be compared? Recover which intervals the reports measured and what their units mean. Inspect the relevant measurement and quantity accounts, such as SOSA/SSN and ISO 80000-1, where they supply one of those premises. A shared unit can leave the events that start and end each interval unsettled. A different question about a Method and its description can call for SPEM 2.0 or ISO 24744, and a question about how the sources distinguish kinds can call for OWL 2 or formal concept analysis. Select each source by the distinction the receiving inference requires.
 
 ##### F.1:5.1.3 - Control, actuation, and services
 
-Control-theory sources, IEC 61131-3, ISA-95, ITIL 4, and SOSA/SSN can contribute different claims about controller design, program execution, integration, service commitments, and observations. A current question may need only a subset. Keep an actuation claim separate from a service commitment, and inspect whether an incident report concerns a plant fault.
+A service log records an interruption. To decide whether service fell short of the promise, compare what the applicable commitment required with evidence of what the user received. To explain whether a plant fault caused the interruption, trace the relevant operating observations and control actions. An incident entry can be the same under several causes. Control-theory sources, IEC 61131-3, ISA-95, ITIL 4 and SOSA/SSN are possible sources for the design, execution, integration, commitment or observation concepts on which the selected question depends.
 
 #### F.1:5.2 - Minimal worked source cut
 

@@ -55,7 +55,7 @@ In another case, each of two sponsors authorizes the release of €500 provided 
 
 #### ECO.4:5.2 - An AI service can explain but cannot commit
 
-Suppose an AI service prepares a clear investment proposal but has no authority to reserve funds. This can satisfy a request to prepare the proposal. Funding still requires a commitment by a party authorized to make it. Improving the explanation would not itself reserve the money.
+An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account.
 
 ### ECO.4:6 - Bias-Annotation
 

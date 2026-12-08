@@ -3,7 +3,7 @@
 
 > **Status:** Stable
 
-**Use this when** the people or software selecting methods need to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
+**Use this when** a method selector needs to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
 
 **Boundary.** Use C.23 to define the rule itself. An ordinary G.5 selection can use the established registry rows directly. Create a G.8 bundle when the selector needs this package of rules and evidence.
 
@@ -381,16 +381,22 @@ Publish method- or generator-specific requirements in `GPatternExtension` blocks
 
 ### G.8:6 - Archetypal Grounding (System / Episteme)
 
-**Show‑A — Tri‑state admissibility with set‑valued selection (multi‑criteria).**
-A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathSliceId` (when available) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
+**Which alternatives survive when two criteria favour different choices?**
+Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. If both missed cases and running time are to be minimized, neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathSliceId` (when available) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
 
-**Show-B — QD archive dispatch with edition-pinned descriptors.**
-A method family uses a QD archive, for example one driven by CMA-ES or a differentiable QD method. The bundle pins `DescriptorMapRef.edition` and `DistanceDefRef.edition`, plus insertion/emitter policies. Illumination metrics are logged as telemetry; any promotion into dominance is only via explicit CAL policy pins (recorded in the admissibility trace).
+**Which archive supplies a qualifying design?**
+A workshop is selecting among generators of handle designs. Its policy admits a run if it produced a handle within the dimensional tolerance and the measured load limit specified for this job. The archive for run A fills more shape cells than B's archive. Load tests and dimensional records identify a handle in B that meets both requirements. The workshop can admit B now. A's coverage tells the designer where to look for other shapes. To admit A under the same policy, a measurement record for one handle meeting both requirements is enough.
 
-**Show-C — Open-ended environment–method co-evolution.**
-A generator family operates in an open-ended setting (e.g., POET-style or PAIRED-style regimes). The bundle carries `TransferRulesRef.edition` and validity-region pins. If transfer validity is unknown, a declared narrower-use branch may return `degrade` after C.23’s prerequisites pass; without that permitted branch, the result is `abstain`.
+To reproduce that comparison for a QD archive, identify how designs were assigned to shape cells and how entries were generated and retained. This applies, for example, to archives produced using CMA-ES or a differentiable QD method. The bundle identifies `DescriptorMapRef.edition`, `DistanceDefRef.edition` and the insertion and emitter policies. Here the illumination metric describes the coverage of A and B. Eligibility depends on a design meeting the load and dimensional requirements. Use an illumination metric for dominance only when the CAL policy explicitly gives it that role and the admissibility trace identifies that policy.
+
+**Which test result can be used on a changed task?**
+A puzzle generator has supplied two evaluation mazes. Assume the fixed solver has been tested successfully on the doorless one; the new maze adds a locked door and has not been tested. For a demonstration on the tested layout, use the successful run if the demonstration rule permits it. For an order that specifies the locked-door layout, report the result for that layout as unevaluated. Offer the doorless demonstration if the narrower use is available under the order.
+
+For an open-ended generator, including POET-style or PAIRED-style regimes, record the rule that would allow a result on one task to carry to another and the conditions in which that rule holds. Here the unresolved condition is the move from the doorless maze to the locked-door layout. The bundle identifies `TransferRulesRef.edition` and the applicable validity region. If transfer validity is unknown, a declared narrower-use branch may return `degrade` after C.23’s prerequisites pass; without that permitted branch, the result is `abstain`.
 
 If the evidence profile is missing at R0, report that missing prerequisite. Record the later Acceptance judgement as not reached; assigning it `false` would invent a result. Retain any previously established finding that is applicable and was actually reused. Coverage/regret telemetry remains report-only unless its governing policy promotes it into dominance.
+
+Suppose the rule for using a tune-up method at press P4 requires a profile of trials on that press. The run can use Tuesday's signed trial sheet as the required profile if it identifies P4, the settings tested, the measured results and the applicable tolerance limits. If the sheet is missing, an admissible trial log with the same required grounds can still supply the profile. Acceptance remains unassessed at R0 when no admissible profile is available. If those prerequisites were met and the trials show an out-of-tolerance result at the proposed setting, the declared test can return a failure for that use. A supported setting within a narrower range is available for selection only if the rule provides that branch and its own conditions hold.
 
 ### G.8:7 - Bias‑Annotation
 

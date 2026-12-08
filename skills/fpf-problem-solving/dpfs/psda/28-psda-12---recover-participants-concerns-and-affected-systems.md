@@ -26,7 +26,7 @@ Use the account to judge whose circumstances and concerns affect the inquiry. If
 
 ### PSDA.12:1 - Problem frame
 
-Contested situations rarely present a neutral list of stakeholders. Sponsors, operators, specialists, residents, customers, regulators, future users, and consequence bearers enter through different channels and with unequal time, language, safety, information, and formal power. Some affected Systems cannot participate directly. A person who reports their own experience may lack a representative mandate. Duties or authority may belong to someone other than the person who bears the greatest consequence.
+Contested situations rarely present a neutral list of stakeholders. Sponsors, operators, specialists, residents, customers, regulators, future users, and consequence bearers enter through different channels and with unequal time, language, safety, information, and formal power. Some affected Systems cannot participate directly. A person who reports their own experience may lack a representative mandate. Establish who holds the duty or authority and who bears the consequences. An organization may hold the duty even when the disruption falls on its customers.
 
 Examine participation and concerns far enough to keep the formulation, model, comparison or recommendation from misleading its recipient. One plausible missing bearer or silenced concern can justify the inquiry. Stronger claims about harm, duty, representation or authority require their own evidence.
 
@@ -121,7 +121,7 @@ The returned account names inaccessible evening meetings and missing mobility-se
 
 #### PSDA.12:5.2 - Affected System without a speaking participant
 
-A service redesign may change response time for a machine-supported monitoring arrangement and for patients who cannot participate directly. The arrangement and patients can enter the affected-System account through supported paths even when no direct participant is available. A clinician, advocate, or family member contributes only under the stated evidence or representation basis. Identify the evidence that supports each possible effect. Report a representation gap if answering the question requires someone to speak for absent parties and that basis is missing.
+Suppose a monitoring desk gives overnight alerts their first scheduled review at 08:00 and the proposed design moves that review to 09:00. For a patient’s alert logged at 07:50, the scheduled wait rises from ten minutes to seventy. The alert and the two schedules give this result even if the patient cannot attend the meeting. Use the service roster and routing instructions to identify which other patients’ alerts follow that route. A clinician can explain how the route works. To report a patient’s preference, use their account or identify the basis on which someone speaks for them. A question about this alert’s waiting time can be answered directly.
 
 #### PSDA.12:5.3 - Cheap non-use
 

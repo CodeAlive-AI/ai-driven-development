@@ -121,7 +121,7 @@ The team builds the following account from the assumptions of the example.
 | Can mobile units reach and serve the district? An access-and-deployment scenario model. | With the main road unavailable, the mobile branch has no supported arrival-time claim. A second route is a hypothesis requiring an operations result. | Keep the mobile branch conditional; arrival time remains unsupported. A route/deployment request is selected only if its obtainable contribution warrants acquisition for this decision. |
 | What counts as adequate service, and for whom? An attributed concern map. | The residents' association emphasizes property protection. A separately heard group of mobility-constrained residents requires reachable assistance. Neither statement represents all residents. | Preserve the two service meanings; the hydraulic output does not settle their relation or priority. |
 
-The capacity calculation supports both branches under its assumptions. The mobile branch still depends on access. Property protection and reachable assistance remain distinct service requirements. The account identifies these limits and leaves the investment ranking open.
+The capacity calculation supports both branches under its assumptions. The mobile branch still depends on access. Property protection and reachable assistance remain distinct service requirements. The account identifies these limits and leaves the investment ranking open. In the board discussion an engineer can put both models to work in one judgement: “In our hydraulic model this trailer pump is a source of discharge. I can include its rated flow in the capacity estimate under the assumed operating conditions. For East District to receive that flow during the flood, the pump must also reach its operating site in time to be set up and run. Which route can the crew still use, and when can pumping start?” Operations can supply the deployment facts. The engineer can then compare the available flow and start time with the district’s protection requirement.
 
 If verified access evidence closes the transport gap, only the affected model claim and its dependent uses reopen. If no feasible pump branch supports the service concern, the problem boundary reopens. Repeated use of the same inflow dataset by both technical models supplies one evidence dependency, not two confirmations.
 
@@ -137,7 +137,7 @@ For Team B, retain the plausible training direction with its unknown demand and 
 
 #### PSDA.3:5.3 - Cheap non-use
 
-A technician needs one conversion under an already-qualified formula, with agreed units and no material uncertainty about applicability. Use that calculation directly. A rich picture, scenario set, and second model would add no discriminating result.
+For the choice between one suitable model and several, see [PSDA.3:1](20-psda-3---construct-complementary-situation-and-option-models.md#psda31---problem-frame).
 
 ### PSDA.3:6 - Bias-Annotation
 

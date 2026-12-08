@@ -120,7 +120,6 @@ An accepted model revision changes B9's adopted length to 2.02 m while keeping t
 
 Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
 
-This example coordinates quantities and references. It establishes no claim that twenty segments are sufficient for a physical simulation; that is a separate modeling and computational question.
 
 ### NOT.6:6 - Bias-Annotation
 

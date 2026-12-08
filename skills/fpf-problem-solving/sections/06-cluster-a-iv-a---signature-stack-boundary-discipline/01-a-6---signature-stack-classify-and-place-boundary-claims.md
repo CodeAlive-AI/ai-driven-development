@@ -400,7 +400,7 @@ The two cases below distinguish declaration, admissibility, governance and actua
 
 #### A.6:5.2 - Payment-processing System and its API boundary
 
-**System:** the payment-processing System supplying the “Payment Authorize” service.
+**System:** the payment-processing System supplying the “Payment Authorize” service. A merchant asks what an approval message establishes about a particular payment. First recover what `APPROVED` means under the applicable rule. Then ask what establishes that this request received such a decision under that rule. If the question concerns the actual reservation and the message alone leaves it open, look for the transaction evidence that settles it.
 
 * **Signature layer (A.6.0).**
 

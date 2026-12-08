@@ -133,6 +133,8 @@ Ask which explanation affects the warranted conclusion or the next Work, which e
 
 #### HCD.3:5.1 - Constructed Positive Case: ImpactReview-17
 
+The engineer sometimes accepts an unsupported impact claim. Compare the baseline review with neutral probes to distinguish a missing skill from a mistaken inference or a difficulty acting under these conditions.
+
 `ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The baseline observations and neutral-probe results below are stipulated case data.
 
 For human holder Engineer-P14, the constructed HCD.1 account demands independent review of AI-proposed change-impact claims under a forty-five-minute limit with current sources, configuration trace, auditable evidence, and bounded safety and maintenance specialist returns. The baseline stipulates correct source/configuration trace and evidence return in eight of eight cases, correct specialist routing in two of two relevant cases, and rejection of two of four plausible wrong AI claims. Both misses occur in unfamiliar variants and are labelled safety-critical only by the constructed oracle.

@@ -106,13 +106,7 @@ The following teaching cases stipulate observations to illustrate practice choic
 
 #### RHY.12:5.1 - Phrase and gesture keep different groupings
 
-A learner maintains a three-beat gesture cycle and can speak “ta-ki-ta” evenly. At two syllables per beat, however, the learner restarts the phrase at each gesture and loses the three-syllable grouping.
-
-The teacher marks beats at 0, 1 and 2 and returns to the beginning at 3. The six syllables occur at 0, 0.5, 1, 1.5, 2 and 2.5. In ta–ki–ta, ta–ki–ta the phrases begin at 0 and 1.5. The gesture at 1 coincides with the last syllable of the first phrase. The next phrase starts between gestures. The syllable “ta” occurs at more than one place within a phrase.
-
-The teacher demonstrates the overlap and the learner combines the gesture cycle with the spoken sequence. In the stipulated corrected attempt the gesture period stays fixed and the phrase restarts at 1.5. Both cycles return to their beginning at 3. The teacher then asks the learner to carry this relation through the next cycle.
-
-This attempt establishes phrase and reference coordination with the demonstration and gesture available at this rate. Another tempo or unaided entry requires evidence for that use. Nelson’s solkattu exercise supplies the construction, and the stated positions show where the two groupings meet. The teacher supplied the grouping and showed its overlap with the gesture. This attempt can establish enactment of that grouping. If the learner is to choose a grouping for another passage, give its musical aim and hear the learner's choice before showing one.
+In Nelson’s solkattu exercise in RHY.11:5.2, the learner resets a three-syllable phrase at each beat gesture. The last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
 
 #### RHY.12:5.2 - The missing information was duration
 

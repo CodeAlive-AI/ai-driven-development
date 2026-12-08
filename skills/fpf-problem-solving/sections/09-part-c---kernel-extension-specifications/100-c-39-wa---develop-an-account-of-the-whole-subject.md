@@ -182,15 +182,7 @@ The following constructed cases expose different transitions in the Method. Thei
 
 #### C.39.WA:5.1 - Mathematics replaced by a multiplication
 
-The request is to explain mathematics and judge the completeness of the account. The submitted text is “2 × 2 = 4.” The reviewer establishes that the equality is true and concerns mathematics, then accepts the request as completed.
-
-Recovering the subject immediately changes the judgement. The submitted text explains at most a calculation. An account of the field needs a chosen depth and reader, but it must develop mathematical objects and questions, ways of constructing and proving, and relevant relations among its branches. The breadth of a future overview remains a design question; the absence of that account in the submitted equality is already apparent.
-
-The wrong inference joins two different relations: the statement's membership in the field and the account's adequacy for the requested subject. Use the calculation as an illustration if it helps the reader recognize a relation the field account develops. Omit it if the restored account already supplies what the reader needs. Return the missing field explanation to authorship.
-
-Suppose the author next provides ten correct calculations. This supplies more instances of calculation. Their contribution to the field account depends on an explained organization: what questions the operations answer, which structures and rules support them, how proof and construction differ, and how the selected branches connect. Diversity of examples can support that explanation while its organizing claims still require their own grounds.
-
-The approving coordinator repeats the comparison with the original question. The previous reviewer has supplied a local truth judgement. Acceptance of the requested account remains unsupported until its substantive construction is provided and assessed.
+“2 × 2 = 4” completes a request for that product. In an introduction to mathematics, it could serve as an illustration. If examples suggest a conjecture, the editor looks for the argument that settles it over its stated range. In a survey, the editor also asks how construction, proof and the chosen branches fit together. Checking the displayed multiplication establishes its numerical result.
 
 #### C.39.WA:5.2 - Rebuild an explanation around the conditions of recovery
 

@@ -201,6 +201,8 @@ When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` 
 
 #### A.2.5:6.1 - Robot Inspection After Recalibration
 
+The robot can keep its inspection assignment while its readiness to inspect a bearing changes. Follow `Robot-7` across recalibration to see which of those claims the shift schedule settles.
+
 `Robot-7` already holds this A.2.1 assignment:
 
 ```text
@@ -253,9 +255,7 @@ If an independently selected model-use structure changes the meaning of one pred
 
 #### A.2.5:6.5 - Approved Standard or Evidence Dataset Is a Different Relation
 
-Suppose a project says, “Standard S is approved.” The standard is an episteme, not a system under a work-facing assignment. Recover the direct status-use, decision, source-use, or publication-use relation.
-
-Likewise, a dataset or report that “plays a role” remains an episteme used through direct evidence, source, measurement, freshness, provenance, or assurance relations. Apply A.2.5 only if an admitted system's assignment is being tested by a `SystemRoleAssignmentStatePredicate` that depends on one of those relations.
+For an approved standard, use [the status-use relation](12-a-2-4---episteme-evidence-use-and-status-use-relations.md#a2442---status-use-relation-slots). For a dataset supporting a claim, use [the evidence-use relation](12-a-2-4---episteme-evidence-use-and-status-use-relations.md#a2441---evidence-use-relation-slots).
 
 ### A.2.5:7 - Archetypal Grounding and Bias Control
 

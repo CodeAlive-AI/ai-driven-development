@@ -26,7 +26,7 @@ rm -rf /tmp/fpf-upstream
 ```
 
 Use the default branch of official upstream `ailev/FPF`; never a fork. The splitter writes
-`sections/` (Core), `dpfs/` (DPFs and Suite references), `library/` (Library readme, `USING-FPF.md`,
+`sections/` (Core), `dpfs/` (DPFs and Suite references), `library/` (Library readme, `CHANGELOG.md`, `USING-FPF.md`,
 `LICENSING.md`, Library Architectural Reference) and `PATTERN-INDEX.md`, rewriting links to the local
 files. It validates everything first and replaces nothing if a check fails; read its message, which
 names the place to change in `scripts/split_spec.py`. Typical refusals:

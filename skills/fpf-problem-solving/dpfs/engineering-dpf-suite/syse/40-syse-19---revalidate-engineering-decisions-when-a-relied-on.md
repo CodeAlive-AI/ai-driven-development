@@ -143,7 +143,7 @@ Distinguish a requirement about what must hold from a claim that it holds and fr
 that claim. An old approval establishes who decided; it does not repair an invalid engineering premise.
 
 The deciding engineer can use this account to see whether a connection holds or where it fails. If the original reason
-cannot be recovered, identify the person or function responsible for the design or assurance claim and the
+cannot be recovered, identify the agent responsible for the design or assurance claim and the
 question that needs reconstruction. The missing reason limits reliance; it does not establish a physical failure.
 Use `SYSE.10:4` for the model, specimen, measurement and inference qualifications needed by the account.
 

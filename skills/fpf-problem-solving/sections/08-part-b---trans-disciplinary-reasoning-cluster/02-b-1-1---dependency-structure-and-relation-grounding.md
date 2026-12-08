@@ -43,7 +43,7 @@ When these distinctions are missed:
 2. **Boundary crossing becomes parthood.** A power grid, supplier, teacher, measuring instrument, model, or source record is drawn as a part because it affects the holon.
 3. **Design and run objects mix.** Planned structure, design description, work occurrence, and telemetry are placed in one dependency expression without a DesignRunTag or a distinction among the patterns that define those claims.
 4. **Acyclic graph discipline overclaims.** A graph property is used to support a claim about the object without grounding the represented relation.
-5. **Mappings become parts.** A digital twin, dashboard, diagram, or architecture description is treated as a constituent of the object it describes.
+5. **Mappings become parts.** A reader counts a digital twin, dashboard or diagram as a component solely because it represents the system. A display installed as part of the system can also represent it. Installation and representation each have their own grounds.
 
 ### B.1.1:3 - Forces
 
@@ -111,7 +111,7 @@ Use the graph to examine properties such as acyclicity, reachability, cutsets, w
 | ordered step or branch | method, process-view, Work, or order relation | `A.3.1`, `A.3.2`, `A.15.1`, or the pattern that defines the order relation; `B.1.4` for an order-sensitive or temporal aggregation claim; `C.29` when a mathematical representation-choice, transfer or reliance question remains unresolved |
 | performed work part | work occurrence relation with evidence and timing | `A.15.1` |
 | external influence, signal, supply, measurement, or control | the obtaining relation and its participants, with the support required by the receiving claim | `A.3.4` for an actual transformation, `C.16` for measurement, and the defining pattern for the supply or control relation; `A.10` when the claim needs a source-to-use account for provenance or bounded reliance |
-| representation, dashboard, digital twin, or architecture description | description or representation relation, not parthood | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
+| representation, dashboard, digital twin, or architecture description | description or representation relation. Establish physical or epistemic parthood separately if the use requires it | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
 
 #### B.1.1:4.4 - Graph Checks Are Conditional
 
@@ -131,19 +131,19 @@ Do not infer:
 
 Source graph: `PowerGrid -> Plant`.
 
-If the edge means electricity supply, recover that supply relation. It establishes neither plant parthood nor its absence. Test a separate part-whole claim under the chosen whole's identity and parthood rules; an independently admitted internal power subsystem can be both a supplier and a part.
+Treating PowerGrid as an electricity supplier to Plant identifies the supply crossing. To include it in the component inventory we also need evidence about this plant’s composition. Test a separate part-whole claim under the chosen whole's identity and parthood rules; an independently admitted internal power subsystem can be both a supplier and a part.
 
 #### B.1.1:5.2 - Digital Twin
 
 Source graph: `DigitalTwin -> Turbine`.
 
-If the edge means representation, recover the architecture-description, publication, source-use, evidence, or digital-twin relation. The digital twin is not a turbine component by graph adjacency.
+Suppose the edge means “represents.” The maintenance planner can follow it from this model to the turbine it describes. For a list of replaceable turbine parts, follow the installation and assembly records for that turbine. A model of its rotor can help locate the rotor’s item number.
 
 #### B.1.1:5.3 - Work Plan And Work Occurrence
 
 Source graph: `Prep -> Weld -> Paint`.
 
-If the graph describes a method or process view, use the patterns that define the method, description, and order claims. If it describes performed Work, use A.15.1 with occurrence identity, timing, evidence, and the Work relation. If one graph represents both, distinguish the Method or plan relations from the evidenced Work relations.
+The shop foreman needs to know whether this bracket can go to paint. In the routing sheet the arrow means that welding must precede painting. Suppose that sheet releases the bracket to paint upon weld completion. A completion entry for the weld on this bracket then lets the foreman send it on. In an execution view, link the dated entries to the work they report.
 
 ### B.1.1:6 - Bias-Annotation
 

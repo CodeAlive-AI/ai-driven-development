@@ -196,18 +196,11 @@ and Shimon plays the material, attribute those contributions to the respective p
 
 #### MDPE.8:4.3 - A dance party
 
-At a dance party, bodily regulation, movement, partnered coordination, phrase shaping and
-event support can occur together. Evidence of a dancer’s particular turn can answer a
-question about that turn. A project to improve it may instead need to examine coordination,
-the figure method itself, floor organization, teaching or individual capability. Claims about the wider production
-and recognition of a style need evidence from the relevant participants and occasions.
+At a dance party a pair shortens a travelling turn. From the floor edge the teacher sees the shorter path. Before choosing an exercise, she checks where the full turn would have ended on that beat. Suppose another pair occupied that space and the dancers tell her they shortened the turn to keep their shared pulse. For that occurrence she can explain the change from the available exit and their choice. To assess their ability to perform the longer turn, she can use a passage in which the exit was free. If the same obstruction keeps recurring, the organizer has a question about the layout of the floor.
 
 #### MDPE.8:4.4 - *The Call*
 
-Holly Herndon and Mat Dryhurst’s project *The Call* includes a songbook, choir work, recordings, datasets, models, an
-installation and rules for participation. A question about choir–model material, one about the recording or model
-system, and one about the proposed participant practice each need a suitable method and evidence for the claim. The documented artifacts and exhibition
-can answer what the project produced. Establishing a durable style requires evidence of later uptake and retention.
+In *The Call*, what can the record of a finished exhibition tell a later choir? It can identify the songbook, recordings and models the project produced. To decide what another choir needs, trace which material it can use and which singing and recording work its members must be able to do. [MDPE.1:4.2](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md#mdpe142---the-call) distinguishes the possible commissions. [MDPE.21:4.3](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md#mdpe2143---the-call-as-a-medium-and-practice-case) works through the receiving group’s conditions.
 
 ### MDPE.8:5 - Checks and Common Repairs
 

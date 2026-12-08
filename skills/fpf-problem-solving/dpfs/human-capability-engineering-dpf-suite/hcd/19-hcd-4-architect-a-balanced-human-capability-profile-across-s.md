@@ -189,6 +189,8 @@ Ask which contributions are supported under the stated conditions, which must be
 
 #### HCD.4:5.1 - Constructed Positive Case: ImpactReview-17
 
+Use the same pump-controller review to decide which abilities the engineer must exercise together. A reminder can prompt a counter-hypothesis while the engineer still has to construct and test it against this configuration.
+
 `ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The observations and decision conditions below are stipulated case data.
 
 The human holder is Engineer-P14. The later-Work demand is independent review of AI-proposed change-impact claims under a forty-five-minute case limit, current source/configuration access, auditable evidence, and bounded safety and maintenance specialist returns. The work permits a routine reminder to construct and test an alternative hypothesis, while the engineer must supply the case-specific rival and its test. The explicit probe prompt in HCD.3:5.1 names that operation without supplying its answer. Self-initiated recall remains a separate question. HCD.4 keeps four claim rows:

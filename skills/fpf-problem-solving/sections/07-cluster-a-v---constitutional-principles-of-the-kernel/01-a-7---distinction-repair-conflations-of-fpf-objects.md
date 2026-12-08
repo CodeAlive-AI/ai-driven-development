@@ -3,7 +3,7 @@
 
 ### A.7:0 - Use this when
 
-Use this pattern when one sentence, diagram, card, identifier, file, plan, or run is being read as several nearby FPF objects and the team needs to recover the relation position before checking the recovered claim under its subject predicate. A frequent case is deciding whether the live object is a Method, an episteme that qualifies as MethodDescription, a system Capability, a WorkPlan, or dated Work.
+Use this pattern when one sentence, diagram, card, identifier, file, plan, or run is being read as several nearby FPF objects and you need to recover the relation position before checking the recovered claim under its subject predicate. A frequent case is deciding whether the live object is a Method, an episteme that qualifies as MethodDescription, a system Capability, a WorkPlan, or dated Work.
 
 **What goes wrong if missed.** A label such as *algorithm*, *SOP*, *recipe*, or *script* is treated as membership evidence; a direct Method reference is forced through a document; or a description, plan, capability and occurrence inherit one another's force.
 

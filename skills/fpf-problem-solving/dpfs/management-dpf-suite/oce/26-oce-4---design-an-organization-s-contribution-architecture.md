@@ -105,7 +105,7 @@ Practitioners design the contribution path before finalizing boxes. Every stable
 
 PumpWorks takes the revised `OC-PW-STREAM-ENABLING` option from OCE.3 into detailed design. It needs weekly evidenced AI-inspection releases alongside protected field service. `PumpWorks-EngineeringOrg` is the organization. Its first proposed Electrical interval is already occupied by service diagnostics. A different qualified interval, recognition of the specialist's cross-group contribution and an available exception route are conditions of this design. The owners can work out its interfaces now.
 
-For that option, specify how each result reaches the person who needs it, who may accept safety evidence, who may authorize release, who has access to the test rig and model artifacts, and how field observations and provider support reach the group.
+For that option, specify how each result reaches its intended user, who may accept safety evidence, who may authorize release, who has access to the test rig and model artifacts, and how field observations and provider support reach the group.
 
 | Proposed crossing | Contribution-relation specification | Acceptance, exception, and evidence need |
 | --- | --- | --- |
@@ -131,7 +131,7 @@ The table describes proposed relations. In later realization, use `OCE.9` to com
 | Setting | Reusable move | Required return or changed content |
 | --- | --- | --- |
 | public-hospital emergency flow | Start from the patient-care contribution, separate clinical decision, diagnostic-information, transfer, access, escalation, and continuing-service structures | Use clinical terms. Apply the legal, clinical-authority, labor, privacy, safety, bed-access or Operations findings the case needs. Identify the limit or obtain the missing professional decision where necessary. |
-| distributed standards association | Start from the standard-publication contribution, volunteer Work, editorial evidence, member decision, ballot, publication-service, and employer-resource relations | Use the association’s bylaws and elected authority; retain several employers, volunteer availability, publication, and finance conditions rather than assuming one employer hierarchy |
+| distributed standards association | Design how edited wording reaches the people entitled to adopt it. Suppose the bylaws reserve adoption to the members' ballot. The volunteer editor sends the text and its revision to the ballot secretary, who puts that revision to the members. | The editor's handover establishes which text can be put to the vote. Adoption depends on the members' decision under the voting rule. An employer offering the editor's time supplies staffing for the revision. |
 
 These are hypothetical transfer probes of the design move. Adoption and benefit would require evidence from actual use.
 

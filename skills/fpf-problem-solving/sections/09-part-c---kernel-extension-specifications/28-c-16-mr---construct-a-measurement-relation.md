@@ -126,7 +126,7 @@ If s=f, q is independent of p and the test does not distinguish the two conditio
 
 Now change the procedure by offering hints. The earlier rates may cease to apply. Recover rates for the changed procedure or restore independent performance if that remains the target. The subject's capability and assessment Methods establish those conditions; the general construction shows where they enter the inference.
 
-This population estimate does not identify which particular people or agents have the capability. That different question requires an individual assessment account.
+This population estimate does not identify which individual holders have the capability. That different question requires an individual assessment account.
 
 #### C.16.MR:5.3 - Interpret a wrapping event counter
 

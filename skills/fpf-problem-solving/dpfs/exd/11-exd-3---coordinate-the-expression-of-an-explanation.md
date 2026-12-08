@@ -60,6 +60,8 @@ Identify changes in content, expression and help. A warranted design comparison 
 
 ### EXD.3:5 - Archetypal Grounding
 
+Use two expressions of the same pooled mean to see which relations their layout makes easy to follow. Both the prose and the table must still show whose values are being averaged.
+
 The account explains the mean across all eight individuals in two groups. Its prose form states:
 
 “Multiply each group’s count by its mean to obtain its sum. Group A has two values with mean three, so their sum is six. Group B has six values with mean eight, so their sum is forty-eight. Across the two groups the sum is fifty-four and the count is eight. Dividing the combined sum, fifty-four, by the combined count, eight, gives 6.75. Averaging the two group means gives each group equal influence and yields 5.5.”

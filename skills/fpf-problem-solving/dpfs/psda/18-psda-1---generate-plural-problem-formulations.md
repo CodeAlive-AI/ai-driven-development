@@ -111,7 +111,7 @@ The practitioner can compare materially different accounts, including accounts p
 
 #### PSDA.1:5.1 - Four formulations of the flood-pump situation
 
-For the board's pre-season decision, the `PSDA.12` account supports four formulations worth examining.
+Before the board chooses a pump or a deployment plan, it needs to decide which problem its pre-season decision should address. Read the flood account in `PSDA.12` with a question in mind. Even if the pumps could remove enough water in total, what else could leave people exposed? Protection may be uneven, the equipment may be unavailable when needed, or deployment itself may put people at risk. Conversely, well-maintained equipment deployed in suitable places can still move too little water. These possibilities give the board four formulations to examine.
 
 1. **Capacity shortage:** peak inflow can exceed available pumping capacity; flow, reliability, and deployment evidence matter; permanent or mobile capacity becomes salient.
 2. **Unequal protection:** current arrangements shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.
@@ -122,7 +122,7 @@ The four accounts lead to different boundaries, evidence, models, alternatives a
 
 #### PSDA.1:5.2 - Development-direction advice
 
-For an AI-assisted incident-response arrangement, “model accuracy is inadequate”, “operator coordination is fragile”, and “authority escalation is unclear” imply different holders, evidence, intervention families, and safety questions. PSDA.1 retains all three when each can change the two-quarter recommendation or its grounds. Generic slogans such as “improve AI capability” and “make the system better” fail the material-difference test.
+A service must choose what to improve over the next two quarters. Suppose its incident records identify missed events and long delays after correct alerts. Compare the detector’s flags with the events the service needed it to identify. For a delayed response to a correct flag, trace who received it, who could act and who could authorize escalation. In one incident both desks received the flag promptly and each waited for the other to authorize the response. Find out what instructions the two desks were following before choosing between a change in handover and a change in escalation authority. Improving detection remains a separate possibility for the missed events.
 
 #### PSDA.1:5.3 - Cheap non-use
 

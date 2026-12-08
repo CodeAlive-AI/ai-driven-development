@@ -62,6 +62,8 @@ Finish when the question and its conditions are clear enough for the requested u
 
 ### EXD.1:5 - Archetypal Grounding
 
+An explainer must find out which question the recipient needs answered. The same two group means can lead to a question about individuals or a question about branches.
+
 Suppose a learner asks why averaging two group means gave the wrong result. Group A contains 2 and 4, and group B six values of 8. The task explicitly calls for the mean across all eight individuals. The learner can add and divide but has calculated `(3 + 8)/2 = 5.5`.
 
 The question is why group sizes matter when every individual receives equal weight. Multiplying each count by its mean recovers its group sum: `2 × 3 = 6` and `6 × 8 = 48`. Both sums belong in the numerator, and both counts in the denominator. The pooled mean is `(6 + 48)/(2 + 6) = 6.75`. Explain this connection when it is what the recipient lacks.

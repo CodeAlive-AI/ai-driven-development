@@ -59,8 +59,6 @@ Not this pattern when the question under repair is the general architecture clai
 
 **E.10.ARCH relation.** A.6.M is the precision-restoration pattern for module-interface relation wording, interface-specification wording, platform-grammar wording, substitutability wording, change-policy wording, and open-architecture module-interface claims. `E.10`, `E.10.ARCH`, or `C.30.STRAT` applies A.6.M only after the recovered result is a module-interface relation, interface specification, platform grammar, substitutability policy, change policy, or open-architecture module-interface claim.
 
-If the source wording is still a stratification or architecture-operation source label covered by `C.30.STRAT`, apply `C.30.STRAT` first.
-
 If the claim being made is non-module work, role, evidence, assurance, gate, decision, characteristic, flow, autonomy, component, mechanism, or mathematical-lens use, apply the subject pattern named in `A.6.M:12` and keep A.6.M only for the module-interface slice when that module-interface relation remains the claim being made.
 
 ### A.6.M:2 - Problem
@@ -219,7 +217,7 @@ A signature declares vocabulary, laws, and applicability. A slot or endpoint rec
 
 #### A.6.M:4.5 - Worked slices
 
-**Ports line up.**
+**What does matching the ports establish?** Use the brake controller to distinguish a physical fit from the interface behaviour required for substitution.
 
 ```text
 Phrase:

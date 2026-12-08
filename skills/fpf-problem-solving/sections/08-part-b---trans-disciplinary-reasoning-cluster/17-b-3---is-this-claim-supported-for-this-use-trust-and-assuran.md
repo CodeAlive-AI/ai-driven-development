@@ -181,7 +181,7 @@ If an assurance claim is current, cite the item only for the property it establi
 
 #### B.3:4.7 - Leave domain obligations with their patterns
 
-B.3 evaluates an assurance claim. It does not define safety duties, access rules, responsibility, affected-party disclosure, contest, redress, people or team status, resource allocation, release authority, or controlled action. Cite each applicable rule as a premise or limitation.
+B.3 evaluates an assurance claim. It does not define safety duties, access rules, responsibility, affected-party disclosure, contest, redress, the status of an affected party, resource allocation, release authority, or controlled action. Cite each applicable rule as a premise or limitation.
 
 When a domain rule says a consequential use requires an assurance claim, state that claim and then apply B.3. When the rule requires a decision, permission, review, contest route, or redress relation instead, use that result. A display that affects behavior does not by itself open B.3.
 

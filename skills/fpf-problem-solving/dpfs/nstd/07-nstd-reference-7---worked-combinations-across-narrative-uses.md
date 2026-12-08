@@ -8,7 +8,7 @@ Use a case to develop a narrative or examine a difficulty in an existing one. A 
 
 ### NSTD.Reference:7.1 - Case A - FPF Learning Route Probe With Seminar Carrier
 
-A seminar or slide series is being designed to teach readers to apply FPF patterns. A complete course is a teaching publication in its own right. A pattern may contain a worked example of how to teach it.
+A seminar author wants learners to decide which claim a record supports. What must the first slides make available before learners try that choice themselves? The author uses one shift log for two questions. It records that a pump stopped at 10:12. When was the stop recorded? The timestamp answers. What caused it? Several faults could produce the same entry. Showing how the same record answers one question and leaves another open prepares learners to judge a new log entry. The case illustrates how to order a lesson. A complete course is a teaching publication in its own right.
 
 The example draws on NSTD.1, NSTD.2, NSTD.3, NSTD.5, NSTD.6 and NSTD.8.
 
@@ -45,7 +45,7 @@ Identify the established canon, premise, theme, character motives, causal relati
 
 The possible future of the fictional world is constrained by the selected canon or local premises. Compare proposals directly with those sources, using an architecture description where the work actually relies on one.
 
-Choose when events occur, where the narrative discloses them and which clues it offers earlier. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
+To separate the order of events from the order of disclosure, suppose the earlier novel established that only the captain's key can unlock the archive. The sequel may open with the archive already unlocked and reveal the transfer of the key two scenes later. For that transfer to explain how the archivist opened it, it must occur before the unlocking in the story's chronology. Moving only the disclosure preserves the explanation; moving the transfer itself past the unlocking calls for another means consistent with the canon. A delayed disclosure can sustain interest. A missing means of action can make the proposed event impossible.
 
 For a proposed plot, the author might proceed as follows.
 
@@ -67,7 +67,7 @@ If the continuation contradicts canon, revisit the relevant premise or event. If
 
 ### NSTD.Reference:7.3 - Case C - Homotopy Theory Explanation
 
-An expositor wants learners to follow a mathematical construction through definitions, examples and dependencies that a graph may show together.
+An expositor wants learners to distinguish a drawing of two paths from a homotopy between them. In the plane, draw the paths (t, 0) and (t, t(1 − t)) for 0 ≤ t ≤ 1. They start and end together. How could one path deform continuously into the other while keeping both endpoints fixed? Introduce a second parameter s and take H(t, s) = (t, s t(1 − t)). Increasing s from 0 to 1 supplies the intermediate paths. Continuity and the values at t = 0 and t = 1 justify the claim. The drawing can motivate the choice before the learner reads the definition. If the paths must stay in a smaller region, the same formula requires checking where its intermediate points lie.
 
 The case uses NSTD.1, NSTD.2, NSTD.3, NSTD.5 and NSTD.6. NSTD.8 helps arrange the content when a series of lessons is needed.
 

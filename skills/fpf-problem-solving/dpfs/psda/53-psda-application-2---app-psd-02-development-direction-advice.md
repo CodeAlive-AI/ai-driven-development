@@ -4,7 +4,7 @@
 
 ### PSDA.Application:2.1 - Two useful entries, not one compulsory advising process
 
-Use the [development-direction profile](37-development-direction-advising.md) when one party must recommend a development direction to another. Identify the developing person or system and the recipient of the advice. Where a sponsor or later chooser matters, establish the relevant role and authority. Use the actual relationships and permissions to determine what may be shared, relied on or decided.
+Use the [development-direction profile](37-development-direction-advising.md) when one party must recommend a development direction to another. Identify the holder whose capability or way of working should change and the recipient of the advice. Where a sponsor or later chooser matters, establish the relevant role and authority. Use the actual relationships and permissions to determine what may be shared, relied on or decided.
 
 Use [Construct a Bounded Development Opportunity (FPF C.40.OCN)](../../sections/09-part-c---kernel-extension-specifications/112-c-40-ocn---construct-a-bounded-opportunity.md) to explore worthwhile future work for your own inquiry. A conditional opportunity and the question that would distinguish its uses can complete that task. Advice becomes a separate result when a performer makes a recommendation for another recipient.
 
@@ -39,7 +39,7 @@ In this case, statements of demand explain why both contributions might matter. 
 
 If the person asks a separate adviser for a recommendation, the return is:
 
-> Retain evidence review and coordination as conditional directions. The present evidence does not establish independent review capability or transfer, and access to coordination practice and feedback is unconfirmed. Neither a course prescription nor a four-month transition follows.
+> Evidence review is an opportunity you can explore now. There is a stated need and you have permission to use the evidence set. If you want to assess your fit, take a claim from it, trace it to the relevant records and compare your judgement with the review the intended user needs. Coordination also answers a stated need. Find out whether the relevant people can involve you in an actual coordination task and offer feedback. Those answers could determine which opportunity you can pursue in the four months available.
 
 The engineer can make their own choice. Their employer holds its assignment decision. Use the appropriate sources for the work demand, personal assessment, intervention and transfer. Career information can help compare opportunities. Evidence about learning must concern the relevant intervention and learner. If practice time changes, reassess the intervention or route that depended on it.
 

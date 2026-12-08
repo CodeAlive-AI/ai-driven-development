@@ -155,6 +155,8 @@ Identify which contribution must reach which learner or task, who can supply it 
 
 #### HCD.7:5.1 - Twelve Participants and the 240-Hour Teacher Account
 
+The programme’s 240 teacher-hours are a capacity budget. Work out what part goes to group teaching, checking and individual contact before interpreting a cost allocation per participant.
+
 The FoundationsProgramme class design has twelve participants, thirty-two ordinary weeks, and two final weeks. An ordinary week allocates 1.5 teacher hours to group review, 3 hours to checking twelve short results, 1 hour to case and source preparation, and 1 hour to individual difficulties and assessment calibration: 6.5 hours. Each final week requires 16 hours, including individual reading, conversations, subgroup review, calibration, repeat checks, and a small delay or disagreement reserve.
 
 The total is `32 × 6.5 + 2 × 16 = 240` teacher hours. The costing allocation is 20 hours per participant. Individual-contact time depends on the scheduled work. For the arrangement to be enabled, both sixteen-hour peaks must be reserved and ordinary feedback must be deliverable before the next two-week block.
@@ -169,7 +171,7 @@ Provide accessible cases, preparation in the criteria and time for the peer to r
 
 For the consequential assessment, the teacher or designated assessor applies the domain criteria. Peer preparation may reduce search and coordination work. Establish the size of any saving from the work performed. The peer exchange has its own learning purpose.
 
-For the final attempt, allocate time for reading, the individual conversation and any needed correction and calibrated repeat check. A prepared colleague can replace an unavailable teacher if their competence, authority, access and time fit this assessment. If the commissioned assessment accepts existing evidence, a qualified assessor may use suitable prior work. If the required meeting cannot be staffed on time, apply any authorized scheduling rule or return the conflict to the person who can change the date.
+For the final attempt, allocate time for reading, the individual conversation and any needed correction and calibrated repeat check. A prepared colleague can replace an unavailable teacher if their competence, authority, access and time fit this assessment. If the commissioned assessment accepts existing evidence, a qualified assessor may use suitable prior work. If the required meeting cannot be staffed on time, apply any authorized scheduling rule or return the conflict to the holder of scheduling authority.
 
 #### HCD.7:5.3 - AI Search and Critique with Human Checking
 

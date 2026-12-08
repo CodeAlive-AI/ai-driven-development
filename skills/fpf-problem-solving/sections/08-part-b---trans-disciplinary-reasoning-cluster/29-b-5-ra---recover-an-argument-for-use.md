@@ -6,7 +6,7 @@
 
 ### B.5.RA:1 - Problem frame
 
-Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and what the speaker is trying to establish. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
+Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
 
 The **argument** is the reasoning that connects premises to a conclusion. It may use a mathematical construction, a calculation or a subject inference from observations. The relevant practice supplies the permitted inference and the grounds for its premises.
 
@@ -84,7 +84,7 @@ Reconstruction produces an interpretation that can be examined; it does not esta
 
 ##### B.5.RA:4.4a.1 - Recover the question and the claims before drawing links
 
-Read enough of the surrounding text or exchange to identify the question being answered and what the speaker asks the recipient to accept. A recommendation, an assertion about what happened, and an explanation of an accepted event can occur in the same paragraph. Ask of each passage: is this a reason to accept a disputed claim, an account of why an accepted event happened, a question, a request, or background? The word “because” fits both argument and explanation. Their difference here is the work done in the exchange; an explanation can contain claims that need argument when challenged.
+Read enough of the surrounding text or exchange to identify the question being answered and the claim offered for the recipient to accept. A recommendation, an assertion about what happened, and an explanation of an accepted event can occur in the same paragraph. Ask of each passage: is this a reason to accept a disputed claim, an account of why an accepted event happened, a question, a request, or background? The word “because” fits both argument and explanation. Their difference here is the work done in the exchange; an explanation can contain claims that need argument when challenged.
 
 Write the potentially relevant claims as complete sentences, with enough of their source wording or location to check the interpretation. Resolve “it”, “they”, the occasion and the comparison class where the context permits. Preserve negation, quantities, time, modality and attribution: “Lee says the room may be available” neither asserts certain availability nor independently establishes it.
 
@@ -96,7 +96,7 @@ If the conclusion is unstated, propose the claim the offered reasons appear inte
 
 ##### B.5.RA:4.4a.2 - Compare consequential readings and try a scheme
 
-Where the wording admits readings that change the support, make the alternatives explicit. Compare them with the assertions, the question under discussion, surrounding replies and any shared premise that can be established. Prefer the reading that accounts for those contributions with the fewest unsupported additions. Interpret the speaker reasonably, but do not improve a weak argument into a different strong one and attribute the improvement to them. Agreement with the conclusion is no reason to prefer a reading.
+Where the wording admits readings that change the support, make the alternatives explicit. Compare them with the assertions, the question under discussion, surrounding replies and any shared premise that can be established. Prefer the reading that accounts for those contributions with the fewest unsupported additions. Interpret the source fairly. If you strengthen its argument, identify the improvement as your own. Agreement with the conclusion is no reason to prefer a reading.
 
 Ask a discriminating question when a reply is available: “By free, do you mean unbooked at that time or without a hire charge?” If the source cannot be consulted, preserve both live readings or limit the use to what they share. Choosing a provisional reading can be sufficient for examining its consequences; it does not resolve the remaining ambiguity.
 
@@ -110,7 +110,7 @@ Work backward from the proposed conclusion and forward from its offered reasons.
 
 To find a hidden premise, explain why the stated reason bears on its target. Look for the condition, comparison, generalization or value judgement that would license that move. Ask whether the supplied reason could hold while the conclusion fails; the resulting counterexample can reveal an omitted qualification. For “the hall is available, so use it”, a hall too small for the cast exposes a requirement that availability alone cannot answer. An unfamiliar subject inference needs its subject method, not a sentence invented merely to make the arrow look complete.
 
-Retain the different grounds for an addition. A context-supported implicit premise belongs to the recovered interpretation, with the supporting context made clear. An unresolved candidate premise remains a question about what the speaker meant. A premise you independently investigate or introduce belongs to your repaired argument. One bracket style is optional; these distinctions are not. Do not add a premise equivalent to “these premises establish this conclusion” as an explanation of why they do.
+Retain the different grounds for an addition. A context-supported implicit premise belongs to the recovered interpretation, with the supporting context made clear. An unresolved candidate premise remains a question about which premise, if any, the source supports. A premise you independently investigate or introduce belongs to your repaired argument. One bracket style is optional; these distinctions are not. Do not add a premise equivalent to “these premises establish this conclusion” as an explanation of why they do.
 
 Try the resulting account against the original passage. Can it explain the role of each relevant contribution and the conclusion's stated strength? Does it attribute something the source could consistently deny? Does an apparently unused sentence support an intermediate claim, supply an objection, or merely explain the occasion? Revise the arrangement when these questions expose a better reading. Leaving a passage as background can be faithful; making every sentence support the final conclusion cannot be a goal.
 
@@ -200,7 +200,7 @@ A seminar organizer receives the message: ‘The slides should display correctly
 
 **Construct the offered argument.** Ask what ‘compatible’ and ‘worked’ mean here. Suppose Dana maintains these projectors and reports that the setup used for yesterday’s rehearsal, with P, L and D at those settings, can display the current PDF at 1080p. Separately, the organizer inspected all pages of that PDF during the rehearsal and found them displayed correctly at 1080p. To use either ground for the planned showing, establish condition S: the relevant equipment, PDF and settings from the rehearsal will apply there.
 
-The expertise and the assertion work together in the first reason. Neither ‘Dana is an expert’ alone nor an unattributed compatibility sentence supplies that reason. The rehearsal is a different ground: it is an observed instance under the required setup. Its use for another showing depends on S and on the ordinary technical judgement that the successful test remains applicable. It is not a deductive guarantee of future operation.
+The expertise and the assertion work together in the first reason. Neither ‘Dana is an expert’ alone nor an unattributed compatibility sentence supplies that reason. As an observation of the current PDF displayed by P, L and D, the successful rehearsal gives the organizer a second basis for the next showing if S holds and the technical judgement treats this test as adequate for that use. It is not a deductive guarantee of future operation.
 
 The following outline is an argument map. Braces group premises used together; arrows mean support for C, not physical causation or event order.
 

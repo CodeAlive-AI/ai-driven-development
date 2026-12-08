@@ -44,7 +44,7 @@ Recover an adequate existing answer before assembling new work. Use the explanat
 
 Ask what operations produce the required answer in this subject. An engineering comparison may need requirements, models of alternatives, consequence estimates and an applicability judgement. A source-supported argument may need interpretation of the original claim, its evidence and the receiving use. A causal question needs an appropriate causal method, not an attractive sequence of events.
 
-Obtain the method and people or agents capable of performing it. Name the missing professional contribution concretely: “Determine whether changing parameter P invalidates the earlier test,” rather than “bring expertise.” If no available method can produce the required answer, C.39 helps develop the missing construction or return the result that cannot yet be obtained. A meeting technique cannot fill that absence.
+Obtain the method and identify who can perform the operations, including which contributor can make any judgement the discussion needs. Name the missing professional contribution concretely: “Determine whether changing parameter P invalidates the earlier test,” rather than “bring expertise.” If no available method can produce the required answer, C.39 helps develop the missing construction or return the result that cannot yet be obtained. A meeting technique cannot fill that absence.
 
 Arrange integration as work. Someone must connect the contributions into the answer the receiver needs. This may be a subject expert, a capable facilitator with the necessary subject knowledge, an AI system qualified for the task, or several participants whose contributions fit. The label “facilitator” neither guarantees nor rules out that competence.
 
@@ -117,7 +117,7 @@ The reviewer can now answer the question about the evidence in hand. It supports
 
 Now remove the lab window. The account exposes the dependent test and decision. The group revisits the narrower claim, another provider or a later release; it does not preserve an unavailable test by leaving it in the minutes. The component results remain useful for the claims they support.
 
-Suppose instead that a C6 result had established the required joint behaviour. A qualified comparison showing that C7 preserves the configuration and conditions on which that result depends can settle the review from existing evidence. A comparison covering only the tested module settles the transfer of that module's result.
+Suppose instead that a C6 result had established the required joint behaviour. The earlier joint test can serve as evidence for C7 if a qualified comparison shows that C7 preserves the configuration and load conditions on which the tested behaviour depended. A comparison confined to the tested module can justify reuse of a result about that module if it establishes that the conditions supporting that result still hold. A joint test can depend on another module or its interface even when the tested module itself is unchanged.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 

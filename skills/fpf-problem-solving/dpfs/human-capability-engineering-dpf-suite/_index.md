@@ -18,6 +18,7 @@ Framework and method links open readable text on fpf.tools; **Markdown** links o
 | Your question | Open |
 | --- | --- |
 | Does a person's difficulty require a capability change? | [Diagnose whether capability, misconception or behaviour limits work (HCD.3)](hcd/18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md). The needed result may instead be a tool, condition, explanation or specialist contribution. |
+| How can I teach someone to use a general idea in their own project? | [Show how the idea directs a question in the language of the work (HCD.6.1:4.2.1)](hcd/23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd61421---make-a-relation-in-the-next-explanation-noticeable). To assess their own choice, [distinguish what they selected from what a cue supplied (HCD.12:4.3)](hcd/29-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1243---observe-the-first-attempt-under-its-declared-conditions). |
 | How do explanation, varied experience and participation combine in learning? | [Connected learning cases (HCD.Application:10)](hcd/55-hcd-application-10---combine-explanation-experience-and-part.md), covering language, partnered movement, a clerk's work and an engineering team. |
 | Why does a familiar movement fail when bodily experience and voluntary regulation do not connect to the action? | [Model the bodily contribution to a movement (SOM.1)](som/09-som-1---model-the-bodily-contribution-to-a-movement.md). Suitable technique and physical conditions remain necessary. |
 
@@ -29,7 +30,7 @@ Read the full conditions and cases, including the competence needed to provide t
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](hcd/_index.md) · [Markdown](hcd/_index.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.225 |
+| [Human Capability Development (HCD)](hcd/_index.md) · [Markdown](hcd/_index.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.239 |
 | [Somatic Movement Modeling (SOM)](som/_index.md) · [Markdown](som/_index.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.081 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.

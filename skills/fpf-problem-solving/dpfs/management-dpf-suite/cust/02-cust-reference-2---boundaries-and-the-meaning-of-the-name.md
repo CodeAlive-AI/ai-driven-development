@@ -2,7 +2,7 @@
 
 CUST brings two directions of work together under a name used here for that combination. **Customization** develops a fitting result from a supported basis under actual customer conditions. **Productization** develops a sufficiently defined, repeatable offering or reusable contribution from variable work. The second direction can produce an assisted service, a delivery method or a restricted family; it need not produce a standalone artifact or remove every specialist.
 
-**Management** identifies the question of making commitments, contributions, resources and revisions fit together. The work requires no particular department. One person may perform compatible contributions, and a small team may use the full Method.
+**Management** identifies the question of making commitments, contributions, resources and revisions fit together. The work requires no particular department. Compatible contributions can share a performer. Even a small team may use the full Method.
 
 | Neighboring field or label | Contribution retained | Boundary of CUST |
 | --- | --- | --- |

@@ -84,7 +84,7 @@ When evidence cannot yet select among several readings, keep the candidate objec
 Use the following sequence only as far as the current sentence requires:
 
 1. **Recover the working question.** State what a reader must decide, do, accept, measure, rely on, start, continue, or stop. The cue word selects no branch.
-2. **Name the subject and reference level.** Distinguish the referent entity, claim-bearing episteme, publication occurrence, publication form, presentation carrier, Method, MethodDescription, WorkPlan, performed Work, and evidence carrier. Keep only the subjects current in this case.
+2. **Name what the sentence is about.** Distinguish the referent entity, claim-bearing episteme, publication occurrence, publication form, presentation carrier, Method, MethodDescription, WorkPlan, performed Work, and evidence carrier. Keep only the subjects current in this case.
 3. **Recover a candidate whole only for a whole claim.** Identify the candidate individual, its direct identity pattern, relevant boundary or delimitation, environment, and at least one interaction, dependency, or constraint across that boundary when the use needs it.
 4. **Identify the alleged parts independently.** A label, location, list, graph node, file section, timestamp, or common name does not by itself establish the claimed parthood. Recover each component, constituent, entity said to belong to a collection, portion, temporal restriction, Method factor, Work part, or other object using the rule that defines or tests that claim.
 5. **State each needed direct relation claim separately.** Name its participants and test the predicate under the asserted polarity, modality or conditions. Identify an occurrence only when the receiving use needs that identity. Recognition of the whole or the mere presence of a trace, view or record does not establish the relation; relevant content can supply facts to test under its rule.
@@ -168,9 +168,11 @@ Do not substitute a generic change lexicon for those objects and predicates. A r
 
 Source sentence: “After seal replacement, the assembled pump remains an integral whole.”
 
+Does maintenance need to identify the same asset after the repair, or does operations need to know whether it can run? For the first question, find the rule for continuing the identity of this assembly and check which parts and connections persisted. A test of its required operating response can be needed for the second. The example follows the identity question.
+
 1. The subject is `PumpUnit-37`, not the maintenance record, drawing, or seal-replacement Work.
-2. The pump's direct identity rule decides whether the same individual continued.
-3. The current use names the pump boundary, impeller, casing, replacement seal, and the assembly or parthood relations on which operation depends.
+2. Suppose the plant tracks this pump by its casing and permits a compatible replacement seal, provided the pump is reassembled with its original inlet and outlet boundaries. The maintenance history identifies the retained casing and the inspection confirms those assembly conditions.
+3. The new seal is a component of `PumpUnit-37` because it is fitted at the shaft entry of that assembly. Under the plant's rule, the reassembled pump is the same system with a different seal.
 4. If the decision consumes one selected organization of those relations, A.22 governs that structure; if it consumes a construction account, C.13 reports already recovered facts.
 5. A.1 recognizes the candidate whole; B.2 opens only if the replacement leaves a whole-reidentification question.
 6. For a calibration, seal-replacement or inspection Work claim, use the basis in §4.2. State any claimed change separately under the rule for the changed object.

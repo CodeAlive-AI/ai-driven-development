@@ -61,7 +61,7 @@ PATTERN-INDEX.md    каждый DocID и PatternID → локальный фа�
 sections/           ядро FPF: папка на часть, файл на паттерн; _index.md перечисляет файлы
 dpfs/               доменные фреймворки: dpfs/<suite>/<docid>/ или dpfs/<docid>/
   management-dpf-suite/goals/_index.md   practical entries, оглавление с ключевыми словами, список файлов
-library/            Readme библиотеки, USING-FPF.md, LICENSING.md, Library Architectural Reference
+library/            Readme библиотеки, CHANGELOG.md, USING-FPF.md, LICENSING.md, Library Architectural Reference
 scripts/            split_spec.py (регенерация), find_pattern.py (поиск), check_skill.py (проверка)
 ```
 
@@ -121,7 +121,7 @@ Splitter заменяет `sections/`, `dpfs/`, `library/` и `PATTERN-INDEX.md`
 
 Упаковка скилла и скрипты: MIT. Адаптировано из *FPF Library* Анатолия Левенчука — ядра *First
 Principles Framework (FPF)*, доменных фреймворков и документов библиотеки —
-[ailev/FPF](https://github.com/ailev/FPF), коммит источника `36dfaa5ca9a938db2e62bcd6253bc5d1f2426264`.
+[ailev/FPF](https://github.com/ailev/FPF), коммит источника `4d41bbdc142b072a3c0d57bd3ada09f3f6e63333`.
 Текст библиотеки распространяется под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); см.
 [область действия лицензии источника](https://github.com/ailev/FPF/blob/main/LICENSING.md). Изменения:
 публикации разделены на файлы секций с генерируемыми навигационными индексами, их ссылки переписаны на

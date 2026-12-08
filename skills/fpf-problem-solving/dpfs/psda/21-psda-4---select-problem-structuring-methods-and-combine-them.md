@@ -141,7 +141,7 @@ If numerical weights are needed, use weights already fixed by an applicable rule
 
 #### PSDA.4:5.3 - Cheap non-use
 
-An operations team has an agreed question, a current qualified calculation Method, sufficient evidence, and no material participation or interpretation conflict. Use that Method. A new multimethod arrangement adds cost without changing the required result.
+See [PSDA.4:1](21-psda-4---select-problem-structuring-methods-and-combine-them.md#psda41---problem-frame) for when to assess the fit of an existing method.
 
 ### PSDA.4:6 - Bias-Annotation
 

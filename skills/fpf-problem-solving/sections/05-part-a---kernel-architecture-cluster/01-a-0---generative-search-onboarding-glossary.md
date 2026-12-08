@@ -9,7 +9,7 @@
 
 ### A.0:1 - Problem Frame
 
-Engineer-managers choosing a search or selection need to distinguish candidate quality, search coverage, explore/exploit policy and the result being returned. Plain definitions provide an entry to these distinctions; the corresponding operation in C.17–C.19 or Part G supplies the method and its conditions.
+When choosing how to search or deciding what to use from a search, distinguish the quality of a candidate, the territory actually explored, the policy for exploring or refining, and the result the recipient is being offered. Plain definitions provide an entry to these distinctions; the corresponding operation in C.17–C.19 or Part G supplies the method and its conditions.
 
 ### A.0:2 - Problem
 
@@ -17,7 +17,7 @@ The following mistakes obscure how a search result was obtained and what it can 
 
 * **Single‑winner bias.** Publishing a winner can take away a choice the recipient intended to make, conceal an efficient alternative or hide the coverage of a search. One eligible candidate with established fitness can finish an order for one workable option.
 * **Metric confusion.** “Novelty” and “quality” are used informally; units and scales are omitted; ordinal values are averaged, breaking comparability.
-* **Hidden policies.** Explore/exploit budgets and governor rules are implicit; results are irreproducible and **refresh‑unsafe** (no edition/policy pins).
+* **Hidden policies.** When the exploration budget or the rule for switching to refinement is omitted, readers may be unable to reproduce the search or tell which results to revisit after a policy change. Identify the edition and policy used.
 * **Tool lock‑in.** Implementation terms (pipelines, file formats) leak into the Core, violating Guard‑Rails.
 
 This glossary names the generative terms in **Plain** register and ties them to their **formal anchors**, so a publication can distinguish candidate scores, retained sets and selected results.
@@ -26,10 +26,10 @@ This glossary names the generative terms in **Plain** register and ties them to 
 
 | Force                         | Tension                                                                         |
 | ----------------------------- | ------------------------------------------------------------------------------- |
-| **Readability vs Rigor**      | One‑liners for managers ↔ lawful definitions with editions and scale types.     |
+| **Readability vs Rigor**      | A short definition can guide a first choice. Reusing a measurement may also require the defining edition and scale type.     |
 | **Creativity vs Assurance**   | Open‑ended search (OEE/QD) ↔ conformance, parity, and publication discipline.   |
 | **Comparability vs Locality** | Shared N‑U‑C‑D terms ↔ context‑local CG‑frames and bridges with CL.             |
-| **Tool‑agnostic Core**        | Conceptual publication in UTS ↔ engineering teams’ urge to cite specific tools. |
+| **Tool‑agnostic Core**        | Publish a term’s reusable meaning in UTS. Cite a particular tool where the application depends on it. |
 
 ### A.0:4 - Solution - Normative onboarding glossary and publication hooks
 
@@ -77,18 +77,18 @@ This glossary names the generative terms in **Plain** register and ties them to 
 
 **Show‑A - SRE capacity plan (selector returns a set).**
 *Frame.* The service team will choose how to raise Q4 headroom while meeting its latency commitment. This search is commissioned to keep alternatives available for that later choice.
-*Alternatives retained for the team.* `{cache‑expansion, read‑replicas, query‑shaping, circuit‑breaker tuning, schema‑denorm}`. A recommendation to deploy a combination would also have to account for its joint cost and behavior.
+*Alternatives retained for the team.* `{cache‑expansion, read‑replicas, query‑shaping, circuit‑breaker tuning, schema‑denorm}`. Suppose the cache-expansion proposal would move eligible reads to the edge and no other retained proposal covers that niche. This proposal then counts as a diversity contribution to this shortlist because it gives the service team a distinct way to address the load.
 *Glossary in action.* `U = latency@p95 & error‑rate`, `C = budget ≤ $X, risk ≤ R`, `N = dissimilarity to current playbook`, `Diversity_P = coverage of the declared retained set under the niche policy`, `DeltaDiversity_P = additional coverage from adding a candidate (e.g., “shifts load to edge” fills an empty niche)`. E/E‑LOG starts **Explore‑heavy**, flips **Exploit‑heavy** once ≥ K distinct niches are lit. *(Publish a UTS row only when **F.17**'s naming and reuse conditions hold; retain parity pins for a parity use; illumination stays report‑only telemetry.)*
 
 **Show‑B - Policy search with QD archive (MAP‑Elites‑class).**
-*Frame.* Robotics team explores gaits that trade stability vs energy use.
+*Frame.* A robotics team uses its gait archive to distinguish the range of movements already represented from the performance of any one gait. It explores gaits that trade stability against energy use.
 *Glossary in action.* `CharacteristicSpace = {step‑frequency, lateral‑stability}`, `ArchiveConfig = CVT grid`, `N` from descriptor distance, `U` = task reward, `Diversity_P` = coverage of the retained gait set under the declared grid policy; **PortfolioMode=Archive**. Families include **MAP‑Elites (2015)**, **CMA‑ME/MAE (2020–)**, **Differentiable QD/MEGA (2022–)**, **QDax (2024)**; publish editions and policy‑ids; treat illumination as **report‑only telemetry**.
 
 *(Optional)* **Show‑C - OEE parity (POET/Enhanced‑POET).**
-Co‑evolve declared `{environment, method}` sets; publish **coverage/regret** as telemetry metrics; pin `TransferRulesRef.edition`; return *sets*, not a single winner.
+A team is choosing controller–terrain pairs to seed its next search. A controller that fails on a new terrain can still provide the starting point for a successful adaptation there. Return the retained pairs with the transfer rule used. Coverage counts terrain cells reached. To compare transfer performance, use the same target terrains, adaptation budget and success condition.
 
 **Show‑Epi - Evidence synthesis (U.Episteme).**
-*Frame.* A living review compares rival **causal identification** methods (e.g., IV vs. DiD vs. RCT‑adjacent surrogates) across policy domains.
+*Frame.* A living review compares causal identification methods for policy studies. In one district, applicants drew lots for places and winners took up the programme more often than losers. The reviewer can consider the draw as an instrument for participation if winning affects the outcome only through participation and does not deter anyone from taking part. A district that phased in the programme offers a different comparison: changes over time in participating and comparison districts, if their untreated trends would have been parallel. The shortlist records where each design is usable and why.
 *Glossary in action.* `U = external‑validity gain @ F/G‑declared lanes`, `C = ethics & data‑licence constraints`, `N = dissimilarity in **ClaimGraph** transformations`, `D_P = coverage of identification niches in the archive`. `ReferencePlane = episteme`. Illumination/coverage stays **report‑only telemetry**; selection retains alternative methods as an unranked `Shortlist`, with the relevant identification niches stated for each method. When the receiving use calls for publication, publish a typed portfolio view of that result. *(Publish UTS rows only when **F.17**'s naming and reuse conditions hold; cite obtaining Bridges for cross‑domain semantic correspondence, with calibration and loss‑model pins when used or required under **G.Core:4.2.3**; edition‑pin the Descriptor/Distance defs used or required by the QD use.)*
 
 ### A.0:6 - Bias-Annotation
