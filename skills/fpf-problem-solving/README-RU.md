@@ -121,7 +121,7 @@ Splitter заменяет `sections/`, `dpfs/`, `library/` и `PATTERN-INDEX.md`
 
 Упаковка скилла и скрипты: MIT. Адаптировано из *FPF Library* Анатолия Левенчука — ядра *First
 Principles Framework (FPF)*, доменных фреймворков и документов библиотеки —
-[ailev/FPF](https://github.com/ailev/FPF), коммит источника `4d41bbdc142b072a3c0d57bd3ada09f3f6e63333`.
+[ailev/FPF](https://github.com/ailev/FPF), коммит источника `817dc3932964ae854d6266819bcc7af984f4d0b6`.
 Текст библиотеки распространяется под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); см.
 [область действия лицензии источника](https://github.com/ailev/FPF/blob/main/LICENSING.md). Изменения:
 публикации разделены на файлы секций с генерируемыми навигационными индексами, их ссылки переписаны на

@@ -41,7 +41,7 @@ Use ordinary descriptions first. A roster, service log and conversation with aff
 
 #### OPS.12:4.2 - Inspect actual demand and burden
 
-Compare planned work with what people have to do under normal and consequential adverse conditions. Distinguish assigned hours, time actually worked, interruptions, recovery opportunities and work left to someone else. Use affected people’s accounts of work the schedule or system record omits. Ask them about a consequential gap when needed.
+Compare planned work with what people have to do under normal and consequential adverse conditions. Distinguish assigned hours, time actually worked, interruptions, recovery opportunities and work left to someone else. Use affected people’s accounts of work the schedule or system record omits. Ask them about a consequential gap when needed. For work entered after it began, [OPS.22:4.3](56-ops-22---interpret-operating-performance-and-decide-the-resp.md#ops2243---examine-conditions-choices-and-the-contribution-to-the-whole) helps establish which demands the planner could have allowed for.
 
 Use existing permitted observations at the level needed by the decision. An exception log may show that a new intake policy creates repeated calls to one specialist. A participant's report may identify an exposure or conflict that has not yet been measured. Preserve that report's reach while deciding what action or further inquiry it warrants.
 

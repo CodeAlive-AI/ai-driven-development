@@ -82,7 +82,7 @@ A DPF describes one field through a connected pattern language. A **Suite** desc
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
 | [Engineering](../dpfs/engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.006 |
-| [Management](../dpfs/management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.804 |
+| [Management](../dpfs/management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.807 |
 | [Foundational Thinking](../dpfs/foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.074 |
 | [Human Capability Engineering](../dpfs/human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.321 |
 
