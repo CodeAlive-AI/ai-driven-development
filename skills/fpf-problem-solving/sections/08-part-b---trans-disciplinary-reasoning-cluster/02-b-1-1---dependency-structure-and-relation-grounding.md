@@ -10,7 +10,7 @@ Use this pattern when an aggregation, architecture, assurance, or construction c
 
 Typical moments:
 
-- a dependency diagram is used to justify a whole-level claim;
+- a dependency diagram is used to justify a claim about the whole;
 - a graph mixes parthood, mapping, order, time, resource, and boundary-crossing relations;
 - a project needs to know whether a relation is part-whole, dependence, representation, influence, source use, publication use, or evidence relation;
 - a selected dependency structure will be expressed with a graph, table, matrix, or another mathematical or representation lens.
@@ -33,7 +33,7 @@ Typical moments:
 
 B.1.1 separates dependency structure from graph representation.
 
-A dependency structure can be ontology-side when a pattern has selected the relation under concern. A dependency graph describes that selected relation structure. The facts and rules governing the relations supply the grounds for the whole-level claim.
+A dependency structure can be ontology-side when a pattern has selected the relation under concern. A dependency graph describes that selected relation structure. The facts and rules governing the relations supply the grounds for the claim about the whole.
 
 ### B.1.1:2 - Problem
 
@@ -192,11 +192,11 @@ Costs:
 
 ### B.1.1:10 - Rationale
 
-Dependency is a useful starting term for several kinds of connection. To use it in a whole-level claim, distinguish the relation, the selected structure, and the mathematical or published expression. The facts and rules that make each relation obtain supply the grounds; a graph expresses the selected structure.
+Dependency is a useful starting term for several kinds of connection. To use it in a claim about the whole, distinguish the relation, the selected structure, and the mathematical or published expression. The facts and rules that make each relation obtain supply the grounds; a graph expresses the selected structure.
 
 ### B.1.1:11 - SoTA-Echoing
 
-For the question "what whole-level claim follows from this dependency graph?", a generic graph can answer a reachability or cycle question about its edges. A claim about the represented system additionally needs the edge relation and its correspondence. A.14:4 and C.13:4.1 supply the part-whole and collection criteria used here; A.22:4.1 supplies the selected organization's identity discriminators.
+For the question "what claim about the whole follows from this dependency graph?", a generic graph can answer a reachability or cycle question about its edges. A claim about the represented system additionally needs the edge relation and its correspondence. A.14:4 and C.13:4.1 supply the part-whole and collection criteria used here; A.22:4.1 supplies the selected organization's identity discriminators.
 
 In B.1.1:5.1, the arrow `PowerGrid -> Plant` alone does not distinguish supply from parthood. Supply leaves parthood undecided; an independently grounded internal power subsystem can be both supplier and part. The generic edge account is sufficient for a graph property that does not depend on that distinction, but insufficient for a plant-parthood conclusion. Sections B.1.1:4.1–4.3 retain the graph calculation and add the relation facts, identity rule and correspondence required by the intended inference.
 

@@ -11,7 +11,7 @@ Establish a qualified failure account for the receiving question. The result con
 
 ### MNT.3:2 - Problem
 
-Observation, diagnosis and consequence are easily collapsed. A high vibration value is an observation under particular measurement conditions. A damaged bearing is a condition claim. A lubrication mechanism is a causal explanation. Loss of district-heating service is a possible System-level consequence. Each claim needs evidence for the inference it makes.
+Observation, diagnosis and consequence are easily collapsed. A high vibration value is an observation under particular measurement conditions. A damaged bearing is a condition claim. A lubrication mechanism is a causal explanation. If the heating network depends on that unit and has no substitute, loss of service is a possible consequence for the system as a whole. Each claim needs evidence for the inference it makes.
 
 Maintenance history adds another ambiguity: a removed component may have failed, been replaced preventively or been removed because another fault was suspected. Counting all removals as failures can change a policy for the wrong reason.
 

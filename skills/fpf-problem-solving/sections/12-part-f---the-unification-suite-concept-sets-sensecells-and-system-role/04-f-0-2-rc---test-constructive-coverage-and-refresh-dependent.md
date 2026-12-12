@@ -52,7 +52,7 @@ One direction may settle the question. Use both when the language claims source 
 
 For a promise about performing a composite Method, also recover a constituent action within its ongoing whole and the conditions that make that combination possible. Change an encompassing requirement and ask what must change in the action. A reader who can repeat the steps but cannot recover that dependence has not yet recovered this promised use.
 
-Available lower-level skills and a known whole procedure can conceal a missing intermediate coordination. A promised actionable account must expose that gap or give a usable return to the contribution that closes it. Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
+Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must expose that gap or give a usable return to the contribution that closes it. Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
 
 If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, can the reader choose the parts and retain the distinctions their joint use requires? Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
 

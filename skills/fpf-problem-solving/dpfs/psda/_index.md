@@ -103,7 +103,7 @@ Suppose evidence now establishes that mobile deployment is unavailable in the re
 
 The following entries illustrate advice and inquiry with different stopping points. Use the index or search for another question. The [Architectural Reference](01-decision-design-principles-framework-architectural-reference.md) and its [Architectural Rationale](06-psda-reference-5---why-retain-this-connected-language.md) explain how the contributions fit together. If you ask an agent for help with a passage, ask for an explanation of what it lets you do in ordinary language.
 
-If the useful future contribution is unsettled, the [C.40.OCN opportunity construction (FPF C.40.OCN:1)](../../sections/09-part-c---kernel-extension-specifications/112-c-40-ocn---construct-a-bounded-opportunity.md#c40ocn1---problem-frame) can help construct a possibility and identify its next question. The performer can finish that inquiry for its own use. Where a distinct performer is to recommend a direction to a recipient, use the [advising profile](37-development-direction-advising.md) or the second example below.
+If the useful future contribution is unsettled, the [C.40.OCN opportunity construction (FPF C.40.OCN:1)](../../sections/09-part-c---kernel-extension-specifications/113-c-40-ocn---construct-a-bounded-opportunity.md#c40ocn1---problem-frame) can help construct a possibility and identify its next question. The performer can finish that inquiry for its own use. Where a distinct performer is to recommend a direction to a recipient, use the [advising profile](37-development-direction-advising.md) or the second example below.
 
 ### PSDA-CARD-01 — Turn a contested situation into a usable recommendation
 
@@ -146,7 +146,7 @@ Now suppose qualified arrangement and security results cover all three direction
 
 For later use of advice about probing AI configuration A, a viable `PSDA.15` arrangement identifies who can report a material change, who can interpret it and how the committee can receive its consequence in time. If observations concern configuration B while the evaluation still covers only A, withhold advice to extend or deploy B until the necessary premises are available. Keep the earlier advice about A and the independent internal-development claim. The notice does not decide the operating fallback or revoke a permission.
 
-A human development case needs different evidence. An engineer considering evidence review or interface coordination may have lawful access to review material while evidence of independent capability and transfer remains missing. Coordination practice and feedback may also be unavailable. Keep the opportunities conditional. Course attendance can establish participation, and an organization-level comparison may describe an arrangement. Neither establishes those individual capabilities.
+A human development case needs different evidence. An engineer considering evidence review or interface coordination may have lawful access to review material while evidence of independent capability and transfer remains missing. Coordination practice and feedback may also be unavailable. Keep the opportunities conditional. Course attendance can establish participation, and a comparison of organizations may describe how each is arranged. Neither establishes those individual capabilities.
 
 ### PSDA-ENTRY-03 — Find what is wrong when the report is on time
 

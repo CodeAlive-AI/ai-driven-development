@@ -113,6 +113,6 @@ Keep the simpler arrangement if it supplies the same judgement with less reconst
 
 ### OPS.23:12 - Relations
 
-OPS.1–OPS.15 and their nested Methods supply the relevant operating answers. OPS.19 reconciles actual cross-scale conflicts; OPS.16–OPS.18 address Method change and quality; OPS.21–OPS.22 distinguish aims from performance interpretation. STR.18 connects a changed operating possibility to direction and commitments when that strategic question is live. FPF A.1.STM supplies system-project reasoning and C.40.OD the distinct continuation of development. The Architectural Reference explains the language and its field boundaries; this pattern supplies the operational reasoning Method.
+OPS.1–OPS.15 and their nested Methods supply the relevant operating answers. OPS.19 reconciles demands that competing uses of a resource, different commitments or different time horizons bring into conflict; OPS.16–OPS.18 address Method change and quality; OPS.21–OPS.22 distinguish aims from performance interpretation. STR.18 connects a changed operating possibility to direction and commitments when that strategic question is live. FPF A.1.STM supplies system-project reasoning and C.40.OD the distinct continuation of development. The Architectural Reference explains the language and its field boundaries; this pattern supplies the operational reasoning Method.
 
 ### OPS.23:End

@@ -7,7 +7,7 @@
 
 Use this pattern when a project has one or more Methods identified under `A.3.1`, candidate Method accounts, and situational criteria, but it does not know which subjects are individually usable for the bounded result. Use it before a several-structure comparison when an individual condition can settle whether the subject remains a candidate for the receiving use.
 
-Begin with one Method or candidate account, its status, the contribution it is expected to make, and the criteria that matter for that contribution. Keep whole-level allocation, synchronization, composition, and compatibility questions outside the individual result.
+Begin with one Method or candidate account, its status, the contribution it is expected to make, and the criteria that matter for that contribution. Address allocation, synchronization, composition and compatibility for the method as a whole when combining individual results.
 
 The first useful result says one of the following: an identified Method is qualified or not qualified for the bounded use; a candidate account is retained or excluded while its Method-identification question remains open; or a local connection claim is supported, unsupported, or unresolved independently of a whole synthesis.
 

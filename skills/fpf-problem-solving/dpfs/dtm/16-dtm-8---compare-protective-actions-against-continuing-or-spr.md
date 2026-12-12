@@ -63,9 +63,9 @@ For reduced contact, retain what happens in already affected participants. For r
 
 When a numerical model is warranted, vary the corresponding parameters or operations rather than replacing every protective action with a common reduction factor. MMP supplies the model change and analysis. DTM.4 examines persistence or return; DTM.9 includes response formation and indirect effects.
 
-#### DTM.8:4.4 - Check implementation across the method vertical
+#### DTM.8:4.4 - Which operations belong to the current job, and which results can it reuse?
 
-Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of this order, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
+Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of the current job, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
 For example, “exclude an unreliable procedure” requires an available way to distinguish it under relevant conditions, authority to change admission, and an alternative means to continue needed work. A hypothetical perfect distinction is a model assumption, not an implemented capability.
 
@@ -143,7 +143,7 @@ Protective choices become comparable without pretending that they act in the sam
 
 ### DTM.8:10 - Rationale
 
-The location of an intervention determines which relations it can change. Keeping the locations distinct prevents an improvement in one observed result from being mistaken for removal of every relevant cause. Connecting them to transmission and the method vertical makes the distinction useful beyond its biological origins.
+The location of an intervention determines which relations it can change. Keeping the locations distinct prevents an improvement in one observed result from being mistaken for removal of every relevant cause. Connecting them to transmission and the operations the protected work requires makes the distinction useful beyond its biological origins.
 
 ### DTM.8:11 - SoTA-Echoing
 

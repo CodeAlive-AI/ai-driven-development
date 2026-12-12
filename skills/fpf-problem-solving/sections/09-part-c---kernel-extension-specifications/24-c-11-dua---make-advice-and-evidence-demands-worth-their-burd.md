@@ -79,7 +79,7 @@ For exploratory research, name the explanatory, model-building, hypothesis-discr
 
 For optional advice to change a way of working, include continuing without that change in the comparison. A useful new contribution can be considered while the present work succeeds and its constraints remain unchanged. Recover what the recipient could gain, on which horizon, and what following the advice would require.
 
-When the gain depends on a constituent action, use B.1.5.EW to recover the encompassing work performed through it, the contributions needed below it and the conditions that change its use. Use B.1.5.RS for a proposed replacement in those wholes. Include a second receiving whole or an intermediate connection while it can reverse the advice. Use an already adequate account directly.
+When the gain depends on a constituent action, use B.1.5.EW to recover the encompassing work performed through it, the actions that constitute or support it and the conditions that change its use. Use B.1.5.RS for a proposed replacement in those wholes. Include a second receiving whole or an intermediate connection while it can reverse the advice. Use an already adequate account directly.
 
 Compare the full continuation: understanding and discussing the advice, obtaining support, learning, adaptation, coordination, execution and displaced work. Use C.11.CRC when the finite comparison or interactions are missing. If several changes compete for the same recipient capacity, compare their combined demand with ongoing commitments and changes already selected. Individually useful changes may require a smaller set, deferral or a different combination.
 

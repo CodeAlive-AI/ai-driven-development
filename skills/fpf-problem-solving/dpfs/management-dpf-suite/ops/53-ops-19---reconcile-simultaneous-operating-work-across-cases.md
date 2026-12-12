@@ -7,7 +7,7 @@
 
 Use this Method when several kinds of operating Work are present together and a locally sensible choice can harm another case or service, worsen an operating result, or move a result into a horizon where its consequence changes. Typical moments include keeping a busy resource utilized while incident coverage is thinning, completing one case sooner by moving delay to a shared acceptance queue, or starting improvement Work while current commitments and human recovery still need protection.
 
-The first useful result is a short cross-scale operating account and decision. It names the local choice, the simultaneous Work and relations on which it depends, the conflicting results and measures on their own subjects, feasible alternatives, authority and protection conditions, the selected reconfiguration or bounded continuation, and the condition that reopens the decision. For a feasibility inquiry the answer can also be that the requested combination is impossible under the given terms. Show what excludes every permitted arrangement. A missing fact or authority can instead leave the choice open.
+The first useful result is a short account of the choices that must work together and the operating judgement they support. It names the local choice, the simultaneous Work and relations on which it depends, the conflicting results and measures on their own subjects, feasible alternatives, authority and protection conditions, the selected reconfiguration or bounded continuation, and the condition that reopens the decision. For a feasibility inquiry the answer can also be that the requested combination is impossible under the given terms. Show what excludes every permitted arrangement. A missing fact or authority can instead leave the choice open.
 
 Start here only when the decision genuinely crosses subjects, operating scopes, or time horizons. Use `OPS.8` for one queue-policy question, `OPS.9` for one current-constraint question, `OPS.10` for one capacity-and-service comparison, and `OPS.11` for one interacting-structure coordination question that those patterns can settle directly. Use current `C.32.MWA.PP` when the primary question is comparison of Method or candidate-account co-use rather than reconfiguration of continuing operating Work. Use `OPS.16` when the current object is one operating Method change, and `OPS.20` when the current claim concerns continuation or change of enacted practice in a practitioner population.
 
@@ -100,11 +100,11 @@ Use `C.11` for the bounded choice when the chooser, option set, rule, evidence, 
 
 When a required result is unavailable, decide only what can proceed without it and return the blocked remainder. Name the missing input and the decision that depends on it.
 
-#### OPS.19:4.7 - Return the cross-scale operating decision
+#### OPS.19:4.7 - Return the operating decision and its conditions
 
 Determine which conclusion the evidence and authority support for the requested work.
 
-1. **Cross-scale reconfiguration.** Change which Work starts or is held, or change allocation, sequence, support, or another operating relation so the material results can coexist under current authority and conditions.
+1. **Reconfiguration.** Change which Work starts or is held, or change allocation, sequence, support, or another operating relation so the material results can coexist under current authority and conditions.
 2. **Bounded continuation.** Keep the current arrangement for a named scope and interval when its consequences and protections justify doing so. A proposed change may consume a protected reserve or offer no justified improvement.
 3. **Infeasibility or a justified refusal.** When the agreed protections and available means exclude every permitted arrangement, return that conclusion with the reason. An effective refusal can close a new request. For an existing obligation, determine any notice, remedy or authorized revision still due.
 4. **Unresolved conflict.** If a needed fact, choice or authority is open, name it, its consequences and any work that can already proceed.
@@ -141,7 +141,7 @@ Compare a capable bounded integrated arrangement: its transaction account identi
 
 Where only the resource schedule is current, the needed addition is those exact receiving constraints. The available agreements and the current staffing result confirm the third package's supported deferral and the absence of qualified specialist relief; the fourth package remains unresolved. These facts defeat an extension and keep the Method trial closed. Mapping them to the schedule costs source consultation, horizon checking and later refresh. That cost is warranted here because the proposed extension would consume a protected condition.
 
-`OPS.19` returns a bounded cross-scale reconfiguration: preserve incident coverage and E27's recovery; complete the two selected packages and reserve the possible two-hour repeat inside six rig-hours; defer the third package to its qualified later slot; hold the fourth package's start and return its later disposition as unresolved because no qualified priority, acceptance-window, or financial premise selects it; and keep the Method trial closed until service recovery, support, permission, and trial conditions are current. Reopen if qualified relief and access become available, the financial horizon or acceptance premise changes, a qualified fourth-package disposition basis returns, or the incident or service result changes.
+`OPS.19` returns a bounded reconfiguration: preserve incident coverage and E27's recovery; complete the two selected packages and reserve the possible two-hour repeat inside six rig-hours; defer the third package to its qualified later slot; hold the fourth package's start and return its later disposition as unresolved because no qualified priority, acceptance-window, or financial premise selects it; and keep the Method trial closed until service recovery, support, permission, and trial conditions are current. Reopen if qualified relief and access become available, the financial horizon or acceptance premise changes, a qualified fourth-package disposition basis returns, or the incident or service result changes.
 
 This result does not decide the later Method change. It supplies `OPS.16` only with the feasible trial boundary and protected conditions.
 
@@ -155,7 +155,7 @@ The practitioner identifies the patient cases, current clinical decisions, queue
 
 An AI-assisted software operation can raise candidate-change or ticket-completion counts while incident recovery, human review, test and assurance Work, release queues, provider or compute limits, and deployment authority remain unchanged. Model calls, tool episodes, candidate artifacts, accepted changes, release results, and user service are different subjects.
 
-The practitioner compares the locally faster generation arrangement with alternatives that limit admission to acceptance capacity, reserve incident and recovery margin, or hold Work when provider or evidence conditions are stale. A cross-scale decision may reduce starts, reserve a compatible test environment, and return an unresolved release or assurance result. It does not infer model capability, accepted software, cultural adoption, or better service from more generated artifacts.
+The practitioner compares the locally faster generation arrangement with alternatives that limit admission to acceptance capacity, reserve incident and recovery margin, or hold Work when provider or evidence conditions are stale. A decision to protect acceptance capacity may reduce starts, reserve a compatible test environment, and return an unresolved release or assurance result. It does not infer model capability, accepted software, cultural adoption, or better service from more generated artifacts.
 
 
 
@@ -229,7 +229,7 @@ The full incremental burden of the OPS synthesis is recovering missing owner res
 - **Receives from:** `OPS.11`, `OPS.12`, `OPS.15`, and `OPS.17` for interacting-structure evidence, human-condition consequences, a decision-specific account, and applicable status-preserved Method or repertoire claims. An absent or stale result stays an exact gap.
 - **Coordinates with:** `OPS.8`–`OPS.10`, `OPS.13`, `OPS.14`, and `OPS.18` when queue, constraint, capacity, commitment, operating-financial, quality, or reliability results affect the choice or its grounds; each pattern retains its own subject and result.
 - **Uses:** current `C.32.MWA` for general several-structure architecture evidence, `C.11` for a bounded choice when its conditions obtain, and the current FPF Work, structure, evidence, measurement, temporal, causal-use, and representation owners for the exact claims relied on here. None supplies the Operations reconfiguration or its domain authority.
-- **Provides to:** `OPS.16` when the trial's feasibility or protected conditions depend on the cross-scale result. The receiving trial independently establishes its subject status, evidence, alternatives, authority, and available return.
+- **Provides to:** `OPS.16` when the trial's feasibility or protected conditions depend on the operating result. The receiving trial independently establishes its subject status, evidence, alternatives, authority, and available return.
 - **Provides to:** `OPS.20` only as a candidate practice variation or operating consequence. The cultural Method independently supports its bounded population, predicate and continuation decision; an intervention, needed authority or claimed later observation has its own basis.
 - **Does not replace:** clinical, safety, legal, financial, employment, software-assurance, release, product, organization, capability, or cultural decisions owned by their direct practices.
 

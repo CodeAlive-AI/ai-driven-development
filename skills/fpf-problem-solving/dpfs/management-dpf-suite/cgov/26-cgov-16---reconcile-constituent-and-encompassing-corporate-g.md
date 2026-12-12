@@ -107,7 +107,7 @@ If the director hears the amendment but cannot interpret a material assumption, 
 
 ### CGOV.16:6 - Bias-Annotation
 
-An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
+An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows actions and the circumstances in which they were performed. To establish that one method is part of another, identify the operation it contributes (B.1.5).
 
 The worked examples emphasize decisions because their participation and counting conditions reveal the connection clearly. Disclosure, control and the exercise of shareholder rights can raise the same kind of question, but identify which operations perform parts of the disclosure, control or exercise of the right in question.
 
@@ -125,7 +125,7 @@ The worked examples emphasize decisions because their participation and counting
 
 | Anti-pattern | What fails | Useful correction |
 | --- | --- | --- |
-| The vertical is a list of departments. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
+| Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
 | Training covers each operation only in isolation. | The performer cannot coordinate them under the real governing conditions. | Practise or obtain the contribution within the needed combination. |
 | Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Select the smallest supported correction that restores the required performance. |
@@ -146,7 +146,7 @@ Corporate rights, participation rules and conditions for an institutional act to
 
 The [UK private-company model articles](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) make participation, quorum and conflict conditions distinguishable from counting. They provide a concrete institutional anchor; the examples use their own supplied rules.
 
-The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. This helps avoid treating their organizational arrangement as one Method vertical. The analysis of constituent and encompassing work draws on B.1.5.EW.
+The [IIA Three Lines statement](https://www.theiia.org/globalassets/site/resources/statements-of-position/tlm_assurance_advice_support_effective_gov_en.pdf) distinguishes interacting governance, management and assurance contributions. Use that account to locate responsibility. Establish separately how the methods fit together. The analysis of constituent and encompassing work draws on B.1.5.EW.
 
 ### CGOV.16:12 - Relations
 

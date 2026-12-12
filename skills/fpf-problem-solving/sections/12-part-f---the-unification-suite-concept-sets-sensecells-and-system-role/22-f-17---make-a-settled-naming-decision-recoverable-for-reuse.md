@@ -61,6 +61,8 @@ The practical problem is to make one durable naming decision recoverable without
 
 ### F.17:4 - Solution
 
+When a choice of words also changed what practitioners follow, preserve the reason for that choice with the naming decision (F.18:4.3.2). Give the reader a way back to each view and to the work that connects them. Two views of a single subject may name different things.
+
 Recover the naming objects needed for the declared reuse, then constitute a row only when its separate gate is met:
 
 1. **Recover the value.** Start with what the reader will identify by citing this name. Trace it to the governed value or relation, its kind, the pattern that defines or constrains it, and what makes it the same value or establishes that the relation holds. Separate values that need independent naming decisions. A whole with several constituents, or a relation with several participants, can itself be the one value to name. Which change would affect what the reader is naming while leaving the names of its constituents intact?
@@ -988,7 +990,7 @@ SenseCell.ArchitecturalReference.FPFCore.2026-10-12:
   ReferenceScheme: FPFCoreReferenceScheme
   LocalSenseId: ArchitecturalReference-core
   LocalExpression: ArchitecturalReference
-  LocalSenseClaim: the E.4/E.11.PFP/E.11.DSG functional form of a public account explaining a named method language's architecture, connections, rationale and shared conditions, embedded or separately carried at its actual assembly level, with useful entries and returns to full constituent explanations; naming the form establishes no disciplinary parthood, composite Method, independent product series, publication, availability or maintenance
+  LocalSenseClaim: the E.4/E.11.PFP/E.11.DSG functional form of a public account explaining a named method language's architecture, connections, rationale and shared conditions, embedded or separately carried with the language it explains, with useful entries and returns to full constituent explanations; naming the form establishes no disciplinary parthood, composite Method, independent product series, publication, availability or maintenance
   NameCardRef: NC-ARCHITECTURAL-REFERENCE
 ```
 
@@ -1053,7 +1055,7 @@ SenseCell.ModelRefinementLevel.2026-11-18:
   LocalSenseClaim: the same order read towards a model that excludes a previously admissible answer for Q under I. Successive models with the same answers share a level for Q.
 ```
 
-For a source that says “level”, “scale” or “layer”, use these model rows when it compares models for one inquiry. Library.Reference:6.2.2 gives the companion F.17 rows for the composition of each kind of holon, functional layers, measurement scales and the scope kinds of USM. A Method stack can be read for both its functional organization and its constituent Methods where both relations are established. To recover the range of a speaker's “all” before choosing a row, use C.39.QR:4.1.1.
+For a source that says “level”, “scale” or “layer”, use these model rows when it compares models for one inquiry. Library.Reference:6.2.2 gives the companion F.17 rows for the composition of each kind of holon, functional layers, measurement scales and the scope kinds of USM. A diagram of a method can group operations by function and also show which submethods the method includes. Record each relation on its own grounds. To recover the range of a speaker's “all” before choosing a row, use C.39.QR:4.1.1.
 
 Start with the term sheet when tracing a name to its meaning. The rows cite no F.9 Bridge between distinct local meanings. Where a proposed name sends the reader to a different drawing, task or model, compare the candidates in complete instructions under F.18. Bring the selected name and its meaning back to the sheet. A citation to the same meaning can survive a change of ordinary wording. When another writer needs to distinguish the whole scheme from one position in it, give the two meanings separate rows. For example, a causal ladder and its interventional rung support different references. A particular question is an occupant of that rung. Library.Reference:6.2.2 records the qualified protocol, deployment, causal, rank and degree senses. Use C.29.PO:4.3.1 to compose a passage across them. For an expression such as “at the scale of a submethod”, cite the position and the Method relation separately when both matter. In the sentence itself give both participants their kinds and state the relation. C.39.SA:4.3 shows how an L2 assertion can retain the L3 typing. For a refinement claim compare models for the same inquiry under B.5.MR. For an architectural claim about coverage, use C.39.SA:4.2 to establish the cases the promise covers.
 

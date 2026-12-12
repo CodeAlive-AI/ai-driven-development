@@ -20,7 +20,7 @@ A Suite brings together constituent disciplines and explains how their knowledge
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
 | [Engineering](engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.006 |
-| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.807 |
+| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.810 |
 | [Foundational Thinking](foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.074 |
 | [Human Capability Engineering](human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.321 |
 
@@ -49,7 +49,7 @@ These ten standalone frameworks have their own files here. A shared folder group
 
 Suppose a group choosing between two proposals needs a research finding, a local model and an explanation of how the model bears on the choice. A published finding may already apply. A modeling text may give a method that still needs local observations. An existing explanation may give the group the grounds it needs before the choice. If someone has undertaken to explain those grounds at the meeting, establish that they gave the explanation there. Use the relevant publications for what is still needed to make the choice or fulfil the undertaking.
 
-When the purpose is to expand an agent's capabilities and continue to further attainable problems, use [Core's connected development method (C.40.OD)](../sections/09-part-c---kernel-extension-specifications/121-c-40-od---construct-and-continue-open-ended-development.md) with the relevant domain methods. The particular changes needed by a person, AI, team or organization differ.
+When the purpose is to expand an agent's capabilities and continue to further attainable problems, use [Core's connected development method (C.40.OD)](../sections/09-part-c---kernel-extension-specifications/122-c-40-od---construct-and-continue-open-ended-development.md) with the relevant domain methods. The particular changes needed by a person, AI, team or organization differ.
 
 Every full framework has one home in the Library. Using its methods elsewhere does not add a second membership. An embedded Framework Architectural Reference explains its pattern language; Suite References explain the larger disciplinary assemblies. The [Library Architectural Reference](../library/reference/_index.md) explains the boundaries and connections across them.
 

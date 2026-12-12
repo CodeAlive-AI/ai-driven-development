@@ -91,7 +91,7 @@ The response to a change must follow the mechanism. If a group's larger contribu
 
 For a question about who supplied a practice, return the identified source relations and any material uncertainty about their coverage. For a question about aggregate change, state the counted units, source weights, population covered, components of the change and any supported explanation. If coverage or external composition is unresolved, return the supported range or restrict the claim to the covered part. If the commission includes changing the practice, ask which feasible change addresses the relation that matters.
 
-A practice favored within teams but associated with lower total contribution can persist locally. A collective's growth can also coexist with costs to its members. D.3/D.4 and the existing decision methods retain those conflicts; no arithmetic term grants moral priority to its level.
+A practice favored within teams but associated with lower total contribution can persist locally. A collective's growth can also coexist with costs to its members. Ask who bears those costs and which outcomes the participants value. If claims to the same hours for members’ own work and for sustaining the collective compete, use D.3 to explain the conflict and D.4 to compare responses. A count of contributions alone cannot decide priority.
 
 Use DTM.3/.4 to examine dynamic continuation and DTM.6 when another variant changes the contribution mechanism. Stop with the descriptive decomposition when causality remains unresolved and that description is sufficient for the receiving use.
 

@@ -1,4 +1,4 @@
-## NSTD.Reference:4 - Architectural Rationale, forces and performance across levels
+## NSTD.Reference:4 - How narrative choices affect what the reader can understand
 
 Changing order can expose or obscure a causal gap. Changing viewpoint can reveal one participant’s knowledge while concealing another’s. Suspense may hold attention while delaying a prerequisite. Compare the intended use, selected relations, expression and what the reader could or did recover. Return a missing cause to the factual evidence or fictional construction it needs.
 

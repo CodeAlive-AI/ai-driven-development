@@ -8,4 +8,4 @@ The third part distinguishes protective choices. DTM.8 locates the target of eac
 
 A useful connection carries a result, not just a PatternID. An uptake account supplies an event and its conditions; a coupling supplies how participant state changes that event; a regime analysis supplies a conditional continuation; a protection comparison supplies feasible changes and their residual consequences. Keep those conditions when one person, specialist or AI hands the result to another.
 
-Three structures can be present together without being identical: simultaneous constituent work, a network of contacts, and units of selection or reproduction. A team may execute one method vertical while its members exchange several procedures across different networks. The method vertical is not a population hierarchy, and a group in a statistical partition is not automatically a reproducing collective.
+The actions that make up a team’s work, the contacts through which its members exchange procedures and the units counted in selection or reproduction can have different boundaries. A group in a statistical partition need not be a reproducing collective.

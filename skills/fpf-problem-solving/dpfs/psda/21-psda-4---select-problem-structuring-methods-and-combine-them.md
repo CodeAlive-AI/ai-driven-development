@@ -99,7 +99,7 @@ Use a Method within the scope its supported premises permit. If a deadline arriv
 | Required use | The subject, receiving question, needed result, and current selection conditions. |
 | Method under consideration | The reusable action, participants, preconditions, intended result and bounds. Identify the selected Method if the task included a choice and one was made. |
 | Fit and comparative grounds | What the candidate can supply, what remains open and, where alternatives were compared, the difference in result or cost that matters. |
-| Combination, if needed | Identified part Methods, real dependence or overlap, joins and adapters, whole-level conditions, permitted variation, and failure routes. |
+| Combination, if needed | Identified part Methods, real dependence or overlap, joins and adapters, conditions for the combined method, permitted variation, and failure routes. |
 | Reliance limits | What the available sources or trials establish and any further premises the intended use requires. |
 | Reopen basis | A changed result need, participant access, evidence, scope, resource, or failed join that would alter the selection. |
 

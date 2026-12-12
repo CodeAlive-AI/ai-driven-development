@@ -90,9 +90,9 @@ For a historical question, trace the performance to the conditions that made it 
 
 In one dance, bodily coordination, a response to a partner, execution of a figure, use of a
 style and participation in an event can coincide. Some of these actions also constitute a
-contribution to a continuing practice. In music, fingering, phrasing, ensemble coordination,
-presentation and contribution to a repertoire can likewise operate at different scales in
-one performance. Establish the relevant part–whole relation where the claim depends on it.
+contribution to a continuing practice. In music, playing a phrase can form part of an ensemble performance.
+To establish how that phrase entered the ensemble’s repertoire, trace who retained it and
+how others came to perform it again. Distinguish that history from the composition of any one performance.
 
 Use a suitable systems engineering result when a question concerns an instrument, venue, school, platform, archive
 or other engineered system. When changing or assessing a composition,

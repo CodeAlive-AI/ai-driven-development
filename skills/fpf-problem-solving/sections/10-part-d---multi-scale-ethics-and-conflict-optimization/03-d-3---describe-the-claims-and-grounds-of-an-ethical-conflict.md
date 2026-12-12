@@ -14,7 +14,7 @@
 
 ### D.3:1 - Problem Frame
 
-Ethical conflicts can cross part–whole relations or overlapping scopes. A decision may improve an organization's performance while harming affected people; an episteme may shape decisions that benefit some users and disadvantage others. Declare the relations and scopes present in the case; structural levels do not establish a moral hierarchy.
+Ethical conflicts can cross part–whole relations or overlapping scopes. A decision may improve an organization's performance while harming affected people; an episteme may shape decisions that benefit some users and disadvantage others. Declare the relations and scopes present in the case; identify the grounds for any priority given to one claim.
 
 The practical problem is connecting each claim to what it affects. An inventory of affected entities and values does not explain which claim concerns which entity or why those concerns are in tension for the present question. Describe each side as one connected statement and explain their tension.
 
@@ -29,7 +29,7 @@ An ethical conflict is often argued before it is described. The affected objects
 | Force | Tension |
 | --- | --- |
 | Conflict description vs. decision use | Make the sides and their tension inspectable for mediation or decision use under D.4. |
-| Different grounds for a consequence | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
+| Different grounds for a consequence | Recover the relevant relations and scopes from the case; give grounds for any priority assigned to a claim. |
 | Conflict vs. description | A narrative, table, graph, or formal expression can describe the conflict but is not the situation, claims, harms, or relations it describes. |
 | First result vs. reusable precision | The first result needs connected sides and a tension statement; later reuse may need an identified episteme and typed supporting relations. |
 | Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. Responsibility needs its direct predicate and participants; no score, label, collection name, or assignment supplies it. |
@@ -182,7 +182,7 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | CC-D3-1 | A reusable result is one C.2.1 episteme with one exact EntityOfConcern, ClaimGraph, and effective ReferenceScheme. Edition, form, carrier, and publication remain separate. | Makes the reference used by D.4 reidentifiable. |
-| CC-D3-2 | At least two sides each connect one ethical claim, affected entity, declared level relation or applicable scope, value premise, consequence, and horizon. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
+| CC-D3-2 | At least two sides each connect one ethical claim, affected entity, relevant relation such as membership, composition or exposure, or the applicable scope, value premise, consequence, and horizon. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
 | CC-D3-3 | Any ClaimScope on the whole description remains separate from side-specific ClaimScopes and Work extents. | Prevents the description's coverage from replacing the scope of a side. |
 | CC-D3-4 | The tension names the sides and explains the incompatibility, trade-off, parity or unresolved tension relevant to the next use. A direct relation claim retains its predicate, participants, polarity or modality, and case basis or unresolved condition. An affirmative occurrence claim needs its obtaining basis; cite occurrence identity only when the receiving use needs it. | Prevents a reference field from manufacturing a fact in the situation. |
 | CC-D3-5 | Classification assertion, Method, Work, relation definition, relation occurrence, evidence episteme, evidence use, publication, form, and carrier remain separately typed when used. | Prevents the conflict description from absorbing neighboring objects. |
@@ -248,7 +248,7 @@ The comparison below selects contributions from the named sources and editions f
 
 ### D.3:11 - Relations
 
-- Builds on `D.1` and `D.2` for value-frame boundary and multilevel entry.
+- Builds on `D.1` and `D.2` for value-frame boundary and identification of affected parties.
 - Uses `C.2.1` to identify the reusable conflict-description episteme and any classification assertion episteme.
 - Uses `E.10.ROLE` once when role-shaped wording must be recovered before kind, assertion, assignment, agency, or responsibility claims are made.
 - Uses `A.6.RCD` when a needed direct relation has no adequate governor.

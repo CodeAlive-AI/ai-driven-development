@@ -256,7 +256,7 @@ Every selected cross-flow relation remains the occurrence whose predicate-defini
 
 A source phrase or graph enters only through an exact source-to-use claim or relation. A separately identified `BoundedModelUseStructure` participates only when the current assertion or use selects it and its organization changes interpretation of that claim; shared wording, adjacency, or a crossing display is evidence of neither model-use qualification nor crossing.
 
-**Positive case.** A four-level build-the-builder demonstration follows one finite member path to an established leaf position, maps it to the same included CGUS locus binding, cites an admitted cross-flow relation-reference episteme, and keeps path slice and tag in one leaf-local row.
+**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. The demonstration takes an established position in that flow, maps it to the same included CGUS locus binding, cites an admitted cross-flow relation-reference episteme, and keeps path slice and tag in one leaf-local row.
 
 **Near miss.** A graph supplies raw positions or an edge label, mixes locator families, duplicates bindings, assigns one tag to the network, or cites a row without endpoint bindings; keep that demonstration provisional or return the missing member, relation, position, or binding.
 

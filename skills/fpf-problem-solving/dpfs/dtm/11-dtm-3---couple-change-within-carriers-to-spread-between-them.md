@@ -26,7 +26,7 @@ Two common reductions erase the relation that drives the result. One treats ever
 | A participant model can be detailed | The receiving spread model may need only one output, but it must be the right output. |
 | A mean makes computation cheaper | Nonlinear uptake and unequal contact can make the mean misleading. |
 | Events unfold at different speeds | Replacing a process with its equilibrium can erase startup, delay or memory. |
-| One vertical of methods supports performance | That vertical is not the same structure as transmission between participants. |
+| Several operations make up one performance | Identify separately the contacts through which others can learn those operations. |
 
 ### DTM.3:4 - Solution
 
@@ -62,7 +62,7 @@ Build only the feedback supported by the case. For example, increasing adoption 
 
 Where the influence is one-way over the chosen horizon, state that reduction and its reason. A diagram with arrows in both directions is not a requirement to invent the second mechanism. Where both directions matter, trace the loop far enough to see which state or event the returning effect changes.
 
-C.32.MWA helps keep the structures separate: the vertical of methods enacted in one performance, resource provision, control, contacts and units of selection need not share the same boundaries.
+C.32.MWA helps keep the structures separate: the actions that make up one performance, resource provision, control, contacts and units of selection need not share the same boundaries.
 
 #### DTM.3:4.4 - Choose an aggregation that preserves the needed effect
 
@@ -144,7 +144,7 @@ A detailed internal model can also attract attention away from the only output t
 
 **Everyone transmits like the average participant.** Average the event contributions under the relevant contact weights and compare with the proposed reduction.
 
-**A vertical of methods is a contact hierarchy.** Separate the simultaneously enacted operations from the network through which another participant encounters the practice.
+**Confusing the parts of a performance with the contacts that spread a practice.** Separate the actions that formed part of the performance from the contacts through which another participant encountered the practice.
 
 **Fast equilibrium from the first moment.** Check newcomers and changed conditions before discarding internal time.
 
@@ -156,7 +156,7 @@ The model can explain why a locally successful method fails to spread, or why it
 
 ### DTM.3:10 - Rationale
 
-Cross-level modeling becomes useful when one process supplies a quantity that another process changes in return. The subject method must identify those quantities; general mathematical composition cannot choose them from a shared vocabulary alone. Explicit aggregation and time assumptions make the connection revisable.
+Connect change within a participant to spread among participants when a change in one affects the other. For example, as more learners take up a practice, they may have to share a fixed supply of teaching time. How much support each receives can in turn affect further uptake. The subject method must identify those quantities; general mathematical composition cannot choose them from a shared vocabulary alone. Explicit aggregation and time assumptions make the connection revisable.
 
 ### DTM.3:11 - SoTA-Echoing
 

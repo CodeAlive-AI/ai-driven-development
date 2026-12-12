@@ -16,7 +16,7 @@
 
 Use this pattern when a change has improved or could improve one result while putting another at risk, or
 when evidence about an earlier performance, judging arrangement or event reveals that conflict. Identify the relation connecting the two.
-The relevant relation may concern a part and whole, an order of scales, overlapping work, a slower constraint
+The relevant relation may concern a part and whole, a further ordering such as duration, overlapping work, a slower constraint
 or use of a representation. If several criteria merely apply to one subject, use ordinary comparison.
 
 Typical situations include:
@@ -41,7 +41,7 @@ Ask which conflict the account must establish.
 
 Existing evidence can establish a conflict, a past choice or grounds for a present recommendation. For a prospective conflict, establish that the demands can meet in a performance covered by the proposed arrangement. For a reported conflict, establish which conditions came together in that performance, including a possible departure from the agreed rules. Separate observations can each be sound and come from incompatible settings. A common bound or a conclusion that holds in every case consistent with the records can answer a threshold question. Give a recommendation when selecting a response belongs to the commission.
 
-For a conflict across declared scopes, `C.30.ILC` can identify the remaining incompatibility
+For an architectural conflict of the kind described in §3.3, `C.30.ILC` can identify the remaining incompatibility
 and `C.32.MLAO` can develop responses when needed. Use a sufficient result from
 choreography, partnering, instrumental practice, rehearsal, production, judging, safety,
 platform or engineering work directly. Continue here when the remaining account, comparison or
@@ -50,7 +50,7 @@ choice depends on the relations, criteria, limits or uses specific to music or d
 Use the more direct route in these situations.
 
 - For the order of steps in one method or occurrence, use the direct method or `A.22.CGUS`.
-- For several criteria applied to one subject, use ordinary comparison unless a part–whole, scale, overlap, slower-constraint or
+- For several criteria applied to one subject, use ordinary comparison unless a part–whole, duration, extent, overlap, slower-constraint or
   representation relation changes the finding or choice.
 - For a question about supporting provision, such as a venue, archive, platform or recurring access, use `MDPE.22`.
 - To identify or configure the performing whole, use `MDPE.3`.
@@ -68,15 +68,15 @@ Each branch identifies a different relation.
 
 | Branch | Relation that must be stated | Typical Music-or-Dance use |
 | --- | --- | --- |
-| **cross-holon** | A named part–whole relation connects a movement, phrase, performer, instrument, event part, Method part, or Work part to a named whole. | A phrase becomes more spectacular while partner coordination or the whole performance deteriorates. |
-| **cross-scale** | A declared spatial, temporal, organizational, population, or other scale order connects the compared subjects. | A change helps one performance grain while a larger or slower scale result crosses a limit. |
+| **part and whole** | Identify the kind of holon, a constituent and the whole to which it belongs. These give two scales of composition. | Performing a more spectacular turn as part of a dance may make it harder for the pair to keep time through the rest of the dance. |
+| **a further comparison** | What varies, and how are the values ordered? For a change in duration, establish how time spent on the part affects the duration of the whole, including pauses and overlaps. Spatial extent and group size have their own relations to the whole. | The dancers add five seconds of suspension to a phrase within its own allowance. The set had three seconds to spare. With no overlap and everything else unchanged, the set now runs two seconds over. |
 | **simultaneous Work** | Work occurrences or parts overlap in a particular interval, or a proposed arrangement requires them at the same time. Overlap establishes neither parthood nor scale. | Phrase Work, partner sensing, floorcraft, audience-facing performance, and event participation compete for attention or space. |
 | **slower constraint** | A teaching, repertoire, judging, platform, event, or institutional arrangement changes more slowly and constrains current Work through a named relation. | A judging system or recommender changes which variants performers prepare or present. |
 | **representation use** | A representation makes particular features available to a recipient and may obscure others important to the intended use. | A camera view, score, sensor or metric may show one partner’s displacement while leaving the contact that guided it uncertain. |
 
-A case can involve several branches. Establish the relation for each. A vertical drawing,
-page position or simultaneous action does not establish an order of scales. Identify
-the variable and its ordering, such as events within phrases within sets over progressively longer intervals.
+A case can involve several branches. Which phrases make up this set? How long did each last?
+The first question concerns composition. The second requires durations. The order of rows on a page
+or the fact that two activities coincide settles neither question.
 
 Keep three additional distinctions visible:
 
@@ -170,7 +170,7 @@ Establish what each account concerns. A question about one phrase can sometimes 
 | --- | --- |
 | Which movement, method step or part of the work changed or would change? | Identify its larger whole and the part–whole relation that was assumed or established. |
 | Which work overlapped or would have to overlap? | Identify the occurrences or proposed tasks, their common interval, participants, equipment and outcomes that must coexist. |
-| Which scale order matters? | Name the variable and the ordering relation. When the case concerns only co-occurrence or parthood, use the corresponding branch. |
+| Which further ordering, if any, matters? | Name the variable, the comparison and its grounds. |
 | Which slower arrangement constrains current Work? | Name the judging, teaching, platform, repertoire, event, or institutional relation and the current Work it constrains. |
 | How does the representation affect the inquiry or choice? | Identify the subject represented, distinctions available or hidden and the use to which the representation was or will be put. |
 
@@ -295,7 +295,7 @@ question while leaving wider artistic progress, cultural selection or retention 
 
 ### MDPE.14:4 - Worked Cases
 
-#### MDPE.14:4.1 - Dense-floor social Dance uses cross-holon and simultaneous-Work branches
+#### MDPE.14:4.1 - A phrase within a performance on a crowded floor
 
 This constructed teaching application concerns an Urban Kiz pair. It is informed by current direct swing-floor
 guidance, but it does not report an observed Urban Kiz population. The World Swing Dance Council guidance says
@@ -303,9 +303,9 @@ to adapt slot size, choreography, and footwork to available space and shifting d
 and place partner well-being above display. The source supports the floorcraft and partner-use relations; it does
 not supply this project's observations or a universal partner-Dance Method.
 
-The pair considers enlarging and accelerating a turn–steps–counter-turn phrase. The phrase is a part of the
-performance Work, while rhythmic interpretation, partner sensing, floorcraft, audience-facing display, and party
-participation obtain together. This is a cross-holon and simultaneous-Work case; no scale claim is needed.
+The pair considers enlarging and accelerating a turn–steps–counter-turn phrase. Performing that phrase
+is part of the pair’s work of dancing together. During it they must read each other’s cues, keep time,
+respond to the music and stay within the available space. A clearer cue can still carry them too close to another pair.
 
 The pair compares three alternatives:
 
@@ -419,14 +419,14 @@ Check whether the account answers the questions that apply to its purpose.
 
 1. Which Music-or-Dance results conflict in the bounded situation?
 2. Which conflict branch applies, and what relation supports it?
-3. If the conflict crosses declared scopes, what conflict remains under `C.30.ILC`, and does a comparison need architecture candidates from `C.32.MLAO`? Otherwise, which participants and structures account for the local conflict?
+3. Does the arrangement of the whole or family couple gains and losses across scales of composition or other scopes (§3.3)? If so, where does the conflict remain under `C.30.ILC`? Do we need alternative designs from `C.32.MLAO`? Otherwise, which participants and relations account for the difficulty?
 4. Which music or dance relations, criteria, protected limits and observations affect the account? If options are needed, which ones differ in a consequential way?
 5. What does an available comparison establish? For a recommendation, choice, rejection or proposed inquiry, what supports that response? For an earlier choice, what decision does the evidence establish, and what, if anything, does it show about the reason?
 6. If implementation is wanted, who has the capability and permission to carry it out by a suitable method? What could change a finding or a decision enough to warrant revisiting it?
 
 Assure the result by checking that:
 
-- cross-scale is used only with a stated scale order;
+- the part and whole are identified when the claim relies on composition, and any further ordering has grounds of its own;
 - part–whole, Work overlap, slower constraint, representation use, and Method unfolding remain different;
 - actual and possible-future Work are not mixed;
 - observed difference, association, design hypothesis, and causal contribution are not collapsed;
@@ -458,7 +458,7 @@ Assure the result by checking that:
 A practitioner can use the result in several ways.
 
 - assess a local improvement against the wider performance relations it affects,
-- identify the part–whole, scale, overlap, constraint or representation relation that changes an explanation or decision,
+- identify the part–whole, duration, extent, overlap, constraint or representation relation that changes an explanation or decision,
 - choose separate variants where a compromise would damage both uses,
 - account for distinctions lost by a representation or metric, and
 - coordinate artistic, bodily, technical, event, platform and cultural requirements through the methods suited to
@@ -480,7 +480,7 @@ Costs and limits:
 #### MDPE.14:8.1 - What current FPF already supplies
 
 
-Use `C.30.ILC` to identify a conflict that remains across levels or declared scopes. When new architecture candidates are
+Use `C.30.ILC` when the arrangement makes one gain come at the expense of another result across scales of composition or other named scopes. When new architecture candidates are
 needed, `C.32.MLAO` relates them to the structures they preserve, lose or change, burdens they create and the time and
 conditions for revisiting them. `C.32.MWA` distinguishes views organized by different relations. Use `A.19.CPM` for a formal
 comparison of admitted profiles under a stated comparator, `C.11` for a bounded choice and `C.28` for a causal contribution.
@@ -514,7 +514,7 @@ platform metric can establish the particular fact its evidence covers. For a cla
 
 | Related result | Use here |
 | --- | --- |
-| `C.30.ILC` and `C.32.MLAO` | Supply residual triage for an architecture conflict across declared scopes and, after that triage, the residual-reducing candidate frame when needed. The local overlap and representation branches use them only if that cross-scope relation is established. |
+| `C.30.ILC` and `C.32.MLAO` | Supply residual triage for an architecture conflict across scales of composition or other declared scopes and, after that triage, the residual-reducing candidate frame when needed. The local overlap and representation branches use them only if the architectural connection is established. |
 | `C.32.MWA`, `A.22`, and `A.22.CGUS` | Keep non-isomorphic selected structures and first–then Method unfoldings distinct from simultaneous practice architecture. |
 | `A.19.CPM` and `C.11` | Compare admitted profiles under a specified comparator when that form of comparison is required. Use `C.11` for a choice within the relevant authority. |
 | `MDPE.8` | Supplies the bounded development focus when its named subject, live alternatives or uncertainty, affected Systems, or current decision changes the conflict. The focus does not decide the conflict. |

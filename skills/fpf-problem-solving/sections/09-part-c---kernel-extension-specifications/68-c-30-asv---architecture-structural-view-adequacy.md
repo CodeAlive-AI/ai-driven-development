@@ -186,7 +186,7 @@ ArchitectureStructureKindRef ::= one of {
   PlacementDeploymentStructure,
   InformationDataStructure,
   SecurityTrustBoundaryStructure,
-  ConstraintRequirementStructure,
+  ConstraintStructure,
   MaterialSpatialStructure,
   DeclaredLogicalStructure,
 
@@ -201,6 +201,8 @@ ArchitectureStructureKindRef ::= one of {
 The first group is the seed classifier set for ordinary architecture structural-view use. `SecurityTrustBoundaryStructure`, `WorkMethodStructure`, `AllocationResponsibilityStructure`, `EvidenceAssuranceStructure`, and `ScaleEvolutionStructure` are classifier values over selected `U.Structure` references, not new root kinds. ASV may use them to name the selected architecture-relevant structure, but their full semantics stay in the named security, work and method, allocation-responsibility, evidence and assurance, scale, characterization, or mathematical-lens patterns.
 
 Select the structure kinds by the distinction the recipient needs to explain or act on. For a claim about their interaction, establish which connections make them interact under compatible conditions. One view can describe a selected interaction structure that connects several systems or practices. When the contributing views describe different selected structures, relate their findings through C.30.AD:4.3. Ordinary names suffice where identifying a specific `ArchitectureStructureKindRef` would add nothing to the result.
+
+**Reading older views.** If a record names `ConstraintRequirementStructure` or `ConstraintRequirementStructureView`, recover the condition, its grounds and the affected structure before using `ConstraintStructure` or `ConstraintStructureView`. For a recorded `RequirementToStructureConstraint`, keep both participants and establish which choices the condition excludes. In a former `sourceReturnRequirement?` field, identify when the user needs to consult the source and express that condition in `sourceReturnCondition?`. If an agreement assigns that work to someone, retain the commitment separately. Keep the original record where the grounds remain unknown.
 
 `OtherDeclaredStructureKind` is admissible only when the local text names:
 
@@ -339,7 +341,7 @@ ArchitectureStructureKindViewRecordBinding ::= {
   allowedViewConstructionModes,
   requiredConformanceRuleRefs,
   requiredCorrespondenceClaimOrRelationRefs?,
-  sourceReturnRequirement?,
+  sourceReturnCondition?,
   claimPatternRefs: FinSet(PatternRef)
 }
 ```
@@ -372,7 +374,7 @@ Use the table to find a structure kind that bears on the question. When the expl
 | `InformationDataStructure` | `InformationDataStructureView` | state bearer and residence refs, schema refs, semantic refs, persistence locus, provenance relation, custody relation, source-return conditions, privacy constraints | Use evidence, privacy, or source-return patterns when those claims are being made. |
 | `SecurityTrustBoundaryStructure` | `SecurityTrustBoundaryStructureView` | protected asset or effect refs, trust boundary refs, untrusted input refs, privilege or authority refs, data-flow and control-flow refs, attack exposure refs, abuse or misuse path refs, secure-default or hardening boundary, supply-chain or update-channel refs, detection-response boundary refs when the corresponding claim is being made | Gives a first security-architecture move before evidence, assurance, gate, risk-score, or compliance proof. |
 | `ControlStructure` | `ControlStructureView` | control-participant refs, declared control-rate refs, observer, estimator, controller, planner, and supervisor relations, feedback refs | Use `C.30.LCA`, dynamics, temporal, causal, evidence, and assurance patterns when those claims are being made. |
-| `ConstraintRequirementStructure` | `ConstraintRequirementStructureView` | requirement refs, constraint refs, and invariant refs, affected structure refs, admissibility conditions | Requirements shape structures; use the requirement, gate, evidence, causal, or decision pattern for those claims. |
+| `ConstraintStructure` | `ConstraintStructureView` | constraint and invariant refs, affected structures, conditions for admissibility and their sources | Which choices does each condition rule out, and on what grounds? A use hypothesis may change with new evidence. An acceptance rule applies within its scope. Use A.6.B to distinguish a rule from an undertaking by an accountable party. |
 | `MaterialSpatialStructure` | `MaterialSpatialStructureView` | geometry, adjacency, containment, energy flow or material flow, safety separation | Physical separation is not safety proof; use the safety, evidence, dynamics, or causal pattern for those claims. |
 | `DeclaredLogicalStructure` | `LogicalStructureView` | local logical relation class, relation constraints, correspondence to functional structures, module structures, runtime structures, and data structures | Covers `logical architecture` without making `logical` a universal ontology token. |
 
@@ -441,7 +443,7 @@ SafetyLossControlStructureNote:
   operationalDesignScopeOrMisuseScope:
   foreseeableMisuseRefs?:
   architectureStructureKindRefs:
-    ControlStructure | ConstraintRequirementStructure |
+    ControlStructure | ConstraintStructure |
     SecurityTrustBoundaryStructure | InformationDataStructure |
     EvidenceAssuranceStructure
   claimPatternRefs:
@@ -486,7 +488,7 @@ Now select only the structures needed by the studio's choice:
 
 1. The composition account explains why the calculation is a constituent of preparation. An interface account says whether the receiving Method gets the corrected recording alone or also the timing qualification and its limits.
 2. The result-use account connects preparation to movement analysis and demonstration viewing. If the specified edit is applied under the interval and editing premises, its 2.5 ms bound meets the 3 ms analysis and 8 ms viewing tolerances. The studio can select that preparation. To accept a delivered file under the same argument, establish that this correction was applied to the right recording. Consuming the file makes neither receiving Method a constituent of preparation.
-3. Analysis tightens its requirement to 2 ms. The two extreme marks alone rule out every constant correction for this recording: their 5 ms separation exceeds the 4 ms span the analysis tolerance allows. That rejection still holds if the interval envelope is withdrawn, provided the extreme readings and constant-correction model remain valid. The proposed preparation still meets the 8 ms viewing criterion under the interval and editing premises. If an interval-wide viewing decision is still needed after losing those grounds, obtain a sufficient bound or check the actual recording. The analysis team can instead try a different correction, another recording or a justified change of requirement.
+3. The analysts narrow the timing tolerance to 2 ms. The two extreme marks alone rule out every constant correction for this recording: their 5 ms separation exceeds the 4 ms span the analysis tolerance allows. That rejection still holds if the interval envelope is withdrawn, provided the extreme readings and constant-correction model remain valid. The proposed preparation still meets the 8 ms viewing criterion under the interval and editing premises. If an interval-wide viewing decision is still needed after losing those grounds, obtain a sufficient bound or check the actual recording. The analysis team can instead try a different correction, another recording or a justified revision of the tolerance.
 4. If the team develops a replacement correction rule, compare it against the affected preparation and receiving uses before introduction. If only the editor workstation moves to another room, inspect the changed access, timing or resource conditions; Method identity changes only if its own defining conditions change.
 
 C.39:5.3 develops the same calculation and changed-condition case for ordinary method development; E.4.CM:5.4 applies it to framework authorship. The interval claim here depends on the separately stipulated domain envelope and editing qualification; neither the numbers at the marks nor a diagram supplies those premises. This is a conditional construction, not evidence of practitioner success. Performing the preparation later supplies Work occurrences and evidence under their own rules.
@@ -501,7 +503,7 @@ A `FunctionalStructureView` under C.30.ASV does not mint `U.Function`, `U.Transf
 
 Keep three branches explicit:
 
-- **required or desired behavior or effect:** a C.2.1 claim; use the applicable requirement, architecture, capability, method, or functional-view pattern for that claim;
+- **intended behavior or effect:** identify the claim under C.2.1. Is it a hypothesis about use, a criterion for acceptance or an undertaking? See E.10:0.2b.1 for the distinction and A.6.F for the function attributed to a system.
 - **actual transformation:** an independently identified `U.Transformation` only after A.3.4 recovers the changed referent, extent or boundary, boundary conditions, before, during, and after facts, and continuity or reidentification basis;
 - **compound flow organization:** a selected `TransformationFlowStructure` under E.18, whose constituents and selected obtaining relations are independently identified; the structure is not itself an actual transformation.
 
@@ -513,7 +515,7 @@ Keep three branches explicit:
 - a bearer or candidate-bearer locus, normally a `U.System` or candidate system for a separately established transformer system-role-kind claim;
 - capability, input and output condition, functional-port, dependency, allocation, and correspondence refs only when the applicable pattern defines or tests that relation or claim.
 
-If no bearer or candidate allocation is current, do not claim a filled functional element. Record a required-behavior gap, required-effect gap, capability gap, functional-behavior slot, or candidate allocation question. This preserves the practical architecture move. A module, component, diagram row, function word, requirement, or selected flow structure does not establish the bearer or actual change by itself.
+If no bearer or candidate allocation is current, do not claim a filled functional element. Record a required-behavior gap, required-effect gap, capability gap, functional-behavior slot, or candidate allocation question. This preserves the practical architecture move. A module, component, diagram row, function word, target value, or selected flow structure does not establish the bearer or actual change by itself.
 
 ```text
 FunctionalStructureViewUse ::= {
@@ -543,11 +545,11 @@ FunctionalStructureViewUse ::= {
 
 `actualTransformations` and `transformerSideSystems` designate the identified Transformation and System individuals directly. When an external format stores addresses, declare its correspondence to these values and use its effective scheme to resolve each address to one individual of the stated kind. No target, several targets, or an unsettled identity leaves that dependent use unresolved. A report or record may identify the individual but does not substitute for it. Retarget an address explicitly and recheck the target and receiving conditions. Keep proposed bearers in `candidateBearerRefs`; a System designation alone establishes neither transformer-role membership nor actual participation in a transformation.
 
-**Required cooling effect followed by actual cooling.** Requirement episteme `RequiredCoolingEffect-1` says that Rack 7 should be brought below 30 °C during declared operation. Before the rack or cooling loop has changed, that is required effect claim content: there is no `U.Transformation`, even if a functional-view row, flow diagram, or selected `TransformationFlowStructure` cites it.
+**Intended cooling effect and actual cooling.** The team proposes bringing Rack 7 below 30 °C during operation. Its design statement `RequiredCoolingEffect-1` specifies the intended effect. A functional view, flow diagram or selected `TransformationFlowStructure` can refer to this target before the equipment is installed. To establish a `U.Transformation`, investigate what actually changed.
 
 Later, `Rack7CoolingTransformation-42` may be identified under A.3.4 when the changed referent and boundary are fixed, operating and ambient boundary conditions are stated, before facts show 38 °C, during facts recover heat removal, after facts show 27 °C, and continuity or reidentification keeps the same referent recoverable.
 
-Read the requirement at its stated time and for its stated effect. Reliable before and after temperatures on this rack, with the identified cooling during the interval, can establish that the rack was brought below 30 °C during that operation. A requirement to stay below 30 °C for the whole run would be refuted by a verified 38 °C reading within that run. A reading before the run cannot settle that question. Showing that the named path carried heat from the rack establishes its participation. To credit that path with achieving the threshold, account for other heat gains and losses and test the stated causal claim under C.28.
+First establish the intended effect and its time interval. Reliable before and after temperatures on this rack, with the identified cooling during the interval, can establish that the rack was brought below 30 °C during that operation. A claim that the rack stayed below 30 °C throughout the run would be refuted by a verified 38 °C reading within that run. A reading before the run cannot settle that question. Showing that the named path carried heat from the rack establishes its participation. To credit that path with achieving the threshold, account for other heat gains and losses and test the stated causal claim under C.28.
 
 A selected transformation-flow structure, mathematical graph description, transformation-flow path slice, crossing, or flow valuation is not a functional element or actual transformation by default. When a transformation-flow relation is being used, connect the functional view to the `TransformationFlowStructure` through `C.30.TFS-REL`. When a mathematical graph description is being used, connect it through `E.18.2`; when math-lens use is being claimed, connect it through `C.29`.
 
@@ -581,7 +583,7 @@ Correspondence examples:
 | "This function is implemented by that module." | `FunctionToModuleAllocationRef` or the allocation or relation record named by value. |
 | "This flow crosses that runtime boundary." | `FlowToRuntimeInteractionCorrespondence`. |
 | "This evidence covers the replacement." | `EvidenceReuseToAffectedStructure`; use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim. Establish sufficiency under the applicable result pattern. |
-| "This requirement constrains that structure." | `RequirementToStructureConstraint` or a constraint record named by value. |
+| "This requirement constrains that structure." | Identify the condition, its basis and which structural choices it rules out. Use `ConstraintStructure` for their organization. |
 | "This scale window changes the structure kind." | `ScaleWindowToStructureKindCorrespondence`; assign scale-lens claims to `C.29` when those claims are being made. |
 
 Use `SourceReturnCondition` when compression, extraction, coarsening, evidence reuse, ML evaluation, bounded exception, many-to-many allocation, publication, or decision claim hides a distinction needed for action, assurance, causal use, law-domain review, regulatory review, comparison, or reopening.

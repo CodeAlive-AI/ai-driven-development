@@ -70,6 +70,7 @@ Select the further question by the reader’s use.
 | Care about a problem | Does the device clarify the stakes and available choices? | Examine a relevant affected-party or manipulation concern through `D.1`–`D.5`. |
 | Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` when the source-to-use account is implicit or must remain replayable, and `B.3` for an actual named assurance claim. |
 | Decide or act | Does the account preserve the conditions and alternatives needed for that choice? | Use the method for the actual decision if a decision is required. Its holder needs the relevant authority. |
+
 When readers leave early, their responses or access conditions can help locate the difficulty. A different opening, example, rhythm or viewpoint may help. When they become overconfident, check whether the account omits a condition, presents a hypothesis as settled or overlooks another source of the belief. Change the passage if its contribution to the problem is established.
 
 Artistic language can carry atmosphere, felt experience or expression. A memorial may chiefly need that quality. A technical explanation may depend on a condition its metaphor obscures. Examine language-state facets when they help settle the relevant difficulty.

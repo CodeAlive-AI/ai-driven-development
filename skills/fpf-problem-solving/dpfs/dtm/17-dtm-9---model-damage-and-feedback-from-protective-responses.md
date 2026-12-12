@@ -191,7 +191,7 @@ Compared with a fixed suppression term, an endogenous response can reveal costs,
 
 - **DTM.6** supplies the interaction relation; **DTM.7** supplies a possible diversion point.
 - **DTM.8** distinguishes action targets before their response dynamics are compared.
-- **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes levels of continuation.
+- **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes changes within groups, differences in their contributions and the formation of successor groups.
 - **MMP.11/.16/.18** provide state construction, discriminating evidence and justified coupling or reduction.
 - **C.30.LCA**, **C.32.MWA** and **A.6.P.RI** retain control, simultaneous method support and reference distinctions.
 

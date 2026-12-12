@@ -542,7 +542,7 @@ construction, not a comparative field study.
 
 | Source | Retained contribution and use here | Limit or difference |
 | --- | --- | --- |
-| Current FPF A.3.1, A.15.1, A.22, B.1.5, C.27.TA, C.30.STRAT, C.32.MWA, C.32.MLAO and C.36 | Method and Work identity, temporal and constituent relations, selected structures, architecture synthesis, moved burdens and cultural continuation. | C.32.MWA supplies the general account; this pattern develops the engineering construction and the assessment or bounded choice that depends on it. |
+| Current FPF A.3.1, A.15.1, A.22, B.1.5, C.27.TA, C.30.ILC, C.30.STRAT, C.32.MWA, C.32.MLAO and C.36 | Method and Work identity, temporal and constituent relations, selected structures, architecture synthesis, locating a remaining architectural conflict, developing alternatives and cultural continuation. | C.32.MWA supplies the general account; this pattern develops the engineering construction and the assessment or bounded choice that depends on it. |
 | Dependency and Structure Modeling community: [building a DSM](https://dsmweb.org/building-and-creating-a-dsm/), [sequencing](https://dsmweb.org/sequencing-a-dsm/) and [tearing](https://dsmweb.org/tearing-a-dsm/) | Recover direct input dependencies with their explanations, identify coupled groups, and expose provisional assumptions used to begin an iteration. These supply the dependency and cycle treatment in :4.1.1 and :4.1.3. | These established Methods expose real dependencies and starting assumptions. Their application still needs the case's engineering, resource and authority qualifications. |
 | [DORA Continuous Integration](https://dora.dev/capabilities/continuous-integration/), “How to implement CI”, “Objections” and “Common pitfalls” | Frequent integration, repeatable builds, feedback and repair belong together; the useful result includes review, integration and testing. This informs the distinction between early local completion and usable whole results. | A software contribution with implementation prerequisites; no universal cadence or physical-test substitution is transferred. |
 | [DORA Platform Engineering](https://dora.dev/capabilities/platform-engineering/), updated 12 January 2026, implementation and impact sections | User-journey construction, an initially limited platform, extensibility and task feedback make qualified service support a substantive alternative. They inform :4.1.3 and its return to SYSE.12. | Practitioner guidance already concerns end-to-end use. The pattern adds case-specific engineering compatibility and support comparison. |
@@ -569,8 +569,8 @@ qualification or burden. Source publication status alone does not establish a ch
 - `A.3.1` governs Method identity, multiple-parent classification, participation in several whole Methods,
   refinement, and replacement. `B.1.5` governs any claimed Method composition.
 - `A.15.1`, `F.6`, and `C.27.TA` govern performed Work, attribution when needed, and direct temporal claims.
-- `A.22`, `C.30`, `C.30.STRAT`, `C.32.MWA`, and `C.32.MLAO` govern selected structures, architecture claims,
-  level or stack claims, several-structure synthesis, and moved burdens.
+- Use `A.22` and `C.30` to identify structures and architecture claims, `C.30.STRAT` to interpret a level or stack label and `C.32.MWA` to relate the structures.
+  When a design choice improves one result at the expense of another across scales or uses, `C.30.ILC` locates the remaining conflict. Use `C.32.MLAO` when the decision calls for alternative designs to reduce it.
 - `C.11` governs the bounded choice after alternatives are available; `C.18` governs alternative generation and
   `C.24` later implementation sequencing when those questions are current.
 - `C.2.1`, `C.29`, and the applicable model-use, evidence, configuration, and assurance patterns govern the

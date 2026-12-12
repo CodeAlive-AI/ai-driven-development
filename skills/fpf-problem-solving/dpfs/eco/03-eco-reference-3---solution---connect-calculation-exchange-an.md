@@ -21,9 +21,11 @@ Begin with the choice that someone will make. Follow each alternative to the hol
 
 Hayek explains why a participant can adjust to a price change while the cause of the price change is still open. Use ECO.2 to examine the local response. Use ECO.3 to develop a new exchange if the available alternatives do not meet the parties’ plans.
 
-### ECO.Reference:3.2 - Methods are enacted within a vertical
+### ECO.Reference:3.2 - What does each action contribute to the work as a whole?
 
-A service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
+When choosing how to coordinate work, ask which actions make up the work, which use a result supplied by others and which depend on an agreement. The same action can contribute to several decisions. Identify what each decision depends on before assigning the work.
+
+For example, a service developer checking a supplier’s delivery condition can be comparing supply routes and constructing a feasible service arrangement through the same action. The larger service requirement determines which delivery condition matters. The ability to establish that condition limits what the larger development effort can conclude.
 
 Suppose a manager can compute a financial total but cannot establish whether a number is an internal allocation credit or an obtainable price. The arithmetic is usable under the stated inputs. Before relying on the total for a supply choice, establish what the number means, obtain a qualified interpretation or change that part of the comparison. If its meaning remains open, report the limit. Learning to make the distinction is a further option if the manager needs it.
 

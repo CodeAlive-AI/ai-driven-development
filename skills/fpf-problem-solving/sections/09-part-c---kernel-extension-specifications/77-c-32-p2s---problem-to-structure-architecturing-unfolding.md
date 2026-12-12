@@ -183,7 +183,7 @@ Second, the flow starts inside the boundary or disappears into relation rows. An
 
 Apply the smallest useful part of the action sequence below. Create or update `ProblemToStructureArchitecturingFlowCard@Project` only when its record is useful for that work. The numbered presentation guides attention; it is not by itself a claim about the order, identity, or occurrence of project Work or actual transformations. When the applicable rule in another pattern fully answers the current question, use that pattern and stop there. Continue P2S only while the connected project-local architecturing flow remains the object of the question.
 
-Before selecting internal structure, state the expected receiving change, the beneficiary or relying use, its operating time and relevant encompassing functioning, and the hypothesis by which the proposed result could support that use. In a systemic product account, recover the SoI, its extended enterprise and agreements under A.1.STM:4.1, and its actual or intended boundary. Move toward use and upward through the relevant part–whole relations. Explain how the parts of the encompassing whole function together and derive the system's required contribution before moving inward to construction or backward to creation.
+Before selecting internal structure, state the expected receiving change, the beneficiary or relying use, its operating time and relevant encompassing functioning, and the hypothesis by which the proposed result could support that use. In a systemic product account, recover the SoI, its extended enterprise and agreements under A.1.STM:4.1, and its actual or intended boundary. Trace the system's contribution to use through the functioning wholes of which it is a part. Explain how the parts of the encompassing whole function together and derive the system's required contribution before moving inward to construction or backward to creation.
 
 A creator, owner or larger project is not a containing System by that fact. A merely intended system stays in plan or description content. A.1 and A.1.SCR govern actual-system recognition; A.15.6 recovers the project Work, designation and local subject.
 
@@ -478,7 +478,7 @@ These rows document transfers from source practice into C.32.P2S. Software-syste
 | --- | --- |
 | `A.22.CGUS` | The P2S unfolding-structure block when problem pressure, structure uncertainty, candidate synthesis, decision linkage, work linkage, and actual-structure feedback must remain inspectable as one constraint-governed unfolding structure. |
 | `E.18.3`, `C.30.TFS-REL`, `E.18`, and `A.3.4` | When architecture pressure concerns transformation-flow or bounded change. |
-| `C.30.ILC`, `C.32.MLAO`, and `B.2` family patterns | When cross-scope, interlevel, interlayer, meta-holon, emergence, or reidentification pressure changes the candidate frame. |
+| `C.30.ILC`, `C.32.MLAO`, and `B.2` family patterns | When a conflict between demands on a part and a whole, between control functions or between other uses changes which candidates to consider. Use the B.2 family for questions of emergence or recognition of a new whole. |
 | `C.32.CONWAY` | When co-synthesis of influence-source and transformed-side architecture content is current. |
 | `C.32.FAIL` | When a recognizable architecture-synthesis failure becomes a repair action. |
 

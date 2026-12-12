@@ -141,7 +141,7 @@ Continuation and useful work answer different questions. Their separation makes 
 
 [Koonin, *The first major transition* (2026 preprint)](https://arxiv.org/abs/2608.22348) distinguishes replication autonomy from contribution to a collective in its early-life model. This supports keeping the two questions separate; it does not establish the corresponding cultural relations.
 
-The subject-level synthesis here compares enabling dependence, continuation and consequences. C.36 supplies cultural relations, A.6.P.RI the reference repair, and D.3/D.4 the treatment of conflicts across interests and levels. None alone establishes the subject-specific effects, which remain a modeling and evidence question.
+The subject-level synthesis here compares enabling dependence, continuation and consequences. C.36 supplies cultural relations, and A.6.P.RI the reference repair. D.3 helps explain which ethical claims about the affected parties are in tension. D.4 helps assess responses to that conflict. None alone establishes the subject-specific effects, which remain a modeling and evidence question.
 
 ### DTM.1:12 - Relations
 

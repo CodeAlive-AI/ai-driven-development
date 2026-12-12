@@ -27,7 +27,7 @@ A change can benefit one affected entity while imposing harm, exclusion or risk 
 | Force | Tension |
 | --- | --- |
 | A local benefit can impose costs elsewhere | A change can improve one declared scope while imposing cost, risk, or exclusion elsewhere. |
-| Situation-defined levels vs. fixed ladders | Identify the relevant composition, membership or exposure in the situation and the conditions assumed in the claim. |
+| Finding the affected parties | Identify the relevant composition, membership or exposure in the situation and the conditions assumed in the claim. |
 | Affected entities and their descriptions | Identify the affected entity, whether a system or an episteme such as a standard, and explain whose use or interests make the change an ethical concern. |
 | Early recognition vs. premature mediation | Use D.2 to make the conflict visible, D.3 to describe its sides and tension, and D.4 for mediation. |
 | Ethical concern vs. architecture residual | Cross-scope residuals can be architectural, ethical, or both; choose the method for the question that needs answering. |
@@ -79,7 +79,7 @@ EthicalConcernEntry@Context:
   nextSubjectPatternLocator
 ```
 
-The entry has one job: make the multilevel concern recognizable and choose its next use. It does not require a separate dossier or new inquiry before the concern can be discussed. A proposed inquiry goes through `C.11.DUA` when its receiving contribution or feasibility is unresolved; conflict description and decision use remain with `D.3` and `D.4`.
+The entry has one job: identify who stands to benefit or bear harm and choose its next use. It does not require a separate dossier or new inquiry before the concern can be discussed. A proposed inquiry goes through `C.11.DUA` when its receiving contribution or feasibility is unresolved; conflict description and decision use remain with `D.3` and `D.4`.
 
 Material systems and epistemes can be affected EntitiesOfConcern. For an episteme such as a standard, state which uses and interests make its change ethically relevant.
 
@@ -113,7 +113,7 @@ If a decision on the restriction follows, compare its expected protective contri
 | --- | --- | --- |
 | Local improvement treated as sufficient | A proposal benefits one party while imposing costs elsewhere. | Trace where the work, risk or loss goes and why it matters to those affected. |
 | Fixed ladder bias | A hierarchy such as individual, team and society is imposed on an affected population. | Identify actual composition, membership, use or exposure. Establish responsibility where the judgement relies on it. |
-| System-only bias | Multilevel ethics is limited to material systems and misses epistemes, standards, publications, or descriptions. | For a standard that excludes a device, trace whose access or work depends on that device and why the loss matters under the applicable value premise. If the judgement also depends on the standard’s composition, establish how the clause belongs to its claim-bearing content. |
+| System-only bias | Ethical inquiry is limited to material systems and misses epistemes, standards, publications, or descriptions. | For a standard that excludes a device, trace whose access or work depends on that device and why the loss matters under the applicable value premise. If the judgement also depends on the standard’s composition, establish how the clause belongs to its claim-bearing content. |
 | Architecture absorbs ethics | A cross-scope residual is treated only as architecture because it has a structural shape. | Use `C.30.ILC` for architecture residual and `D.3` and `D.4` when value, harm, responsibility, or admissible sacrifice is live. |
 
 ### D.2:6 - Conformance Checklist
@@ -129,7 +129,7 @@ If a decision on the restriction follows, compare its expected protective contri
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| One-level ethics | The case is treated as good because one declared level improves. | Trace the change in work or use to whoever may bear the consequence in question. A supported observation of the whole can establish its outcome. To infer the outcome from separate effects, establish how they combine. |
+| Considering one beneficiary | The case is treated as good because it benefits one party. | Trace the change in work or use to whoever may bear the consequence in question. A supported observation of the whole can establish its outcome. To infer the outcome from separate effects, establish how they combine. |
 | Ladder import | A fixed level list is imported before the case is understood. | Follow the membership, exposure, use or part–whole relation through which this consequence could arise. |
 | Entry as solution | D.2 is used to decide the conflict. | Name the concern and select D.3, D.4, D.5, C.30.ILC, or another subject pattern for its next use. |
 | Hidden episteme harm | A standard, model, policy, or architecture description is treated only as a document, not as an affected episteme with use consequences. | Separate the episteme, its publication relation, use relation, and affected systems or people. |

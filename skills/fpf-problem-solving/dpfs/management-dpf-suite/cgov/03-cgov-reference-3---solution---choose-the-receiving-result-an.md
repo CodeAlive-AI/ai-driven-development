@@ -15,9 +15,11 @@ Keep the result's kind visible through the connection. An account of authority i
 
 Results also have different recipients. Shareholders may have information and contest rights while a board retains a decision power. An executive may provide analysis and carry out an authorized undertaking. Professional conclusions retain their scope when supplied to the board. [CGOV.4](14-cgov-4---design-board-and-executive-contributions.md), [CGOV.8](18-cgov-8---provide-corporate-information-under-applicable-righ.md), [CGOV.11](21-cgov-11---make-and-record-a-corporate-decision.md) and [CGOV.12](22-cgov-12---protect-corporate-minority-holders-rights-and-enab.md) explain the corresponding work.
 
-### CGOV.Reference:3.1 - A vertical of work being performed
+### CGOV.Reference:3.1 - How actions combine in a corporate decision
 
-Consider voting arithmetic, determination of a resolution's outcome and the corporate decision. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
+To determine how a corporate body made a decision, identify the procedure it used and the actions by which its members carried it out. Check how the rule for the whole decision governs those actions.
+
+For example, consider how counting votes contributes to deciding a resolution. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
 
 In a constructed case, four eligible directors participate: two vote in favour, one against and one abstains. The first rule excludes abstentions from votes cast and requires more than half of those votes; two of three is sufficient. Under a rule requiring more than half of all four eligible participants, two is insufficient. Correct arithmetic using the first rule would answer the second question incorrectly. The condition of the encompassing work changes the constituent operation.
 

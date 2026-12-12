@@ -13,6 +13,6 @@ tool, automation, facility, or provider contribution is needed. Buying a tool or
 establish that engineers can perform the Work.
 
 Independently governed constituent Systems require another distinction. Their authority, operation,
-configuration, or evolution can remain partly independent even when a higher-level use depends on them.
+configuration, or evolution can remain partly independent even when a use of the encompassing system depends on their working together.
 Use `SYSE.18` to coordinate commitments, interfaces, configurations, decisions, and evidence while respecting
 those limits on the integrating project's control.

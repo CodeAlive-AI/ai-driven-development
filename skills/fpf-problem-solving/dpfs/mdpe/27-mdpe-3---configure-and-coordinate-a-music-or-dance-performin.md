@@ -48,10 +48,10 @@ Select the smallest performing whole whose construction and coordination support
 relations that actually compose the whole, or specify the required composition for a design. Identify venues, services, archives,
 audiences, platforms and other participants separately where they supply an external condition or receive the performance.
 
-Several relations can operate at once. During partnered dance, bodily control, weight transfer,
-partner communication, figure execution, musical timing, floor navigation and social participation
-can matter at different scales in one passage. Rehearsal can address them in sequence. Use
-their simultaneous organization to understand the joint performance. Use constructive relations to establish which participants belong to the performing whole.
+Several relations can operate at once. Transferring weight can be part of turning.
+That same transfer can cue a partner while both dancers keep time and avoid other couples.
+Rehearsing these contributions separately leaves open whether the pair can combine them on the floor.
+To establish who belongs to the performing whole, identify how the participants constitute it.
 
 ### MDPE.3:2 - Solution
 

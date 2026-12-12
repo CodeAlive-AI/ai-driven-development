@@ -15,7 +15,7 @@ B.2.P is selected only when the source wording hides one of these recurring ques
 - Is this a B.2 whole-reidentification claim?
 - Is the candidate new whole a system or episteme, or do capability and functioning facts make whole reidentification necessary?
 - Is this only a characteristic, capability, functioning, architecture, evidence, measurement, or mathematical-lens claim?
-- Is a collection, fleet, community, pool, or base being admitted as a whole, acting collective, whole-level characteristic bearer, or merely a membership set?
+- Is a collection, fleet, community, pool, or base being admitted as a whole, acting collective, bearer of a characteristic of the whole, or merely a membership set?
 - Is a metric jump or benchmark result being overread as a new whole?
 
 **What goes wrong if missed.** A word like "emergent" becomes a shortcut to a new U-kind, a collection receives agency by name, a metric jump becomes MHT, or source title mnemonics survive as if they were current pattern authority.
@@ -82,13 +82,13 @@ Retain the source phrase beside the recovered claim and replacement only when th
 | Capability or functioning facts that make whole reidentification live; evidence separately supports the claim | `B.2.4` under B.2 | generic capability, generic function, or all functioning |
 | Ordinary capability claim | `A.2.2` and `C.16` | MHT |
 | Function or functioning claim | `A.6.F`, `A.3.4`, `C.30.TFS-REL`, `C.16`, or subject pattern named by value | `U.Emergence` or MHT by wording |
-| Whole-level characteristic or threshold | `C.16` and `A.19` for the characteristic, bearer and criterion; `A.13` for a separate agency or agency-profile question; evidence-use patterns for a needed support or reliance account | new whole by metric alone |
-| Architecture-induced property or residual | `C.30` for the architecture contribution and `A.22` for a selected organization; `C.30.ASV` for a needed structural-view qualification, `C.30.TFS-REL` for a selected transformation-flow structure or network, and `C.30.ILC` for a cross-scope or interlevel residual. Use `C.29` for a remaining mathematical representation, correspondence, transfer or reliance question. | MHT unless B.2 reidentification is recovered |
+| Characteristic of the whole or threshold | `C.16` and `A.19` for the characteristic, bearer and criterion; `A.13` for a separate agency or agency-profile question; evidence-use patterns for a needed support or reliance account | new whole by metric alone |
+| Architecture-induced property or residual | `C.30` for the architecture contribution and `A.22` for a selected organization; `C.30.ASV` for a needed structural-view qualification, `C.30.TFS-REL` for a selected transformation-flow structure or network, and `C.30.ILC` for a residual across scales of a holon or across other scopes. Use `C.29` for a remaining mathematical representation, correspondence, transfer or reliance question. | MHT unless B.2 reidentification is recovered |
 | Selected dependent `U.Structure`, including bounded model use | `A.22`, `A.1.1`, and the patterns for its selected relation occurrences | a holon, acting agent, system part, or new whole named by an MHT claim merely by selection or name |
 | Several changes in one work or flow | `A.3.4` for each independently identified change | a composite transformation, transformation parthood, holonhood, or atomism without a composition governor |
 | Mathematical emergence, scale, coarse-graining, graph, morphism, benchmark, or MSPD expression | Apply the mathematical rule and subject pattern to the recovered claim; an adequate calculation can finish. Use `C.29` for a remaining representation-choice, correspondence, transfer or reliance question. | ontology by mathematical spelling |
 | Metric or benchmark mirage | Identify the characteristic or benchmark and its measurement or evaluation rule, retaining the source and correspondence grounds the inference uses. Apply `A.10` for a needed source-to-use account and `C.29` for a remaining mathematical representation or transfer question. | MHT or system admission |
-| Collection or collective wording mixed with emergence, MHT, or synergy | First recover membership, collection-as-whole, acting collective, whole-level characteristic, or MHT | collection admission by B.2.P |
+| Collection or collective wording mixed with emergence, MHT, or synergy | First recover membership, collection-as-whole, acting collective, characteristic of the whole, or MHT | collection admission by B.2.P |
 | Model-use or model-comparison claim | C.2.1:4.0.3 distinguishes a claim-bearing episteme from a physical specimen or observed performance used as a model. Recover the modeled entity, operation or observation, and grounds for the inference under the subject Method. Use B.5.MR for refinement or abstraction between models. | reidentification of the modeled holon merely because the model changed |
 | Publication, dashboard, theory-text, or report claim | `C.2.1` for episteme identity and content; `E.17` for a needed publication face; `E.24.PUB` for publication, availability, expression or carrier distinctions; `C.30.AD` for an architecture-description question; a source-use pattern for the corresponding source claim | in-life whole by description alone |
 
@@ -119,7 +119,7 @@ If the claim is plain collection admission:
 - use `C.13` for collection-as-whole constructional grounding;
 - use `B.3.5` for working-model assurance grounding when that profile is elected by publication choice or a named requirement;
 - use `A.1` for an acting collective admitted as `U.System`; use `A.15` for a separate alignment question and A.2 patterns for the system-role-kind or assignment claim when either is current;
-- use `C.16` for a whole-level characteristic.
+- use `C.16` for a characteristic of the whole.
 
 Use each pattern for its corresponding claim. A C.13 collection construction does not by itself establish an integrated assembly, acting system, or A.1 holon.
 
@@ -146,7 +146,7 @@ Start with the decision in which the phrase was used. Using the harbour register
 - Does the agency wording name an admitted System, an agency-relevant characteristic or threshold, a local system-role kind, a separate System-classification judgment, an obtaining assignment, or only ordinary prose? Recover these independently: the characteristic can obtain without an assignment and the System may participate passively. Send unresolved claim-bearing “role” wording through `E.10.ROLE`.
 - For a new-system candidate selected by the B.2 comparison, are the A.1 criterion and the B.2.2 System criterion satisfied? Recover the delimitation, objective, coordination and capability claims used in this fleet case with their supporting grounds. Add assurance for a named assurance question or binding requirement.
 
-If whole identity remains in question, use B.2 and, for its new-system candidate, B.2.2. For a managed collection with a whole-level metric, recover membership, any required collection construction, and the characteristic bearer and value under A.14, C.13 and C.16 respectively. Use B.3.5 only when its assurance profile is elected.
+If whole identity remains in question, use B.2 and, for its new-system candidate, B.2.2. For a managed collection with a metric for the collection as a whole, recover membership, any required collection construction, and the characteristic bearer and value under A.14, C.13 and C.16 respectively. Use B.3.5 only when its assurance profile is elected.
 
 #### B.2.P:5.2 - "The Model Shows Emergent Robustness"
 
@@ -193,7 +193,7 @@ If the use requires a composite transformation and no governor supplies constitu
 | Bias | How to address it |
 | --- | --- |
 | Emergence-as-root-kind bias | The recovery starts from EntityOfConcern, claim kind, and subject pattern; no generic `U.Emergence` is introduced. |
-| Collection-agency bias | Collective nouns are separated into membership set, constructed whole, acting collective system, whole-level characteristic bearer, or candidate new holon named by an MHT claim. |
+| Collection-agency bias | Collective nouns are separated into membership set, constructed whole, acting collective system, bearer of a characteristic of the whole, or candidate new holon named by an MHT claim. |
 | Metric-as-whole bias | Identify the characteristic or benchmark and apply its measurement or evaluation rule with the source and correspondence grounds it uses. Open B.2 only when whole identity remains in question. |
 | Math-lens-as-ontology bias | Graph, scale, morphism, benchmark, and MSPD expressions stay mathematical-lens or evaluation material until the in-life EntityOfConcern is recovered. |
 | Source-mnemonic bias | `MET`, `MFT`, `promotion`, and `post*` spellings remain recognition cues until the thing or claim and its pattern are named. |
@@ -219,7 +219,7 @@ If the use requires a composite transformation and no governor supplies constitu
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Emergence as root kind | The sentence needs a new named thing called emergence. | Recover claim kind; use B.2, C.16, C.29, C.30, A.2.2, A.6.F, A.10, or source-use pattern. |
-| Collection receives agency by wording | A community, pool, fleet, or base acts because the noun is collective. | Recover membership, collection-as-whole, acting collective system, whole-level characteristic, or MHT separately. |
+| Collection receives agency by wording | A community, pool, fleet, or base acts because the noun is collective. | Recover membership, collection-as-whole, acting collective system, characteristic of the whole, or MHT separately. |
 | Metric jump as new whole | Benchmark improvement is declared as emergence. | Establish what characteristic or benchmark changed under its measurement or evaluation rule, preserving the grounds needed for that inference. Use B.2 when whole identity remains the question. |
 | Title mnemonic as authority | MET or MFT is used as if the acronym named the thing or claim under discussion. | Recover an episteme-whole reidentification claim, capability or functioning facts, their episteme or function pattern, or source-only wording. |
 | Representation as represented whole | A model, dashboard, report, or twin is identified with the holon it represents merely because it represents it. | For a model, recover the modeled entity, the entity used as its model and the grounds for that use through C.2.1:4.0.3 and the subject Method. For a description, recover its claims, expression and publication under their patterns. Recognize each claimed holon under its own pattern. |
@@ -247,7 +247,7 @@ Emergence-family wording can mark a useful explanatory question while leaving it
 
 ### B.2.P:10 - SoTA-Echoing
 
-FPF uses claim-kind recovery (B.2.P:4.1–4.4) to keep whole reidentification with `B.2` and ordinary characteristic, capability, evidence, and measurement claims with their subject patterns. Membership, a constructed whole, an acting collective system, a whole-level characteristic bearer, and a candidate new holon named by an MHT claim must be identified separately. Publication, source-use, model, dashboard, and architecture-description claims remain separate from the in-life whole-reidentification claim.
+FPF uses claim-kind recovery (B.2.P:4.1–4.4) to keep whole reidentification with `B.2` and ordinary characteristic, capability, evidence, and measurement claims with their subject patterns. Membership, a constructed whole, an acting collective system, a bearer of a characteristic of the whole, and a candidate new holon named by an MHT claim must be identified separately. Publication, source-use, model, dashboard, and architecture-description claims remain separate from the in-life whole-reidentification claim.
 
 A historical comparison shows why the distinction matters for mathematical emergence. [Hoel, Albantakis, and Tononi (2013), Abstract and Fig. 2](https://pubmed.ncbi.nlm.nih.gov/24248356/) compare effective information at micro and macro scales in systems whose micro mechanisms are fixed; a macro model can have greater effective information.
 

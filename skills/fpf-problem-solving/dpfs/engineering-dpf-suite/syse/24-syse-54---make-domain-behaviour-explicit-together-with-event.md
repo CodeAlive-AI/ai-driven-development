@@ -187,9 +187,9 @@ The crew's pickup request must name H31. Acceptance requires H31 to be active an
 be before 10:00 on the agreed reservation time basis. Accepted pickup changes the assignment from held to
 collected; the hold is no longer available for expiry release. At or after the deadline, pickup under H31
 is refused even if the expiry worker has not run. **Release expired hold** checks that H31 is still active
-and its deadline has passed before releasing it. The group has now exposed a concurrency requirement:
-pickup and expiry must be decided against compatible authoritative state and time conditions. It records
-that requirement for the software design.
+and its deadline has passed before releasing it. The chosen policy for the hold has a consequence for concurrent decisions.
+Pickup and expiry decisions about the same hold need a consistent account of its state and the time. The group records
+that condition with the policy on which it depends so the software designers can revisit both together.
 
 | Challenge | Expected behaviour in the proposed model | Consequence for design |
 | --- | --- | --- |

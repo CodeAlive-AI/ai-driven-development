@@ -100,7 +100,7 @@ The practice can overrepresent participants who write persuasive objectives or c
 
 **No failures because targets keep moving:** allow justified revisions while preserving the earlier basis and affected commitments.
 
-**Individual-only alignment:** retain horizontal contribution agreements and joint capacity even where individual goals are useful.
+**Individual-only alignment:** agree what teams supply to one another and check their combined capacity even where individual goals are useful.
 
 ### GOALS.5:9 - Consequences
 

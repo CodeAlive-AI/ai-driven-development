@@ -6,21 +6,21 @@
 
 ### B.1:0 - Use This When
 
-Use this pattern when a project needs to say how several admitted objects are considered as a whole, or when a whole-level claim depends on parts, collection belonging under the collection's own rule, component structure, constructional grounding, or a selected aggregation rule.
+Use this pattern when a project needs to say how several admitted objects are considered as a whole, or when a claim about the whole depends on parts, collection belonging under the collection's own rule, component structure, constructional grounding, or a selected aggregation rule.
 
 Typical moments:
 
 - a product, research paper, or collection is discussed as a whole;
-- a dashboard rolls part measurements into a whole-level characteristic;
+- a dashboard rolls part measurements into a characteristic of the whole;
 - a team calls a role arrangement, method structure, or graph a decomposition, and its part-whole meaning is unclear;
-- a collection needs whole-level characteristics without becoming an acting collective system;
+- a collection needs characteristics of the whole without becoming an acting collective system;
 - an aggregation claim is being used for architecture, assurance, evidence, or MHT reasoning.
 
 **First useful move.** Start with the decision the recipient must make and the evidence already available about its subject. An accepted measurement of the identified whole can settle a question about its value. When the inference depends on constituents or their arrangement, identify whether the claim concerns part-whole construction, collection belonging under its own rule, or collection-as-whole grounding. For other meanings of composition, use the distinctions and supplying patterns in B.1:4.2. If claim-bearing source wording still says only “role,” use `E.10.ROLE` before choosing a branch.
 
 **What goes wrong if missed.** Composition vocabulary and notation can conceal different relations. A role or Method may then be mistaken for a part, a Method structure for evidence of performed Work, a graph for the represented structure, or a collection for an acting whole.
 
-**What this buys.** Use B.1 to identify a proposed whole and the relations and construction rule that ground a whole-level claim. Sections B.1:4.1–B.1:4.5 connect the required relations, evidence, and representations to their supplying patterns.
+**What this buys.** Use B.1 to identify a proposed whole and the relations and construction rule that ground a claim about the whole. Sections B.1:4.1–B.1:4.5 connect the required relations, evidence, and representations to their supplying patterns.
 
 **Not this pattern when.**
 
@@ -43,17 +43,17 @@ When these distinctions are missed:
 2. **Decomposition by label.** A parameter, guard or entry in a procedure is counted as a constituent Method. A Method can itself have constituent Methods when their contributions realize its purpose or maintain its required condition under their rule of combination.
 3. **Work occurrence is inferred from plan.** A method decomposition or schedule is treated as evidence that performed work had those parts.
 4. **Collections become acting systems.** A set, list, batch, fleet, or community is treated as an admitted acting System or responsibility bearer from plural naming, a system-role kind or assignment, a Method, or Work. Admission of the acting collective remains an A.1 question; responsibility also needs the predicate, participants, and pattern or rule that defines it.
-5. **Emergence becomes rhetoric.** A whole-level gain is explained by "synergy" or "more than the sum" without checking existing-whole explanations or B.2 whole reidentification.
+5. **Emergence becomes rhetoric.** A gain for the whole is explained by "synergy" or "more than the sum" without checking existing-whole explanations or B.2 whole reidentification.
 
 ### B.1:3 - Forces
 
 | Force | Tension |
 | --- | --- |
-| Part-whole usefulness vs ontology explosion | FPF needs whole-level reasoning without minting a U-kind for every composed expression. |
+| Part-whole usefulness vs ontology explosion | FPF needs reasoning about the whole without minting a U-kind for every composed expression. |
 | Constructional grounding vs math convenience | Algebra and graphs can make checks precise, but only after the ontology-side object and relation are selected. |
-| Collection value vs false collective agency | Collections can have useful whole-level characteristics without becoming acting systems. |
+| Collection value vs false collective agency | Collections can have useful characteristics of the whole without becoming acting systems. |
 | Method planning vs performed work | A method can guide expected decomposition; work occurrence parts require occurrence identity, timing, and evidence. |
-| Emergence recognition vs ordinary repair | Some whole-level gains require B.2; many are explained inside the existing whole by ordinary part, method, measurement, or architecture repair. |
+| Emergence recognition vs ordinary repair | Some gains for the whole require B.2; many are explained inside the existing whole by ordinary part, method, measurement, or architecture repair. |
 
 ### B.1:4 - Solution
 
@@ -89,7 +89,7 @@ Use:
 - `A.14` for `ComponentOf`, `ConstituentOf`, `PortionOf`, `PhaseOf`, collection belonging under the collection's own rule, aspect, and related vocabulary;
 - `C.13` for constructional grounding through its sum, set or slice accounts;
 - `B.3.5` when a publication choice or named current requirement elects its assurance profile for the relation claim;
-- `C.16` when the current output is a whole-level characteristic;
+- `C.16` when the current output is a characteristic of the whole;
 - `A.1` and `A.15` when the whole is claimed to be an acting collective system.
 
 #### B.1:4.2 - Distinguish part-whole claims from other claims
@@ -97,7 +97,7 @@ Use:
 | Source claim | Ontology-side recovery | Subject pattern |
 | --- | --- | --- |
 | "This object is made of these parts." | Identify the candidate whole and constituents and establish the part relations and construction rule. When holonhood is claimed, apply all six A.1 components and the kind-specific conditions. | `A.1` for holon recognition, `A.14`, `C.13`; `B.3.5` when a publication choice or named current requirement elects its assurance profile. |
-| "These items belong to this collection." | The collection's own belongs-to rule or collection-as-whole grounding; no `ComponentOf` inference. | `A.14`, `C.13`, `C.16` for a collection-level or whole-level characteristic. |
+| "These items belong to this collection." | The collection's own belongs-to rule or collection-as-whole grounding; no `ComponentOf` inference. | `A.14`, `C.13`, `C.16` for a characteristic of the collection or of the whole. |
 | “This role is combined from role factors.” | Unresolved source wording. It may mean a relation among local system-role kinds, a classification or assignment, a participation relation, a naming question, or ordinary prose; none is holonic parthood by default. | `E.10.ROLE` first; then `A.2.7` only for the relation among local system-role kinds, or the pattern for the recovered classification, assignment, participation, or naming claim; use `C.29` when a separate mathematical representation-choice, transfer or reliance question remains unresolved. |
 | "This method has steps, parameters, guards, or variants." | Method relation structure, method family, method description, or work plan; not performed work by default. | `A.3.1` for Method identity and `B.1.5` for composition. Use `B.1.5.CM` to construct a composite Method and `C.29` when a mathematical representation-choice, transfer or reliance question remains. |
 | "This run contained episodes or concurrent sub-runs." | Work occurrence holarchy with timing, evidence, occurrence identity, and work-part relation. | `A.15.1`, temporal pattern, evidence-use pattern. |
@@ -153,7 +153,7 @@ If a supported explanation is sufficient for the receiving use, keep the existin
 
 A pump skid can be a `U.System` holon whose parts include pumps, valves, controller, frame, and connectors.
 
-B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries whole-level characteristics such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
+B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries characteristics of the whole such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
 For dispatch under a specified mass limit for the assembled skid, its certified gross mass can settle that condition. A certified load or applicable bound for each lifting point can settle a question about those loads. To derive them from the assembly, account for the mass distribution, supports and loading conditions. Moving a pump, a constituent of the assembled skid, can leave its gross mass within the dispatch limit while changing the load on a lifting point. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
 
@@ -234,7 +234,7 @@ This conceptual comparison settles which account these FPF claims require and st
 ### B.1:12 - Relations
 
 - **Builds on:** `A.1` for holon recognition, `A.14` for relation vocabulary, and `C.13` for constructional grounding. Use `B.3.5` for Working-Model assurance grounding when a publication choice or named current requirement elects that profile.
-- **Coordinates with:** `A.15` and `A.15.1` for method and work, `A.22` and `C.30` for selected structure and architecture, `C.16` for whole-level characteristics, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
+- **Coordinates with:** `A.15` and `A.15.1` for method and work, `A.22` and `C.30` for selected structure and architecture, `C.16` for characteristics of the whole, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
 - **Refined by:** `B.1.1`, `B.1.2`, `B.1.4`, and `B.1.6` for selected dependency, system aggregation, contextual-temporal aggregation, and work-resource aggregation cases.
 
 ### B.1:End

@@ -19,7 +19,7 @@
 - [A.2.7 - SystemRoleKindRelationStructure - Relations among System-Role Kinds](15-a-2-7---systemrolekindrelationstructure---relations-among-sy.md) (514 lines) — Type: Architectural (A)
 - [A.2.8 - U.Commitment — Individual Duties to Act or Refrain](16-a-2-8---u-commitment-individual-duties-to-act-or-refrain.md) (339 lines) — Type: Definitional ontic pattern
 - [A.2.8.PER - Granted Permission, Exercise, and Non-Prohibition](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md) (338 lines) — Type: Definitional ontic support pattern
-- [A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use](18-a-2-9-u-speechact-communicative-work-and-its-intended-use.md) (421 lines) — Type: Definitional work-ontic pattern
+- [A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use](18-a-2-9-u-speechact-communicative-work-and-its-intended-use.md) (425 lines) — Type: Definitional work-ontic pattern
 - [A.3 - Transformer Quartet: Distinguish Work, Performer, Method and Method Description](19-a-3---transformer-quartet-distinguish-work-performer-method.md) (216 lines) — Use this pattern to distinguish a performed Work occurrence from its performer, enacted Method and any relied-on MethodDescription. Recover the A.13 basis of the System or Systems credited at the...
 - [A.3.1 - U.Method: Reusable Way of Doing with Explicit Applicability](20-a-3-1---u-method-reusable-way-of-doing-with-explicit-applica.md) (471 lines) — Type: Definitional pattern
 - [A.3.1.MR - Candidate-Method Recovery from Work Evidence](21-a-3-1-mr---candidate-method-recovery-from-work-evidence.md) (219 lines) — Type: Architectural (A)

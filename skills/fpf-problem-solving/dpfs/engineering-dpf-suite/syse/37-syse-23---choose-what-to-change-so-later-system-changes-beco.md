@@ -571,7 +571,7 @@ not answer the physical tooling or stock constraint.
 | claim-kind collapse | Architecture characteristics, holder capability, change-Work results, joint arrangements, and causal contribution are all assigned to one *evolvability bearer*. | Classify the claim first; identify the subject and evidence required by that claim kind. |
 | system-of-interest-only bias | All change difficulty is attributed to the architecture of the project system-of-interest. | Inspect family, builder, platform, Method, Agent, Work, and cross-structure constraints for the named change family. |
 | single-score bias | Lead time, option reach, evidence reuse, rollback, defects, and cost collapse into one evolvability number. | Use one characteristic where sufficient or a `C.25` quality bundle with visible coordinates and windows; keep Work results and resources under their own subjects. |
-| modularity dogma | More modules and interfaces are assumed to mean easier evolution. | Name the change family, coupling affected, interface cost, cross-level conflict, performance loss, and evidence needed. |
+| modularity dogma | More modules and interfaces are assumed to mean easier evolution. | Name the change family, the coupling affected, the interface cost, any performance loss and the evidence needed. What becomes impracticable when the interface changes, and why? |
 | software-transfer bias | Feature flags, CI/CD, fitness functions, or microservices are copied into physical engineering unchanged. | Preserve material configuration, manufacturing, integration, specialist, safety, assurance, release, and service constraints. |
 | platform halo | A new engineering platform is assumed to improve product outcomes. | Compare its finite contribution to representative changes of the project system-of-interest and displaced provider burden. |
 | automation and AI bias | Variant generation or code change is treated as autonomous whole-project evolution. | Identify the performing Agents, assignments, Work, review, authority, evidence, and release decisions. |
@@ -614,7 +614,7 @@ Apply all ten conditions, within the scope each one states.
 The project gains a practical answer to *where should we invest so that the named later changes become reachable
 and affordable?* Redesign of the project system-of-interest, family architecture, builder reconfiguration,
 platform Work, Method change, and separately justified capability or organization work can be compared while
-keeping their subjects and relation types distinct. Genuine cross-level conflicts remain visible. Possible-future benefits do not enter
+keeping their subjects and relation types distinct. Can the processor board, as part of controller `C17`, handle the extra interface load while `C17` still responds in time? Does test rig `R4`, an external service provider, have time both to support installed controllers and to qualify the change? Possible-future benefits do not enter
 the current baseline.
 
 The cost is a more disciplined claim and architecture account. There may be no single evolvability number, and

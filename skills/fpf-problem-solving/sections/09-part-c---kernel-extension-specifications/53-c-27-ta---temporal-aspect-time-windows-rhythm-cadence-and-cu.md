@@ -192,26 +192,26 @@ Identify what each report needs to be current about for the comparison, the rele
 
 #### C.27.TA:5.3 - Architecture Recovery Timing
 
-An architecture move is expected to reduce an interlevel conflict after two release cycles.
+For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce the hours of lost capacity by the end of the next two release cycles.
 
 C.27.TA states the expected recovery timing for the selected structure discussed by the C.30 architecture claim, under the release-cycle reference and window. Use A.22 and the applicable architecture pattern to identify that structure independently; the claim episteme is not its proxy. Use A.3.4 for the proposed structure transformation and evidence/result patterns for any observed effect.
 
 ```text
 TemporalAspectStatementClaimContent:
-  entityOfConcernRef: the independently identified selected structure discussed by the C.30 interlevel-conflict claim.
+  entityOfConcernRef: the arrangement for authorizing pump outages in the station operations service.
   entityRulePatternCitation: A.22 plus the applicable C.30 architecture-structure pattern.
   sourceOrUseBoundaryRef?: the C.30 architecture claim supplying this expected recovery-timing assertion.
   claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations-service architecture concern during release train R14-R15.
   aspectPredicate: recoveryTiming.
   temporalReference: release train cycle.
   windowOrInterval: two release cycles after the accepted architecture move starts.
-  measuredReadingRef?: measurement result for the operations-service conflict indicator, if C.16 measurement is being made.
+  measuredReadingRef?: hours below required capacity due to overlapping outages in each cycle, if measured under C.16.
   directRelationDeclarationRef?: A.3.4 transformation declaration, if that relation is current.
   obtainingRelationOccurrenceRef?: omitted here; the expected reduction is not an obtaining transformation occurrence.
   receivingUseRulePatternCitation: A.3.4 for bounded transformation, C.30 for selected architecture structure, and the evidence/result pattern for an observed effect.
   validityOrCurrentnessCondition?: valid only while the same selected structure, release train, and conflict indicator remain in force.
   refreshOrReopenCondition?: reopen if the conflict indicator worsens, the release train changes, or the selected structure changes before R15 close.
-  blockedLocalOverread: this recovery-timing claim does not prove that the architecture move reduced the conflict.
+  blockedLocalOverread: to assess the effect, compare actual shortfalls under comparable demand and identify which outages the rule changed.
 ```
 
 #### C.27.TA:5.4 - Work Rhythm

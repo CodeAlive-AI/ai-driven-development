@@ -1,4 +1,4 @@
-## DTM.Reference:4 - Protection and the simultaneous method vertical
+## DTM.Reference:4 - Which operations belong to the work being protected?
 
 Which operations constitute this work, and which results or conditions does it use? Start with what the customer commissioned. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
 
@@ -13,6 +13,6 @@ Change the commission while keeping the team and time fixed. A check performed f
 
 For example, a reviewer may know the difference between a valid and invalid result, yet lack a way to observe it before the delivery deadline. Increasing the number of reviews will not supply that missing operation. Alternatively, the operation may exist but consume the same scarce capacity needed for delivery. Those are different acquisition and operational questions.
 
-FPF B.1.5.EW and C.32.MWA recover the constituent relation and simultaneous support. Human capability development, AI training, technical implementation and operational methods supply their own missing contributions. Use the parts and supporting relations established for the work in question.
+FPF B.1.5.EW and C.32.MWA recover which actions constitute the work and where it needs concurrent support. Human capability development, AI training, technical implementation and operational methods supply their own missing contributions. Use the parts and supporting relations established for the work in question.
 
 The reference of protection remains explicit throughout: who is protected from whose action, which result is preserved, and who bears the response's cost. Incoming and outgoing harm are useful questions in safety/security discussions, not an exhaustive definition of those terms. An aggregate collective advantage does not automatically settle a constituent's interests.

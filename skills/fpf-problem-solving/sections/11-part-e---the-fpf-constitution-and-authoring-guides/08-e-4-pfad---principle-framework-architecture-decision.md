@@ -251,7 +251,7 @@ Selecting either architecture neither admits its edition nor establishes its pub
 
 The E.9 DRR records the selected description and publication architecture, alternatives, practical consequences and reopen conditions. The decision selects what to build or revise. Disciplinary parthood requires its own grounds.
 
-Identify the Suite edition and constituent editions, an unambiguous home for each full Method, whole-level patterns and the route to external suppliers. Select the Suite's architectural-reference unit and its embedded or separate carrier. Identify whether it shares the framework's edition boundary or has an independently useful change rule under E.4:4.1.
+Identify the Suite edition and constituent editions, an unambiguous home for each full Method, patterns for the whole and the route to external suppliers. Select the Suite's architectural-reference unit and its embedded or separate carrier. Identify whether it shares the framework's edition boundary or has an independently useful change rule under E.4:4.1.
 
 The Suite's Architectural Reference must explain the selected architecture and use-changing reasons without requiring the DRR. Publication, availability, maintenance and product-series continuity remain separate claims under E.4:4.2.
 
@@ -347,7 +347,7 @@ A framework author proposes to assemble geotechnical, structural and constructio
 
 The field account identifies the field's continuing concern with realizable built works and the conditions under which alternative subdisciplinary contributions preserve that whole. These facts support the particular composite-field claim under C.20.
 
-The Suite describes that field assembly and develops any missing whole-level Method for reconciling those contributions. Its edition includes the constituent DPF descriptions with their usable cases and limits. Finance is an external supplier when a project needs investment analysis. Its entire discipline is not made part of the Suite by that use.
+The Suite describes that field assembly and develops any missing Method that reconciles those contributions for the whole. Its edition includes the constituent DPF descriptions with their usable cases and limits. Finance is an external supplier when a project needs investment analysis. Its entire discipline is not made part of the Suite by that use.
 
 The Suite's Architectural Reference explains that composition, the alternatives and the conditions that make the arrangement useful. A problem-led entry can direct a practitioner to the relevant engineering Methods and the external finance result. The account returns to their full explanations. Develop the integration operation in the Method whose result requires it. Give it a separate E.8 pattern when practitioners can recognize and use it as a Method in its own right.
 
@@ -460,7 +460,7 @@ Authors can mistake a table row or reference list for the relation it records. S
 | CC-PFAD.6 Object boundaries | Answer, acceptance, DRR, authoring Work, Method results, edition, and publication remain distinct. Proposal locators serve discovery. For a programme answer, the exact persisting subjects, any provider System, maintenance relation, accepted commitment, or admitted service state that independently obtains, each bounded inquiry Work occurrence, and each evidence-package edition remain distinct. |
 | CC-PFAD.7 Conditional apparatus | Naming, quality, admission, currentness, and package details appear only when they change the answer or serve a named use. |
 | CC-PFAD.8 Reopen condition | The DRR states what change in field boundary, framework architecture, evidence, or receiving use requires reconsideration. For each framework-edition dependency, it distinguishes a change of the relied-on edition from a material change to a relied-on claim and names the dependent use to reopen. |
-| CC-PFAD.9 DPF Suite decision | A Suite answer establishes the C.20 composite discipline, its constituent subdisciplines and actual coverage before choosing the framework assembly. It separates part-of, specialization and external use; names constituent and whole-level Methods, their current homes and connections; compares independent frameworks and alternative partitions; and states useful consequences and reopen conditions. Suite edition, constituent editions, Reference, publication-series continuity, availability and maintenance remain separately supported claims. |
+| CC-PFAD.9 DPF Suite decision | A Suite answer establishes the C.20 composite discipline, its constituent subdisciplines and actual coverage before choosing the framework assembly. It separates part-of, specialization and external use; names the constituent Methods and the Methods for the whole, their current homes and connections; compares independent frameworks and alternative partitions; and states useful consequences and reopen conditions. Suite edition, constituent editions, Reference, publication-series continuity, availability and maintenance remain separately supported claims. |
 
 
 When audience access, whole cost or shared change can alter the architecture answer, apply :4.1.1: keep the promised result fixed, identify relevant preparation and support, compare an adequate available alternative, and expose the decisive cost or change dependency. This is a conditional substantive comparison, not a required numerical score.

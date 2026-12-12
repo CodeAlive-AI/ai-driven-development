@@ -69,7 +69,7 @@ State the correspondence the conclusion relies on. For example, establish which 
 
 Where the interaction is unclear, examine how the conditions of the whole affect the selected action and how the action contributes to the inquiry. Use available evidence of the operation. If a contribution is missing, consider obtaining it or rehearsing the combination under the time, access and cost conditions in §4.3. Stop when the supported finding and its limits answer the question.
 
-Use the direct FPF pattern when a stronger relation claim matters: `A.3.1` for Method identity, `B.1.5` for Method composition, and the applicable Work or authority pattern for those distinct claims. A Method stack requires explained constituent connections, not a count of activities. If a changed whole no longer supports its old identity, reidentify it rather than preserving a convenient label.
+Use the direct FPF pattern when a stronger relation claim matters: `A.3.1` for Method identity, `B.1.5` for Method composition, and the applicable Work or authority pattern for those distinct claims. To describe a method at several scales, show what each submethod contributes and how the method combines those contributions. If a changed whole no longer supports its old identity, reidentify it rather than preserving a convenient label.
 
 #### PSDA.17:4.3 - Locate an interaction and its consequences
 
@@ -209,7 +209,7 @@ Coordination can cost time and can delay or narrow the result. Separate roles ne
 
 Method choice and faithful facilitation do not by themselves settle whether their enactment can satisfy several conditions at once. The same adequate inquiry Method may fail under one allocation of attention or one result-closing rule and remain usable under another. Conversely, an apparent scheduling change can replace a Method's essential confirmation or evidence condition.
 
-The pattern therefore starts at one threatened result, recovers selected relationships, and compares arrangements through their consequences. A constituent can perform part of ongoing inquiry while other work overlaps it or supplies a later result. Recovering that vertical connection can locate a missing ability or semantic join that a different timetable would leave unresolved. This distinguishes structural interference from an ordinary claim disagreement and avoids reopening the entire engagement after each correction.
+The pattern therefore starts at one threatened result, recovers selected relationships, and compares arrangements through their consequences. A constituent can perform part of ongoing inquiry while other work overlaps it or supplies a later result. Identifying which action does which part of the inquiry can reveal a missing skill or a difference in what the participants mean. A new timetable alone would leave either difficulty in place. This distinguishes structural interference from an ordinary claim disagreement and avoids reopening the entire engagement after each correction.
 
 Retain a simple sequence when it preserves the required work. Report a material interaction when it changes the conclusion or the grounds for it. A proposed arrangement can identify how to handle that interaction. To claim it worked, use evidence from the stated operating conditions.
 

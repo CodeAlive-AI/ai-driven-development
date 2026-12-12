@@ -213,7 +213,7 @@ The comparison takes effort, and some effect claims remain uncertain until local
 
 ### OPS.17:10 - Rationale
 
-Method-level comparison preserves the connection between a working problem and the action intended to change it. It is especially useful where several traditions overlap in vocabulary but act on different objects: a ready queue, a case, a scarce resource, a service-event population or a cash consequence.
+Comparing the methods preserves the connection between a working problem and the action intended to change it. It is especially useful where several traditions overlap in vocabulary but act on different objects: a ready queue, a case, a scarce resource, a service-event population or a cash consequence.
 
 The separate feasibility and preference steps preserve non-negotiable conditions while allowing a real choice among useful alternatives. Review then follows the affected claim, making evidence reuse possible without treating the method as timeless.
 

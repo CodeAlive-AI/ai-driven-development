@@ -86,7 +86,7 @@ as constituents, customers or other participants. Establish which relations form
 a festival, an existing producer might organize one edition. A continuing series organization
 may have different operations, commitments and an identity that persists between editions.
 
-Changing the scale of a description can reveal a pattern in many lower-level states.
+Grouping accounts of several festivals can reveal a recurring pattern. What, if anything, connects those festivals into a continuing organization?
 To identify a whole, establish the actual constituents, the relations through which
 they compose it, the other construction conditions in `A.1` and the criterion for
 its proposed kind. A macrovariable or a different view can guide that investigation.
@@ -108,9 +108,9 @@ a repertoire through teacher turnover does require evidence of that continuity.
 | Memory | A repertoire, teaching lineage, curriculum, archive, instrument setup or handover can support recovery of material or the practice after turnover. For a claim about actual recovery, identify who used it, in what work, and what was recovered. |
 | Transitions | Identify the candidate’s states and what changed between them. Use individual performances or publications as evidence where they bear on that change. |
 | Recognition and selection | Variants, teachers, performers, works, or Methods are amplified, suppressed, retained, or dropped through relations that obtain at the candidate boundary. |
-| Downward effect | The candidate changes what performers train, what creators make, what teachers teach, what partners expect, or what events and media present. |
+| Influence on participants | Which arrangements change what performers train, creators make, teachers teach, partners expect or events and media present? How do they reach the participants affected? |
 | Persistence and identity | The candidate remains identifiable across turnover of individual Agents, artifacts, events, venues, or trends under a stated reidentification rule. |
-| Temporal scale | Compare the duration of the candidate’s states or memory with the lower-level work relevant to the claim. Establish the times on which a conclusion about persistence depends. |
+| Temporal scale | How long does the relevant arrangement, commitment or memory persist in the whole compared with the work that depends on it? For example, what evidence connects the same teaching practice across successive teaching assignments? |
 | Larger-assembly compatibility | Identify a rule by which a larger scene, discipline, organization or cultural ecology could integrate the candidate. Establish whether its boundary, interfaces and identity can satisfy that rule. |
 
 If an assignment is offered as evidence of continuity, use `A.2.1` to identify its kind, the relation it
@@ -279,7 +279,7 @@ dynamic property defeats none of them.
 | Consequence of the distinction | A named scene or a worked example supplies the project boundary in advance. | Derive the boundary from what the recipient will do. For a design, compare how allowed arrangements could sustain the required practice. For an account of an existing organization, establish which relations held in the period. The grounds for recommending a design may be sufficient before anyone implements it. |
 | Prior identity where the claim concerns a transition | Novelty obscures an existing subject, or a first recognition is dated as a formation. | With a grounded prior whole, test whether its identity rule accommodates the changes. For a first recognition, date the evidence of construction. Establish when the organization formed from evidence about its formation. |
 | Candidate identified under its kind | A label, diagram, archive or aggregate value is treated as establishing a whole. | Apply the six A.1 conditions to this candidate and the separate criterion for its admitted kind. |
-| Part–whole, scale, and coarse-graining stay distinct | A representation operation substitutes for world-side construction. | Identify the whole and the constituents relevant to the decision. For that subject, compare what a detailed and a coarser account each allow at the same question. For a historical claim, establish which relations actually held. For a design, show which relations would have to hold, who could secure them and what they would enable. |
+| Composition, duration and the distinctions retained in a model stay distinct | A representation operation substitutes for world-side construction. | Identify the whole and the constituents relevant to the decision. For that subject, compare what a detailed and a coarser account each allow at the same question. For a historical claim, establish which relations actually held. For a design, show which relations would have to hold, who could secure them and what they would enable. |
 | Music-and-Dance relations change the test | Generic emergence language hides the field problem. | Use suitable observations of repertoire, performance, teaching, embodied memory, recognition, selection, circulation or local production as the claim requires. |
 | Grounds for a claimed effect on local work | Influence is inferred from publicity or correlation alone. | Identify the relation and compare work under conditions that can distinguish its contribution from other changes. |
 | Continuity through the specified turnover | A single event or artifact is taken to establish a continuing organization. | Use its identity rule and evidence across the relevant turnover. State any remaining uncertainty about persistence and retain the other findings. |

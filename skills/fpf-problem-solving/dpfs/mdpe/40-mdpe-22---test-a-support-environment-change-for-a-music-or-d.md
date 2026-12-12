@@ -63,7 +63,7 @@ Identify the practical relation behind each name. For example,
 
 A school, festival, platform, camera or algorithm may contribute to several arrangements. When
 a project concerns a scene, ecology or niche, identify the participants, systems and relations
-in that setting. A claim about a cultural level requires evidence of that wider organization.
+in that setting. If the claim is that these participants form a larger cultural whole, establish what holds them together (MDPE.24).
 
 When a formal assignment matters, use `A.2.1` to identify the assignment, its holder, the
 kind of relation the assignment establishes, the local role, relevant participants and scope. For attribution of particular work to a
@@ -303,7 +303,7 @@ When checking those conclusions, consider whether
 - the claims about visibility and practice match what official, scholarly, press or platform sources establish,
 - the appraisal accounts for lost alternatives and burdens shifted to others,
 - the observation period covers the claimed outcome or retention interval, and
-- a claim about a new scene, level, attractor or larger cultural whole has evidence of the particular organization, level or pattern of change being claimed.
+- a claim about a new scene or larger cultural whole identifies its constituents and their organizing relations, and a claimed pattern of change such as convergence on an attractor has evidence over the relevant period.
 
 ### MDPE.22:6 - Common Failures and Repairs
 

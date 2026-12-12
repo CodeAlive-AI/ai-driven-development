@@ -1,4 +1,4 @@
-## CUST.Reference:6 - Learn from Practice without Confusing the Result Levels
+## CUST.Reference:6 - When Should a Customer Case Change the General Method?
 
 The field combines knowledge about customization and productization with practices that can correct that knowledge. Its recurring claims include the dependence of local results on their conditions; the relation between family invariants and variation; the work and support needed for repetition; the effect of volume, variety and time on burden; and the consequences of common changes for current obligations.
 

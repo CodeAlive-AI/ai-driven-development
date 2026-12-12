@@ -59,7 +59,7 @@ Then preserve the input status:
 | admitted Method | Exact admitted local `U.Method` variant, exact relied-on version or separately classified `U.MethodDescription`, and bounded evidence for the operating use | The practitioner population and cultural predicate remain independently supported claims. Any intervention, needed authority, or claimed later observation has its own basis. |
 | candidate or observed practice | Exact candidate account or source-described practice variation, its status, actual claim-bearing materials, and independently supported Work facts | The account can support an observation about receiving use. Admission as a Method, classification of a MethodDescription and enactment of that Method each require their own grounds. |
 
-An `OPS.16` return may supply either row exactly. An `OPS.17` repertoire may supply current alternatives and lineage claims. An `OPS.19` result may supply a candidate variation or consequence when its cross-scale decision matters. None supplies the cultural claim by adjacency.
+An `OPS.16` return may supply either row exactly. An `OPS.17` repertoire may supply current alternatives and lineage claims. An `OPS.19` result may supply a candidate variation or consequence when the operating decision matters. None supplies the cultural claim by adjacency.
 
 #### OPS.20:4.2 - Select one value and one testable cultural predicate
 

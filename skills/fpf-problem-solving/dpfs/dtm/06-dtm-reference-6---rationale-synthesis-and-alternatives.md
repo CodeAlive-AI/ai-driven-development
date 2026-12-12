@@ -11,7 +11,7 @@ Biological and epidemiological sources contribute mechanism distinctions, not cl
 | Contribution to the synthesis | Where it changes the method | Retained limit |
 | --- | --- | --- |
 | Separate coupling or replication from contribution to useful work | DTM.1; competing positions on cognitive offloading are compared there | State labels and chosen scores do not establish harm. |
-| Distinguish contact, uptake, reconstruction and cross-scale interaction | DTM.2/.3/.6 | Human learning, AI training and biological establishment need different subject laws. |
+| Distinguish contact, uptake, reconstruction and interaction between change within participants and spread among them | DTM.2/.3/.6 | Human learning, AI training and biological establishment need different subject laws. |
 | Separate counted units and causal selection | DTM.5 | Contribution counts are not automatically reproduction of collectives. |
 | Recover a shared control or support relation | DTM.7 | An architectural analogy does not prove capture or intent. |
 | Separate protection targets and include response effects | DTM.8/.9 | Lower local consequence need not mean lower transmission or lower harm elsewhere. |

@@ -109,7 +109,7 @@ claim—for example, an interaction, control relation, affected System, or sourc
 
 Authority constrains who may change a System; it does not draw the System boundary. Ownership can matter to a
 decision without establishing containment. A containing whole matters when its actual or proposed proper-part
-relations and whole-level consequences change the use or concept. Distinguish supported actual relations from
+relations and their consequences for the whole change the use or concept. Distinguish supported actual relations from
 proposed relations and qualified predictions; a future whole need not already exist for its proposed
 arrangement to affect the concept.
 

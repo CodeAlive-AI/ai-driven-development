@@ -75,7 +75,7 @@ The comparison can favor visible billable work over maintenance, care, recovery 
 
 **Focus by hiding BAU:** keep a short change agenda while preserving the full decision-changing workload and service conditions.
 
-**Alignment by cascading numbers:** translate direction through the receiving contribution and verify the horizontal dependencies.
+**Alignment by cascading numbers:** identify what each team contributes and check which results the other teams need from it.
 
 **Borrowed capacity counted repeatedly:** compare simultaneous demands and the dates at which each result is needed. Re-sequence only when those dates permit it.
 
@@ -89,7 +89,7 @@ The set, rather than the individual target, is the right comparison object when 
 
 ### GOALS.3:11 - SoTA-Echoing
 
-Doerr's alignment cases, cross-functional resource guide and accounts of late dependencies motivate concrete horizontal agreement. The alternative of purely top-down numerical cascading is retained only where it accurately represents contributions. OPS.19 and LDR.2 supply stronger present methods for shared work and complete proposals. New evidence about the actual dependency or capacity reopens the arrangement without requiring another organization-wide goal-setting exercise.
+Doerr's alignment cases, cross-functional resource guide and accounts of late dependencies motivate agreements between the teams that supply and use each result. The alternative of purely top-down numerical cascading is retained only where it accurately represents contributions. OPS.19 and LDR.2 supply stronger present methods for shared work and complete proposals. New evidence about the actual dependency or capacity reopens the arrangement without requiring another organization-wide goal-setting exercise.
 
 ### GOALS.3:12 - Relations
 

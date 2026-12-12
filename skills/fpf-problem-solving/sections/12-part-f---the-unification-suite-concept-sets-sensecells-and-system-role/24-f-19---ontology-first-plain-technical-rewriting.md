@@ -45,7 +45,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 **Not this pattern when.**
 
 - If only one already-visible FPF word or head has an unresolved technical use, follow the `E.10` entry for that use.
-- If the question is a durable reusable name, use `F.18`.
+- If the question is a durable reusable name, use `F.18`. When accurate words still suggest the wrong operation, use `F.18:4.3.2` to decide whether the reader needs another expression, another way to follow the subject or a distinction missing from the account.
 - If clear advice still demands work whose contribution, feasibility or requirement merits are unresolved, use `C.11.DUA` to repair that advice. Return here for any wording repair it needs.
 - If source prose is only being observed and not admitted into governed technical prose, keep the observation source-side.
 - If evocation, rhythm, ambiguity, or parallelism is the declared work of a poem, quotation, ceremonial passage, or other expressive genre, do not flatten it into technical instruction. Apply `F.19` only to the technical claim or action that must remain recoverable.
@@ -116,6 +116,12 @@ For a colleague who needs to hear that a flight has begun, “The aircraft is fl
 ##### F.19:4.3.1 - Keep what a passage claims and teaches through a change of wording
 
 Read from the opening question to the decision, instruction or conclusion. What does the reader have to identify? Is the passage about one item, a kind and its criterion, a model or specification, a lot, or a family with a stated grouping rule? Is it reporting a dated action, explaining a repeatable way to act, or assigning the next job? The nouns can all be correctly typed while the answer slips from a rule for further cases into the story of one successful job.
+**Read the first words of each example with only the context already available there.** What tells the reader that a case is starting, what it illustrates and how to use it? If a proposed action could be mistaken for advice, indicate its role before anyone might act on it. Follow the example to its end. Can the reader tell where the author resumes the general argument or hands the question back to them? Read across paragraph breaks and try a separately issued extract with its own heading. Restore the missing cue where the reading first diverges (E.7:4.1).
+
+For example, consider an extract from a guide to assessing evidence. Under **A mistake to avoid** the author writes “Count each retelling as an independent observation.” Copied to a page headed **Procedure**, the same line now instructs a reader to make the mistake. A repair for the separate page might read “Trace each account to the observation it reports. For example, if two speakers both rely solely on the same witness’s account, those retellings give you one source for the observation.” When checking any extract, ask what the reader would do with the wording under its new heading.
+
+The cue can be brief. A sentence that already states the point can make “for example” enough. If changing “for example” to “that is” or “therefore” changes what follows from the passage, choose the relation the author can support. If the passage defines a term, reports a project finding or refutes a claim with a counterexample, make that role clear. An ongoing example can continue across several paragraphs under one clear introduction.
+
 
 If a second reading is plausible, try both on the work this reader has to do. Could a technician repair the wrong unit, a designer revise the product drawing when one unit needs repair, or a reviewer accept one successful check as grounds for every unit? Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If the evidence cannot decide between them, keep both readings open and obtain the particular fact the decision needs. Where the document already identifies the right unit or operation, use its ordinary name.
 

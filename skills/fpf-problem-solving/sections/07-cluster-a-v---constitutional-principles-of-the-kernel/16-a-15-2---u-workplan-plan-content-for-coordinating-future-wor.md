@@ -123,7 +123,7 @@ A method description may describe generic participant meanings and intended effe
 
 Keep these three relations distinct:
 
-* **Method composition** admits a composite `U.Method` only when A.3.1/B.1.5 supplies the submethods, whole-forming relations, and whole-level commitments.
+* **Method composition** admits a composite `U.Method` only when A.3.1/B.1.5 supplies the submethods, whole-forming relations, and commitments for the whole.
 * **Work organization** starts with A.15.1 work-part relations. Temporal overlap is an independently governed interval fact under C.27.TA, and coordination is a separate direct claim when it obtains. Shared parentage or overlap creates neither a `ConcurrentPartOf_work` primitive nor coordination.
 * **Plan-content organization** arranges declaration-local `PlanItem` components inside the ClaimGraph for coordination. It is epistemic organization, not world-side work or method mereology.
 

@@ -148,7 +148,7 @@ Use separate grounds for preferences, representation or operating scenarios when
    delay, displacement, and downside. Compare what each proposed observation and the combined inquiry could contribute with the resources they would require in the available decision window. Retain the residual and reopen condition that matter to the receiver.
    Reopen the account when a new bearer, changed configuration
    or use, conflicting value claim, failed premise, or required missing authority could change the decision. If
-   discovery reveals that the operating situation or the requirements of those affected are insufficiently understood,
+   discovery leaves open how the system will be used or which conditions those affected need or are entitled to,
    reconsider broader elicitation or scenario work against that missing result and its attainable contribution.
 
 Discovery, design, trial, specialist inquiry, and consequence observation can overlap and reopen one another.
@@ -232,10 +232,10 @@ deferring the irreversible geometry choice; operating approval remains a separat
 Suppose the only qualified engineer has 45 minutes before the decision. A proposed 30-minute geometry walkthrough
 is attainable only if access, preparation, and interpretation also fit that window. If entry requires a
 70-minute induction, withdraw that proposal and return the qualified account already available. A larger inquiry
-is warranted only for a result the receiving decision needs: for example, elicitation if footpath-priority
-requirements remain unsettled, or scenario development if replenishment and crossing arrangements are not yet
-defined. Those results may expose further bearers and revise the layout alternatives; they do not replace the
-missing physical-clearance evidence. If an existing qualified geometry and access account settles the
+is warranted only when it can help settle the choice. Discuss priority if it is still open whether and when pedestrians
+have priority. Develop the scenario if replenishment and crossing arrangements are still to be
+defined. These inquiries may change which layouts the team considers. To settle clearance, obtain the
+missing physical evidence. If an existing qualified geometry and access account settles the
 narrow choice, use it directly.
 
 For a service example, consider a proposed single reception desk with one clerk. Two departments may each submit a different eight-minute request at opening, both due fifteen minutes later. Each request fits on its own. If both can be due together, their sixteen minutes of work exceed the fifteen available. That permitted case rules out the service guarantee for this design without identifying which request would finish late. With at most one request during the whole interval and at least eight minutes of service available after its arrival, the desk can meet the deadline. A record of a particular day's work would answer which requests actually arrived and when they finished.
@@ -315,7 +315,7 @@ list may omit those who bear its effects. Three approaches answer different miss
 | --- | --- | --- |
 | Use an adequate existing account | Its bearers, configuration, use, horizon, and evidence answer the current decision. | Reuse the qualified answer. Its scope must still fit the choice; a familiar participant list alone is insufficient. |
 | Bounded consequence discovery in this pattern | A possible omitted bearer or consequence could change a named engineering choice, while enough is known about the alternative and use to trace that consequence. | Return supported occurrences, modal paths, and a decision contribution or explicit gap. Accept residual uncertainty without claiming complete preferences, representation, or operating scenarios. |
-| Broader stakeholder elicitation and operational-scenario development | Requirements, conflicting expectations, agreement, or the way an operation would work are themselves missing inputs. | Develop those inputs and revisit the consequence account. The broader work can expose alternatives and consequences that a narrow trace misses; its access, participant effort, and delay must be justified for the receiving decision. |
+| Broader stakeholder elicitation and operational-scenario development | Needs, conflicting expectations, agreement, or the way an operation would work are themselves missing inputs. | Develop those inputs and revisit the consequence account. The broader work can expose alternatives and consequences that a narrow trace misses; its access, participant effort, and delay must be justified for the receiving decision. |
 
 NASA's [Stakeholder Expectations Definition](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/),
 especially §§4.1.1.2.1–4.1.1.2.4, connects stakeholder identification and elicitation with expectations, agreement,

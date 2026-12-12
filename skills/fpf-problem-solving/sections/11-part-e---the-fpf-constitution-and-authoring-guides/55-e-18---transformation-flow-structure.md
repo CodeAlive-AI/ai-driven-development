@@ -106,6 +106,8 @@ A gate may authorize or block an intended entry, but it neither creates a future
 
 Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. For example, a Method can call for a check, a technician can perform it during a job, and a report can state its outcome. To explain what happened, establish which performance produced the outcome used in this case. To design a repeatable arrangement, specify how the required check will be provided under the allowed conditions. A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
 
+When a result from one independently identified flow is used in another, [E.18.NET:4.7](59-e-18-net---network-of-transformation-flow-structures.md#e18net47---keep-descriptions-demonstrations-architecture-and-work-outside-identity) shows how to follow that connection through the performers and the methods they use.
+
 Select S under A.22 by four discriminators:
 
 - O: the independently identified constituents;

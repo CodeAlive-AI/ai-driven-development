@@ -68,7 +68,7 @@ E.11 still tells the reader how to state the practical question, obtain a first 
 
 Use `E.11.DSG` for the full architectural reference of a framework, Suite or FPF Library and its useful question-led entries. The account explains the whole's architecture and reasons; an entry starts with a recognizable situation and returns to the full Methods, available results, evidence or a statement of what is missing.
 
-For a Suite, distinguish constituent subdisciplines from outside suppliers. Embed the framework account in an all-in-one publication; a Suite or Library account can have its own carrier at that assembly level. These are applications of the same explanatory function, not additional frameworks or necessarily independent product series.
+For a Suite, distinguish constituent subdisciplines from outside suppliers. Embed the framework account in an all-in-one publication; a Suite or Library account can have its own carrier for that whole. These are applications of the same explanatory function, not additional frameworks or necessarily independent product series.
 
 A known sufficient contribution remains directly usable; an absent or stale account limits its explanatory route. `E.11.PFP` governs framework publication form.
 

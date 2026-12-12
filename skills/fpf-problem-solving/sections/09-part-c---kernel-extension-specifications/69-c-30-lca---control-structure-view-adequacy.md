@@ -206,7 +206,7 @@ SafetyLossControlStructureNote:
   operationalDesignScopeOrMisuseScope:
   foreseeableMisuseRefs?:
   architectureStructureKindRefs:
-    ControlStructure | ConstraintRequirementStructure |
+    ControlStructure | ConstraintStructure |
     SecurityTrustBoundaryStructure | InformationDataStructure |
     EvidenceAssuranceStructure
   claimPatternUseRefs:
