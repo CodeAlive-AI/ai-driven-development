@@ -8,7 +8,7 @@
 
 Use this pattern when alerts for a software-service loss arrive too often, too late or without an action someone can take. Start with the loss that matters, the time available to respond and who or what can act within that time.
 
-Return the alert rule, its intended response and what the available evidence establishes about detection and response. Identify any missing observation or response capability. For an order to exercise the rule, give the actual result. An operational on-call arrangement also needs people and means able to respond in time.
+Return the alert rule, its intended response and what the available evidence establishes about detection and response. Identify any missing observation or response capability. For an order to exercise the rule, give the actual result. For an operational arrangement, check that the assigned responder can act in time with the means available.
 
 For budget-risk alerting, use the same service, task population, configuration and objective defined through SYSE.36. Do not borrow another service's SLO. A directly observed critical failure may need its own alert without waiting for an aggregate budget calculation. A dashboard trend that can wait for ordinary planning does not automatically warrant an interrupting notification.
 
@@ -25,7 +25,7 @@ The opposite failure is silence caused by lost telemetry, the wrong denominator 
 | Early detection and precision | Rapid interruption can protect users while excessive false alarms consume the attention needed for real failures. |
 | Significant loss and current activity | A long window detects accumulated harm; a short window helps determine whether that harm is continuing. |
 | Shared defaults and service fit | Reuse simplifies maintenance, but traffic and consequences can invalidate an inherited rule. |
-| Notification and response | Detecting a condition is useful only when an available action can change its consequence. |
+| Notification and response | A loss may matter for analysis even when an immediate interruption would come too late to help. |
 
 ### SYSE.37:4 - Solution
 
@@ -33,7 +33,7 @@ The opposite failure is silence caused by lost telemetry, the wrong denominator 
 
 Identify the user task and the condition that merits action. Distinguish budget risk, a direct task or integrity failure, and loss of observation. They can have different urgency, evidence and recipients.
 
-Recover the qualified observation and response basis; for budget-risk alerting, include the applicable objective and response policy. Determine how much loss may occur before a useful response is no longer possible, including measurement delay, notification, acknowledgement, diagnosis and mitigation time.
+What loss could intervention still prevent? Find the last time at which the response could protect the user’s task. Work back from that time. Allow for mitigation and confirmation, any necessary diagnosis and decision, delivery and acknowledgement of the alert, evaluation and collection of the observations. Account for work that can overlap and for competing calls on the same responder. The time left tells you how long the system can wait for evidence of the loss. If the response already takes too long, change the means of protection before tuning the alert. Use the observations and response authorized for this service. For a budget-risk alert, recover the applicable objective and policy.
 
 Choose an interrupting notification, ordinary work item or observation-only signal according to that response need. Identify the agent assigned to respond, how it receives the notification and which action it can take within its authority. Where a device carries out a fixed response, identify the mechanism and the condition that triggers it. If nobody can receive or perform the response, return that missing capability instead of declaring the alert operational.
 
@@ -41,9 +41,9 @@ Choose an interrupting notification, ordinary work item or observation-only sign
 
 For an event-ratio SLO below 100%, let s be the agreed good-event target and e the observed bad-event fraction for the same eligible population. The normalized burn rate is e / (1 - s). Its meaning depends on the quality and coverage of those observations.
 
-Choose the budget fraction p that warrants action and a decision window w within objective period T. Under a consistent event-rate assumption, the corresponding threshold is p × T / w. If traffic changes materially, relate the actual event counts to the objective's budget rather than treating elapsed time as an exact share of that budget.
+Choose the budget fraction p that warrants action and a decision window w within objective period T. At a constant eligible event rate r, the budget for the period is (1 − s) × r × T bad events. The loss in the window is e × r × w. Dividing that loss by the budget gives the fraction consumed, equal to the normalized burn rate times w/T. The burn rate at fraction p is therefore p × T / w. Specify whether reaching that threshold suffices or the loss must exceed it. If traffic changes materially, relate the actual event counts to the objective's budget rather than treating elapsed time as an exact share of that budget.
 
-Where useful, pair the longer decision window with a shorter confirmation window to distinguish accumulated loss from continuing high consumption. Select additional slower-risk coverage only when its distinct response is needed. More windows increase rule and notification complexity.
+Where useful, pair a longer window measuring accumulated loss with a shorter one testing recent loss. A threshold crossed in the shorter window can indicate that losses are continuing. How much could have changed since the events it counts? If the response depends on the present state, allow time to check it or select an action justified by the recent loss alone. Add a slower rule only when the service needs a distinct response. More windows increase the work of evaluation and notification.
 
 A maximum possible burn rate can be below a proposed threshold for a loose objective. Check that the rule can fire for the failures it is intended to detect. For an objective of 100%, s = 1, so e / (1 - s) is undefined; use a different qualified alerting rule.
 
@@ -53,7 +53,9 @@ Examine ordinary quiet periods and rare task classes. One failure among a few at
 
 Choose a response fitted to that use: a direct failure alert, a longer justified observation, qualified synthetic probes or an agreed objective change may be appropriate. Do not dilute real user failures with successful artificial requests or unrelated services to reduce the reported failure rate.
 
-Treat missing data separately from no bad events. A zero denominator, stale series or absent result is not automatically a zero burn rate. Determine what the loss-of-observation rule requires and whether the response can be delivered. Exercise it when the outcome is needed or the exercise is due. Loss of observation can justify urgent action while the actual service state is still unknown.
+Distinguish a quiet period with no eligible events, a stale series and missing outcomes. For a known population, use the bounds in SYSE.36:4.6 to test the threshold. If the rule calls for both a long and a short window to cross their thresholds, a rate known to be below either threshold rules out this alert at that evaluation. To trigger it, establish both crossings. Use the agreed response to a gap when the evidence leaves the answer open. Address loss of observation in its own right even when the service decision is settled. Check that this response can be delivered and exercise it when the outcome is needed or an exercise is due.
+
+When the short window ends with the long one, a failure in the short window counts in both. If a summary is missing, check what can be recovered from the same population. With complete counts for the long window and its earlier portion, subtract both the earlier failures and the earlier eligible attempts. The two differences give the recent counts. Check that the recent count of attempts is positive before taking the ratio. Use them only if the intervals partition the same events without gaps or double counting. If you know how many attempts were recent but only have a total for failures, allow at most one failed outcome per earlier attempt. Any excess failures must be recent. Conversely, recent failures cannot exceed the total or the number of recent attempts. Compare these bounds with the short-window threshold.
 
 #### SYSE.37:4.4 - Exercise evaluation, delivery and action
 
@@ -65,7 +67,7 @@ Where a person or mechanism must respond, include the subject, affected use, evi
 
 #### SYSE.37:4.5 - Improve from actual response
 
-After use, compare alerts with significant events and resulting actions. Find missed harm, noise, late detection, stale firing and unavailable response. Where a problem is observed, identify which measurement, rule or response arrangement needs repair and act on the supported finding.
+After use, follow a missed or unnecessary intervention from the user’s task through the observations, evaluation, notification and response. Where did events diverge from the design? Repair lost observations at their source. If timely observations led to a late alert, replay the rule against the same events with the actual delays. If the responder acted in time and the loss continued, revisit how the action was expected to protect the task. If no qualified responder was available, arrange another responder or a different intervention. Check for noise, stale firing and missed events after the change.
 
 Return the rule, its intended response, the grounds for reliance and any limits through the existing service configuration and operating account. For a commissioned exercise, include its actual outcome. SYSE.38 supplies diagnosis/restoration when an event is active. For an actual user-task failure, establish recovery from the task result. Acknowledgement or suppression alone does not establish it.
 
@@ -73,15 +75,15 @@ Return the rule, its intended response, the grounds for reliance and any limits 
 
 Construct the rule from the response deadline, then test its behavior over time. An instantaneous error threshold notices a brief burst quickly but can interrupt people for effects that have already ended. A long-window average can detect accumulated loss while continuing to fire long after recovery. Requiring one threshold continuously for a long duration can miss a damaging intermittent failure whose gaps repeatedly reset the timer. Compare these alternatives against histories that represent the loss you need to catch, rather than selecting the query shape first.
 
-A longer-window and shorter-window pair addresses a particular combination: enough loss has accumulated to justify action, and significant loss is still occurring. Use logical AND within that pair. If both fast and slower damage need different timely responses, construct separate pairs and combine the relevant alerting paths deliberately. A slow response can be an ordinary work item instead of a second page. Explain overlap to the recipient or deduplicate it by the affected event so that two valid rules do not create two competing responses.
+A longer-window and shorter-window pair can select a particular combination of accumulated and recent loss. Use logical AND within that pair. If both fast and slower damage need different timely responses, construct separate pairs and combine the relevant alerting paths deliberately. A slow response can be an ordinary work item instead of a second page. Explain overlap to the recipient or deduplicate by the affected event so two valid rules do not create competing responses.
 
-In a constructed exercise, the fast rule notifies at minute 0 and a slower rule at minute 1 about the same overload event A. Retain both window observations under A and request one response. From minute 1, the only available duty engineer needs four minutes to shed permitted low-priority work and confirm relief; A needs that response completed by minute 7.
+For example, consider how shared response capacity changes the choice. In this constructed exercise, the fast rule notifies at minute 0 and a slower rule at minute 1 about the same overload event A. Retain both window observations under A and request one response. From minute 1, the only available duty engineer needs four minutes to shed permitted low-priority work and confirm relief; A needs that response completed by minute 7.
 
 At minute 1, separate evidence also identifies integrity event B, whose qualified containment takes three minutes and must finish by minute 6. Each response needs the engineer throughout and has no qualified safe interruption; its duration includes recognition, the authorized decision, intervention and confirmation. A then B finishes at minutes 5 and 8; B then A finishes at minutes 4 and 8. Neither order protects both deadlines. The engineer holds the delegated incident authority and, under the agreed priority for preventing further corrupt writes, chooses B first; A's timely protection remains unavailable even though its relief can finish at minute 8. Keep B's evidence and response separate from A's grouped notifications. Use SYSE.38 for the active response and SYSE.40 to develop A's overload protection before a recurrence.
 
-If B's next write is instead scheduled for minute 9 and containment before it remains sufficient, A then B fits both limits with the same engineer and actions.
+If B's next write is instead scheduled for minute 9 and containment before it remains sufficient, A then B fits both limits with the same engineer and actions. Check the shared assignment before relying on the response times of two individually feasible alerts.
 
-For example, under the same constant-rate, 30-day, 99.9% assumptions as section 5, choosing 10% budget consumption in three days yields 0.10 × 720 / 72 = 1: a 0.1% bad-event fraction. A selected six-hour confirmation window can show that this slower loss continues. A sustained 0.2% bad fraction has burn rate 2; it may warrant planned reliability work through this rule while remaining below the fast rule's 14.4 threshold. The distinct values express distinct response needs. They are illustrative choices, not a reason to copy a three-day delay into a service whose harm becomes unacceptable within minutes.
+For example, under the same constant-rate, 30-day, 99.9% assumptions as section 5, choosing 10% budget consumption in three days yields 0.10 × 720 / 72 = 1: a 0.1% bad-event fraction. A selected six-hour confirmation window tests whether the recent rate is also high. A sustained 0.2% bad fraction has burn rate 2; it may warrant planned reliability work through this rule while remaining below the fast rule's 14.4 threshold. The distinct values express distinct response needs. They are illustrative choices, not a reason to copy a three-day delay into a service whose harm becomes unacceptable within minutes.
 
 Check the time available after detection. A correctly evaluated predicate may still be too late when collection, evaluation, delivery and mitigation together exceed the useful response interval. Shorten those delays, change the detection rule, or redesign the mitigation if it can no longer protect the result. A higher-sensitivity rule cannot compensate for an unavailable responder or a recovery procedure that takes longer than the remaining useful time.
 
@@ -93,18 +95,22 @@ Keep direct high-consequence conditions alongside budget reasoning when they ans
 
 ### SYSE.37:5 - Archetypal Grounding
 
-Consider a constructed high-volume software service, separate from the sparse ParcelWorks address-form example. Its users/providers have agreed a 99.9% good-event objective over 30 days and a response policy that treats 2% budget consumption in one hour as an urgent risk.
+This example illustrates how to decide whether to interrupt the duty engineer. A high-volume service has an agreed objective of 99.9% good events over 30 days. Under the response policy, call when the last hour has consumed at least 2% of the period’s budget and the average rate of loss in the last five minutes also reaches the chosen threshold. The team uses recent loss as a reason to inspect the current state. Accumulated loss remains in the budget account when the alert clears.
 
-For the illustrative constant eligible-event-rate basis, T = 720 hours, p = 0.02 and w = 1 hour. The threshold is 0.02 × 720 / 1 = 14.4. Multiplying by the allowed bad fraction 0.001 gives a bad-event threshold of 0.0144, or 1.44%. The selected rule requires that threshold to be exceeded in both the one-hour window and the most recent five-minute window.
+For one evaluation, a batch that depends on the service is due to start twelve minutes after the observation window closes. The service has to be restored and checked by then to protect that batch. Allow two minutes to collect and evaluate the records, one to deliver and acknowledge the alert and seven for the assigned engineer to check the current state, apply the authorized mitigation if needed and confirm its effect. These upper estimates leave two minutes to spare. Waiting five additional minutes for another report would put the batch at risk. For a loss that becomes intolerable a fixed time after onset, include the delay to the first qualifying window as well (§4.6).
+
+For this illustration assume a constant 15,000 eligible events per hour, evenly distributed. Over 720 hours the budget is 10,800 bad events. Two percent of that budget is 216 failures. The one-hour burn-rate threshold is 0.02 × 720 / 1 = 14.4. Multiplying by the allowed bad fraction 0.001 gives 0.0144, or 1.44%. That rate means 216 failures in the hour and 18 among the 1,250 events in the last five minutes. At equality the eighteen are part of the 216. The agreed “at least” rule calls the engineer. Strict exceedance would give a different answer at equality.
 
 | Constructed observation | Rule result and meaning |
 | --- | --- |
 | Both windows have a 2% bad-event fraction. | Burn rate is 20 in each window; this urgent condition fires. |
-| The one-hour fraction remains 2%, but the recent five-minute fraction is zero with complete observation. | This active fast-burn condition no longer fires; accumulated budget use still exists. |
-| The short-window series is missing. | Apply the telemetry-loss response. For the alert decision, use other qualifying evidence if available. If the threshold was not exceeded over the hour, the two-window test already fails. If every eligible event in the hour failed, that also settles the short-window rate whenever it contains an eligible event. Otherwise the short-window condition may remain open. |
+| The hour has 2% failures and the last five minutes have none, with complete observation. | The pair no longer calls for interruption. Retain the accumulated loss in the budget account. |
+| The five-minute summary is missing. | Apply the telemetry-loss policy. Below 216 failures in the hour this pair stays silent. With 13,768 or more, it fires even without the summary. Only 13,750 attempts were earlier, so at least 18 failed in the last five minutes. Between these limits check what else is known about timing. |
 | The metric accidentally includes another service's successful requests. | The rule no longer measures the agreed subject and must be repaired. |
 
-The recipient's first qualified action is to inspect the affected task and current service state, then apply the available mitigation under the service's response policy. The exercise verifies the predicate, notification route and recipient response separately. The rule covers fast budget consumption. Slower loss and direct integrity failures need their own response when they matter.
+For example, suppose the hour has exactly 216 failures. If 198 occurred in the first 55 minutes, 18 occurred in the last five and the rule calls the engineer. With 199 earlier, only 17 occurred recently and the rule does not call. With only the hourly total of 216, either outcome fits. An independent count for the earlier interval can therefore settle a decision that the hourly percentage alone leaves open. It must be available in time to help the responder.
+
+The table tests the rule. To rely on a timely response, check delivery and action under §4.4. The first authorized action is to inspect the affected task and current state. Even with eighteen recent failures, service might already have recovered. Use the mitigation if the problem is active and verify the result for the user. Account separately for slower loss and direct integrity failures.
 
 Now consider a low-volume class with ten eligible attempts in an hour and one failure. Its observed bad fraction is 10%; against a 99.9% objective, the normalized burn rate is 100. This arithmetic does not show that the same high-volume paging strategy fits the case. A single high-consequence failed task may merit direct action; an ephemeral retriable failure may warrant a different, explicitly agreed response.
 
@@ -123,8 +129,8 @@ Teams can tune thresholds to reduce page count while losing important failures, 
 - An operational rule identifies the relevant service-task loss or observation gap and a usable response. If that response is unavailable, identify the missing capability.
 - Budget-risk logic uses the matching measured objective and eligible population.
 - Any thresholds or windows used follow the selected loss and response basis.
-- Missing observations have an explicit disposition; count- or rate-based rules also address low traffic and impossible thresholds.
-- Evidence establishes the rule's evaluation for the conditions claimed. For an operational response, the required links work together within the available time. An order to exercise the response also requires that performance.
+- For missing or delayed observations, establish which decisions can still be made in time and what response the gap itself calls for. Check low traffic and unreachable thresholds.
+- For operational use, check detection, notification and authorized action against the time when the response can still protect the user. Include concurrent calls on shared capacity. Supply the actual result of any commissioned exercise.
 - Recovery and suppression do not hide remaining user harm or exhausted budget.
 - Platform and application alerts do not exchange subjects or denominators.
 

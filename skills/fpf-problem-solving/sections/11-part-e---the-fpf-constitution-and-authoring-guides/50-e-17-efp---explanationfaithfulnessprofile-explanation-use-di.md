@@ -172,7 +172,7 @@ The fuller field vocabulary below opens only when ambiguity or load-bearing use 
 - `claimContinuityClass`;
 - `microtheoryContinuityClass`;
 - `onticContinuityClass`;
-- `bridgeRequirement`;
+- `bridgeUseCondition` (formerly `bridgeRequirement`, used when the explanation relies on a correspondence between source and receiving meanings under F.9);
 - `worldContactPolicy`;
 - `evidencePolicy`;
 - `gatePolicy`;

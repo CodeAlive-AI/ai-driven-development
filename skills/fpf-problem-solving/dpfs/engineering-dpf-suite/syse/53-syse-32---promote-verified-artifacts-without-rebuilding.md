@@ -10,7 +10,7 @@ Use this pattern when a tested software package must cross an environment, stora
 
 The first result is an artifact-specific basis for promotion, or an identity, evidence or trust condition that has not been met. Promotion here means making the selected artifact available for a next use without silently replacing it. Use SYSE.41 for installation and verification of the resulting runtime when that work is needed.
 
-If an unchanged artifact is already available at the consumer with adequate identity and applicable evidence, use that result. If the missing result is a recoverable build, use SYSE.30. If it is application acceptance, obtain the relevant engineering feedback through SYSE.31. A storage transfer cannot supply either.
+If the consumer already has the unchanged artifact and the evidence needed for this use, use that result. For a missing build procedure, use SYSE.30. For missing observations of application behavior, use SYSE.31. Check who can accept the result under the applicable agreement.
 
 ### SYSE.32:2 - Problem
 
@@ -33,7 +33,7 @@ Authenticity is a separate question. A signature can be valid while the signer, 
 
 Identify the exact package, image or other deliverable that the prior activity produced and exercised. Use an identity appropriate to its form, such as a digest of the specified bytes, together with a retrievable immutable object where available. State which bytes the identity covers; a directory name or a mutable image tag is not that definition.
 
-Recover the evidence needed for the next decision. Distinguish functional tests, build-input traceability, vulnerability or policy checks, and authenticity. For each result used, identify its subject and the conditions under which it applies. A test of source code does not automatically cover a separately built binary.
+Start with the consumer’s decision. What might make one package suitable and another unsuitable? For each reason, identify what was checked and what would change the answer. A behavior test might concern the executable with a particular configuration. A vulnerability report might identify a library version present in several packages. Check which packages contain it and where the affected operation is available. A rule about the producing job concerns the build that supplied this copy. Recover the relevant test, dependency check, build record, policy decision or evidence of origin. A source test can leave the behavior of the packaged binary open.
 
 When evidence is absent or attributed only to an ambiguous label, return that gap. The team may re-establish evidence for the selected artifact or select the artifact already covered. Relabeling the new output with the old version is not a repair.
 
@@ -41,7 +41,7 @@ When evidence is absent or attributed only to an ambiguous label, return that ga
 
 Keep destination-specific values in an independently identified configuration when the software supports that separation. Define the compatible artifact/configuration combination and protect secrets through the applicable authorized mechanism; do not publish them merely to make the build look reproducible.
 
-If a destination requires a different compiled result, treat it as a different artifact and obtain its own evidence. Do not describe a rebuild as promotion of the previously tested bytes.
+If the destination needs different compiled bytes, identify the new artifact. Establish which earlier results still apply and obtain the missing evidence for it. If another job instead rebuilds identical bytes, identify that job as well. A behavior result for those bytes may still apply under the same operating conditions. To answer who produced the delivered copy, trace this job and the transfer. Check whether the consumer permits reconstruction or calls for delivery from a particular build.
 
 Preserve access to the selected artifact for the intended interval. A digest without obtainable bytes is not a usable delivery path. Establish whether the selected bytes will remain available and whether their distribution is permitted.
 
@@ -75,19 +75,19 @@ Begin at the next consumer and work backward. Which object will it obtain, and w
 
 Separate the package's stable identity from its changing eligibility. A package can keep identical bytes while an expiring test condition, revoked builder trust, incompatible target or newly known defect changes whether it should be used. Keep evidence discoverable by artifact identity, with the scope and time of each result. A later policy decision can withdraw use without rewriting the artifact's history. Conversely, a new policy label cannot turn an untested binary into the subject of an old passing test.
 
-Choose where verification occurs from the substitution and trust question. Verification at publication into a registry can reject a bad producer result early. Consumer verification can additionally cover what arrives after storage or transit. A trusted controlled store may let several consumers reuse a verification result, provided the identity-preservation and trust conditions for that reuse hold. Reuse a sufficient result while its subject and material conditions remain applicable; repeat a check when it can resolve a remaining relevant question. Skipping the only check after an uncontrolled boundary loses assurance.
+Choose where verification occurs from the substitution and trust question. Verification at publication into a registry can reject a bad producer result early. Consumer verification can additionally cover what arrives after storage or transit. A trusted controlled store may let several consumers reuse a verification result, provided the identity-preservation and trust conditions for that reuse hold. Reuse a sufficient result while its subject and material conditions remain applicable. Repeat a check when the procedure requires it or when repeating it can resolve a remaining question at justified cost. Skipping the only check after an uncontrolled boundary loses assurance.
 
-Multi-platform packaging makes the subject question concrete. An image index may select different platform-specific images. A test on one architecture supports the actual selected image and its conditions, not every image mentioned by the index. For a second target, establish which child artifact will run and obtain its applicable evidence. If a distribution system repackages files, determine whether the relied-on tests concern the retained payload, packaging behavior or the entire delivered bytes. Reuse only the results whose subjects and conditions survive that transformation.
+For example, consider which test results cover a multi-platform package. An image index may select different platform-specific images. A test on one architecture supports the actual selected image and its conditions, not every image mentioned by the index. For a second target, establish which child artifact will run and obtain its applicable evidence. If a distribution system repackages files, determine whether the relied-on tests concern the retained payload, packaging behavior or the entire delivered bytes. Reuse only the results whose subjects and conditions survive that transformation.
 
 Construct the failure path as part of the same mechanism. An absent artifact returns unavailable, a mismatch leaves the expected artifact identity unconfirmed, an unrecognized provenance returns an unresolved origin, and a failed required test returns an unqualified candidate. Each result should point to the contribution that can repair it. Retain the last permitted usable selection when that remains a valid option. Do not silently fall back to an older package whose permissions, compatibility or known defects have changed.
 
-Suppose h1 passed on a supported Linux target and a release job creates a multi-platform bundle containing h1 and a newly compiled Windows package h3. The whole bundle is new even though h1's bytes remain. The Linux consumer can reuse the applicable h1 behavior evidence after verifying its selection; the Windows consumer needs h3 evidence. A policy scanner rerun on the bundle might answer a new security question, but it cannot supply h3's missing behavior check.
+Suppose package h1 passed on a supported Linux target and a release job creates a multi-platform bundle containing h1 and a newly compiled Windows package h3. The whole bundle is new even though h1's bytes remain. The Linux consumer can reuse the applicable h1 behavior evidence after verifying its selection; the Windows consumer needs h3 evidence. Checking the bundle against a security policy answers a separate question. Follow each result to the member or combination the consumer will actually use.
 
 ### SYSE.32:5 - Archetypal Grounding
 
-In a constructed ParcelWorks example, integrated source revision r17 produces artifact h1. Here h1 and h2 denote distinct artifact digests. The address-transformation tests exercised h1 under their stated conditions. A staging job later rebuilds r17 and obtains h2 because a build input changed.
+This example illustrates which parts of a qualification a consumer can reuse. At ParcelWorks integrated source revision r17 produces package h1. The address-transformation tests exercise h1 under their stated conditions. A staging job later rebuilds r17 and obtains h2 because a build input changed. Here h1 and h2 identify packages by their distinct digests.
 
-The team wants to move the tested software to a candidate runtime. Its immediate question is whether the selected artifact carries the required evidence, not whether that runtime is already usable.
+The team wants the tested package for a trial on a candidate runtime. The trial procedure accepts a package only with applicable address-transformation results for that package and origin evidence meeting the operator’s policy. Which bytes did the tests exercise, and which will the consumer receive? The answer can settle the transfer decision before anyone knows how well the runtime will serve users.
 
 | Candidate situation | What is established | Next action |
 | --- | --- | --- |
@@ -95,17 +95,19 @@ The team wants to move the tested software to a candidate runtime. Its immediate
 | The consumer receives h2 with h1's test result. | The source label matches, but the tested artifact does not. | Select h1 or qualify h2 as a new candidate. |
 | Provenance names h1 while the consumer receives h2. | Artifact/provenance correspondence fails. | Stop the dependent authenticity claim and inspect the mismatch. |
 | Provenance is correctly signed but names an unexpected builder or source. | Signature validity does not meet the consumer's expectation. | Resolve the unexpected origin through the configured trust decision. |
-| The verifier is unavailable. | This attempt yields no verification result. | Use an applicable earlier result if the controlled chain covers this delivery. Otherwise restore verification or obtain an explicit bounded exception. |
+| The verifier is unavailable. | This attempt yields no verification result. | Use an applicable earlier result if the controlled chain covers this delivery. Otherwise restore verification, use an exception if one is authorized for this case or withhold that use. |
 
 For the normal branch, the consumer obtains the retained h1 bytes through the supported artifact store. The expected identity comes from the qualified build/evidence result, not merely from the same mutable label used for downloading. The consumer verifies the required identity and authenticity conditions. Destination configuration c2 remains separate and has not yet been exercised in a runtime.
 
-The consumer has h1 with the named applicable evidence for the intended next use. To establish runtime usability, the operator uses SYSE.41 to install h1 with c2, observe the target state and perform the bounded deployment test. An application-form defect not covered by the earlier tests remains possible.
+The consumer can take h1 to the trial. To establish runtime usability, the operator uses SYSE.41 to install h1 with c2, observe the target state and perform the bounded deployment test. To check what users see on the form, the team still needs the display observation in SYSE.31.
 
-In the adverse branch, the staging system insists on rebuilding. The team can either change that delivery mechanism to consume retained h1 or explicitly qualify h2. It cannot retain the claim of unchanged-artifact promotion while taking the second route. If the old artifact is no longer retrievable, the first route is unavailable even though its digest and logs remain.
+In the adverse branch the staging system rebuilds the package. The team can change the delivery mechanism to take retained h1 or qualify h2 for the trial. If h1 is no longer retrievable, the first route is unavailable. To take h2 forward, obtain its own address-test results and verify its origin. SYSE.41 §5 continues this branch once the team has both results.
+
+Now vary the example to isolate the question of origin. A different job reproduces the h1 bytes. The earlier address-test results still apply to those bytes under the same test conditions. The operator verifies the match against a trusted record. That settles the identity of the content. The operator still checks the origin of this copy under the trial policy. If the operator also calls for delivery from the original job, the new job cannot meet that term. Obtain the original output or ask the authorized party to decide whether to change the term.
 
 A second supplier signs a package with a valid key, but the supplied build uses an unapproved source location. Automatic acceptance based only on signature success would admit the wrong origin. The consumer rejects this build for its unapproved source despite the valid signature.
 
-The test result concerns the artifact it exercised. Installation, target configuration, authenticity and release each need their own grounds.
+For each result, establish what stayed the same through delivery. For each condition of admission, check what the consumer has agreed to accept. A change to that agreement belongs to the parties authorized to make it.
 
 ### SYSE.32:6 - Bias-Annotation
 
@@ -114,7 +116,7 @@ Teams can mistake familiar version names, a green pipeline or a prestigious buil
 ### SYSE.32:7 - Conformance Checklist
 
 - The artifact identity covers the actual bytes or object form used by the consumer.
-- Relied-on evidence concerns that artifact and remains applicable to the intended claim.
+- Each result applies to the content, build, delivery or use in question. Where the producing job matters, the evidence identifies the job that supplied this copy.
 - Destination configuration is separate, or a changed artifact is openly treated as a new candidate.
 - Transfer does not silently rebuild, substitute or relabel the result.
 - Required authenticity uses configured trust and artifact/provenance correspondence, not signature success alone.

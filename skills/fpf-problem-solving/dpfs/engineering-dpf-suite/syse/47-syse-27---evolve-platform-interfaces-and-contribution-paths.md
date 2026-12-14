@@ -8,7 +8,7 @@
 
 Use this pattern when independent changes by platform users, contributors or providers can break a supported interaction, or when every useful variation waits for one central team to implement it. Start with one proposed change and the actual consumers whose result it can alter. Recover the interface they use, the behavior they rely on and the contribution they need to make.
 
-The first result is a bounded interface/contribution evolution decision, with grounds for its effects on the consumers. When supporting other contributors is part of the decision, give them a usable way to test a proposed change. An interface may be an API, configuration format, template, physical connection or agreed operational exchange.
+An interface can be an API, configuration format, template, physical connection or agreed exchange between operators. Can users still obtain the result they rely on after the proposed change? If a change is needed, decide which form to support and what to do for affected consumers. When others will contribute, give them a way to test their proposals against those uses.
 
 Do not create an extension mechanism for one private implementation with no independent consumer. Use SYSE.29 when an already selected change requires migration, and SYSE.18 when another governing Agent's decision is indispensable. This pattern changes the supported technical interaction; organizational contribution design and actual assignments remain separate questions.
 
@@ -16,7 +16,7 @@ Do not create an extension mechanism for one private implementation with no inde
 
 An interface can keep the same spelling while its units, defaults or failure behavior change. A new template can work for its author and break a consumer's unexercised variant. Conversely, requiring the central provider to implement every variation can suppress useful specialist contributions and encourage unmanaged forks.
 
-The recurring task is to choose how the proposed contribution can enter the provision while preserving or deliberately changing the promises on which other users rely.
+Identify what the change would let users do and which existing uses it might disrupt. A provider can revise its implementation. When the proposal also changes what the parties have agreed, find out who can approve the new terms and what to provide until then.
 
 ### SYSE.27:3 - Forces
 
@@ -35,13 +35,13 @@ Start with the decision about the receiving use. A compatibility assessment can 
 
 Identify the actual users and versions in use, including infrequent consumers and retained templates that may run later. Read the requests and results they rely on: meaning, units, defaults, supported limits, error behavior, configuration and relevant timing conditions. Names and type signatures alone may hide the consequential contract.
 
-Separate internal implementation choices from observable behavior. Identify which observations would distinguish a compatible implementation change from a changed promise. When use evidence is incomplete, retain that uncertainty rather than declare that no consumer exists.
+Start with a choice the consumer can make today. Would the same input still select the intended operation, on the intended subject and within the available time? Can the consumer still distinguish success from a failure that calls for a different response? For each affected use, compare what the consumer can request, observe and do before and after the change. Keep internal choices open where they leave those results intact. If information about some users is missing, say which uses remain in doubt.
 
 Clarify who owns the interface, who may contribute, who can accept the technical change and who can authorize its actual use. Use existing assignments when they suffice. If the contribution relation or assignment is missing, use the applicable OCE.4 or OCE.6 result; do not appoint an owner by adding a name to a template.
 
 Recover the direction of reliance. An old consumer using a new provider is a different case from a new consumer falling back to an old provider. A template copied into a repository can outlive its published replacement; identify which parts remain maintained centrally and which now belong to that consumer. Tests based only on the newest template miss that live dependency.
 
-When a supported promise is incomplete, inspect reasonable existing use before classifying a behavior as internal. An undocumented unit conversion, timing assumption or returned-value format may have become a real dependency. Decide whether to preserve it, narrow the promise through an authorized transition, or return the unresolved consequence. The absence of documentation does not itself settle the user's loss.
+Where the agreement leaves room for interpretation, examine how people and automated clients already use the interface. For example, a consumer may rely on an undocumented conversion. Which decisions would change if the conversion disappeared? Check what the provider has undertaken to preserve. If the change would still honour the agreement but disrupt a known use, compare retaining the behaviour with helping that consumer adapt. If it would break an undertaking, maintain the agreed service or obtain a change from the parties entitled to decide. If neither is possible, report the threatened loss and address the obligation that remains.
 
 #### SYSE.27:4.2 - Compare the change forms
 
@@ -53,9 +53,9 @@ When a supported promise is incomplete, inspect reasonable existing use before c
 | Explicit versioned break | The new result cannot preserve the old promise. | Name affected consumers, coexistence and the migration/recovery question. |
 | Refusal or outside route | The contribution is not justified or cannot be supported under the current conditions. | Give an actionable reason and a permitted alternative that serves this use or a statement of what remains missing. |
 
-A version label communicates a choice; it does not establish compatibility. Compare the actual cases and consequences before selecting the label or mechanism. Do not promise an adapter if lost information or changed physical effects would prevent the existing consumer from obtaining the promised result.
+**Can a translation preserve the user’s choices?** Take two requests that the consumer needs the provider to handle differently. Could the proposed interface express both? If the provider receives identical inputs, check whether it has other information that tells them apart. Where a necessary distinction would be lost, preserve it in the interface, obtain it elsewhere or exclude that use from the proposed translation. Check the reverse journey too. Can the consumer tell from the returned result which action to take? Even a lossless translation of the request can leave a change in the physical effect, timing or behaviour on failure. Choose the version label after establishing what the change preserves.
 
-Derive an extension boundary from the variation that must be independent. Preserve the facts that the whole path relies on, then ask what can vary without changing them. A duration parameter may be enough for different test lengths. A separate provider implementation can be appropriate when languages need different qualified builds but return the same artifact identity and failure meaning. A change in the returned result's meaning needs a changed contract, not merely a larger plugin interface.
+Find what contributors can change independently by holding the results other users rely on fixed. For example, a duration parameter may suffice for different test lengths. Separate providers may use different qualified build procedures for different languages while following the same rules for identifying each artifact and reporting failures. If a contribution changes what a returned result means to its user, discuss that change with the parties to the interface agreement.
 
 Compare the shared core with a maintained adapter, a separate supported profile and a private outside route. Frequent variation with stable common behavior can justify a shared extension; a rare specialist use may cost less to support separately. Include who will understand, test, repair and retire the extension. Reuse of code is not enough if every use still requires a central expert to establish its applicability.
 
@@ -77,9 +77,9 @@ For copied templates, explain how future change reaches existing instances: a ma
 
 Use adequate existing evidence for the compatibility decision. Where it leaves consequential behavior open, construct or run cases against the old and proposed behavior. Include normal use and the defaults, limits, failures or unsupported requests that can change acceptance under the applicable contract.
 
-Use the intended result consumer to interpret the outputs. A request that is syntactically accepted but receives a different unit, deadline or configuration is not compatible merely because the interface returns success.
+Have the consumer try the result in the work that depends on it. Include a case in which a different unit, deadline or configuration would change the decision despite a successful response.
 
-For a physical connection, a fit test may establish only fit. Load, alignment, measurement and safe-operation claims retain their own qualification. For software, a contract test supports its exercised conditions, not all interoperability or application correctness.
+For example, a physical connection can fit while the load or alignment changes. Establish which measurements and qualifications still apply before relying on the connection in operation. A software contract test covers the interactions it exercises. Check the application result separately where it depends on more than those interactions.
 
 Establish compatibility for the version combinations the transition permits. Derive it from applicable interface contracts and implementation evidence, use prior qualification, or exercise the combinations whose behavior remains uncertain. Include old consumers with new providers and the reverse direction where coexistence permits them. If a new consumer can emit a value the old provider cannot represent, that value defeats a promise of unrestricted fallback.
 
@@ -89,7 +89,7 @@ Interpret a successful test at its actual reach. A contract test can expose the 
 
 #### SYSE.27:4.5 - Decide support and the next change increment
 
-Return the selected form, affected use, relevant test result or gap, and the actual maintenance/support arrangement. Make rejection useful: distinguish an implementation defect from an unsupported requirement or missing authority.
+Return the selected form, affected use, relevant test result or gap, and the actual maintenance/support arrangement. Make rejection useful: distinguish an implementation defect, a use outside the offer, an unmet promise and a decision that needs further authority.
 
 When users must move, carry the defined old/new behavior and affected consumers to SYSE.29. When an independent provider controls a needed change or commitment, use SYSE.18; a common schema cannot substitute for that decision. Revisit the interface from actual failures and contribution burden rather than from the number of extensions accepted.
 
@@ -97,25 +97,29 @@ Revisit the boundary when the next change no longer fits its reasons. A successi
 
 ### SYSE.27:5 - Archetypal Grounding
 
-In an invented software-platform example, a workflow interface accepts `timeout: 5`. In version v1 the optional integer is an elapsed-time limit in minutes, measured from acceptance to completion; supported values are 1–30 and omission means 5. Several repositories pin v1, and one rarely used recovery workflow still carries the old template.
+This software example illustrates why compatibility depends on which participant changes first and on the choice a user needs to express. In workflow interface v1, an optional integer gives the elapsed time allowed from acceptance through completion, including queueing. The range is 1–30 minutes. Omitting the value has the same effect as sending `timeout: 5`. Several repositories pin v1, including a rarely used recovery workflow.
 
-A contributor changes the implementation to interpret the same value as seconds. The request still parses and the contribution's example passes because its job completes in three seconds. Existing users can now time out after five seconds instead of three hundred. The proposed change is a breaking change, not an internal optimization.
+A contributor proposes interpreting the same integer as seconds. The request still parses and the contributor’s example passes because its job finishes in three seconds. With a value of 5, a user who had three hundred seconds would get five. A test that finishes before either deadline misses this change.
 
-The provider and contributor compare three repairs. Retaining only v1's external integer-minute input avoids the break but cannot express the new seconds-level use. An explicitly named seconds parameter can add that use while preserving v1's meaning; the internal duration unit can remain minutes if conversion preserves the requested limit. A new incompatible interface can also work, but it requires consumer migration.
+A new consumer asks to stop waiting after 90 seconds. Does it want to stop waiting for a reply, to know whether the job finished in time or to cancel unfinished work? The parties settle on the second use. The consumer receives only the provider’s verdict against the requested limit and has no independent timing record. A job that finishes within 90 seconds qualifies. A job that takes 100 seconds is too late. Any cancellation of work has its own rules.
 
-The selected constructed design preserves v1's external `timeout` contract and gives the new interface a separate `timeout_seconds` input. The new input accepts 60–1800 seconds, including a new 90-second use. The adapter translates an accepted v1 request into a request that expresses duration only through `timeout_seconds`. For each admitted integer n from 1 through 30, the exact conversion 60n lies in 60–1800 and the backend can enforce that many whole seconds without rounding. Omission maps to 300. Both timers must count from request acceptance through completion, including queueing. Four minutes queued and two minutes running exceed a five-minute limit; starting the new timer at execution would incorrectly admit that history. Values 0 and 31 remain invalid v1 requests. In an adverse attempt, the new interface receives a request containing both `timeout: 5` and `timeout_seconds: 90`. Because the old field specifies 300 seconds and the new one 90, the interface rejects the request as ambiguous rather than choosing either value. A constructed attempt that completes after 240 seconds meets the old five-minute limit and the adapter's 300-second limit, but not the silently changed five-second limit. Consumer examples include the infrequent recovery workflow, not only the contributor's fast demonstration.
+Try two jobs that finish in 80 and 100 seconds. The consumer wants the first to count and the second to miss the deadline. A v1 limit of one minute excludes both. Two minutes or more admits both. A separate interface can express the new limit while leaving v1 available. Replacing v1 outright would make existing consumers migrate. The provider wants them to be able to stay on v1.
 
-The result is a bounded change with an exercised compatibility account. Offering the change as supported requires the maintainer’s acceptance and support. Check which version reaches each consumer. A passing example does not authorize the contributor to update every repository.
+The new interface accepts an integer `timeout_seconds` from 60 to 1800. The v1 adapter validates the old input, converts each accepted value of *n* minutes to 60 × *n* seconds and sends the limit in `timeout_seconds` alone. Omission on v1 gives 300 seconds. Values 0 and 31 remain invalid there. The receiver rejects a request that mixes `timeout: 5` and `timeout_seconds: 90` because the two limits disagree.
 
-The construction also checks a hidden implementation condition. The ninety-second request requires a backend that can represent and enforce ninety seconds. If the backend stores only integer minutes and rounds upward, the request would run for up to two minutes. Renaming the input or adding an adapter does not repair that loss. The provider must implement adequate duration handling, restrict the supported values, or return this variant as unsupported. In this constructed case, it implements whole-second handling and exercises the boundary and omitted-input cases before offering the extension.
+The adapter passes on the original acceptance time. The provider includes translation and queueing time. Four minutes in the queue followed by two in execution exceed the five-minute limit, although the execution alone fits. A completion after 240 seconds qualifies under v1 and its 300-second translation. It fails under the proposed silent change to five seconds. Include the infrequent recovery workflow in these checks.
 
-Change the condition again: a proposed extension for a new recovery client requires thirty seconds, while an outage fallback still calls a v1 provider whose supported minimum is one minute. Ordinary v1 clients remain unaffected, but this new consumer cannot use that fallback. Keeping v1 as a route for that client would change the promised limit. The selected response is to retain v1 for its valid consumers and withhold the thirty-second use until its provider and recovery arrangement are supplied. A single “backward compatible” label would conceal this directional difference.
+**Can the provider enforce the distinction?** An implementation that stores only whole minutes and rounds up would admit the 100-second completion. Either implement the finer timing, restrict the offer or decline the new use. Here the provider implements whole-second timing. The contributor tests the limits, omitted v1 input, conflicting inputs and the cases on both sides of 90 seconds.
 
-Another team proposes a new language-specific build extension. The contribution entry can state its expected inputs, output and maintenance need, but without a qualified build Method and supported recovery it remains an unqualified proposal. The interface mechanism does not supply that missing professional result.
+**Can the new consumer fall back to the old provider?** Every v1 duration can be expressed in whole seconds within the new range. The reverse translation fails for 90 seconds. Keep the v1 adapter for old consumers. For the 90-second use, provide a fallback with adequate timing or identify the gap before offering recovery. If another client requests 30 seconds, that falls below the minimum on both interfaces. Defer that use until both normal provision and the promised recovery can support it.
 
-For a physical bench, a replacement fixture may match the mounting holes while changing the locating datum. A component can fit yet be measured relative to the wrong reference. The consumed behavior therefore includes the datum and measurement relation, not just bolt compatibility. A qualified fixture/measurement result is needed before the replacement is represented as compatible.
+The team can now decide which version combinations to support. Establish who will maintain the adapter and which version each repository will actually use. Accepting the contribution and authorizing updates to those repositories are separate decisions.
 
-What changes in practice is the acceptance question: “Does it parse or fit?” becomes “Does this consumer obtain the promised result under the supported conditions, and who will sustain that result?”
+For an example of an independent contribution, another team proposes a build extension for a new language. It can specify the input, output and maintenance work. The provider still needs a qualified build Method and a way to recover from failure before offering support.
+
+For a physical example of preserving the consumer’s result, suppose a replacement fixture fits the mounting holes but changes the locating datum. The inspector could now measure a dimension from the wrong reference. Establish whether the fixture and measurement procedure together give the dimension the inspector needs.
+
+For each direction of change, check what the consumer can still select and obtain, which uses need another provision and who can undertake the continuing work.
 
 ### SYSE.27:6 - Bias-Annotation
 
@@ -126,8 +130,8 @@ Active consumers and easy demonstrations are easier to see than dormant recovery
 - Actual consumers and their relied-on behavior are identified at the grain that can change the decision.
 - When choosing a change, the relevant alternatives are compared by their effects on the receiving use. For an assessment of a given change, the evidence supports the compatibility decision for the versions and behaviors in question.
 - Where the decision supports independent contributions, contributors can exercise the promised interaction and understand the grounds for a rejection.
-- Evidence covers the behaviors and consumer versions included in the compatibility promise, including adverse conditions that can change a receiving result.
-- Technical acceptance, actual assignment, permission and deployed configuration remain distinct.
+- For each direction of use covered by the offer, the consumer can express the necessary choices, obtain the intended effects and distinguish outcomes that call for different responses. Evidence covers the relevant versions and adverse conditions.
+- The team distinguishes what users rely on from what parties have undertaken. Technical acceptance, assignment, authority to change the terms or deploy a version, and the configuration in use can be established separately.
 - Each migration need, outside-provider decision or missing specialist Method is returned to the practice or holder that can address it.
 
 ### SYSE.27:8 - Common Anti-Patterns and How to Avoid Them

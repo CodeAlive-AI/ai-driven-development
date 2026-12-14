@@ -9,12 +9,9 @@ heuristic, model, simulation result, benchmark result, experiment, prototype tri
 observation, or research paper, but the project has not said what engineering claim the input supports, where
 that support stops, or what the input means for the decision.
 
-Begin with one sentence: “This decision may rely on this claim about this subject, configuration, use, and
-interval.” Then connect each source or produced result to that claim and state whether it supports, contradicts,
-narrows, or leaves the claim unresolved. The first useful result is a **bounded engineering claim assessment**
-that names the decision effect and any material claim it leaves unsupported.
+What would the project do differently depending on the answer? State the claim it needs about the System, configuration, use and interval. Compare it with what the source established. Which part of the claim does the result support, contradict or leave open? The first useful result is a **bounded engineering claim assessment**. It tells the decision maker how far the project can rely on the result and where a different finding could still affect the choice.
 
-A small reversible choice may need only that sentence and its source. A fuller assessment is useful, for example,
+A small reversible choice may need only a sentence linking a claim to its source. A fuller assessment is useful, for example,
 when several evidence bases disagree, the result must survive handoff or delay, automation obscures provenance,
 or an error would be costly. The assessment is an episteme about evidence use and its decision effect. It cites
 the separately identified sources, subjects, Work, results, and any assurance or acceptance decision on which it
@@ -105,11 +102,9 @@ choice.
 
 ### SYSE.10:4 - Solution
 
-Assess each engineering claim against the available results, preserve the distinction between model
-behavior and physical evidence, and supply a supported reliance limit to the receiving decision. An authorized
-Agent uses `C.11` or a specialist experimental-design Method when further evidence is a live alternative: the
-choice determines whether to obtain it and, if so, which Work to undertake. This choice and any resulting probe
-or experiment design remain separate from the later assessment of available results described here.
+Work from the pending decision to the claim that could change it. Then work from the measurements, observations and predictions to the claims they actually support. Where these differ, identify what would connect them. A project can have good grounds for choosing a design while still needing a test on the installed System before it enters service.
+
+When considering a further observation, identify what it could settle for that decision. The authorized Agent uses `C.11` to decide whether one more probe is worth pursuing. Use a specialist experimental-design Method to plan a set or sequence of experiments. Assess the findings when they become available.
 
 #### SYSE.10:4.0.1 - Keep Different Decision Inputs Distinct
 
@@ -149,10 +144,7 @@ separately applies `C.11` and records the choice.
    configuration mismatch, rival explanations, contradictory results, selection effects, extrapolation and
    affected-System evidence omitted by the original study. Keep an unsupported inference distinct from
    evidence that contradicts the claim.
-8. **Record the assessment and decision effect.** State what is supported, contradicted, narrowed, or unresolved;
-   the reliance limit; any residual uncertainty; and any material unsupported claim. Then state the resulting engineering
-   action—for example, choose, narrow, postpone, redesign, seek evidence, or stop. The assessment itself supplies
-   neither the decision nor its authority.
+8. **Record the assessment and decision effect.** State which claim is supported, contradicted, narrowed or unresolved, how far the project can rely on it and what uncertainty matters. Explain which options this finding rules out, leaves open or makes worth investigating. The deciding Agent uses this assessment with the other grounds for action.
 9. **Decide when to stop or reopen.** State what the current basis settles for this decision and what, if anything, remains unresolved. Record a compatible
    `C.11` result or specialist experimental-design result when further evidence is chosen. Name the later change
    that would matter, such as a change to a relied-on source, configuration, environment, use, Method, capability,
@@ -168,12 +160,9 @@ Use the developed inference and combination instructions in `SYSE.4:4.4` and `SY
 assessment that is missing. The receiving result remains an engineering claim assessment. These instructions
 do not require the other assurance activities when no assurance claim is being made.
 
-**Work backward from the needed claim.** Recover what the receiving decision requires. A temperature
-claim and a compressor-cycling claim may both be necessary; evidence for one cannot compensate for the other.
-Identify which available result addresses each necessary premise or operating case. When several arguments
-instead offer alternative grounds for the same claim, determine whether any one is sufficient. A source may
-generate a candidate, explain a phenomenon or report an association without supplying the support this decision
-needs. Keep that useful contribution in its own role.
+**Work backward from the needed claim.** Which conclusion about use does the decision depend on? When a measurement of one part stands for the performance of the whole, ask what could still go wrong for the recipient even if the measured value were ideal. Trace how that property of the part contributes to the result in use. Look for an interaction or operating circumstance that could break it. When an agreement uses the measurement itself for acceptance, apply the agreed rule. A claim about the wider benefit still needs the connection.
+
+Identify which available result addresses each necessary premise or case. For example, an integration decision can depend on both a temperature limit and a limit on compressor restarts. Satisfying one leaves the other to check. When several arguments offer alternative grounds for the same claim, any one sufficient argument can settle it. A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
 
 **Follow each contribution forward.** State what its Method and performed Work directly establish under their
 own conditions. Then explain the consequential step to the receiving claim. For a qualified measurement of the
@@ -197,7 +186,11 @@ not supply those bounds. Do not add uncertain quantities or multiply confidence 
 measurement or probability relation. Two accounts copied from one trace do not add an independent observation.
 Preserve shared premises so that a correction can reach every dependent use.
 
-**Challenge the claim at its stated reach.** Compare the criterion with the configurations and operating histories the installed arrangement can actually admit. A conservative enclosure wholly inside the criterion can prove a guarantee. If the enclosure crosses the limit, determine whether any jointly admissible history crosses it. One such history refutes a guarantee for all histories. Failure under every permitted alternative is a stronger claim. A direct measurement of a named occurrence can settle its outcome without settling that larger question. When the evidence settles neither success nor failure, identify the missing premise and retain results established for other criteria or narrower conditions. Apply the receiver's acceptance rule separately: a missing required certificate at the deadline can justify returning the offer although its physical performance is open. Section :5.2 works a positive case and :5.3 changes a premise.
+**Challenge the claim at its stated reach.** Start with the way the System could approach a limit in use. Can the adverse influences occur together, in the stated configuration under an allowed way of operating it? If a conservative range covers all such cases and stays within the limit, it can settle the guarantee. If the range extends beyond the limit, check whether the System could actually reach that region. One attainable failure refutes a prediction of success in every case. To rule out every permitted design or response, examine what could still work after that failure or identify a constraint that rules them all out.
+
+**Find the observation that would matter.** Ask which decision you could take on the present evidence. Where one uncertain contribution prevents a conclusion, work back from the limit to the precision, coverage or timing the missing evidence would need. Could a proposed test supply that result? A trial can establish what happened on one occasion. A failure can refute a claim about every occasion if this one falls within the stated range. To support that wider claim, explain how the findings cover the other uses and configurations. If both favourable and adverse findings would leave the same choice open for the same reason, look at that reason before spending the test budget. Honour any agreed test or delivery independently.
+
+Apply the acceptance rule to its subject. For example, a missing certificate at the deadline may permit the recipient to return an offer while the equipment's performance remains unknown. Sections 5.2 and 5.3 show how changing one premise affects the technical conclusion.
 
 #### SYSE.10:4.2 - Record the Result
 
@@ -233,12 +226,11 @@ kind and epistemic status. A routine observation or a result from another invest
 
 ### SYSE.10:5 - Worked Case: Evidence for a Heat-Pump Controller Increment
 
-A heat-pump project is deciding whether to integrate a first controller increment that coordinates compressor
-modulation with thermal storage. The claim is:
+This example shows how to tell which decision a measurement can support and what another test would have to establish. A heat-pump project is considering a controller increment that coordinates compressor modulation with thermal storage. The engineers want to keep the rooms comfortable and prevent damage from frequent cycling. They select two intermediate criteria for a decision on integration.
 
-> For the named controller, sensor, and plant configurations, the controller keeps supply-water temperature
-> within the declared comfort envelope and avoids harmful compressor cycling in selected low-ambient and
-> tariff-response situations inside the qualified compressor-map region.
+> For the specified controller and plant, will the supply water stay within 40–45 °C and actual compressor restarts remain at least ten minutes apart throughout the selected low-ambient and tariff-response situations?
+
+The project stipulates those criteria for the selected region of the compressor map. To predict room comfort from water temperature the engineers would also need to know how much heat reaches the rooms and how that compares with heat loss. The same water temperature can accompany very different circulation rates. To infer protection from damage they would need evidence that the restart interval is adequate for this compressor and duty. Keep both questions available for the decisions that depend on them.
 
 The project uses several unlike results:
 
@@ -253,20 +245,11 @@ The project uses several unlike results:
 
 #### SYSE.10:5.1 - Finish with a Sufficient Direct Result
 
-Suppose the immediate question is whether the completed one-hour trial met its declared 40–45 °C
-supply-water criterion. Its qualified measurement result gives 41.0–44.0 °C with a conservative 0.2 °C
-uncertainty bound covering that recorded interval and the named setup. The resulting 40.8–44.2 °C range lies
-inside the criterion. The engineer can finish: “The temperature criterion was met in this recorded trial under
-its qualified measurement conditions; use that result in the increment assessment.” This does not assess
-another operating interval or the cycling criterion. Repeating the measurement or creating a full account adds
-no required contribution to this direct question.
+Suppose the immediate question is whether a completed one-hour trial met its supply-water criterion. The qualified temperature record ranges from 41.0 to 44.0 °C. Assume the 0.2 °C uncertainty bound covers the entire hour, including any variation between samples. The resulting 40.8–44.2 °C range lies inside 40–45 °C. This settles the temperature question for the hour. Use that result directly. For a claim covering further conditions or restart spacing, continue with the appropriate evidence.
 
 #### SYSE.10:5.2 - Construct the Missing Join for the Increment
 
-Now consider the stronger receiving claim: the named increment can keep supply water within 40–45 °C and
-space compressor restarts by at least ten minutes over the selected low-ambient and tariff-response use.
-For this constructed example, professional qualification supplies the following results. The numerical limits
-are stipulated case inputs, not reported heat-pump performance or general design limits.
+The integration team needs both criteria across the selected use. The following specialist results and limits are assumptions for the example.
 
 Let E be the common qualified envelope: the named plant, compressor, controller binary and interfaces;
 the selected low-ambient loads and tariff transitions; storage charge from 20% to 60%; and the specified
@@ -286,20 +269,9 @@ continuous operating interval without power reset or override of the restart lim
   minutes apart throughout E. Its clock, logic, interface and override conditions are established separately;
   its conclusion does not depend on M17's temperature prediction or the sensor update rate.
 
-Combine the timing results before using M17. Because the three timing segments cover the complete event path under
-the same conditions, their bounds give a state-age bound of 0.5 + 0.2 + 0.2 = **0.9 s**. This use of conservative
-bounds needs complete path coverage and simultaneous applicability; it does not require statistical
-independence. The result satisfies M17's 1.0 s premise. The installed configuration correspondence and E then
-permit the prediction to support the temperature claim: its 40.6–43.6 °C range lies within 40–45 °C. L4 supplies
-the different necessary cycling premise. Their common applicability lets the engineer support the conjunction
-of these two criteria for the stated use. M17 and L4 are complementary grounds, not two votes for one claim.
+The three timing bounds cover successive intervals from sampling to physical response. They apply together throughout E. Together they limit the age of the state information to **0.9 s** (0.5 + 0.2 + 0.2). This calculation needs no assumption of statistical independence. It meets M17's limit of 1.0 s. With the installation correspondence established, the engineer can use M17's prediction of 40.6–43.6 °C within the 40–45 °C criterion. L4 establishes the ten-minute restart spacing for the same use. The engineer now has grounds for both criteria throughout E.
 
-The engineer returns that bounded technical recommendation to the deciding Agent. The argument
-depends on the supplied professional qualifications; the addition above does not derive a measurement Method
-or validate the model. The results leave seasonal reliability, higher storage charge, another compressor and
-unexamined installation or maintenance consequences outside the supported claim. Specialist criticism of an
-inaccessible recovery action matters to its own integration or assurance question. Passing these two
-criteria does not settle every condition of integration, commissioning or permission.
+The engineer can recommend proceeding on these two criteria. In deciding whether to integrate, the team still has to address the inaccessible recovery action identified by the specialists. If that action is needed in the proposed use, change the access arrangement or show how the plant can recover another way. Keep seasonal reliability, higher storage charge, a different compressor and other installation or maintenance effects open where the decision depends on them. The recommendation relies on the specialist qualifications above. The timing sum answers only the question of state age.
 
 If an available specialist assessment already supplies this complete inference for the same configuration,
 criteria and E, use that assessment and its limits. Use :4.1.1 for any missing
@@ -307,23 +279,15 @@ connection.
 
 #### SYSE.10:5.3 - Change the Premise and Keep the Independent Result
 
-The selected sensor configuration now supplies one update every two seconds after filtering, whereas M17's
-qualified configuration used two updates per second. The applicable sensor-age bound becomes 2.0 s. With
-the unchanged downstream bounds, the available whole-path bound is **2.4 s**, which no longer establishes
-M17's premise of at most 1.0 s. The model's old temperature prediction remains a result for its old conditions;
-it no longer supports the current installed temperature claim. This loss of support does not show that the
-actual water temperature violates 40–45 °C.
+Now replace the sensor. The original supplied two updates per second. The replacement supplies one filtered update every two seconds. The update interval tells us how often data arrive. How old is the measurement when the actuator responds? Check the time of sampling, any waiting and filtering, command delivery and physical response.
 
-Retain the valid downstream timing results and L4's independently established restart limit. The conjunction
-needed for the original favorable recommendation is unresolved because its temperature premise is missing;
-the passing cycling result cannot compensate. Copied plots of M17 or additional summaries of its traces do
-not repair that premise. The engineer returns this precise limitation and withholds the favorable assessment
-for the changed increment. Choosing a supported narrower use, changing the estimator, obtaining a suitable
-model result or repeating a controller-in-the-loop trial is a separate engineering or inquiry choice. Further Work proceeds only when its continuation has been selected as feasible and worthwhile under `C.11`
-or the specialist Method. Its returned result can then reopen the affected assessment; a missing evidence
-entry alone is not a reason to commission an experiment.
+For this example, assume the engineers have rechecked the changed installation. The two downstream bounds and the restart limiter result L4 still apply. Suppose the specialist's analysis establishes that the new sampling schedule and measurement accuracy are compatible with the model, provided the state-age limit still holds. The replacement sensor's contribution, including acquisition, filtering and waiting, is bounded by 2.0 s. The whole-path bound rises to **2.4 s**. This estimate leaves open whether the actual age can exceed M17’s 1.0 s limit. The engineer can still support the restart spacing but withholds the recommendation that depends on both criteria.
 
-For a distinct adverse case, consider a qualified installed trace for the changed sensor at an admitted low-ambient load: the calibrated lower limit of a supply-water reading is 45.3 °C. This attainable excursion refutes the claim that temperature always stays within 40–45 °C in that envelope. It says nothing adverse about L4's restart spacing. If the release deadline instead passes with only the 2.4 s timing bound and an obligatory temperature certificate missing, the board can return the full offer under its evidence rule. For a separately authorized monitored interval, a valid certificate covering that interval and all its service criteria can support a narrower release. Neither the return nor the restricted permission supplies a field measurement.
+Which observation could restore the recommendation? With separate upper bounds of 0.2 s for execution and command delivery together and 0.2 s for actuation, a supported sensor contribution of at most **0.6 s** throughout the selected use would suffice. A trace of a fast update settles only that occurrence. Check which samples can actually trigger commands and how long a sample can wait. If every command uses a sample as soon as it arrives, check how old the sample already is on arrival. If commands can use an older sample, include that wait. A bound on total age for the actual combinations can also suffice if the three worst delays cannot coincide.
+
+Suppose the trial establishes that the actuator responded to a sample more than 1.0 s old in an operating situation covered by the claim. That finding rules out relying on M17 throughout this use. The water temperature at that actuation is a separate question. Temperature evidence covering the intended use or a qualified model covering the new timing could support the temperature assessment by another route. The team can also consider changing the estimator or narrowing the use. Evaluate a proposed controller-in-the-loop trial by which of these questions its observations could answer in time to affect integration. Use `C.11` for the local choice or the relevant specialist Method for a sequence of tests. Keep any standing trial commitment.
+
+For a different outcome, suppose a calibrated measurement puts the supply-water temperature on the changed installation at 45.3 °C or higher. The operating record shows that the installation met every condition of the guarantee at the time, including the specified load and storage charge. This refutes the temperature guarantee for the changed installation. Restart spacing still has its own grounds. Now suppose instead that the board has only the 2.4 s bound and the deadline passes without the agreed temperature certificate. If the terms allow return in that event, the board may return the offer. A certificate for a narrower monitored interval can support release for that interval if it covers the applicable criteria and the board has the necessary authority and permissions.
 
 An AI Agent also proposes fault scenarios and a trace summary. One proposed scenario invents an interface
 state absent from the configuration. Reject that proposal for this use. The summary can help locate traces,
@@ -422,8 +386,8 @@ applicability and trade-offs. A generic validation label is not the alternative 
 | Same receiving conditions | Specialist model-based answer | Assessment through :4.1.1 |
 | --- | --- | --- |
 | An applicable specialist assessment already covers both required criteria and their joint conditions. | Use that complete result and its limits. | Use the same result; another argument or record adds no required contribution. |
-| M17 supplies the temperature prediction while timing, installation and limiter results are separately qualified as in :5.2. | Retain the qualified prediction. A complete increment recommendation also needs the applicable timing/configuration connection and the cycling result; an existing specialist integration argument may already supply them. | Reuse those same contributions and construct only the missing join: the 0.9 s bound establishes M17's timing premise, the installation result establishes correspondence, and L4 supplies the other necessary criterion. |
-| The sensor-age premise changes as in :5.3. | Reconsider prediction applicability; the old model result cannot settle the changed claim. | Withdraw the dependent temperature assessment and the favorable conjunction, retain the independent restart result, and return the missing premise to the deciding Agent. |
+| M17 supplies the temperature prediction while timing, installation and limiter results are separately qualified as in :5.2. | Retain the qualified prediction. The recommendation on both integration criteria also needs the timing and installation evidence and the restart result. A specialist assessment may already supply them. | Reuse those same contributions and construct only the missing join: the 0.9 s bound establishes M17's timing premise, the installation result establishes correspondence, and L4 supplies the result for restart spacing. |
+| The sensor-age premise changes as in :5.3. | Reconsider prediction applicability; the old model result cannot settle the changed claim. | Retain the restart result where its grounds still apply. Give the deciding Agent the unresolved temperature claim and the timing evidence needed to use M17 again. |
 
 **Choice and accepted cost.** Use a sufficient specialist answer directly. Otherwise use this assessment to
 explain the remaining connection between unlike qualified results and the receiving engineering claim. It

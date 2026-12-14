@@ -5,13 +5,13 @@
 
 ### OPS.18:1 - Problem frame
 
-**Use this when** an operating result may no longer meet its requirement, observed service failures exceed the agreed allowance, a recurring process changes, a lot needs acceptance or an incident raises a containment, recovery or recurrence-prevention question.
+**Use this when** a product may fall outside its specification, a service objective or promise is at risk, failures exceed the agreed allowance, a recurring process changes, a lot needs acceptance or an incident raises a containment, recovery or recurrence-prevention question.
 
-Begin with the result at risk, the affected population or configuration and the applicable requirement. Use evidence suited to the question. State what it establishes, including any scope or uncertainty. If a response is needed, identify the available action, authority and conditions, or what prevents a decision.
+Begin with the result at risk, the affected population or configuration and how you will judge the result. Use evidence suited to the question. State what it establishes, including any scope or uncertainty. If a response is needed, identify the available action, authority and conditions, or what prevents a decision.
 
-This pattern governs operating decisions about quality and reliability. A monitoring account is one input. A qualified product requirement, clinical decision, statistical method or engineering acceptance result may be another. If the question is only how to define and reconcile observations, use OPS.15. If a current response policy and adequate evidence already settle the action, apply them directly.
+This pattern governs operating decisions about quality and reliability. A monitoring account is one input. An applicable product specification, clinical decision, statistical method or engineering acceptance result may be another. If the question is only how to define and reconcile observations, use OPS.15. If a current response policy and adequate evidence already settle the action, apply them directly.
 
-For example, twelve nonconforming items in a sample can trigger investigation under a process-monitoring rule. A lot-disposition decision still needs its own acceptance basis. Likewise, exhausting a software service's error budget can pause discretionary changes while urgent restoration continues under the responsible authority.
+For example, twelve nonconforming items in a sample can trigger investigation under a process-monitoring rule. A lot-disposition decision still needs its own acceptance basis. Under a different policy, exceeding a software service's error budget can pause discretionary changes while urgent restoration continues under the responsible authority.
 
 ### OPS.18:2 - Problem
 
@@ -24,20 +24,20 @@ A dashboard can therefore look satisfactory while the actual service remains imp
 | Force | Practical tension |
 | --- | --- |
 | prompt response and false signals | Earlier detection can help containment while unsuitable thresholds create unnecessary interventions. |
-| stability and acceptability | A stable process can repeatedly produce results that fail the requirement. |
+| stability and acceptability | A stable process can repeatedly produce output outside specification. |
 | aggregate service and local consequence | A good average can hide an affected customer group or a short severe incident. |
 | restoration and causal understanding | Service may be recoverable before the cause is fully established, while recurrence prevention still needs investigation. |
 | continuity and protected conditions | Urgent recovery work requires the capability, authority and protections of its actual operation. |
 
 ### OPS.18:4 - Solution
 
-#### OPS.18:4.1 - Recover the result, requirement and available action
+#### OPS.18:4.1 - Identify the result at risk, how to judge it and who can act
 
-State the operating result at risk: conforming output, correct responses, timely service, availability or restored operation. Recover the relevant population, configuration, period, requirement and consequence of failure. Name the authority for continuation, containment, acceptance and restart where those decisions differ.
+Identify the result at risk. Does the question concern conformity of the output, correct responses, timely service, availability or restoration? Establish the population, configuration, period and consequence of failure. Identify who can decide on continuation, containment, acceptance and restart.
 
-Use the actual requirement. A product specification, an agreed service objective and a statistical control limit answer different questions. A control limit describes variation under its model. A requirement states what the result must satisfy. Recover each from its appropriate basis.
+Find the source of each criterion. A product specification gives the acceptable characteristics of the output. A service objective gives a target for the eligible work. Use OPS.13 to check which result the provider actually promised and to whom. A statistical control limit helps detect a departure from the behavior expected under a model. For each finding, look up the response that the operating policy permits or calls for.
 
-If a known violation already calls for a protective action, take that action under the current authority and pursue any diagnosis or recovery result still required. A broad data analysis is unnecessary before a response already required by the observed condition.
+If the observation already calls for protective action, act within your authority or alert whoever can act in time. Continue any investigation or recovery work still needed.
 
 #### OPS.18:4.2 - Select the evidence branch
 
@@ -59,13 +59,13 @@ For acceptance, identify the item or result, the governing criterion and the evi
 
 #### OPS.18:4.3 - Interpret the observation within its evidence limits
 
-Calculate the selected quantity from its declared population. Use OPS.15 when event identity, coverage, time or missing observations need repair. Preserve any consequential uncertainty in the control decision.
+Calculate the measure or establish a bound for the relevant population. Use OPS.15 when event identity, coverage, timing or missing observations affect the answer. Check what the policy accepts as grounds to act and whether the remaining uncertainty could change the response.
 
-A process-monitoring signal supports the action specified by its policy; it does not identify the cause by itself. An observation within the limits can still violate a product requirement. A capability claim needs the relevant stable-process and specification basis.
+A process signal can warrant investigation or containment under the monitoring policy. A causal claim calls for evidence from that investigation. For conformity, compare the output with its specification even when the chart shows ordinary variation. To assess process capability, establish the stability of the process and relate its variation to the specification limits.
 
-An error budget expresses permitted service loss for a stated objective and population. Compare observed loss with that allowance, then apply the authorized policy. Protected safety, human or clinical conditions remain applicable regardless of budget remaining.
+An error budget expresses the service loss allowed by an objective for a particular population and period. For a known number of eligible events, confirmed losses alone can put the service over budget. If the number can still change, check whether the losses exceed even the largest possible allowance before declaring a breach on that evidence alone. Look separately for a need to act on a rapid rise in failures. Apply the policy for the affected service. Safety, human and clinical protections still apply within budget.
 
-A sample acceptance result supports the named lot decision under its plan and risks. It does not establish that every item conforms, that the process is stable or that a known failure mechanism has been corrected.
+Use a sample acceptance result for the lot and decision covered by its plan. Check what risk of accepting a defective lot the sampling plan allows. Sampling can leave individual defects undetected. Process stability and the effect of a correction each need their own evidence.
 
 #### OPS.18:4.4 - Carry out containment or recovery and preserve continuing service
 
@@ -75,12 +75,12 @@ Establish that the required capability, access and human protections are in plac
 
 Where containment restores service before the cause is known, state what remains unresolved. Enter the following inquiry when prevention still needs an explanation. Extending a correction to new operating conditions requires support for its protective effect there; a stronger causal claim needs evidence for that claim. Reuse sufficient existing results, and apply a qualified correction directly when they settle the action.
 
-1. **Reconstruct the incident.** Recover the failed result and requirement, affected occurrences and configurations, sequence, effects and containment already performed. Use sources that cover the events in question, such as observations, permitted records or participants’ accounts. Seek a missing contribution when the reconstruction needs it. Distinguish observations from inferred links and identify missing facts that could matter to prevention.
+1. **Reconstruct the incident.** Compare what happened with the service promise, product specification or protection at issue. For a near miss, identify what was at risk. Establish which occurrences and configurations were affected, the sequence, the effects and any containment already performed. Use sources that cover the events in question, such as observations, permitted records or participants’ accounts. Seek a missing contribution when the reconstruction needs it. Distinguish observations from inferred links and identify missing facts that could matter to prevention.
 2. **Develop the material explanations.** Follow contributing conditions beyond the immediate symptom, allowing several interacting conditions or rival accounts. Use B.5.2 when plausible explanations still need to be developed. For a disputed link, identify the existing observation, established mechanism or attainable test that could support or challenge it. C.28 helps qualify the causal conclusion; domain knowledge and evidence must supply the links in this incident.
 3. **Choose supported prevention.** Compare retaining adequate protection, a narrow configuration or access correction, a change to the reusable way of working and a larger redesign where these are credible alternatives. Assess future exposure and avoidable consequences together with the full effort, delay, displaced service and other burden of each change. C.11 governs the choice; use C.11.CRC when the contribution of a finite change to the present arrangement needs that comparison. Zero loss in a near miss does not remove the exposed future consequence.
 4. **Assign and verify the chosen change.** If a change is selected, name who will deliver it, the required result and its completion conditions. A recurring operating Method change belongs to OPS.16; choosing among ways to retain in an operating repertoire belongs to OPS.17. A local configuration, access or maintenance correction can finish as that correction. Verify completion separately from the restart conditions and later recurrence observations in :4.5.
 
-Require sufficient support for the proposed protection under the relevant explanations that remain plausible. If they all support the same available correction, choosing a final causal account is unnecessary for that prevention decision. Retain the unresolved explanation wherever it limits a claim or later use. Obtain another observation when it can change the prevention, its permissibility or burden, or what the evidence warrants saying. If the worth or feasibility of that inquiry is itself unsettled, use C.11.DUA. Applicable protection and evidence requirements continue to govern the action.
+Check how the proposed protection would work under each explanation that still fits the evidence. If they all support the same available correction, choosing a final causal account is unnecessary for that prevention decision. Retain the unresolved explanation wherever it limits a claim or later use. Obtain another observation when it can change the prevention, its permissibility or burden, or what the evidence warrants saying. If the worth or feasibility of that inquiry is itself unsettled, use C.11.DUA. Keep the protections in force and obtain any evidence the applicable procedure calls for.
 
 #### OPS.18:4.5 - Verify restart and choose the next observation
 
@@ -88,7 +88,7 @@ Recover the condition under which service, normal production or discretionary ch
 
 Check the observation's scope and time. A restarted process, a new reporting period or an empty incident queue is not itself evidence that the defect was corrected. Preserve residual uncertainty and a response if the condition fails again.
 
-Choose follow-up from the consequence and detection need. Large isolated departures, small persistent drift and rapid incidents may need different observation rules. Retain enough evidence for the continuing decision, and end collection when its result no longer serves a decision, required operating claim, assurance or recovery.
+Choose follow-up from how soon the operation needs to detect a change and what a delay would cost. A large isolated departure, a small persistent drift and a rapid incident can call for different observations. Before ending a recurring observation, use OPS.15:4.5 to check what other decisions, reports, assurance or recovery depend on it. If no use remains, end collection within your authority or propose the change to whoever can authorize it.
 
 Return the supported quality or reliability conclusion, its evidence and the affected population or configuration. If an operating response is required, state the action, its authority and any restart or monitoring conditions. The existing account or display can carry the result.
 
@@ -123,19 +123,19 @@ Include the whole price and reuse observations already obtained. In this finite 
 
 #### OPS.18:5.2 - Service loss exceeds the agreed budget
 
-In a constructed software service, the objective is **99.9% successful requests** over the defined window. The account includes 1,000,000 eligible requests, with success and eligibility measured at the service boundary relevant to users. The allowance is:
+This example separates the service target from the policy for pausing releases. A software service aims for **at least 99.9% successful requests** in a reporting window. At the end of the window the team counts 1,000,000 eligible requests at the service boundary relevant to users. The service team calculates the allowance and compares it with the losses.
 
-- 1,000,000 × (1 − 0.999) = **1,000 unsuccessful requests**;
-- observed unsuccessful requests = **1,500**;
+- 1,000,000 × (1 − 0.999) = **1,000 unsuccessful requests**.
+- observed unsuccessful requests = **1,500**.
 - budget consumed = 1,500 / 1,000 = **150%**.
 
 The observed success proportion is 99.85%. The service has exceeded the stated allowance by 500 unsuccessful requests.
 
-Its previously authorized local policy pauses discretionary feature releases when the budget is exceeded, permits the specified urgent recovery and security work, and requires investigation of the affected service. The practitioner applies that policy, names the eligible population and affected service, and directs the authorized recovery work. Another service needs its own objective and permitted response.
+The local policy instructs the release manager to pause discretionary feature releases as soon as confirmed failures exceed the allowance. It permits specified urgent recovery and security work and assigns the service team to investigate. The manager pauses discretionary releases for the affected service. For a different service check both the objective and the policy.
 
-A total of 1,500 also needs timely interpretation. If most failures occurred in the last few minutes or affected one important user group, the aggregate alone can understate the current incident. Inspect the relevant time and group breakdown if it could change the containment or the scope supported by the evidence.
+Consider what the release manager could have decided before the final count. Suppose the team already knew which million requests were eligible and had confirmed 1,001 failures. The policy already called for the pause. Compare another window of the same size under that policy. With 1,000 confirmed failures, 998,999 successes and one unknown outcome, that last outcome determines whether to pause. If the team promised to report the number of failures, it still owes that count. For containment, check when failures surged or which user groups they affected.
 
-Now suppose a calendar boundary starts a new reporting window while the failing request path remains impaired. The operation still lacks restoration evidence. Later, the recovery team restores a known working configuration, verifies the previously failing user path and obtains the live observations required by the agreed restart criteria. The responsible service owner can then decide whether to resume discretionary changes. Keep any unresolved causal or recurrence question visible.
+Return to the service with 1,500 failures. Suppose the failing request path remains impaired as a new reporting window opens. The operation still lacks restoration evidence. Later, the recovery team restores a known working configuration, verifies the previously failing user path and obtains the live observations required by the agreed restart criteria. The responsible service owner can then decide whether to resume discretionary changes. Keep any unresolved causal or recurrence question visible.
 
 The responsible owner uses budget consumption in the stated service policy. Independent safety and acceptance conditions still apply, and recovery work requires a qualified, authorized performer for each action.
 
@@ -149,11 +149,11 @@ If the lot had passed, the result would support its disposition under the plan's
 
 #### OPS.18:5.4 - Human service and AI assistance need their actual result
 
-In a hospital operation, the due-request account can show missed service times while clinical priority changes the permissible response. The operating coordinator uses qualified clinical decisions and the current service authority to choose additional cover, rescheduling or another permitted intervention. A low average waiting time cannot clear an individual case whose required condition is unmet.
+For example, consider which cases need a response. In a hospital operation, the due-request account can show missed service times while clinical priority changes the permissible response. The operating coordinator uses qualified clinical decisions and the current service authority to choose additional cover, rescheduling or another permitted intervention. Check each outstanding case against the service and care decisions that apply to it.
 
 After an intervention, the coordinator observes the affected service and support work under the selected continuation conditions. A clinical outcome or health-effect claim requires its own evidence. OPS.12 helps preserve human conditions when recovery work adds demand.
 
-In an assisted production service, a monitor may show fewer detected defects after a model change while the current sample excludes difficult requests. Recover that population before interpreting the improvement. Continue or contain the affected use according to the requirement and policy for accepted outputs.
+Another example concerns a change in who gets counted. An assisted production service detects fewer defects after a model change, but the current sample excludes difficult requests. Establish which requests the comparison covers and recover evidence for the missing group before claiming improvement across the service. Apply the acceptance criteria for the outputs and the policy for continuing or containing the affected use.
 
 A changed model can also alter the relevant failure modes. Qualification of the current acceptance method, actual accepted results and any affected customer promises may therefore need reconsideration. A passed sample from the earlier version is reusable only for the claims and conditions it still supports.
 
@@ -181,19 +181,19 @@ A recent repair can also encourage early closure. Verify restored service at the
 
 | Check | Evidence sufficient for the declared use |
 | --- | --- |
-| The requested result is clear. | Its requirement, population or configuration and consequence are recoverable. If a response is needed, so is its authority or the remaining gap. |
+| The requested result is clear. | The account identifies the criterion and its source, the population or configuration and the consequence of failure. For a response, identify who can act or which decision is missing. |
 | The evidence method answers that question. | Monitoring, service-objective, acceptance, recovery and prevention uses retain their distinct bases. |
-| The observation is interpretable. | Baseline, sample or event population, coverage, time, model and uncertainty fit the claim. |
+| The observation supports the conclusion. | Baseline, sample or event population, coverage, time and model fit the claim. The decision accounts for any outcome that could still change the response. |
 | Any selected action follows the applicable rule. | Continuation, containment, acceptance, restoration or Method change uses the actual policy and protected conditions. |
 | Any restart is supported. | Evidence or a qualified result establishes the required condition at the relevant scope and time. A reporting reset alone cannot support restart. |
-| Remaining work is directed. | Unresolved cause, recurrence risk, missing professional result or changed method assumption has a concrete receiving use. |
-| Prevention has sufficient support. | Further discrimination is sought when its attainable result matters to prevention, permissibility, burden or a required conclusion; a common adequately supported correction can proceed with the remaining explanation explicit. |
+| Remaining work has a purpose. | Identify who needs a cause, recurrence estimate, professional judgement or revised method, and why. Any change to observation duties preserves continuing uses and has the necessary authority. |
+| Prevention has sufficient support. | Check whether the proposed correction works for the explanations that still fit the evidence. Identify what a further inquiry could change about protection, permission, cost or a conclusion still owed. |
 
 ### OPS.18:8 - Common Anti-Patterns and How to Avoid Them
 
 | Misuse | Working repair |
 | --- | --- |
-| Treat statistical stability as product conformity. | Compare output with its requirement and obtain the applicable capability or acceptance result. |
+| Treat statistical stability as product conformity. | Compare output with its specification and obtain the applicable capability or acceptance result. |
 | Use a chart signal as proof of a specific cause. | Contain as required. Pursue a causal investigation when its result is needed. |
 | Let an error budget authorize every kind of loss. | Preserve independent safety, human, clinical and acceptance conditions. |
 | Accept a lot because the process chart looks normal. | Apply the lot's qualified acceptance plan and risks. |
@@ -208,7 +208,7 @@ Monitoring and acceptance can incur false alarms, missed failures, inspection co
 
 ### OPS.18:10 - Rationale
 
-Monitoring, acceptance, restoration and prevention regulate different moves. Selecting the evidence from the current decision preserves the meaning of a statistical limit, a product requirement, a service objective and a supported protective change.
+Monitoring, acceptance, restoration and prevention answer different questions. Trace each decision to the evidence it needs. For example, a departure from a statistical baseline can call for investigation while the output still meets its specification. The grounds for investigating the process and for accepting the output can both hold at once.
 
 The separation between containment, restored service and causal knowledge also supports proportionate action. A practitioner can act on sufficient operating evidence while obtaining the stronger result needed for prevention, wider use or a more consequential commitment.
 

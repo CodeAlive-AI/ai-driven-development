@@ -68,7 +68,7 @@ intended change, transformer capability, WorkPlan, performed Work and evidence d
 
 ### SYSE.3:4 - Solution
 
-#### SYSE.3:4.1 - Start from the architecture commitments required for the next action
+#### SYSE.3:4.1 - Start from the proposed or selected architecture
 
 Start with the architecture result or linked results whose realization the next action concerns. When several belong together, identify which parts or configurations must coexist and which contributions can be obtained independently. Recover:
 
@@ -124,7 +124,7 @@ Use the `A.1.STM` long mantra to keep the architecture result, intended outside 
 attention. Read the logical dependency backward and find the first unsupported answer that prevents one credible
 next realization action. *First* means logically first for this dependency, not earliest in a calendar or
 prescribed process.
-Use these six working questions to classify the first gap:
+Work back from the state the next operation needs. What operation can leave the subject in that state? Which of its inputs, access conditions and means are still uncertain? First rule out sequences that would forfeit essential access or break a commitment. If two gaps remain and either can be investigated first, prefer the inquiry that could make the other work unnecessary. When neither has priority, choose a feasible starting point or arrange both together if the available resources permit. These six questions help locate the gap.
 
 | Working question | Result or next practice that resolves the gap |
 | --- | --- |
@@ -139,10 +139,7 @@ When a branch is unsupported, identify the decision it prevents. When each branc
 
 #### SYSE.3:4.4 - Recurse only when the next action depends on it
 
-Open another branch when the current transformer System, capability, Method, tool, or platform contribution
-must be brought about or changed before the current branch can proceed. Apply the same questions to that
-branch. Do not introduce fixed builder levels: a transformer System can serve several branches or projects,
-and evidence from a later branch can change an earlier branch claim.
+Open another branch when someone has to create or change a transformer System, capability, Method, tool or platform contribution before the planned operation can proceed. Apply the same questions to that branch if its answer could affect what to do now. Follow the dependencies between the work that supplies the means and the work that uses them. One transformer can serve several branches or projects. Evidence from a later operation can change an earlier feasibility judgement.
 
 When several branches must be considered together, begin with a Plain provisional realization-network
 description. Name the proposed members and any missing cross-branch relation or binding. Use `E.18` only for one
@@ -181,7 +178,9 @@ production, identity-inception, or completion claims. Compare the resulting fact
 
 #### SYSE.3:4.6 - Obtain specialist results without absorbing their Methods
 
-Connect each specialist result to the realization branch that needs it. Use the appropriate practice for the detailed method and establish who can make any required decision under this undertaking.
+What would still stand in the way if the specialist confirmed feasibility today? Follow the planned operation from the point where the team tries to start it. Check what has to be present, who can use it and who can authorize the work. The answer determines what to arrange first.
+
+If a judgement could settle the question, use an applicable one or use `SYSE.9` to decide what to request. If the means exist but access needs arranging, identify who can grant access and when. If the means have yet to be made or qualified, use :4.4 to decide whether to develop that branch now. Use `SYSE.12` where readiness depends on shared facilities or support. Several of these tasks can be needed together. The appropriate specialist practice supplies the detailed Method.
 
 
 | Current gap | Result needed here | Practice that keeps the detailed Method |
@@ -192,9 +191,7 @@ Connect each specialist result to the realization branch that needs it. Use the 
 | A configuration or integration relation is unresolved | the configuration identification, compatibility, change, integration, or release result needed by the branch | configuration or integration practice for that domain |
 | A capability or use claim needs a challenge | the claim-bound evidence and reliance result | `SYSE.4` and the applicable assurance or specialist practice |
 
-Identify the contribution an enabling arrangement makes to this branch, for example the part played by a platform, team, supplier,
-administrative service or configuration repository. A qualified specialist result can supply that contribution even where there is no
-maintained receiving pattern. If the need remains unresolved, identify it and the decision it blocks.
+For each branch, identify what its team, platform, supplier, administrative service or configuration repository contributes. A qualified specialist result can answer a question even where the Library has no pattern for that practice. State what the result establishes and what still needs doing before the operation can start.
 
 #### SYSE.3:4.7 - Stop at one actionable gap and name the affected earlier answer
 
@@ -225,6 +222,8 @@ reason to preserve an unsupported answer.
 
 ### SYSE.3:5 - Archetypal Grounding
 
+These examples illustrate how to choose a first action by finding what could prevent a design from being realized. In the first, the team has to establish whether two means of production can work together. In the second, the ability to change a technical interface and authority to change the meaning of its data may lie with different parties. In the third, the realization work has to preserve another use of the same system.
+
 
 #### SYSE.3:5.1 - Pumping station under flood risk
 
@@ -237,7 +236,7 @@ relations. The architecture has proposed bearers for the required station functi
 to realize the changed assembly. `Station7ProviderArrangementAccount-R1`, a compatible `SYSE.8` result, supplies
 only current provider, access, custody, and recovery claims that bear on the supplier branch. It establishes no
 supplier capability, assignment, Work, or production result.
-The first use produces this filled five-line result:
+The team starts at the discharge interface. The mating faces must line up after the branches of the manifold are joined. The proposed process welds them to the blank. What keeps them in position during welding? A fixture can hold the faces, but its clamps can also obstruct access to the joint. The team therefore asks whether a fixture can hold the specified geometry while the supplier’s welding cell reaches every joint in that position. Evidence that the cell can weld this material and that a fixture can hold the blank separately still leaves that question open. The first use produces this five-line result.
 
 1. **Architecture input:** `StationArchitectureCandidate-7`, including the selected discharge interface,
    placement, material, geometry, and tolerance claims.
@@ -249,8 +248,7 @@ The first use produces this filled five-line result:
 4. **Next Work:** the WorkPlan contains `FixtureAndSupplierFeasibilityInvestigation-1`. Its intended performer
    is `StationRealizationEngineeringTeam-2`, not the supplier weld cell whose later production capability is
    being investigated.
-5. **Affected earlier answer:** if no fixture-and-weld branch meets the selected interface and access conditions,
-   reopen the `C.32` comparison of interface, material, module split, and placement alternatives.
+5. **Affected earlier answer:** if no way to make the assembly meets the selected interface and access conditions, reopen the `C.32` comparison of interface, material, module split and placement alternatives.
 
 For this case, the PlanItem records the following intended Work and conditions:
 
@@ -260,7 +258,7 @@ For this case, the PlanItem records the following intended Work and conditions:
 | Intended Work | Compare feasible fixture and welding arrangements for the selected manifold material, geometry, tolerance, access, and interface conditions. |
 | Intended performer and local role condition | The already admitted System `StationRealizationEngineeringTeam-2` is the intended performer. The plan requires a positive classification judgment under local `FixtureAndSupplierFeasibilityInvestigatorSystemRole`, constituted in `StationRealizationFeasibilityPractice-2026` by the assignable contribution of comparing fixture-and-weld branches and producing `FixtureAndWeldFeasibilityAccount-1`. This investigation-facing condition is distinct from `SupplierWeldCell-4` as the candidate transformer System for later welding Work. The plan establishes neither the classification judgment nor an assignment occurrence. |
 | Method, capability, resources, and dependencies | The plan names `FixtureAndSupplierFeasibilityMethod-v2`; requires a current capability-fit result for the engineering team before Work entry; and supplies the architecture candidate, manifold material and geometry claims, access conditions, supplier capability statements, and their evidence references as inputs. These planned conditions establish no capability or resource availability. |
-| Planned result and affected earlier answer | The intended result is `FixtureAndWeldFeasibilityAccount-1`, which identifies a supported fixture-and-supplier branch or names the failed interface, material, module, or placement assumption that requires renewed `C.32` comparison. |
+| Planned result and affected earlier answer | `FixtureAndWeldFeasibilityAccount-1` identifies a supported arrangement, a question still open or a failed assumption. If no way to make the assembly remains within the selected design, reopen the affected `C.32` choice of interface, material, module split or placement. |
 
 `Station7RecursiveRealizationArrangement-R1 : U.Episteme` is the case result. Its EntityOfConcern is
 `StationArchitectureDecision-7` for the bounded station-realization question. It cites the provisional
@@ -268,11 +266,9 @@ realization-network description and the distinct WorkPlan, names `ManifoldRealiz
 unsupported branch, records the proposed transformer and enabling Systems, and names the earlier architecture claim that the
 fixture-and-weld gap can reopen. It establishes neither an obtaining realization network nor performed Work.
 
-If the fixture itself must be developed, that need opens one recursive branch for a toolmaking System and its
-capability. The engineer stops there unless this branch changes the immediate investigation. If no admissible
-weld or fixture branch remains, the engineer reopens the `C.32` comparison of interface, material, module split,
-and placement alternatives. The engineer reassesses the linked station concept under `SYSE.2` only if the concept or outside-use claim must change.
-The fixture does not become part of the pump merely because realization needs it.
+Could the welding cell reach every joint while the fixture holds the mating faces in position? Suppose a specialist can settle that question from the proposed fixture geometry and the supplier's cell data. The team can use the answer to compare designs before ordering a fixture. If the team needs to try the operation with an actual fixture, could it borrow a suitable one in time? If it must develop one, identify the toolmaker and the capabilities needed to supply it. Pursue that dependency now only where it changes the immediate investigation. The fixture serves production and stays outside the pump assembly.
+
+A failed trial can rule out one fixture. Look for another way to make the same assembly. Reopen the affected `C.32` comparison if no admissible way remains. Reassess the station concept under `SYSE.2` only if its use or concept claim must change.
 
 
 #### SYSE.3:5.2 - Manufacturer's ERP-enabled planning change
@@ -285,7 +281,7 @@ that those Systems are expected to support.
 The first unsupported branch is the change from current product, order, and resource descriptions to the
 configuration and integration state required by the candidate. `PlanningIntegrationTeam-2` is the candidate
 transformer System for `RepresentativePlanningDataIntegrationWork-1`: mapping one representative data family
-and configuring its source-to-planning interface. The planned holder-dependent capability requirement is the
+and configuring its source-to-planning interface. The plan relies on the
 ability of that team to apply `BoundedPlanningDataMappingMethod-v1` under the actual source semantics, access,
 timing, and configuration conditions. This is WorkPlan content until `A.2.2` supplies a current capability
 result and `A.2.1` supplies an assignment occurrence when one is needed.
@@ -298,11 +294,9 @@ immediate WorkPlan item names `PlanningIntegrationTeam-2` as intended performer 
 feasibility investigation and asks for `RepresentativeIntegrationFeasibilityAccount-1` plus any organization-
 design result needed to make the slice feasible.
 
-If the gap concerns who may change source definitions, which organization holds an assignment, or which
-authority relation applies, the engineer obtains that result from Organization Engineering or Governance
-rather than encoding it as a technical interface. If the branch cannot preserve the required decision timing
-or data meaning, the engineer reopens the `C.32` comparison of interface, placement, and responsibility
-structures. The engineer reassesses the linked planning concept under `SYSE.2` only when the planning-use claim must change.
+For example, suppose orders give quantities in cases and the planning system needs individual unit counts. If the applicable pack size is known, the team can test a conversion without changing either definition. Where the pack size varied and the source no longer distinguishes the variants, ask which source can recover it for the order. A decision to change how future orders are recorded calls for the authority to change those definitions. Establish that authority through the relevant organization or governance practice.
+
+Try another source or mapping when it can preserve the meaning and timing needed for planning. If none can, reopen the affected `C.32` choice of interfaces, placement or responsibility. Reassess the planning concept under `SYSE.2` when the use has to change.
 
 
 #### SYSE.3:5.3 - Occupied building retrofit
@@ -334,19 +328,19 @@ branch changes the next action.
 
 ### SYSE.3:7 - Conformance Checklist
 
-| ID | Requirement |
+| ID | What to check |
 | --- | --- |
-| `CC-SYSE3-1` | The account SHALL identify the `C.30`/`C.32` architecture result or linked results, selected structures and intended use that determine the next realization action. |
-| `CC-SYSE3-2` | If required functioning has no candidate bearer, the practitioner SHALL reopen the bearer question under `A.6.F` and `C.32` rather than treating the missing architecture answer as realization Work. |
-| `CC-SYSE3-3` | An applicable existing plan MAY settle the next action. If support is missing, the result SHALL identify the branch or shared condition, the needed means or transformer, the next feasible WorkPlan item or obstacle to it, and the earlier answer that could reopen. |
-| `CC-SYSE3-4` | Intended change SHALL remain modal; an actual transformation claim SHALL satisfy `A.3.4`, and a not-yet-existing System SHALL use production and identity-inception claims rather than a fictional prior transformation. |
-| `CC-SYSE3-5` | A proposed transformer-role assignment and capability SHALL remain plan or candidate content until `A.2.1` and `A.2.2` supply their direct results. |
-| `CC-SYSE3-6` | The realization description and `A.15.2` WorkPlan SHALL remain different epistemes; neither SHALL be treated as performed Work, actual change, production, or an actual selected network. |
-| `CC-SYSE3-7` | Recursion SHALL be added only when realizing a transformer System, capability, Method, tool, resource, or platform contribution changes the next action. |
-| `CC-SYSE3-8` | `E.18` and `E.18.NET` SHALL be used only after their member, relation, constraint, endpoint-binding, and use-frame conditions are met; otherwise the result SHALL remain a Plain provisional realization-network description. |
-| `CC-SYSE3-9` | Platform, organization, operations, portfolio, configuration, integration, authority, and assurance questions SHALL retain their specialist Methods and supply named results to this branch. |
-| `CC-SYSE3-10` | A branch failure SHALL reopen only the affected architecture, concept, use or project-focus claims; a local failure SHALL not reopen every earlier answer. |
-| `CC-SYSE3-11` | `DesignRunTag` and flow valuation SHALL remain local to their leaf bindings; the result SHALL establish no global stage or lifecycle order. |
+| `CC-SYSE3-1` | Identify the applicable `C.30` or `C.32` results and any linked decisions, selected structures and intended use that determine the next realization action. |
+| `CC-SYSE3-2` | If a function needed for that use has no candidate bearer, reopen the architecture question under `A.6.F` and `C.32`. |
+| `CC-SYSE3-3` | Use a sufficient existing plan. For a gap, identify the branch or shared condition, the means or transformer needed, the next feasible WorkPlan item or obstacle to it and the earlier answer that could change. |
+| `CC-SYSE3-4` | For an actual change, use `A.3.4` to establish what changed in the continuing system. For a new System, establish when it first exists and what production has achieved before attributing any subsequent change to that System. |
+| `CC-SYSE3-5` | Keep a proposed transformer and its role in the plan. For a claim of actual assignment use `A.2.1`. For a claim of capability use `A.2.2`. Establish each on its own grounds. |
+| `CC-SYSE3-6` | Keep the realization description and `A.15.2` WorkPlan distinct. Establish performed Work, actual change, production and the actual network from evidence of each. |
+| `CC-SYSE3-7` | Pursue the realization of a transformer System, capability, Method, tool, resource or platform contribution here only if it changes the next action. |
+| `CC-SYSE3-8` | For `E.18` and `E.18.NET`, check the applicable members, relations, constraints, endpoint bindings and use frame in :4.4. Keep a provisional description while the necessary grounds are missing. |
+| `CC-SYSE3-9` | For platform, organization, operations, portfolio, configuration, integration, authority and assurance questions, identify the specialist result and Method. What can that result settle and what still needs to be arranged? |
+| `CC-SYSE3-10` | If one branch fails, check the remaining ways to realize the design. Reopen only the architecture, concept, use or project-focus claims the failure affects. |
+| `CC-SYSE3-11` | Keep `DesignRunTag` and flow valuation local to their leaf bindings. Establish any wider stage or lifecycle order independently. |
 
 ### SYSE.3:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -410,13 +404,13 @@ recording and the preparation still needed later, rather than equating a shorter
 A serious alternative is the [NASA Systems Engineering Handbook, §5.1, *Product Implementation*](https://www.nasa.gov/reference/5-1-product-implementation/),
 especially §§5.1.1.1 and 5.1.1.2.1–5.1.1.2.2. **Adopt** its review of implementation inputs, personnel skills and
 enabling products, and its distinct make, buy and reuse duties. It permits tailoring preparation to complexity;
-reuse requires fitness for the new requirements and environment. Its enabling-product questions already expose the missing fixture and qualification evidence in this case.
+for reuse, check fitness for the new use, applicable specifications and environment. Its enabling-product questions already expose the missing fixture and qualification evidence in this case.
 
 | Receiving decision in the same pump case | Tailored implementation preparation | First-gap planning under this pattern |
 | --- | --- | --- |
 | Choose an attainable next action while the welding capability and fixture are unsupported. | Review the selected implementation inputs and enabling means. Open a fixture-and-supplier feasibility action before treating the manufacturing branch as ready. Retain the remaining preparation duties. | :4.3 locates the same unsupported branch; :4.5 names the engineering team as the intended investigator, with the supplier weld cell still a candidate for later welding. The useful next action can therefore be the same. |
 | Decide how far to investigate the fixture's own production now. | Tailor the enabling-product inquiry to the current implementation decision; a sufficient existing preparation plan may already bound it. | :4.4 asks whether a toolmaking dependency changes the immediate investigation. Expand that branch only if it does; otherwise stop without completing a production-network description. |
-| Respond when the feasibility account defeats every fixture-and-weld branch within the selected material, geometry and access conditions. | Reconsider the affected implementation inputs and feasible means; retain the implementation duties for the revised choice. | :4.7 and :5.1 identify the receiving decision: reopen the C.32 comparison of interface, material, module split or placement. Keep the station's flood-use claim unless the result also defeats that claim. |
+| Respond when the feasibility account defeats every fixture-and-weld branch and no other way to produce the assembly remains within the selected material, geometry and access conditions. | Reconsider the affected implementation inputs and feasible means; retain the implementation duties for the revised choice. | :4.7 and :5.1 identify the receiving decision: reopen the C.32 comparison of interface, material, module split or placement. Keep the station's flood-use claim unless the result also defeats that claim. |
 
 **Selection and accepted cost.** Start with the first unsupported dependency for the current planning question. Name in advance the stopping condition
 for the fixture inquiry and the earlier answer that adverse evidence could reopen. Limit the

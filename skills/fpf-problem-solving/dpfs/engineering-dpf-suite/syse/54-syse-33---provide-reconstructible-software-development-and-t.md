@@ -8,7 +8,7 @@
 
 Use this pattern when development or a test works only on one prepared machine, fails because of shared mutable state, or cannot be repeated after an environment is lost. Start with the named task and the conditions it needs, including the resources, dependencies, data and access that must be available.
 
-Return a usable environment with the conditions and limits established for its task, drawing on a suitable existing result or on a representative execution. If a required resource, permission or data source is unavailable, return the reconstructible description and identify the missing prerequisite.
+Return a usable environment with the conditions and limits established for its task, drawing on a suitable existing result or on a representative execution. If a required resource, permission or data source is unavailable, describe what can still be reconstructed and identify the missing prerequisite.
 
 Use an already adequate environment while it satisfies the task's conditions. Exact identity of every incidental machine property is unnecessary unless the task depends on it. This pattern concerns software development and test conditions, not the complete qualification of a physical laboratory or production process.
 
@@ -31,11 +31,13 @@ Infrastructure descriptions solve only part of the problem. A declared database 
 
 #### SYSE.33:4.1 - Define the environment for its task
 
-Name the task, the software/configuration it exercises, its relevant dependencies, and the observations that will establish readiness for that use. Distinguish a local editing environment, a build worker, an integration test environment and a deployment target when their requirements differ.
+Name the task, the software/configuration it exercises, its relevant dependencies, and the observations that will establish readiness for that use. Distinguish a local editing environment, a build worker, an integration test environment and a deployment target when the intended tasks, operating conditions or readiness criteria differ.
 
-Recover the conditions needed for the claim from the applicable configuration, operating requirements and available records. Examine an actual attempt when behavior in use is at issue or a material dependency is still unknown. Identify the runtime and toolchain, resolved packages or images, network/service dependencies, resource needs, test data and access references. Separate relevant constraints from incidental machine history. Return any unresolved condition that could change what the test establishes.
+Recover the conditions needed for the claim from the applicable configuration, intended use, agreed operating limits and available records. Examine an actual attempt when behavior in use is at issue or a material dependency is still unknown. Identify the runtime and toolchain, resolved packages or images, network/service dependencies, resource needs, test data and access references. Separate relevant constraints from incidental machine history. Return any unresolved condition that could change what the test establishes.
 
-Choose an equivalence criterion appropriate to the use. A behavior test may require the same database semantics and fixture content without requiring the same machine identifier. A timing claim may require additional resource and load conditions. An environment suitable for the first task is not automatically suitable for the second.
+Choose what to reproduce by asking which difference the test has to detect. If two outcomes call for different decisions, where could the proposed setup make them look the same? Keep enough of the original interaction to tell them apart. For example, to check that a saved value survives reopening, arrange a fresh read of the stored version. A display that can still show the unsaved input leaves that question open.
+
+A behavior test may need the same database semantics and fixture content on a machine with a different identifier. For a timing claim, also establish which load and resources the result covers. Keep the environment for the question it can answer.
 
 #### SYSE.33:4.2 - Separate description, provision and information
 
@@ -57,7 +59,9 @@ For either mechanism, define the operation's bounded target, permitted changes a
 
 Give each independent attempt enough isolation to protect the meaning of its work. This may concern files, database rows, queues, network names or whole resources. Shared use is possible when the interference conditions are understood and controlled.
 
-Set an appropriate lifetime and identify who is responsible for maintenance, assistance and decisions about retained information. A temporary environment must not disappear in the middle of promised work merely because a default expiry was reached. Conversely, indefinite retention of unused environments consumes resources and can preserve unnecessary access.
+Before resetting an environment, identify what starts anew and what the user expects to resume. For an independent attempt, use fresh resources or restore the agreed starting state. Isolate earlier effects that could change the answer. Keep the previous attempt’s evidence separately where authorized. For a test of recovery after interruption, preserve the partial effects the next operation will encounter. Check the starting state before attributing an outcome to the candidate.
+
+Work out when each resource, permission and data set becomes available and when it can lapse. Allow time for setup, the operations that use them together and saving the result. If an interval is too short, find what can be prepared earlier or arrange more time. Check again after an interruption. SYSE.26 §5 illustrates how this can change the design of the service. Agree who will maintain the environment, help users and decide how long to retain information. Release unused resources and access when that is permitted.
 
 Limit cleanup to the resources and data that belong to this environment and that you are authorized to remove. If ownership or retained-data consequences are uncertain, return the uncertainty before deleting. A broad naming convention alone is not proof that every matching resource belongs to the current attempt.
 
@@ -83,17 +87,19 @@ Choose how to handle drift. Replacing a disposable worker is often simpler than 
 
 Information and access make this more than infrastructure recreation. A usable retained-data environment needs a recoverable data source, a restore/import procedure, compatible schema and a way to verify the required state. Credentials need valid scope and availability at use time. Provisioned capacity needs to last through the promised task. Keep the machine-reconstruction procedure when another prerequisite for the task is missing. Identify what it reconstructs and what still blocks the task.
 
-In a changed ParcelWorks use, a fast local substitute treats text comparison differently from the production database. Keep it for pure split/join feedback whose contract is unaffected. Move the persistence comparison to a profile using the relevant database semantics, and include the differing text case. If the new purpose is a latency guarantee, neither profile is sufficient merely because it uses the right database version: reproduce or justify the relevant load and resource envelope through SYSE.40. The action changes with the test question, while independently useful environments remain usable.
+For example, consider which environment to keep when the test question changes. At ParcelWorks a fast local substitute treats text comparison differently from the production database. Keep it for pure split/join feedback whose contract is unaffected. Move the persistence comparison to a profile using the relevant database semantics, and include the differing text case. If the new purpose is a latency guarantee, neither profile is sufficient merely because it uses the right database version: reproduce or justify the relevant load and resource envelope through SYSE.40. The action changes with the test question, while independently useful environments remain usable.
 
 ### SYSE.33:5 - Archetypal Grounding
 
-In a constructed ParcelWorks example, address-service tests pass on a developer's machine but fail on a shared worker. Two causes are suspected: an unrecorded runtime version and tests that overwrite the same address row.
+This example illustrates how to choose an environment that can expose a loss of information. At ParcelWorks address-service tests pass on a developer’s machine and fail on a shared worker. The team suspects an unrecorded runtime version or tests that overwrite the same address row.
 
-The team defines a bounded integration-test environment t7. Its description identifies the application artifact, runtime image, compatible database version, required text-handling settings, synthetic address fixtures and authorized test-service access reference. Each independent attempt gets its own fixture namespace. Production data and production credentials are outside this environment's permission.
+The immediate task is to repeat an integration test. After an operator edits the first line, does a trailing line break survive saving and reopening? Follow the text from the form through the application and database and back to the display. The form could drop the break before submission. The database could store a different value. Another writer could change the row before the check.
 
-For the normal construction, the provisioner creates the named resources and loads the synthetic fixtures. The test reads and changes an address containing a line separator, then checks the exact resulting display text. The team observes the effective runtime/database conditions rather than assuming that the description was applied. A fresh t8 can exercise the same task without copying the developer's home directory or t7's mutable fixture state.
+For environment t7 the team identifies the application package, browser, runtime image, compatible database version, text settings, synthetic addresses and authorized test access. Each independent attempt gets its own rows. The test can observe what the form sends and read the saved version through a separate connection. The team has permission to use synthetic records and test credentials here. Production data and credentials are outside that permission.
 
-The relevant equivalence is the qualified behavior and conditions, not equality of t7 and t8's resource identifiers. A later performance claim would need a new qualification of capacity and load; this successful functional test does not supply it.
+The provisioner creates the resources and loads two addresses that differ only by a final line feed. The team observes the effective runtime and database settings. On each record the operator changes only the street number. The test compares the intended text with the submission, reads back the acknowledged version and reopens it in a fresh session. The form indicates whether a break follows the first line, as in SYSE.34 §5.1. At each observation both texts match the expected edit, including which one ends in a line feed. The team repeats the test in a fresh environment t8 from the same initial values without copying the developer’s home directory or t7’s modified rows.
+
+Controlling both suspected differences can restore a usable test while leaving the cause of the original failure open. To distinguish those explanations, examine the original runtime records and the order of writes, or vary one condition at a time where that can settle the question. The two environments let the team make the same comparison despite their different resource identifiers. A later performance claim would need a new qualification of capacity and load; this successful functional test does not supply it.
 
 The team next changes the configured test-service endpoint from one authorized sandbox to another. The environment's effective configuration and dependency test must reflect the new endpoint. If the desired file changes but the running process retains the old value, the change is not complete.
 
@@ -118,9 +124,9 @@ A familiar workstation can become an accidental standard, while a production-lik
 - The environment is defined for a named task and an appropriate equivalence criterion.
 - Desired configuration, actual resources, persistent information and access are distinguished.
 - Hidden setup is removed from the supported creation path or exposed as a remaining dependency.
-- Isolation and shared-state conditions preserve the meaning of independent attempts.
+- Isolation protects independent attempts. Shared work and resumption preserve the interactions and prior effects the test is meant to exercise.
 - Clean creation and consequential partial failure have usable responses; relevant configuration changes are qualified when that capability is promised.
-- The evidence supports the required task under the actual or proposed environment conditions. A commissioned demonstration identifies the task performed and its result.
+- For a readiness decision, the evidence covers the intended task, the resources, data and access it needs and the team’s ability to observe the relevant outcomes in the proposed or actual environment. A commissioned demonstration identifies the task performed and its result.
 - Cleanup respects resource ownership, retained information and actual permission.
 
 ### SYSE.33:8 - Common Anti-Patterns and How to Avoid Them

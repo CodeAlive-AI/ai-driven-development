@@ -1,9 +1,7 @@
 ## SYSE.Reference:15 - Shared engineering sources and architectural choices
 
 
-The working synthesis combines common engineering reasoning with procedures that produce a specified
-professional result. These sources shape several patterns together, while their evidence limits determine
-what can be inherited by a profile.
+When adapting a Method from another field, recover the question it helped answer there. Which part of the reasoning still applies to this System and which result depends on the local equipment, people, services or conditions of use? Check the proposed arrangement in the receiving practice. The sources below illustrate how to make this choice.
 
 [ISO/IEC/IEEE 15288:2023](https://www.iso.org/standard/81702.html) supplies process scope that includes acquisition
 and supply within or outside an organization. The historical
@@ -13,30 +11,17 @@ integration and verification. The synthesis retains those connected questions an
 `SYSE.24`'s
 [source comparison](32-syse-24---choose-how-the-project-will-obtain-a-needed-engine.md#syse2411---sota-echoing) explains why the
 complete obtaining arrangement is compared, including internal work, provider contributions and continuing
-burden. Neither a standard's process scope nor NASA's programme setting settles a local supplier, contract
-or release decision.
+burden. For an actual choice, compare the available suppliers and ways of doing the work locally. Check the applicable contract and identify the agent authorized to release the result.
 
 `SYSE.12`'s [source comparison](35-syse-12---develop-or-retain-an-engineering-platform-for-prac.md#syse1211---sota-and-source-use) relates task-oriented software-platform
 practice and qualified software-work evidence to manufacturing arrangements with different participants,
-physical means and information-use conditions. It qualifies their contribution to the named practitioner Work;
-professional operations and their qualification remain profile-specific.
+physical means and information-use conditions. Carry over the inquiry into what the practitioner needs to accomplish. Establish separately which professional operations can supply that result here and how to qualify them.
 
 DORA and CNCF's platform lines, detailed below, provide a direct task-and-product treatment of internal
 software provision, including composition over existing capability providers. `SYSE.12` adopts that answer
 where it fits and compares it with retaining competent local provision. For mixed physical and software Work,
-its synthesis adds the capability, provider and evidence qualifications needed by the relying
-decision, accepting their maintenance cost. The pump case compares that cost with repeated manual
-reconciliation; its observed user saving leaves total burden open. The software profile then combines locally
-described build, environment, data, deployment and observation Methods with exact source procedures where
-appropriate.
-SLSA's procedure addresses consumer verification under a configured trust basis; artifact verification does
-not establish application correctness. Runtime deployment must be performed and observed, and release needs
-its authorized decision. The source table keeps these contributions and limits visible; one branded
-practice or toolchain does not supply the whole supported use.
+its synthesis adds the capability, provider and evidence checks the engineering decision calls for. Include the work of keeping those checks useful. For example, in the pump case in `SYSE.12:5` the team spent six person-hours on manual evidence assembly and two and a half with the revised platform. The platform team agreed to maintain the links for the campaign. The support provider arranged for recovery on the planned shifts. To estimate total savings, find out how often the assembly saving is likely to recur and compare it with any extra work of maintenance and recovery over the same period.
 
-The historical SRE lines remain useful for the operating distinctions and conditions retained
-here. Implementation documentation can expose a missing outcome, such as an
-inconclusive exposure result, or constrain an alert's lookback; its recency does not validate every historical
-recommendation. Use each source at the scope stated below and in the receiving body. Reopen a shared choice
-when a better-supported alternative changes the working move, or when an unlike application defeats the
-assumption being carried across profiles.
+The software profile connects build, environment, data, deployment and observation Methods with source procedures where applicable. For example, SLSA's procedure addresses consumer verification under a configured trust basis. To judge application correctness, use evidence about application behaviour. To establish deployment, check what was installed and observed at runtime. For the release decision, identify what the authorized agent approved for use. The source table indicates which of these contributions each source supports.
+
+The historical SRE sources supply operating distinctions within the conditions described here. For example, implementation documentation can identify a trial whose observations leave the exposure decision open, or specify how far back an alert can look. Compare that information with the assumptions of the earlier recommendation. Reconsider the affected choice when a better supported Method changes what to do or another application exposes a limit to the transfer.

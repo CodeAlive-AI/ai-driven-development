@@ -19,7 +19,7 @@
 ### A.19.UINDM:1 - Problem frame
 
 FPF’s Characterization (CHR) suite treats indicatorization as a **mechanism boundary** (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite obligations (`A.19.CHR:4.3`).
+Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite conditions (`A.19.CHR:4.3`).
 
 Within the canonical suite‑closed protocol, UINDM appears as the `indicatorize` stage (after `normalize`, before `score/compare/select`; optional stages remain optional per `suite_protocols`).
 

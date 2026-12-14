@@ -80,8 +80,7 @@ Recurring tensions include:
 
 ### SYSE.18:4 - Solution
 
-Recover the constituent arrangement from the shared use, make distributed decisions and dependencies explicit,
-and choose one bounded coordination alternative within the deciding Agent's authority.
+Start with the result the systems have to achieve together. Which decisions can each participant still make independently? Look for a combination of those decisions that would defeat the intended use. What does another participant need to know, receive or have available to prevent that loss? Work out how much freedom each participant can keep and which changes need agreement. Choose within the authority you have.
 
 #### SYSE.18:4.1 - Perform the Move
 
@@ -117,16 +116,11 @@ supported. An integration decision need not wait for the later installation or o
 
 ##### SYSE.18:4.1.1 - Find the condition that breaks the shared use
 
-Start at the required result and work backward to its necessary contributions, then follow a concrete occurrence
-forward. At an interface, identify the supplying and receiving Systems, what passes between them, and the
-condition that makes it usable. For a timed contribution, distinguish when it is produced, received, acted on
-and needed. Compatible message formats can still carry a late, stale or inapplicable result.
+Start with the shared result. Work back to what each system needs from another and follow one occurrence forwards. At each interface identify what is produced, when it reaches the recipient, how the recipient uses it and when the effect is needed. If the effect would come too late, work backwards from the latest useful time. Allow for the time the recipient needs to act and for any delay in conveying the information. Distinguish a promise to send a message from one to have it reach the recipient.
 
-Compare needs and provision on the same basis. A receiving operation may need six hours after notice
-while its provider promises four hours before an outage. Could the provider give earlier notice,
-could the receiver respond sooner, or could another arrangement cover the two-hour gap? Those proposals
-alter different contributions and require different decisions. The provider’s commitment is its duty to give notice on the agreed terms. Evidence of response capability or performance supports
-the separate claim about what response can be relied on under those conditions.
+For example, suppose a provider undertakes to give notice that reaches the receiver at least four hours before an interruption. The receiver may need six hours after receipt to bring an alternative into operation. If those two limits can occur together, the proposed arrangement can leave two hours uncovered. Earlier receipt, faster preparation and temporary provision during the gap would each change a different participant's work.
+
+To decide what to negotiate, hold the other contributions fixed and work out how late each participant could act without losing the shared result. Then try combinations of smaller changes. Who has the means to make the proposed change? Who can agree to it? What will the recipient do if actual performance falls short of the agreement? Use the commitment to identify what is due and evidence about provision to judge what is likely or assured.
 
 Include a constituent's competing uses when they consume the same capacity or determine its availability.
 Two individually sufficient offers may be incompatible when they reserve the same resource at the same time.
@@ -136,12 +130,9 @@ If the necessary condition cannot be established, carry that precise dependency 
 
 ##### SYSE.18:4.1.2 - Compare arrangements that could actually supply the use
 
-Generate an alternative by naming the changed connection and following its consequences to the whole result.
-For a proposed buffer, derive the quantity to be held over the unsupported interval, where it goes, when it is
-available and how normal operation resumes. For a replacement provider, follow the new result through the
-receiving operation, including transfer and qualification. For a changed commitment, establish what its bearer
-would have to decide and perform. Narrowing the use is a different offered result; its loss needs acceptance
-by whoever may decide that scope.
+Generate an alternative by changing the connection that failed. Work forwards to the result in use. For example, if a buffer could cover an interruption, derive how much it must hold, where, for how long and how it will be ready again. Then work backwards from the available capacity. How long a gap can it cover over the stated range of loads? That tells the parties how much earlier to give notice or how much faster to respond if the buffer is all they have.
+
+For a replacement provider, follow the new result through transfer and qualification into the receiving operation. For a changed commitment, establish who would have to agree and what each participant would have to do. If the proposal reduces the service, identify what the recipient loses and who may accept that change.
 
 Separate three questions for each proposal: would the arrangement satisfy the required use under its stated
 premises; can its necessary changes be authorized and supplied in time; and does its benefit warrant the
@@ -194,11 +185,7 @@ interface version can require qualification of an exchange without reopening unr
 Continue through affected dependencies until a compatible result or explicit gap bounds the consequence.
 Retain unaffected claims and independent work.
 
-For a selected fallback, establish the trigger, deciding authority, available means and bounded result before
-relying on it. If continuing constituent evolution requires repeated selection during operation, arrange the
-needed observations and decision authority with the operating practice. Automating that selection adds its
-own qualification question. A single successful exercise does not establish the ability to manage every later
-configuration or unannounced withdrawal.
+For a fallback, find the first sign of trouble that the deciding agent can actually observe. At that time, does the agent still have authority, means and time to switch? Which result can the fallback still supply? Where the answer changes as systems evolve, work with the operators to decide what to observe and who may act. Before automating the choice, establish how the proposed mechanism will handle the changes it is meant to cover. Use the results of an exercise within the configurations and interruptions it covers.
 
 #### SYSE.18:4.2 - Record the Result
 
@@ -225,31 +212,15 @@ dependency has a specific consequence and next question; an already sufficient a
 
 ### SYSE.18:5 - Worked Case: Emergency Discharge Across Four Independently Governed Systems
 
-This illustrative case concerns a district's planned emergency-discharge provision. The quantities, permissions
-and engineering qualifications below are stipulated inputs for comparing arrangements; they are not field
-measurements or a flood-control design supplied by this pattern.
+This example illustrates how to derive the change to seek from another participant and how to design an alternative under one's own control. The decision concerns one planned interruption. The quantities, permissions and technical qualifications are given for this comparison.
 
-Four existing Systems affect the use: a flood-pump station, an upstream gate, a municipal drainage network and
-an emergency-dispatch System. Their respective owner, river-control agency, municipal operator and regional
-dispatch agency control different decisions. The station integrator may install qualified station-side
-equipment and use an already agreed dispatch escalation. It cannot change the gate envelope or the municipal
-operator's commitments. The use requires accommodation of up to **50 m³/h** while preserving the supplied
-hydraulic, discharge-quality and gate limits.
+Four systems are involved. The station owner controls the pumping station. The river agency sets the limits on operation of the upstream gate. The municipal operator decides when the drainage network can receive water. The regional agency controls the dispatch system that mobilizes the fallback. The owner authorizes the station integrator to install qualified equipment at the station, arrange the on-site checks and invoke the agreed dispatch escalation. The integrator has no authority to vary the gate limits or the municipal operator's commitments.
 
-The municipal operator commits to notice received at the station at least four hours before a planned
-interruption of drainage reception. The station's qualified fallback is ready no later than six hours after
-receipt of that notice; this bound includes
-dispatch acknowledgement and mobilization. The agreed dispatch response is already included in those six
-hours, so invoking escalation cannot be counted as a second time saving. Unannounced outages require a
-different contingency and lie outside this particular decision.
+For the agreed use, the systems together have to accommodate inflow up to **50 m³/h** while meeting the stated hydraulic, water quality and gate limits. Assume the river agency's limits allow the full inflow to continue and the integrator cannot count on reducing it at the gate. The municipal operator has undertaken to have notice reach the station at least four hours before planned reception stops. The fallback can be ready as late as six hours after receipt. That qualified bound already includes the agreed escalation for a missed acknowledgement. An unannounced outage calls for a different contingency.
 
 #### SYSE.18:5.1 - Derive and compare the alternatives
 
-Consider the limiting permitted timeline. Notice arrives four hours before municipal reception ends, and fallback reception
-begins six hours after notice. If inflow stays at the permitted 50 m³/h and there is no other outflow during
-that gap, the required storage is **50 m³/h × 2 h = 100 m³**. Actual demand can be lower. For varying flow, use
-the accumulated net inflow over the unsupported interval. Qualifying a buffer for this use also requires the engineering
-and supply conditions below.
+Here the limits can occur together. Notice can arrive exactly four hours before reception ends, fallback can start six hours after notice, and the full 50 m³/h can continue with no other outflow. With notice delivered as agreed, the longest unsupported interval is two hours. An initially empty buffer therefore needs **50 m³/h × 2 h = 100 m³** of usable storage to cover every admitted case. For varying flows, follow the contents from the actual starting volume, adding inflow and subtracting actual discharge as each occurs. Size for the highest volume reached over all covered intervals. A later drawdown can hide an earlier overflow in an end-of-period total.
 
 A supplier offers an existing mobile buffer with **120 m³ of usable storage**, qualified for the stated
 medium and connection. The supplied hydraulic assessment supports its inlet rate, location and recovery
@@ -264,15 +235,12 @@ The same decision compares the following arrangements for the same service inter
 | --- | --- | --- | --- |
 | Retain the four-hour notice with no buffer | Cannot cover the permitted two-hour gap at 50 m³/h | Immediately available; cannot meet the required coverage | Excluded for this use. |
 | Obtain six-hour notice | Could remove the unsupported interval with the current fallback | Municipal operator controls the change and cannot commit before the required date | Keep as a possible later improvement; it is unavailable for the current reliance. |
-| Shorten fallback mobilization to four hours | Could remove the same interval | Current qualified Method needs six hours; no adequate shorter Method is supplied | Return the specific development or qualification need; do not assume faster dispatch solves it. |
+| Shorten fallback mobilization to four hours | Could remove the same interval | Six hours is the current supported upper bound. No four-hour response is established. | Return the specific development or qualification need; do not assume faster dispatch solves it. |
 | Install the qualified 120 m³ buffer | Holds the required 100 m³ and retains 20 m³ of additional usable capacity | Within the integrator's authority and date; adds hire, installation, inspection and later removal | Feasible for the declared use. |
 | Narrow the offered discharge provision | May reduce the required storage or avoid the interval | The receiving authority has not accepted the lost coverage | A different result requiring a scope decision. |
 | Stop the proposed service increment | Makes no unsupported service promise | Leaves the receiving need unmet | Retain if no admissible arrangement can be supplied. |
 
-The buffer is selected for preparation because it is the only currently supplied arrangement in this comparison
-that meets the required use by the date. Its extra cost and maintenance are accepted within the delegated
-budget. The selection makes no claim that buffering is generally cheapest or superior to earlier notice.
-An available six-hour notice agreement could reverse that choice by avoiding the buffer's burden.
+Only the buffer proposal lets the integrator cover the gap in time with the authority and budget available. The integrator accepts the extra cost and maintenance. An agreement to give the station earlier notice could change that choice. The engineering question for negotiation is how much notice would suffice with the equipment the station could have in place.
 
 #### SYSE.18:5.2 - Connect the decision to performance and a changed condition
 
@@ -282,33 +250,23 @@ station team points to the six-hour mobilization: acknowledgement starts and tra
 its own confirmation. They correct the receiving instruction and retain the agreed escalation for a missed
 acknowledgement. The municipality's four-hour commitment remains unchanged.
 
-The decision now authorizes the installation and its necessary qualification. It does not yet establish
-installed availability. In the example's later performance, the team installs the buffer and completes the
-required checks; a representative exercise under the stated load supports storage, transition to the fallback
-and recovery. `SYSE.11` can use that configuration-specific evidence. The earlier decision, installation Work,
-actual availability and observed coordination remain separately identifiable.
+The integrator arranges installation and the checks covered by the station owner’s authorization. When the team has installed the buffer, it checks the connections and available storage. The team then exercises the transition to the fallback and recovery under the stated load. In this example the checks and the exercise succeed. `SYSE.11` can use the observations as evidence of capacity and coordination for the configuration tested.
 
-Now suppose the municipal operator proposes changing notice to **two hours**, with every other case premise
-unchanged. The fallback still needs six hours from receipt. Required storage would become
-**50 m³/h × 4 h = 200 m³**. The existing buffer's 120 m³ qualification survives, but it does not establish
-support for this changed use. The integrator reopens the arrangement and the municipal decision; it cannot
-authorize that operator's notice change. It may seek a larger qualified provision, an accepted narrower use
-or another adequate arrangement. Until one is supplied, the changed service claim remains unsupported.
-Unrelated gate limits and the original arithmetic remain usable within their original conditions.
+Now suppose the municipality proposes reducing notice to **two hours**. The four-hour commitment remains in force during negotiations. Under the proposal the gap could grow to four hours. At the full inflow, an initially empty buffer would need **50 m³/h × 4 h = 200 m³**. The qualification of the existing 120 m³ buffer still holds.
 
-If a subsequent occasion retains the original notice, flow, configuration and permissions, an adequate current
-account can support the same bounded decision without another modelling project or exercise. Recheck a changed
-or expired qualification when the receiving reliance requires it.
+What terms could the integrator propose instead? At full inflow the empty buffer covers 120 ÷ 50 = 2.4 hours, or 2 hours 24 minutes. With the six-hour response, receipt at least **3 hours 36 minutes** before interruption would suffice. With two hours' notice, dispatch would have to make the fallback ready within **4 hours 24 minutes** of receipt. These figures assume the full usable capacity is free, the limiting times and inflow can coincide and there is no other outflow during the gap.
+
+The integrator can ask the municipal operator for the longer notice or ask the dispatch agency whether it can offer and substantiate the faster response. The integrator can also seek more qualified storage, combine changes or ask the recipient to accept a narrower service. Until enough provision is secured, the two-hour proposal leaves a possible shortfall. A late notice in actual operation would call for reassessing the remaining time and capacity even if the original commitment still stood.
+
+For another interruption under the original terms, check how much usable storage will be free when reception stops and whether the qualifications and permissions still apply. To cover the two-hour gap the station needs 100 m³ free. If the operating limits allow it, up to 20 m³ can remain in the buffer. With 30 m³ left, only 90 m³ would be free and the station could have to accommodate another 10 m³ elsewhere. Reuse the earlier assessment where its premises still hold. Reconsider the affected connections where they have changed.
 
 #### SYSE.18:5.3 - A different mismatch needs a different remedy
 
-An order-fulfilment service uses an independent stock provider and payment provider. A compatible message
-format does not settle whether a stock response reserves an item until payment completes. Following one order
-exposes the dependency: stock may disappear between the response and the sale. Queueing the response does not
-create a reservation. Compare obtaining a time-bounded reservation from the stock provider, a supported
-confirmation-and-compensation arrangement, or a narrower service promise. Each needs its own operational
-semantics, authority and evidence. If those means are absent, this Method returns that precise gap; the
-drainage buffer offers no transferable guarantee of transactional correctness.
+The same reasoning can tell the parties how long one system needs to keep a result available while another finishes its work. For example, a seller wants to guarantee a buyer an item while a payment provider confirms payment. Does the stock provider reserve the item, and until when? Work back from the latest time by which the seller can confirm payment and record the sale. A report of current stock gives the seller no period of reserved use. Queuing the reply merely stores that report.
+
+If the reservation can expire too soon, negotiate a longer hold or find a way to finish the sale sooner. A refund after a failed sale would give the buyer a different result. Find out whether the buyer would accept it and who can authorize a refund and who can carry it out.
+
+To prepare a negotiation, derive the contribution each participant needs from the others over the interval at risk. In these examples the station needs capacity until the fallback operates and the seller needs a reservation until the sale is recorded. Establish who can agree to each contribution and how the participants could provide it.
 
 **When the full pattern is unnecessary.** Use ordinary architecture, configuration, integration and Work
 patterns when one Agent controls every decision that can change the integration result. Reuse an adequate
@@ -335,8 +293,7 @@ centralized arrangements can each help or harm; the label decides nothing.
       claimed.
 - [ ] Alternatives address the same receiving result or expose an accepted scope change; the comparison
       preserves protected conditions, competing uses, whole burden and any unresolved premises.
-- [ ] The selected continuation remains within the deciding Agent's authority and identifies any required outside decisions or
-      unsupported dependencies. A conditional alternative is not relied on as an available fallback.
+- [ ] The deciding agent can authorize its own part of the choice. Which outside decisions are still needed? For a fallback, is there a way to recognize the need and switch while the means and time are still available?
 - [ ] Affected practitioners can recover the choice and its reasons for their own action; a material objection,
       missing resource or missing professional means receives its appropriate continuation.
 - [ ] A claimed integration change identifies the performing Agent, Method, dated Work, change or relation and resulting configuration. A claim

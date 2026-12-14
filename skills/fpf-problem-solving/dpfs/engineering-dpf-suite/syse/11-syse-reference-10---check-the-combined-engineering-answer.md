@@ -1,11 +1,14 @@
 ## SYSE.Reference:10 - Check the combined engineering answer
 
-Recognizing a situation, finding a Method and constructing a candidate answer do not establish that the
-System is usable or that a change is authorized. The worked applications show how to obtain and limit an
-answer; their stipulated observations are not evidence about the reader's own project. Before relying on
-a combination, ask the following questions about the intended decision.
+An engineer may have sound results for each part and still face an open choice about the whole. Start with the decision the recipient wants to make. What would have to work together for that decision to be justified? Follow the intended use back to the contributions it depends on, then follow the proposed contributions forward to the result the recipient would get.
 
-- **What must the recipient be able to do?** For one workable design, give one complete configuration that can actually be built and used. A claim about every admissible configuration needs grounds across that range; a service-level estimate needs a defined population, measure and inference. If no configuration meets the order, identify the incompatible requirements or exclude the available alternatives. For separate customers, check what each can receive in time and under its permissions. One signed measurement may answer both. If the customers must witness the same test, the engineer must also find a common window and an admissible observation for both. For a request to explain a choice, give the reasoning for that choice and the conditions under which it changes.
+Try to keep each local finding true while changing how the contributions come together in a way the project allows. If that changes the answer, you have found a relation the engineering account needs to explain. Check what in the design, working arrangement or agreement preserves that relation. Where it can vary, establish how the recipient can tell which situation applies in time to act. A single applicable result can settle a narrower question directly.
+
+Use the following questions where a connection remains open. The worked applications illustrate the reasoning with stipulated facts. Obtain the corresponding evidence for your project.
+
+- **What is the extent of the claim?** For one workable design, give one complete configuration that can be built and used. If the parties may vary their choices independently, find which combinations that permits. To promise the result across those combinations, establish how the design or the way of working preserves it throughout that range. A service estimate needs a population, measure and grounds for the estimate. To rule out every design, establish a conflict in the conditions for acceptance or exclude every admissible alternative. If you examined only a shortlist, limit the conclusion to it.
+- **What will count as supplying the result?** For example, two customers may each accept a signed measurement. The same measurement can serve both if it covers both uses and each customer can receive it in time with the necessary permissions. If both agreed to witness the same test, check also for a time when both can attend and an observation both accept. The wording of the agreement can change the work even when the measured quantity stays the same.
+- **What will the local result contribute?** Follow its use through obtaining the product, sustaining it in use or ending that use. Which links can you establish and which remain assumptions after local acceptance? For a request to explain a choice, give the grounds for the choice and what would change it.
 - **Do the contributions concern compatible subjects and uses?** Identify what each result refers to. For a result about the project System, recover the relevant
   configuration, variant, interval and operating conditions through the existing answers for `SYSE.1`,
   `SYSE.13` and the patterns being used. Resolve any interpretation difference that changes whether the
@@ -14,28 +17,17 @@ a combination, ask the following questions about the intended decision.
 - **Is each needed result available with an applicable basis for this decision?** A usable MethodDescription tells
   the practitioner how to obtain a result. A supplied observation, model conclusion or permission must have
   its own applicable basis. Use `SYSE.9` for a missing professional contribution; keep independent work moving.
-- **Can the required contributions hold together for this undertaking?** Reconcile interfaces, shared
-  resources, permissions, retained state and the receiving deadline. Over the same receiving horizon, count
-  all work using the same constrained capacity, including support, rework and changeover; distinguish
-  independent resources. Compatible pairs do not by themselves establish that the complete arrangement
-  can produce the required result.
+- **Can these contributions be obtained together?** Check interfaces, permissions, retained state, resources and deadlines across the whole undertaking. For each shared resource, combine the demands on it when they occur, including support, rework and changeover. Allow for work on independent resources.
+- **Which choices have to agree?** For example, suppose three systems have to use one common interface edition. The first supports 1 and 2, the second 2 and 3, the third 1 and 3. Every pair can agree, each on a different edition. None serves all three. If the third gains support for edition 2, the parties can now choose 2 together. To let them select independently, establish how the systems will work together even when the selections differ, or agree on what each party may choose.
 - **Whose result improves, and who bears the remaining burden or consequence?** At whole-SYSE scope, use
   `SYSE.16` and `SYSE.17` for the relevant surrounding and affected Systems. At Platform scope, include failed,
   abandoned and unsupported practitioner attempts in `SYSE.25`'s task evidence. In the software profile,
   `SYSE.36` keeps platform and application users, task success and missing observations separate.
-- **What action does the evidence support and the relevant authority permit now?** Reuse the applicable `SYSE.4` and `SYSE.10`
-  evidence judgements and retain `SYSE.14`'s release boundary. Software artifact verification, observed runtime
-  deployment, compatible data recovery and wider exposure need the distinct results in `SYSE.32`,
-  `SYSE.41`, `SYSE.34` and `SYSE.35` when that action depends on them. A physical path needs
-  the results of its process, measurement, material disposition and production acceptance.
+- **Who can decide what happens next?** A finding can prompt a design change. A condition the parties adopted can exclude a candidate. Identify what the parties have undertaken to deliver, who could make that commitment and who can authorize the proposed action. Use `SYSE.4` and `SYSE.10` to assess the evidence and `SYSE.14` to settle the release question. Software artifact verification, deployment, data recovery and wider exposure call on `SYSE.32`, `SYSE.41`, `SYSE.34` and `SYSE.35` respectively. Physical production draws on process, measurement, material disposition and production acceptance results.
 
-The whole-arrangement condition is visible in
-[APP-SYSE-06](80-syse-application-6---app-syse-06---worked-application-qualif.md).
-Its nominal 143 machining cycles do not establish delivery of 120 acceptable brackets: measurement,
-yield, rework, coating and transport determine the end-to-end result. The supported interface can
-nevertheless be improved while the production claim remains open. The software application likewise
-distinguishes a constructed supported path from its unresolved obtaining choice and application-exposure
-result. Each application returns the missing contribution rather than discarding every useful part.
+For example, [APP-SYSE-06](80-syse-application-6---app-syse-06---worked-application-qualif.md) illustrates how the intended use changes the unit of comparison. The machine has time for 143 complete cycles at the quoted rate. The assembler needs 120 acceptable finished brackets in the agreed mix each working day. To get from one answer to the other, account for yield, rework, coating, measurement and transport before the delivery deadline. The producer can improve how it exchanges information with the provider while that delivery question remains open.
+
+The same reasoning applies to a software platform. A team can construct a way to build and deliver software while still deciding how to provide it and whether to expose users to the resulting application. In each case, keep the supported conclusion and identify which further use depends on the missing result.
 
 The examples foreground deliberate engineering projects with identifiable decisions and access to relevant
 observations. A sponsor's or provider's account may omit a future operator, an infrequent user or a System

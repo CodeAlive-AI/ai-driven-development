@@ -100,7 +100,7 @@ Choose the weighting from the question. A case-weighted mean gives each counted 
 
 To compare policies, use the same recipient boundary unless changing that boundary is the point of the decision. If internal admission moves later, report upstream waiting together with internal residence before concluding that customers receive results sooner.
 
-For uncertain or incomplete observations, derive the consequence they support. Residence between four and ten hours leaves compliance with an eight-hour limit open and establishes compliance with a twelve-hour limit. Use C.11.DUA when deciding whether the remaining question warrants another observation.
+When the time of an event is uncertain, ask how early and how late it could have occurred. For a duration, use the start and end times that can occur together to work out its bounds. Compare the result with the limit in question. If the interval crosses the limit, check whether durations on either side fit the observations, including any shared event. If both are possible, identify an observation that could tell them apart. Use C.11.DUA to decide whether it is worth obtaining. Keep any separate reporting or verification commitment in view.
 
 #### OPS.15.1:4.6 - Report the quantity for its intended use
 
@@ -114,7 +114,7 @@ When a check fails, localize the repair: a subject was counted twice, a boundary
 
 #### OPS.15.1:5.1 - A window cuts through unfinished work
 
-Observe an operation from hour zero to hour eight. Case A arrived at minus three and leaves at two. B arrives at one and leaves at four. C arrives at six and is still present at eight.
+This example shows how much of an unfinished visit counts towards the mean number of cases present. Observe an operation from hour zero to hour eight. Case A arrived at minus three and leaves at two. B arrives at one and leaves at four. C arrives at six and is still present at eight.
 
 | Case | Full known residence | Residence inside [0,8] |
 | --- | --- | ---: |
@@ -140,9 +140,9 @@ If an operator attends only loading and unloading, machine occupation does not e
 
 #### OPS.15.1:5.3 - An unknown endpoint need not stop the decision
 
-One uninterrupted processing episode starts at hour ten. A reliable observation shows it still in progress at fourteen and a later observation shows completion by twenty. The elapsed processing duration is bounded by four and ten hours; its precise endpoint is unknown.
+This example tests two deadlines against the same observations. Processing starts at hour ten. At fourteen a supervisor sees it still in progress. At twenty the supervisor finds it complete. If processing was continuous, it lasted more than four hours and at most ten.
 
-Completion by eighteen remains unresolved. The observation at twenty establishes completion by twenty-two without a more precise endpoint. A claim about uninterrupted duration also requires grounds for continuity if an interruption could have gone unobserved.
+Completion at seventeen and completion at nineteen both fit those observations. They give opposite answers to “Did it finish within eight hours?” A record of its state at eighteen could settle that question. Both times meet a twelve-hour limit, and even the latest possible finish at twenty is two hours ahead of that deadline. Stop there for the twelve-hour decision. To report active processing time when pauses are possible, recover any interruptions as well.
 
 
 
@@ -160,7 +160,7 @@ Case counting also privileges discrete populations. For continuous material, the
 - Interval combinations match the question, including overlap and calendars.
 - A cut observation window retains initially present and unfinished subjects.
 - Aggregation uses compatible definitions and an appropriate weighting rule.
-- Missing observations produce supported bounds or an unresolved contribution at the stated boundary.
+- With incomplete observations, the account gives the supported bounds, which decisions they settle and what remains unknown.
 - A claimed service improvement retains the recipient's waiting origin.
 
 ### OPS.15.1:8 - Common Anti-Patterns and How to Avoid Them

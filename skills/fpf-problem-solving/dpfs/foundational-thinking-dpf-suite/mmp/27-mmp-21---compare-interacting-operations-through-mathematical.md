@@ -189,7 +189,7 @@ The comparison supplies a condition for the release arrangement, not evidence th
 - **Situation:** A repeated calculation gathers all measurements in one place, while the measurements are already available to several teams.
 - **Question:** Can the teams return smaller contributions that preserve the required answer, and what must change when the recipient asks a different question?
 - **First useful result or blocker:** A proposed distributed procedure with a derivation of its preserved answer and its resource consequences, or the information the proposed summaries lose.
-- **Start with:** C.39.RQ for the receiving requirement, [MMP.21](27-mmp-21---compare-interacting-operations-through-mathematical.md) for the comparison, and [MMP.22](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) to turn the mathematical construction into a changed procedure.
+- **Start with:** C.39.RQ for the criterion set by the intended use, [MMP.21](27-mmp-21---compare-interacting-operations-through-mathematical.md) for the comparison, and [MMP.22](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) to turn the mathematical construction into a changed procedure.
 - **Stop or return:** Retain the current procedure when the new one has no worthwhile benefit. A changed required answer returns to the summary and recovery construction; if a team's capability or support changes, reconsider the affected allocation or support before relying on the procedure.
 
 **1. Choose the answer to preserve.** The recipient needs the mean of all included measurements, each with equal weight. The records have the same units and meaning. C.39.RQ retains those conditions when a team proposes sending local means instead of individual measurements.
@@ -198,7 +198,7 @@ The comparison supplies a condition for the release arrangement, not evidence th
 
 MATH.17 supplies an operation on summaries: represent a list by its sum and count, and combine two pairs by adding their respective components. This operation is associative. MATH.18 supplies the interpretation question: does summarizing a concatenated list give the same result as combining its summaries? Here both routes give the total sum and count. Division recovers the required mean when the total count is positive. The construction preserves this answer for any partition under the stated inclusion and weighting rules.
 
-**3. Construct the changed way of working.** MMP.22 now uses that mathematical result to propose local sum-and-count calculation followed by pair addition and division. Every included record must be counted once; each team must have its assigned records and deliver the pair before the result is needed. These are requirements on the changed procedure and its support. The algebra does not establish that the teams already have those capabilities or connections.
+**3. Construct the changed way of working.** MMP.22 now uses that mathematical result to propose local sum-and-count calculation followed by pair addition and division. This procedure gives the intended mean when the teams cover all the included records exactly once and the total count is positive. Can each team obtain its share of the records and deliver its pair in time? Check the actual arrangements for access and transfer.
 
 For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar values instead of N, apart from any identifiers and communication overhead. It can reduce that transfer when N exceeds 2k, while adding local calculation and coordination. In the small example, four scalar values replace six. C.32.MWA.PP and C.11.MV compare that contribution with the total burden; equality of the mean alone does not establish practical improvement. Rounded computation needs its numerical error allowance.
 
@@ -206,7 +206,7 @@ For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar
 
 **5. Reopen the construction when the required result changes.** The recipient now also needs the number of measurements greater than 3. Replacing the first list by (2,2,2,2) preserves its sum and count, hence the overall mean, but changes the total above 3 from four to two. The old pair cannot supply the new answer.
 
-MMP.21 returns this separating case to MMP.22. Add a local count above 3 to the summary and combine those counts by addition, or retain access to the original records. The former mean calculation remains valid. Here three values per team would again transmit six scalars, so the original reduction in their number disappears. A later change of threshold can require a different retained contribution again. C.39.RQ preserves the revised requirement, while A.3.2.DE describes the revised instruction.
+MMP.21 returns this separating case to MMP.22. Add a local count above 3 to the summary and combine those counts by addition, or retain access to the original records. The former mean calculation remains valid. Here three values per team would again transmit six scalars, so the original reduction in their number disappears. A later change of threshold can require a different retained contribution again. C.39.RQ helps identify the additional answer the recipient needs, while A.3.2.DE describes the revised instruction.
 
 ### MMP.21:6 - Bias-Annotation
 
@@ -271,7 +271,7 @@ These sources supply mathematical and computational modeling methods, not empiri
 ### MMP.21:12 - Relations
 
 - **MMP.10** supplies the required formulation and answer interpretation; **MMP.18** supplies a joint model when component exchange or shared dependence is still unresolved. Reuse either result within its scope.
-- **C.39.RQ** supplies situated requirements and their subjects. **C.32.MWA.PP** supplies the broader comparison and receives the derived consequence, moved burden and qualification.
+- **C.39.RQ** supplies criteria for this use and their subjects. **C.32.MWA.PP** supplies the broader comparison and receives the derived consequence, moved burden and qualification.
 - **B.1.5.CM** resolves a proposed Method whole into supported obtaining relations or a prospective account. Equality or composition of mathematical descriptions does not perform that work.
 - **MATH.17** constructs admissible operations and their composition laws. **MATH.18** constructs interpretations and tests what transfers between mathematical accounts.
 - **C.29**, with **C.29.1–.3** where needed, supplies subject correspondence, result transfer, computational formulation and realization.

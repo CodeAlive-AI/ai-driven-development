@@ -13,16 +13,11 @@ relations, and effects. A compatible `SYSE.16` use-context account supplies deci
 structures, neighbours, conditions, and outside changes. A compatible `SYSE.17` affected-system account supplies
 qualified consequence claims and identifies any bearers whose identity or existence remains unresolved. Use the claims that apply to this decision.
 
-The result is a **linked use-and-system concept proposal**: bounded claim content that connects a concrete
-use situation with a candidate System concept and states any main uncertainty. One or more descriptions may
-carry the claims; no document form is required.
+Develop a **linked use-and-system concept proposal**. What change would help the user in a particular situation? How could the proposed System bring that change about? Give the grounds for each prediction and identify any uncertainty that could change the decision. One or more descriptions can carry these claims.
 
 Start by linking a consequential use claim to the candidate concept. For a decision about that use, the connection may be a complete answer. When the concept promises several effects, determine whether the same arrangement must provide them separately, under a choice of modes or together. Retain any distinction in operating history, configuration or available action that could change that conclusion.
 
-If this link is missing, internal elegance can substitute for usefulness. A pump passes a component test but
-worsens downstream flooding; planning software is installed but cannot support production decisions with the
-available data; a retrofit design works in an empty building but cannot be realized while the building is
-occupied.
+For example, a pump can pass a component test while its discharge worsens downstream flooding. A planning application can run successfully with data too old to support production decisions. A retrofit suitable for an empty building may be impossible to carry out while the building is occupied. Each case calls for tracing the proposed contribution through to its use.
 
 The payoff is a revisable account that keeps outside use connected to the concept for the selected subject.
 Evidence about use can change that concept, while architecture and realization findings can change the use,
@@ -33,15 +28,9 @@ Use `C.30` and `C.32` when the current question is grounded architecture and can
 the question is whether one actual bounded change occurred, and the applicable Operations Management pattern
 for continuing Work. Return to `SYSE.1` when evidence changes which System should orient the project.
 
-At the first consequential use of source wording, ask: **does this claim connect the concept for the selected
-subject with a concrete use situation, participating or affected Systems, conditions, and outside effects?** If yes, name those
-subjects and relations and use this pattern. A representation—for example, a ConOps, use case, scenario,
-requirement, user story, diagram, or model—presents some of these claims. Its form establishes neither their
-truth nor the required form for the proposal.
+When a source describes a feature, ask whose work or circumstances would change, how the System would contribute and who else could be affected. A ConOps, use case, scenario, requirements document, user story, diagram or model can supply part of that account. Recover the claims and check their grounds whatever the format.
 
-When the concrete use itself is disputed across participants, `SYSE.54` supplies collaborative event
-modelling to recover behaviour and its consequential alternatives. Bring its compatible account back to
-the linked concept here. Reuse a sufficient scenario directly.
+When participants disagree about the concrete use, `SYSE.54` helps them reconstruct the events together. Which result did the recipient rely on, and when could they know it was available? If the accounts describe different practices, check which uses the proposed System will support. If a proposed change calls for a new agreement, identify the decision still needed. Reuse a sufficient scenario directly.
 
 ### SYSE.2:2 - Problem
 
@@ -64,7 +53,7 @@ failed claim.
 | --- | --- |
 | Outside effect and project boundary | Use justifies the System concept, while the useful change may cross the assumed boundary. |
 | Several environment Systems and one simple story | A compact scenario helps reasoning, while one hierarchy can hide non-nested participants and affected Systems. |
-| Function and feasible bearer | Required functioning guides concept development, while a function word or diagram does not supply a bearer. |
+| Function and feasible bearer | The functioning needed for a proposed use guides concept development, while a function word or diagram does not supply a bearer. |
 | Working descriptions and physical grounding | Models and scenarios keep claims inspectable, while their form does not establish use, transformation, architecture, or evidence. |
 | Early usefulness and completeness | One linked claim can expose the next question, while a comprehensive form can add work that does not change that question. |
 | Continuing revision and decision stability | Use and concept claims must change with evidence, while each downstream architecture question needs a stated current basis. |
@@ -72,6 +61,8 @@ failed claim.
 ### SYSE.2:4 - Solution
 
 #### SYSE.2:4.1 - Start with one decision-changing use situation
+
+Find out who or what depends on the result. Follow the work that produces it and the work that uses it. Use a reliable account, observe the work or ask the participants to show you. What can the recipient do when the work succeeds? What happens when it fails? A request may name a device or feature. The work itself can reveal a different need, including one nobody has put into words. Describe a situation in which the difference would be observable. Identify what the parties have already agreed, who has undertaken what and which rules apply to this use.
 
 Take the immediate engineering subject and its receiving purpose from the project-system choice account, or identify that bounded subject directly when no SoI question remains. For a creator, retain the product-use grounds while developing the creator's own use and System concepts. If that choice is
 needed but no compatible `SYSE.1` account is available for the same subject and decision, use a qualified direct
@@ -115,13 +106,19 @@ arrangement to affect the concept.
 
 #### SYSE.2:4.3 - Develop the use claim and candidate system concept together
 
-Write one outside-facing use claim and one inside-facing concept claim:
+Ask what contribution from the system could change that outcome. Work back from the point of use to what has to arrive there, when and under which conditions. Then ask what could provide it. Try varying the provider, the path to the recipient or the time at which the contribution is made. These give different proposals whenever they change what reaches the recipient or what it takes to deliver it.
+
+For each proposal, distinguish two predictions. If the contribution reaches the recipient as intended, how would that change what they can do? Can this arrangement actually deliver it? Identify an observation or calculation that could change each answer. Write the linked claims in terms the participants can check.
+
+When the proposed System is unavailable, you may still be able to check the first prediction. Find a comparable occasion when the recipient obtained the contribution another way, or arrange a representative exercise. Match the properties the recipient depends on, including timing. Compare what the recipient can do with and without the contribution. If the substitute also supplies expert judgement or extra time, would the benefit persist without that help?
+
+Trace how the proposed System would deliver its contribution in those circumstances. Which System supplies each part of the contribution and what has to happen for the recipient to use it? A result arriving too late can defeat this arrangement even when receiving it in time would help. If the intended contribution arrives in full and the difficulty persists, reconsider what would help. If delivery failed, the question of usefulness may still be open. An existing observation can answer both questions when it covers both the delivery and its use.
 
 ```text
 Linked use-and-system concept proposal:
   concrete use claim:
   candidate system-concept claim:
-  main uncertainty, if any:
+  what could change either prediction, and how to tell:
   decision the linked concept supports, including an architecture question if one remains:
   reopen condition:
 ```
@@ -137,15 +134,14 @@ Systems to that effect. Try the condition most likely to defeat the proposal. Us
 failure to revise the functioning, bearer, interface or use claim that made the difference. Expand the path
 only when another condition could change the concept.
 
+When the same proposal is meant to deliver several results together, follow what happens to the others as the System delivers each one. Try the case in which one use leaves the least time, capacity or freedom for another. If that case can occur, what can the operator still do? A response that protects one recipient may change what another can be offered. Compare changing the design with revising the offer. Return any change in an agreed promise to the parties entitled to decide.
+
 Use `A.6.F` when function-like wording carries a claim. Name the required functioning and its proposed bearer.
 Any remaining question—for example, about function, capability, Method, Work, module, interface, evidence, or
 architecture—stays under the pattern that defines or constrains it. Use `A.6.M` only when a module or interface claim is
-current. If no feasible bearer can support required functioning, revise the concept or use claim before
-admitting an architecture candidate.
+current. If no feasible bearer can provide the contribution, reconsider the arrangement. If delivering it would still leave the recipient unable to do the work, reconsider the contribution itself. Repeat the affected predictions and checks. Where an agreed condition remains out of reach, report the conflict to those entitled to change the terms before treating a different target as acceptable.
 
-Use `A.3.4` for an actual observed transformation only after the continuing subject, boundaries,
-before/during/after facts, and continuity rule are available. A required, intended, or simulated transformation
-remains modal claim content; its description does not establish that the change occurred.
+To report an actual transformation under `A.3.4`, identify the continuing subject and its boundaries. Establish what happened before, during and after the change and how you know it was the same subject throughout. A prediction, an undertaking to make the change and a simulated outcome each call for different evidence. For a claim about the actual System, obtain evidence about that System.
 
 A functional or transformation-flow description of relevant environment structure can support the linked
 proposal by showing selected functioning or flow relations for a named use. The proposal also states which use situation matters, which Systems participate or are affected, which outside
@@ -205,6 +201,8 @@ flows.
 
 Stop when the linked proposal answers the receiving concept question or identifies the missing premise that blocks it. If architecture work must follow, supply `C.30` or `C.32` with the required functioning, operating conditions, outside effects, relevant structures and evidence limits. A sound decision to retain a concept, or to set it aside because no permitted arrangement can supply the required use, can complete the commission here.
 
+If a use calls the shared design or permitted differences of a whole family into question, take the affected use, the proposed contribution and the reason for doubting it to `SYSE.22`. If the question is whether specific recipients may now use a configuration, carry the evidence about that configuration to `SYSE.14` with the proposed use and any terms the parties have agreed.
+
 Use `C.30.ASV` only when a structural description and its adequacy for a selected architecture use are current.
 
 
@@ -224,36 +222,30 @@ Return to `SYSE.1` when the failed claim changes the immediate engineering subje
 #### SYSE.2:5.1 - Pumping station under flood risk
 
 
-In the preceding `SYSE.1` use, the engineer retains the intended referent `PumpingStation-P1` in decision content
-and records downstream exposure as unresolved. No actual `PumpingStation-P1` exists yet. The first linked proposal
-says:
+This example tests whether a proposed contribution would help the intended users without shifting the loss elsewhere. In `SYSE.1` the engineer identified a proposed pumping station `PumpingStation-P1`. The station has yet to be built and downstream exposure is unresolved. The first proposal links the use and the design.
 
 ```text
-use claim: the intended referent would move water under the selected flood load without unacceptable downstream harm
+use claim: during the selected flood, water in the protected area would stay below the level of concern without unacceptable harm downstream
 system-concept claim: the description assigns pumping, positioning, power, control, and discharge functioning to the intended station referent
 main uncertainty: downstream conditions may make the proposed discharge harmful
 architecture question: which selected structures and possible bearers could support the claim
 ```
 
-This is enough to use `C.30` and `C.32`. A component pump test can contribute evidence about an actual bearer,
-but it establishes neither the not-yet-present station nor its outside effect. The engineer uses downstream-harm evidence to revise the use claim. The project-system choice reopens only if
-the station referent no longer supports the project decision.
+Start at the area to be protected. Would removing water at the proposed rate keep it below the flood level of concern? Follow the discharge to the downstream reach. Compare the flow it can take during the same flood with the flow already arriving there plus the proposed discharge. A pump test can support the station flow estimate, while the receiving reach could already be full. In that case compare delaying part of the discharge in storage with changing its destination. Check each option for both upstream flooding and downstream exposure. If the protection sought is still out of reach, state what fails and take any proposed change of protection back to the responsible parties. Use `C.30` and `C.32` to develop the candidate structures. Reopen the project-system choice if the station referent no longer supports the project decision.
 
 
 #### SYSE.2:5.2 - Manufacturer's ERP-enabled planning change
 
-An available construction starts this concept question: deployed `ERP-Runtime-E3` offers automatic rescheduling
-when an order date changes. The manufacturer considers using that facility to revise production commitments.
-Its usefulness depends on what the planners would receive and could act on.
+This example starts with an available means. `ERP-Runtime-E3` can reschedule production after an order date changes. Could the manufacturer use the revised schedule to promise earlier delivery?
 
 The manufacturer keeps `PlanningSystem-P1` as the intended creator being engineered; actual System identity remains unestablished. As in `SYSE.1:5.2`, the product SoIs remain the water-supply and irrigation installations in their intended uses. The planning capability must support their different orders and commitments with shared production resources. Actual person Systems `Planner-A` and `Planner-B` perform `PlanningWork-PW1`.
 They use `ERP-Runtime-E3` and demand, capacity, material, and production-order records as resources and evidence.
 The records are epistemes; `PlanningAPI-PA2` and the user interface are separately identified interfaces.
 The common-focus exchange in `SYSE.1:5.2` has made the missing stock-information contribution visible.
 
-The first linked proposal lets the software reschedule a moved order and release the revised production
-commitment. Its use claim is that the planners could promise the earlier date from the resulting plan; its
-main assumption is that the runtime's material and capacity information supports that commitment.
+The first proposal lets the software reschedule a moved order and issue a revised commitment. Who benefits from an earlier date? Suppose an installation team has a provisional booking. It can keep the slot if the manufacturer confirms delivery before the booking expires and delivers in time for installation. Check what happened on similar jobs when the planners arranged this by hand. Did the team keep the slot and complete the installation? Did the planners also have to arrange exceptional access? If access to the site was still blocked, earlier delivery alone would have been of little use.
+
+Can the proposed planning system support that promise? Assume transport, site access and the effects on other orders have been checked. The planners still depend on current material and capacity information.
 
 Follow the proposed behaviour. When an order needs six units, ten are recorded and available, and the
 needed capacity is available, the proposed schedule has support for those constraints. Now try a failure path:
@@ -261,13 +253,9 @@ the imported record still shows ten unreserved units, but eight have since been 
 order needs six, while only two remain unreserved. A successful date recalculation leaves the proposed commitment
 unsupported. The plan can still serve as a proposal while the planners seek current stock information.
 
-Revise the linked concept. Required functioning becomes proposing a schedule, obtaining current material and
-capacity confirmation and any needed reservation, and holding commitment when that support is missing.
-One proposed allocation gives `ERP-Runtime-E3` schedule proposal and an explicit unconfirmed state;
-`Planner-A` obtains the needed confirmation and reservations, and `Planner-B` makes the commitment decision
-under the applicable authority. This changes the bearer proposal from software alone to a coordinated use of
-the runtime and people. Their proposed organization has to satisfy the System criterion for
-`PlanningSystem-P1`; a list of participants and records does not establish that composite.
+Revise the proposed functioning. Prepare a schedule, confirm and reserve the necessary materials and capacity, and withhold the promise while their availability remains uncertain. The manufacturer could use `ERP-Runtime-E3` to propose a schedule and mark it unconfirmed. `Planner-A` would obtain the confirmations and reservations. Suppose the manufacturer authorizes `Planner-B` to make the promise once the planners have established that the manufacturer can meet the date. Giving the software that decision would need its own authorization.
+
+This changes the proposed arrangement from software alone to the runtime working with the two planners. Check whether their organization qualifies as the intended System `PlanningSystem-P1`. A list of the participants and their records leaves their interaction open.
 
 The resulting `C.32` question is which arrangement can support that functioning before the required commitment
 time. Use `SYSE.5` to develop and compare event-fed information with reservation interfaces against provisional
@@ -286,34 +274,25 @@ The independent ERP supplier can select its software product as its own SoI on t
 #### SYSE.2:5.3 - Occupied building heat-pump control
 
 
-For `HeatPumpPlant-HP1`, `ControllerConfig-C2`, the next heating season, and `ArchitectureDecision-AD1`, the three
-compatible input accounts use the same subject, configuration, use, horizon, evidence window, and receiving
-decision:
+This example shows how a design choice can change the service the operator can offer. For the next heating season, what reduction in electrical load could the operator sustain on request while keeping occupied rooms within range? Three contributions inform `ArchitectureDecision-AD1` for `HeatPumpPlant-HP1` with proposed `ControllerConfig-C2`.
 
-- the `SYSE.16` use-context account states the `BuildingHeatingSystem-BH1` proper-part claim, energy and
-  information transfers, plant-room access permission, and unsupported latency, override, insulation, and
-  clearance assumptions;
-- the `SYSE.17` affected-system account supplies the qualified `AcousticResult-AR4`, `SafetyResult-SR7`,
-  `ThermalResult-TR5`, and their authority boundaries, including the unmeasured neighbour-noise and cabinet-
-  clearance branches; and
-- the `SYSE.8` provider-arrangement account supplies only the supported provider claims and design constraints:
-  actual provider System `MaintenanceTeam-MT4`, the current access permission, expected diagnostic Work, the
-  communications bearer, and the missing commitment and authority result for remote monitoring.
+- The use account in `SYSE.16` identifies the plant as a part of the building heating System, `BuildingHeatingSystem-BH1`. Electrical load can fall as the compressor reduces output. The effect on occupied rooms depends on heat transfer through the heating system, room losses and occupant action. Sensor delay, thermal response, insulation changes and cabinet clearance still need checking.
+- The `SYSE.17` account identifies who could experience noise, loss of comfort or difficulty reaching the cabinet, and how restoring heat could change the load on the grid. The noise increase is a model prediction. Cabinet clearance, the time needed for an override and the resulting room temperatures remain open.
+- Applying `SYSE.8`, the team finds that `HeatCare-7` has undertaken to supply the inspection result before the design decision. The building operator has granted access during specified windows. Remote monitoring would need a provider, communication arrangements, authority and a commitment if the operator is to rely on it.
 
-The three accounts change the linked proposal as follows:
+For a given reduction and duration, which occupied room could leave the selected range first? How soon must heat reach it? Work back through the time needed to detect cooling, decide on an override and deliver heat. Compare local and remote response on that basis. Would an override restore power demand before the requested interval ends? Check what the operator could know before accepting the request. The inspection arranged before the design decision concerns the existing installation. Who would notice cooling during operation, and who could intervene in time?
 
 ```text
-use claim: occupied rooms remain within the selected thermal range while qualified neighbour-noise and maintenance-access constraints hold
-system-concept claim: ControllerConfig-C2 includes a cycle-rate limit, a low-noise branch, a measurable cabinet-location alternative, and a latency-tested override-safe branch
-main uncertainty: night acoustic measurement and plant-room clearance are unavailable; remote-monitoring authority and commitment are unresolved
-architecture question: which controller, sensor, cabinet, communications, and operating structures support those qualified claims
-reopen condition: a specialist result, measurement, provider result, or operating observation defeats one of the linked claims
+use claim: maintain the selected temperature range in occupied rooms. For each accepted request, also sustain the stated load reduction for its duration. Respect the limits on night noise and the space needed for maintenance.
+system-concept claim: with ControllerConfig-C2, the controller would estimate how long the rooms could stay within range at reduced power, limit cycling, allow quieter operation and support a local override. Compare cabinet positions for inspection access.
+main uncertainty: what the operator can establish before accepting a request, how quickly the override would work and whether it would end the reduction early. Night noise and cabinet clearance remain unmeasured. Remote monitoring is still a proposal.
+architecture question: which sensors, controls, communications and equipment could deliver both results with the proposed operating arrangements?
+reopen condition: new evidence changes the feasible reductions, the thermal response or the provisions for noise, access or monitoring
 ```
 
-The remote-monitoring branch remains conditional because the provider-authority and commitment result is
-unavailable. Realization and WorkPlan descriptions may include cabinet relocation, access preparation, and test
-Work. Keep those realization and WorkPlan descriptions distinct from the System concept. If no feasible architecture supports the linked claims, revise this proposal. Reopen `SYSE.1` only if the
-failure changes the project focus.
+For a proposed service, identify at least one request the operator could accept on this basis. If the earliest necessary override would cut the reduction short, try a smaller reduction, a shorter interval or another means of supplying heat. Check which offers the grid company could use and how both parties would establish the reduction at the meter. If the parties have already agreed a service, establish who can change those terms. A remote option still depends on a provider with the necessary means, authority and commitment.
+
+Keep cabinet relocation, access preparation and tests in the realization proposal and WorkPlan. Revise the linked use and System concepts if the design cannot support them together. Reconsider the product SoI under `SYSE.1` if the grounds for selecting it have changed.
 
 ### SYSE.2:6 - Biases to Watch
 
@@ -323,33 +302,31 @@ preferred concept always succeeds; keep the use claim open to revision and retur
 
 ### SYSE.2:7 - Conformance Checklist
 
-| ID | Requirement |
+| ID | Condition for conformance |
 | --- | --- |
-| `CC-SYSE2-1` | A conforming use SHALL name the use or range of uses the decision covers, the linked candidate concept and any consequential uncertainty before requesting fuller documentation. |
+| `CC-SYSE2-1` | A conforming use SHALL identify the intended use or range of uses, the expected contribution to it, how the candidate System could supply that contribution and any consequential uncertainty before requesting fuller documentation. Where several uses depend on one arrangement, a conforming use SHALL identify which results have to hold together, how the arrangement could provide them and any remaining conflict. When success depends on a choice during use, state what the operator could know and still do at that time. |
 | `CC-SYSE2-2` | It SHALL name the participating and affected subjects and SHALL state each decision-changing relation through the applicable FPF pattern. |
 | `CC-SYSE2-3` | It SHALL distinguish parthood, placement, interaction, use, ownership, authority, and affectedness when more than one is current. |
 | `CC-SYSE2-4` | Function-like wording SHALL identify the required functioning and proposed bearer through `A.6.F` before architecture use relies on it. |
-| `CC-SYSE2-5` | Required or intended transformations SHALL remain modal claims; an actual transformation claim SHALL satisfy `A.3.4`. |
-| `CC-SYSE2-6` | A ConOps, use case, scenario, requirement, model, diagram, or other representation SHALL remain distinct from the linked claims it presents. |
+| `CC-SYSE2-5` | A conforming use SHALL distinguish intended changes, predictions, commitments and simulated results from actual transformations. An actual transformation claim SHALL satisfy `A.3.4`. |
+| `CC-SYSE2-6` | A conforming use SHALL distinguish a ConOps, use case, scenario, requirements document, model, diagram or other representation from the claims it presents. |
 | `CC-SYSE2-7` | Conditional expansion SHALL add only information that can change the current concept, architecture question, evidence use, or return. |
 | `CC-SYSE2-8` | The stop SHALL return what the use–concept connection supports for the receiving question, including any material unresolved premise. When architecture work is needed, it SHALL expose the grounded `C.30` or `C.32` question. |
-| `CC-SYSE2-9` | When architecture, realization, observation, or specialist evidence challenges a claim, that evidence SHALL return to the use, concept, or project-focus claims it can change. |
+| `CC-SYSE2-9` | A challenge from architecture, realization, observation or specialist evidence SHALL be applied to the use, concept or project-focus claims it affects. State which prediction it tests and which claims remain open. |
 
 ### SYSE.2:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Working symptom | Repair |
 | --- | --- | --- |
 | Environment-as-container | One box called environment, owner, or suprasystem is assumed to contain every relevant System. | Name the participating and affected Systems and the direct relation by which each changes the decision. |
-| Representation lock-in | A ConOps, use-case, SysML, FAS, requirements, or story format is required before the working question is known. | Start from one linked claim and choose representations only for the use they improve. |
+| Representation lock-in | The team selects a ConOps, use-case, SysML, FAS, requirements or story format before establishing which claims the decision needs. | Start from one linked claim and choose representations only for the use they improve. |
 | Concept-as-finished-architecture | An internal concept diagram is treated as the selected architecture and other structures disappear. | Return the supported use–concept link. If a structural choice remains open, use `C.30` and `C.32` for that choice. |
 | Fixed outside world | External Systems and Work arrangements are treated as fixed while only the designated System or its intended design may change. | Compare actual or proposed changes to the designated System, an external System, their relations, or several subjects; obtain specialist results where needed. |
 | Test-as-benefit | One component or integration test is used as proof of outside use, benefit, acceptance, or complete assurance. | State which claim the evidence can support, its conditions, and which use or concept claim remains open. |
 
 ### SYSE.2:9 - Consequences
 
-The project can ask architecture questions from a concrete outside-use basis without waiting for a complete
-requirements package. It can compare changes across the assumed boundary, preserve non-nested environment
-structures, and return evidence to the claim it can change.
+The project can compare designs as soon as it can explain what users would obtain from each and what is still uncertain. It can revisit a particular prediction when new evidence arrives. The same comparison can cover the product, its parts and the external Systems that interact with them.
 
 The cost is ongoing concept maintenance. A use claim, System concept and representation can diverge as new
 evidence arrives. Keep each description connected to the use or concept it represents, and revise or retire it

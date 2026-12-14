@@ -6,9 +6,11 @@
 
 ### SYSE.53:1 - Problem frame
 
-Use this pattern when a set of independently released components must work together and selecting each component separately leaves an unresolved dependency, shared meaning or interface condition. A plugin update may require a library that another plugin cannot use. Two method accounts may rely on incompatible editions of a definition. A downloaded set can therefore be complete as a collection and still unsuitable for the consuming task.
+Use this pattern when software components or documents are released independently and choosing each part separately leaves open whether they will work together. For example, one plugin may produce objects that another plugin’s library cannot recognize. Two accounts of a method may use different definitions for a quantity that passes from one calculation to the next.
 
-The immediate result is a selected component configuration with reasons for its supported relationships, an explained conflict within the examined alternatives, or the precise premise or unfinished search that prevents selection. Begin with what the consumer needs to do. Derive requirements and sharing conditions from that use, resolve the determinate part, and retain qualifications that calculation cannot supply.
+Start with the work the components have to support. Do you need **one combination that works**, or do you want **different participants to remain free to choose** the versions they use? Find where a result passes between participants. Identify who supplies it and how the recipient uses it. That tells you which choices to check together.
+
+Return a proposed configuration and the grounds for using it, an explanation of the conflict within the alternatives examined or a statement of what remains to be established or tried. If participants want to keep choosing independently, identify the choices they can retain and which ones they would have to coordinate.
 
 The wider field is engineering independently changing components. This pattern addresses the digital branch: executable packages, their necessary data and definitions, and independently released documentary components. Its object is the proposed configuration and its supported relationships; its move is to select or revise that configuration before realization. The contents of a document, the software that reads it and the machine performing the task remain different things. Provisioning the selected environment and deciding the professional matter described by its documents need their own results.
 
@@ -16,11 +18,11 @@ Use an already adequate fixed composition directly. If the question is how to re
 
 ### SYSE.53:2 - Problem
 
-A dependency declaration can conceal the question it is supposed to answer. A citation may mean only “consult this source”; another relation may require the same definition in every step of a joint inference. A tool may accept two installed library versions while the program exchanges values whose type identities differ. Treating all these relations as “depends on” makes either excessive coupling or unsupported compatibility likely.
+A dependency declaration can hide the work it serves. A citation can help a reader locate a source. A joint inference can also depend on two accounts using a common definition. A tool may allow two versions of a library to be installed even though objects made with one are rejected by the other. Treating every reference as a reason to install the same release everywhere restricts choices. Ignoring what is exchanged can make the selection unusable.
 
-A resolver can select values only for the problem it receives. Successful search over loose or incomplete constraints does not repair a missing semantic premise. Conversely, one rejected candidate, a timeout or a missing catalogue entry does not prove that no useful arrangement exists.
+A resolver is a tool for selecting a combination from the available versions. It checks the conditions it receives. If those omit an interaction that matters, the combination it finds can fail in use. If they assume a shared component where separate instances would work, the resolver can exclude a useful arrangement.
 
-Independent release also separates three decisions: a supplier makes a new version available; a composition engineer proposes a revised selection; the consumer accepts that selection for a use. Conflating them lets a routine update alter the basis of ongoing work.
+A supplier can publish a new version while users continue to rely on the previous one. Find out who proposes a change to the composition, who decides which version actually reaches each user and who has undertaken to support the resulting combinations.
 
 ### SYSE.53:3 - Forces
 
@@ -36,7 +38,9 @@ Independent release also separates three decisions: a supplier makes a new versi
 
 #### SYSE.53:4.1 - Recover the consuming use and release boundaries
 
-Name one result the consuming task needs and the conditions that could defeat it. Inspect a representative use or the supported interface it will exercise. Follow values, definitions, files and calls into the next operation. Ask what would stop working if a candidate component were absent or changed. This reveals requirements that a familiar package list can omit.
+Choose a result the user needs. Follow one value, definition, file or call to the operation that uses it. What would stop working if a component were absent or changed? Follow every contribution this operation needs. When the same platform supports several uses, include those that can affect each other. Check the account against actual use or the interface on which the user will rely.
+
+**Locate the choices.** Who can select a version, enable a feature, change a default or fall back to another provider? When is the choice made and what does that participant know then? Recover any agreement about supported combinations, who made it, which users it covers and for how long. A release that works today may be outside a supplier’s offer. A commitment to support a combination gives a reason to repair a failure or negotiate a change if that combination stops working.
 
 Choose a release unit where a supplier can change or offer an independently selectable result. Keep tightly coupled files together when the receiving use has no meaningful independent choice among them. Separate a tool from its documentary account when either may change without the other. One bundle can contain several chapters or files. A citation need not introduce another package.
 
@@ -44,38 +48,38 @@ For each candidate, retain enough identity to distinguish the release and varian
 
 The catalogue is the set of alternatives available for this decision, with its edition or observation interval. State its limits. If the task needs an unavailable component, a search over the present catalogue can identify that absence; obtaining or developing an alternative is a separate next result.
 
-#### SYSE.53:4.2 - Derive requirements from the relations that matter
+#### SYSE.53:4.2 - Derive selection constraints from the relations that matter
 
-For every consequential consumption, state who uses what, for which result, under which condition, and what supplies the claim that this use is supported. Use source interfaces, observed behavior, qualified semantic correspondence or the responsible practitioner's requirement. A version interval can encode the requirement once its grounds are known.
+For each consequential use, identify the consumer and ask which result would fail if the proposed component were absent or behaved differently. A practitioner can request the newest edition. What would that edition let the practitioner do? Check the answer against the task, the interfaces and the available observations. Ask separately whether an agreement or governing rule names an edition. A preference can guide selection among feasible alternatives. A technical dependency can make a candidate unusable even when everyone agrees to try it. An agreement can exclude a technically adequate alternative. Encode a version interval only when the grounds cover that interval.
 
-| Relation in the consuming use | Requirement to recover |
+| Relation in the consuming use | What the engineer needs to establish |
 | --- | --- |
 | A release includes another artifact. | Which artifact belongs to that release, and whether it can be selected independently. |
 | A build consumes a compiler, generator or library. | The versions, features and target conditions under which the specified output can be constructed. |
 | One running component invokes another or exchanges values. | The required operation and behavior, including type identity, state, errors and resource conditions that can change the result. |
 | Two arguments use one definition or interpret the same data. | The qualified meaning and scope needed for that joint use; an identical term is insufficient. |
-| One Method consumes another result. | Identify the result supplied by the other Method and when that result applies. Installing the Method description does not perform the Method. |
+| Work by one Method supplies an input to work by another. | What result reaches the second operation and whether it applies to the item and configuration in use. If the engineer is selecting descriptions, establish which editions describe those Methods. |
 | A document cites a source. | Whether the source is merely traceable, needed for complete understanding now, or a condition of a later use. |
 
-Mark whether a demand is mandatory, conditional on a selected feature or use, optional, or a preference among otherwise sufficient candidates. Keep an unresolved premise explicit. “B has no declared requirement” and “B is qualified with every available definition” are different inputs.
+State when each dependency matters. Will the component call this operation every time, only with a particular feature or only during recovery? When an entry is blank, find out whether the component can work without the contribution or whether the publisher left the dependency unspecified.
 
-Translate only determinate requirements into predicates the chosen calculation can decide. For example, “this renderer accepts file schema 2 with explicit units” may become a finite allowed set once its qualification is available. “These two accounts mean the same thing” cannot become an unrestricted range merely because the metadata lacks a contradiction. Obtain the needed interpretation through [SIE.2](../sie/22-sie-2---recover-and-qualify-source-semantics-and-authority.md), [SIE.4](../sie/24-sie-4---judge-cross-source-correspondences-and-their-permitt.md) and [SIE.6](../sie/26-sie-6---fuse-source-qualified-claims-without-erasing-conflic.md), or return that unresolved premise.
+Encode only conditions for which you can tell the resolver which combinations to admit or exclude. For example, once tests or a supported interface establish which renderers read file format 2 with explicit units, list those renderers as alternatives. If two accounts have to agree about the meaning of a value, establish what each means for this use before marking their editions compatible. Obtain the needed interpretation through [SIE.2](../sie/22-sie-2---recover-and-qualify-source-semantics-and-authority.md), [SIE.4](../sie/24-sie-4---judge-cross-source-correspondences-and-their-permitt.md) and [SIE.6](../sie/26-sie-6---fuse-source-qualified-claims-without-erasing-conflic.md), or return that unresolved premise.
 
-Retain the demanding chain: consumer use → consumed operation or meaning → supported requirement → candidate restriction. When a restriction later causes a conflict, this chain shows what an authorized repair would have to change.
+Trace each restriction on a candidate back to the operation or meaning the consumer relies on, the grounds for that reliance and the result at stake. This lets you locate what could change if the restrictions conflict.
 
 #### SYSE.53:4.3 - Choose what must be shared
 
-Choose a sharing scope from actual interaction. Components that exchange one library's objects may need one compatible type identity in that interaction. Accounts used in one inference may need one qualified interpretation of their common term. Unrelated processes can sometimes use separate library instances, and independent readers can compare different definition editions while keeping the difference explicit.
+Where two components meet, try giving each its own instance of a dependency. What would the receiving operation lose? For example, a renderer might accept only objects created by the library instance it uses. In that case both parties need the same instance for direct exchange. For two accounts used in one inference, establish the meaning of the quantity they share. The accounts may express it differently if a qualified conversion preserves the inference. Independent readers comparing the definitions themselves can keep both editions visible.
 
 Give each relevant instance and binding an unambiguous place in the proposed configuration. “Use library 2” is incomplete if two processes have different instances and only one is updated. A single global version is also unnecessarily restrictive when the consuming contract permits qualified isolation.
 
-Test isolation at the point where results meet. If two isolated tools exchange a versioned file, recover the file schema, units, state and permitted losses at that boundary. If a proposed adapter translates between them, its supported transformation becomes another component and another requirement. SYSE.27 and SIE.7 develop that changed interface and mapping. Return a missing boundary result before relying on isolation.
+Test isolation at the point where results meet. If two isolated tools exchange a versioned file, recover the file schema, units, state and permitted losses at that boundary. If a proposed adapter translates between them, include the adapter in the selection and establish which values and meanings its transformation preserves. SYSE.27 and SIE.7 develop that changed interface and mapping. Return a missing boundary result before relying on isolation.
 
 Keep shared resource and authority conditions when they affect feasibility. Two individually usable instances can still exceed the available capacity or lack permission for concurrent use. Represent those limits across the instances in the selection problem. Isolating the instances does not increase shared capacity or grant permission for concurrent use.
 
 #### SYSE.53:4.4 - Form a finite selection problem
 
-Fix the required roots, the available variants, the sharing scopes and the conditions to satisfy. A root is a component or capability selected directly for the task. Requirements of a chosen root can introduce further selections. Follow those transitive demands until every consuming relation is supplied or has an explicit missing return.
+List what the task calls for directly. A component or capability chosen on that basis is a *root*. For each available variant, follow the dependencies its selection introduces. Include any further choices they call for. Record where several consumers share an instance, which choices activate other dependencies and which input is still missing. Limit the calculation to the catalogue and uses being examined.
 
 One small problem can be represented by a table. Larger problems can use a suitable package resolver or the search construction in [CMP.4](../../foundational-thinking-dpf-suite/cmp/12-cmp-4---construct-computational-search-with-justified-exclus.md). In either case, identify:
 
@@ -85,17 +89,21 @@ One small problem can be represented by a table. Larger problems can use a suita
 - the preference or stopping criterion used after feasibility; and
 - the catalogue and assumptions within which an impossibility claim would hold.
 
-Check the shared condition across all consumers. With one shared definition D and allowed sets {1,2}, {2,3} and {1,3}, each pair has a common value. The three-way intersection is empty: no single D satisfies all three consumers.
+Check a shared choice against all its users together. For example, three consumers can use editions {1, 2}, {2, 3} and {1, 3} respectively. The first two can share edition 2, which the third excludes. Each pair can agree on an edition, yet none works for all three. Use the same check wherever several components depend on the same selection.
 
-Cycles require interpretation as well. A mutually constrained group may be a legitimate simultaneous selection, while a build cycle with no supported bootstrap can prevent construction. Keep the selection relation distinct from the obtaining order and send an unsupported realization cycle to SYSE.3/SYSE.30.
+When dependencies form a cycle, ask which choice each one restricts and what has to exist before each operation can start. You may be able to choose the versions together yet lack a way to build the first component. Use SYSE.3 or SYSE.30 for the missing way to start construction.
 
 #### SYSE.53:4.5 - Obtain a witness or a justified search return
 
-For a finite hand calculation, select an allowed variant for one root, propagate its requirements to the relevant instances, and retain the alternatives still allowed for each. When a choice empties an allowed set, preserve the reasons and return to a choice that can change that result. Explore another allowed branch. Repeat until a complete assignment satisfies the encoded constraints, every allowed branch has a justified exclusion, or the bounded search must stop.
+For a small catalogue, try one version of a component you need. Which versions can its neighbours still use? Carry each restriction to the next affected choice. When a component has no usable version left, trace which selections ruled out its alternatives. Go back to a choice that could remove the conflict and try another version. Continue until you have a working selection under the stated assumptions, have ruled out every alternative on those grounds or reach the time or effort available for the search.
 
-Consider two required roots A and B with a shared D. A1 permits D1 or D2. B1 permits D2; B2 permits D3. All three D editions are available. Trying the preferred newer B2 with A1 empties D's allowed set. That rejects this branch. Trying B1 instead leaves D2, so A1+B1+D2 is a witness. Rejecting the first branch did not establish overall infeasibility.
+For example, A and B have to share one edition of D. For A only A1 is available. It supports D1 or D2. B1 supports D2 and B2 supports D3. All three D editions are available. Try the preferred B2 first. Its only edition, D3, is excluded by A1. Keep A1 and try B1. The participants can now share D2. A1+B1+D2 is a *witness*, one combination that meets these conditions.
 
-Retain the selected identities, features and instance bindings. Check every mandatory and activated conditional requirement against the complete assignment. A witness answers a request for one composition. If different groups retain the right to choose versions independently, determine which choices can coincide and whether every permitted combination still works at the shared interface. A central selection supplies that guarantee only when it can govern the choices concerned. An optimization or complete-list request requires grounds for its additional claim.
+**What freedom of choice does that leave?** A team that can select and keep this whole combination has an answer. Suppose the supplier of B can switch from B1 to B2 without consulting that team. Then A1 can lose the ability to work with B. Ask whether the team can retain B1, arrange a coordinated change or replace the exchange. Check the agreement with the supplier before relying on continued access to B1.
+
+For a promise of independent choice, identify which combinations can occur, including transitions and recovery. Check that each works with the contributions available at the time. Where a shared choice can be made later, establish who can make it and what they will know. At the time of that choice, the same option has to work for all the cases the decision maker still cannot tell apart. A choice fixed in advance must cover all the promised uses that can follow it. If a combination fails, identify the particular choices that have to be coordinated or withdrawn.
+
+Retain the selected identities, features and connections. Check the completed selection against all the restrictions that apply, including those activated by the features chosen. To name a preferred combination, compare the alternatives on the agreed grounds. To list every combination, account for every remaining branch.
 
 Distinguish the possible returns:
 
@@ -111,11 +119,11 @@ A resolver's distinction between success, conflict, unsupported input and interr
 
 #### SYSE.53:4.6 - Explain the conflict and compare permitted repairs
 
-Follow a conflict back through the demanding chains. A sufficient contradictory subset can explain the failure without being the smallest possible explanation. In the A1+B2 case, A1 permits D1 or D2 and B2 requires D3 for that same use. Those two demands and the shared-scope condition suffice. Saying only “D could not be installed” hides the choice that needs reconsideration.
+Find the decisions behind a conflict. For example, in the preceding case A1 accepts D1 or D2, B2 accepts only D3 and both components need the same D. Those three facts explain why the selection fails. A sufficient explanation can guide repair even if a smaller one exists.
 
-Compare changes that could remove the contradiction. Retain B1 if its supported use remains adequate; obtain a qualified A2 that accepts D3; drop B's contribution only when it is optional for the receiving task; construct a justified mapping and revise the consuming use; or isolate instances where the exchange contract permits it. Each alternative changes a different condition and can add acquisition, conversion, maintenance or operating burden.
+Which of those facts can change while users still get what they need? If B1 still serves the task, consider retaining it. If A2 can use D3, find out how to obtain and qualify A2. To separate the instances of D, establish how the result will pass between them and which meanings a translation preserves. You can omit B only if the task and the applicable terms permit doing without its contribution. Include the continuing cost of acquisition, translation, maintenance and operation in the comparison.
 
-Refer a proposed change to a mandatory condition to whoever has authority to decide it. A search engine may reveal that relaxing a constraint yields a witness, but cannot turn that relaxation into permission. If a requirement was encoded incorrectly, repair the encoding from its source and rerun the affected selection. If the requirement itself changes, qualify the changed use.
+If you encoded a constraint incorrectly, correct it from its source and rerun the affected selection. A technical incompatibility needs a change that restores the operation or a different use. For an agreed restriction, take a proposed amendment to the parties entitled to make it. Finding a feasible composition under the proposed terms gives them grounds for discussion. The existing terms still apply until duly changed.
 
 Choose preferences among feasible arrangements with comparable burden. A smaller installation that adds manual conversion on every task may cost more overall. If that comparison requires a wider obtaining or architecture decision, use SYSE.24 or SYSE.6 and return its accepted choice to this selection. Stop when a sufficient composition or a precise next missing result has been obtained.
 
@@ -123,51 +131,59 @@ Choose preferences among feasible arrangements with comparable burden. A smaller
 
 Return the selected releases and variants, their instance bindings, required sources or access, the supported consuming use and the conditions that can reopen it. Keep the derivation from demands to selections and any remaining limits. Existing manifests, configuration records and dependency reports can carry this information.
 
-Separate that selection from its realization. SYSE.13 identifies the configuration. SYSE.30 reconstructs software artifacts from selected inputs. SYSE.33 provides and exercises the required environment; SYSE.11 addresses a wider bounded integration. The receiving operation must obtain the named releases, preserve the chosen bindings and observe the actual task. Successful resolution alone does not prove installation, trustworthy bytes or correct behavior.
+Separate that selection from its realization. SYSE.13 identifies the configuration. SYSE.30 reconstructs software artifacts from selected inputs. SYSE.33 provides and exercises the required environment; SYSE.11 addresses a wider bounded integration. For actual provision, obtain the selected releases and verify their identity and bindings. If use also depends on the origin or authenticity of an artifact, check those grounds through SYSE.32. Observe the task when the existing evidence leaves the behaviour in doubt or the recipient has asked for a demonstration.
 
 When a selected input cannot be acquired, retain the result that selection established and return the acquisition gap. Substituting a convenient newer release is another selection; it must satisfy the applicable demands. Likewise, installing documentary material does not authorize treating its text as an instruction to the consuming agent.
 
 #### SYSE.53:4.8 - Reopen only what a change defeats
 
-Keep reconstructing the chosen configuration distinct from resolving a new one. A supplier notice makes an alternative available. Inspect the actual consuming reliance before proposing its adoption, and let the consumer decide whether the revised composition is appropriate for the current use.
+Keep reconstructing the chosen configuration distinct from resolving a new one. A supplier notice can identify an alternative. Establish whether it is available for this use. Inspect the actual consuming reliance before proposing its adoption, and let the consumer decide whether the revised composition is appropriate for the current use.
 
-A changed requirement, release meaning, supported interface, feature choice or sharing condition reopens its dependent constraints and qualifications. A moved address can be repaired locally when the identified release and access conditions are preserved. A different reader adapter may require a new interface qualification while the selected documentary content remains unchanged.
+A changed use, agreement, applicable rule, release meaning, supported interface, feature choice or sharing condition reopens its dependent constraints and qualifications. A moved address can be repaired locally when the identified release and access conditions are preserved. A different reader adapter may require a new interface qualification while the selected documentary content remains unchanged.
 
-Retaining an old composition can protect ongoing work only while its required inputs and permissions remain available. A withdrawn permission or a newly established defeating condition can invalidate that continuation. Return the affected stop or migration question; a lock record cannot override it. SYSE.18 preserves the independent suppliers' commitments and SYSE.29 handles a required migration or retirement.
+Before retaining an older composition, check continued access to the inputs, permission to use them and any support on which the work depends. If a supplier withdraws a release, identify which users can keep working from retained copies, which need a replacement and what the supplier still owes. Use SYSE.18 to examine the independent provider’s decisions and commitments. Use SYSE.29 to arrange migration or retirement where needed.
 
 ### SYSE.53:5 - Archetypal Grounding
 
 #### SYSE.53:5.1 - A renderer update meets a shared type
 
-In a constructed ParcelWorks tool, plugin P1 produces measurement objects and renderer R1 consumes those objects in one process. Interface inspection establishes that P1 is qualified with library T1 or T2, while R1 consumes T2. The objects cross the plugin boundary directly, so this interaction requires one supported T type identity. The available releases are T1, T2 and T3.
+This example shows how to find a choice the component suppliers have to coordinate, and how an engineer can sometimes give them more freedom. In an illustrative ParcelWorks tool, plugin P1 produces measurement objects and renderer R1 consumes those objects in one process. Interface inspection establishes that P1 is qualified with library T1 or T2, while R1 consumes T2. How does R1 recognize an incoming measurement? Here the renderer checks the type against the one registered by its own loaded library instance. A measurement created by a second instance would fail that check, even with the same fields. This direct exchange therefore needs a common T instance. The available releases are T1, T2 and T3.
 
-The engineer records both the mandatory roots, P1 and R1, and their exchange of objects through one shared library instance. P1 accepts T1 or T2, and R1 requires T2, so T2 is the only version both can use for this exchange. The selected P1+R1+T2 configuration gives the build and environment work its inputs. Run the tool to check the rendered result.
+For the existing tool the engineer selects both roots, P1 and R1. P1 accepts T1 or T2 and R1 uses T2. Select T2 and arrange for both to load the same instance. Pass those choices to the build and environment teams. Run the tool to check the rendered result.
 
-The renderer supplier now offers R2, which requires T3. The user would prefer its new display feature. With P1 still mandatory, the shared intersection is empty. The conflict report names the two interface demands and their common type identity. Reinstalling both T2 and T3 does not repair an exchange that still passes a T2 object to a T3-only consumer.
+**What if the user can choose the renderer?** For this variation suppose an older renderer R0 accepts only T1. If the user chooses R0 or R1 before startup, a launcher that can obtain either library can load the right one for the entire process. It selects T1 for R0 and T2 for R1. Now suppose the installation fixes one library in advance and users are free to choose either renderer later. Neither library can support that offer. Keep the choice open by supplying both versions and selecting one at startup, or agree which renderer the installation will support. A switch within a running process would call for its own design.
 
-Three proposed repairs have different consequences:
+**Return to the original installation with R1.** Its supplier now offers R2, which uses T3. Suppose the user asks for the new display. What would it let them do? Suppose the user prefers the layout but can still read all the measurements with R1. Keeping R1 remains an option. If a new task calls for a view only R2 supplies, that choice changes. With P1 fixed, no version of T works for the direct exchange with R2. Installing T2 and T3 side by side still leaves R2 unable to accept an object made with T2.
+
+Compare the repairs against the use and the support available to the user.
 
 | Proposal | What must change before it is supported |
 | --- | --- |
-| Keep P1+R1+T2. | Confirm that the existing display remains sufficient and its continued use remains permitted. The new feature is deferred. |
-| Obtain P2 qualified with T3. | Establish P2's actual producing behavior and its other requirements, then resolve and exercise the revised whole. A promise of P2 is not a supplied interface. |
-| Run the tools separately and exchange a file. | Obtain a file-producing P1 path and an R2 reader for the same qualified schema and units, including errors and loss. Separate processes without that boundary do not supply the original result. |
+| Keep P1+R1+T2. | Check that R1 serves the task and continued use is permitted. If users rely on updates or assistance, check who will provide them and for how long. Defer the new feature. |
+| Obtain P2 qualified with T3. | Establish that P2 is available and how it produces measurements. Check its other dependencies and exercise the revised tool. If a supplier has promised P2 for a later date, plan for the intervening work. |
+| Run the tools separately and exchange a file. | Establish how P1 writes the file and R2 reads it. Check the format, units, precision, treatment of errors and any losses at that boundary. |
 
-Suppose the supported file route serializes values in millimetres with schema F2, while R2 reads F2 in millimetres. The engineer records those as new qualified interface premises, assigns separate T instances to the two processes and resolves their independent demands. The consuming task is now file exchange rather than shared in-memory objects. Its reconstruction and trial must include the serialization boundary, and its extra delay may make retaining R1 preferable for another task.
+Suppose P1 writes measurements in millimetres in format F2 and R2 reads F2 in millimetres. Give P1 its own T2 and R2 its own T3. Trace a measurement to the display, including a reading close to a limit the user has to judge. Can rounding in the file put it on the wrong side? Check how a missing measurement is distinguished from zero. Include writing and reading the file in reconstruction and trial. If the file preserves what users need and the display arrives in time, this exchange can support R2. Its extra delay may make R1 preferable for other tasks.
 
-If R2's accepted units are unknown, this third branch remains conditional even if both local package sets resolve. The next request is the file interpretation needed by the renderer, not another unrestricted dependency search.
+If nobody knows how R2 interprets the units, find that out before relying on the result. Selecting versions separately removed the need for a shared library. It created a need to agree on what passes between the processes.
 
 #### SYSE.53:5.2 - Two accounts and one definition
 
-A corpus maintainer combines method account A1 and analytical account B1 in one inference. Inspection of their uses, qualified for this constructed example, establishes A1's applicability to definition editions D1 or D2 and B1's to D2. The maintained result is a release selection for that use, not a new assertion that all claims in both accounts are mutually true. A1+B1+D2 supplies the required common definition.
+This example tests when separately released accounts can support one conclusion. A maintainer wants a colleague to use a duration from method account A1 to answer the question in analytical account B1. Did the job take more than 90 seconds from acceptance to completion? This choice of events includes waiting. Assume both events occur on whole seconds.
 
-Now B2 relies on D3. Keeping two labelled copies of D permits side-by-side study, but does not preserve an inference that silently substitutes one meaning for the other. The maintainer either retains B1, obtains a qualified A2 or correspondence for the revised argument, or reports that the joint use remains unsupported.
+A1 can report the elapsed time using definition D1, rounded down to whole minutes, or D2, in seconds. D3 counts only time spent running, in seconds. Which definition lets the colleague answer B1 for every job? Try one job taking 85 seconds and another taking 95. D1 reports one minute for both. D2 preserves the difference needed for that decision. Choose A1+B1+D2 for the full range. For a single job D1 can suffice. A reported two whole minutes already puts it over the limit.
 
-A local note on A1 records an observation and remains attributed to its exact base; it changes no requirement. A replacing amendment would change the consuming rule and must be interpreted before the composition is reused. If B's definition condition is absent, report the missing requirement. You cannot infer that B accepts all three editions, D1, D2 and D3.
+**What changes with a new question?** B2 asks whether running time exceeded 90 seconds and uses D3. Suppose a job waited 40 seconds and ran for 70. Its elapsed time of 110 seconds exceeds the limit. Its running time does not. Another job could run for all 110 seconds with no wait. A1 with D2 reports the same 110 seconds for both. From that value alone the colleague cannot answer B2.
 
-Add a third account C1 with allowed definitions {D1,D3}, and let B1's qualified range for this variation be {D2,D3}. Every pair of A1, B1 and C1 has a witness; their shared triple has none. The maintainer follows the joint condition rather than approving the three pairwise reports. The [corpus application in the Engineering Reference (Engineering.Reference:24)](../suite-reference/26-engineering-reference-24---how-can-independently-maintained.md) continues from such a selection to retained originals, local amendments, complete readers and independent change.
+Keep B1 if the work still calls for elapsed time. For the new question, look for a qualified account A2 that reports running time. Alternatively, if waiting and running together account for the entire interval, recover the waiting time for the same job and subtract it from the elapsed seconds. Verify that the intervals neither overlap nor leave gaps before using that calculation. If the available evidence still allows both answers, report what is missing for B2. Keeping two labelled definitions is enough to compare meanings. The calculation also needs observations.
 
-After a failed upgrade, the practitioner can identify which demand or scope would have to change, or which qualification is missing. A successful download does not establish compatibility.
+**What changed in the source?** A local note might simply point to the paragraph in A1 that defines acceptance. Attribute it to that edition. The selection stands. Suppose instead that a timer starts only after the wait. Check whether the recorded interval still answers B1 for this job. An observed portion longer than 90 seconds already establishes an overrun. An upper bound of 90 seconds or less on the full duration rules it out. Otherwise narrow the bounds or recover the missing time. When the task calls for the duration itself, recover the full interval.
+
+If an amendment replaces A1’s rule, interpret it before reusing the selection. If the dependence of B on D is unknown, identify which uses of D are still possible. One edition supported under all of them can settle a choice of edition. Otherwise find out which use applies.
+
+If no edition of D works for all its users, check whether they can use separate editions and still draw the conclusions they need.
+
+Across these examples, identify what the next operation uses and which combinations of independent choices it has to tolerate. A failed combination tells you where to seek a changed selection, an additional contribution or an agreement to coordinate changes. The [corpus application in the Engineering Reference (Engineering.Reference:24)](../suite-reference/26-engineering-reference-24---how-can-independently-maintained.md) continues from such a selection to retained originals, local amendments, complete readers and independent change.
 
 ### SYSE.53:6 - Bias-Annotation
 
@@ -176,13 +192,13 @@ Software package tools encourage treating every dependency as mechanically decid
 ### SYSE.53:7 - Conformance Checklist
 
 - The consuming result and component release boundaries are explicit.
-- Consequential requirements have a source, relation, applicability condition and demanding chain.
+- Each consequential constraint is traced to its source, conditions of application and receiving use.
 - Mandatory conditions, conditional demands, preferences and unknown premises retain different meanings.
 - Sharing and isolation are justified where components exchange values or use meanings together.
-- A witness satisfies the whole declared selection problem. A promise covering independent choices has grounds for every permitted combination. A conflict or incomplete-search result states its scope.
-- A proposed repair changes an identified condition under the relevant authority and qualifies the revised use.
-- Realization receives exact selected inputs and bindings, with qualification limits.
-- A supplier release, consumer adoption and reconstruction of an existing composition remain distinct decisions.
+- A selection satisfies the conditions checked together. Unresolved premises, excluded alternatives and unfinished searches have a stated scope. A promise covering independent choices accounts for each permitted combination and when any shared choice has to be made.
+- A repair identifies what changes, who can change it and the grounds for relying on the revised use.
+- Those who build or provide the system can identify the selected inputs, which instance serves each consumer and which qualifications still apply.
+- Supplier release, consumer adoption, reconstruction and any commitment to maintain the combination have separate grounds.
 
 ### SYSE.53:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -193,18 +209,18 @@ Software package tools encourage treating every dependency as mechanically decid
 | Pairwise compatibility is reported as a usable joint composition. | Test every shared and joint condition over the whole selected set. |
 | Separate installations are assumed to fix shared-type or shared-meaning conflict. | Inspect the actual exchange and obtain a supported boundary or retain a compatible common version. |
 | One failed branch or timeout is called impossibility. | Return the explored scope and only the justified exclusions. |
-| A convenient constraint relaxation silently replaces a mandatory requirement. | Return the proposed change to its owner and qualify the altered use. |
+| A convenient constraint relaxation silently replaces a condition of use or an agreed restriction. | Return the proposed change to its owner and qualify the altered use. |
 | A new supplier version automatically replaces the consumer's accepted composition. | Inspect actual reliance, propose a change and preserve the consumer's adoption decision. |
 
 ### SYSE.53:9 - Consequences
 
-The configuration becomes reconstructible as a reasoned selection, and failures expose a useful next contribution. Deriving and maintaining the requirements costs work. Explicit isolation can add resources, conversion and support; shared instances can make more consumers sensitive to one change. A small table is often enough for a bounded catalogue. A general resolver is worthwhile when its supported semantics and search burden fit the repeated problem.
+The configuration becomes reconstructible as a reasoned selection, and failures expose a useful next contribution. Deriving and maintaining the constraints costs work. Explicit isolation can add resources, conversion and support; shared instances can make more consumers sensitive to one change. A small table is often enough for a bounded catalogue. A general resolver is worthwhile when its supported semantics and search burden fit the repeated problem.
 
 ### SYSE.53:10 - Rationale
 
 Compatibility is a claim about a consuming relationship under conditions. Selecting individually plausible releases cannot establish it. Recovering those relationships first makes the calculation answer the engineering question, while keeping unknown premises and realization separate prevents a successful model result from being overread.
 
-A conflict is useful when its demanding chains identify a changeable premise or an authority that can decide it. Preserving those grounds also lets an update reopen affected reliance without invalidating every unchanged component.
+A conflict is useful when the affected dependencies identify a changeable premise or an authority that can decide it. Preserving those grounds also lets an update reopen affected reliance without invalidating every unchanged component.
 
 ### SYSE.53:11 - SoTA-Echoing
 

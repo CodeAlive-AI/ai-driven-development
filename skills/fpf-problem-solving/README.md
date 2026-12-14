@@ -118,7 +118,7 @@ change: unresolved IDs, unmapped frameworks, counts, the upstream commit. See
 
 Skill packaging and scripts: MIT. Adapted from the *FPF Library* by Anatoly Levenchuk — *First
 Principles Framework (FPF)* Core, its domain frameworks and Library documents —
-[ailev/FPF](https://github.com/ailev/FPF), upstream commit `a8f935a99ecad0d4a024458cda8cb65c7cdaf17f`.
+[ailev/FPF](https://github.com/ailev/FPF), upstream commit `c99c545ccf1c7bf3533be1189b6a61bf9458befa`.
 The Library text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the
 [upstream licensing scope](https://github.com/ailev/FPF/blob/main/LICENSING.md). Changes: the
 publications were split into section files with generated navigation indexes, their links were rewritten

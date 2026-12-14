@@ -9,7 +9,7 @@
 
 The subject is the reusable operation or aid and its usable edition: a supported implementation or procedure, varying inputs, applicability, result, failure behavior and discovery. A paper worksheet can guide a person through an operation. A machine-readable table can supply the same distinctions to a service. In each case, identify which actions the aid performs and which the recipient must perform. The result can be a qualified aid available to the receiving task, a decision to retain direct work, or an account of what still prevents construction or qualification.
 
-Keep direct work when it already suffices or costs less overall. Do not package an incident's accidental sequence simply because it succeeded once. A code file, a description of a skill and demonstrated ability to perform the task are different results.
+Keep adequate direct work when a reusable aid offers no worthwhile improvement. Do not package an incident's accidental sequence simply because it succeeded once. A code file, a description of a skill and demonstrated ability to perform the task are different results.
 
 ### SYSE.48:2 - Problem
 
@@ -23,15 +23,17 @@ Generality can reduce repeated work while concealing unsupported cases. More ope
 
 #### SYSE.48:4.1 - Recover the reusable contribution and compare direct work
 
-Identify the receiving task family and the result it needs. Compare any available successful and failed attempts with those requirements. Identify the operation that could be reused and what can remain stable across inputs. A trace motivates that candidate; it does not qualify its reuse. F.0.2.MA reconciles or allocates already recovered contributions only when that separate receiving-description question is unsettled.
+Identify the work that recurs and the result needed each time. Use successful and failed attempts to find an operation that might supply it. Before copying the steps, ask which choices someone had already made for that occasion. How did they know which operation to use? What would another performer have to establish before using it again?
+
+Vary an input and follow the effect through the operation. If the same way of working still gives the intended result, provide for that input. If a change calls for a different calculation or decision, give the performer a way to recognize when to use each or restrict the aid to the cases it covers. Keep a judgement with the responsible practitioner when the aid cannot make it. A past success suggests a candidate. Test the proposed range separately. Use F.0.2.MA when there is a further question of reconciling or allocating the contributions already recovered.
 
 Separate the stable operation from values that vary by task and from incidental data that must not be retained. Recover input meaning, required state, permissions, output and effect semantics, and known defeating conditions. Use qualified domain definitions for the underlying operation and its acceptance criteria. If a needed operation, its meaning or its acceptance criterion is missing, use a qualified source or supplier to obtain it, or identify what prevents construction.
 
-Compare construction, discovery, selection, execution, repair and maintenance with direct work. For platform work, SYSE.39 develops this comparison. Construct the aid when its expected contribution, at the anticipated frequency of use, justifies that total effort. A one-off operation may be better left as a qualified direct invocation.
+Compare construction, discovery, selection, execution, repair and maintenance with direct work. If a trial has already produced part of the aid, compare the work still needed to complete and maintain it with the remaining direct work. Include the trial when assessing the whole investment. For platform work, SYSE.39 develops this comparison. Construct the aid when its expected contribution, at the anticipated frequency of use, justifies that total effort. A one-off operation may be better left as a qualified direct invocation.
 
 #### SYSE.48:4.2 - Construct the implementation or packaged procedure
 
-Parameterize values that legitimately vary: subject identity, measurements, units, source edition or applicable regime. Validate them against the actual operation rather than guessing from the example trace. Preserve state preconditions and uncertainty about prior effects.
+Give the inputs that vary a place in the operation. These might include a subject identifier, measurement, unit or source edition. Check the meaning against the work itself. If a choice was settled by the original assignment, recover what settles it on this occasion. Check the state before acting and keep track of uncertain effects of earlier actions.
 
 Compose supported primitives, design the physical layout or packaged instructions, or generate a software candidate and inspect it. Check dependencies, hidden constants, access needs and failure paths. For a packaged procedure or worksheet, make the variable inputs, steps and completion conditions available in a form the assigned performer can use. Establish which means that performer will need to carry out the steps. A software operator can supply the missing operation while the model that invokes it stays fixed.
 
@@ -57,7 +59,7 @@ Retain source provenance and relevant failure evidence separately from the calla
 
 When assumptions, primitives or interfaces change, identify the affected edition and supported uses. A.3.1.MV distinguishes Method-semantic changes, implementation editions, variants and retirement. Apply that distinction before relabeling a changed operator as the same result.
 
-Compare apparently overlapping operators on the same supported situations and defeating cases. Consolidate only when the combined implementation preserves their useful distinctions and improves total use. Keep a fallback where the shared implementation cannot preserve a required case.
+When two aids appear to overlap, try them on the same work. Where they prescribe different actions, find out which fact or decision changes the answer. Can the proposed replacement obtain it in time? Test cases on both sides and one in which the fact is unavailable. Consolidate when the combined implementation preserves useful distinctions and improves total use. Keep a fallback where it cannot serve a needed case.
 
 Withdraw the affected uses of a callable edition when their required assumptions no longer hold. Withdraw the edition when it has no remaining supported use. Retain historical evidence and unaffected primitives; direct specialist help may remain available. Update discovery to the supported edition and its limits. Stop when the receiving question is settled by a qualified aid, continued direct work or withdrawal of an unsupported use. Otherwise identify the missing operation, meaning or evidence.
 
@@ -67,11 +69,11 @@ Withdraw the affected uses of a callable edition when their required assumptions
 #### SYSE.48:5.1 - Construct a column-and-carry worksheet
 
 
-Repeated interrupted arithmetic loses the relation between carry digits and their receiving columns. The supplied operation is three-digit non-negative integer multiplication by one digit, with its ordinary correctness criterion. The engineer compares intact and failed attempts and recovers the needed aid: a fixed place-value layout with explicit positions for the input, multiplier, carry into the next column and result. Leave the digit and carry positions open for the values of each case. The first example uses 347 and 6.
+This example separates the relation the aid preserves from the values that change on each use. Repeated interrupted arithmetic loses the relation between carry digits and their receiving columns. The supplied operation is three-digit non-negative integer multiplication by one digit, with its ordinary correctness criterion. In the intact records each carry can be traced to the column that needs it. In the failed attempts a carry survives but its destination is lost. The engineer therefore gives the input, multiplier, each carry and the result fixed places in a column layout. For the handover in SYSE.47 add a mark for the last completed column. Leave the digit and carry positions open for the values of each case. Try the layout first with 347 and 6.
 
-Construct enough result space for four digits and keep the carry row visibly aligned with its receiving column. On 347 × 6, a person puts units result 2 and carry 4 into tens, then tens result 8 and carry 2 into hundreds, then 20 across thousands/hundreds: the report reads 2082. The paper preserves those place-value relations. The person performs the arithmetic.
+Construct enough result space for four digits and keep the carry row visibly aligned with its receiving column. On 347 × 6, a person writes 2 in the units position and carries 4 to the tens. The tens result is 8 with a carry of 2 to the hundreds. The last operation puts 20 across thousands and hundreds, giving 2,082. The paper preserves those place-value relations. The person performs the arithmetic.
 
-The place-value rule explains why the layout works for every permitted input when followed. After each column, the low digits already written and the carry in the next column together equal the product of the multiplier and the input digits processed so far. At the next column, add the incoming carry to the digit product, write the units digit and carry the tens into the next column. This preserves the equality. The largest permitted product, 999 × 9 = 8991, fits four places. On 268 × 4 the column results are 32, 27 and 10, giving 1072. A shifted carry row breaks the correspondence between a carry and the column that consumes it. Check the layout used, and observe use when the question concerns a person's performance. An input outside the integer or width conditions needs a suitable layout or Method.
+The place-value rule explains why the layout works for every permitted input when followed. Read the result digits and the next carry at their place values. Together they give the multiplier times the part of the number already processed. For example, after the units column, the 4 in tens and the 2 in units give 42. After tens, the 2 in hundreds and 82 in the lower places give 282, which is 47 × 6. At each new column, add the incoming carry to the digit product, write the units digit and carry the tens into the next column. This preserves the equality. The largest permitted product, 999 × 9 = 8991, fits four places. On 268 × 4 the column results are 32, 27 and 10, giving 1072. A shifted carry row breaks the correspondence between a carry and the column that consumes it. Check the layout used, and observe use when the question concerns a person's performance. An input outside the integer or width conditions needs a suitable layout or Method.
 
 Compare preparation, use and maintenance with ordinary paper or direct calculation. Retain an already adequate sheet when a new template adds no value. A reusable worksheet can enter an existing procedure, and SYSE.47 can build a procedure from an already adequate worksheet. The resulting aid and its tested use are different from a person's acquired unaided ability.
 
@@ -79,13 +81,13 @@ Compare preparation, use and maintenance with ordinary paper or direct calculati
 #### SYSE.48:5.2 - Parameterize a technical calculation
 
 
-An engineering agent repeatedly asks a specialist to normalize measurements and perform a calculation. One successful trace contains a customer's value and an implicit unit convention. The engineer and specialist recover the stable operation: validate units and applicability, normalize using the supplied conversion, calculate under the selected equation, and return the quantity with its conditions.
+This example shows when an apparent input value stands for a decision. An engineering agent repeatedly asks a specialist to normalize measurements and perform a calculation. A successful record contains one customer's value and omits the unit. The specialist knew which unit that customer used from the agreement in force for those measurements. A later agent needs the unit or a way to recover that convention before doing the conversion.
 
-They parameterize measurements, unit metadata and equation edition. They exclude the old customer's values and guessed conventions. The specialist supplies the equation, allowed region and comparison results.
+The engineer and specialist separate the recurring operations. Obtain the measurement and establish its unit, check that the equation applies, normalize the value, calculate and return the result with its units and limits of use. The specialist supplies the equation, its domain and independent comparison results. The aid accepts measurements, unit information and the applicable equation edition. Where an agreement supplies the unit, retain how to identify the agreement that applies to this measurement.
 
-A candidate function combines verified conversion and calculation primitives. One metre and 100 centimetres must produce the same normalized input. A new applicable measurement tests the calculation beyond the original trace. An unknown unit and an out-of-region value must return the specified unsupported condition rather than reuse a plausible convention.
+For a function that normalizes length to metres, one metre and 100 centimetres should each give one metre. A function that returns one metre for everything passes that pair. Try 250 centimetres, which should give 2.5 metres, and check the subsequent calculation against the specialist’s result for a new input inside the domain. If two applicable-looking conventions disagree and the source cannot settle the unit, return the ambiguity. Also try an unsupported unit and an input outside the domain. The specialist’s interface specifies how to report each unsupported input.
 
-Test whether the next agent can find the function through its applicability entry, invoke it and use the result with its units and equation edition. If it cannot find the function, repair discovery; changing arithmetic would not fix that failure. If a later equation edition changes an assumption, withdraw or repair the affected variant. Unaffected conversion primitives and direct specialist calculation can still support the task.
+Test whether the next agent can find the function through its applicability entry, invoke it and use the result with its units and equation edition. If the agent cannot find the function, repair discovery. If the wrong convention was used, repair the selection of the source. If a later equation edition changes an assumption, withdraw or repair the affected variant. Unaffected conversion primitives and direct specialist calculation can still support the task.
 
 To establish whether the proposed function saves effort, compare its cost in use, including selection and maintenance, with repeated direct work. Retain direct work when it costs less overall.
 
@@ -93,9 +95,9 @@ To establish whether the proposed function saves effort, compare its cost in use
 #### SYSE.48:5.3 - Recover an outcome lookup from interruption traces
 
 
-Accepted-but-unresolved traces identify another candidate operation: take the original attempt identity, call its supported outcome query, and return the observed known, unknown or failed status. The engineer recovers and parameterizes that operation; use F.0.2.MA if the recovered contributions still need allocation. Keep the actual interface as the status source and retain its failure meaning.
+This example separates a reusable inquiry from the decision that uses the answer. After an interruption the engineer needs to know whether an earlier attempt changed the target and whether it could still do so. Make the request and attempt identifiers inputs to a wrapper. Have it consult the service about that attempt and return what the service establishes. Preserve the difference between a confirmed effect, a final outcome that rules out any effect, an unresolved attempt and failure of the lookup itself. Use F.0.2.MA if the recovered contributions still need allocation.
 
-A wrapper queried for A19 must use A19, not a harvested A17 constant. Exercise another identity and an unsupported lookup. A wrapper that silently repeats the mutation on an unknown return fails the at-most-one-effect condition. A.15.8.MS makes the qualified implementation and use conditions reachable, A.3.1.MV maintains its variant meaning, and the receiving procedure uses the result before considering another action.
+Test the wrapper on a different attempt A19 after developing it on A17. Give the two attempts different outcomes so a reference to A17 left in the code would matter. Test an unsupported lookup and a temporary failure of a supported one. In SYSE.45 the customer allows at most one effect across the request and a repeat can produce another. The receiving procedure has to account for every attempt on that request before considering a repeat. Even a definitive rejection of A19 leaves open what A17 did if both belong to this request. If A17 is still pending, it could take effect after a fresh attempt succeeds. The wrapper reports the result of the lookup. Repeating the original change inside the wrapper would hide a further attempt from the performer who has to account for the whole request. Keep the decision to act with the authorized performer. Use A.15.8.MS to make the tested wrapper and its limits discoverable and A.3.1.MV to distinguish its variants.
 
 ### SYSE.48:6 - Bias-Annotation
 
@@ -103,8 +105,8 @@ Successful traces favor familiar cases and hide failures that never produced a r
 
 ### SYSE.48:7 - Conformance Checklist
 
-- The receiving use and reusable contribution are distinguished from incident data.
-- Variable inputs and preserved preconditions have domain-grounded meaning.
+- Distinguish the reusable operation, the choices made for the original occasion and those a later user will still have to make.
+- Identify the inputs that can vary, the facts that determine applicability and how the performer can obtain them.
 - Implementation, dependencies, permissions and recovery are inspectable.
 - Grounds for each result cover its proposed use. The author can identify a condition that would defeat the result or the argument showing why the allowed variations preserve it.
 - The supported edition can be found by its intended user. A claim about its actual use identifies the receiving task and the evidence for that use.
@@ -121,7 +123,7 @@ Successful traces favor familiar cases and hide failures that never produced a r
 
 ### SYSE.48:9 - Consequences
 
-A recurring contribution can become obtainable with less repeated construction. The new operator adds discovery, compatibility and maintenance obligations. For later use or adaptation, keep the explanations and access to specialists that the intended participants need. Check their actual use when the conclusion depends on it.
+A recurring contribution can become obtainable with less repeated construction. Count the work of making the operator available, checking compatibility and maintaining it. A support agreement can also assign that work to a provider. For later use or adaptation, keep the explanations and access to specialists that the intended participants need. Check their actual use when the conclusion depends on it.
 
 ### SYSE.48:10 - Architectural Rationale
 

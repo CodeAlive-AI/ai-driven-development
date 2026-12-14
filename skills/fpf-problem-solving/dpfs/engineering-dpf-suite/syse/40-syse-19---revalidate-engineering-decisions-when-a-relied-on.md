@@ -5,18 +5,14 @@
 ### SYSE.19:0 - Use This When
 
 Use this pattern when a later edition or replacement may change an engineering source claim—for example, one in
-a model, requirement, standard, MethodDescription, supplier specification or research result—and the project needs to find which
+a model, a use scenario, a supplier’s specification, an agreement, a standard, a MethodDescription or a research result—and the project needs to find which
 decisions depend on it. Determine which uses remain supported, which need further Work, and which must be limited or stopped.
 
 Begin with the predecessor and later source epistemes. Compare their claims and applicability for the engineering use.
 Trace material differences to the decisions and Work results that rely on them, including implicit premises. Revalidate an affected use when needed. A
 new file or edition label is a reason to inspect the source.
 
-The first useful result is a **bounded source-change impact decision**: the engineering use supported by the current
-basis, with any limitation or blocker that matters to its receiver. A compatible carrier change can finish with a
-repaired reference. For a material claim change, preserve, narrow, reopen or withdraw only the affected use. New
-revalidation Work is selected when the receiving question warrants it. Identify any later performed Work, returned
-evidence and replacement engineering decision separately.
+The first useful result is a **bounded source-change impact decision**. Identify the engineering use the current evidence supports and any limit or obstacle the recipient needs to know. A corrected reference can settle a change of publication address. First check whether the agreement or procedure for this use calls for any action on republication. For a changed claim decide which uses to preserve, narrow, reopen or withdraw. Select discretionary checks for the decision at hand. Distinguish any further work selected, the work actually performed, the evidence returned and the decision taken.
 
 Use `SYSE.14` for an engineering release decision and `SYSE.13` when configuration identity or effectivity is the question. Use `SYSE.7`
 to coordinate descriptions needed by one decision and to maintain their connections while the work continues to rely on them. Use `SYSE.10`
@@ -95,10 +91,7 @@ whether the affected engineering decisions remain usable.
 2. **Identify the source epistemes.** Recover the predecessor and later claim-bearing epistemes, their applicability,
    provenance, and publication or carrier facts when those facts matter. Establish an edition relation only when
    its predicate obtains; otherwise treat the later source as a replacement candidate or record an identity gap.
-3. **Compare claims rather than files.** State every material change in claim content or applicability—for
-   example, proposition, scope, assumptions, limits, evidence status, or MethodDescription content. Classify the
-   publication and carrier differences separately from changes to claim content. When relevant meaning, applicability and access remain
-   compatible, finish with any needed reference repair. Missing comparison facts remain a scoped gap.
+3. **What changed, and what does that change call for?** Compare the claims, their scope, assumptions, limits, evidence and any instructions for performing the method. Identify changes to publication, format or access separately. Check the wording of any applicable agreement or procedure. Does it call for action on every new edition or republication, on a change in meaning, or only when a particular use is affected? If meaning, applicability and access for this use are intact, correct the reference as needed and finish any action due for this change. If a comparison is still open, identify the fact you lack and which use depends on it.
 4. **Recover direct reliance.** For each material claim, inspect candidate receiving content found by means such
    as search, citations, traces, or AI assistance. State the decision or Work result and the direct premise or
    evidence-use relation that connects it to the claim.
@@ -106,8 +99,7 @@ whether the affected engineering decisions remain usable.
    equivalent irrelevant mentions; retain a short exclusion reason when the receiver needs it. Follow a dependency while
    the changed premise could alter a downstream conclusion, its qualification or the engineering action it supports.
    Use `A.10.1` when several receiving uses need discovery and retain the coverage needed for the stated conclusion.
-6. **Choose any needed revalidation Work.** Use adequate existing evidence first. A scoped limitation or blocked
-   use can be the completed answer. Select further Work under `C.11.DUA` when its obtainable contribution warrants
+6. **Determine which checks are due.** An applicable agreement or procedure may call for a fresh check on revision. Preserve that work. For the engineering judgement, use adequate existing evidence first. A scoped limitation or blocked use can answer the question. Select additional discretionary Work under `C.11.DUA` when its obtainable contribution warrants
    the complete programme burden within the receiving window. For selected Work, name the Agent, Method,
    configuration, conditions, evidence need, authority, cost and stop. Cost does not make an unsupported use safe
    or supply missing permission.
@@ -120,7 +112,7 @@ whether the affected engineering decisions remain usable.
    revalidation evidence and any material blockers. For a change or release decision, supply the Agent authorized to make
    it. That return can complete the question. Prepare a common account when a receiver needs an overview, and keep earlier
    source editions and decisions recoverable for their original uses and intervals.
-10. **Stop at the completed receiving answer.** Finish a compatible reference repair directly. For material change,
+10. **Stop at the completed receiving answer.** A reference correction suffices when it settles the use and no further action is due under step 3. For a material change,
     return the qualified in-scope decisions or the specific blockers and preserve independently resolved branches. A
     no-impact claim requires adequate discovery coverage and actual-use support; uninspected or inaccessible
     surfaces remain gaps.
@@ -139,8 +131,7 @@ places where changing them would alter the inference.
 For a quantitative claim, reconstruct the governing calculation or constraint. For a qualitative claim,
 recover the mechanism or argument connecting the evidence to the conclusion. A test report can support
 observed behaviour on a specimen without supporting every produced unit or future operating condition.
-Distinguish a requirement about what must hold from a claim that it holds and from the evidence offered for
-that claim. An old approval establishes who decided; it does not repair an invalid engineering premise.
+Ask where a limit comes from. A predicted load guides the calculations to repeat. A term in an agreement tells you what the parties will accept. Whether the unit actually stays inside the limit is a further claim, with its own evidence. An earlier approval can identify the decision taken while leaving a technical premise in doubt.
 
 The deciding engineer can use this account to see whether a connection holds or where it fails. If the original reason
 cannot be recovered, identify the agent responsible for the design or assurance claim and the
@@ -162,10 +153,8 @@ Several changes call for different responses:
   the supported range, the old inference is unavailable; failure of the system is not thereby observed.
 - A withdrawn experiment or disputed model assumption can weaken the evidence without providing an opposite
   numerical answer. Look for independent support and check whether it shares the disputed basis.
-- A changed requirement can make an unchanged measured result insufficient. Establish that requirement's
-  applicable version and effective conditions; a test cannot authorize a different requirement.
-- A new description of a calibration or test Method can change how further evidence must be obtained without
-  proving that every earlier observation is false. Inspect which earlier uses relied on the changed part.
+- A revised account of intended use can change a prediction about performance. Check the prediction against what the user needs to accomplish. An acceptance limit can also change while the use stays the same. Identify who can change it and reassess the units it covers from the date it takes effect. A measurement can remain valid under both editions yet meet only one limit.
+- A revised calibration or test procedure can change the evidence to obtain. Establish whether its use is prescribed for these units or whether the new procedure is an alternative. Inspect earlier conclusions that relied on the changed operation.
 
 The later source may be less applicable, disputed, or effective only for future products. Explain that
 difference before replacing a current basis. Conversely, an erratum can undermine a premise used in past
@@ -200,6 +189,8 @@ forward: what input the engineer obtains, what operation transforms it, which re
 result would repair the specific inference. Keep a qualified available operation intact. Construct or obtain
 only the operation or connection that is missing.
 
+When a decision turns on a limit for the whole system, use the model that relates the contributions of the parts. Which contributions can you still bound? If the model adds upper bounds, subtract the bounds you can retain from the limit. The remainder tells you what bound on the other contributions would suffice. If the revised bounds add up to more than the limit, find which contributions can occur together and use the model to calculate their combined effect. For example, two errors at their largest magnitudes can partly cancel if their signs differ. One attainable combination that puts the whole-system quantity beyond its limit defeats the guarantee for that use. To report that a particular unit exceeded the limit, establish what happened on that unit. When the correction affects several contributions, reconsider them together.
+
 | What prevents the receiving conclusion | Candidate way to obtain the needed contribution |
 | --- | --- |
 | A parameter changed but the model and its use remain applicable | Recompute the affected output or sensitivity bound with the new parameter; compare it with the same required result. |
@@ -219,13 +210,11 @@ This construction may return several adequate ways: reuse qualified observations
 applicable result, perform a targeted experiment, change the engineering solution, or restrict its use. It
 may also expose that the required evidence cannot be obtained. Compare these whole continuations, including
 the resulting usefulness, through `C.11.DUA:4`; use `SYSE.6` when they become substantial design alternatives.
-There is no fixed requirement to run a model, a calibration and a chamber test on every source change.
+For example, a correction to a calibration procedure may call for reinterpreting the recorded readings, repeating the calibration or testing the assembled controller. Choose by asking which result would restore the missing support. Keep any check due under the applicable agreement or procedure even if the engineering question is already settled.
 
 ##### SYSE.19:4.1.5 - Choose and perform an available continuation
 
-First compare what the present evidence already permits with what the project needs. A narrower operating
-range can answer the question only if its receiving use remains worthwhile and its conditions can be met.
-A proposed restriction that no operator or control can enforce is not an available continuation.
+First compare what the evidence supports with what the project needs. For a narrower range, check whether the recipient can still do the work, whether operators or controls can enforce the limit and who can accept any reduction in scope. Continued usefulness alone leaves a broader promise outstanding.
 
 For additional work, identify the performers, capability, equipment, specimens, access and authority that make
 the proposed result obtainable. Include preparation, coordination, execution, interpretation, delivery and
@@ -264,7 +253,7 @@ make the restriction effective. Use `SYSE.13` for the affected configuration/eff
 for a required engineering release decision. Do not demand those later operations when a compatible reference
 repair or direct engineering answer already finishes the question.
 
-When a relied-on source, requirement, configuration, operating condition, evidence qualification or available support
+When a relied-on source, use assumption, agreed condition, configuration, operating condition, evidence qualification or available support
 changes, reconsider the inferences it affects. Retain the other qualified results. When more work is needed,
 select the action that addresses the changed premise: this may mean repeating a test under its valid Method, changing
 the Method, or revising its description.
@@ -298,19 +287,18 @@ suitable capability and authority judges materiality and applicability.
 
 ### SYSE.19:5 - Worked Case: A Changed Sensor-Calibration MethodDescription
 
-This constructed case supplies its numerical and professional premises explicitly. They illustrate the
-reasoning; they are not measurements from a real pump-controller project or a general calibration procedure.
+This example illustrates how to use a correction to a supplier's claim to decide which units need new evidence and which decisions can stand. The numerical values and specialist qualifications belong to this example.
 
 #### SYSE.19:5.1 - Recover the claim and the affected use
 
-A project needs three pump controllers for operation from `-15 °C` to `40 °C`. Its required absolute
-temperature error is at most `1.5 °C`. The project's qualified error model bounds total error by the sum of
+A project needs three pump controllers for operation from `-15 °C` to `40 °C`. For this decision the project has set an absolute
+temperature error limit of `1.5 °C`. The project's qualified error model bounds total error by the sum of
 sensor error and a separately supported `0.4 °C` contribution from the remaining controller path. The bounds
 apply to the same condition and quantity; the project has not inferred independence or combined statistical
 confidence levels by simple addition.
 
 Supplier edition E2 supports sensor error at most `0.8 °C` for module `TS-2` from `-20 °C` to `50 °C`.
-The old reasoning was therefore `0.8 + 0.4 = 1.2 °C`, below the `1.5 °C` requirement. E3 is a confirmed
+The old reasoning was therefore `0.8 + 0.4 = 1.2 °C`, below the `1.5 °C` limit. E3 is a confirmed
 continuing edition. Its correction retains the `0.8 °C` bound only from `-10 °C` to `50 °C`: the earlier
 calibration basis did not justify the lower temperatures. E3 offers Method C3 for obtaining unit-specific
 low-temperature evidence. It does not state that every TS-2 has failed below `-10 °C`.
@@ -336,10 +324,9 @@ receiver in this question; the entire controller documentation is not reopened.
 
 #### SYSE.19:5.2 - Construct and choose the revalidation
 
-Today's eight-hour preparation window serves tomorrow's decision on three cold-capable controllers running the changed package. That package requires IO-B. `S006`–`S010` have the affected configuration. `S005` has IO-B but lacks current calibration evidence and is unavailable for this preparation window. `S001`–`S004` use IO-A and a different sensor with an independently qualified basis. They remain candidates for an order accepting their existing function. If the actual order permits any three cold-capable units, first check whether those existing qualifications already answer it.
+Today's eight-hour preparation window serves tomorrow's decision on three cold-capable controllers running the changed package. That package requires IO-B. `S006`–`S008` have verified installations of that package. `S009` and `S010` also have IO-B and TS-2, but the database status alone leaves their installations unconfirmed. `S005` has IO-B but lacks current calibration evidence and is unavailable for this preparation window. `S001`–`S004` use IO-A and a different sensor with an independently qualified basis. They remain candidates for an order accepting their existing function. If the actual order permits any three cold-capable units, first check whether those existing qualifications already answer it.
 
-The missing result is a current bound for the installed TS-2 units across the required temperature interval.
-The engineer compares these continuations:
+What would suffice for each installed TS-2? With the other contribution bounded by `0.4 °C`, a sensor bound of at most `1.5 − 0.4 = 1.1 °C` across the intended range would settle the error question by the project's addition rule. The engineer compares ways to obtain that evidence before tomorrow's decision.
 
 | Continuation | What it can supply in this case |
 | --- | --- |
@@ -352,15 +339,11 @@ C3's qualified profile supplies the temperature points, settling conditions, ref
 calibration operation and an interval allowance. The engineer obtains that profile and confirms its fit to
 the installed configuration. C3 returns a conservative sensor bound as the largest observed absolute
 residual plus `0.1 °C` reference uncertainty and a justified `0.2 °C` allowance for the covered intervals and
-use period. The qualified profile supplies those last two premises. Three measured residuals
-alone would not establish them.
+use period. The qualified profile supplies those last two premises. For the sum of bounds to qualify a unit, its largest absolute residual can be at most `1.1 − 0.1 − 0.2 = 0.8 °C`. Above that value the sum would exceed the limit. The interval allowance is what lets the engineer use observations at selected points for the intervening temperatures.
 
 The whole selected programme comprises one hour to update the model inputs and receiving check, three hours
 for preparation and C3 calibration of `S006`–`S008`, two hours for the configured chamber check, and one hour
-to interpret and return the result: seven hours. These are stipulated complete estimates for the named batch,
-including setup, with on-site units, a reserved chamber, suitable instruments and available qualified people.
-The shared specialist's work is counted in the sequence. The project accepts this
-burden to answer its three-unit cold-use question. There is no basis for claiming all five units calibrated.
+to interpret and return the result. The seven hours include setup and the shared specialist's work in sequence. The units are on site, the chamber is reserved and qualified staff and suitable instruments are available. The project accepts seven hours out of the eight available for these three units. Planning for five would also involve confirming the two other installations and obtaining time for their checks.
 
 The updated model uses the returned bound instead of extrapolating E3's ordinary range. The chamber check
 exercises the configured controller's cold-start behaviour and checks that the model's receiving conditions
@@ -387,20 +370,16 @@ it in the impact report alone does not make it effective.
 
 #### SYSE.19:5.4 - Change a condition without discarding the valid remainder
 
-Before release, a separate correction raises the other controller-path error bound from `0.4` to `0.7 °C`
+In a separate variation, suppose that before release a correction raises the other controller-path error bound from `0.4` to `0.7 °C`
 for the same configuration. The sensor observations and C3 qualifications remain valid. Recompute the whole
 bound: for `S006` and `S008` it is `1.5 °C`. For `S007` it is `1.6 °C`, which no longer establishes compliance with the `1.5 °C`
-requirement. This outer bound leaves `S007`'s compliance open. Two units qualify for the changed package; the available evidence for these three does not qualify a third. A finding that three cannot be supplied by tomorrow would also have to exclude timely substitution or qualification under the actual order. Recalibrating all sensors would target the wrong changed premise.
+limit. This outer bound leaves `S007`'s compliance open. For `S006` and `S008` the bounds still support cold operation with the installed package. A finding that three cannot be supplied by tomorrow would also have to exclude timely substitution or qualification under the actual order. Recalibrating all sensors would target the wrong changed premise.
 
 The engineer reports that the available bound does not qualify a third unit. Possible responses include qualifying the unit with
 adequate existing or new evidence, obtaining a qualified alternative unit, repairing and qualifying the controller contribution,
-or asking the holder to change the receiving use. These options depend on what is available. Evidence for two units does
-not itself authorize a two-unit deployment. If no supported continuation meets the three-unit need or changes that requirement
-in time, the batch remains blocked while the sensor results and the two adequate unit bounds remain usable.
+or asking the parties entitled to do so to agree a narrower order. Evidence for two units leaves deployment authority open. If the deadline arrives without grounds for a third unit and the order still calls for three together, withhold the batch. Preserve the sensor results and the two adequate unit bounds.
 
-**Carrier-only countercase.** Republishing the same E3 at another URL and with another layout changes no
-relied-on meaning, applicability or access. Repairing the reference completes the question; no revalidation
-dossier or new engineering decision is needed.
+**Example of a change in publication alone.** The supplier republishes E3 at another address in a new layout. The team verifies that the same claims still apply and the users can reach them. If the project calls only for current references, updating the link finishes the work. Suppose instead that the parties agreed to have the recipient confirm access on each republication. Obtain that confirmation too. In both cases the original calibration still applies.
 
 **Unlike case: a withdrawn research result.** A design comparison cites two reviews based on the same withdrawn
 experiment. Counting them as independent support does not preserve the decision. Determine what the
@@ -424,11 +403,11 @@ claim or decision, and authority remains with the Agent who holds it.
 
 - [ ] The predecessor and later or replacement source epistemes are identified.
 - [ ] The relation between the sources is established for this comparison: apply `C.2.1` when they are editions of the same episteme, identify a replacement when supported, or state the identity gap.
-- [ ] Material claim changes are separated from publication and carrier changes.
+- [ ] The comparison distinguishes changes in claims from changes in publication or access. Any action due on republication has been identified even where the engineering conclusion stands.
 - [ ] Every affected use names the source claim, receiving decision or Work result, and direct-reliance relation.
 - [ ] A searched frame distinguishes dependent, irrelevant and unresolved uses; equivalent irrelevant mentions can
       be grouped. Actual-use support and coverage justify any no-impact claim. Stop tracing a branch once the changed premise can no longer affect a receiving conclusion.
-- [ ] Any selected revalidation Work warrants its complete burden for this use. Its plan identifies the performer, Method, configuration, conditions, evidence
+- [ ] Any prescribed revalidation is accounted for. Further discretionary Work warrants its complete burden for this use. Its plan identifies the performer, Method, configuration, conditions, evidence
       needed, authority, expected contribution and stop. If Work has been performed, identify the result returned.
 - [ ] Where a material claim change affects an engineering argument, its consequences have been examined in that argument. If revalidation is proposed,
       the chosen work can supply the required contribution for its range and whole-use conditions.
@@ -444,7 +423,7 @@ claim or decision, and authority remains with the Agent who holds it.
 
 | Recurring failure | Repair |
 | --- | --- |
-| A new version triggers a full rerun | Compare claims and trace actual reliance; reopen only action-changing dependent reach. |
+| A new version triggers a full rerun | Check for any rerun prescribed by the applicable terms. For the technical decision trace changed claims to the uses they can affect. |
 | A small text diff is assumed harmless | Ask what a relying engineer may now do or conclude differently. |
 | A new file is treated as a new source meaning | Separate source episteme, edition relation, publication, and carrier. |
 | A trace link is treated as reliance | Inspect the receiving content and state the direct-reliance relation. |
@@ -496,7 +475,7 @@ A graph or model tool is useful when many interdependent descriptions make manua
 expensive. It can supply the candidate relations used here. A complete engineering-change framework is
 preferable when the work also needs continuing supplier constraints, design alternatives and implementation
 coordination. This pattern does not replace that encompassing work; it can supply its changed-source
-judgement. For a small compatible source change, the direct reference repair remains sufficient.
+judgement. A change of address can leave just a reference to update when access is intact and no other action is due on republication.
 
 The numerical case uses an available, qualified calibration profile. Where the required experiment, model
 or operating restriction cannot be supplied, this method exposes the gap and its consequence. It promises a

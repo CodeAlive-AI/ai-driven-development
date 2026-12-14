@@ -201,6 +201,8 @@ The source distinctions below help identify what an expression is being used to 
 
 Use the distinction relevant to the case to recover the object or claim, then apply its subject pattern.
 
+If the issue is a *paradigm of thinking*, recover the choices open to the agent before the answer was known. What did the agent try to construct, and what grounds led them to accept it or to look elsewhere? The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
+
 ### C.2.P.DR:5 - Worked slices
 
 #### C.2.P.DR:5.1 - Graph path in a transformation-flow structure

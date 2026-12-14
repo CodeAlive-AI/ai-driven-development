@@ -68,6 +68,23 @@ These variations can be combined or repeated. Their purpose is to expose a usefu
 
 When requirements appear incompatible, B.5.QD.CF recovers the premises producing the conflict and asks what other construction could satisfy the retained need. It distinguishes changing an assumed means or representation from changing a requirement, and can return a useful impossibility when the conditions must remain.
 
+**What did I decide by asking the question this way?** Which replacement would you accept or rule out without checking? Why? Can each method do the other’s job? Try both directions. If you would permit both exchanges or rule out both, could one method do both jobs and the other just one? If you always choose the higher rating, what useful ability could you lose? Look for a substitution on which two plausible rules give opposite answers. What would you do differently depending on the answer?
+
+**Example of developing a question about how to choose methods.** You know a method that serves one task and a second method that serves another. You have established why the first method cannot do the second job. Can the second method do the first job? Try two conjectures about which methods can serve which tasks. Keep the tasks, means and permitted adaptations fixed.
+
+* *Which kind does the task call for?* Give each method and each task one label. Suppose a method can do a job exactly when the labels match. Methods that share a task can then do all the same jobs. This rule predicts **no**. The two successful pairs need different labels, or the first method would also suit the second task.
+* *How much can the method do?* Rank all the methods on one scale. Suppose a method can do a job exactly when its rating reaches the task’s minimum. This rule predicts **yes**. The second method reaches a minimum the first misses, so it clears the first task’s minimum too.
+
+For instance, you are designing a portable instrument from a finite kit. You may add modules but cannot remove or replace any already chosen. The first task is to rule out some impossible selections while keeping every one you can complete. What could no addition put right? Excess mass. A quick check of the mass so far lets you discard selections over the limit.
+
+The second task is to decide for any selection whether you can complete the design. Consider two selections of the same mass, both within the limit. You can finish the first. The second still needs a compulsory module heavier than the remaining mass allowance. The quick check gives the same answer for both.
+
+Suppose you can check all possible completions against all the design limits in the time available. Can this exhaustive test also do the first job? Yes. Discard a selection when no completion works. Matching one label would have hidden this use.
+
+Now add a third task. Do the same preliminary screening under a deadline only the quick check can meet. Each method can do a job the other cannot. Each would have to rank above the other. To speed up the second task, try the mass check first. Examine the possible completions of every selection still in doubt. Does the time saved on rejected selections cover the cost of weighing every selection? Will you finish on time even when the quick check rules nothing out?
+
+**What carries over.** Test the disputed substitution on its merits. What can the method deliver, for whom and at what cost? One failed attempt can leave that question open. A result can rule out one conjecture while leaving the other to be tested elsewhere. If one method serves both tasks, what gives it that advantage? If each does something the other cannot and you need both contributions, how could you combine them?
+
 #### B.5.QD:4.3 - Give the question an answer form
 
 Say what would answer the question: for example, a construction, an explanatory relation, a bound, a counterexample or a condition under which an operation works. State the objects, allowed changes and premises that can alter the answer.
@@ -200,6 +217,8 @@ The historical dialogue supplies a method of criticism and question change; the 
 For obtaining questions from either an unfinished proof or available constructions, **adapt** the distinction between goal-directed lemma discovery and bottom-up theory exploration in Zhang and Tan's *Automated Conjecturing and Theorem Finding: A Survey* (2026), §§3 and 5. The two approaches support different entries in :4.2. The surveyed filters for false, redundant or uninteresting conjectures help theorem search; using those filters as a general question filter would discard a useful counterexample.
 
 Section :4.3 instead evaluates the question's contribution separately from a proposed answer's truth. Syntactic complexity and proof-related scores remain local heuristics. Reopen when a stronger generation method offers more useful questions at comparable effort for the receiving practice. [Survey](https://jcst.ict.ac.cn/cn/article/pdf/preview/10.1007/s11390-026-6040-0.pdf).
+
+For deriving an inquiry from competing substitution rules, **adapt** [Dyer and Richerby, *An Effective Dichotomy for the Counting Constraint Satisfaction Problem*, Lemma 1](https://algorithms.leeds.ac.uk/wp-content/uploads/sites/117/2017/09/DR-2013.pdf#page=6) and [Damásdi et al., *On Covering Numbers, Young Diagrams, and the Local Dimension of Posets*, §4](https://page.math.tu-berlin.de/~felsner/Paper/loc-bip.pdf#page=15). Apply the first result on rectangular relations to methods paired with tasks by equality of labels. The sets of tasks served by any two methods are identical or disjoint. The second source describes nested sets in difference graphs. Ranking by a single score with a threshold for each task gives just such sets. Section :4.2 uses these consequences to find a case worth investigating. How well a method serves a task calls for evidence from the work itself. Reconsider both rules when the answer depends on who performs the work or on which adaptations are allowed.
 
 For finding further uses of a successful operation, **adopt** Blelloch's constructive treatment of all-prefix-sums in *Prefix Sums and Their Applications* (1993), §1.1. It exposes an operation and its application conditions, improving on retaining only a program's final answer. Section :5.3 uses cumulative addition to develop an interval question; its range-sum derivation is worked here.
 

@@ -69,7 +69,7 @@ BiasAuditAssuranceFrame@Context:
   assuranceClaimRefs?
   assuranceUseRef?
   mitigationOrConstraintRefs?
-  acceptedResidualRefs?
+  acceptedResidualRefs?: remaining risks with the basis and scope of their acceptance (§5)
   admissibleUse
   inadmissibleOverread?
   strongerSourceReturnCondition?
@@ -79,7 +79,7 @@ The frame organizes the audit account. Include relied-on evidence and any strong
 
 ### D.5:3 - Bias and Fairness Recognition
 
-| Claim | What D.5 requires | Neighboring owner |
+| Claim | What to establish for this use | Neighboring owner |
 | --- | --- | --- |
 | "This metric shows the system is fair." | Distinguish metric disparity, proxy choice, subgroup impact, and intended use. | `C.16` for metric construction |
 | "This intervention makes outcomes fair." | Declare the causal fairness use, C.28 support components and causal-use support result. | `C.28` |
@@ -102,7 +102,7 @@ BiasRegister@Context:
   biasConcernCode
   evidenceRefs
   mitigationOrConstraintRef?
-  acceptedResidualRef?
+  acceptedResidualRef?: risk accepted for this use and the decision or rule that covers it (§5)
   nextReviewTrigger?
 ```
 
@@ -110,9 +110,9 @@ Choose depth from the claim and consequence that the recipient needs to judge. A
 
 Use a fuller `BiasAuditReport@Context` when the receiving decision needs to inspect the combined evidence, mitigations, and residuals behind an audit or assurance conclusion. A consequential or reusable causal-fairness audit retains this report and the C.28 support it consumes. A release that relies on a protective claim needs the evidence and audit account required to support that claim. Reuse a matching existing account for the findings it supports. Where the commission orders an independent audit or a named auditor's own examination, establish what that auditor examined, which sources and prior conclusions were supplied and what judgement the auditor reached. After a material change, reopen the claims whose basis or use changed. The report is a Description episteme or publication-use object, with scope and depth set by that reliance.
 
-A concrete indication of harm, a missing basis for an intended claim, or an applicable assurance requirement can make further investigation necessary before that use. Name what its result could change, who can obtain it, and whether its contribution warrants its full cost and delay; use `C.11.DUA` when this appraisal is unresolved. If the needed basis remains unavailable, state which intended claim remains unsupported and give any feasible narrower use, mitigation, or stop with its conditions.
+A concrete indication of harm, a missing basis for an intended claim, or an applicable assurance rule or agreement can make further investigation necessary before that use. Name what its result could change, who can obtain it, and whether its contribution warrants its full cost and delay; use `C.11.DUA` when this appraisal is unresolved. If the needed basis remains unavailable, state which intended claim remains unsupported and give any feasible narrower use, mitigation, or stop with its conditions.
 
-Exposure, repetition, automation, publication, and changed populations are cues to examine the use and consequence. They do not by themselves prescribe a full audit. When a protective or documentation requirement is disputed, use `C.11.DUA` to examine its hazard, threshold basis, protective contribution, feasibility, and distributed burden, while keeping its current force and amendment authority explicit.
+When exposure, repetition, automation, publication or a change of population affects the consequences, check whether the available examination still supports this use. Choose further work by what it could change. For a disputed safeguard or record, use `C.11.DUA` to identify the hazard, the grounds for the threshold, how much protection the measure offers, whether it is feasible and who bears the burden. Identify any rule or agreement in force and who can amend it.
 
 #### D.5:3.2 - Bias Concern Taxonomy
 
@@ -138,15 +138,23 @@ The C.28 result is one evidence basis for the audit conclusion. Interpret it wit
 
 ### D.5:5 - Ethical Assurance Boundary
 
-State the protection on which the recipient will rely and the use for which it is claimed. A record can establish the examination that occurred. Use observations or records that support the particular claim about access or participation. For a claim based on people’s accounts, identify whose experience or view they report. A representative can speak within a mandate. To attribute a response, endorsement or assent to a particular person, establish that person’s contribution. To rely on the protection, connect its criterion to the relevant findings, the parties and decisions they cover, the effects of mitigation and the remaining exposure. Establish who may authorize proceeding with that exposure when such a decision is required.
+State the protection on which the recipient will rely and the use for which it is claimed. A record can establish the examination that occurred. Use observations or records that support the particular claim about access or participation. For a claim based on people’s accounts, identify whose experience or view they report. A representative can speak within a mandate. To attribute a response, endorsement or assent to a particular person, establish that person’s contribution. To rely on the protection, connect its criterion to the relevant findings, the parties and decisions they cover, the effects of mitigation and the remaining exposure.
+
+**Has anyone accepted the remaining risk?** When the answer affects the audit, identify who can authorize proceeding with that exposure. Check what that party decided. An earlier standing decision may apply. Which risk does it cover, for which parties, for how long and under which safeguards? Compare those terms with the proposed use. If the decision is pending, report the exposure and who still has to decide. Use D.4 when that choice involves an ethical conflict.
 
 Use `B.3` for the assurance relation. Establish the needed evidence and its currentness through the applicable subject and source rules; use `A.10` when the source-to-use relation is implicit or must be made replayable. Use `D.3` to describe an ethical conflict and `D.4` to mediate or use it in a decision. Use `C.30.ILC` when the issue is an architecture residual rather than a bias or fairness audit.
 
 ### D.5:6 - Archetypal Grounding (Worked Slice)
 
-Suppose a hiring-screening model agreed with a reviewed reference decision on 90 of 100 applications. Each applicant in the comparison submitted one application, and ten of the applicants belong to the group under review. What can a total for the entire sample establish about one group within it? The number of discrepancies in the group cannot exceed the number in the sample or the number of group members counted. Here all ten discrepancies could be in the group, and all ten could be outside it. The same published total allows both group outcomes. A reliable subtotal of agreements for those ten applications, or a count from the corresponding decisions, can establish the observed group rate. If an external auditor was also commissioned to check the comparisons, establish what they examined. Signing a supplied total can attest to that signature while leaving the examination open. If applicants can submit repeatedly, a rate per person also needs a rule for counting their decisions. An estimate for a wider population needs grounds for extending the comparison and an account of its uncertainty. A judgement about fair treatment also needs a criterion for what counts as fair in that use. People unable to submit an application are outside this calculation. A claim about access must account for them.
+**What can a total for an entire sample establish about one group within it?** Count each case once as agreement or disagreement. To find the largest possible number of disagreements in the group, put as many of the sample’s disagreements there as the group has room for. To find the smallest, put as many as possible outside the group and count those left over.
 
-If the team claims counterfactual fairness, C.28 must expose the causal estimand, additional counterfactual-identifiability assumptions, and an estimate with its consistency result when that estimate is relied on. Missing conditions lower the C.28 support result before D.5 decides its audit use. If the audit exposes a conflict between company efficiency and applicant harm across declared scopes, D.3 describes that conflict and D.4 guides its decision use.
+**Example of auditing a claim about a subgroup.** A model for screening job applications agreed with a reviewed reference decision on 90 of 100 applications. Each applicant in the comparison submitted one application, and ten of the applicants belong to the group under review. The ten discrepancies would fit among the ten applications in the group. They would also fit among the other ninety. Agreement in the group could range from zero to ten. A reliable subtotal of agreements for those ten applications, or a count from the corresponding decisions, can establish the observed group rate.
+
+If an auditor signed a supplied total, establish what the auditor checked before treating the signature as evidence of an independent examination. If applicants can submit repeatedly, a rate per person also needs a rule for counting their decisions. An estimate for a wider population needs grounds for extending the comparison and an account of its uncertainty. A judgement about fair treatment also needs a criterion for what counts as fair in that use. People unable to submit an application are outside this calculation. A claim about access must account for them.
+
+**Example of checking what a decision covers.** Suppose the project board can authorize trials and allocate review time. It approved a parallel comparison with the model’s suggestions hidden from the screeners. It accepted a possible increase in the review team’s workload to investigate discrepancies. If the model’s output were used to reject applications, a classification error could now cost an applicant the chance to be considered. The auditor can cite the trial decision for the parallel comparison. For use in rejection decisions, the auditor reports the changed exposure and checks what authorization, if any, covers it.
+
+The audit conclusion depends on how the model is used, who is affected and which claim the evidence supports. If the team claims counterfactual fairness, C.28 must expose the causal estimand, additional counterfactual-identifiability assumptions, and an estimate with its consistency result when that estimate is relied on. Missing conditions lower the C.28 support result before D.5 decides its audit use. If the audit exposes a conflict between company efficiency and applicant harm across declared scopes, D.3 describes that conflict and D.4 guides its decision use.
 
 ### D.5:6.1 - Bias-Annotation
 
@@ -159,11 +167,11 @@ If the team claims counterfactual fairness, C.28 must expose the causal estimand
 
 ### D.5:7 - Conformance Checklist
 
-| ID | Requirement | Purpose |
+| ID | What to check | Purpose |
 | --- | --- | --- |
 | CC-D5-1 | The result names the audited EntityOfConcern, intended use, affected populations or Systems, and the bias, fairness, impact, or ethical concern being answered. Relied-on evidence and material limitations qualify its warranted use. Assurance use, repair return, ClaimScope, and qualification window are explicit when they delimit the audit; record and investigation depth follow the reliance in §3.1. | Keeps audit scope inspectable. |
 | CC-D5-2 | Metric, causal fairness, evidence, assurance, publication, and architecture-residual claims use their subject patterns. | Prevents D.5 from swallowing neighboring patterns. |
-| CC-D5-3 | Ethical assurance is recorded as assurance or evidence relation, not moral permission. | Keeps assurance from becoming ethical authorization. |
+| CC-D5-3 | State the protection supported by the assurance result. If the account reports acceptance of a remaining risk, which decision covers that risk, the proposed use and those affected? | Distinguishes the finding from authority to proceed and its exercise. |
 | CC-D5-4 | If the audit exposes conflicting ethical claims, use D.3 for the conflict description and D.4 for mediation or decision use. | Keeps D.5 connected to the D cluster without replacing it. |
 
 ### D.5:3.3 - Common Anti-Patterns and How to Avoid Them
@@ -182,7 +190,7 @@ A reader can distinguish a supported metric finding from a causal-fairness or et
 
 Technical accuracy alone does not establish fairness for affected groups. Connect the audit question with its object and intended use, then use the evidence appropriate to that claim. Measurement, causal support and ethical assurance answer different questions; interpret their results accordingly.
 
-Audit depth follows what a claim or decision needs from the result. A compact account can carry a useful finding; a stronger audit or assurance conclusion needs its supporting evidence and the record required for that reliance. Material changes reopen the affected basis, and a disputed requirement remains open to substantive appraisal without losing its present force.
+Match the depth of the audit to the claim or decision. A compact account can carry a useful finding. For a stronger assurance conclusion, preserve the evidence and record on which reliance depends. After a material change, recheck the affected grounds. If a safeguard is disputed, distinguish the recommendation about its value from the rule that governs the decision today (C.11.DUA §4.3).
 
 ### D.5:10 - SoTA-Echoing
 

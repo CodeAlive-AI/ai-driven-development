@@ -14,6 +14,4 @@ the burden or the selected use requires it. A narrower supported answer or a jus
 the question. Return the result to the Agent responsible for the earliest answer it could change. Safety, security, legal, ethical, financial, certification,
 acceptance, permission, and release decisions keep their specialist criteria and authority.
 
-A source change is not automatically a world-side System change. A changed model, standard, requirement,
-MethodDescription, architecture description, or supplier claim first changes an episteme. `SYSE.19` traces the
-claims and engineering decisions that relied on it and revalidates only the affected uses.
+A change to a description can affect a decision even when the system remains as it was. When two descriptions disagree, use `SYSE.7` to identify the claim the engineer needs for the decision. What changed in the system, and what changed in our knowledge of it? For example, a supplier may correct a prediction about units already installed. Use `SYSE.19` to reconsider the decisions that depended on that prediction. If the units were also replaced, establish the actual configuration with `SYSE.13` and check the interactions affected by the replacement with `SYSE.11`.

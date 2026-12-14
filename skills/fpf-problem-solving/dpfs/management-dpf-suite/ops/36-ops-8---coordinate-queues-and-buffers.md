@@ -98,13 +98,13 @@ For a trial, state its horizon, monitored consequences and withdrawal condition.
 
 In this constructed case, PumpWorks coordinates weekly evidenced controller releases and incident response. Across five eight-hour rig-access windows, its history shows 20 hours of test execution, 4 of setup, 4 of unavailability and 12 with no eligible job. The final board snapshot contains twelve matters. Four test packages are ready and require eight rig-hours under their current estimates.
 
-The snapshot supports a ready queue of four packages with eight rig-hours of estimated load. The history shows lost open time with no eligible job. Neither establishes that twelve matters form one service queue or that rig capacity limits accepted releases.
+The snapshot puts four packages in the ready queue with an estimated eight rig-hours of work. The log records twelve open hours without an eligible job. To tell whether work was waiting then, match requests to those hours. The twelve matters on the board belong to different kinds of work. To decide what limits accepted releases, follow the packages through acceptance (OPS.9).
 
 The immediate policy is to book and dispatch only packages whose next-test inputs, permission and access are current; track the remaining matters by their missing inputs; and retain their waiting in the end-to-end account. The existing authorized priority rule orders the eligible packages. No new buffer quantity is claimed until replenishment and shortage consequences are known.
 
 ReleaseCandidate-R42 lacks test evidence T9. If the inputs and lab-test permission for T9 are current, that missing output is not a reason to mark the test itself ineligible. SafetyQuestion-S19 and release authority remain separate conditions for the later release decision.
 
-To diagnose lost releases, use OPS.9 to distinguish late readiness from insufficient usable rig time as explanations for lost accepted releases. The return to OPS.10 is the eligible-load and access-window comparison, including recovery and rework. OPS.11 handles ProviderChange-P8 when its access decision changes those windows. The first policy can be used while those wider questions remain bounded and explicit.
+If the service missed a release, use OPS.9 to distinguish late readiness from insufficient usable rig time for that release. The return to OPS.10 is the eligible-load and access-window comparison, including recovery and rework. OPS.11 handles ProviderChange-P8 when its access decision changes those windows. The first policy can be used while those wider questions remain bounded and explicit.
 
 #### OPS.8:5.2 - A small protection calculation
 

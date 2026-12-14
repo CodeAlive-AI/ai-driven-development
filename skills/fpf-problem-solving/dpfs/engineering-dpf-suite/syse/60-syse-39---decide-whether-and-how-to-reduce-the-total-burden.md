@@ -10,7 +10,7 @@ Use this pattern when a recurring manual or interrupt-driven platform activity g
 
 The first result is a justified choice about the recurring activity, or a comparison that identifies what prevents a choice. Retain the current method when a change does not earn its full cost. A selected intervention may remove a cause, simplify the task, change the product or automate a qualified operation. State how its total burden will be compared after use.
 
-Do not classify all disliked work as avoidable repetition. Novel engineering, necessary human judgment, a real learning need and unavoidable physical work may deserve different treatment. If a current failure is harming users, restore the affected task through SYSE.38 before treating the episode only as an improvement opportunity.
+Do not classify all disliked work as avoidable repetition. Novel engineering, necessary professional judgment, a real learning need and unavoidable physical work may deserve different treatment. If a current failure is harming users, restore the affected task through SYSE.38 before treating the episode only as an improvement opportunity.
 
 ### SYSE.39:2 - Problem
 
@@ -31,11 +31,11 @@ Automation can preserve the underlying cause and add its own maintenance, except
 
 #### SYSE.39:4.1 - Recover the recurring activity and its result
 
-Name the trigger, user, intended result and recurring operations. Identify the decision about the recurring work. Applicable records or observations of ordinary and exceptional attempts can establish how the work is performed. A decision about a proposed replacement can also turn on a requirement it would lose. Separate effort that is necessary to produce the result from effort caused by missing information, a broken interface, repeated repair or unnecessary coordination.
+Name the trigger, user, intended result and recurring operations. Identify the decision about the recurring work. Applicable records or observations of ordinary and exceptional attempts can establish how the work is performed. A decision about a proposed replacement can also turn on an existing use or promise it could no longer support. Separate effort that is necessary to produce the result from effort caused by missing information, a broken interface, repeated repair or unnecessary coordination.
 
 For a claim about total burden, define whose work and which interval the comparison covers. Use occurrence counts and effort per occurrence when their combination supplies the total. Direct totals or bounds can establish the decision without recovering every occurrence. Include waiting, interruptions, rework and errors where they affect the comparison. Do not add elapsed waiting to active labor as though they were the same quantity.
 
-Include those who perform the work, including users to whom provider effort has shifted. Determine whether the activity requires unfamiliar diagnosis or necessary professional judgment, and whether a missing capability contributes to the difficulty. Return these distinctions before deciding whether the activity should be automated.
+Follow a request through the work of its users and providers, including any automated services. Where one participant saves time, check who now supplies that part of the result. Which steps repeat unchanged? Which ones depend on a fresh judgement or on knowledge a user has yet to acquire? A proposed change may be worth making for just the repeated part.
 
 #### SYSE.39:4.2 - Find what makes the activity recur
 
@@ -43,19 +43,21 @@ Ask what condition recreates the work. Is a resource leaking, a result undiscove
 
 Distinguish repair of a defect from automation of its symptom. A cleanup script may be a justified temporary mitigation, but its maintenance and risk remain part of the intervention. Do not erase required evidence or disable an independent control merely to reduce operator effort.
 
-If the activity no longer serves an accepted need, consider ending it with whoever can decide whether it continues. If an obligation still applies, obtain its release or provide the required result another way.
+If the activity no longer serves an accepted need, consider ending it with whoever can decide whether it continues. For an existing obligation, check what the parties agreed. If the terms permit an alternative, provide the result that way. If they name this very operation, retain it or obtain an authorized change.
 
 #### SYSE.39:4.3 - Compare whole-task alternatives
 
 For an assessment of one proposed replacement, establish whether it supports the promised interaction. When the user needs a choice of intervention, compare retaining the current method, simplifying the task, removing the cause, improving the supported interaction, and automating the qualified operation. Use SYSE.25 when this intervention competes with other platform improvements; use SYSE.24 only when the question concerns whole ways of obtaining the result.
 
-Keep the user result and conditions comparable. Include construction, maintenance, exceptions, support, failure handling and work transferred to users or other providers over a stated horizon. If the evidence does not discriminate the options, retain the unresolved comparison. Choose a bounded probe when its attainable result can improve the choice enough to justify its full cost and delay; use C.11.DUA when that judgement is unresolved. Otherwise give the present bounded answer and continue only work whose conditions are already supplied.
+Keep the user result and conditions comparable. For each alternative, find out how many requests will reach each participant and how many will need help, repair or another attempt. Include construction, maintenance and support over the same period. Check whether the participants who will take on work can provide it when needed. An hour released on one team need not be available to another.
 
-Use effort arithmetic where the units are comparable, but keep reliability, risk, waiting and lost opportunities visible rather than forcing every consequence into one score. A low-frequency task can reasonably remain manual when automation would add more total burden.
+If the preferred alternative depends on an estimate, vary that estimate until the choice changes. Can the work in question reach that point? Use a bound when it settles the choice. If a trial could resolve a consequential uncertainty, compare its likely benefit with its cost and delay under C.11.DUA. When the comparison stays open, identify what can still proceed.
+
+After a trial, ask what work each alternative would still entail, including any cost of stopping or switching. To assess the whole investment, include costs from the start. Check which comparison the people funding the work used to authorize it. If their decision depended on savings that are now in doubt, take the revised estimate back to them before spending beyond your authority. Use effort arithmetic for comparable units and examine waiting, reliability, risk and lost opportunities in their own terms. A low-frequency task can reasonably remain manual.
 
 #### SYSE.39:4.4 - Construct one bounded intervention
 
-When an intervention is selected, construct a bounded change that can test the proposed gain without losing the required result. Retaining the current method or an unresolved comparison creates no intervention or trial requirement. For an interface change, SYSE.26 or SYSE.27 supplies the supported-use and compatibility work. For automation, define its input, permitted operation, result and handling of failures and exceptions.
+When an intervention is selected, construct a bounded change that can test the proposed gain without losing the required result. Choosing to retain the current method or leaving a comparison open does not by itself commit anyone to an intervention or trial. For an interface change, SYSE.26 or SYSE.27 supplies the supported-use and compatibility work. For automation, define its input, permitted operation, result and handling of failures and exceptions.
 
 Retain necessary judgment and authority. Retrieving an already authorized result is different from granting new access or accepting a nonconforming product.
 
@@ -71,9 +73,9 @@ Before retiring a platform procedure, distinguish work that disappears at its so
 
 #### SYSE.39:4.6 - Design the intervention around recurrence, exceptions and continued support
 
-Develop the cause of recurrence far enough to choose the change. If a user repeatedly asks whether a deployment finished, the missing contribution may be result retrieval, not deployment automation. If operators repeatedly clean a full disk, the useful change may be bounded log retention or a repaired producer, not a faster cleanup script. If each request needs a different professional decision, the repeated clerical preparation may be automatable while each decision still needs a qualified decision-maker. These decompositions produce different implementations from the same count of tickets.
+Look for a point at which a change could prevent another request while preserving what the user needs. For example, a developer asking whether deployment finished may need access to the result of the existing attempt. A team repeatedly clearing a full disk can examine what produces the files and how long anyone needs them. Where every request involves a fresh professional decision, the recurring work may be the preparation for that decision. Choose the part to change by following what recreates the work.
 
-Consider a constructed 12-week case in which a platform must keep serving tasks and retain every event record in a readable 30-day archive. A defect repeatedly copies already archived, sealed log segments into scratch space. The archive supplies all supported uses of these records. The permitted cleanup removes only copies verified against the archive; unmatched content stays until the duty operator preserves and verifies it. Four ordinary cleanups take ten operator minutes each per week; one damaged scratch copy needs twenty minutes for manual comparison, preservation and cleanup. For these nonoverlapping triggers, the existing operator/archive path restores headroom within thirty minutes, including escalation, against forty minutes remaining before the disk fills.
+To compare removing the cause with automating a remedy, consider this 12-week example. The service agreement calls for continued service and retention of every event record in a readable 30-day archive. A defect repeatedly copies already archived, sealed log segments into scratch space. The archive supplies all supported uses of these records. The permitted cleanup removes only copies verified against the archive; unmatched content stays until the duty operator preserves and verifies it. Four ordinary cleanups take ten operator minutes each per week; one damaged scratch copy needs twenty minutes for manual comparison, preservation and cleanup. For these nonoverlapping triggers, the existing operator/archive path restores headroom within thirty minutes, including escalation, against forty minutes remaining before the disk fills.
 
 Compare three arrangements with the same retained information and timely service. All figures below are active staff minutes. Each weekly total includes five minutes for the common archive's support. The script additionally needs ten maintenance minutes and the same twenty-minute exception; the producer repair needs five support minutes and removes the five scratch-cleanup triggers. Initial costs include construction, tests, rollout and transition cleanup. The platform maintainer is authorized and available to implement and disable either change; the script uses the same bounded cleanup permission, and the duty operator remains available for exceptions. No option adds user work or purchased capacity in this case.
 
@@ -83,7 +85,7 @@ Compare three arrangements with the same retained information and timely service
 | Automate the same permitted cleanup | 120 | 10 + 20 + 5 = 35 | 540 |
 | Repair the duplicate-copy loop | 300 | 5 + 5 = 10 | 420 |
 
-Choose the producer repair on these assumptions: it removes the recurrence while preserving the original event archive and exception support. If a confirmed replacement will retire this producer in two weeks while preserving the archive, and neither change has begun, the totals become 130, 190 and 320 minutes; retain manual cleanup for that remaining use. After investment, compare remaining effort instead of charging already incurred construction again.
+Over twelve weeks the producer repair takes the least effort and preserves the archive and exception support. If a confirmed replacement will retire the producer in two weeks while preserving the archive, and neither change has begun, the totals become 130, 190 and 320 minutes. Retain manual cleanup for that remaining use. For an intermediate horizon, try six weeks. Manual cleanup takes 390 minutes, the script 330 and the producer repair 360. The script then saves the most effort. The duration of the recurring work can change which of the three remedies to choose.
 
 Estimate effort over the same external conditions and horizon for each arrangement. With an initial cost C, H periods, f relevant tasks per period and recurring whole-task effort e per task, the simple total is C + H × f × e plus maintenance and any exceptions counted separately. Use the number and mix of tasks that each arrangement would generate. Repairing the source of an error can remove recurrences. A cheaper interface can attract new requests. A bound on those counts may settle the comparison. Account for waiting, reliability and other consequences in the measures the decision uses.
 
@@ -95,15 +97,15 @@ Choose how much autonomy the available evidence warrants. A read-only lookup can
 
 Assign continued support to a maintainer with the capacity and access it requires. Identify who can change the integration when the provider changes, diagnose wrong results and retire a no-longer-useful workaround. Expose ordinary errors in a form those maintainers can act on. If the change creates a new queue of unowned exceptions, its apparent automation gain is incomplete. Review recurrence and support demand after use without imposing a measurement burden larger than the work being removed.
 
-For the lookup case, a provider that later exposes a stable result API can make the custom search adapter unnecessary. Compare replacement with retaining the adapter over the remaining use. If replacement is justified over that horizon, preserve attempt identity, authorization and unknown-result behavior. Weigh its total work together with the service result it can support. If the same provider removes historical results before users need them, a faster API still fails the task: negotiate retention, provide an authorized retained result, or narrow the promise.
+For the lookup case, a provider that later exposes a stable result API can make the custom search adapter unnecessary. Compare replacement with retaining the adapter over the remaining use. If replacement is justified over that horizon, preserve attempt identity, authorization and unknown-result behavior. Weigh its total work together with the service result it can support. If the same provider removes historical results before users need them, a faster API still fails the task: negotiate retention, provide an authorized retained result, or seek agreement to narrower terms.
 
 ### SYSE.39:5 - Archetypal Grounding
 
-In a constructed platform example, developers repeatedly ask an operator to recover the result of an already completed, already authorized deployment attempt. The result exists, but the supported interface does not expose a stable attempt lookup.
+This example illustrates how to decide whether to investigate a proposed change and how to reconsider it afterwards. Developers ask operators to retrieve results of completed deployment attempts. The provider can look up a result by attempt identifier. Developers already have permission to see the relevant records, but the platform gives them no stable way to retrieve a specified attempt.
 
-For twenty illustrative retrievals in a week, the old path takes four minutes of user effort and six minutes of operator effort per retrieval. The result is the same identified deployment outcome in each case. Waiting and interruption effects are not yet measured and remain separate from the following active-effort calculation.
+The comparison covers twenty requests per week. For each request, compare ways of returning the result of the very attempt the developer asked about. In this estimate the operator can resolve exceptional requests from retained records. Keep waiting and interruptions separate from the active work counted here. The team has yet to measure them.
 
-Alternative A is a page telling each developer how to perform the operator's internal search. It removes the provider ticket, but takes ten minutes of user effort per retrieval. Alternative B exposes a bounded authenticated lookup for the original attempt. It returns the observed result or a precise missing/uncertain outcome, without starting another deployment.
+On the old path each request takes four minutes of developer effort and six of operator effort. Alternative A is a page telling each developer how to perform the operator's internal search. It removes the provider ticket, but takes ten minutes of user effort per retrieval. Alternative B limits authenticated lookup to the records each user may see. For the original attempt it returns the observed result or a precise missing/uncertain outcome, without starting another deployment.
 
 | Constructed weekly arrangement | User effort | Provider effort | Continuing maintenance | Total active effort |
 | --- | --- | --- | --- | --- |
@@ -117,15 +119,21 @@ A transfers all twenty searches to the users and requires the same 200 minutes o
 
 Before construction, with recurrence, task mix and costs held fixed, one week costs 200 minutes on the old path and 480 + 56 = 536 on B. Over four weeks the totals are 800 and 704 minutes. Once B has been built and qualified, an additional week under those conditions calls for 56 minutes on B or 200 on the old path, assuming no switching cost. Count construction in the original investment and compare the effort the present choice can still change. These are estimates of active work. Actual savings require evidence of use, effort and any work transferred to others.
 
-The team selects a bounded B probe. It uses the provider's qualified same-attempt result lookup and existing authorization. An ordinary request returns the original runtime/configuration observation and test outcome. A lost result observation returns uncertainty and support; the lookup does not create a replacement deployment.
+The team expects four weeks of use. It can choose the procedure that returns the correct results with the least effort remaining at the time of the choice. Each exception in place of an ordinary retrieval adds eight minutes. Five exceptions a week instead of two would consume the entire 96-minute gain over four weeks. A wrong attempt identifier could defeat the proposal even before exceptions become expensive.
+
+The team can check a sample of last week’s requests against the provider’s existing lookup in twenty minutes. One misidentified result could rule out relying on the interface for every request. The team judges it worth twenty minutes to check that risk and the burden of exceptions before committing the remaining 460 minutes. It runs the probe under existing permissions. Those twenty minutes count toward the 480 minutes of construction if it proceeds. A normal query returns the original runtime, configuration and test outcome. A missing observation sends the caller to support with the original identifier. Neither operation starts another deployment.
 
 A request to see another user's restricted result fails the applicable access check. A request for new deployment permission is outside this retrieval activity and goes to the holder of the deployment decision. The lookup trial supplies evidence about retrieving a result under an existing permission.
 
-A retry can have the same job name as the original attempt. If the first attempt failed and the retry succeeded, returning the latest success would give the wrong answer to an authorized caller asking about the first attempt. The two stored outcomes and the provider’s binding of each to its attempt identifier can establish which answer the lookup returns. Where that binding has been lost, support can return a verified observation if one survives, or report that the original outcome cannot be established. How often that route is needed affects the saving.
+A retry can have the same job name as the original attempt. If the first attempt failed and the retry succeeded, returning the latest success would give the wrong answer to an authorized caller asking about the first attempt. The two stored outcomes and the provider’s binding of each to its attempt identifier can establish which answer the lookup returns. Where that binding has been lost, support can return a verified observation if one survives, or report that the original outcome cannot be established. If the old procedure could still answer a request that the replacement loses, retain that route or repair the replacement before comparing savings for the same service.
 
-The probe exercises ordinary lookup, missing provider observation and unauthorized access. The subsequent comparison must measure real recurrence, user/provider effort, maintenance, error and support effects over the same task conditions. If exceptions dominate or a provider change makes the lookup expensive to maintain, the anticipated gain can disappear.
+A sample can uncover a wrong answer. To estimate future work, establish how well its mix of requests represents the next four weeks.
 
-The comparison counts the work of completing the retrieval, whoever performs it. Moving twenty searches to the users removes twenty tickets while leaving total active effort at 200 minutes.
+For example, suppose the team now expects five resolvable exceptions each week, with the four weeks of service still ahead and no other switching or delay cost. Each week on B takes 56 + 3 × 8 = 80 minutes. Completing and using B now takes 460 + 4 × 80 = 780 minutes, against 800 for retaining the old path. Proceeding would now save twenty minutes over stopping. Counting the probe too, B takes 800 minutes from the start and breaks even against keeping the old path without a probe. Abandoning B after the probe would bring the total to 820. With six exceptions a week the remaining cost of B rises to 812 minutes and the old path takes less work from now on.
+
+Suppose instead that the sponsor authorized construction only for a net saving over the whole period, including the probe. At five exceptions a week the revised estimate shows no such saving. The team can recommend completing B on the remaining effort comparison and ask the sponsor to reconsider.
+
+To decide whether to proceed, compare what each choice can still change. To judge the original investment, include the trial whichever way the team decided. To claim savings in operation, check actual recurrence, correctness, waiting, user effort, support and maintenance. Counting tickets alone would have credited A even though it transfers all twenty searches to users.
 
 ### SYSE.39:6 - Bias-Annotation
 
@@ -136,9 +144,9 @@ Operator-visible work is easier to count than user search, interruptions or aban
 - The recurring activity and supported user result are recognizable.
 - The evidence establishes the quantity or condition that decides the receiving question. A burden comparison covers the relevant users, providers, period and exceptional work.
 - Necessary judgment, learning and physical work are not mislabeled merely because they are inconvenient.
-- For a choice of intervention, the relevant alternatives receive a fair comparison. For an assessment of one proposed interface, its behavior and the remaining work support the judgement.
+- The alternatives serve the same intended use or expose the difference. An assessment of one proposed interface covers its behavior and the work still needed.
 - Any selected intervention preserves permission, correctness and usable exception handling.
-- Construction, continuing maintenance and transferred burden remain in the comparison.
+- The total includes construction, maintenance, exceptions and transferred work. A decision to continue compares remaining costs from that point, including the cost of changing course.
 - Claimed gain distinguishes calculation, pilot observation and continued use in operation.
 
 ### SYSE.39:8 - Common Anti-Patterns and How to Avoid Them
@@ -147,7 +155,7 @@ Operator-visible work is easier to count than user search, interruptions or aban
 | --- | --- |
 | Fewer tickets means less work. | Compare the whole task, including user and other-provider effort. |
 | Automate a recurring symptom indefinitely. | Inspect the cause and retain the workaround's cost and limits. |
-| Treat every manual action as a defect. | Identify its contribution and whether human judgment remains necessary. |
+| Treat every manual action as a defect. | Identify its contribution and whether professional judgment remains necessary. |
 | Count only the successful automatic path. | Include exceptions, failed attempts, support and maintenance. |
 
 ### SYSE.39:9 - Consequences

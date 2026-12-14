@@ -11,7 +11,7 @@ Begin with the result the recipient needs and the promise being considered. Reco
 
 This pattern concerns service commitments within continuing operations. Capacity analysis supplies one input; the promise also depends on acceptance, protected conditions, dependencies and authority. If an individual job fits an already supported service arrangement, use the ordinary admission method. For a disputed engineering, clinical, staffing or safety result, use an applicable qualified determination or refer the remaining question to the responsible provider.
 
-PumpWorks has four ready packages needing eight rig-hours and a six-hour window. Even extra rig access leaves questions about repeats, qualified cover and acceptance. A promise of test completion also has a narrower result than permission to release the controller into the field.
+For example, consider which result a test service can promise. PumpWorks has four ready packages needing eight rig-hours and a six-hour window. Even extra rig access leaves questions about repeats, qualified cover and acceptance. A promise of test completion also has a narrower result than permission to release the controller into the field.
 
 ### OPS.13:2 - Problem
 
@@ -33,7 +33,7 @@ The reverse failure treats any uncertainty as a reason to avoid a useful commitm
 
 #### OPS.13:4.1 - Recover the service and the parties' current position
 
-Identify the promising party, recipient, accepted result, eligible demand, start and end events, horizon, required service level and any agreed exceptions. Use the recipient's service boundary. Waiting that begins before an internal queue is visible can still matter to the promise.
+Identify the promising party, recipient, result and acceptance criteria, eligible demand, start and end events, period, service target and any agreed exceptions. Use the recipient's service boundary. Waiting that begins before an internal queue is visible can still matter to the promise.
 
 Keep three statements distinguishable:
 
@@ -57,19 +57,29 @@ Check the resources' availability for the required time, assignment and use. For
 
 Use OPS.12 where the proposed arrangement changes human conditions. Use an applicable professional result for a disputed capability, protection or release claim, or obtain the specific answer still needed. A forecast can state an unresolved condition, while a commitment that depends on it needs either the result or an explicit agreement about that condition.
 
-Keep existing evidence when it fits this demand, configuration and horizon. If a historical service forecast excludes stalled items or concerns a different work mix, inspect that limitation before relying on it. OPS.15 helps reconstruct the eligible population and observation basis.
+Reuse evidence that covers the demand, configuration and period in question. Before forecasting from past performance, check whether the records omit stalled items or describe a different mix of work. Use OPS.15 to recover the eligible requests and the events that count as fulfilment.
 
 #### OPS.13:4.3 - Test the proposed promise at the required level
 
 Start with a transparent load and time-window bound. If known work already exceeds usable resources before the deadline, report that bound. If the recipient needs a feasible route, compare a changed plan or resource arrangement. Where order matters, lay out a feasible sequence with the required resources available together.
 
-Start with the requests the recipients are entitled to make and the choices the provider retains. For a guarantee, establish a workable response across all permitted combinations of demand and capacity. At an irrevocable choice, the provider needs an action that works across the entire group of outcomes still indistinguishable to it, with the later adjustments it can actually make. Two branches may each have a right to an inspection in either shift. If one inspector can perform only one inspection per shift, the branches can both claim the same shift and defeat that promise. If the provider can assign shifts and both are available before the deadline, one fixed assignment covers the work.
+Check which requests recipients have the right to make and which choices the provider retains. For a guarantee, check that the provider can respond in time to every combination of demand and capacity the terms allow. What will the provider know at the last moment it can still change its choice? For situations it cannot yet tell apart, find one choice that leaves a way to deliver in each. Count on a later adjustment only if the provider can learn which one to make and carry it out in time.
 
-Use relevant repeats, absences, arrival bursts and delayed acceptance to examine gaps in the response. A bound for every permitted combination can also decide the resource condition when a means of delivery exists. A jointly attainable demand that every feasible response leaves unserved rules out a guarantee to serve each eligible request. To rule out a percentage guarantee, show that each feasible way of responding can miss the required percentage or another mandatory condition in at least one permitted situation. That situation can differ between responses. A forecast envelope extending above capacity can leave that fact open.
+For example, the right to choose a shift can determine whether a provider can guarantee two inspections. If each branch can independently request either shift and the only inspector can perform just one inspection per shift, both branches can claim the same shift. If the provider can assign the shifts and both fit the deadline, booking one branch per shift covers the work.
 
-For a service target expressed as a proportion, establish the eligible requests and any protected classes within the period, then identify the periods or conditions over which the promise must hold. A pooled result of 38 successes in 40 can consist of 20 of 20 in one month and 18 of 20 in the next. This achieves 95% pooled and misses a 95% target for each month. In a month with no eligible requests, the terms may specify how the period counts. Without such a convention the denominator is zero and the completion fraction is undefined. Records showing that no requests were late settle the historical question. Any continuing duty to be available calls for provision. For a promised percentile of turnaround times in each month, use the agreed percentile definition and that month’s eligible times, including late or unfinished work as its terms specify. Pooling the months can change the result. A probability promise needs a defensible forecast of the relevant population under matching conditions. Check the assumptions of the forecast, its data coverage, dependence and the consequences of errors. If the probability claim exceeds the available method, obtain the needed forecasting or statistical expertise. A case can expose a counterexample or contain an argument that covers all cases within stated bounds.
+Test the arrangement against relevant repeats, absences, bursts of arrivals and delays in acceptance. A common bound on the load can settle the capacity question when the provider has a way to handle any permitted load up to that bound. To rule out a guarantee for every request, it can suffice to find one permitted combination that no available arrangement can serve. For a percentage guarantee, check how many requests each arrangement could miss. To rule it out, show where **each** available way of responding can fall below the promised percentage or break another term. The combination that defeats one response may differ from the one that defeats another. Check that the events causing the shortfall can occur together. A high forecast alone leaves that question open.
 
-Preserve customer classes or conditions whose losses matter separately. A favorable overall service proportion can coexist with an unacceptable result for a protected class. The target and the permitted consequence come from the service decision; the forecast supplies evidence for that decision.
+For a promise to serve at least a given share on time, identify the eligible requests, periods and any groups with separate protection. For each, use OPS.15:4.5 to find the minimum number of timely completions. Subtract that number from the number due to find how many can miss the deadline.
+
+Can the pooled figures settle a promise for each period? Check that the total covers the requests due in those periods and counts each miss by the applicable rule for that period. Compare the total number of misses with the allowance in each period. If all the misses would fit even in the period with the smallest allowance, every period met the target. When each request belongs to just one of those periods, a total above the sum of their allowances means at least one period fell short. Obtain the breakdown where the conclusion still turns on it or someone needs to know which period failed. Check protected groups against their own targets.
+
+For example, suppose the promise covers at least 95% of the requests **each month**, with twenty due in each of two months. Each month can have one late request. With 39 on time out of 40, both months met the target wherever the one late request fell. With 38 on time, each month could have had 19, or one could have had 20 and the other 18. Both distributions give 95% overall. For the monthly promise, find out whether the two late requests fell in the same month.
+
+Check whether an empty report reflects a period without eligible requests or a gap in observation. If there were no requests, use the agreed convention for that period. Without one the fraction is undefined. A duty to remain available can still apply. Check the provision for cover and, for a past shift, evidence of actual availability.
+
+For a promised percentile of turnaround times in each month, use the agreed percentile definition and that month’s eligible times, including late or unfinished work as the terms specify. Pooling the months can change the result. A probability promise needs a forecast for the relevant population under matching conditions. Check its assumptions, data coverage, dependence and consequences of errors. Obtain forecasting or statistical expertise when the available method cannot support the probability claim.
+
+Carry each conclusion back to the proposed terms. A good overall proportion can hide a shortfall for a protected group. One permitted situation in which every available response falls short rules out a guarantee. To offer a guarantee, show how the provider can deliver throughout the promised range using what it will know at each decision. The parties decide which target and consequences to accept.
 
 #### OPS.13:4.4 - Choose and agree a supported response
 
@@ -112,9 +122,9 @@ Reserve remains available for the repeat whenever it becomes necessary. Since al
 
 OPS.12's staffing comparison requires qualified relief for an extension that would otherwise consume the original operator's protected recovery and incident coverage. The responsible parties must also settle the extension's payment and funding. These inputs determine whether the eight-hour alternative is available for commitment.
 
-Suppose the test-service authority and customer accept the two-case basis, the three-package scope and the evidence required for a completed test package. Once the additional access, relief and other prerequisites are confirmed, they can agree the three-completion service under those stated conditions. Before confirmation, that result remains a proposal. If only the six-hour arrangement is available, the supported proposal covers two completions under the same adverse-case requirement.
+Suppose the test-service authority and customer accept the two-case basis, the three-package scope and the evidence required for a completed test package. Once the additional access, relief and other prerequisites are confirmed, they can agree the three-completion service under those stated conditions. Before confirmation, that result remains a proposal. If only the six-hour arrangement is available, the supported proposal covers two completions under the same two scenarios.
 
-The calculation supplies no probability of the adverse event and no guarantee beyond its conditions. A customer requiring a quantified delivery probability needs a matching forecasting basis. An existing four-completion promise remains a live obligation until a revision takes effect under the governing terms.
+To quote a probability of delivery, the provider needs a forecast of repeats and the other events that can affect the deadline. The schedule establishes coverage of the two scenarios once access and staffing are confirmed. If the provider already promised four completions, that obligation remains in force until a revision takes effect under the agreed terms.
 
 #### OPS.13:5.2 - A test promise and a field-release promise differ
 
@@ -175,7 +185,7 @@ Resource counts also favor what is easy to see: rooms, machines or generated dra
 | The service has a recoverable meaning. | Parties, recipient, eligible demand, accepted result, time basis, level and conditions are clear. |
 | Existing obligations remain visible. | Affected commitments and the authority to revise them can be identified. |
 | Capacity is usable for this service. | Resources, capability, windows, sequence, dependencies and protected conditions support the plan. |
-| Uncertainty matches the claim. | For a guarantee, the permitted requests have an authorized response using information available in time. A proportion uses its own population and periods. A probability claim has an appropriate forecasting basis. |
+| Uncertainty matches the claim. | A guarantee has a workable response for the permitted demand using information and authority available in time. A percentage promise identifies the periods and groups it covers. For past service, check whether the records settle each result or a breakdown is still needed. A probability claim has an appropriate forecast. |
 | The result answers the commission. | Advice identifies the supported terms or the uncertainty that prevents a recommendation. A decision to accept, refuse or revise a promise identifies the applicable authority and the terms in force. |
 | Change can be handled in time. | The observation and response times support the proposed remedy, or the result identifies a missed window and the remaining choices. |
 
@@ -183,7 +193,7 @@ Resource counts also favor what is easy to see: rooms, machines or generated dra
 
 | Misuse | Working repair |
 | --- | --- |
-| Turn a historical service forecast into a promise without agreement. | Recover the recipient, conditions and commitment authority, then test the receiving use. |
+| Treat past performance or a forecast as a promise. | Identify what the recipient needs, test whether the provider can deliver it and check which terms the authorized parties have accepted. |
 | Add nominal hours while the required skill is unavailable. | Use the time in which all required resources and conditions obtain together. |
 | Count reserve twice, as both normal work capacity and protection against repeats. | Show the sequence and load for the actual normal and adverse cases. |
 | Treat a planning update as release from an existing promise. | Apply the terms of revision, use or obtain any required decision, and retain outstanding obligations. |

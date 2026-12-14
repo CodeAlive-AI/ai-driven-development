@@ -6,9 +6,9 @@
 
 ### SYSE.30:1 - Problem frame
 
-Use this pattern when two builds of “the same source” produce unexplained differences, a package cannot be rebuilt after a worker disappears, or nobody can recover which inputs produced a tested artifact. Start with one required output and one build attempt. Recover its source, resolved dependencies, instructions, toolchain and environment before interpreting a source label as a complete build identity.
+Use this pattern when two builds of “the same source” produce unexplained differences, a package cannot be rebuilt after a worker disappears, or nobody can recover which inputs produced a tested artifact. Start with the package the next user needs and one build attempt. Does the user need to recover a particular earlier package or to make future builds agree? Recover the source, resolved dependencies, instructions, toolchain and environment of the attempt.
 
-Return the build procedure or the account that links a specified artifact to its build and inputs, according to the question. For a reproducibility claim, give the comparison from fresh executions under the stated conditions. Identify any input or difference that keeps the requested result from being established. Later tests and artifact claims can refer to the identified bytes. Rebuilding or delivering those bytes also requires access to the necessary inputs or artifact. Correct behavior and a trusted builder each require evidence for that claim.
+Return the procedure for building the package, the account of how one package was made, or a comparison of fresh executions, as the question warrants. Identify any missing input or unexplained difference. To make reconstruction possible, arrange access to the inputs. To supply a retained package, arrange access to that package. Use the identity of the actual package for subsequent tests and checks of origin.
 
 If the needed artifact already exists and the task is to transfer that exact artifact, use SYSE.32. If separately developed changes still need integration into a checked mainline, use the direct CI source route in SYSE.31; reproducible isolated branches are not an integrated application.
 
@@ -32,6 +32,8 @@ Without an explicit output and comparison criterion, a team can also confuse rep
 #### SYSE.30:4.1 - Fix the output and the claim
 
 Name the artifacts needed by the next consumer: for example an executable package and its dependency bundle. Distinguish them from build logs and other ancillary results. State whether the current need is to repeat the procedure, explain provenance, compare functional behavior, or reproduce the specified artifacts byte for byte.
+
+For recovery, establish what the earlier build produced while that evidence is available. Retain the package or a trustworthy record of its identity and the means to obtain its inputs. For a new procedure, ask which properties the next user relies on and how the user checks them. If the recipient has agreed to accept only a particular package, establish who can accept a replacement before offering a change of recipe as the remedy.
 
 Use the Reproducible Builds meaning of a reproducible build only for the byte-identical specified artifacts under the declared source, environment and instructions. If a comparison deliberately ignores selected metadata, state that narrower equivalence and why it is enough for the receiving use; do not report the same result as byte reproducibility. Do not exclude a differing file merely to make the result pass.
 
@@ -57,15 +59,17 @@ When the receiving use needs reproducibility, compare applicable evidence from i
 
 Compare the specified output bytes, commonly through a suitable cryptographic digest followed by a useful difference inspection when they differ. Change one suspected influence at a time when that can discriminate the cause. Explain the variation before accepting an equivalence claim.
 
-For incidental build timestamps, prefer removing them from the specified artifact or deriving a needed date from the named source. Retain the time the build ran in separate build evidence when it is needed. A tool-specific fixed-date mechanism works only where the selected tool supports it; changing a clock globally can affect behavior that depends on elapsed time. Rebuild and compare after the repair.
+Before removing a timestamp, find out who reads it and what they do with it. If the time only helps diagnose the build, keep it in the build record. If the package needs a date from the source revision, supply that date from the identified source. If the consuming application needs the actual build time in the package, retain it and decide which output can usefully be compared across builds. A tool-specific fixed-date mechanism works only where the tool supports it. Changing a clock globally can affect behavior that depends on elapsed time.
 
-A matching pair is bounded evidence, not proof against every future environment. If a dependency, toolchain or output requirement changes, qualify the affected build again. Preserve a useful partial result: “the build runs from these inputs, but archive order remains uncontrolled” is more informative than “reproducible” with an unexplained exception.
+Rebuild and compare after the repair. Two fresh executions of the revised recipe can establish agreement on a new output. For recovery, compare a fresh result with the earlier package or its recorded identity. If a particular procedure also matters, check which procedure actually ran. Keep any outstanding request for the earlier package open when the new output differs.
+
+A matching pair is bounded evidence, not proof against every future environment. If a dependency, toolchain or specification of the output to compare changes, qualify the affected build again. Preserve a useful partial result: “the build runs from these inputs, but archive order remains uncontrolled” is more informative than “reproducible” with an unexplained exception.
 
 #### SYSE.30:4.5 - Return the right result to the next use
 
 Return the result for the receiving question: the procedure, the correspondence between a build, its inputs and its artifacts, or the comparison and conditions for a reproducibility claim. Include the parts needed to support that result. If an input is missing or a difference remains unexplained, identify it for the recipient.
 
-Behavioral tests consume this artifact through SYSE.31. Artifact authenticity, trust expectations and promotion use SYSE.32. Actual runtime installation uses SYSE.41. None of those results is established by a build digest. Identify a package rebuilt for another environment and compare its bytes with those of the previously tested artifact before deciding which earlier evidence remains applicable.
+For each earlier result you plan to reuse, identify what was checked. A check of an unchanged source property may still apply after repackaging. For a package test, compare the new package with the one recorded by the test run and check whether the circumstances that affect the tested behavior have changed. Use SYSE.31 for missing behavior checks, SYSE.32 for authenticity and promotion, and SYSE.41 for actual runtime installation.
 
 #### SYSE.30:4.6 - Turn an inherited build into a maintainable construction
 
@@ -85,17 +89,19 @@ For example, a reporting tool generates a parser from a grammar, compiles it wit
 
 ### SYSE.30:5 - Archetypal Grounding
 
-In a constructed ParcelWorks case, the developer supplies service revision r17 and asks for the package that will be tested. Two workers report successful builds with different package digests. Both claim r17. The team first names the service package as the reproducible artifact; the execution log is separate evidence.
+This example illustrates how the choice of output changes the remedy. At ParcelWorks two workers build service revision r17. Both succeed, but the packages have different digests. The developer wants to submit a package for testing that another worker can reproduce. The team can still choose which package to submit. It names the service package as the output to compare and keeps the execution log as evidence.
 
 Inspection recovers build recipe b3, dependency set d9 and runner image i7 from both attempts. The package contains the same service files but also a generated line, “built at 10:02” in the first attempt and “built at 10:07” in the second. The source label was correct but incomplete: wall-clock time changed a specified output.
 
-The application does not use that line for business behavior, and exact execution time is needed only for diagnosis. The team removes the line from the package and retains it in the separate build evidence. A required source-version label remains r17. Two fresh executions of the repaired recipe, with the same d9 and i7, produce identical specified package bytes. The result names that tested input set and comparison.
+Only the support team uses the time. To compare a failure with service logs, support staff look up the build time by job identifier. The team changes recipe b3 to b4, which puts the time in that record and omits the line from the package. The two workers each run b4 afresh with r17, d9 and i7 and obtain identical package bytes. The team submits this new package for testing and records the job identifier and package digest alongside the recipe and inputs.
+
+Now suppose the request was to reconstruct the first b3 package. Its “built at 10:02” line is part of the requested bytes. Both b4 packages fail that comparison. Recover the original inputs, including the value written by b3. If the packaging tool can reproduce that value, try it and compare the entire result with the first digest. For a request simply to supply the first package, use a verified retained copy if available.
 
 Now change the case: a dependency named “stable” resolves to different bytes on the second worker. Removing the timestamp cannot repair this difference. Identify which dependency changed and, for reconstructing the earlier package, which bytes that build used. Use their identity to obtain or pin the corresponding input where available. If the original bytes cannot lawfully be obtained, exact reconstruction remains unavailable even though a newer package could be built and tested as a different candidate.
 
-In a third case the cache log identifies a return of the first worker's final package. Matching digests support identity of the specified package bytes. The log establishes how the third worker obtained them. The two fresh executions above already support reproducibility for the tested inputs and conditions. If the third worker's history is missing, the same bytes could have come from a fresh build or the cache. Check that history only when the decision depends on which occurred. An existing qualification can still cover use of the identified artifact.
+For a cache example, suppose a third worker’s log records a cache hit for the first b4 package. Matching digests support identity of the specified package bytes. The log establishes how the third worker obtained them. The two fresh b4 executions already support reproducibility for their inputs and environments. If the third worker's history is missing, the same bytes could have come from a fresh build or the cache. Check that history only when the decision depends on which occurred. An existing qualification can still cover use of the identified artifact.
 
-The team can now identify which input changed, which artifact was tested and what the comparison establishes. For a later test failure, establish whether the behavior, the test or its execution conditions explain the observation.
+The question determines which comparisons to make. Compare builds to check reproducibility, compare with the original to check recovery, and follow the submitted package into the test record to establish which bytes were exercised. For a later failure, investigate the behavior, the test and its execution conditions.
 
 ### SYSE.30:6 - Bias-Annotation
 
@@ -107,7 +113,7 @@ Successful builds on a familiar worker can hide dependence on its local state. A
 - The account identifies the source, resolved inputs and relevant environment used by the build, or the specific gap that limits recovery.
 - For a claim about controlled construction, identify the clean execution, its stated conditions and its output. To trace an existing artifact, identify the execution that produced it and its inputs to the extent established.
 - A reconstruction check does not substitute a cached final artifact for execution.
-- Differences are explained or returned as a bounded gap; ignored metadata is not silently removed from the claim.
+- Any difference is explained or identified for investigation. If the recipe or comparison changed, state which output was recovered, replaced or still sought. Name any fields excluded from the comparison.
 - Correctness, authenticity, mainline integration and deployment remain separate results.
 
 ### SYSE.30:8 - Common Anti-Patterns and How to Avoid Them

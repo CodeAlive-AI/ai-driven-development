@@ -20,6 +20,8 @@ Make the same choice for the material you use. An entry in the inventory support
 
 Several sentences can establish one change, and one sentence can report several. A silence, repeated routine or altered expectation can matter through its relation to earlier events. A mathematical exposition can instead guide a reader through definitions, constructions and inferences. Their order in the account helps the reader reconstruct logical dependencies. NSTD.9 helps infer units and relations when they are open. FPF B.5.RC helps recover operations and prerequisites in an existing technical or mathematical construction.
 
+Where does the reader first need the results of two passages together? Use [NSTD.3:4](18-nstd-3---repair-missing-or-unsupported-narrative-connections.md#nstd34---solution) to find what the reader can work out there and how that conclusion supports the rest of the account. The passages may be clauses of one sentence or parts of separate volumes. A short sentence can express a general principle. A whole series can follow one event.
+
 ### NSTD.Reference:1.2 - What supports narrative knowledge
 
 A passage can establish what a narrator said. Its setting, contrasts, omissions and consequences can support an interpretation of that telling. To establish whether a reported event occurred, examine the relevant historical or observational evidence. For a causal claim or theorem, use the corresponding inquiry or argument. Explain what a proposed reading accounts for, which material counts against it and which assumptions it requires. A supported range of readings can answer the question when the material leaves a choice open.

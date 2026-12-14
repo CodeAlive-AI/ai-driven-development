@@ -4,9 +4,7 @@
 
 ### SYSE.7:0 - Use This When
 
-Use this pattern when an engineering decision depends on several description epistemes, but the project cannot
-tell whether they concern the same subject, compatible configurations and intervals, mutually interpretable
-claims, or the evidence needed by that decision.
+Use this pattern when an engineering decision depends on several descriptions. What would you do differently if you relied on one account or the other? Check which claims apply to the same system, which describe interacting parts, and whether the configurations, times, interpretations and evidence fit the decision.
 
 The first move is to name one receiving decision and the claims that could change it.
 For every description used by those claims, identify its subject, edition, reference scheme, intended use,
@@ -26,9 +24,7 @@ change, release, or a changed source edition is the governing problem.
 
 #### SYSE.7:0.1 - Terms and Distinctions
 
-Words such as *model*, *view*, *specification*, *requirement*, *data*, *digital thread*, *digital twin*,
-*traceability*, and *single source of truth* are recognition cues. Before relying on them, restore the
-objects and relations that matter to the decision.
+When someone refers to “the requirement”, establish what the description contributes to this decision. A request can suggest a way to help the user. What makes the engineers expect it to work? Which assumptions went into their calculation? If the parties also agreed to accept only certain designs, find out who can change that agreement. The following distinctions help interpret other terms that recur in engineering work.
 
 | Cue | Decision-usable interpretation in this pattern |
 | --- | --- |
@@ -50,8 +46,7 @@ Restore only the distinctions that can change the receiving decision.
 
 ### SYSE.7:1 - Problem Frame
 
-Engineering decisions rarely depend on one self-sufficient description. A controller-architecture decision can
-depend on a plant model and a sensor's component specification. These epistemes may concern different subjects,
+Engineering decisions often depend on several descriptions. For example, a controller design can depend on a plant model and a sensor specification. These descriptions may concern different subjects,
 scales, configurations, and intervals. They may use different reference schemes and intentionally omit
 different characteristics.
 
@@ -144,13 +139,8 @@ unaffected claims. This work can remain within the existing data-management arra
    configuration applicability; transformation from one expression to another; test-to-claim assessment; or
    another direct relation. If the project lacks a governed relation kind or evidence for that claim, record an unsupported
    correspondence rather than inventing a generic trace edge.
-7. **Check the claims together for the original question.** Align the subject, configuration, interval, scheme and tolerance. For a fixed design, find one configuration admitted by the relevant descriptions that meets the requirements throughout the commissioned operating envelope. A common configuration for one specified condition can settle a request confined to that condition. A calculation admitting A or B, firmware admitting B or C, and a measurement chain admitting A or C have no common profile. For an installed unit, establish that it has an admissible configuration, or that every configuration still possible for that unit permits the required use. If an operator may adapt, show how the available information and authority permit a workable choice in time for each case. If each independently permitted choice must work, cover their allowed combinations. Report the resulting decision, conflict or missing distinction.
-8. **Check correspondence to realization and observation.** Identify which claims describe candidates or
-   intentions and which concern actual configurations or occurrences. Connect design claims to relevant
-   observations—for example, from realization, integration, trials, commissioning, operation, or affected
-   Systems—through their evidence
-   and configuration relations. Do not let description-to-description consistency substitute for physical
-   adequacy.
+7. **Check the claims together for the original question.** Align the subject, configuration, interval, scheme and tolerance. For a fixed design, find one configuration that fits all the descriptions and delivers the agreed result throughout the intended operating range. If only one operating condition matters, check that condition. Pairwise agreement can hide a conflict. For example, a calculation admits profiles A or B, the firmware admits B or C and the measurement chain admits A or C. No profile works for all three. For an installed unit, identify its actual configuration and check it, or show why every configuration still possible for that unit supports the use. If an operator can adapt the system, what will the operator know in time to choose, and which actions are authorized? Group the situations the operator cannot tell apart using all the information available at decision time. For each group, find one authorized action that works in every situation in that group. If that fails, can the operator find out more before deciding? Where choices are left independent, check the combinations they can produce. Report the decision this supports or the conflict or gap that prevents it.
+8. **Compare the descriptions with the system.** Identify the configuration behind each observation from production, integration, trials or use. Which design claim can it support or challenge? Where only a prototype is available, establish which conclusions carry over to the design under consideration. Distinguish the intended configuration, the assumptions of a calculation and the observed behavior. When two accounts differ, first check whether both could be accurate. A calculation may assume more than a supplier guarantees. Find out what the installed system actually does or repeat the calculation with the bounds the supplier supports. If two sources report incompatible observations, check how the quantities were measured and which units and periods they cover. Establish which decisions depend on the disputed claim. Keep using the conclusions that have independent support. A corrected source can call for a fresh assessment under `SYSE.19`. A change to an installed part can also call for checking its interactions under `SYSE.11`.
 9. **Choose publication forms for their users.** Publish only the forms needed by the receiving Work and its
    users. Reuse or author a viewpoint only when `U.View` membership and conformance matter. Keep the source
    episteme, view, publication occurrence, form, carrier, and audience use separate.
@@ -208,11 +198,7 @@ refreshes the affected claims and relations. Unaffected descriptions remain usab
 
 ### SYSE.7:5 - Worked Case: Controller Architecture Description Ensemble
 
-The project is preparing evidence for a controller-architecture decision: whether plant configuration `HP-2`
-should use direct compressor modulation alone or modulation coordinated with thermal storage over the next three
-heating seasons. The plant, use, configuration, and decision focus are the same across the selected inputs.
-Outside-use, functional, and bearer descriptions already exist, but the decision-changing claims remain
-distributed across several descriptions. The engineering team constructs this bounded account:
+This example illustrates how to decide which design comparisons remain useful when the model assumes more than the supplier specifies. For the next three heating seasons, should the project use direct compressor modulation alone for plant configuration `HP-2`, or coordinate it with thermal storage? The engineers relate the descriptions of use, functions and equipment to the same decision about that plant.
 
 | Entry | Subject and use | Material interpretation or relation |
 | --- | --- | --- |
@@ -224,24 +210,13 @@ distributed across several descriptions. The engineering team constructs this bo
 | component and wiring records | Sensor variants, controller I/O, update rates, error bounds, cable and connector configurations. | Catalogue claims apply only to component variants and conditions. |
 | bench and commissioning results | Observations from controller-in-the-loop Work and later installed-plant trials. | Engineers use `SYSE.10` to qualify which engineering claims those results support and `SYSE.13` to keep tested configurations explicit. |
 
-A collision check finds that the plant simulation and controller description assume a two-hertz supply-water
-temperature update with an error bound of plus or minus 0.1 kelvin. The currently selected procurement variant
-is specified only for a half-hertz update and plus or minus 0.3 kelvin under the installed cable length and
-filtering arrangement. Matching the token `SupplyTemperatureSensor` across three tools had hidden the
-difference.
+The plant model and the controller design assume a fresh supply-water temperature reading every half second with an absolute error of at most 0.1 K. For the cable length and filtering in this installation, the supplier specifies one update every two seconds and an error bound of 0.3 K. All three sources use the name `SupplyTemperatureSensor`. The first two describe what the calculation relies on. The third identifies what the project can count on when it buys that variant.
 
-The engineers identify the procured sensor and its installed signal path, update the model assumptions
-and run a controller-in-the-loop trial. Direct modulation remains acceptable for the tested building
-profile. The storage calculation still needs both a two-hertz update and an error within ±0.1 K.
-A faster update with the old ±0.3 K bound leaves that calculation unsupported. Evaluate the complete
-sensing or estimation path, including cable and filtering effects, against both assumptions. Alternatively,
-repeat the analysis with justified bounds for the available path. Use the resulting assurance evidence for
-the storage decision. Admission of a later storage increment still needs its own configuration and decision.
+The engineers identify the procured sensor and its installed signal path. Using the supported timing and error bounds, they revise the model inputs and run a controller-in-the-loop trial. Direct modulation meets the trial criteria for the building profile tested. The storage calculation still relies on both original assumptions. An update every half second with the same 0.3 K error bound would settle only the timing question.
 
-The account records the usable description editions, the unresolved estimator claim, the tested
-configuration, and a reconsideration condition tied to component substitution or a changed grid-response
-requirement. Controller, procurement, integration, configuration, and assurance Work use different publication
-forms over recoverable source epistemes while the decision-changing relations remain explicit.
+For the storage decision the team can qualify the whole sensing or estimation path, including cable and filtering, against both assumptions. Or it can repeat the analysis with bounds justified for the available path. The board can use the direct modulation result within its tested scope. It needs the new evidence to judge the storage option. Adding storage later calls for its own decision about that configuration.
+
+The team records the editions used, tested configuration, unresolved claim about the estimator and the changes that would call for another comparison, including changes in the requested response to the grid. Engineers working on the controller, procurement, integration, configuration and assurance can use different publication formats while tracing each claim to the source that supports it.
 
 
 If the data-management review already distinguishes the sensor variants and relates the model assumptions to
@@ -303,7 +278,7 @@ This pattern resists four recurrent source and practice biases.
 
 | Failure | Repair |
 | --- | --- |
-| Start from a compulsory document or view list | Start from the receiving decisions and decision-changing claims; add a description only when its use changes Work or reliance. |
+| Treat a list of documents or views as the whole purpose | Deliver the documents the parties agreed on. For the engineering decisions, find the claims the team will rely on and add descriptions where the missing information could affect the work or its outcome. |
 | Treat one repository as one model | Recover each claim-bearing episteme, source edition, subject, scheme, and use independently of storage co-location. |
 | Treat same names as same subjects | Resolve actual identity, kind, part, configuration, interval, and designation separately. |
 | Count links as traceability | For each material link, name its participants, relation, relying decision, and failure consequence. |

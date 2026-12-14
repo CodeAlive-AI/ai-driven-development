@@ -10,13 +10,7 @@ Use it also when an earlier architecture decision appears in a record, but chang
 example, use, integration, configuration, evidence, or operation—may have made its accepted losses and open
 refinements stale.
 
-The intended result is an **engineering architecture decision that selects one option, fixes the
-project-shaping constraints, and states when to reconsider it**. In FPF this is an
-`ArchitectureDecisionRelation@Project` supplied by `C.32.PAD`, not a second decision kind. In this Systems
-Engineering specialization, the decision uses the required engineering content recorded below: each
-candidate's use, functional organization, bearers, interfaces, realization, integration, affected-System
-consequences, and evidence. The decision names
-the selected option, explicit constraints, and results needed by later engineering Work.
+The result is **one choice of architecture for the work now being planned**, with the constraints it fixes and the grounds for reconsideration. Use `C.32.PAD` for the `ArchitectureDecisionRelation@Project` that links the project work, the decision maker and the selected option. For an engineering decision, connect the use to each candidate's functional organization, bearers, interfaces, realization, integration, effects on other Systems and supporting evidence. Identify what later work can rely on and which results it still needs.
 
 **First move.** Identify who needs the architecture decision and which structural commitment depends on it. For a new choice, name a difference between candidates that can change the commitment. For a review, check which changed premise could invalidate the existing choice. If the existing arrangement still meets the governing constraints and preference, explain why it can stand. When authority is required, establish the separate authority relation.
 
@@ -99,11 +93,9 @@ The decision must manage these recurring tensions:
 
 ### SYSE.6:4 - Solution
 
-Apply `C.32.PAD` to the Systems Engineering decision. Compare candidates only when their engineering
-consequences are visible enough for the current commitment. Select the project-shaping
-structures needed to coordinate later Work. State accepted losses and open refinements, then state which
-later results—for example, from realization, integration, configuration, specialist, assurance, or operating
-Work—can confirm or reopen the choice.
+Which design choices can the participants still make independently? Try letting each choose within the proposed limits. If two choices that each look acceptable would prevent the Systems from working together, identify what the participants have to settle jointly. That may be an interface, a shared resource limit or a rule about which combinations are available. Include structures that determine an effect the project has agreed to protect, even when one participant controls them.
+
+Use `C.32.PAD` to select the structures that will guide the project. Compare what each arrangement would let the participants do, the losses it entails and the evidence needed for this decision. State the limits that later work can rely on, the choices it leaves open and what would justify reopening the decision.
 
 #### SYSE.6:4.1 - Perform the Move
 
@@ -122,16 +114,8 @@ Work—can confirm or reopen the choice.
 3. **Prepare candidates for the decision.** Start with a compatible `SYSE.5` account or a qualified direct
    source for functional organizations, candidate bearers, allocations, interfaces, and conflicts. Add
    provider-arrangement constraints from `SYSE.8`, description evidence from `SYSE.7`, specialist results from
-   `SYSE.9`, and engineering claim assessments from `SYSE.10` where their results bear on the present claim. For a different subject, configuration or interval, establish the correspondence or limit on which the conclusion depends. A qualified interface rating, for example, covers every proposed unit and load within its stated conditions. Evidence informs the decision but neither authorizes nor entails it; a specialist result answers only
-   its receiving question under its stated conditions. If an input is unavailable or incompatible, use a
-   qualified direct source or identify the missing result. If a candidate has unsupported dependencies, retain it only when
-   they are explicit, bounded and acceptable to the decision subject. Examples include dependencies on bearers, interfaces,
-   realization, integration, configuration or evidence.
-4. **Define the criteria before evaluating.** Select a small set of `C.32.ACS` rows tied to this use and decision.
-   For every characteristic, name the bearer, scale or qualitative frame, operating conditions, protected loss,
-   comparison use, and guardrail or reopen reading when one is justified. Keep non-equivalent characteristics—
-   for example, safety, performance, cost, resilience, changeability, or evidence burden—in separate rows unless
-   the decision supplies and justifies an aggregation Method that preserves the distinctions it uses.
+   `SYSE.9` and engineering claim assessments from `SYSE.10` where they bear on the choice. For a different subject, configuration or interval, establish what permits carrying the result across. For example, a qualified interface rating covers proposed units operating inside its stated limits. If a result is missing or incompatible, use a qualified direct source or identify the remaining uncertainty. Which work can safely proceed while it remains open? Retain a candidate on that basis only if the decision maker accepts the stated dependency, its limits and its consequences. Obtain any evidence the decision rule stipulates before making the commitment it governs.
+4. **Define the criteria before evaluating.** Which loss would rule out a proposal under the applicable terms? Among the remaining proposals, which gain would justify which loss, and for whom? Find out who can decide. Use `C.32.ACS` to identify the System bearing each characteristic, how it is measured or judged, the operating conditions and any limit for acceptance or reconsideration. Keep the characteristics separate where the choice depends on their differences. Combine them only under a justified rule that preserves those differences.
 5. **Compare coherent candidates when a choice is due.** In a review of a previous decision, first establish whether its grounds cover the changed conditions. An existing comparison that still settles the choice can be retained. If the change reopens the choice, compare the whole proposals. Include
    decision-relevant consequences—for example, expected functioning, physical principle, interfaces, placement,
    failure containment, realization and integration dependencies, supply and provider conditions, configuration
@@ -140,8 +124,8 @@ Work—can confirm or reopen the choice.
 6. **Challenge the preferred option.** Ask which omitted structure or affected System could reverse the
    preference. Examine the relevant existing analyses and observations under their configuration, conditions,
    and claim limits. Before commissioning further Work, use `C.11.DUA` to compare it with proceeding on the
-   present basis, narrowing the commitment, or stopping. Include what the inquiry could change, its cost and delay.
-   Applicable evidence requirements govern that choice. The challenge may use specialist criticism,
+   present basis, narrowing the commitment, or stopping. Identify a finding that would change the choice. If the architecture would remain preferable across the possible results, check whether any of them would change what later work can rely on. Weigh these possible benefits against the cost and delay.
+   Check which evidence the decision rule accepts and which contributions the project has already undertaken to obtain. The challenge may use specialist criticism,
    computation, simulation, prototype or
    bench tests, integration trials, or operating observation. For challenge Work whose result the decision uses,
    keep its performer, Method, configuration, conditions, and claim limits recoverable from that result; reuse
@@ -153,11 +137,7 @@ Work—can confirm or reopen the choice.
    candidate basis, selected option, affected structures, criteria and trade-offs, accepted losses, rationale,
    consequences, effectivity and currentness claims, horizon, and rejected or retained alternatives. A bounded exception is a decision only
    when its scope, cost, protected loss, and reopen condition are explicit.
-8. **Fix constraints and preserve refinement freedom.** State the decision-relevant constraints—for example,
-   structure relations, interfaces, allocations, variation policies, or characteristic guardrails—that later
-   Work must preserve. Separately state
-   which implementation details and lower-scope structures remain open. Establish Work assignments, authority,
-   commitments, and permissions through their own relations rather than through the architecture decision.
+8. **Fix constraints and preserve refinement freedom.** State which interfaces, allocations, combinations or performance limits later work must preserve. Try varying the implementation within those limits. Can each team rely on the agreed behaviour whatever the other teams choose within their freedom? If a permitted combination fails, coordinate the choices that cause the failure. If an implementation detail can vary without jeopardizing the result or breaching the agreement, leave it open. Establish assignments, commitments and permissions under the applicable authority.
 9. **Name the engineering uses.** Identify the receiving Work and the constraint or question it needs. Where
    later Work can change the grounds for this choice, connect its relevant result or return condition to the
    affected architecture question and decision subject. Use an existing compatible decision or configuration
@@ -243,7 +223,7 @@ combinations at the boundary relevant to the decision.
 | Arrangement | Organizing mechanism and useful consequence | What can defeat that consequence |
 | --- | --- | --- |
 | Layers, often within a modular monolith | Responsibilities are separated and allowed dependencies constrained. The responsibility groups are functional layers. Identify separately the modules that realize them and any levels in their dependency or interface structure. Presentation changes can remain apart from domain rules; internal calls and a shared transaction can keep a small application straightforward to operate. | A feature cutting across all layers requires coordinated changes. Pass-through layers add work without isolating a changing decision. Logical layers need not be separate network tiers; adding tiers changes latency and failure handling. |
-| Pipes and filters | A task becomes transformations with explicit input/output contracts, connected by streams or queues. A filter can be reused or replaced when its contract remains compatible; stages and independent items can execute concurrently. | Global state, order requirements, blocking joins and an expensive serial stage limit concurrency. Serialization, transport and intermediate storage can dominate small transformations. Recovery must distinguish replayable processing from irreversible effects. |
+| Pipes and filters | A task becomes transformations with explicit input/output contracts, connected by streams or queues. A filter can be reused or replaced when its contract remains compatible; stages and independent items can execute concurrently. | Global state, constraints on execution order, blocking joins and an expensive serial stage limit concurrency. Serialization, transport and intermediate storage can dominate small transformations. Recovery must distinguish replayable processing from irreversible effects. |
 | Core with plugins, often called microkernel architecture | Stable common responsibilities stay in the core; variable behaviour enters through extension contracts. A document tool can accept another format or analysis without editing every existing extension. | The extension contract may not express the new variation. Core changes then affect many plugins. Loading a plugin into the same process does not isolate a crash, malicious access or resource exhaustion; isolation needs an actual mechanism. |
 | Service-oriented arrangement | Capabilities are accessed through described interfaces, potentially across ownership domains. Consumers can use a capability without taking over its implementation. | A shared database, central orchestration or common schema may create substantial coupling. SOA does not require one database, a particular bus or one deployment model. Compare the actual coordination arrangement. |
 | Autonomous services, including microservices | Responsibility and writable state are encapsulated behind compatible interfaces, with separately operable releases. A capability can change or scale without changing unrelated implementations. | Cross-service invariants, synchronous call chains and incompatible contracts restore coupling. Separate storage adds synchronization, recovery and observation work. A small endpoint is not automatically an autonomous business capability. |
@@ -292,16 +272,13 @@ cost more than the transformation.
 Start with a representative behaviour and a consequential change. Trace which modules, running services,
 data and consumers must participate. For a reservation, ask which state prevents two parties receiving the
 same remaining item. If two modules share one transaction, its isolation and locking need qualification,
-but it can supply one place to enforce the invariant. If two services own separate state, name the coordination
-that preserves the required promise, or explicitly change the promise and supply an acceptable failure or
-compensation path. Eventual consistency is suitable only where the receiving use tolerates that interval.
+but it can supply one place to enforce the invariant. If two services own separate state, identify how they coordinate to keep that promise. If they cannot, propose different terms, including what happens on failure and any compensation. Apply them to an existing promise only with the necessary agreement. Eventual consistency is suitable only where the receiving use tolerates that interval.
 
 Next change an interface or stored representation. A service may be separately deployable only if old and
 new consumers can coexist, required data are available, and the provider can observe and recover from a
 failed update. `SYSE.34` develops compatible data changes; `SYSE.35` and `SYSE.41` supply controlled exposure
 and deployment. Include the work needed to deliver and operate those changes in the architecture comparison.
-For plugins, apply the same question to the extension API and host version. `SYSE.53` resolves a
-particular compatible component selection once those conditions are known.
+For plugins, check which host and extension interfaces have to work together. Use `SYSE.53` to select a combination. If the host and plugin owners can each change versions independently, check the combinations those choices allow before promising compatibility.
 
 Use the trace to compare three kinds of change: changing an internal algorithm while preserving the contract,
 extending a capability through an existing contract, and changing the contract. The first two may be
@@ -314,82 +291,54 @@ and what would reverse the choice for this use.
 
 ##### SYSE.6:4.4.4 - Software case: booking equipment without distributing the reservation invariant
 
-A small field-service organization needs equipment booking, a searchable catalogue and inspection reports.
-The stipulated current conditions are one development team, a common weekly release, moderate booking load,
-and a promise that one available kit cannot be committed to two crews. Inspection photographs arrive in bursts;
-search results may lag by a minute, but confirming a booking must use current authoritative availability.
-These are constructed decision inputs, not measured production results.
+This example tests how far to separate work that can change independently. A field-service organization needs equipment booking, a searchable catalogue and inspection reports. Assume one development team, a common weekly release, moderate booking load and a promise to reserve a given kit for at most one crew in any time slot. Inspection photographs arrive in bursts. Search results may lag by a minute. Two crews may therefore both see the same kit as free. What has to stay together when they try to book it?
 
-Candidate A has one application deployment with separate catalogue, reservation and inspection modules,
-a controlled shared transaction for the booking invariant, and a queued image-processing worker. Module
-interfaces prevent an inspection-screen change from reaching into reservation internals. Candidate B splits
-catalogue, reservation and inspection into independently deployed services with owned storage, keeping the
-reservation authority in one service. Both can use ports and adapters for external maintenance reports.
+The two requests can race. Both checks could find the kit free before either request reserves it. Make the availability check and reservation indivisible with respect to competing requests. Until the first assignment is released, reject another assignment for the same kit and slot. For this booking decision, the catalogue and inspection display can change separately if neither can make an assignment.
 
-A saves distributed-operation work while meeting the team's common release arrangement. The queued worker
-can scale for photograph processing without partitioning booking state. B could release inspection changes
-separately, but the current team does not need that freedom; it must nevertheless design version compatibility,
-message recovery, replicated search data and tracing. Splitting availability and reservation into separately
-updated stores without a coordination mechanism would create a third, currently inadmissible candidate:
-a favourable latency estimate cannot compensate for an unsupported booking promise.
+For the withdrawal case in `SYSE.54:5`, ask a further question. Could maintenance bar issue after the store’s last check and before handover? If so, identify how the store and maintenance coordinate the decision to issue the kit. A single reservation operation settles the conflict between crews. To rely on it for withdrawal as well, establish when maintenance decisions take effect and whether that operation can account for them up to handover.
 
-For these inputs the decision retains A, with enforced internal interfaces, one authoritative reservation
-operation and bounded search freshness. It accepts the shared application release and application-process
-failure scope. The decision requires workload evidence before asserting response-time adequacy. A plugin
-mechanism would be considered if separately supplied inspection algorithms became a recurring variation;
-a pipeline is useful for the photographs, not automatically for the entire booking interaction.
+Candidate A uses one application deployment with separate catalogue, reservation and inspection modules. A transaction serializes reservations for the same kit and slot and a queued worker processes images. Module interfaces isolate reservation internals from inspection-screen changes. Candidate B uses independently deployed services with separate stores. A single reservation service performs the same indivisible booking operation. Both can use ports and adapters for external maintenance reports.
 
-Now change the premise. Inspection is maintained by another provider, must be released several times a day,
-and processes untrusted large files; its execution failures must not stop booking. A separate inspection
-service or isolated worker with a versioned result contract becomes a stronger candidate. Compare a separation of inspection that supplies those properties with B's wider partition. Retain reservation authority
-and its still-valid invariant argument; define how delayed or rejected inspection results affect booking.
-The new preference follows from release and failure conditions, not from team count alone. Actual isolation,
-compatible updates and resource limits need implementation evidence.
+A saves distributed-operation work under the team's common release arrangement. The queued worker can scale for photograph processing while booking state stays together. B would allow separate inspection releases at the cost of version compatibility, message recovery, replicated search data and tracing. The team has little use for that freedom today. A third proposal lets two services accept bookings against separately updated copies of availability. Both could confirm the same slot before either sees the other's change. That risk rules out this proposal even if it replies faster.
 
-An unlike use changes the choice again: an offline inspection desktop tool accepts third-party file readers
+For these inputs the team chooses A. It enforces the module interfaces, retains one authoritative reservation operation and accepts up to a minute of lag in the search results. The modules share a release and a failure in the application process can affect all of them. Check response times under the expected load. If external suppliers often change their inspection algorithms, consider a plugin mechanism. A pipeline can help process the photographs. Choose how to organize reservations from the decisions that affect the same assignment.
+
+Now suppose a separate provider releases inspection changes several times a day and processes large untrusted files. The organization wants booking to continue when inspection processing fails. Ask which operations must be isolated and which release decisions must be independent. Moving only image processing to an isolated worker can suffice if the provider changes only that code and the worker can be deployed separately. If the provider also changes how inspections are accepted, compare a separate inspection service with B's wider split. If a delayed or rejected inspection affects clearance, determine which bookings can remain provisional and how the store will check the current clearance before issue. Keep one authoritative reservation operation. Check isolation, compatible updates and resource limits in the implementation.
+
+For another example of independent changes, consider an offline inspection tool that accepts third-party file readers
 but has no independent service operators. A stable core with compatible plugins and an isolation mechanism
 for untrusted readers may address its variation. A network service per reader would add an availability
 condition the offline use cannot meet.
 
 ### SYSE.6:5 - Worked Case: Architecture Decision for the Heat-Pump Plant Controller
 
-Engineers using `SYSE.5` have developed two alternatives for the same occupied-building heat-pump plant.
-In A, local unit controllers carry protection and normal regulation while a supervisor sends bounded
-set-points. B adds thermal storage and tariff scheduling; its local controllers retain protection and regulation.
+This example follows an architecture choice when an optional benefit becomes part of an agreement. The candidates are proposals 2 and 3 from `SYSE.5`. In A, local unit controllers provide protection and normal regulation while a supervisor sends bounded set-points. B adds thermal storage and tariff scheduling. It retains local protection and regulation.
 
 The decision is which architecture should guide engineering of configuration `HP-2` for the next three
 heating seasons. The architecture board is the decision subject. Its authority for this choice comes from a separate
 project authorization. The assignment and decision record do not confer that authority.
 
-Continue the `SYSE.5` proposals with additional stipulated design inputs: a thermal/hydraulic account
-and a compatible sensing and control arrangement. These are premises of this worked case, not reported plant
-results. If the sensor-variant conflict in `SYSE.7` remains open, follow that return before relying on the
-storage comparison below.
+Assume the engineers now have the thermal and hydraulic analysis and a compatible sensing and control arrangement. These are added premises for this comparison. If the conflict in `SYSE.7` remains open, first check whether the available sensor path supports both the update rate and accuracy assumed for storage control. Restoring one while leaving the other uncertain still leaves that storage calculation open.
 
-Both proposals use the same building heat-demand and weather envelope, comfort requirement, communication-loss
+Both proposals use the same building heat-demand and weather envelope, agreed comfort limit, communication-loss
 condition, installation window and budget. Compatible unit results and design analyses support both at the
 scope of the architecture commitment; whole-plant qualification is required before operation. Seasonal
 energy and storage-cycling claims remain unresolved as shown below. Layout and supply estimates leave both
 options within the window and budget, with the required maintenance access.
 
 After protection and comfort, the building owner gives priority to less installation disturbance and a
-smaller added maintenance burden. Peak-period flexibility is desirable but is not a current requirement.
+smaller added maintenance burden. The owner values peak-period flexibility and accepts a design without a two-hour compressor stop under the present terms.
 The board compares the complete arrangements under those conditions:
 
 | Decision-relevant consequence and basis | A — local regulation with bounded supervision | B — storage with tariff scheduling |
 | --- | --- | --- |
 | Protection and comfort under the shared envelope | Uses the qualified local protection and the existing heat-delivery path. The design analysis supports the required comfort response. | Retains the same local protection. The design analysis includes the storage charging and discharge modes needed for comfort. Neither option gains preference by dropping the protection condition. |
 | Installation and maintenance burden in the stipulated plans | Retains the heat path and adds supervisory connections and configuration. It needs fewer site changes and no storage-loop servicing. | Adds a tank, pump, valves, sensors and charging controls. The layout allows access, but installation and later servicing cover these additional parts and modes. |
-| Response during a two-hour utility peak | Can adjust set-points within the comfort envelope, but the stipulated heat balance does not support a two-hour compressor stop at the declared cold-weather load. | A design-stage heat balance supports delivery from the charged store during that stop, including usable stored energy, discharge rate and losses. This is model support for the declared conditions, not an observed operating result or zero electricity use by the whole plant. |
+| Response during a two-hour utility peak | Can adjust set-points within the comfort envelope, but the stipulated heat balance does not support a two-hour compressor stop at the declared cold-weather load. | A design-stage heat balance covers this stop from a charged store, allowing for usable energy, discharge rate and losses. Whether the tank can be charged in time for each call remains open. Pumps and controls can still draw power. |
 | Seasonal energy, cycling and economic consequences | Peak-period compressor use remains. Comparative seasonal consumption and total cost are not established. | Tariff scheduling could move purchases out of the peak period; storage losses and charging cycles also matter. The available comparison does not establish a seasonal energy or total-cost advantage. |
 | Continuing change | Storage can be added later through reserved interfaces, but that would require another physical alteration and qualification. | Storage flexibility is developed now, at the cost of the added equipment, control modes and their continuing configuration and evidence burden. |
 
-**Present choice.** The board selects A. Both proposals meet the conditions needed for this bounded
-commitment, and A is better on the owner's stated priority. B's supported peak-shifting possibility does not
-override that priority while flexibility remains optional and its seasonal economic advantage is unknown.
-No aggregate score is needed. The board accepts A's lack of the modeled two-hour shift, continued exposure
-to peak-period purchases, and the possibility of a later retrofit. It does not claim that A has the lowest
-lifetime cost.
+**Present choice.** The board selects A. The installation and maintenance plans favour A on both of the owner's priorities. Even a successful two-hour discharge test on B would leave those differences in place. The board can therefore choose without commissioning that test for this decision. It accepts the lack of a supported two-hour stop, continued exposure to peak-period purchases and a possible later retrofit. The comparison leaves lifetime cost open.
 
 The resulting `ArchitectureDecisionRelation@Project` fixes these structures:
 
@@ -405,14 +354,13 @@ Work uses `SYSE.13`; utility-signal authority and service conditions use `SYSE.1
 assessed through `SYSE.10`, and assurance through `SYSE.4`. Each receiving practitioner applies the relevant
 Method to produce the needed result; the architecture decision supplies constraints and questions.
 
-**Changed premise.** Suppose the utility contract now requires that same two-hour compressor stop while
-the building's comfort requirement remains. The accepted flexibility loss is no longer admissible. Reopen
-the A/B choice: with the other stated premises still current, B's heat balance supports selecting it for
-further engineering, while A's does not support the new requirement. The board can make a new decision for
-the remaining horizon; this does not qualify B for operation. Preserve the local protection constraint and
-still-applicable unit results, and return the storage, charging-control and integration questions to their
-receiving work. If the relied-on storage calculation or installation premise fails, reopen that unsupported
-branch instead of treating the new contract as proof that B works.
+**Changed premise.** Suppose the operator now undertakes to stop the compressors for two hours on each call allowed by a new utility contract. The agreement to maintain comfort still holds. A's heat balance leaves the board without grounds to commit to both at the declared cold load. Reopen the decision. B's heat balance justifies developing B further. What would establish that B could serve every permitted call?
+
+Check how much usable heat the store can hold and deliver when the first call arrives. After that call, start with the heat left in the store. Add what the plant can put back while heating the building before the earliest permitted next call. Allow for storage losses and the capacity of the store. Can it deliver enough heat at the rate needed throughout the next call?
+
+For a sequence of calls, identify a reserve sufficient for any permitted call. If the initial charge covers that reserve and the operating policy restores at least that much before every next call, the energy argument carries forward. Establish this over the allowed loads and intervals. A short interval leaves little time to recharge. A longer one can bring larger losses. If this test is inconclusive, follow the actual combinations the agreement allows. A permitted sequence that leaves too little heat exposes a problem a single discharge test on a full tank can miss. Check separately how the operator can receive and act on calls during a communication failure.
+
+Take any shortfall back to the storage design, operating policy or parties entitled to change the agreement. If the installation or heat-balance premise fails, reopen B as well. Preserve the local protection constraint and the unit results that still apply. Send the affected questions to the teams responsible for storage, controls and integration.
 
 If the tank price falls, the board checks whether that changes the burden comparison or the owner's priority
 before deciding whether to replace A. The available evidence does not establish seasonal savings. Communication-loss
@@ -447,7 +395,7 @@ the subject-specific Methods and safeguards needed for the engineering question.
 | `CC-SYSE6-4` | defines decision-specific architecture-characteristic criteria before relying on eval results or scores. |
 | `CC-SYSE6-5` | justifies retaining a decision whose comparison still applies or compares the coherent alternatives where the choice is open, including gains, accepted losses, uncertainties and burdens transferred elsewhere. |
 | `CC-SYSE6-6` | returns one `C.32.PAD` decision relation and grounds the architecture claim, description, actual architecture, Work, and evidence through their own kinds and relations. |
-| `CC-SYSE6-7` | distinguishes fixed project-shaping constraints from open refinement and preserves specialist authority. |
+| `CC-SYSE6-7` | identifies what later work can choose independently and which combinations have to be coordinated to preserve the agreed result. Specialist authority stays with the responsible parties. |
 | `CC-SYSE6-8` | names each result needed by receiving Work—for example, a realization, configuration, specialist, description, assurance, supporting-System, operating, or maintenance result. |
 | `CC-SYSE6-9` | states observable reopen conditions, the decision subject for reconsideration, and the question reopened. |
 | `CC-SYSE6-10` | when claiming implementation or conformity, establishes what configuration and structures actually obtain. An architecture choice for future work can be complete before that confirmation. |
@@ -519,7 +467,7 @@ the connections used here.
 
 The remaining practical question is what this choice constrains and what a later result can overturn.
 For HP-2, the ordinary supplier choice remains open while local protection and command limits remain fixed.
-The new two-hour curtailment requirement changes the acceptability of the flexibility loss and reopens the
+The new contract term on two-hour curtailment changes the acceptability of the flexibility loss and reopens the
 A/B decision. It preserves the still-valid local-protection basis. That is the connection made explicit in
 §4.1 steps 8–11 and the engineering-return position in §4.2: the receiving work, its relevant result or changed
 condition, and the affected architecture question stay joined.

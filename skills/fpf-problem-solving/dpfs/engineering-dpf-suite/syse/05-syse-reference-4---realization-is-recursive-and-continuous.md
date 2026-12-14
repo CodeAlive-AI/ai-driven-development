@@ -1,18 +1,11 @@
 ## SYSE.Reference:4 - Realization is recursive and continuous
 
-Concept and architecture Work can continue during realization. Agents change engineered Systems by
-performing Work with Methods. Those Agents rely on
-builder and enabling Systems that may themselves require platforms, capabilities, resources, suppliers,
-facilities, models, software, data, and further engineering. `SYSE.3` makes this recursive realization
-arrangement visible. Use `SYSE.11` to obtain and modernize bounded usable increments.
+To decide what to work on next, start from the change the product needs for its intended use. What state of the product or its parts would let the next operation succeed? Which System could bring it about, by what Method and with what means? Check whether that System can do the Work in the circumstances of this project. For a future product, start with the materials, existing Systems or descriptions the engineer can work on now.
 
-The engineering platform is also an engineered System when it is deliberately developed to enable named
-practitioner Work. `SYSE.12` starts from that Work—modeling, computation, build, integration, test, release,
-observation, or another engineering activity—and asks which capability, service condition, access, data,
-tool, automation, facility, or provider contribution is needed. Buying a tool or naming a platform does not
-establish that engineers can perform the Work.
+If the proposed performer lacks a capability, consider a different performer, Method or design. If the team chooses to develop that capability, the System that will do the Work becomes the subject of another engineering decision. Apply the same questions to the change it needs. Use `SYSE.3` to follow this dependence until you reach work you can start, evidence you can obtain or a choice to reconsider. Once the available arrangement can supply what this operation needs, you can stop following that branch.
 
-Independently governed constituent Systems require another distinction. Their authority, operation,
-configuration, or evolution can remain partly independent even when a use of the encompassing system depends on their working together.
-Use `SYSE.18` to coordinate commitments, interfaces, configurations, decisions, and evidence while respecting
-those limits on the integrating project's control.
+Now follow each result forward. For each connection, identify the System that brings about the change, the Method it uses and which later operation relies on the result. Can those who need it recognize, obtain and use it in time? Could making one contribution prevent another? Use `SYSE.11` to integrate or modernize a usable increment and test the connections it depends on. What you learn can change the design or the account of how the product will be used. Concept and architecture work can continue throughout realization.
+
+For example, an engineering platform can itself be an engineered System. Begin with the work it is to support, such as modelling, computation, building, integration, testing, release or observation. With `SYSE.12`, find what the practitioner needs to do and where the present arrangement falls short. A team can have a suitable tool and still lack access to the data it needs. Find out whether the data holder can authorize access and what data the team could then use. Where authorized, try the operation under those arrangements. The result helps decide whether to change the access arrangement, tool, automation, facility or service the provider offers.
+
+When the product's use depends on several independently governed Systems, find out who can change each contribution and which choices the parties can make separately. Use `SYSE.18` to check whether their decisions about operation, configuration and further changes can leave the Systems unable to work together. Identify the interface, evidence or commitment they need to agree on, and who can make that agreement.

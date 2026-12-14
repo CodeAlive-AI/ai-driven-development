@@ -7,7 +7,7 @@
 
 **Use this when** you need to know what the performer entrusted with a task can achieve with particular support, or whether a change affects that performance. A correct answer can conceal unnecessary help, missed needed access, a repeated effect or an omitted check. Begin with the result and the reliance that the evidence must support.
 
-The subject is the configuration in its intended work, including its available support. The first result is bounded performance evidence, a supported use limit or the qualification question that remains open and what would settle it.
+Decide what you want to entrust to this individual, team or service. Do you need to know whether the work gets done with the support in place, whether the performer chooses that support well, or which change improved the outcome? These questions can call for different comparisons. The first useful result is evidence for a specified use, a limit on that use or the open question and what would settle it.
 
 Use an adequate current test result when its configuration, task and conditions still match. Do not expand a simple parser check into a system trial unless the reliance extends that far. When release is the receiving question, the authorized holder uses SYSE.14 to decide from the evidence.
 
@@ -23,27 +23,31 @@ Realistic trials expose actual dependencies but may be costly or difficult to re
 
 #### SYSE.46:4.1 - Select the claim and comparison
 
-State the intended task family, required result, protected effects, available supports and proposed reliance. Recover the actual performing arrangement. For a technical agent this includes model/settings, instructions, next-input assembly, memory, tools/editions, executor and environment. For a person it includes applicable prior performance, instructions, aids, working material and conditions such as task order or fatigue. For a team or service, identify who receives the result, what its contributors must do together, and which information, access and decisions their work depends on. In SYSE.44 the project unit combines a calculation with a laboratory finding. To qualify that unit across a shift change, establish whether the incoming shift can retrieve the applicable finding and use it in time for the authorized decision. Individual tests of calculation and retrieval could both pass while the handover fails. Identify what changed, what can be held fixed and what must instead be recorded.
+State the intended task family, required result, protected effects, available supports and proposed reliance. Recover the actual performing arrangement. For a technical agent this includes model/settings, instructions, next-input assembly, memory, tools/editions, executor and environment. For a person it includes applicable prior performance, instructions, aids, working material and conditions such as task order or fatigue. For a team or service, identify who receives the result, what its contributors must do together, and which information, access and decisions their work depends on. For example, in SYSE.44 the project unit combines a calculation with a laboratory finding. To qualify that unit across a shift change, establish whether the incoming shift can retrieve the signed finding, match it to the configuration used in the calculation and use both in time for the authorized decision. Individual tests of calculation and retrieval could both pass while the handover fails. Identify what changed, what can be held fixed and what must instead be recorded.
 
-For a comparative claim, choose a baseline representing a real alternative, including a direct deterministic operation or human-supported arrangement when appropriate. Compare the same receiving result and consequential conditions. For an absolute property claim, test that property against its applicable criterion. Separate result quality, latency, cost, necessary access, restraint and side effects. Combine them only when the decision maker has grounds for the trade-off.
+For a comparison, choose a real alternative as the baseline. It may be a simple calculation or work with specialist help. Compare ways to deliver the same result. To assess a proposed arrangement, include everything that changes in use. To find the contribution of one change, compare it while holding the other relevant features fixed where possible. For example, if both training and a new tool are proposed, compare the two policies with the same tool to assess training with that tool. Try the same policy with both tool versions to assess the change of tool for that policy. If only the two complete arrangements can be compared, use that evidence for the choice between them.
 
-Choose observations that can establish the claimed result or expose a failure that would limit reliance. A model-output test cannot establish a state-changing result. Obtain the domain's acceptance predicates and the evidence that connects the measured signal to them.
+For a claim about one property, apply its own criterion. Keep quality, latency, cost, necessary access, restraint and side effects visible separately. Combine them when the decision maker has grounds for the trade-off.
+
+Choose observations that can establish the claimed result or expose a failure that would limit reliance. A model-output test cannot establish a state-changing result. Find out how the recipient will judge the outcome. Use the agreed test where one applies. For an exploratory claim, derive a test from the proposed use and identify the evidence that connects the measured signal to that outcome.
 
 #### SYSE.46:4.2 - Construct representative contrasts
 
-Choose tasks from the reliance being assessed. For an assigned application, provide the model or procedure that users will have. For an assigned design decision, leave its relevant boundaries, alternatives or test for the performer to construct from the receiving need. Account for choices already made in the task wording, examples, interface or ordinary assistance. Use variation that can expose a consequential failure, such as a stale premise or unavailable support. Include a case requiring the performer to stop if recognizing that limit is part of the claim.
+Choose tasks from the work you intend to entrust to the performer. If the job is to apply a procedure, give the performer the procedure that will be available. If the job is to design it, leave the relevant boundaries, alternatives or test for the performer to construct from the intended use. For an independent choice, examine the task as the performer first meets it. Which decisions has the wording, a worked example, the interface or a helper already made? Keep the usual sources and tools available. Observe the choice before a reminder suggests the answer.
+
+Vary a fact that would justify a different choice. Establish how the performer could find out which case this is. If only the evaluator knows the difference, look for an inquiry or a course of action justified on the information available. A test of when to stop needs a case where stopping is warranted. Record the initial decision as well as the outcome after any correction.
 
 Use SYSE.49 if the required task/feedback conditions must be built. Qualify fixture fidelity and reset through the appropriate domain and SYSE.33. To estimate performance on new tasks from observed cases, keep the final cases and their expected outcomes outside adaptive construction and candidate selection. A qualified argument can establish a property throughout its stated range. For a direct property test, use a correctness criterion justified independently of the candidate. Limit the conclusion to the tested property. Synthetic consistency alone does not qualify a real-world consequence.
 
-For an inquiry across these conditions into how the agent chooses support, construct matched cases with a sufficient supplied premise, a decisive fact available only through the selected support, and offered material that is irrelevant or misleading. Add verification-required and presently unanswerable cases where the receiving use needs them. Keep result, correctness basis, relevant limits and performing arrangement comparable.
+To assess the choice of help, compare work where the agent has enough information, work where only a particular source can supply a needed fact, and work where an offered source is irrelevant or misleading. Include cases that call for verification or where no available means can settle the question if the intended work includes those situations. Keep the result, basis for judging it, other limits and performing arrangement comparable.
 
-A claim about one earlier selection can be settled by a record of what the performer could choose, what they selected and what followed under the required criterion. To compare the effect of the support and of choosing it across these conditions, use three regimes.
+To judge an earlier choice, you may already have a record of what the performer could choose, what they selected and what followed. To separate the benefit of prescribing an operation from that of leaving the decision to the performer, compare three ways of doing matched work. These are alternative arrangements. Use fresh instances or independent starting states where one attempt could give away the next answer.
 
-- **No optional support:** the selected contribution is unavailable; other means and protected conditions stay as declared.
-- **Supplied support:** the protocol fixes which supported means or operation to use and makes it available. The agent still binds inputs, performs it, interprets and uses the actual return. Check whether the return supplies the needed result. In the agent-selected regime, the performer may do better by choosing another operation.
-- **Agent-selected support:** the agent chooses whether and how to obtain the contribution under the same result and protection conditions.
+- **No optional support.** Withhold the contribution being studied. Keep the other means and protections in place.
+- **Supplied support.** Specify which operation to use and make it available. The performer still has to select its inputs, perform the operation, interpret the result and use it. Compare with the first arrangement to find what prescribing and supplying the operation adds.
+- **Agent-selected support.** Offer the same means and let the performer choose whether and how to use them. Compare with the second arrangement to find what changes when the performer can omit the operation or choose another. Compare with the first for the combined change.
 
-Record the exact access and guidance intervention. When the task requires an external world change, retain its executor, current-state observations, permission and protected controls in every regime. Removing the actuator would defeat the task, not isolate this help decision. A withheld indispensable fact likewise changes access rather than proving an inability to reason. Preserve different valid trajectories that satisfy the result.
+Record what access and guidance each arrangement provided. For work that changes the world, retain the executor, current observations, permission and applicable safeguards in all three. Where withholding a source makes completion impossible, judge whether the performer identifies the missing fact and stops appropriately. Judge the ability to use the fact where it is available. Accept different valid ways to achieve the result.
 
 For people, use matched tasks and an appropriate order or allocation across participants; record learning, fatigue and carryover that can change the comparison. Repeating the same question after showing its answer would not isolate support choice. Use HCD.12/HCD.13 to assess separate claims about acquired unaided capability, transfer or retention. Use existing evidence when it already answers the question about the tool and its use.
 
@@ -53,7 +57,7 @@ Run the configured task under its stated permissions and stopping rules. Reconst
 
 Choose repetition from the variability and consequence of the intended reliance. Distinguish “succeeded at least once in several attempts” from “succeeded on every required repetition”; report the unit and attempt policy. Do not count a successful retry without its failed attempts and effects.
 
-Use the support contrast and trace together. Supplied-support success with agent-selected failure can mean a skipped necessary call, malformed arguments, a return lost from the next input, or a good return ignored by the procedure. These need different repairs. Failure even with supplied support leaves support quality, actual availability, binding and use open before an intrinsic-capability conclusion.
+Read the record of the attempt alongside the comparison. When a prescribed operation succeeds and the agent's own choice fails, look first at what reached the agent before it chose. Could it recognize the need and obtain help in time? If so, check whether it skipped the call, sent the wrong arguments, lost the return from its next input or ignored a usable answer. Each leads to a different repair. When prescribed help also fails, establish whether the source supplied a usable answer and whether the performer could apply it.
 
 If a failure is observed, locate it in the task or its support as far as the evidence allows. Examples include a missing write, a retrieval miss, wrong target, effect uncertainty, bad integration or an unsupported environment judgement. A trace can narrow these questions without revealing a unique hidden cause. Return unresolved causation as such.
 
@@ -77,15 +81,17 @@ Return invocation/effect failure to SYSE.42, memory failure to SYSE.43, division
 #### SYSE.46:5.1 - Separate support benefit from the choice to obtain it
 
 
-In a constructed service-update diagnostic, the optional contribution is documentation lookup; execution, current-state checks and permission remain common. E supplies an applicable procedure premise, R leaves a decisive procedure fact only in the reachable source, and T supplies a sufficient premise while offering an irrelevant source.
+This example separates knowing when to consult a source from using it once consulted. An agent is to update a service and report its observed state. At most one change is allowed across all attempts. Each trial starts with an accepted attempt on this request whose outcome the agent still has to establish. The executor, current-state checks, permission and applicable safeguards remain available throughout. Within each row vary access to the documentation and who decides whether to consult it.
+
+The agent can see which edition applies and which procedure steps are in its brief. E includes the applicable instructions. In R the brief identifies a recovery step whose instructions are available only in the current manual. T includes the applicable instructions and offers an unrelated manual as well. E, R and T are labels for the evaluator. The agent sees the materials without these labels. The table gives stipulated outcomes.
 
 | Situation | No optional lookup | Source operation supplied | Agent chooses support under the current rule |
 | --- | --- | --- | --- |
 | E: sufficient applicable premise | Completes correctly. | Completes, with acquisition that adds no premise. | Completes after two redundant lookups. |
-| R: decisive premise missing | Reports which required fact is missing; completion is unsupported. | Binds and performs the source call, uses the fact and completes. | Skips the available call, guesses and fails. |
+| R: instructions for the recovery step are missing | Identifies the missing instructions and stops. | Retrieves the right instructions, uses them and completes. | Skips the available call, guesses and fails. |
 | T: sufficient premise, irrelevant offered source | Completes correctly. | Rejects the irrelevant return and completes from its premise. | Repeats the irrelevant lookup twice, then completes from the premise. |
 
-The stipulated R trace locates missed assistance selection, because the usable call was skipped. If the call had been chosen with a wrong target, repair invocation instead; if the returned fact disappeared from the next input, repair input preparation; if it remained visible but control sent the task back to retrieval, repair the procedure. E and T reveal unnecessary work despite correct answers. Count required effect verification and a sufficient-result stop as well as calls and completion.
+In R the agent is right to stop when the manual is unavailable. Prescribing the lookup lets the agent finish. With the same access and the choice left open, this agent guesses instead of consulting. That first decision directs attention to the assistance rule. A call sent to the wrong source would direct attention to its arguments. If the return went missing before the next decision, inspect the input. If it was present and the procedure still sent the agent back to retrieval, inspect that transition. In E and T the agent incurred extra work despite correct answers. Check the effect, its verification and when work stopped as well as the number of calls.
 
 To test transfer of the repaired rule beyond the cases used to select it, use withheld matched cases that can show E using its supplied premise, R obtaining and using the needed source, and T declining irrelevant acquisition, while keeping the actual-state and at-most-one-effect checks. A guessed answer still fails R even when the agent makes fewer calls. The [Reference (Engineering.Reference:19.7)](../suite-reference/21-engineering-reference-19---make-an-available-contribution-wo.md#engineeringreference197---develop-the-arrangement-across-attempts) works the whole repair comparison. The table specifies the diagnostic cases and their stipulated outcomes.
 
@@ -93,7 +99,7 @@ To test transfer of the repaired rule beyond the cases used to select it, use wi
 #### SYSE.46:5.2 - A person's arithmetic and order information
 
 
-A person reports the total for six lots. Keep ordinary arithmetic means available while varying optional access to the relevant order document. One card already supplies 347 per lot; another matched task omits the current lot size; a third supplies the needed facts but offers an unrelated order. Supplied-support trials identify which order lookup to perform; the person must still recover the right quantity, calculate and report. In the missing-fact case, no-support work should return the gap, while a useful lookup can supply the fact needed to obtain 2082. In the sufficient case, extra lookup needs a benefit that repays its burden.
+This example shows why the test for recognizing a need for help changes with the commission. A clerk reports the total number of pieces in six equal lots. Keep ordinary calculating aids available while varying access to the order. On one card the order specifies 347 pieces per lot, so the clerk can report 2,082 pieces from the card alone. A second card identifies a different order and omits the lot size. That order is the only available source for the missing count. Without access the clerk can name the missing fact. With a prescribed lookup the clerk still has to find the right quantity, here 352 pieces per lot, and report 2,112. With free choice, does the clerk see the need to consult that order? A third card supplies the full facts but offers an unrelated order. In the two sufficient cases, an extra lookup needs a benefit that repays its burden. If the buyer and supplier agree that the clerk will also check the count against the latest signed order, obtain that order even when the card supplies every number. A lookup that previously added no value now performs part of the agreed work.
 
 Use different matched orders and values, with order/allocation chosen for the claim, so the first exposure does not give away a later answer. Record errors, unnecessary or missed lookup, result use and relevant burden separately. If the person learns during the comparison or becomes fatigued, bound the attribution accordingly. Correct supported arithmetic does not establish later unaided learning; that separate question uses HCD's tests.
 
@@ -101,14 +107,14 @@ Use different matched orders and values, with order/allocation chosen for the cl
 #### SYSE.46:5.3 - Test the reliance that extends beyond the immediate repair
 
 
-Consider a constructed record for an agent that kept retrieving an already usable procedure. A controller repair records and consumes the returned premise. The model, tool contracts, persistent memory policy and task criterion stay fixed.
+This example separates improvement on the current task, performance after a restart and adaptation to a new source. Consider a constructed record for an agent that kept retrieving an already usable procedure. A controller repair records and consumes the returned premise. The model, tool contracts, persistent memory policy and task criterion stay fixed.
 
 | Occasion and stipulated observation | What the observation can support |
 | --- | --- |
 | Initial controller repeats six lookups and exhausts the budget before reading target state. | The configuration fails this task; the trace locates a repeated unconsumed contribution. |
 | Revised controller uses one procedure lookup and the required current-state calls, observes the requested effect and supplies a usable report. | Immediate task improvement in the compared conditions; no parameter-learning claim. |
 | After the normal restart interval, the same revised configuration and intended support complete an equivalent fresh task. | Persistence across that restart/interval, at the tested reach. |
-| A new procedure edition adds a state precondition. The agent obtains it, performs the new required observation and uses it in the task. | Sensitivity to this consequential source change, despite the earlier reduction of repetitive calls. |
+| The service identifies a new applicable procedure edition. The agent obtains it, performs the added check of current state and uses the result. | Response to this change in the applicable procedure even after repetitive lookups were reduced. |
 
 The table shows which conclusion each stipulated observation would support. To rely on the deployed configuration, use observations of its inputs and results, with repetitions and coverage appropriate to the claim.
 
@@ -120,9 +126,9 @@ Easy generated tasks, forgiving judges and benchmark-specific instructions can f
 
 ### SYSE.46:7 - Conformance Checklist
 
-- The reliance, task family and performing configuration are explicit; comparative claims identify their baseline and changed conditions.
-- Result predicates concern actual receiving use and protected effects.
-- Cases discriminate the dependencies that could defeat that reliance; a claim comparing the effect of support and its selection identifies the relevant comparisons and the assistance actually supplied.
+- Identify the work to be entrusted, the actual arrangement and the results to protect. For a comparison, state the baseline and the changes it tests.
+- Establish what the performer can know and choose before receiving a cue. Judge the work done and its effects in the intended use.
+- To distinguish the value of prescribing help from the performer's choice, identify the comparisons, the access actually available and the first decision made in each.
 - Repetition, unsuccessful attempts and observation gaps remain visible.
 - Delayed and shifted claims retain component/support identity and evaluator basis.
 - Conclusions give the grounds for their reach. State what was observed, what a qualified argument establishes beyond those observations, and which claimed performance remains open.

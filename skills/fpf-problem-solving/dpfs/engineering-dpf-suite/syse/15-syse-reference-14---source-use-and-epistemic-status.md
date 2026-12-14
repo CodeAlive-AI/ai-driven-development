@@ -1,7 +1,5 @@
 ## SYSE.Reference:14 - Source use and epistemic status
 
-Each pattern states which contributions it uses from its sources, which shortcuts it rejects, its evidence
-limits and its reconsideration conditions. Standards, textbooks, academic attention, vendor claims, institutional promotion, and press
-coverage can identify candidate Methods or terminology. By themselves, these sources establish neither project use of a method nor its
-causal effectiveness, widespread retention or standing as state of the art. When direct prevalence evidence is unavailable,
-label the value as an expert estimate and state its uncertainty.
+For each source, ask which claim you plan to use and what the source establishes about it. The patterns identify the contributions adopted, shortcuts rejected, evidence limits and reasons to reconsider them. A standard or textbook can describe a Method. Academic attention, vendor claims, institutional promotion and press coverage can help you find it. To establish what a project team did, follow its work and the results it used. To judge whether the Method caused an improvement, examine how it could have produced that effect and what else could account for it.
+
+For a claim about how widely practitioners use or retain a Method, identify the population and period. Examine evidence of practice there. If a decision needs an estimate beyond the observations, state what informs the expert judgement, its uncertainty and how far you can use it. Where that basis is missing, leave the extent of adoption open. An engineering team can still compare the Method with its own alternatives on local evidence. To judge the current state of the art, compare the best supported ways to obtain the result in question. `SYSE.15` deals with Method choice and `SYSE.21` with changes in practice across a community.

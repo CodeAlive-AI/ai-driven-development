@@ -19,10 +19,12 @@ SYSE.21–SYSE.24 address different questions in continuing engineering. SYSE.21
 change to the configured results, assurance, support and receiving enactment that it must preserve. When
 changed use or a new means makes the old problem–solution pair doubtful, SYSE.22 develops the problem and
 feasible System-family options together. It returns supported correspondences, unresolved conditions and a
-bounded choice. When the difficulty concerns which target or builder change is worth making for later
-changes, SYSE.23 compares interventions across that arrangement, including transition, evidence and
-continuing burden. Its investment choice is a proposal with expected consequences; obtaining the means and
-observing later Work address different claims. SYSE.24 constructs ways of obtaining the needed
+bounded choice. When investing to make later changes easier, follow the work for one of those changes.
+Who could supply each result, by what method, and who would use it? SYSE.23 examines what would still limit
+the change if the project altered only the product or only the means of making and supporting it.
+Compare both alternatives with changing them together and with continuing as planned. Include transition work,
+the evidence needed and continuing costs. Establish what the investment decision authorizes and check its
+consequences when the work is done. SYSE.24 constructs ways of obtaining the needed
 result by changing what is supplied and completing the remaining receiving Work. An unsupported provider
 condition can return the choice to that construction without invalidating an unaffected technical Method.
 These Methods can be entered independently. Connecting their results requires compatible configurations,
@@ -44,11 +46,9 @@ through artifact identity, environments, data, provider limits, task observation
 with contributions from SYSE.30–SYSE.41. When only one result is missing, its direct source or pattern can suffice;
 performing the complete path would add no necessary result.
 
-Choosing a platform's architecture requires comparing the available arrangements. Retaining repaired local provision, sharing
-a bounded contribution, obtaining external provision and adding an interface can each be appropriate.
-[APP-SYSE-05](79-syse-application-5---app-syse-05---worked-application-constr.md)
-shows that the repaired local and thin shared arrangements both handle the ordinary change in their matched trial.
-Preference remains open until the comparison covers provider changes, recovery and support effort. Developing the shared candidate makes that comparison possible.
+To choose a platform architecture, compare keeping a repaired local arrangement, sharing selected operations, obtaining a contribution elsewhere and adding an interface where these are real alternatives. What work could one provider do for several users and which work remains specific to each? Compare how the alternatives cope when several users need the same scarce resource.
+
+For example, in [APP-SYSE-05](79-syse-application-5---app-syse-05---worked-application-constr.md) the repaired local and shared arrangements both handle the ordinary change in a matched trial. The teams still need to compare the work of adapting to provider changes, supporting users and recovering from failure. Developing the shared candidate makes that comparison possible.
 
 The common and software Methods are available together so that a reader can follow these result
 dependencies without duplicating the common Methods in every profile. A focused profile can reuse that

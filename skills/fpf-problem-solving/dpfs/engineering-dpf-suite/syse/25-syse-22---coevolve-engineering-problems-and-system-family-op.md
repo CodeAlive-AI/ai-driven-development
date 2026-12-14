@@ -4,7 +4,7 @@
 
 ### SYSE.22:0 - Use This When
 
-Use this pattern when an engineering decision concerns alternatives for an actual or proposed product family and a changed condition calls the problem or the options into question. An observation on one unit can change the choice for the family when its shared design, admissible differences or effectivity matter. If the decision concerns only how one system can meet its own requirements, use SYSE.2.
+Use this pattern when an engineering decision concerns alternatives for an actual or proposed product family and a changed condition calls the problem or the options into question. An observation on one unit can change the choice for the family when its shared design, admissible differences or effectivity matter. If the decision concerns only how one system can provide the intended result under its operating conditions, use SYSE.2.
 
 A new operating condition, an effect on another System, a supplier limit, a technology or new evidence can invalidate the old problem–solution pair even while its backlog closes.
 
@@ -96,11 +96,9 @@ and currentness conditions for individual claims so it can revise a problem with
 
 ### SYSE.22:4 - Solution
 
-Maintain a finite selected problem portfolio and a separately identified set of System-family options. Connect
-them through decision-bearing correspondence claims, compare them under the current use and evidence, and end the
-pass with one replayable choice or probe result. Observations from either side can then reopen the other without
-discarding archives and lineage. A supported current comparison can remain usable while its carrier ages; neither
-retention nor an unchanged receiving use requires a fresh trial.
+What have you learned about the use that would change the design? What have you learned about a design that would change your account of the problem? Start with the answer you have. Trace the proposed behaviour to its effect on the user and on other affected Systems. Ask which alternatives could change that effect and which would still qualify for the decision at hand.
+
+Keep the problems that merit attention now in a finite portfolio and the System-family options under consideration in a separate set. Show how each finding connects a problem to an option and how it bears on the choice. Preserve earlier alternatives, their origins and the grounds for revisiting them. A supported comparison can still settle the choice after its source document ages. When uncertainty matters, decide whether it is worth investigating before choosing.
 
 #### SYSE.22:4.1 - Pattern-Use Unfolding
 
@@ -119,7 +117,7 @@ research, realization, integration, operation, and decision Work can overlap.
 4. **System-family options.** Actual Systems and configurations, candidate architectures, family membership and
    effectivity rules, and possible-future specifications are identified separately. For each option, state what is
    realizable now and any builder or platform change it requires.
-5. **Problem–option correspondences.** For each relied-on pair, work out what its evidence does to admission, comparison, a protected characteristic, an affected System or the next action. A changed load can preserve admission: if both controllers' rated ranges cover every new load, retain both on that ground. If a possible load crosses one rating, establish whether it can occur before claiming that it excludes the controller. Identify the particular conclusion still open.
+5. **Problem–option correspondences.** For each relied-on pair, work out what its evidence does to admission, comparison, a protected characteristic, an affected System or the next action. For example, if both controllers' rated ranges cover every new load, retain both on that ground. If a possible load crosses one rating, establish whether it can occur before claiming that it excludes the controller. Identify the particular conclusion still open.
 6. **Compare eligible options.** Apply the guards for the same use and operating conditions. Compare the eligible options on the declared result and resource characteristics, including protected losses and consequences for affected Systems. An eligible rival that is at least as good on every chosen characteristic and better on one excludes the option from a Pareto Front. To place an option on that Front, rule out domination by each eligible rival. A known advantage or a bound can settle a comparison even with another measurement missing. First check that at least one combination of the performance values fits the evidence for the stated System or family and use. Conflicting inputs require a return to their basis before they can support this comparison. If every admissible combination gives a proposal a dominating eligible rival, exclude the proposal. The identity of that rival may still be open. Establish which option to pursue when the receiving decision requires it. Identify any comparison that could change front membership. If the decision uses the order of a particular pair, report any uncertainty in that order even when membership is settled. An archive, a Front and the decision `OptionSet` each retain their own membership rule.
 7. **Choice or probe.** The current `OptionSet` is fixed. The deciding Agent performs comparison-and-choice
    Work, applies `C.11.CRC` when a finite configuration-relative contribution comparison is needed, and applies
@@ -146,25 +144,15 @@ triggering event through the proposed behaviour to the effect on the user or ano
 is a use–concept pair, its conditions, any material uncertainty and the connection that is supported or has failed.
 
 
-Identify what the observation changes. It may contradict the predicted effect, expose an omitted condition,
-change the value of the effect, or make a new means available. These lead to different engineering questions.
-For example, repeated network outages can change “minimize purchased peak power using cloud forecasts” into
-“maintain occupied-building comfort during a demand reduction, including loss of network service.” The new
-formulation retains the useful outside result and adds a condition that the old means did not meet. It does not
-make reduced comfort acceptable simply because the incumbent cannot deliver it.
+Find out which prediction the observation puts in doubt. Did the proposed System deliver its contribution? If it did, did the recipient benefit? A newly observed circumstance can defeat the design while leaving the purpose intact. A change in what the recipient values can make a working design less useful. Identify what the user wants to improve, which outcomes would rule a proposal out and which means the team is free to replace.
 
-A new means can instead initiate the inquiry: a local controller may make coordinated short demand reductions
-possible where only fixed schedules were previously affordable. Ask which use would benefit, what change in
-behaviour could supply that benefit, and which operating condition could defeat it. Keep a technically
-interesting challenge in the archive until there is a reason to spend current project resources on it.
+For example, take “minimize purchased peak power using cloud forecasts.” The building owner wants to reduce peak demand. The operator has agreed to keep occupied rooms within a specified temperature range. The engineers proposed cloud forecasts as a way to reduce the peak. During a network outage, the controller loses its forecast. Check what it can still do locally. If it can protect the rooms only by abandoning the reduction, compare ways to reduce the peak during an outage while keeping the agreed temperature range. The outage gives a reason to question reliance on the network. The operator's undertaking still applies.
+
+An available means can also prompt the inquiry. For example, a new local controller may make coordinated short reductions possible where only fixed schedules were previously affordable. Ask who would benefit, how the change in behaviour would help and when it could fail. Retain an interesting possibility in the archive until there is a reason to spend project resources on it.
 `C.40.CD:4.1–4.5` supplies this general reciprocal development of a problem and a way; here the returned
 question must bind an engineering use, family configurations and realization conditions.
 
-Preserve the obligation or interest behind the earlier formulation. Distinguish correcting a mistaken
-description, negotiating a different wanted result, and exploring a deliberately relaxed condition. A solution
-to the relaxed question answers the original only if its result can be returned under the original condition.
-When interests or authority remain contested, return that specific formulation question to the competent
-decision participants. Do not hide it as a low score for a design variant.
+For each revision, say what changed and on whose evidence. Correct a mistaken account of use when the observations warrant it. If the parties have stipulated a particular means or result, establish who can agree to a substitution. A trial with a relaxed limit can help locate a difficulty. To rely on its result for the original use, show how the original limit would be met. Take disputed aims or authority to the participants entitled to settle them before scoring the designs.
 
 The result of this inquiry is a revised problem record and a reasoned relation to its predecessor: retained
 need with corrected conditions, a distinct new need, a superseded premise, or an unresolved disagreement.
@@ -202,24 +190,13 @@ new actual Systems or establish that current installed units realize the specifi
 
 ##### SYSE.22:4.1.3 - Test the join between use, variant and means of realization
 
-A correspondence becomes useful when an engineer can follow why the variant could answer the problem.
-For each relied-on pair, connect the outside result to the proposed behaviour, the required configuration,
-the means of obtaining it, and the evidence the receiving decision needs. Use the supported realization branch
-from `SYSE.3:4.2–4.4`, a platform result from `SYSE.12:4.1`, and the applicable `SYSE.10` evidence
-assessment where these answer the question. Open only the first unsupported result that can change
-the decision.
+Start from the choice. To eliminate a variant, one established failure of an applicable admission rule can suffice. To include it, check how it would meet each applicable rule in the configurations for which you propose it. For a comparison of benefits or burdens, take each difference that could change the choice and follow it through the alternatives it affects. Look for a common cause when several claims rely on the same means. A result for that means can settle several comparisons together.
 
-The conditions must hold together. A candidate that fits one board, a test that covers another firmware
-realization, and a service procedure for a third installation do not combine into one supported family option.
-Likewise, separate statements that two trials can each use the only rig this week do not make their simultaneous
-commitment feasible. Compare compatible configurations, conditions and receiving decisions, and check shared
-capacity where the portfolio relies on simultaneous Work. Use `SYSE.20` when overlap or acceptance of a
-partial result is the engineering question.
+For each such problem–option pair, connect the intended effect to the proposed behaviour, the configuration that could supply it and the means of obtaining that configuration. Identify what the existing evidence establishes about this connection. Use the applicable results from `SYSE.3:4.2–4.4` for realization, `SYSE.12:4.1` for a platform contribution and `SYSE.10` for the evidence. Start further inquiry where a missing result could change the decision.
 
-Keep two different conclusions visible. An option can deserve development attention while its operational
-admission remains unresolved. A bounded experiment can be feasible even when its subject variant is not yet
-admissible for ordinary use. State the scope of admission at the receiving decision; evidence sufficient to
-select a probe does not become evidence that permits deployment.
+Check whether the claims hold together. For example, evidence for one board and a service procedure for another support the proposed configuration only if both apply to it. When several proposals rely on one resource, compare the capacity and timing each needs with what is available to them together. Use `SYSE.20` for the feasibility of concurrent work or the acceptance of a partial result.
+
+An experiment can be worth doing precisely because the variant's suitability for service is in doubt. Establish what permits the experiment and what the findings could settle about development or service. An observation that disqualifies one option can make a planned experiment on its other merits unnecessary. If a narrower use remains open, ask which observations still matter for it.
 
 Use a failed join constructively. If a variant cannot be tested within the existing arrangement, the result
 may be a precise builder investment question for `SYSE.23`. If the proposed behaviour cannot supply the
@@ -232,9 +209,11 @@ Run the candidate forward far enough to reveal the consequential mismatch. A mod
 case, a supplier answer or a performed trial can supply that result at its own evidential strength. Relate it
 back to the problem before generating another variant.
 
+The examples below show how the same inquiry can lead to a different design, a revised account of the problem or a change in how to obtain the System.
+
 | Result that changes the inquiry | Engineering revision | What remains to be established |
 | --- | --- | --- |
-| A candidate achieves the stated output but an occupant or service System is worse off | Correct the problem's consequence or protected condition; revisit dependent alternatives | Whether a replacement candidate satisfies the corrected use |
+| A candidate delivers its stated output but leaves an occupant or service System worse off | If the design violates an existing limit, change or exclude the design. If the team overlooked a consequence, find out who bears the loss and how it affects the use | Whether the loss rules out a variant, changes a preference or calls for an agreed change in the terms |
 | A new means makes a previously unattainable use plausible | Add a use–concept pair and compare its worth with the selected portfolio | Actual demand, feasibility and admission; technical possibility alone supplies none of them |
 | Different family members require incompatible assumptions | Separate their applicable conditions, introduce a justified branch, or change the family basis | Shared resources and cross-member consequences under the proposed arrangement |
 | The target variant is plausible but its construction, evidence or support cannot be obtained | Keep its promise conditional and frame the limiting builder relation for `SYSE.23` or the obtaining question for `SYSE.24` | A compatible supported means of obtaining the result |
@@ -252,9 +231,9 @@ may require extra configuration, spare parts, qualification or service Work. The
 necessarily the sum of isolated variant estimates; common tools can save work while common scarce resources
 can create conflicts. Do not claim family superiority from two separate local wins.
 
-A revealing probe is worth selecting only if an obtainable outcome could change this comparison enough to
-justify its full burden. The current result can also be enough to choose, retain a tie, reject, narrow or stop.
-Use the existing decision account in `C.11`.
+Identify the chooser and the alternatives that party can decide between. For a team allocating an experiment, a trial can itself be the selected option. For a product owner comparing designs, the same trial can supply grounds for a later choice.
+For a discretionary probe, ask what you would do on the present evidence. Which obtainable finding would change the choice or settle a question on which the recipient needs assurance? Consider the chance of obtaining that finding in time, the difference it would make and the full cost of finding out. A cheaper observation may settle the question, or a first failure may make the rest of the trial unnecessary. A commissioned test or explanation has its own terms of completion. The available evidence may support a choice, a tie, rejection, a narrower result or a stop.
+Use `C.11` for each choice. Before acting on it, establish who may authorize the work and whether the performers, means and permissions are available together. If a condition fails, reconsider the affected options.
 
 ##### SYSE.22:4.1.6 - Pass the unresolved engineering question at its actual scope
 
@@ -265,7 +244,7 @@ worth making to enable later changes. Send the expected change family, blocked c
 configuration and realization basis, protected conditions, horizon and relevant uncertainty. The receiver
 constructs its investment alternatives; the `SYSE.22` choice does not select an investment for it.
 
-Use `SYSE.24` when the needed contribution is clear and the remaining comparison is how to obtain it.
+Use `SYSE.24` when the needed contribution is clear and the remaining comparison is how to obtain it. Use `SYSE.14` when a party needs to decide which actual units or proposed configurations may enter a particular use or stage of work. Supply the intended use, applicable limits, evidence and any permissions or undertakings that bear on release.
 If the question instead concerns wider agreement about the problem, return that question to the relevant
 problem-structuring or strategy practice.
 
@@ -298,97 +277,74 @@ and why the choice rule permits a choice, rejection, probe, or reroute as the ne
 
 ### SYSE.22:5 - Worked Case: Heat-Pump Controller Family
 
-In this constructed case, a manufacturer maintains heat-pump controllers for occupied apartment buildings. The current decision concerns
-the controller family and a reversible building pilot. Installed controllers and a laboratory unit are actual
-Systems; the options below are possible-future specifications under the family's architecture and effectivity
-rules.
+This example shows how to choose an experiment when a change in use has reopened the design of a System family. A manufacturer maintains heat-pump controllers for occupied apartment buildings. The installed controllers and a laboratory unit are actual Systems. The alternatives are proposed specifications for family members. The manufacturer has one window for a reversible building pilot.
 
-The earlier selected problem was peak electrical demand during cold mornings. The preferred specification used a
-schedule optimizer and cloud forecast service. These three field observations now reopen the comparison:
+The building owner wants to reduce peak electrical demand on cold mornings. The earlier design used a schedule optimizer and cloud forecasts. Three findings reopen the comparison.
 
-1. several buildings lose network service during the coldest periods;
-2. compressor cycling increases service calls in one installed configuration; and
-3. a new tariff rewards short demand reductions but penalizes slow recovery that leaves occupants cold.
+1. Several buildings lose network service during the coldest periods. In the proposed cloud-only design, the controller returns to ordinary heating when the forecast is lost.
+2. In one installed configuration, frequent compressor cycling increases service calls.
+3. A new tariff rewards short demand reductions and penalizes slow recovery. In a slow recovery, occupants may also be left cold.
 
-The current problem portfolio and System-family options produce four correspondence rows:
+Three questions now matter. How far could the controller reduce the peak and still restore normal heating promptly? Could it sustain the reduction during an outage? How would it affect cycling? The engineers trace the effects as in §5.1. To keep reducing demand during outages they propose local fallback. To reduce cycling they propose variable-speed control with the incumbent local controller. Both alternatives call for a fresh estimate of peak power and recovery time. They keep the cloud-only proposal for comparison. The following examples of problem–option correspondences identify where an investigation could change the choice.
 
 | Problem record | System-family option | Decision-bearing correspondence |
 | --- | --- | --- |
-| peak demand, now with recovery-time and occupied-temperature acceptance | cloud schedule specification | Network loss makes the option inadmissible without a qualified fallback; recovery time enters comparison. |
-| network-loss continuity | local-fallback specification | Local forecasting can change continuity and recovery, but processor-load and fallback evidence are missing. |
-| compressor cycling for the affected configuration | variable-speed-control specification and incumbent control | Variable speed can change cycling and energy use while increasing calibration and service burden. |
-| speculative voice-control request, retained only in the archive | voice-gateway specification, retained only in the option archive | No current use or affected-System consequence gives this pair decision priority. |
+| Peak demand and recovery in occupied rooms | Cloud-only scheduling | With a connection, reducing the peak for longer can delay recovery. Estimate peak power and recovery time for the same cold morning. |
+| Continuity during network loss | Local fallback | Cloud-only scheduling abandons the reduction when the link fails. A local forecast could sustain it. Check processor load, room temperatures and recovery. |
+| Compressor cycling for the affected configuration | Variable-speed compressor with incumbent local control | Variable speed can change cycling and energy use while increasing calibration and service burden. |
+| Voice-control request in the archive | Voice gateway in the option archive | The team identified no current use that would justify spending the pilot window on voice control. |
 
-The final row explains archive retention and current non-selection; it supplies no `OptionSet` member. The first
-three rows are the complete correspondence set used by the current decision.
+The first three rows identify three problems worth investigating. The voice-control request stays outside the current decision. To judge either new design, check its effect on all three problems. For example, does local fallback increase cycling? Can the incumbent local control keep the reduction in effect with the variable-speed compressor? A promising answer to one problem can expose a failure on another.
 
-The earlier Front compared energy use and peak demand. The current comparison uses a new candidate set and eight characteristics: continuity, recovery time, occupied-zone temperature, peak power, compressor cycling, processor load, calibration effort and service burden. Establish eligibility and compare the surviving options on this basis before declaring the new Front.
+The earlier Front compared seasonal energy use and peak power. Suppose independent estimates put every candidate within the agreed seasonal energy budget and the product-family owner regards the remaining differences in seasonal use as immaterial for this development choice. Keep that budget as an admission condition. Reopen the estimates if operating schedules change. Compare the eligible options on continuity, recovery time, occupied-zone temperature, peak power, compressor cycling, processor load, calibration effort and service burden. With new options and new grounds for comparison, establish the Front again.
 
-The fixed current `OptionSet` has three members:
+For the product-family owner, three development options are under consideration.
 
 1. continue developing the cloud-schedule specification;
 2. develop the local-fallback specification; or
 3. develop the variable-speed-control specification.
 
-Safety and occupied-zone comfort are hard guards. The remaining characteristics are compared by a partial order. The cloud-schedule specification without a qualified fallback fails the network-loss guard. Variable-speed control retains the incumbent local control and is admitted in configurations with the matching output board. Local fallback still lacks evidence about processor load and cold recovery in the two configurations proposed for it.
+Suppose the manufacturer and building owner agree on these rules for the development comparison. For each configuration the product-family owner checks whether the design meets the safety limits, keeps occupied rooms within the range the operator has promised and sustains the specified demand reduction through the outage. The safety and temperature limits apply throughout the exercise. To qualify, the rooms have to return to the narrower normal temperature band in less than 20 minutes after the reduction ends. Peak processor load has to stay below 70% throughout. The product-family owner compares eligible options by the partial order in §4.1, using the agreed directions of improvement for the eight characteristics.
+
+The cloud-only option fails on continuity. Assume the existing evidence supports variable-speed control under all these conditions where the matching output board is fitted. For local fallback, the product-family owner lacks evidence about processor load and recovery under network loss in the two proposed configurations. Assume the other admission checks are supported, including continuity in the specified outage. A failure during the trial would reopen any affected finding.
 
 The **controller-family council** is the deciding Agent. Its current assignment authorizes it to choose the next
 engineering probe, or decline new probing on the present basis, and allocate no more than 160 engineering hours.
-A building operations manager
-authorizes any occupied-building trial; the product-family owner authorizes later adoption. The probe
-choice grants neither authority.
+The building operations manager decides whether to permit an occupied-building trial. The product-family owner decides on later development and adoption. Selecting a probe settles neither question.
 
 The council uses one shared comparison basis:
 
-- The fixed `OptionSet` remains cloud schedule, local fallback, and variable-speed control.
-- The current `BeliefState` contains the three field observations, the hard safety and comfort guards, the cloud
-  option's network-loss failure, the variable-speed option's admitted local control, and the missing local-fallback
-  processor-load and recovery evidence.
-- The `OutcomeModel` specifies which observation changes admission. To qualify local fallback for both proposed configurations, it must pass in each. A demonstrated failure in either excludes that two-configuration proposal. Keep the observation for each configuration, including any narrower use it supports. Compare local fallback and variable-speed control for the same buildings and conditions where both are applicable. The calibration trial changes estimates of variable-speed burden while leaving the local-fallback admission question open.
+- The council's `OptionSet` consists of the two trials below and proceeding without one. Which result could change the owner's development decision in time?
+- The council's `BeliefState` includes the three findings, the owner's admission rules, the failure of cloud-only scheduling, the evidence for variable-speed control and the remaining uncertainty about local fallback.
+- The `OutcomeModel` links findings to eligibility. The local-fallback proposal covers two configurations. A failure in either one excludes that joint proposal. A supported pass in one can still matter for that configuration. If a necessary check remains unresolved and no failure is established, eligibility remains open. The calibration trial can refine the expected burden of variable-speed control.
 
 | Candidate next probe | Bounded burden | Distinguishing observations | Effect on the current decision |
 | --- | --- | --- | --- |
-| Scripted network-loss and cold-recovery trial | 96 engineering hours, two hardware-in-the-loop bench days, one three-day reversible building-pilot window, and about one week of decision delay. | In each of two representative building configurations: no safety violation; occupied-zone recovery inside 20 minutes; and controller processor load below 70%. The outcome is contrary if either configuration has an established safety or comfort guard failure or a processor load at or above 70%. Incomplete, uncertain or otherwise non-decisive observations remain unresolved only when no such failure has been established. | A pass in both admits local fallback for the two tested configurations. Where variable-speed control is also applicable, both options can now be compared and their ordering is open. A demonstrated failure rules out the joint proposal. Record which configuration failed and which claims still hold for the other. If the evidence is inconclusive, report which admission question remains open. The council can finish with that result or consider further work when the investment decision warrants it. |
-| Variable-speed calibration trial | 128 engineering hours, four calibration-rig days, the same single building-pilot allocation, and about two weeks of decision delay. | Calibration effort and service burden may fall or rise within the currently supported range; the trial does not observe network-loss recovery or local-fallback processor load. | Either bounded outcome refines the burden comparison for variable-speed control within its supported configurations. The local-fallback admission question remains open. |
-| No probe | No immediate trial resource use or delay; preserves the scarce pilot allocation and engineering capacity. | No new observation. | Retain the qualified current comparison: cloud-only fails the guard, variable-speed control remains admitted in its supported configurations, and admission of local fallback for both proposed configurations remains open. Later development or adoption still belongs to its competent owner. |
+| Scripted network-loss and cold-recovery trial | Up to 96 engineering hours, two hardware-in-the-loop bench days, one three-day reversible building-pilot window and about one week of delay. | For each configuration check continuity, safety and occupied temperatures. Measure recovery from the end of the reduction and peak processor load over the exercise. A recovery time of 20 minutes or longer fails the timing check. A peak load at or above 70% fails the load check. A range of possible values that includes both passing and failing values leaves that check open. | Passing all applicable checks in both configurations admits the joint proposal to the owner's development comparison. Compare the two options wherever both qualify. Preserve any narrower result. If a bench failure already settles the decision, reconsider the need for the pilot before spending the window. |
+| Variable-speed calibration trial | 128 engineering hours, four calibration-rig days, the same single building-pilot window and about two weeks of delay. | Calibration effort and service burden may fall or rise within the supported range. | Either result refines the comparison of burdens for variable-speed control. The processor load and recovery of the local-fallback controller remain open. |
+| No probe | Preserve the pilot window and engineering capacity. Proceed without trial delay. | No new observation. | The owner can consider variable-speed control where supported. Cloud-only scheduling fails the continuity check. Local fallback remains open for the two configurations. |
 
-The `ChoiceRule` compares obtainable probes with using the evidence already available. The network-loss trial can settle whether the council may include local fallback in the next development comparison. In the first resource situation of this case, the council judges that resolving this question before the next family
-investment is worth the 96 hours, scarce pilot allocation and one-week delay. Assume that capable performers and
-the windows can be obtained, and that this allocation does not displace more valuable protective or development
-Work. Those benefits, costs and conditions support selection within the 160-hour ceiling. The calibration trial
-cannot resolve that question. The deciding Agent applies `C.11` and records
-`ChoiceResult-HPF-1 = probe_again` for the network-loss and cold-recovery trial.
+The council's `ChoiceRule` weighs the difference each trial could make against its full burden. Suppose the next investment will fix the controller hardware for several years. The two proposed configurations have the larger processor for local fallback and the matching output board for variable-speed control. Local fallback could spare the manufacturer a costly compressor change. Suppose the investment in that change would outweigh any saving the calibration trial could establish. Without new evidence the owner would have to set local fallback aside for this investment.
 
-In the paired resource situation, the same discriminator would consume the only pilot window needed for already
-supported protective maintenance, or no competent performer can use it before the investment decision. The
-council can decline that probe and retain the qualified comparison above. Local fallback stays unresolved; no
-observation or safety assurance is invented. A later owner can make a supported bounded development choice among
-admitted options.
+In this case the product-family owner can wait one week. The council judges the chance of avoiding that expense worth up to 96 engineering hours, the scarce pilot window and the delay. Assume the team and facilities are available, the pilot can obtain permission in time and the allocation would displace no more valuable work. The calibration trial would take longer than the owner can wait and would leave the decisive uncertainty open. Both trials separately fit the 160-hour budget. Together they would exceed the budget and compete for the one pilot window.
 
-In the selected-probe situation, after that `ChoiceResult`, a planning Agent must prepare the trial plan, the building operations manager
-must authorize the occupied-building trial, and assigned Agents must perform and interpret the Work. Family
-adoption remains a separate decision by the product-family owner. If pilot authority is withdrawn before
-the trial Work, a new decision pass records `reroute` and the missing authority without rewriting `ChoiceResult-HPF-1`.
-For a later observation, reconsider any of the three current problem–option correspondences and family results that depend on what changed. The
-voice-control archive entry remains unchanged.
+Under `C.11` the council records `ChoiceResult-HPF-1` with `choiceDisposition = choose_now` and the network-loss and cold-recovery trial as its `selectedOption`. It allocates 96 hours. For the owner deciding which specification to develop, waiting for that trial can warrant `probe_again`.
+
+Now suppose the pilot would displace more valuable protective maintenance, or the team could only start after the investment decision. The council can decline the probe. The product-family owner can still proceed with the qualified option where it applies. Eligibility of local fallback remains open.
+
+Before starting the occupied-building trial, establish that the plan is suitable, the operations manager has granted permission and qualified performers can conduct and interpret the trial. If the manager refuses or withdraws permission, retain the record of the council's choice. Ask what the bench trial alone could settle. The council may select a different trial within its remit or proceed without one. Direct any request for an exception to the party entitled to grant it. The owner retains the separate decision on adoption.
+
+For any later observation, revisit each correspondence and family decision that depends on it. In this example the controller results leave the archived voice-control request unchanged.
 
 For currentness, first keep the same configurations, relied-on observations, calibration, rights and supported
 use while only the source export date changes: the comparison remains usable. Now change a controller
 configuration so that the relied-on processor-load evidence no longer covers it, or let a calibration or
 pilot permission window end. Reopen or suspend the uses that relied on the changed condition. Keep the needed
-qualification with the comparison for later receivers. The case’s
-20-minute and 70% limits are receiving acceptance conditions, not universal thresholds supplied by this pattern.
-Their protective basis and any proposed amendment require the relevant engineering judgement and authority;
-merely choosing or declining a probe changes neither.
+qualification with the comparison for later users. The project adopted its own timing and processor limits. A proposed amendment goes to the parties with the engineering grounds and authority to change them.
 
 #### SYSE.22:5.1 - Construct the family account behind the probe and use its return
 
-The heat-pump case starts with observations, not three fully formed alternatives. To obtain the specifications
-above, the engineers first retain the outside need for acceptable heating and change the problem from
-peak reduction alone to peak reduction with continuity and timely recovery. Following `SYSE.2:4.3`, they
-trace the cloud command through the connection, local controller and compressor to the occupied-zone effect.
-The trace exposes the missing behaviour during disconnection. Continuing with only a lower peak-power target
-would leave that failure intact.
+How did the engineers obtain the alternatives in §5? Following `SYSE.2:4.3`, they trace the forecast through the connection, controller and compressor to the occupied rooms. Losing the forecast breaks the proposed means of reducing demand. They retain the peak-reduction objective and the operator's undertaking to protect occupied rooms. They add the outage to the situations to be covered and establish with the owner how quickly normal heating is to resume.
 
 They then vary the means at the failed connection. One proposal adds an independently functioning local mode;
 another changes compressor control while retaining the existing local protection. The cloud-only proposal is
@@ -398,17 +354,11 @@ that connection and stays outside the selected portfolio.
 For this constructed account, assume the larger processor is available only in two controller configurations,
 and that the variable-speed compressor needs its matching output board. The option descriptions therefore
 name those combinations and the effectivity proposal; they do not offer every feature on every installed unit.
-The local-fallback option's conditional status is precise: a plausible configuration exists, but the current
-decision lacks the load and recovery evidence that would permit its admission. The rig and occupied-building
-window in §5 explain how that uncertainty could be resolved.
+The larger processor makes local fallback plausible. The proposed trial in §5 would tell the owner whether both configurations qualify if the observations settle the outstanding load and recovery checks.
 
-Now suppose the authorized trial passes in both configurations with the larger processor. Local fallback qualifies there. Variable-speed control qualifies where its matching output board is available. For a building where both options qualify, a comparison showing that each has an advantage on a different declared characteristic would keep both on the Front for this two-option comparison. The trial alone leaves that ordering open. These results support the family owner’s comparison for the applicable buildings. Release and use on other boards require their own grounds. The problem portfolio still has three selected problems, and the voice-control request remains in the archive.
+Suppose the authorized trial passes in both configurations with the larger processor. Local fallback now qualifies for the development comparison there. Both also have the output board for variable-speed control. The owner wants to know whether avoiding a compressor change is worth any extra service work. Compare both candidates in the same building and operating profile. If one reduces peak power more and the other incurs less service work, each has an advantage. Both remain on the Front for this two-option comparison. The trial establishes eligibility. Determining the advantages takes the additional comparison. Before releasing any unit to service, apply `SYSE.14` to its configuration and intended use. The portfolio still contains three selected problems.
 
-The next supplier-change inquiry reveals that producing and assuring more combinations with rig `R4` requires
-repeated interface work. The returned `SYSE.23` question is specific: for the named controller family and next
-supplier replacement, which target, rig and evidence changes would reduce that repeated work while preserving
-the existing comfort and configuration limits? Local-fallback evidence supplies one applicable input; it does
-not settle the supplier interface or evidence-reuse questions in `SYSE.23:5`.
+A separate supplier-change inquiry reveals that producing and assuring more combinations with rig `R4` calls for repeated interface work. Which changes to the controller, rig and evidence would reduce that work while preserving the comfort and configuration limits? In the investment example in `SYSE.23:5`, the manufacturer expects to qualify a second supplier even if it keeps the current type of compressor. The fallback trial can inform claims about the two configurations tested. Identify which of those claims depend on the interface before extending them to the new supplier.
 
 **Changed condition.** Suppose a later building requires the smaller processor, on which the fallback algorithm
 would exceed the same load limit. The passed trial remains valid for its two configurations. The revised family
@@ -430,7 +380,7 @@ Watch for these six recurring biases:
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| requirements-freeze bias | The approved backlog becomes the permanently current problem. | Recover the world-side situation and the receiving claim's applicable premises, including real time limits; reopen only decisions affected by their change. |
+| treating the backlog as fixed | The approved backlog becomes the permanently current problem. | Recover the world-side situation and the receiving claim's applicable premises, including real time limits; reopen only decisions affected by their change. |
 | solution-fixation bias | Every observation becomes a modification of the incumbent design. | Reopen both problem formulations and family alternatives; admit a branch, replacement, or stop when supported. |
 | archive-as-portfolio bias | Everything worth remembering receives current attention and budget. | Keep retention membership separate from current portfolio membership. |
 | one-Front bias | Points from changed candidates or comparators are plotted as one improvement curve. | Identify each Front and its basis; make any cross-basis comparison separately. |
@@ -445,7 +395,7 @@ Watch for these six recurring biases:
 - [ ] Actual Systems and configurations remain separate from possible-future specifications.
 - [ ] Every option identifies its family architecture, membership or variant rule, and effectivity basis.
 - [ ] Exploration archive, Fronts, and current `OptionSet` retain their own candidate and admission rules.
-- [ ] Each relied-on correspondence establishes which conclusion changes or holds for the revised conditions, or identifies what still prevents that decision.
+- [ ] Each relied-on correspondence identifies the effect on the decision or the question still open. The grounds cover every applicable admission rule for each option claimed to qualify. A failure is applied to the use and configurations it rules out.
 - [ ] The comparison identifies eligible options, the evidence for each claimed Front membership and any open comparison that could change it. It preserves protected losses and consequences for affected Systems.
 - [ ] The choice or probe result states its basis, rule, full burden and value when relevant, actual obtaining
       conditions, authority, and reopen condition. Retaining a supported result is not conditional on a new probe.

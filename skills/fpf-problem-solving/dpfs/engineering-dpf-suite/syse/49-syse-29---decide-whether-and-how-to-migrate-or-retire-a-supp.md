@@ -6,9 +6,9 @@
 
 ### SYSE.29:1 - Problem frame
 
-Use this pattern when deciding whether or how to change or retire a supported provision on which users, retained state, dependencies or support promises rely, or when an external change already affects those uses. Start by finding the affected uses and what must remain obtainable or transferable. Use those requirements to judge continued support, any proposed receiving path or an authorized end of reliance.
+Use this pattern when deciding whether or how to change or retire a supported provision on which users, retained state, dependencies or support promises rely, or when an external change already affects those uses. Start by finding the affected uses and what must remain obtainable or transferable. Identify separately what users still need, what each provider has undertaken and who can agree a change. Use those grounds to judge continued support, any proposed receiving path or an authorized end of reliance.
 
-The first result is a supported decision about continuing, changing or ending provision for the affected uses, or a precise account of what prevents that decision. For a selected change, identify an executable next increment. Name any missing consumer information, permission, compatibility or recovery result. A version label or removal date alone does not establish what users can continue to do.
+Decide what to keep, change or end for the uses in question. Identify any missing information about users, permission to move, compatibility or recovery that prevents the decision. When a change is selected, show who can move first, what they need and what the rest will still use.
 
 Use SYSE.27 when the old/new interface meaning is still undecided. A private unused prototype with no retained state or external obligation does not need this migration Method. A live provision cannot be treated as that prototype merely because recent traffic is zero.
 
@@ -33,11 +33,11 @@ Keeping every old path indefinitely is not a solution either. Unsupported depend
 
 Combine use observations with evidence of dependencies: configured clients, templates, scheduled and recovery work, retained records and provider commitments. Name the population and interval the evidence covers. A quiet observation window does not establish absence of infrequent use.
 
-For each materially different use, identify the required result, old configuration, retained state, relevant rights and support conditions. Distinguish a description that mentions the path from a live dependency on it.
+For each use, find what the consumer still needs to do and what the provider has undertaken to supply. Check which configuration, records, rights and support the work depends on. What would that consumer lose if the old service stopped today? Where a reference to the old service survives, find out whether anyone still uses it or has the right to call on it.
 
-Recover who can decide the change and who must provide the receiving result. If an independent provider controls availability, notice or withdrawal, use SYSE.18. If some consumers may be missing, state how that uncertainty affects the authorized decision.
+Who can authorize a change, who can provide the replacement and whose agreement does the change need? Use SYSE.18 where an independent provider controls availability, notice or withdrawal. When a provider can withdraw an operation while users still have a claim on the result, identify who has to arrange another way to supply it or agree a remedy.
 
-Find uses that must move together. Two apparently independent clients may share one writable data store, fixture, credential service or operating window. Group a next increment by those dependencies when separate movement would create an unsupported combination. Retain independent uses as separate options.
+**Find which users can move independently.** Suppose one moves and another stays. Could work through one version change data, occupy a fixture or consume support time the other needs? Try the reverse order. Check access, interchange of results and recovery for both users in each arrangement. A common dependency can allow both uses if the resource can serve them together. Where a proposed order would prevent one use, consider changing the order, protecting that use during the transition or moving the dependent users together.
 
 Establish what users must still do after the last ordinary request. Use the evidence that can reveal each consequential dependency, including interface contracts, records of use or the account of a user who knows an infrequent task. Recovery, interpretation of retained results and reproduction of an earlier configuration can create a future need even when no new production work is planned. When information about a consumer remains unavailable, state what observations were possible and which consequential reliance is still uncertain.
 
@@ -53,11 +53,11 @@ For a proposed transition, work forwards from the old state and backwards from t
 
 Locate the point beyond which return no longer preserves the required result. New-only data, a removed decoder, a revoked permission or consumed material can cross that point. Before it, a tested return may restore the old use; after it, the feasible continuation may be forward repair, a separately qualified restoration with a stated loss, or an authorized interruption. Compare transition choices with that boundary visible.
 
-Choose coexistence duration by the work it permits and the burden it creates. It should give the affected consumers time and means to establish their receiving uses while containing the risk of sustaining old provision. A provider withdrawal date is a constraint on available choices, not evidence that the migration fits. If migration capacity cannot meet it, compare narrower support, another receiving arrangement, an altered commitment and an explicit end of reliance with the holders who can decide them.
+Choose how long to keep both services by identifying the work each consumer and provider still has to do. Check that the available people, tools and time can cover preparation, normal service, the move and recovery together. If a provider’s withdrawal date leaves too little time, compare temporary assistance, a narrower service, an alternative provider and an authorized end to the use. Establish which changes the existing agreement allows and which need a new decision.
 
 #### SYSE.29:4.3 - Construct one executable next increment
 
-When a use is selected for migration, choose a representative affected use that can move under the actual permissions. Name its source configuration and state, receiving configuration, conversion or transfer operation, dependencies, assistance, acceptance question and recovery boundary.
+Start with a use that can move under the actual permissions, together with any uses that have to move with it. If you propose widening the change later, include a case that tests what the next group shares with the first. Identify the old and new configurations and state, what to transfer or convert, the dependencies and help needed, how the consumer can check the result and when return would cease to work.
 
 Specify what will stop expansion: an unusable result, an unqualified variant, unknown partial effects, a lost support commitment or a violated constraint. Retain the previous path only where its continuing risk and obligations allow it. If no safe return exists, make the forward-repair or outage condition explicit before the change.
 
@@ -81,35 +81,35 @@ After a move, observe the next consequential use, including delayed tasks where 
 
 #### SYSE.29:4.5 - Give retirement an explicit scope
 
-Before ending the old provision, give each remaining supported use an actual disposition: qualified transfer, continued bounded support, an available outside result, or an authorized end of reliance with its consequences understood. State the consequences of that disposition for the affected users, retained state, rights and support obligations. Do not present an unresolved disposition as migration success.
+For each use still covered, establish how the user can obtain the result after the change. Check an actual transfer, continued support for that use or an available outside service. Where the use will end, identify who can decide, what the parties have agreed and which rights and obligations remain. If any use is unresolved, identify how this affects the proposed closure.
 
-Separate cessation of new requests, removal of a served interface, deletion of resources, retention of records and loss of the ability to interpret those records. They can require different actions and permissions. Retaining an export file is insufficient if the needed content, identity or receiving reader is lost.
+Decide separately when to stop new requests, remove an interface, release resources or delete records. Who might need to interpret retained records later? Check whether that user can still identify, read and use them with the tools and permissions that will remain. An export may also need a decoder, configuration information or continued help.
 
-Update the user-facing entry and support information when the actual availability changes. Remove obsolete access or resources only under the applicable authority and retention conditions. If retirement is justified despite residual uncertainty, state the accepted exposure and response; do not claim that zero users or zero obligations was proved.
-
-Return the bounded decision, any completed increment, and any next work or premise still needed. A date, disabled button or quiet period does not by itself establish that the affected uses and obligations have been transferred, retained or ended under the applicable authority.
+Update instructions and support information as availability changes. Remove access or resources only under the applicable authority and retention terms. Where an authorized decision accepts uncertainty about residual use, state what loss could still occur and how to respond. Return what can end now, what still has to run and the evidence or decision needed for each remaining change.
 
 ### SYSE.29:5 - Archetypal Grounding
 
-A separate constructed software example concerns three consumers of preview-environment recipe v1. Two use it daily; the third is a quarterly recovery exercise. Recipe v2 is available for the ordinary service class, and the provider wants to stop maintaining v1.
+This example illustrates how to choose who can move first and when the old service can close. Three teams use recipe v1 to create preview environments. Two use it daily. The third uses it for quarterly recovery exercises. The agreement covers all three uses and permits equivalent replacement once each team has verified its use and the agreed notice period has elapsed. Recipe v2 is available for routine work.
 
-Thirty days of request logs show no use by the recovery consumer. Inspection of the recovery configuration finds a pinned v1 dependency and retained environment metadata in v1's format. “No recent requests” therefore does not close that use.
+Thirty days of logs show no requests from the recovery team. What would happen if the provider stopped v1 today? The recovery procedure names v1 and the records needed for the next exercise are in the old format. Check with that team how it can recover from those records.
 
-The first increment moves one daily consumer. Its request identifies the same service artifact, synthetic data and acceptance question on v2. A constructed trial returns the expected configured environment and successful connection test. In the adverse trial, creation times out after allocating resources; the operator identifies the partial environment before repair. The next action reconciles its configuration or returns to the still-supported v1 route under the tested conditions. It does not create another environment blindly.
+The daily teams need a configured environment they can connect to. Suppose the provider can run both versions during the transition, the teams have the necessary access and support, and their changes cannot affect each other’s state or the recovery exercise. The agreement allows each team to try v2 and move voluntarily while v1 remains available to all three. The first team can move without committing the others.
 
-The other daily consumer then moves under the same qualified conditions. Retirement still stops at the recovery consumer: its restoration procedure has not been exercised on v2, and old metadata must remain interpretable. A working ordinary preview is not that missing recovery result.
+In a trial the first team requests the same service artifact, synthetic data and test on v2. It checks the returned configuration and connects successfully. In a second trial the request times out after allocating resources. The operator locates the partial environment, checks what changed and either completes the configuration or uses the tested return to v1 after accounting for the partial allocation.
 
-Two continuations are possible. If a bounded recovery exercise and metadata-reading check establish the needed result on v2, the holder can decide the final move and end v1 under the actual support conditions. If they fail, the result is continued bounded v1 support, a different receiving arrangement or an explicitly authorized end of that recovery promise—not “all users migrated.” A retained decoder or qualified conversion may remain necessary after the old request endpoint stops serving.
+The first team confirms the result and moves. The second checks its own environment configuration and connection before moving too. The recovery team still needs to restore an environment from the retained metadata. A successful connection to a new environment would leave that question open.
 
-In the successful continuation, the provider supplies a tested metadata decoder preserving artifact, recipe, synthetic-data identity and result references; the quarterly consumer performs its representative recovery exercise on v2 with the needed access. Both daily uses and that recovery use now have qualified receiving routes under the stipulated conditions. New requests to v1 can end, while the retained decoder and protected evidence remain available for the applicable retention period. The provider closes the served endpoint only; deletion of the old records remains a separate decision.
+Have the recovery team try its procedure on v2 using the old records. If it cannot recover, keep v1 for that use where possible, find another provision or agree to change the undertaking. If the exercise succeeds, check who can authorize the move and which notice and retention terms still apply. A decoder or qualified conversion can remain necessary after the old request endpoint closes.
 
-Change the condition: the external provider now withdraws the old endpoint before the quarterly exercise can be performed, and no qualified return remains after v2 starts writing its new-only state. Indefinite v1 support is no longer a feasible option. The holders compare a temporary outside recovery arrangement, postponing the state-changing move, or an authorized interruption of that recovery promise. If none is qualified or permitted, the affected migration remains unresolved. Ordinary v2 uses whose conditions are independent can continue.
+Suppose the provider supplies a tested decoder for the metadata. It preserves the identities of the artifact, recipe and synthetic data and the references to earlier results. The recovery team uses it in a successful exercise on v2 with its own access. All three teams now have working alternatives. They confirm their moves. The provider gives notice and waits for the agreed period to expire. It can then stop accepting v1 requests and close the endpoint. Keep the decoder and protected evidence available for the applicable retention period. Deleting the records remains a separate decision.
+
+Now suppose an external provider withdraws the old endpoint before the exercise. Even if the provider were to restore the endpoint, v1 could not read new records written only in v2’s format. Postponing the write can preserve the data in a readable format. Who can now run the recovery procedure? Check what each provider still owes and which remedies the agreement allows. Compare an outside recovery service, delaying the change of format until the team has a qualified way to use the old data, and an interruption agreed with those entitled to decide. If the old endpoint is already gone, delaying the write alone leaves a gap in recovery. Report it and keep the unaffected daily uses running where their own arrangements permit.
 
 
 
-For a physical inspection or machining path, identify what the receiving party must supply. A contract to transfer named tooling, programs and rights requires delivery of those items in usable condition. An order for conforming finished parts can be met by a successor using its own qualified equipment and rights. If the authorized holder ends the use, resolve outstanding lots, evidence and duties for that disposition. Sending a drawing alone establishes none of these outcomes. Material already removed may require segregation, inspection, rework or replacement under the applicable engineering decision.
+For a physical example, compare two orders at the end of a machining contract. If the parties agreed to transfer specified equipment in working order, programs and the rights to use them, establish delivery, usability and transfer of those rights. If the customer ordered conforming parts and permits another setup, a successor can supply them with its own qualified equipment and rights. For work already in progress, identify the lots and evidence still needed and who remains responsible. Material already removed may call for segregation, inspection, rework or replacement under the applicable engineering decision.
 
-Migration can end when the uses in scope have moved to a supported path or reached another authorized outcome, and the remaining obligations have been transferred, retained or ended under the applicable authority.
+For each use, establish what has moved and whether the consumer can do the work. For each remaining obligation, find out who will honour it or on what authority it has changed or ended. These answers determine which parts of the old provision can close.
 
 ### SYSE.29:6 - Bias-Annotation
 
@@ -118,8 +118,8 @@ Daily traffic makes ordinary users visible and hides infrequent recovery, archiv
 ### SYSE.29:7 - Conformance Checklist
 
 - The evidence covers the users, dependencies, retained state and support obligations included in the decision. A complete record of requests can settle a question about traffic in its period. For retirement, account also for any right to make a future request.
-- The old/new result and compatibility conditions are concrete.
-- When a change is selected, its next increment can be performed and checked under actual permission.
+- The comparison identifies what each consumer can still do during coexistence and after the change. It explains which uses can move separately and which depend on one another.
+- The selected move fits the available permissions, support and capacity alongside continuing work. The receiving users can check its result.
 - Partial effects, return and forward-repair limits are explicit.
 - Retirement distinguishes interface availability, resource removal and retained information use.
 - Remaining obligations receive a truthful disposition, including any authorized residual exposure.

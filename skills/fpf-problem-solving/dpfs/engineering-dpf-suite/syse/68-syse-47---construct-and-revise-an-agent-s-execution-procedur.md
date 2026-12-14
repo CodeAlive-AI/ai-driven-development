@@ -5,7 +5,7 @@
 
 ### SYSE.47:1 - Problem frame
 
-**Use this when** the assigned work needs a practicable procedure connecting available operations, or an existing procedure repeatedly fails to use their results. A person can lose a carry between steps; an agent can retrieve the right rule again instead of acting on it. Start with the required result. For a repair, inspect how the existing procedure passed or lost the contribution needed for the next step.
+**Use this when** you need a way to connect available operations or a procedure repeatedly loses a result needed later. Start with what the work is meant to accomplish. For example, a person can lose a carry between steps and an agent can retrieve the same rule again after receiving it. Look for the decision or calculation that needed the result. Could the performer recognize it, get it in time and use it?
 
 The subject is the operative sequence and its conditions for progress, recovery and stop. It may be a written procedure enacted by a person, a supervised sequence or a software controller that prepares requests and consumes returns. A new procedure must be usable under its stated conditions and give the performer a way to recover or report an unfinished step. The result can also be evidence for retaining the current procedure or a specific condition that prevents use or construction.
 
@@ -23,7 +23,7 @@ Explicit control makes consequential conditions observable but adds complexity. 
 
 #### SYSE.47:4.1 - Recover the task and the permitted construction
 
-Identify the required result, the available domain operations, the interface conditions and what would show that the task is complete. For a repair, inspect a representative trajectory: what contribution was needed, what arrived, how it entered the next action, and where progress stopped. Distinguish a bad continuation from a missing or false return.
+Recover who needs the result, what they will do with it and how to tell when the work is complete. Identify the available operations, the terms of use and the limits on who may act. For a repair, follow an attempt from what was needed to what arrived, how the performer used it and where progress stopped. Distinguish a missing or incorrect result from a failure to use a good one.
 
 Choose the actual performer and implementation: written instructions with usable observations, a supervised sequence, or executable transitions. Establish who can inspect each condition and perform each operation. The procedure connects supplied operations; it cannot create missing arithmetic, domain judgement or bodily ability by naming another step. SYSE.52 constructs the actual next input and tool view; consume its selected evidence, provenance and reconstruction triggers rather than treating context assembly as an unexplained transition. Persisted memory construction belongs to SYSE.43; model parameter or adapter training to SYSE.45; a reusable operator to SYSE.48. Use those contributions if the proposed procedure depends on them.
 
@@ -31,7 +31,13 @@ When selecting a procedure, compare the feasible arrangements, including an exis
 
 #### SYSE.47:4.2 - Build the steps and their usable inputs
 
-For each necessary step, specify its required evidence, generated proposal if any, allowed external action, and the return that enables further work. Use an available operation directly where it suffices, whether a person performs it or a suitable tool executes it. When a step calls a model, give it the current task, relevant qualified contributions and a tool view containing supported operations with their actual argument and effect semantics.
+Work back from what the recipient will use. Which operation could deliver it? Which inputs can the performer obtain here? For each missing input find a way to supply it and a way for the performer to tell when it is ready. Continue until you reach available facts and actions or identify the missing capability.
+
+Now work forward. Put a producer before the operation that uses its result. Check whether either action can invalidate an input the other needs. Some operations can proceed independently. Preserve that freedom where the result permits it. Where order matters, identify what has to be ready before proceeding and what to do if it changes.
+
+At each choice, distinguish what the procedure settles from what the performer will decide. For a choice left to the performer, supply the grounds for choosing and a way to obtain the information that could change the choice. For a choice made by the controller, identify the observation it uses. If the controller cannot tell the situations apart, first look for an action that works in both. Where different responses are necessary, obtain a distinguishing observation, refer the choice to someone who can resolve it or hold the dependent action.
+
+Specify what the performer may do and which result the next operation uses. Apply an available operation directly when it suffices. When a step calls a model, give it the task, relevant evidence and a view of the available tools that explains their arguments and effects.
 
 Select evidence for its next use. Retain source, subject, time or edition and applicability where those distinctions affect the decision. Keep governing instructions separate from retrieved content; a document or tool response supplies data, not permission to rewrite the task. A compact summary must preserve the qualification on which the next action relies. Use SYSE.52 when that selection, compression or tool view needs construction. Pass it the receiving step and actual per-attempt state, consume the resulting input, and preserve its raw-evidence return and recovery operations.
 
@@ -39,18 +45,20 @@ Use per-attempt state only where a transition needs it: outstanding premises, su
 
 #### SYSE.47:4.3 - Implement observable continuations
 
-Connect the steps using predicates grounded in the task and interface. When assistance selection is unsettled, obtain SYSE.50's performer- and access-relative rule: the signal it consumes, the response it selects, its applicability and fallback. Implement that rule without treating confidence as a current fact, permission or resolved effect. A required fresh observation can use a direct rule without a calibrated estimator.
+For each instruction that depends on a fact, ask how the performer will know it at that moment. When the fact can change, identify what makes the observation usable until the action or how to check it again. For example, a reader can follow an instruction to use the applicable edition if the assignment identifies it or a source can say which edition governs this work. An edition number on the copy in hand only identifies that copy.
 
-Choose the conditions that determine the next permitted action, recovery or stop.
+When the choice of help is unsettled, use SYSE.50 to relate what the performer can observe to the appropriate response and fallback. Obtain current facts, permission and evidence of earlier effects where needed. A direct rule can prescribe a fresh observation without estimating confidence.
+
+Choose the conditions that determine the next permitted action, recovery or stop. Several rows can apply at once. Resolve their interaction from the task and interface. For instance, when a confirmation is missing and the budget is exhausted, preserve the unresolved attempt in the report. Only a permitted recovery within the available resources can proceed.
 
 | Observed condition | Continuation to implement |
 | --- | --- |
 | A qualified contribution supplies the needed premise | Record it as supplied and pass its usable result to the dependent action. |
-| A premise is missing, contradicted or no longer applicable | Open the specific lookup or bounded request that can supply it; retain the reason for reopening. |
-| The same query would repeat with the same relevant evidence and no justified refresh | Return the unresolved premise or select a different supported move; do not spend the entire budget rediscovering the same result. |
+| A fact is missing, contradicted or no longer applies | Identify what would resolve the question and obtain it if permitted and worthwhile. Keep the reason for checking again. |
+| Repeating the inquiry would leave the evidence and the decision unchanged. No further check is due. | Use another supported way to proceed or report what remains open. |
 | A proposal has malformed or unsupported arguments | Return the binding defect through SYSE.42 before execution. |
 | An invocation may have effects but its response is missing | Preserve the identity needed by the contract. Recover an available outcome through SYSE.26 and SYSE.42, or use a permitted repeat qualified for all remaining states. Hold a repeat whose safety depends on an unresolved effect. |
-| The actual completion predicate is satisfied | Return the observed result in a form the receiver can use. |
+| The observations establish the result needed for the task and all other work due for this task is complete | Return the result in a form the recipient can use. |
 | The task still lacks a required result and its budget is exhausted or no permitted useful continuation remains | Return the supported work and identify what is unfinished. If the last permitted operation supplied the complete result, deliver it. |
 
 When further reasoning or tool work needs adaptive allocation, consume SYSE.51's rule before another calculation, source inspection, sample, branch or model call. Pass it the actual intermediate result and remaining resources; enforce its completion reserve and sufficient-result stop. A cap alone does not choose a useful move before exhaustion.
@@ -67,11 +75,11 @@ If the current state, model premise or error bound is defeated, return to the na
 
 #### SYSE.47:4.5 - Exercise the candidate and retain only useful control
 
-Use SYSE.46 to qualify the procedure on representative tasks. A comparison with another arrangement needs a feasible baseline. Reuse applicable test results. Include an adequate contribution, a missing premise, changed relevant information and an uncertain effect when those branches are relied on. Use SYSE.49 when informative conditions must be constructed.
+Try a change of circumstances that should change the next action. Can the performer notice it before committing to that action? Also try a variation that leaves the decision unchanged. Together these checks can reveal a procedure that always follows the order of the first successful attempt. Use SYSE.46 to qualify the procedure on representative tasks. A comparison with another arrangement needs a feasible baseline. Reuse applicable test results. Include an adequate contribution, a missing premise, changed relevant information and an uncertain effect when those branches are relied on. Use SYSE.49 when informative conditions must be constructed.
 
 Inspect receiving-result correctness, needed access/use, restraint, unresolved effects and total effort. When the conclusion must extend beyond cases used to tune the procedure, use final comparison cases from outside that tuning. Compare delayed use when persistence is claimed and changed-condition use when transfer is claimed, retaining configuration and support identity.
 
-Retain a procedure that meets the required result at a justified total burden. Return a false sufficiency test to its predicate owner, failed execution to SYSE.42, and misleading feedback to SYSE.49. When a simpler procedure meets the same requirements at lower total cost, use it. Stop at the bounded executable result or its unresolved construction condition.
+Retain a procedure that meets the required result at a justified total burden. Return a false sufficiency test to its predicate owner, failed execution to SYSE.42, and misleading feedback to SYSE.49. If both procedures serve the same purpose equally well and cost decides the choice, prefer the one with lower total cost. Stop at the bounded executable result or its unresolved construction condition.
 
 ### SYSE.47:5 - Archetypal Grounding
 
@@ -79,11 +87,11 @@ Retain a procedure that meets the required result at a justified total burden. R
 #### SYSE.47:5.1 - Connect supplied arithmetic, recording and checking
 
 
-A person repeatedly loses carries when resuming short multiplications for a stock report. The target includes the exact product and a recoverable intermediate record. Arithmetic operations and an adequate column worksheet are already supplied; the missing construction is a sequence that preserves and uses their returns. Ordinary uninterrupted mental work remains the simpler way when those conditions do not call for the new procedure.
+This example shows how a later operation determines what to keep at an interruption. A person repeatedly loses carries when resuming short multiplications for a stock report. The reporting agreement calls for the exact product. The next person on shift also needs to resume from completed columns, so the supervisor asks for a recoverable intermediate record. The clerk can already multiply and has a suitable worksheet. The two shifts need a way to tell how far the calculation got. Ordinary uninterrupted mental work remains the simpler way when those conditions do not call for the new procedure.
 
-Construct the sequence: bind the expression to the stock task; place the digits in the supplied columns; after each digit operation write its result digit and carry into their next-use positions; resume from the recorded position; check and report the product. For 347 × 6, the person writes units 2 and carry 4 after 7 × 6 = 42, then tens 8 and carry 2 after 4 × 6 + 4 = 28, and obtains 20 from 3 × 6 + 2. The record and report give 2082.
+Each higher column consumes the carry from the column to its right. If work stops before a carry is written, that column may have to be done again. Write the stock expression in the worksheet. Record each result digit and its carry in their next-use positions before marking the column complete. On resuming, find the last column marked complete and use its carry in the next column. Start over at the units if none is complete. Replace any partial working in the unfinished column. Once all columns are complete, check and report the product. For 347 × 6, the person writes units 2 and carry 4 after 7 × 6 = 42, then tens 8 and carry 2 after 4 × 6 + 4 = 28, and obtains 20 from 3 × 6 + 2. The record and report give 2082.
 
-Add the actual recovery: if a carry's position is lost, retrieve the intact record under SYSE.43 or recompute that bounded preceding operation before continuing. SYSE.52 prepares a readable view of the layout and available writing means. If a calculator is the selected aid, SYSE.42 checks its entered expression and uses the display; an incorrect 374 × 6 entry returns to binding, not the next arithmetic step. Stop when the required record and reported product are usable.
+If a carry's position is lost, retrieve the intact record under SYSE.43 or redo the affected operations. For example, if the carry out of the tens column is missing, recompute 4 × 6 + 4 using the recorded carry from the units. This restores the value for continuing. For an account of the earlier entry, recover the original evidence or identify the gap. SYSE.52 prepares a readable layout and writing means. With a calculator, use SYSE.42 to inspect the expression, correct a mistyped 374 × 6 and use the display. Finish when the record and reported product serve the agreed purpose.
 
 Exercise the written procedure through an interruption and a deliberately misplaced carry. Compare recovery and total burden with the incumbent. If assistance choices repeatedly fail, use a rule from SYSE.50 to guide them. SYSE.51 can help allocate time to further checking while preserving time to report. Those constructors are unnecessary when the short supplied rules already suffice. The result is a usable sequence with bounded performance evidence, not an assertion of acquired unaided skill.
 
@@ -91,13 +99,15 @@ Exercise the written procedure through an interruption and a deliberately mispla
 #### SYSE.47:5.2 - Repair a fixed-model controller that ignores a usable return
 
 
-One engineering agent repeatedly retrieves an applicable maintenance procedure until its budget expires. The trace shows that the controller never records the returned rule as supplying the outstanding premise. The engineer can change the external controller, but cannot train the model.
+This example shows how to avoid repeatedly fetching information while retaining a way to detect a change. One engineering agent repeatedly retrieves an applicable maintenance procedure until its budget expires. The trace shows that the controller never records the returned rule as supplying the outstanding premise. The engineer can change the external controller, but cannot train the model.
 
-The repair adds per-attempt state and routing. A procedure return includes its source edition and applicability. When it supplies the outstanding rule, the controller marks that premise supplied and places its result in the existing action step's input. A subsequent identical lookup requires a missing or defeated premise, or a justified refresh. Otherwise the procedure continues to the required current-target observation.
+Suppose the service identifies the procedure edition governing each update and keeps that designation valid for the update. The controller records the assignment and the edition of the procedure it retrieved. When the editions match and the instructions cover the target, it passes those instructions to the existing action step. The next operation obtains the current target state. Repeating the procedure lookup would add nothing.
 
-The model endpoint/settings, instruction templates, tool contracts, permissions and persistent memory policy/store stay fixed. Selected prompt inputs change because the controller now passes the usable return forward. This is an execution change, not parameter learning or a new memory policy.
+On a later update the service identifies a different edition. The controller obtains its instructions and checks what has changed. If the new procedure adds a capacity check, obtain the current capacity before acting. If the designation is missing, consult the authoritative source where possible. When the service can change the applicable edition during an update, use the service's validity check at the point of action or hold the change until applicability is established.
 
-The candidate must still reopen the premise when a new procedure edition changes a precondition. It must also preserve an unresolved effect across a lost reply. Compare ordinary progress, missing information, the changed edition and the interrupted effect under SYSE.46. A successful repair reduces redundant retrieval while preserving necessary fresh access and actual execution. These proposed observations would establish whether the repair succeeded in the stated conditions.
+In this comparison the service already supplies the designation. The model and its settings, instruction templates, tool contracts, permissions and persistent memory policy and store stay fixed. Changing how the controller passes a result to the next step changes what reaches the model.
+
+Use SYSE.46 to compare ordinary progress, missing information, a changed edition and an interrupted operation. Verify that the controller preserves unresolved attempts when replies are lost. Fewer lookups are a gain when the controller still obtains new information where needed and completes the permitted work. These are tests to run when judging the repair.
 
 ### SYSE.47:6 - Bias-Annotation
 
@@ -105,8 +115,8 @@ A controller designer can mistake the successful trace's incidental order for th
 
 ### SYSE.47:7 - Conformance Checklist
 
-- Task meaning, supported operations and observable completion come from qualified suppliers.
-- Each step has usable inputs and permits the actions it needs. Its result reaches the next step or the intended receiver in a form they can use.
+- Identify the intended use, available operations and observations that establish completion.
+- For each consequential choice, identify who makes it, on what evidence and under what authority. Check that the result reaches the next operation or recipient in time and in usable form.
 - Parameter, persistent-memory and execution changes remain distinguishable.
 - Missing evidence, malformed proposals, uncertain effects and completion lead to appropriate continuations.
 - Consequential limits and observations are implemented by the actual executor or practicable human control; their performance is tested.
@@ -133,7 +143,7 @@ The procedure connects operations into actual progress. A person can have the ne
 
 For the technical realization, [AFlow v2](https://arxiv.org/html/2410.10762v2) supplies one optional construction mechanism: search over executable prompt/code workflows with fixed model parameters. For a state-changing operation, qualify its effects separately from the answer-task evaluations reported in that work. The [simple supervised loop](https://www.anthropic.com/engineering/building-effective-agents) is a feasible comparison option when it supplies the required control.
 
-Select workflow search only when its construction cost is justified. A manually constructed procedure is also suitable when the performer can execute its steps and an independent comparison supports its use. Reopen the procedure when task semantics, tool behavior or the evidence required for a transition changes.
+Select workflow search only when its construction cost is justified. A manually constructed procedure is also suitable when the performer can execute its steps and the evidence supports the intended use. A comparison with a real alternative is needed to claim an advantage. Reopen the procedure when task semantics, tool behavior or the evidence required for a transition changes.
 
 ### SYSE.47:12 - Relations
 

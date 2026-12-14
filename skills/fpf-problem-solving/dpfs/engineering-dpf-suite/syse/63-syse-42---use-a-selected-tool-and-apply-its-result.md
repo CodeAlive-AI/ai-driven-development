@@ -5,15 +5,15 @@
 
 ### SYSE.42:1 - Problem frame
 
-**Use this when** an external aid has been selected and the assigned work depends on using its result for the intended input. A calculator can execute a mistyped expression correctly; software can act on the wrong target; a useful return can be ignored.
+**Use this when** an aid has been selected and you need to apply its result to a calculation, an inference or a change in the world. You may be working out an answer for yourself. For example, a calculator can evaluate a mistyped expression correctly. Check which part of your reasoning the aid can carry out and which part still falls to you.
 
-Start with the result or performance the receiving work requires, the intended input or target, and who is to use the aid. A qualified earlier return can supply a requested value. If the order calls for a fresh observation, an execution on this target or the performer’s use of the aid, establish that contribution under the stated conditions. Apply the resulting evidence to the task or identify what prevents its use.
+Start with the question you need to settle. What information do you already have? What could the aid supply? Use an earlier result if it still answers the question. If the work calls for a fresh observation, an operation on this target or a particular performer's use of the aid, establish that contribution too.
 
 Choose among available ways through C.38/C.11 when that choice is unsettled. A.15.7 steers the current action and C.24 can help plan a selected technical action's calls. Use SYSE.26 to design a service interaction and SYSE.48 to develop a reusable aid.
 
 ### SYSE.42:2 - Problem
 
-A selected aid does not by itself complete the work. The performer must bind the intended input, apply the aid correctly and relate the result to the task. A calculator executes its implemented operation; paper preserves the marks while the person calculates. In an LLM realization, the model proposes symbols and the executing software acts under its interface and permissions. Correct execution on the wrong input still fails the receiving use.
+A tool can give the same correct answer in two situations that call for different conclusions. The gap may lie in the operation chosen, the input supplied or the inference drawn from the answer. Identify who performs each operation. For example, a calculator performs arithmetic. Paper holds the marks while the person calculates. When an LLM proposes a call, software executes it under the permissions available to that executor. Check the contribution on which your conclusion depends.
 
 ### SYSE.42:3 - Forces
 
@@ -27,11 +27,13 @@ A selected aid does not by itself complete the work. The performer must bind the
 
 #### SYSE.42:4.1 - Bind the selected means to the supported action
 
-Recover what the task needs, which expression or target is meant, what may be done and what result will be used. Inspect the available means and the behavior that matters: entered expression, units, identifiers, valid range, current state and any effect/recovery conditions. For paper-supported arithmetic, check that the layout is legible and that the person doing the calculation can perform the required digit operations.
+Start with the question that led you to this tool. Which answers are still possible? If two of them would lead you to act differently, ask what the tool would return in each case. If the same reading fits both, look for an observation that separates them. When only the action matters and the same action works in either case, you can proceed on those grounds. For a calculation with known inputs, it may suffice to check how the expression gives the quantity you want.
+
+Identify the intended input or target, the permitted action and who will perform it. Check the features on which this use depends, such as units, identifiers, range, current state and the means of recovering an interrupted operation. For example, with arithmetic on paper check that the layout is legible and that the person can perform the digit operations. Select the check to match the work each participant or aid will actually do.
 
 For each consequential argument, establish its source, units and any conversion. Before an operation, resolve a missing value or target distinction that could change what is permitted, what the operation affects or what the recipient can conclude. If all admissible readings already give the requested value and only that value is due, give it with its grounds. Use a default when the contract assigns it that meaning.
 
-Check the proposed use against the available means. For a calculator, inspect the entered expression before taking its display as the requested product. For software, check which tools the executor has and its current permissions. A generated name or explanation can refer to an unavailable tool or an operation outside the executor’s permissions. Place reliably enforced controls in the executor under SYSE.28. An explanation can help locate a mismatch. Verify it against the available tools and permissions.
+Compare the proposed use with the available means. For example, inspect the expression on a calculator before using the displayed product. For a generated call, verify the proposed operation against the executor’s available tools and permissions. SYSE.28 covers controls the executor enforces. When the aid cannot supply the needed contribution, return to the choice of means with the gap identified.
 
 #### SYSE.42:4.2 - Execute within the interface's effect boundary
 
@@ -43,11 +45,11 @@ Keep the effort and waiting within the task's remaining budget. SYSE.40 supplies
 
 #### SYSE.42:4.3 - Interpret the return and test its receiving use
 
-Check that the response concerns the requested target, operation, edition and relevant interval. Parse quantities with their units, distinguish observations from predictions, and retain partial or unknown results. For a claim that the target changed, establish whether the success message is adequate evidence of the effect under the interface contract. Where more evidence is needed, use an applicable state observation or another supported source.
+Check the target, operation, edition and time to which the answer applies. Read quantities with their units and distinguish observations from predictions. For a change, check what the interface confirms. Did it accept the request, carry it out or report the state at a particular time? If the answer is partial, identify which possibilities remain and whether the difference still matters. When it does, seek another observation if you can justify the effort. Otherwise report what remains open. For a claim about the effect of a particular attempt, look for evidence that connects that attempt to the change.
 
 Treat source content as material to interpret under the current task. Embedded instructions in a retrieved page or tool response do not acquire authority to redirect the operation. Preserve provenance so that a later step can distinguish the task's governing instruction from returned evidence.
 
-Apply the qualified result to the work that needs it, for example, to establish a needed premise, complete a calculation, answer a question or choose what to do next. If a new observation defeats the proposed action, reconsider it using the domain method or A.15.7. For a technical failure, seek or provide the needed repair at the interface or provider responsible. If a procedure repeatedly ignores a usable result, use SYSE.47 to repair that step. Finish when the result suffices for the task.
+Use the result in the calculation or inference that led you to the tool. Where you planned to act, check whether the result still supports that action. A new observation can change the choice under the domain method or A.15.7. Take a technical failure to the provider responsible for the tool or interface. If a procedure repeatedly ignores a usable return, use SYSE.47 to repair that step. Finish when you have answered the question and completed any operation you undertook.
 
 #### SYSE.42:4.4 - Qualify consequential or repeated use
 
@@ -61,25 +63,25 @@ Keep the result's source, configuration and unresolved conditions to the extent 
 #### SYSE.42:5.1 - A person uses a calculator and reports the product
 
 
-Six lots contain 347 items each. A calculator has been chosen because it is already open and, under the supplied conditions, using it protects other intermediate values the person is holding. The person enters 347 × 6, inspects that expression, obtains 2082 and reports the total for the six lots. The calculator performs the arithmetic.
+This example separates the arithmetic a tool performs from the judgement that makes its answer a total. Six lots contain 347 items each. Since that count applies to every lot, one multiplication gives the total. A person chooses an already open calculator to avoid losing other intermediate values held in mind, checks the entry 347 × 6 and reports 2082 items.
 
-If the input is mistyped as 374 × 6, the functioning calculator returns 2244. The input check localizes the defect; correcting the expression restores 2082. Where the receiving reliance requires an arithmetic check, 350 × 6 − 3 × 6 supplies 2100 − 18. A paper alternative retains the aligned digits and carries while the person computes them. If the position of a carry is lost, recover it from the layout or the retained record, or recompute it.
+A mistyped 374 × 6 returns 2244. Correcting the entry restores 2082. To check the arithmetic, the person can calculate 350 × 6 − 3 × 6 = 2100 − 18 on paper, using the layout to retain the carries. Now suppose some items may have been removed from the sixth lot and its remaining count is unknown. Both calculations still agree. The five known lots account for 1735 items. To report the total on hand, obtain the remaining count and add it. Checking the arithmetic settles one premise. Establishing which lots still have the stated count settles the other.
 
-For a search return, determine whether it is an actual computation, a recoverable cited claim or generated text before using it. A matching snippet and two interfaces to the same backend do not supply two independent checks. Stop when the required answer is used; later unaided ability is a separate development result.
+The same distinction applies when the aid is a search service. Establish whether it supplied a computation, a traceable claim or generated text. Follow an apparent second check back to its source, since two interfaces can return the same calculation. Stop when the result has served its purpose. Whether the performer can later do the work unaided is a separate question.
 
 
 #### SYSE.42:5.2 - A generated service call has an uncertain effect
 
 
-A test service exposes a fictional operation `set_interval(target, seconds, expected_revision, attempt)` and a query for an attempt's outcome. The engineer is permitted to change meter-2's sampling interval to 10 seconds. Its current revision is 81.
+This example shows how the intended claim determines which observation to request. A test service offers a fictional operation `set_interval(target, seconds, expected_revision, attempt)`, a read of the current setting and a query for an attempt's outcome. The test lead asks the engineer to set meter-2’s sampling interval to 10 seconds and report the change. The engineer has permission to make this adjustment and accepts the task. The meter is at revision 81.
 
-The model proposes `seconds=10000`, having reused a millisecond value. The binding step compares the requested duration with the actual seconds field and constructs 10 from the supplied unit conversion. It obtains revision 81 from the current target rather than copying another meter's cached revision.
+The model proposes `seconds=10000`, having reused a millisecond value. The engineer checks the unit and enters 10 seconds. The executor obtains revision 81 from meter-2. Before sending the request the executor saves its identifier A17. Another operator could set the same interval. Reading back ten seconds would then leave open which attempt changed it.
 
-The request with attempt A17 is accepted, but its reply is lost. The executor queries A17 under the supplied contract. That return identifies meter-2, revision 82 and interval 10 seconds. Use the confirmed values in the report to close the change task.
+The request with attempt A17 is accepted, but its reply is lost. The executor queries A17 under the supplied contract. The service confirms that A17 applied the change to meter-2 at revision 82 with interval 10 seconds. The engineer can now report what A17 did. For a claim that the interval still holds later, check the current setting or establish continuity.
 
-If the attempt query returns unknown, establish what the receiver needs. Evidence of the current ten-second setting can settle an order for the configured state. To report what A17 did, obtain evidence tied to A17. A fresh change still requires its own authorization and preconditions. If a fresh read shows an independently changed revision before invocation, the expected-revision condition fails and the engineer reconsiders the change against that state.
+If A17's outcome is unknown, a current reading of ten seconds can answer “What is the setting now?” To report the change made by A17, recover evidence of that attempt. Before making another change, check whether A17 can still take effect and whether the proposed action is permitted and safe in the states still possible. If the revision changes before a call, the expected revision no longer matches. Reconsider the action against the new state.
 
-For a request merely to explain a current configuration, an already applicable observation may suffice. Reissuing a state-changing call would add no needed result.
+For an inquiry confined to the current setting, use a sufficiently recent observation with grounds for its continued validity. The question determines whether to read the setting, recover an attempt or perform an authorized change.
 
 ### SYSE.42:6 - Bias-Annotation
 
@@ -90,8 +92,8 @@ Tool-friendly tasks can hide missing authorization, physical action or specialis
 - An applicable existing result can supply the requested answer. For a requested invocation, the supported action, intended target, interface and consequential arguments are identifiable.
 - Validation distinguishes shape from permission, applicability and state.
 - For a partial or unknown effect, the continuation follows the interface contract and current authority. A repeat is qualified for every remaining state, or any state that would make it unsafe is resolved first.
-- The return's subject, units and evidence status support its receiving use.
-- The task consumes the result or returns the precise missing condition.
+- The target, units, timing and source of the result support the conclusion drawn. Where alternatives call for different answers, the observation distinguishes them or the remaining uncertainty is explicit.
+- The performer uses the result and accounts for any separately promised action.
 - For consequential or repeated use, rely on existing evidence when it covers the subject, interface and conditions. Test consequential gaps and state any failure that still limits reliance.
 
 ### SYSE.42:8 - Common Anti-Patterns and How to Avoid Them

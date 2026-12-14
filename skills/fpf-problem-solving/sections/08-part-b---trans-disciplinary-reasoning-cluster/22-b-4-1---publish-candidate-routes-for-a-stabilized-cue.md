@@ -20,7 +20,7 @@ A cue publication can lose its useful continuations when it is forced prematurel
 | **Early capture vs endpoint discipline** | Preserve low-articulation cues without collapsing route discipline. |
 | **Plural route set vs recorded selection** | Permit multiple candidate routes while requiring a selection record when selection occurs. |
 | **Useful publication vs extra kinds** | Make routes inspectable without introducing a new publication kind for every case. |
-| **Route content vs reader presentation** | Preserve the route-form requirements when selecting an MVPK face for the reader. |
+| **Route content vs reader presentation** | Preserve the meaning of the proposed routes and the grounds for choosing among them when selecting an MVPK face for the reader. |
 
 ### B.4.1:4 - Solution
 Begin with the decision the recipient can make and the time they have to make it. What was actually noticed, about which part, use or occasion? What further result would let this recipient act or answer the question? Work backwards from that result to a possible next action, its actor and its entry conditions. A standing instruction or a reliable result already available may settle which action to take. If you have been asked to devise the continuations, make that choice from the work before consulting the route names in §4.2. Applying a supplied route exercises a different decision.
@@ -43,7 +43,7 @@ The route publication should identify:
 - any **conditions that would change the candidate set or its selection**,
 - and any published **typed downstream publication**.
 
-An existing publication can serve the receiving question when its content, form and availability meet the publication requirements. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
+Use an existing publication if the intended users can obtain what they asked for in the agreed form. They may need one way to proceed, a comparison of alternatives, a recommendation with its grounds or an account of who selected a route and why. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
 
 For specialization-sensitive routes, state the declared task family or utility target, any budget condition that qualifies the proposed continuation, any unresolved fact needed for its use or selection, and the downstream subject pattern with its entry conditions.
 
@@ -83,7 +83,7 @@ The candidate route set may contain, among others:
   - `ActionInvitationRoute`
   - `ProblemAbductionRoute`
   - `MethodWorkRoute`
-  - `RequirementCommitmentRoute`
+  - `CommitmentInquiryRoute`. Use it to find out whether anyone undertook a commitment and what it covers. For an older `RequirementCommitmentRoute` entry, first recover the question under §15.4.
 - conditional extension routes for bounded specialization or corridor discovery:
   - `TaskFamilySpecializationRoute`
   - `AdaptationProbeRoute`
@@ -128,7 +128,7 @@ The pattern favors preserving low-articulation cues and exposing real alternativ
 - `CC-B.4.1-1` Observe output **SHALL NOT** be forced into `AnomalyStatement` when articulation threshold is not met.
 - `CC-B.4.1-2` A routed cue set **SHALL** name its `candidateRouteSet` and explain how the stated continuations serve the receiving question in the applicable conditions. Support any claim of completeness. One justified route may suffice for a request for one continuation.
 - `CC-B.4.1-3` A published selection **SHALL** identify the selected route and whose decision it was. For a past selection, state the grounds for attributing it to that person or system. Report their rationale when the evidence establishes it, and identify any rationale still unknown. A recommendation supplied by the author gives the author’s grounds. When publication is part of the assignment, establish availability to its intended recipients.
-- `CC-B.4.1-4` `publicationFaceRefs` **MAY** be named. The expression **SHALL** satisfy the route-form requirements as well as the presentation rules of any selected MVPK face.
+- `CC-B.4.1-4` Preserve the route account defined in §4 in any chosen presentation. Follow the presentation rules of the selected MVPK face. Use `publicationFaceRefs` as in §4.1.
 - `CC-B.4.1-5` `RoutedCueSet` **SHALL NOT** be treated as establishing a late endpoint result.
 - `CC-B.4.1-6` When a specialization-sensitive route is kept live, the route package **SHALL** name the declared task family or utility target, any budget condition that qualifies the proposed continuation, any unresolved fact needed for its use or selection, and the downstream subject pattern with its entry conditions.
 
@@ -159,11 +159,13 @@ Existing content can serve as that publication when it exposes the needed distin
 ### B.4.1:13 - Worked Route Sets
 
 #### B.4.1:13.1 - Multi-route operator case
+**Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
+
 An operator is asked what a service-latency alert warrants. As a cue for investigating the delay, the rise recorded after the configuration change warrants asking what caused it. The response-time clause may apply to a particular service and incident window. To compare possible continuations for the recipients, the operator may publish a route set containing:
 
 - `ActionInvitationRoute`,
 - `ProblemAbductionRoute`,
-- and `RequirementCommitmentRoute`.
+- and `CommitmentInquiryRoute`.
 
 The investigator would need grounds for explaining the delay. The duty manager would need to know whether the clause applies and whether its trigger was reached within the window. An increase alone can occur entirely below a trigger. Use `A.2.8` for the resulting duty question. An authorized intervention can be appropriate before either the cause or the contractual duty is established.
 
@@ -189,7 +191,7 @@ Use the minimal route package in §4 (Solution).
 When one route is selected, the routed cue set states the route choice. If the receiving work calls for a further claim or result, apply its subject pattern under that pattern's entry conditions. Publishing the routes and selection can be the sufficient result.
 
 #### B.4.1:14.3 - Review prompt and threshold reminder
-Review what the cue supports and the grounds for any recommendation or reported choice. Explain an exclusion when claiming that another route ceased to be suitable. Selecting a suitable route can leave other routes suitable. If the articulation threshold required for a proposed late prompt, requirement, or work claim is not met, keep the publication early.
+Review what the cue supports and the grounds for any recommendation or reported choice. Explain an exclusion when claiming that another route ceased to be suitable. Selecting a suitable route can leave other routes suitable. Which question, commitment or claim about work does the proposed next step depend on? State it and check the conditions for the proposed form under §4.3. If they are unmet, keep the route account in `RoutedCueSet`.
 
 #### B.4.1:14.4 - Deferred selection and route splitting
 In a route publication, describe deferred selection through the live candidates, their grounds and any unresolved condition that matters to the recipient. Attribute an actual selection when one has been made.
@@ -198,7 +200,7 @@ One cue cluster may also split into several routed cue sets if different sub-cue
 
 ### B.4.1:15 - Migration and worked continuation boundaries
 
-`B.4.1` governs route publication. Use the subject pattern under its entry conditions when the receiving work needs further abductive reasoning, lexical repair, a requirement or commitment claim, or work execution.
+`B.4.1` governs route publication. Use the subject pattern under its entry conditions when the receiving work needs further abductive reasoning, lexical repair, an inquiry into a need or a commitment, or work execution.
 
 #### B.4.1:15.1 - Migration from anomaly-first prose
 If a publication labels a cue as an anomaly before the anomaly's entry conditions hold, recover the stabilized cue. Publish its candidate routes when the receiving question needs them.
@@ -211,17 +213,17 @@ An operator-facing disturbance may support both:
 
 A publication for both needs preserves the two continuations with their grounds and selection conditions. For an immediate response alone, act on the grounds for that response when authorized. The explanatory question can remain open.
 
-#### B.4.1:15.3 - Requirement-route overreach
-A route set that includes `RequirementCommitmentRoute` should not be read as if the requirement exists. The route is one admissible continuation; the requirement or commitment claim is decided under its subject pattern.
+#### B.4.1:15.3 - From a request to a question about commitment
+A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.
 
 #### B.4.1:15.4 - Continue under the subject pattern
-For a selected further question or task, continue under the subject pattern when its entry conditions are met. Typical questions and entry requirements are:
+For a selected further question or task, continue under the subject pattern when its entry conditions are met. Typical questions and entry conditions are:
 
 - relation-bearing wording whose relation, participants, direction, or required detail remain unresolved: `A.6.P`;
-- evaluative wording whose sense, bearer, comparison, or consequence remains unclear: `C.16.Q`; use its ordinary repair sequence first, and meet C.16.Q:4.1's articulation and interpretation requirements when a transitional `qualityTermAscription(...)` is needed;
+- evaluative wording whose sense, bearer, comparison, or consequence remains unclear: `C.16.Q`; use its ordinary repair sequence first, and apply C.16.Q:4.1 to articulate and interpret the claim when a transitional `qualityTermAscription(...)` is needed;
 - affordance-like or action-first wording with enough context to compare its consequential meanings: `A.6.A`; recover the supported claim or question, or the fact that would distinguish the alternatives, then apply its subject rule;
 - a declared prompt species, stable open question, scope, and provenance, with the articulation and closure conditions for rival answers to remain live: `B.5.2.0`;
-- a stated requirement or commitment claim over its subject: its requirement-facing pattern; use `A.2.8` for a question about an individual duty;
+- a request, an inferred need, a proposal or a clause whose force matters to the choice: use E.10:0.2b.1 to recover the claim, A.6.B for its force and A.2.8 for an individual commitment;
 - or an alignment question involving Method, WorkPlan, or Work: `A.15`; use `A.3.1`, `A.15.2`, or `A.15.1` when only the Method, WorkPlan, or dated Work is in question.
 
 `ActionInvitationRoute` names the route to this wording-recovery use; it does not require an invitation occurrence. A.6.A can return an open question without settling its answer. If the selected next-use entry conditions cannot be established, keep that proposed use unresolved and retain the supported route account.

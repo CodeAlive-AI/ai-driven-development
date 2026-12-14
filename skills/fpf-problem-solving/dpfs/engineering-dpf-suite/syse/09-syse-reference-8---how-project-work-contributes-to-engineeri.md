@@ -1,12 +1,9 @@
 ## SYSE.Reference:8 - How project Work contributes to engineering culture
 
-A gadget release, a subsystem architecture decision, a platform improvement, or an assurance account is a
-bounded project result. The Systems Engineering Discipline is a continuing cultural phenomenon: Method variants,
-terms, examples, tools, criteria, institutions, and practitioner habits are reproduced and changed across many
-Work occurrences. A project can generate a candidate variant, enact it, produce consequences, and influence
-selection. Cultural retention requires evidence across that practitioner population.
+An engineering project can introduce a Method variant. To understand what becomes of it, follow its use across a population of practitioners. Look at occasions when the engineering problem arose, the alternatives available to the participants and what they chose, reproduced or changed. The number of projects using a Method may fall simply because fewer projects need it.
 
-Stop with the project pattern when it resolves the current difficulty. Open `SYSE.21` when the receiving
-question is deliberately to continue or change a Systems Engineering Method variant across a named
-practitioner population. Open the FPF cultural-evolution patterns when the claim is transdisciplinary
-rather than Systems-Engineering-specific.
+For example, the station engineers in §7 may learn to select the acquisition interval from the expected transient. On a later project with a faster transient that the earlier interval could miss, who recognizes the need to sample more frequently? Find out how that participant obtained the means to choose again. Copying the earlier setting and applying the earlier Method would give different results here. If an instrument service makes the choice, trace that contribution to the service.
+
+This is how to distinguish what persists through a change of project. Check which judgement, operation, description, tool or form of support was retained, and what has to remain available for the practice to continue. A claim about a culture of continued development also concerns how participants recognize new difficulties and renew their shared Methods.
+
+Stop with the project decision if it resolves the difficulty. Use `SYSE.21` to explain the practice in an engineering population or choose an intervention. `C.36` and its members address the cultural questions across disciplines.

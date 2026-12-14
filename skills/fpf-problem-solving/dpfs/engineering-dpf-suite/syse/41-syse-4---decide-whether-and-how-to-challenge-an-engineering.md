@@ -11,10 +11,9 @@ concept, architecture, realization or a specialist practice. Also use it when a 
 acceptance record, certificate or operating observation is being used beyond the conditions it
 addresses.
 
-Start with the decision to be made. Establish what the engineer must judge and which of those conclusions the present evidence supports. Reuse sufficient
-evidence and its account; narrow or stop reliance where that basis does not support the proposed use. A remaining
-gap calls for a choice about further inquiry, not automatically another test. When choosing or describing a
-challenge, five short entries make its contribution recoverable:
+Start with what the engineer needs to decide and the evidence already available. If someone proposes a check, could the design pass it and still fail in use? Trace how that failure could come about. Where would you notice it? Look for evidence at that point or an argument that rules the failure out. Reuse sufficient evidence and its account. Limit reliance to what they support. Identify any check already due under an agreement or rule before deciding whether another inquiry is worthwhile.
+
+When choosing or describing a challenge, keep five things clear.
 
 1. **Claim:** the named claim episteme and the subject, conditions, configuration, and time for which it is used.
 2. **Decision question:** the current question or contemplated decision whose answer would change if reliance changes.
@@ -93,7 +92,9 @@ earlier answers. This can be done before realization, during change or integrati
 
 #### SYSE.4:4.1 - Derive the claims from the engineering decision
 
-Start with the decision the engineer has been asked to support. Which choices remain open, and under what conditions would one be justified and another ruled out? If the question concerns one claim already established by project focus, the use concept, architecture, realization or a specialist, use it directly. If the choice of claims is still open, derive them from the difference between those outcomes. Ask whether the same evidence about a part could accompany a different interaction, result in use or effect outside the System. Keep each difference that can change the decision or its grounds. A question about several conditions may need one joint argument.
+Start with the decision the engineer has been asked to support. If the question names a claim from earlier work on project focus, concepts, architecture, realization or a specialist matter, begin with that claim. If the choice is still open, compare what the recipient could do with each option. Which outcome would make an option unacceptable or change the preference?
+
+Work back from that outcome through the system and its surroundings. Where do the contributions of several parts have to coincide? What could change between the test and the intended use? Try to explain how the unwanted outcome could occur even if the facts already checked were true. What would have to hold in the design or its use to rule out that possibility? State that claim. If the decision covers a range of uses, ask where else the outcome could differ. A single claim may suffice. Where several have to hold together, establish why the combination would settle the question.
 
 For each claim the decision relies on, identify:
 
@@ -114,8 +115,7 @@ and evidence.
 
 #### SYSE.4:4.2 - Reuse current evidence or choose a challenge that can change reliance
 
-Before selecting or planning new challenge Work, check whether current engineering result epistemes already
-contain or cite evidence and relations the practitioner can use:
+Check what a release procedure, agreement or other applicable rule calls for. Who is to perform which trial or demonstration, for which unit and by when? Identify work already completed on those terms. For checks that remain due, identify who undertook the work. Arrange their completion on the agreed terms or establish who can authorize a change. Account separately for any procedure that governs release. For the engineering judgement, look for results the project can already use.
 
 - a `SYSE.10` engineering claim assessment may supply evidence-use relations;
 - a `SYSE.11` bounded usable-increment result may supply integration and observed-use evidence;
@@ -133,14 +133,20 @@ reuse or update the account without another WorkPlan. Use `A.10` when the source
 or must remain replayable. If these neighbouring results supply no compatible basis, use a qualified direct
 source or state the gap limiting the present answer.
 
-For a remaining evidence gap, ask: **what attainable result could change reliance or make a needed use
+For a remaining gap where inquiry is discretionary, ask: **what attainable result could change reliance or make a needed use
 admissible?** Use `C.11.DUA` to compare obtaining it with proceeding on the present basis, narrowing the claim,
-deferring, or stopping. Include cost, delay, displaced work, access and applicable evidence requirements. If the
+deferring, or stopping. Include cost, delay, displaced work, access and the evidence the decision rule accepts. If the
 current basis already supports the bounded answer, give that answer. If no worthwhile attainable challenge is
 available, keep the unsupported claim unresolved and identify any continuation whose premises are supplied.
 Neither outcome requires a new WorkPlan.
 
-When further inquiry is selected, choose a challenge sufficient for its stated purpose. Examples include:
+**Choose what to check before choosing a test.** If the decision turns on a possible failure, take the account of how it could occur from §4.1. Where would it first give a different observation or prediction from the engineer's account of satisfactory operation? Could the instruments or records available there distinguish the two in the time available? If the difference is too small, consider another place to observe it, a more informative operating case or an argument from the design and the limits on its use. Checking a part can settle the matter when its connection to the whole makes the result decisive.
+
+For a claim of improvement, establish what the recipient could achieve by continuing as before. What else could change the outcome even if the design stayed the same? Choose a comparison in which you can account for those differences. If the costs of changing matter to the choice, estimate how much improvement would justify them. Can the proposed comparison distinguish a gain that large from a smaller one?
+
+Before ordering the work, consider what you could conclude from each finding that matters to the choice. Which would exclude the proposed use? Which would support it, for which units and period? If a favourable finding would settle only part of the question, check whether the remaining evidence can be obtained in time. An inquiry that can only rule out a proposal may still save substantial work. Compare its value with the alternatives above.
+
+Examples of ways to obtain the missing result include
 
 - a `C.16` measurement of one declared Characteristic;
 - a `C.32.ACE` evaluation over existing architecture-characteristic criteria;
@@ -157,7 +163,7 @@ Work needs a separately identified coordination plan, put its performer, local s
 Method, window, capability needs, resources, dependencies, and result target in an `A.15.2` WorkPlan.
 The engineering-assurance plan cites that separate WorkPlan.
 
-Apply any independence or authorization requirement governing the decision. Even without such a requirement,
+Apply any rule governing independence or authorization for this decision. Even if no such rule applies,
 independent criticism can be useful when it exposes a consequential blind spot or conflict of interest; choose
 it by its attainable contribution and burden. Establish the performer's needed competence, authority and any
 required approval separately. A job title or organizational boundary alone establishes none of these.
@@ -179,9 +185,7 @@ content, target claim, and effective reference scheme. Changed identity-bearing 
 can identify another episteme. A later engineering-assurance account is not automatically an edition of the plan
 merely because a file or identifier is reused; claim identity and any edition relation remain with `C.2.1`.
 
-Stop at this plan when it makes the next evidence-producing Work and possible revision target explicit. Expand
-to a fuller artifact—for example, a test matrix, evidence graph, assurance case, or release process—only when the
-receiving decision needs it.
+If the commission is to plan a challenge, a plan that identifies the evidence to obtain and which answer may change can complete it. Supply a test matrix, evidence graph or other fuller account where the receiving decision or the agreed deliverable calls for it.
 
 #### SYSE.4:4.4 - Recover performed Work, direct results, and evidence use
 
@@ -208,7 +212,7 @@ not widen that use.
 claim needed by the decision. For example, the measured flow supports this pump’s flow claim at the tested head
 and configuration because the measurement covers that criterion within its stated uncertainty. If the claim at issue
 is the one measured and the direct Method settles it, that brief reason suffices. Reuse a sufficient specialist argument
-with its limits. Add a diagram when the recipient needs that representation, or a test when a further evidence result is needed.
+with its limits. Use a diagram if the recipient needs one. For an unresolved claim, use §4.2 to decide what to investigate.
 
 When the intended claim goes further, expose the engineering step that carries the extension. Identify the
 consequential premises: for example, a model applies to the actual load and support arrangement; tested cases
@@ -251,8 +255,8 @@ withdrawal for this use, or remain unresolved on the available evidence.
 
 When the current question concerns an assurance claim—for example, that the stated argument adequately
 supports a safety claim for a named release use—state that claim and use `B.3` for the bounded
-assurance result or unsupported-assurance disposition. A direct domain rule may require this claim; retain that
-requirement. The engineering-assurance account cites the result. A consequential engineering result with no
+assurance result or unsupported-assurance disposition. If the applicable domain rule calls for this claim, retain both the
+claim and that rule. The engineering-assurance account cites the result. A consequential engineering result with no
 separate assurance claim stays with its direct domain, evidence and decision rules; it needs no B.3 result merely
 because the decision matters. The name *engineering-assurance account* does not itself assert such a claim.
 
@@ -305,16 +309,17 @@ become available at any time; these dependencies prescribe neither a lifecycle s
 
 ### SYSE.4:5 - Archetypal Grounding
 
+These examples illustrate how the decision determines what would count as a successful challenge. A single observation can refute a claim about every operating case. A claim of improvement needs a comparison. Extending a judgement to a new configuration calls for checking which assumptions survive the change.
+
 
 #### SYSE.4:5.1 - Pumping station under flood risk
 
 
-In earlier steps, the engineer selects an intended pumping station, links the use claim “move water under the
-selected flood load without unacceptable downstream harm” to a station concept, records
-`StationArchitectureCandidate-7`, and opens the fixture-and-weld realization branch. The outside-effect claim is
-now load-bearing for the decision whether to retain the selected discharge architecture.
+The engineer is deciding whether to retain the discharge architecture of an existing pumping station. The project has identified the station, linked the intended use to a station concept, recorded `StationArchitectureCandidate-7` and opened the fixture-and-weld realization branch. The proposed use is to move water under the selected flood load without unacceptable harm downstream. A specialist has supplied a maximum downstream level for the whole load range. The project uses this limit as its downstream guardrail.
 
-The first engineering-assurance plan is:
+Could the pump deliver the target flow while the downstream level exceeds that limit? Other inflows reach the same stretch of river during a flood. The pump test can reveal inadequate flow. To check the combined effect, the engineer proposes observing the downstream level while recording the station configuration, load and operation over the same interval. A crossing within the range can defeat the claim. If the observed level stays below the limit, the engineer will still need grounds for extending the conclusion to other loads.
+
+The team can arrange the component check now. To observe the station, the team needs the chosen assembly installed and identified, access to the station and downstream site, and a comparable event within the planning window. If no such event occurs in time, the team can still use the flow result and reconsider how to investigate the downstream effect. The engineer proposes the following plan.
 
 | Plan part | Pump case value |
 | --- | --- |
@@ -341,14 +346,9 @@ criterion. That result can support the pump capability claim within its test env
 whole station-use claim by itself. Even when that component result matters to an expensive architecture choice,
 its direct bounded use creates no separate B.3 assurance question.
 
-The direct result of later station-operating and observation Work is `DownstreamLevelMeasurementResult-9`.
-`C.16` identifies the measurement result and uncertainty for the stated locations and window; the result shows
-that the declared guardrail was crossed while the station operated under `StationConfiguration-S7`. In this case the synchronized load record also places the event within `FloodLoadProfile-3`, and the measurement uncertainty leaves the level above the guardrail. That occurrence refutes protection throughout the claimed range even if the cause is still open. A planned load alone would leave the profile of the observed event unresolved. An `A.10` descriptive evidence/provenance path represents the independently established use of that result as
-evidence for `StationFloodUseClaim-4` in `StationDischargeArchitectureQuestion-5`. The engineer records the
-narrowed reliance for this configuration in the engineering-assurance account and reassesses the `SYSE.2` claim
-and discharge architecture on that basis. The observation does not by itself prove a complete causal account or make the specialist
-harm, acceptance, permission, or release decision. Use `C.28` or the specialist pattern if one of those
-claims is needed.
+Suppose the project resolves the fabrication question, installs the assembly and obtains the applicable authorization for operation. A comparable event occurs in the observation window. The team verifies that the operating station has the discharge arrangement under review in configuration `StationConfiguration-S7`. The synchronized load record places the event within `FloodLoadProfile-3`. The observed level, recorded in `DownstreamLevelMeasurementResult-9` under `C.16`, exceeds the limit at a covered location and time even after allowing for measurement uncertainty. A planned load or an observation without the station configuration would leave the connection to this claim open.
+
+This event refutes the claim that the station stays within the limit throughout the stated load range in this configuration. The `A.10` path records how the result bears on `StationFloodUseClaim-4` in `StationDischargeArchitectureQuestion-5`. The engineer records the counterexample in the engineering-assurance account and reopens the `SYSE.2` use claim and discharge architecture. Choosing a remedy raises another question. Would changing station discharge have kept the level within the limit given the other inflows? Use `C.28` for that causal inquiry. Use the relevant specialist practice for a judgement of harm and the applicable authority for acceptance, permission or release.
 
 If a release rule separately requires the assurance claim "the argument adequately supports
 `StationFloodUseClaim-4` for this release", apply `B.3` to that exact target and use. The observed guardrail breach
@@ -360,19 +360,11 @@ decision. The direct rule determines what may proceed.
 #### SYSE.4:5.2 - Manufacturer's ERP-enabled planning change
 
 
-The manufacturer's claim is that the deployed planning System will improve one named production-planning
-decision under the current data, integration, staffing, and configuration conditions. The decision question is
-whether to continue the investment and wider rollout. Installation completion and user acceptance are available,
-but neither measures the claimed production effect.
+The manufacturer expects the deployed planning System to improve a scheduling decision. Should a planner release a job to a line today? A job can start only when the line and its materials are both available. The proposed change checks both before release. The investment question is whether to continue to wider rollout. Installation and user acceptance are established. Can users accept the change while released jobs still wait for material? Yes, if the stock records lag actual issues.
 
-If observation Work is selected, the plan names the effect claim, the planning and production observations
-that could change the investment decision, the comparison basis and window, and the deployed version and data configuration.
-Name the concept, architecture, realization or Organization Engineering answer to reassess if the evidence changes its grounds. With installation and acceptance records
-alone, the engineer records that the production effect remains unresolved and compares the attainable
-observation with its cost, delay and the investment choices. Select a worthwhile observation,
-with a separate WorkPlan when its coordination requires one. A narrower commitment, deferral or stop can be supported without that observation. The missing observation
-establishes neither production benefit nor its absence. The platform, organization chart
-and vendor label do not measure that benefit.
+A job that starts late might have lacked material, a free line or both. Check what the planner could see at release against the actual stock and line state then, and trace the job to its start. For example, an issue of stock recorded only at shift end can leave the planner relying on material already consumed. An earlier record could help if the planner also receives the update before releasing the job. That finding would direct attention to the recording and delivery of stock changes.
+
+For the investment decision, compare similar orders, stock conditions and line loads under the old and new methods. Use the same rule for setting start deadlines under both methods, independent of when the planner releases a job. For every hundred jobs due to start in the period, how many missed their deadline? Include jobs still awaiting release at that deadline. A change in order mix can affect even that rate. How many delays would the manufacturer need to avoid to cover the cost of the rollout? Use the delay costs for the orders concerned. Use `C.28` if the decision depends on attributing the improvement to the new method. Here the team has only installation and user acceptance records. The effect on late starts is still unknown. The engineer can report the available results and compare the value of obtaining the missing observations with their cost and delay. If worthwhile, specify the comparison window, configuration, sources and which concept, architecture, realization or organizational decision may change. Use a separate WorkPlan where coordination needs it. Otherwise consider a smaller commitment, deferral or a stop on the available grounds.
 
 
 #### SYSE.4:5.3 - Continuing building under occupied retrofit
@@ -382,27 +374,13 @@ that the continuing building will retain the specified structural performance an
 during stages A and B. An existing specialist analysis, installation inspection and displacement-monitoring
 account are available, together with a separate assessment of occupied access and restrictions.
 
-The engineer first recovers their argument. The analysis supports the specified performance for the declared
-occupied-load envelope **with temporary support T in position**. The inspection establishes that T was installed
-for stage A. Monitoring during A records displacement within the stated criterion and uncertainty. The access
-assessment supports occupied passage under stage A's stated route and restrictions. To extend these results to
-both stages, the argument needs T to remain effective throughout both, the loads to stay within the analysed
-envelope, and the analysis to cover the change between stages. The occupied-use assessment must
-also cover the access arrangement for each stage. The analysis, inspection, monitoring and access assessment
-support different premises; none replaces the others. An empty-building analysis cannot silently supply the
-occupied-load result.
+The specialist analysis supports the specified structural performance under the stated occupied loads while temporary support T is effective. In this example the installation inspection and stage-A records confirm that T was in place and remained effective under loads within that range. Monitoring records displacement within the stage-A criterion after allowing for uncertainty. The access assessment covers occupied passage by the specified route under stage-A restrictions.
 
-A critic notices that the stage-B access drawing removes T before the replacement support carries load.
-The measured displacement in A cannot distinguish an arrangement that stays adequate in B from one that depends
-on the soon-removed support. This challenges the extension across stages even though every reported result
-remains correct. The engineer checks the drawing against the analysis conditions and retains only the supported
-stage-A conclusion, subject to its load, access and monitoring limits. The argument does not establish stage B; it does
-not establish that stage B must fail.
+To use the same argument in B, identify what carries the load during the change and what keeps the route usable. The analysis needs to cover the transfer of load and the arrangements before and after it. The access assessment needs to cover the corresponding routes and restrictions. An analysis for an empty building would leave the occupied load and access questions open.
 
-Return to the temporary-support/access arrangement in `SYSE.3` and the dependent sequence choice.
-The engineer can use §4.2 to compare retaining T, changing the sequence, obtaining a specialist analysis for the
-transition, or stopping that proposed continuation. Use a separate `A.15.2` WorkPlan when the selected future
-analysis or inspection needs that coordination; reuse an already sufficient amended specialist argument. The account identifies
+To decide what needs checking in B, the engineer follows the load from one stage to the next. When is T removed? Which support carries the load at that point? A critic compares the stage-B access drawing with the assumptions of the analysis. The proposed sequence removes T before the replacement takes the load. If the replacement took the load before removal of T, the readings during A could be exactly the same. The sequences differ only after the measurements.
+
+Retain the stage-A judgement within its established load, access and monitoring limits. The analysis cannot settle the proposed transition to B. Return the support and access question to `SYSE.3`. The project could consider retaining T, changing the sequence or stopping the proposed continuation. An existing specialist argument covering the transition could settle the technical question. Use §4.2 to decide whether obtaining a further analysis or inspection is worthwhile or already due. Use a separate `A.15.2` WorkPlan when the selected investigation needs that coordination. The account identifies
 `OccupiedRetrofitSequenceQuestion-3`, the applicable results, the failed premise, the narrower conclusion and
 the condition for reopening it. A changed load, support configuration or observation window also reopens use.
 
@@ -412,25 +390,25 @@ under their own criteria.
 
 ### SYSE.4:6 - Biases to Watch
 
-These biases recur when teams choose or interpret engineering checks. **Available-test bias** selects a claim that a familiar check can answer. Recover the decision the engineer must support and trace what that check could establish for it. If required conditions or their interaction still lack grounds, choose a way to examine them. **Pass-label inflation** lets one bounded result stand for assurance,
+These biases recur when teams choose or interpret engineering checks. **Available-test bias** selects a claim that a familiar check can answer. Recover the decision the engineer must support and trace what that check could establish for it. If the check leaves the interaction between parts unresolved, use §4.2 to decide whether to investigate it or narrow the conclusion. **Pass-label inflation** lets one bounded result stand for assurance,
 acceptance, permission, release, or outside benefit; state the evidence use and return the result to the
 answers it can change.
 
 ### SYSE.4:7 - Conformance Checklist
 
-| ID | Requirement |
+| ID | What to check |
 | --- | --- |
-| `CC-SYSE4-1` | A conforming use SHALL identify the decision and the engineering claims it depends on, with their subjects, conditions, configurations and relevant times. When the decision depends on how claims hold together, explain that connection under §4.6. A question confined to one claim can be answered on its own grounds. |
-| `CC-SYSE4-2` | The first result SHALL state what the present basis supports for the decision and its limits. A selected challenge SHALL name the question it can change, its validity boundary, and the earlier answers affected. Further inquiry SHALL be chosen by its attainable contribution, burden and applicable requirements; an inactive inquiry SHALL create no empty plan or waiver record. |
-| `CC-SYSE4-3` | When intended challenge Work needs a separately identified coordination plan, it SHALL use an `A.15.2` WorkPlan with its required content. The engineering-assurance plan SHALL remain distinct from that WorkPlan and from performed Work. |
-| `CC-SYSE4-4` | A claim of performed challenge Work SHALL identify the performer through `A.13` and establish the dated Work through `A.15.1`. A conclusion drawn from an existing result SHALL establish the provenance and qualifications its intended use requires. Use `F.6` when the decision needs precise assignment-bound attribution. Each measurement, evaluation, model-use, causal, test or specialist result SHALL meet its own pattern. |
-| `CC-SYSE4-5` | An evidence use SHALL name the target claim, result, conditions, bounded use, and the provenance and currentness grounds needed for that use. `A.10` SHALL be used when the source-to-use account is implicit or must remain replayable; its descriptive path SHALL represent only independently established relations, and a carrier, result record, or graph edge SHALL NOT establish the use by presence. |
-| `CC-SYSE4-6` | `B.3` SHALL be applied when an actual named assurance claim is current, including one required by a direct domain rule. Consequence or material reliance alone SHALL NOT create that claim. The DPF account SHALL NOT substitute for the B.3 result or for direct domain obligations. |
-| `CC-SYSE4-7` | Model, simulation, test, and digital-twin results SHALL retain their applicability, error, uncertainty, extrapolation, configuration, and evidence limits. |
-| `CC-SYSE4-8` | Component behaviour, containing-System performance, outside effect, causality, benefit, harm, acceptance, permission, certification, release, and decision SHALL remain separately recoverable. |
-| `CC-SYSE4-9` | The updated account SHALL state the reason for the bounded reliance conclusion, any consequential assumptions or unresolved criticism, and the project-focus, concept, architecture, realization, or specialist answers affected. A direct result or sufficient existing argument may supply that reason without a new graph, test, or assurance case. |
-| `CC-SYSE4-10` | When evidence is missing or inapplicable, the practitioner SHALL state the gap that limits the current answer rather than assert the target claim or its negation. A next challenge is conditional on the inquiry choice in §4.2. |
-| `CC-SYSE4-11` | A conforming use SHALL allow evidence-producing Work at any relevant time and SHALL let its results revise affected engineering answers without establishing a terminal assurance stage or lifecycle order. |
+| `CC-SYSE4-1` | Identify the decision and the claims it depends on, including their subjects, conditions, configurations and relevant times. Explain how claims support the decision together under §4.6 where needed. Use a sufficient direct answer for a question about one claim. |
+| `CC-SYSE4-2` | State what the present evidence supports and where it stops. Account for checks due under applicable rules and agreements. For a proposed challenge, identify the findings that could change the decision or its grounds, their range of applicability and the earlier answers affected. Weigh optional inquiries against their full burden and plan only the work selected. |
+| `CC-SYSE4-3` | Use an `A.15.2` WorkPlan with its applicable content when future challenge Work needs a separate coordination plan. Distinguish the engineering-assurance plan, the WorkPlan and performed Work. |
+| `CC-SYSE4-4` | For performed challenge Work, identify the performer through `A.13` and the dated Work through `A.15.1`. For an existing result, establish the provenance and qualifications needed for this use. Use `F.6` for assignment-specific attribution. Assess each measurement, evaluation, model use, causal inference, test or specialist result by its own pattern. |
+| `CC-SYSE4-5` | Connect the result to the claim, conditions and intended use with the relevant provenance and currentness grounds. When the connection is implicit or needs to be retraced, use `A.10`. Verify each relation represented in the path from source to use. |
+| `CC-SYSE4-6` | Apply `B.3` when a named assurance claim is at issue, including when a domain rule calls for it. Otherwise apply the direct engineering criteria even for a consequential decision. Retain the relevant domain obligations and cite any `B.3` result in the engineering account. |
+| `CC-SYSE4-7` | Keep model, simulation, test and digital-twin results within their applicability, error, uncertainty, extrapolation, configuration and evidence limits. |
+| `CC-SYSE4-8` | Distinguish component behaviour, performance of the containing System, outside effect, causality, benefit and harm. Establish acceptance, permission, certification, release and the decision on their respective grounds. |
+| `CC-SYSE4-9` | Explain the reliance judgement, its assumptions, unresolved criticism and consequences for project focus, concepts, architecture, realization or specialist answers. A direct result or existing argument can supply the reason without a new graph, test or assurance case. |
+| `CC-SYSE4-10` | When the evidence leaves a claim open, report it as unresolved and identify what is missing. If a check would settle only one premise, state which others still matter. Use §4.2 to decide whether to investigate further. |
+| `CC-SYSE4-11` | Use evidence from any relevant time to revise the affected engineering answers. The project can assess a claim as soon as it matters and return to it when its grounds change. |
 
 ### SYSE.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -511,7 +489,7 @@ access assessment and stage-B drawing:
 | Receiving question | Assurance 2.0 contribution | Choice in this pattern |
 | --- | --- | --- |
 | Do correct stage-A results carry the claim across stage B? | A coverage premise and a challenge to it expose the unsupported extension. | Sections 4.4–4.6 require that same reasoning. Both can retain A and leave B unsupported. |
-| What should the engineer do with the unsupported extension now? | A usable existing case can supply the affected claim, argument and criticism. | Reuse it and apply §4.2 to the actual choice among redesign, attainable inquiry, a narrower supported continuation or stop; §4.7 returns to the support/access arrangement. A new representation is unnecessary. |
+| What should the engineer do with the unsupported extension now? | A usable existing case can supply the affected claim, argument and criticism. | Reuse that result. Section 4.2 guides the choice of further inquiry. Section 4.7 returns the support and access problem to the project for redesign, a narrower continuation or a stop. Keep the existing representation where it suffices. |
 | Does a release use require an assurance conclusion about the argument? | A structured case provides fuller argument scrutiny and can support explicit dependency checking. | Section 4.5 retains the named B.3 question and the specialist case it consumes. The compact engineering account cites that result and cannot substitute for it. |
 
 **Adopt** the explicit inference and consequential criticism; **adapt** their extent to the receiving engineering question.

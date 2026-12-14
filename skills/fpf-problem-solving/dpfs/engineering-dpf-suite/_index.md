@@ -42,7 +42,7 @@ The [Engineering Architectural Reference](suite-reference/_index.md) helps when 
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 1.959 |
+| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 2.156 |
 | [Maintenance Engineering and Management (MNT)](mnt/_index.md) · [Markdown](mnt/_index.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.279 |
 | [Knowledge-Corpus Access Engineering (KCAE)](kcae/_index.md) · [Markdown](kcae/_index.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.267 |
 | [Semantic Integration Engineering (SIE)](sie/_index.md) · [Markdown](sie/_index.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.342 |

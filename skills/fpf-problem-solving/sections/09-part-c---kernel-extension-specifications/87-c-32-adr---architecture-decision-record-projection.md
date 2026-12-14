@@ -103,7 +103,7 @@ Work in this order:
 5. Carry the candidate basis. Record candidate options from `C.32` or the reason no candidate-set question is live. Do not invent options in the ADR after the decision.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.
 7. Carry rationale, accepted losses, and consequences. Include architecture-characteristic trade-offs and guardrails, not only benefits.
-8. When the decision guides implementation, state what it fixes and which choices remain with the developer. Where the developer can choose among implementations, try a different permitted one. For a fully specified implementation, trace that one. Can its developer recover the obligation and any applicable exception in time to act? Include the required relation or provide access to its grounds.
+8. When the decision guides implementation, state what it fixes and which choices remain with the developer. For a fully specified implementation, trace that one. Where the developer can choose another implementation, try one. Can the developer recover the limits on that choice and any exception in time to act? If teams can act independently, show what keeps their choices compatible or when they have to agree on a change. Give the grounds in the record or make them accessible.
 9. Carry the confirmation, evaluation or violation-detection conditions needed by the decision's use. Use `C.32.ACE` for evaluation framing, `C.16` for measurement, `A.10` for a needed replayable source-to-use account, and `B.3`, `A.21` or the governance rule for the respective assurance, gate or authority claim. Preserve the support each claim requires.
 10. Carry the applicable publication and source-return boundaries. Use `E.24.PUB` for publication occurrences and audience availability, `E.17` when a source-backed face and source return are needed, and `C.30.AD` for architecture-description claims.
 11. Carry status, supersession, and update conditions. Old records remain useful as history when superseded; the active decision relation tells which one governs current work.
@@ -121,7 +121,7 @@ Select the following functions by the declared reader use, retaining what is nee
 | Decision outcome | The option still under consideration or the option adopted, its affected structures, and what the reader can act on at this status. |
 | Rationale | Why this outcome is acceptable now, including accepted losses and protected guardrails. |
 | Consequences | Expected effects on structures, methods, teams, costs, risks, evidence, operation, and later change. |
-| Method-use instruction | Required style, pattern use, method description, or work practice, when the decision changes developer work. |
+| Method-use instruction | Which effects the teams must preserve, where they choose the means and which procedure, if any, is prescribed. For a prescription, name its source, who issued it, who can change it and the work it covers. |
 | Work split | Prospective allocation or instruction content through the plan, policy, commitment, permission, decision, responsibility, authority, or other direct relation that states it. If no applicable predicate is admitted, record the missing governor; keep an unresolved application premise distinct. Also show readiness or gate exits and the source-return condition. Professional titles are audience cues, not ownership predicates. |
 | Confirmation or eval exit | How the decision can be checked, evaluated, monitored, or found violated. |
 | Publication boundary | Links to architecture descriptions, views, evidence, assurance, and source material without making the ADR the source object. |
@@ -134,13 +134,13 @@ When one decision changes another, use explicit supersession or amendment links.
 
 ### C.32.ADR:5 - Archetypal Grounding
 
-**Software ADR.** A team records a choice of event-carried integration. The developer must retain the event identity across consumers and may choose the local storage layout. To assess another permitted layout, the developer needs the identity requirement, applicable exceptions and access to their grounds. A separately commissioned notice of adoption can be complete once it identifies the effective decision and its scope.
+**Example of recording a choice left to developers.** A team adopts event delivery. The decision fixes how consumers recognize the same event across consumers and retries. Developers choose the local storage layout. To assess another layout, they need to recover which identifier survives a retry, where the rule applies and any exceptions. They can then check whether a change to storage could make a repeated delivery look like a new event. A separately commissioned notice of adoption can be complete once it identifies the effective decision and its scope.
 
 **Manufacturing trade-study record.** A fixture decision is published as an engineering trade-study memo rather than a Markdown ADR. The memo carries candidate fixture variants, selected universal-fixture scope, accepted setup-time loss, cell-design method instruction, evidence links, and reopen threshold. C.32.ADR admits the memo because it projects the decision description for the intended reader.
 
 **Certification rationale.** A regulated product records a safety-architecture decision in a certification rationale. The record carries the decision outcome, rationale, evidence refs, architecture-description refs, and confirmation path, while evidence validity retains its direct grounds and assurance uses `B.3`. Use `A.10` when the source-to-use account needs recovery or replay.
 
-**Method-use record.** A project decision requires reviewers to use an evidence handoff pattern before final review. The ADR-like record cites the Method description and expected evidence-structure effect; the instruction does not by itself establish performed review Work.
+**Example of recording a prescribed method.** Under its project charter the review board adopts an evidence handover procedure for all final reviews in the release. The record cites the decision and the Method description. It explains how the procedure keeps each finding linked to the evidence the next reviewer will need. A team proposing a different procedure takes it to the board for approval. To report what a reviewer actually did, recover the review Work and its result.
 
 ### C.32.ADR:6 - Bias-Annotation
 
@@ -161,7 +161,7 @@ When one decision changes another, use explicit supersession or amendment links.
 | `CC-ADR-2` | The record's publication carrier, intended readers, scope, and status are explicit. |
 | `CC-ADR-3` | Needed decision functions are recoverable through headings or carrier positions; an explicit mapping is added only when useful. |
 | `CC-ADR-4` | The question, outcome, rationale, material consequences, status and update condition are recoverable, with candidate options, forces and confirmation/eval when needed for the declared use. |
-| `CC-ADR-5` | Method-use instruction and work split are included when the decision guides developer work. |
+| `CC-ADR-5` | Can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? If it prescribes a method, is the source of that instruction clear? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
 | `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |
 

@@ -76,8 +76,7 @@ configuration that anyone can use.
 - A small increment shortens feedback, while its use can depend on relations outside the changed parts.
 - Software and descriptions may change quickly; Work involving, for example, procurement, fabrication, access,
   integration, and physical observations often changes more slowly.
-- Each contributor needs a local completion condition, but no local completion proves usability of the containing
-  System.
+- A local result can settle a whole-use question when the connection is established. Otherwise identify which interactions or external contributions still need support.
 - Some changes are easy to reverse; others alter scarce equipment, permits, safety conditions, or independently
   governed Systems.
 - Automated tools can help Agents assemble records, compare configurations, and run checks rapidly. Establish
@@ -120,7 +119,7 @@ For a strategy, use the design operation in :4.1.1 and supply the conditions and
 8. **Choose later work only when it can matter.** A repair needed for the current integration returns through
    step 6. A further modernization or inquiry is a separate choice. Use C.11.CRC when the finite contribution of
    realizable alternatives is unclear, and C.11 to compare that contribution with cost, delay and reversibility.
-   Select further observation only when a feasible result could change the live choice or its warranted use.
+   Select optional further observation only when a feasible result could change the live choice or its warranted use.
    Otherwise finish with the current assessment.
 
 Fabrication, software integration, preparation of the trial environment and assessment construction may overlap.
@@ -159,8 +158,7 @@ and the receiving deadline to choose. No matrix, fixed assembly direction or uni
 **Connect each step to the next.** For each consequential intermediate configuration, explain what it lets the
 engineers learn or perform, what counts as sufficient progress, and which later operation uses that result.
 Include the enabling means and any external commitments on which that step depends. Do not treat a passed
-software check as completion of an unexamined physical relation. Do not repeat a qualified unchanged check
-unless the new integration can defeat its premise.
+software check as completion of an unexamined physical relation. Reuse a check result while its grounds hold. If integration can invalidate it, establish whether the new configuration meets the affected criterion. Repeat the check if it can settle the question at justified cost. Perform any separately agreed check on its terms, for example before the customer’s witness.
 
 The resulting strategy needs only enough detail to guide the actual Work and justify its progression. When
 an existing strategy already makes these choices adequately, use it directly. When a delivery delay, changed
@@ -174,12 +172,7 @@ conditions. If they agree, establish the progression condition and continue. If 
 affected operation using its qualified stop or fallback and preserve the observation that distinguishes the
 failure. Keep independent successful results available.
 
-Locate the first unsupported or contradicted relation along the exercised interaction. Check what was actually
-installed and connected, the meaning of the exchanged signal or material, the test conditions and the
-measurement basis. A discrepancy can arise from an actual incompatibility, an incorrect description or an
-invalid test; those require different repairs. Use a discriminating observation or specialist diagnosis when
-the available evidence cannot decide between them. Do not declare the nearest component faulty merely because
-its output is where the mismatch became visible.
+Work along the interaction from a known input. Where do the accounts first differ? Check what is installed and connected, what each party takes the signal or material to mean, and how the test produced the observation. Before changing the equipment, ask what else could produce the discrepancy. Where would the explanations predict different observations? Check there or seek a specialist diagnosis. An incorrect description calls for correcting the account and revisiting the decisions that used it (`SYSE.7`, `SYSE.19`). A faulty test calls for a valid check. Repair the interaction where the observations establish an incompatibility. Several repairs can be necessary.
 
 Give the responsible engineering practice the demonstrated discrepancy and the behavior to restore. A wiring
 or mapping correction may be local; a newly discovered pressure interaction may require a design change
@@ -195,21 +188,11 @@ another repetition of the same test.
 
 ##### SYSE.11:4.1.3 - Turn Integration Evidence into a Bounded Use Assessment
 
-Give SYSE.10 the required behavior, actual resulting configuration, qualified observations and specialist
-results, the grounds linking them, and the intended use and interval. If one sufficient result already covers
-that claim, use it. Otherwise its inference Method develops the missing connection, including why results about
-different parts hold together and why a trial applies beyond its observed conditions.
+Start with what the system has to do in use. For each part of that performance, what did the team observe in the actual configuration, and what lets the engineer extend that finding to the proposed use? Apply SYSE.10 to the observations and the relevant specialist results. A result that already covers the whole use may settle the question.
 
-Could all these observations be true while the proposed use failed?
-A rig can be correct while installed wiring differs; a station can pass a trial while a required external buffer
-is unavailable for the later event. Resolve that premise or return a narrower supported claim. Explain which
-part is observed, which extension rests on qualified domain knowledge, and which future condition must hold.
-An evidence window does not itself supply a reason for extrapolation.
+When combining results, try to find a case in which all the observations hold but the use fails. For example, a controller can pass a test on a rig while the wiring at the pumping station differs from the wiring on the rig. Inspect the installed connections or test the interaction there. Even when the station passes its trial, a service it relied on may be unavailable at the next event. Establish how the operator will confirm availability. In each case identify the premise that still needs support. Check that the evidence for the separate contributions applies together to the same configuration and operating conditions for as long as the user needs them.
 
-Return the assessment when it answers the receiving question, even when the answer is that the intended use
-remains unsupported. If a later premise changes, reopen the dependent inference and retain unaffected results.
-Loss of support is not by itself proof of physical failure. The ordinary assessment Method does not require
-the separate assurance activities in SYSE.4 unless an assurance claim is being made.
+Give the recipient the supported use and describe any restriction. If the proposed use remains open, identify what would settle it. If the evidence establishes a failure, give the affected behavior and the circumstances in which it failed. When a premise changes, reconsider the conclusions that depended on it and retain independent findings. Use SYSE.4 for a separate assurance claim.
 
 #### SYSE.11:4.2 - Record the Result
 
@@ -235,8 +218,7 @@ increment does not depend on starting another modernization.
 
 ### SYSE.11:5 - Worked Case: A Flood-Pump Station for Bounded Emergency Discharge
 
-This constructed case supplies qualified specialist procedures and results as inputs. Its numbers illustrate
-integration and inference; they are not a pump design or operating procedure.
+This example illustrates how to choose an integration sequence and judge which uses a trial can support. The case stipulates the specialist procedures and their results. The numerical values belong to this example.
 
 #### SYSE.11:5.1 - The Use Determines What Must Change Together
 
@@ -263,7 +245,7 @@ The station remains the same actual System under its reidentification rule: its 
 pump train continue. C19 names the resulting configuration, not another System or the description of the change.
 Restoring C18 remains feasible with the retained manifold, settings and a qualified four-hour reinstatement
 procedure. It restores only C18's previously supported lower-duty use; it neither instantly undoes C19 nor meets
-the new 0.75 m³/s requirement. An urgent need outside either supported use requires a separate municipal response.
+the new minimum discharge of 0.75 m³/s. An urgent need outside either supported use requires a separate municipal response.
 
 #### SYSE.11:5.2 - Expose the Interaction Before the Scarce Station Window
 
@@ -278,15 +260,11 @@ available hydraulic qualification can address the remaining hydraulic questions.
 | Progression | Work, useful result and condition for continuing |
 | --- | --- |
 | Fabricate the manifold and fixture while checking the controller interaction. | The fabrication team produces and inspects the physical assembly by its qualified Method. The controls team uses the actual input hardware, selected software and drive interface on the existing rig, with a qualified pressure-signal source. Independent results can proceed concurrently. |
-| Resolve the signal discrepancy on the rig. | An increasing input produces a decreasing pressure indication and the wrong control response. The team holds the dependent activation, compares the transmitter convention, installed input and mapping, and finds a reversed conversion in the mapping. It corrects the mapping and repeats the range, direction and stop checks that the change can affect. All now meet the rig procedure's conditions. |
+| Resolve the signal discrepancy on the rig. | An increasing test input produces a decreasing pressure indication and the wrong control response. The controls team pauses the dependent activation. Is the input already reversed when it reaches the conversion, or does the conversion reverse it? The team checks the source against the transmitter convention. The raw reading rises as expected but the converted value falls. The team corrects the reversed mapping and repeats the range, direction and stop checks it could affect. All three meet the rig procedure's criteria. |
 | Establish the installed configuration. | After fabrication acceptance, the team installs the manifold and corrected controller/mapping. Inspection confirms the hydraulic geometry used by the qualification; an installed signal check confirms the actual transmitter, wiring and mapping. The rig result alone would not cover that wiring. The independent station stop check also passes. |
 | Exercise the whole station in the bounded trial. | The municipality makes the temporary buffer available, the operator enacts the applicable procedure, and the engineering team observes discharge and control behavior in C19. The trial result and qualified extension in :5.3 support the assessment. |
 
-The defect is an interaction mismatch: both local items could have passed checks using their own signal
-conventions. Correcting the conversion changes the installed configuration basis; it does not require
-refabricating the unaffected manifold. Conversely, a hydraulic mismatch would return to the relevant design or
-fabrication question. The teams' dated Work and its results remain distinct from the manifold's transformation
-through welding, cooling and rework, and from the station's transformation from C18 to C19.
+Each device could have passed its own test using its own signal convention. The comparison at the interface locates the error in the conversion. The team changes the mapping in the package to be installed. At the time of the rig correction the station is still in C18. The manifold geometry is unaffected. A hydraulic mismatch could instead send the team back to design or fabrication. The fabrication and controls teams record what each did and when. Follow the physical changes separately, from welding and cooling the manifold through any rework to the conversion of the station from C18 to C19.
 
 Correct range, direction and stop response permit the subsequent
 installed check, which then permits the whole-use trial under its own conditions. If the manifold arrives
@@ -296,10 +274,7 @@ the outage plan instead of treating software completion as permission to proceed
 
 #### SYSE.11:5.3 - Explain the Trial-to-Use Inference
 
-The whole-station trial lasts 30 minutes at the qualification's reference condition in E. Its lowest indicated
-discharge is 0.82 m³/s. The qualified measurement bound is 0.02 m³/s, so the observed lower bound is 0.80 m³/s.
-Correct signal response and the independent stop function have been established in the installed configuration.
-Those facts establish the tested episode; they do not alone cover every condition in E or the following month.
+The whole-station trial lasts 30 minutes at the reference condition in E. Its lowest indicated discharge is 0.82 m³/s. With a qualified measurement error bound of 0.02 m³/s, the lower bound for the trial is 0.80 m³/s. The team also confirms the pressure response and independent stop in the installed configuration. To assess an episode later in the month the engineers now need grounds for extending all three findings.
 
 The available specialist result H19 supplies the missing hydraulic extension. For this installed geometry,
 controller settings and correct pressure mapping, it bounds the reduction from the trial's lower flow bound
@@ -310,32 +285,17 @@ handled separately. How those hydraulic and service bounds were established rema
 not a number inferred from the short trial. If H19 is unavailable or does not cover these conditions, that
 extension remains unsupported.
 
-Following SYSE.10:4.1.1, the engineers work backward from the required 0.75 m³/s and forward from the actual
-results. The trial lower bound and H19's compatible one-sided reduction give 0.80 − 0.03 = 0.77 m³/s,
-which meets the criterion with 0.02 m³/s margin. Configuration inspection and the installed signal check make
-H19 applicable. The separately established stop behavior is also necessary; a flow margin cannot compensate
-for its failure. The buffer must participate under the conditions used by both trial and extension.
+Following SYSE.10:4.1.1, the engineers ask how much flow the station could lose from the trial lower bound and still meet 0.75 m³/s. The difference is 0.05 m³/s. The engineers compare the installed geometry, controller settings and signal mapping with those covered by H19. All three match. With the service condition and buffer confirmed, H19 allows a reduction of at most 0.03 m³/s. The resulting bound is 0.80 − 0.03 = 0.77 m³/s, a margin of 0.02 m³/s.
 
-The resulting technical assessment supports **an attended episode of at most 30 minutes in E during the named
-month, in unchanged C19, with its qualified service condition and buffer participation confirmed before use**.
-It does not guarantee that the station, power or buffer will be available for every flood event, nor support
-greater head, longer operation or all-season reliability. The municipal decision-maker receives that conditional
-fitness result and the still-open availability question. Release and authorization remain separate; if the
-receiving decision requires unconditional month-long readiness, this assessment does not answer it.
+What about control and stopping? Assume the controls specialists have separately qualified the pressure response and independent stop for C19 over E for that month, subject to the same service checks. Inspection identifies the control and stop arrangements they qualified, and the installed checks confirm that both respond as expected at the reference condition. If the specialists had checked only the reference condition, the engineers would still have to establish how control and stopping work over the rest of E before recommending the station for that range.
+
+Together the results support **an attended episode of at most 30 minutes in E during the named month, in unchanged C19, with its qualified service condition and buffer participation confirmed before use**. The municipal decision-maker can now judge fitness for such an episode. Readiness for every event that month also depends on station, power and buffer availability throughout the period. That question remains open. Greater head, longer operation and all-season reliability fall outside the assessment. Use SYSE.14 for the separate release decision and identify who can authorize operation.
 
 #### SYSE.11:5.4 - Change One Premise and Keep the Surviving Result
 
-The buffer operator later withdraws the commitment covering the remaining month. The trial observations,
-mapping correction, installed configuration and independent stop result remain valid for their recorded
-conditions. H19's hydraulic statement and the conditional fitness assessment also survive. What must be
-withdrawn is the recommendation to count on C19 for a later event under the former buffer commitment. This
-does not prove that the station has lost hydraulic capacity or that the earlier trial failed.
+Suppose the buffer operator exercises an agreed right to end the commitment for the rest of the month. The municipality loses the basis for counting on that commitment when planning. A report that the buffer is out of service changes the operating decision even if the duty to supply it continues. In either case the test observations, corrected mapping, installed configuration, controls qualification and H19 remain applicable within their stated limits.
 
-The engineers withhold that recommendation for an event lacking confirmed buffer participation. A new
-compatible commitment can restore the missing premise; a different discharge route instead needs qualification
-of its changed hydraulic conditions. Repeating the old trial while the temporary buffer is present would not
-establish its later availability. Reinstatement of C18 remains possible only through its actual restoration
-Work and within its lower-duty limits.
+The engineers withdraw the recommendation to count on C19 under the former arrangement. For planning, establish a dependable replacement arrangement. Before each use, confirm that the buffer will actually participate as qualified. Repeating the trial with the buffer present today would answer the earlier performance question again. A different discharge route calls for checking its hydraulic conditions. Returning to C18 takes the reinstatement work described in :5.1 and restores only the lower duty.
 
 For the original completed integration, no extra load-window observation is selected merely because the
 bearing-sensor option lacks evidence. Another run in E would not qualify that sensor's placement or maintenance,
@@ -366,7 +326,7 @@ receiving Agent selects the use and any authority relation remains separately su
 - [ ] Inputs apply to the receiving subjects, uses and evidence windows directly or on a justified correspondence, and were available before the Work or decisions that relied on them.
 - [ ] A commissioned assembly, change or witnessed operation is accounted for under its acceptance terms. Where integration or correction was needed, evidence of the actual change establishes what the next step can rely on. An existing result can complete a separate assessment within its scope.
 - [ ] Work, transformation, actual configuration and the claims in its description remain distinguishable.
-- [ ] For a proposed progression, can the receiving engineer establish when to advance, correct a mismatch or stop, and why that decision serves the intended use? For an assessment of actual usability, is the whole-use claim supported, including any extension beyond observed conditions, by a sufficient direct result or SYSE.10?
+- [ ] Where a progression is proposed, can the engineer tell when to proceed, correct a mismatch or stop, and what observation would distinguish a faulty test or description from a faulty interaction? For a conclusion about use, what supports each part of the promised behavior over the stated range and period, and what makes those results applicable together? Use a sufficient direct result or the reasoning in SYSE.10.
 - [ ] If the recipient relies on a fallback, its feasibility is established for its own use. Unresolved discrepancies or unsupported claims that affect the decision have a concrete stop or return.
 - [ ] Separately governed assurance, permission, release and specialist decisions retain their own grounds.
 - [ ] If later modernization or inquiry is selected, its separate comparison and choice justify the attainable contribution and burden. Otherwise the current result can finish.
@@ -383,7 +343,7 @@ receiving Agent selects the use and any authority relation remains separately su
 | Treat platform availability as participation | Keep pre-use capability and condition claims distinct from actual provision or participation Work and its later evidence. |
 | Put every change into one cadence | Preserve independent physical, software and operating Work while enforcing the actual dependencies at integration. |
 | Treat modernization as feature accumulation | Compare what a feasible change contributes to the receiving use, including repair, rollback and keeping the current configuration. |
-| Order another trial because a field is empty | Identify how its attainable result could change a live choice; stop when it cannot justify its burden. |
+| Order another trial because a field is empty | Check whether that run is due. For an optional run, weigh what it can establish for the decision against its cost. |
 | Treat a decision record as actual change | Keep the decision and its result separate from later Work and transformation. |
 
 ### SYSE.11:9 - Consequences
@@ -416,7 +376,7 @@ The conditional choices below compare those complete arrangements under the same
 
 | Situation and receiving question | Selected complete arrangement and serious alternative | Consequence and accepted burden |
 | --- | --- | --- |
-| An established domain strategy and its qualified assessment already cover this configuration, use and interval. What remains to obtain the result? | Use that strategy and assessment directly. The alternative is to reconstruct a separate SYSE.11 plan and repeat observations. | No missing engineering contribution justifies the latter. Sections :0 and :4.1 preserve the direct path; extra documentation or trials would add burden without answering another question. The source's terminology need not be replaced to use a sufficient result. |
+| An established domain strategy and its qualified assessment already cover this configuration, use and interval. What remains to obtain the result? | Use those results directly for the assessment and perform any assembly or fresh trial separately ordered. The alternative is to reconstruct a separate SYSE.11 plan and repeat observations. | No missing engineering contribution justifies the latter. Sections :0 and :4.1 preserve the direct path; extra documentation or trials would add burden without answering another question. The source's terminology need not be replaced to use a sufficient result. |
 | The pump's fabrication plan and local controller checks exist, but the installed interaction and whole-use inference do not. How should the team use its one outage window? | Adapt the specialist integration-strategy line: check the available control interaction while fabrication proceeds, establish installed correspondence, then assess the whole trial using H19. The competent alternative is one planned whole-station assembly and trial, with the same protection, diagnostic capability, qualified assessment and restoration provision. | The latter saves the half-day rig setup and avoids substitute-to-installation transfer. Here it leaves a consequential uncertain signal interaction to the scarce outage. The selected arrangement accepts the setup and correspondence check to expose that fault earlier; :4.1.1–:4.1.3 and :5.2–:5.4 develop the decision, correction and inference. If the uncertainty is already resolved, or the rig cannot represent it, the extra stage loses this reason. |
 | A software change has a qualified automated integration and acceptance environment that represents the receiving use. How can small changes remain usable? | Use the established CI/CD arrangement, its feedback and restoration practices, and the applicable release decision. For a mixed physical change, retain that software contribution and supply the remaining physical integration and whole-use grounds. | Rebuilding a separate physical-style progression adds no value to the covered software use. Conversely, software deployability alone leaves the pump's hydraulic and external-buffer premises unanswered. The added physical Work follows those particular gaps, not a claim that CI/CD is merely a merge or demands deployment of every change. |
 

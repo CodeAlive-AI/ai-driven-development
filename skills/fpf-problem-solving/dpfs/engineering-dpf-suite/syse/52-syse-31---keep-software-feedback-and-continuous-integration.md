@@ -31,11 +31,13 @@ The aim is to distinguish a usable change from a product regression, a broken te
 
 #### SYSE.31:4.1 - Connect a check to the decision
 
-Name the changed behavior, the assertion under test and the result consumer. Recover the application team's acceptance meaning rather than deriving it from current implementation. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
+Name the changed behavior, the assertion under test and the result consumer. Ask what the user needs to do and how the change might help. Check what the parties have agreed to accept. A proposed improvement may need a trial with users even when every agreed check passes. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
 
 Bind each result to the source or artifact actually exercised, relevant configuration, test input and conditions. Distinguish a test description from a completed run. A missing run, lost observation or wrong artifact cannot be reported as a pass.
 
-Begin with checks that discriminate the consequential failures for the current change. When necessary behavior is not specified well enough to judge, return that question to its owner. The number of existing tests cannot settle the missing requirement.
+To choose a check before you know what will fail, ask what someone must still be able to do after the change. Where could two changes together remove that possibility? Identify what each would leave available. If the user needs one option that satisfies both restrictions, try to find such an option in the combination. If users were promised continued access to particular options, check each of those. An alternative may keep the service operating while leaving a promise unfulfilled.
+
+Begin with the checks that distinguish the failures that matter for this decision. When the team still has to settle what behavior to support, take that question to the people who can decide it. Earlier tests can show what previous versions did.
 
 #### SYSE.31:4.2 - Put feedback where it can change the next action
 
@@ -59,7 +61,7 @@ Control a suspected source of interference and repeat a discriminating case. Cha
 | --- | --- |
 | The tested product violates the agreed behavior. | Return the failing case to the application team and withhold the reliance that required it. |
 | The test asserts an obsolete or incorrect expectation. | Resolve the expectation with its owner, repair the test and re-exercise the behavior. |
-| The environment or provider failed before the behavior could be observed. | Return that failure for environment/platform repair; retain the missing product evidence. |
+| The environment or provider failed before the behavior could be observed. | Restore the environment or service and obtain the missing observation of the product. |
 | The result cannot be attributed to the candidate or conditions. | Recover attribution or rerun the right case; do not transfer the old pass. |
 
 Route the failure to whoever can establish or repair the missing result under the required authority. Platform operators can repair provision; they do not acquire authority to change application behavior, withdraw a source change or approve release merely because they operate the test service.
@@ -83,7 +85,9 @@ When the integration breaks, protect other development from treating the broken 
 
 Choose integration frequency and feedback latency together. If a team accumulates several days of interacting changes because every run takes hours, asking for more merges alone creates a queue of unresolved combinations. First find the constraining feedback and improve its execution, split a genuinely independent check, or redesign the change so that each smaller increment remains useful. Slow necessary evidence can run separately while its affected release claim stays open. The sought gain is a short interval to a trustworthy combined result, not a mandated merge count.
 
-For the range example in section 5, A and B are individually small but incompatible in business meaning. No branch strategy can choose whether a minimum of 8 or a maximum of 5 is intended. CI makes that conflict visible while it is still bounded. By contrast, adding a disabled new form with a lossless old-format adapter can be a legitimate preparatory increment, because the old behavior and storage contract remain usable while the new form is being developed.
+For example, the two limits in section 5 might apply to different services. Check which parcels each limit covers and when it applies. Separate services may each have a usable range. If both limits apply together, check what the service can still accept. A failure can call for a change in the proposed terms even when the program implements both limits correctly.
+
+For an example of an increment that can go ahead, consider adding a disabled new form with a lossless adapter for the old format. Check that the old behavior and storage contract remain usable. That finding can support integration while the new form is being developed. Activating the new form needs the checks for its own behavior.
 
 #### SYSE.31:4.6 - Keep the complete feedback path usable as changes accumulate
 
@@ -104,11 +108,11 @@ Return the checks, the questions and conditions they cover, any missing evidence
 
 ### SYSE.31:5 - Archetypal Grounding
 
-In a constructed ParcelWorks case, two address-service tests share the same fixture row. One test removes it during cleanup while another still reads it. The second test sometimes fails on unchanged application bytes; rerunning the suite merely changes the timing.
+This example illustrates how to distinguish interference between tests from a defect in the application. At ParcelWorks two address-service tests share the same fixture row. One test removes it during cleanup while another still reads it. The second test sometimes fails on unchanged application bytes; rerunning the suite merely changes the timing.
 
-The developer first preserves the failing order and row identity. The fixture is then made independent for each attempt, with cleanup limited to that attempt's data. Repeating the conflicting order no longer destroys another test's input. A deliberately broken address transformation still fails its assertion. The repaired feedback therefore removed fixture interference without deleting the behavior check.
+The developer first preserves the failing order and row identity. The fixture is then made independent for each attempt, with cleanup limited to that attempt's data. Repeating the conflicting order no longer destroys another test's input. A deliberately broken address transformation still fails its assertion. The repaired feedback therefore removed fixture interference without deleting the behavior check. This repair fits tests that need independent data. If users share a row in ordinary use and the question concerns concurrent updates to it, preserve that sharing within the test.
 
-Now consider a different failure: an application permits parcel weights between a minimum and maximum, with the declared invariant minimum <= maximum. Mainline M0 has the range 1..10. Change A raises the minimum to 8; change B, developed from M0, lowers the maximum to 5.
+The next example illustrates how to choose a test of the combined change. The service must still offer customers at least one parcel weight. It accepts any whole number of kilograms between two inclusive positive integer limits. Both changes concern the same service and period. If the minimum is at most the maximum, a parcel at the minimum qualifies. The team can therefore test minimum <= maximum. Mainline M0 accepts 1 through 10 kg. Change A raises the minimum to 8 kg. Change B, developed from M0, lowers the maximum to 5 kg.
 
 | Tested state | Range | Feedback and consequence |
 | --- | --- | --- |
@@ -118,11 +122,13 @@ Now consider a different failure: an application permits parcel weights between 
 | B combined with already integrated A | 8..5 | The invariant fails despite no textual merge conflict. |
 | Withdraw B while retaining A | 8..10 | The rebuilt integrated result passes the invariant again. |
 
-Testing B against the actual current mainline would reject it before integration. If stale branch feedback was nevertheless used, the post-integration check finds the bad combination and blocks artifact qualification. The authorized application team withdraws B and verifies the restored result. The team must resolve the conflicting business intent about the permitted parcel-weight range before B is attempted again.
+Testing B against the current mainline would stop B before integration. If the team used stale branch results, the post-integration check finds the empty range and blocks qualification of the combined result. In this example the application team has authority to withdraw B and verifies the restored range. The restored revision again admits weights from 8 through 10 kg. Ask the people who set the service terms which weights customers are entitled to send before trying a new combination.
 
-Finally, fast data-transformation tests can pass while a new address form hides a non-empty display line. The application-level acceptance or exploratory result remains necessary for that user behavior. Running more fast unit tests cannot substitute for the missing observation.
+Change the offer. Suppose the service carries only standard packs of 2, 5 and 10 kg. Limits of 6 and 9 kg pass the comparison, but none of those packs fits. Check the list against both limits. If customers were promised the 5 kg pack, the restored range of 8 through 10 kg would also fail that promise. In that case test the 5 kg pack explicitly and recover a range that includes it. Derive the check from the choices the service is meant to preserve.
 
-The team can distinguish what failed and who can act on it. It knows which change and behavior each passing check exercised.
+For an example of missing feedback, fast data-transformation tests can pass while a new address form hides a non-empty display line. To check what the user can see, exercise the form with that line present and observe the display in the supported browser. Retain the application acceptance or exploratory check that supplies this observation.
+
+Compare what the test exercised with the behavior in question. That comparison directs the team to repair a fixture, reconsider the combined change or obtain a missing observation. Carry each result forward with the revision or package it concerns.
 
 ### SYSE.31:6 - Bias-Annotation
 
@@ -134,7 +140,7 @@ Teams can optimize the measured feedback time by excluding slow but necessary qu
 - The arrangement retains distinct slow or human evidence where the decision needs it.
 - Product, test, environment and missing-observation failures receive different responses.
 - Quarantine exposes the lost assurance and a replacement or stop.
-- Integration feedback concerns the current combined mainline, not only isolated branches.
+- Integration feedback covers the current combined mainline and checks what users can still do after the changes take effect together.
 - Repair work has an assigned maintainer; source withdrawal and release require the applicable authorization.
 
 ### SYSE.31:8 - Common Anti-Patterns and How to Avoid Them

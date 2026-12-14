@@ -5,13 +5,13 @@
 
 ### OPS.16:0 - Use This When
 
-Use this Method when delay, rework, recurring failure, burden or a changed condition raises a question about continuing or changing a way of operating. Identify whether the way is already admitted as `U.Method` or is provisionally identified through a source-traceable `A.3.1.MR` candidate account.
+Use this pattern when delay, rework, recurring failure, extra burden or a change in the operation leads you to question a way of working. What did the method lead the team to do, and which result did the team expect from it? Find where the work or its result diverged from that expectation. A mistaken estimate can call for a new forecast even when the method served its purpose. A rule that would still lose the intended result when followed gives you a reason to reconsider the rule.
 
-For an admitted Method, identify the Method and the version or `U.MethodDescription` relied on, its operating use, any proposed change, and the decision the available evidence supports. For a candidate, identify the proposed reusable way through its source-traceable account, with its live rivals, gaps and use limits. Neither a `U.Method` nor a `U.MethodDescription` has yet been established for that candidate. Existing grounds may suffice to revise, compare or retain the account, or to stop. Consider another observation or trial when its attainable contribution to the decision or its grounds justifies the work.
+If the decision concerns the reusable way of working, establish which one you are considering. For a Method admitted under `A.3.1`, identify the version or `U.MethodDescription` in use. For a proposed way whose identity is still open, use its `A.3.1.MR` candidate account. Retain its sources, rival interpretations, gaps and limits of use. The account can be retained, compared, corrected or set aside before the proposed way is admitted as a `U.Method` or has an established `U.MethodDescription`. In either case, use what is already known before choosing further observation or a trial.
 
 Use `OPS.17` when the current question is which operating Method or candidate from a repertoire deserves comparison. Use `OPS.18` when existing evidence already calls for one quality or reliability control response. Use `OPS.19` when simultaneous Work across cases or scales must first establish a feasible trial and protected conditions. Use current `A.3.1.WT`–`A.3.1.MV`, `C.11.MV` and `A.3.1.MI` when the specialist question is trial design, coherence, fit, worth, lineage, introduction, or revision without the receiving Operations decision.
 
-Recognition concerns a recurring way of working rather than only one case. Assurance establishes the selected status branch and the evidence for its bounded decision. Existing Work observations can supply that evidence when their subject and conditions fit. A newly performed trial needs a prospective plan; claims about actual Work need independent occurrence support and observations qualified for their use.
+A correction to one job may finish the task. Reconsider the method when the decision concerns how to handle this kind of work again. Check that the observations concern the practice or proposal in question and support the decision for the intended use. Plan a new trial before running it and use evidence of what actually occurred to judge the outcome.
 
 ### OPS.16:1 - Problem frame
 
@@ -19,13 +19,13 @@ Review an operating Method when changes in demand, services, constraints, techno
 
 Improvement language often collapses those distinctions. A proposed way is named as a new version before its reusable semantics have been admitted. A trial schedule is reported as completed Work. A tool output is treated as the operating result. One successful case becomes proof of effectiveness or transfer. The resulting decision can widen an unsupported practice or discard a useful incumbent for the wrong reason.
 
-Given an admitted Method or a status-preserved candidate account, what bounded operating decision is justified by the Work observations and other qualified grounds now available?
+Should the team keep the method, change it, restrict its use or stop using it? If the team is still identifying a possible method, what can it already establish about the proposal?
 
 ### OPS.16:2 - Problem
 
 An operating team needs to improve one way of working without turning local learning into an uncontrolled change. The team must preserve service, reliability, human recovery, permission, and other protected conditions while obtaining evidence that can distinguish current, revised, branched, stopped, and still-uncertain alternatives.
 
-The evidence rarely arrives as one result. Actual Work can show that a readiness rule was followed, while service evidence remains too short to establish reliability, fit elsewhere is unknown, burden is only partly observed, and a changed provider invalidates a description. Combining these observations into one improvement score hides the decision boundary.
+The evidence rarely arrives as one result. Actual Work can show that a readiness rule was followed, while service evidence remains too short to establish reliability, fit elsewhere is unknown, burden is only partly observed, and a change of provider puts the new service outside the use covered by the description. Combining these observations into one improvement score hides the decision boundary.
 
 Before Method admission, a candidate account can guide a distinguishing observation while its reusable-way identity remains unsettled. Preserve that uncertainty instead of reporting Method adoption.
 
@@ -43,16 +43,24 @@ Before Method admission, a candidate account can guide a distinguishing observat
 
 ### OPS.16:4 - Solution
 
-Preserve the distinction between an admitted Method and a candidate account from the initial question through the conclusion. For either branch, current evidence can settle the requested assessment. If performing a new trial is itself part of the order, account for that work as well. Under `A.3.1.MR` a candidate account may be revised, retained, compared or set aside. If the remaining question warrants a trial, state the change hypothesis and alternatives, establish the operating conditions and plan the Work. For existing observations and new ones, distinguish intended from performed Work, identify what was observed and establish its evidential reach. Make a decision within the authority and grounds available, or state what limits it.
+Start with the result at stake. Use OPS.22 to recover the original aim, the promise in force, what the forecast assumed and what actually happened when the distinction matters. While considering changes, attend to any service still owed under the terms in force. Use OPS.13 to check when a change to the agreement takes effect.
+
+How was the operation supposed to help the recipient? For the same cases and period, compare the inputs and support available, what the team did, the direct result and what the recipient could do with it. Where do the observations first differ from what you relied on? Check for extra help too. Someone else may have supplied a missing contribution. Use A.3.1.MI:4.5 if these explanations would lead to different changes.
+
+* **Check the forecast.** Did it allow for the work that actually arrived, including any waiting, repeats and acceptance? Recalculate for the work that arrived using the original time estimates for each kind of work. How much of the difference does that explain? Then compare estimated and actual times for like work. Check which mix and times to use for the next forecast. Preserve the original estimate when assessing the earlier decision. Check separately whether this way of working can still deliver the service now needed.
+* **Check the application.** Which part of the method was actually used? If an input arrived late, support was missing or a step was skipped, find out what prevented its use and whether the team can put it right. A recurring dependence on support the operation cannot provide may make a sound method unsuitable here.
+* **Check the method.** Even with the intended support, could the team follow the rule and still miss the result it was designed to secure? Find the cases where that can happen. Which decision needs different information, a different action or a different time to act? Compare changing that operation with restricting use to the cases the current method serves. For a goal expressed as a success rate, compare results across the relevant cases and periods with the target and the variation you expected. A single failure can matter immediately to the recipient even when the rate stays on target.
+
+Several corrections can be worthwhile together. If the evidence leaves the choice open, ask what you would observe differently under each explanation. Use existing observations first. For a trial already commissioned, account for the agreed work even when the decision can be made without it. For a discretionary trial, compare its likely contribution with its cost and the work it would displace.
 
 #### OPS.16:4.1 - Fix the operating question and status branch
 
-Name the operating System, Work family or service, current difficulty, receiving decision, decision maker, horizon, and protected conditions. Use the available identity and admission evidence to select the applicable branch.
+Name the operating System, family of Work, difficulty, proposed use, decision to make, responsible agent and time available. Establish the service and protections that have to continue. For a decision about the reusable way, distinguish an admitted Method from a candidate account at the outset and throughout the decision.
 
 | Starting branch | Required identity | First decision-facing statement |
 | --- | --- | --- |
-| admitted Method | Exact `U.Method`, exact relied-on Method version or separately classified `U.MethodDescription`, current operating use, maintained claim, and evidence window | Does the evidence support continuing the present use, adopting, revising, branching or stopping, or making a further observation? |
-| pre-admission candidate | Exact `A.3.1.MR` candidate-account episteme for the provisionally distinguished reusable way, source support, any live rivals and gaps, use limits and explicit non-admission; a distinguishing question only when it changes use | Which identity-test, account-revision, comparison, stop or selected further-observation result can this basis support? |
+| admitted Method | The `U.Method` and version in use or the `U.MethodDescription` relied on for that Method, current operating use, maintained claim, and evidence window | Does the evidence support continuing the present use, adopting, revising, branching or stopping, or making a further observation? |
+| pre-admission candidate | The `A.3.1.MR` candidate account for the proposed way, its sources, rivals, gaps, use limits and unsettled admission. Identify a question that would distinguish rivals when it changes use. | Which identity-test, account-revision, comparison, stop or selected further-observation result can this basis support? |
 
 A candidate label such as “v2”, a checklist, a repeated local habit, or a repository entry does not move the second row into the first. When admission is needed, apply `A.3.1` to the reusable way and `A.3.2` to any separate description episteme. Use established results where available. A way without an established admission remains in the candidate branch.
 
@@ -60,11 +68,11 @@ Start with the existing improvement account. A competent PDSA record may already
 
 #### OPS.16:4.2 - State a bounded change hypothesis and alternatives
 
-When a change is being examined, write the hypothesis in operating terms: for the named use and interval, changing the specified action or condition is expected to alter a named operating result without violating stated protections. Identify observations that could support or challenge the hypothesis, and how they would affect the decision or the grounds for it.
+State which part of the work you propose to change, what you expect the team to do differently and how that could improve the result for the recipient. Specify where, for how long and under what protections. Where would the proposed and current ways give different results? Use that difference to choose what to observe and state how the findings could support or challenge the change.
 
 Use OPS.11.1 when the question requires reconstructing the current and proposed networks of transformations, resources and enabling conditions. Its :4.2a constructs alternative arrangements from a required result and their professional contributions when the proposed way has not yet been supplied. Compare that construction before treating a named change as the only trial candidate. State which operation, input, output, release rule, resource assignment or receiving commitment changes. Preserve the distinction between changing the operating route, changing the reusable way described, and establishing changed relations or capabilities in the organization. A change in one does not establish the other two.
 
-Keep materially different, status-preserved alternatives in view:
+Keep the alternatives that could change the decision. Include corrections to an estimate, assignment or provision of support when the same method could still serve. For the method itself consider the following choices.
 
 - continue the current admitted Method or current observed practice for its supported use;
 - use a revised admitted Method where its identity and description are already established;
@@ -90,7 +98,7 @@ A compact plan can use these positions:
 
 | Position | What to state |
 | --- | --- |
-| status-preserved subject | Exact admitted Method and relied-on description, or exact candidate account and its missing admission basis |
+| subject | Admitted Method and version or description in use, or the candidate account and what remains to establish for admission |
 | operating question | Current use, proposed change, comparison, decision maker, and observation needed to decide or support the choice |
 | intended Work | Tasks, proposed performers, expected Method or Method family for each task, containing System and temporal window |
 | conditions and stops | Authority, permission, support, service, recovery, human protection, fallback, and hand-back |
@@ -105,7 +113,7 @@ For existing observations or after a new trial interval, identify only Work that
 
 For each claimed occurrence, identify the admitted Method it enacted. Observations gathered under a test or inspection Method can inform the candidate account. To identify a Method as a constituent of another, establish the relation by which it contributes to that Method’s construction. The candidate account records the reusable way under investigation and its current grounds.
 
-A completed task also does not prove a Method change. A changed board, prompt, tool, description, support arrangement, or local departure changes Method identity only when reusable Method semantics change under `A.3.1`. Keep the changed object and direct relation instead when they do not.
+To decide what to maintain, use `A.3.1:4.7` to compare what the method allowed before and after the change. Compare operations, inputs, dependencies, start and stop rules, intended results and cases covered. Include who can perform each operation, who must act independently, the limits on performance and the criteria for acceptance. Selecting a setting already allowed by the method leaves the method intact. If only the tool, description, support or local performance changed, update the relevant account. If the change goes beyond what the method allows, use `A.3.1.MV` to examine the proposed variant. Keep it as a candidate until its identity is established under `A.3.1`. For example, displaying a permission’s expiry time can help the team carry out an existing check. Adding a check at the point of admission changes what the team does if the earlier method ended its checks at booking.
 
 #### OPS.16:4.6 - Type observations by subject and receiving use
 
@@ -121,7 +129,7 @@ Keep the subject and evidential reach of each material observation visible in th
 | side effect | A separately identified beneficial or harmful consequence | An observed side effect explains the whole result. |
 | burden | Time, attention, coordination, training, observation, or apparatus required | Small trial effort proves affordable sustained use. |
 | missing evidence | The absent observation, affected decision, and next way to obtain or stop | Absence may be filled by a nearby proxy. |
-| Method or description claim | The exact reusable semantic or description claim that observations support or contradict | Every tool, wording, support, or local-use change creates a Method variant. |
+| Method or description claim | Operation, rule or passage that the observation supports or calls into question | A different tool or changed wording always creates a Method variant. |
 
 Use `OPS.15` when the observation population or event correspondence is not yet trustworthy. Use `OPS.18` when the evidence calls for a quality or reliability control decision. Those results retain their own subjects and authority.
 
@@ -137,20 +145,20 @@ Increase assurance effort when its attainable contribution to a consequential ch
 
 Compare feasible options for continuing, revising, branching or stopping under the same operating use, interval, result definition and protected conditions. Carry uncertainty as an interval, scenario or missing claim. Where several operating uses matter, check the conditions for each and any constraints they share. A supported option can settle a request for one workable choice. To recommend a particular option as non-dominated, justify that claim among the permitted alternatives. For a complete list, also account for every option that qualifies. Identify an open comparison when it could change the requested choice or list.
 
-Identify the Agent authorized to make the local operating decision and the predicate, scope, and basis of that authority. Clinical, safety, release, financial, employment, security, and other specialist decisions remain with their owners. Expertise, sponsorship, assignment, access, and a tool recommendation do not transfer authority.
+Who can authorize a trial, put a change into regular use, or agree new terms with a recipient? Identify the agent entrusted with each decision and the agreement, policy or grant that sets its scope. Check which work it covers and for how long. If asked for advice, give the recommendation and identify any decision still needed. For a change in practice, establish whether an existing rule permits it or a further grant is needed. For example, a sponsor can fund a trial while the service operator retains the decision to start it. Clinical, safety, release, financial, employment and security decisions remain with their respective authorities.
 
-A favorable trial result applies within the conditions that made the trial feasible. Stop or narrow the trial when permission, qualified support, fallback, recovery, evidence validity, or another protected condition is absent.
+Stop or narrow the trial if permission, qualified support, fallback, recovery or another protection lapses, or if the observations needed for the trial lose their validity. Preserve continuing service under its agreed arrangements. Use a trial result only where its grounds still hold.
 
 #### OPS.16:4.9 - Return a status-preserving operating decision
 
-Use the branch selected in section 4.1.
+Use the distinction in section 4.1. For an admitted Method, explain why the chosen response fits the work. Before selecting different methods for different cases, establish how the responsible agent can recognize the case in time to choose. If the distinguishing fact will only become known later, use a common first action that preserves the alternatives, obtain the information earlier or arrange an authorized fallback. If the choice can wait, say who can make it when the information arrives. Check that service can still be delivered in time.
 
 | Branch | Permitted return | Required boundary |
 | --- | --- | --- |
 | admitted Method | continue the established use, `adopt`, `revise`, `branch`, `stop`, or `further observation` | Bind the decision to the exact admitted Method and relied-on version or description, named operating use, conditions, evidence window, and authority. |
 | pre-admission candidate | continue to the separate `A.3.1` identity test; revise or retain competing candidate accounts; stop; or seek further observation | Keep the candidate reusable way inside its candidate-account episteme. Return no Method adoption, Method branch, or `U.MethodDescription` claim. |
 
-For either branch, return the exact operating use, supporting evidence, any material limits on stronger uses, protected conditions, decision maker and relevant repertoire, lineage or reopen consequence. Identify any further observation chosen for the decision. A completed assessment can close the inquiry. Account separately for any performance or delivery still owed under the order. When the decision consumes a returned value from a governed operation application, `A.6.1` binds that exact value and `C.2.1` identifies its separate result episteme. Do not turn it into a generic Work result or produced entity. Keep the decision and any Method-lineage update separate from trial Work.
+For either branch, state the operating use, supporting evidence, any material limits on stronger uses, protected conditions, decision maker and relevant repertoire, lineage or reopen consequence. Identify any further observation chosen for the decision. If only the forecast or support changes, say which practice continues and what the correction affects. An assessment can finish there. Account separately for any performance or delivery still owed under the order. When the decision consumes a returned value from a governed operation application, `A.6.1` binds that exact value and `C.2.1` identifies its separate result episteme. Do not turn it into a generic Work result or produced entity. Keep the decision and any Method-lineage update separate from trial Work.
 
 An `adopt` or `branch` return makes an admitted Method available only for the named operating use and conditions. It does not establish organization-wide adoption, cultural selection or retention, causal superiority, a new capability, or authorization elsewhere. Send a result to `OPS.20` only as an admitted local Method variant with its exact relied-on description and bounded evidence, or as a status-preserved candidate-account or observed-practice variation.
 
@@ -164,30 +172,34 @@ The team can finish a supported candidate account or make a bounded operating de
 
 #### OPS.16:5.1 - PumpWorks branches an admitted package-admission Method
 
-This constructed case continues the PumpWorks control-service operation. The incumbent package-admission Method is admitted `PW-TestAdmission-v1`. A source-traceable `A.3.1.MR` candidate-account episteme proposed adding current package readiness, required permission, qualified support, a downstream acceptance path, and a stop on new starts when incident margin is consumed. Before this trial, its EntityOfConcern was independently admitted as `PW-TestAdmission-v2 : U.Method`. Separate episteme `PW-TestAdmission-Description-e2 : U.MethodDescription` passed `A.3.2` and is the exact description relied on here. The candidate account, admitted Method, and MethodDescription remain different objects.
+This constructed PumpWorks example illustrates how to choose where to change a method. OPS.8 calls for current permission at booking and again at dispatch to the test rig. The incumbent admitted Method `PW-TestAdmission-v1` uses the permission confirmed at booking to admit the package at dispatch. That works where permission covers the entire booking. Now permission for the control-service family can expire while a package waits. Even if the coordinator follows `v1`, the booking record alone can no longer settle admission for that family. The request identifies the family before dispatch.
 
-The local hypothesis is that `v2` will reduce avoidable setup and unsupported starts for the named control-service package family without damaging incident response or protected recovery. The alternatives are retain `v1` for the whole family, use `v2` for the named family, branch by an applicability condition, stop the change, or obtain further evidence. The control-service operations lead holds the local package-admission authority; safety and field-release decisions remain with their existing holders.
+A source-traceable `A.3.1.MR` candidate-account episteme proposed checking readiness, current permission, qualified support and a downstream acceptance path at admission, with a stop on new starts when incident margin is consumed. Before the local trial, its EntityOfConcern was independently admitted as `PW-TestAdmission-v2 : U.Method`. Separate episteme `PW-TestAdmission-Description-e2 : U.MethodDescription` passed `A.3.2` and is the exact description relied on here. The trial concerns local use of this admitted Method.
 
-The prior OPS.19 result keeps the trial closed while incident coverage, recovery, support, permission or feasible rig use is absent. In the later trial interval, the service and resource owners confirm permitted overlap, retained incident coverage, manual fallback, a qualified support window, the stop on new starts and hand-back. Those conditions make a two-package trial feasible. The earlier plan could describe them while they were still unavailable; it could not authorize an unsupported start.
+The control-service operations lead wants to reduce avoidable setup and unsupported starts while preserving incident response and recovery. Could the team keep `v1`, use `v2` throughout, or choose by package family? The lead can stop the change or seek more evidence. The service owner authorizes the lead to run a protected trial and to choose the admission procedure for these two families. The grant leaves decisions about safety, test permission and field release with their existing holders.
+
+The earlier OPS.19 decision keeps the trial closed while the rig is committed to service and recovery. For the later interval the service and resource owners confirm permission to run the trial, available rig time, permitted overlap with service, incident coverage, manual fallback, qualified support, the stop on new starts and hand-back. The lead authorizes the trial of two admission decisions. Each test still needs current permission for that package.
 
 The `WorkPlan` for the two-package trial names two intended package-admission decisions, proposed coordinators, `v2` as the admitted Method expected to be enacted, support and fallback, the service and recovery protections, the readiness and permission observations, the burden to record, and the stop. In the constructed later week, `Coordinator-C17` performs `PW-Admission-A-1` from 09:10 to 09:18 and `Coordinator-C22` performs `PW-Admission-B-1` from 10:05 to 10:12, both inside `PumpWorks-ControlServiceOps`. Each is separately admitted Work and enacts admitted `v2`.
 
 | Actual occurrence | Work and direct result | Decision-relevant observation |
 | --- | --- | --- |
-| package A admission | In `PW-Admission-A-1`, `Coordinator-C17` confirms readiness and current permission and admits the package. Separate admitted test Work `PW-Test-A-1` later completes and returns its accepted test result. | The readiness and permission branch is usable for this occurrence; the package result does not by itself establish why it succeeded. |
-| package B admission | In `PW-Admission-B-1`, `Coordinator-C22` finds that the permission basis is not current and holds the package. No test Work starts and no test result exists for this package. | The explicit hold prevents an unsupported start while preserving the package as pending demand. |
+| package A admission | In `PW-Admission-A-1`, `Coordinator-C17` confirms readiness and current permission and admits the package. The tester confirms permission is still in force at the start of the separate test Work `PW-Test-A-1`, which returns an accepted test result. | The coordinator could admit a ready package. The later test supplies the test result. |
+| package B admission | In `PW-Admission-B-1`, `Coordinator-C22` finds that permission has expired since booking and holds the package. No test Work starts and no test result exists for this package. | The explicit hold prevents an unsupported start while preserving the package as pending demand. |
 | continuing service | Incident coverage, manual fallback, and protected recovery remain available through the trial interval and hand-back. | The trial stayed within its supplied conditions; broader reliability remains untested. |
 | burden and description | The account retains the additional readiness and permission checks, support use, departures, and exact description edition separately. | The bounded burden is visible; sustained affordability and description adequacy outside this use remain open. |
 
-The observations support the readiness and permission branch for these two decisions. They do not establish transfer to another service, causal superiority over `v1`, general reliability, or practical worth across a broader horizon. The operating decision can rely on the actual occurrences, available service protection and observed hold. If a later decision asks whether `v2` causes fewer unsupported starts than `v1`, these observations do not supply the needed `C.28` comparison and inference basis. Return that causal-support gap while preserving the independently supported branch decision.
+The check at admission caught the expiry on B that a booking check alone would have missed. A shows the coordinator could also admit a ready package within the available support window. For a causal estimate of the effect on unsupported starts, use `C.28` and obtain comparable evidence on both methods. The lead can already decide which rule checks permission in time.
 
-The selected return is `branch`. Retain admitted `PW-TestAdmission-v2` under `PW-TestAdmission-Description-e2` for the named control-service package family and the supplied support and service conditions. Keep admitted `v1` for an unaffected family whose current facts still fit. Before widening the `v2` branch, require a discriminating observation under provider unavailability. Record the authorized operating decision, Method-lineage update, and repertoire return separately from the trial Work. Reopen when permission, provider support, incident margin, package family, relied-on description, or the next discriminating observation changes.
+The lead chooses `branch`. For control-service packages, retain `PW-TestAdmission-v2` under `PW-TestAdmission-Description-e2` while the agreed support and service protections hold. Keep admitted `v1` for the family with permission throughout the booking. For that family the established arrangements also secure readiness, support, incident cover and downstream acceptance capacity. Repeating the checks at dispatch would cost time without changing the decision. Both families still need current permission to start a test.
+
+If provider support is absent, hold the affected package. Before widening use, observe how coordinators handle that absence under protected arrangements. Record the authorized choice, Method lineage and repertoire update separately from trial Work. Reopen the choice if permission, provider support, incident margin, package family, the description in use or the evidence changes. OPS.20 asks whether other coordinators can make these decisions independently.
 
 Compare this same return with competent PDSA. A PDSA team can predict fewer unsupported starts, conduct the two bounded tests, observe A's usable result and B's proper hold, preserve service and adapt before wider implementation. Those are shared contributions. OPS.16 adds a useful result only for the receiving question that PDSA's ordinary local report might leave open: which admitted reusable way and exact description may another package family rely on, and which family stays on v1? If that report already records the same identity, applicability, conditions and evidence limits, it is sufficient. The lineage and repertoire return then reuse it. Their ongoing maintenance and any extra qualifying observation must earn their cost.
 
 #### OPS.16:5.2 - A hospital keeps a proposed readiness way pre-admission
 
-A public-hospital emergency-flow team observes repeated handover clarification and proposes an information-checking way for transfers between clinical areas. Candidate account `ED-Handover-Readiness-CA1` describes the proposed operations: recover the information required by the applicable qualified handover conditions, compare the available case information with those requirements, and refer a missing item or changed clinical condition to its qualified owner before the corresponding coordination decision. The clinical requirements and decision authority are supplied inputs. Brief delay notes leave unclear whether repeated clarification followed missing information or a new clinical finding despite complete information. The account leaves its applicability to changing clinical conditions unresolved. No `U.Method` or `U.MethodDescription` has been admitted.
+This example illustrates how observations can refine a proposal before Method admission. A public-hospital team observes repeated requests for clarification at handover between clinical areas. The clinical team specifies which information it needs and who can decide whether a transfer may proceed. Candidate account `ED-Handover-Readiness-CA1` proposes checking what is available against that list and referring any gap or changed clinical condition to the qualified practitioner before coordinating the transfer. Did the requests follow missing information or a new finding after a complete handover? The brief delay notes leave this open. The proposed check might help in the first case. No `U.Method` or `U.MethodDescription` has been admitted.
 
 To resolve that applicability question, suppose the team selects observation of two handover intervals under current staffing and safety conditions. Its bounded `WorkPlan` names the information to compare, qualified participants, privacy protection, stop and the candidate-account revision the evidence can change. When actual clinical and coordination Work occurs, it is admitted separately. Record as enacted only the independently admitted Methods used in those occurrences, such as triage, clinical assessment or handover. The proposed whole retains its candidate status.
 
@@ -197,13 +209,13 @@ The current result is a revised candidate account with the proposed operations, 
 
 #### OPS.16:5.3 - An AI-assisted software operation stops at a provider boundary
 
-A software operations group has independently admitted `AI-ReleasePrep-v3 : U.Method` for one release-preparation family. Exact `AI-ReleasePrep-Description-e4 : U.MethodDescription` states the human review, evidence capture, security check, fallback, and release-authority boundary. A prompt repository, model endpoint, and usage counter are supporting Systems or records; none is the Method or proof of enactment.
+This example illustrates when to suspend a use while retaining the method. A software operations group has independently admitted `AI-ReleasePrep-v3 : U.Method` for one release-preparation family. The release policy assigns review to a qualified human reviewer. `AI-ReleasePrep-Description-e4 : U.MethodDescription` specifies that review, evidence capture, security check, fallback, and release-authority boundary. A prompt repository, model endpoint, and usage counter are supporting Systems or records; none is the Method or proof of enactment.
 
 The trial `WorkPlan` compares the current human preparation route with admitted `v3` for a small set of eligible low-risk changes. It names the proposed human reviewers, the admitted Method expected to be enacted, model and provider condition, security and software-assurance checks, fallback, review burden, evidence window, and a stop if the provider or model condition changes. Actual release-preparation and review Work is admitted separately. Model calls, traces, generated text, test results, security observations, human decisions, and release authorization retain their own subjects.
 
-For eligible cases under the qualified provider and model condition, the observations can support a bounded `adopt` or `branch` decision if human review, assurance, service, and burden conditions remain current. If the provider changes the model to an unqualified edition during the interval, the existing evidence no longer supports that branch. The team stops AI-assisted starts for the changed condition and uses the named fallback while qualification is unresolved.
+For eligible cases under the qualified provider and model condition, the observations can support a bounded `adopt` or `branch` decision if human review, assurance, service, and burden conditions remain current. If the provider changes the model to an unqualified edition during the interval, the qualification covers only the previous edition. The team stops AI-assisted starts for the changed condition and uses the named fallback while qualification is unresolved.
 
-The return preserves the admitted Method and its exact description while narrowing its applicable branch. It establishes neither model capability in general, causal superiority, release authority for the tool, nor transfer to high-risk changes. Security, software assurance, model capability, employment, and release decisions remain with their owners.
+The method and description still apply to the qualified configuration. If the new provider arrangement calls for a different operation or changes a dependency of the method itself, revisit its identity under :4.5. Use for high-risk changes, general claims about the model and a causal comparison need their own grounds. Security, software assurance, model capability, employment and release decisions remain with their owners.
 
 ### OPS.16:6 - Bias-Annotation
 
@@ -219,17 +231,17 @@ The return preserves the admitted Method and its exact description while narrowi
 
 ### OPS.16:7 - Conformance Checklist
 
-- [ ] The operating System, use, difficulty, receiving decision, decision maker, horizon, and protected conditions are explicit.
-- [ ] The starting branch names either an exact admitted `U.Method` and relied-on version or `U.MethodDescription`, or an exact `A.3.1.MR` candidate account with source support, any live rivals and gaps, and explicit non-admission. A distinguishing question is required only when it changes the receiving use.
+- [ ] The team can trace the expected result to the work meant to produce it. The comparison identifies which forecast, support, application or reusable operation merits attention, or which observation could distinguish them. The account names the operating System, use, difficulty, decision, decision maker, horizon and protected conditions.
+- [ ] The starting branch names either an exact admitted `U.Method` and relied-on version or `U.MethodDescription`, or an exact `A.3.1.MR` candidate account with source support, any live rivals and gaps, and explicit non-admission. When rival readings change what the team would do, identify the question that distinguishes them.
 - [ ] For a selected trial, the bounded hypothesis, current alternative, material change or branch, stop condition and expected observation are clear, including what the observation can establish for the decision. The plan identifies the status of each Method or candidate.
 - [ ] A selected new trial uses applicable resource and service results; OCE.11 is selected for coexistence around an organization change. Conditions needed for the trial hold when its dependent Work starts; a conditional plan preserves any remaining gap.
 - [ ] New trial Work has a prospective `WorkPlan` naming intended tasks, proposed performers, intended Methods or Method families, supports, observations, burdens, protections, stops, hand-back and later use. Existing evidence retains any available prior plan without inventing intention or occurrence.
 - [ ] The evidence for each claimed Work occurrence supports its performers, enacted admitted Methods, extent, containing System and direct results at the scope claimed. A report of a bounded result can leave finer attribution open. A claimed departure has an established comparison basis. A candidate describes possible work.
 - [ ] Operating, service or reliability, human-condition, queue or constraint, financial, side-effect, burden, missing-evidence, and Method or description observations retain their direct subjects and uses.
 - [ ] Coherence, fit or transfer, worth, evidence reliance, measurement validity, temporal window, and causal reach are qualified only where the receiving decision needs them and through their current owners.
-- [ ] Alternatives use the same operating basis, preserve protected conditions, carry uncertainty, and remain within named authority.
+- [ ] Alternatives serve the same use under the same protections. For different methods in different cases, the agent can tell which to use in time. The account identifies any remaining uncertainty and who can authorize the trial, continuing use or a change of terms.
 - [ ] The return uses the permitted branch vocabulary, exact use, evidence window and limits, and relevant repertoire, lineage and reopen consequences. Further inquiry depends on the decision it serves. A separately commissioned trial is accounted for under its agreed conditions.
-- [ ] A board, prompt, tool, description, support, or local departure changes Method identity only when reusable Method semantics changed under `A.3.1`.
+- [ ] The comparison under A.3.1:4.7 distinguishes an option already allowed from a change to the reusable Method. It covers participant roles, limits and acceptance criteria wherever they affect that distinction. The account identifies any separate change to a tool, description, support or local performance.
 - [ ] Any proposed wider use has its own cultural, causal, capability or authority basis; the local decision is not that basis.
 
 ### OPS.16:8 - Common Anti-Patterns and How to Avoid Them
@@ -255,7 +267,7 @@ A bounded decision also preserves later learning. Lineage, repertoire, service e
 
 ### OPS.16:10 - Rationale
 
-The decision concerns whether to change a way of working under the relevant service conditions. Establish its subject, the grounds the choice depends on and the available authority. A comparison of descriptions can establish a conflict. A claim about performance needs evidence of the Work and result in question.
+A forecast describes what the team expects. A method guides what it does. To learn from a shortfall, locate the expectation behind each contribution and compare it with the observed work and its use. Check who can change the practice for the affected work. Comparing descriptions can uncover conflicting rules. Judging performance calls for evidence of the actions and results in question.
 
 The status split prevents circular proof: a candidate is not admitted because a plan calls it a Method, and actual Work is not said to enact a candidate whose identity remains unsettled. The typed observation and specialist-return steps prevent one favorable outcome from silently supplying coherence, fit, worth, reliability, or causality.
 

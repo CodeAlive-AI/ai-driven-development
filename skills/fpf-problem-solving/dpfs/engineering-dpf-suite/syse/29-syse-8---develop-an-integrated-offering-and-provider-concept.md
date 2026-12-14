@@ -4,10 +4,7 @@
 
 ### SYSE.8:0 - Use This When
 
-Use this pattern when a project is defining what a provider will make available and under what promise. The
-proposal may, for example, transfer a product, grant access to a shared enabling System, maintain an agreed
-condition, or accept responsibility for an agreed result, but the project has not connected that promise to
-the provider arrangement needed for the receiving use.
+Use this pattern when designing an offer. Start with what the recipient wants to accomplish. Suppose the provider delivers exactly what it proposes. What still has to happen before the recipient can use the result? Who could make that happen, and who could restore the service after an interruption? The answers can change both the offer and the systems needed to fulfil it.
 
 The result is an **account that connects a bounded offering to the provider arrangement, responsibility claims,
 and evidence needed for it**. It becomes an input to engineering and neighboring decisions. The account
@@ -83,14 +80,9 @@ Balance these demands when choosing the provider arrangement.
 
 ### SYSE.8:4 - Solution
 
-Develop client-use and provider-arrangement candidates together. Name the engineering decision that consumes
-each choice and obtain needed specialist results from the responsible practice.
+Develop the offer and the means of fulfilling it together. Follow the recipient's work from the proposed handover to the point where the result helps. If the recipient would still have to do something difficult, try moving that work to the provider. What information, access and authority would the provider then need? If the recipient already has those means and the provider lacks them, try the reverse. Compare the resulting arrangements for the same use through `SYSE.24`. Where another agent controls a decision that could defeat the use, apply `SYSE.18` to that dependency.
 
-First inspect available accounts of this use. Reuse one that already connects plausible alternatives, the
-provider's and client's decision-relevant Work, and applicable grounds to the receiving decision. If a missing
-connection can change the choice, develop that connection through :4.1 and preserve unaffected grounds. When
-the receiving use or the range of possible arrangements is unsettled, use the relevant PSS design work
-in :11 to generate candidates before qualifying them for the engineering decision.
+Reuse an existing account when it covers those choices, the work on both sides and the evidence needed for the design decision. Develop the missing connections through :4.1. If the use itself is unsettled, the product–service system design methods in :11 can help the parties explore other uses and arrangements. Obtain specialist conclusions from the responsible practices.
 
 
 #### SYSE.8:4.1 - Perform the Move
@@ -99,14 +91,11 @@ in :11 to generate candidates before qualifying them for the engineering decisio
    when they fit that subject, configuration, use, horizon, decision, and evidence window. Otherwise use a
    qualified direct source or record the missing result, then pause only the decision that needs it. These result
    dependencies do not prescribe the order of Work.
-2. **Recover what each recipient can claim.** Identify the applicable promise, edition, eligibility, access terms, required result, acceptance and evidence. Determine which results are due separately, which work must be performed for particular recipients and which result is due from their combined use. A shared result can meet several obligations if each recipient can use it on the agreed terms. A promise to perform separate work for each requires those performances. Identify actual commitments, permissions, delivery, acceptance, payment and Work where the decision relies on them.
+2. **Find out what each recipient can count on.** Read the applicable offer and its eligibility, access and acceptance terms. What result does it describe? Has anyone undertaken to provide it to this recipient, on what basis and for how long? Check whether the agreement calls for a result, particular work or both (`A.2.3`, `A.2.8`). One shared result can meet several commitments if each recipient can use it on the agreed terms. Separate performances promised to different recipients call for evidence of each performance. When the result depends on what several recipients do together, establish how their contributions combine. Check permission, delivery, acceptance and payment where the current decision depends on them.
 3. **Name the subject.** Identify what is transferred, accessed, changed, used, restored, or kept within a
    stated range or condition: for example, a machine, material lot, software edition, data, access point, temperature range,
    stock state, or performed Work. Keep non-System subjects in their recovered kinds.
-4. **Compare materially different candidates.** Reuse applicable alternatives and generate further ones when
-   an unresolved decision needs them. Plausible arrangements include product transfer with support, access or
-   use provision, continuing availability responsibility, result-oriented provision, and mixed forms. Retain
-   variety when evidence can change the choice.
+4. **Construct alternatives at the point where provision ends.** Try transferring the product, offering access or maintaining the result in use. For each alternative, suppose provision stops as soon as the provider fulfils the offer. Can the recipient still achieve the intended result? Add the work, means and support needed on either side. If the proposal changes who can obtain what or for how long, ask the affected parties whether they want that different result before ranking it with the others. Keep useful mixed arrangements and alternatives that new evidence could favour.
 5. **Develop the provider structure.** For each candidate, identify the actual provider and partner Systems.
    Represent a provider that does not yet exist only as an intended referent in a possible-future claim. Record the
    relations and assignments that obtain. Then name the capabilities, Methods, recurring and exceptional Work,
@@ -127,10 +116,9 @@ in :11 to generate candidates before qualifying them for the engineering decisio
    a result from strategy, marketing, commercial analysis, finance, law, organization change, operations,
    supporting-System engineering, safety, security, or environmental engineering. Preserve its source and
    authority boundary. When finance depends on the engineering result or its acceptance, use :4.4 to develop the connected alternative.
-9. **Compare the candidates.** Compare decision-relevant consequences—for example, client-side use, technical
-   feasibility, architecture, capability, value, cost, financing, risk allocation, operational burden,
-   changeability, evidence, or affected-System consequences. Keep non-equivalent measures separate unless an
-   explicit aggregation Method preserves the distinctions used by the decision. For every proposed arrangement, follow the choices each recipient may make through the provider's resources, interfaces and remaining work. If the same plan must serve several uses, test the permitted coincidences and accumulated demand over the promised period. If the provider may vary the response, establish what it will know in time to act and what each recipient can then obtain.
+9. **Compare what each arrangement makes possible.** Follow the choices each recipient may make through the provider's resources, interfaces and remaining work. When several uses share a plan, check simultaneous and accumulated demand over the promised period. If provision can vary, what will the provider know in time to act? What can each recipient obtain then? For a fallback, start at the moment someone can recognize the need to switch. Check which choices, resources and permissions are still available then and whether the transition can finish in time. An option available before the first commitment may already have expired.
+
+   Compare technical feasibility, architecture, capability, costs, financing, risks and effects on all the systems involved where these could change the choice. Include what the recipient gains and what it will take to operate and change the arrangement. Keep unlike measures separate unless the comparison rule preserves the distinctions the decision depends on.
 10. **Record the bounded concept.** Give each candidate one current disposition: select it, retain it for later
     comparison, branch it by a stated condition, or reject it. Record needed specialist and realization results, responsibilities and conditions for reconsideration, together with
     any unsupported claims or remaining evidence needs. A conditional
@@ -163,7 +151,7 @@ the burden passed to the client, and returns their consequences to the engineeri
 
 Use this continuation when obtaining money depends on a technical result or its acceptance, or when financing terms change the result the provider can supply. An adequate funded arrangement can be used directly. The question here is how to develop a coherent offering when the engineering and financial conditions still change one another.
 
-**Connect the promised result to the event that permits payment.** For each live candidate, recover the required functioning and operating conditions, the configuration to which the evidence applies, and what must be observed or demonstrated. Identify who judges that result and what the proposed terms make payable after that judgement. Obtain the applicable terms and event interpretation through [FDM.1](../../fdm/09-fdm-1---recover-the-financial-position-behind-a-record.md) and [FDM.3](../../fdm/11-fdm-3---derive-events-and-conditional-flows-from-financial-c.md) when those relations are unresolved. Keep the technical result, its acceptance, the payment obligation and the money's usable date distinguishable. A satisfactory trial can support the technical claim while the agreed payment still arrives too late for the next construction action.
+**Connect the promised result to the event that permits payment.** For each live candidate, recover the required functioning and operating conditions, the configuration to which the evidence applies, and what must be observed or demonstrated. Find the event the proposed terms would make sufficient for payment. Receipt of the result may suffice. When a separate acceptance decision is specified, identify who makes it and on what grounds. Obtain the applicable terms and event interpretation through [FDM.1](../../fdm/09-fdm-1---recover-the-financial-position-behind-a-record.md) and [FDM.3](../../fdm/11-fdm-3---derive-events-and-conditional-flows-from-financial-c.md) when those relations are unresolved. Keep the technical result, its acceptance, the payment obligation and the money's usable date distinguishable. A satisfactory trial can support the technical claim while the agreed payment still arrives too late for the next construction action.
 
 **Ask finance for the condition that the engineering proposal must resolve.** Supply the relevant realization and operating account, including the work and means needed to obtain the acceptance evidence. [FIN.2](../../management-dpf-suite/fin/15-fin-2---assess-liquidity-and-funding-needs-by-date.md) returns the payer, amount, usable date and remaining exposure; [FIN.10](../../management-dpf-suite/fin/23-fin-10---design-financing-instruments-and-terms.md) constructs or compares terms with prospective participants. Recover which technical or acceptance premise those results consume. If funds are released after commissioning but commissioning needs those funds, the current proposal has no funded start. ECO.4 supplies the general construction of attainable complementary commitments; the engineer must identify a realizable first result and what its evidence establishes.
 
@@ -173,7 +161,7 @@ For every serious variation, explain what changes in functioning, realization, o
 
 An earlier milestone can become a financing condition if a participant accepts the result it establishes and the exposure that remains. A readiness test might justify an advance while leaving performance in use to later acceptance. State that allocation in the proposal. Use the earlier test for the decision it supports. If a payment moves to that milestone, the later service performance needs evidence from the applicable configuration and period.
 
-**Return one compatible alternative to both decisions.** Send the changed configuration, evidence requirement, preparation and operating work to the financial contributor. Return the resulting cash dates, conditions and restrictions to the engineering and provider decisions. Replace the affected premises together: a new advance changes the later amount due, while a new operating method can change the cost and meaning of acceptance. Use FIN.10 for participation, financing claims and closing, and ECO.3–ECO.4 when the missing contribution is a different exchange or combination of commitments. The participating decision-makers retain their respective authority.
+**Return one compatible alternative to both decisions.** Send the changed configuration, evidence needed for acceptance, preparation and operating work to the financial contributor. Return the resulting cash dates, conditions and restrictions to the engineering and provider decisions. Replace the affected premises together: a new advance changes the later amount due, while a new operating method can change the cost and meaning of acceptance. Use FIN.10 for participation, financing claims and closing, and ECO.3–ECO.4 when the missing contribution is a different exchange or combination of commitments. The participating decision-makers retain their respective authority.
 
 Follow an ordinary completion and a consequential interruption through the proposed arrangement. If evidence arrives late, fails, or applies to another configuration, determine which payment, draw or next action is still supported and what remains due. Reconsider the dependent construction or service commitment while it can still be changed. A contractual remedy for failure can allocate loss without providing the means to maintain the promised functioning; obtain the engineering recovery separately.
 
@@ -182,13 +170,9 @@ Return the supported concept, a conditional proposal for the participants, a jus
 
 ### SYSE.8:5 - Worked Case: Cast-Iron Transfer, Delivery, or Replenishment
 
-A foundry organization and a machining company must decide how an accepted grey-cast-iron lot will reach the
-machining plant. The lot is a material portion, not a System. They compare three arrangements for the same
-machining use, material specification, unloading point, and planning horizon.
+This example illustrates how to compare different offers by following the work all the way to the same use. A machining company needs one identified lot of grey cast iron at the plant's unloading point. It wants to plan for arrival between 08:00 and 12:00 on the agreed day. For this order it accepts a risk of delay after a breakdown. The lot is a portion of material. The foundry, carrier and receiving plant are systems that produce, move and receive it.
 
-A commercial lead may decide price and credit and select an arrangement only after an operations coordinator
-accepts its schedule. Each person has a current assignment and a separate authority relation. The assignments
-identify their project participation; they do not create authority.
+The commercial lead can decide price and credit and select an arrangement once the operations coordinator has accepted its schedule. In this example the parties have given each agent that authority separately from assigning the work.
 
 #### SYSE.8:5.1 - The Three Alternatives
 
@@ -198,14 +182,9 @@ identify their project participation; they do not create authority.
 | **Scheduled delivery** | The accepted lot reaches the plant's unloading point between 08:00 and 12:00 on the agreed day. | `ForgeHaul-A` is the proposed logistics-provider System, with transport and exception recovery described below. |
 | **Stock replenishment** | Accepted stock at the plant stays above a stated minimum during operating windows. | A stock sensor exists; the replenishment controller is only an intended System referent. |
 
-Current lot and gate records support gate availability, and the operations coordinator accepts the handover
-window. Gate transfer places little provider burden on the foundry while passing transport coordination to the
-machining company.
+Compare the first two proposals for this order. At the gate the foundry can complete its part while the plant still lacks the lot. The buyer therefore obtains a haulage offer for the same destination and day. In this example the coordinator checks the lot and gate records, the carrier's pickup and travel plan and the plant's unloading calendar. The coordinator accepts the pickup and arrival windows for planning, subject to the buyer booking the haulage in time.
 
-For replenishment, sensor history does not yet establish observation reliability; no finance result supports
-retained inventory, and no authorized commitment supplies restoration responsibility. Observation Work,
-replenishment Work, access permission, custody, ownership, and restoration commitment remain separate claims.
-The candidate remains open for a named observation test and finance decision.
+The third proposal concerns stock throughout a period. The plant could have adequate stock from other lots and still lack this particular lot. Consider replenishment separately in :5.4. For that proposal the team still needs a test of observation reliability, a financing decision and an undertaking to restore depleted stock. Identify who can observe the stock, who has access to replenish it and who has custody and ownership.
 
 #### SYSE.8:5.2 - Scheduled Delivery and Its Grounds
 
@@ -213,44 +192,27 @@ The candidate remains open for a named observation test and finance decision.
 intended Agent for the planned transport Work. The proposed `PlantHandover-and-Acceptance-Lot-27` relation keeps
 custody with the foundry until handover at the unloading point. It lets the machining receiver accept only the
 identified lot, seal, mass, and visible condition against `LotAcceptanceRule-7`. Under proposed
-`DeliveryExceptionRecovery-Lot-27`, the provider dispatcher must arrange a replacement truck within four hours
-after a truck failure before handover.
+`DeliveryExceptionRecovery-Lot-27`, the provider’s dispatcher would undertake to arrange a replacement truck within four hours of a failure before handover.
 
 Operations coordinator `OC-4` has performed delivery-assessment Work using the plant's delivery-planning Method.
 The resulting `DeliveryScheduleAssessment-Lot-27` uses the current carrier roster, unloading calendar, and ten
 recent runs on the same route: nine arrived inside a four-hour window; one truck failure was recovered with a
-replacement in three hours. This supports planning for the 08:00–12:00 window and four-hour recovery only for
-this route, lot class, season, and current provider roster. It establishes neither future performance nor legal
-responsibility. The authorized operations coordinator accepts that schedule.
+replacement in three hours. The authorized operations coordinator accepts the 08:00–12:00 schedule for planning this lot under the same route, season and provider conditions. This decision allows the commercial comparison below. A failure at 11:00 could leave the dispatcher until 15:00 to arrange replacement, with transport still to complete. If the receiver needs assured arrival by noon even after failure, work back from unloading to the latest feasible restart and establish a recovery arrangement that can meet it. That stronger claim remains open.
 
 #### SYSE.8:5.3 - Commercial Comparison and Engineering Return
 
-For schedule-accepted candidates, `CommercialComparisonRule-2` compares quoted buyer payments plus receiving
-transport-coordination Work valued at EUR 50 per staff-hour. It selects a candidate only when its advantage
-exceeds EUR 100 and records any earlier payment obligation.
+For schedules the coordinator accepts, the commercial lead applies `CommercialComparisonRule-2`. Add the buyer's quoted payments to the cost of coordinating transport and receipt at EUR 50 per staff-hour. Select the lower total if the advantage exceeds EUR 100. Identify any earlier payment the buyer would take on.
 
 | Candidate | Lot quote and payment | Other buyer payment | Receiving Work | Compared total |
 | --- | --- | --- | --- | --- |
 | Gate transfer | EUR 40,000, due in 30 days | EUR 1,800 haulage, due within 7 days | Eight staff-hours of pickup and exception coordination: EUR 400 | EUR 42,200 |
 | Scheduled delivery | EUR 42,000, due in 30 days | None in the stated comparison | One staff-hour of arrival confirmation and handover: EUR 50 | EUR 42,050 |
 
-The EUR 150 advantage exceeds the EUR 100 threshold. Using the schedule assessment, the operations
-coordinator's acceptance and the comparison rule, the authorized commercial lead selects scheduled delivery
-for this lot and retains gate transfer as fallback. Gate transfer would require the buyer to pay for haulage within seven days,
-earlier than payment for the lot. Replenishment remains a possible-future candidate pending its
-named observation test and finance decision.
+The buyer would pay EUR 200 less for the lot and haulage together under gate transfer, but would spend seven more staff-hours coordinating it. At EUR 50 per hour those hours cost EUR 350. Scheduled delivery saves EUR 150 overall, above the selection threshold. The commercial lead selects it. Under gate transfer the buyer would also have to pay for haulage within seven days.
 
-The selection does not assert that transport, handover, acceptance, or recovery Work has occurred. The intended
-driver becomes an actual performer only through separately identified Work. Engineers carry the resulting
-product, interface, custody, Work, provider, evidence and recovery constraints into use, architecture and
-realization decisions. Commercial and operations decisions retain their own authority and evidence. Replacing
-these relations with *cast iron as a service* would lose the decision.
+Could the buyer still switch to gate transfer after a breakdown? The team needs to know when the failure would be detected, whether the lot could still be collected at the gate and whether the buyer could change the order and book replacement transport in time. Once the lot is in transit, recovery may have to start elsewhere. Keep gate transfer as an alternative while its conditions hold. For an interruption after departure, check the recovery arrangement in :5.2.
 
-For this lot, the alternatives and receiving use are already known. Comparing lot quotations alone would
-prefer gate transfer; joining the receiving Work and accepted schedule grounds changes that choice. An existing
-procurement and operations account containing these connections would already suffice. A PSS comparison with
-the same connections and supplied facts reaches the same result; building another case repository or business
-model would need a further decision to justify it.
+The comparison establishes which offer to take forward. Check that the proposed custody, handover, inspection and exception arrangements can work together. Once the parties agree, use those terms to design the interfaces and plan the work on both sides. For actual delivery, identify who transported the lot and use the handover and inspection records to assess performance and acceptance. An existing procurement and operations account or a product–service comparison that already covers these connections can supply the answer directly.
 
 If the question changes to keeping stock available throughout a season, explore the plant's consumption and
 replenishment activities, possible provider partners and the inventory business arrangement. That broader
@@ -261,15 +223,15 @@ does not supply those results.
 
 #### SYSE.8:5.4 - A replenishment promise needs money before service acceptance
 
-Now change the foundry case from one delivered lot to keeping the machining plant's accepted stock above an agreed minimum during days 10–60. This is a new receiving use, so the single-lot selection in :5.3 remains valid for its original question. The new proposal needs observation, replenishment and exception response under stated limits on consumption and delivery delay.
+Now change the question. The plant wants accepted stock to stay above the agreed minimum during each operating window on days 10–60. Which provider arrangement can maintain that stock and finance the work before the service is accepted? This is a different use from receiving the specific lot in :5.3. It needs observation, replenishment and exception response under stated limits on consumption and delivery delay.
 
 The engineering, operating and negotiating inputs below are stipulated for this comparison. They do not report observations of a provider. Amounts are thousands of euros. The provider has 5 of usable cash after other commitments and must retain 1. The compatible operating account covers routine purchases and replacements; the table shows the additional preparation, opening inventory and observation work that distinguish these proposals. At day 60 the plant resumes its established stock arrangement; the supplied account includes the needed handover and support. The initial schedule assumes timely successful performance and payment, with no other incremental cash flows, taxes or financing charges.
 
-The automatic candidate costs 4 on day 0 to prepare the observation and control system, 6 for inventory on day 10, and 2 for operation on day 45. Its stipulated commissioning method requires the installed stock and plant configuration. The customer offers total payment 12 on day 30, after acceptance of the initial service period. No presently offered finance is drawable before that acceptance. A successful component test would not satisfy either this installed commissioning requirement or the customer's service-acceptance condition.
+The automatic candidate costs 4 on day 0 to prepare the observation and control system, 6 for inventory on day 10, and 2 for operation on day 45. Its stipulated commissioning method requires the installed stock and plant configuration. The customer offers total payment 12 on day 30, after acceptance of the initial service period. No presently offered finance is drawable before that acceptance. A successful component test would not satisfy the commissioning condition for the installed configuration or the customer’s criterion for accepting the service.
 
-A qualified operating comparison also supplies a manual candidate for the same bounded stock promise. Preparation and a readiness demonstration cost 3 on day 0, inventory still costs 6 on day 10, and manual observation and response cost 5 on day 45. The specified consumption and delivery limits permit this method; the needed people, observation interval and exception response are included in that account. Its readiness can be demonstrated with existing means before buying the opening inventory. A satisfactory demonstration would support readiness for the bounded manual operation under those conditions; acceptance of the actual service period remains later.
+A qualified operating comparison also supplies a manual candidate for the same bounded stock promise. Preparation and a readiness demonstration cost 3 on day 0, inventory still costs 6 on day 10, and manual observation and response cost 5 on day 45. The specified consumption and delivery limits permit this method; the staffing, observation interval and exception response are included in that account. Its readiness can be demonstrated with existing means before buying the opening inventory. A satisfactory demonstration would support readiness for the bounded manual operation under those conditions; acceptance of the actual service period remains later.
 
-The customer is willing to consider paying 6 on day 7 after that readiness judgement and the remaining 6 on day 30 after service acceptance. This advance transfers exposure to the customer. Its stated negotiating position accepts that exposure only for the demonstrated manual arrangement and the proposed correction or refund terms. The parties must agree those terms and make the payments. Before commitment, FIN.10 must also establish the cash consequences of the agreed correction or refund obligations in the states where they apply. The successful-performance schedule below leaves that exposure unresolved. There is no corresponding early-payment offer for the automatic candidate.
+The customer is willing to consider paying 6 on day 7 after that readiness judgement and the remaining 6 on day 30 after service acceptance. This advance transfers exposure to the customer. Its stated negotiating position accepts that exposure only for the demonstrated manual arrangement and the proposed correction or refund terms. The cash forecast assumes that the parties agree to these terms and that the customer pays on the proposed dates. Before making an offer on that basis, use FIN.10 to examine what the provider would have to pay under each proposed correction or refund condition. The successful-performance schedule below leaves that exposure unresolved. There is no corresponding early-payment offer for the automatic candidate.
 
 | Event | Automatic candidate: projected cash | Manual candidate with the proposed advance: projected cash |
 | --- | ---: | ---: |
@@ -312,7 +274,7 @@ them.
 | --- | --- |
 | `CC-SYSE8-1` | names the client-side use, intended change, receiving Systems, actual System or intended System referent selected for engineering, configuration, horizon and decision; provider engineering retains product-use grounds and its own bounded acceptance. |
 | `CC-SYSE8-2` | separates promise content, commitments, permissions, supplied or accessed subjects, Systems, Methods, Work, fulfilment, acceptance, payment, and evidence. |
-| `CC-SYSE8-3` | compares the arrangements that can change the decision at the scope of the promise. Where obligations interact, it establishes how their permitted uses and provider choices can be met together or identifies the condition that prevents the commitment. |
+| `CC-SYSE8-3` | follows each offer through the work left to the recipient. The alternatives reach the same intended use, or the parties can see what different result is proposed. When several commitments interact, the comparison establishes how they can be fulfilled together or identifies what prevents that. |
 | `CC-SYSE8-4` | identifies provider and partner Systems, relations, assignments when current, capabilities, interfaces, Work, resources, shared enabling Systems, and recovery. |
 | `CC-SYSE8-5` | separates expected Work, result restoration, custody or ownership, and risk exposure from any independently supported responsibility, duty, permission, or authority claim. |
 | `CC-SYSE8-6` | connects the selected concept to realization, provider-capability change, configuration, continuing operation, and reopen evidence. |
@@ -411,6 +373,6 @@ The [PPP Reference Guide 3.0, Performance Requirements](https://ppp.worldbank.or
   mechanical, building, ship, transport, medical, industrial, or public-sector Methods—when their subjects,
   risks, evidence, or working moves differ.
 
-For conditional finance, FIN.2 supplies dated funding needs and FIN.10 constructs financing terms; FDM.1 and FDM.3 supply unresolved positions and contractual events. ECO.3 and ECO.4 supply exchange construction and complementary commitments. Use those results in SYSE.8:4.4 to develop the offering, its technical evidence requirements and its provider arrangement.
+For conditional finance, FIN.2 supplies dated funding needs and FIN.10 constructs financing terms; FDM.1 and FDM.3 supply unresolved positions and contractual events. ECO.3 and ECO.4 supply exchange construction and complementary commitments. Use those results in SYSE.8:4.4 to develop the offering, the technical evidence needed to support it and its provider arrangement.
 
 ### SYSE.8:End

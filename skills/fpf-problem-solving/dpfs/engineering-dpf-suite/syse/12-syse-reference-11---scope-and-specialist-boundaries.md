@@ -1,5 +1,7 @@
 ## SYSE.Reference:11 - Scope and specialist boundaries
 
+When a decision depends on several practices, ask what each can establish. Who can judge a specialist claim? Who will use it to choose a design, accept a result or authorize a change? These roles can coincide. Trace the grounds for each judgement to the practice or agreement that supplies them.
+
 The framework groups its common-engineering patterns in five connected problem families (Parts I–V): project focus, use, and joint
 problem/System-family development; architecture and professional contributions; obtaining engineering results,
 recursive realization, engineering platforms, independent constituents, and evolvability across the project system-of-interest and builder arrangement;

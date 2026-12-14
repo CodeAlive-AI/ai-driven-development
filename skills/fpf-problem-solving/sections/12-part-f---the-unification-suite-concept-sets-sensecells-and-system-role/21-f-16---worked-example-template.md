@@ -1,6 +1,6 @@
 ## F.16 - Worked-Example Template (Cross-Domain)
 
-**“Show one claim, the actual values and relations that make it true or false, and enough evidence for a reader to replay the example.”**
+**“What should the reader learn to work out? Show how the question directs the search, how the practitioner recognizes the relevant objects and what warrants the answer.”**
 **Type:** Architectural pattern.
 
 > **Status:** Stable
@@ -10,7 +10,7 @@
 
 ### F.16:1 - Intent & applicability
 
-**Intent.** Provide a one-page worked-example shape that starts with a recognizable question and practical gain, names the actual values and obtaining relations, exposes exact sources and evidence, and leaves a clear boundary.
+**Intent.** Choose and develop a worked example that teaches a particular inference or way of working. The reader can see what the practitioner knew at the start, how the practitioner found what mattered and which part of the reasoning can be used again. For a decision about one case, make the grounds of that decision accessible.
 
 Optional lexical cells and comparison tables help navigation only when they reduce reader effort.
 
@@ -29,14 +29,19 @@ Cross-domain examples fail when:
 3. **Relations hide in prose.** “Basically the same”, “implements”, “uses”, or “governs” conceals several different relation families.
 4. **A table is asked to prove.** Co-placement or row membership becomes sameness, permission, or evidence.
 5. **Evidence and limits disappear.** The page reaches a result or status without showing the evaluation, observation, source, loss, or boundary that supports it.
+6. **The choice is given away.** The example opens with the right evidence, representation or design already selected. A reader can repeat the calculation and still have no way to make that selection in a new case.
 
 ### F.16:3 - Core idea (didactic)
 
-A useful worked example is a compact case with nine visible parts:
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. A detail earns its place when it helps the reader make that judgement, test it or understand its limits.
 
-* **Question and gain** — the recognizable practical problem and what changes when it is solved.
-* **Claim** — one sentence that can be accepted, rejected, or qualified.
-* **Actual subjects** — the values and entities to which the worked claim applies, with their relevant kinds and relation positions.
+For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
+
+A compact worked example can make these nine contributions visible:
+
+* **Question and gain** — the difficulty the reader will learn to resolve and how the chosen field brings it out.
+* **Claim** — what follows in this case and how a reader can reach a conclusion in another case when transfer is the point.
+* **Actual subjects** — identify the particular objects by their kinds as you use them to make the inference.
 * **Direct patterns** — the patterns that define, constrain, or test each substantive value or relation.
 * **Source basis** — exact sources and editions and the passages or interpretation schemes that matter.
 * **Obtaining relations** — each named directly, with participants, direction, and limits.
@@ -66,7 +71,7 @@ A useful worked example is a compact case with nine visible parts:
 
 2. **Worked claim.** State the decision the reader can make in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. You can do this within the story. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
 
-3. **Actual subjects.** Name the values and entities the claim concerns, distinguishing its subject, relation participants and result.
+3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 
 4. **Direct pattern route.** Beside each substantive claim, cite the pattern that defines, constrains, or tests the value or relation used by the claim. This prevents one vague word or generic Bridge from taking over several relation families.
 
@@ -76,9 +81,9 @@ A useful worked example is a compact case with nine visible parts:
 
    Use the defining or testing pattern for MethodDescription membership, enactment, performed Work, measurement, evidence, fulfilment, kind, assignment, publication, transformation, and any load-bearing indicator relation. Use C.16.P to recover the proposed indicator relation. If no rule defines or tests it, return A.6.RCD `missing-governor`. When a rule exists, state what the case evidence supports under it.
 
-7. **Evidence, result, and limits.** Show the independently established direct relations by which observations or sources support the claim. A.10 describes that path and classifies reliance on it for the bounded use; the cited basis must meet the evidence requirement of the claim and its direct rule.
+7. **Evidence, result, and limits.** Show the independently established direct relations by which observations or sources support the claim. A.10 describes that path and classifies reliance on it for the bounded use; check that the cited evidence supports this claim under the rule used to judge it.
 
-   When evaluation is part of the case, show the selected inputs, evaluation rule, result and any declared result scale. Recover the evaluation Work, enacted Method and exact application and result binding when the case claims them or its governing rule requires them, including the performance-history branch of A.2.3/F.12 promise evaluation.
+   When evaluation is part of the case, show the selected inputs, evaluation rule, result and any declared result scale. For a gap in the record, distinguish what the evaluation rule counts from what the evidence establishes about the event itself (F.12:6, R4). Recover the evaluation Work, enacted Method and exact application and result binding when the case claims them or its governing rule requires them, including the performance-history branch of A.2.3/F.12 promise evaluation.
 
    Add F.10 status and a durable C.2.1 verdict assertion only for their selected uses. Use B.3 only for an actual named assurance claim. State the consequential limits of the conclusion.
 
@@ -91,7 +96,7 @@ A useful worked example is a compact case with nine visible parts:
 ### F.16:6 - Invariants
 
 1. **Claim first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
-2. **Actual subjects.** World, claim, evidence, status, and use assertions attach to actual values, not lexical cells or rows.
+2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
 3. **Direct relations.** Every substantive relation cites the pattern that defines or tests it; F.9 is conditional on a real local-meaning relation, and the word *proxy* never supplies an indicator relation.
 4. **Optional aids.** F.17 cells and F.7 tables appear only when they reduce reader effort; their presence or layout does not supply evidence.
 5. **Source precision.** Source and edition and the effective scheme are explicit where wording or interpretation changes the claim.
@@ -113,7 +118,7 @@ The panel may also be a two-source contrast with **no relation asserted**. A sou
 
 #### F.16:8.0 - A complete constructed availability case
 
-**Question and gain.** Does the supplied June observation support the service promise's 99.9% availability threshold? The example separates the measurement and acceptance result from a runbook's approval.
+**Question and gain.** To teach how a promise determines what to observe, compare a promise about a whole period with one about each of its parts. First ask when different histories count as equally good under the rule. If only total available time matters, rearranging outages within the period leaves the verdict unchanged. If every day is judged separately, the distribution among days can decide the outcome. In this service example the period is June. What can the evaluator establish from a single monthly total?
 
 **Inputs and direct rules.** This is a constructed case, not a report of observed service performance. Take as independently admitted inputs the service-delivery Work `Delivery-June` and evaluation Work `Evaluation-July-1`, with their performers' A.13 cores and A.15.1 admissions already established.
 
@@ -125,29 +130,33 @@ The observation's subject, characteristic, window, unit and complete coverage ar
 
 **Application and result.** During `Evaluation-July-1`, the evaluator enacts the declared evaluation Method through the A.6.1 application `Availability-Application-June` with `availableMinutes=43160`, `totalMinutes=43200` and `threshold=0.999`. The application calculates `43160/43200 = 0.999074074...`, compares it with `0.999`, and returns `Met` on the declared acceptance scale.
 
-If a separately recovered F.10 rule maps `Met` to `RequirementStatus=Satisfied` for this clause and window, that status can be reported; the application result alone is already the worked conclusion.
+If a separately recovered F.10 rule maps `Met` to `ClauseStatus=Satisfied` for this clause and window, that status can be reported; the application result alone is already the worked conclusion.
 
 **Evidence and bounded use.** The descriptive A.10 account cites the exact observation-subject/measurement basis, promise-outcome fit, evaluation application and result-binding facts. Those independently established premises supply the evidence demanded by this acceptance rule, so `pass` is limited to explaining this June result. There is no separately named assurance claim, future-availability conclusion or permission claim.
 
-**Replay and boundary.** The available and unavailable minutes sum to 43,200. The 40 unavailable minutes are below the permitted 43.2, and the computed ratio exceeds 0.999. With 50 unavailable minutes the same rule would return `NotMet`.
+**Replay and boundary.** The available and unavailable minutes sum to 43,200. The 40 unavailable minutes are within the allowance of 43.2 minutes (at most 43 whole minutes), and the computed ratio exceeds 0.999. With 50 unavailable minutes the same rule would return `NotMet`.
 
-With missing observations, bound the unavailable time over the full window. Forty confirmed unavailable minutes and two unclassified minutes, with every other minute confirmed available, give at most 42 unavailable minutes. The threshold is met. Forty-four confirmed unavailable minutes already establish `NotMet`. If a qualifying and a failing history both fit the evidence, leave this threshold decision open. Apply any separately stipulated complete-trace or missing-data rule to the obligation it governs.
+**Variation for teaching how to handle missing observations.** The monthly rule allows 43.2 minutes of downtime. Start with 40 confirmed unavailable minutes. If two more minutes are unclassified and all others are known to be available, at most 42 minutes were lost. The threshold was met. With 44 confirmed unavailable minutes, the result is already `NotMet`.
 
-For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. Choose a fresh pair of histories that have the same monthly total and yield different daily verdicts. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Only the second meets 99.9% on every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
+Now suppose there are 40 confirmed unavailable minutes and four minutes with no observations. All remaining minutes were available. If service was available for at least one full minute of the gap, downtime was at most 43 minutes. If service was unavailable throughout the gap, it was 44. Suppose both outcomes fit the evidence. The evaluator can now ask whether other evidence establishes even one full minute of availability in the gap. That would suffice to establish that the threshold was met.
+
+**Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
+
+For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. To see what the monthly total leaves open, construct two new histories with the same thirty minutes of downtime in June. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Each 1,440-minute day permits 1.44 minutes of downtime. Only the second history meets 99.9% every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
 The following is an application sketch. Supply the named source passages, exact relations, observations and result before claiming it is a completed worked example.
 
-**Title and situation.** *An alarm log does not by itself prove monthly uptime.* Operations has an approved runbook and a month of IEC task and alarm logs; a service report must judge the exact ITIL promise-content claim.
+**Title and situation.** *Which records tell us whether users could connect?* The service team has an approved runbook and a month of equipment alarms and task logs. The report concerns the availability promised in the customer's agreement. Identify which records describe access to the service and which describe only the equipment.
 
-**Worked claim.** June uptime is judged from admissible observations of the promised service outcome over the stated population and window. Alarm and command records may contribute evidence only through explicit relations and coverage limits.
+**Worked claim.** An equipment alarm can coincide with continued service through a second channel. Find out which failures interrupt access, what the log would record during each of them and what it would record during normal service. Use that relation to decide which periods you can classify and whether the remaining uncertainty could affect the June verdict.
 
-**Actual subjects and routes.** The ITIL promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
+**Actual subjects and routes.** The agreed promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
 
 To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Name the edition here only when it changes the evaluation result or replay.
 
-**Source basis.** Cite the ITIL edition and promise passage, IEC edition and task and alarm passages, observation source and procedure, and any source-local meaning needed to interpret *availability* or *alarm*.
+**Source basis.** Cite the applicable agreement and its availability clause, the log definitions, and the observation procedure. Where a party has adopted an ITIL definition or an IEC convention, give the relevant edition and passage and show how it applies here. Identify which adoption or agreement gives it effect.
 
 **Relations and limits.** State which observations concern which Work. First ask whether the observation and its measurement model directly concern the promised availability characteristic. If they do, use C.16 and A.10 and add no proxy.
 
@@ -157,11 +166,11 @@ If the case uses an indicator, apply E.13 only when that indicator is optimized 
 
 **Result.** A System performs evaluation Work, enacts the evaluation Method, and applies the declared availability rule to June's in-scope observations. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
 
-Map the result to `RequirementStatus=Satisfied` or `RequirementStatus=Violated` only through the exact F.10 rule. When the available evidence permits both threshold outcomes, state what remains open. Report `EvidenceStatus=Inconclusive` or `RequirementStatus=Pending` only when the corresponding F.10 rule supports that status. Preserve any result the local acceptance scale prescribes.
+Map the result to `ClauseStatus=Satisfied` or `ClauseStatus=Violated` only through the exact F.10 rule. When the available evidence permits both threshold outcomes, state what remains open. Report `EvidenceStatus=Inconclusive` or `ClauseStatus=Pending` only when the corresponding F.10 rule supports that status. Preserve any result the local acceptance scale prescribes.
 
 Create a verdict episteme only if another use needs it. State whether the promise was met, was not met, or cannot yet be judged from the evidence. The approved runbook establishes none of these results or statuses.
 
-**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and RequirementStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
+**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
 
 ### F.16:9 - Relations
 
@@ -178,7 +187,7 @@ Create a verdict episteme only if another use needs it. State whether the promis
 
 ### F.16:10 - Didactic distillation
 
-> “Choose the case for the distinction the recipient needs to understand or use. Start with its practical question and show the claim it helps establish. Name the actual values involved and the pattern that defines each relation. Cite the exact source and evidence. Use a local-meaning cell only when you need a stable address; use a comparison table only when it makes the argument easier to read; use F.9 only when a real relation between local meanings is part of the case. State the result, its limits, and a few checks. The page displays the reasoning—it does not create it.”
+> “Name the difficulty the case will help resolve. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
 
 ### F.16:11 - Anti-patterns & remedies
 
@@ -194,6 +203,7 @@ Create a verdict episteme only if another use needs it. State whether the promis
 | **AP-8** | Edition haze | Source name lacks the edition that controls meaning. | The example cannot be replayed. | Name the source, edition, and relevant passage. |
 | **AP-9** | Evidence silence | The result appears without observations, source claims, or reliance basis. | Confidence cannot be assessed. | Show evidence use and consequential limits; add a non-use boundary only when F.19 requires the grounded correction. |
 | **AP-10** | Ontologist’s shorthand | Predicate notation replaces an ordinary explanation. | Precision becomes inaccessible to the cold reader. | Lead with plain language; retain compact notation when it clarifies a needed relation or calculation without replacing the explanation. |
+| **AP-11** | The author has already chosen | The reader first meets the very evidence or model they were meant to learn to select. | Repeating the rest of the work bypasses the choice. | Start before that choice. Use the question to derive what information matters and show how the practitioner finds it. |
 
 ### F.16:12 - Cross-domain application sketches
 
@@ -201,13 +211,13 @@ These sketches select claims and routes for a later worked case. They become rep
 
 #### F.16:12.1 - OWL class and FCA formal concept
 
-**Situation and claim.** A product catalogue uses an OWL class named *Pump* and an FCA formal concept with a similar label. The example asks whether their covered products may be compared for one catalogue query.
+**Situation and claim.** To teach how to decide whether one classification can serve in place of another, start with what the recipient needs to retrieve. In a product catalogue, can a search using an FCA formal concept stand in for a query using an OWL class named *Pump*?
 
-Recover both exact local claims. State the actual relation, if any, between their extensions for this data set and the difference between OWL subclass semantics and FCA lattice order. A small comparison table may display the evidence and limits. Similar labels and table co-placement do not establish identity or class inclusion.
+Identify the products returned by each query under its own rules and match the product identifiers. If substitution permits extra results but no omissions, every product returned by the original query must appear in the replacement result. For exact replacement, check the reverse inclusion too. A match on this catalogue settles the comparison for these data. To extend it to future additions, explain how the OWL class definition and the attributes defining the FCA extent constrain newly added products. Keep OWL subclass semantics and FCA lattice order distinct.
 
 #### F.16:12.2 - System role and RBAC role
 
-**Situation and claim.** The same System performs Work under a local operator system-role assignment and also has permissions grouped by an RBAC role. The claim is that these are different subjects even when both use the word *role*.
+**Situation and claim.** To distinguish assignment of work from permission to act, ask who has been given the task and who is allowed to perform the operation. In this case the same System has an operator assignment and permissions grouped by an RBAC role. Trace what happens to each if a colleague takes over the work.
 
 Recover the local system-role kind under A.2 with C.3 and the exact assignment under A.2.1. For claimed dated Work, recover the performer's A.13 core and independently admit the Work under A.15.1; add F.6 only for precise attribution through that same obtaining assignment. F.4 supplies a kind description only when one is needed.
 
@@ -215,7 +225,7 @@ Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 
 
 #### F.16:12.3 - Method description, Work, and service promise
 
-**Situation and claim.** A build MethodDescription contains a target duration; dated build Work occurs; observations report actual duration; a service promise is evaluated for a calendar week.
+**Situation and claim.** To teach how to choose the population for an evaluation, distinguish the target duration in a build MethodDescription from what the provider undertook. Does the weekly promise cover each accepted build request or only completed builds? Under the first promise an accepted request that never started still belongs in the population. Start with the accepted requests and match them to the dated build Work and observations of actual duration. Under the second, begin with completions. Use the agreed treatment of unfinished requests and the end of the week.
 
 Use A.3.2 for MethodDescription membership, A.15 and B.1.5 for delivery Work and any claimed evaluation Work or Method enactment, C.16 for observations and measured values, and A.2.3 with F.12 for promise evaluation. Use A.6.1 when the exact evaluation application and result binding are current; use A.10 for a descriptive account of independently established evidence relations and bounded reliance, and B.3 only for an actual named assurance claim.
 
@@ -225,7 +235,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 
 1. **Recognize.** State the working situation, failure, and practical gain.
 2. **Bound.** State the receiving question and the claim the example will establish. If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
-3. **Name actual subjects.** Replace vague words with the Systems, epistemes, Methods, Work, claims, observations, values, kinds, or assignments involved in the claim.
+3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, what makes an incident eligible, and how would the evaluator find an eligible incident that nobody handled?
 4. **Route relations.** Name the defining or testing pattern for each relation. For an alleged proxy, first test direct measurement; if a distinct indicator relation is needed and no rule supplies it, return A.6.RCD `missing-governor`.
 5. **Recover local wording.** Cite the source, edition, and scheme; add an F.17 cell only when the receiving use needs a stable local-meaning address.
 6. **Show evidence and evaluation.** Recover the direct evidence-use relations, their descriptive A.10 account and its bounded-reliance disposition.
@@ -240,14 +250,14 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 #### F.16:14.1 - Static conformance
 
 * **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
-* **SCR-F16-S02 (actual subjects).** No cell, row, label, or record substitutes for an actual value.
+* **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
 * **SCR-F16-S03 (direct relations).** Every substantive relation names its exact participants and cites the pattern that defines or tests it; use A.6.RCD `missing-governor` for a proposed indicator when no rule defines or tests its relation.
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.
 * **SCR-F16-S05 (source and evidence).** Exact sources and editions and the A.10 evidence-use basis are visible where they affect the claim; B.3 appears only for an actual named assurance claim.
 * **SCR-F16-S06 (optional aids).** Cells and tables are omitted when they do not reduce reader effort; their presence or layout is not treated as evidence.
 * **SCR-F16-S07 (time and agency).** Windows, Work, System, assignment, and attribution are explicit when material.
 * **SCR-F16-S08 (one-page parsimony).** Each item helps the reader establish the worked claim or use the promised operation. A split case preserves access to its joint premises and conclusion.
-* **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, RequirementStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.
+* **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, ClauseStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.
 
 #### F.16:14.2 - Regression
 
@@ -256,6 +266,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 * **RSCR-F16-E03 (sense split).** A changed local claim leaves no ambiguous F.17 address or table entry.
 * **RSCR-F16-E04 (window change).** Changed cadence or population creates an explicit new evaluation boundary.
 * **RSCR-F16-E05 (plain-language guard).** Repairing ontology does not replace readable sentences with avoidable symbolic or bureaucratic language.
+* **RSCR-F16-E06 (choice).** Withhold the particular solution and the author's choice of inputs. Starting with the information the practitioner had, what in the explanation would guide that choice? If the lesson promises only execution with supplied inputs, assess that operation on its own terms.
 
 ### F.16:15 - Migration notes
 
@@ -279,7 +290,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 * Recognizable situation, failure, and gain?
 * One bounded worked claim and receiving use?
 * If the reader must find the relevant objects in an unfamiliar field, what in the original question directs their first search? Which inputs and choices can change between applications, and why does the operation still work where transfer is claimed? If several parts or pages supply the answer, what holds their results together across the stated range?
-* Actual values named?
+* Which words in the worked inference identify each decisive object by the kind or relation that matters? What would a different assignment change?
 * Defining or testing pattern named for every substantive relation, with direct measurement checked before any proxy?
 * Exact sources and editions and evidence where material?
 * F.17 cell or F.7 table only if it lowers reading cost?

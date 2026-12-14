@@ -6,11 +6,11 @@
 
 **Use this when.** Decide whether earlier evidence can still support a named use, or design the way a recipient will notice and act on a consequential change. Start with the claim, the use and when the decision must be made. For a question about past reliance, distinguish the conditions that held then from what the decision maker could know at the time.
 
-A bridge's earlier assessment may remain applicable to its unchanged bounded use, while a new traffic load defeats that assessment before its scheduled review. A library result can remain applicable to unchanged dependencies yet fail to address a newly discovered relevant vulnerability. The age of either report does not distinguish these cases.
+**Examples of what can invalidate an earlier assessment.** A bridge assessment can cover years of traffic within its assessed load range. A heavier vehicle can fall outside that range before the next review is due. A software library can stay unchanged while a change to one dependency undermines a claim about the software. In both examples, trace which part of the earlier argument the intended use still needs.
 
 **Practical gain.** Reconsider the affected support in time to change the decision, while retaining useful results whose relevant premises still hold.
 
-**Ordinary boundary.** Do not open a new assurance procedure solely because a carrier is older. If available information already establishes applicability for the immediate use, continue on that basis without a renewal or skip-refresh certificate. A licence deadline, calibration qualification or promised-use window remains a condition of the use.
+**Ordinary boundary.** If the information you have still supports the claim and permits the intended use, keep the result. The age of the report alone calls for no new test or certificate. Check separately whether a review is due, whether an authorization or qualification has ended and whether someone has undertaken to perform another check.
 
 ### B.3.4:2 - Problem
 
@@ -25,7 +25,7 @@ Three failures matter: a changed load-bearing premise remains unnoticed; a fresh
 | Stable inference and changing premises | A valid derivation remains valid under its premises, while those premises may cease to describe the receiving situation. |
 | Needed review and finite capacity | A timely inspection can prevent harm; an unnecessary repeat can displace it. |
 | Visible warnings and alert noise | A recipient needs action-changing limits, not a warning for every old carrier. |
-| Requirements and their merits | A current institutional condition can bind the action even when there is a justified proposal to amend it. |
+| Present force and possible amendment | A reviewer can recommend changing a rule that still governs the work. |
 
 ### B.3.4:4 - Solution
 
@@ -33,47 +33,47 @@ Qualify currentness at the claim and receiving use. Reconsider only the dependen
 
 #### B.3.4:4.1 - Locate the condition that can change reliance
 
-Identify the earlier result being used and the relevant conditions: for example, its configuration, operating envelope, measurement qualification or dependency. Establish whether available information still supports those conditions. An unchanged file is not proof that its environment is unchanged; an older file is not proof that its support has failed.
+Identify the claim the recipient wants to rely on. Which assumptions or observations supported it? What could have changed while the report stayed the same? Check the configuration, operating range, measurement qualification or other dependency that could affect the answer for this use.
 
 Use time-based review when a deterioration model or review policy warrants it. Use event-, dependency- or condition-based reconsideration when those define applicability. A newly discovered failure mode may reopen a result before a review date. A calendar reminder may instead find that the result remains applicable without a new experiment.
 
 To design reconsideration, work back from the decision that could become unsound. Keep a component and its inspection result fixed and change the way the assembly uses it. If the earlier conclusion can now fail, identify an observable change in the assembly, its use or the support on which the argument relies. Choose who can detect it, how soon it must be detected and what the recipient can do by that time. When a condition can change between inspections, use a warranted bound on that change, a timely event signal or a suitably restricted use. A dated observation of the whole can settle a decision confined to its state on that date.
 
-Keep three judgements distinct: whether the earlier evidence applies, whether it is sufficient for the present claim, and whether the proposed action satisfies its conditions. Currentness alone answers neither sufficiency nor permission.
+Distinguish three judgements. Does the evidence apply? Does it suffice for this claim? May the recipient act on it now? For example, an earlier assessment may still establish the relevant property while a rule makes further use conditional on a new inspection. Check whether the rule applies to the proposed use and when the inspection falls due.
 
 #### B.3.4:4.2 - State what each date bounds
 
-A `valid_until: ISO-8601-date | null` field is used only when the receiving claim or applicable rule has a calendar boundary to convey. State what the date bounds. A review-due date requests reconsideration; a qualification, right or resource-use end date can terminate an allowed use. Do not merge these meanings into a global expiry of the carrier.
+Use `valid_until: ISO-8601-date | null` when the claim or rule has a calendar boundary to convey. Name what the date bounds. A review date tells the reviewer when to reconsider the result. A rule may also suspend use if the review is overdue. A qualification, a permission or access to a resource may end on its own date. Where dates differ, attach each to what it governs.
 
-An absent or `null` date means that this field supplies no calendar boundary. It asserts neither perpetual validity nor invalidity and creates no mandatory justification for a missing date. Applicable event or condition limits govern the use.
+An absent or `null` value supplies no date from this field. Look for other limits in the evidence or terms of use, including events that would bring the permission or qualification to an end. No separate explanation is needed merely because that field is empty.
 
 For a retrospective question, locate the change and the time it was discovered separately. A later inspection may show that the condition had already changed by a given date while leaving its first change time open. It can settle a question about the earlier state if that bound suffices. To establish what supported a decision at the time, identify the information then available and, where actual reliance is claimed, what the decision maker used.
 
-Where a required review period applies, follow it until it is changed by someone with the necessary authority. Evaluate its protective purpose, threshold basis and displaced cost separately when deciding whether to propose that change. Questioning the policy is not permission to ignore it.
+For a review period set by a rule or agreement, establish which cases it covers and when the review falls due. To propose a different interval, identify the changes the reviewer could miss between checks, how long a response would take and what work another check would displace. Apply the current terms until any authorized change takes effect.
 
 #### B.3.4:4.3 - Treat epistemic debt as an optional planning indicator
 
 A team may call its outstanding evidence-review or maintenance obligations **epistemic debt (ED)**. If it needs a number, define the counted entities, dependency treatment, scale and applicable unit, policy purpose, and meaning of any action threshold. An `epistemic_debt_budget` is then a planning-policy limit, not a universal allowance of harm.
 
-For example, a team may count overdue review obligations to plan assessor capacity. Ten duplicate paths to one obligation do not create ten obligations. Separate obligations consuming the same source may require different judgements for different uses. For a staffing decision, recover the work remaining, its due windows and the people able to do it. A single inspection may supply both uses. Distinct mandatory inspections sharing an assessor can compete for the same time even when each fits on its own. A count suffices when the question asks only how many obligations are overdue.
+For example, a team may count overdue review obligations to plan assessor capacity. Ten duplicate paths to one obligation do not create ten obligations. Separate obligations consuming the same source may require different judgements for different uses. For a staffing decision, find out which inspections remain, when they are due and who can perform them. A single inspection may serve both uses when it covers both questions and both sets of terms accept that inspection. Distinct mandatory inspections sharing an assessor can compete for the same time even when each fits on its own. A count suffices when the question asks only how many obligations are overdue.
 
 Elapsed days can contribute to a justified priority rule or deterioration model. B.3.4 supplies no default rate, sum or automatic level downgrade. A planning count is not a probability of failure, and zero overdue reviews does not establish an adequate assurance case.
 
 #### B.3.4:4.4 - Choose the feasible response to the change
 
-Determine which continuation the available support and applicable rules permit. Choose the response that addresses the change:
+Establish what the evidence supports and what the applicable rule allows. A decision to keep using a result and a decision to schedule a review can both be warranted. Check what each would accomplish.
 
 | Response | When useful | Result for the receiving use |
 | --- | --- | --- |
-| Continue on applicable support | Available information is sufficient for the unchanged bounded use. A scoped reconsideration, if needed, has found no relevant loss. | Retain the qualified result. No new experiment, waiver or separate no-refresh record is required merely to continue. |
+| Continue on applicable support | Existing evidence suffices for the intended use and the applicable terms permit it. | Retain the qualified result. Continued use alone calls for no new experiment, waiver or certificate explaining why no update was made. |
 | Narrow or restrict the use | Support remains sufficient for a smaller envelope or less demanding claim. | State the usable boundary and the limitation that changes the recipient's action. |
-| Refresh or inspect | An obtainable check can resolve a material uncertainty or fulfil a binding review requirement. | Choose that check with regard to what its result can change, its cost, delay and displaced work; assess its result if the check is performed. |
+| Refresh or inspect | A check can settle a question that matters to the decision, or a rule or undertaking calls for that check. | For discretionary work, compare the attainable benefit with cost, delay and displaced work. For a check already due, establish how to complete it in time or which authorized alternative applies. Assess the result when available. |
 | Suspend reliance or deprecate the affected result | The necessary support is absent or defeated and no permitted continuation carries the requested use. | Remove or qualify that reliance and communicate the affected reach. A status downgrade does not accept the underlying harm. |
-| Apply an authorized exception | An applicable rule permits a bounded exception and a competent authority can grant it for this case. | Follow the mandate, scope, conditions and accountability. A senior title alone grants no authority over affected risk bearers. |
+| Apply an exception | The rule directly permits the exception in this case, or a valid grant covers this party, use and period (A.2.8.PER). | Apply the terms of that exception. When a separate grant is needed, establish that it was issued and is in effect. Until then, follow the existing rule. |
 
-C.11 and C.19.2 support the choice of worthwhile additional evidence. An existing result may already establish the required condition for this use. A design commission can finish with the justified trigger, observation and response. A separately required inspection calls for the agreed work or evidence that the required inspection has taken place. If it cannot be performed in time, identify the unfulfilled requirement and any warranted action still available.
+C.11 and C.19.2 help decide whether to seek more evidence. A commission to design a review policy can end with a justified account of what change to detect, how to notice it and how to respond in time. For an inspection agreement, identify who promised to inspect what and when. Compare the inspection actually performed with those terms. If no record is at hand, find out whether the inspection took place before ordering a repeat. When an inspection is still due and cannot be completed in time, identify what remains outstanding and what the participants can still do under the rule.
 
-For an immediate unchanged use, stop with its usable result. When a later receiver needs a warning, limitation or retained reason to avoid unsupported reliance, keep that minimum content with the existing result or publication. A separate `DeprecationNotice` is useful when something is deprecated, not as proof that refresh was skipped.
+Close the question about the present use when the grounds settle it. Keep any independent review commitment in the work it governs. Supply a later recipient with the limitation or reason they need to avoid relying on the result outside its scope. Issue a `DeprecationNotice` only for an actual deprecation.
 
 #### B.3.4:4.5 - Follow affected dependencies and preserve expiry
 
@@ -85,17 +85,17 @@ A dashboard should distinguish a review due, a defeated premise and a restricted
 
 #### B.3.4:4.6 - Worked cases: the same age, different decisions
 
-**Bridge.** An earlier structural assessment supports a specified load envelope, conditional on its stated condition and inspection regime. We can use the earlier report as evidence for this crossing when the load remains within the assessed envelope, the relevant bridge conditions still hold and the required inspections are current. The assessment's age alone adds no repeat assessment.
+**Example of changing the use of an assessment.** An earlier bridge assessment supports a stated range of loads under a specified inspection regime. For the proposed crossing, the load falls in that range, the bridge still meets the assumptions of the assessment and the inspections are current. The team can use the assessment for this question.
 
-In the paired case, proposed traffic exceeds the assessed envelope. The earlier report alone leaves support for that traffic open. Check for another applicable assessment or a sufficient bound. If none decides the question, restrict the supported use or obtain the assessment the proposed load requires. Evidence that a proposed load is unsafe can settle a refusal.
+In the paired case, proposed traffic exceeds the assessed envelope. The earlier report alone leaves support for that traffic open. Check for another applicable assessment or a sufficient bound. If none decides the question, restrict the supported use or commission an assessment for the proposed load. Evidence that a proposed load is unsafe can settle a refusal.
 
-Suppose the available inspection team can either inspect a suspected load-bearing defect or repeat an adequate check whose relevant conditions remain established. Examine the protected harm and the basis of the inspection requirement, what each result could change, and the cost of delay. Where the defect inspection can prevent that harm and the repeat adds no useful information, preserve the inspection capacity.
+**Example of deciding who can change the inspection plan.** The only available team can inspect a suspected load-bearing defect or repeat a check whose findings remain applicable. Which harm might each inspection prevent? What would delay cost, and which inspections do the current rules call for? If the repeat is discretionary, adds no useful evidence and serves no other purpose, keep the team available to investigate the suspected defect.
 
-If a binding repeat requirement constrains that choice, account for it in the plan. When the commission or an applicable duty includes seeking a change, take the resource conflict to the authority that can amend the requirement.
+Suppose the schedule lists both inspections in the same window and the team has time for one. Check whether the rule accepts a recent inspection in place of the repeat. If it does, establish whether the earlier inspection qualifies. If both checks remain due, can one inspection cover both within the available time and satisfy both sets of terms? If one inspection suffices, schedule it. If two are necessary, the team lacks time for both. Where the assignment or duty includes seeking a deferral, take the conflict to the authority empowered to grant it. Rely on a later date once the deferral takes effect. Restrict use wherever the necessary support or permission is missing.
 
 A commission to set the review policy starts a step earlier. Identify which changes in load, structural condition or inspection access could affect each promised use. A change reported after a crossing may help reconstruct that crossing. A policy intended to prevent an unsupported crossing needs an effective response before entry. An existing load limit enforced at entry may already handle excess traffic. If the response depends on an operator, establish that the warning can reach the operator in time for a feasible action. A change in structural condition can require a different signal.
 
-**Library.** The verified property of an unchanged library in its qualified configuration remains supported when the relevant assumptions and dependencies still hold. A new vulnerability affecting a dependency used by the security claim reopens that claim even before a review date. An unrelated vulnerability does not. Preserve unaffected functional results and any independently supported restricted service while addressing the security limitation.
+**Example of tracing a change through dependencies.** The verified property of an unchanged library in its qualified configuration remains supported when the relevant assumptions and dependencies still hold. A new vulnerability affecting a dependency used by the security claim reopens that claim even before a review date. An unrelated vulnerability does not. Preserve unaffected functional results and any independently supported restricted service while addressing the security limitation.
 
 A release recipient who would otherwise assume the affected security property needs that limitation in the released result.
 
@@ -104,8 +104,8 @@ A release recipient who would otherwise assume the affected security property ne
 - **CC-ED.1 (Use-qualified currentness):** A currentness conclusion MUST identify the relied-on claim/use and the conditions or temporal boundary that change it. A carrier's age or absent date SHALL NOT alone establish loss of support.
 - **CC-ED.2 (Interpreted planning measure):** A numerical ED or debt budget MUST define its counted entities, dependency treatment, scale, applicable unit, purpose and the meaning of any action threshold. No project has a default obligation to adopt one.
 - **CC-ED.3 (Affected reach):** Reconsideration MUST follow the support dependencies relevant to the requested conclusion. Account for retained alternatives, shared premises or joint conditions where they can change the result. A commissioned policy links the relevant changes to observations and responses available in time for its promised uses. Use an interpreted model for any aggregate.
-- **CC-ED.4 (Qualified disposition):** A trigger MUST be interpreted for the receiving use; it SHALL NOT automatically downgrade a level or require Refresh/Deprecate/Waive. Preserve a sufficient current result without a separate renewal or no-refresh certificate. Preserve qualification, rights and resource-use expiry.
-- **CC-ED.5 (Exception authority):** A waiver, when used, MUST have the authority and scope allowed by the applicable rule, a rationale, affected risk bearers and accountability, and its ending or reconsideration condition. Keep the auditable exception with the decision that uses it; a title or lowered assurance status does not confer risk-acceptance authority.
+- **CC-ED.4 (Qualified disposition):** A trigger MUST be interpreted for the claim and use. A trigger by itself SHALL NOT lower an assurance level or force a Refresh/Deprecate/Waive choice. Preserve a sufficient current result without a separate renewal or no-refresh certificate. Identify any review still due and what can continue pending that review. Apply qualification, rights and resource-use expiry.
+- **CC-ED.5 (Exception authority):** Establish which rule or grant covers the case and when it takes effect. A waiver, when used, MUST have the authority and scope allowed by the applicable rule, a rationale, affected risk bearers and accountability, and an ending or reconsideration condition. Keep the auditable exception with the decision that uses it. Where a separate grant is needed, check it under A.2.8.PER. Authority to waive a procedure may leave the decision to accept risk with someone else.
 
 ### B.3.4:6 - Common Anti-Patterns and How to Avoid Them
 
@@ -136,7 +136,7 @@ A validated domain deterioration model or an applicable review rule can justify 
 - **B.3 and B.3.3:** define the assurance claim, receiving use and any justified local level profile.
 - **A.10 and C.27.TA:** supply evidence-use dependencies and qualified temporal claims.
 - **G.11:** schedules justified reconsideration or refresh over the affected dependency slice and conveys needed limitations to later recipients.
-- **C.11 and C.19.2:** support the choice of obtainable evidence work when its contribution can change the decision.
+- **C.11 and C.19.2:** support a choice about gathering evidence and the use of earlier results. **A.11.OP** examines whether to require a check and when to apply it. **A.2.8.PER** supplies the grounds for relying on a permission.
 - **B.4:** uses transition conditions; a debt indicator does not constitute its evolution gate.
 - **Part D and applicable domain rules:** govern protected interests, authority and exceptions; an assurance status change does not decide them.
 

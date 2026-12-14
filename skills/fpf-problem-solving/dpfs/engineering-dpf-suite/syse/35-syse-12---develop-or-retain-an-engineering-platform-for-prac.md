@@ -98,7 +98,7 @@ moving integration burden to practitioners, concentrating failure, and degrading
 
 ### SYSE.12:4 - Solution
 
-Start from the practitioner result or combination of results the platform must support. An assessment of the current arrangement establishes whether it provides the required capability under the stated conditions. A design or recommendation establishes which arrangement could do so and why. When the commission includes changing the platform, carry the decision through to the resulting configuration and the evidence its recipient needs.
+Start with what the practitioners need to produce, once or repeatedly. Who will carry out each operation under the support arrangement being considered? Which results can the team use again, which operations will it have to perform again, and with whose help? For a changed task, check whether earlier evidence still applies. A readiness assessment can settle today's use while leaving future work open. Where the decision concerns design, compare ways to support that work. Where the commission includes implementation, carry the change through to the resulting configuration and the evidence its recipient needs.
 
 #### SYSE.12:4.1 - Perform the Move
 
@@ -112,13 +112,13 @@ Start from the practitioner result or combination of results the platform must s
    Support each capability claim with evidence that bears on the named holder performing the Work family in
    that envelope. Administrative or descriptive records count only when their evidence relation supports that
    claim.
-4. **State conditions and direct relations.** Name the conditions that bound the claim—for example, access,
-   configuration, performance, evidence continuity, support, exception, fallback, cost, or resource conditions.
-   Then state each direct relation used by the decision: platform participation in Work; production of a named result by a named Work occurrence; supply of the result or access to it from a named provider to a named receiver; receipt or use by that receiver; resource availability or use; applicable promise content; or another governed relation.
+4. **Trace the support each operation depends on.** When a provider supplied a result, identify the work that produced it. Can the team use the same result next time? If it needs a new one, establish whether the provider can supply it in time and has agreed to do so. For work the team expects to do itself, check whether it can perform the critical operation with the means and help it will retain. Include the time needed to recover when support fails.
+
+   Identify the relations that matter to the decision. Did the platform participate in the work? Who produced the result, who supplied it, and who received or used it? What resources were available and which were used? Check the terms of any promise, the configurations covered, evidence continuity, access, performance, cost, fallback and other limits that can change the answer.
 5. **Use Method repertoire and architecture when they change the choice.** A compatible `SYSE.15` result can
    supply available Methods and applicability limits; a compatible `SYSE.20` result can supply Method, Work,
    enablement, and conflict structures. Otherwise use a qualified source or name the missing result.
-6. **Compare enabling arrangements when a platform choice is due.** A supported readiness or use assessment can settle a question about the present arrangement at steps 8–9. For a live choice, use `C.11` and develop the alternatives still missing. Options can include retaining the current arrangement, changing a capability
+6. **Compare enabling arrangements when a platform choice is due.** A supported readiness or use assessment can settle a question about the present arrangement at steps 8–9. For a live choice, follow a proposed or current task to the point where the platform options differ in what they make possible. If a needed result could be lost, delayed or repeatedly recreated, what would preserve it at its source? Could the next practitioner recover it cheaply, or could a provider deliver it ready to use? Compare the resulting options through `C.11`. Options can include retaining the current arrangement, changing a capability
    or relation, composing existing Systems, obtaining or building a part, branching for a profile, preserving a bypass,
    or retiring a harmful arrangement. Name the deciding Agent, authority, accepted losses and questions outside that authority. Compare
    the alternatives for the same practitioner result and period of reliance, including continuing provider, maintenance
@@ -128,20 +128,14 @@ Start from the practitioner result or combination of results the platform must s
    assignments when relevant, Methods, temporal extents, results, actual transformations, resulting configuration,
    and evidence. A decision record does not change the platform. When the current arrangement is retained,
    continue to the readiness or use assessment that the receiving decision needs without creating development Work.
-8. **Assess readiness for a pre-use decision.** Use a sufficient existing assessment or state the capability and condition claims that the evidence
-   available before practitioner Work supports. Keep the evidence cutoff, currentness window, limits, fallback and stop.
-9. **Assess observed use for a later decision.** Use an adequate existing use assessment when it covers the question. Otherwise
-   identify the practitioner Work occurrence and how the platform participated, the provider supplied a result or a resource
-   was used. Use existing observations and obtain any further observations needed about burden, delay, error, rework, recovery, evidence
-   continuity or the engineering result. Record the assessment separately from readiness. It can support later decisions.
+8. **Assess readiness before use.** Work through the planned tasks with the access, permissions, provider support and capacity available when each will need them. For a shared resource, find which demands can coincide and whether work can wait or move. If the team relies on a fallback, can it detect the loss, switch and finish in time? Use an adequate current assessment or give the supported answer with its evidence date, period of validity, limits and reasons to stop.
+9. **Assess observed use for a later decision.** Use an adequate existing assessment or identify what work took place and how the platform, practitioners and providers contributed. Distinguish evidence that a resource was available from evidence of its use. When a provider returns a result, establish which platform it used if the decision depends on that claim. To assess total effort, include the work that moved between the team and the provider. Seek further observations of delay, error, rework, recovery, evidence continuity or the engineering result where they could affect the decision or a separate obligation calls for them. Keep this assessment distinct from readiness.
 10. **Return and reopen locally.** Supply only the supported claims needed by each receiving decision—for
     example, capability, condition, participation, provision, use, failure, or platform-change claims. Reconsider only
     the claims affected by a changed Work, Method, practitioner population, configuration, provider, condition,
     evidence basis, or consequence for the project system-of-interest.
 
-Platform development, practitioner Work, support, change of the project system-of-interest and evidence Work can overlap. A claim that the platform
-was used requires evidence of a relation that held in that Work, such as its participation, provision to the practitioner or use of a resource. Later observations can
-support subsequent reliance.
+Platform development, practitioner work, support and changes to the project system can overlap. Base a claim about a platform's participation on what it did in the work in question. Later observations can inform subsequent reliance.
 
 #### SYSE.12:4.2 - Record the Result
 
@@ -164,9 +158,7 @@ retain their own scope.
 
 ### SYSE.12:5 - Worked Case: Platform Support for Flood-Pump Integration
 
-Engineers integrating a flood-pump controller must reconcile identifiers among the model build,
-hardware-in-the-loop bench, controller configuration, and evidence repository by hand. One missed link delays
-the station integration result and makes recovery difficult.
+This example illustrates how to decide what a team can repeat with a changed platform and which operations still rely on a provider. Engineers integrating a flood-pump controller reconcile identifiers among the model build, hardware-in-the-loop bench, controller configuration and evidence repository by hand. One missed link delays integration and makes recovery difficult.
 
 The actual engineering platform includes the model-build System, bench, and evidence repository in configuration
 C4. A support Agent provides recovery Work but is not made a part of the platform merely by supporting it. A
@@ -177,34 +169,30 @@ controller and bench configurations, preserve access to that evidence, and permi
 assembly. The competent incumbent records and checks the correspondence manually. It can produce the
 required result; the observed missed link and repeated copying across revisions are reasons to compare a repair.
 
-The engineers compare retaining that arrangement, strengthening its manual correspondence check, adding
+Where does the link go missing? The engineer copies the model and controller identifiers into the trial evidence after the run. The original identifiers are available at run time. Capture the association then, or check the transcription later if the originals remain available and can still be traced to that run. The engineers compare retaining that arrangement, strengthening its manual correspondence check, adding
 configuration-and-evidence links, replacing the bench, and obtaining bounded evidence-provision Work from
 another provider. Strengthening the manual check avoids maintaining new bindings but leaves reconciliation in
 each attempt. The linking option carries identifiers from their originating configurations into the assembled
 evidence; it removes repeated copying but requires a provider to maintain the bindings when formats or
 configurations change. Bench replacement would require requalification; no identified bench limitation makes
 that work necessary for this repair.
-Outside provision is competitive only if it returns the same configuration-linked evidence with the required
-access and recovery; otherwise the engineers must match the evidence to the configurations. Manual fallback remains part of the
-linking option.
+The available outside offer returns bench records without the model identifier. The engineers would still have to recover the association. A provider that returned linked records with the needed access and recovery could change the choice. Manual fallback remains part of the linking option.
 
 The authorized Agent chooses the bounded linking change because revisions recur during this campaign and
-preserving correspondence at evidence creation addresses the observed failure. The Agent accepts continuing
-binding-maintenance and recovery Work. Retaining the manual arrangement could be preferable for an infrequent
+preserving correspondence at evidence creation addresses the observed failure. The platform team agrees to maintain the bindings for this campaign and the support provider confirms the recovery arrangement. Retaining the manual arrangement could be preferable for an infrequent
 job with adequate checks and support. This choice predicts a useful repair; its total burden advantage remains
 to be assessed.
 
-A platform-engineering team configures identifier bindings, repository links, and recovery hooks. This dated Work
-is distinct from the actual transformation of the continuing platform from C4 to C5 and from the evidence that
-describes the change. A support Agent then performs a recovery exercise.
+The platform engineers configure identifier bindings, repository links and recovery hooks. They record their work and the change from C4 to C5 in the continuing platform. To check readiness, the engineers simulate loss of repository access during evidence assembly. In this example the support provider restores the repository and the integration team uses the restored records to recover the correspondence between the run and its inputs. The team also demonstrates the manual check. The support provider has agreed to cover the planned integration shifts and has reserved a recovery team for them.
 
 The readiness assessment, issued after the exercise and before controller integration, states that:
 
-- C5 is current;
-- the bench and repository are available in their named configurations;
-- the configuration-and-evidence links passed the checks already performed;
-- the manual fallback remains executable; and
-- automated repository export remains unsupported and blocks only Work that needs automated export recovery.
+- C5 is current and the team has access to the bench and repository in the tested configurations,
+- the links have passed the correspondence checks,
+- for the interruption exercised, the team can recover with the provider's assistance and can check correspondence manually, and
+- work that depends on recovering an automated repository export still has to wait.
+
+Could the integration team undertake the same work on a shift without that provider? Its manual check needs the original records. If an outage makes them inaccessible, the team needs a way to restore access in time. It could arrange coverage for that shift, obtain another usable copy or develop and demonstrate its own restoration capability. Which is worthwhile depends on when the evidence is needed and how often the team expects to work without support.
 
 During later controller-integration and flood-discharge trial Work, engineer Agents use the C5 platform while
 its model-build, bench, and evidence-store Systems provide their named functions. The observed relations support
@@ -212,16 +200,15 @@ platform participation in those Work occurrences; they do not assign the enginee
 supplier's fixture-fabrication Work uses another arrangement, so the same participation claim does not apply
 there.
 
-The later use assessment records that the engineers’ evidence-assembly effort for controller integration fell
-from the local baseline of six person-hours to two and a half. Recovery from a repository outage took 45 minutes,
-and the export gap remained. The provider’s continuing binding-maintenance effort has not been measured
-on the same basis. The observations establish the local assembly saving. To assess total Work, compare
+For equivalent controller runs with the same evidence and checking tasks, the engineers spent six person-hours assembling the evidence manually and two and a half with C5. Recovery from a repository outage took 45 minutes,
+and the export gap remained. The engineers have yet to measure the platform team's work of maintaining the bindings
+on the same basis. These two assemblies differed by three and a half person-hours. To predict a saving from C5 across the campaign, account for other differences between runs and for the expected mix of tasks. To assess total Work, compare
 the arrangements over the same campaign, counting provider and practitioner effort on a comparable
 basis. The outage duration alone does not measure recovery effort.
 
 If obtaining those observations is not worth its cost for the next decision, leave total burden open and
-decide from the supported result and accepted maintenance obligation. If additional provider effort
-outweighs the assembly saving, reconsider the claimed improvement. The verified links and completed integration
+decide from the supported result and the platform team's commitment to maintain the bindings. If the extra work of maintenance and recovery
+outweighs the assembly saving, revise the prediction of lower total effort. The verified links and completed integration
 remain established. These constructed observations support this case and can inform later decisions.
 Earlier reliance must be judged on the evidence then available.
 
@@ -249,7 +236,7 @@ best available cases establish, what kind of evidence they provide and where its
       or participation.
 - [ ] Capability holders and envelopes are supported, and each direct relation states its participants and
       conditions.
-- [ ] For a design or retention decision, the comparison includes the credible alternatives that could change it and records authority and accepted losses. For an assessment of one or several work families, the evidence covers the separate or combined practitioner results requested.
+- [ ] For a design or retention decision, the comparison includes the credible alternatives that could change it and records authority and accepted losses. For an assessment of one or several work families, the evidence covers the separate or combined practitioner results requested. Where work must be repeated, check the help available on those occasions.
 - [ ] Platform-development Work, actual transformation, resulting configuration, and evidence remain distinct.
 - [ ] A readiness assessment uses only evidence available before practitioner Work.
 - [ ] A later use assessment identifies actual participation or provision and cannot justify the earlier reliance
@@ -263,7 +250,7 @@ best available cases establish, what kind of evidence they provide and where its
 | --- | --- |
 | Treat a tool list as the platform | Identify actual Systems, selected structure, capability holders, interfaces, resources, configurations, and participation or provision relations. |
 | Treat a platform team as the platform System | Identify the Agent performing platform Work and the changed enabling System separately. |
-| Treat availability as use | Identify the practitioner Work occurrence and dated evidence that the platform participated in it or that a provider supplied the result relied on. |
+| Treat availability as use | Trace the result to the work that produced it and the platform involved. If a provider supplied the result, establish which platform it used before crediting the platform with a contribution. |
 | Use later evidence to justify earlier reliance | Keep the pre-use readiness assessment and later use assessment separate, with their evidence windows and update relation. |
 | Treat satisfaction or adoption as engineering value | Observe the practitioner and project-system consequences that matter to the decision, such as effort, delay, error, rework, recovery, evidence continuity, or an engineering result. |
 | Treat a golden path as the Method | Separate MethodDescription, world-side Method, enactment, fit evidence, and bypass conditions. |
@@ -316,7 +303,7 @@ carries those distinctions adequately, reuse it.
 
 In :4.1 step 6, this means comparing complete arrangements for the same result and period, including continuing
 provider Work. The case in :5 selects identifier links while accepting their maintenance obligation and keeps
-a measured practitioner saving separate from an unmeasured total-burden claim. `SYSE.24` supplies the
+the measured difference between the two assemblies separate from an unmeasured total-burden claim. `SYSE.24` supplies the
 comparison of obtaining alternatives. Use its result with the evidence for capability and participation, distinguishing what was known before use from what was observed later.
 
 Reopen the affected choice when a changed input or provider breaks the relied-on correspondence or access,
@@ -335,16 +322,13 @@ source defeats the particular dependency or evidence distinction being carried a
 
 - A compatible `SYSE.15` result supplies a bounded Method repertoire and applicability limits; it neither selects
   nor enacts the platform Method.
-- A compatible `SYSE.20` result supplies Method, Work, enablement, and conflict structures; it neither turns an
-  enabling dependency into a level nor selects the platform change.
+- A compatible `SYSE.20` result supplies Method, Work, enablement and conflict structures. Follow the enabling relations to find what the work depends on. Use :4.1 to decide whether to change the platform.
 - `A.2.2` governs holder-dependent capability. `A.6.P:4.11a` recovers *service* wording into promise, capability,
   bearer, dated Work, participation or provision relation, condition, and evidence claims without creating a
   generic service object.
 - `A.15.1`, `A.2.1`, and `A.3.1` distinguish Work, assignment, and enacted Method. `A.3.4` distinguishes actual
   transformation, `A.15.PROD` claimed result production, and `A.22` descriptions of selected platform structure.
-- `SYSE.11` may use a readiness assessment only for capability, conditions, and participation or provision
-  claims supported before its Work. A later use assessment supplies grounds for subsequent decisions;
-  judge the earlier reliance against the grounds available when it occurred.
-- Neighboring DPFs supply Methods for Organization Change, Operations, Administration, application-profile engineering, security, safety, law, finance, procurement and governance. When one of these contributions requires a decision, follow the applicable delegation or governing requirement to whoever can make it.
+- For a `SYSE.11` decision before integration, use the readiness evidence for what can be supplied in time. To establish what actually participated or was supplied during integration, use observations of that work. Judge the earlier decision on what was known at the time.
+- Neighboring DPFs supply Methods for Organization Change, Operations, Administration, application-profile engineering, security, safety, law, finance, procurement and governance. When one of these contributions requires a decision, follow the applicable delegation, agreement or rule to whoever can make it.
 
 ### SYSE.12:End

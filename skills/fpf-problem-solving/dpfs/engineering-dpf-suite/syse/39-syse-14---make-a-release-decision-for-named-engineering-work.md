@@ -75,8 +75,7 @@ wait behind irrelevant approvals, or a green status can conceal missing implemen
 
 Recurring tensions include:
 
-- Routine and reversible changes can benefit from fast feedback; select criticism, evidence and required
-  permissions according to the consequences, reversibility and intended use.
+- Routine and reversible changes can benefit from fast feedback. Tailor additional scrutiny to the consequences and reversibility of the use. Establish which permissions apply under the governing rules.
 - Participants need one connected change case, while the request, choices, permissions, Work, transformations,
   descriptions, and decisions remain different objects.
 - A local improvement can shift failure, service burden, cost, or risk to another System.
@@ -88,8 +87,9 @@ Recurring tensions include:
 
 ### SYSE.14:4 - Solution
 
-Develop one bounded release decision around the named next Work or use. Carry forward the configuration, consequence, authority,
-permission and evidence claims needed to select or justify the disposition and its conditions.
+What work is waiting for this release? Find out what the recipient needs to use and what, if anything, the parties have agreed to supply. A specified change can be one way to restore a capability or part of the agreed delivery. In the first case, check whether the existing configuration already supports the intended use. In the second, identify who can accept a substitute. The answer determines which configurations it makes sense to examine.
+
+Decide what may enter the named work or use, on what evidence, under whose authority and with which permissions. Trace what the decision would change for the recipient and others affected.
 
 Use an established professional release result or qualified software-delivery result directly when it already
 answers this subject's next-use question with the required evidence and permissions. When a needed connection
@@ -103,7 +103,7 @@ may justify a checked addition without a new standing workflow.
 
 #### SYSE.14:4.1 - Perform the Move
 
-1. **Bound the release question.** Recover the subject, use, effective interval and deciding authority from the proposed release. Follow the use to the units and dependencies that could change that decision. If separately acceptable units are to operate together, check the interfaces, shared support and permissions needed in that arrangement. If only a subset qualifies, establish whether the authority can release it separately and what obligation remains for the rest. The options may include release, trial, withholding, rejection or obtaining a missing result.
+1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? If units will operate together, check their interfaces, shared support and joint permissions. For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
 2. **Establish the configuration and effectivity.** Use a compatible `SYSE.13` result or qualified direct sources for the descriptions,
    configurations, units, sites, intervals and conditions relevant to this release. When a necessary correspondence
    is missing, identify it and the release decision it prevents.
@@ -122,14 +122,10 @@ may justify a checked addition without a new standing workflow.
    observation, specialist result, or assurance result—to the claims, configurations, conditions, and uses it
    supports. When a relied-on source changed, use a compatible `SYSE.19` result or reopen the affected claim
    directly.
-7. **Compare the current options.** Hold the option set and comparison basis stable long enough to choose.
-   State protected characteristics, acceptable losses and any material uncertainty. Use `C.11` for
-   the choice. If further evidence could change the choice or its warranted use, compare the cost
-   of obtaining the next feasible observation with its value for the decision. Retain any inquiry judgement or limitation the decision
-   or recipient needs. Choosing to proceed on the available evidence requires no new observation proposal or inquiry record.
+7. **Compare the current options.** Establish which alternatives qualify for this use. Identify the losses each would prevent or cause, the characteristics to protect and the uncertainty the decision maker would accept. Hold the alternatives and grounds of comparison fixed while applying `C.11`. If more evidence could change the decision or what the recipient can rely on, weigh the value of the next feasible observation against its cost and delay. Preserve the grounds and limits the recipient needs. Where the present evidence suffices, decide on that basis.
 8. **State and return the release decision.** Name the selected disposition, subject, effectivity, conditions, evidence, authority and
    any required permissions. State the permitted next Work, any unresolved risks or withheld scope, and what would reopen the decision.
-   Apply the acceptance rule to its own subject. An attainable breach refutes an all-conditions guarantee. A required document absent at the deadline can warrant return while physical performance remains open. Check supported units or conditions against their other technical and permission requirements before disposing of a narrower offer.
+   Apply each acceptance rule to the matter it governs. For example, if the terms permit return when a document is missing at the deadline, the authorized party can then choose whether to return the item. Other terms can prescribe a return. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. Establishing one such possibility refutes the guarantee. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
 9. **Connect later realization.** Establish the configuration and properties on which the next use depends. A recipient who can open the released archive and verify its contents may have enough evidence for that use while the identity of its installer remains unknown. An account of implementation or integration as performed Work also needs the performing Agent, dated Work, Method and actual transformation. Update the descriptions and notify the recipients affected by what was established.
 
 A release for realization can occur before implementation; release to service can depend on later implementation
@@ -155,8 +151,7 @@ permission, performed Work, and actual configuration remain separately establish
 #### SYSE.14:4.3 - What Changes in Practice
 
 Engineers stop treating *approved*, *merged*, *passed*, and *released* as interchangeable completion signals.
-They can release a supported subset of units and add independent evidence or permission where the change's
-consequences require it.
+They can recommend a supported subset, establish whether it may be released separately and obtain the evidence and permissions applicable to that use.
 
 The receiving Agent can tell whether to perform the named Work, use the released configuration, obtain a
 missing result, or stop. On later implementation or operating evidence, the authorized deciding Agent may narrow
@@ -164,29 +159,25 @@ or supersede the release decision; the earlier decision and performed Work retai
 
 ### SYSE.14:5 - Worked Case: Cold-Start Protection for Ten Pump Controllers
 
-A pump manufacturer must decide which of ten installed controllers may enter monitored service with a cold-start
-protection change. The configuration basis from `SYSE.13` distinguishes four groups:
+This example shows how the intended use and the terms of release determine which units the board can consider. A pump operator requested monitored service with a cold-start protection change on ten controllers. The operator can use them separately and wants three running the changed package first. The manufacturer's board may release a subset. If the operator had asked only for three cold-capable units, the board would first check the independently qualified existing configurations identified in `SYSE.19:5.2`.
+
+Start with the four groups from `SYSE.13`. The preparation in `SYSE.19:5.2–5.3` supplies further evidence about the installed package, calibration and chamber tests for the proposed service interval.
 
 | Installed units | Current finding | Consequence for this release |
 | --- | --- | --- |
 | S001–S004 | IO-A input board; candidate package supports IO-B. | Outside the candidate's hardware compatibility claim. |
-| S005 | IO-B and the required sensor; current calibration evidence is missing. | Withheld until the missing evidence is obtained. |
-| S006–S008 | IO-B, current calibration evidence, installed candidate realization, and chamber-test evidence. | Eligible for the current service-release comparison. |
-| S009–S010 | IO-B; database says *installed*, but current calibration and cold-start evidence are absent. | Trial or service release is not supported by the current evidence. |
+| S005 | IO-B and TS-2. The unit was unavailable during preparation and lacks current calibration evidence. | Withhold. Establish the installed configuration, calibration and cold-start behaviour before reconsidering service. |
+| S006–S008 | IO-B and TS-2, current calibration evidence, verified installations of the changed package and chamber-test results. | Eligible for the current service-release comparison. |
+| S009–S010 | IO-B and TS-2. The database says *installed*. Installation remains unconfirmed and current calibration and cold-start evidence are absent. | Withhold from the proposed trial and service. |
 
-The original request asked for release to all ten units. The engineering team retained three options: withhold
-service release on the changed units; admit S006–S008 to monitored service; or extend a trial to S006–S010.
-The last option failed the stated calibration-evidence threshold. Withholding avoids exposure to the
-changed configuration but keeps the three otherwise eligible units out of service for now.
+The board considers withholding all units from service with the new package, releasing S006–S008 to monitored service or extending a trial to S006–S010. The trial procedure calls for current calibration evidence for every unit in the trial. S009 and S010 lack it. That eliminates this trial proposal. Withholding keeps three otherwise eligible units out of service for now.
 
-The release board acts as the deciding Agent and has authority for this service-release decision. An independent
-safety team acts as the permission-granting Agent; its permission covers only S006–S008, the named temperature
-envelope, and the monitoring interval. Assignment to either team is recorded separately from authority.
+Here the units serve separate installations. The release procedure authorizes the board to release them individually. A separate permission from the independent safety team covers only S006–S008, the named temperature range and the monitoring interval. A shared dependency between units or a permission covering only joint operation would call for a fresh comparison. Assignment to either team is recorded separately from its authority.
 
 The controller-integration team had already performed the installation Work on S006–S008. The firmware package
 description, installation record, software attestation, and physical inspection are separate sources for the
 resulting configuration claim. A revised calibration source had reopened only the cold-start claim. Chamber tests
-for S006–S008 restored that evidence. A maintenance observation showed restored pump-train functioning for S006
+for S006–S008 confirmed cold-start behaviour after unit-specific calibration had restored the low-temperature error bounds. `SYSE.19:5.2–5.3` explains why both results matter. A maintenance observation showed restored pump-train functioning for S006
 under one load and temperature interval; it added evidence for S006 only and established neither safety nor the
 state of S007–S008.
 
@@ -202,13 +193,9 @@ remaining change risk and monitoring work but forgoes that service. The board ac
 and residual field uncertainty for this bounded interval. If monitoring is unavailable or the required control
 response lacks support, this rule favours withholding; permission alone cannot settle the choice.
 
-The release decision therefore admits S006–S008 to monitored service under the stated conditions. S005 and
-S009–S010 remain withheld pending calibration and cold-start evidence; S001–S004 remain outside hardware
-compatibility. The next Work is monitored service, not another installation inferred from the decision. A sensor
-replacement, firmware change, calibration-source change, cold-start failure, or operating-envelope change
-reopens only the affected unit and claim.
+The board releases S006–S008 to monitored service for that range and interval. The installation is complete. The next work is monitoring the operating units. S005 and S009–S010 remain withheld pending the checks above. S001–S004 would need a different way to obtain the change. If the manufacturer has promised the change for all ten, releasing three leaves seven to address under that agreement. A request alone leaves the extent of that undertaking open. A sensor replacement, firmware change, calibration-source change, cold-start failure or change in operating range reopens the decisions that depend on it.
 
-Suppose the order requires an applicable calibration certificate by noon for each unit. S005 still has none at noon: the board can return S005 under that rule while leaving its actual accuracy open. A qualified reading outside the protected response under an admitted condition would instead refute an all-conditions guarantee for S005. Either finding leaves the bounded, authorized decision on S006–S008 in force while its own premises hold.
+Now vary the terms. Suppose the order permits the board to return an individual unit if it lacks an applicable calibration certificate by noon. S005 still has none at noon. The board may return it or wait for the certificate. The board still has no grounds to release S005 for service. To assess the separate claim that S005 meets the protected response throughout the operating range, check the response at temperatures within the range. One reliable observation of a failure there refutes that claim. Neither finding changes the decision on S006–S008 while its grounds hold.
 
 The engineer adds the service decision to the existing change account and links the unit evidence and separate
 permission. For this single subset release, the team chooses that checked addition over configuring a workflow
@@ -236,7 +223,7 @@ field evidence is unavailable, give any expert judgement and its epistemic statu
 
 ### SYSE.14:7 - Conformance Checklist
 
-- [ ] The scope and authority of the decision cover the uses in the proposed release, including any required joint operation. A narrower disposition states which work it permits and what remains outstanding.
+- [ ] The deciding authority covers the proposed use, including any joint operation. The decision accounts for the intended use and any agreed delivery. A narrower decision identifies the authority for it, the work it permits and what remains outstanding. Any substitution has the agreement needed for that use.
 - [ ] The configuration basis covers the release subject, its applicable conditions and the same next-use decision, including the actual units when the release concerns them.
 - [ ] The decision uses each approval or completion status only for what it establishes. Any required permission,
       claimed installation or resulting configuration has its own support.
@@ -261,7 +248,7 @@ These errors can change which action is permitted next.
 | Gate pass equals release | Use the gate result as one premise and state the release subject, kind, and effectivity separately. |
 | Release equals implementation | Identify performed Work and actual transformation, or state that they remain future. |
 | Updated status equals actual configuration | Obtain evidence about the identified units and keep the status as a claim. |
-| Apply one software pipeline to every engineered System | Select review, automation, assurance and any required permission for the consequences, reversibility, actual or intended System and use under consideration. When the question is acceptance by a creator, apply those criteria to the activity or use that creator is accepting. |
+| Apply one software pipeline to every engineered System | Identify the approvals and assurance the applicable rules call for. Choose any additional review and automation in light of the consequences and reversibility of this use. When the question is acceptance by a creator, apply those criteria to the activity or use that creator is accepting. |
 | All units inherit one release | Name supported units and conditions; narrow or withhold the rest. |
 | A changed source reopens everything | Trace the changed claim and reconsider only the affected decisions. |
 
@@ -281,7 +268,7 @@ financial, commercial, or organizational rules—remain with their own patterns 
 The decision concerns one subject entering one named Work or use. This boundary lets contributors see how configuration, consequences, evidence, authority, and permissions
 bear on the same current choice while preserving each result's identity.
 
-Effectivity makes partial release possible when evidence differs by unit or condition. Explicit reopen conditions
+Effectivity identifies the units covered by the evidence. A partial release also needs authority for that scope and grounds that the subset can serve under the proposed conditions. Explicit reopen conditions
 let engineering continue from the current decision and identify which later configuration changes require
 reconsideration.
 
@@ -307,7 +294,7 @@ A workflow can maintain the connections needed for the bounded decision. Compare
 a checked addition to existing records for the same service question and assurance needs.
 The team accepts manual checking and revalidation for one subset release. An integrated workflow
 can become preferable when repeated releases justify its construction and upkeep.
-Both paths must meet the same evidence and permission requirements. This example illustrates the trade-off; it supplies no measured comparison
+Both paths are judged by the same evidence criteria and permission rules. This example illustrates the trade-off; it supplies no measured comparison
 of their performance or general basis for preferring either path.
 
 | Source answer considered | Disposition in this Method | Scope and limit |

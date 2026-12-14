@@ -5,36 +5,16 @@ architecture, evidence, assurance, decisions, cultural evolution, precision rest
 publication form. This framework specializes those moves for common Systems Engineering and its selected
 service-software platform and agent work and support branches. A relied-on FPF result remains external to this DPF.
 
-External application-profile frameworks and direct specialist sources keep their own product boundaries;
-the selected Methods in Parts VII–VIII do not import their entire repertoires. Another DPF may use a named
-Systems Engineering result only when the subject, conditions, edition or current state, receiving use, and
-availability fit. Co-listing in a collection or Guide does not establish dependency, compatibility, currentness,
-or authority.
+When drawing on another framework or a specialist source, identify the result you will use. What subject, conditions, edition or current state does it cover? Can the receiving team obtain and use it in time? Apply the same questions when another discipline relies on a Systems Engineering result. A reference to one Method in Parts VII–VIII leaves the other Methods of its field with their own practice. Check authority and evidence at the point where they matter to the decision.
 
-For the organizational gap in SYSE.27, open the Organization Change Engineering Principles Framework (OCE):
-*OCE.4 - Design an Organization's Contribution Architecture*
-for a contribution-architecture decision, or
-*OCE.6 - Establish Holder Assignments and Enabling Relations for Organization Change*
-for obtaining actual holder assignments and separately effective enabling relations. OCE.4 needs a
-compatible focus, current account and organization-concept comparison or equivalent content. OCE.6
-needs the actual authority and applicable relation predicates; naming an owner does not supply them.
+For example, the platform team in SYSE.27 can design an interface for contributions while it remains unclear who can accept changes to it. Establish whether the uncertainty concerns the division of work or who has actually been appointed. For the first, use *OCE.4 - Design an Organization's Contribution Architecture* in the Organization Change Engineering Principles Framework. Supply the organizational focus, present arrangement and options being considered. For the second, use *OCE.6 - Establish Holder Assignments and Enabling Relations for Organization Change*. Identify who can make the assignment, how it takes effect and which access and support have actually been provided. These answers can come apart. An appointed maintainer may still be waiting for access.
 
-For the shared operating account needed by SYSE.38, open the Operations Management Principles Framework (OPS):
-*OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records*
-to obtain the bounded subject/account distinctions, and
-*OPS.4 - Keep Current Operating State Recoverable Across Participants*
-for a participant-usable current account with evidence, uncertainty, permissions and next decisions.
-A record or shared display does not establish the underlying subject or the truth of its visible state.
+For example, several participants restoring service under SYSE.38 may disagree about what has already been done. With *OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records* in the Operations Management Principles Framework, identify which case and resource each record concerns. With *OPS.4 - Keep Current Operating State Recoverable Across Participants*, recover the evidence of what happened, what is still uncertain, who may act and what remains to decide. Check that the participants can use this account when they resume work.
 
-For the resource comparison in SYSE.15, use OPS.11.1 to construct the relevant operating account, reconcile
-shared resources and existing assignments, and compare allocation alternatives. This can change the use of
-bench time without redesigning who may request, promise or accept the work.
+In SYSE.15 the question can be how to allocate a shared resource. Use OPS.11.1 to reconcile the demands on that resource, current assignments and alternatives. For example, a different allocation of test time can be possible under the existing agreements about who may request, promise or accept the work.
 
-Use an equivalent current local result when it suffices. Before relying on a returned result,
-check the supplying source's availability and
-current governing claim, the receiving subject and conditions, and the evidence of assignment or authority, or
-state evidence needed now. Reopen only the affected return when these change; a missing result stops its
-dependent use. These source texts and the organizational or operating results remain external to SYSE:
-availability of a pattern is neither an obtained local assignment nor an established current operating account.
+For all three questions, reuse a current local answer if it suffices. Where it falls short, request the missing design, assignment, evidence or judgement from the relevant practice. Check the answer against the actual engineering decision. Follow a change of circumstances only to the conclusions that depend on it. These organizational and operating results come from work in the respective practices.
 
-For Part VIII, use an applicable decision model or use MMP.8.SD to construct one that accounts for the consequences of the available actions. If an approximation is needed, first check whether an available one meets the conditions of this decision and order. Use MMP.17 to construct and qualify one where needed, drawing on CMP.7 if learning from examples is the chosen method. The engineer recovers candidate reusable operations; F.0.2.MA reconciles or allocates already recovered contributions, while A.3.1.MV and A.15.8.MS retain semantic repertoire and usable discovery. HCD, SOM and RHY retain human practice, learning, observation and timed bodily coordination; an LLM can help interpret the account, while the learner must supply the bodily response. C.38/C.11 retain complete-way comparison and choice. The [Reference (Engineering.Reference:19)](../suite-reference/21-engineering-reference-19---make-an-available-contribution-wo.md) gives direct access and worked returns for these separate contributions.
+For Part VIII, ask what a better account of the consequences of the available actions could change. Use an applicable decision model or construct one with MMP.8.SD. If the choice depends on an approximation, check whether an available one is accurate enough over the relevant range. Use MMP.17 to construct and assess one when needed. CMP.7 addresses learning from examples when that is the chosen Method.
+
+When an engineer has recovered several reusable operations, F.0.2.MA helps reconcile or allocate their contributions. Use A.3.1.MV to distinguish variants and A.15.8.MS to make them discoverable. Compare complete ways of doing the work with C.38 and choose with C.11. HCD, SOM and RHY cover human practice, learning, observation and timed bodily coordination. For example, an LLM can help interpret an account of a movement. To judge the learner's coordination, observe the learner performing it. The [Reference (Engineering.Reference:19)](../suite-reference/21-engineering-reference-19---make-an-available-contribution-wo.md) gives direct access and worked returns for these separate contributions.

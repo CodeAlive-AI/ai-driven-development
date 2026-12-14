@@ -1,18 +1,11 @@
 # Systems Engineering Principles Framework Architectural Reference
 
-In Systems Engineering, practitioners change or bring about engineered Systems through explicit reasoning about use, problem
-formulations, System families, architecture, realization, configuration, evidence, evolvability, and the
-engineering arrangement itself. The phrase is not a synonym for *engineering of systems*. Software engineering,
-electrical engineering, ship engineering, building engineering, medical-device engineering, and other profiles
-concern different kinds of engineered System and retain specialist Methods, evidence, laws, tools, and sources.
-This framework provides common Systems Engineering methods that materially change how practitioners do this work, together
-with selected service-software platform Methods and engineering of agent work and support. Each application field also supplies the specialist
-Methods its work requires.
+Engineers and managers use Systems Engineering to connect what a product is for with how it could work, how to bring it about and how to judge a proposed change. A choice about the whole can depend on several kinds of engineering. The common work includes finding the contribution needed from each and establishing how they fit together.
 
-FPF supplies the transdisciplinary distinctions used here: holons and Systems, parts and relations, Methods and
-MethodDescriptions, Work and results, architecture as selected structures, evidence and assurance, decisions and
-authority, cultural evolution, and precise plain language. This DPF applies them in engineering-specific moves: choosing a project system-of-interest, relating use and System concepts,
-developing a problem portfolio and System-family options together, developing functional and bearer
-alternatives, deciding engineering architecture, coordinating specialist returns, realizing recursively through
-builder Systems, developing the platform used by practitioners, maintaining configuration and release evidence,
-choosing changes to the project system-of-interest, its System-family option, the builder arrangement, or both for evolvability, and continuing engineering Methods.
+Software engineering, electrical engineering, ship engineering, building engineering, medical-device engineering and other fields each have specialist Methods, evidence, laws, tools and sources. Here **Systems Engineering** names the common practice across such fields. The framework also develops selected Methods for service-software platforms and for engineering agent work and support.
+
+Apply FPF’s transdisciplinary distinctions to engineering choices. Which product System is the extended enterprise organized to create, change, sustain or retire? Considering that System as a holon, ask which larger System, if any, it forms part of. What contribution does its intended use call for, and how could its parts work together to provide it? Develop the use and System concepts together. Compare alternative functions and the Systems that could perform them. Identify which structures make a difference to that choice of architecture.
+
+Which Systems could create or change the product? What Methods could they use? If a creator itself needs changing, work out how to obtain that change. A MethodDescription can help plan the Work. To judge what the Work achieved, identify the resulting configuration and the evidence for the claims about it. Establish who has authority to release that configuration for a particular use and what assurance they need.
+
+Revisit the portfolio of problems as alternatives for a System family emerge. When improving a shared engineering platform or making future product changes easier, compare changing the product, its creators or both. Trace the cultural evolution of engineering practice through the Methods the community adopts, changes or abandons. In each inquiry, explain in the language of the work which specialist results you use and how they fit together.

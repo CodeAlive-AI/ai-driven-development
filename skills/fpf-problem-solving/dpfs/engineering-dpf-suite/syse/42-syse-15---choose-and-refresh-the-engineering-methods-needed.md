@@ -9,8 +9,7 @@ to obtain the engineering results its decisions need. A lifecycle,
 standard, model-based framework, toolchain or AI workflow may leave that choice unresolved. A local automation may also speed one
 task without improving integration, assurance, rework or the engineered System.
 
-Begin with one recurring engineering result. State the actual or intended System selected for engineering, its relevant use and conditions, and the decision that needs the result. For a creator, retain the products or future uses that ground its required contribution. Use a sufficient existing choice for those conditions. If the result is missing, unreliable or too costly, or the
-choice needs reconsideration, identify and compare the relevant ways to obtain it without importing an entire source bundle.
+Start with a result engineers need repeatedly. What judgement or action depends on it? What do the engineers know when they have to choose how to obtain it? Identify the actual or intended System, its use and the configurations that matter. For a creator, follow its contribution through to the products and their uses. Keep a choice that still works. Reconsider it if the result is missing, unreliable or too costly, or if the project now needs something different.
 
 The first useful result is a **decision account for the project's engineering Method repertoire**. It states
 which Methods are retained for the named results, which alternatives or gaps remain, where each Method applies,
@@ -18,10 +17,7 @@ which relations among Methods are supported, what evidence informed the choice, 
 account is an episteme about the choice. MethodDescriptions, capability and provider claims, Work plans, and
 performed Work retain their own identities and grounds.
 
-Use direct FPF patterns when the question concerns one already identified Method or MethodDescription. Use
-`SYSE.20` when the difficulty is a conflict among simultaneous Methods or Work wholes, `SYSE.12` when the missing
-result is an engineering-platform capability, `SYSE.21` for wider cultural continuation, and `SYSE.24` when the
-project must choose how to obtain a needed engineering result.
+Use direct FPF patterns for a question about one identified Method or MethodDescription. To decide which operations the team should repeat, use this pattern. To decide which to perform in the project and which contributions to obtain elsewhere, use `SYSE.24`. A supplier may provide a needed capability or leave some operations to the project. If that affects which Methods the team can use, compare those arrangements with the Methods they support. `SYSE.12` addresses platform capability, `SYSE.20` the arrangement of the Work and `SYSE.21` the practice across a population.
 
 #### SYSE.15:0.1 - Precision Restoration
 
@@ -68,7 +64,7 @@ implementation Work. Distinguish these relations when selecting or combining Met
 
 ### SYSE.15:2 - Problem
 
-A named framework makes Method choice look easier than it is. A standard can contain useful obligations and
+A named framework makes Method choice look easier than it is. An applicable agreement or regulation can make particular provisions of a standard binding. The standard may also offer
 descriptions without showing which Methods work together or whether they fit this project. A lifecycle can show
 contributions while falsely suggesting one pass. A connected model can improve some decisions while hiding
 missing physical evidence for others. An AI Agent can shorten generation Work while review, integration, and
@@ -106,20 +102,17 @@ required result and conditions. Add only what an unresolved choice, interaction 
 itself must be created or changed, obtain the relevant Method Engineering contribution before relying on it
 as an available Method.
 
-**Local mantra.** Start from a needed engineering result. Recover reusable Methods from sources and Work. Compare them under
-the same project conditions. Keep classification, whole–part structure, result use and Work timing separate. For a choice
-that depends on how Methods interact, use evidence of that interaction. Test them together if a consequential question remains and the trial is worthwhile. Retain, replace or develop a Method, or identify a gap. Give
-the evidence and the condition that reopens the choice.
+**Local mantra.** Start from the decision that will use the recurring result. Trace how a practitioner could obtain it from what is available at the time. Find such Methods in sources and Work. Compare them for the same job, including the cost of telling when to use each. Separate the kinds of Method, their parts, the results one operation takes from another and the timing of actual Work. Establish what the Methods achieve together. Choose a joint trial when the remaining uncertainty warrants it. Retain, replace or develop a Method, or state the gap. What change would make the choice worth revisiting?
 
 #### SYSE.15:4.1 - Perform the Move
 
-1. **Name the engineering result and receiving decision.** State the actual or intended System selected for engineering, relevant use, configuration, conditions, horizon, account users and the recurring result whose Method is being chosen or reconsidered. For a creator, keep its product-use grounds and local acceptance identifiable.
+1. **Identify what the project needs repeatedly.** Name the actual or intended System selected for engineering, use, configuration, time horizon and participants who will rely on the result. For a creator, connect its own acceptance to the intended use of its products. What decision would change if the result were wrong? Work back from that decision. Find where the team needs to distinguish cases that call for different actions. What would an engineer have to observe, calculate or try to distinguish them? Use that question to locate candidate Methods.
 2. **Recover candidate Methods from available practice.** An engineer's account or an observed performance can reveal the operations, participants, intended result and conditions. A failure can expose a dependency missing from an otherwise successful account. Use the cases needed for the reliance claimed. For a proposed way with no previous performance, recover its construction, required capabilities and application conditions from the design. For a claim about an actual occurrence, establish who performed the work and what their assignment or authority covered where these affect reliance.
 3. **Recover candidates from sources without importing the source whole.** Inspect relevant sources—for example,
    standards, handbooks, lifecycles, model-based frameworks, AI workflows, or local traditions. Apply `A.3.1`
    before identifying a Method and `A.3.2` before relying on a MethodDescription. Keep an unresolved cue when the
    reusable way cannot yet be stated.
-4. **Compare the same result under the same conditions.** Hold the result, System kind, use, configuration, evidence needs and
+4. **Compare the same result under the same conditions.** Establish which operations a rule or agreement prescribes and which the team can choose. Hold the result, System kind, use, configuration, evidence needs and
    protected losses stable while varying the Method. A new tool, description, assignment or parameter need
    not change the Method. State the criterion the decision maker will use to choose among feasible options,
    including continuing with an adequate existing Method. Compare the work needed through the receiving
@@ -128,27 +121,21 @@ the evidence and the condition that reopens the choice.
    or DPF move at comparable effort. Retain the specialization only when it changes what practitioners notice,
    decide, do, obtain, check, or use as a stop or return, and that difference is useful and warranted for this
    domain. A domain noun or extra example is insufficient.
-6. **State each Method relation separately.** Record broader-kind classifications, participation in whole
-   Methods, alternatives, refinements or replacements, result-use dependencies, and compatibility only when
-   the corresponding conditions hold. Do not infer any of them from a list, vertical diagram, shared source, or Work
-   order.
-7. **Examine the interaction that matters.** Use observed Work, a qualified calculation or another sufficient argument for its effect on the result, integration loss, time, costs, protected characteristics and available means. Two mandatory tests that each consume the only specimen cannot both be completed on it; their stated destructive effects and the available stock suffice to exclude that plan. If the commission calls for an actual trial, identify its required performance separately. Select discretionary trials for the consequential uncertainty they can resolve.
-8. **Make the repertoire decision.** The authorized Agent records which Methods are retained now, retained as
-   alternatives, replaced, excluded for this use, proposed for development, or unresolved. Explain the selected
-   disposition from the criterion and grounds, including the accepted burden or loss. For a partial repertoire, name the configurations it covers and those still awaiting a suitable Method. To claim coverage for a whole set, establish a suitable Method for each configuration. If Method choice depends on the configuration, show which observable distinction the authorized team needs in time to choose. A common Method that works in every configuration still possible can suffice without identifying the exact configuration. If the team can use any retained Method interchangeably, show the evidence or engineering rationale for each allowed substitution. If a retained Method
-   lacks a capable Agent, provider, platform, or assignment, record that separate gap and send it to the appropriate
-   capability, provider, platform, or obtaining-arrangement decision.
-9. **State evidence, currentness, and return conditions.** Give each relied-on claim its epistemic status—
-   for example, project observation, qualified expert estimate, institutional description, academic or press
-   visibility, declared conformance, or evidence of enacted practice. Reopen only when a changed result, source,
-   Method, project condition, capability, provider, or platform can change the decision.
+6. **State how the Methods are related.** For a classification, identify what makes each Method a member of the kind. For a part, identify the operation the larger Method includes. For a dependency, identify the result another operation uses. The timing of actual Work is a further question. Establish alternatives, refinements, replacements and compatibility on their respective grounds.
+7. **Examine the interaction that matters.** What does each Method leave available for the next use? Check the engineering result, integration losses, time, costs, protected characteristics and means. Use observed Work, a qualified calculation or another sufficient argument. For example, two agreed tests each consume an entire specimen. If the team has just one, changing their order cannot supply both results. Obtain another specimen or negotiate a change to the agreement. Account for any trial already commissioned. Choose additional trials for what they could settle at a worthwhile cost.
+8. **Check that the team can choose in time.** First check whether a single Method works throughout the intended range. If the choice depends on configuration, find a suitable Method for each and go back to the point where the first different operation has to start. What distinguishes the configurations by then? If two still look alike, try an operation that works for both. Can the team do enough common work to reach the observation that tells them apart? If separate preparation is needed, use `SYSE.20` to check what can be kept available together. If none of these arrangements works, obtain the missing information earlier, qualify another Method or narrow the claim of coverage. For free substitution, establish that each permitted replacement works in that use.
+9. **Make the repertoire decision.** The authorized Agent records which Methods to use now, keep as alternatives, replace, exclude for this use or develop, and what remains unresolved. Give the grounds, accepted burden or loss, and the configurations covered or still open. Name any missing performer capability, assignment, provider or platform and return that question to the responsible participant.
+10. **State evidence, currentness, and return conditions.** Give each relied-on claim its epistemic status—
+    for example, project observation, qualified expert estimate, institutional description, academic or press
+    visibility, declared conformance, or evidence of enacted practice. Reopen only when a changed result, source,
+    Method, project condition, capability, provider, or platform can change the decision.
 
 The numbered steps explain the Method. Source inquiry, modeling, realization, integration, assurance,
 platform development, and Method development can overlap and recur; choose Work order from the dependencies among those activities.
 
 #### SYSE.15:4.2 - Record the Result
 
-| Field | Required content |
+| Field | What to record |
 | --- | --- |
 | use boundary | Actual System or intended System referent selected for engineering, use, configuration, conditions, horizon, account users, recurring results and protected losses; product-use grounds and bounded acceptance when it is a creator. |
 | Method choices and open cues | Methods retained now, alternatives, replacements, exclusions, proposed developments, unresolved cues, and relied-on MethodDescriptions or direct sources. |
@@ -171,12 +158,9 @@ way of doing.
 
 ### SYSE.15:5 - Worked Case: Methods for a Heat-Pump Controller Change
 
-An engineering team is changing the controller of an occupied-building heat-pump plant. Its current process
-description points to a V diagram, a Systems Engineering handbook, a simulation repository, an issue tracker, a
-hardware-in-the-loop bench, an AI coding service, and a release checklist. The V diagram, handbook, and checklist
-are descriptions. The repository and issue tracker store or carry records. The bench is a platform System. The AI
-service may be an Agent, provider resource, or tool depending on the arrangement and the agency the service has. Calling this
-heterogeneous set *our model-based process* does not make it one Method.
+This example illustrates how to find a missing operation before comparing ways of implementing a change. An engineering team is changing the controller of a heat-pump plant in an occupied building. Which Methods will let the team predict and check the response of the plant to a new controller version?
+
+The process description lists a V diagram, a handbook, a release checklist, a simulation repository, an issue tracker, a hardware-in-the-loop bench and an AI coding service. The first three describe work. The repository and tracker hold records. The bench is a platform System. The service may supply an AI Agent to perform assigned work or a tool the controls engineer uses. The team checks which arrangement it has. To recover the engineering Methods behind the label *model-based process*, the lead follows the decisions and the work supplying their results.
 
 The engineering lead acts as the Agent authorized to choose Methods for this controller project. Release
 authority remains with another Agent. The team starts from recurring results rather than the list of assets:
@@ -184,27 +168,20 @@ authority remains with another Agent. The team starts from recurring results rat
 | Needed result | Candidate or retained Method | Evidence and current gap |
 | --- | --- | --- |
 | Operating situations and protected room-temperature and equipment conditions | Recover operating situations, affected Systems, and required effects before choosing a controller concept. | Existing operating records cover normal weather; rare grid events remain an explicit gap. |
-| Plant-response prediction | Identify physical parameters and simulate the heat-pump, building, sensor, and controller interaction. | Earlier predictions omitted measured sensor latency. |
+| Plant-response prediction | Identify physical parameters and simulate the heat-pump, building, sensor, and controller interaction. | Steady readings match. Does the model predict how the installed plant will respond to a change? |
 | Controller implementation candidate | Implement the controller change from an existing template, or generate a bounded implementation candidate with AI. Independent implementation review remains a separate Method. | *Use AI* is not a Method. Recover the reusable implementation ways before comparing them; review supplies its own result. |
 | Integration observation | Exercise the actual controller interface and plant model on the hardware-in-the-loop bench. | Bench time is scarce; occupied-building trials require separate safety and release conditions. |
 | Configuration, assurance, and release decisions | Use the corresponding configuration, assurance, and release Methods for the identified controller and plant conditions. | None of these decisions follows from the V diagram or a green code check. |
 
-The hardware-in-the-loop trial Method meets both experimental-engineering and cyber-physical-integration Method
-criteria. The team also uses it as a part of two stated whole Methods: controller integration and release-evidence
-development. Those classifications and whole–part relations are recorded separately. The modeling result informs
-the controller choice, but that result use does not make modeling a stage of one universal lifecycle.
+The engineer has to decide whether the controller will respond adequately with the sensors actually fitted. Compare two otherwise identical installations that give the same steady reading but deliver a change in that reading after different delays. Could a controller react too late in one? The earlier model delivers both readings immediately. It predicts the same response for both installations. To check the difference, measure the delay from a change at the sensor to receipt by the controller. For this comparison, assume the observed range covers the installations under consideration. Use the observed range when predicting the response and choosing cases for the bench.
+
+For the bench experiment the team varies the delay with the other inputs fixed and observes the physical controller's response to a simulated plant. Varying one delay under controlled conditions is an experimental Method. Its place in the project depends on what the larger Methods include. Integration includes exercising the interface and correcting mismatches. Developing release evidence includes running a trial under recorded conditions and interpreting its results against the criteria. Here both Methods include this kind of experiment. A team that receives an existing trial result can use it in a review without conducting the experiment.
 
 In a representative three-day slice, an AI coding Agent performs bounded generation Work, a controls engineer
 reviews the candidate, and a test engineer performs the bench trial. If the coding service lacks enough agency to
-perform the assigned Work, it is recorded as a tool used by the controls engineer instead. The trial reveals
-sensor latency that destabilizes the candidate despite an acceptable simulation prediction. The release Agent
-withholds the candidate, and the controls engineer revises the physical model. Faster code generation did not
-shorten the limiting integration and assurance Work.
+perform the assigned Work, it is recorded as a tool used by the controls engineer instead. In this trial, at the longer measured delay the bench response oscillates outside the operating limit. When the test engineer varies only the delay, reducing it to the value used by the original model, the response settles within the limit. The engineer revises the model to cover the observed delay range. The release Agent withholds the candidate. Any saving in code generation still leaves correction, integration and assurance to complete.
 
-The next choice is how to produce a corrected implementation candidate for the revised latency model. The
-lead compares continuing with the team's established implementation from a controller template and using
-bounded AI generation. Both must serve the same controller interfaces and required response, and both feed
-the same independent review and hardware-in-the-loop qualification. Neither option resolves scarce bench time.
+The next choice is how to produce a corrected implementation for the revised latency model. In the established Method the engineer adapts the response logic in a controller template and binds it to the existing interfaces. In the alternative, the team supplies the revised response and interface descriptions to the AI Agent, asks it to generate only the affected logic, and adapts the returned code to the controller. The project's release procedure calls for stable control over the measured delay range, independent review and hardware-in-the-loop qualification. Both alternatives need bench time.
 
 For this illustrative comparison, assume a qualified controls engineer is available and the template's
 applicability to this correction is supported. The team already knows how to use it. The AI alternative is also
@@ -227,15 +204,11 @@ separate decisions. The account retains an occupied-building trial only under th
 weather and release conditions. The V diagram remains an overview. The phrase *AI workflow Method* remains
 unresolved; the identified bounded generation Method is a deferred alternative.
 
-Scarce bench time leaves several possible repairs. The team can use `OPS.11.1` to compare available time with
-already assigned work and revise allocation under the existing authority. It can also compare trial Methods
-that occupy the bench for less time while preserving the required integration result and evidence conditions.
-A shorter trial that misses the sensor-latency failure would not serve the present use. New bench provision or a
-different way of obtaining the result belongs to `SYSE.12` or `SYSE.24` when that contribution is needed. None of
-these options is selected merely by observing scarcity.
+Now suppose the team wants to save bench time on later changes. A short test is qualified for one range of sensor delays. A longer test also covers a second range. When can the engineer identify which range applies? If installation records establish it before booking, the team can book the short test where it suffices. If only the bench measurement will tell, reserving a short slot for every unit could leave some trials unfinished. Reserve enough time for either outcome if feasible, arrange an earlier measurement or limit the short test to identified units. A trial that misses the latency failure loses the very evidence the project needs.
 
-Simultaneous modeling, generation, review, trial, and assurance conflicts go to `SYSE.20`. Evidence of wider use,
-selection, retention, or loss can later inform `SYSE.21`; this project choice does not establish a cultural trend.
+The method choice determines which reservations are useful. Check allocation and displaced work under `OPS.11.1`. Investigate additional bench capacity under `SYSE.12` or a different division of work with a provider under `SYSE.24` if the necessary trials cannot be supported.
+
+Use `SYSE.20` for conflicts between modeling, implementation, review, trial and assurance Work. Use `SYSE.21` to establish what other teams subsequently chose and used. In another project the important distinction may concern a different physical interaction. Find it from the result that could fail, then check what the team can already tell when its Methods call for different work.
 
 **When the full pattern is unnecessary.** If one identified Method already supplies a well-understood result for
 the same System and conditions, and no interaction, specialization, capability, provider, or currentness question
@@ -264,7 +237,7 @@ their domain changes the Work.
       at comparable effort.
 - [ ] The account distinguishes the supported classifications, whole–part relations, alternatives, replacements, result uses, compatibility claims and
       Work timing relevant to this choice.
-- [ ] Consequential interactions among Methods have adequate evidence from engineering Work or a qualified argument applying to the required conditions. Any commissioned performance is accounted for; discretionary further Work addresses a consequential open question.
+- [ ] For every part of the claimed coverage, the team can choose a suitable Method from what it can learn in time, or use a common Method. The interaction between Methods has support from engineering Work or a qualified argument for this use. Account for commissioned work and weigh additional trials by what they could change.
 - [ ] Missing capability, assignment, provider, platform, permission, evidence, or authority is returned to its
       own decision rather than hidden as a Method defect.
 - [ ] Project evidence and expert estimates remain distinct from visibility, declared conformance, and cultural
@@ -285,7 +258,7 @@ These recurring substitutions hide a Method choice or send the project to the wr
 | Every result is expected from one connected model | Name the decisions each model supports and the physical, specialist, or operating evidence it does not supply. |
 | AI speed stands for engineering improvement | Compare generation gains with review, integration, assurance, maintenance, and System consequences. |
 | Missing capable Agent or platform is called a bad Method | Keep the Method choice and return the separate capability, provider, assignment, or platform gap. |
-| Visibility stands for prevalence | State observed use or a bounded expert estimate; publication and teaching coverage establish neither enactment nor retention. |
+| Visibility stands for prevalence | Identify the population, period and observations of use. Give the grounds and uncertainty of any further estimate. Where the evidence covers only publication or teaching, keep the claim to that activity. |
 | Generalize one application profile to all engineering | Preserve the engineering subject, product-use grounds and domain boundary and obtain the relevant specialist result. |
 
 ### SYSE.15:9 - Consequences
@@ -329,7 +302,7 @@ any separate realization gap. The team can make that comparison without construc
 Method or adopting an entire source framework. Use existing grounds for the relations on which the choice depends
 and establish any that are missing.
 
-In :5 the same implementation result, quality requirements and physical-evidence conditions govern both alternatives.
+In :5 the same implementation result, control limits, review procedure and physical-evidence conditions govern both alternatives.
 The lead accepts slower initial code production to avoid greater estimated preparation, review and integration effort.
 The extra comparison earns its cost here because counting that work supports retaining the template and deferring AI generation, while identifying bench availability
 as a separate decision. Use an adequate existing choice and its evidence directly under :4.
@@ -337,14 +310,14 @@ as a separate decision. Use an adequate existing choice and its evidence directl
 | Source answer considered | Disposition and operative use | Scope and limit |
 | --- | --- | --- |
 | [Henderson-Sellers and Ralyté 2010](https://opus.lib.uts.edu.au/handle/10453/13456), §7.1–7.3; [Tsai, Zdravkovic and Söder 2023](https://doi.org/10.1007/s10270-022-01068-z), §§2.3–4.3, §5.2 and §6; [Bender 2024](https://doi.org/10.1007/s10257-024-00675-1), §§3.2–4.3 and §6 | **Adapt** requirements-led selection, situational alternatives and explicit dependencies in steps 1/3/4/6. The developed treatments can supply the construction returned by :12. | The 2010 survey is a historical anchor. The later DBE and business-process treatments demonstrate domain-specific choices; their modules, indicators and role meanings do not establish an engineering-wide repertoire or transfer automatically to physical Systems. |
-| [Ralyté, Koutsopoulos and Stirna 2025](https://doi.org/10.1007/s10270-025-01304-2), §§2.2–4.1 | **Adopt** the distinction among internal correctness, contextual fit and worthwhile use; **adapt** proportionate assessment in steps 4/7/8. Even with a correct description, the project needs grounds for choosing the Method, including the effort to learn and use it. | These are modeling-method recommendations. Their allowance for simpler early validation supports proportionate work; it does not qualify a physical controller or prove the benefit of this repertoire. |
+| [Ralyté, Koutsopoulos and Stirna 2025](https://doi.org/10.1007/s10270-025-01304-2), §§2.2–4.1 | **Adopt** the distinction among internal correctness, contextual fit and worthwhile use; **adapt** proportionate assessment in steps 4/7/9. Even with a correct description, the project needs grounds for choosing the Method, including the effort to learn and use it. | These are modeling-method recommendations. Their allowance for simpler early validation supports proportionate work; it does not qualify a physical controller or prove the benefit of this repertoire. |
 | [DORA continuous integration](https://dora.dev/capabilities/continuous-integration/), [change approval](https://dora.dev/capabilities/streamlining-change-approval/) and [platform engineering](https://dora.dev/capabilities/platform-engineering/); [Zampetti et al. 2022](https://doi.org/10.1145/3571854) | **Adapt** timely feedback and enabling capability while preserving different physical and software contributions in steps 6/7 and :5. The latency failure makes that connection consequential even when generation is faster. | The software guidance and heterogeneous cyber-physical cases support qualified contributions. They do not select one cadence, approval arrangement or automation level for every System. |
-| [Becker et al. 2025, v2 abstract](https://arxiv.org/abs/2507.09089v2); [METR self-report study, May 2026](https://metr.org/blog/2026-05-11-ai-usage-survey/) | **Adopt** the distinction between observed completion time and perceived or reported gain in steps 7/9. The early-2025 coding experiment reported a slowdown despite perceived speedup; the later survey measures reported gains. | The experiment's population and tools bound that observation; the 2026 convenience sample and counterfactual self-reports do not establish realized project productivity. Neither result selects the controller Method without its own comparison. |
-| [METR task-substitution note, May 2026](https://metr.org/blog/2026-05-08-task-substitution-and-uplift/); [Pradas Gomez et al. 2025](https://doi.org/10.1017/pds.2025.10045); [Luke et al. 2026](https://doi.org/10.1017/pds.2026.10600) | **Adapt** the distinction between task speed, changed task mix and useful value, and consider proposed human/tool/AI allocations against capability and workflow fit in steps 4/7/8. Section :5 compares the full continuation and retains its separate performers and authority. | The task-substitution argument is theoretical under simplifying assumptions. Conceptual allocation proposals, survey findings and one automotive organization's interview-based recommendations are different evidence kinds; they are not controlled measurements of the proposed arrangements' effectiveness. |
+| [Becker et al. 2025, v2 abstract](https://arxiv.org/abs/2507.09089v2); [METR self-report study, May 2026](https://metr.org/blog/2026-05-11-ai-usage-survey/) | **Adopt** the distinction between observed completion time and perceived or reported gain in steps 7/10. The early-2025 coding experiment reported a slowdown despite perceived speedup; the later survey measures reported gains. | The experiment's population and tools bound that observation; the 2026 convenience sample and counterfactual self-reports do not establish realized project productivity. Neither result selects the controller Method without its own comparison. |
+| [METR task-substitution note, May 2026](https://metr.org/blog/2026-05-08-task-substitution-and-uplift/); [Pradas Gomez et al. 2025](https://doi.org/10.1017/pds.2025.10045); [Luke et al. 2026](https://doi.org/10.1017/pds.2026.10600) | **Adapt** the distinction between task speed, changed task mix and useful value, and consider proposed human/tool/AI allocations against capability and workflow fit in steps 4/7/9. Section :5 compares the full continuation and retains its separate performers and authority. | The task-substitution argument is theoretical under simplifying assumptions. Conceptual allocation proposals, survey findings and one automotive organization's interview-based recommendations are different evidence kinds; they are not controlled measurements of the proposed arrangements' effectiveness. |
 
 Reopen the affected comparison when qualification no longer covers the required result, an interaction changes
 the protected outcome, realization conditions change, or a better applicable Method or different preparation
-and transition burden can reverse the choice. Use available qualified evidence; obtain further inquiry only
+and transition burden can reverse the choice. Use available qualified evidence; commission further discretionary inquiry only
 when an attainable answer can change the warranted continuation. A new source or tool matters through that
 changed comparison.
 

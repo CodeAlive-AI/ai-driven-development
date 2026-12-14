@@ -6,11 +6,11 @@
 
 ### SYSE.28:1 - Problem frame
 
-Use this pattern when a justified constraint already exists but engineers must decide where and how a supported path will check or enforce it. Start with the constrained subject, applicable conditions, deciding authority and the reliance that would be prohibited if the constraint were not met.
+Use this pattern when you know which property an action depends on and need to decide where to check or protect it. What could still change after a successful check? At what point would it be too late to prevent the effect?
 
-The first result is a control-placement design: an applicable check or mechanism, the subject it observes, its point of use, the meaning of its outcomes and the response to failure or uncertainty. It is not a new policy or a release decision.
+For example, a transfer can substitute another software package, coating can change a dimension and permission can expire before use. In each case work back from the action that depends on the property. Find a point where a qualified check can still guide that action, or arrange to preserve the property until use.
 
-A software artifact can change after an early verification; a physical dimension can change after coating; an access decision can expire before a resource is used. Place the check or enforcement where it can establish whether the condition holds, or keep it in force, when the action relies on it. If the constraint, its justification or the authority is missing, return that question instead of inventing a platform rule.
+The first result is a design for checking or protecting the property. Identify the subject, the operation, what each outcome means and who can respond to failure or uncertainty. When the rule or the authority to decide is in doubt, settle that question with its source. A release decision belongs to the holder of release authority.
 
 ### SYSE.28:2 - Problem
 
@@ -31,7 +31,7 @@ A second failure is to merge different results: advice, an observed property, a 
 
 #### SYSE.28:4.1 - Recover the supplied constraint and decision
 
-Name the property, the subject to which it applies, its effectivity and the action that depends on it. Identify the holder authorized to decide and any authorized exception conditions. Keep the constraint's justification separate from the proposed technical implementation.
+Which action depends on which property of which item, at what time? Establish why it matters. A physical dependency can rule out a use. An acceptance rule can exclude a candidate. An agreement may also call for someone to perform a specified check. Identify the applicable source, the decision holder and any provision for exceptions. Changing the design can remove a physical dependency. Check separately what happens to an agreed inspection when the design changes.
 
 Identify what evidence or qualified procedure can answer the property question. If the available evidence is insufficient and the necessary domain procedure is missing, identify the procedure still needed.
 
@@ -39,25 +39,21 @@ Use SYSE.4 for the relation between evidence and the engineering claim, and SYSE
 
 #### SYSE.28:4.2 - Find where the property can change or be lost
 
-Follow the relevant input, construction, transfer, installation and use. Identify which operations can alter the property and where another subject can be substituted. Do not assume that one label denotes unchanged bytes, configuration or material.
+**Find the interval the check has to cover.** Start with the first action that relies on the property. Trace the subject back through its production, transfer, installation and any alternative or recovery route. Where could the property change, a different item be substituted or the permission to use it expire? Identify the last such opportunity on each route.
 
-Locate the last relevant change before the prohibited reliance. Place a decisive observation or enforcing mechanism so that it can still prevent that reliance. Add earlier feedback only when it can avoid meaningful rework or guide a correction.
+Now trace the response forward. Who receives the finding and when can they act on it? Include the time to interpret the finding and intervene. If they would learn of a failure too late, move the check earlier and protect the remaining interval, hold the action until the result is known or change how the work is done. Where the property can change during use, establish how long a loss can go uncorrected and whether observation and response can keep within that time. A design that prevents the loss may be needed.
 
-If the property can continue to change during use, determine what continuing observation or enforcement is needed and under what conditions it remains effective. A historical check cannot guarantee an indefinitely changing subject.
-
-Trace where the property can change and where it must hold. Mark where the relevant subject is produced, where a transformation or substitution can invalidate the observation, and where the dependent action first relies on it. Include alternative entry and recovery paths when they can reach that action. This exposes a bypass that a successful ordinary pipeline run would miss.
-
-Distinguish a past observation from a condition required at use. An unaltered property can support direct reuse. A changed property can also meet the criterion: use a qualified relation that bounds the change for this specimen, configuration and interval, and compare the entire resulting range with the receiving limit. An expiring permission needs its own basis. Obtain a new observation or return the specific unresolved premise where neither continuity nor a sufficient relation is established.
+An earlier observation can still settle the question. Establish continuity of the relevant property for the item in use. If the property changes, use a qualified relation for this item, configuration and interval to bound its later value. Compare the whole resulting range with the receiving limit. If the range straddles a limit, find out which values can actually occur or obtain a better observation. An expiring permission has its own period of validity. Identify any question still open before relying on the result.
 
 #### SYSE.28:4.3 - Compare placements by the question they answer
 
 Compare evidence reach, response time, user/provider burden, failure behavior and the remaining opportunity for change after each candidate placement. An input check, a provider check and a consumer check may answer different questions.
 
-For an immutable artifact crossing a trust boundary, a producer's check can qualify its construction while a consumer-side identity/trust check concerns the bytes actually received. For a coated component, an earlier dimensional result may guide manufacturing but cannot by itself support reliance on the final dimension.
+For example, a producer checks how a software package was built. A receiver needs to check which package actually arrived and whether its origin meets the receiver’s policy. A machinist can use an early measurement to correct a bore. The assembler needs to know whether the finished bore meets the tolerance after coating.
 
 Reuse the earlier result when the relevant property is preserved, or derive a result for the later subject or state through a qualified relation. Establish the receiving criterion that follows at that reach. If a particular later observation has been commissioned, account separately for carrying it out.
 
-Construct a sufficient combination from the candidate placements. An early advisory check may cheaply find a repairable error; a protected result transfer may let a later receiver reuse its evidence; a decisive control may prevent reliance after an unprotected change. Select each because it covers a distinct unresolved loss or avoids worthwhile rework. Remove duplicate work only after checking that the remaining combination covers the same subject and reliance.
+Construct a sufficient combination from the candidate placements. An early advisory check may cheaply find a repairable error; a protected result transfer may let a later receiver reuse its evidence; a decisive control may prevent reliance after an unprotected change. Select each because it covers a distinct unresolved loss or avoids worthwhile rework. Before dropping a check, establish that the remaining combination covers the same subject and reliance and that no separate obligation to perform the check remains.
 
 Compare complete alternatives. A receiver-only check can suffice when it observes the actual subject in time and its qualification covers the question. An early check plus protected continuity can suffice where the protection preserves the relevant property and evidence. Early feedback plus a receiving check can be worth its extra effort when late failure is costly or the transfer is not trusted. Continuous observation may be necessary for a property that changes after entry.
 
@@ -65,9 +61,9 @@ Bind the result to what the action will actually consume. If the action reads a 
 
 #### SYSE.28:4.4 - Define every consequential outcome
 
-Specify the mechanism's input, how it obtains the observation, how the outcome is interpreted and what the user can do next. Distinguish at least the outcomes that change action: satisfied, failed, not applicable, insufficient evidence and unavailable mechanism.
+Describe how to obtain the observation and what the user can decide from it. Can the user distinguish a failed check from a lack of evidence? In the first case, identify which property or acceptance criterion failed. In the second, identify what would resolve the question. If a rule does not apply, establish why. If the checker is unavailable, find a permitted alternative or a still valid result for this use.
 
-A technical block should block the dependent action, not silently cancel unrelated work. When a decisive checker is unavailable, preserve the uncertainty and use only a separately permitted alternative or current matching result. Do not make “could not check” indistinguishable from “passed.”
+When the applicable checks are satisfied, report which criterion the item meets. Establish any permission needed to proceed. If a missing result prevents a decision, hold the affected action and keep independent work available.
 
 Keep advice, enforcement and authority separate. An advisory warning informs a decision. A technical block can prevent an action. An authorized holder may permit a bounded exception under the applicable rule. Record that exception's real subject, extent and conditions where needed; the failed or missing factual result remains failed or missing.
 
@@ -87,23 +83,25 @@ Use qualified evidence for the checker and for the connection between its observ
 
 ### SYSE.28:5 - Archetypal Grounding
 
-A constructed software case supplies an existing requirement: before installing a service package, its receiver must establish that the actual artifact meets the configured provenance expectations. The applicable trust roots and expectations are provided by the responsible holder; the platform team does not invent them.
+This software example shows how to choose where to verify a property when the item can be replaced in transit. The operator’s installation policy calls for the receiver to verify the origin and build history of the package to be installed. The responsible holder supplies the trust roots and the criteria for accepting that history.
 
-The build service has verified package h1. A later registry transfer returns different bytes h2 under the same human-readable version tag. A check performed only before that transfer cannot establish the property for h2.
+The build service verifies package h1. A registry transfer then supplies package h2, with different bytes under the same version tag. What can the receiver reuse? The earlier verification concerns h1. Apply the verification Method in SYSE.32 to the bytes actually received and keep those bytes identified through installation.
 
-The chosen placement keeps the early producer feedback and performs the receiving verification on the actual artifact before installation. SYSE.32 supplies the artifact-specific verification Method. If h2 has no matching qualifying provenance, installation receives a failed or insufficient result, not the old h1 success. If the verifier is unavailable, the same dependent installation waits or takes a separately authorized alternative; an unrelated already qualified test can continue.
+Suppose the evidence identifies a builder that the current policy excludes. The package fails that criterion. If the only evidence available concerns h1, the receiver still lacks evidence about h2. If the checker is unavailable, the cause of the delay is different again. Hold installation in each case unless a separately authorized alternative applies. Seek a compliant build, obtain the missing evidence or restore verification, as appropriate. An unrelated qualified test can proceed.
 
-Once the artifact is verified, a controlled transfer of those unchanged bytes can reuse that identity result under matching trust conditions. A newly downloaded package, altered artifact or changed relevant expectation reopens the affected check. None of these outcomes approves the application's production release.
+Reuse an identity check through a controlled transfer of unchanged bytes under the same trust conditions. A new download calls for confirming the bytes received. A change of builder policy calls for checking what evidence now qualifies. Production release remains a separate decision.
 
 Compare the complete designs. Receiving verification alone would answer the immediate artifact question, but in this example an early failure can prevent costly transfer or downstream preparation. The selected combination keeps that early feedback and the receiver's verification because they serve different uses. Rechecking unchanged protected bytes at every internal hop would add no further coverage under the stipulated trust conditions.
 
-Now the responsible holder withdraws trust from the builder after a cached verification result was issued. The artifact identity is still h1, but the expectation used by the consuming decision has changed. The path reevaluates that affected result against the new trust basis before dependent installation. It neither rebuilds unrelated artifacts nor treats a matching digest as sufficient evidence of continuing trust. The holder may select a different qualified source or a bounded exception; the old verification claim keeps its original conditions.
+Now consider a different change. The receiver still has the verified h1 package, but the responsible holder has withdrawn trust in its builder for new installations. Reassess h1 under the policy in force at installation. The earlier finding retains its original scope. The holder can select another qualified source or, where the policy permits, authorize an exception for a stated use.
 
-In a physical case, the engineering requirement concerns a finished coated bore of 20.000 ± 0.020 mm. Assume a qualified measurement procedure is available for the finished part. Measuring the uncoated bore can guide machining, but coating can alter the final dimension.
+For a physical example of carrying evidence through a change, the drawing agreed for acceptance specifies a finished coated bore of 20.000 ± 0.020 mm. A qualified procedure is available for measuring the finished part. An earlier measurement guides machining. Can it also settle acceptance after coating?
 
-If only the uncoated part number and an earlier passing measurement are known, the assembly engineer needs a qualified finished-part measurement or other evidence of final diameter. Now suppose the qualified pre-coating bore is in [20.008, 20.012] mm and the applicable coating process reduces diameter by [0.004, 0.008] mm, including all relevant variation and measurement uncertainty. The finished bore lies in [20.000, 20.008] mm, inside [19.980, 20.020] mm. That bound settles dimensional conformance without an exact final diameter or proof that both endpoints can occur. An order for a measurement on this finished specimen still calls for that measurement or an authorized change. If the process or specimen falls outside the qualified relation, return the resulting gap.
+If only the uncoated part number and an earlier passing measurement are known, obtain a qualified finished-part measurement or other evidence of final diameter. Now suppose the diameter before coating lies in [20.008, 20.012] mm and the qualified process reduces it by [0.004, 0.008] mm. The bounds include relevant variation and measurement uncertainty for this specimen and process. Subtract the largest reduction from the smallest initial diameter and the smallest reduction from the largest initial diameter. The resulting interval [20.000, 20.008] mm fits inside [19.980, 20.020] mm. Every diameter covered by the calculation meets the tolerance, even if neither endpoint can occur.
 
-The receiver can identify which subject and interval the result concerns and what is stopped when that result is absent.
+This settles the dimensional question for the stated case. If the supplier has agreed to measure this finished specimen, perform that measurement or obtain an agreed change. If the process or specimen falls outside the qualified relation, establish its final diameter another way.
+
+For either kind of transfer, specify which result the receiver can reuse, where its applicability ends and which work has to wait for more evidence. Check separately who has agreed to perform an observation.
 
 ### SYSE.28:6 - Bias-Annotation
 
@@ -113,7 +111,7 @@ Teams often place controls where tools make them easy rather than where the prop
 
 - The constraint, subject, applicability and deciding authority are supplied.
 - The observation or enforcement Method is adequate for its particular property, or its gap is explicit.
-- Placement accounts for the operations and substitutions that can invalidate the result.
+- For each route to use, the check or protection covers relevant changes and substitutions. Where prevention depends on a response, identify who can act on the finding and establish that there is time to do so, including during use where needed.
 - Each reuse establishes the receiving criterion through continuity or a qualified relation across the change. A separately required observation is accounted for.
 - Failed, missing and unavailable outcomes reach the dependent action with a usable explanation.
 - An authorized exception leaves failed or missing factual results unchanged.

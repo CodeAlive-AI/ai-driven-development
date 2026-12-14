@@ -1,9 +1,7 @@
 # Cross-Pattern Applications
 
-`APP-SYSE-01` and `APP-SYSE-02` show where pattern results enter the two engineering decisions and which
-dependencies matter. Reproducing a recommendation for either project requires its own evidence.
-`APP-SYSE-03` and `APP-SYSE-04` are worked applications. The first tests a software-only migration; the second
-tests a cyber-physical greenhouse decision that includes internal, provider, and mixed realization arrangements.
-The worked `APP-SYSE-05` constructs a supported software build-and-delivery path without assuming that shared
-provision wins; `APP-SYSE-06` constructs a machining/coating path up to its professional qualification gaps.
+`APP-SYSE-01` and `APP-SYSE-02` illustrate two ways of using a result beyond the case examined. The first follows what a tested part contributes to the whole system. The second asks which members of a family share a feature that matters in use. Each recommendation depends on the evidence for that connection.
+`APP-SYSE-03` and `APP-SYSE-04` are worked examples of choosing what to prepare while a later decision remains open. The first combines performance evidence and a specialist judgement to choose a software migration candidate for trial preparation. The second compares internal, provider and mixed ways to obtain greenhouse climate control and distinguishes choosing what to develop from promising a date.
+
+`APP-SYSE-05` and `APP-SYSE-06` illustrate how far a project can develop one alternative while it is still comparing ways of supporting the work. The first develops a shared software build-and-delivery path for comparison with repaired local provision. The second constructs a machining and coating path up to the questions that need professional qualification.
 When applying a case to your own commission, start with the result your recipient needs and the choices they entrust to you. Trace a dependency as far as a change in its arrangement could alter that result. Keep the distinctions needed to act or explain the conclusion at each such point. For one requested installation, its configuration and applicable evidence may suffice. For a service offered to several teams, their allowed choices can determine which configurations must work together. The following cases give their own project conditions and intermediate results. Work can overlap until one operation needs a result from another.

@@ -6,19 +6,16 @@
 
 ### SYSE.54:1 - Problem frame
 
-Use this pattern when participants in the same service or product describe incompatible accounts of what
-happens, why it happens and what should happen next. An equipment dispatcher sees a confirmed booking,
-maintenance sees an unavailable kit, and a software developer sees an updated row. An engineering team needs
-the shared behaviour and its unresolved conditions before it can improve the use or design its support.
+Use this pattern when participants in a service or product project give different accounts of what happens, why it happens or how the work could change. What decision would they make differently if another participant’s account were right? Start where the difference matters to someone who uses the result.
+
+For example, a crew sets out on the strength of a confirmed equipment booking. Maintenance has withdrawn the kit. Can both accounts be accurate? Find out what the depot confirmed, what maintenance changed and when the crew could learn of it. The answer can change what the team offers crews and how it supports that offer.
 
 The first useful result is a jointly corrected domain model: meaningful events, the decisions and actions
 connecting them, relevant state, disagreements and examples that can change the proposed behaviour. It can
 support an existing-process investigation or a proposed design. Identify which one is being discussed and
 keep observed facts, participant reports and proposed rules distinguishable.
 
-Begin with the concrete difficulty and people who know different parts of it. Let each contribute a few
-significant occurrences in ordinary domain language. Ask what happened, to which case or object, and why
-that matters. Organize and test the explanation together before choosing software boundaries.
+Begin with the participants who know different parts of the work. Have each describe a few significant occurrences in the language of the field. Which case does each description concern? What did each participant know, decide and do? What became possible for the next participant? Follow the work across the points where their accounts meet. Test the explanation together before choosing software boundaries.
 
 This is EventStorming applied to engineering understanding and design of domain behaviour. Its surrounding
 practice includes organizational discovery and professional facilitation; this pattern develops a bounded
@@ -34,15 +31,9 @@ and facilitation extend beyond this treatment.
 
 ### SYSE.54:2 - Problem
 
-Knowledge is distributed across people and systems. Each local account may be reasonable while their
-combination omits a waiting period, failed request, external decision or conflicting meaning of “complete”.
-A requirements list can hide these relations; one expert's process diagram can make everyone else's
-exceptions look like mistakes. Choosing tables or services at this point embeds an unexamined account.
+Participants see different parts of the work. They can each give an accurate account and still disagree about what the recipient can rely on. For example, one team records completion when it sends a result. Another can start only after receiving a usable result. If delivery can fail, calling both events “complete” hides the very failure the engineering team needs to address.
 
-A shared event wall makes differences discussable, but agreement and visual order can create false confidence.
-“After” may be mistaken for “because”; a request may be mistaken for success; a desired occurrence may be
-reported as observed. The task is to construct and challenge an explanation useful for the receiving design,
-not merely to arrange coloured notes or produce a comprehensive diagram.
+A list of requested features or one expert’s diagram can hide a wait, a refusal or a decision made elsewhere. A common timeline can help participants notice them. To explain why the work went as it did, establish what each participant used and what enabled or prevented the next action. To change the work, identify whose decisions, contributions and commitments would change.
 
 ### SYSE.54:3 - Forces
 
@@ -58,11 +49,11 @@ not merely to arrange coloured notes or produce a comprehensive diagram.
 
 ### SYSE.54:4 - Solution
 
-Choose the extent of modelling from the receiving question. For broad discovery, reconcile the event
-account enough to locate consequential disagreements and select a useful inquiry. For a selected process,
-develop the connecting causes and decisions, then challenge the flow with a variation that could change
-the design. Add software structures only when they answer a current implementation question. The following
-operations can repeat as the account changes; the selected depth determines which are needed now.
+**Follow the result through the work.** Start from the decision the model will inform. Locate a point where the accounts lead to different expectations or where nobody knows how the next result comes about. Work backwards from what the recipient needs to the events that would make it available. Then follow the same case forward. With the information and means available at each decision, what could each participant do, and what would the recipient actually obtain?
+
+Compare the accounts at the point of disagreement. Establish whether the difference concerns the evidence for an occurrence, the way the work is done, or a proposed change to what the parties will do for one another. Several questions can arise at once. Section 4.2 gives the comparison. Resolve each as far as the engineering decision needs.
+
+In broad discovery, a consequential disagreement and a way to investigate it can be enough. For a selected process, explain how the events connect and test a variation that could change the design. Add software structures only for a current implementation question. Revisit earlier judgements when a connection changes.
 
 #### SYSE.54:4.1 - Choose the purpose and prepare participation
 
@@ -81,44 +72,34 @@ under what authority.
 
 #### SYSE.54:4.2 - Recover events and reconcile the stories
 
-Collect significant domain events in past-tense language, such as “kit collected” or “inspection failed”.
-Participants can initially contribute in parallel when an official story may be incomplete. For each
-ambiguous note, ask which occurrence it means and who would notice a consequential difference. “Process
-booking” names an activity; “booking recorded” names an occurrence; “booking is active” names a state that
-can persist. Preserve separate interpretations until examples show whether they are the same.
+Collect significant domain events in past-tense language. Participants can contribute in parallel when the official account may be incomplete. For each ambiguous note, ask which occurrence it means and who would notice a difference. For example, “process booking” names an activity, “booking recorded” an event and “booking is active” a state that can persist. In a proposal, “booking recorded” describes what the participants envisage. Mark which notes concern a past case and what supports each report.
 
-Arrange events in a plausible temporal account. Use separate lanes for cases or simultaneous threads when needed. Before grouping events as one completion, ask whether two histories bearing that label call for different action or explain the outcome differently. Open the group only as far as the distinction requires, and connect the constituent occurrence back to the completion it could affect. Events in different services may supply one another without belonging to the same work. Mark a **hot spot** at the affected behaviour for a disputed rule, risk or missing link.
+Arrange the events in time. Use separate lanes for different cases or simultaneous work when needed. Which operations made up the work being called complete? Which contributions came from other work? Trace what one participant supplied and how another used it (`E.18.NET:4.7`). If the same completion label can lead to different decisions, open up that part of the account until the participants can explain what changes the decision or the outcome. Return to the result of the whole undertaking. Mark a **hot spot** where a disputed rule, risk or missing link affects it.
 
-Walk through the account together in a form the participants can follow and correct. They may narrate it aloud, work on a diagram or use a shared written account. Ask where a thread
-starts, what interrupts it, what counts as a useful or failed ending, and what happens beyond the initial
-scope. Follow a troublesome result backwards to its required conditions, then forwards again. Add the
-surrounding event or participant when the initial boundary hid a cause or consequence. Agreement after this
-walkthrough establishes a jointly corrected account. For a claim about what happens in practice, use
-observations that support that claim.
+**Compare the accounts before reconciling them.** Ask the participants to tell the story, draw the connections or correct a shared written account. Locate where the work starts, what can interrupt it, what counts as a useful or failed ending and what happens next. Include a surrounding event or participant if it explains a cause or consequence the group missed.
+
+- **Do the accounts concern the same occurrence?** Match the object, occasion and time. Ask what each participant observed and when they learned of it. If the claims still conflict, what record or observation could distinguish them? Retain both possibilities where the evidence runs out.
+- **Do the participants work in different ways?** Give them the same starting situation and information. Ask each to show what they would do, by what method and what the next participant could then use. Compare with actual work. Identify where a difference in resources, permissions, local practice or purpose accounts for the difference. Check whether both ways serve the intended use. Where participants rely on each other, test how the two ways work together.
+- **What would change under the proposal?** Identify what the recipient would rely on, who could provide it and who could agree to it. Establish the terms already in force, the act or circumstances that made them applicable and any open decision. Participants may agree on how to describe a proposal while still negotiating whether to adopt it.
+
+Test the revised explanation against the disagreement that brought the group together. If it changes only what participants know about the work, identify which decision can now proceed. Where the work itself would need to change, take the missing contribution or conflicting decisions to those able to change them.
 
 #### SYSE.54:4.3 - Explain decisions and changing state
 
-For a selected flow, identify who uses which information to request an action, to whom they send the request,
-and who is responsible for responding. The request can be accepted, rejected or remain unresolved. An event
-note states the claimed outcome. Establish the occurrence separately when the receiving claim requires
-evidence. A subsequent decision may initiate another action under a rule. Ask who
-makes that decision, with what information, under which condition, and when. Human judgement and automatic
-rules can both occur; a drawn rule does not supply authority to act.
+For a selected flow, identify who requests which action, who is responsible for the response, who can accept or refuse, what each knows then and who performs the work. What does accepting the request change? What can remain undone? What observation would distinguish acceptance from completion, delivery and use? Keep the distinctions that change the answer.
+
+For a further decision, ask who or what applies the rule, to which cases, on what information and with what authority. For example, a dispatcher can exercise judgement while a booking service checks for competing assignments. Establish when each decision takes effect and what the other participant can then learn or do.
 
 | Element | Question that makes it useful | Distinction to preserve |
 | --- | --- | --- |
 | Domain event | What consequential occurrence has happened in this account? To which case or object? | Distinguish the report from the occurrence and qualify the occurrence claim. A future scenario can propose the occurrence. |
-| Command or action request | Who asks whom to do what, and what permits or prevents acceptance? | Requesting a booking is not successful booking. A command is not the reusable Method of carrying out the work. |
-| Decision rule or policy | On this event, under these conditions, what should be done next and by whom? | “Whenever” needs its exceptions and timing. Temporal order alone establishes neither a decision rule nor a causal connection. |
+| Command or action request | Who asks whom to do what? What allows the recipient to accept, refuse or defer? | Distinguish the request, the response, any undertaking it creates and the Method for carrying it out. |
+| Decision rule or policy | On learning of this event, who acts, when and in which circumstances? | Identify the rule in use, its exceptions and the grounds for applying it here. Mark any proposed replacement. |
 | Information used for a decision, often called a read model | What information must be available to whoever makes the decision, where does it come from, and can it be stale? | A display of availability may differ from the state used to accept a reservation. |
 | State-bearing domain object or system | What changes, which identity continues, and what must remain true? | The event “hold expired” differs from the interval during which a hold is active. |
 | External participant or time condition | What can happen without this team's command, and how is it noticed? | For a supplier refusal, identify how notice reaches the responsible participant and how they respond. For a deadline, identify how expiry is detected and acted on. |
 
-Connect an event to a next action only after stating the rule or physical dependency that warrants the
-connection. Ask whether it happens always, immediately, only on working days or only after additional
-information. A payment notification, for example, may report something already done elsewhere rather than
-perform it here. For uncertain external behaviour, show the waiting and failure outcome instead of drawing
-an assured success.
+To connect an event to an action, explain what brings it about. A physical change can affect another System directly. A participant acting on a report depends on when the news arrives. For example, a payment notification may arrive after the bank has transferred the money. Which event lets the recipient release the goods under the current agreement? If notice can be late or absent, follow the waiting, alternative and failure cases. Check any timing rule, including working days and the need for further information.
 
 Track one object through the relevant events to expose illegal transitions and missing information. For
 concurrent requests, ask what must be decided together. When exploring software, an **aggregate** can be a
@@ -135,18 +116,9 @@ prove them.
 
 #### SYSE.54:4.4 - Challenge the account and produce a usable return
 
-When developing a flow, first complete a simple meaningful path while retaining deferred objections as
-hot spots. Then choose a
-variation that could change the model: rejection, interruption, stale information, concurrent demand,
-external delay or an expired time condition. Use concrete identities and quantities where they expose the
-rule. Follow every selected branch to a stable result, an explicit waiting condition with its continuation,
-or a named unresolved question. If the variation defeats the baseline, change the baseline rather than
-adding exceptions indefinitely.
+When developing a flow, first complete a simple meaningful path. Keep deferred objections visible as hot spots. Then ask which fact could change the recipient’s decision while leaving the information they see unchanged. Try a variation that exposes the difference. For example, delay a notice, let two requests overlap, or interrupt the work after acceptance. Include refusals and expiry where relevant. Use named cases and quantities when they expose the rule. Follow each branch to a stable result, a wait with a way to resume, or an open question. If the variation defeats the assumed rule, revise the rule and try the original case again.
 
-For behaviour that will be implemented, express decisive examples as initial state and information, triggering
-action or event, and expected observable outcome. Include a refused or delayed action where it matters.
-The group should be able to explain why the outcome follows and what would change it. The examples give
-candidate acceptance conditions. For a claim about implemented behaviour, use evidence from tests performed, observations of the system or qualification appropriate to that claim.
+For proposed behaviour, describe what is initially true, what the participants can know, the triggering action or event and the observable outcome. Include a refusal or delay where it matters. Ask participants to explain why the outcome follows and when they would choose differently. These examples can suggest acceptance criteria. Identify which criteria the parties have adopted. To judge an implementation, examine tests, observations or other evidence covering the behaviour in question.
 
 Resolve the hot spots that prevent the receiving use. An open question can go to a source able to answer it,
 with the decision it affects and the condition for continuing. The authority for a rule may have defined it already,
@@ -167,61 +139,37 @@ Building an event model does not require event-sourced storage, a message broker
 
 ### SYSE.54:5 - Worked case: a promised kit that maintenance has withdrawn
 
-A field-service team is redesigning its equipment-booking support. Dispatchers say a crew receives a kit
-when a booking is confirmed. Storekeepers distinguish a temporary hold from physical pickup. Maintenance
-can withdraw the kit after inspection. The workshop asks what the new support must promise and what it must
-do when a hold cannot be fulfilled. The following values are constructed design inputs.
+This example shows how the explanation of a disagreement can change the service offered and the work that software has to support. A field-service crew wants to know when it can count on having a kit. The dispatcher says “confirmed”, the storekeeper says “still here” and maintenance says “withdrawn”. Which statements could hold together? What could the depot undertake to do for the crew? The case and its records are illustrative.
 
-Participants initially place “request submitted”, “booking confirmed” and “kit collected” in one row.
-A storekeeper asks whether “confirmed” means allocated or collected; maintenance asks where withdrawal
-appears. They split the wording into “hold accepted” and “pickup recorded”, add the external event “kit
-withdrawn”, and mark the reaction to withdrawal as a hot spot. This changes the proposed behaviour before
-any database or service is chosen.
+**Reconstruct the reported incident.** Participants first place “request submitted”, “booking confirmed” and “kit collected” in one row. They compare the records for the same kit and crew. Suppose the booking log records acceptance of a hold, an inspection record shows that maintenance withdrew the kit later and the storekeeper finds the kit on site. The dispatcher was looking at the earlier confirmation. These observations fit one account. To settle whether the crew ever took the kit, check the handover and return records or ask who witnessed the exchange.
 
-For kit K7, hold H31 belongs to crew C2 until 10:00. The proposed rule permits at most one active assignment
-of K7. A catalogue display can be a minute old, so a dispatcher viewing “available” sends **request hold**;
-the reservation operation checks authoritative availability before accepting it. Its outcome can be
-**hold accepted** or **hold refused**. The displayed value cannot authorize the promise.
+**Compare the practices.** The dispatcher would send the crew as soon as the depot accepts a hold. The storekeeper would first ask whether maintenance still permits issue. If a withdrawal occurs in between, a crew can make a wasted trip even when everyone follows their usual procedure. The participants mark a hot spot at the decision to send the crew. They need to decide what a hold secures and how withdrawal reaches dispatch and the store.
 
-The crew's pickup request must name H31. Acceptance requires H31 to be active and the acceptance time to
-be before 10:00 on the agreed reservation time basis. Accepted pickup changes the assignment from held to
-collected; the hold is no longer available for expiry release. At or after the deadline, pickup under H31
-is refused even if the expiry worker has not run. **Release expired hold** checks that H31 is still active
-and its deadline has passed before releasing it. The chosen policy for the hold has a consequence for concurrent decisions.
-Pickup and expiry decisions about the same hold need a consistent account of its state and the time. The group records
-that condition with the policy on which it depends so the software designers can revisit both together.
+**Try a proposed rule.** Suppose the depot has promised to keep a booked kit for the named crew until a deadline, subject to maintenance withdrawal. The crew asks for a replacement if a kit is withdrawn. The participants can design a reservation procedure for the existing promise while the service owner and crews negotiate the additional provision.
+
+For example, crew C2 requests kit K7. A dispatcher sees “available” in a catalogue that can be a minute out of date and asks for a hold. The booking service checks current availability and either accepts or refuses the request. Suppose it accepts hold H31 for C2 until 10:00. The proposed rule allows only one active assignment for K7 at a time. A hold keeps another crew from taking it.
+
+When C2 asks to collect K7 under H31, the storekeeper checks the crew’s identity and the kit’s clearance. The booking service can accept pickup for C2 only if H31 is still held for C2 and the agreed clock reads before 10:00. It checks and changes that assignment in one operation. Acceptance moves K7 from held to handover pending. At or after 10:00 the expiry worker can release H31 only if its state is still held. It cannot release the kit during handover.
+
+What if the crew leaves before the storekeeper hands over the kit? A system that records “collected” at acceptance would now direct dispatch to look for K7 with the crew. Instead the proposed procedure records collection on handover. Until then, the storekeeper can stop the issue. After an interruption, establish who has the kit and reconcile the assignment before offering it again. At handover the storekeeper can issue K7 only while maintenance still clears it. If clearance is uncertain, pause and check with maintenance. How can the store and maintenance coordinate to prevent a withdrawal from taking effect unnoticed between the check and the handover?
 
 | Challenge | Expected behaviour in the proposed model | Consequence for design |
 | --- | --- | --- |
-| A second crew requests K7 while H31 is active | Refuse that request or offer a different kit; do not promise the same assignment twice. | The acceptance operation must preserve the assignment invariant. |
-| The deadline has passed but expiry processing has not run | Refuse pickup under H31; reconcile or release the expired hold. | Acceptance checks the deadline as well as the current status, with an agreed time basis. |
-| Pickup has already been recorded when an expiry request is processed | Do not release the collected kit because of the old deadline. | Identify H31 and its current state; replay of a stale request must not reverse a completed pickup. |
-| Maintenance withdraws K7 before pickup | Suspend fulfilment of the hold, inform the dispatcher and crew, and request a replacement decision. | External withdrawal needs an observable input and a responsible reaction; automatic success is unavailable. |
-| The maintenance message arrives twice or late | Determine whether it concerns this kit and relevant interval; avoid repeating an irreversible response blindly. | Message identity, currentness and reconciliation need an implementation decision. |
+| A second crew requests K7 while H31 is held | Refuse the competing request for K7 or offer another kit. | Check and assign in one operation for competing requests. |
+| C2 asked before 10:00 but acceptance would occur at 10:00 or later | Refuse pickup under H31 even if expiry processing has yet to run. Release H31 only if the assignment is still in the held state. | Use the acceptance time and the current assignment for that hold. |
+| The expiry worker acts after pickup was accepted in time | Preserve the assignment during handover and after collection. | Check the identity and state of H31. A delayed release for H31 cannot cancel another hold. |
+| Maintenance withdraws K7 before handover | Stop issue, suspend fulfilment, notify dispatch and the crew and ask for a replacement decision. | Establish how the store can learn of a withdrawal in time. Keep the kit unavailable after the hold expires if maintenance still bars issue. |
+| A withdrawal notice arrives twice or late | Identify the kit, withdrawal and time of effect. Check what has already happened. If the kit has left, locate the holder and notify them. | Check for an earlier response to the same withdrawal before authorizing a replacement. Reconcile custody and maintenance status. |
 
-The participants also ask what the crew sees while a replacement is unresolved. “Confirmed” would now be a
-false promise. They choose an explicit awaiting-replacement state and notice requiring the dispatcher to
-act. The model therefore changes the use concept, the information displayed and the work to be supported.
-A policy for which replacement is acceptable remains a domain decision.
+**Return to the crew’s question.** The participants propose showing “reserved”, “handover pending” and “collected” separately. On withdrawal, the crew sees “awaiting replacement decision”. Dispatch is to seek that decision. The proposal excludes other bookings of K7 while the hold applies. To offer a substitute, the service owner would also have to establish which kits qualify, who can allocate one and when it can reach the crew. If the crew needs certainty before setting out, check when it will learn about a withdrawal and what the depot can still provide.
 
-The immediate result is the corrected account, these proposed acceptance conditions and two implementation
-questions: atomic handling of assignment transitions, and reliable receipt and reconciliation of maintenance
-changes. `SYSE.2` uses the account to revise the linked use and system concept. `SYSE.6:4.4.4` shows why the
-reservation invariant can stay in one authoritative operation while other work is separated. Observations
-of current depot practice and implementation tests can support claims about actual practice and implemented
-behaviour; agreement on the proposed model cannot establish either by itself.
+`SYSE.2` uses this account to revise the offer and the design for handling exceptions. `SYSE.6:4.4.4` examines which software decisions must stay together to avoid double booking. A further question concerns the physical issue of the kit. Can the store act on maintenance decisions before handing it over? The proposed tests include a request made before the deadline but considered after it, a timely acceptance followed by an interrupted handover and a delayed withdrawal notice. Check actual depot practice and the implementation separately.
 
-**Changed condition.** Suppose maintenance provides no timely notification, only a nightly export. The
-same visible event sequence no longer supports a firm real-time availability promise. Participants compare
-a pickup-time inspection, a qualified provisional reservation and a changed provider arrangement. They must
-change the promised behaviour or obtain a timely contribution; adding a queue box cannot supply missing
-knowledge. Still-valid meanings of hold, pickup and identity remain useful.
+**Vary the time of notice.** Suppose maintenance supplies only a nightly export. Dispatch sees the same booking whether K7 is still cleared or was withdrawn this morning. An inspection coordinated with maintenance at handover could prevent an improper issue, yet the crew may already have travelled. Compare a provisional reservation, a check before departure and a provider arrangement that secures a suitable kit through handover. A pre-departure check can avoid a trip after a known withdrawal. It still leaves time for a later withdrawal. In a different agreement where the depot has promised a usable kit even after withdrawal, seek the missing provision or take revised terms to those entitled to agree them. Keep the existing undertaking in view while they decide.
 
-**Unlike use.** In a design-consultancy inquiry, a client and engineer negotiate scope, revisiting cost and
-options in arbitrary order. A conversational region with “proposal accepted”, “inquiry withdrawn” and
-“response deadline reached” as exits can expose the handover to scheduled work. Enumerating a fixed command
-for every conversation would misrepresent this use. If only one representative story is needed to understand
-who exchanges which work objects, Domain Storytelling may supply a smaller sufficient account.
+**Example of a process with no fixed order of discussion.** A design consultant and client revisit scope, cost and alternatives in different orders. Model the conversation as a whole. Follow what happens on acceptance, withdrawal or reaching the response deadline. Which of those events allows the consultant to schedule work, and on what terms? If a representative exchange of work objects already answers the question, Domain Storytelling may suffice.
+
+Return from the examples to the practical choice. Preserve the distinctions that change what participants can rely on. Use evidence to establish what happened. Trace how the participants’ contributions combine to produce the intended result. Check which terms the parties have accepted and who had authority to agree to them. These answers tell the team whether to revise its account, redesign the work or negotiate a change.
 
 ### SYSE.54:6 - Biases to watch
 
@@ -230,9 +178,7 @@ accounts, and preserve dissent at the affected step. A facilitator's plausible c
 hypothesis until someone supplies grounds. Familiar software objects can also dominate interpretation:
 ask about domain behaviour before mapping a sticky note to a class, table or message.
 
-A smooth typical path is an insufficient challenge. Choose the variation from the real risk or uncertainty,
-not one guaranteed to preserve the current design. Distinguish disagreement about facts from disagreement
-about which future behaviour to prefer; they need different continuations.
+Choose a variation that could overturn the proposed design. Recheck the reason for any remaining disagreement. Better evidence can settle a factual dispute. To choose between practices, compare their effects on the intended use. To change what one participant has promised another, return to the parties entitled to decide.
 
 ### SYSE.54:7 - Conformance checklist
 
@@ -240,11 +186,11 @@ about which future behaviour to prefer; they need different continuations.
 | --- | --- |
 | CC-SYSE54-1 | states the receiving question, current or proposed situation, scope and required perspectives. |
 | CC-SYSE54-2 | constructs and tests a shared account with participants, who correct it where needed. |
-| CC-SYSE54-3 | distinguishes occurrences, state, requests, performed actions and evidence where the receiving claim depends on them. |
-| CC-SYSE54-4 | for a selected process or software design, explains the decisions, information and conditions connecting consequential events, including relevant external or time conditions. |
+| CC-SYSE54-3 | distinguishes events, states, reports, requests, decisions, performed work and evidence wherever these affect the answer. Identifies what, if anything, the parties have undertaken. |
+| CC-SYSE54-4 | for a selected process or software design, explains what connects the events, including any external decision or deadline and when each participant can learn of a change and act. Identifies what differences in practice or proposed behaviour mean for the recipient. |
 | CC-SYSE54-5 | tests consequential interpretations with concrete examples; when developing a flow, challenges its meaningful path with an action-changing variation and retains a blocking uncertainty as such. |
 | CC-SYSE54-6 | derives any software consistency or language boundary from the behaviour and keeps its deployment choice open. |
-| CC-SYSE54-7 | returns a usable account, proposed examples or bounded inquiry with grounds and limits appropriate to the next engineering use. |
+| CC-SYSE54-7 | returns the usable account, proposed examples or bounded inquiry with its grounds and limits. States which engineering choice it informs, what remains open and who can settle it. |
 
 ### SYSE.54:8 - Common failures and repairs
 
@@ -260,7 +206,7 @@ about which future behaviour to prefer; they need different continuations.
 
 ### SYSE.54:9 - Consequences
 
-Participants gain a shared explanation they can challenge and use to change a concept, requirement or
+Participants gain a shared explanation they can challenge and use to revise a concept, propose an amendment to agreed terms or change an
 architecture question. The method can reveal hidden coordination, ambiguous promises and missing information
 before implementation commits to them. Learning and corrected relationships can be valuable even when the
 next result is an inquiry rather than a design choice.
@@ -333,7 +279,7 @@ When the practice or its sources change, reassess the advice that depends on the
   `SYSE.6` chooses among sufficiently developed architectures.
 - `SYSE.7` keeps the resulting description compatible with other engineering accounts. `SYSE.10` assesses
   the observations or tests used to support claims about actual behaviour.
-- `B.5.SD` supplies the general construction of a joint substantive answer.
+- `B.5.SD` explains how to develop a joint answer and distinguishes an explanation, a proposal, an inquiry and an agreement. Use `A.2.8` where the decision depends on whether a particular commitment is in force.
 - When an explicit state-change rule is needed, use `A.3.3.TR` to specify what an action reads, changes and
   leaves unchanged, and to distinguish jointly active conditions from alternative actions. Return the usable
   rule or missing condition to the domain account. An adequate qualitative account needs no additional rule.

@@ -65,7 +65,7 @@ These errors are expensive because the wrong neighboring pattern then receives t
 
 #### A.3.4:4.1 - Identify the actual bounded change
 
-`U.Transformation` is the FPF ontic for one actual bounded change. Use the five checks below and keep only the facts needed to distinguish this occurrence:
+An instance of `U.Transformation` is one actual bounded change. To decide whether two reports concern the same change, apply the five checks below to what happened to the subject. Keep the facts needed to distinguish this occurrence.
 
 1. **Changed subject.** Name the continuing entity, selected structure, presentation carrier, constituent organization, characteristic-bearing referent, or formal object and apply its identity rule. If an episteme's claim content differs across the boundary, identify two C.2.1 epistemes and test their `EpistemeEditionRelation` when historical continuation is claimed; do not call either one the continuing changed subject. Use A.3.4 only for another continuing subject, or use `A.15.PROD` when revision `U.Work` first constitutes the later episteme.
 2. **Extent and boundary.** State the temporal extent of the change, including only gaps admitted by its continuity rule, or state the ordering boundary in a declared formal substrate.
@@ -74,6 +74,10 @@ These errors are expensive because the wrong neighboring pattern then receives t
 5. **Continuity or reidentification.** If the subject varies internally, the change pauses, or several intervals are proposed, state the rule that says the subject and this occurrence continue across that variation.
 
 Here, **one** means one occurrence at the resolution, subject, extent, and boundary needed for this use. It does not mean elementary, atomic, indivisible, or partless. Finer changes and their possible constructive relations require their own identification; sampling or subdividing time establishes neither.
+
+For example, two teams report a fall in pressure in the same vessel. The operating procedure counts a new fall only after pressure has returned to the operating range. If a continuous record shows the pressure falling across both observations without recovering in between, count one fall. If it shows recovery and a second drop, count two. A gap that could hide a recovery leaves the count open. The reports can concern the same vessel and still leave this question undecided.
+
+The rule for separating occurrences settles what to count. To attribute a particular change to work, establish how that work brought it about (§4.2.4).
 
 Treat a possible, desired, planned, predicted, modeled, asserted, or published change as claim content until the occurrence facts above hold. A formal transformation can be actual within an admitted formal substrate, but its formula or proof term remains a `C.29` representation of that independently identified formal change.
 
@@ -251,7 +255,7 @@ A proof constructs a formal object and shows that a morphism preserves an invari
 
 #### A.3.4:5.5 - Architecture change
 
-An architecture team performs dated architecture `U.Work`. During the same interval, a selected structure undergoes a separately identified transformation: fewer requests from constituent services now miss the response deadline for the whole service, while peak load stays within bounds. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
+An architecture team performs dated architecture `U.Work`. During the same interval, the operating service undergoes a change in its routing structure. Its configuration history identifies the same service throughout and shows when two constituent services switched from one common queue to separate queues. Later observations show fewer missed response deadlines for the service as a whole, with peak load still within bounds. That difference alone would leave both the routing change and its effect on response times open. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
 
 #### A.3.4:5.6 - Functional transformer in a flow
 

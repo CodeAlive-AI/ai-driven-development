@@ -5,7 +5,7 @@ the Readme, this Architectural Reference, two navigation walkthroughs, four work
 Sources and Edition Notes with their professional sources. Section 12 gives the framework’s scope. The revision conditions follow below.
 The bodies remain the authority for working moves; the Readme, Architectural Reference, ToC,
 and applications help readers find and combine them.
-For an engineer using this language, a changed premise can affect reliance in several ways:
+When a source changes, locate the choice you made using it. Which alternative would you now have grounds to select or reject? Check also whether the same choice still has the support the recipient needs. Reconsider the affected use first. A change can matter in several ways.
 
 - An FPF dependency that changes a kind, relation, evidence, architecture, Method, Work, culture, or publication rule
   used by a pattern puts in question the pattern's use of that distinction or rule.

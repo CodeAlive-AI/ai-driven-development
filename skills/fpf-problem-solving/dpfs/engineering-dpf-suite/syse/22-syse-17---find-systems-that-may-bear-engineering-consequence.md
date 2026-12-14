@@ -11,7 +11,7 @@ realization, operation, maintenance, misuse, failure, recovery, retirement, or l
 bearers even when their identities are only partly known. Qualify not-yet-present bearers as intended System
 referents in modal claims.
 
-Begin with the engineering decision. Does the team need one reason to keep another design available, the identity of every System meeting an agreed criterion, or assurance about a property of the configuration in use? Establish which uses, intervals and changes matter to that decision. Reuse a sufficient account. Where its bounds are in question, trace the proposed change beyond contractual, organisational and interface boundaries. Keep obtaining relations, modal path claims, observed changes, value judgements, and specialist
+Begin with the engineering decision. Does the team need one reason to keep another design available, the identity of every System meeting an agreed criterion, or assurance about a property of the configuration in use? Establish which uses, intervals and changes matter to that decision. Reuse a sufficient account. Where its coverage is in question, follow what the proposal changes. What else depends on the same supply, space or service? Who could lose access when the project takes it up, or gain access when the project frees it? Follow such dependencies across contractual, organizational and interface boundaries. Distinguish observed relations and changes, possible effects, value judgements and specialist
 decisions separate. When the missing result is a person's preference, an agreement, or an account of how a proposed
 operation would work, use a corresponding elicitation or scenario result, or return that missing input to the
 decision. Tracing consequences alone cannot supply it.
@@ -113,11 +113,7 @@ Use separate grounds for preferences, representation or operating scenarios when
    consequences—for example, realization, intended use, maintenance, plausible misuse, failure, recovery,
    retirement, or later modification. Retain situations whose consequences bear on the receiving decision. Follow the relation by which the proposed change could alter something a recipient relies on. Hold fixed what the current description says and vary an admitted use, connection or interpretation. For a whole described by a total, different distributions among users or times can matter. For a changed interface, identify which receiving Systems depend on the feature or meaning that changed. Keep the distinction needed for the engineering choice, or establish a sufficient conclusion across the alternatives. A System outside the project can bear a consequence.
 
-3. **Trace outward without promoting hypotheses to facts.** Follow supported obtaining relation occurrences
-   separately from modal consequence-path claims. For each modal path, name candidate participants and proposed
-   relation kinds—for example, material transfer, energy transfer, information transfer, exposure, access, resource
-   use, an economic relation, or an institutional relation—together with conditions, evidence, uncertainty, and
-   the useful consequence or limit for this decision. A modal path does not itself select a probe.
+3. **Trace each change to the System that could experience it.** What crosses the boundary, who receives it and what could change there? Follow effects that pass through other Systems. Include those who depend on what would no longer arrive. For example, trace a transfer of material, energy or information, exposure, access, resource use or an economic or institutional relationship. For each link, identify what already occurs and what the proposal could bring about, under what circumstances, with what evidence and uncertainty. Record what this changes for the choice. Decide separately whether to investigate further.
 4. **Identify the bearer to the extent needed by the claim.** Keep an observed participant actual even if its
    name or full identity is unknown; refer to the observation, place, and time that support the claim. Keep a
    not-yet-present bearer as an intended System referent in a modal claim. If existence itself is uncertain,
@@ -141,9 +137,11 @@ Use separate grounds for preferences, representation or operating scenarios when
    probe, safeguard, monitoring condition, reversible step, refusal, or escalation. When that contribution relies
    on permission, authority, responsibility, or representation, establish the required relation separately.
 
-   For a shared operating constraint, identify what the uses require together, when they can coincide or accumulate, and how the common service or resource meets that demand. A joint limit can decide the question without a name for every user. To promise a choice of actions, include when the operator learns which action is needed and whether they can take it in time. One attainable combination in which the specified response fails defeats the guarantee for that response. If the operator may choose, check whether an authorised strategy succeeds for every situation using the information available at each choice. To rule out the guarantee for all allowed strategies, cover all of them.
+   **When several uses depend on the same provision**, establish when their demands can coincide or accumulate. Which resource, service or feature of the whole connects their consequences? Determine whether it can meet the joint demand. A bound for the whole can settle that question even if some users are unnamed. Apply each forecast to the situation it describes. Separate peak demands may occur at different times.
+
+   **When the proposal promises a response**, identify at least one operating situation the offer covers. What would the operator know at the last moment for deciding? Try two situations still indistinguishable then. Can the operator take an authorized action that works for both, perhaps by keeping both options available until more information arrives? Follow each subsequent choice in the same way. To support a guarantee, establish how one such policy serves all the situations covered. A single permitted case can defeat a prescribed response. To conclude that no policy could meet the promise, show what prevents every available policy from doing so.
 8. **Finish with the useful answer and its material uncertainty.** A qualified consequence account, constraint,
-   alternative, or explicit unknown can complete this use. Select a further discovery action through C.11.DUA
+   alternative, or explicit unknown can complete this use. Retain any inspection already owed. Select additional discretionary inquiry through C.11.DUA
    only when its obtainable contribution warrants the full preparation, access, performer, interpretation,
    delay, displacement, and downside. Compare what each proposed observation and the combined inquiry could contribute with the resources they would require in the available decision window. Retain the residual and reopen condition that matter to the receiver.
    Reopen the account when a new bearer, changed configuration
@@ -158,21 +156,21 @@ conditions. Select any further inquiry separately from identifying that possible
 
 #### SYSE.17:4.2 - Record the Result
 
-| Field | Required content |
+| Field | What the decision depends on |
 | --- | --- |
 | focus and receiver | Proposed alternative or change; actual System or intended System referent and configuration to which it applies; use, scope, horizon, and receiving engineering decision. |
-| examined situations | The situations relevant to the decision and the grounds for any claim to cover all qualifying cases. For a combined result, give the common condition or receiving property, timing and applicable rule. |
+| examined situations | The uses and events relevant to the decision and the grounds for any claim of complete coverage. For combined effects, identify the shared constraint or property, timing and applicable rule. For a choice during operation, state what the operator will know and can still do. |
 | bearer references | Actual bearers with the evidence and limits of identification; intended System referents for not-yet-present bearers; explicit unknowns where identity, boundary, or existence remains unresolved. Include a System-recognition basis when the consequence claim relies on that classification. |
 | relations and modal paths | Supported obtaining relation occurrences; separately stated modal consequence-path claims; conditions, evidence, uncertainty, any selected probes, and missing-relation blockers. |
 | consequence claims | Changed characteristic or condition, bearer, configuration, time, direction or magnitude cue, observed-or-modal status, evidence basis, uncertainty, and causal status. |
 | value and specialist results | When the decision uses a value judgement, state the grounds for the judgement, the value frame and its source, and any conflict. When it needs a specialist result, give that result and the limits of the specialist’s authority, or identify what is missing. |
 | engineering decision contribution | What supports, changes or holds open the receiving decision—for example, a constraint, alternative, probe, safeguard, monitoring condition, reversible step, refusal, escalation, an authorized representative or the need for one, or protection result. |
-| residual and reopen | Missing bearer references or modal paths and the concrete change that matters to a later receiving use. Include a further action only when its obtainable contribution warrants the complete inquiry burden. |
+| residual and reopen | Missing bearer references or modal paths and the concrete change that matters to a later receiving use. Include a discretionary further action only when its obtainable contribution warrants the complete inquiry burden. |
 
 An initial account can contain one qualified consequence and one named uncertainty—for example, an
 unidentified bearer, unsupported relation, or missing specialist result—when they matter to the choice.
 A bounded expert estimate can be usable when better evidence is not affordable, provided it meets the receiving
-decision's evidence requirements. Label it as judgement with its basis and uncertainty rather than measurement
+decision’s criteria for admissible evidence. Label it as judgement with its basis and uncertainty rather than measurement
 or prevalence evidence.
 
 #### SYSE.17:4.3 - What Changes in Practice
@@ -186,47 +184,35 @@ consequences back into decisions while change remains affordable.
 
 #### SYSE.17:5.1 - Quiet Consequence Bearers of a Heat-Pump Upgrade
 
-The engineering-use account from `SYSE.16` describes an existing heat-pump plant, a proposed controller, the next
-heating season, and the architecture decision. The team examines consequences of the proposed controller for
-Systems not captured by the original user-and-owner list:
+This example shows how one intervention can protect one System and change the service another receives. For the proposed controller in `SYSE.16:5`, trace what could happen during a request to reduce electrical load and when the plant resumes heating. The engineering team examines the same configuration, building and heating season. Its original list of users and owners omits some of the Systems below.
 
 | Possible bearer and change | Claim and evidence status | Engineering decision contribution |
 | --- | --- | --- |
-| Heat-pump plant: increased compressor cycling and wear | The current command relation obtains. Manufacturer data support a conditional wear estimate; the proposed configuration has not run for a heating season. | Add a cycle-rate constraint and monitored-service condition. |
-| Maintenance-provider organization: higher expected inspection workload and less remaining recovery capacity | Service records and the current agreement identify the provider organization and the maintenance Work it performs. The additional workload remains an estimate, and no current commitment covers it. | Keep remote monitoring conditional; use `SYSE.8` or `SYSE.24` to settle provider capacity and commitment. |
-| Maintenance technician: reduced cabinet clearance and greater exposure during inspection | Current geometry is described by drawings; the reduction under the proposed cabinet position remains unmeasured. | Hold the cabinet-location choice open pending a plant-room measurement and specialist safety result. |
+| Heat-pump plant: increased compressor cycling and wear | The current command relation obtains. Manufacturer data support a conditional wear estimate; the proposed configuration has not run for a heating season. | Compare the predicted wear with the service life sought. If it puts that life at risk, compare limiting the cycle rate with changing control or maintenance. Check that any monitoring service can be provided before relying on it. |
+| Maintenance provider `HeatCare-7` could spend more time on inspections and have less time for recovery work | Service records identify the work it performs. Its undertaking to supply the pre-decision inspection result covers that inspection. The extra service is still a proposal. | Establish whether extra calls would compete with existing recovery work. Use `SYSE.8` or `SYSE.24` to compare ways of obtaining any additional service and determine who can provide it and what they will undertake. |
+| Maintenance technician: reduced cabinet clearance and greater exposure during inspection | Current geometry is described by drawings; the reduction under the proposed cabinet position remains unmeasured. | Determine the working space needed for safe inspection. If the drawings cannot resolve the margin, verify the available space on site. Obtain the specialist assessment needed for this choice. |
 | Individual residents in a nearby building: increased low-frequency night noise | An acoustic model supports a possible increase; no night measurement establishes an observed effect or its distribution among residents. | Retain a low-noise alternative and the conditional noise/distribution claim; a stronger release claim needs its applicable acoustic basis. The model settles neither legal compliance nor ethical acceptability. |
-| Individual building occupants: room-temperature deviation during grid load shifting | Current thermal relations are supported, but sensor latency, override behaviour, and the distribution of deviations among occupants remain unresolved. | Retain an override-safe concept branch and the latency limit; select a trial when its obtainable result warrants the burden for the decision. |
-| Electricity-distribution System: changed peak-load contribution | Meter history supports the baseline; the proposed controller effect is simulated. | Keep the grid-response claim conditional; commission measurement only when its obtainable contribution warrants the work. |
+| Occupants could experience temperatures outside the chosen range during load reduction | A room may cool sooner than the building average suggests. The engineers still need the sensor delay, occupants’ possible interventions and how quickly each exposed room could leave the range. | Compare the time available with the time to detect the change, decide on an override and restore effective heating. Identify what that override would do to electrical load during the same request. |
+| The electricity-distribution System could see a smaller reduction than requested or a new peak when heating resumes | Meter history covers prior operation. A simulation predicts the proposed response. | Check the load at the proposed measurement point during the request and on recovery. Honour any metering agreement. Consider further measurement if its result could change the choice enough to justify its cost. |
 
-Each row links a possible or observed change to a named System and supports only the stated consequence and
-decision contribution. Ground any authority or representation used later with separate evidence. The team can
-make a bounded architecture choice using these qualified contributions while keeping measurement gaps explicit.
-For example, suppose a plant-room measurement and competent safety interpretation are available before layout
-freeze; their combined result could rule out an unsafe irreversible placement at a burden justified by that gain.
-Select that acquisition. An unavailable seasonal noise study is a different proposal: retain the low-noise
-alternative and the conditional noise claim without making the study a condition of this narrower return.
-The account does not authorize release or establish that the proposed change has produced an improvement.
+Now consider the last two rows together. Suppose the operator sees the same average room temperature and the same request for a reduction on two cold mornings. On one morning all occupied rooms could stay within range throughout the requested reduction. On the other an occupied corner room would need more heat before the interval ends. The operator has no other information to tell the cases apart before answering the request. A rule to accept whenever the average reaches that value would accept on both mornings. An override might protect the occupants and still interrupt the promised load reduction. Compare obtaining the corner room’s temperature before committing, limiting the offer to intervals the plant can sustain or providing heat another way. If the operator can decline, specify which requests the service will actually cover. Return the proposed terms to the parties who can agree them.
+
+For the separate cabinet decision, suppose a site measurement and specialist interpretation together could rule out a position before the team commits to it. If both are available in time and avoiding a costly change warrants the effort, obtain them. A seasonal noise study cannot finish by then. Keep the low-noise alternative available and the noise prediction conditional. Check which findings and permissions the release decision will need.
+
+An engineering choice about one part of the design can now proceed while another remains open. Bring the conclusions together again wherever they concern the same configuration, intervention or commitment.
 
 #### SYSE.17:5.2 - Observed Pedestrians and a Not-Yet-Installed Locker
 
-A team must decide tomorrow whether to fix the geometry of an east-side delivery-cart route across an existing
+This example distinguishes evidence that a System could be affected from evidence about what would happen to it. A team must decide tomorrow whether to fix the geometry of an east-side delivery-cart route across an existing
 public footpath. Its participant list names the operator, supplier, and customer. Video shows people crossing
 between 07:30 and 08:00, but their names are unknown. A maintenance log records a van using the loading bay at
 07:45. The proposed locker has not been built or installed, and the carts have not operated there. A simulation
 predicts short cart queues near the proposed locker; a west-side route is only a sketch.
 
-The people and van were actual participants in the recorded events. Their presence identifies a footpath and
-access use that the engineering decision must retain, without requiring personal names. Possible obstruction or
-delay from future carts remains a modal consequence. For the not-yet-built locker, retain an intended System
-referent: a claim that queues could impede its replenishment depends on its eventual position and operation.
-Neither the observations nor the simulation establish that future interaction as an obtaining relation. No claim here depends on recognizing the
-pedestrians as one collective System.
+The people and van were present on the occasions recorded. Their use of the crossing and loading bay identifies access that future carts could obstruct. The team can investigate that possibility without learning anyone’s name or treating the pedestrians as one System. Find out who depends on access, what governs it and who can agree to a change. For the proposed locker, the relevant question is whether its future location and operation would let a cart queue impede replenishment. Check whether carts and other users could need the same space at the same time.
 
-The account now connects two missing consequences to the layout decision: preserve pedestrian and maintenance
-access, and examine the proposed replenishment access. It returns the observations, the conditional queue claim,
-and the unresolved geometry. These inputs do not yet rank the east and west alternatives or establish physical
-clearance. The team can compare a layout that preserves room for later access correction, if feasible, with
+The team can now compare the effects of the proposed layouts on pedestrian, maintenance and replenishment access. If a service agreement reserves a morning access window, check whether each layout keeps it available. If the timing is open, compare other windows with a different route. The observations, conditional queue prediction and unresolved geometry leave the ranking and physical
+clearance open. The team can compare a layout that preserves room for later access correction, if feasible, with
 deferring the irreversible geometry choice; operating approval remains a separate decision.
 
 Suppose the only qualified engineer has 45 minutes before the decision. A proposed 30-minute geometry walkthrough
@@ -238,7 +224,9 @@ defined. These inquiries may change which layouts the team considers. To settle 
 missing physical evidence. If an existing qualified geometry and access account settles the
 narrow choice, use it directly.
 
-For a service example, consider a proposed single reception desk with one clerk. Two departments may each submit a different eight-minute request at opening, both due fifteen minutes later. Each request fits on its own. If both can be due together, their sixteen minutes of work exceed the fifteen available. That permitted case rules out the service guarantee for this design without identifying which request would finish late. With at most one request during the whole interval and at least eight minutes of service available after its arrival, the desk can meet the deadline. A record of a particular day's work would answer which requests actually arrived and when they finished.
+For a separate example of a shared limit, suppose two departments may each submit a request to one reception desk at opening. Each request needs eight minutes of the sole clerk’s undivided attention. They share no work and are due fifteen minutes after opening. Either request fits on its own. Both together take sixteen minutes. No order of service can guarantee both deadlines in that permitted case. If the offer instead covers at most one request at opening and the clerk is available for eight consecutive minutes before the deadline, the desk can meet it. A record of a particular day would answer which requests actually arrived and when they finished.
+
+In consequence discovery, follow the change to the uses that can compete. Then check whether the work or space they need together is available when they can actually coincide.
 
 **When the full pattern is unnecessary.** If the available account answers the decision at its required
 scope and strength, return that answer. If one identified causal claim about one identified System is
@@ -270,7 +258,7 @@ consequence can change the decision. For a decision requiring specialist authori
       uncertainty, and causal status.
 - [ ] Every value-qualified consequence names its bearer and value frame, and any conflict remains explicit.
 - [ ] Each retained consequence supports, changes or holds open an engineering choice through a named decision contribution.
-- [ ] Any complete, negative or combined finding supplies coverage for the criterion, Systems and configurations actually claimed. The result states which action, if any, the decision rule permits under the remaining uncertainty and what would reopen it. A further inquiry earns its place by its attainable contribution and whole burden.
+- [ ] Any complete, negative or combined finding supplies coverage for the criterion, Systems and configurations actually claimed. The result states which action, if any, the decision rule permits under the remaining uncertainty and what would reopen it. A discretionary further inquiry earns its place by its attainable contribution and whole burden.
 
 ### SYSE.17:8 - Common Failures and Repairs
 

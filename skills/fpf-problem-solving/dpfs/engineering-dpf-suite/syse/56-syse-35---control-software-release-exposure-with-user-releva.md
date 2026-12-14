@@ -8,7 +8,7 @@
 
 Use this pattern to design or evaluate bounded exposure of a software change. Start with the user task, the effects the exposure must limit and the evidence needed for the next decision. For a proposed design, identify the candidate and the deployment conditions it will require. Before exposing users, establish the actual deployed configuration and applicable test result through SYSE.41 or an equivalent source.
 
-The first result is an exposure-and-evaluation arrangement: the affected task, comparison, bounded population, observations, decision conditions and qualified recovery action. Once observations exist, it yields a bounded proceed, stop or inconclusive result. The release holder decides whether to authorize exposure and whether the evidence is sufficient for the proposed next step.
+The first result is a design for limited exposure. Identify the affected task, comparison, users, observations, decision rules and recovery action. During exposure ask whether to stop now and what, if anything, the comparison establishes about widening use. A stop can be justified while the comparison is inconclusive. The release holder authorizes exposure and decides whether the evidence supports the proposed next step.
 
 Do not require a canary for every change. A useful evaluation may be impossible when the relevant event is indivisible, too rare within the allowed interval, or has an irreversible consequence that cannot be bounded. Use a different qualified risk-reduction Method in those cases. A deployment whose actual state is still unknown returns to SYSE.41.
 
@@ -35,7 +35,7 @@ For the exposure design, specify how to establish the deployed artifact, effecti
 
 Name the service and users whose experience is at issue. Apply SYSE.36 to that subject and task population. A platform deployment-path objective and an application-use objective are separate even if the same dashboard displays both.
 
-Obtain the relevant behavior meaning, reliability objective where applicable and exposure limit. Identify who can authorize the selected exposure. Carry it out under an applicable authorization. If only isolated testing is permitted, construct the wider arrangement without executing wider exposure.
+Which task could the change improve, and what could go wrong before the team could intervene? Obtain the agreed behavior for that task, its reliability objective where applicable and the limit on exposure. Identify who can authorize each step and which actions have been delegated. If the holder permits only an isolated exercise, use it to develop the wider plan. Obtain the corresponding authorization before exposing users.
 
 #### SYSE.35:4.2 - Choose the comparison and exposure unit
 
@@ -49,15 +49,17 @@ Compare bounded exposure with alternatives such as a controlled representative e
 
 Select observations that can reveal the consequential failures of the changed user task. Include correctness, delay and missing results as the task requires. Infrastructure indicators can help explain effects but do not automatically define user success.
 
-Set the evaluation interval, observation delay and adequate-evidence conditions before judging the candidate. Use an appropriate statistical or domain Method when a quantitative inference requires it. A handful of successful attempts cannot establish a rare-failure probability from the reported percentage alone.
+Set the interval, observation delay, comparison and standards of evidence before exposure. Decide which events call for immediate protection and whether losing observation itself makes continued exposure unacceptable. Check the time from the first possible harmful effect through detection and restriction to a verified stop. Include effects on work already in progress. If that delay would let the change exceed its permitted impact, limit the exposure further or arrange an isolated exercise. Use an appropriate statistical or domain Method for quantitative inference. A few successful attempts can still leave the probability of a rare failure open.
+
+Check the stop rule first. If it applies, act under the authorization in force. Record what remains unresolved about the comparison or cause. Otherwise check the evidence for the proposed next step.
 
 | Outcome | Meaning and dependent action |
 | --- | --- |
-| Proceed basis | The stated evidence conditions and acceptance comparison are met for this population and interval; the authorized next exposure may be considered. |
-| Stop basis | A stated unacceptable effect or violated operating condition has been observed; apply the qualified restriction or recovery. |
-| Inconclusive | Required observations, attribution or discrimination are insufficient; do not convert absence of a failure signal into a pass. |
+| Proceed basis | The evidence and comparison meet the agreed criteria for this population and interval, with no applicable stop. Submit the next step for a decision or carry it out if the release holder has already authorized it on these grounds. |
+| Stop basis | An agreed stop condition holds. Apply the authorized restriction or recovery, including any stop triggered by loss of observation. |
+| Inconclusive | The comparison is still open. Keep wider use on hold. Continued observation is possible only within the permitted scope and duration and while protections hold. |
 
-An inconclusive result can lead to a longer permitted observation, a better measurement, a different representative exercise or abandonment of this exposure strategy. Each changes an identified missing condition; repeatedly waiting on irrelevant traffic does not.
+When the comparison is inconclusive, ask what another interval could reveal. Extend observation within the grant if the missing tasks can occur and their results will arrive in time. Otherwise repair the measurement, select a representative exercise or abandon this exposure strategy. If permission runs out, stop exposure unless the holder has granted an extension.
 
 #### SYSE.35:4.4 - Qualify the stopping action
 
@@ -89,15 +91,15 @@ Select the duration from task completion, observation delay and the failure mech
 
 At each step, decide what a favorable result permits next and which condition requires a pause, stop or return. Make widening an explicit operation with the required authority. A qualified controller can carry out the steps delegated to it. If interpreting a signal or authorizing wider exposure requires a further decision, give the evidence and alternatives to the party equipped and authorized to decide. Obtain a named decision maker’s approval whenever the release terms require it. If stopping cannot bound the relevant harm, replace the exposure strategy before running it.
 
-For ParcelWorks, a session-bound cohort keeps a complete edit on one form version. The first permitted exercise includes absent, empty and non-empty address tails, because those distinguish the changed behavior; general browsing cannot substitute for them. After those cases pass, a later step can study ordinary edit load and response time. For an asynchronous importer, use whole import batches and compare validated output after completion instead. In that case a five-minute window containing only job starts cannot establish successful import, even if every start request returned promptly. The same construction changes its unit and duration while retaining the result question.
+For example, in ParcelWorks, a session-bound cohort keeps a complete edit on one form version. For a directed exercise select absent, empty and non-empty address tails, because those distinguish the changed behavior; general browsing cannot substitute for them. After those cases pass, a later step can study ordinary edit load and response time. For an asynchronous importer, use whole import batches and compare validated output after completion instead. In that case a five-minute window containing only job starts cannot establish successful import, even if every start request returned promptly. The same construction changes its unit and duration while retaining the result question.
 
 ### SYSE.35:5 - Archetypal Grounding
 
-In a constructed ParcelWorks case, SYSE.41 has established a candidate application h2/c2 on two isolated instances, with a successful bounded deployment test. The old h1/c1 pool serves ordinary traffic. The data construction from SYSE.34 retains the old address contract, so a qualified return remains possible. A release holder permits a limited application exposure with a defined stop.
+This example distinguishes evidence for a stop from evidence for a wider release. In this constructed ParcelWorks case, SYSE.41 has established a candidate application h2/c2 on two isolated instances, with a successful bounded deployment test. The old h1/c1 pool serves ordinary traffic. The data construction from SYSE.34 retains the old address contract, so a qualified return remains possible. The release holder permits a limited session cohort and delegates stopping to the duty engineer. Under the agreed stop rule a single hidden non-empty address line stops further use of the new form. The holder has also approved returning interrupted edits to the old form for confirmation.
 
-The changed task is viewing, editing and saving an address. The application owner supplies its meaning: the new form must display the first line and remaining text correctly and preserve the submitted value, including an empty versus absent tail. The common outcome comparison is correct address use under each form's supported contract, not identical screen layout.
+The changed task is viewing, editing and saving an address. The application owner specifies that the form must display both parts correctly and save the edit the operator chose. A change to the street number alone should preserve the presence or absence of the line break after the first line. SYSE.34 §5.1 shows how the operator can also change that choice. Compare correct address use under each form’s own contract. The layouts can differ.
 
-The arrangement identifies the candidate/control configuration for each relevant attempt. A version/snapshot or controlled observation distinguishes later legitimate edits from corruption. The exposure remains bounded until the agreed behavioral and observation conditions are met; an HTTP response code alone cannot establish the address result.
+The team records which version served each attempt. It checks the display and compares the intended edit with the submission, then the submission with the acknowledged version. Use a controlled edit or other authorized observation of the choice and a snapshot or a controlled read to distinguish later edits from corruption. If the team can observe only what reached storage, the form comparison remains open. For the next step the holder wants a successful edit for each case, with no tail, an empty tail and a non-empty tail, under the agreed comparison and response limits. General visits and reply codes leave those questions open.
 
 In the first constructed interval, nine general application requests reach h2/c2, but none uses the changed address form. The relevant task has no observations. At the same time, the platform has completed ten supported deployment requests successfully within its own agreed response bound. Those are good platform observations, not evidence about the application form.
 
@@ -105,17 +107,17 @@ In the first constructed interval, nine general application requests reach h2/c2
 | --- | --- |
 | Nine candidate requests, none exercising the changed form. | Inconclusive for the form change; relevant evidence is missing. |
 | Ten successful platform deployment tasks. | No change to the application conclusion; this is another measured subject. |
-| A permitted form attempt hides a non-empty tail, although the backend stores it correctly. | The application acceptance condition fails; stop or reduce exposure within the qualified boundary. |
-| Candidate/control identity is absent from the form observation. | Attribution is missing; do not infer a favorable comparison. |
-| The required representative cases succeed under the agreed comparison and observation conditions. | A bounded favorable basis exists for the named next decision, not a universal correctness claim. |
+| One h2/c2 form attempt hides a non-empty tail, although storage is correct. The empty-tail case is still missing. | The engineer stops use of the new form immediately. The comparison across all three cases remains incomplete. |
+| An attempt lacks the version identifier needed for comparison. | The comparison remains open. Apply any independent stop that covers the observed effect, and check whether continued exposure is still permitted. |
+| In a separate exercise all three cases pass with the agreed observations and comparison. | The holder can consider the next step, a trial under ordinary edit load. Starting it needs the corresponding authority. |
 
-In the adverse form attempt, the candidate was deployed as requested. The defect is therefore not evidence that the platform failed to install h2/c2. The authorized response keeps or restores ordinary routing to the qualified old pool, handles in-flight work according to the selected rule and verifies that the old form still reads and preserves the current data. Diagnosis of the hidden tail can then proceed without continuing unnecessary exposure.
+In the adverse example the deployment succeeded, but the form hid a line. The duty engineer keeps or restores ordinary routing to the qualified old pool, halts use of the faulty form for unfinished edits, checks which saves took effect, and verifies that the old form still reads and preserves the current data. Return any recovered unsaved edits to the user on the old form for confirmation. Ask the user to re-enter missing text. Resolve any uncertainty about the saved version before overwriting it. Diagnosis of the hidden tail can then proceed without continuing unnecessary exposure.
 
 If the state had crossed SYSE.34's incompatible boundary, that routing return would no longer be a sufficient recovery. The release holder would need the qualified forward repair or restoration result rather than a misleading “rollback complete” message.
 
 The [Argo Rollouts analysis model](https://argoproj.github.io/argo-rollouts/features/analysis/#inconclusive-runs) provides a concrete implementation comparison: an inconclusive analysis can pause progression for a decision. Its status does not choose the right metric or guarantee that missing observations were configured correctly.
 
-Insufficient evidence can justify holding exposure at its present limit while the application result remains open.
+If the observation is inconclusive, stay within the permitted scope and interval. When that interval ends, stop exposure unless the holder authorizes an extension on adequate grounds.
 
 ### SYSE.35:6 - Bias-Annotation
 
@@ -125,8 +127,8 @@ Release pressure can turn every neutral signal into permission to proceed. A con
 
 - A proposed exposure identifies its deployment prerequisites. An actual exposure has a qualified deployed subject and applicable permission.
 - Subject, users, task and acceptance meaning are distinct from platform-delivery success.
-- The comparison uses relevant, attributable observations sufficient for the conclusion claimed, or reports which observations or attribution are missing and returns an inconclusive result.
-- Proceed, stop and inconclusive conditions have different consequences.
+- Evaluate any immediate stop on its own evidence. Check what the comparison establishes for the proposed next step and which missing observations or attributions leave it inconclusive.
+- A stop takes effect even while a comparison is open. A favorable comparison supports only the next decision covered by its evidence. The exposure stays within its grant.
 - The stop/recovery action is authorized and compatible with actual retained state.
 - Wider exposure is not inferred from a quiet dashboard or a controller's success label.
 - Residual effects and restored user behavior are observed after stopping.

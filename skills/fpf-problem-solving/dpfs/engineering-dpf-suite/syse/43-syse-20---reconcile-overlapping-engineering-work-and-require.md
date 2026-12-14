@@ -8,10 +8,7 @@ Use this pattern to establish which engineering Work may overlap, which contribu
 whether an arrangement serves a specified use or choose whether to retain or change it. Overlap can shorten feedback. A local improvement, such as faster simulation, earlier review
 or self-service tooling, may delay or weaken the integrated engineering result.
 
-Begin with the engineering result and the question about its use. For an actual arrangement, name the performed Work
-and the Methods it enacts. For a proposed arrangement, name the planned operations and Methods in its WorkPlan
-or intended-use account. In either case, identify the direct relations that matter. Do not infer those relations
-from a lifecycle diagram, team chart, toolchain, or list of disciplines.
+Begin with the engineering result and the question about its use. Which operation first needs each input? Can preparation finish before that input arrives? For an actual arrangement, identify the performed Work and the Methods enacted. For a proposal, recover the intended operations and Methods from the WorkPlan or account of intended use. Check the dependencies against the work involved.
 
 An account of required order can finish with the supported dependencies, permitted overlap and any unresolved relation.
 To check an arrangement, assess whether those relations, configurations and available resources support the stated use.
@@ -59,8 +56,7 @@ specific Agent wording when agency matters to the claim.
 
 Engineering does not normally proceed as one total sequence. Modeling can overlap implementation, evidence review
 can begin before a test finishes, and provider Work can restore a service while project Work continues.
-A test waits for the released rig configuration, and a release decision waits for admitted evidence.
-A simulation result must identify the model and solver configurations it used.
+For example, a qualification trial may depend on authorization to use a particular rig configuration. A release procedure may call for evidence from that trial. A claim about a particular simulation may depend on both the model edition and the solver configuration.
 
 Several structures can matter to one such question. Common examples are:
 
@@ -139,22 +135,17 @@ order; the order of this explanation does not establish or prescribe its timing.
    engineered result. An authorized Agent uses those observations to preserve, narrow, or reopen the decision.
    A different choice outcome continues through its own named question or Work.
 
-For a claimed constituent connection, use B.1.5.EW to select a moment and recover what larger work is being performed through the action. In a constructed requirement-verification trial, acquiring a sample can be part of checking a response requirement, within an ongoing acceptance exercise. A transient-response requirement may rule out an acquisition setting adequate for a steady reading. If obtaining the needed samples monopolizes the shared instrument and defeats a second commitment, this pattern compares changed windows, support or trial arrangements. Keep instrument skill, measurement design and whole-trial coordination visible; satisfying one does not establish the other two. Use B.1.5.RS if the proposal instead replaces a constituent Method and must preserve several receiving uses.
+For a claimed constituent connection, use B.1.5.EW to recover what larger work is being performed through an action. For example, consider the station acceptance exercise in SYSE.Reference §7. When the technician samples pressure during start-up, the engineer uses those readings in the trial against the agreed peak limit. Sampling slow enough to miss a transient could still serve a steady reading. If the necessary sampling occupies the instrument during a second promised trial, compare changed windows, support or trial arrangements. Operating the instrument, designing the measurement and coordinating the two trials call for different skills. Use B.1.5.RS if the proposal replaces a constituent Method that serves several uses.
 
 ##### SYSE.20:4.1.1 - Derive the dependencies from the result that must become usable
 
-Start at the receiving use and work backward. For an integration recommendation, ask what must be true of the assembled
+Start at the receiving use and work backward. For example, for an integration recommendation, ask what must be true of the assembled
 evidence before the lead can make it. Follow each needed result to the operation that produces it. Establish
 from the available evidence, or ask its performer, which inputs are needed to start, continue
 and finish the operation. These can differ. A reviewer can inspect the test procedure before measurements
-arrive but needs those measurements to conclude that the response meets its requirement.
+arrive but needs those measurements to conclude that the measured response stays within the agreed limit.
 
-Recover a dependency through its reason. A test waits for rig release because the selected test Method
-requires that physical and authorized condition. A simulation waits for a model edition when its qualifying
-claim depends on that edition. Two otherwise independent tasks may wait for the same specialist or instrument.
-Department names and adjacent boxes in a lifecycle drawing supply none of these reasons. Use performed Work
-and its records to recover the actual arrangement; use the performers' intended operations and their qualified
-input needs for a prospective arrangement. Compare the two when the plan and actual practice disagree.
+For each wait, ask what would go wrong if work began earlier. For example, a test may need both a rig in a particular physical state and permission to use it. Find out when the rig can reach that state, who can grant permission and what that decision depends on. A simulation can depend on a particular model edition because only that edition represents the change being assessed. Two otherwise independent operations may compete for the same specialist or instrument. Establish the reason for each dependency from the Work and its records or, for a plan, from the proposed operations and the grounds for their input needs. Compare the plan with actual practice when they disagree.
 
 Distinguish the direct input from an indirect influence. If a corrected model supplies simulation inputs and the simulation informs test settings,
 retain those intermediate uses before deciding what the model change affects in the test. A Dependency Structure Matrix can help recover these relations and sequence the dependent operations. Use its
@@ -200,8 +191,7 @@ available to the receiving engineer. Updating a status label cannot replace the 
 
 Physical duration, necessary sequence and authority can constrain this choice independently. A quicker
 calculation cannot shorten a qualified thermal dwell, and early review cannot issue a permission whose
-required evidence is absent. Negotiate a changed condition with its holder when the condition itself is
-questioned; until then, construct alternatives that respect it.
+evidence is absent. Seek agreement from the appropriate parties for any change to their terms. To shorten a physical dwell, establish which changed process can achieve the same result sooner and qualify it for this use.
 
 ##### SYSE.20:4.1.3 - Construct alternatives by changing the obstructing relation
 
@@ -237,8 +227,7 @@ resulting option set.
 ##### SYSE.20:4.1.4 - Follow every option through the whole resource and evidence arrangement
 
 Place the proposed operations on the same time reference, using durations and availability supplied by the
-case. For an operation with fixed duration, its earliest permitted start is no earlier than the latest of
-its required input arrivals, resource availability and applicable permission. Its finish adds that duration.
+case. At the start, allow for every input and permission needed then and for a suitable resource window. Check later arrivals against the steps that use them. For uninterrupted work with a fixed duration, add that duration to a feasible start to find the finish.
 Include setup, transfer, interpretation, reconciliation, recovery and final decision work where they consume
 time. If operations share a resource, choose and test their order; an unconstrained dependency graph alone
 does not give a feasible schedule.
@@ -250,12 +239,13 @@ flow, use an appropriate project-scheduling or Operations Management Method. Kee
 dependencies and eligibility conditions as its inputs, and bring the resulting feasible arrangement back
 to the engineering question it must answer.
 
-Calculate the first usable whole result, including the final join. A faster simulation is immaterial to
-the deadline if a rig or decision still finishes later. Conversely, two individually feasible tasks can
+Calculate when the whole result becomes usable, including the final join. A faster simulation leaves completion unchanged if an independent later input still governs the join and the time saved cannot help other work. If the rig trial needs the simulation to start, finishing the simulation earlier may advance both. Conversely, two individually feasible tasks can
 make the whole impossible when they require the same engineer simultaneously. Include necessary provider
 work and other commitments even when they belong to different Work wholes.
 
-For uncertain durations, demands or availability, identify what the commitment has to withstand. An admissible combination that misses the deadline defeats a guarantee for that arrangement. To offer different actions in different circumstances, show who can distinguish them before assigning work and whether the resources will still be available then. A feasible schedule can suffice when the project can make the required reservations now. To rule out every permitted arrangement, establish what defeats each, or a constraint they all violate. A bound on the finish time may settle the deadline even when the exact schedule remains open.
+When demand, availability or duration is uncertain, ask what the project has promised or wants to guarantee. Trace a late arrival through the operations that depend on it. One possible delay that defeats the promise rules out that arrangement as a guarantee. A bound on completion may settle the question. A single schedule can support the guarantee if it works throughout the promised range and the project can secure the necessary resources. To rule out all arrangements, identify a constraint that defeats them all or establish what rules each one out.
+
+**When can the team still change course?** Work back from the time the result must be usable. For each alternative, find the last opportunity to arrange its first indispensable contribution. Include any time needed for the decision, reservation, preparation and handover. Now ask when the team will know which alternative it needs. If that information could arrive too late, try preparing enough of both alternatives to postpone the choice. Check that they can share the resources until then. Which costs or commitments start with preparation and which arise only on use? That difference can change the choice even when both arrangements meet the deadline.
 
 When comparing alternatives, use the declared basis: for example, meet the evidence and safety conditions
 by the deadline, then minimize additional continuing support. Include immediate implementation and rework
@@ -283,7 +273,7 @@ under richer assistance does not settle that transfer.
 ##### SYSE.20:4.1.6 - Return from the changed condition to the affected construction
 
 Begin with the changed fact: a provider's latest completion, resource window, configuration, interpretation
-rule, requirement or authority condition. Find the operation that relied on it, recompute or reinterpret
+rule, agreed limit, assumption about use or authority condition. Find the operation that relied on it, recompute or reinterpret
 that contribution, and follow its direct receiving uses and shared demands. Retain an independent operation
 and its evidence when their conditions still hold.
 
@@ -292,7 +282,7 @@ too late or jointly incompatible for the required use. Conversely, a changed loc
 an unaffected release claim. Distinguish redoing permitted Work, changing its plan, varying or replacing a
 Method, and correcting an inaccurate description.
 
-If an alternative still meets the conditions, the authorized decision maker can select it or retain a supported incumbent. Implement a change when it is chosen.
+If an alternative still meets the conditions, the authorized decision maker can select it or retain a supported incumbent. Arrange implementation when authorized.
 If no arrangement meets the conditions, identify any missing contribution or ask the appropriate holder to change
 the receiving condition. Silence, a later date typed into a plan, and an unconfirmed supplier request are
 not changed commitments. A project-local observation can enter SYSE.21 without establishing a wider cultural
@@ -326,9 +316,7 @@ remain visible when a diagram or process label changes.
 
 ### SYSE.20:5 - Worked Case: Power-Converter Integration
 
-This constructed case separates an observed diagnostic account from a plan for the next run. Its durations,
-resource commitments and engineering qualifications are stipulated inputs, not measured performance claims
-about power-converter projects generally.
+This example illustrates three questions about overlapping Work. Which operations actually ran together? What could the team conclude from their results? How late could it wait before committing to another way of obtaining the evidence? The durations, resource commitments and qualifications belong to this example.
 
 #### SYSE.20:5.1 - Recover the failure before making the plan
 
@@ -355,8 +343,7 @@ Method. The rig-release condition and solver-service dependency require their ow
 The engineers connect three descriptions: the Work relations; the converter, control board, power stage,
 rig, load bank and platform under their subject and service relations; and the model editions, solver
 configuration, simulated results, measured traces and criteria under their representation-use relations.
-These are the structures needed here. The conflict is that simulation starts on a changing model and finishes
-during service degradation. Its output cannot yet support the intended configuration claim. The recorded overlaps answer which work ran together.
+These are the structures needed here. For the diagnostic run the review procedure calls for a simulation of the corrected model with a compatible solver. The run record identifies the earlier model. There is no basis for extending its results to the correction. The service incident also leaves solver performance open. The recorded overlaps answer which work ran together.
 Checking suitability gives a further result: the recommendation written at minute 90 lacks the evidence needed for use. Neither conclusion requires choosing how to run the work next.
 
 #### SYSE.20:5.2 - Obtain the inputs that determine possible overlap
@@ -371,7 +358,7 @@ The relevant specialists supply these conditions:
 | Rig and test | Rig setup and its release take 20 minutes and depend on already fixed C7 rig instructions, not the unfinished model correction. The test takes 25 minutes after both rig release and the qualifying simulation have become usable. |
 | Interpretation | After simulation, a two-minute configuration and evidence check interprets its result for this C7 test. Include this work in every alternative. |
 | Review | The applicable review Method permits 15 minutes of procedure and available-evidence preparation followed by a five-minute final inference after the test evidence arrives. A review done wholly after the test takes the same 20 minutes. |
-| People and equipment | A modeler, a simulation operator, a test operator and an authorized reviewer are distinct qualified people. One laboratory engineer performs rig setup, the two-minute check and any local-service setup; that engineer cannot do two at once. All have confirmed availability during minutes 0–135, and rig and test equipment remain available through that interval. |
+| Performers and equipment | A modeler, a simulation operator, a test operator and an authorized reviewer are distinct qualified participants. One laboratory engineer performs rig setup, the two-minute check and any local-service setup, one operation at a time. All have confirmed availability during minutes 0–135, and rig and test equipment remain available through that interval. |
 | Local solver alternative | A compatible local service is already qualified for this use. Setting it up takes the laboratory engineer 15 minutes. Using it transfers configuration, security and validation responsibility to the laboratory and adds two hours of maintenance each week; that capacity and authority are available if chosen. These are current case facts, not consequences of installing software. |
 
 The lead's rule is to meet C7 evidence eligibility, rig and authority conditions, and the minute-105 deadline;
@@ -415,39 +402,28 @@ max(35, 50+2) = 52 and the recommendation is ready at 77+5 = 82. Reversing those
 local-service availability to 35, simulation to 35–60, the test to 62–87 and the recommendation to 92.
 Thus even this small example needs a resource order as well as an information order.
 
-Both B and C meet the deadline. The stated rule selects B because C adds continuing laboratory maintenance.
-C is faster. If an earlier recommendation
-had additional value or maintenance capacity were unavailable, the comparison would change. Compared with
-A, B makes the same qualified result available 35 minutes earlier. Compared with the invalid original run,
-there is no supported “ten-minute delay”: its minute-90 output never met the same eligibility conditions.
+Both B and C meet the deadline. The lead selects B because C adds continuing laboratory maintenance. The earlier finish under C would matter under a rule that values it. Loss of the maintenance capacity would instead remove C. Compared with A, B makes the same qualified result available 35 minutes earlier. The team cannot count the minute-90 output of the diagnostic run as a usable recommendation.
 
-The lead authorizes implementation of B. The project makes the resource reservations and input/update
-arrangements real, updates the plan and review instructions, and follows the next representative run to its
-usable recommendation. The provider availability and
-compatibility requirement can constrain SYSE.12; the resulting project observation can enter SYSE.21.
+The lead authorizes implementation of B. The project reserves the resources and updates the plan and review instructions. In the next run, follow the work through to a usable recommendation. Use SYSE.12 to check whether the platform and provider can support the reserved run. An observation from the run can enter SYSE.21.
 
 #### SYSE.20:5.4 - Change one provider condition and retain the valid work
 
-Before execution, the provider revises its latest ready time from 43 to 60. All other stipulated conditions
-remain available. At that latest time, B gives simulation 60–85, interpretation 85–87, test 87–112,
-preparation 97–112 and final review 112–117. Its operations remain technically usable, but this bound no
-longer guarantees the minute-105 deadline. Earlier observed availability or a tighter qualified bound can
-change that conclusion; otherwise choose an arrangement that supplies the required guarantee.
+Before execution, the provider reports that recovery could take until minute 60. The team revises its forecast. It checks the agreement separately to establish what the provider undertook to supply and when. Keep the other durations and resources unchanged.
 
-C still finishes at 82 under its unchanged availability and qualification premises. The lead can choose it within
-the stated authority and accept its maintenance burden. The model, rig Method and review split remain
-usable. If the local service or its continuing support cannot be obtained, C is unavailable. State
-the provider or capacity commitment that is missing, or ask the deadline holder to decide whether to change
-the deadline. A request for faster recovery does not establish a new promise.
+If recovery takes until minute 60, B now gives simulation 60–85, interpretation 85–87, test 87–112, preparation 97–112 and final review 112–117. Can rearranging the independent work save B? The simulation, check, test and final inference take at least 25 + 2 + 25 + 5 = 57 minutes in sequence. The service has to be usable by minute 48 to meet minute 105. With the other reservations intact, readiness by 48 suffices. The new forecast leaves a later recovery possible.
 
-This is a prospective change. If some Work has already been performed, start from its actual state and
-remaining resources; the table is not permission to restart its clock or discard still-valid results.
+C can still finish at 82 if chosen at the outset. Could the lead wait until minute 48 to find out whether B will work, then start preparing C? With no local setup yet, even an immediate decision would put the local service at minute 63 and the recommendation at 120. The team needs to distinguish **starting preparation** from **choosing which service to use**.
 
-#### SYSE.20:5.5 - A coupled design question needs an iteration, not just earlier starts
+For the example, suppose the lead can reserve both services, authorize local preparation in advance and switch at minute 48 with no further delay. The provider reports readiness immediately. The laboratory engineer completes rig setup and obtains release by minute 20. Working back from 48 leaves time for the 15-minute local setup if it starts by minute 33. If the shared service is still unavailable at 33, begin local setup. As in §5.2, once ready the shared service stays reserved for the run. At 48 use the shared service if ready, otherwise the prepared local service. In either case the simulation can run at 48–73, the engineer can check the result at 73–75, the test can run at 75–100 and the reviewer can prepare at 85–100 and conclude at 100–105.
 
-Consider a pipe route whose clearance depends on a bracket position, while the bracket design depends on
-that route. No ordering of the two final designs resolves the cycle. For a stipulated prototype, the
-engineers can use a qualified adjustable fixture and a pipe mock-up to test one provisional interface.
+If using the local service triggers the maintenance commitment, a recovery between 33 and 48 can still spare the laboratory two hours of work each week. If setup itself creates the same commitment, that advantage disappears once setup starts. Check the actual terms and allow for any switching time before relying on this alternative. If the local service cannot be obtained or supported, seek another way to meet the date or ask the deadline holder to reconsider it. Check what the provider agreed to before counting on an earlier recovery.
+
+For an arrangement already under way, use the work completed and the time and resources still available. Carry forward the model, rig Method and review split while their grounds hold. In any project, compare the time when the deciding information can arrive with the time when waiting would lose an alternative. That comparison tells the team what to prepare before the choice is known.
+
+#### SYSE.20:5.5 - Resolving a coupled design question with a trial
+
+This second example illustrates a dependency in both directions. Consider a pipe route whose clearance depends on a bracket position, while the bracket design depends on
+that route. Starting either drawing earlier leaves their mutual fit open. A joint geometric calculation could settle the question if it represented the installed positions accurately enough. In this prototype the assembled position under load is uncertain, and the specialists have qualified an adjustable fixture and pipe mock-up for checking the fit under that load.
 They select the initial route and bracket setting within the fixture's permitted range, check the joint
 fit, and return the measured interference or clearance to both designs. The fit criterion and fixture
 qualification come from the assembly specialists.
@@ -483,7 +459,7 @@ Watch for these recurring interpretation biases:
 - [ ] Every local gain names any material moved burden and its receiving scope.
 - [ ] For a choice, the allowed variations, receiving criterion, sufficient grounds and authority support the selected result. When alternatives are being compared, the comparison uses the stated basis and rule.
 - [ ] An observed overlap identifies the intersecting Work intervals. For a proposed or assessed overlap, the account states which work can start, the conditions
-      for that start and any reconciliation needed before the result is used. It identifies any consequential limit of preliminary information.
+      for that start and any reconciliation needed before the result is used. It identifies any consequential limit of preliminary information. If the choice depends on later information, show how long each option can be kept available and what the preparation already commits the project to.
 - [ ] When the answer depends on the feasibility of the whole arrangement, it accounts for shared resources, support, interpretation
       and applicable rework. Local completion times alone cannot establish feasibility.
 - [ ] Where a choice was made, the account distinguishes it from implementation Work, later observations and cultural continuation.

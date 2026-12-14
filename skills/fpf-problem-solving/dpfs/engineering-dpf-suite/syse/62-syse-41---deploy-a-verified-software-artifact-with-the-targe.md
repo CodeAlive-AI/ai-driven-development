@@ -6,11 +6,11 @@
 
 ### SYSE.41:1 - Problem frame
 
-Use this pattern to establish what artifact or configuration runs on a target or to deploy a required configuration. For a question about current state, identify the property and the target or population the answer must cover. For deployment, start with the artifact qualification from SYSE.32, the target and configuration from SYSE.13, the required resources and dependencies, any applicable data-change result from SYSE.34 and permission for the operation.
+Use this pattern to establish what runs on a target or to deploy a selected configuration. Is the user asking what is running now, what a particular job changed or whether a service is ready to use? Identify which targets and time the answer should cover. For deployment, start with the verified package from SYSE.32, the target and configuration from SYSE.13, available resources and dependencies, any applicable data-change result from SYSE.34 and permission for the operation.
 
-For a question about a running version or effective setting, a qualified readback on the relevant target can complete the answer. For a deployment, establish the intended runtime state, the applicable test result and any partial or uncertain effects. If several targets supply one service, the release decision may also depend on which versions operate together or where work is routed.
+A qualified report from the target can settle a question about its current setting. To attribute a change to a particular job, link the observed effect to that job. For a deployment, establish the running configuration, the applicable test result and any partial or uncertain effects. If several targets supply one service, check which versions can work together and where requests can go before relying on the combination.
 
-If the required current runtime already exists with applicable observation and test evidence, use the existing runtime and its evidence. If artifact qualification or data compatibility is missing, return that condition before the dependent operation. This pattern does not supply general application acceptance, wider exposure permission or the whole-System usability decision.
+If the commission is to have a particular runtime available and it already exists with applicable observation and test evidence, use it. Account separately for any deployment exercise, readback or fresh test that was ordered. If artifact qualification or data compatibility is missing, return that condition before the dependent operation. This pattern does not supply general application acceptance, wider exposure permission or the whole-System usability decision.
 
 ### SYSE.41:2 - Problem
 
@@ -33,7 +33,7 @@ Blindly repeating the whole job can duplicate resources or repeat a migration. R
 
 Identify the target and the running property the decision needs. A qualified report of its effective setting may settle a question about that setting. For an installation, identify the verified artifact, establish that its bytes are obtainable, and recover the intended configuration and dependency conditions. Where configuration is supplied separately, carry the same tested package to the destination.
 
-Inspect the actual target state before acting: what is running, what is installed, which configuration is effective, and whether an earlier attempt has already changed anything. A desired-state file or an old deployment record does not replace current observation when drift or partial effects are material.
+Before acting, inspect what is installed, what is running and which configuration the process has loaded. Compare that with the intended state. Check the original request, any controllers and queued operations that can still change this target. A process observed running the right version now can still be due for replacement.
 
 Identify any last usable configuration and the conditions under which it can be restored. If there is no qualified fallback, state that limit. Before changing the target, establish permission for the intended operation and obtain any missing authority. Access to a deployment tool does not by itself authorize a different target, wider user exposure or an unqualified data change.
 
@@ -57,13 +57,15 @@ For a reconciliation mechanism, observe convergence and the process result. A de
 
 Use a test result applicable to the required installation and connection. If the evidence is missing and a permitted test can supply it, exercise the bounded task. Establish the tested artifact and configuration, target, time and outcome, or state what remains unknown.
 
-Distinguish missing observation from failure and failure from a successful but narrower test. A process health check can show liveness without demonstrating an application write/read or dependency interaction. Select the test from the intended next use.
+Select the test from the intended next use. A process health check can show that the process is alive. To check a write and read through that process, observe which instance handled the test and what it returned. A test sent through a common address may repeatedly reach the same instance. If the decision concerns each instance, direct a test to each one under the permitted procedure or use evidence that covers them together. Report separately where the test failed, where it covered only part of the task and where the result is missing.
 
 Return a successful runtime result only for the targets and conditions for which the test and observations establish the required result. If a smaller qualified subset is useful, state its capacity and limits rather than silently presenting it as the complete requested deployment.
 
 #### SYSE.41:4.5 - Choose a safe continuation after partial failure
 
-After a timeout or interruption, use available observations to establish which states the deployment could have reached. Select a permitted continuation, removal or return that preserves the intended result in those states. If the same step is qualified for all of them, it may be repeated. If the choice depends on which effect occurred, inspect the target or original attempt, or hold the affected step. Verify the resulting runtime separately before relying on it.
+After a timeout, compare the changes still needed with what an earlier request could already have done. For a command still in progress, check whether it can finish the intended change. If it can finish in time and the original request and authority still hold, monitor it through completion. If it can undo your correction, arrange for it to finish or have the target reject superseded commands before relying on the correction. Confirm that protection where the change takes effect.
+
+If the same permitted operation works whether the first call finished, partly ran or never started, it can be repeated once you have also accounted for any work still running and intervening changes. Otherwise inspect the target or the original attempt to find out which step remains. Hold any step whose effects could conflict. Verify the resulting runtime before using it.
 
 Keep an unqualified candidate out of ordinary reliance where the architecture and authority permit that separation. Preserve the working prior service rather than damaging it during an uncertain repair. If the old service is no longer available, state that constraint instead of assuming a rollback path.
 
@@ -89,35 +91,37 @@ Keep the common procedure separate from legitimate target parameters. A test env
 
 Construct the deployment test to discriminate the next required claim. A process readback can establish the loaded artifact when it distinguishes the candidate builds, a connection exercise can establish access, and a bounded write/read can establish a selected application interaction. The collection must cover the promised installation result without becoming a substitute for every acceptance or reliability check. Use reserved test data or another qualified containment mechanism when test effects would otherwise reach ordinary users. A test that sends an actual customer notification needs the corresponding permission; tagging the request synthetic does not contain that effect.
 
-For a scheduled importer, the apparent candidate pool may share the live work queue. Starting its workers already changes which version processes real jobs. The team can bind a candidate to a qualified test queue and limited credentials for isolated deployment testing, or treat startup as bounded live exposure with compatible jobs and a stop plan. If neither arrangement is available, a planned interruption may be the supported choice. The same artifact promotion and runtime readback remain useful. In each deployment architecture, identify the operation that first exposes live work to the candidate.
+For example, to find the first effect on ordinary users, check where a scheduled importer gets its work. The candidate pool may share the live queue. Starting its workers already changes which version processes real jobs. The team can bind a candidate to a qualified test queue and limited credentials for isolated deployment testing, or treat startup as bounded live exposure with compatible jobs and a stop plan. If neither arrangement is available, a planned interruption may be the supported choice. The same artifact promotion and runtime readback remain useful. In each deployment architecture, identify the operation that first exposes live work to the candidate.
 
 ### SYSE.41:5 - Archetypal Grounding
 
-In a constructed ParcelWorks deployment case, the platform already has a verified candidate artifact h2 and intended configuration c2. The old service has an observed serving pool at h1/c1. A separate two-instance candidate pool can be prepared, installed, configured, started and queried through an authorized operator interface.
+This example illustrates what to check before crediting a deployment to a whole group of targets. At ParcelWorks the team has verified h2 itself, including its origin and the address tests, following the h2 alternative in SYSE.32. The intended configuration for h2 is c2. The old service runs h1/c1. An authorized operator can prepare two candidate instances in a separate pool, install h2 and configure, start and query each instance.
 
 The data state retains the old address contract under SYSE.34's single-authority correspondence. A release holder permits deployment and a synthetic address write/read test in the isolated candidate pool. This permission does not include routing general users to it.
 
-The team constructs the following procedure from those available capabilities.
+Which deployment unit keeps the candidate away from ordinary users while allowing a real connection test? The old pool can carry ordinary traffic throughout, both candidate instances can run on separate available resources and the test uses reserved rows that ordinary users cannot see. The team can therefore qualify each candidate instance in this separate pool before changing routing.
 
 | Operation | Result to establish |
 | --- | --- |
 | Recover the old and candidate pools' current state. | h1/c1 remains usable for ordinary service; existing candidate effects, if any, are known. |
 | Prepare candidate resources and dependency access. | The named candidate targets can reach the required database and artifact source under the permitted configuration. |
 | Install retained h2 and apply c2. | Each candidate process is observed running h2 with effective c2. |
-| Exercise the permitted address write/read. | The result preserves the selected D/L/T correspondence under the qualified data state. |
+| Exercise the permitted address write/read on each candidate instance. | The observed handler and saved version show which instance preserved the selected D/L/T correspondence under the qualified data state. |
 | Return the deployment result. | The observed targets, identity, test and limits are available to the next usability/exposure decision. |
 
-In the normal constructed history, both instances run h2/c2, their required dependency is accessible and the bounded test succeeds. The old serving pool still receives ordinary traffic. The candidate is usable for the exercised test; further address-form acceptance and exposure remain separate.
+In the first history both instances run h2/c2, can reach the database and pass the bounded test. The operator checks the identity of the serving instance for each test. If both tests had reached the first instance, the second would still need a result. Ordinary traffic continues on the old pool. The result for the two candidates covers the tested interaction. Address-form acceptance and permission to expose the change remain separate decisions.
 
-Now consider a partial history. The first instance reports h2/c2. The second install request times out, but readback finds h2 running with c1 and a failing database connection test. The controller's failure did not mean that the second instance stayed unchanged.
+Now suppose the first instance passes and the request for the second times out. Readback finds h2 with c1 on the second instance and the database connection test fails there. The operator keeps ordinary traffic on the old pool. Before issuing another command, the operator checks the installer and its outstanding work for that target. The address test could also have changed a record. The operator checks the saved version and the service log. They show that the timed-out request ended without writing the address.
 
-The operator keeps ordinary routing on the old pool and excludes the unqualified candidate. With the partial state known, the operator applies the authorized c2 correction to the second instance, verifies that the running process loads c2, and repeats the bounded deployment test. If the correction fails, the operator can retain a clearly bounded qualified subset or remove/return the candidate only under the selected capacity and recovery conditions.
+Suppose the installer stopped before applying c2 and has no commands left in transit. The operator applies the authorized c2 correction to the second instance, verifies that the process loads c2 and repeats the connection and address tests there. If instead the installer is still applying c2, the operator can monitor that job and perform the same checks when it finishes.
+
+A third possibility is that a recovery job has queued a return to c1. Reading c2 after the correction could then give only a temporary answer. Before crediting a continuing h2/c2 installation, establish that the old command has finished or can no longer take effect and check the resulting state. If only the first instance is usable, report that limit. Keep it for a narrower use only when its test, capacity and authorization cover that use. Removal or return of the other instance depends on the available recovery procedure.
 
 When direct readback is unavailable, determine whether an independent authenticated report covers the running configuration at the time required. A record of an earlier state needs grounds for continuity. Keep unresolved targets out of a deployment result requiring confirmed state. A separately commissioned readback or functional test remains due.
 
 Returning candidate processes to h1/c1 is available in this example only because the old data contract remains valid and the runtime restoration test succeeds. A migration that loses information required by the old data contract or the agreed recovery result would remove that basis. A new data migration is never repeated merely because the outer deployment job did not report success.
 
-Report the artifact and effective configuration established on each target, the available test result and any unresolved state. The recipient can then decide whether the available runtime supports its next use.
+For each target, report which package and configuration ran, when they ran, which tests reached that target, what the tests showed and what remains unknown. Identify any pending change that could invalidate the result before use. The recipient can then judge whether the available runtime supports the intended work.
 
 ### SYSE.41:6 - Bias-Annotation
 
@@ -129,8 +133,8 @@ Deployment tools encourage attention to their own job state. That can hide mixed
 - For a deployment, establish the starting state or its uncertainty and identify any usable fallback and its conditions.
 - A procedure for deployment identifies the ordering, partial effects and replay conditions that matter to that operation.
 - For each target credited with successful deployment, observations establish the running artifact and effective configuration.
-- For a claimed successful deployment, an applicable test covers the named use under permitted conditions. A missing test limits that claim.
-- After partial failure, the selected continuation is authorized and qualified for the states still possible. A stateful return stays within its qualified boundary.
+- The deployment test covers the named use on the targets credited with success. Missing observations limit that claim.
+- After partial failure, the authorized continuation accounts for completed effects, pending changes and what later work must retain. A stateful return stays within the scope of the qualified recovery procedure.
 - The result states its interval, targets and limits without granting wider release authority.
 
 ### SYSE.41:8 - Common Anti-Patterns and How to Avoid Them

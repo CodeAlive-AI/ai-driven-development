@@ -11,14 +11,9 @@ yet the other ways of obtaining the same result have not been described on a com
 Start by naming the result and its kind. It may be, for example, an engineered System, one usable System
 configuration, a reusable Method or `MethodDescription`, access to a capability, performed provider Work, or an
 engineering episteme. State who will use or rely on the result, what acceptance means for that use, and when the
-result must exist or the Work must occur. If the receiver can use a result already held or obtain it on existing terms within the required period, use that provision and complete any remaining acceptance or receiving work. Compare sourcing arrangements when a choice is still due.
+result must exist or the Work must occur. If an existing provision meets the full commission in time, use it and complete any remaining receiving work. Preserve a separately commissioned comparison, fresh performance or demonstration. Compare sourcing arrangements when a choice is still due.
 
-The first useful comparative result is a written comparison of at least two complete arrangements that would produce,
-perform, transfer, or make the same result available. One `C.11` `ChoiceResult` then says: choose one arrangement
-or a retained tie-set now, reject the current set, perform one worthwhile probe, or reroute to another named
-question. Each arrangement says what result would exist or occur, which Agents would perform which Work, which
-Methods and Systems they would use, what relations would provide ownership or access, and what integration,
-configuration, assurance, support, capability, and exit conditions the project would accept.
+For a comparative choice, seek at least two materially different ways to obtain the same result. What could the team use immediately? Which operations could it perform itself? At which point would a supplier's contribution help? Follow each proposal through the remaining work, including access, integration, acceptance, support and eventual replacement. Compare the methods, agents, systems and resources each way would take. If a choice is due, use `C.11` to select an arrangement or retain a tie, reject the set, investigate a question worth settling or identify the question to resolve elsewhere.
 
 An arrangement is complete enough for comparison when no omitted burden could change the choice or the commitment it supports. *Purchase*
 is a possible transfer or agreement inside an arrangement. An AI Agent is a possible performer inside an
@@ -104,7 +99,7 @@ These tensions recur when projects compare ways to obtain the same result.
 | Internal capability and immediate delivery | Internal development can grow capability while delaying the result; an arrangement that relies on provider Work can make the result available sooner while displacing learning or making it dependent on continued access. |
 | Comparable result and heterogeneous means | Every option must obtain the same result under the same acceptance conditions, while the Agents, Work, Methods, Systems, and relations can differ radically. |
 | Low entry price and full burden | A visible price is easy to compare, while integration, assurance, data, support, change, and exit burdens often decide the outcome. |
-| Provider freedom and engineering assurance | The Agent performing provider Work needs freedom to choose its Methods, while the receiving engineering team needs evidence that the accepted result and interfaces satisfy the stated use. |
+| Provider freedom and engineering assurance | Find which methods the agreement prescribes and which the provider can choose. In either case the receiving team needs evidence that the result and interfaces support the stated use. |
 | Technical choice and specialist authority | The engineering team connects the arrangement. Commercial, legal, financial, governance, organization, operations, safety, security and asset questions can call for specialist evidence or a decision reserved to an authorized party. |
 | Option generation and option choice | A comparative choice needs materially different complete arrangements. Reuse a sufficient comparison or construct the missing alternatives before the deciding Agent applies `C.11` to the fixed `OptionSet`; candidate construction and choice need distinct results. |
 | Local result and affected Systems | An arrangement may help achieve the project result while transferring work, risk, lock-in, delay, or harm to affected Systems such as users, maintainers, partners, and providers. |
@@ -178,9 +173,7 @@ only the means can leave a substantial receiving-side capability and assurance b
 
 ##### SYSE.24:4.2.2 - Move a consequential supply boundary and close the remaining Work
 
-Construct one plausible way through the account using known Methods and available or explicitly proposed
-contributions. Then change a boundary whose position affects this decision. The following transformations are
-useful because they change what the receiver must still make possible:
+Start with one way to obtain the result. Find an operation whose allocation could affect feasibility or the choice. What does the receiving team know how to do with what a supplier offers? Where would it get stuck? Try asking the supplier for the result of that operation. Then consider the reverse. What could the team retain control of by doing the work itself if the supplier gave it the inputs, access or tools? Follow both arrangements to the same use. The following changes can suggest further alternatives.
 
 | Change to the arrangement | What must be reconstructed |
 | --- | --- |
@@ -196,12 +189,9 @@ reuse, and mixed arrangements. Those familiar labels help discovery; they do not
 When the comparison needs another plausible alternative, construct it by changing a material
 contribution. Renaming the performer while retaining the same unsupported assumptions does not create another arrangement.
 
-For every moved boundary, follow what has moved and what has remained. Commissioning an assembled unit may
-move fabrication and assembly while leaving site integration, verification, and operator preparation with the
-receiver. Leasing a laboratory may leave setup, qualified operators, calibration, and interpretation unchanged.
-Having a provider perform the test may move those operations but leave the receiving project responsible for
-supplying the correct article and deciding whether the resulting evidence is sufficient. Add those residual
-operations to the arrangement until it can reach the same acceptance condition.
+For each change, establish what moves and what stays. For example, obtaining an assembled unit may leave site integration, verification and operator preparation with the receiver. Leasing a laboratory may leave the receiver to arrange setup, qualified operators, calibration and interpretation. Commissioning a test may move those operations to a provider while the receiver still supplies the right article and judges the evidence.
+
+Check the proposed division from both sides. If the provider did everything it offered, could the team finish the job? Could the provider do its part with the access and decisions the team can give it? If the two would each wait for the other, identify what one can supply first or change how they divide the work. Use `SYSE.8` to develop a changed offer and `SYSE.18` when independent decisions about interacting systems could defeat the arrangement.
 
 Do not divide an operation merely because several providers are available. A division can break necessary
 coupling, obscure responsibility for the delivered result, or introduce more interface Work than it saves.
@@ -271,22 +261,13 @@ person-time, equipment occupancy, and a contractual response interval. A sequent
 when usable observations and its other prerequisites are available, not when collection is commissioned. Work
 may overlap only when its inputs, state, and resource conditions permit overlap.
 
-Overlay demand on shared people, test facilities, data preparation, environments, and provider capacity. Two
-branches can each fit their own estimate while requiring the same specialist during the only permitted outage.
-A proposed reserve must be available at the same time as the resources it complements. Include preparation,
-acceptance, correction, and consequential recovery where the selected estimates do not already include them;
-do not count the same burden twice.
+Check which tasks compete for the same agents, test facilities, data preparation, environments or provider capacity. For example, two operations can each fit the outage window yet need the same specialist for the full window. Include preparation, acceptance, corrections and recovery once in the estimates. For a reserve, establish when it has to be available and whether the event that calls for it could also make it unavailable.
 
 Use `OPS.10:4` or a suitable domain operating Method when capacity or service feasibility is load-bearing.
 Use a suitable result already available. If obtaining one is warranted, request the result the comparison needs, such as a finite schedule for the supplied readiness times and joint
    resources, an infeasibility bound, or a qualified service forecast. A required workload above the available capacity can exclude a plan. A total within capacity can still hide incompatible prerequisites, time windows or simultaneous needs. If claimants choose independently, establish which combinations the provider must accommodate and which information is available before it commits a resource. Use the returned result under its conditions and retain the operating authority separately.
 
-The same reasoning applies to access and continued support. Equipment available on Monday is not usable for a
-Friday task if calibration expires on Thursday; an export permission that ends at termination may not allow
-the transition Work to finish. If a needed person or provider is unavailable, compare rescheduling, reserving
-the joint window, changing the division of Work, supplying equivalent qualified means, or changing the current
-commitment. Add the consequences of the repair to the whole arrangement. Do not silently move its deadline,
-acceptance condition, or another System's protected Work.
+For example, equipment available on Monday may lack valid calibration by Friday's task. If export rights end with the service, the team may need to move its data before termination. When an agent or facility is unavailable, compare rescheduling, reserving time for everyone involved, redistributing the work, obtaining equivalent means or asking the parties to change the terms. Include the cost and delay in the comparison. Identify any change to the deadline, acceptance criteria or protected work elsewhere and who could agree to it.
 
 ##### SYSE.24:4.3.3 - Continue through the horizon the choice actually protects
 
@@ -334,11 +315,11 @@ retained risks, change, and exit Work. For internal development include unavaila
 cost, qualification, support, and time until use. If two candidates share an enabling contribution, retain its
 feasibility condition in both and avoid counting it twice within either whole.
 
-First eliminate an arrangement whose demonstrated consequence violates a protected condition. Keep a decisive
-unknown distinct from a demonstrated failure. Then compare the supported survivors under the decision owner's
-preferences, including uncertainty about time and consequences. A narrower account cannot win by omitting the
-Work that made its competitor expensive. If filling a gap changes the arrangement, compare the repaired whole
-and its new burden rather than keeping the old price with the new capability.
+First find which arrangements could deliver the result and which the decision maker can commit to now. A demonstrated failure can exclude an arrangement for this use. Missing evidence may leave a candidate worth preparing while preventing reliance on it. What did the supplier offer, what has it undertaken to supply and what evidence supports its ability to do so?
+
+Before comparing the remaining options, check what the decision maker's rule covers. For example, a buyer may set a limit on how much extra to pay for earlier delivery when both suppliers can meet the deadline. If the slower supplier would miss the deadline, check whether the buyer can afford the faster supplier’s offer and prefers it to the other courses still open. These could include revising the delivery plan. Use the applicable rule for the choices left, allowing for differences in uncertainty. If repairing an omission adds work, compare the revised arrangement at its new price, time and resource burden.
+
+Before commissioning a detailed estimate, ask how much uncertainty the decision can tolerate. What is the latest usable date? How much time, access or effort remains after the work already accounted for? When a preference depends on the extra cost or effort of one option over another, find how much more each could take before the preference changes. Compare those margins with the missing work. A small omission can reverse a close choice even if both options fit the budget.
 
 Do not force unlike consequences into one weighted total when that would hide a protected condition or
 non-compensable loss. Retain a tie-set or partial order when appropriate. Use ranges or conditional consequences
@@ -393,11 +374,7 @@ state and relevant consequence model, available authority, and the worth of a po
 lawful `ChoiceResult`: choose an arrangement or retained tie-set now, reject the current set, probe again, or
 reroute to a named unresolved question.
 
-Locate a probe at a consequence that can change the decision. Describe the observations it can discriminate,
-the continuation under each, its performers, means, access, authority, cost, elapsed time, and stopping limit. A
-probe whose possible observations leave the same next action unchanged adds no decision value for this
-question. A probe can also be inappropriate when its result would arrive after the last useful commitment.
-Use the `C.11` choice inputs rather than treating this observation alone as a complete worth calculation.
+What could an investigation change about the choice or the use the team could justify? Name the possible findings, what each would settle and what the team could still decide if the investigation proved inconclusive. Check access, performers, authority, means, cost, delay, work displaced and the point at which to stop. Apply `C.11:4.2.2` to the optional investigation. The team may keep the same supplier yet learn enough to rely on a wider use. Where neither the decision nor its justified use can change, omit the optional investigation. Carry out checks due under an agreement or applicable rule on their own terms.
 
 State what choosing now authorizes. Selecting an arrangement for bounded preparation does not authorize live
 operation, contracting, acceptance, or reliance on unperformed Work. If a remaining unsupported branch could
@@ -414,8 +391,7 @@ under stated premises without asserting that those events have already occurred.
 #### SYSE.24:4.7 - Reconstruct only what a changed condition defeats
 
 When observations or changed conditions can affect the choice or what it authorizes, recover the premise that changed and trace
-which operations and joins rely on it. Start with the same receiving result unless its owner changes the use
-or acceptance. A new instrument configuration can leave pipe access intact while defeating the interpretation
+which operations and joins rely on it. Start from the same use and acceptance conditions unless a change is agreed by those with authority over them. A new instrument configuration can leave pipe access intact while defeating the interpretation
 qualification; a lost operator window can leave the equipment's capability intact while defeating timely Work.
 Preserve the valid parts and repair the affected continuation.
 
@@ -469,16 +445,13 @@ configuration, resource, provider, or horizon change.
 
 ### SYSE.24:5 - Worked Cases
 
+The first two examples illustrate how changing what the provider supplies changes the work and judgement the project retains. The next two revisit those decisions when the equipment or the duration of use changes. The decision rules and estimates belong to these examples.
+
 #### SYSE.24:5.1 - Climate control for a new greenhouse configuration
 
-Small equipment company `GreenHeat-4` needs a climate-control System for greenhouse `GH-2`. Until identity
-inception, `GreenhouseClimateControl-GH2` remains the designator for the intended System in the WorkPlan and
-descriptions. The receiving use is control of heating, ventilation, misting, and shading during cold-night, rapid-
-solar-rise, and failed-humidity-sensor conditions. Acceptance requires bounded temperature and humidity
-performance, no unsafe actuator command after the sensor failure, identified software and controller
-configuration, recoverable observations, and a supported fallback to manual operation. `GreenHeat-4`'s authorized
-management team may choose the obtaining arrangement within its approved equipment budget; electrical-safety
-acceptance remains with the named specialist authority.
+What could `GreenHeat-4` develop itself, and what would it gain by doing so? The company has agreed to supply an integrated climate-control system to the owner of greenhouse `GH-2`. The owner asks for commissioning by week twelve. The date is still under negotiation. Until the system exists, `GreenhouseClimateControl-GH2` designates the intended system in the plan.
+
+The agreed acceptance criteria cover heating, ventilation, misting and shading during cold nights, rapid rises in solar input and humidity sensor failure. They specify limits on temperature and humidity, safe actuator commands after a sensor failure, identified controller and software configurations, recoverable observations and a supported manual fallback. Management may choose an arrangement within the approved equipment budget. The designated electrical safety specialist decides electrical safety acceptance.
 
 The team works backwards from the protected greenhouse behaviour. Actuator commands require a supported
 local control and protective function; greenhouse-specific optimization can supply supervisory demands only
@@ -494,9 +467,9 @@ engineering team develops four complete arrangements:
 
 | Arrangement | Agents, Work, Methods, and means | Integration, assurance, support, capability, and exit |
 | --- | --- | --- |
-| Ready controller plus integrator | The controller vendor's engineering team supplies a configured controller; the integration company's team performs sensor, actuator, network, and commissioning Work; `GreenHeat-4`'s engineering team maintains greenhouse requirements and accepts the result. | The controller supports the existing field interface, but the greenhouse-specific failure behaviour and configuration export remain unsupported. Vendor support is available for three years; control logic cannot be maintained without vendor access. |
-| Commissioned custom controller | The engineering provider's team designs and integrates a custom controller using its named engineering Method and supplies source, configuration, test evidence, and support. | The arrangement gives change access and an escrow proposal, but the provider has not shown representative sensor-failure evidence and cannot meet the required commissioning date without narrowing the first configuration. |
-| Internal development with AI assistance | `GreenHeat-4`'s controls engineers lead development; a general AI Agent assists with code and test generation; an independent controls specialist reviews the safety-relevant behaviour. | The company can retain knowledge and change the result quickly, but it lacks a qualified hardware-in-the-loop environment and evidence that the team can complete assurance before commissioning. The receiving team uses its checks of the AI-produced code and tests as evidence for capability and acceptance claims. |
+| Ready controller plus integrator | The controller vendor's engineering team supplies a configured controller; the integration company's team performs sensor, actuator, network, and commissioning Work; `GreenHeat-4`’s engineers check the configuration against the greenhouse operating conditions and prepare acceptance within their remit. | The controller supports the existing field interface, but the greenhouse-specific failure behaviour and configuration export remain unsupported. The vendor offers three years of support. Changes to the control logic depend on a vendor release. |
+| Commissioned custom controller | The engineering provider's team designs and integrates a custom controller using its named engineering Method and supplies source, configuration, test evidence, and support. | The arrangement gives change access and an escrow proposal, but the provider has not shown representative sensor-failure evidence and estimates sixteen weeks for the full configuration. Only a narrower first configuration is offered for commissioning within twelve weeks. |
+| Internal development with AI assistance | `GreenHeat-4`'s controls engineers lead development; a general AI Agent assists with code and test generation; an independent controls specialist reviews the safety-relevant behaviour. | The company can retain knowledge and change the result quickly, but the laboratory reservation for a short comparison would leave it without the qualified hardware-in-the-loop facilities needed for full development. Completion of assurance before commissioning remains open. Reviewing the code and tests can establish properties of those artifacts. For a claim about timely assurance, establish what the team can do under the proposed conditions. |
 | Ready controller plus internal supervisory layer | The vendor controller retains safety interlocks and local fallback; `GreenHeat-4`'s controls team develops a supervisory optimization layer through a documented interface. | This preserves a supported safety boundary and gives the company control over greenhouse-specific optimization. The arrangement depends on the controller interface, configuration export, and vendor update policy; failure of that interface defeats the option. |
 
 
@@ -508,9 +481,7 @@ estimates; buying a controller does not remove commissioning or acceptance Work.
 
 The parity basis includes the same three operating conditions, commissioning date, interface set, configuration
 evidence, assurance burden, data access, support horizon, internal capability consequence, expected change
-latency, and exit condition for all four arrangements. The custom provider cannot meet the date for the full configuration. For internal development the team lacks grounds to commit to the date.
-The ready-controller and hybrid estimates fit the date, but commitment to either still depends on the protected conditions below.
-The team already has a rule for choosing between them if both pass.
+latency, and exit condition for all four arrangements. The project allows twelve weeks including one week to choose what to develop. The custom provider offers only a reduced configuration by that date. Timely internal development remains uncertain. The estimates for the other two arrangements fit the remaining eleven weeks, with no spare week for the hybrid. The team needs evidence to select one for further engineering. A delivery commitment would also depend on an achievable integration and commissioning plan.
 
 The two survivors have different burdens. The ready-controller arrangement is estimated at EUR 84,000, nine
 weeks, and eighteen days of `GreenHeat-4` engineering Work; later greenhouse-specific changes require a vendor
@@ -524,40 +495,26 @@ laboratory days, and five elapsed working days to the obtaining decision. Those 
 decision reserve without moving the commissioning date. The electrical-safety specialist may authorize the
 failed-sensor injection in the laboratory; that authorization does not extend to a greenhouse trial.
 
-The management team uses this `ChoiceRule`: preserve the failed-sensor, configuration-identity, and commissioning-
-date conditions first. Probe only when the probe stays within the stated limits and every possible outcome changes
-what the team may lawfully do. If both arrangements survive, choose the hybrid only when its added price is no more than EUR
-15,000 and its added internal burden is no more than fifteen engineering days; otherwise choose the ready-
-controller arrangement.
+Management first checks failure response, configuration identity and the commissioning schedule. It will fund a laboratory replay if the choice it could improve warrants the cost, the team can finish within its limits and the team knows what to do after an inconclusive run. If both arrangements qualify for further development, management prefers the hybrid when its extra cost is at most EUR 15,000 and its extra internal effort at most fifteen engineering days. If both qualify but either limit is exceeded, management prefers the ready controller. It also prefers that controller if only that arrangement qualifies. If only the hybrid qualifies, ask management to decide whether to fund it within the approved budget or revisit the plan. The two limits express the extra expenditure and effort management accepts for faster changes when either arrangement could do the job.
 
-The proposed replay costs EUR 5,500, thirty-two controls-engineering hours, eight integrator hours, two laboratory
-days, and five elapsed working days. It uses the intended sensor and actuator interfaces and injects the failed-
-humidity-sensor condition while checking configuration export and the supported supervisory API. Its possible
-observations and execution outcomes have four decision effects:
+With the stated estimates, the hybrid adds EUR 12,000 and fourteen internal engineering days. That leaves EUR 3,000 and one engineering day before the preference changes if the ready option stays as estimated. Check any omitted integration work against those margins. The ready controller costs less. Management is willing to pay the premium for the ability to make later changes faster. Check that the proposed interface and support terms would let the team do so.
 
-- an unsafe local fallback or a configuration export that cannot reidentify the tested controller and software
-  rejects both survivors and returns the team to arrangement generation;
-- a safe fallback and usable configuration export combined with failed supervisory timing or withdrawn API
-  support rejects the hybrid and retains the ready-controller arrangement;
-- a safe fallback, usable configuration export, and supported API within the timing limit retain both survivors;
-  the price-and-burden branch of the `ChoiceRule` then selects the hybrid arrangement; and
-- an interrupted or inconclusive replay that cannot settle the protected claims within the authorized limits
-  leaves those claims unresolved. The team stops that probe and returns **reroute** to the commissioning-plan
-  decision; extending the probe, moving commissioning, or committing despite the gap needs its own supported
-  decision. An unknown result is not recorded as a demonstrated controller failure.
+The proposed replay costs EUR 5,500, thirty-two controls-engineering hours, eight integrator hours, two laboratory days and five elapsed working days. The team will use the intended interfaces to test the failed humidity sensor response, configuration export and supervisory timing. Separately, the team checks which controller and interface versions the vendor offers to support over the three years. For deciding what to develop, management accepts the stated offer as a planning assumption. Before promising support to the greenhouse owner, establish how the company will actually provide it, including any commitment it needs from the vendor.
 
-`ChoiceResult-GH2-1` is **probe again**. Choosing either arrangement without the replay would leave a protected
-acceptance claim unsupported, while rejecting both would discard a survivor that one bounded replay can retain.
-This worked case stops at that first useful result. APP-SYSE-04 continues the case through performed replay and a
-later choice. In this case the replay must settle the protected acceptance gap before commitment to an implementation
-arrangement. If a retained arrangement has an unsupported realization branch, use `SYSE.3` to develop it;
-it can also be used earlier if a proposed probe's own means or capability are unsupported.
+Use the evidence for the choice it can settle.
+
+- Exclude an arrangement if the replay establishes a failure of its fallback or configuration export. If the fault affects both arrangements, return to design. A fault confined to supervisory operation can leave the ready controller available.
+- If supervisory timing fails or the vendor withdraws the interface support on which the hybrid depends, keep the ready controller if it qualifies independently.
+- Where the observations cover both configurations, fallback and export pass, and the hybrid has adequate timing and support for the proposed work, apply the price and effort comparison. Use evidence from one mode for another only when their differences preserve the behavior being assessed.
+- If the replay stops early, keep what it settled. The ready controller may qualify independently while the hybrid interface remains in doubt. If a shared condition remains open at the authorized limit, **reroute** to the commissioning plan. Seek further authority or revise the plan.
+
+`ChoiceResult-GH2-1` is **probe again**. The team judges that the chance of retaining a workable option before the deadline warrants the cost. The engineers, integrator and laboratory can work together during the decision week without displacing higher-priority work. The two options still need evidence for the selection.
+
+This example ends with the decision to investigate. APP-SYSE-04 continues through the replay and the selection for further engineering. Use `SYSE.3` for any missing means of carrying out the trial or realizing the retained option. Before committing to a commissioning date, establish how the team will deliver the agreed performance by that date.
 
 #### SYSE.24:5.2 - Obtain a pipeline-condition account rather than an inspection device
 
-`WaterUtility-North` must decide which pipe sections enter its next replacement programme. The sought result is
-engineering episteme `PipeConditionAccount-2027` for twelve kilometres of buried pipe; an inspection device is
-only one possible means. Acceptance requires stated coverage, location error, uncertainty for wall-loss estimates,
+`WaterUtility-North` needs to decide which pipe sections to replace. This example illustrates how to decide who should interpret the observations. The utility needs an engineering account, `PipeConditionAccount-2027`, for twelve kilometres of buried pipe. The utility’s agreed acceptance criteria call for stated coverage, location error, uncertainty for wall-loss estimates,
 blind-sample checks, raw observation access, configuration and date of the inspected pipe segments, and a
 supported relation from observations to replacement decisions.
 
@@ -588,10 +545,7 @@ asset-replacement board is authorized to choose the inspection arrangement withi
 allocate at most thirty utility analyst-days. Operations separately authorizes pipe access and interruption; the
 board cannot authorize that access or interruption.
 
-The equipment-purchase arrangement fails the time condition. The interpretation-without-raw-data arrangement
-fails the evidence-custody and exit conditions. The Finance result compares funding, the Operations result states
-pipe-access and interruption conditions, and the legal-practice result states data and remedy terms. The board
-uses those results but does not replace their Methods or authorities.
+Why set aside purchase? Assume that even with training during procurement, the first time a qualified in-house crew could inspect the pipe falls after the three-month deadline. Owning the equipment sooner would leave that constraint in place. A provider offering interpretation but withholding the raw data fails the agreed custody and exit conditions. The board uses the finance assessment of funding, the operating assessment of access and interruptions, and the legal assessment of data and remedy terms.
 
 For the survivors, the field capability evidence supports the stated instrument family, pipe material, and
 collection Method. The Operations account supplies feasible access and interruption windows for either
@@ -614,16 +568,15 @@ The two survivors are compared on the same basis:
 | Resources | EUR 230,000 and eight utility analyst-days. | EUR 185,000 and twenty-four utility analyst-days. |
 | Capability and exit | The utility obtains inspection data and relies on a qualified provider for interpretation. After exit it needs a qualified analyst with access to the required means. | The utility can assign its two already qualified analysts and retains the account, observations, MethodDescription and configuration. Provider exit affects later collection; the retained access and means support reanalysis of observations already held. The six blind results support this assignment; a claim that the purchase taught the analysts would require evidence of change. |
 
-The board's `ChoiceRule` first rejects any arrangement that misses acceptance, raw-data custody, or the three-
-month limit. Among survivors, it prefers the arrangement that the utility can reproduce after provider exit when
-its total price stays within EUR 200,000 and its internal burden stays within thirty analyst-days. If the utility
-capability evidence or either resource limit fails, the rule retains provider interpretation instead; if both
-interpretation claims fail, it returns **probe again** on one shared blind dataset.
+The board first checks which arrangements meet the acceptance conditions, preserve raw-data custody and deliver within three months. It can choose only within both limits of its authority,
+EUR 250,000 and thirty utility analyst-days. For an arrangement to be feasible, the analysts also need time to do the work when it falls due.
+Among the eligible options the board prefers interpretation by its own analysts when they can repeat it after provider exit and the total price stays within EUR 200,000.
+Otherwise it chooses provider interpretation if that option qualifies. If only the arrangement using the utility’s own analysts qualifies but the proposal falls outside the stated preference, the board decides whether to fund it on those terms or seek another arrangement. If capability remains in doubt and the answer could change the choice, consider a common blind dataset when it can settle the question in time at justified cost. If neither option qualifies, find another arrangement.
 
 The evidence supports the utility-interpretation branch. `ChoiceResult-PCA-2027-1` is **choose now**: the provider's
 field team performs collection and the utility's engineering team controls the interpretation Method, acceptance
 checks, and raw-data custody. No decision-changing contribution from a further probe of those conditions is identified on this basis:
-the utility capability and both resource limits have already been checked. The choice records the qualified basis for field
+the utility can repeat the analysis, EUR 185,000 meets the board’s price preference and the 24 days fit both its remit and the analysts’ schedules. The choice records the qualified basis for field
 collection and interpretation and their conditions. The next realization Work establishes the actual access
 release and ready field configuration under the supplied Operations conditions; it does not use the obtaining
 choice as permission to interrupt service. A failure of those conditions reopens the affected arrangement.
@@ -654,12 +607,9 @@ last useful decision date. The export answer is retained as a file-format fact; 
 unknown. The team does not equate silence with impossibility, and does not rely on the unqualified conversion.
 
 The responsible specialists supply a bounded adaptation and qualification plan requiring eight additional
-utility analyst-days and EUR 9,000 before interpretation. These are stipulated requirements of this proposed
-repair, not measured general costs of a configuration change or a guarantee of successful qualification.
-The repaired total is EUR 194,000 and thirty-two analyst-days. The price still
-meets the board's preference, but the whole exceeds its allocation of thirty analyst-days. No qualified additional performer
-or change to that allocation is available within the decision window. Checking only the price or counting the
-eight days separately would preserve an infeasible candidate.
+utility analyst-days and EUR 9,000 before interpretation. The comparison assumes these amounts for this particular
+repair. They leave its success open and supply no general estimate of the cost of a configuration change.
+Before ordering the adaptation, the board can see how much room it has. The utility's twenty-four analyst-days leave six of the thirty it can allocate. The proposed eight would take it to thirty-two. The revised price of EUR 194,000 meets the preference, yet the board cannot supply the additional two analyst-days. The board cannot obtain extra time from the utility's analysts or bring in qualified help for this adaptation before the deadline. The board can set this repair aside without first finding out whether it would succeed.
 
 The provider-interpretation arrangement remains supported for B at EUR 230,000, eight utility analyst-days,
 and eight elapsed weeks, including its qualification, raw-data return, and eighteen-month analysis support.
@@ -709,7 +659,7 @@ burden; certainty about every later event is not required.
 
 
 
-| ID | Requirement |
+| ID | What to check |
 | --- | --- |
 | `CC-SYSE24-1` | The decision states one sought result with its kind, receiving use, configuration, horizon, and acceptance basis, and separately names the decision-making Agent. |
 | `CC-SYSE24-2` | Every option is a whole possible-future obtaining arrangement constructed from receiving acceptance, with the supplied results, residual Work, means, and access connected. Treat labels and individual contributors only inside such an arrangement. |
@@ -719,7 +669,7 @@ burden; certainty about every later event is not required.
 | `CC-SYSE24-6` | The forward account supports consequential interface, configuration, meaning, state, time, joint-resource, assurance, capability, support, custody, change, and exit conditions, or preserves the precise gap. A repair is compared with its whole burden. |
 | `CC-SYSE24-7` | Commercial, legal, financial, governance, organization, operations, asset, HCD, safety, security, and other specialist claims are obtained from their practices and used within those practices' conditions and authority boundaries. Claims about obtaining help, independent current performance and development of the holder's capability each have grounds for that outcome. |
 | `CC-SYSE24-8` | The comparison ends in one lawful `C.11` result: choose now, reject the current set, probe again, or reroute to another named question. |
-| `CC-SYSE24-9` | A retained arrangement states the commitment supported now and any next realization Work needed. A decisive unsupported branch is resolved, probed, or used to restrict that commitment; `ChoiceResult` remains separate from authority, performed Work, and accepted result. |
+| `CC-SYSE24-9` | The team identifies what it can prepare, promise or use on the strength of this choice. It states which work, agreements, permissions and evidence are still needed for each further commitment. It has assessed any missing contribution that could reverse the choice or limited the decision accordingly. |
 | `CC-SYSE24-10` | Reopening follows changed premises through affected operations, joins, and shared conditions, reconstructs the whole alternatives on the changed basis, and preserves valid branches without automatically reopening the project focus. |
 | `CC-SYSE24-11` | The method supports separate comparisons for different result kinds, including a System configuration and an engineering episteme. |
 
@@ -831,7 +781,7 @@ field effectiveness.
 - `C.11` supplies the bounded choice from the constructed options, preference, belief, outcome, probe-worth,
   and authority inputs. `C.11.CRC` supplies a missing configuration-relative contribution comparison only;
   neither replaces the arrangement construction.
-- `SYSE.3:4.1–4.7` relates the commitments of a proposed arrangement to the enabling work. A missing condition within a branch or across branches can affect the choice, the next action or what the decision authorizes.
+- `SYSE.3:4.1–4.7` identifies the work needed to realize a proposed arrangement. If one participant needs means another has yet to provide, establish when those means could be ready and what each party has agreed to do. The answer can change the choice, the next action or what the decision authorizes.
 - `OPS.10:4` supplies qualified capacity and timing results. `OCE.4–OCE.6` supply organization contributions,
   positions, and enabling assignments where change is needed. `HCD.2:4` and `E.23.CDI` supply capability-
   development comparison where later human Work depends on learning. Their outputs retain their assumptions,

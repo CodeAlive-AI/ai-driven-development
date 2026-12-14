@@ -12,11 +12,11 @@
 
 **Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out.
 
-An engineer reports that a discharge criterion was below the incoming background level. A colleague examining the criterion can use an attributed report and the distinction between total level and the operation's contribution. An archive search would add work without improving that answer. If the colleague intends to publish who imposed the criterion, a contemporary record may be worth seeking. An answer about which inquiry is worth making can be complete while the authorship of the criterion is still unknown.
+**What would a better answer let the recipient do?** The same uncertainty can justify different amounts of work. For example, an engineer recalls a discharge limit below the incoming background level. To explain what such a limit might govern, distinguish the total level from the contribution of the operation. To publish who set this limit, look for the record of that decision. The purpose of the inquiry determines which evidence is worth seeking.
 
-The broad activity is decision support through advice. This pattern addresses the branch in which advice turns uncertainty or a requirement into consequential work for its recipient. Its subject is the **advice statement or requirement being composed or examined**, including the action or inquiry it demands. An empirical claim, recommendation, method instruction and binding requirement retain their different meanings and force. The method recovers the demand, appraises it and returns a usable continuation.
+Examine the **advice, proposed criterion or rule** that calls for the work. An empirical claim may inform a choice. A recommendation proposes a course of action. An instruction may describe an operation needed to achieve the result by a particular Method. A rule or undertaking can make that operation binding for a particular participant. Establish which of these grounds apply before asking the recipient to act.
 
-**First useful result.** Give the supported answer or repaired advice, the continuation available to the recipient, and any limitation that changes its use. The result can be an explanation, recommendation, bounded inquiry, proposed requirement revision or an impasse. Ordinary prose is sufficient.
+**First useful result.** Give the best answer you can support for that use, revising the advice if necessary. Explain what the recipient can do now and which uncertainty could change the advice. The answer may be an explanation, a recommendation, a bounded inquiry, a proposal to change a rule or a reason why none of the available options works. Ordinary prose is sufficient.
 
 **Ordinary non-use boundary.** If the question, support and feasible answer are already clear, answer directly. Use `A.10` directly for a source-reliance question, `C.11` for an already adequate local choice, or `C.19.2` for economical application under an undisputed declaration. This composition adds value when somebody otherwise has to reconstruct the connection between those questions. Domain inference, experimental design, permission and enactment remain with their own methods and authorities.
 
@@ -24,7 +24,7 @@ The broad activity is decision support through advice. This pattern addresses th
 
 A limitation is often followed by a demand that does not follow from it. “This study cannot establish the effect” can be true while “therefore commission the ideal experiment before doing anything” is infeasible or inferior to a bounded action. Conversely, an inexpensive check may distinguish a damaging commitment from a useful alternative. Skipping it merely because the present answer is convenient repeats the same failure to compare consequences.
 
-The difficulty starts before a well-formed option set. Advice such as “validate thoroughly” can hide an investigator, access requirement, delay, claimed guarantee and transfer of cost to somebody else. The recipient has to recover that work before choosing whether it is worthwhile.
+Even before the recipient has alternatives to compare, advice such as “validate thoroughly” can hide the cost of somebody else’s time. Who would investigate, what access would they need, what could they establish and who would bear the cost of waiting?
 
 A further failure appears at completion. A method may allow work to proceed without more inquiry yet require a probe block, waiver or explanation of every omitted check before accepting the answer. Producing that account is itself work. Sometimes a retained reason protects a later use; sometimes it adds nothing to the completed decision.
 
@@ -34,7 +34,7 @@ A further failure appears at completion. A method may allow work to proceed with
 | --- | --- |
 | Truthful support and useful continuation | The present evidence may support a narrower answer than the requested one; scarce resources do not strengthen that evidence. |
 | Inquiry and commitment | Information or computation can improve a choice, while delay, opportunity cost and investigation risk can worsen it. |
-| Requirement merits and present force | A requirement may deserve revision while continuing to constrain what the recipient can presently do. |
+| Value of a rule and its current force | A rule can warrant revision while it still constrains what the recipient can do. |
 | Immediate and later value | Operational action, explanatory progress, better models and future options can all matter at different horizons. |
 | Protective contribution and distributed burden | A cheap measure for the issuer can be costly for its recipient or shift risk to another affected party. |
 | Useful basis and unnecessary accounting | A decision needs its supporting basis; a record of an inactive check needs an actual receiving use. |
@@ -91,15 +91,19 @@ If presenting the advice has no proportionate basis, continue without presenting
 
 An existing obligation still constrains the available continuations. Examine its merits and possible revision through section 4.3 when that question is live.
 
-#### C.11.DUA:4.3 - Appraise a disputed requirement and its current force
+#### C.11.DUA:4.3 - Appraise a disputed criterion and establish which rule applies
 
-When the requirement itself is in question, identify the quantity, activity or claim it governs and the problem it is meant to address. Examine its basis and uncertainty, threshold, protective contribution, burden and distribution of error costs. Include delay and displaced risks: reducing one named risk may increase another.
+**What would change if the criterion changed?** Start with the decision in which it is used. Identify what the criterion is meant to protect and for whom. If the concern is called “safety” or “security”, find the particular hazard and how it could cause harm. What could the proposed action prevent or limit? Establish what is being judged and when. A limit on an activity, a test for admitting an option and an agreement to report the result of a test can all refer to the same measurement.
 
-Compare retaining, tightening, relaxing or replacing the requirement only where these are meaningful alternatives. Resolve labels such as “safety” or “security” to the particular hazard, exposure, action or evidence condition. Apply the same proportionality question to the evidence demanded to justify the requirement itself.
+For a disputed threshold, compare the current limit with a plausible alternative. Which cases would one rule admit and the other exclude? For those cases, what harm could result from admission and what benefit would exclusion forgo? Estimate how often such cases arise and who would bear each loss. Establish what supports the expected effect of acting on the measurement. If changing the limit would also change how participants prepare for the test, include those effects.
 
-A limit below background calls first for distinguishing the incoming background, the activity's attributable increment and the total resulting level. A total-exposure objective can justify reducing background too. Neither “below background” nor “required for safety” settles the merits without that contribution comparison.
+Check whether the available observations let the decision maker distinguish those cases in time (C.16.RM). If measurement uncertainty spans the limit, find out how the rule treats that uncertainty. A better measurement could settle which side of the limit a case falls on. To justify placing the limit there, compare the extra protection with the effort, delay and risks it introduces. Include any protection lost when the work consumes resources needed elsewhere. Identify whose judgement about those trade-offs governs the choice.
 
-Keep the merits judgement separate from the currently available action set. A binding requirement continues to govern until the relevant authority or agreement changes it. Advice can recommend a lawful exception, a revised criterion or another activity and identify the feasible route to that change. If the current requirement makes the proposed action unavailable and no acceptable alternative or timely revision is feasible, state that impasse.
+For an activity specified by a proposal or rule, compare what it adds to the protection already in place with what a different activity could supply. Consider retaining, tightening, relaxing, replacing or removing the safeguard where those choices make sense. Apply §4.2 to further evidence proposed for the appraisal itself.
+
+For example, a reported limit below the incoming background raises a question about **which quantity the criterion governs**. If it limits the increase attributable to an operation, estimate that increase. If it limits the total, account for the incoming background as well. Reducing the total can involve changing the incoming conditions. That distinction tells the engineer which effects to compare before judging the limit (§5.1).
+
+**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result in time, say so.
 
 When applying apparatus under `C.19.2`, compare eligible applications under the current result, guarantee and constraints. A cheaper method that drops a required guarantee is a different proposal. Resume under a revised declaration only when that revision is available through its governing authority or agreement.
 
@@ -109,7 +113,7 @@ Give the supported answer and available continuation in language the recipient c
 
 In a review, explain what the instruction would have its reader do and how that affects the reader’s purpose. A finding can suffice when the author is to devise the repair. If replacement wording is due, supply enough of the passage for the reader to carry out the intended work. A short local change may do this. A fuller replacement may save the author or reader from having to reconstruct the missing reasoning. Keep an evidence demand whose contribution warrants its burden.
 
-Follow the selected method through its completion requirements. Keep the recommendation or decision and its useful basis. An inactive inquiry creates no empty field, no waiver and no requirement to explain why checking was omitted. If a later recipient would otherwise overgeneralize the result, infer fresh evidence or miss a material limitation, retain the minimum explanation in that result. A short useful explanation alone need not instantiate a complete probe account.
+Follow the chosen Method to the point where the recipient can use the answer. Keep the grounds that support the recommendation or decision. If the choice is already settled, omit unused inquiry fields, waivers and explanations of omitted checks unless an applicable rule calls for them. Retain an explanation where a later user might otherwise apply the conclusion too broadly, assume a new observation was made or overlook a material limit.
 
 Apply the same appraisal to any prescribed record. If it has binding force, distinguish its usefulness from what the current procedure requires and use the available revision route. This appraisal does not grant permission to disregard it.
 
@@ -129,19 +133,19 @@ These illustrative situations state their conditions for the comparison. Reporte
 
 #### C.11.DUA:5.1 - A useful distinction now and corroboration for a later claim
 
-**Present use.** An engineer reports a criterion below incoming background. The recipient wants to understand whether that is necessarily a design mistake. An archive search would take weeks. Its plausible results could change the historical account but would not change the requested distinction.
+**Example of choosing evidence for a question about a criterion.** An engineer recalls a discharge limit below the incoming background level. A colleague asks whether that alone implies a design mistake. A search of the archives would take weeks and might settle what happened. The colleague can already ask which quantity the design sought to limit.
 
-**Completed answer.** “On your account, the threshold was below the incoming background. A criterion for the operation's added contribution and a criterion for total exposure govern different quantities; the latter can require reducing background too. Compare the protection gained with the feasible treatment burden before judging the threshold.”
+**Answer for this use.** “On your account, the limit was below the incoming background. If it covered only the increase due to the operation, the increase could be small enough even with that background. If it covered the total, preventing any further increase could still leave the total above the limit. In that case examine ways of lowering the total. To judge the choice of limit, compare the protection gained and the burden of achieving it.”
 
-That answer supplies the requested distinction and identifies the engineer as the source of the threshold report. The answer itself completes this use; a second account of why archives were not searched adds nothing.
+The distinction between the two quantities answers the colleague’s question. The source for the reported limit is the engineer’s recollection. The identity of the decision maker remains open.
 
-**Changed use.** The recipient now plans to attribute responsibility in a report. Suppose an accessible contemporary record can identify who set the criterion and what it governed. A one-hour record check is feasible and could settle the attribution.
+**Changed use.** The colleague now plans to name whoever set the limit in a report. Suppose an index has turned up a contemporary decision record that can be checked in an hour. That check could settle the attribution without a general search.
 
-**Completed advice.** “Before assigning responsibility in the report, check the contemporary record for who set the criterion and what it governed. If that remains unresolved, present the engineer's account as their reported experience and leave responsibility unassigned.” The recipient has a feasible next check and a way to finish the report if the record leaves the attribution unresolved.
+**Advice for the report.** “Check which quantity the record covers and who adopted that limit. If it leaves the decision maker unclear, attribute the recollection to the engineer and leave the decision maker unnamed.” Evidence worth seeking for attribution can be unnecessary for explaining the engineering distinction.
 
 #### C.11.DUA:5.2 - A completed choice with conditional inquiry content
 
-A research team chooses among feasible plans A, B and C. Two calibration states, s1 and s2, have equal weight. The team's rule minimizes expected residual loss; shorter duration breaks equal-loss ties. The following are cardinal comparison inputs.
+**Example of deciding whether more information could improve a choice.** A research team chooses among feasible plans A, B and C. Two calibration states, s1 and s2, have equal weight. The team prefers the plan with the lowest expected residual loss. It prefers the shorter plan in a tie. The loss figures below are on a common cardinal scale.
 
 | Present model T0 | A | B | C |
 | --- | --- | --- | --- |
@@ -149,11 +153,11 @@ A research team chooses among feasible plans A, B and C. Two calibration states,
 | Residual loss in s2 | 8 | 3 | 5 |
 | Expected residual loss | 7 | 2.5 | 4.5 |
 
-**Completed decision.** Retain T0 and: “The research team chooses B now among A, B and C for this experiment. At equal state weights the expected losses are 7, 2.5 and 4.5. We minimize expected residual loss, with duration breaking ties.” B is preferable in either state. The current basis supports this choice; no unresolved inquiry alternative needs a separate account.
+**Decision under T0.** “We choose B for this experiment. With equal weights, expected losses for A, B and C are 7, 2.5 and 4.5. We minimize expected residual loss and use duration to break ties.” Keep T0 with the decision. B has the lowest loss in either state, so learning which of the two states holds would leave the choice unchanged.
 
-A completion form demanding unused probe budget, cost and information/computation fields would add omission accounting to that result. Conditional inquiry content leaves the decision and its basis intact.
+The team can record the decision and the table together. Asking it to fill in a budget and estimate information or computation costs for a calibration it has ruled out would add work without improving this choice.
 
-**Opposed condition.** Change the loss model to T1 below. A specified one-day calibration can distinguish the states perfectly, an available technician can perform it, and two days remain. The team accepts that delay for a reduction in expected loss.
+**When the state would change the choice.** Change the loss model to T1 below. A specified one-day calibration can distinguish the states perfectly, an available technician can perform it, and two days remain. The team accepts that delay for a reduction in expected loss.
 
 | Changed model T1 | A | B | C |
 | --- | --- | --- | --- |
@@ -161,30 +165,30 @@ A completion form demanding unused probe budget, cost and information/computatio
 | Residual loss in s2 | 8 | 3 | 5 |
 | Expected residual loss | 4 | 3 | 5 |
 
-**Completed first choice.** Retain T1 and: “Probe again with the one-day calibration. Choosing B now has expected loss 3; choosing A after s1 or B after s2 has expected loss 1.5. The available day and technician make the probe feasible, and the team accepts the delay for that reduction.” This is a completed `C.11` probe-again result. The measurement remains to be performed. An actual s1 result would then select A; s2 would select B.
+**First decision under T1.** “Use the one-day calibration. Choosing B now gives expected loss 3. After calibration we could choose A in s1 and B in s2. Their losses, 0 and 3, give an expected loss of 1.5. We have the day and the technician available and accept the delay for that gain.” Keep T1 with this decision to investigate (`C.11` probe-again). The team still has to perform the calibration and use the result to choose the plan.
 
-**Transfer requiring a reason.** Return to T0, now sent to a colleague considering B for another calibration range. Retain: “B was selected using the existing model T0 and its two calibration states; distinguishing those states would not alter that choice. For another calibration range, reopen the comparison using evidence applicable to that range.” The explanation changes the colleague's use: reopen the comparison instead of treating B as generally preferred. It belongs in the same decision result and needs no empty probe block.
+**Example of preserving the reason for a choice.** Return to T0. A colleague wants to use B in another calibration range. Pass on T0 with the explanation that B wins in both states it covers. For the new range, check which states can occur and what losses each plan would incur there. This is why the reason for the choice belongs with it even when no further investigation was needed for the first experiment.
 
 #### C.11.DUA:5.3 - Repair a study demand in an external report
 
-A consultancy report says, “Do not introduce the revised teaching exercise until a large randomized study proves its effect.” The teaching team must choose materials for four sessions next month; that study would take two years. The present synthesis does not establish a causal learning effect. The team's immediate question is whether the revised materials can meet the existing course requirements with less preparation.
+**Example of appraising a request for a study.** A consultancy report says, “Do not introduce the revised teaching exercise until a large randomized study proves its effect.” The teaching team is choosing materials for four sessions next month. The proposed study would take two years. The effect on learning is still an open research question. Can the team cover the agreed content and protect participants with less preparation?
 
-For this illustrative comparison, both formats meet the content and participant-protection requirements, and no binding rule requires the proposed effect study for this bounded use. The remaining uncertainty is whether the revised materials run with the room's existing tools. The team requires that readiness to be established before selecting them. A thirty-minute setup rehearsal by the instructor in that room can settle it; it creates no student exposure.
+In this example both formats cover the agreed content and comply with the rules protecting participants. The course permits either without the proposed study. The teaching team will use the revision only if it works with the tools in the room. A thirty-minute setup rehearsal by the instructor in that room can settle compatibility before any students take part.
 
-Use the team's stipulated planning estimates: the current exercise requires ninety minutes of preparation per session; the revised materials require thirty if compatible, otherwise the team retains the current exercise. The same room and tools will serve all four sessions. The team regards compatibility and incompatibility as equally plausible and prefers less instructor preparation once the course and protection constraints are met. The rehearsal fits the available preparation window.
+For planning, the team estimates ninety minutes of preparation per session with the current exercise and thirty with the revision if it works. The room and tools will be the same for all four sessions. The team puts the chance of compatibility at one half and can fit the rehearsal into the preparation window. Among the permitted options the team prefers the one that takes less instructor time.
 
-A successful rehearsal makes the revised materials available and saves four hours across the sessions; a failed rehearsal leaves the current exercise selected. With equal weights, the expected preparation saving is two hours before the rehearsal's half-hour cost, or ninety minutes net. Retaining the current exercise uses no rehearsal time but forgoes that opportunity. These estimates warrant this rehearsal; its small size and reversibility alone would not.
+If the tools are compatible, the instructor saves an hour of preparation per session, four hours in all. Otherwise the team retains the current exercise and saves nothing. The expected saving is two hours before the rehearsal and ninety minutes after allowing for it. Keeping the current exercise without a rehearsal would forgo that opportunity.
 
-**Completed advice.** “Run the half-hour setup rehearsal to settle compatibility with this room's tools. If the revised materials work, use them for the four sessions; otherwise retain the current exercise. Under our stated estimates, that information saves an expected ninety minutes of instructor time after its cost. Keep the learning-effect claim open.”
+**Advice.** “Run the half-hour rehearsal. If the revision works in this room, use it for the four sessions. Otherwise keep the current exercise. With our estimates the rehearsal saves an expected ninety minutes of instructor time, including the time spent testing. Leave the effect on learning open.”
 
 The advice gives the team a decision it can now make about the rehearsal. Compatibility with the stated room and tools becomes known only after the rehearsal is performed. If domain review identifies an unacceptable participant risk or a binding evidence prerequisite, meet the governing condition before using the materials.
 
-**Opposed cost condition.** Suppose the same discriminating rehearsal now requires three hours of instructor time, still within the available preparation window. Its expected gross preparation saving remains two hours. The completed advice changes: “Retain the current exercise for these four sessions. The proposed rehearsal would cost an expected hour more than it saves. The current materials meet the course requirements; the comparative learning-effect claim remains unresolved.” A longer study remains a separate research proposal whose attainable contribution and burden must be justified for its own receiving use.
+**When the cost changes the advice.** Suppose the same rehearsal takes three hours and still fits the available window. The expected saving before rehearsal remains two hours. “Keep the current exercise for these four sessions. The rehearsal would cost an expected hour more than it saves. The current materials cover the content and comply with the rules protecting participants.” The advice changes because of the instructor’s time. The case for a longer study depends on what its findings could contribute to a later choice or to knowledge about learning.
 
 
 #### C.11.DUA:5.4 - Earn a long research horizon
 
-A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting their predicted ranges overlap in the middle and differ at the ends, even after allowing for measurement error. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
+**Example of judging the value of research before an intervention is available.** A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting their predicted ranges overlap in the middle and differ at the ends, even after allowing for measurement error. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
 
 The group must choose a design for its next instrument. A result compatible with only one model would change that design. The group judges the chance and value of resolving this design choice worth the four weeks, after comparing the best other use of that time. A result in the overlap would leave both models in contention.
 
@@ -196,7 +200,7 @@ The attainable gain is a better basis for instrument design. No immediate operat
 
 The recipient's urgency can make cheap action seem preferable even when a decisive check is available. Conversely, the advice issuer can enjoy the benefit of confidence while transferring investigation costs and delay to others. Compare those consequences explicitly where they differ across affected parties.
 
-An operational vocabulary can undervalue explanation and future options. State the receiving horizon and research gain before judging inquiry. A safety label can also suppress appraisal of a criterion, while a cost argument can hide its protective contribution. Preserve both the merits question and the requirement's current force.
+An operational vocabulary can undervalue explanation and future options. State the receiving horizon and research gain before judging inquiry. A safety label can also suppress appraisal of a criterion, while a cost argument can hide its protective contribution. Ask what the safeguard achieves and which rule applies today.
 
 ### C.11.DUA:7 - Conformance Checklist
 
@@ -207,7 +211,7 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.1 | The receiving question and the action, delay, expenditure or inquiry demanded by the advice are clear enough to judge their contribution. |
 | CC-C11DUA.2 | The answer preserves what present evidence supports and its use boundary. Infeasible acquisition does not strengthen the claim. |
 | CC-C11DUA.3 | Appraise an optional inquiry by its attainable gain, cost, delay, displaced work and downside. For a binding inquiry, preserve what must be done and compare the permissible means when the choice matters. Qualitative comparison can suffice. |
-| CC-C11DUA.4 | When a requirement's merits are disputed, the appraisal addresses its governed quantity or activity, purpose, contribution and burden while keeping present force separate. |
+| CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
 | CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Inactive inquiry adds no placeholder, waiver or omission account. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
 | CC-C11DUA.7 | The stated continuation is feasible under the current conditions, or the answer identifies the impasse. Future authorization or evidence is not treated as obtained. |
@@ -222,12 +226,12 @@ The following conditions concern the advice being composed or examined. They req
 | Cheapness substitutes for support | A convenient action is presented as validating its premise. Keep the claim boundary and examine whether a check could change the warranted use. |
 | Optional inquiry returns as a mandatory waiver | The reader finishes the choice and must then account for unused fields. Make the completion form conditional, as in T0. |
 | Every explanation is deleted as overhead | A later recipient mistakes a bounded choice for a general result. Retain the scope explanation that changes that use. |
-| Requirement criticism becomes permission | An argued revision is treated as already effective. State present force and the available revision route. |
+| Criticism is treated as permission | An argued revision is treated as already effective. Establish which rule applies now and who can change it. |
 | Only immediate action counts as value | Useful model discrimination is dismissed. Compare research gains and displaced opportunities at the research horizon. |
 
 ### C.11.DUA:9 - Consequences
 
-Advice becomes a usable answer to a receiving question. The practitioner can continue with qualified knowledge, select worthwhile inquiry, repair a requirement proposal or recognize an impasse. A reviewer can repair an external report without requiring FPF-formatted input.
+Advice becomes a usable answer to a receiving question. The practitioner can continue with qualified knowledge, select worthwhile inquiry, revise a proposed criterion or recognize an impasse. A reviewer can repair an external report without requiring FPF-formatted input.
 
 The method costs the attention needed to recover hidden work and compare its consequences. That cost is unnecessary for an already clear bounded answer. It also cannot make unavailable means available or settle domain evidence and authority questions by general reasoning alone.
 
@@ -237,7 +241,7 @@ The recurring problem is the connection between a qualified claim and the work a
 
 This gives advice authoring and advice review the same method. Both start with what the recipient would do and end with usable advice. A wording repair under `F.19` may make a demand clear while leaving its cost or merits unresolved. A decision calculation may be correct while answering a different question from the one the recipient needs.
 
-The smaller route is direct use of the existing patterns or a short composing entry. Prefer it whenever it reaches the same warranted completion at comparable effort. This companion is useful where recovery of implicit work, requirement appraisal and the connected completion would otherwise have to be reconstructed.
+The smaller route is direct use of the existing patterns or a short composing entry. Prefer it whenever it reaches the same warranted completion at comparable effort. This companion is useful where the work implied by advice, the grounds for a criterion and the reasoning needed to complete the decision would otherwise have to be reconstructed.
 
 ### C.11.DUA:11 - SoTA-Echoing
 
@@ -245,10 +249,10 @@ Value of information already supplies an answer to whether uncertainty is worth 
 
 | Practice question and source | Contribution and limit | Use here |
 | --- | --- | --- |
-| Preliminary inquiry prioritization: Runge and colleagues, [A Simplified Method for Value of Information Using Constructed Scales](https://pubsonline.informs.org/doi/10.1287/deca.2023.0474), 2023. | Constructed scales make preliminary comparison possible before full outcome predictions; uncertainty magnitude and decision relevance make different contributions. This is a foundation for a cheaper assessment, not a requirement for quantified ordinary advice. | **Adapt:** first identify what resolving uncertainty can change; use a qualitative comparison when sufficient, adding scales when they improve the choice. |
+| Preliminary inquiry prioritization: Runge and colleagues, [A Simplified Method for Value of Information Using Constructed Scales](https://pubsonline.informs.org/doi/10.1287/deca.2023.0474), 2023. | Constructed scales make preliminary comparison possible before full outcome predictions; uncertainty magnitude and decision relevance make different contributions. Use a scale when it improves on a less costly qualitative comparison. | **Adapt:** first identify what resolving uncertainty can change; use a qualitative comparison when sufficient, adding scales when they improve the choice. |
 | Robustness of elicited priorities: Davis and colleagues, [constructed information value with uncertain scoring](https://pubmed.ncbi.nlm.nih.gov/41678595/), 2026. | Their kestrel research case extends constructed information value with iterative scoring and parametric uncertainty. Changes in elicitation and scores can change priorities. The domain case does not validate this entire advice method. | **Adapt:** examine plausible scoring differences when they could reverse an important recommendation. Repeated elicitation is conditional, not a routine prerequisite. |
 | Imperfect evidence: Gutierrez, Glymour and Davey Smith, [Evidence triangulation in health research](https://link.springer.com/article/10.1007/s10654-024-01194-6), 2025. | Differently biased lines can strengthen inference through triangulation. The relevant biases and inference rules depend on the domain. | **Adapt:** compare a feasible complementary source with the ideal-study demand. Triangulation itself must earn the work; it is not a universal preliminary condition. |
-| Protection requirements: IAEA, [GSR Part 3, general principles of protection and safety](https://nucleus.iaea.org/sites/nss-oui/Published%20Collections/m_3761d926-c16f-4477-a63b-741a9db1c16c/m_3761d926-c16f-4477-a63b-741a9db1c16c__50_0.Html), §§1.13–1.15 and 1.22. | Justification and optimization provide an established protection practice that considers social and economic factors. This source neither establishes the reported episode in 5.1 nor decides a local requirement's validity. | **Adapt:** compare protective contribution and burden, including the governing quantity and present force. Use the applicable domain standard and authority for an actual operating decision. |
+| Protection requirements: IAEA, [GSR Part 3, general principles of protection and safety](https://nucleus.iaea.org/sites/nss-oui/Published%20Collections/m_3761d926-c16f-4477-a63b-741a9db1c16c/m_3761d926-c16f-4477-a63b-741a9db1c16c__50_0.Html), §§1.13–1.15 and 1.22. | Justification and optimization provide an established protection practice that considers social and economic factors. The engineer’s recollection in §5.1 has its own source. The rule in force in a project depends on its governing instruments. | **Adapt:** compare protective contribution and burden, including the governing quantity and present force. Use the applicable domain standard and authority for an actual operating decision. |
 
 Compared with demanding the ideal evidence package first, this method can reach a warranted explanation or bounded continuation with less work. Compared with immediate action without inquiry, it retains a feasible check that changes a choice or admissible claim. Those are conditional gains: the quality of the domain models, the available observations and the recipient's use remain decisive.
 
@@ -257,6 +261,6 @@ Compared with demanding the ideal evidence package first, this method can reach 
 - **Uses:** `A.10` for source-reliance boundaries; `C.11` for local choice and probe-worthiness; `C.11.CRC` when a finite contribution comparison is missing; `C.19.2` for economical application under the current declaration.
 - **Coordinates with:** `C.18` when useful options or hypotheses must be generated; `C.28` and direct domain methods when the advice depends on causal inference; `D.4` for ethical mediation; the applicable assurance method for a stronger guarantee.
 - **Used by:** `F.19` when clear wording leaves a questionable substantive demand; `E.19` when advice usefulness, feasibility or evidence burden is the live review question; `E.11.PUA` when a pattern's demanded work obstructs its first useful result.
-- **Leaves with their owners:** authorization, requirement enactment, domain research design, actual Work and its evidence. The recommendation supplies a reasoned continuation; those contributions determine whether and how it can be carried out.
+- **Leaves with their owners** the authority to decide, adoption of a rule, domain research design, actual Work and evidence of performance. The advice identifies which of these the recipient needs to proceed.
 
 ### C.11.DUA:End

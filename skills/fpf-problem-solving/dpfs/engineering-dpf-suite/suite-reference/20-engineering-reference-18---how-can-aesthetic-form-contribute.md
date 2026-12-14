@@ -41,7 +41,7 @@ Keep the answers separate whenever they can lead to different next actions:
 
 | Question | Suitable answer | What that answer leaves open |
 | --- | --- | --- |
-| Does the required function work? | A qualified domain calculation, model or test | Other functional requirements and actual service conditions |
+| Does the required function work? | A qualified domain calculation, model or test | Other functions, performance limits and actual service conditions |
 | Is the intended character recognized? | A discrimination response with its examples and viewing conditions | Approval, historical membership and acquisition of the producing method |
 | What interest occurs? | A response specified for this use, such as asking a question or continuing to inspect the work | Pleasantness, learning and later practical use |
 | Is the experience pleasant? | The participant's report for the episode | Whether they can or will use the result afterwards |
@@ -57,9 +57,9 @@ The return to construction depends on where the proposed contribution failed. If
 
 ### Engineering.Reference:18.3 - Industrial design: a recognizable handle that still admits the hand
 
-This constructed case uses assumed numerical requirements and trial responses to explain a prototype decision.
+This constructed case uses a stipulated clearance limit and trial responses to explain a prototype decision.
 
-A toolbox project supplies a fixed attachment arrangement, an outer envelope and a minimum internal clearance of 35 mm. The engineering team has specified that geometric requirement for the proposed prototype; it is not a general ergonomic standard. Strength, durability and manufacturing qualification remain separate engineering work. The designer's immediate task is to choose a form for the next prototype while retaining the product family's character.
+A toolbox project supplies a fixed attachment arrangement, an outer envelope and a minimum internal clearance of 35 mm. The engineering team chose this minimum for its prototype. It carries no general claim about ergonomics. Strength, durability and manufacturing qualification remain separate engineering work. The designer's immediate task is to choose a form for the next prototype while retaining the product family's character.
 
 The available family examples share a matte dark finish, an arch and smoothly tapered junctions. Two hypotheses remain live: the finish carries the resemblance, or the arch-to-junction relation does. The designer creates a dark variant with abrupt square junctions and a light variant retaining the broad arch and taper. A recognition comparison is to use equally visible contours without logos. If participants accept the second and reject the first, that return would support developing the geometric relation; if both fail, examine a contribution from finish or presentation before keeping that rule.
 
@@ -71,7 +71,7 @@ Assume for the design continuation that the geometric relation has received enou
 | B | Higher arch retaining the junction relation; 38 mm clearance | Ten recognize the family; nine describe it as calm |
 | C | B's geometry with an additional surface relief; 38 mm clearance | Ten recognize the family; eleven call it interesting |
 
-The geometric result excludes A under the stipulated 35 mm requirement. More recognition cannot compensate for the missing clearance. B and C remain geometric candidates. The assumed answers do not yet choose between them: “interesting” and “calm” answer different questions, and neither reports use.
+The geometric result excludes A because its clearance falls below the stipulated 35 mm minimum. More recognition cannot compensate for the missing clearance. B and C remain geometric candidates. The assumed answers do not yet choose between them: “interesting” and “calm” answer different questions, and neither reports use.
 
 Now specify an obtainable, harmless use appropriate to this early decision. Suppose the team can provide qualified unloaded mock-ups for a short sorting task, with the opportunity to continue using each one separately. In the constructed return, nine of twelve continue the sorting task with B and five with C when each is offered; the counts are not a partition of the group. Pleasantness reports do not clearly distinguish them. Retain presentation order, previous handling and any assistance when interpreting that comparison. It does not isolate the cause of the choices or establish a population preference.
 

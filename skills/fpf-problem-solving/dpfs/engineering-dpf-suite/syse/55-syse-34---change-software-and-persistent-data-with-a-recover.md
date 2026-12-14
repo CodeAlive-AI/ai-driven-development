@@ -6,7 +6,7 @@
 
 ### SYSE.34:1 - Problem frame
 
-Use this pattern when a software change can alter stored information, its interpretation, or which old and new consumers can use it. Start with the values that must survive, the permitted writers and readers, and the point at which a previous executable would cease to understand the resulting state.
+Use this pattern when a software change can alter stored information, its interpretation or who can use it. Start with what users expect to change and what they expect to keep. Follow those values through each permitted writer and reader. Identify the first operation that could lose information or leave the intended recovery version unable to use the result.
 
 For an unchanged data contract, return the compatibility result the task requires. For a transition, return a bounded change-and-recovery procedure identifying compatible states, any required write or synchronization mechanism, validation, the limits of reversal and operation, and who can authorize the relevant change or remaining loss. If a required data fact, database-specific Method or permission is missing, identify that gap.
 
@@ -31,11 +31,17 @@ Returning the old executable is not enough when the new software has removed inf
 
 #### SYSE.34:4.1 - Recover meaning, consumers and authority
 
-Describe the old and proposed values using the application's meaning, including null, empty, ordering, precision and identity distinctions that matter. Define a correspondence and any inverse. Identify inputs that cannot be represented or carried back without loss; do not hide them behind a convenient conversion.
+Identify the information the old and proposed versions let users distinguish. Check where a missing value differs from an empty one, where order matters, and which precision and identity the work relies on. Describe how to translate in both directions where the use calls for a return. Find values the receiving version cannot express.
+
+Follow information from its source through the change to the next use. Take two values that need different treatment today. Under the planned change, who will still need to tell them apart? An edit may deliberately give both records the same new value. Check what the user intended to replace and which differences must survive for another use or for a promised return.
+
+To test preservation, apply the same edit to both records, leaving the chosen difference untouched. Compare the intended values with what the editor sends, what the writer stores and what each reader recovers. Where the difference first disappears, find out whether the next operation can recover it from another source. If it cannot, arrange to keep the information before that point. If the service would have to restrict the edit or give up a promised result, take that decision to those authorized to change the terms.
+
+Ask what happens if another writer changes the record during the edit. Can the later writer replace the entire value, or do the users expect both edits to survive? That choice determines which updates must be coordinated. Compare the resulting records with what each user was entitled to change or retain.
 
 Find every relevant writer and reader, including jobs, imports, replicas, recovery tools and infrequent clients. Establish which database or storage edition, constraints, triggers, isolation and permission conditions the procedure will encounter. For an existing installation, check its effective configuration.
 
-Obtain the required meaning and acceptance limits from their holders. The platform can support the mechanism without deciding which information may be lost or how long the business can operate without the service.
+Check what information users rely on, including distinctions only the old application exposes. Establish which losses and interruptions users can tolerate and which ones the applicable agreement permits. The platform can support the mechanism without deciding which information may be lost or how long the business can operate without the service.
 
 #### SYSE.34:4.2 - Choose a change strategy and its states
 
@@ -81,15 +87,15 @@ Common mechanisms for a continuously updated dataset include transactional proje
 
 Do not treat coexistence completion as permission to remove old support. Find what can still return old data: a scheduled job, retained message, offline client, dormant disaster-recovery image or a restore from an earlier backup. A contraction may require keeping a conversion on the restore path even after no live client uses it. Select a compatibility horizon from those supported uses and retention commitments. This horizon can differ from the time needed to observe a canary or to finish the ordinary application rollout.
 
-For a claimed return, follow the states reachable under the admitted sequence of reads, writes and interruptions. One state can qualify the others when its recovery conditions demonstrably cover theirs. More queued records can bound recovery time while a single new value the old representation cannot express defeats exact return. Use a proof for the supported class or qualify the consequential classes separately, including any time or loss limit. In a coexistence strategy, include old and new writes; include partial migration and lost acknowledgement where they can affect the return. Follow which representation each reader sees and which effect a repeated operation could duplicate. If return would discard legitimate later events, decide whether those events can be replayed or reconciled and who may accept the remaining loss. A backup can supply older data without supplying this reconciliation. Keep a useful forward-repair option when exact reversal is unavailable.
+For a claimed return, follow the states reachable under the admitted sequence of reads, writes and interruptions. One state can qualify the others when its recovery conditions demonstrably cover theirs. A larger queue can bound recovery time for smaller ones if its processing cost dominates theirs under the same conditions. A single new value the old representation cannot express defeats exact return. Use a proof for the supported class or qualify the consequential classes separately, including any time or loss limit. In a coexistence strategy, include old and new writes; include partial migration and lost acknowledgement where they can affect the return. Follow which representation each reader sees and which effect a repeated operation could duplicate. If return would discard legitimate later events, decide whether those events can be replayed or reconciled and who may accept the remaining loss. A backup can supply older data without supplying this reconciliation. Keep a useful forward-repair option when exact reversal is unavailable.
 
-For an unlike case, a job-message format gains a new optional field. First release workers able to read both formats while producers continue sending the old one. Then change a bounded producer population and observe completion of whole jobs. Retiring old workers is insufficient evidence to remove old-format reading: queued or archived jobs may still contain it. Conversely, rolling producers back does not remove already emitted new-format messages. If old workers cannot read those messages, recovery must retain compatible workers, translate messages with qualified meaning, or drain the queue under an agreed restriction. This is the same compatibility reasoning with a different persistence mechanism; the PostgreSQL trigger in section 5 is not its implementation.
+For an example of compatibility after a producer has stopped, suppose a job-message format gains a new optional field. First release workers able to read both formats while producers continue sending the old one. Then change a bounded producer population and observe completion of whole jobs. Retiring old workers is insufficient evidence to remove old-format reading: queued or archived jobs may still contain it. Conversely, rolling producers back does not remove already emitted new-format messages. If old workers cannot read those messages, recovery must retain compatible workers, translate messages with qualified meaning, or drain the queue under an agreed restriction. In both this example and section 5, follow the information that survives the change to the readers that may still need it.
 
 ### SYSE.34:5 - Archetypal Grounding
 
 #### SYSE.34:5.1 - Define a reversible address correspondence
 
-In a constructed ParcelWorks example, one non-partitioned PostgreSQL 18 table has an immutable row ID and a non-null Unicode text value D, stored as delivery_address. Old applications read and replace that whole value. The new form edits the first display line L separately from the remaining display text T. It does not infer postal structure.
+This example illustrates how to preserve an edit through two ways of representing the same information. At ParcelWorks one non-partitioned PostgreSQL 18 table has an immutable row ID and a non-null Unicode text value D, stored as delivery_address. Old applications read and replace that whole value. Operators want to edit the first display line L separately from the remaining display text T. The agreed return to the old application preserves the text of accepted replacements, including trailing line breaks. A split must therefore retain whether the first separator existed even when nothing follows it. The form edits text without inferring postal structure.
 
 Split D at its first line-feed character, LF. If no LF exists, set L = D and T = null. Otherwise L is the text before that LF and T is all text after it, including any further line feeds. Reconstruct D as L when T is null, or L + LF + T otherwise. L must contain no LF. Preserve every character; do not normalize whitespace.
 
@@ -100,11 +106,17 @@ Split D at its first line-feed character, LF. If no LF exists, set L = D and T =
 | 12 Oak St, LF, North, LF, Depot | 12 Oak St | North, LF, Depot | Remaining lines stay in the tail. |
 | Empty text | empty text | null | Empty but non-null old text remains representable. |
 
-This correspondence makes old and new text mutually recoverable within the stated domain. Postal parsing, normalization or an additional field that cannot be joined back is outside it and reopens the recovery decision.
+To check the form, change only the street number from 12 to 14 in the first two rows. One result should end at “St” and the other immediately after the line feed. If both tails appear as a blank field and the form submits empty text for both, the adapter adds a line break to the first address. Both writes can pass a check that compares the stored value with the submission. The first address was already wrong when submitted.
+
+If users can edit only the first line, the form can carry the original T through the edit, including the distinction between null and empty text. The ParcelWorks operators also want to add or remove the first line break deliberately. The form therefore offers “Include line break after first line”. It starts clear for an absent tail and selected for an empty or non-empty tail. While there is text after the break, keep the break and ask the user to move or remove the text before clearing the option. Changing only the street number leaves the option as it was. Check the two submissions, read back the saved versions and reopen them in each application.
+
+The correspondence is reversible for these values. Reconsider the return if a later change normalizes text, parses postal structure or adds information that the old text cannot express.
 
 #### SYSE.34:5.2 - Keep one write authority during coexistence
 
-The selected authority remains D. Old applications write D directly. The new application's adapter validates L/T, joins them into D and writes D; it does not independently write derived columns.
+Old writers will continue to replace D and every allowed pair L/T can be represented in D. The service accepts whole-address replacements in write order. Keep D as the authoritative value. Old applications write it directly. The new application's adapter validates L/T, joins them into D and writes D. The database derives L/T from that value.
+
+To see when a different write procedure is needed, vary the service agreement. Two operators read the same address. One corrects T and saves. The other changes L and submits the earlier T along with it. Replacing the whole address loses the first correction even though the conversion preserves every submitted character. If both corrections are to survive, one option is to make acceptance conditional on the version still being current at the instant of the write. When it has changed, reconcile the edit with the current value and apply the same check to that revision. Include the old writers in that arrangement or limit simultaneous editing. The single stored value settles which text to read. The agreement determines which edits the writers may replace.
 
 A row-level BEFORE INSERT OR UPDATE trigger computes L/T from NEW.delivery_address and returns the modified row. The [PostgreSQL 18 trigger behavior](https://www.postgresql.org/docs/18/trigger-definition.html) supplies same-transaction execution and returned-row semantics. This construction excludes other address-writing triggers, replicated writers that bypass this trigger and external side effects of these row updates. If those premises are not established, this mechanism is not yet qualified.
 
@@ -138,7 +150,7 @@ Enable L/T-dependent readers only after the scoped backfill and a correspondence
 
 #### SYSE.34:5.4 - State the return and its end
 
-This release retains D, the trigger and both reader contracts. Subject to the application's other compatibility conditions, the old executable can return while preserving legitimate address writes made through the new form. It is not necessary to undo those writes.
+This release retains D, the trigger and both reader contracts. The old executable can use the current D, including legitimate writes through the new form, when its other compatibility conditions hold. Verify that return by reading the changed records through the old application. Compare them with the accepted edits. Restoring the pre-change contents instead would lose later writes unless they were recovered too.
 
 Contraction is separate. Before removing the old contract, fence and drain all old writers and compatibility adapters, select the new write authority and validate its consumers. Once a lossy transformation or incompatible new write has occurred, an old binary alone cannot restore the prior usable state.
 
@@ -148,7 +160,7 @@ A distinct fallback uses [PostgreSQL 18 point-in-time recovery](https://www.post
 
 If an archive gap prevents that fallback, its recovery claim stops. A qualified forward repair may still be possible, and an independent non-data-changing artifact test can continue.
 
-The team can explain which state remains usable after each change, why concurrent writes are preserved, and where “return to the old version” ceases to mean recovery.
+For each proposed change, locate where information could first disappear, which operation could overwrite a legitimate update and which reader would need the information on return. The remedies here belong in three places. The form retains the operator’s choice, the backfill works from the current row, and the recovery procedure gives the old application the current text.
 
 ### SYSE.34:6 - Bias-Annotation
 
@@ -156,7 +168,7 @@ Success on a static sample can hide concurrency, inherited privileges and rare r
 
 ### SYSE.34:7 - Conformance Checklist
 
-- Old/new meaning and information-loss boundaries are explicit.
+- The comparison follows the intended change through submission, storage and later reading. It identifies where information can be lost and what can still be recovered.
 - All relevant writers/readers and engine-specific conditions are accounted for.
 - Where old and new representations coexist, the procedure identifies the write authority or authorities and how updates are synchronized. With independent writers, specify how their conflicts and order are resolved.
 - Where backfill is used, it cannot overwrite a later legitimate write with a stale observation.

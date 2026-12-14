@@ -35,19 +35,21 @@ Identify supported task classes, their demand patterns and the resources they co
 
 Use applicable measurements of the relevant resource constraints. Where a relevant limit is unknown, measure it directly when feasible. A requests-per-second figure can be useful for a stable workload but cannot stand in for changing request cost. Distinguish available capacity from a configured limit and from a provider's promised future supply.
 
-Locate shared failure effects. Heavy tests may occupy the workers needed for release control; retrying clients may overload a recovering dependency; the monitoring or cancellation path may depend on the same exhausted pool. Determine which useful work must remain available under the selected failure.
+Identify the tasks that need protection and any service commitments that already cover them. Follow the work through the resources those tasks share. When does each task need the resource, and what earlier work could still occupy it then? Include the work of observing a failure, stopping it from spreading and restoring the service. For example, tests can occupy the only workers that can cancel other tests. Find out what capacity will actually be available when recovery has to start.
 
 #### SYSE.40:4.2 - Choose the protected envelope and alternatives
 
 Compare additional capacity, reduced offered work, a cheaper qualified result, per-user or workload isolation, and redesigning the execution path to remove an identified serialization point. Autoscaling is one possible mechanism; its start delay, quotas, dependency capacity and failure behavior remain conditions.
 
-Choose a bounded demand/resource envelope and the supported degradation outside it. Apply the authorised decision on priority and resource trade-offs. If a new decision is needed, make it within your authority or obtain it from the holder. A queue can apply an authorised priority rule.
+Choose a bounded demand/resource envelope and the supported degradation outside it. Check what users may already request together. A refusal can preserve other work and still breach a service promise. Take any proposed restriction of that promise to the parties entitled to change it. Apply the authorised decision on priority and resource trade-offs. If a new decision is needed, make it within your authority or obtain it from the holder. A queue can apply an authorised priority rule.
 
 Define the useful outcome for rejected, delayed or degraded work. Preserve the distinction between an accepted task, a refusal before effects, an unfinished task and a partial result. Do not count overload rejection as user success merely because it protects the service.
 
 #### SYSE.40:4.3 - Construct admission and bounded waiting
 
-Admit work only under the selected resource and concurrency limits. Bound queues or waiting by the conditions that preserve task usefulness, including deadlines and cancellation behavior. Account for the resources consumed merely by holding or rejecting a request.
+Start from the time by which the user needs the result. Allow for the remaining work, including the time to return the answer. How much of the interval is left for waiting? Compare that allowance with how long earlier work can hold up this task. If accepting the request would leave too little time, use the agreed response for overload. A waiting place in a queue alone cannot make the promise feasible.
+
+Apply the resource and concurrency limits across simultaneous arrivals. Check the waiting arrangements against cancellations and the time needed to release occupied resources. Include the cost of holding and refusing requests.
 
 Separate workload or user classes where their coupling would violate the protected use. Reserve or independently provide control, health observation and recovery capacity when that is necessary. Verify that a shared downstream resource does not invalidate the apparent isolation.
 
@@ -55,9 +57,9 @@ Expose a useful response when work cannot be admitted. Give the user enough info
 
 #### SYSE.40:4.4 - Bound retry and dependency failure
 
-For each retrying layer, establish the operation’s replay behavior, deadline, authority and any required attempt identity. Resolve effects that could make repetition unsafe, or use a retry qualified across the remaining states. SYSE.34 and SYSE.41 supply the relevant data and runtime conditions.
+Identify every participant that can try again, the work each can start, and who is permitted to do so. Determine which calls belong to the same user request and when the result is due. Check whether an earlier call could still complete. If it could duplicate or overwrite the result, resolve its effect first or use a repeat procedure that preserves the intended result even if the calls overlap. SYSE.34 and SYSE.41 cover changes to data and running software.
 
-Where retries are permitted, bound the total number of calls they can produce across layers. Delays and jitter can spread attempts but do not make an unbounded retry policy finite. Stop work that can no longer produce its permitted result rather than spending resources until an outer timeout hides it.
+Bound the calls the participants can make together. Delays and jitter can spread the calls over time while earlier calls still hold resources. A limit on the total number of calls leaves open how many can run at once and for how long. Check all three against the shared resource. When the useful time expires, stop starting work that can no longer help. Cancel outstanding work where permitted and effective. Allow for completion or recovery of work that can still have effects.
 
 Protect both the component receiving pressure and the dependency receiving calls. A local resource monitor, a dependency concurrency limit and a fallback can address different failure mechanisms. Check that the selected controls protect the path through its dependencies.
 
@@ -73,11 +75,11 @@ Return the supported operating envelope, chosen limits, response behavior and co
 
 #### SYSE.40:4.6 - Derive limits from useful work and check the recovering system
 
-Develop a capacity model at the limiting resource on the task’s path. For a reasonably stable task class, measure resource demand per completed task and its variation, then combine it with the anticipated arrival and concurrency pattern. Distinguish sustained demand from a burst and include service time while a dependency is slow. A mean CPU cost can help estimate a baseline; it does not bound a costly tail or a separate memory, connection or storage constraint. Establish which resource becomes limiting under each relevant workload mix.
+Develop a capacity model at the limiting resource on the task’s path. For a reasonably stable task class, measure resource demand per completed task and its variation, then combine it with the anticipated arrival and concurrency pattern. Include work consumed by unsuccessful attempts. If you already charged their cost to the completed task, count it only once. Distinguish sustained demand from a burst and include service time while a dependency is slow. A mean CPU cost can help estimate a baseline; it does not bound a costly tail or a separate memory, connection or storage constraint. Establish which resource becomes limiting under each relevant workload mix.
 
 Use those observations to choose headroom and an admission rule. Headroom covers selected variation and failure conditions, such as one worker unavailable or a dependency taking longer to respond. It is not a universal percentage. A limit based on active concurrency can protect a connection pool better than a request-rate cap when calls become slow. A rate cap can protect a service from excessive arrivals even when each finishes quickly. Some paths need both, together with a bounded waiting population. Follow the request into shared dependencies before concluding that either local limit is sufficient.
 
-Relate waiting to the task's remaining useful time. In a simple single-class example, two dedicated workers complete each job within a qualified two-second bound and have no hidden downstream wait. Four queued jobs behind two just-started jobs can complete in three waves, by six seconds. If the task must finish within five seconds from admission, accepting all six cannot guarantee that bound: if the jobs can all take two seconds in the same run, the last pair is late. If the conditions instead permit at most one two-second job in the six and all others take at most one second, the same two available workers can finish the batch within four seconds. Use the joint service conditions the system can actually encounter. Reduce accepted work, shorten qualified service time, add usable capacity or change the promise with its holder. If service time is only an average, this deterministic bound is unavailable; bring a proposed probabilistic or observed service objective to whoever may change the promise.
+Relate waiting to the task's remaining useful time. For example, suppose six jobs arrive together and service starts immediately on two free workers. Each job takes at most two seconds including delivery, with no delay between jobs. Four queued jobs behind two just-started jobs can complete in three waves, by six seconds. Suppose the promise is five seconds from admission. If all six can take two seconds in the same run, the last pair can finish a second late. The team cannot promise five seconds for the batch on those grounds. If the conditions instead permit at most one two-second job in the six and all others take at most one second, group the jobs into three pairs. Allow both jobs in a pair to finish before starting the next pair. At most one pair takes two seconds and the other two take at most one each, so the batch can finish within four seconds. Use the joint service conditions the system can actually encounter. Reduce accepted work, shorten qualified service time, add usable capacity or change the promise with its holder. If service time is only an average, this deterministic bound is unavailable. Bring a proposed probabilistic or observed service objective to whoever may change the promise.
 
 Compare strict reservation with borrowing. Strictly separate pools make a protected class easier to reason about but can leave capacity idle. Borrowing can improve utilization if the protected class can reclaim sufficient capacity within its response bound. Non-preemptible long jobs can make that reclaim promise false. Separate execution pools also do not separate a shared database lock, network limit or provider quota. Choose the mechanism at the point of interference, including priority propagation where the downstream system supports it.
 
@@ -91,15 +93,17 @@ If one worker becomes unavailable during the trial, the two-worker calculation n
 
 Keep the service accountable for the resulting user outcomes. A cheaper response counts as a good degraded result only if that meaning was agreed for the task; stale data can be acceptable for one display and unacceptable for another. Expiring a queued task does not cancel an effect that has already begun. A recovery exercise must show both restored new-task admission and resolution or explicit limitation of earlier accepted work. Track retries and resumed demand during that exercise: a healthy idle service can fail as soon as all waiting clients return together.
 
-When ParcelWorks adds a test class with much larger memory demand, the six-heavy-slot arrangement may cease to be safe even though the job count is unchanged. Introduce the relevant memory bound or a distinct class, qualify its effect on the shared dependency, and reconsider the accepted waiting population. Preserve the control reservation only if it still protects the end-to-end control task.
+For example, the six test slots in section 5 can admit the same number of jobs after a change that increases memory per job. Those jobs together could now exhaust memory used by the controls. Introduce the relevant memory bound or a distinct class, qualify its effect on the shared dependency, and reconsider the accepted waiting population. Preserve the control reservation only if it still protects the end-to-end control task.
 
 ### SYSE.40:5 - Archetypal Grounding
 
-A constructed ParcelWorks platform has eight execution slots. Long test jobs can occupy all eight, preventing short delivery-control tasks from running. The current question is how to preserve a bounded control path under a test burst, not how to maximize average worker occupancy.
+This example illustrates how to size a reservation and decide whether another class may borrow it. A constructed ParcelWorks platform has eight execution slots. Long tests can occupy all eight. The team wants to keep short delivery-control tasks usable during a test burst.
 
-The team first qualifies the resource demand of the supported test and control classes. It finds that the relevant slot isolation can be implemented, while database and artifact-store limits still require separate observation. The following numbers illustrate the chosen admission construction.
+The platform can reserve slots, but the team still has to check the shared database and artifact store. Start with the proposed service of completing six control tasks within six seconds of their simultaneous arrival. Suppose a free dedicated slot can complete one task every two seconds including all overhead and delivery. Each slot can then handle three tasks in time. If all six can take the full two seconds together, the service needs at least two such slots. The service owner permits refusing excess requests for this trial.
 
-The candidate reserves six execution slots for heavy tests and two for control work. Waiting is bounded at twelve heavy tasks and four control tasks, subject to the task's remaining useful deadline. A class does not silently borrow the other's reserved execution capacity in this construction. For the following admission-count illustration, all requests meet the class, access and remaining-deadline conditions; timing qualification is a separate question below.
+Could tests borrow a control slot until a request arrives? Suppose one borrowed slot takes a second to reclaim while the other is free. In the two-second case, the free slot finishes tasks at seconds 2, 4 and 6. The borrowed slot finishes at seconds 3, 5 and 7. Only five tasks finish by second 6. The team keeps both control slots free of tests. If each task instead takes at most 1.5 seconds, the last task on the borrowed slot finishes by second 5.5 even with that delay. Borrowing then fits the proposed time.
+
+This leaves six slots for heavy tests. The team proposes a waiting limit of twelve heavy tests, subject to their remaining useful time. The following table counts places for an initially empty platform with no borrowing. The trial admits up to six control requests. Two start at once and four wait. Assume the requests meet the class and access criteria and have sufficient time remaining. Check that timing assumption below.
 
 | Simultaneous burst into an initially empty arrangement | Running | Waiting | Refused before execution |
 | --- | --- | --- | --- |
@@ -108,13 +112,17 @@ The candidate reserves six execution slots for heavy tests and two for control w
 
 Eighteen heavy and six control requests are accepted, while four requests receive explicit refusal without execution effects. The total of eight running tasks respects the slot limit. A refusal is not counted as a successful developer task.
 
-The control queue is not a guarantee that all six accepted control requests will finish in time. Their task-duration/dependency envelope and remaining deadlines must be exercised. If that qualification fails, reduce admission, provide capacity or change the service promise; a short queue alone does not establish responsiveness.
+Check the two-second bound under this combined load, including any wait for shared dependencies, control overhead and delivery. Check the heavy tests’ deadlines as well. The counts describe admission. If the time available cannot cover the work, consider additional capacity, shorter tasks or a narrower offer. Take any change to existing terms back to the parties entitled to decide.
 
 For ordinary load, representative tasks complete and their results are observed. Under the burst, control work still has its reserved slots while the heavy class reaches its own limit. If all control tasks nevertheless block on an exhausted shared database connection pool, the apparent isolation fails at that downstream resource and the arrangement must be revised.
 
 In a second adverse history, a client times out while a deployment may already have changed its target. The retry policy first queries the existing attempt. It does not treat every timeout as a refusal with no effects. Only a qualified repeat is allowed, with a bounded total attempt budget across client and service layers.
 
-To make the cross-layer bound concrete, suppose one user attempt permits at most three service invocations and each invocation at most two downstream calls, counting initial calls in both limits. Independent local caps can therefore produce 3 × 2 = 6 calls to the constrained dependency. In the alternative construction, every invocation for that same attempt identity shares four downstream-call units and a ten-second deadline measured from the original entry; neither allowance resets on an outer retry. Each call must obtain one unit from the common allowance before it is sent. If otherwise qualified repeats use two calls in the first invocation and two in the second, no unit remains for a third invocation's downstream call. Waiting and backoff also spend the common time; do not start a call that cannot fit the qualified remaining-time rule, and do not mistake the deadline for proof that earlier work has stopped. If the second state-changing call has an unknown effect, stop replay with two units still available and recover its state. These counts and times are illustrative bounds, not universal settings or evidence of response-time qualification.
+For example, to set a limit across participants, follow one user request. A client can call the service three times. Each invocation can call the dependency twice, including initial calls in both counts. The dependency may receive 3 × 2 = 6 calls.
+
+Instead, the trial gives the whole request four downstream calls and ten seconds from the original entry. Each call takes one unit from the common allowance before being sent. Neither allowance resets on a retry. If the first two service invocations each use two units, the third cannot call the dependency. Waiting also consumes time. Start another call only if it can still finish in time and its effects are permitted.
+
+In a separate run, only two calls have been sent. The second may already have changed the target. Two units remain, but a repeat could change the target twice. Check what happened to the second call or use a procedure that avoids duplication even if that call completes late. The limit bounds demand. The recovery procedure determines what can be tried again.
 
 After pressure falls, the test verifies that waiting useful work completes, expired work is resolved according to its rule, and admission resumes without a synchronized flood. Observation and recovery operations must themselves remain available.
 
@@ -130,9 +138,9 @@ Average throughput can conceal expensive requests and a small class losing all s
 
 - The constrained resources and workload/failure conditions are identified.
 - The protected envelope has supporting grounds, and priority trade-offs reflect a decision by their authorised holder.
-- Admission and waiting are bounded by capacity and task usefulness.
+- Admission and waiting reflect the user’s deadline, the outstanding work and how soon any borrowed capacity can return.
 - Isolation includes consequential downstream and control-path dependencies.
-- Any retry mechanism has a qualified effect model and aggregate amplification limit.
+- Repeats preserve the intended effects. The combined limits cover call counts, overlap and resource use for the work that can still run.
 - Rejected, delayed and degraded work remains visible in the results reported for each affected user class.
 - The capacity and response claims have adequate support for the demand, overload and recovery conditions promised. Identify the result of any exercise required for reliance and any condition that remains open.
 
@@ -143,7 +151,7 @@ Average throughput can conceal expensive requests and a small class losing all s
 | Size everything by average requests per second. | Inspect resource use per task and supported expensive variants. |
 | Add an unbounded queue to avoid rejections. | Bound waiting and expose work that cannot finish usefully. |
 | Assume autoscaling solves a shared dependency limit. | Qualify the bottleneck and the time/capacity available to scale. |
-| Retry at every layer until the task succeeds. | Qualify the repeat under the possible effect states and bound total retries, deadlines and offered load. |
+| Let each caller retry independently. | Identify work still running, check whether a repeat would preserve the result and bound the combined calls, overlap and waiting. |
 
 ### SYSE.40:9 - Consequences
 

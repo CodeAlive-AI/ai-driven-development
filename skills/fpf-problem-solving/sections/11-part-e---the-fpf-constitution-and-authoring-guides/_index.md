@@ -68,7 +68,7 @@
 - [E.23 - Quality Improvement Loop Method](64-e-23---quality-improvement-loop-method.md) (654 lines) — Type: Method-description pattern
 - [E.23.CDI - Developing Capability for a Named Work Family](65-e-23-cdi---developing-capability-for-a-named-work-family.md) (243 lines) — Tech-name: WorkFamilyCapabilityDevelopmentMethod
 - [E.23.CAE - Capability Access and Expression Differential Probe](66-e-23-cae---capability-access-and-expression-differential-pro.md) (299 lines) — Tech-name: CapabilityAccessAndExpressionDifferentialProbeMethod
-- [E.24 - U.Ontic and Ontic Introduction Discipline](67-e-24---u-ontic-and-ontic-introduction-discipline.md) (793 lines) — Type: Part E FPF authoring discipline pattern
+- [E.24 - U.Ontic and Ontic Introduction Discipline](67-e-24---u-ontic-and-ontic-introduction-discipline.md) (795 lines) — Type: Part E FPF authoring discipline pattern
 - [E.24.CD - Ontic Candidate Detection and First-Use Disposition](68-e-24-cd---ontic-candidate-detection-and-first-use-dispositio.md) (356 lines) — Type: Part E FPF authoring discipline pattern
 - [E.24.PUB - Episteme Publication: Availability, Form and Carrier](69-e-24-pub---episteme-publication-availability-form-and-carrie.md) (412 lines) — Type: Part E FPF authoring discipline pattern
 - [E.24.UK - U-kind Admission and Ontic Settlement](70-e-24-uk---u-kind-admission-and-ontic-settlement.md) (548 lines) — Type: Part E FPF authoring discipline pattern

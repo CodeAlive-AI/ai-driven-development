@@ -6,7 +6,7 @@
 
 ### C.41.QC:1 - Problem frame
 
-**Use this when** a proposed criterion or checking means may fail to distinguish the difference that matters. This is common with inherited lists, generated criteria, model judgements, new tools and changed operating conditions. A checker can say “pass” while an importer replaces A17 with 1.
+**Use this when** a proposed criterion or checking means may fail to distinguish the difference that matters. This is common with inherited lists, generated criteria, model judgements, new tools and changed operating conditions. For example, a checker can report a successful import even though the original item identifier has been lost.
 
 This Method establishes a bounded basis for using a criterion and its checking means, or returns a counterexample or unresolved qualification question. Start with one claim the proposed check is supposed to support and one plausible case where it could be wrong.
 
@@ -34,15 +34,15 @@ A.10 governs evidence reliance; A.19.ULSAM governs a numerical aggregation. This
 
 #### C.41.QC:4.1 - Recover the claim, basis and intended reliance
 
-Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](125-c-41---select-checklist-questions-for-a-work-result.md) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](108-c-39-rq---construct-situated-method-requirements.md) when the missing criterion concerns a Method contribution.
+Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](125-c-41---select-checklist-questions-for-a-work-result.md) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](108-c-39-rq---derive-criteria-for-a-method-in-use.md) when the missing criterion concerns a Method contribution.
 
-Then name the checking means: a person applying a judgement, a comparison script, an observation tool or a model-based evaluator. What does it observe or consume? What answer does it produce? What will another person or system infer from that answer? Administrative claim-checking Methods supply the distinctions needed for that domain.
+Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain.
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
-Separate two uncertainties. A criterion can faithfully express the description while the description poorly serves the work. A checking means can also fail to apply that otherwise useful criterion. Investigate the uncertainty that changes the intended use.
+**Which judgement could be wrong?** Decide first what the recipient can do with the result, then what counts as meeting the agreed terms. Where the two judgements can differ, keep both. Test whether the proposed criterion answers the question entrusted to it. Then ask whether the checker can apply that criterion. A more accurate check of the wrong characteristic will leave the original question open.
 
-A cheap indirect signal can justify further examination without certifying the larger result when it passes. An obsolete edition label on the card box can prompt inspection of its contents; a current label alone does not establish that every card was replaced.
+For example, an obsolete edition label on a box can give the packer reason to inspect the cards. Would a current label also warrant accepting the contents? Find out whether someone can relabel a box while leaving the earlier cards inside. If so, even a current label leaves the contents in doubt.
 
 Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If the visible signal can be produced while bypassing the substantive work, examine whether it remains informative for the intended use.
 
@@ -70,7 +70,7 @@ A selective rubric or pairwise judgement can help with an interpretive or relati
 
 Qualify that judging arrangement on cases whose consequential answers have adequate grounds independent of the checker being evaluated. Compare false passes, false failures and obtaining those grounds as well as the cost per judgement.
 
-Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](../05-part-a---kernel-architecture-cluster/24-a-3-1-wt---design-and-interpret-a-method-work-trial.md). Recover what must be independent. Two evaluators can make independent judgements about the same drawing against the same tolerance. Establish how each reached their answer under the required conditions. Their agreement supplies two assessments and still only one drawing. A requirement for a second source observation calls for that observation.
+Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](../05-part-a---kernel-architecture-cluster/24-a-3-1-wt---design-and-interpret-a-method-work-trial.md). Recover what must be independent. Two evaluators can make independent judgements about the same drawing against the same tolerance. Establish how each reached their answer under the required conditions. Their agreement supplies two assessments and still only one drawing. If the decision calls for a second observation at the source, arrange one.
 
 When work is repeatedly optimized against a score, compare earlier and later work results on consequential characteristics and suitable new cases. A rising score can reward surface changes while the intended result deteriorates. For the importer, a more persuasive success report leaves identifier loss unchanged. Inspect the proposed shortcut and obtain evidence beyond the optimized signal.
 
@@ -90,19 +90,19 @@ Retain qualification for the unaffected observations and inferences. Stop when f
 
 ### C.41.QC:5 - Archetypal Grounding
 
-A team describes an importer as preserving item identifiers, reporting duplicate identifiers and retaining the previous catalogue when parsing fails. The description embodies assumptions about the team's use. A proposed generated check asks only whether an input file was accepted.
+**Example of deriving a criterion from how a result will be used.** A team asks, “Does the importer preserve item identifiers?” Retailers use the identifiers on earlier orders to retrieve the same items from the imported catalogue. The agreed format also calls for the original identifier in each stored item’s `catalogue_id` field. Two further checks concern reporting duplicates and keeping the previous catalogue intact when parsing fails.
 
-That check establishes none of the three described properties. A17 can become 1 during an otherwise successful import. A successful run also says nothing about duplicate reporting or the state after a parse failure.
+Try an item whose original identifier is `A17`. Suppose the importer stores `1` in `catalogue_id` and a separate index still lets a retailer retrieve the same item by `A17`. Lookup succeeds for this order. The stored field fails the agreed format check. If a different team relies only on lookup and accepts either storage scheme, checking for `A17` in that field as a condition of acceptance would rule out a usable alternative. To qualify a check, first establish which question it will answer.
 
-The team constructs these qualification cases:
+For the three properties in the description, a proposed check reports only that the input file was accepted. A file can be accepted even if `A17` is lost altogether. A successful import can also leave duplicate handling and recovery untested. The team constructs the following checks.
 
 | Case | Distinction to establish | Observation capable of supporting it |
 | --- | --- | --- |
-| Valid catalogue with identifier A17 | Identifier preserved, rather than replaced or normalized unexpectedly. | Compare the input identifier with the stored identifier for the corresponding item. |
+| Valid catalogue with identifier A17 | Original identifier retained in the agreed field. | Compare the input identifier with `catalogue_id` on the corresponding stored item. |
 | Two records with the same identifier | The described duplicate report occurs for that input. | Inspect the returned report and its association with the duplicate records. |
 | Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state before and after it. |
 
-These are three separate questions. A candidate checker that observes only an exit code cannot settle the third unless an independently established relation makes that code sufficient for the stated use.
+Check lookup separately by using the earlier order to retrieve the item and verifying which item was returned. Now consider the third property in the table. Before using an exit code to settle what happened to the earlier catalogue, establish what that code guarantees about the stored contents.
 
 The team tests its proposed before/after comparison against an altered catalogue and an unchanged one. If it passes both, it has failed the intended discrimination; if it distinguishes them, that supports the comparison for those cases.
 
@@ -120,9 +120,9 @@ For stored data, an adequate comparison of its values remains the cheaper starti
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 
-For the workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
+**Example of testing a proxy under the intended conditions of use.** For a workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
 
-Both examples are constructed probes. They illustrate how to challenge a claim, not measured checker performance.
+In both constructed examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
 
 ### C.41.QC:6 - Bias-Annotation
 
@@ -134,7 +134,7 @@ A benchmark's accessible cases can underrepresent the domain or participants who
 
 Inspect the qualification's claim and probes:
 
-- Are criterion, checking means, subject and receiving inference separately recoverable?
+- Which conclusion is needed about the subject? What does the criterion settle, and what can the checker actually establish?
 - What grounded comparison, subject rule or counterexample warrants reliance over the intended cases?
 - Have false passes, false failures and unresolved observation been interpreted at their costs?
 - Which contributions must be independent, and what establishes that independence for the observations, the evaluators’ judgements or both?
@@ -190,6 +190,6 @@ Reopen qualification for a material criterion, tool or use change, an unexplaine
 
 C.41 supplies proposed work questions and receives coverage corrections. C.41.TF preserves qualified meanings, C.41.OF makes observations accessible, C.41.UA performs checks, and C.41.SR interprets their combined use. [FPF A.19.ULSAM](../07-cluster-a-v---constitutional-principles-of-the-kernel/44-a-19-ulsam---unified-lawful-scale-aggregation-mechanism.md) is a conditional return when the receiving use needs numerical aggregation; ordinary separate answers require no such calculation.
 
-[C.41](125-c-41---select-checklist-questions-for-a-work-result.md) supplies construction of work questions and their criteria in §§4.1–4.2; [C.39.RQ](108-c-39-rq---construct-situated-method-requirements.md) supplies criteria for a required Method contribution. [A.3.1.WT](../05-part-a---kernel-architecture-cluster/24-a-3-1-wt---design-and-interpret-a-method-work-trial.md) supplies representative trial, and [C.11.MV](25-c-11-mv---compare-the-worth-of-a-method-option.md) worth appraisal. The subject examination supplies the observation or judgement whose adequacy is being tested; administrative claim checking is one domain example. Qualification uses the required results for the uncertainty in checklist criteria or means; it does not replace those Methods.
+[C.41](125-c-41---select-checklist-questions-for-a-work-result.md) supplies construction of work questions and their criteria in §§4.1–4.2; [C.39.RQ](108-c-39-rq---derive-criteria-for-a-method-in-use.md) supplies criteria for a required Method contribution. [A.3.1.WT](../05-part-a---kernel-architecture-cluster/24-a-3-1-wt---design-and-interpret-a-method-work-trial.md) supplies representative trial, and [C.11.MV](25-c-11-mv---compare-the-worth-of-a-method-option.md) worth appraisal. The subject examination supplies the observation or judgement whose adequacy is being tested; administrative claim checking is one domain example. Qualification uses the required results for the uncertainty in checklist criteria or means; it does not replace those Methods.
 
 ### C.41.QC:End

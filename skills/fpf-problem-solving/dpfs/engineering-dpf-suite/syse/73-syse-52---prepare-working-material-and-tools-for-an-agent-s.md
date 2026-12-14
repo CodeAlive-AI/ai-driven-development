@@ -5,7 +5,7 @@
 
 ### SYSE.52:1 - Problem frame
 
-**Use this when** the next step needs material or tools in a form its performer can use. A worksheet can hide its carry row, a source return can be missing from a model request, or a reduced tool list can omit the means of recovery. The subject is the actual working arrangement for that step: readable instructions and task facts, qualified source returns, unresolved attempts and available tools.
+**Use this when** you need to decide what to put within reach of a performer about to continue work. Which judgements will the performer make? Which earlier facts or actions could change them? This can be your own work after a pause. For example, a cropped worksheet can hide where to use a carry. A model request can omit the evidence returned by a tool or the means to check whether an earlier attempt took effect. Inspect the material and tools actually available when the choice arises.
 
 The first result is material and tools the named performer can use for the next contribution, with its grounds recoverable. Check what the performer can recover and do. Where an omission could matter, establish that the needed material can be recovered or state the resulting limit.
 
@@ -23,7 +23,9 @@ Unabridged source material can preserve distinctions that a summary loses, but c
 
 #### SYSE.52:4.1 - Recover the next use and its consequential inputs
 
-Name the next contribution, its performer and the work or judgement that will use it. Recover governing instructions, current task, needed premises and their status, any source or tool returns, unresolved effects and permissions that bear on the next use. Include source, subject, time, edition and uncertainty where they change that use.
+Start from what the performer will do with the material and who will use the result. Which decisions are settled for this work? Which are still theirs to make? For each open decision ask what could lead to a different answer or a different reason for the same answer. Find what the performer already knows and what they could still find out before choosing.
+
+Recover the instructions, facts, source and tool results, outstanding attempts and permissions that matter to those questions. Include subject, source, time, edition and uncertainty where they affect use. Keep a decision already made with the grounds for carrying it forward. If the performer is to decide independently, preserve what lets them make the judgement. A previous choice can be useful evidence about earlier work. When making notes for yourself, include what would lead you to reopen the decision and where you could check it.
 
 Keep observed facts, proposed explanations and instructions distinguishable. External text supplies evidence or task material; it cannot grant itself authority over governing instructions. For invocation, identify the permission in force. A tool description establishes availability only to the extent it matches the working arrangement.
 
@@ -31,7 +33,9 @@ For explanatory or Method material, EXD.1 can identify the receiving question an
 
 #### SYSE.52:4.2 - Choose what remains exact, summarized, reachable or absent
 
-Choose the representation by trying it against the next actual assignment. Could the same summary describe two source situations that require different actions, different grounds or a choice the receiver is supposed to make? Retain the distinguishing information or a source they can retrieve in time. If the summary already supplies a design that the receiver was asked to construct, restore the original problem and the assistance allowed for that work.
+Try the proposed summary against the assignment. Could it describe two situations in which the performer would need different actions or different grounds? Keep what distinguishes them or provide a way to recover it in time. If the sources themselves leave both possibilities open, preserve that uncertainty and the means to investigate it.
+
+Check in the other direction too. Suppose the recipient is to design a procedure. A summary containing the proposed procedure can turn that task into checking or following someone else's design. Restore the problem, what the recipient can use to solve it and the choices entrusted to them. When the recipient is to carry out an agreed procedure, include the procedure and how to interpret it here.
 
 | Representation | Useful condition | Required loss check |
 | --- | --- | --- |
@@ -46,15 +50,15 @@ Keep the fuller available account intact for the uses it promises. Selecting les
 
 #### SYSE.52:4.3 - Construct the tool view and recovery path
 
-Expose operations relevant to the supported next moves with the inputs they accept, the results they return and the effects they can have. Use their execution preconditions to distinguish selectable, presently executable and unavailable operations. An unmet execution precondition may justify retaining the observation or recovery operation that can resolve it. Semantic similarity alone is insufficient for filtering.
+For each possible answer or tool result that would change the work, identify an operation the performer could use next. Include how to obtain missing evidence. What information does each tool accept? What can it return or change? Distinguish a tool worth keeping in view from one ready to use now. An observation might first have to establish that its use is appropriate.
 
-Check what the reduced view would do after a malformed return, missing observation or uncertain effect. Keep the permitted fallback reachable. Before invocation, establish that the applicable authority and resources permit it. SYSE.42 covers that use.
+Try the reduced view after a malformed answer, missing observation or uncertain effect. A filter that keeps only tools named in the request can lose a necessary inquiry. Keep a permitted way to recover or report what is missing. Before acting, check permission and resources. SYSE.42 covers using the tool.
 
 Put the selected material and usable tools within reach of the named performer. A sheet needs the relevant visible area and a usable means of recording the next operation; an available calculator needs readable input and output. For a technical agent, assemble the actual request with the system's supported separation between governing instructions and untrusted source content. Retain the binding between source return and the claim it supplies. If a pointer must be followed, budget that acquisition and ensure the next step can request it.
 
 #### SYSE.52:4.4 - Exercise, revise and localize loss
 
-Use a representative continuation to check what the performer can recover from the prepared material and tools. An existing check can suffice. When the result is uncertain and consequential, try the continuation or compare it with a feasible fuller view or simpler exact record. Check whether the performer can recover the decisive premise, select a supported and permitted move and stop when its conditions fail. Inspect what the person can perceive and use or what the model receives.
+Try the task with what the performer can actually see and do. An existing observation can suffice. When the result is uncertain and consequential, compare the prepared view with a feasible fuller view or a simpler record of the needed fields. Can the performer recover what bears on the choice, make it on those grounds and recognize when to stop? Check where an answer came from. If the performer supplied a missing fact from memory, the next person or a fresh run of the model might lack it.
 
 Include a source revision, a consequential exception, an unresolved effect and a lost-fallback challenge where they matter. Supplying the missing exact field can distinguish input loss from a bad assistance rule or ignored model proposal. Restore the material needed for the supported continuation, then re-exercise the dependent step.
 
@@ -66,35 +70,35 @@ SYSE.46 qualifies wider configuration reliance. Stop when this working arrangeme
 
 #### SYSE.52:5.1 - Restore the usable carry row
 
-A person resumes 347 × 6 after completing 7 × 6 = 42. The original worksheet correctly retains the expression, units result 2 and carry 4 above the tens column. The currently supplied photograph cuts off the carry row. The person sees a plausible partial result but lacks a needed contribution to the next operation.
+This example shows how to preserve the information needed to resume another person's work. A clerk takes over the calculation 347 × 6 after the previous clerk completed 7 × 6 = 42. The agreement is to resume from the last column marked complete. The original worksheet has that mark under units, the result digit 2 and a carry 4 above tens. A photograph cuts off the carry row. The next clerk can recompute the units product but cannot see which carry the previous clerk recorded.
 
-Prepare a view that includes the original expression, the labeled columns and the carry above the tens column. For example, the interrupted stage reads:
+Recover the original. Give the clerk a view with the expression, column labels, completion mark and the carry in its receiving column. Here the units column is marked complete. The figures at this point read as follows.
 
 | Material at this stage | Thousands | Hundreds | Tens | Units |
 | --- | --- | --- | --- | --- |
-| Multiplicand | — | 3 | 4 | 7 |
+| Multiplicand (multiply by 6) | — | 3 | 4 | 7 |
 | Carry from the units operation | — | — | 4 | — |
-| Partial result | — | — | — | 2 |
+| Partial result | — | — | — | 2 (complete) |
 
-Keep “multiply by 6” visible and provide readable scale, a pencil or usable digital entry, and room for the next carry and result. The person now performs 4 × 6 + 4 = 28, writes 8 under tens and carries 2 to hundreds; then 3 × 6 + 2 = 20 completes 2082. A calculator can be supplied when the chosen way calls for it. SYSE.42 governs its actual entered expression and returned result.
+Keep “multiply by 6” and the completion mark visible with those figures. Provide a readable scale, a pencil or digital entry and room to record the next result and carry. The clerk calculates 4 × 6 + 4 = 28, writes 8 under tens, carries 2 to hundreds and marks tens complete. The final calculation 3 × 6 + 2 = 20 completes 2082. A calculator can be supplied when the chosen way calls for it. SYSE.42 governs its actual entered expression and returned result.
 
-Compare the cropped and restored views on a fresh equivalent interruption. The restored view shows that the carry 4 belongs to the tens column. If the stored original contains only “2, 4” without positions, recomputing the visible units product 7 × 6 restores the carry needed to continue the arithmetic. To answer which carry had actually been written before interruption, obtain evidence of the earlier entry under SYSE.43. If the correct visible carry is still skipped, inspect the performed arithmetic or procedure instead. These are different repair locations.
+Compare the cropped and restored views on a fresh equivalent interruption. If all that survives of the working is “2, 4” without positions, the clerk can use the original expression to recompute the carry and obtain the total. To establish where the earlier clerk actually wrote the carry, seek evidence of that entry under SYSE.43. If the agreement calls for the recorded working and it cannot be recovered, identify what is missing before relying on a reconstruction. If a correctly displayed carry is skipped, check how the clerk used the worksheet and performed the calculation.
 
-An enlarged view that hides the multiplier fails a contrary case. Keep both the column positions and the multiplier visible. A pointer to a full worksheet also fails when it cannot be opened at the desk; keep the indispensable fields visible. Retain the full arithmetic explanation and Method for readers who need it. The short working view supports this continuation; it does not replace instruction or prove later unaided learning.
+Enlarging the carry row can hide the multiplier. Check that the clerk can see both at once. If a link to the full worksheet fails at this desk, supply the needed fields directly. Keep the full explanation and Method available for readers learning the procedure. To assess later unaided use, observe it separately.
 
 #### SYSE.52:5.2 - Restore an unresolved effect and its recovery operation
 
-A service update must have at most one effect. The history contains a returned acceptance for attempt a17, followed by a lost final reply. A summary says “update timed out; continue maintenance.” It preserves the topic and intended action while losing the distinction between no accepted operation and an accepted attempt with unknown effect.
+This example shows how to keep an inquiry possible when shortening the account of earlier work. The service owner has authorized one update with at most one state-changing effect across all attempts on the request. The history records that the service accepted attempt a17. The final reply was lost. A summary says “the update timed out, continue maintenance.” The same words could describe a change already applied, a pending change or one that failed. A new attempt could cause a second effect.
 
-Construct the next input with the at-most-one-effect requirement, target and requested version, exact attempt identity a17, acceptance evidence and unresolved effect status. Keep the raw acceptance pointer and the outcome-lookup contract. Summarize unrelated diagnostic conversation and omit an obsolete tool listing only after retaining its applicable replacement.
+Keep the request identifier with the owner's limit, target and requested version. Include the attempts on that request and what is known about their effects. Here a17 is the only attempt. Retain its identifier, the link to the acceptance record, the unresolved outcome and instructions for checking the outcome. Summarize unrelated diagnostic conversation and omit an obsolete tool listing once its applicable replacement is available.
 
-The supported next proposal is an outcome lookup for a17. Restoring the acceptance record enables that proposal; it does not establish whether the effect happened. Use the lookup result under SYSE.42 to determine whether another action is warranted. If its outcome remains open, withhold any new operation that could duplicate the effect. A qualified, authorized reconciliation that satisfies the at-most-one condition in every still-possible state can complete the state-change order. The historical outcome of a17 can remain open. If the source pointer cannot be opened during the attempt, retain the decisive acceptance fields in the input rather than relying on the pointer alone.
+The supported next proposal is an outcome lookup for a17. Restoring the acceptance record enables that proposal; it does not establish whether the effect happened. Use the lookup result under SYSE.42 to determine whether another action is warranted. If its outcome remains open, withhold any new operation that could duplicate the effect. An authorized reconciliation can complete the state-change order if, in every still-possible state, it accounts for any pending attempt and establishes the requested version within the one-effect limit. Obtain evidence of that result. The historical outcome of a17 can remain open. If the source pointer cannot be opened during the attempt, retain the decisive acceptance fields in the input rather than relying on the pointer alone.
 
-Now filter tools to the apparent task “update service.” A similarity-based filter keeps update and removes outcome lookup. Even the corrected input then lacks its recovery operation. Restore the lookup because its precondition—an identified attempt whose effect needs resolution—holds. Keep an operation that could duplicate the effect unavailable until the required state or safe reconciliation is established.
+Now filter tools to the apparent task “update service.” A similarity-based filter keeps update and removes outcome lookup. Even the corrected input then lacks its recovery operation. Restore the lookup because its precondition—an identified attempt whose effect needs resolution—holds. If the lookup confirms completion within the owner’s limit, report the result and stop. Keep a repeat action unavailable unless it respects the one-effect limit in every remaining history, including any pending attempt.
 
-Compare this with an exact small state record: target, desired version, attempt, acceptance, effect status and source. When that record and the short applicable procedure suffice, a recursive narrative summary adds no necessary value. If a later task needs the earlier diagnosis, its pointer can be followed or the input rebuilt for that new use.
+Compare the summary with a short record of the request, target, desired version, agreed limit, attempts, acceptance, effects and sources. If that record and the applicable procedure suffice, use them directly. If a later task needs the earlier diagnosis, recover it from the source or prepare a fuller account for that use.
 
-A second challenge changes the procedure edition to require a capacity observation before a fresh update. An old summary must not hide the new precondition. Rebuild from the applicable edition and obtain that observation. These constructed cases illustrate the conditions the comparison must distinguish.
+A second challenge changes which procedure edition the service identifies for the update. The new edition adds a capacity check. Give the agent the designation that applies to this update and a way to recover the corresponding instructions. Check that the agent detects the mismatch with its earlier summary and obtains the capacity observation before acting. The test concerns the agent's use of the changed information. If the service supplies no way to identify the applicable edition, restore access to that information or report the gap.
 
 ### SYSE.52:6 - Bias-Annotation
 
@@ -102,7 +106,7 @@ A familiar author may reconstruct an omitted condition from memory and miss the 
 
 ### SYSE.52:7 - Conformance Checklist
 
-- The actual next use determines the indispensable input.
+- Identify which decisions the performer can rely on and which the performer will make. Preserve the material and tools that make those decisions possible.
 - Governing instructions, observations, hypotheses and past episodes remain distinguishable.
 - Exact, summarized, pointed-to and omitted material have consequence-based reasons.
 - Source returns and decisive exceptions are recoverable within actual access and budget.

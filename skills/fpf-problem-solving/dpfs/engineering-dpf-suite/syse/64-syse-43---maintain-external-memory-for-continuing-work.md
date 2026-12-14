@@ -5,7 +5,7 @@
 
 ### SYSE.43:1 - Problem frame
 
-**Use this when** work must resume and the participant taking it up lacks a needed premise, or repeated work keeps reconstructing usable experience. A notebook can lose the place of a carry; a software archive can retain the answer while retrieval supplies the wrong episode. The next useful action is to recover what the continuation needs and locate where that relation disappeared.
+**Use this when** you want to resume an inquiry, another participant needs to continue the work or repeated work keeps reconstructing usable experience. Ask what you will need to decide when you return. What could you still infer if only your proposed note survived?
 
 The subject is the external recording and retrieval arrangement: what is retained, how it is organized and found, when it changes and how the receiving task uses it. A worksheet or notebook is external to biological memory; a software store is external to model parameters. The performer and that external support can together form the system doing the work. The first result is a memory-supported continuation with recoverable grounds, or a localized write, retrieval or use failure.
 
@@ -23,11 +23,13 @@ A compact summary is cheap to consume but can erase a decisive exception. Detail
 
 #### SYSE.43:4.1 - Choose the receiving use and retained content
 
-Name the continuation or recurring task that memory should support. Recover the facts or experience it would otherwise have to obtain again. Keep material that can inform a later choice, help interpret a result or support recovery. A transcript can serve when it preserves what the task needs at a suitable cost.
+Start with the work you expect to resume. Try to continue it from the proposed record. If you stopped before making a choice, keep the question open. Which alternatives were still possible? What observation or calculation would let you choose? Keep the grounds already obtained, including anything that would rule out an otherwise plausible choice. A transcript can suffice when you can find and use that material at a suitable cost.
 
-Distinguish authoritative observations, past episodes, tentative inferences, preferences and pointers to procedural material. Retain source, subject, relevant time or edition, and applicability where their loss could change use. A historical observation stays historical after the world changes. A remembered permission does not establish permission for another operation.
+Try leaving out a detail. Could the same note then fit two occasions on which you would have to act differently? Restore what lets you tell them apart or keep a way back to it. When a fact can change before you return, decide how you will check it again. This also tells you which parts of a long record you can afford to summarize.
 
-For an interrupted effect, preserve the attempt and unresolved state needed by SYSE.42/SYSE.26. For an episode, retain what was attempted, under which conditions, what was observed and why the result mattered. Distinguish the observed failure from a later explanation of its cause.
+Distinguish observations, past episodes, tentative inferences, preferences and pointers to procedures. Keep the source, subject, relevant time or edition and limits of use wherever they affect the decision. For a permission or an undertaking, retain who granted or accepted what and for which work. On resumption check whether it still applies.
+
+For an interrupted operation, preserve the request, its attempts and what remains unresolved under SYSE.42 and SYSE.26. Keep enough to check both what happened and what could still happen. For an episode, retain what was attempted, under which conditions, what was observed and why it mattered. Distinguish an observed failure from a later explanation of its cause.
 
 #### SYSE.43:4.2 - Construct writing and retrieval together
 
@@ -47,9 +49,9 @@ To test a proposed reorganization, change the index, retrieval description or li
 
 When sources disagree, first determine whether they concern the same subject, period and meaning. A newer observation can establish a different current state while the earlier observation remains evidence for its own time. If the sources still conflict, keep both claims and the unresolved question visible.
 
-Mark superseded material so ordinary retrieval does not present it as current. Correct an erroneous record at its source-linked claim, update affected views, including dependent summaries or indexes, and retain enough history for the recovery need. Retire content when its permitted retention or useful applicability ends.
+Mark superseded material so ordinary retrieval does not present it as current. Correct an erroneous record at its source-linked claim, update affected views, including dependent summaries or indexes, and retain enough history for the recovery need. Preserve the source for any historical use or retention duty, subject to the applicable permissions. Dispose of it under the governing retention terms.
 
-Use the retrieved contribution in the calculation, action condition or answer that needs it. Make its role clear when the receiving task depends on recovering the grounds. When the continuation needs current state, use an observation whose currentness is established; obtain a fresh observation when that basis is missing. Return an unavailable premise through A.15.9 rather than inferring it from an old successful episode.
+On resuming, recover the question and use the retrieved evidence to do the calculation, narrow the alternatives or choose the action. If you can reconstruct a value, ask whether the work needs that value or a record of what actually happened earlier. Obtain a fresh observation where a current fact matters and the earlier observation may have expired. Use A.15.9 to obtain a missing contribution when needed.
 
 #### SYSE.43:4.4 - Locate the failed operation
 
@@ -63,7 +65,9 @@ Use SYSE.46 to qualify the intended reliance, including delayed and shifted use 
 #### SYSE.43:5.1 - Restore the relation between a carry and its column
 
 
-A person is interrupted after calculating 7 × 6 = 42 in 347 × 6. The retained worksheet should record the units result 2 and a carry of 4 into the tens column, with the original expression. A copied note preserves “2, 4” but drops their positions. That is a recording loss. Recover the original sheet when available, restore 2 under units and 4 above tens, then continue 4 × 6 + 4 = 28 and 3 × 6 + 2 = 20 to report 2082. If the original is unavailable, recompute the bounded units operation; do not guess what the two digits meant.
+This example shows when a missing relation can be reconstructed. A person stops after calculating 7 × 6 = 42 in 347 × 6. A copy preserves “2, 4” without their positions. The next operation uses 4 as a carry into the tens column. Restore the layout from the original worksheet, with 2 under units and 4 above tens. If only the expression survives, recompute 7 × 6. Continue with 4 × 6 + 4 = 28, write 8 under tens and carry 2 to hundreds. Then 3 × 6 + 2 = 20 gives the remaining digits of 2082.
+
+Recomputation recovers the carry needed now. To investigate whether a misplaced carry caused a previous error, recover evidence of where it was written. A new correct layout fits either history. Choose what to retain by the question you expect to answer.
 
 If the complete sheet was retained but the current view cropped away its carry row, repair the view through SYSE.52. If the correct sheet is supplied and the person still skips adding the carry, the receiving operation needs attention; recopying the sheet does not supply that performance. Stop with a usable record and resumed calculation. Later unaided retention is a separate HCD question.
 
@@ -71,11 +75,11 @@ If the complete sheet was retained but the current view cropped away its carry r
 #### SYSE.43:5.2 - Reorganize still-valid timeout episodes
 
 
-An agent's store contains three episodes under a common “timeout” keyword. In E1 the interface establishes rejection before acceptance. In E2 the request was accepted, its reply was lost, and querying the original attempt later confirmed an effect. In E3 acceptance is known but the supported query still leaves the effect unknown. The original traces remain valid.
+This example shows how to organize episodes around a choice that remains open. An engineer's notebook contains three episodes under a common “timeout” keyword. In E1 the interface establishes rejection before acceptance, with no effect possible. In E2 the request was accepted, its reply was lost, and querying the original attempt later confirmed an effect. In E3 acceptance is known but the supported query still leaves the effect unknown. The original traces remain valid.
 
-A proposed summary “retry after timeout” fits neither E2 nor E3. The engineer extracts acceptance and effect status and builds two conditional index entries: established rejection before effect permits reconsidering a new call under the current preconditions; under this interface, accepted or uncertain execution routes to the original attempt because the available contract does not establish a safe repeat. Both entries link to the original traces and their interface edition. E2 remains a useful contrary case even if most examples are E1.
+The engineer considers a summary saying “retry after timeout”. In E2 that could duplicate an effect. In E3 the accepted request could already have taken effect or could still do so. The contract here offers no guarantee for repeats. The engineer makes two index entries keyed by acceptance and effect. Rejection before any effect allows consideration of a fresh request under current permissions and preconditions. For an accepted attempt or one whose acceptance is uncertain, look up the original attempt. Both entries link to the traces and their interface edition. Keep E2 even if E1 is far more common.
 
-The current interrupted attempt A19 was accepted. Retrieval by that known status now returns the recovery branch and E2/E3 evidence rather than the most common retry narrative. The controller requests A19's outcome and uses that return through SYSE.42; a past successful lookup does not establish A19's present effect. If the query leaves A19’s effect unknown, report that limit. Keep E3 in the summary so this outcome remains available.
+Suppose the same engineer is interrupted after learning that A19 was accepted. A useful note links the request and A19 to the service record and leaves the outcome open. On resuming, the engineer uses the index to find E2 and E3. Both suggest the same inquiry. The engineer asks the service about A19 under SYSE.42. Confirmation can settle what A19 did. If its effect remains unknown, keep open both an earlier change and any later change the service still allows. Hold a repeat that could duplicate either. Earlier experience supplied the question to ask. Only evidence about A19 can settle what that attempt did.
 
 For three episodes, a two-entry conditional index can suffice. A larger corpus with differently worded recovery questions may justify candidate links and revised note descriptions, tested against the same queries and contrary episodes. Compare total maintenance and retrieval effort before adopting it. This changes the organization of valid experience, unlike correction of a false current-state summary below.
 
@@ -83,11 +87,11 @@ For three episodes, a two-entry conditional index can suffice. A larger corpus w
 #### SYSE.43:5.3 - Preserve an earlier observation without treating it as current
 
 
-An agent resumes a test-service change after interruption. Its memory contains “meter-2 used interval 10 seconds at revision 82” and a trace link. A later authoritative observation says revision 83 uses 2 seconds.
+This example shows how the same record contributes to two different inquiries. An agent resumes a test-service change after interruption. Its memory contains “meter-2 used interval 10 seconds at revision 82” and a trace link. A current readback identifies revision 83 on meter-2 and an interval of 2 seconds.
 
-The task is to explain current sampling, so the query includes meter-2 and current configuration. The record at 82 remains evidence of the earlier change, while the observation at 83 supplies the answer about the current interval. A summary saying “meter-2's interval is 10 seconds” would lose the time condition and is repaired. Its dependent retrieval entry is updated.
+To report the current setting, the agent uses the observation of 2 seconds at revision 83. The record at 82 still establishes the earlier setting. A summary saying “meter-2's interval is 10 seconds” would lose the time condition. The agent restores it and updates the dependent retrieval entry.
 
-In a diagnostic task, the earlier 10-second episode may still matter: it explains when the behavior changed. The same stored record therefore remains useful without being promoted to a current fact.
+To find when the setting changed, use both observations. Together they place at least one change between them. To date the change more precisely, look for the time at which the new setting took effect. The earlier record supplies one end of the interval even after its value has ceased to describe the current setting.
 
 Now suppose the correct revision-83 record is returned but the final report still says 10 seconds. Enlarging the index does not repair that failure. Inspect the actual next input through SYSE.52 and the step that consumes it through SYSE.47. Restore a field lost during assembly in the former; repair an ignored return in the latter. If revision 83 was never captured, repair writing or access instead.
 
@@ -97,12 +101,12 @@ Conversational recall tests favor facts easy to express in text. Engineering con
 
 ### SYSE.43:7 - Conformance Checklist
 
-- Retained content serves a named continuation and preserves consequential provenance and applicability.
+- Try the intended continuation from the retained record. The evidence, its source and its limits let the performer resume the work, including any choice left open or observation to renew.
 - The retrieval request identifies the needed contribution and distinguishes relevance from currentness.
 - Summaries retain their needed conditions and source return.
 - Reorganization over valid episodes tests proposed links or abstractions against originals and available relevant contrary experience.
 - Conflict, supersession and retirement change the affected records and the views derived from them, including summaries and index entries; rare action-changing counterexamples remain recoverable.
-- The receiver uses the returned contribution or identifies the missing one.
+- The receiver distinguishes a reconstructed value from evidence of what happened earlier and uses the contribution or identifies what is missing.
 - Qualification separates writing, retrieval and utilization, and preserves necessary fresh observation.
 
 ### SYSE.43:8 - Common Anti-Patterns and How to Avoid Them

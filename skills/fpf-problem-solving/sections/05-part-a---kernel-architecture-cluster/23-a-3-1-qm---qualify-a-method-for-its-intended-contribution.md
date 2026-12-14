@@ -5,9 +5,9 @@
 
 ### A.3.1.QM:0 - Use This When
 
-Use this pattern when a project has one or more Methods identified under `A.3.1`, candidate Method accounts, and situational criteria, but it does not know which subjects are individually usable for the bounded result. Use it before a several-structure comparison when an individual condition can settle whether the subject remains a candidate for the receiving use.
+Use this pattern when deciding whether to rely on one way of working for a particular contribution. You may have several identified Methods, proposals whose Method identity is still open, or both. An individual check can sometimes rule out an option before the project compares whole arrangements.
 
-Begin with one Method or candidate account, its status, the contribution it is expected to make, and the criteria that matter for that contribution. Address allocation, synchronization, composition and compatibility for the method as a whole when combining individual results.
+Start with the work that will use the contribution. What does it need from this Method? What can the performer and the available support provide? Which question can you settle for one Method before you know how the rest of the work will be organized? Use the criteria for this situation and the subject’s status under `A.3.1`.
 
 The first useful result says one of the following: an identified Method is qualified or not qualified for the bounded use; a candidate account is retained or excluded while its Method-identification question remains open; or a local connection claim is supported, unsupported, or unresolved independently of a whole synthesis.
 
@@ -48,18 +48,26 @@ The project then believes the architecture problem is solved even though no resu
 
 ### A.3.1.QM:4 - Solution
 
-A.3.1 decides Method identity. This Method uses that result, or an explicitly unresolved candidate, to qualify one contribution for a receiving use. It does not repeat Method admission or infer the adequacy of a combined arrangement from the qualification of its participants.
+A.3.1 establishes the identity of a Method. Use that result to judge its contribution. For a candidate account with identity still open, decide whether to keep considering the proposal. A local connection can sometimes be checked in its own right.
 
-Qualify one subject at a time against the bounded receiving use. Preserve status, expose unsupported conditions, and route only combined questions to C.32.MWA.PP.
+**Which outcome counts as doing this job well?** Work back from the next operation. What would let its performer proceed, change course or stop in time? Establish what the Method is meant to supply in each case and what the performer would have to recognize to choose correctly. Identify who supplies the facts or resources needed for that choice.
+
+For example, a review can give good grounds for withholding a result that the project hoped to deliver. To rely on the review for both acceptance and refusal, check what lets the reviewer tell a satisfactory result from one with a consequential defect. Try a result that meets the acceptance criteria as well as one with the defect. Otherwise a procedure that always returns a refusal could pass your test. If the sole task is to decide this one disputed case, use the grounds that settle it.
+
+**What does a missed result tell you to reconsider?** Locate the operation that needed the missing contribution. Compare what it needed with what the Method provides and what was available on this occasion. If even a correct performance with the stated support would leave the operation unable to proceed as intended, reconsider the Method for that use. If the plan depends on unavailable access or expertise, identify which arrangement that rules out. If you lack evidence about access, say what you still need to establish.
+
+Check the criterion itself when its verdict conflicts with the intended use. Could a way of working pass the check yet leave the next operation unable to proceed? Could another serve the same purpose while failing the check? Revisit the assumption linking the criterion to the use (C.39.RQ). Apply the rules and agreements currently in force when deciding what the project can do now. Take a proposed change to those entitled to make it.
+
+Several difficulties can occur together. Follow each finding to the decision it affects. Use C.32.MWA.PP when the answer depends on how contributions fit together.
 
 #### A.3.1.QM:4.1 - Pattern-Use Unfolding
 
 1. **State the subject and status.** Name the identified Method or candidate account and cite the identity or account basis already available. Reject unlike support facts as qualification subjects.
-2. **Bind the use.** State the receiving Work or result, situation family, scope, time window, non-negotiable criteria, acceptable variation, and decision that will consume the qualification.
+2. **Bound the use.** Name the receiving Work or result, the situations and time window, the decision at issue, the applicable criteria, which ones are binding and what variation they allow. Identify what would count as success for this contribution and for the work that relies on it.
 3. **Recover the individual contribution.** Name the input, result or preserved condition, procedure or invariant as far as known, applicability, and important source meaning. Do not credit the subject with another Method's result.
-4. **Check attributable conditions.** Inspect the conditions relevant to this contribution: timing and burden attributable to this subject; performer capability; support and provider access; authority or responsibility; evidence; and source or transfer limits.
+4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question.
 5. **Test local connections only.** Check an input/result handoff, schema correspondence, or adapter feasibility when it can be assessed independently of a whole synthesis. Record its scope and any known failure condition relevant to the receiving use.
-6. **Return the result.** An identified Method is qualified or not qualified for the bounded use. For a not-qualified result, distinguish a failed criterion from an insufficient basis to judge it. A candidate account is retained or excluded *as an account*, with unresolved identification conditions unchanged. A local connection is supported, unsupported, or unresolved.
+6. **Return the result.** An identified Method is qualified or not qualified for the bounded use. For a negative verdict, name the criterion that failed or the missing grounds for judging it. State which part of the Method or the proposed arrangement the finding concerns. A candidate account is retained or excluded *as an account*, with unresolved identification conditions unchanged. A local connection is supported, unsupported, or unresolved.
 7. **Choose the stop.** Stop when the individual qualification or local-connection result is sufficient for the receiving decision and no whole question remains. Enter C.32.MWA.PP only when a several-structure choice can change the decision.
 
 #### A.3.1.QM:4.2 - Record the Result
@@ -71,31 +79,35 @@ Qualify one subject at a time against the bounded receiving use. Preserve status
 | contribution | Inputs, result or preserved condition, known procedure/invariant, applicability, and variation. |
 | attributable conditions | Time/burden, capability, support/provider access, authority/responsibility, evidence, and source limits attributable to this subject and relevant to the receiving use. |
 | local connections | Independently assessed input/result, schema, or adapter claims with scope and status. |
-| verdict and stop | Qualified/not-qualified Method or retained/excluded account, failed criteria or missing qualification basis, open identity conditions, remaining whole question, and next action. |
+| verdict and stop | Qualification of the Method or retention of the account for the stated use. Give the grounds for a negative result or exclusion, any missing evidence, open identity questions, remaining questions about the whole and what to do next. |
 
 #### A.3.1.QM:4.3 - What Changes in Practice
 
-Teams can use individual qualifications without treating them as a verdict on the whole arrangement. They can reject one Method, retain a promising account without admitting it, and prove one schema mapping without calling the whole arrangement compatible. C.32.MWA.PP then receives only the combined timing, allocation, support, authority, or composition questions.
+A team can retain a Method while changing who provides an input or when it becomes available. A different use may need a different Method. Keep a promising account available for investigation while its identity is open. A verified schema mapping can stand on its own. Use C.32.MWA.PP for the remaining questions about combined timing, allocation, support, authority or composition.
 
 ### A.3.1.QM:5 - Archetypal Grounding — EC-417 Individual Stops
 
-The EC-417 dossier supplies four identified Methods and several candidate accounts. The bounded use is a safety-relevant release arrangement in which signed evidence must exist before safety closure, confidential supplier geometry must stay outside the AI provider, and decision Work remains with admitted human Systems under separate covering assignments and permission or direct decision-authority relations.
+**Example of qualifying a contribution when the project may miss its target.** In EC-417 the project plans a release. Its rules call for signed supplier evidence before safety closure and reserve the decisions below for assigned human agents with the relevant permission or authority. The supplier agreement keeps confidential geometry outside the AI provider.
+
+The team considering `M-Supplier-Approve` needs to know which revision the supplier approves or whether approval is missing. Can the team tell which revision a signed approval covers and stop in time if that approval is missing? A procedure that treated a signature for an earlier revision as approval of the present one would fail this test. Even with a suitable procedure, a team unable to obtain the decision in time would have to withhold release. These judgements concern different contributions.
+
+The EC-417 dossier supplies four identified Methods and several candidate accounts. The following qualifications describe what each can contribute with the stated support. Check availability for the intended work before relying on it.
 
 | Subject and prior status | Individual result | A.3.1.QM return |
 | --- | --- | --- |
-| `M-HW-Verify`, identified Method | accepts the affected change and pinout version; produces a verification result with named rig and hardware capability conditions | qualified for the bounded use |
+| `M-HW-Verify`, identified Method | accepts the affected change and pinout version; produces a verification result with named rig and hardware capability conditions | qualified with the stated rig and capability |
 | `M-SW-Integrate`, identified Method | accepts explicitly versioned provisional or signed pinout evidence; its integration record preserves the exact edition, any provisional uncertainty, and the edition used; later signed evidence supersedes a provisional edition only for safety-closure reliance while the earlier use and provisional-to-signed relation remain traceable; software remains reversible until `D-1` | qualified under the evidence-version, history, closure-reliance, and reversibility conditions |
-| `M-Supplier-Approve`, identified Method | produces signed supplier approval or the explicit missing-approval stop; requires supplier-configuration responsibility and evidence access | qualified under the named access and responsibility conditions |
+| `M-Supplier-Approve`, identified Method | returns signed approval for the revision at issue or explicitly stops for lack of approval. The work depends on supplier-configuration responsibility and access to the evidence | qualified to supply the approval or the explicit stop under the named access and responsibility conditions |
 | `M-Release-Authorize`, identified Method | consumes the safety result and named evidence conditions; admitted human System `ReleaseDecider-17` performs `W-ReleaseDecision-17` under covering assignment `ASG-ReleaseDecision-17` and independently supported direct relation `AUTH-ReleaseDecision-17`; returns release, withhold, or next-slot authorization | qualified for the bounded Work, assignment, and authority scope; none proves the others |
 | `C-Evidence-Reconcile-Internal`, candidate account | eight internal cases support an account in which the versioned provisional edition, uncertainty, and earlier integration use remain traceable through reconciliation to later signed evidence before closure | retained as a candidate account; `A.3.1` identification remains open |
 | `C-Evidence-Reconcile-Supplier`, candidate account | four supplier-originated cases and one held-out supplier case support a signed-evidence branch | retained as a candidate account; `A.3.1` identification remains open |
 | `C-AI-Trace-Review`, candidate account | the account specifies a trace-suggestion contribution; `TraceReviewer-17` performs the accept/reject Work under `ASG-TraceReview-17` and `PERM-TraceAcceptReject-17`, while the AI provider holds neither | retained as a human-governed candidate account |
 
-The `provider-default AI proposal` is outside A.3.1.QM's present qualification subjects because no identified Method or candidate Method account has been supplied for it. Independently, implementing the proposal would disclose confidential geometry to the AI provider, and the proposal names no admitted human decision performer, covering assignment, or permission/authority relation. Those failures would block this use even if a candidate account were supplied.
+The `provider-default AI proposal` describes no identified Method or candidate Method account to qualify. The team can still judge the proposed disclosure. Sending confidential geometry to the provider would breach the supplier agreement, so this route is closed. The proposal also leaves the human decision maker, covering assignment and applicable permission or authority unspecified. Recover those facts before relying on any revised route that needs them.
 
 Local schema correspondence `A-17` maps signed or explicitly provisional pinout-version fields to the integration bundle and preserves the exact edition and uncertainty used. Five stored bundles support that mapping for the named schema editions. The mapping preserves the provisional basis after later signed evidence becomes the safety-closure basis. This is a local connection result, not whole compatibility.
 
-Two stops are now available. A project needing only hardware verification can stop with the qualified `M-HW-Verify`; no architecture comparison is required. A project investigating supplier reconciliation can stop with the retained `C-Evidence-Reconcile-Supplier` account and its open `A.3.1` question. EC-417 continues to C.32.MWA.PP only because the combined safety allocation, board timing, evidence routing, and recovery burden differ among whole alternatives.
+The criterion for an individual contribution determines when to stop. A project asking only whether `M-HW-Verify` fits the stated verification task can finish with its qualification. A project investigating supplier reconciliation can retain `C-Evidence-Reconcile-Supplier` and keep the `A.3.1` identity question open. EC-417 continues to C.32.MWA.PP because the alternatives combine safety work, board meetings, evidence routing and recovery differently. The project still has to establish whether the participants can carry out that work together.
 
 ### A.3.1.QM:6 - Bias-Annotation
 
@@ -110,12 +122,12 @@ Two stops are now available. A project needing only hardware verification can st
 
 - [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
-- [ ] Contribution, inputs/results, applicability, attributable burden, capability, support, authority/access, evidence, and source limits are checked as applicable.
+- [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
 - [ ] No subject receives credit for another Method or whole arrangement's result.
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.
 - [ ] Whole allocation, synchronization, composition, provider, and architecture questions remain explicit rather than hidden in individual verdicts.
-- [ ] The result states whether to stop, reject, retain, or enter C.32.MWA.PP.
+- [ ] Does the result say whether to stop, reject, retain or enter C.32.MWA.PP? If a result is missing, what calls for reconsideration, and what is still unknown?
 
 ### A.3.1.QM:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -9,11 +9,7 @@ intended subject or description, or on which subjects, conditions or times a des
 an engineer may need to identify the board and software installed in a unit. A shared part number, version,
 baseline or status can leave those questions open.
 
-Begin with the receiving decision and identify the actual Systems or intended subjects whose differences matter to it.
-Use an established configuration basis when its claims, evidence and effectivity suffice. Where a distinction is missing,
-select the item boundaries and identify the units, variants, installed software, description editions, reference baselines
-or conditions of applicability needed for that decision. State any supported correspondence needed to use one record
-with another.
+Begin with the decision. What would change your answer for a second unit of the same design, or for this unit after a repair? Trace the property at issue to the parts, connections, settings or operating history that could account for that change. Use an established configuration basis when it identifies those features for the subject and time in question. Otherwise select the item boundaries you need and establish how the records of units, variants, installations, editions or baselines correspond.
 
 The first useful result is a **decision-specific configuration basis**: an episteme that tells an engineer which actual units,
 intended referents or descriptions the decision concerns and what can be established about them, where each claim applies, what
@@ -117,13 +113,12 @@ Use [the record-and-time explanation](38-syse-13---establish-configuration-ident
 
 #### SYSE.13:4.1 - Perform the Move
 
-1. **Name the decision and differences that matter.** State the deciding Agent, question, use, project
-   System-of-interest or other subject, interval, and configuration differences that can change the result. Use existing item boundaries when they suffice.
+1. **Find the differences that could change the decision.** Identify who decides, what the project system or other subject is, and the intended use and interval. Start with the property or action the decision depends on. What determines that property or makes that action possible? Follow the relevant contributions into the system. For each, ask what can vary while the design name stays the same. A change to one part can affect some claims and leave others intact. Check separately which distinctions an agreement or rule calls for. Use existing item boundaries where they suffice.
 
 2. **Identify actual and intended subjects.** Name every subject needed by the decision—for example, an actual
    unit, part, site, or possible-future referent. State needed part–whole and structure relations; a product code
    or bill-of-material row is not the bearer.
-3. **Choose item boundaries for this use.** Start with what the engineer must locate, replace, authorize or explain. Could the same inventory describe a permitted installation and an incompatible one because the items are connected differently, assigned to different positions or fitted at different times? Keep the distinguishing relation. If the requirement holds for every interchangeable member of an identified lot, the lot and evidence of membership can suffice. Identify an individual when the action or the promised traceability requires it. Relate the item boundaries used in design, installation and service to the configuration or correspondence the decision requires. For a proposed configuration, identify the intended parts and interfaces. Establish the installed relations when the decision concerns an actual installation.
+3. **Choose item boundaries for this use.** Start with what the engineer must locate, replace, authorize or explain. Could the same inventory describe a permitted installation and an incompatible one because the items are connected differently, assigned to different positions or fitted at different times? Keep the distinguishing relation. If the relevant property holds for every interchangeable member of an identified lot, the lot and evidence of membership can suffice. Identify an individual when the action or the promised traceability requires it. Relate the item boundaries used in design, installation and service to the configuration or correspondence the decision requires. For a proposed configuration, identify the intended parts and interfaces. Establish the installed relations when the decision concerns an actual installation.
 4. **Resolve identifiers and check the direction of each mapping.** Identify the bearer of each entry under its issuing or maintaining Agent, effective interval and applicable assignment or rule. When the decision uses a correspondence between entries, state its direction and evidence. A serial number can lead to a part definition used by many units. To identify one unit from that definition, recover the additional binding that selects it. Record any information the correspondence loses.
 5. **Separate variants, units, packages, installations and editions when they matter.** Identify relevant variant descriptions and any units claimed to realize them. For
    software, identify the package and relevant description edition. When a claim concerns an installation, distinguish the installed realization from
@@ -139,6 +134,8 @@ Use [the record-and-time explanation](38-syse-13---establish-configuration-ident
    incompatibility, reconcile contradictory descriptions, qualify a lossy mapping, obtain missing evidence, or
    accept a harmless naming difference. State receiving Work, the Agent with revision authority, any blockers, and
    the conditions for reconsidering the affected claims.
+
+**Decide what can be inferred for another unit.** Take the reason the result held for the first unit. Which parts of that reason follow from the shared design and which depended on how that unit was built, fitted, set up or used? For the second unit, check the common premises once against the applicable design and establish its membership and conformity where needed. For the remaining premises, look for evidence about that unit or grounds covering the whole group. If a difference defeats the argument, identify the affected claim and obtain or qualify only the missing part. An agreed inspection of each unit remains due on the agreed terms.
 
 Identification, design, realization, integration, observation, and change Work may overlap. Receiving Work can
 rely only on claims whose bearer and effectivity are known for that use.
@@ -184,11 +181,15 @@ When a later record supplies a supported correction of the earlier account, revi
 
 ##### SYSE.13:4.4.1 - When the change time is uncertain
 
-Suppose the evidence supports an earlier state, a later state and exactly one transition between them, but bounds its time τ only by `a ≤ τ ≤ b`. The case treats the transition as one boundary: from τ onward the state is the later one. Before a the earlier state is supported; from b onward the later state is supported. At times in `[a,b)`, a claim that depends on which state obtained remains conditional unless further evidence settles it. Additional transitions, reversals or gaps require a different history.
+Sometimes the records show what changed but leave the time of the change uncertain. Mark the earliest and latest possible times. If there was just one change and the new state starts at the instant of change, use the old state before the earliest time and the new one from the latest time onward. For an observation in between, try both states. Does it matter to the decision which state the subject was in?
 
-Apply the receiving calculation or decision to the admissible event times. Retain conclusions that remain supported across them. Qualify the parts that change. If settling the receiving question warrants further work, use a suitable observation or source answer. A midpoint is an estimate only when there are grounds to use it; it is not a recovered event time.
+For example, consider how to attribute operating time across one replacement. For this calculation take a machine running continuously from hour 6 up to hour 12. Model the switch from the old part to the new one as instantaneous, sometime from hour 8 to hour 10. The operating record at 7 concerns the old part and at 10 the new one. At 9 the answer depends on when the switch occurred. The machine ran for six hours in any case.
 
-Quantities calculated from the same unknown event can vary together. If one component leaves when another enters and this is the only replacement in a continuously operating window `[u,v)`, their durations are `τ−u` and `v−τ`; their sum is `v−u` for every admissible τ. For `τ∈[8,10]` in `[6,12)`, the paired durations include `(2,4)`, `(3,3)` and `(4,2)`: the total is always 6. Combining both separate maxima would describe no admissible history. Stops, different duty or another exposure measure require the receiving practice's own calculation.
+The durations have to fit the same history. Replacement at 8 gives the parts two and four hours of operation respectively. At 9 the split is three and three. At 10 it is four and two. Crediting both parts with their separate maxima of four hours would count two hours twice.
+
+For the same calculation with other times, write `a ≤ τ ≤ b` for the unknown time of the single change. The uncertain interval is `[a,b)`. For a continuously operating window `[u,v)` containing the change, the two durations `τ−u` and `v−τ` sum to `v−u`. If several changes, reversals or gaps are possible, reconstruct the relevant histories. Stops, different duties or other measures of exposure call for the calculation appropriate to that work.
+
+Keep each conclusion that holds across the supported histories. Where it changes, identify what you would need to learn about the event and whether that inquiry is worthwhile. For a decision about a single reading, it may suffice to establish whether the change had happened by then. Use a midpoint estimate only on grounds that justify that estimate.
 
 **Return to your task.** Bring back the supported correspondence, its time limits and any remaining uncertainty. Explain which record supports which claim and which changed fact would change the answer. Use the receiving method to decide whether any gap matters, whether a further result is worth obtaining, and what subject-specific evidence or permission the decision requires. Retain unrelated usable results.
 
@@ -196,20 +197,20 @@ If you came from [EAM.3's first use (EAM.3:4.1)](../../management-dpf-suite/eam/
 
 ### SYSE.13:5 - Worked Case: Pump-Controller Variants and Ten Installed Units
 
-A pump manufacturer is deciding which of ten installed controllers may receive a cold-start protection change.
-The first export gives all ten the same product number and the status *current*. Inspection results and source
-records show four different decision-relevant groups:
+This example illustrates why one change can call for a design check shared by several units and a separate check of each installation. The manufacturer first needs to decide which of ten installed pump controllers to prepare for a cold-start protection update. The export gives all ten the same product number and status *current*.
 
-| Installed units | Observed configuration | Effect on the release decision |
+Work back from the cold-start decision. The new logic reads temperature through the IO-B input circuit and uses the TS-2 response curve. The package's compatibility statement covers that pairing. Check which units actually have it. Near the switching temperature, calibration error could reverse the cold-start decision on one unit while the other operates correctly. The manufacturer's procedure calls for current calibration evidence for each unit. Finally, can the installer apply the update to the software now on that unit? Check its installed version against the supported upgrade paths.
+
+The following evidence concerns the initial selection for preparation. The decision about monitored service comes later in `SYSE.14:5`.
+
+| Installed units | Evidence at selection | What the manufacturer can prepare |
 | --- | --- | --- |
-| S001–S004 | Input board IO-A and the older installed firmware realization. | Outside the candidate firmware package's hardware compatibility claim. |
-| S005 | Input board IO-B and temperature sensor TS-2, but no current sensor calibration evidence. | Possible candidate after calibration evidence; not currently eligible. |
-| S006–S008 | IO-B, TS-2, current calibration evidence, and an installed realization corresponding to the supported firmware lineage. | May enter the current release comparison, subject to installation and verification Work. |
-| S009–S010 | IO-B and TS-2; the database says *installed*, but current calibration evidence is absent. | Possible candidates after the missing evidence is obtained; status alone is insufficient. |
+| S001–S004 | IO-A and older firmware. | Exclude these units from this update. The package needs IO-B. |
+| S005 | IO-B and TS-2. Current calibration evidence is missing. | Check calibration and the installed software before reconsidering the unit. |
+| S006–S008 | IO-B, TS-2, current calibration evidence and verified starting versions on supported upgrade paths. | Prepare these three for installation and verification. |
+| S009–S010 | IO-B and TS-2. The database says *installed*. Calibration evidence and confirmation of the software actually present are missing. | Identify the installed versions and obtain current calibration evidence. |
 
-The candidate firmware package describes support for IO-B. To establish that a controller has the corresponding installation,
-use evidence identifying what was installed in that unit. A claim about what ran during operation also needs observations that cover that
-use.
+The hardware compatibility statement covers S005–S010 because all six have the specified pairing. Only S006–S008 also have evidence for calibration and the supported upgrade path at this point. The calibration of S006 belongs to its own measurement path. The engineer relies on the respective calibration results for S007 and S008. If a unit already has the changed package, verify that installation. Otherwise check the upgrade path from the installed version before proceeding. Use operating observations for any claim about what actually ran.
 
 A query of a competent CM arrangement could return these groups with their evidence and applicability; that
 would be sufficient for this configuration question. Here the existing records supply the unit and inspection
@@ -219,16 +220,11 @@ one-off ten-unit comparison, the team accepts the manual checking effort and kee
 with its existing change account. It does not undertake continuing mapping maintenance without a use that
 justifies it. Both alternatives need the same calibration and installation evidence.
 
-The engineering and manufacturing bills of material use different item boundaries. The checked directional
-mapping relates the engineering board item to the manufacturing board-and-harness items. It loses
-installation-routing detail and cannot be used in reverse without another check. A changed bill or later
-reuse therefore needs its applicability checked. The engineer does not designate every fastener or database
-row as a configuration item because those differences cannot change this release.
+The engineering bill of materials identifies a board item. For each applicable manufacturing revision the engineer traces that item to the board and harness entries in the manufacturing bill and checks which assemblies were fitted to the units. Several harnesses can go with the same board. A board item alone leaves the choice of harness open. To identify the engineering item from the assembly, check the correspondence for that manufacturing revision. The two bills together still leave installation routing open. For this choice the manufacturer has established that the supported harness arrangements preserve the input connection used by the logic. A change involving cable routing would need that additional detail. The engineer leaves individual fasteners outside this comparison because their identity has no bearing on the input circuit or upgrade path. Check the correspondence again if the bills or the question change.
 
-The effectivity proposal names S006–S008, the supported operating-temperature conditions, the candidate package
-edition, and the required installation and verification Work. S001–S004 are excluded; S005 and S009–S010 retain
-explicit evidence gaps. A selected reference configuration supports comparison but does not claim that every
-installed unit realizes it.
+The proposal identifies S006–S008, the package edition, the operating temperature range and the installation and verification work to undertake. S001–S004 are incompatible with this package. For S005 and S009–S010 the stated evidence is incomplete. A reference configuration can guide the comparison. Inspection and installation records establish which units match it.
+
+What if the supplier corrects the temperature range covered by the calibration basis? Keep the supported identification and installation results. Reopen the temperature claim for the part of the range that lost support. In `SYSE.19:5.2–5.3` the team has since installed the package on S006–S008 and obtains new evidence for cold operation before the service decision.
 
 The configuration basis can inform `SYSE.14` and bound the integration Work in `SYSE.11`. A claim that installation occurred or operation succeeded
 needs evidence for that unit and use. Permission and release require decisions under the applicable authority. A changed board,
@@ -253,7 +249,7 @@ epistemic status when broad field evidence is unavailable.
 ### SYSE.13:7 - Conformance Checklist
 
 - [ ] The configuration basis covers the receiving decisions and the differences that could change them.
-- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. A family or lot claim has grounds for the members and conditions it covers.
+- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. For a family or lot, establish which claims follow from shared properties and which premises need evidence for each unit. Check the membership and operating conditions on which that conclusion depends.
 - [ ] A conclusion using a description, package, installation or observation has the correspondence it needs to the configuration in question.
 - [ ] Each load-bearing effectivity claim names the units or lots, sites, intervals, and conditions required by
       the use.

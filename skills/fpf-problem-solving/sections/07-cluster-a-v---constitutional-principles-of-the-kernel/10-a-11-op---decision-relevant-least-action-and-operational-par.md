@@ -1,40 +1,42 @@
-## A.11.OP - Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement
+## A.11.OP - Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory
 
 > **Type:** Part A pragmatic principle pattern
 > **Class:** `Prag`
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Plain name.** Keep only work that changes a substantive choice or result, or protects a condition on which the use relies.
+**Plain name.** What would be lost if we left this step out?
 
-**Primary reader.** A practitioner or designer deciding whether one proposed action or supporting apparatus should be mandatory.
+**Primary reader.** A practitioner or designer deciding whether to make an action or the use of a particular tool, model or other apparatus mandatory.
 
 ### A.11.OP:1 - Problem frame
 
-**Use this when.** Use this pattern when someone proposes making an action or apparatus mandatory and a plausible question remains: does this requirement change the subject work, or does it only make the route look controlled?
+**Use this when.** Someone proposes making a new or existing step compulsory. Who would lose which result, basis for a decision or means of recovery if the step were omitted? Would they lose it on every occasion or only in circumstances the performer can recognize in time?
 
-The primary `EntityOfConcern` is one proposed mandatory requirement under one declared use and one substantive horizon. The pattern screens the requirement for a substantive contribution. A contribution is necessary, but does not alone make the work obtainable, worthwhile or obligatory; *action*, *apparatus*, *requirement*, and *horizon* keep their ordinary meanings.
+The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Identify the nearest decision, result, assurance or recovery that depends on the step. This sets the horizon for judging its contribution. A rule about repeating work also calls for a look at what is already available.
 
-**First useful result.** Return one of two short answers:
+**First useful result.** Say where the step contributes and what that contribution warrants.
 
-- retain the requirement for this use and horizon because it has a named substantive contribution and its direct choice, realization, assurance or authority basis justifies requiring the work; or
-- remove the requirement or leave it optional because it has no such contribution, or because a contribution does not justify its burden for this use.
+- Propose a rule for the cases in which leaving the choice open would put a needed contribution at risk and the proposed step is feasible and worth its cost. Identify who can adopt the rule.
+- Elsewhere, leave the step optional or omit it within the discretion available. If another use relies on it, preserve that contribution before dropping the step.
+
+Apply a rule already in force on its own terms, including any exceptions (§4.4).
 
 For a proposed inquiry whose worth is still open, use `C.11.DUA` to compare what can be gained with feasible effort, delay, opportunity cost and downside; use `C.11` when a current chooser and options need a local choice. Finish with the supported answer and feasible continuation, which may retain the current action, narrow a claim or decline an unsupported use.
 
-Ordinary use needs no score or separate record. State the disposition together with the receiving decision, result, reliance, or recovery condition that justifies it.
+For ordinary use, a short explanation of the decision and what depends on it suffices. Keep a record when another participant needs one.
 
-**Three recognition cases.**
+**Examples of contributions to check before adopting a rule.**
 
 - A team has added a second status update before a repair decision. Every possible status leaves the same repair action, and no later user relies on the duplicate update.
 - A laboratory considers a bounded probe that leaves today's setup unchanged but can determine which of two methods will be used next week.
 - A release route contains both a deterministic build step that creates the selected publication and an assurance check whose evidence is consumed by the release decision.
 
-These are one recurring problem across unlike situations: mandatory effort can be ceremonial, immediately productive, decision-relevant only later, or necessary because another use relies on the assurance or recovery condition it preserves.
+For each proposal, identify which work depends on the step and how. That tells you where to look for the consequence of leaving it out, even if today’s decision stays the same.
 
-**What goes wrong if missed.** Requirements accumulate because each sounds prudent in isolation, while their possible results change no substantive choice and produce no selected result. The opposite error removes exploration, deterministic realization, safety evidence, recovery support, or a small discriminating cue merely because it does not change the next administrative state.
+**What goes wrong if missed.** Steps accumulate because each sounds prudent. They take time from the work they were meant to support. The opposite error removes exploration, deterministic realization, safety evidence, recovery support or a discriminating cue because the next administrative action stays the same.
 
-**What this buys.** The practitioner can remove ceremony without treating the fewest steps as the goal. Useful exploration, realization work, assurance, option preservation, and recovery remain when their receiving use is named.
+**What this buys.** A team can cut redundant work while preserving a needed result, a later choice, the evidence for a decision or a way to recover.
 
 **Not this pattern when.**
 
@@ -47,11 +49,11 @@ These are one recurring problem across unlike situations: mandatory effort can b
 
 ### A.11.OP:2 - Problem
 
-Methods and their administrative or support arrangements can accumulate apparatus, such as duplicate reads, checks, and handoffs. Each addition can be defended by a possible future benefit. If hypothetical usefulness is enough, every requirement survives. Attention and elapsed time then move from the subject result to the route's own states and receipts.
+Checks, handoffs and repeated readings can become routine long after their use has changed. An unspecified future benefit can excuse keeping any of them. Carrying them out and recording their completion takes effort that the team could put into the work itself.
 
 Simple minimization fails in the other direction. A deterministic assembly step may have no rival outcome yet still create the selected result. A decision maker may use new information to change a later policy while leaving the immediate action unchanged. A safety check may return the expected result while supplying evidence on which release reliance depends. A practitioner may use a recovery cue to avoid continuing from the wrong place. Counting branches, steps, documents, or minutes does not distinguish those cases.
 
-The problem is therefore not how to minimize action in general. It is how to admit one proposed mandatory requirement only when a materially plausible difference reaches a named substantive use, without weakening the direct authority that governs the action.
+A designer needs grounds for including a step and for deciding when to insist on it. Those grounds can support a proposal to change a rule already in force. Who can change it depends on the rule or agreement.
 
 ### A.11.OP:3 - Forces
 
@@ -67,17 +69,21 @@ The problem is therefore not how to minimize action in general. It is how to adm
 
 ### A.11.OP:4 - Solution
 
-Apply one bounded admission question before making the proposed action or apparatus mandatory.
+First establish what depends on the step. Then decide which cases justify a rule and whether you have the authority to adopt it.
 
-> **Admission rule.** An author or method designer **MUST NOT** make a proposed action or apparatus mandatory unless at least one materially plausible result can change a named substantive decision or branch within the declared horizon, the action realizes an already selected transformation or required subject result, or removing it changes a named assurance or recoverability condition on which the declared use relies.
+> **Admission rule.** An author or method designer **MUST NOT** make a step or the use of an apparatus mandatory unless it qualifies on at least one of these grounds (§4.2).
+>
+> - A materially plausible result could change a specified decision within the horizon.
+> - The step carries out part of the chosen transformation or supplies a needed result.
+> - Omitting the step would affect assurance or recovery on which a specified use relies.
 
-Passing one branch establishes only a substantive contribution for this use and horizon. It does not establish that the work can be obtained or is worth requiring. Complete any live worth or choice question through its direct owner before selecting the requirement.
+A contribution can justify keeping a step available. Before insisting on it, establish when the work is feasible, worth doing and within the authority of whoever sets the rule.
 
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
-1. Name the proposed requirement and the declared use for which mandatory status is being considered.
-2. End the horizon at the nearest named substantive decision, receiving use, selected transformation result, assurance use, or recovery use that can justify the requirement.
-3. Name the possible result or removal consequence that reaches that horizon. Do not use the requirement's own status, completion flag, receipt, or other administrative transition as its receiver.
+1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
+2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
+3. Ask what the participants could still do if they left the step out. Include results that are already available. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
 
@@ -89,97 +95,103 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 | **Selected realization** | The action performs a required part of an already selected transformation or obtains the required subject result. A deterministic step needs no fabricated rival outcomes. | This branch establishes the action's contribution to the selected result; it presupposes selection and leaves feasibility, authorization, actual Work, and result status to their direct owners. |
 | **Assurance or recoverability preservation** | Removing the action changes a named assurance or recoverability condition on which the declared use relies. | This branch preserves that condition; its required level and evidential basis come from the direct assurance or recovery owner. |
 
-Compare the situation with and without the requirement. A passing branch removes the objection that the work contributes nothing. Retain it only as far as its direct basis justifies requiring it. An already selected transformation or established reliance can supply that basis without another comparison.
+**Test the step and then the rule.** Compare the work with and without the step on the occasion in question. Check how far any earlier result still serves each affected use (C.19.2). For example, a stored calculation can settle a design choice while an agreement to repeat the calculation independently still calls for work. Establish what the agreement covers (§4.4).
+
+For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
+
+Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? A common way may itself matter when others rely on repeating the operation or comparing its results. C.42 §4.1 develops the change across all affected uses.
 
 When a proposed inquiry could matter but its worth remains open, apply `C.11.DUA` to the demand and receiving question. Identify the attainable observation, what it could change, and its whole cost within the receiving horizon. Compare available continuations through `C.11` when a local choice is needed. A useful possible result can still arrive too late, require unavailable means, or cost more than its contribution. Keep the presently supported answer or select a feasible alternative under its limits. Do not invent an OptionSet or an inquiry merely to certify that none is needed.
 
-If no branch passes, remove the requirement or leave it as an optional convenience. Convenience and prior investment do not supply the missing receiving difference.
+If the step makes no contribution in the cases under consideration, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
 
 #### A.11.OP:4.3 - Judge material plausibility through the subject claim
 
-*Materially plausible* means more than logical possibility and less than certainty. The direct owner of the claimed consequence supplies its standard of evidence. A low-probability result can remain material when its consequence changes exposure or the admissible policy. A large information volume is material only when some possible result changes a named receiving use.
+To judge whether a consequence is *materially plausible*, establish how omission could produce that consequence in this work. Assess the evidence by the standards of the practice involved. A rare outcome can matter if its consequences change which risks the participants can accept. For a proposed inquiry, ask what use would change with the finding, however much information the inquiry might collect.
 
-When the branches cannot be distinguished, name the claim and missing basis and return them to that claim's direct owner. Keep the qualified answer already supported. A bounded experiment is one possible continuation only when an attainable result and worthwhile contribution justify its whole burden under §4.2. Unresolved usefulness alone does not select an experiment or create permanent mandatory status.
+A step may contribute in several ways. If one contribution is uncertain, say which decision or use is in doubt and what evidence is missing. Keep the conclusions supported by the other contributions. Consider an experiment only when a finding you can obtain could improve the decision enough to justify the full cost (§4.2).
 
 #### A.11.OP:4.4 - Return authority and claims to their direct owners
 
-Apply this screen within the authority defined by the applicable rule or undertaking. Establish where the obligation and its evidence threshold come from. One body can set a requirement, another can apply it and a third can hear a dispute. Use a current rule or earlier decision when it settles the case. If a dispute remains, establish who may interpret, review, waive or amend the requirement under those terms.
+Start with the applicable rule or agreement. Who undertook to supply a result? Who undertook to carry out a particular operation, how often and for which cases? Check how fulfilment is judged and what evidence is accepted. A party that can accept a result may have no power to waive an agreed operation. When the current terms or an earlier decision settle the question, apply them. For a dispute identify who can interpret the terms, hear the dispute, grant an exception or change the rule.
 
-When the requirement itself is being appraised, use `C.11.DUA` to compare the protected bearer and interest, the threshold and horizon, the causal contribution claimed, and who bears the burden. Identify who can amend the requirement and whether that amendment is feasible in time. Keep its merits and present force distinct: neither a protective label nor a burdensome rule settles the merits, and an unfavorable appraisal supplies no unilateral waiver. The legal, ethical and domain claims remain with their direct owners.
+When appraising the rule, use `C.11.DUA`. Whom does it protect, against what and over what period? Which decisions would change under a proposed alternative and who bears the costs and risks? Establish whether those empowered to amend the rule could do so in time. Apply the terms in force until a change takes effect. Use the relevant legal, ethical and professional guidance to decide the questions within each field.
 
-A passing branch establishes only the named contribution. Every downstream claim remains with the direct pattern named in Relations; obtain the required result by value instead of treating this screen as its substitute.
+Use the patterns in Relations to establish the grounds for the choice, evidence or authorization still needed.
 
 #### A.11.OP:4.5 - Keep the result light and reopenable
 
-For ordinary use, a short answer can be:
+For an ordinary decision, identify the work affected and the grounds for retaining or omitting the step.
 
-> Keep `<requirement>` for `<declared use>` until `<nearest substantive horizon>` because `<named contribution and the basis for requiring this work>`.
+**Example of conditional reuse.**
 
-or:
+> Use the verified copy when it matches the selected sources and settings, the publisher accepts it and the order calls only for that edition. Otherwise check what needs building or verifying.
 
-> Remove or demote `<requirement>` for `<declared use>` because keeping and removing it produce the same substantive decision and result and change no relied-on assurance or recovery condition.
+**Example of an optional report.**
+
+> Leave the second report optional. The repair team sees the same current information in the first report, and everyone who needs an audit trail or a way to resume can use the first one too.
 
 If a proposed inquiry has a contribution but is unavailable or not worthwhile, finish with the current supported answer and selected continuation. Keep a short reason or limitation in that result when the recipient needs it; add no empty probe fields or separate omission account.
 
 Record the disposition in the existing record kind appropriate to a named later use when its recipient must cite, compare, audit or rely on it. Otherwise the supported answer is complete.
 
-Reopen the disposition when the horizon, plausible results, selected transformation, direct duty, assurance floor, recovery reliance, or burden-bearing alternative changes.
+Reconsider the decision when the work, available alternatives or costs change, when another use depends on the result, or when a rule, agreement or need for evidence or recovery changes.
 
 #### A.11.OP:4.6 - Keep framework layers distinct
 
-FPF owns this cross-domain admission principle. A Method Engineering DPF may use it when deciding which requirements should be mandatory in a named Method situation; that DPF still owns the Method-specific design. A local practice framework may bind the principle to its own execution and assurance mechanisms. Those mechanisms retain local scope, and the FPF admission condition must still be established for the declared use.
+FPF supplies the test for making a step mandatory. A Method Engineering DPF can explain which uses depend on a particular operation. A local practice framework can specify how participants perform and check it in one organization. Apply the test to the work covered by each proposal.
 
 ### A.11.OP:5 - Archetypal Grounding
 
 #### A.11.OP:5.1 - Duplicate status update and deterministic publication build
 
-A publication repair route asks for a second status update immediately before the repair decision. The update has the same possible values as the first one. None changes `repair`, `stop`, or `publish`, no receiver cites it, and removing it changes no assurance or recovery condition. The second update passes no branch, so the route removes it or leaves it as an optional convenience.
+**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The first update already reports the same current facts. The second would give the team no new observation on which to change its choice to repair, stop or publish. No other participant needs the second update for evidence or recovery. The team leaves it optional.
 
-The same route runs a deterministic build after the sources and publication form have been selected. The build has no decision-changing outcome by design, but it assembles the selected sources into the required publication. It passes selected realization and remains. Any claim about the assembled publication or its release still needs its direct owner.
+**Example of deciding when to repeat a necessary operation.** The team also prepares a publication. Given the selected sources and settings, a deterministic build produces that edition. When the edition is missing, the team keeps the build because it creates the publication. After a build, the team can compare the selected inputs, including the build tools and settings, with the recorded inputs and verify the resulting file. If the order calls only for the edition and the verified file meets the delivery terms, the team can use it. If the record omits a setting that affects the output, the team must establish the match another way or rebuild. When the order includes an independent rebuild to check reproducibility, the team performs it and compares the outputs. The first copy then serves as a basis for comparison. The publisher decides whether to release the edition.
 
 #### A.11.OP:5.2 - Exploration whose value appears in a later decision
 
-A maintenance team must choose next week between Method A and Method B for a recurring seal failure. A bounded probe performed today can return one of three observations: evidence favoring A, evidence favoring B, or an unresolved result that triggers a hold. Today's immediate action is unchanged, but every possible probe result has a named effect on the later Method-selection decision.
+**Example of a step whose value depends on a later choice.** A maintenance team is considering two methods for a recurring seal failure. Next week it can use Method A, use Method B or defer the repair. An investigation today could distinguish a fault that A addresses best, one that B addresses best, and a third case in which the team still cannot identify a suitable repair. The team would take the same immediate action on the equipment in all three cases.
 
-The probe passes the contribution screen. Its horizon ends at that named selection and window. The team still has to decide whether to obtain it.
+Would the findings change next week’s choice? Compare the team’s best decision now with the decision it could make after each finding.
 
-For a constructed comparison, suppose A, B and holding are all available within the applicable operating constraints. The team minimizes expected hours of later rework or deferral over the same maintenance horizon. Its current model gives three conditions with weights 0.4, 0.4 and 0.2:
+Suppose all three courses are available under the operating rules. The team wants to minimize expected hours of rework or deferral over the same period. In this illustration it assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
 
-| Selected continuation | Condition favoring A | Condition favoring B | Unresolved condition |
+| Decision | Fault best addressed by A | Fault best addressed by B | Repair remains uncertain |
 | --- | --- | --- | --- |
 | Method A | 0 hours | 10 hours | 5 hours |
 | Method B | 10 hours | 0 hours | 5 hours |
-| Hold | 4 hours | 4 hours | 4 hours |
+| Defer repair | 4 hours | 4 hours | 4 hours |
 
-These are illustrative planning inputs. On this basis, A and B each cost five expected hours; holding costs four. Suppose the probe distinguishes the three conditions in time. Choosing A, B or holding after its result costs 0.8 expected hours before probe effort.
+Without the investigation, A and B each cost five expected hours and deferral costs four. Suppose the investigation reliably identifies which column applies in time for the choice. Choose A in the first case, B in the second and defer in the third. The remaining expected cost is 0.2 × 4 = 0.8 hours. The information could therefore save 3.2 hours before counting the work to get it.
 
-At one hour for the whole probe, the total is 1.8 hours, so the team selects the probe and the stated conditional continuation.
+At one hour for the whole investigation, the expected total is 1.8 hours. The team investigates and uses the finding to choose.
 
-At five hours for the same probe, still available before selection, the total is 5.8 hours: the completed advice is to hold on the current basis. If the probe cannot return before selection, its information does not serve this horizon. The operating constraints and uncertainty remain visible in each answer.
+At five hours for the same investigation, the expected total is 5.8 hours. The team defers on the information it has. A finding that arrives after the decision also loses this use. The cost comparison applies within the stated operating rules.
 
-If instead the team establishes that every materially plausible observation leads to Method A and no other reliance changes, the probe fails even the contribution screen for that use. The team can choose A directly, without inventing a study and then recording why it was omitted.
+Now change the forecasts so that the team would choose A on every plausible finding. If nothing else depends on the investigation, choose A directly. The earlier comparison made the cost of inquiry decisive. Here the inquiry has lost its contribution to the decision.
 
 #### A.11.OP:5.3 - Assurance evidence with an unchanged operating decision
 
-A pressure-system release check is expected to confirm the current operating decision. The release authority nevertheless relies on its evidence, and omission changes the accepted exposure for release. The check passes assurance preservation even when its most likely result leaves the operating branch unchanged.
+**Example of preserving evidence while dropping duplicate work.** A release authority relies on evidence from a pressure-system check. The team expects the check to confirm its operating decision. Without the evidence the authority would lack grounds to accept the exposure associated with release. The check therefore contributes to assurance.
 
-`B.3`, the applicable evidence pattern, and the release authority set the assurance floor and disposition. A.11.OP returns only that the check is non-ceremonial for this named release reliance. A candidate check qualifies here only when the relying condition, exposure change, and direct owner are known.
+Establish the assurance needed for this release under the applicable rule, using `B.3` and the relevant evidence pattern. The release decision rests with the authority that uses that evidence.
 
-Now consider a local rule requiring a copy of the same accepted check record. In this constructed case, every relying reader already has the original, and retyping adds no independent verification. It consumes the technician's only hour available for correcting an identified defect. The local rule owner can amend this copying requirement today while retaining the required check and its accessible evidence. The useful amendment is to use the original record and recover that hour for correction. The protected people and pressure-system condition, the lost correction opportunity and the feasible authority to amend supply the comparison.
+A local rule also calls for retyping the accepted record. Everyone relying on it already has the original. Retyping adds no independent verification and would take the technician’s only hour available for correcting an identified defect. The body empowered to amend the rule can do so today. The team proposes accepting the original, keeping the check and using that hour for the correction.
 
-If the amendment cannot be obtained in time, the technician follows the applicable requirement or authorized hold route; a favorable merits comparison alone does not authorize omission.
+Once that change takes effect, the technician can use the original. If the change comes too late, the technician follows the current rule or uses an authorized procedure to put the release on hold.
 
 #### A.11.OP:5.4 - Recovery cue and discriminating language
 
-After an interrupted multi-part analysis, a small progress marker identifies the last closed item and the next item. Removing it can cause the practitioner to repeat completed work or resume from the wrong branch. The marker passes recovery preservation while that continuation use relies on it. If the task is short and the next item is already unambiguous, the marker becomes optional.
+**Example of a recovery aid.** After an interruption, a progress marker tells the analyst where to resume a long analysis. Without it, the analyst could repeat completed work or miss an unfinished part. On a short job where the analyst can already see where to resume, the marker is optional.
 
-In another case, a sentence must distinguish a reusable Method from dated Work that enacted it. The distinction changes whether the practitioner repairs a description claim or a performance claim. The requirement to preserve that distinction passes the decision-changing-result branch for this use. Other terminology remains informative unless a named interpretation or action depends on it.
+**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Did its instructions call for the check? Did the team perform it in the Work under review? If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
 
 #### A.11.OP:5.5 - Speculative compliance without a receiver
 
-A team proposes generating a compliance packet for possible future reuse. No applicable authority or named receiving use has been established for the packet, so it passes no branch and is not mandatory.
+**Example of a proposed rule without a known use.** A team proposes preparing a compliance packet on every job for unspecified future reuse. The team finds no applicable duty or decision, delivery, assurance or recovery that depends on the packet. It leaves preparation optional.
 
-If an applicable duty or relying receiver is later established, reopen the disposition under that direct authority. The earlier speculative possibility was not evidence that the duty already existed.
+Reconsider that choice if a participant identifies a use or an applicable duty. For a duty, check which jobs it covers and when it took effect.
 
 ### A.11.OP:6 - Bias-Annotation
 
@@ -197,14 +209,14 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 
 | Check | Passing condition |
 | --- | --- |
-| `CC-A11.OP-1` Governed requirement | One proposed mandatory requirement, one declared use, and one nearest substantive horizon are recognizable. |
-| `CC-A11.OP-2` Substantive receiver | The justification reaches a named subject decision, receiving use, selected result, assurance use, or recovery use; the requirement's own route state is not its receiver. |
-| `CC-A11.OP-3` Three-branch comparison | Keeping and removing the requirement have been compared through decision-changing result, selected realization, and assurance or recoverability preservation. |
+| `CC-A11.OP-1` Proposed step | Which action or use of apparatus is under consideration, on what occasions and up to which decision, result, assurance or recovery? |
+| `CC-A11.OP-2` Substantive receiver | Identify the receiving use and what it depends on beyond recording that the step was completed. |
+| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
 | `CC-A11.OP-4` Material plausibility | Each claimed difference has the basis appropriate to its subject, evidence, risk, causal, decision, or assurance claim; bare logical possibility and information volume are insufficient. |
-| `CC-A11.OP-5` Deterministic realization | A required deterministic step is retained when it realizes the already selected result without fabricated outcome branches. |
+| `CC-A11.OP-5` Deterministic realization | Keep the step when it produces a needed result that would otherwise be missing. Check separately whether anyone undertook to perform it again. |
 | `CC-A11.OP-6` Delayed decision value | For an inquiry proposed for a later decision or reliance, at least one materially plausible result reaches that named use inside the horizon. This contribution is not sufficient to require acquisition; a live inquiry decision also establishes obtainability and worthwhile contribution under its direct owner. |
 | `CC-A11.OP-7` Assurance boundary | A retained assurance or recovery action names the relied-on condition, the rule setting the floor and the applicable evidence requirements. Where a further decision is needed, identify who is empowered to make it. |
-| `CC-A11.OP-8` Disposition boundary | Passing a branch establishes contribution only. The final disposition uses the applicable choice, realization, assurance or authority basis; appraisal of a requirement's merits remains separate from its current force. |
+| `CC-A11.OP-8` Disposition boundary | What would the team lose if the performer could choose another way? Identify the grounds for insisting on this step and any rule or undertaking in force. For a proposed change identify who can make it and when it could take effect. |
 | `CC-A11.OP-9` Light result | Ordinary use ends in a direct disposition with the basis needed for its use; a durable result uses an existing record kind required by a named later use. |
 | `CC-A11.OP-10` Direct-owner return | Each downstream claim remains with the direct pattern named in Relations and is obtained from that pattern by value. |
 | `CC-A11.OP-11` Reopen condition | The disposition names or makes recoverable which change in horizon, result, transformation, duty, reliance, or alternative can reopen it. |
@@ -216,9 +228,9 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 | --- | --- | --- |
 | **Fewest steps wins** | Deterministic realization, exploration, assurance, or recovery is deleted because it adds work. | Apply all three branches and compare substantive consequences, not step count. |
 | **Next-click horizon** | A probe is judged useless because it changes a later decision rather than the next administrative action. | End the horizon at the nearest named substantive receiver and state the dependency. |
-| **Infinite downstream usefulness** | Any requirement survives because it might help an unnamed future user. | Require a named receiver, decision, reliance, or recovery use; otherwise remove or demote it. |
-| **Administrative self-receiver** | A receipt is justified because it updates the route state that exists only to carry the receipt. | Name a subject decision or reliance outside the requirement's own administration. |
-| **Fabricated alternatives for deterministic work** | A build or transformation step must invent outcome branches to look decision-relevant. | Retain it through selected realization when it performs the already selected result. |
+| **Infinite downstream usefulness** | A step stays mandatory because it might help an unnamed future user. | Identify the decision, result, assurance or recovery that depends on it. Where none does, leave it optional within the discretion available. |
+| **Administrative self-receiver** | A receipt is justified because it updates the route state that exists only to carry the receipt. | Name a subject decision or reliance outside the process for recording completion. |
+| **Fabricated alternatives for deterministic work** | A build or transformation step must invent outcome branches to look decision-relevant. | Identify what it produces and when that result would otherwise be missing. |
 | **Precaution label as assurance** | Calling a step “safety” or “compliance” creates an unsupported floor. | Name the direct authority, evidence, exposure, and relied-on condition; return their disposition to the direct owner. |
 | **Possible contribution as sufficient reason to require work** | A probe is demanded because it could matter, despite unavailable means, excessive burden or a missed receiving window. | Establish contribution here; complete the live demand or choice question through C.11.DUA or C.11 and retain a useful current answer when acquisition is not selected. |
 | **Mandatory parsimony record** | The screen creates the same ceremony it is meant to remove. | Give the disposition and its needed explanation in ordinary language; use a durable episteme only when a named later use needs it. |
@@ -226,19 +238,19 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 
 ### A.11.OP:9 - Consequences
 
-The pattern changes practice before a requirement is installed. A designer names the receiving horizon and checks what keeping or removing the requirement changes. Duplicate status work becomes removable without making “less paperwork” a universal argument. Deterministic transformations remain because they produce the selected result. Exploration, assurance, recovery, and small cues have a substantive reason to remain when their delayed or relied-on consequence is explicit. Their direct basis determines whether to require them; a relevant but excessive inquiry can give way to a qualified current answer.
+A designer can now explain why an operation belongs in the method, when a previous result suffices and what would justify insisting on a fresh performance. A contribution to a later decision, to assurance or to recovery can justify a step even when it produces no immediate change. Cost and feasibility can still favour a different course.
 
 | Benefit | Cost or boundary |
 | --- | --- |
 | Mandatory effort is tied to a decision, result, reliance, or recovery use. | The designer must name that receiving use instead of appealing to generic prudence. |
 | Immediate and delayed value are distinguished without a universal calculation. | Material plausibility still depends on the applicable subject, evidence, risk, or assurance basis. |
 | Ordinary application stays conversational. | Consequential or disputed use may need an existing claim-bearing episteme for its relying consumer. |
-| Direct owners remain intact. | The screen decides only whether the requirement is non-ceremonial for the declared use and horizon. |
+| Responsibility for each decision stays clear. | This test establishes what depends on the proposed step. Establish who can change a rule under the terms that give it force. |
 | Local closures can remove speculative work and still reopen. | A changed horizon, duty, result, reliance, or alternative can reverse the earlier disposition. |
 
 ### A.11.OP:10 - Rationale
 
-Operational parsimony is about relevance, not abstract minimization. The fewest-step method can be wrong when one additional action realizes the chosen result, changes a later policy, or preserves a relied-on condition. The longest method can also be wrong when its extra actions have no substantive receiver. Comparing keeping and removing one proposed requirement makes that difference visible without inventing a global cost function.
+A shorter method can cost the team a later choice, the very result it set out to produce or the ability to recover. A longer one can repeat work that already serves every affected use. Comparing the actual consequences of omitting one step gives the designer grounds for a rule without imposing a single measure of cost on all those uses.
 
 The three branches distinguish contributions that a step-count screen would confuse. Decision-changing result recognizes exploration and discrimination. Selected realization recognizes deterministic work. Assurance or recoverability preservation recognizes a named relied-on condition. None alone establishes obtainability, net value or an obligation. Existing selection or reliance can settle the need; otherwise the direct choice or demand method completes it. This preserves useful work while allowing a probe that could matter to lose against an available continuation.
 
@@ -257,13 +269,13 @@ The rule coordinates existing decisions, transformations, results, evidence, ass
 ### A.11.OP:12 - Relations
 
 - **Classified by:** `E.3` as one `Prag` principle. It primarily advances P-1 Cognitive Elegance, P-7 Pragmatic Utility, P-10 Open-Ended Evolution, and P-11 State-of-the-Art Alignment while respecting the other Pillars.
-- **Coordinates with:** `A.11` for whether an ontology addition is needed. A useful operational requirement does not by itself require a new ontology value; an admitted value does not by itself justify mandatory work.
-- **Coordinates with:** `E.11.PUA` and `E.11.PUR`, which govern use, recommendation, coordination, and reuse after a pattern has been selected. A.11.OP asks whether an extra mandatory requirement belongs in the first place.
-- **Coordinates with:** `C.11.DUA` for the merits and feasible continuation of an advice or evidence demand, including a single requirement with no live OptionSet; `C.11` for a current local choice and probe-worthiness; and `C.19.2`, `A.19`, and Method Engineering for their apparatus, architecture or Method comparisons. A.11.OP supplies the contribution screen. These direct owners complete the applicable demand, selection or configuration question.
+- **Coordinates with:** `A.11` for the separate question of adding an ontology value. A useful step can be described in existing terms. Adding a term leaves open when to perform the step.
+- **Coordinates with:** `E.11.PUA` and `E.11.PUR`, which govern use, recommendation, coordination, and reuse after a pattern has been selected. A.11.OP asks whether a step needs to be mandatory.
+- **Coordinates with:** `C.11.DUA` for the merits and feasible continuation of an advice or evidence demand, even when a single proposal is under discussion; `C.11` for a current local choice and probe-worthiness; and `C.19.2`, `A.19`, and Method Engineering for their apparatus, architecture or Method comparisons. A.11.OP supplies the contribution screen. These direct owners complete the applicable demand, selection or configuration question.
 - **Coordinates with:** `E.13` for proxy-to-value repair and `E.23` for operations inside repeated evaluated improvement. A.11.OP retains the initial action-admission question.
-- **Coordinates with:** `A.3.1` and `A.3.2` for Method and MethodDescription identity, `A.15.1` for dated Work, and `A.15.7` for next-action choice during ongoing Work. A.11.OP governs design-time admission of the requirement.
+- **Coordinates with:** `A.3.1` and `A.3.2` for Method and MethodDescription identity, `A.15.1` for dated Work, and `A.15.7` for next-action choice during ongoing Work. A.11.OP governs the proposal to make the step mandatory when designing the Method.
 - **Constrained by:** applicable law and regulation, `E.5` Guard-Rails, `A.10` reliance boundaries, `B.3` assurance floors, and any other direct subject or authority pattern for the use.
-- **Consumed by:** Method Engineering and other DPFs when they decide whether domain-specific requirements or support apparatus deserve mandatory status. Those frameworks retain their domain decisions and evidence.
+- **Consumed by:** Method Engineering and other DPFs when they assess proposed steps and support arrangements in their domains. `C.42` uses the contribution test when changing a recurring method across its uses.
 - **May be specialized by:** local practice frameworks for execution and assurance. Their local arrangements remain local rather than FPF authority.
 
 ### A.11.OP:End

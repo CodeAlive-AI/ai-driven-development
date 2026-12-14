@@ -11,7 +11,7 @@ Name the decision or operating claim the account must support. Identify its subj
 
 This pattern governs the construction and maintenance of that account within continuing operations. The responsible practitioner uses the account to make any operating decision required. Use an adequate existing account directly when its meaning and evidence fit. Statistical estimation, causal investigation or a professional acceptance judgment needs its own method when the receiving claim requires it.
 
-Suppose forty service requests have all reached their due dates. Twenty-seven finished on time, three finished late and ten remain open. Reporting 27 out of 30 completed requests as “90% on time” leaves the overdue open work out of the service judgment. The due-request account shows 27 out of 40, or 67.5%. Recovering the question changes which of these true calculations is useful.
+For example, suppose the service objective covers all requests due this month. At a cutoff after all forty deadlines, twenty-seven requests had finished on time, three late and ten were still open. Timely service was 27 out of 40, or 67.5%. The 90% figure, 27 out of 30, describes only requests completed by the cutoff. The service question determines which requests count.
 
 ### OPS.15:2 - Problem
 
@@ -37,13 +37,13 @@ Name who will use the account, the decision or claim at issue, and when the answ
 
 Identify the operating subject and the result of concern. For each needed claim, recover its population: requests, test attempts, accepted packages, shifts, incidents or another explicitly defined set. Preserve the service boundary relevant to the recipient, including work that waits before entering the visible internal workflow.
 
-Inspect existing accounts and observations before adding collection. Reuse one whose subject, conditions, time and definition fit. If a current qualified result already supports the requested claim or action, return it with its limit.
+Inspect existing accounts and observations before adding collection. If the subject, population, timing, terms, definitions and sources fit, give the answer they support and its limits. Check what else the parties agreed to deliver. For example, an existing total may answer a question about performance while a promised account of individual cases remains due.
 
 #### OPS.15:4.2 - Define the claims and measures
 
 For each quantity needed for the account, make its meaning recoverable. A ratio needs its numerator, denominator and eligibility rule. A duration needs its start, end, unit and treatment of unfinished cases. A count needs its event or result identity, observation window and duplication rule.
 
-Choose the interpretation with the receiving use. Completed-only cycle time may describe completed work; it cannot by itself describe how all admitted work is progressing. A due-date cohort contains work whose required completion date falls within the selected period. Open work whose deadline has passed differs from open work whose deadline lies in the future.
+Choose the measure for the decision. For example, cycle times of completed requests describe those requests. To judge progress on all admitted work, include the time the open requests have already spent waiting or in service. A due-date cohort contains work whose deadline falls within the selected period. Open work whose deadline has passed differs from open work whose deadline lies in the future.
 
 Use the following questions only where their answers affect the claim:
 
@@ -55,7 +55,7 @@ Use the following questions only where their answers affect the claim:
 | How is the value obtained? | Source, measurement rule, sampling and missing data determine what the number supports. |
 | Can the values be compared? | Changed definitions, methods, mix or conditions may require recalculation on a common basis. |
 
-Keep uncertainty explicit when it affects the claim or decision. Use an interval, separate unknown category or qualified estimate appropriate to the claim. A precise display does not remove missing observations.
+Describe uncertainty that matters to the decision. Show which cases remain unclassified, give bounds or use an estimate suited to the claim. Section 4.5 explains how to decide whether the gaps matter.
 
 #### OPS.15:4.3 - Reconcile source events and subjects
 
@@ -79,11 +79,19 @@ A shared table is appropriate when it preserves these meanings. Separate views a
 
 #### OPS.15:4.5 - Stop when the evidence suffices and refresh when its grounds change
 
-Ask whether unresolved detail can still affect the requested claim or decision. If even the favorable bound misses the criterion, the uncertainty need not be resolved for that conclusion. Other work may still need the detail for recovery, fairness, required assurance or a different decision; keep those uses separate.
+Ask what difference the missing observations could make. For a target of **at least a stated proportion** of eligible cases, first establish which cases count. If the group is fixed and nonempty and each case counts once, find the smallest whole number of successes that would meet the target. Count confirmed successes. Add the unclassified cases to that count to obtain an upper bound.
+
+* If the confirmed count already reaches the target, the group met it. If even the upper bound falls short, the group missed it.
+* If the confirmed count falls short but the upper bound reaches the target, check what the records already tell you about the unknown cases together. A batch total can settle the count while leaving individual outcomes unknown. If the group could still have met or missed the target, identify a record that could settle the question or narrow the range.
+* If the uncertainty concerns membership, compare the groups that the records allow. For each group, check **both** how many cases count and how many succeeded. For an empty group apply the agreed convention, or report that the proportion is undefined.
+
+Stop looking up details for a question as soon as the answer is settled. Check separately what an exact figure, fair treatment of individual cases, recovery or an agreed assurance procedure still calls for.
 
 Choose refresh timing from the decision window, rate of relevant change, observation delay and cost of stale information. A live incident can require rapid updates. A stable resource decision may need an update only when demand, configuration, access or another relied-on condition changes.
 
-When the assignment includes reviewing recurring collection, use A.11.OP to check whether a decision, reporting, assurance, recovery or another required use still depends on it. Return the finding to the commissioned recipient. End collection or notify another party when your assignment or a standing duty calls for that action and you have the authority it requires. Reuse a current observation only for the conditions and claims it still supports.
+When asked to review recurring collection, use A.11.OP. If collection stopped, who would lose evidence needed to make a decision, report results, verify service or recover from a failure? If only some cases need a record, can the operator identify them before the opportunity to record the event passes? If a later choice depends on evidence that would be lost, keep the observations needed to reconstruct it.
+
+Report the finding to whoever commissioned the review. For a change in collection or a notice to another party, check who can act, which duties apply and when the change takes effect. Carry out the actions assigned to you under that authority. Follow the current arrangement until a change takes effect.
 
 Return the account with the supported claim and any uncertainty material to its use. Obtain another observation only when a receiving use still needs it. If a decision on admission, commitments, finance or control follows, use the account with the corresponding operating method.
 
@@ -91,7 +99,7 @@ Return the account with the supported claim and any uncertainty material to its 
 
 #### OPS.15:5.1 - Forty requests produce two different service measures
 
-In this constructed case, all forty uncancelled requests in the selected cohort have reached their due dates. At the observation cutoff, twenty-seven finished on time, three finished late and ten remain open. The local service objective concerns timely completion of this due-date cohort and is 90%.
+In this example the service objective is timely completion of at least 90% of the uncancelled requests due in the period. At the cutoff, all forty deadlines have passed. Twenty-seven requests finished on time, three finished late and ten remain open.
 
 | Observation or calculation | Value | Supported meaning |
 | --- | --- | --- |
@@ -104,19 +112,21 @@ The corrected account says that the due-date cohort missed its 90% objective. It
 
 A later completion of an overdue request changes its open/closed state but cannot make its original completion timely. If the parties revise a future commitment, preserve the original deadline where the historical comparison needs it. New requests with future deadlines belong to a separately defined current-work view, so they do not silently dilute this cohort's result.
 
-Use the existing service method to handle the overdue work and affected commitments. The account supports the missed-objective claim. It does not identify why the service failed or prove that a proposed staffing change will fix it.
+Attend to overdue requests under the existing service terms. Use OPS.13 if what is still owed or who can agree a revision is in question. To assess a staffing proposal, first investigate where those requests waited and whether extra staff could have relieved the delay. The historical rate answers the question about timeliness.
 
 #### OPS.15:5.2 - A favorable bound can settle the reporting decision
 
-Consider a separate forty-request cohort with the same 90% objective. Thirty-one are known timely, seven are known late, and two have unresolved completion timestamps. The most favorable result is 33 / 40 = 82.5%, if both unknown requests were timely.
+This example separates a decision about a threshold from a report of the actual rate. One team handled a second group of forty requests, one per recipient. The same 90% objective calls for at least 36 timely completions. Thirty-one were on time, seven were late and two lack completion times. The two may both have been timely, both late or one of each.
 
-The cohort missed the objective under either interpretation of those two timestamps. Further lookup cannot change that classification. The practitioner reports the supported result and the remaining range, from 31 / 40 = 77.5% to 82.5%.
+The group missed the objective. Even two more timely completions would bring the count only to 33. Report the result now, with the range from 31/40 (77.5%) to 33/40 (82.5%). To give the actual rate, establish how many of the two were on time.
 
-The missing timestamps may still matter to contacting those recipients, recovering service or correcting a source defect. Pursue that work when its separate use requires it without making it a prerequisite for the already settled cohort judgment.
+Suppose the coordinator also offers extra help to teams below 80%. That decision turns on 32 timely completions. One more confirmed timely completion brings the group to at least 80%, so the team falls outside the offer. If the first record recovered shows a late completion, the other record can still change the decision. If both were late, the team qualifies for help.
+
+Now suppose the service has promised to notify each recipient whose request was late. A separate tally of 32 timely completions would tell the coordinator that one of the two recipients needs a notice. Which one? Identify that request before sending the notice. A source defect may also need correction. Each use determines how much of the missing history to recover.
 
 #### OPS.15:5.3 - PumpWorks keeps four views connected
 
-The operation's board includes release candidate R42, incident I73, safety question S19 and provider change P8. A rig history records attempts and setup. The test service records completed packages and customer acceptance. Finance records invoices, payments and receipts. These accounts concern related work, but their rows do not share one universal item identity.
+This example follows one operation through the accounts used for scheduling, service, payment and release. The operation's board includes release candidate R42, incident I73, safety question S19 and provider change P8. A rig history records attempts and setup. The test service records completed packages and customer acceptance. Finance records invoices, payments and receipts. These accounts concern related work, but their rows do not share one universal item identity.
 
 | Reader and decision | Account needed | Correspondence that must remain clear |
 | --- | --- | --- |
@@ -131,11 +141,11 @@ If P8 changes a provider window, update the affected capacity and service claim.
 
 #### OPS.15:5.4 - Hospital and assisted-service accounts expose omitted work
 
-A hospital coordinator asks whether all routine cases due today received the agreed service. A department's completed-visit report omits patients transferred before the visit and cases still waiting. Recover the service definition and who was due the service. One confirmed eligible case without the agreed result refutes a claim of service to every case. A qualified total of distinct served cases can establish coverage when its population and correspondence match. Seek individual dispositions for a case-level decision or when coarser evidence leaves the coverage question open. A transfer may count as fulfilled, redirected or unresolved depending on the actual agreed service; the report cannot choose that meaning by omission.
+For example, to check coverage after transfers, a hospital coordinator asks whether all routine cases due today received the agreed service. A department's completed-visit report omits patients transferred before the visit and cases still waiting. Recover the service definition and who was due the service. One confirmed eligible case without the agreed result refutes a claim of service to every case. A qualified total of distinct served cases can establish coverage when its population and correspondence match. Seek individual dispositions for a case-level decision or when coarser evidence leaves the coverage question open. A transfer may count as fulfilled, redirected or unresolved depending on what the parties agreed to deliver. Apply those terms to the transferred cases.
 
 The resulting account preserves the eligible cases and reasons for unlike dispositions. It can support service coordination while clinical outcome claims remain with qualified clinical evidence. A different clinical priority can require a different operating action without erasing the earlier service history.
 
-In an assisted production service, the system reports sixty generated drafts and six review decisions. The recipient asks for accepted outputs. For a requested count, use a qualified count of distinct accepted outputs if one is available for the same work. Otherwise relate review decisions, drafts and revisions to the results the acceptance terms recognize. Identify individual outputs when the recipient needs them. Counting generated versions or repeated reviews as new accepted results would overstate service.
+A second example concerns what counts as a result. An assisted production service reports sixty generated drafts and six review decisions. The recipient asks for accepted outputs. For a requested count, use a qualified count of distinct accepted outputs if one is available for the same work. Otherwise relate review decisions, drafts and revisions to the results the acceptance terms recognize. Identify individual outputs when the recipient needs them. Counting generated versions or repeated reviews as new accepted results would overstate service.
 
 A useful account shows current review decisions, accepted outputs, rework and outstanding requests with their own time bases. The capacity conclusion can then use review effort, while the recipient's service claim uses accepted outputs. OPS.13 guides the commitment decision and OPS.18 guides a quality response when the evidence requires one.
 
@@ -150,11 +160,11 @@ A measure already reported can also become the default objective. State the inte
 | Check | Evidence sufficient for the declared use |
 | --- | --- |
 | The account serves a stated use. | The recipient, operating claim or decision, required time and relevant observation are clear. |
-| Subjects and populations are stable. | The relevant work, events, results, inclusions and exclusions can be recovered. |
+| The account identifies whose results count. | Work, events, results and eligibility rules are clear. The conclusion allows for any uncertainty about membership. |
 | Quantities have a meaning. | Units, numerator/denominator where needed, start/end rules, cutoff and interpretation are explicit. |
 | Sources support the claim. | Observation method, missingness, delay and comparability fit the receiving use. |
 | Views can be related without conflation. | Shared subjects and unlike event meanings are preserved where a conclusion or decision depends on more than one view. |
-| Collection and refresh have a purpose. | Each retained observation serves a stated reporting, decision, assurance or recovery need, with a relevant change or expiry condition. |
+| Collection and refresh have a purpose. | Each observation serves an identified use. State what can already be decided, which uses still need detail and when to refresh the account. A change in recurring collection has an authorized basis and preserves the evidence still needed. |
 
 ### OPS.15:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -94,18 +94,18 @@ After a treatment, inspect the accepted result and the actual load, waiting, qua
 
 PumpWorks coordinates weekly evidenced releases. In the constructed history, five eight-hour rig-access windows contain 20 test hours, 4 setup hours, 4 unavailable hours and 12 hours with no eligible job. Twelve matters appear on local boards at the final snapshot, but only four ready test packages require eight rig-hours.
 
-A proposal to buy more rig time cites the twelve cards. The practitioner identifies the claimed result—accepted evidence-complete releases—and distinguishes it from test attempts and ready packages. The history supports a late-readiness explanation, but it does not rule out insufficient rig time in a later peak window.
+A proposal to buy more rig time cites the twelve cards. The service aims to deliver accepted releases with complete evidence. First match the releases due with those accepted. Which missing release depended on a test the team could have run in those open hours? If no such job was due or waiting, those hours could have been idle even with timely preparation. The next deadline window can still be short of rig time.
 
 The diagnosis identifies what was observed, what might explain it and what to do next.
 
 | Element | Bounded result |
 | --- | --- |
-| observed loss | twelve open hours without an eligible job; accepted-release shortfall still requires its own event and acceptance account |
-| candidate explanation | prerequisite delivery misses usable rig windows |
-| serious rival | eligible demand exceeds usable rig time in the relevant deadline windows |
-| discriminating next observation | timestamp package eligibility, usable rig slots, starts, results, returns and final acceptance for the same release population |
+| observed use | twelve open hours without an eligible job. Compare releases due with acceptance records to establish any service loss. |
+| candidate explanation | a requested test missed a usable slot because a prerequisite arrived late |
+| alternatives | no demand for those open hours, a peak of eligible demand in a different window, or a delay after testing |
+| discriminating next observation | match requests and due dates to package eligibility, usable rig slots, starts, results, returns and final acceptance for the same releases |
 | bounded probe | where engineering and test permissions allow, prepare the next-test inputs earlier for a comparable class; preserve test/acceptance criteria and record mix, access and shared-resource effects |
-| present decision | do not infer a rig-capacity treatment from card count; operate the supported ready-queue policy and obtain the missing discriminatory basis |
+| present decision | use the ready-queue policy. Before buying time for a claimed shortfall, find which waiting packages could use it and which releases could then be accepted in time. |
 
 If earlier readiness reduces starvation but accepted releases remain unchanged, that result does not establish completion improvement. Inspect acceptance waiting, rework and the next consequential coupling. If usable access is then reduced by ProviderChange-P8, re-evaluate the capacity explanation under the new window.
 

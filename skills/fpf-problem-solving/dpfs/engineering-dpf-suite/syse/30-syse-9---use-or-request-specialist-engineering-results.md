@@ -6,9 +6,7 @@
 
 Use this pattern when an engineering decision needs a result from another professional practice. A request such as *ask the electrical team* can leave the necessary claim, scope and use unclear. Recover the requested result and any separately promised document, meeting or performance. An existing specialist judgement can answer the technical question while a required signed report or session remains due.
 
-Start with the receiving engineering decision and inspect any relevant specialist results already available. Return
-any useful answer the evidence supports, with the limit that matters; a qualified judgement or narrower engineering
-conclusion can complete this use. Compare the contribution and full acquisition burden of a discretionary inquiry through A.15.9 and C.11.DUA. If the order specifies a new test, identify its subject, conditions and required return. A previous result may answer the engineering question while that test remains due until performed or the order is changed by the authorized party.
+First ask what the project could do if it already had the specialist's answer. Would that answer settle the choice? What would still have to be supplied, performed or authorized? Use an existing result where it suffices. A narrower conclusion can settle the engineering question. Compare the value of further inquiry with its full cost through A.15.9 and C.11.DUA. If the order calls for a new test, establish what to test, how and what to return. The parties can use an earlier answer while arranging the test or obtaining an authorized change to the order.
 
 For a low-consequence exchange, the useful answer or selected request may fit in two ordinary sentences. When
 later reliance needs several contributions recovered together, keep a **professional-contribution account**
@@ -104,14 +102,10 @@ the supplier's Method, enable a capable Agent, and assess the return before rely
 
 #### SYSE.9:4.1 - Perform the Move
 
-1. **Name the receiving decision.** State the question, alternatives, deciding Agent, Work that will use the
-   result, and consequence of delay or error.
-2. **Use available results and decide whether to obtain more.** Inspect any results already available and return
-   the useful answer they support for this decision, with any material limit. If further inquiry is live, use A.15.9
-   and C.11.DUA to compare its attainable contribution with preparation, qualification, supplier Work,
-   delivery, interpretation, delay, displaced work, and alternatives. For a selected request, name the
-   bounded calculation, constraint, objection, observation, or other result that supplies that contribution.
-   A competent specialist review may already answer the technical question. Use it and reconstruct only a consequential missing connection. If the client also commissioned a fresh inspection of this unit, deliver its result or obtain an authorized change to that obligation.
+1. **Work back from the decision.** Who can choose between the alternatives? Who will use the specialist's result, in which operation and by when? What happens if the answer is late or wrong? For each live option, what has to be true of the system for that option to work? Which claims can the project already support? When a claim depends on contributions from several practices, identify which operating situations and configurations their answers need to cover together.
+2. **Find the contribution worth obtaining.** Use the available results as far as they apply. For an open question, try a favourable specialist answer. What could you then do? If another obstacle still prevents that use, can it be removed in time? Now try an objection. Could it rule out an option or point to a design change? An answer that leaves the choice unchanged may justify using the result in more circumstances.
+
+   For an optional request, compare what the project could do now with what it could do after the likely answers, including an inconclusive one. Use A.15.9 and C.11.DUA. Include preparation, qualification, specialist work, delivery and interpretation, delay, displaced work and other ways of answering. Ask for the calculation, constraint, observation or judgement that would make the difference. If the client also commissioned a fresh inspection of this unit, deliver it or obtain an authorized change to that obligation.
 3. **Bound the contribution without supplying the answer entrusted to the specialist.** Identify the subject, receiving action, constraints and evidence that decide whether the return is usable. A request to apply a specified calculation can state the model and inputs. When the specialist must develop the calculation, give the system, operating uses and available evidence from which they can select parts, interactions and model distinctions. For a request about the installed configuration, name the configuration or establish the choices still possible. Do not silently replace it with the easiest unit to inspect.
 4. **Retain the supplier's Method and evidence.** For a selected acquisition, the specialist practice
    identifies the method and source used, any shared source dependency that affects reliance, inputs, observations, uncertainty, and non-use boundary. A missing
@@ -153,9 +147,7 @@ Several requests may serve one decision. If the returns are premises for a commo
 
 #### SYSE.9:4.3 - What Changes in Practice
 
-Engineers identify the specialist result the decision needs. They can use a qualified result already available,
-or request one from a capable Agent when the acquisition is worthwhile. Missing inputs, capability, authority, evidence,
-or applicability become visible before they turn into late integration failures.
+Engineers identify the specialist result the decision needs and any work already commissioned. They can reuse an adequate result where the terms allow it, arrange the work still owed and decide whether any additional inquiry warrants its cost. Missing inputs, capability, authority, evidence or applicability become visible before integration.
 
 Useful returns include the requested supported result, a bounded objection that narrows or rejects the current
 proposal, and a blocker. If no current Agent can produce the needed result, the next decision may, for example,
@@ -163,25 +155,15 @@ develop capability, obtain an external contribution, change the Method, or chang
 subsequent organization, capability, procurement, or engineering decisions; `SYSE.9` makes the need visible
 without absorbing those practices.
 
-Distinguish a missing result within an adequate contribution arrangement from a failure of that arrangement.
-A bounded trial can answer a timing question when capability, access and decision rights are already established.
-Repeated incompatible requests to the same specialists, unavailable shared capacity, or unsettled rights to
-change a common design instead raise a work- or organization-design question. Name which receiving decisions
-the present arrangement cannot support, the affected Work and the constraint to change. The first useful return
-is that bounded design need for the responsible organization or capability practice. Preserve the specialist
-results and current decisions that remain supported while that wider question is resolved.
+For continuing work, try the next occasion on which the same question will arise. Can the project reuse this answer? If the subject changes, who can produce a fresh one, with which means and authority? Where several projects rely on the same specialist or facility, can each obtain its answer when needed? A single report can settle today's question while leaving future provision open.
+
+If the answer will be available but the team lacks the means to act on it, use `SYSE.3` to identify what to make or arrange first. For shared facilities and support, use `SYSE.12`. Where requests compete or nobody can authorize a shared change, identify the affected decisions and the work or organizational arrangements that would have to change. Keep using the specialist results that still apply.
 
 ### SYSE.9:5 - Worked Case: Contributions to a Heat-Pump Controller Decision
 
-A project is deciding whether a heat-pump controller should use direct compressor modulation alone or coordinate
-modulation with thermal storage. Its first coordination table contains rows labelled *controls*, *electrical*,
-*acoustics*, *service*, and *safety*. Files have been uploaded, but the deciding engineer cannot tell which
-configuration each result concerns or whether any result can change the decision.
+This example illustrates how to derive a specialist question from a system choice and decide whether to pay for an answer. A project is comparing direct compressor modulation for a heat pump with modulation coordinated with thermal storage. Its first table lists *controls*, *electrical*, *acoustics*, *service* and *safety*. The deciding engineer has files from the contributors. Which can settle a choice?
 
-The project first resolves the title rows into the results below and inspects the uploaded files to see which claims they
-support. An adequate result is reused. For each missing contribution, the project selects a
-request only when the obtainable improvement to the decision warrants its full acquisition burden. Several
-individually worthwhile requests must also fit together within the decision window and shared specialist capacity:
+Consider the storage option. At what compressor speeds would it run as the store fills on a cold day? The controls team can describe the proposed commands. The refrigeration team can establish where the compressor can operate. Both answers have to cover the same proposed operation. A mismatch could lead the team to change the commands or choose a different compressor. Working back from the other decisions in the same way gives the questions below. First check which answers are already available. Any additional requests have to fit together within the available time and specialist capacity.
 
 | Result to use or, when selected, request | Receiving use | Performer and boundary |
 | --- | --- | --- |
@@ -210,47 +192,23 @@ trial or the architecture decision. The missing connection is from the proposed 
 applicable stability assessment and observations, to the claim that the named controller configuration may
 enter trial. Recovering that connection identifies the needed contribution.
 
-For this decision, suppose an existing controller remains an admissible fallback. A controls
-specialist has a suitable stability check and controller-in-the-loop protocol. Preparation, execution,
-interpretation and return require six hours, and an exclusive bench slot permits completion before the decision.
-The project estimates EUR 900 for the complete burden, including displaced Work, and EUR 1,600 for the obtainable
-decision contribution relative to the fallback. These estimates guide the decision to commission the check.
-Its outcome remains to be established. The comparison supports obtaining the contribution while the separate time and resource conditions hold.
+Is it worth commissioning a controls assessment now? The refrigeration team reports that the supplier's data and available tests leave operation at low ambient temperature with a nearly charged store unresolved. The engineer checks whether that omission also blocks the proposed trial. In this example the team can confine the trial to a region the refrigeration assessment covers. The trial would still answer a useful question about the proposed controller. If it had to include the unresolved region, the engineer would first find out whether the missing assessment could be obtained in time.
 
-The selected request names the proposed configuration, the stability and trial-entry question, the required
-observations, the decision time and an acceptable return of either a supported conclusion or a material limit.
-The specialist retains the controls Method. The selected Work supplies observations that `SYSE.10` qualifies;
-the engineer then uses the returned result for the controller choice. The provider label supplies none of
-that missing qualification. If the useful return cannot arrive in time, reconsider acquisition for this decision
-and use the supported fallback when the other conditions permit it. Later research needs its own receiving use.
+An existing controller is available as a fallback. A controls specialist offers a stability check and a controller-in-the-loop assessment for the proposed trial region. The team can complete preparation, execution, interpretation and delivery in six hours with an exclusive bench reservation. Suppose the specialist and bench are available in time. The project estimates the full cost, including displaced work, at EUR 900. Its budget covers the expenditure and the deciding engineer has authority to commission the assessment.
 
-The refrigeration team returns a blocker: the supplier data and available tests do not cover the low-ambient,
-high-storage-charge region used by one candidate. The project can run another trial, restrict the operating
-envelope, choose another compressor, or change the storage strategy. Refusing an unsupported approval has made
-the next engineering choices clearer.
+For this example the project compares expected costs. If the answer allows the trial to go ahead now, the team expects to save EUR 4,000 compared with continuing with the fallback, after allowing for the cost of the trial. It puts the chance of getting a timely answer that permits that saving at 40%, taking the other trial criteria into account. It credits no additional saving to an objection or an inconclusive answer. On those assumptions the expected saving before paying for the assessment is EUR 1,600. At 20% the expected saving would fall to EUR 800. Dividing EUR 900 by EUR 4,000 gives the break-even chance of 22.5%. This tells the engineer what to check before committing funds. Is there a good reason to put the chance of a timely answer that enables the EUR 4,000 saving above 22.5%? In this example the engineer accepts the team's 40% estimate and commissions the assessment.
 
-The deciding engineer uses each accepted result only within its stated scope. The project neither merges the
-specialist Methods nor transfers all authority to a “chief architect.” Later commissioning observations reopen
-only the claims and architecture choices they can affect.
+The request identifies the proposed configuration, trial region, stability question, observations needed and deadline. It allows the specialist to report a limit on what the assessment establishes. The specialist selects the controls Method. The engineer uses `SYSE.10` to assess the observations and applies the trial-entry criteria to the combined evidence. A favourable stability result can support trial entry within the assessed region if the other criteria hold. An instability calls for a change to the candidate or a return to the fallback. If the evidence comes too late, the fallback remains available for this decision.
+
+For operation over the full range, the refrigeration question remains. The team can seek another qualified trial, change the compressor or storage strategy, or discuss a narrower service with the recipient. Later commissioning evidence can change the claims it bears on. Before ordering a specialist assessment, check which of these decisions the answer could still change.
 
 #### SYSE.9:5.3 - Recognize a Changed Work-Design Question
 
-Now suppose several controller projects repeatedly compete for the same controls specialist and bench. Product
-teams can change a shared controller release, but no agreed arrangement settles joint priorities or who may
-authorize those changes. The earlier assumption that a selected request can obtain an exclusive slot and return
-under established decision rights no longer holds across this work.
+Now suppose several controller projects repeatedly compete for the same controls specialist and bench. The product teams have the technical means to change a shared controller release. They have yet to agree on priorities for the bench or to establish who can authorize changes to that release. The reservation made for one assessment leaves both questions open.
 
-Another request for a controls report cannot settle those shared constraints. Return the design need: establish
-how these projects obtain controls analysis, bench access and decisions on the common release. Work or
-organization design must compare arrangements, using actual process demands, stakeholder constraints, capability
-and authority. Its burden includes gathering that evidence, comparing and enabling arrangements, transition and
-observation in use. It can propose, for example, a shared service with agreed priorities or capability in the
-product teams; neither proposal establishes its feasibility by being named.
+Suppose every project receives the report it needs today. At the next release, could each team repeat the assessment in time? The teams compare their decision dates, the specialist and bench time each assessment takes, and what the projects can share. Even a second trained specialist would leave a conflict if both projects needed the only bench for exclusive use at the same time. More bench capacity would leave the choice of who can authorize a common release open.
 
-The bounded-result Method identifies what each engineering decision needs and preserves an E17 or controls
-result wherever its conditions remain applicable. The wider Method must resolve the recurring arrangement.
-Keep those two contributions connected: an organization chart does not qualify a controller, and a qualified
-controller result does not establish shared capacity or decision rights.
+The projects can now ask those responsible for work and organization design to compare a shared service with agreed priorities, capability in the product teams and other feasible arrangements. Include the work of establishing demand, checking stakeholder constraints, developing capability, making the transition and observing what happens in use. Keep the applicable E17 and controls results. The wider decision concerns who can supply future assessments and authorize changes when several projects need them together.
 
 ### SYSE.9:6 - Bias Annotation
 
@@ -264,9 +222,7 @@ and tool-supported trials. Use each source only for the capability or relation i
 assignment, authority, performed Work, and result adequacy remain separately established. For any Agent,
 allocate bounded Work from current evidence and observe the result.
 
-Public sources such as standards, university courses, and publications show declared practice and public
-attention. They do not by themselves establish enacted prevalence or better project results. When comparative
-field evidence is not affordably available, state the expert estimate and its uncertainty.
+Standards, courses and publications describe or promote practices. To judge whether those practices are used or improve project results, look for evidence in the work and its consequences. If field comparisons would cost more than their likely contribution to this decision, use the available project evidence. Where an expert estimate can extend it, identify the experience and assumptions behind the estimate, the cases it covers and what uncertainty remains. A local choice can often proceed while wider adoption or effectiveness remains open.
 
 ### SYSE.9:7 - Conformance Checklist
 Check the conditions on which the claimed result depends. If the decision uses an existing specialist result, establish its applicability. Check the conditions for a new request or newly performed Work when that is the claim.
@@ -282,8 +238,7 @@ Check the conditions on which the claimed result depends. If the decision uses a
       decision consequence requires them.
 - [ ] The receiver accepts within a reliance limit, rejects, requests repair, selects another contribution, or
       identifies the blocker and affected decision.
-- [ ] A missing result remains distinct from a recurring capacity or decision-right problem. The latter reaches
-      the responsible work- or organization-design practice with the affected decisions and constraint to change.
+- [ ] When the decision relies on recurring support, the team has checked which results remain usable and who could obtain new ones in time. A gap in provision or authority reaches the responsible practice with the affected decisions and the constraint to change.
 - [ ] Reopen conditions name the later change that can invalidate the result instead of requiring a generic
       periodic review.
 
@@ -291,7 +246,7 @@ Check the conditions on which the claimed result depends. If the decision uses a
 
 | Failure | Repair |
 | --- | --- |
-| Request a title, department, review, or document | Name the receiving decision and the bounded result needed to support it. |
+| Ask for a job title, department, review or document without saying what it should supply | Name the result and the receiving decision. If an identified document or review is itself due, preserve that deliverable and its acceptance terms. |
 | Treat assignment as capability or performed Work | Check current capability, then identify the dated Work and result separately. |
 | Put authority into *architect*, *owner*, or *safety* | Name the authority relation, bearer, scope, basis, applicability, and interval, or return the missing governor. |
 | Ask for broad approval | Bound the claim, subject, configuration, Method, evidence, authority, and intended use; accept a bounded objection or blocker. |

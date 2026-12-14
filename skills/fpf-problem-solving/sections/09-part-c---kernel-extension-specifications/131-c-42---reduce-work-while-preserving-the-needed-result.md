@@ -14,7 +14,7 @@ The working reader is a practitioner responsible for improving a way of obtainin
 
 **Practical gain.** The method helps the reader construct a worthwhile reduction instead of accelerating unwanted output, moving the burden to somebody else, or removing a condition of later success. Its result can also be a warranted decision to keep the present way.
 
-**Ordinary non-use.** When an adequate known correction or domain Method already supplies the whole answer at acceptable burden, use it. If the only question is whether one proposed requirement contributes anything, A.11.OP supplies that test. If the main problem is a missing way to obtain the needed result, C.39 develops that construction. Return here when the question is which avoidable work to remove and how to make that reduction hold in the receiving work.
+**Ordinary non-use.** When an adequate known correction or domain Method already supplies the whole answer at acceptable burden, use it. If the only question is what the work would lose if a proposed step were omitted, A.11.OP supplies that test. If the main problem is a missing way to obtain the needed result, C.39 develops that construction. Return here when the question is which avoidable work to remove and how to make that reduction hold in the receiving work.
 
 An immediate protective action follows the applicable safety and authority rules. A broad improvement inquiry is not a prerequisite for protection whose grounds are already sufficient.
 
@@ -68,7 +68,7 @@ Separate three conclusions:
 - The contribution is needed, but this action does not supply anything further: remove or replace the redundant action while preserving the contribution.
 - The contribution is needed and this action currently supplies it: construct another adequate way before withdrawing it.
 
-A.11.OP supplies the contribution test for one proposed mandatory requirement. A positive contribution does not establish that its burden is worthwhile; C.11.DUA helps resolve that further question.
+Use A.11.OP to test what depends on one proposed step and when to make it mandatory. To decide whether an inquiry that could change the outcome is worth its cost, use C.11.DUA.
 
 Apply the obligation on its current terms, including any expiry, alternative or agreed condition that ends it. Where a further change needs a decision or agreement, establish who can make it and when it takes effect. A proposal on its merits can go to the recipient while the earlier obligation is still in force.
 
@@ -199,17 +199,17 @@ The next undertaking may change the problem, create knowledge, expand a capabili
 
 ### C.42:5 - Archetypal Grounding
 
-These are constructed cases. Their numbers and observations are premises for inspecting the reasoning, not evidence that the method has produced a measured benefit in practice.
+The examples trace proposed savings through the work that depends on the result. Their figures and observations are assumptions for comparing alternatives.
 
 #### C.42:5.1 - A repeated research packet: removal, prevention and automation
 
-A research group must supply a weekly packet of ten matched observations for a comparison. The recipient requires correct source identity and units, a usable comparison, and an explicit hold for unresolved rows.
+**Example of distinguishing a redundant delivery from a needed contribution.** A research group has agreed to provide a weekly comparison of ten matched observations, with a table and a slide presentation. The recipient needs the correct sources and units. Under the agreement the group flags any unresolved row and puts the comparison for that row on hold.
 
-A separate presentation duplicates the accepted table. The owner reviews the agreed deliveries for the eight-week period. This is the only recipient entitled to the presentation. The recipient and the work owner have authority to change its form and agree to the table in fulfilment of that delivery. The owner can then stop preparing slides.
+The slides duplicate the table. The work owner checks who uses the slides and what the parties promised for the eight weeks ahead. Only the weekly recipient uses the slides or is entitled to them. That recipient and the work owner can change the agreement. Once their agreement to accept the table takes effect for those weeks, the group can stop preparing slides. Had the parties left the format to the group, the same evidence about use would have allowed the group to choose the table directly.
 
-The group traces recurring correction to mismatched source editions. It can obtain the authoritative edition and check the row identities before preparing the comparison. This adds a small action but prevents the specified mismatch. The validity of the subject measurements remains a separate required condition.
+The group traces recurring corrections to mismatched source editions. It can check row identities against the authoritative edition before preparing the comparison. This extra step prevents that mismatch. The group still checks the validity of the measurements themselves.
 
-Three complete alternatives fit these stipulated requirements. All figures are staff minutes, include the recipient's changed work where any, and assume the stated weekly demand:
+All three alternatives below can supply the agreed comparison, including the treatment of unresolved rows. The estimates use staff minutes and include any change to the recipient’s effort at the stated weekly volume.
 
 | Way | Initial preparation and transition | Recurring weekly effort | Eight-week total |
 | --- | ---: | ---: | ---: |
@@ -223,7 +223,7 @@ The tool uses the qualified source identifiers to prepare the comparison and hol
 
 Its 300 initial minutes include configuration, checking, instruction and transition. The stipulated comparison grants neither candidate new authority to approve unsupported observations. The same substantive result, controls and access conditions remain.
 
-For eight remaining weeks, the revised manual way uses less total effort than the tool, despite more effort in each ordinary week. At twelve weeks the totals become 1,200, 940 and 840: the tool then wins under the same assumptions.
+Over eight weeks the revised manual method takes 20 minutes less in total than the tool. Now suppose the group considers twelve weeks from the outset, with the table accepted throughout and the same weekly volume and costs. The totals would be 1,200, 940 and 840 minutes, respectively. The tool would save 100 minutes over the revised manual method. Before choosing on that basis, check that the agreement covers the additional weeks.
 
 Its extra initial burden over the revised manual way is 260 minutes and its weekly saving is 30, so their order changes after 8⅔ weeks. Uncertain duration can therefore matter more than a small refinement of weekly estimates.
 
@@ -235,43 +235,43 @@ In a constructed first-use variation, the source is temporarily unavailable. The
 
 Suppose the next four packets meet the agreed conditions, including delivery within the permitted window after the temporary hold. Their recurring effort totals 300 minutes; the exceptional source recovery adds 30, and initial preparation took the stated 40.
 
-The resulting 370 minutes include the recovery instead of hiding it. The record supports four acceptable packets with that effort. A claim of 30 minutes saved additionally relies on the comparability of the 400-minute baseline; the record alone does not establish that counterfactual or the remaining weeks.
+Including recovery brings the four-week total to 370 minutes. To estimate the saving, check whether the former method would have taken 400 minutes for comparable packets, including its response to the same interruption. With that basis the estimated saving is 30 minutes. Use the new observations to revise the estimate for the remaining weeks.
 
 The group can keep the change within these supported conditions while continuing the ordinary comparison.
 
-Consider a group with the same four weekly records whose month-end reviewer also needs the reasons that observations were excluded. Only the presentation gives those reasons. The four packets still support acceptance of the weekly work. The month-end use rules out dropping every presentation. If preparation staff know which packets go to month-end review, they can retain the presentation for those packets. To retire it there too, the group can put the reasons in the authoritative table and establish that the reviewer can retrieve them for the edition under review. The work of recording and using those reasons belongs in the revised comparison.
+Consider a group with the same four weekly records whose month-end reviewer also needs the reasons that observations were excluded. Only the presentation gives those reasons. The four packets still support acceptance of the weekly work. If staff can identify the packets for month-end review before preparing them, they can keep the slides just for those packets. If the reviewer chooses later, preserve the reasons for every packet that could be chosen. To stop preparing slides for the reviewer too, the group can put the reasons in the authoritative table and establish that the reviewer can retrieve them for the edition under review. If the agreement specifies slides, first secure a change that allows the table to replace them for those reviews. The work of recording and using those reasons belongs in the revised comparison.
 
 If correction persists because some supposedly matching identifiers have different meanings, the original prevention premise fails for those rows. The group reopens that interpretation. It can still omit the presentation for packets where the presentation serves no further use.
 
 If the recipient later needs an annotated presentation for a new audience, the deletion decision is reconsidered for that use; the source-identity improvement can remain.
 
-In a separate constructed variation, the integrated tool has already been built, is available and preserves the same required conditions. Four weeks remain. Continuing with it requires 180 minutes; changing to the not-yet-introduced manual way requires 40 minutes of transition plus 300 minutes of recurring work, or 340 in total.
+**Example of a change in the work still to be done.** Suppose the integrated tool has already been built, is available and preserves the same required conditions. Four weeks remain. Continuing with it requires 180 minutes; changing to the not-yet-introduced manual way requires 40 minutes of transition plus 300 minutes of recurring work, or 340 in total.
 
-The original 300 minutes of tool construction remain part of the undertaking's historical effort, but the current choice is not 480 against 340. Any new withdrawal, recovery or capability loss would enter the future comparison separately. The initial eight-week comparison and this later choice differ because the available means and remaining work differ.
+Count the original 300 minutes when explaining the effort the undertaking has consumed. For the choice today, compare 180 minutes with 340 and include any future costs of withdrawal, recovery or lost capability. The available means and the work still to be done have changed since the initial eight-week comparison.
 
 #### C.42:5.2 - A service delay is not its processing time
 
-A translation service spends two hours preparing and checking a document, but completed requests wait three days for an authorized release decision. A proposed tool saves twenty minutes of preparation. For the request at issue, the next available authorized release slot is three days away. Twenty minutes less preparation does not create an earlier slot, so this change alone cannot provide next-day delivery.
+**Example of finding what limits delivery time.** A translation service spends two hours preparing and checking a document, but completed requests wait three days for an authorized release decision. A proposed tool saves twenty minutes of preparation. For the request at issue, the next available authorized release slot is three days away. Twenty minutes less preparation does not create an earlier slot, so this change alone cannot provide next-day delivery.
 
-The service follows the delay to its condition. A qualified release decision is required; only one authorized reviewer currently has a weekly slot. The alternatives include keeping that arrangement, obtaining an earlier decision slot with the same reviewer, or qualifying and authorizing another reviewer. Omitting the decision does not preserve the result.
+Under the service’s release policy, an authorized reviewer must approve the document before delivery. Only one reviewer currently has that authority and a weekly slot. The team can keep the arrangement, seek an earlier appointment with that reviewer or arrange for another reviewer to qualify and obtain authorization. Here the team can reschedule appointments. Only the service director can change the rule about approval.
 
-An earlier slot is useful only if the document and necessary evidence are ready then and the reviewer can serve the combined requests. Moving a slot on one request's plan supplies no extra capacity.
+To use an earlier appointment, determine when the document and supporting evidence will be ready and whether the reviewer can handle the other requests as well.
 
-If these conditions can be met, it can improve elapsed delivery time with little change in labour. If they cannot, the preparation tool may be worthwhile for effort, but it does not solve the promised delivery-time problem. The receiving commitment needs another complete arrangement or a truthful revision.
+If approval is the last obstacle and an earlier review is feasible, the service can shorten delivery time with little change in labour. Otherwise the tool might still save effort. To offer next-day delivery the service needs an arrangement that permits review and release in time. If it has already promised that date and cannot meet it, raise the shortfall with the recipient and seek agreement on a feasible change.
 
-The service can introduce a supported scheduling change while studying why the queue formed. It can also compare a combined scheduling and preparation change. The common question is what obtains the recipient's adequate document; no universal order makes one intervention wait for the other.
+This identifies two separate contributions. The service can arrange earlier reviews while investigating why the queue formed. It can combine that change with faster preparation when the extra time saved lets the team meet an earlier review slot.
 
 #### C.42:5.3 - An answer, a capability and a useful negative result
 
-A learner practices interpreting unfamiliar statistical results. A tool can produce a correct explanation of today's example.
+**Example of preserving the ability to work independently.** A learner practices interpreting unfamiliar statistical results. A tool can produce a correct explanation of today's example.
 
-If the needed result is only that explanation, suitable tool use and checking can be an adequate obtaining way. If the later job permits help, identify what that help can supply and what the learner must decide. A tool might give an estimate while the learner identifies a misleading comparison and justifies the correction. For a claim about unaided interpretation, examine the learner's judgement with the permitted information and without that assistance.
+If the needed result is only that explanation, suitable tool use and checking can be enough. If the later job permits help, identify what that help can supply and what the learner must decide. A tool might give an estimate while the learner identifies a misleading comparison and justifies the correction. For a claim about unaided interpretation, examine the learner's judgement with the permitted information and without that assistance.
 
 The practitioner separates practice that develops the missing operation from clerical copying that serves neither learning nor later use. A competent teacher can replace the copying with supplied material while retaining the learner's interpretation, feedback and a consequential variation.
 
-Whether this changed practice develops the intended capability is a learning question requiring its method and evidence. The elegance comparison keeps that result visible and includes the teacher's preparation and feedback effort; it does not infer a learning mechanism from repetition alone.
+To assess a gain in skill, compare a fresh interpretation with what the learner could do before on a comparable task with the same degree of help. To credit the gain to the revised practice, examine that causal claim separately (§4.7). Include the teacher’s preparation and feedback in the cost of the change.
 
-Similarly, a research group may perform a careful test that rejects its preferred hypothesis. Removing the test because it produced no usable product would discard the knowledge it was meant to obtain. Repeating the same test without a new discriminating purpose can have a different value. The decision follows the receiving knowledge or capability, not the visible count of outputs or the emotional experience of success.
+**Example of a test whose result is knowledge.** A research group tests a prediction on which its preferred hypothesis and a rival disagree. A reliable finding against the preferred prediction can settle the intended comparison. To decide whether to repeat the test, ask what remains in doubt and whether another run could settle it. An independent replication may itself be part of the undertaking. Before dropping the work, check what depends on it, whether the recipient needs a service, a capability or grounds for a claim.
 
 ### C.42:6 - Bias-Annotation
 
@@ -319,7 +319,7 @@ The governing invariant is the needed contribution in its receiving use, not the
 
 The method joins questions whose answers constrain one another. Purpose determines which losses matter. The observed operation and its causal explanation constrain interventions. Whole-burden comparison determines whether an intervention is worth obtaining. Introduction and subsequent performance determine whether the proposed gain is available in practice. A change at any of these points can justify a bounded return without imposing a universal sequence.
 
-A.11.OP tests one proposed requirement's contribution. C.11.DUA judges the worth of advice and inquiry. B.1.5.RS determines which encompassing uses tolerate a replacement. Those results can be sufficient for a local question. The present method adds the connected construction from an avoidable demand to a worthwhile change and its continuation in work; it does not replace those narrower judgements.
+A.11.OP tests the contribution of a proposed step. C.11.DUA judges the worth of advice and inquiry. B.1.5.RS determines which encompassing uses tolerate a replacement. Those results can be sufficient for a local question. The present method adds the connected construction from an avoidable demand to a worthwhile change and its continuation in work; it does not replace those narrower judgements.
 
 The commonality across people, organizations and technical systems lies in this reasoning about obtaining ways. Their causal mechanisms, permissible interventions and means of recovery remain different. A shared comparison does not establish a shared mechanism.
 
@@ -344,7 +344,7 @@ The worked cases establish consequences of their stipulated premises. They do no
 ### C.42:12 - Relations
 
 - **A.3.1** supplies Method identity and the distinction from descriptions and performances.
-- **A.11.OP** tests one proposed requirement's contribution; **C.11.DUA** resolves consequential questions of advice or inquiry worth.
+- **A.11.OP** tests the contribution of one proposed step. **C.11.DUA** assesses the value of advice or inquiry.
 - **B.1.5.EW** recovers encompassing work; **B.1.5.RS** evaluates the compatibility of a constituent replacement with its affected uses.
 - **C.28.CM** constructs and challenges a causal explanation when that explanation changes the intervention or attribution.
 - **C.39** develops a missing obtaining operation or connection; **C.38** constructs whole alternatives when the available ingredients are not yet comparable.
