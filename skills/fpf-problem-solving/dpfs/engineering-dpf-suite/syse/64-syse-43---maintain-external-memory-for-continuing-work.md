@@ -25,7 +25,7 @@ A compact summary is cheap to consume but can erase a decisive exception. Detail
 
 Start with the work you expect to resume. Try to continue it from the proposed record. If you stopped before making a choice, keep the question open. Which alternatives were still possible? What observation or calculation would let you choose? Keep the grounds already obtained, including anything that would rule out an otherwise plausible choice. A transcript can suffice when you can find and use that material at a suitable cost.
 
-Try leaving out a detail. Could the same note then fit two occasions on which you would have to act differently? Restore what lets you tell them apart or keep a way back to it. When a fact can change before you return, decide how you will check it again. This also tells you which parts of a long record you can afford to summarize.
+Try leaving out a detail. Could the same note then fit two occasions on which you would have to act differently? Where the distinction matters, keep it or a way back to it. If several actions would work on each occasion, try choosing with what you can retrieve and use in time. Can you find one action that works in every situation still possible? Even if every pair shares an option, the whole group may lack one ([C.43:4.2](../../../sections/09-part-c---kernel-extension-specifications/133-c-43---connect-observation-choice-and-action-in-control.md#c4342---build-the-account-of-the-situation-needed-for-the-choice)). When a fact can change before you return, decide how you will check it again. This also tells you which parts of a long record you can afford to summarize.
 
 Distinguish observations, past episodes, tentative inferences, preferences and pointers to procedures. Keep the source, subject, relevant time or edition and limits of use wherever they affect the decision. For a permission or an undertaking, retain who granted or accepted what and for which work. On resumption check whether it still applies.
 
@@ -52,6 +52,10 @@ When sources disagree, first determine whether they concern the same subject, pe
 Mark superseded material so ordinary retrieval does not present it as current. Correct an erroneous record at its source-linked claim, update affected views, including dependent summaries or indexes, and retain enough history for the recovery need. Preserve the source for any historical use or retention duty, subject to the applicable permissions. Dispose of it under the governing retention terms.
 
 On resuming, recover the question and use the retrieved evidence to do the calculation, narrow the alternatives or choose the action. If you can reconstruct a value, ask whether the work needs that value or a record of what actually happened earlier. Obtain a fresh observation where a current fact matters and the earlier observation may have expired. Use A.15.9 to obtain a missing contribution when needed.
+
+**Will the agent know when to return?** Retrieving an accurate record on request leaves this question open. Find the last occasion when the person or AI agent could still use it. Work back through the time needed to recover the grounds, decide and act. Which event in the work will bring the intention back in time? After an update, check that the agent can still encounter that event and follow the record to the applicable source. If the occasion can arise during another task, try the two together, including the time to resume the interrupted one ([C.44:4.3](../../../sections/09-part-c---kernel-extension-specifications/134-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4443---choose-what-to-bring-back-into-attention)).
+
+To check access to the past without an earlier intention, try a different task. Start with a new question about an earlier decision that nobody planned to revisit. What did the agent have grounds to conclude *then*? A current answer may be available even though the evidence used at the time is gone. Use [C.27.RTA:4.3](../../../sections/09-part-c---kernel-extension-specifications/54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta43---reconstruct-what-could-guide-the-choice) to decide which observation would settle the historical question.
 
 #### SYSE.43:4.4 - Locate the failed operation
 
@@ -101,7 +105,7 @@ Conversational recall tests favor facts easy to express in text. Engineering con
 
 ### SYSE.43:7 - Conformance Checklist
 
-- Try the intended continuation from the retained record. The evidence, its source and its limits let the performer resume the work, including any choice left open or observation to renew.
+- Try the intended continuation from the retained record. The evidence, its source and its limits let the performer resume the work, including any choice left open or observation to renew. Where timely return matters, check that the performer can notice the occasion and resume in time alongside the other work.
 - The retrieval request identifies the needed contribution and distinguishes relevance from currentness.
 - Summaries retain their needed conditions and source return.
 - Reorganization over valid episodes tests proposed links or abstractions against originals and available relevant contrary experience.

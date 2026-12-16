@@ -137,6 +137,8 @@ Use [the record-and-time explanation](38-syse-13---establish-configuration-ident
 
 **Decide what can be inferred for another unit.** Take the reason the result held for the first unit. Which parts of that reason follow from the shared design and which depended on how that unit was built, fitted, set up or used? For the second unit, check the common premises once against the applicable design and establish its membership and conformity where needed. For the remaining premises, look for evidence about that unit or grounds covering the whole group. If a difference defeats the argument, identify the affected claim and obtain or qualify only the missing part. An agreed inspection of each unit remains due on the agreed terms.
 
+**What identifies a group in use?** A decision can depend on how units are connected or what they share. Trace each unit to the equipment and services it will use. Which units need the same support at the same time? Which draw on one allowance even if they run in sequence? Include other work that competes for the same support over the period that matters to each limit. Could the same list of units describe two arrangements that differ on the property at issue? If so, identify the connection, assignment or timing that distinguishes them. When the operator can choose the arrangement later, identify the combinations that the release decision will need to cover in `SYSE.14:4.1`. A rule identifying the relevant combinations can suffice.
+
 Identification, design, realization, integration, observation, and change Work may overlap. Receiving Work can
 rely only on claims whose bearer and effectivity are known for that use.
 
@@ -148,7 +150,7 @@ rely only on claims whose bearer and effectivity are known for that use.
 | subjects and item boundaries | The actual or intended subjects the decision concerns, the items that need separate identities, the reasons for those boundaries and any required part–whole or structure claims. |
 | identifiers and mappings | Entries and their bearers, assigning or maintaining Agents, applicable rules or assignments and effective intervals. For a mapping used in the decision, give its direction, evidence, what it preserves or loses and its use limits. |
 | variants, units, software, and descriptions | Identify the variant descriptions, actual-unit realization claims, software packages, installed realizations and description editions relevant to the decision. State any unresolved claim about their correspondence. |
-| configuration and effectivity | For a claim about an actual configuration, give the relevant constituents, relations, characteristic values, evidence and interval. Identify the subjects and conditions to which each description or proposed change applies. |
+| configuration and effectivity | For a claim about an actual configuration, give the relevant constituents, relations, characteristic values, evidence and interval. Identify the subjects, relevant combinations and conditions to which each description or proposed change applies. |
 | reference and collisions | Any comparison baseline and its purpose. For any collision, distinguish incompatible elements, contradictory claims, unsupported or lossy mappings, missing evidence and harmless naming differences, as applicable. |
 | maintenance and return | Agents and authority for revision, receiving Work, reliance limits, any blockers, and conditions for reconsidering the affected claims. |
 
@@ -178,6 +180,8 @@ An entry date helps recover the history of an account. Use evidence of installat
 Place the relevant states and events on the interval the decision concerns. Attach an observation to the supported state at its observation time. To use that observation over a longer interval, identify the grounds for that extension. Split an interval at a configuration change that affects the claim. Keep unsupported parts qualified.
 
 When a later record supplies a supported correction of the earlier account, revise the affected correspondence and retain the earlier account as history. Entry of that correction is not another physical installation. When the sources do not settle the state or event, return the uncertainty to the receiving decision.
+
+**When records concern several units**, check whether the evidence for one unit depends on where the others were fitted or tested. If you cannot tie each test to a unit, can you still establish the property for the group? Conversely, a count of units that passed may leave you unable to select one for use. See [SIE.5 §4.1.1](../sie/25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together) for a way to recover what the records establish together.
 
 ##### SYSE.13:4.4.1 - When the change time is uncertain
 
@@ -249,7 +253,7 @@ epistemic status when broad field evidence is unavailable.
 ### SYSE.13:7 - Conformance Checklist
 
 - [ ] The configuration basis covers the receiving decisions and the differences that could change them.
-- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. For a family or lot, establish which claims follow from shared properties and which premises need evidence for each unit. Check the membership and operating conditions on which that conclusion depends.
+- [ ] Item boundaries and identifiers resolve the subjects the work must distinguish. For a family or lot, establish which claims follow from shared properties and which premises need evidence for each unit. Check the membership and operating conditions on which that conclusion depends. For joint use, the configuration basis distinguishes the arrangements whose differences can affect the decision.
 - [ ] A conclusion using a description, package, installation or observation has the correspondence it needs to the configuration in question.
 - [ ] Each load-bearing effectivity claim names the units or lots, sites, intervals, and conditions required by
       the use.

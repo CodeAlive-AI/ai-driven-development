@@ -103,6 +103,33 @@ For example, A and B have to share one edition of D. For A only A1 is available.
 
 For a promise of independent choice, identify which combinations can occur, including transitions and recovery. Check that each works with the contributions available at the time. Where a shared choice can be made later, establish who can make it and what they will know. At the time of that choice, the same option has to work for all the cases the decision maker still cannot tell apart. A choice fixed in advance must cover all the promised uses that can follow it. If a combination fails, identify the particular choices that have to be coordinated or withdrawn.
 
+**Can the participants choose their settings separately?** Suppose you have found a working configuration for every combination of versions. Try to give each installer instructions. Where did you use something about the other installation that this installer will not know in time?
+
+Keep the choices people are free to make separate from the settings you can prescribe. For one round of decisions in a small catalogue, apply [C.32.LCA:4.4](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence) as follows.
+
+1. Give each possible combination of the free choices a row. Split it into separate rows wherever the outcome or the available information could differ. Include a missing reply if it can happen. In each row find the combinations of settings that work. If there is none, even an installer who knew the whole row could not make it work. Reconsider the components, the exchange or the offer with those entitled to change it.
+2. Take one installer at a time. Cover up what that installer cannot know when the setting is due. Group the rows that now look alike. Give the installer’s setting a **distinct name for each group**. One value will have to work in every one of those rows. A different installer can have different groups of rows.
+3. Choose a value for one of the named settings and cross out the combinations of settings it rules out in every affected row. If this leaves a single option for another setting, carry that choice through too. If any row runs out of options, undo the choice and its consequences and try another value. If you run out of values, go back one choice further. Keep every row. When all settings have values that work together in every row, write each installer’s instructions. How can the installer recognize the group, and which value should they use?
+
+If every assignment fails, examine the conflicts. Could another participant supply information in time, take over a decision or change the exchange so the conflicting settings are no longer needed? A search cut short can leave the question open.
+
+**Example of finding which settings depend on the other installation.** A scanner and a viewer can each run either of two releases. The operators choose releases freely. Each installer knows only the local release and can preset one extra half turn or none. The image starts upright. Only the new scanner adds a tag requesting a half turn, and only the new viewer honours it. In this example the tag is fixed by the release. The two presets rotate the image independently of the tag. When the viewer honours the tag, the turn it applies has to be cancelled by exactly one preset. The result should be upright without further adjustment.
+
+| Scanner | Viewer | How the two presets must relate |
+| --- | --- | --- |
+| Old | Old | Same |
+| Old | New | Same |
+| New | Old | Same |
+| New | New | Opposite |
+
+There are four settings to choose, one per device and release. Try either preset for the old scanner. The first two rows give that same preset to both viewers. The third gives it to the new scanner. The fourth then fails. All four pairs work on the bench when a technician can see both releases. The two installers cannot guarantee that result from their separate observations.
+
+For one fixed pair, let the scanner apply no extra turn. Tell the viewer installer the scanner release before setup. Only the new viewer paired with the new scanner needs the extra turn. Both operators can still choose their releases freely. Now let the viewer open files saved before and after an update. Knowing the scanner’s **current** release no longer identifies the writer of each file. The new viewer could compensate per file if it can use the tag for that choice. One preset for the entire batch cannot do so with the scanner preset left unchanged.
+
+**When participants act in turn**, try rules for the earlier decisions. From *all* the starting situations, follow those rules through every outcome still possible, including choices left to others. Before each later decision, bring the resulting histories together. Group the histories by what the next decision maker knows. Two different actions by a colleague may leave this participant with identical information. Use one choice throughout each group, even across branches that you drew separately. If a later decision fails, try other rules. When you change an earlier rule, work out again which histories can occur ([C.43:4.2](../../../sections/09-part-c---kernel-extension-specifications/133-c-43---connect-observation-choice-and-action-in-control.md#c4342---build-the-account-of-the-situation-needed-for-the-choice), [C.43:4.3](../../../sections/09-part-c---kernel-extension-specifications/133-c-43---connect-observation-choice-and-action-in-control.md#c4343---construct-possible-continuations-including-conditional-future-actions)).
+
+**What could the other participant tell me?** Find where the proposed settings disagree within a group. What can the sender actually distinguish there? Try a rule for the sender. It gives the same reply in all situations the sender cannot tell apart. Add each possible reply to what the receiver will know, then group the histories again. Try the settings afresh. You may find a working combination different from the one you started with. Allow for the time to ask, reply and use the answer. Include a late or lost reply where possible. If an allowed change removes the need for the message, compare its cost and effect on users’ choices. For stored results that have to survive a return to earlier software, apply [SYSE.34:4.6](55-syse-34---change-software-and-persistent-data-with-a-recover.md#syse3446---derive-the-transition-from-compatibility-in-both-time-directions).
+
 Retain the selected identities, features and connections. Check the completed selection against all the restrictions that apply, including those activated by the features chosen. To name a preferred combination, compare the alternatives on the agreed grounds. To list every combination, account for every remaining branch.
 
 Distinguish the possible returns:
@@ -119,7 +146,7 @@ A resolver's distinction between success, conflict, unsupported input and interr
 
 #### SYSE.53:4.6 - Explain the conflict and compare permitted repairs
 
-Find the decisions behind a conflict. For example, in the preceding case A1 accepts D1 or D2, B2 accepts only D3 and both components need the same D. Those three facts explain why the selection fails. A sufficient explanation can guide repair even if a smaller one exists.
+Find the decisions behind a conflict. In the shared edition example in §4.5, A1 accepts D1 or D2, B2 accepts only D3 and both components need the same D. Those three facts explain why the selection fails. A sufficient explanation can guide repair even if a smaller one exists.
 
 Which of those facts can change while users still get what they need? If B1 still serves the task, consider retaining it. If A2 can use D3, find out how to obtain and qualify A2. To separate the instances of D, establish how the result will pass between them and which meanings a translation preserves. You can omit B only if the task and the applicable terms permit doing without its contribution. Include the continuing cost of acquisition, translation, maintenance and operation in the comparison.
 
@@ -195,7 +222,7 @@ Software package tools encourage treating every dependency as mechanically decid
 - Each consequential constraint is traced to its source, conditions of application and receiving use.
 - Mandatory conditions, conditional demands, preferences and unknown premises retain different meanings.
 - Sharing and isolation are justified where components exchange values or use meanings together.
-- A selection satisfies the conditions checked together. Unresolved premises, excluded alternatives and unfinished searches have a stated scope. A promise covering independent choices accounts for each permitted combination and when any shared choice has to be made.
+- A selection satisfies the conditions checked together. Unresolved premises, excluded alternatives and unfinished searches have a stated scope. A promise covering independent choices accounts for each permitted combination, when any shared choice has to be made and the information each participant can use in time. The proposed rules for choosing settings work together throughout that range.
 - A repair identifies what changes, who can change it and the grounds for relying on the revised use.
 - Those who build or provide the system can identify the selected inputs, which instance serves each consumer and which qualifications still apply.
 - Supplier release, consumer adoption, reconstruction and any commitment to maintain the combination have separate grounds.
@@ -227,6 +254,8 @@ A conflict is useful when the affected dependencies identify a changeable premis
 For “How do declared requirements become a concrete package selection?”, **adapt** the [Cargo resolver account](https://doc.rust-lang.org/cargo/reference/resolver.html): constraint propagation, choices and backtracking provide a developed computational line beyond choosing each latest release independently. Its shared-version and incompatible-type discussion makes the point of exchange consequential. Sections 4.2–4.6 recover the engineering premises and sharing decision before using such a resolver. Cargo resolves the declared constraints. For a documentary component, establish the meaning needed for joint use before encoding any constraint its resolver can decide.
 
 For “When should several roots share dependencies?”, **adapt** [Spack 1.0.4 environments](https://spack.readthedocs.io/en/v1.0.4/environments.html): its shared, sharing-when-possible and independent concretization alternatives expose a configuration choice. Its separation of requested specs, selected specs, installation and activation informs sections 4.3, 4.7 and 4.8. The serious alternative is one globally shared version for every use. Isolation can remove a needless constraint, but adds boundary and resource obligations; this pattern requires those grounds rather than selecting a mode by convenience.
+
+For “Can each installer decide with the information available locally?”, **adapt** Golia, Roy and Meel, [*Synthesis with Explicit Dependencies*](https://www.cs.toronto.edu/~meel/Papers/date23.pdf). Their Boolean construction restricts which inputs each output can depend on. The small catalogue in §4.5 expresses that restriction by reusing a setting across rows. An engineer still has to establish which choices are free, which reports can arrive in time and whether the resulting settings work on the equipment.
 
 CMP.4 remains the source for constructing an appropriate covering search. SIE.4/SIE.6 supply qualified semantic relations, and SYSE.13/SYSE.30/SYSE.33 supply configuration, construction and provision. Their joint use here adds the derivation and scope choices needed before search. Reopen the construction when a resolver's semantics, a supplier's compatibility claim, a required exchange or the available catalogue changes.
 

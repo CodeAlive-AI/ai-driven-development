@@ -71,7 +71,12 @@ Keep the implementation increment coherent. For example, to trace a tested packa
 
 Retain current provision when the comparison supports it. Choose a bounded repair when evidence already distinguishes it and its conditions can be met. Choose a probe when its attainable result could change the choice enough to justify its cost and delay; use C.11.DUA when that comparison is unresolved. Specify what the probe will hold comparable, what it observes, and how its possible outcomes change the next action.
 
-Choose a representative attempt, compare two repaired interactions or exercise a costly failure. Try to make the proposed explanation fail. For example, if the change is meant to let practitioners proceed unaided, give them an attempt in which they must choose the operation themselves. If a guide supplies that choice, the trial has exercised an assisted service. Find out whether that service is itself a useful option and what keeping the assistance available would cost.
+Choose a representative attempt, compare two repaired interactions or exercise a costly failure. Try to make the proposed explanation fail.
+
+- **Can users complete the work through self-service?** Identify the part they should be able to finish without individual help from the provider. Keep the instructions and tools they will have. Check whether users obtain a usable result and whether anyone at the provider has to intervene in that case, even behind the interface.
+- **Can users choose the operation themselves?** Find where the choice arises. What has a guide, a default or a helper already decided? To test the user’s choice, keep the evidence and tools available there and observe what the user does before supplying the answer. Include a case that calls for a different operation ([SYSE.46:4.2](67-syse-46---test-an-agent-and-its-support-in-representative-wo.md#syse4642---construct-representative-contrasts)).
+
+Instructions can specify the operation and still allow self-service. A user can also choose an operation and need a specialist to perform it. If the offer promises both, check that users can choose and finish in the same attempt. Compare the benefit of any assistance with the cost of keeping it available.
 
 Identify who can authorize the trial or change. If the decision has to wait, say which information, capability or permission is missing and who could supply it. Continue work that can proceed independently.
 
@@ -103,6 +108,8 @@ If the comparison removes identity confusion but slow or unreliable feedback rem
 
 Suppose the team tries six pairs of matched attempts. In two pairs the first transfer fails on both routes. The existing route needs two manual checks to identify the tested packages. The repaired route returns the identity in all six attempts, including both failures, without a new manual check by the provider. Where the transfer failed, the developer can now locate the tested package and retry its transfer under the existing recovery procedure. Rebuilding could produce different bytes. Count both failed transfers even though identification succeeded.
 
+Here is a separate example of testing the developer’s choice. Try two transfers with missing acknowledgements. The receiving service lets developers inspect its record for each transfer. In one case it confirms that the transfer failed before taking effect. In the other it confirms receipt of the tested package. Under the recovery procedure the developer can retry the first transfer and avoid repeating the second. A screen that prescribes the right action in each case could support self-service in both. To see whether developers can work out which action to take, let them consult the records before showing that advice.
+
 To decide whether to retain this local repair, the provision owner compares twelve planned attempts over the next quarter. The following bounded estimates cover preparation, use, producer/consumer identity maintenance, assistance and recovery. For the repair, the estimate also covers keeping the manual route available and using it for the anticipated failures. Unchanged build and testing Work is equally supported in both arrangements. The provider's available windows can meet the task deadlines; the eight-hour allowance below is additional to its protected commitments.
 
 | Local arrangement | Practitioner effort | Provider effort and provision |
@@ -130,6 +137,7 @@ Frequent users, articulate experts and platform maintainers can dominate observa
 - Failed, abandoned and unsupported attempts are visible where they can change the choice.
 - Waiting, work, error and transferred support burden are not collapsed into one favorable number.
 - For each proposed improvement the team can explain how the result would change, what else has to work with it and what observation would overturn that explanation.
+- For a self-service claim, which work can users finish without individual help? If users are also to select an operation, what evidence shows who made the choice?
 - The comparison covers attainable repairs, existing commitments and the resources available for the same work. Use SYSE.24 to compare complete ways to obtain the result.
 - The decision identifies what to retain, change or test, who can authorize it and when to reconsider. Where a choice remains open, the team can identify what would settle it.
 

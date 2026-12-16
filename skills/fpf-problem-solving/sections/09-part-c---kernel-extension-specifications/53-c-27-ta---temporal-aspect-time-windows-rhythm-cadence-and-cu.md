@@ -39,6 +39,7 @@ Open the fuller statement only when the receiving use also depends on measuremen
 - If the question is work planning or dated work, use `A.15.2` or `A.15.1`.
 - If the question is measurement construction, rate construction, scale, score, or metric comparability, use `C.16` and related characterization patterns.
 - If the question is causal use of an intervention or policy, use `C.28`.
+- If a fact could be current yet arrive too late for action, [C.27.RTA](54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta44---work-back-from-the-effect-then-forward-with-the-evidence) relates the opportunity to act to the time needed to obtain and use the evidence.
 - If the temporal phrase is ordinary prose and no practical use changes, do not introduce a C.27.TA statement.
 
 ### C.27.TA:1 - Problem Frame

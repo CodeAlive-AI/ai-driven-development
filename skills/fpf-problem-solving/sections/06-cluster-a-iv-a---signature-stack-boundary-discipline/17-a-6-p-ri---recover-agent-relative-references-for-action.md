@@ -81,7 +81,7 @@ If the interpretation or action depends on the recipient's position, establish h
 
 Then interpret the account or derive the instruction under the purpose selected in §4.3. Recompute relative descriptions when necessary. When a message is only being quoted, preserve its original attribution rather than making the quoting recipient its speaker.
 
-Before acting, retain the receiving work's requirements for authority, capability and resources. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method.
+Before acting, retain the receiving work's requirements for authority, capability and resources. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method. Even after you establish which occasion “then” refers to, you may need to reconstruct [what the participant could know and still do at that time](../09-part-c---kernel-extension-specifications/54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta43---reconstruct-what-could-guide-the-choice).
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 

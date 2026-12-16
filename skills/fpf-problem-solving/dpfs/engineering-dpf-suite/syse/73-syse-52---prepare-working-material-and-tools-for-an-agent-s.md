@@ -33,7 +33,7 @@ For explanatory or Method material, EXD.1 can identify the receiving question an
 
 #### SYSE.52:4.2 - Choose what remains exact, summarized, reachable or absent
 
-Try the proposed summary against the assignment. Could it describe two situations in which the performer would need different actions or different grounds? Keep what distinguishes them or provide a way to recover it in time. If the sources themselves leave both possibilities open, preserve that uncertainty and the means to investigate it.
+Try the proposed summary against the assignment. Could it describe two situations in which the performer would need different actions or different grounds? Keep what distinguishes them or provide a way to recover it in time. Where actions can substitute for each other, try the whole range of situations that still look alike to this performer ([SYSE.43:4.1](64-syse-43---maintain-external-memory-for-continuing-work.md#syse4341---choose-the-receiving-use-and-retained-content)). If the sources themselves leave alternatives open, preserve that uncertainty and the means to investigate it.
 
 Check in the other direction too. Suppose the recipient is to design a procedure. A summary containing the proposed procedure can turn that task into checking or following someone else's design. Restore the problem, what the recipient can use to solve it and the choices entrusted to them. When the recipient is to carry out an agreed procedure, include the procedure and how to interpret it here.
 

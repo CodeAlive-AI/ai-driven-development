@@ -148,6 +148,8 @@ The modes have these completeness requirements:
 
 In ordinary agreement wording, *outcome* may designate an activity, a required state, or both. The intended mode determines what the agreement requires. A downstream bundling, invoicing or dispute claim cites the Work, entities, states, direct relations and evidence on which that claim depends.
 
+**Who gets to choose, and until when?** A provider may promise to deliver any one of several acceptable results at its own discretion. If the recipient gets to choose, name the options, how and when the choice takes effect, and what is due for each choice or if none is made. If keeping the selection available is itself promised, describe in `resultSpec` what the recipient can still obtain and for how long. Express any separately promised preparation in `workSpec`. Establish the actual grant of permission under A.2.8.PER where it matters. To check whether the provider can keep that choice open, use A.2.2:3 and C.39:4.3.4. To establish whether it did, use F.12:4.
+
 **Examples.** `Work for at least five minutes` is WorkOnly. `A hole at least one metre deep exists at the stated site` is ResultOnly. If a reliable existing survey establishes the required depth at the agreed site and time, it can settle that condition. A claim that a contractor dug the hole needs evidence of the contractor's work. `Cut and style the client's hair within twenty minutes, with the resulting hairstyle satisfying the evening-style condition` is Composite.
 
 The head noun *outcome* is broad. When the passage means Work, the relevant entity or its required state, name that object directly. Counting is not part of OutcomeSpec; A.2.3:4.1.2 governs `unitOfDelivery`.

@@ -34,6 +34,7 @@ Dyn0, Dyn1, and Dyn2 classify authored claims. They do not classify Systems, tea
 
 - The temporal wording is ordinary explanation and changes no practical use.
 - The result needed is only a positive temporal-aspect claim. Use C.27.TA.
+- To reconstruct what someone could have known in time to choose or to prepare for a future choice, use [C.27.RTA](54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta4---solution).
 - The question is measurement construction or comparability. Use C.16.
 - The question is a transition law, simulation, prediction, or control model. Use A.3.3.
 - The question is a bounded transformation. Use A.3.4.

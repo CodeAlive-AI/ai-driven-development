@@ -70,7 +70,7 @@ with the Core section and the patterns to start with. Its groups and needs:
 
 - **A1. Model the subject** — decompose and model; identify, trace, and discover; assign roles and permissions; recover what project or case language refers to; set boundaries on what statements mean; prevent category errors; model context-dependent or indeterminate states; classify; govern ontology
 - **A2. Reason, evaluate, and decide** — evaluate confidence; reason through or coordinate development; measure and compare; decide, reconsider, appraise advice, or compare contributions; reason about time and change; establish causality; design a control loop; connect mathematical and computational reasoning; resolve conflicts; define quality
-- **A3. Find ways to obtain results and improve work** — recover, qualify, and develop methods; steer, resume, and recovery-test Work; screen mandatory work; request or reuse specialist results; generate alternatives; compose; use checklists; probe or develop capability; orchestrate agentic tool use; reason about cultural evolution; survey a discipline
+- **A3. Find ways to obtain results and improve work** — recover, qualify, and develop methods; steer, resume, and recovery-test Work, including attention across demands; screen mandatory work; request or reuse specialist results; generate alternatives; compose; use checklists; probe or develop capability; orchestrate agentic tool use; reason about cultural evolution; survey a discipline
 - **A4. Architecture and structure** — describe architecture or structural views; connect transformation flows; synthesize architecture; assess structural information
 - **A5. Express, publish, and work with sources** — enter and apply; sharpen expression; select and combine representations; find, read, and check sources; unify vocabulary or synthesize source ontologies; transform, document, publish, and reuse epistemes, views, or frameworks; trace provenance and revalidate affected uses
 
@@ -185,7 +185,7 @@ entries); `library/USING-FPF.md` the upstream rules for references, editions and
 ## Attribution and license
 
 Adapted from the *FPF Library* by Anatoly Levenchuk ([ailev/FPF](https://github.com/ailev/FPF), upstream
-commit `c99c545ccf1c7bf3533be1189b6a61bf9458befa`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+commit `627369164f4146035489c3687837f2a439311797`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 split into section files with generated indexes and local links; routing and Map C (a paraphrase of
 Anatoly Levenchuk's cheatsheet of frequently used patterns) added. Not endorsed by the FPF author. Full
 notice and the list of changes: [README.md](README.md#license). Skill packaging and scripts: MIT.

@@ -17,13 +17,13 @@
 - [A.14 - Mereology: Components, Portions, Aspects & Phases](13-a-14---mereology-components-portions-aspects-phases.md) (384 lines) — Type: Kernel mereology and part-whole relation discipline pattern
 - [A.15 - System-Role–Method–Work Alignment](14-a-15---system-role-method-work-alignment.md) (396 lines) — Type: Architectural (A)
 - [A.15.1 - U.Work: Dated Performed Work Occurrence](15-a-15-1---u-work-dated-performed-work-occurrence.md) (645 lines) — Type: Architectural (A)
-- [A.15.2 - U.WorkPlan: Plan Content for Coordinating Future Work](16-a-15-2---u-workplan-plan-content-for-coordinating-future-wor.md) (312 lines) — Type: Architectural (A)
+- [A.15.2 - U.WorkPlan: Plan Content for Coordinating Future Work](16-a-15-2---u-workplan-plan-content-for-coordinating-future-wor.md) (314 lines) — Type: Architectural (A)
 - [A.15.3 - SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member](17-a-15-3---slotfillingsplanitem-plan-a-value-for-an-existing-d.md) (332 lines) — Tech-name: SlotFillingsPlanItem
 - [A.15.4 - Work-Relevant Appearance-Based Reliance Repair](18-a-15-4---work-relevant-appearance-based-reliance-repair.md) (500 lines) — Type: Architectural (A)
 - [A.15.5 - Work-Entry Readiness and Full-Kit Preparation](19-a-15-5---work-entry-readiness-and-full-kit-preparation.md) (237 lines) — Type: Architectural (A)
 - [A.15.6 - Recover What Project, Process, or Case Wording Refers To](20-a-15-6---recover-what-project-process-or-case-wording-refers.md) (486 lines) — Type: Architectural (A)
 - [A.15.7 - Situation-Responsive Work Steering and Next-Action Selection](21-a-15-7---situation-responsive-work-steering-and-next-action.md) (239 lines) — Type: Architectural (A)
-- [A.15.8 - Work-Performance Configuration and Recovery Testing](22-a-15-8---work-performance-configuration-and-recovery-testing.md) (262 lines) — Type: Architectural (A)
+- [A.15.8 - Work-Performance Configuration and Recovery Testing](22-a-15-8---work-performance-configuration-and-recovery-testing.md) (337 lines) — Type: Architectural (A)
 - [A.15.8.MS - Configure Methodological Support for Work](23-a-15-8-ms---configure-methodological-support-for-work.md) (378 lines) — Working result: an arrangement shown to support the named users’ tasks under the required conditions. A design can be supported by access rules and resource guarantees. A claim about performance...
 - [A.15.9 - Use or Request a Bounded Result from Another Practice](24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) (190 lines) — Normativity: Normative unless marked informative
 - [A.15.10 - Resume Work](25-a-15-10---resume-work.md) (213 lines) — Normativity: Normative unless marked informative

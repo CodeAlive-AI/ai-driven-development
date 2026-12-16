@@ -18,7 +18,7 @@ Keep three questions separate:
 - **Which mechanisms explain the waits?** Consider approval delay, missing input, or both, with initial complexity and workload affecting them.
 - **What would the additional-approver arrangement change?** This needs a justified comparison of intervention versions and outcomes.
 
-[Constructing and challenging a causal model (FPF C.28.CM)](../../sections/09-part-c---kernel-extension-specifications/55-c-28-cm---construct-and-challenge-a-causal-model.md) helps specify the proposed mechanisms and their observable implications. Use the evidence to judge the connections drawn in a diagram.
+[Constructing and challenging a causal model (FPF C.28.CM)](../../sections/09-part-c---kernel-extension-specifications/56-c-28-cm---construct-and-challenge-a-causal-model.md) helps specify the proposed mechanisms and their observable implications. Use the evidence to judge the connections drawn in a diagram.
 
 
 

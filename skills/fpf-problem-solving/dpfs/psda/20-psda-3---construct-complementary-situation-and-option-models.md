@@ -189,7 +189,7 @@ Models are complementary when their contributions jointly answer a question that
 - `PSDA.4`, `PSDA.5` and `PSDA.17` may use model contributions when they help assess a Method, an alternative or simultaneous inquiries. An inference about the represented situation needs evidence for that situation.
 - `PSDA.7` may use the account's evidence only for the same configuration and horizon; that evidence neither entails its uncertainty judgement nor authorizes action.
 - `C.29` governs load-bearing mathematical-lens use. `A.1.1` governs claims about a model's applicability, its actual use in assigned Work, and the coherence of fixed model and expression contents under a declared criterion and comparison scheme. Direct scientific, engineering, causal, and evidence practices retain their own truth and adequacy questions.
-- [FPF C.28.CM](../../sections/09-part-c---kernel-extension-specifications/55-c-28-cm---construct-and-challenge-a-causal-model.md) supplies causal construction when the needed relations are missing. Its conditional models join the account at :4.2–4.3; their causal support remains a separate question under `C.28` and :4.5.
+- [FPF C.28.CM](../../sections/09-part-c---kernel-extension-specifications/56-c-28-cm---construct-and-challenge-a-causal-model.md) supplies causal construction when the needed relations are missing. Its conditional models join the account at :4.2–4.3; their causal support remains a separate question under `C.28` and :4.5.
 - A model can expose a value conflict. Address its comparison and treatment on the applicable value grounds. Any subsequent choice belongs to its authorized holder.
 
 ### PSDA.3:End

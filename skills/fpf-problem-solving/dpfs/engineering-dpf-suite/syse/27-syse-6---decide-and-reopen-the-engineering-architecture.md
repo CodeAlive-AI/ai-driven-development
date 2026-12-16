@@ -93,7 +93,7 @@ The decision must manage these recurring tensions:
 
 ### SYSE.6:4 - Solution
 
-Which design choices can the participants still make independently? Try letting each choose within the proposed limits. If two choices that each look acceptable would prevent the Systems from working together, identify what the participants have to settle jointly. That may be an interface, a shared resource limit or a rule about which combinations are available. Include structures that determine an effect the project has agreed to protect, even when one participant controls them.
+Which design choices can the participants still make independently? Try letting each choose within the proposed limits. Can the participants each keep to those limits while the receiving System loses the result? Find what the receiving operation needs from their combined choices. Use that dependency to decide what to settle together and what to leave open. Include structures that determine an effect the project has agreed to protect, even when one participant controls them.
 
 Use `C.32.PAD` to select the structures that will guide the project. Compare what each arrangement would let the participants do, the losses it entails and the evidence needed for this decision. State the limits that later work can rely on, the choices it leaves open and what would justify reopening the decision.
 
@@ -137,7 +137,13 @@ Use `C.32.PAD` to select the structures that will guide the project. Compare wha
    candidate basis, selected option, affected structures, criteria and trade-offs, accepted losses, rationale,
    consequences, effectivity and currentness claims, horizon, and rejected or retained alternatives. A bounded exception is a decision only
    when its scope, cost, protected loss, and reopen condition are explicit.
-8. **Fix constraints and preserve refinement freedom.** State which interfaces, allocations, combinations or performance limits later work must preserve. Try varying the implementation within those limits. Can each team rely on the agreed behaviour whatever the other teams choose within their freedom? If a permitted combination fails, coordinate the choices that cause the failure. If an implementation detail can vary without jeopardizing the result or breaching the agreement, leave it open. Establish assignments, commitments and permissions under the applicable authority.
+8. **Decide what to fix and what to leave open.** Which interfaces, allocations, combinations or performance limits can later work rely on? Try varying the implementation within the proposed limits. Can each team rely on the agreed behaviour whatever the others choose?
+
+   **If a permitted combination fails, trace the loss.** What does the receiving operation need that it can no longer get? Where a working combination is known, compare the two for the same use. Keep one choice and vary the others. What changes at the point of use? A part that works in one combination may still be a good choice if the project can preserve the relation that made it work. If the loss occurs regardless of the other choices, reconsider that part or the arrangement itself. If the evidence leaves the outcome open, identify what would settle it (`SYSE.7`, `SYSE.10`).
+
+   **Can the teams still choose separately?** Try giving each team limits it can check locally. Would meeting those limits together preserve the agreed result? If that would exclude valuable combinations, compare selecting compatible parts together with changing how they interact (`SYSE.5:4.1.1`). For a joint choice, which property does the other team need to know, and who can check the match while both teams can still act on it? If changing the interface would let the teams work independently, compare the cost of that change with the continuing work of matching the parts. For selection among available components see `SYSE.53:4.5` and `SYSE.53:4.6`.
+
+   Check that at least one feasible arrangement remains. Establish that the agreed result holds for every combination the teams will be free to make, including transitions where continued service matters. A bound on a shared resource or an interface property can cover many combinations at once. Leave implementation details open wherever varying them preserves the result and the agreement. Establish assignments, commitments and permissions with the parties entitled to make them.
 9. **Name the engineering uses.** Identify the receiving Work and the constraint or question it needs. Where
    later Work can change the grounds for this choice, connect its relevant result or return condition to the
    affected architecture question and decision subject. Use an existing compatible decision or configuration
@@ -171,7 +177,7 @@ decision relation and its cited subjects:
 | --- | --- |
 | bounded decision | Composite project Work, actual engineered System or intended referent, decision subject, use, configuration, operating envelope, horizon, question, and intended receiving decisions. |
 | candidate basis | Compatible `SYSE.5` alternatives or qualified direct sources; provider-arrangement, affected-System, specialist, realization, configuration, and evidence conditions material to the choice. |
-| selected structures | Obtaining structures or possible-future claim content, affected relations, selected option, fixed project-shaping constraints, and open refinements. |
+| selected structures | Obtaining structures or possible-future claim content, affected relations, selected option, fixed project-shaping constraints and open refinements. Which choices can each participant make alone? Where choices depend on one another, identify how and when the participants can coordinate them or what limits let them proceed independently. |
 | criteria and evidence | Decision-specific `C.32.ACS` rows, any `C.32.ACE` results, comparison or choice result, sources, observations, uncertainty, and limits. |
 | trade-offs | Expected gains, accepted losses, unresolved residuals, rejected or retained alternatives, protected characteristics, and affected-System consequences. |
 | engineering returns | Named constraints, questions, and result conditions supplied to receiving decisions—for example, realization, integration, configuration, description, specialist, assurance, supporting-System, operation, or maintenance decisions. When a returned result can change this choice, name the affected architecture question. |
@@ -347,6 +353,12 @@ The resulting `ArchitectureDecisionRelation@Project` fixes these structures:
 - plant-state and command interfaces carry units, timestamps, quality, validity, fallback, configuration and effectivity conditions;
 - a later storage branch enters through the declared thermal, control, configuration and assurance interfaces.
 
+**Example of deciding what to coordinate.** Suppose A has to maintain supervision during normal communication. The unit reverts to local regulation when a command expires. Each fresh command starts a new period of validity on receipt. Suppose the supervisor team can offer either a 15-second or a 30-second maximum gap between arrivals at the unit. Either gap can occur. The unit team can set the expiry time to 20 or 40 seconds. Take these settings as acceptable in other respects.
+
+A 30-second gap with 20-second expiry leaves the unit in local mode for ten seconds. Both teams have met their limits. The other three combinations pass this timing check. Requiring a fresh command at least every 15 seconds would let the unit team choose either expiry time. To keep the slower design as well, the teams could agree to use it only with the longer lifetime.
+
+The same relation matters when changing settings. If the teams start with a 15-second gap and 20-second expiry, slowing the refresh first can produce the very combination they ruled out. Have the unit confirm receipt of a command valid for 40 seconds before allowing a 30-second gap. This way the teams coordinate the change while keeping the internal design of each controller open. Check the agreed behaviour after communication loss separately.
+
 Algorithm choice, hardware supplier, detailed state estimator and user-interface design remain open
 provided they preserve those constraints. The controller and integration teams use the constraints while
 shaping controller, bench, installation and integration Work with `SYSE.3`. Configuration and interface-version
@@ -395,7 +407,7 @@ the subject-specific Methods and safeguards needed for the engineering question.
 | `CC-SYSE6-4` | defines decision-specific architecture-characteristic criteria before relying on eval results or scores. |
 | `CC-SYSE6-5` | justifies retaining a decision whose comparison still applies or compares the coherent alternatives where the choice is open, including gains, accepted losses, uncertainties and burdens transferred elsewhere. |
 | `CC-SYSE6-6` | returns one `C.32.PAD` decision relation and grounds the architecture claim, description, actual architecture, Work, and evidence through their own kinds and relations. |
-| `CC-SYSE6-7` | identifies what later work can choose independently and which combinations have to be coordinated to preserve the agreed result. Specialist authority stays with the responsible parties. |
+| `CC-SYSE6-7` | identifies what later work can choose independently and how the proposed limits or joint choices preserve the agreed result across the combinations they allow, with any limits on that conclusion. Specialist authority stays with the responsible parties. |
 | `CC-SYSE6-8` | names each result needed by receiving Work—for example, a realization, configuration, specialist, description, assurance, supporting-System, operating, or maintenance result. |
 | `CC-SYSE6-9` | states observable reopen conditions, the decision subject for reconsideration, and the question reopened. |
 | `CC-SYSE6-10` | when claiming implementation or conformity, establishes what configuration and structures actually obtain. An architecture choice for future work can be complete before that confirmation. |

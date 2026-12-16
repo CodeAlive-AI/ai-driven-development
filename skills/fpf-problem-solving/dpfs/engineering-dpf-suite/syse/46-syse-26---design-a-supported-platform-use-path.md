@@ -61,7 +61,17 @@ Build a feasible interaction around the choices users and providers are meant to
 
 Compare these forms for the same supported task. Ask which decisions users must understand, how often assistance is needed, what happens under a legitimate variant, and what support must remain available. A documented procedure can be the thinnest sufficient path when its users can follow it and its providers can support it. An automated wrapper may be thinner in the user interface while moving considerable integration and recovery work into the provider. Include that work in the comparison.
 
-Choose what to hide by asking which decisions the user needs to make. Suppose two legitimate uses give the provider the same request. Could they need different settings to give a usable result? If so, find out whether the provider can derive the setting from the available configuration. Otherwise ask the user for the distinction, or arrange qualified assistance. For example, different operating ranges can call for different measurement procedures. If the instrument model allows both ranges, ask which range the measurement has to cover. Offer a default when its applicability is known and identify the route for other uses. If users combine the capabilities differently, explain which checks on the whole result they will need to repeat and what support they can obtain.
+**Which settings can the provider choose?** Leave the user the decisions their work calls for. For each choice entrusted to the provider, start with what the provider will know when the setting has to be fixed. Given the request and the available configuration records, which supported uses are still possible? To guarantee a usable result, find one setting the provider can select in time that works for all those uses. Check the remaining choices in turn with the information each participant will have then (§4.1, [C.43:4.2](../../../sections/09-part-c---kernel-extension-specifications/133-c-43---connect-observation-choice-and-action-in-control.md#c4342---build-the-account-of-the-situation-needed-for-the-choice)).
+
+If a use has no suitable setting, more information about which use is intended cannot fix that. Change what the service can supply or revisit its limits and commitments.
+
+If each use has a suitable setting but none works for all, try one candidate. Which uses rule it out? What could the user, a configuration record or a specialist tell the provider in time to distinguish those uses from the rest? For each possible reply, check whether one setting covers the uses still possible. If a reply leaves too many possibilities for one setting, repeat the comparison while there is time. Include the case where no reply arrives in time.
+
+For example, a laboratory has to reserve one fixture for a test. The request identifies the instrument. The requester knows which of three operating ranges applies. The laboratory can reserve any available fixture qualified for that range. Only fixtures 1 and 2 qualify for range A, 2 and 3 for B, and 1 and 3 for C. All three are available. Each pair of ranges shares a fixture, yet any fixed choice fails for one range.
+
+Fixture 3 works for B and C. Only A would rule it out. The laboratory can ask “Is the test in range A?” For a “yes”, reserve fixture 1. For a “no”, reserve fixture 3. If no answer arrives, the laboratory still lacks grounds for either reservation.
+
+Use this comparison to decide what the interface needs to ask. Offer a default only for uses it covers. If users may choose another setting, show them how. When users combine capabilities, explain which checks on the whole result they will need to repeat and what support they can obtain.
 
 Use SYSE.28 to place a check or safeguard where it can protect the action that depends on it. Find out which operation has to wait if the check is unavailable and what work can continue. To change the rule or who may grant an exception, return to the authority responsible for it.
 
@@ -130,7 +140,7 @@ The final description states that qualification is for obtaining and using the p
 
 For a physical example of preserving the user’s choice after interruption, consider a destructive test. A request names component configuration C4, the intended operating range and the measurement needed for an engineering decision. The returned booking confirms a slot. To use a later measurement the engineer needs to know which specimen was tested, the setup and the applicable measurement qualification. If the test report is missing, ask the operator what happened to the specimen and whether a result can be recovered. Establish whether another specimen could answer the same question and who can authorize its use before consuming one.
 
-In both examples, choose what to return by asking which actions the user can still take. If two outcomes call for different actions, give the user a way to tell them apart or provide assistance that can resolve the difference.
+In both examples, choose what to return by asking which actions the user can still take. Apply §4.2 from the user’s side. What can the user tell in time from the reply and their own records? Can they choose an action that lets them finish in every case still possible? If the answer depends on what happened, make that difference visible in time or provide assistance that can resolve it.
 
 
 
@@ -140,7 +150,8 @@ Evidence from frequent expert users can hide the difficulties of infrequent user
 
 ### SYSE.26:7 - Conformance Checklist
 
-- The design identifies who supplies the inputs, which choices remain with users and which settings the provider can derive. The design shows how long users will have the results they need together and whether the task can finish in that time.
+- Who supplies the inputs and who makes each choice? Where the provider promises a suitable setting, check it against every supported use still possible at the time of choice. What could the user do with each reply?
+- The design shows how long users will have the results they need together and whether the task can finish in that time.
 - Users can distinguish acceptance, progress, intermediate completion and a usable returned result.
 - Users can tell an invalid input from a legitimate use outside the offer or a failure to deliver an agreed service. Each has a workable response or an identified gap.
 - The recovery procedure accounts for partial effects, earlier success and uncertainty before a retry or cancellation.

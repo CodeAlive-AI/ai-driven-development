@@ -48,6 +48,12 @@ Recover a separate dated evaluation Work when the claim or receiving use consume
 
 **Choose the check from the promise.** Ask which fact would settle whether the promised act occurred or the outcome held. If a record is missing, check what the terms say about that record. It may be evidence about delivery, an input to the acceptance calculation or something the provider separately promised to supply. The same record can serve all three purposes. For the outcome itself, ask how much the gap could change the result. Recover a dated evaluation Work when its performance is itself in question.
 
+**Could the recipient have chosen otherwise?** If the promise included keeping a choice open, what options did it cover (A.2.3)? What ends the right to choose? Has that happened? For the time it was in force, reconstruct what the provider had already done and could still do. At each change that could have closed an option, ask how the provider could have honoured any choice still allowed then. Start from the actual preparations. Allow different responses once the provider could tell which one to make (C.39:4.3.4). Before concluding that an option was lost, account for any other way to deliver in time.
+
+For example, a customer could choose collection or delivery until noon or until placing a binding order, whichever came first. At ten the supplier gave up the only delivery slot and had no other way to deliver in time. At eleven the customer placed a binding order for collection and collected the goods. The supplier completed that order but failed to keep delivery available for the last hour before the choice. Had the customer committed to collection at nine, releasing the slot at ten would have been consistent with the promise.
+
+For any such finding, ask what the evidence establishes about the interval before the choice. A record of the eventual outcome alone can leave availability undecided. A better arrangement devised today matters to this finding only if the provider could actually have used it then.
+
 Use the following details as needed to justify the result:
 
 1. the exact **`U.PromiseContent` claim** being evaluated;

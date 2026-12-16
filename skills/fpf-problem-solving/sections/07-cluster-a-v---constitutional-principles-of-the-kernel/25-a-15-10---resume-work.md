@@ -57,7 +57,7 @@ Preserve the contributions that are at risk:
 
 Keep these in the working material when possible. A short comment beside a calculation may do more than a separate summary. A pointer to a method is useful only if the returning performer can reach and interpret the needed instructions.
 
-Arrange the return cue where it will be encountered: on reopening the work, at the relevant event, or through an agreed reminder. A saved file that the performer will not know to open does not supply that cue.
+Arrange the return cue where it will be encountered: on reopening the work, at the relevant event, or through an agreed reminder. A saved file that the performer will not know to open does not supply that cue. Distinguish noticing the occasion from recalling what you intended and whether you have already done it. A.15.8:4.2.1 helps decide which contribution needs support, including during uninterrupted work.
 
 Use a time reminder only when time is the relevant trigger. Avoid copying sensitive material into a reminder when an accessible protected source can supply it.
 

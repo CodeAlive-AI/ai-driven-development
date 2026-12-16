@@ -8,7 +8,7 @@ Use this pattern when a workflow calls an engineering change *approved*, *releas
 the receiving Agent cannot tell which work or use may follow for the release subject and any affected units, who has
 authority, what the evidence supports or which conditions apply.
 
-Begin with what the release would let its recipients do. Identify the descriptions, packages or actual Systems, configurations and next uses covered by the decision. A unit may qualify for a trial, several units for separate service, or an assembly for joint operation. Establish which of these the release must authorize.
+Begin with what the release would let its recipients do. Identify the descriptions, packages or actual Systems, configurations and next uses covered by the decision. A unit may qualify for a trial, several units for separate service, or an assembly for joint operation. Establish which of these the release must authorize. Will the deciding Agent name the units now or leave the recipient a choice later?
 
 The first useful result is a **bounded engineering release decision**. It states the disposition for the named Work or use, the release subject
 and its applicable conditions, any units or intended configurations covered, the supporting evidence and authority, any scope withheld, and
@@ -103,7 +103,11 @@ may justify a checked addition without a new standing workflow.
 
 #### SYSE.14:4.1 - Perform the Move
 
-1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? If units will operate together, check their interfaces, shared support and joint permissions. For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
+1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
+
+   **Who will choose which units to use together?** Check the interfaces, shared support and permissions for any group already specified. If the project may select one group now, it can settle feasibility by identifying one combination that meets all the conditions for the service. For a choice left to the recipient, ask what combinations the proposed release would allow. Check the same dependencies for every combination the recipient could select, including any overlap during changeover. A common argument can cover many combinations. Use `SYSE.6:4.1` when the design needs to change.
+
+   If a combination fails, trace which interaction, resource or permission limits its use. Can the recipient still obtain the service by choosing among the groups that work? Consider fixing a group, limiting a choice or changing the support. Who can check or enforce the restriction? What will tell them which units would run together before they start one or switch between them? Check that the parties can put the restriction into effect and that the proposed use has the necessary permissions. If the restriction reduces the promised service, check the terms of the agreement. Who can accept the reduction? Obtain any consent needed before counting the narrower service as fulfilment.
 2. **Establish the configuration and effectivity.** Use a compatible `SYSE.13` result or qualified direct sources for the descriptions,
    configurations, units, sites, intervals and conditions relevant to this release. When a necessary correspondence
    is missing, identify it and the release decision it prevents.
@@ -126,7 +130,15 @@ may justify a checked addition without a new standing workflow.
 8. **State and return the release decision.** Name the selected disposition, subject, effectivity, conditions, evidence, authority and
    any required permissions. State the permitted next Work, any unresolved risks or withheld scope, and what would reopen the decision.
    Apply each acceptance rule to the matter it governs. For example, if the terms permit return when a document is missing at the deadline, the authorized party can then choose whether to return the item. Other terms can prescribe a return. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. Establishing one such possibility refutes the guarantee. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
-9. **Connect later realization.** Establish the configuration and properties on which the next use depends. A recipient who can open the released archive and verify its contents may have enough evidence for that use while the identity of its installer remains unknown. An account of implementation or integration as performed Work also needs the performing Agent, dated Work, Method and actual transformation. Update the descriptions and notify the recipients affected by what was established.
+
+   **What could change before the next use?** Which assumption, if false, would change what the recipient could do under this release? Who or what could detect the change? Who could authorize a response and who could carry it out? Work back from when a restriction, extra support or a fresh decision would have to take effect. Allow time to notice the change, pass on the information, check it and act. If the first sign would come too late, look for an earlier one. For each choice, identify the Agent who makes it. Which situations could they distinguish in time? Try a response they could use in all the situations that would still look the same to them. Check the responses together, including any messages they depend on. Can each participant still do the other work that must continue (`C.44:4.4`)?
+
+   **What supported the earlier release?** Recover the terms and permissions in force then. What evidence could the deciding Agent obtain and use in time (`C.27.RTA:4.3`)? What did that Agent actually rely on? Follow the evidence from the source to the decision. A report available at the source may have reached the Agent too late. Receipt in time still leaves the question of use. Look for the reason given at the time or a trace of how the Agent reached the decision.
+
+   Now consider what you have learned since. If the service succeeded, check how the recipient obtained the result (`SYSE.2:4.1`). Which findings change what you would authorize now? Which also tell you what happened earlier?
+9. **Connect later realization.** Establish the configuration and properties on which the next use depends. To report implementation or integration Work, establish who did what, when and by what Method (`A.15.1`). State what is known about the resulting configuration. To report a change, establish what happened to the same subject before, during and after the intervention. To credit the change to that Work, show how the Work brought it about (`A.3.4:4.2.4`). Keep any records the agreement or procedure calls for. Update the descriptions and notify affected recipients.
+
+   **Example of deciding what to verify.** A reviewer who can open the release archive and verify its contents can establish that the files needed for review are available. If the choice of operating instructions depends on the version running on a unit, check that version. The operator can identify it even when the installation record omits the installer’s name, provided the unit reliably reports its running version. Suppose the old version is running. The installer could have stopped before activating the new version or activated it and then restored the old one. To report a rollback, look for evidence of both switches on that unit. Let the claim at issue guide the checks.
 
 A release for realization can occur before implementation; release to service can depend on later implementation
 and observation; emergency containment Work can precede a full technical choice under its own authority. The case
@@ -137,12 +149,12 @@ must state which dependencies and timing apply.
 | Field | Required content |
 | --- | --- |
 | release question | Release subject and kind, deciding Agent, receiving Work or use, current options, interval, and conditions. |
-| configuration and effectivity | The relevant descriptions, configurations, supporting evidence and the subjects and conditions covered. For an existing System, identify the actual units, constituents, obtaining relations and characteristic values on which the decision relies. For release before realization, identify the intended configurations to which the description or package will apply. |
+| configuration and effectivity | The relevant descriptions, configurations, supporting evidence and the subjects and conditions covered. Where the recipient can select units later, give the permitted combinations or the rule for choosing them. For an existing System, identify the actual units, constituents, obtaining relations and characteristic values on which the decision relies. For release before realization, identify the intended configurations to which the description or package will apply. |
 | trigger, candidates, and consequences | Trigger with epistemic status; viable candidates; affected Systems, interfaces, Work, obligations, downstream consequences, reversibility, and retained alternatives. |
 | Agents, authority, and permissions | Deciding and receiving Agents and the relation that grants authority for this decision. For any required permission, identify its grantor, holder, subject, scope and interval. State the relevant assignments, including the performer of any assigned later Work, and any conflicts of interest or abstention conditions. |
 | evidence and choice | Evidence for each claim, with provenance and limits; comparison basis; selected disposition; accepted losses; any material uncertainty; the judgement or limitation from a live inquiry alternative when needed by this decision or its recipient. |
 | decision and continuation | Released, narrowed, trial-only, withheld, rejected or probe-again result; next Work allowed by the governing rules and permissions; any withheld scope or blockers; and the conditions for withdrawal or reconsideration. |
-| later realization, when relevant | Observed configuration and properties, affected descriptions, recipients and known gaps. For a claim about performed implementation or integration, include the performing Agent, dated Work, Method and actual transformation. |
+| later realization, when relevant | Observed configuration and properties, affected descriptions, recipients and known gaps. For performed implementation or integration Work, give the performing Agent, dated Work and Method. For a change, identify the actual transformation and its evidence. When attributing it to that Work, include the grounds for the connection. |
 
 The result may be carried, for example, by an issue record, release note, model view, linked engineering
 records, or generated report. The decision keeps its identity and grounds across those carriers; authority,
@@ -151,7 +163,7 @@ permission, performed Work, and actual configuration remain separately establish
 #### SYSE.14:4.3 - What Changes in Practice
 
 Engineers stop treating *approved*, *merged*, *passed*, and *released* as interchangeable completion signals.
-They can recommend a supported subset, establish whether it may be released separately and obtain the evidence and permissions applicable to that use.
+They can recommend a supported subset, establish whether it may be released separately and obtain the evidence and permissions applicable to that use. They can also establish which choices the recipient can make within that release later.
 
 The receiving Agent can tell whether to perform the named Work, use the released configuration, obtain a
 missing result, or stop. On later implementation or operating evidence, the authorized deciding Agent may narrow
@@ -159,7 +171,7 @@ or supersede the release decision; the earlier decision and performed Work retai
 
 ### SYSE.14:5 - Worked Case: Cold-Start Protection for Ten Pump Controllers
 
-This example shows how the intended use and the terms of release determine which units the board can consider. A pump operator requested monitored service with a cold-start protection change on ten controllers. The operator can use them separately and wants three running the changed package first. The manufacturer's board may release a subset. If the operator had asked only for three cold-capable units, the board would first check the independently qualified existing configurations identified in `SYSE.19:5.2`.
+This example shows how the intended use and the terms of release determine which units the board can consider. A pump operator requested monitored service with a cold-start protection change on ten controllers. The operator can use them separately and wants three running the changed package first. The manufacturer's board may release a subset. If the operator had allowed the manufacturer to choose three cold-capable units without specifying the package, the board would first check the independently qualified existing configurations identified in `SYSE.19:5.2`.
 
 Start with the four groups from `SYSE.13`. The preparation in `SYSE.19:5.2–5.3` supplies further evidence about the installed package, calibration and chamber tests for the proposed service interval.
 
@@ -197,7 +209,9 @@ The board releases S006–S008 to monitored service for that range and interval.
 
 Now vary the terms. Suppose the order permits the board to return an individual unit if it lacks an applicable calibration certificate by noon. S005 still has none at noon. The board may return it or wait for the certificate. The board still has no grounds to release S005 for service. To assess the separate claim that S005 meets the protected response throughout the operating range, check the response at temperatures within the range. One reliable observation of a failure there refutes that claim. Neither finding changes the decision on S006–S008 while its grounds hold.
 
-The engineer adds the service decision to the existing change account and links the unit evidence and separate
+**Example of leaving a choice to the operator.** Vary the monitoring arrangement and the request. The operator will select two of S006–S008 before the shift and run just that pair throughout. Each unit needs its own recorder inputs for the whole shift, five for S006, four for S007 and three for S008. Suppose the provider reports nine free inputs on the shared recorder. Each input can carry one signal from any unit. The two most demanding units need five plus four inputs. On those figures every pair fits. Suppose the board may grant the operator this choice, the separate permission covers any pair and all other service checks hold for each pairing. Under the stated preference for monitored service, the board releases any one pair for the shift and leaves selection to the operator. The board has relied on the capacity of the shared recorder as well as the three unit results. `SYSE.19:5.4` follows that reliance when the provider corrects the figure.
+
+For the original release of S006–S008, the engineer adds the service decision to the existing change account and links the unit evidence and separate
 permission. For this single subset release, the team chooses that checked addition over configuring a workflow
 to maintain the same connections automatically. It accepts manual revalidation after an affected record changes.
 Recurring releases could justify the maintained workflow; either approach needs the same choice, evidence and
@@ -223,7 +237,7 @@ field evidence is unavailable, give any expert judgement and its epistemic statu
 
 ### SYSE.14:7 - Conformance Checklist
 
-- [ ] The deciding authority covers the proposed use, including any joint operation. The decision accounts for the intended use and any agreed delivery. A narrower decision identifies the authority for it, the work it permits and what remains outstanding. Any substitution has the agreement needed for that use.
+- [ ] The deciding authority covers the proposed use, including any joint operation. The decision accounts for the intended use and any agreed delivery. A narrower decision identifies the authority for it, the work it permits and what remains outstanding. Any substitution has the agreement needed for that use. If recipients can choose later, the evidence and permissions cover the combinations available to them and they can apply any restrictions in time.
 - [ ] The configuration basis covers the release subject, its applicable conditions and the same next-use decision, including the actual units when the release concerns them.
 - [ ] The decision uses each approval or completion status only for what it establishes. Any required permission,
       claimed installation or resulting configuration has its own support.
@@ -233,8 +247,7 @@ field evidence is unavailable, give any expert judgement and its epistemic statu
 - [ ] The comparison basis, selected disposition, retained alternatives, acceptable losses and any material
       uncertainty are recoverable. Any live inquiry alternative is resolved sufficiently for the choice, with
       the judgement or limitation needed by the decision or its recipient; inactive inquiry adds no entry.
-- [ ] Any claimed implementation identifies the performing Agent, dated Work, Method, actual transformation,
-      resulting configuration, and evidence.
+- [ ] A claim about the resulting configuration has evidence for that state. Include the installation records called for by the agreement or procedure. For a report of implementation or integration Work, identify the performing Agent, dated Work and Method. State what is known about the outcome and what remains to be checked. Identify any actual transformation claimed and the evidence for it. If the account credits that Work with the change, explain how the Work brought it about.
 - [ ] The disposition identifies its grounds, whether a technical limit was exceeded, a required acceptance condition was unmet, or a narrower use qualifies. It states the permitted next Work and conditions for withdrawal or reconsideration.
 
 ### SYSE.14:8 - Common Failures and Repairs
@@ -246,10 +259,10 @@ These errors can change which action is permitted next.
 | Request equals decision | Keep the request as a trigger and compare viable change options. |
 | Signed form supplies authority | Identify the deciding Agent and the authority relation for this decision. |
 | Gate pass equals release | Use the gate result as one premise and state the release subject, kind, and effectivity separately. |
-| Release equals implementation | Identify performed Work and actual transformation, or state that they remain future. |
+| Release equals implementation | Check what Work took place and what changed. Establish the connection where the decision depends on it. Identify what remains to be done. |
 | Updated status equals actual configuration | Obtain evidence about the identified units and keep the status as a claim. |
 | Apply one software pipeline to every engineered System | Identify the approvals and assurance the applicable rules call for. Choose any additional review and automation in light of the consequences and reversibility of this use. When the question is acceptance by a creator, apply those criteria to the activity or use that creator is accepting. |
-| All units inherit one release | Name supported units and conditions; narrow or withhold the rest. |
+| All units inherit one release | Name the units and combinations supported for this use. Restrict or withhold the rest. |
 | A changed source reopens everything | Trace the changed claim and reconsider only the affected decisions. |
 
 ### SYSE.14:9 - Consequences

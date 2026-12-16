@@ -62,6 +62,10 @@ Start with what the translation must deliver. For one expression, perform the ta
 
 Compare this result with what follows from the source under its declared interpretation. A mismatch locates a failed translation rule, a missing premise or a target operation that answers a different question. Repair the affected correspondence before relying on that answer.
 
+**Does the translation have to preserve a way of reaching the answer?** If so, start where the next choice is still open. Which participant can make it, using what information? Carry out the corresponding operation in the target notation. It may take several steps. Translate the result back at the next point where someone must choose, justify a step or revise it. Can the same participant still make the intended distinctions without using information that comes later? Follow each choice through its consequences. Two locally plausible translations can rely on incompatible earlier choices.
+
+Check both directions for the work at hand. Could the translation silently settle a choice the reader needed to make? Could it admit a continuation the source rules out? Keep alternative procedures when the commission leaves the procedure open. [A.6.3.RT.OE:4.3.1](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/13-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe431---express-and-reconstruct-a-line-of-reasoning) shows how to express and reconstruct the reasoning when that too matters.
+
 A target column can store real numbers and still carry whole counts exactly. Check which values the translated model admits and which result the recipient needs. Suppose the source permits counts from zero through three. A calculation over all real numbers from zero through three can establish that every admissible count is below four, because the bound holds throughout the larger range. Finding a value of one and a half in that range supplies no feasible count. To return a feasible choice, show that the proposed value belongs to the source and satisfies its other conditions.
 
 One successful expression establishes that case. A reusable translation needs an argument for its admitted family, such as a rule-by-rule construction over expressions. A separating example can refute a proposed general claim. Additional checking is warranted when its result can change the use or repair of the translation.
@@ -83,6 +87,16 @@ Choose the least burdensome repair that restores the operation. Retain the origi
 Call that supplementary information a *complement* when the target and the supplement together permit the required source recovery. State what it contains and how the return uses it. In :5.2 the position of a cue complements its count; in :5.3 a retained phase duration selects one backward update.
 
 Keep the target and its supplement associated with the same source. If the target is edited, check whether the old supplement still permits the intended reconstruction. A stored position can become invalid after deleting an event. Locate that conflict instead of returning an invented original.
+
+**Can I decide what to leave out before I know which source will still be available?** A later note can complete a translated record. What will identify the note, its subject and its place in the earlier record? Try losing just that identification. [C.29.1:4.4](../../../sections/09-part-c---kernel-extension-specifications/59-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer) shows how to find pairs you will have to separate now.
+
+**Example of recovering a record from a surviving note.** Take the archive exercise in [NSTD.3:4](../../nstd/18-nstd-3---repair-missing-or-unsupported-narrative-connections.md#nstd34---solution) and change the task. Ada read a date and a surname directly from a letter. For each entry Ben either read it directly or copied Ada's entry. I can see both source notes now. All four histories are possible. Later I must recover which source Ben used for **each** entry. I will have my mark and exactly one of the two notes. The note will say only which entry it concerns and which source Ben used for it. Either note can survive in every history. I cannot choose which.
+
+What would defeat a mark that just records the source of the date? I could get the date note again. Vary the surname's source alone. These two histories need different marks. Vary the date's source alone and the same argument works with the surname note. Can I reuse a mark when **both** sources change? Yes. Whichever note I receive will distinguish the histories. Mark whether Ben used the same source for both entries. The labelled note gives me one source. My mark says whether to keep it or switch for the other entry. Two marks suffice and one cannot.
+
+**Now drop the entry label.** The surviving note says only “direct” or “copied”. A mixed history could give either word. It therefore needs a mark of its own, distinct from that of every other history. There are two mixed histories. The two uniform histories can share a third mark because the word then identifies both sources. If every history also allows both notes to disappear, I need four marks. The same silence could accompany any of the four histories.
+
+**Return to the translation.** Could you lose access to the source, or lose the link between a surviving note and its subject? Try a different supplement before deciding you need a full copy. If the record has to teach the reader how to discover a relationship, check what your supplement has already worked out for them ([EXD.3:4.1.1](../../exd/11-exd-3---coordinate-the-expression-of-an-explanation.md#exd3411---choose-how-the-reader-can-reason-before-writing)).
 
 The repair may instead be an explicit narrower use. A cue count remains useful for inventory even when it cannot recover order. Retain that useful result and identify the additional contribution needed by an order-sensitive question.
 
@@ -112,6 +126,10 @@ direct-input pairs (supplier, receiver): (A, B), (B, C)
 ```
 
 The reading rule selects the pair whose receiver is C and returns its supplier, B. Translating back draws one node per declared name and one arrow per pair. This recovers the named directed structure, including isolated D. It need not recover the original layout. A reader can say, “Here B is the supplier whose result C needs directly. Moving B’s box above C would change the picture only.” If A, B and C represent planned manufacturing operations, the drawing can tell the planner which input to arrange for C. The receiving worker or a handover record can establish whether the input actually arrived.
+
+**Example of two operations on the same pairs.** To trace where a change at B could propagate, start with B as supplier and follow its outputs. To find what must be ready for C, start with C as receiver and follow its inputs. Both readings visit the pair B→C. Showing that pair in the answer leaves the direction of inquiry open. Add the single pair D→C. Tracing possible effects from B still leads only to C. Tracing dependencies back from C now also leads to D.
+
+**Return to the translation.** If the recipient needs the inquiry itself, preserve its starting question and the rule for continuing from each pair.
 
 A list of node names alone fails. The second drawing with A→B and A→C would give the same list but a different answer for C. Retaining the pairs repairs that loss. Retaining only pairs would create a different loss: isolated D would disappear from a reconstructed drawing.
 

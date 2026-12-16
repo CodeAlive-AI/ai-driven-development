@@ -44,11 +44,7 @@ distinctions usable.
 
 ### SYSE.16:2 - Problem
 
-A generic environment box hides incompatible claims. A customer can own a System without operating it. An
-operator can interact with it without containing it. A building can spatially contain a device while another
-System whole receives the result of its functioning. A cloud service can sit outside a product boundary while
-remaining part of an offering arrangement. A regulator can constrain Work without being part of the operational
-System.
+Which outside System can the engineer count on for each contribution? A single box labelled *environment* hides the relations that would answer that question. For example, the customer may own the System while another Agent operates it. An operator can interact with the System without having it as a part. A building can house a device whose output goes to a different System. A cloud service outside the product boundary can be part of the offer. A regulator can constrain Work from outside the operating System.
 
 When those relations remain implicit, a plausible concept can fail in use, an interface can be assigned to the
 wrong bearer, a provider can promise a result no arrangement can deliver, or later evidence can have no clear
@@ -91,10 +87,9 @@ obtain any missing specialist result from its domain before relying on it.
 4. **Recover constructive organization.** Identify the structures that matter to this use—for example, parts,
    bearers, modules, interfaces, or connections. Use `A.22` for each selected structure and `A.6.M` only when
    module or interface claims obtain. Do not infer constructive parthood from a functional contribution.
-5. **Identify who can provide what the use depends on.** What could interrupt a transfer, restrict access or take up capacity? For each contribution that could change the answer, identify the supplying and receiving Systems, what passes between them, and how the receiver uses it. What is already available? What has the provider undertaken to supply, to whom and by when? Who has access or permission? If the work is planned, identify the proposed performer and Method and the grounds for expecting the performer to succeed. For completed Work, establish who did what, when and by which Method. Check production, delivery, receipt and use of the result separately where they affect the choice. Include any further operating condition that could change the result.
-6. **Separate future choices from present facts.** Mark descriptions as observations, predictions, design choices,
-   commitments, or unsupported assumptions. A proposed interface or whole does not obtain merely because a model
-   contains it.
+5. **Identify who can provide what the use depends on.** What could interrupt a transfer, restrict access or take up capacity? For each contribution that could change the answer, identify the supplying and receiving Systems, what passes between them, and how the receiver uses it. What is already available? What, if anything, has the provider undertaken to supply, to whom and by when? Who has permission to act? Who can actually gain access? Check the terms that apply to this use. If the work is planned, identify the proposed performer and Method and the grounds for expecting the performer to succeed. For completed Work, establish who did what, when and by which Method. Check production, delivery, receipt and use of the result separately where they affect the choice. Include any further operating condition that could change the result.
+6. **Work back from use to the contribution needed.** What work will the recipient have to do with the result? Identify what each operation needs from the provider and when. For a delivery, work back from the time the recipient needs to finish, allowing time for the work that depends on it. For a continuing service, identify any periods when an interruption would prevent the use. Compare what the provider can supply with what the recipient needs. Where a commitment exists, could the provider meet its terms and still leave the recipient unable to finish? Consider changing the offer, moving some work between the parties (`SYSE.8`) or changing the design if that would close the gap.
+   Establish what supports each claim. Check the basis for any commitment or permission separately from the grounds for expecting successful performance. Distinguish what has been observed from what the design proposes. For a proposed interface or containing whole, which connections already exist? What assumptions support the prediction that the arrangement will work?
 7. **Test the uses together and vary the surroundings.** Follow the interactions in the same configuration over the relevant period. Identify conflicts, the response available to the operator and its effects on the other uses. What change outside the System could overturn the result? Consider, for example, a changed connection, a withdrawn service or a new regulation. Identify what would reveal it and which concept, architecture, offering, assurance or configuration decision to reopen.
 8. **Return the result needed by the decision.** Supply the supported relations and conditions, or the material
    mismatch, alternative, evidence need or unresolved assumption, to the receiving engineering Work.
@@ -111,13 +106,11 @@ concept development, architecture development and trials can overlap and recur w
 | functional organization | What each participant supplies or changes, which flows and interactions connect them, and how one configuration could support the uses due together or during a change of mode. |
 | constructive organization | Selected parts, bearers, interfaces, modules, and connections needed by the use. |
 | other Systems and conditions | Providers, users, resources, constraints, and their stated obtaining or possible-future relations. |
-| epistemic status | Observation, evidence-backed claim, prediction, design choice, commitment, or unsupported assumption. |
+| decisions and terms | What is proposed or already chosen, what each party has undertaken or authorized, and where those terms apply. |
+| grounds for reliance | What the use calls for, what the proposed arrangement would provide and any shortfall. Give the observations and other evidence for each claim, the predictions they support and any unsupported assumptions. |
 | co-change and return | Outside changes that reopen the decision, evidence that would reveal them, and the supported result, mismatch, alternative, or missing result supplied to receiving Work. |
 
-For a bounded first result, one decision-changing containing or neighbouring System, one named relation or
-condition, its epistemic status and one result for that decision may suffice. For an unknown that can change
-the result, state which decision it blocks. Use several representations when needed, keeping them distinct
-from the use situation and System whole they describe.
+One containing or neighbouring System can suffice for a first decision. Identify the relation or condition that matters, what supports the claim about it and what the engineer can decide on that basis. If an unknown could change the answer, say which choice remains open. Use several representations when needed, keeping them distinct from the use situation and System whole they describe.
 
 #### SYSE.16:4.3 - What Changes in Practice
 
@@ -135,22 +128,22 @@ For example, the operator of an existing heat-pump plant, `HeatPumpPlant-HP1`, i
   to the hydronic loop, and the loop and radiators transfer it to room air. Envelope heat transfer and occupant
   control actions also change room temperature.
 - **Constructive organization.** The feeder, sensors and controller cabinet are physical bearers. The account
-  also identifies the hydronic connections, proposed controller interface and signal channel. Required clearance
-  around the cabinet is a spatial condition on its location and maintenance access. Establish the part and
-  connection relations independently of the functional-flow description.
+  also identifies the hydronic connections, proposed controller interface and signal channel. The cabinet position determines how much space remains for maintenance. Establish the part and connection relations independently of the functional-flow description.
 - **Inspection before the decision.** Under `MaintenanceCommitment-14`, maintenance company `HeatCare-7` has promised the building operator `BuildingOperator-1` an inspection result, `ControllerInspectionResult-14`, before the operator decides on the upgrade. The operator has granted plant-room access during specified windows. Technician `T-4` is to inspect the existing installation in `ControllerInspectionWork-14`. The inspection is still pending. Can the technician gain access and finish in time? Establish when the provider sends the result, when the operator receives it and what it tells the operator about the proposed change.
 - **Systems that may bear consequences.** Residents in a nearby building may experience increased low-frequency
   noise during night cycling. A model supports this possible consequence; no night measurement has established
   an observed effect.
-- **Unsupported assumptions.** Sensor latency and occupant override behaviour are unknown at the required load. A
-  planned insulation change may alter the thermal model. Cabinet clearance is supported by a drawing but has not
-  been checked in the plant room.
+- **What remains uncertain.** The team still needs to establish the sensor delay and how occupants might override the controls during a proposed load reduction. After the planned insulation work the rooms may cool more slowly. Revisit the thermal model if that could change the offer. A drawing gives an estimate of cabinet clearance. The team has yet to check it in the plant room.
 
 Follow a request during a cold period. Reducing compressor power can lower heat input. How long can the heating System maintain the occupied rooms within range at that power? At what point would restoring heat also restore the electrical load? If the only way to maintain the rooms within range calls for restoring the previous electrical load before the requested interval ends, that response would protect the rooms at the cost of cutting the grid service short. Establish which requests the operator could accept and which would call for a different way to supply heat or a change in the offer. Retain the uncertainty about thermal response and the time needed to intervene.
 
-For the cabinet location, work out the space needed to install the equipment, open the cabinet and reach the service points. Compare it with the space available at that position. A current drawing can settle the question if it represents the actual obstacles with adequate accuracy. If a discrepancy could reverse the choice, check the plant room. If occupant and grid-control behaviour leave the operating situation unsettled, develop the relevant scenarios before relying on that use.
+For the cabinet location, work out the space needed to install the equipment, open the cabinet and reach the service points. Compare it with the space available at that position. A current drawing can settle the question if it represents the actual obstacles with adequate accuracy. If a discrepancy could reverse the choice, find out which measurement on site would settle it and who could interpret the result.
 
-In reviewing whom the upgrade could affect, the team can now investigate nighttime noise and maintenance access (`SYSE.17`). To obtain the inspection result before choosing the controller configuration, the operator checks what HeatCare-7 has undertaken, whether the technician can enter the plant room in time, and which result has arrived (`SYSE.8`). In comparing proposed uses, the engineers can consider low-noise operation and a different cabinet location under the stated conditions (`SYSE.2`). Remote monitoring would add a proposed service. Its provider’s commitment and authority still need to be established if the team intends to rely on it.
+Suppose the operator will decide on the upgrade, including the cabinet position, at 14:00. The promised inspection result includes the measurement. To use it in that decision, the operator needs a specialist’s assessment. The specialist needs 20 minutes to assess the measurement and report back. The specialist must therefore have it by 13:40 and be free to start then or earlier. Allow for any time the operator needs to forward it. Receipt by the operator at 13:50 would meet the promise to deliver before the decision but leave only ten minutes. Can the technician gain access, measure and send the result early enough? If the timing is uncertain, compare arranging earlier delivery, asking the provider to supply the assessment as well and postponing the choice.
+
+In this example the time needed to use the inspection result changes the service the operator may need to arrange (`SYSE.8`). The team can investigate who could experience nighttime noise or lose maintenance access (`SYSE.17`) and compare quieter operation or a different cabinet location (`SYSE.2`). Where occupant actions or grid requests remain unclear, develop the operating scenarios before relying on the proposed response. Remote monitoring would add a separate service. Establish who could supply it, what authority they would need and what they would undertake.
+
+The general test is whether the outside contribution enables the intended use. When the proposed arrangement would suffice, establish whether the participants can carry it out. When even full performance would leave the recipient unable to finish, revisit the division of work or the design.
 
 **When the full pattern is unnecessary.** If the current question is only whether one already identified sensor
 is a proper part of one known controller under an admitted relation, use the direct System and parthood patterns.
@@ -173,7 +166,8 @@ environmental, or financial practice. Agents with the relevant authority make th
 - [ ] Functional transformation remains separate from constructive parts, bearers, and interfaces.
 - [ ] Other Systems and conditions appear only when a named relation can change the decision.
 - [ ] When the decision depends on several uses, the account explains whether one arrangement supports them together or what separates them, including any change of mode. It identifies any conflict still open.
-- [ ] Identify observations, predictions, design choices, commitments and unsupported assumptions. A decision to rely on provider work states the grounds for expecting the agreed result to arrive when needed.
+- [ ] The engineer distinguishes proposed and adopted designs, identifies what supports each forecast or claim about current practice, and names unsupported assumptions.
+- [ ] Where the decision relies on a provider’s contribution, the account identifies any commitments and permissions and their basis. Does the proposed or agreed contribution leave the recipient enough information, resources and time to finish? Can the participants do their work in time? The account gives the grounds for each answer or identifies the missing evidence.
 - [ ] Outside changes and evidence that reopen the decision are stated.
 - [ ] The account supplies the relations and conditions sufficient for the receiving decision, or identifies
       a material mismatch, alternative, evidence need or unresolved assumption.

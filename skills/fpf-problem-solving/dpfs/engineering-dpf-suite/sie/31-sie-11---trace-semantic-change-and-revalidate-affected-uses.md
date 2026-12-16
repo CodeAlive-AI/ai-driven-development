@@ -46,6 +46,8 @@ Follow the changed proposition through semantic dependencies to the results and 
 6. **Return the completed branch.** Give the receiver the result it needs, with the changed premise and remaining limits where those affect reliance. A completed direct result is sufficient for its own receiving question.
 7. **Combine results when a receiver needs the wider answer.** State the covered uses, their relevant results, unresolved uses or discovery gaps, and the continuation that those results support. A broader no-impact conclusion requires the corresponding coverage; completed local branches cannot supply unexamined ones.
 
+**A correction can affect an entry that nobody edited.** When two records competed for the same place, changing one entry can free that place for the other. Follow each reassignment that could affect the answer. Include shared assumptions about coverage, timing and repeated entries. Recompute the result the recipient uses. A new pairing can become possible without changing a total, or a count for one group can lose its support even though the overall count stays the same. [SIE.5 §4.1.1](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together) shows how to test this.
+
 When additional evidence is being considered, apply `C.11.DUA` to compare its attainable contribution to the receiving decision with its cost, delay, downside, and displaced work. A gap can remain a qualified gap when further inquiry cannot support a worthwhile next action; that limitation does not warrant a stronger claim.
 
 #### SIE.11:4.2 - Domain Returns

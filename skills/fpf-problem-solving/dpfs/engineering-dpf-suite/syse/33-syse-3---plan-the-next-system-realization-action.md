@@ -120,11 +120,11 @@ supply evidence for that judgement.
 
 #### SYSE.3:4.3 - Find the first unsupported answer
 
-Use the `A.1.STM` long mantra to keep the architecture result, intended outside use, and builder dependencies in
-attention. Read the logical dependency backward and find the first unsupported answer that prevents one credible
-next realization action. *First* means logically first for this dependency, not earliest in a calendar or
-prescribed process.
-Work back from the state the next operation needs. What operation can leave the subject in that state? Which of its inputs, access conditions and means are still uncertain? First rule out sequences that would forfeit essential access or break a commitment. If two gaps remain and either can be investigated first, prefer the inquiry that could make the other work unnecessary. When neither has priority, choose a feasible starting point or arrange both together if the available resources permit. These six questions help locate the gap.
+Use the `A.1.STM` long mantra to connect the proposed design with its intended use and the Systems that could create or change it. Work back from the state the next operation needs. Which operation can leave the subject in that state? Can its performer obtain the inputs, access and means in time? Identify the first unsupported dependency on the branch in question. This tells you what blocks the proposed action. Which question to investigate first still depends on what the team could do with each answer.
+
+**Which question is worth settling first?** Start with the decision that has to be made and the time left to act. Keep work already owed in the plan. Exclude sequences that would lose essential access or break a commitment. If either of two checks can come first, compare the two orders before commissioning either. What would you still have to do after a favourable answer, an objection or an inconclusive result? One answer may eliminate a check, narrow it to a single configuration or reveal a need to obtain other means. Compare the time, effort and opportunities left in each case. Include the cost of the first check itself (`C.11.DUA:4.2`). If the order makes little difference, take a feasible starting point. Where doing both together would help, check that the performers, resources and access are available together.
+
+These six questions help locate the missing contribution.
 
 | Working question | Result or next practice that resolves the gap |
 | --- | --- |
@@ -168,8 +168,7 @@ a WorkPlan can start with one substantive PlanItem that states:
 
 The next Work can take different forms—for example, investigating a supplier, qualifying a capability,
 developing a fixture, changing a transformer System, obtaining a specialist result, integrating a bounded slice,
-or revising the architecture candidate. Select the
-action that can resolve the first open question. Plan other branches here only if they affect that action.
+or revising the architecture candidate. Select an action that can settle or avoid the gap that matters now. Include work on other branches here when it affects that choice.
 
 The WorkPlan states intended Work and its conditions. For a later claim about an assignment, capability, resource
 availability, relation, Work occurrence, transformation or result, use evidence that bears directly on that claim and the pattern that defines it. When Work is later performed, use `A.13` for its actual performer and `A.15.1` for independent Work admission,
@@ -178,7 +177,7 @@ production, identity-inception, or completion claims. Compare the resulting fact
 
 #### SYSE.3:4.6 - Obtain specialist results without absorbing their Methods
 
-What would still stand in the way if the specialist confirmed feasibility today? Follow the planned operation from the point where the team tries to start it. Check what has to be present, who can use it and who can authorize the work. The answer determines what to arrange first.
+What would still stand in the way if the specialist confirmed feasibility today? Follow the planned operation from the point where the team tries to start it. Check what has to be present, who can use it and who can authorize the work. Compare these needs under §4.3 before choosing what to arrange first.
 
 If a judgement could settle the question, use an applicable one or use `SYSE.9` to decide what to request. If the means exist but access needs arranging, identify who can grant access and when. If the means have yet to be made or qualified, use :4.4 to decide whether to develop that branch now. Use `SYSE.12` where readiness depends on shared facilities or support. Several of these tasks can be needed together. The appropriate specialist practice supplies the detailed Method.
 
@@ -201,7 +200,7 @@ When support is missing, the project-local `RecursiveRealizationArrangementResul
 2. **Unsupported realization:** the intended result, branch or connection between branches whose realization is still open.
 3. **Missing support:** the proposed transformer System or unresolved need for one and the capability,
    Method, resource, platform contribution, interface, integration, or configuration result needed.
-4. **Next Work:** one WorkPlan item that can resolve that gap.
+4. **Next Work:** one WorkPlan item that can resolve or avoid that gap, with the reason to start there.
 5. **Affected earlier answer:** the branch, architecture answer, linked concept, or project-focus claim to reopen if the result defeats it.
 
 Stop when the branch description and WorkPlan make the next action and affected earlier answer clear. Expand only when interacting branches or
@@ -270,6 +269,10 @@ Could the welding cell reach every joint while the fixture holds the mating face
 
 A failed trial can rule out one fixture. Look for another way to make the same assembly. Reopen the affected `C.32` comparison if no admissible way remains. Reassess the station concept under `SYSE.2` only if its use or concept claim must change.
 
+**Example of choosing the first check.** The team wants the quickest reliable way to find out whether one proposed fixture allows access to every joint in the installed cell. There are two possible layouts. One engineer does the checks in sequence. Reading the installation record takes fifteen minutes and identifies the layout. Assessing reach from a drawing takes two hours per layout. Assume each assessment settles the question for that layout.
+
+If the drawings give the same answer, checking both would save the record lookup. That takes four hours. If they disagree, the engineer still has to look up the layout. Checking the record first leaves only one drawing to assess and takes two hours and fifteen minutes in total. Starting with one drawing and then looking up the layout can take just as little time if the engineer guessed right, but needs another two hours if the other layout is installed. Of these three plans, only looking up the layout first assures an answer within three hours. The advantage comes from narrowing a check the team will still have to make.
+
 
 #### SYSE.3:5.2 - Manufacturer's ERP-enabled planning change
 
@@ -332,7 +335,7 @@ branch changes the next action.
 | --- | --- |
 | `CC-SYSE3-1` | Identify the applicable `C.30` or `C.32` results and any linked decisions, selected structures and intended use that determine the next realization action. |
 | `CC-SYSE3-2` | If a function needed for that use has no candidate bearer, reopen the architecture question under `A.6.F` and `C.32`. |
-| `CC-SYSE3-3` | Use a sufficient existing plan. For a gap, identify the branch or shared condition, the means or transformer needed, the next feasible WorkPlan item or obstacle to it and the earlier answer that could change. |
+| `CC-SYSE3-3` | Use a sufficient existing plan. For a gap, identify the branch or shared condition, the means or transformer needed, the next feasible WorkPlan item or obstacle to it and the earlier answer that could change. If several checks could come first, explain what work and time would remain after each and why the proposed order serves this decision. |
 | `CC-SYSE3-4` | For an actual change, use `A.3.4` to establish what changed in the continuing system. For a new System, establish when it first exists and what production has achieved before attributing any subsequent change to that System. |
 | `CC-SYSE3-5` | Keep a proposed transformer and its role in the plan. For a claim of actual assignment use `A.2.1`. For a claim of capability use `A.2.2`. Establish each on its own grounds. |
 | `CC-SYSE3-6` | Keep the realization description and `A.15.2` WorkPlan distinct. Establish performed Work, actual change, production and the actual network from evidence of each. |
@@ -412,7 +415,7 @@ for reuse, check fitness for the new use, applicable specifications and environm
 | Decide how far to investigate the fixture's own production now. | Tailor the enabling-product inquiry to the current implementation decision; a sufficient existing preparation plan may already bound it. | :4.4 asks whether a toolmaking dependency changes the immediate investigation. Expand that branch only if it does; otherwise stop without completing a production-network description. |
 | Respond when the feasibility account defeats every fixture-and-weld branch and no other way to produce the assembly remains within the selected material, geometry and access conditions. | Reconsider the affected implementation inputs and feasible means; retain the implementation duties for the revised choice. | :4.7 and :5.1 identify the receiving decision: reopen the C.32 comparison of interface, material, module split or placement. Keep the station's flood-use claim unless the result also defeats that claim. |
 
-**Selection and accepted cost.** Start with the first unsupported dependency for the current planning question. Name in advance the stopping condition
+**Selection and accepted cost.** Find the dependency that prevents the next action. When several do, compare the possible starting points under §4.3. Name in advance the stopping condition
 for the fixture inquiry and the earlier answer that adverse evidence could reopen. Limit the
 inquiry to dependencies that could change the next action. If one branch fails, repair or replace it while another remains
 admissible. If none remains, reopen the affected architecture choice. If the implementation-preparation account already identifies the gap, stopping condition and affected choice in its branch description

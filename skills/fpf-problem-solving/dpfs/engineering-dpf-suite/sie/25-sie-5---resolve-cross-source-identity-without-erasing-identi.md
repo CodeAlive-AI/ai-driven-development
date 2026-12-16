@@ -47,6 +47,40 @@ Decide what the source entries designate at the grain required by the receiving 
 8. **Link consumers to the identity disposition.** Reference the disposition from every mapping, claim composition, interface row, and identity test that relies on it. Never copy only the merged key.
 9. **Test difficult cases and reopen.** Select the alternatives that could change this use, such as identifier reuse, another part or assembly, or a split in the event history. When different admissible identities still entail the same required conclusion, return that conclusion and the limit on exact attribution. State the source or observation change that reopens the row.
 
+##### SIE.5:4.1.1 - What can the records establish together?
+
+You may be able to answer a new question about past work even when you cannot establish which entries in two logs describe the same event. Ask what the recipient needs to establish and for which time. Use a direct answer if the evidence already settles that question.
+
+**Which uncertainty matters?** To test whether the evidence settles a question, try to change the answer while keeping the evidence fixed ([FPF C.2.6:4.1.1](../../../sections/09-part-c---kernel-extension-specifications/10-c-2-6---sources-evidence-and-conditions-for-using-an-epistem.md#c26411---recover-the-relations-needed-for-one-receiving-use)). For records from different sources, keep the entries and what you know about how they were made. Vary which entries refer to the same occurrence. If you change one match, which other matches have to change with it? Test the recipient's conclusion on the resulting account of *all* the affected entries. To draw a conclusion about what happened, establish which source claims you can rely on. Otherwise the answer may concern only what the sources report.
+
+**Reconstruct only as much as the answer needs.** Find out which occurrences each source covers. Can an occurrence be missing, appear twice or have several reports? What made the records, and what ruled out the alternatives? A shortlist based on similar names can miss the very alternative that would change the answer.
+
+One common case has two complete lists of the same occurrences, each occurrence recorded once on each list. Here is how to use that fact.
+
+1. For each entry in the first list, mark the entries in the second that could refer to the same occurrence. Keep a doubtful pairing possible unless you have grounds to exclude it. Retain any further restrictions, such as a common error in the time shown by one clock.
+2. Try to account for both lists together. Choose an entry with few alternatives, try one, and reserve its partner. Follow the consequences for the remaining entries. If you run out of partners or contradict a known fact, undo that choice and try another. If you can rule out every arrangement, revisit the records and assumptions, including completeness. An inconsistency cannot establish what happened.
+3. Take one complete arrangement that fits. Answer the question on it. Now try to overturn that answer by rearranging the pairs while respecting the same facts. To test a particular link, try to complete the lists without it. For a pass/fail test, try to overturn a claim that the whole group passed by placing a failure anywhere in that group. A second arrangement giving another answer shows what remains open. For a firm answer, exclude every arrangement that would overturn it. Stopping after a few attempts may leave the question open.
+4. When answers differ, look for a trace that would distinguish the arrangements. Before relying on that trace, consider each result it might give. Could arrangements giving different answers still look the same? If so, that result would leave work to do.
+
+**For a count**, try to make the number as small and as large as the evidence allows. A bound can settle a decision before you know the number. Does each pair tell you on its own whether to add one to the count? If several pairs together determine whether to count an item, count such items in each complete arrangement or model that dependence explicitly.
+
+When each contribution depends on one pair alone and only the allowed pairs and the one-to-one rule constrain the match, you can use a linear assignment solver. Give each contributing pair one point and every other allowed pair zero. Minimize and maximize the sum over complete assignments using only allowed pairs. Each assignment describes one possible pairing and its score counts exactly the contributions in that pairing. If the solver treats zeros as missing links, score each contributing pair two and each other allowed pair one. Subtract the number of pairs from the total. Every complete assignment uses the same number of pairs. If there are further restrictions on combinations, include them in the calculation or use the simpler bounds only as outer limits. If either list can omit or repeat an occurrence, establish what coverage and repetition are possible before drawing an inference from unused entries.
+
+**Example of recovering a group result.** An engineer asks whether the tests of two spare units both passed. One log identifies the units tested. A and B are the main units, C and D the spares. A second log gives a reliable result for each of the four runs in order. Run 1 failed. Runs 2, 3 and 4 passed. Each unit was tested once. The logs cover the same tests, but the link between the entries is missing. The only timing constraint is that A and B were tested in the first two runs. Either order is possible. The entries for C and D give no time.
+
+A and B together account for runs 1 and 2. That leaves 3 and 4 for C and D. Both spares passed. The engineer can also report one failure among A and B without knowing which unit failed. An order to remove the failed unit would need more evidence.
+
+**Now correct one entry in the example.** B could also have been tested on run 3. Everything else stays the same. Try these two accounts.
+
+| Possible account | Run for A | Run for B | Run for C | Run for D | Did both spares pass? |
+| --- | --- | --- | --- | --- | --- |
+| First | 1 | 3 | 2 | 4 | Yes |
+| Second | 2 | 3 | 1 | 4 | No |
+
+Even finding a ticket confirming run 3 for B would leave the two answers open. A reliable entry saying whether the failed run tested a spare would settle the question. A new test can tell the engineer about present functioning. By itself it cannot identify the unit in that earlier run.
+
+**Back to your decision.** State the result at the precision established. Keep the alternatives that matter to a different use. When a correction lets one entry take a different place, check who else could have occupied either place. Follow those dependencies even to records whose own contents have not changed ([SIE.11](31-sie-11---trace-semantic-change-and-revalidate-affected-uses.md)).
+
 #### SIE.5:4.2 - Record the Result
 
 | Identity question | What to record for the decision |
@@ -100,6 +134,7 @@ Tests cover reused package identifiers, a die split/merge error, contradictory s
 - [ ] Accepted same-entity rows do not delete source identifiers.
 - [ ] Every dependent mapping, composition, interface, and test references the disposition.
 - [ ] Reuse, split/merge, version/configuration, part-whole, contradiction, and absent-link cases are tested where applicable.
+- [ ] Where several matches depend on one another, the answer accounts for those dependencies and for the possibility of missing or repeated records.
 
 ### SIE.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -132,6 +167,9 @@ The best-known line combines explicit identifier ownership and restrictions, pro
 | [ISO 8000-115:2024](https://www.iso.org/standard/88847.html?browse=tc) | adapt | Contributes identifier owner, use restriction, semantics, and resolution inputs; excludes identifier creation, query/response syntax, and resolution method and does not decide equivalence. |
 | [PROV-O](https://www.w3.org/TR/prov-o/) | adapt | Supplies specialization, alternates, derivation, attribution, revision, and invalidation relations useful to evidence; provenance relations are not blanket identity. |
 | [SEMI traceability standards](https://www.semi.org/en/products-services/standards/traceability) and [GS1 EPCIS 2.0.1](https://ref.gs1.org/standards/epcis/2.0.1/) | adapt | Supply semiconductor and event-based identity/traceability probes; scheme use does not create enterprise master identity or authorize recall. |
+| [Sadinle, *Bayesian Estimation of Bipartite Matchings for Record Linkage*](https://arxiv.org/abs/1601.06630) and [*Quality assessment in data linkage*, §5](https://www.gov.uk/government/publications/joined-up-data-in-government-the-future-of-data-linking-methods/quality-assessment-in-data-linkage) | adapt | Reason about links together and follow false or missed links into the intended analysis. A plausible match can guide inquiry. A guarantee under the stated facts has to survive the alternatives those facts leave open. |
+| [Console, Guagliardo and Libkin, *On Querying Incomplete Information in Databases under Bag Semantics*](https://www.ijcai.org/proceedings/2017/138) | adapt | Use the range of counts over possible completions. Here the constraints come from how the two records were made. The complexity results for their query languages do not carry over by analogy. |
+| [Kuhn, *The Hungarian Method for the Assignment Problem*](https://doi.org/10.1002/nav.3800020109) and [SciPy, full bipartite matching](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.min_weight_full_bipartite_matching.html) | adopt within §4.1.1 | Optimize an additive count over allowed one-to-one pairings. Neither the algorithm nor the score establishes that the lists are complete. |
 | golden-record or score-only merging | reject as sufficient | It may support candidate generation or a steward decision. Preserve source identifiers, relation kinds and authority. |
 
 Reopen the affected dispositions when an issuer reassigns one code, or when a change to a formation or resolution rule alters which entries a query can accept or resolve. New event or configuration evidence, a changed grain or interval, and repeated failures to express an action-changing relation can also reopen the result.

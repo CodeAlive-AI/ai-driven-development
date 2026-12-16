@@ -196,7 +196,7 @@ that model's scope. If a search stops without settling the modeled existence que
 An unsuccessful search alone does not rule out a physical arrangement. §11 compares this branch
 with construction that begins from less complete information.
 
-**Compare what each arrangement depends on.** If the same interaction remains, change which System performs it and trace what must now cross a boundary. If the interaction changes, work through the new sequence or cooperation before assigning its functions to Systems. Check the inputs, resources and decisions available in each operating mode. State what works unchanged and where further evidence or a different interface is needed. If no credible means of providing an intermediate result is known, use specialist development or the alternatives in step 11.
+**Compare what each arrangement depends on.** If the same interaction remains, change which System performs it and trace what must now cross a boundary. If the interaction changes, work through the new sequence or cooperation before assigning its functions to Systems. Check the inputs, resources and decisions available in each operating mode. State what works unchanged and where further evidence or a different interface is needed. If different teams will choose the parts, try to find a combination that works. Which properties of the parts make the interaction possible? Could the teams choose a combination that breaks it, even if each substitution works with the original parts? Use `SYSE.6:4.1` to decide which choices the teams can make independently. If no credible means of providing an intermediate result is known, use specialist development or the alternatives in step 11.
 
 Choose a representation that exposes the difficult relation:
 

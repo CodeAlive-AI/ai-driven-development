@@ -62,10 +62,10 @@ Search the Keywords & Search Queries column for the difficulty, subject or resul
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [SYSE.1 - Choose and Reopen the Project System-of-Interest](20-syse-1---choose-and-reopen-the-project-system-of-interest.md) |  Stable  | *Keywords:* project system-of-interest, intended System, project focus, product, solution, project boundary, outside effect. *Queries:* "Which product's use or withdrawal gives us a reason to work together?" "Which System will this project create, change, sustain or retire?" Connect the intended benefit to what the participating organizations have undertaken. What can each contributor supply? What have they agreed to supply? Identify the product and what the local project will change. Reconsider the choice when the use or undertaking changes. | FPF A.1.SCR, C.11 |
 | 2 | [SYSE.16 - Recover the Systems and Conditions Needed for a Use Decision](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md) |  Stable  | *Keywords:* operational environment, suprasystem, using System, neighbours, interactions, operating conditions, context diagram. *Queries:* "Which surrounding Systems and conditions matter to this use decision?" "What is the system part of? What does it exchange with other systems?" Establish which parts, interactions and operating conditions make the intended use possible. When several uses matter, find out which have to succeed together. | SYSE.1; FPF A.22 |
-| 3 | [SYSE.17 - Find Systems That May Bear Engineering Consequences](22-syse-17---find-systems-that-may-bear-engineering-consequence.md) |  Stable  | *Keywords:* affected Systems, consequences, bystander, future operator, maintainer, ecological System, direct relation, possible path. *Queries:* "Who or what might the change affect? How could the effect reach them?" Trace the consequences of each alternative while the choice is open. For a complete list, check both that each System could be affected and that you have covered the range in question. For several uses together, establish which effects can occur together and what they mean for each System. | SYSE.1, SYSE.16; FPF A.1.CSD, C.28, A.10 |
+| 3 | [SYSE.17 - Find Systems That May Bear Engineering Consequences](22-syse-17---find-systems-that-may-bear-engineering-consequence.md) |  Stable  | *Keywords:* affected Systems, consequences, bystander, future operator, maintainer, ecological System, direct relation, possible path. *Queries:* "Who or what might the change affect? How could the effect reach them?" Trace the consequences of each alternative while the choice is open. For a complete list, establish which Systems qualify and check that the list includes all and only those Systems. For several uses together, establish which effects can occur together and what they mean for each System. | SYSE.1, SYSE.16; FPF A.1.CSD, C.28, A.10 |
 | 4 | [SYSE.2 - Develop Linked Use and System Concepts](23-syse-2---develop-linked-use-and-system-concepts.md) |  Stable  | *Keywords:* use concept, System concept, Concept of Operations, use case, scenario, user story, requirements, outside effect. *Queries:* "What would help the user in this situation?" "How could a System provide it?" Distinguish the request, what the work reveals about the need and what the parties have agreed. Develop a concept of use and a System concept. Identify which observation would change either proposal and what you can decide now. | SYSE.1, SYSE.16, SYSE.17; FPF C.17 |
 | 5 | [SYSE.54 - Make Domain Behaviour Explicit Together with EventStorming](24-syse-54---make-domain-behaviour-explicit-together-with-event.md) | Stable | *Keywords:* EventStorming, domain events, collaborative modelling, commands, policies, state, process modelling, domain behaviour. *Queries:* "Why do participants disagree about what happens and what should happen next?" "How can we expose missing decisions and test the behaviour before choosing software boundaries?" Use an existing account if it explains the behaviour the engineering work depends on. A rule or operating record may answer a remaining question. When accounts differ, reconstruct a case together. Compare what happened, how participants worked and what they propose to change. Identify any uncertainty that affects the intended use. | SYSE.2; FPF B.5.SD; A.3.3.TR when a state-change rule is needed |
-| 6 | [SYSE.22 - Coevolve Engineering Problems and System-Family Options](25-syse-22---coevolve-engineering-problems-and-system-family-op.md) | Stable | *Keywords:* problem formulation, System family, option generation, exploration, experiment, lineage, current alternatives. *Queries:* "How should the problem change when a prototype or operating observation reveals a new possibility?" "Which System-family options should remain under comparison now?" Trace what changed in use, what the variants could provide and which alternatives now qualify for comparison. Keep the grounds for earlier choices. Decide which option to pursue or which uncertainty is worth investigating. | SYSE.1, SYSE.2, SYSE.6, SYSE.13; FPF C.11, C.17-C.19, G.11 |
+| 6 | [SYSE.22 - Coevolve Engineering Problems and System-Family Options](25-syse-22---coevolve-engineering-problems-and-system-family-op.md) | Stable | *Keywords:* problem formulation, System family, option generation, exploration, experiment, lineage, current alternatives. *Queries:* "How should the problem change when a prototype or operating observation reveals a new possibility?" "Which System-family options should remain under comparison now?" Trace what changed in use, what the variants could provide and which alternatives now qualify for comparison. Which other variants rely on the same feature? Check how far a finding on one variant applies. Keep the grounds for earlier choices. If a choice is due, decide what to pursue or investigate, or identify what still prevents the choice. | SYSE.1, SYSE.2, SYSE.6, SYSE.13; FPF C.11, C.17-C.19, G.11 |
 
 **Part II - Architecture, Descriptions, Offerings, and Professional Contributions**
 
@@ -93,9 +93,9 @@ Search the Keywords & Search Queries column for the difficulty, subject or resul
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 19 | [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](38-syse-13---establish-configuration-identity-variants-and-effe.md) |  Stable  | *Keywords:* configuration identity, unit, variant, version, baseline, effectivity, installed state, bill of material. *Queries:* "Which actual or proposed configuration does this claim concern?" "For which units, conditions, and intervals does the evidence apply?" Use an existing configuration basis when it identifies the subject, conditions and interval with enough evidence for the decision. Find what the claim depends on and what could differ between units or over time. Check which records cover each difference and reconcile the descriptions where necessary. | SYSE.6; FPF A.22, C.2.1, C.27.TA |
-| 20 | [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](39-syse-14---make-a-release-decision-for-named-engineering-work.md) |  Stable  | *Keywords:* engineering change, release, release for build, release to service, configuration, permission, evidence continuity. *Queries:* "Which configuration may we release, for which work or use?" "May we supply an alternative that serves the same purpose?" Check what the recipient can use and what the parties have agreed to deliver. Apply an existing decision within its authority, scope and permissions. For a new decision, identify who can authorize release and which evidence justifies releasing, restricting or withholding it. | SYSE.13, SYSE.19; FPF C.11, A.10, B.3 |
-| 21 | [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md) | Stable | *Keywords:* source change, supplier revision, standard, research correction, relied-on premise, impact analysis, revalidation. *Queries:* "Which engineering decisions relied on the claim that changed?" "Does the change affect current use, configuration, or release evidence?" Compare the claims and check what the agreement or procedure calls for on republication. If only the address changed and no other action is due, update the reference. Trace material changes to the engineering uses that depend on them, preserve earlier editions and decisions, and revalidate the affected answers when needed. | SYSE.7, SYSE.10; FPF C.2.1, A.10, G.11 |
+| 19 | [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](38-syse-13---establish-configuration-identity-variants-and-effe.md) |  Stable  | *Keywords:* configuration identity, unit, variant, version, baseline, effectivity, installed state, bill of material. *Queries:* "Which actual or proposed configuration does this claim concern?" "For which units, conditions, and intervals does the evidence apply?" Use an existing configuration basis when it identifies the subject, conditions and interval with enough evidence for the decision. Find what the claim depends on and what could differ between units or over time. For joint use, identify the combinations the records need to distinguish. Check which records cover each difference and reconcile the descriptions where necessary. | SYSE.6; FPF A.22, C.2.1, C.27.TA |
+| 20 | [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](39-syse-14---make-a-release-decision-for-named-engineering-work.md) |  Stable  | *Keywords:* engineering change, release, release for build, release to service, configuration, permission, evidence continuity. *Queries:* "Which configuration may we release, for which work or use?" "May we supply an alternative that serves the same purpose?" Check what the recipient can use and what the parties have agreed to deliver. Which units will the recipient be free to use together? Apply an existing decision within its authority, scope and permissions. For a new decision, identify who can authorize release and which evidence justifies releasing, restricting or withholding it. | SYSE.13, SYSE.19; FPF C.11, A.10, B.3 |
+| 21 | [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md) | Stable | *Keywords:* source change, supplier revision, standard, research correction, relied-on premise, impact analysis, revalidation. *Queries:* "Which engineering decisions relied on the claim that changed?" "Does the change affect current use, configuration, or release evidence?" Compare the claims. Find out whose agreements or procedures call for action on republication. If only the address changed and no other action is due, update the reference. Trace material changes to the uses that depend on them, including combinations of units. Preserve the earlier editions and decisions as history. Revalidate the affected conclusions when needed. | SYSE.7, SYSE.10; FPF C.2.1, A.10, G.11 |
 
 **Part V - Assurance, Method and Work Architecture, Repertoire, and Cultural Continuation**
 
@@ -202,15 +202,15 @@ For another example of how several findings support one decision, see [APP-SYSE-
 
 - **Situation:** A prototype or operating observation changes which problem is worth solving, while an attractive system option may be difficult to realize with the available means.
 - **Question:** Should the next change concern the problem, the system option, its builder arrangement, or a combination?
-- **First useful result or blocker:** Comparable options and a choice, a worthwhile probe, rejection of the set, or the missing question or authority.
+- **First useful result or blocker:** Which options qualify, how they differ and why. If the project needs a decision, state what justifies a choice, rejection, further inquiry or a change of question. Identify what remains open and who can decide.
 - **Start with:** SYSE.22 when project focus and use are understood. Resolve an ambiguous system through SYSE.1 and incomparable configurations through SYSE.13.
-- **Stop or return:** Stop at a useful option decision if realization does not change it. Use SYSE.23 when the relation between the option and its builder changes the next investment or reconfiguration choice.
+- **Stop or return:** Stop when the comparison or decision answers the question asked and the means of realizing the options support that answer. Use SYSE.23 when a change to the product or its builders could make later work easier.
 
 When a finding concerns one member of a family, ask what produced the result. Which other designs share that feature and encounter the circumstances in which it matters? If the prediction is that every member will work in a specified range of uses, one failure within that range can refute it. To extend a successful result, establish why it holds across the differences the family allows. Then ask whether supporting those variants together changes the choice.
 
 For example, [APP-SYSE-02](76-syse-application-2---app-syse-02-navigation-walkthrough-deve.md) considers inspection systems whose relevant problems include early damage, false alarms, inaccessible locations and interruption of operation. SYSE.22 keeps the problem formulations connected to, but distinct from, the system-family options. SYSE.2 supplies their intended uses; SYSE.5 and SYSE.6 supply materially different arrangements; SYSE.7 and SYSE.13 keep descriptions and configurations comparable. SYSE.10 interprets what a prototype or trial supports.
 
-With these results, the authorized decision maker can use SYSE.22 to choose among surviving options, reject them, or select a feasible probe whose result could change the choice enough to justify its cost. For example, a trial revealing inaccessible locations can change the use question and the relevant sensing options. Ask which damage might escape detection there and compare ways of reaching it. Apply the agreed acceptance conditions unless the parties entitled to amend them do so. The new question returns to the linked use and system concepts before their architectures are compared again.
+The comparison can settle which options still qualify. For a choice, the authorized decision maker can use SYSE.22 to choose among surviving options, reject them, or select a feasible probe whose result could change the choice enough to justify its cost. For example, a trial revealing inaccessible locations can change the use question and the relevant sensing options. Ask which damage might escape detection there and compare ways of reaching it. Apply the agreed acceptance conditions unless the parties entitled to amend them do so. The new question returns to the linked use and system concepts before their architectures are compared again.
 
 A design can qualify for development while later changes to it remain slow or costly. Follow one such change. What would the builders have to supply for the revised system to enter service? Use SYSE.3 to trace the work and SYSE.12 for the platform’s contribution. What could the project deliver with the present builders if the design changed? What if the design stayed the same and the builders changed how they worked? SYSE.23 compares those alternatives with changing both and with continuing as planned. Use SYSE.20 to find which work could overlap and when one participant will need another’s result. That timing can change which investment is worthwhile.
 
@@ -298,7 +298,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [SYSE.Reference:6 - Configuration and evidence travel with continuing change](07-syse-reference-6---configuration-and-evidence-travel-with-co.md) (18 lines)
 - [SYSE.Reference:7 - A Method has several structures; Work can be simultaneous](08-syse-reference-7---a-method-has-several-structures-work-can.md) (16 lines)
 - [SYSE.Reference:8 - How project Work contributes to engineering culture](09-syse-reference-8---how-project-work-contributes-to-engineeri.md) (10 lines)
-- [SYSE.Reference:9 - Architectural Rationale](10-syse-reference-9---architectural-rationale.md) (60 lines)
+- [SYSE.Reference:9 - Architectural Rationale](10-syse-reference-9---architectural-rationale.md) (59 lines)
 - [SYSE.Reference:10 - Check the combined engineering answer](11-syse-reference-10---check-the-combined-engineering-answer.md) (45 lines)
 - [SYSE.Reference:11 - Scope and specialist boundaries](12-syse-reference-11---scope-and-specialist-boundaries.md) (21 lines)
 - [SYSE.Reference:12 - Intended use and non-use boundary](13-syse-reference-12---intended-use-and-non-use-boundary.md) (38 lines)
@@ -312,51 +312,51 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part I - Project Focus, Environment, Consequences, and Problem/System-Family Development
 
 - [SYSE.1 - Choose and Reopen the Project System-of-Interest](20-syse-1---choose-and-reopen-the-project-system-of-interest.md) (299 lines)
-- [SYSE.16 - Recover the Systems and Conditions Needed for a Use Decision](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md) (256 lines)
-- [SYSE.17 - Find Systems That May Bear Engineering Consequences](22-syse-17---find-systems-that-may-bear-engineering-consequence.md) (359 lines)
-- [SYSE.2 - Develop Linked Use and System Concepts](23-syse-2---develop-linked-use-and-system-concepts.md) (409 lines)
-- [SYSE.54 - Make Domain Behaviour Explicit Together with EventStorming](24-syse-54---make-domain-behaviour-explicit-together-with-event.md) (288 lines)
-- [SYSE.22 - Coevolve Engineering Problems and System-Family Options](25-syse-22---coevolve-engineering-problems-and-system-family-op.md) (486 lines)
+- [SYSE.16 - Recover the Systems and Conditions Needed for a Use Decision](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md) (250 lines)
+- [SYSE.17 - Find Systems That May Bear Engineering Consequences](22-syse-17---find-systems-that-may-bear-engineering-consequence.md) (353 lines)
+- [SYSE.2 - Develop Linked Use and System Concepts](23-syse-2---develop-linked-use-and-system-concepts.md) (415 lines)
+- [SYSE.54 - Make Domain Behaviour Explicit Together with EventStorming](24-syse-54---make-domain-behaviour-explicit-together-with-event.md) (290 lines)
+- [SYSE.22 - Coevolve Engineering Problems and System-Family Options](25-syse-22---coevolve-engineering-problems-and-system-family-op.md) (488 lines)
 
 ### Part II - Architecture, Descriptions, Offerings, and Professional Contributions
 
 - [SYSE.5 - Develop an Engineered System's Functional Organization and Bearer Alternatives](26-syse-5---develop-an-engineered-system-s-functional-organizat.md) (466 lines)
-- [SYSE.6 - Decide and Reopen the Engineering Architecture](27-syse-6---decide-and-reopen-the-engineering-architecture.md) (567 lines)
-- [SYSE.7 - Keep Engineering Descriptions Usable Together for Decisions](28-syse-7---keep-engineering-descriptions-usable-together-for-d.md) (417 lines)
-- [SYSE.8 - Develop an Integrated Offering and Provider Concept for Using an Engineered Result](29-syse-8---develop-an-integrated-offering-and-provider-concept.md) (379 lines)
-- [SYSE.9 - Use or Request Specialist Engineering Results](30-syse-9---use-or-request-specialist-engineering-results.md) (366 lines)
-- [SYSE.10 - Assess Research, Model, and Trial Results for an Engineering Decision](31-syse-10---assess-research-model-and-trial-results-for-an-eng.md) (453 lines)
+- [SYSE.6 - Decide and Reopen the Engineering Architecture](27-syse-6---decide-and-reopen-the-engineering-architecture.md) (579 lines)
+- [SYSE.7 - Keep Engineering Descriptions Usable Together for Decisions](28-syse-7---keep-engineering-descriptions-usable-together-for-d.md) (423 lines)
+- [SYSE.8 - Develop an Integrated Offering and Provider Concept for Using an Engineered Result](29-syse-8---develop-an-integrated-offering-and-provider-concept.md) (381 lines)
+- [SYSE.9 - Use or Request Specialist Engineering Results](30-syse-9---use-or-request-specialist-engineering-results.md) (368 lines)
+- [SYSE.10 - Assess Research, Model, and Trial Results for an Engineering Decision](31-syse-10---assess-research-model-and-trial-results-for-an-eng.md) (459 lines)
 
 ### Part III - Obtaining Engineering Results, Recursive Realization, Platforms, Independent Constituents, and Evolvability
 
 - [SYSE.24 - Choose How the Project Will Obtain a Needed Engineering Result](32-syse-24---choose-how-the-project-will-obtain-a-needed-engine.md) (800 lines)
-- [SYSE.3 - Plan the Next System-Realization Action (Recursive Realization Network)](33-syse-3---plan-the-next-system-realization-action.md) (462 lines)
-- [SYSE.11 - Integrate a System for One Bounded Use](34-syse-11---integrate-a-system-for-one-bounded-use.md) (440 lines)
-- [SYSE.12 - Develop or Retain an Engineering Platform for Practitioner Work](35-syse-12---develop-or-retain-an-engineering-platform-for-prac.md) (335 lines)
-- [SYSE.18 - Decide Whether and How to Integrate Systems Governed by Different Agents](36-syse-18---decide-whether-and-how-to-integrate-systems-govern.md) (384 lines)
-- [SYSE.23 - Choose What to Change So Later System Changes Become Easier](37-syse-23---choose-what-to-change-so-later-system-changes-beco.md) (585 lines)
+- [SYSE.3 - Plan the Next System-Realization Action (Recursive Realization Network)](33-syse-3---plan-the-next-system-realization-action.md) (465 lines)
+- [SYSE.11 - Integrate a System for One Bounded Use](34-syse-11---integrate-a-system-for-one-bounded-use.md) (438 lines)
+- [SYSE.12 - Develop or Retain an Engineering Platform for Practitioner Work](35-syse-12---develop-or-retain-an-engineering-platform-for-prac.md) (339 lines)
+- [SYSE.18 - Decide Whether and How to Integrate Systems Governed by Different Agents](36-syse-18---decide-whether-and-how-to-integrate-systems-govern.md) (381 lines)
+- [SYSE.23 - Choose What to Change So Later System Changes Become Easier](37-syse-23---choose-what-to-change-so-later-system-changes-beco.md) (595 lines)
 
 ### Part IV - Configuration, Continuing Change, and Source Continuity
 
-- [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](38-syse-13---establish-configuration-identity-variants-and-effe.md) (352 lines)
-- [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](39-syse-14---make-a-release-decision-for-named-engineering-work.md) (329 lines)
-- [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md) (537 lines)
+- [SYSE.13 - Establish Configuration Identity, Variants, and Effectivity](38-syse-13---establish-configuration-identity-variants-and-effe.md) (356 lines)
+- [SYSE.14 - Make a Release Decision for Named Engineering Work or Use](39-syse-14---make-a-release-decision-for-named-engineering-work.md) (342 lines)
+- [SYSE.19 - Revalidate Engineering Decisions When a Relied-on Source Changes](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md) (552 lines)
 
 ### Part V - Assurance, Method and Work Architecture, Repertoire, and Cultural Continuation
 
-- [SYSE.4 - Decide Whether and How to Challenge an Engineering Claim](41-syse-4---decide-whether-and-how-to-challenge-an-engineering.md) (542 lines)
-- [SYSE.15 - Choose and Refresh the Engineering Methods Needed by a Project](42-syse-15---choose-and-refresh-the-engineering-methods-needed.md) (351 lines)
-- [SYSE.20 - Reconcile Overlapping Engineering Work and Required Order](43-syse-20---reconcile-overlapping-engineering-work-and-require.md) (562 lines)
-- [SYSE.21 - Decide Whether and How to Change Systems Engineering Culture](44-syse-21---decide-whether-and-how-to-change-systems-engineeri.md) (386 lines)
+- [SYSE.4 - Decide Whether and How to Challenge an Engineering Claim](41-syse-4---decide-whether-and-how-to-challenge-an-engineering.md) (548 lines)
+- [SYSE.15 - Choose and Refresh the Engineering Methods Needed by a Project](42-syse-15---choose-and-refresh-the-engineering-methods-needed.md) (357 lines)
+- [SYSE.20 - Reconcile Overlapping Engineering Work and Required Order](43-syse-20---reconcile-overlapping-engineering-work-and-require.md) (561 lines)
+- [SYSE.21 - Decide Whether and How to Change Systems Engineering Culture](44-syse-21---decide-whether-and-how-to-change-systems-engineeri.md) (397 lines)
 
 ### Part VI - Platform Engineering: Supported Use and Continuing Change
 
-- [SYSE.25 - Decide Whether and How to Improve a Platform from Practitioner-Task Evidence](45-syse-25---decide-whether-and-how-to-improve-a-platform-from.md) (168 lines)
-- [SYSE.26 - Design a Supported Platform-Use Path](46-syse-26---design-a-supported-platform-use-path.md) (182 lines)
-- [SYSE.27 - Evolve Platform Interfaces and Contribution Paths](47-syse-27---evolve-platform-interfaces-and-contribution-paths.md) (169 lines)
+- [SYSE.25 - Decide Whether and How to Improve a Platform from Practitioner-Task Evidence](45-syse-25---decide-whether-and-how-to-improve-a-platform-from.md) (176 lines)
+- [SYSE.26 - Design a Supported Platform-Use Path](46-syse-26---design-a-supported-platform-use-path.md) (193 lines)
+- [SYSE.27 - Evolve Platform Interfaces and Contribution Paths](47-syse-27---evolve-platform-interfaces-and-contribution-paths.md) (171 lines)
 - [SYSE.28 - Place Qualified Controls in a Supported Platform-Use Path](48-syse-28---place-qualified-controls-in-a-supported-platform-u.md) (150 lines)
 - [SYSE.29 - Decide Whether and How to Migrate or Retire a Supported Platform Path](49-syse-29---decide-whether-and-how-to-migrate-or-retire-a-supp.md) (160 lines)
-- [SYSE.53 - Resolve a Usable Composition of Independently Released Components](50-syse-53---resolve-a-usable-composition-of-independently-rele.md) (240 lines)
+- [SYSE.53 - Resolve a Usable Composition of Independently Released Components](50-syse-53---resolve-a-usable-composition-of-independently-rele.md) (269 lines)
 
 ### Part VII - Software Platform Engineering
 
@@ -364,22 +364,22 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [SYSE.31 - Keep Software Feedback and Continuous Integration Fast and Trustworthy](52-syse-31---keep-software-feedback-and-continuous-integration.md) (176 lines)
 - [SYSE.32 - Promote Verified Artifacts without Rebuilding](53-syse-32---promote-verified-artifacts-without-rebuilding.md) (156 lines)
 - [SYSE.33 - Provide Reconstructible Software Development and Test Environments](54-syse-33---provide-reconstructible-software-development-and-t.md) (162 lines)
-- [SYSE.34 - Change Software and Persistent Data with a Recovery Boundary](55-syse-34---change-software-and-persistent-data-with-a-recover.md) (210 lines)
+- [SYSE.34 - Change Software and Persistent Data with a Recovery Boundary](55-syse-34---change-software-and-persistent-data-with-a-recover.md) (212 lines)
 - [SYSE.35 - Control Software Release Exposure with User-Relevant Signals](56-syse-35---control-software-release-exposure-with-user-releva.md) (166 lines)
-- [SYSE.36 - Measure User Tasks and Set Software-Service Reliability Objectives](57-syse-36---measure-user-tasks-and-set-software-service-reliab.md) (180 lines)
+- [SYSE.36 - Measure User Tasks and Set Software-Service Reliability Objectives](57-syse-36---measure-user-tasks-and-set-software-service-reliab.md) (182 lines)
 - [SYSE.37 - Alert on Actionable Software-Service Reliability Risk](58-syse-37---alert-on-actionable-software-service-reliability-r.md) (167 lines)
 - [SYSE.38 - Diagnose and Restore a Failed Software-Platform Task](59-syse-38---diagnose-and-restore-a-failed-software-platform-ta.md) (171 lines)
 - [SYSE.39 - Decide Whether and How to Reduce the Total Burden of Repetitive Platform Work](60-syse-39---decide-whether-and-how-to-reduce-the-total-burden.md) (182 lines)
 - [SYSE.40 - Protect Software Platform Capacity and Isolate Failure](61-syse-40---protect-software-platform-capacity-and-isolate-fai.md) (177 lines)
-- [SYSE.41 - Deploy a Verified Software Artifact with the Target Configuration and Handle Partial Failure](62-syse-41---deploy-a-verified-software-artifact-with-the-targe.md) (171 lines)
+- [SYSE.41 - Deploy a Verified Software Artifact with the Target Configuration and Handle Partial Failure](62-syse-41---deploy-a-verified-software-artifact-with-the-targe.md) (173 lines)
 
 ### Part VIII - Engineering Agent Work and Support
 
 - [SYSE.42 - Use a Selected Tool and Apply Its Result](63-syse-42---use-a-selected-tool-and-apply-its-result.md) (129 lines)
-- [SYSE.43 - Maintain External Memory for Continuing Work](64-syse-43---maintain-external-memory-for-continuing-work.md) (142 lines)
-- [SYSE.44 - Divide and Recombine Work across Agents](65-syse-44---divide-and-recombine-work-across-agents.md) (134 lines)
+- [SYSE.43 - Maintain External Memory for Continuing Work](64-syse-43---maintain-external-memory-for-continuing-work.md) (146 lines)
+- [SYSE.44 - Divide and Recombine Work across Agents](65-syse-44---divide-and-recombine-work-across-agents.md) (136 lines)
 - [SYSE.45 - Train an LLM Policy from Qualified Interaction Experience](66-syse-45---train-an-llm-policy-from-qualified-interaction-exp.md) (167 lines)
-- [SYSE.46 - Test an Agent and Its Support in Representative Work](67-syse-46---test-an-agent-and-its-support-in-representative-wo.md) (164 lines)
+- [SYSE.46 - Test an Agent and Its Support in Representative Work](67-syse-46---test-an-agent-and-its-support-in-representative-wo.md) (166 lines)
 - [SYSE.47 - Construct and Revise an Agent's Execution Procedure](68-syse-47---construct-and-revise-an-agent-s-execution-procedur.md) (154 lines)
 - [SYSE.48 - Construct and Maintain Reusable Tools and Procedures](69-syse-48---construct-and-maintain-reusable-tools-and-procedur.md) (144 lines)
 - [SYSE.49 - Construct Informative Tasks and Feedback Environments for Agent Work](70-syse-49---construct-informative-tasks-and-feedback-environme.md) (142 lines)
@@ -391,11 +391,11 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [Cross-Pattern Applications](74-cross-pattern-applications.md) (10 lines)
 - [SYSE.Application:1 - APP-SYSE-01 — Navigation walkthrough: release a vibration-control change for a district-heating pump station](75-syse-application-1---app-syse-01-navigation-walkthrough-rele.md) (52 lines)
-- [SYSE.Application:2 - APP-SYSE-02 — Navigation walkthrough: develop a district-heating inspection System family while the damage-detection problem changes](76-syse-application-2---app-syse-02-navigation-walkthrough-deve.md) (43 lines)
+- [SYSE.Application:2 - APP-SYSE-02 — Navigation walkthrough: develop a district-heating inspection System family while the damage-detection problem changes](76-syse-application-2---app-syse-02-navigation-walkthrough-deve.md) (45 lines)
 - [SYSE.Application:3 - APP-SYSE-03 — Worked application: choose and bound an authentication-service migration](77-syse-application-3---app-syse-03-worked-application-choose-a.md) (61 lines)
 - [SYSE.Application:4 - APP-SYSE-04 — Worked application: obtain climate control for a new greenhouse configuration](78-syse-application-4---app-syse-04-worked-application-obtain-c.md) (91 lines)
-- [SYSE.Application:5 - APP-SYSE-05 - Worked application: construct a supported software build-and-delivery path](79-syse-application-5---app-syse-05---worked-application-constr.md) (173 lines)
-- [SYSE.Application:6 - APP-SYSE-06 - Worked application: qualify a machining path with an external operation](80-syse-application-6---app-syse-06---worked-application-qualif.md) (153 lines)
+- [SYSE.Application:5 - APP-SYSE-05 - Worked application: construct a supported software build-and-delivery path](79-syse-application-5---app-syse-05---worked-application-constr.md) (175 lines)
+- [SYSE.Application:6 - APP-SYSE-06 - Worked application: qualify a machining path with an external operation](80-syse-application-6---app-syse-06---worked-application-qualif.md) (157 lines)
 - [SYSE.Application:End](81-syse-application-end.md) (3 lines)
 
 ### Systems Engineering Principles Framework Sources and Edition Notes

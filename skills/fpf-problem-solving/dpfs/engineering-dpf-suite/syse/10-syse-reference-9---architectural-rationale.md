@@ -18,8 +18,7 @@ different roles of process scope, engineering practice and professional procedur
 SYSE.21–SYSE.24 address different questions in continuing engineering. SYSE.21 connects a proposed practice
 change to the configured results, assurance, support and receiving enactment that it must preserve. When
 changed use or a new means makes the old problem–solution pair doubtful, SYSE.22 develops the problem and
-feasible System-family options together. It returns supported correspondences, unresolved conditions and a
-bounded choice. When investing to make later changes easier, follow the work for one of those changes.
+feasible System-family options together. It identifies which options address each problem, what remains unresolved and what the comparison lets the project decide. When investing to make later changes easier, follow the work for one of those changes.
 Who could supply each result, by what method, and who would use it? SYSE.23 examines what would still limit
 the change if the project altered only the product or only the means of making and supporting it.
 Compare both alternatives with changing them together and with continuing as planned. Include transition work,

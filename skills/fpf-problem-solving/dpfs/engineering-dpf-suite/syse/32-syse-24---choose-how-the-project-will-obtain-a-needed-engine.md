@@ -13,7 +13,7 @@ configuration, a reusable Method or `MethodDescription`, access to a capability,
 engineering episteme. State who will use or rely on the result, what acceptance means for that use, and when the
 result must exist or the Work must occur. If an existing provision meets the full commission in time, use it and complete any remaining receiving work. Preserve a separately commissioned comparison, fresh performance or demonstration. Compare sourcing arrangements when a choice is still due.
 
-For a comparative choice, seek at least two materially different ways to obtain the same result. What could the team use immediately? Which operations could it perform itself? At which point would a supplier's contribution help? Follow each proposal through the remaining work, including access, integration, acceptance, support and eventual replacement. Compare the methods, agents, systems and resources each way would take. If a choice is due, use `C.11` to select an arrangement or retain a tie, reject the set, investigate a question worth settling or identify the question to resolve elsewhere.
+For a comparative choice, seek at least two materially different ways to obtain the same result. What could the team use immediately? Which operations could it perform itself? At which point would a supplier's contribution help? Follow each proposal through the remaining work, including access, integration, acceptance, support and eventual replacement. Compare the methods, agents, systems and resources each way would take. Has the project asked which arrangements qualify or which one to adopt? If it needs one, what lets the decision maker prefer it? Use `C.11` to choose now, reject the current set, investigate a question worth settling or refer a changed question to another practice. If the comparison still leaves the choice open, tell the decision maker what remains to settle (§4.6).
 
 An arrangement is complete enough for comparison when no omitted burden could change the choice or the commitment it supports. *Purchase*
 is a possible transfer or agreement inside an arrangement. An AI Agent is a possible performer inside an
@@ -322,7 +322,7 @@ Before comparing the remaining options, check what the decision maker's rule cov
 Before commissioning a detailed estimate, ask how much uncertainty the decision can tolerate. What is the latest usable date? How much time, access or effort remains after the work already accounted for? When a preference depends on the extra cost or effort of one option over another, find how much more each could take before the preference changes. Compare those margins with the missing work. A small omission can reverse a close choice even if both options fit the budget.
 
 Do not force unlike consequences into one weighted total when that would hide a protected condition or
-non-compensable loss. Retain a tie-set or partial order when appropriate. Use ranges or conditional consequences
+non-compensable loss. Keep ties and any partial order the comparison supports. Use ranges or conditional consequences
 where those are what the evidence supports. If a supplier's uncertain lead time crosses the last usable date,
 neither the average lead time nor a cheap price establishes the required timely result.
 
@@ -369,10 +369,11 @@ team its authorized substitute.
 
 #### SYSE.24:4.6 - Choose at the commitment the evidence supports
 
-Pass the resulting `OptionSet` to `C.11`. State the `DecisionSubject`, comparison basis, `ChoiceRule`, belief
-state and relevant consequence model, available authority, and the worth of a possible probe. Produce one
-lawful `ChoiceResult`: choose an arrangement or retained tie-set now, reject the current set, probe again, or
-reroute to a named unresolved question.
+**What does the project need from the comparison?** If the project asked which arrangements qualify, showing which ones meet the acceptance criteria and why can complete the assignment. If a choice is due, apply `C.11` to the complete arrangements (`OptionSet`). Identify the chooser (`DecisionSubject`), the scope of that Agent's authority and the rule for choosing (`ChoiceRule`). Compare the arrangements on the same basis. Explain how each would affect the project, how you estimated those effects, what remains uncertain and whether further inquiry is worthwhile.
+
+**What would settle the choice?** When neither of two eligible arrangements ranks ahead of the other, does the rule give them equal preference or leave them incomparable? For example, a buyer prefers an offer only when it costs less with no later delivery, or arrives earlier at no extra cost. When the cheaper offer arrives later, this rule gives no way to trade money for time. Report the saving and the delay. For a single recommendation, ask the buyer how much earlier delivery is worth. If the delivery dates themselves are uncertain, first ask which dates would change the comparison.
+
+Use `C.11:4.2.4` to decide which result (`ChoiceResult`) the comparison supports. The four possibilities are to choose now, reject the current set, investigate further or refer a changed question to another practice. A set can be the answer when the project accepts several alternatives. Distinguish a tie, where the rule gives equal preference, from a comparison the rule leaves open. If the project needs one arrangement and none of the four conclusions is warranted, keep the choice open. Show which alternatives qualify, what fact or priority is missing and who can settle it.
 
 What could an investigation change about the choice or the use the team could justify? Name the possible findings, what each would settle and what the team could still decide if the investigation proved inconclusive. Check access, performers, authority, means, cost, delay, work displaced and the point at which to stop. Apply `C.11:4.2.2` to the optional investigation. The team may keep the same supplier yet learn enough to rely on a wider use. Where neither the decision nor its justified use can change, omit the optional investigation. Carry out checks due under an agreement or applicable rule on their own terms.
 
@@ -416,10 +417,7 @@ arrangement relies so that the next change is assessed from evidence.
 
 #### SYSE.24:4.8 - Keep the first useful result recoverable
 
-Keep one account of the decision and authorized commitment; sought result and acceptance; constructed
-arrangements and their residual Work; compatible interfaces and joint conditions; qualified evidence and
-any decisive gaps; common comparison and `ChoiceResult`; any realization or specialist contribution needed next; and conditions
-that reopen it. Existing architecture, provider, operating, and acquisition accounts may carry this content.
+Keep one account of the decision made or still needed and any authorized commitment. Include the result sought, how it would be accepted, the arrangements and remaining work, the interfaces that work together and the conditions that must hold at the same time. Identify the evidence for these claims and any decisive gaps. Retain the comparison and any `ChoiceResult`, the realization or specialist contribution needed next and what would reopen the decision. Existing architecture, provider, operating and acquisition accounts may carry this content.
 
 A comparative choice needs materially different alternatives. If only one candidate can be made comparable,
 state whether another way is excluded by evidence or remains unknown. Return the constraint or missing
@@ -511,6 +509,8 @@ Use the evidence for the choice it can settle.
 `ChoiceResult-GH2-1` is **probe again**. The team judges that the chance of retaining a workable option before the deadline warrants the cost. The engineers, integrator and laboratory can work together during the decision week without displacing higher-priority work. The two options still need evidence for the selection.
 
 This example ends with the decision to investigate. APP-SYSE-04 continues through the replay and the selection for further engineering. Use `SYSE.3` for any missing means of carrying out the trial or realizing the retained option. Before committing to a commissioning date, establish how the team will deliver the agreed performance by that date.
+
+**Example of a comparison that leaves one choice open.** Suppose the replay and support checks qualify both arrangements for development. Now vary one premise of the selection. Management has yet to say how much extra it will pay for faster future changes. The engineers can report both options, what the extra EUR 12,000 and fourteen days of internal work would buy, and which changes depend on continued vendor support. If management asked which of these two alternatives qualify, this answers the question. If it wanted one recommendation, ask whether that gain warrants the premium. With the original preference limits restored, the same estimates favour the hybrid.
 
 #### SYSE.24:5.2 - Obtain a pipeline-condition account rather than an inspection device
 
@@ -668,8 +668,8 @@ burden; certainty about every later event is not required.
 | `CC-SYSE24-5` | Each arrangement identifies Agents and Work separately from Methods, tools, supplied Systems, materials, data, changed subjects, assignments, and authority. |
 | `CC-SYSE24-6` | The forward account supports consequential interface, configuration, meaning, state, time, joint-resource, assurance, capability, support, custody, change, and exit conditions, or preserves the precise gap. A repair is compared with its whole burden. |
 | `CC-SYSE24-7` | Commercial, legal, financial, governance, organization, operations, asset, HCD, safety, security, and other specialist claims are obtained from their practices and used within those practices' conditions and authority boundaries. Claims about obtaining help, independent current performance and development of the holder's capability each have grounds for that outcome. |
-| `CC-SYSE24-8` | The comparison ends in one lawful `C.11` result: choose now, reject the current set, probe again, or reroute to another named question. |
-| `CC-SYSE24-9` | The team identifies what it can prepare, promise or use on the strength of this choice. It states which work, agreements, permissions and evidence are still needed for each further commitment. It has assessed any missing contribution that could reverse the choice or limited the decision accordingly. |
+| `CC-SYSE24-8` | What did the project ask for? A comparison identifies what qualifies and why. Where `C.11` supports a conclusion, give its grounds for choosing now, rejecting the current set, investigating further or referring a changed question to the appropriate practice. If several options are retained, state which tie, which remain incomparable and whether the project accepts a set. If one choice remains open, identify what would settle it and who can decide. |
+| `CC-SYSE24-9` | The team identifies what it can prepare, promise or use on the available grounds. It states which decisions, work, agreements, permissions and evidence are still needed for each further commitment. It has assessed any missing contribution that could reverse the choice or limited the decision accordingly. |
 | `CC-SYSE24-10` | Reopening follows changed premises through affected operations, joins, and shared conditions, reconstructs the whole alternatives on the changed basis, and preserves valid branches without automatically reopening the project focus. |
 | `CC-SYSE24-11` | The method supports separate comparisons for different result kinds, including a System configuration and an engineering episteme. |
 
@@ -700,8 +700,8 @@ commitments become difficult to reverse. The comparison preserves each arrangeme
 dependencies and receiving Work.
 
 The cost is that an apparently simple purchase decision becomes an engineering decision with explicit
-interfaces, configuration, evidence, support, capability, and exit. Another practice may have to answer a named
-question first, so the first result may be a retained tie-set or one worthwhile probe rather than an immediate winner.
+interfaces, configuration, evidence, support, capability, and exit. Another practice may have to answer a specific question before selection.
+The first useful result can be a comparison that leaves the choice open, a set of acceptable options or one worthwhile investigation.
 
 ### SYSE.24:10 - Rationale
 

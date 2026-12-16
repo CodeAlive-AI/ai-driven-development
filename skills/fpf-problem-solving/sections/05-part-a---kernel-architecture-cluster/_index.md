@@ -8,11 +8,11 @@
 - [A.1.1 - Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)](04-a-1-1---bounded-model-use-structure-applicability-use-and-ex.md) (494 lines) — Type: Part A architectural ontology pattern
 - [A.1.SCR - Finding the Acting or Changed System](05-a-1-scr---finding-the-acting-or-changed-system.md) (269 lines) — Type: Part A practitioner application pattern
 - [A.1.CSD - Discovering Systems That May Bear Consequences](06-a-1-csd---discovering-systems-that-may-bear-consequences.md) (296 lines) — Type: Part A practitioner discovery pattern
-- [A.1.STM - Connect Project Reasoning (System-Thinking Long Mantra)](07-a-1-stm---connect-project-reasoning.md) (440 lines) — Type: Part A practitioner application pattern
+- [A.1.STM - Connect Project Reasoning (System-Thinking Long Mantra)](07-a-1-stm---connect-project-reasoning.md) (444 lines) — Type: Part A practitioner application pattern
 - [A.2 - System-Role Kinds and Assignments](08-a-2---system-role-kinds-and-assignments.md) (439 lines) — Type: Architectural (A)
 - [A.2.1 - U.SystemRoleAssignment - Contextual System-Role Assignment](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md) (364 lines) — Type: Definitional (D)
 - [A.2.2 - System Capability: Conditions, Measures and Fit](10-a-2-2---system-capability-conditions-measures-and-fit.md) (363 lines) — Capability is a System's ability to perform a work family or produce a result class under stated conditions, to a stated criterion of performance. Give attained bounds when the criterion calls for a...
-- [A.2.3 - U.PromiseContent — Promised Outcomes and Acceptance Criteria](11-a-2-3---u-promisecontent-promised-outcomes-and-acceptance-cr.md) (556 lines) — Type: Definitional promise-content episteme pattern
+- [A.2.3 - U.PromiseContent — Promised Outcomes and Acceptance Criteria](11-a-2-3---u-promisecontent-promised-outcomes-and-acceptance-cr.md) (558 lines) — Type: Definitional promise-content episteme pattern
 - [A.2.4 - Episteme Evidence-Use and Status-Use Relations](12-a-2-4---episteme-evidence-use-and-status-use-relations.md) (308 lines) — Type: Boundary and relation-use pattern
 - [A.2.5 - SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md) (360 lines) — Type: Definitional (D)
 - [A.2.6 - Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes](14-a-2-6---unified-scope-mechanism-test-scope-membership-and-co.md) (983 lines) — One-line summary. A.2.6 lets a practitioner test one U.ContextSlice against one set-valued scope. For a claim, member(slice, claimScope) is true or false: true admits the claim-scope condition and...

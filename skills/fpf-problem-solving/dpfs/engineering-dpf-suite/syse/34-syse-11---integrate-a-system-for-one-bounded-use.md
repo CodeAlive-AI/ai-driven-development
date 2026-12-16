@@ -101,7 +101,7 @@ For a strategy, use the design operation in :4.1.1 and supply the conditions and
    Where the grouping or progression remains unsupported, use :4.1.1 to connect the needed behavior to the joint
    change, intermediate configurations, integration Work and checks.
 3. **Establish the inputs before relying on them.** Use realization, platform, coordination, configuration and specialist results within their supported scope. If an input concerns a different configuration, show what connects the pertinent interface, load or other property to this use. Retain a missing consequential connection as a blocker or use another qualified source. A result obtained later was unavailable to the earlier
-   decision. Resolve conflicting demands on shared equipment, access or people before scheduling both uses.
+   decision. Resolve conflicting demands on shared equipment, access or the same performers before scheduling both uses.
 4. **Prepare the next integration and its test of progress.** Name the actual items, relations and starting
    conditions, available means, expected behavior, unacceptable result, stop and practical fallback. Select the
    specialist procedure and observations that can distinguish a successful integration from a consequential
@@ -127,14 +127,9 @@ Reliance requires the particular input to be established before the Work or deci
 
 ##### SYSE.11:4.1.1 - Choose the Joint Change and Integration Progression
 
-**Derive the boundary from the behavior.** Follow the needed behavior through the available architecture and
-interaction account: what receives the demand, what acts, what it acts on, and what feedback or external
-participation makes the result possible? Locate where an included change invalidates an existing relation or
-assumption. A changed controller can require a sensor mapping and an operating procedure even when neither is
-listed as a feature. Conversely, a proposed diagnostic sensor can remain outside when the existing qualified
-protection and evidence already support this use. Retain unchanged contributions on their applicable grounds.
-The boundary is sufficient when the needed behavior has no unsupported consequential dependency, not when
-every component has been changed or every desirable feature included.
+**Derive the boundary from the behavior.** Follow the needed behavior through the available architecture and interaction account. What receives the demand, what acts, what does it act on, and what feedback or external participation makes the result possible? Locate where a proposed change invalidates an existing relation or assumption.
+
+For example, a controller change can call for a new sensor mapping and an amended operating procedure even when neither is listed as a feature. An additional diagnostic sensor can stay outside the change if the existing protection and evidence suffice for this use. Retain unchanged contributions on their applicable grounds. Check that the proposed combination covers every interaction needed for the intended behavior.
 
 If the behavior or an essential interaction is unknown, return that concrete question to the responsible
 design or specialist work. SYSE.3 can develop an unsupported realization branch; it does not turn an unknown
@@ -144,8 +139,7 @@ Keep the partial result's purpose explicit.
 
 **Choose what to bring together first.** Look for an interaction whose failure would defeat the use or make
 later rework costly. Select an available configuration sufficient to exercise that interaction meaningfully. It may be an actual subset, an existing test rig with a qualified substitute, or the whole System.
-A substitute is useful only for the behavior it represents: a controller rig can expose signal polarity while
-leaving hydraulic loading unanswered. When the intended use depends on the missing correspondence, use suitable existing grounds or select the later check needed to establish it.
+Identify the behavior the substitute can reproduce. For example, a controller rig can expose reversed signal polarity while leaving hydraulic loading untested. Where that matters in use, obtain the missing result from an applicable assessment or plan a check that can establish it.
 
 Compare feasible progressions where the choice matters. One whole assembly can avoid the expense of substitutes
 and repeated setup when the few interactions are already well understood. Integration by functional subsets
@@ -153,12 +147,15 @@ can expose an uncertain interaction sooner and allow independent Work to continu
 interfaces between subsets and a final check of their joint behavior. Adding items as they arrive can shorten
 waiting, yet lose that advantage if it hides the critical interaction or repeatedly dismantles scarce equipment.
 Use the architecture, expected fault localization, availability, safe access, total setup and correction burden,
-and the receiving deadline to choose. No matrix, fixed assembly direction or universal batch size is required.
+and the receiving deadline to choose.
+
+**Can the team still recover if the next check fails?** What service must continue during the change? If an interruption is agreed, when must service resume and at what capacity? For each stage where the answer could differ, check what the partly changed system can still do, what could take over and for how long. A change can remove the means of restoring the previous configuration.
+
+Work back from the time service is needed. Allow for the time to decide, mobilize, switch and check the fallback. If other teams could need the same support at that time, use `SYSE.12:4.1` to establish how much work the provider would have to complete before service resumes. From the proposed sequence, find when the deciding Agent would learn enough to proceed or switch (see `SYSE.18:4.1.4` for independently governed systems). What if the expected report never arrives? Agree who can initiate recovery and on what evidence or at what time. If the decision would come too late, bring the check forward, secure other coverage, change the order or defer the affected work.
 
 **Connect each step to the next.** For each consequential intermediate configuration, explain what it lets the
 engineers learn or perform, what counts as sufficient progress, and which later operation uses that result.
-Include the enabling means and any external commitments on which that step depends. Do not treat a passed
-software check as completion of an unexamined physical relation. Reuse a check result while its grounds hold. If integration can invalidate it, establish whether the new configuration meets the affected criterion. Repeat the check if it can settle the question at justified cost. Perform any separately agreed check on its terms, for example before the customer’s witness.
+Include the enabling means and any external commitments on which that step depends. Identify which interactions the check actually covered. For example, a software check can leave the installed wiring untested. Reuse a check result while its grounds hold. If integration can invalidate it, establish whether the new configuration meets the affected criterion. Repeat the check if it can settle the question at justified cost. Perform any separately agreed check on its terms, for example before the customer’s witness.
 
 The resulting strategy needs only enough detail to guide the actual Work and justify its progression. When
 an existing strategy already makes these choices adequately, use it directly. When a delivery delay, changed
@@ -174,10 +171,7 @@ failure. Keep independent successful results available.
 
 Work along the interaction from a known input. Where do the accounts first differ? Check what is installed and connected, what each party takes the signal or material to mean, and how the test produced the observation. Before changing the equipment, ask what else could produce the discrepancy. Where would the explanations predict different observations? Check there or seek a specialist diagnosis. An incorrect description calls for correcting the account and revisiting the decisions that used it (`SYSE.7`, `SYSE.19`). A faulty test calls for a valid check. Repair the interaction where the observations establish an incompatibility. Several repairs can be necessary.
 
-Give the responsible engineering practice the demonstrated discrepancy and the behavior to restore. A wiring
-or mapping correction may be local; a newly discovered pressure interaction may require a design change
-and revised fabrication. Identify the resulting configuration and compare the correction with the grounds
-of the earlier results. Repeat the failed check and any other checks whose grounds the correction can invalidate.
+Give the responsible engineering practice the demonstrated discrepancy and the behavior to restore. For example, correcting a mapping can be local, while a newly discovered pressure interaction can call for redesign and fabrication. Identify the resulting configuration. What does the correction change about the grounds for the earlier findings? Establish that the corrected interaction works and revisit the other findings that depend on the change. Repeat a check when the decision still needs it or the governing procedure or agreement calls for it. Use applicable evidence for the rest.
 
 
 Proceed when the corrected interaction meets the next step's condition and no unresolved discrepancy can
@@ -250,12 +244,16 @@ the new minimum discharge of 0.75 m³/s. An urgent need outside either supported
 #### SYSE.11:5.2 - Expose the Interaction Before the Scarce Station Window
 
 The manifold needs two days of fabrication; the controller, input hardware and existing qualified integration
-rig are available now. The station has one planned outage window. The engineers compare two feasible strategies.
+rig are available now. The station has one planned outage window. The engineers compare two strategies.
 Waiting and testing everything only after assembly would avoid a rig setup, but a signal incompatibility found
 then would consume the scarce outage and could require reinstatement. An early pressure-input/controller/drive
 check costs half a day on the existing rig and can distinguish that incompatibility while fabrication continues.
 They choose the early rig check. A new full hydraulic simulator would add cost. The planned station trial and
 available hydraulic qualification can address the remaining hydraulic questions.
+
+**Example of finding the latest time to act.** Suppose the municipality covers the interruption for ten hours. By the end of that window, the station has to resume at least its former duty. Assume the team can restore C18 from each planned intermediate configuration in four hours, including checks and clearance for that duty. The old equipment and crew remain available. From the moment the agreed signal or deadline calls for reinstatement, allow up to half an hour for the operator to call and the crew to start work. The crew must therefore start restoring C18 by hour six, and the operator must know by hour five and a half whether to call them. Even a check that finishes at hour six can come too late.
+
+The team can do the rig check during fabrication. Suppose this leaves time for installation, on-site checks, the trial and a release decision to reach the operator by hour five. The operator has authority to order reinstatement. The operator and crew agree to start the return if C19 fails during the trial or if clearance for the required service has not reached the operator by hour five and a half. At either trigger the operator calls the crew, which starts work within the half hour already allowed. If the municipality needs the higher discharge by hour ten, restoring C18 would leave that need unmet. The team would have to arrange other provision or reconsider the changeover.
 
 | Progression | Work, useful result and condition for continuing |
 | --- | --- |
@@ -327,7 +325,7 @@ receiving Agent selects the use and any authority relation remains separately su
 - [ ] A commissioned assembly, change or witnessed operation is accounted for under its acceptance terms. Where integration or correction was needed, evidence of the actual change establishes what the next step can rely on. An existing result can complete a separate assessment within its scope.
 - [ ] Work, transformation, actual configuration and the claims in its description remain distinguishable.
 - [ ] Where a progression is proposed, can the engineer tell when to proceed, correct a mismatch or stop, and what observation would distinguish a faulty test or description from a faulty interaction? For a conclusion about use, what supports each part of the promised behavior over the stated range and period, and what makes those results applicable together? Use a sufficient direct result or the reasoning in SYSE.10.
-- [ ] If the recipient relies on a fallback, its feasibility is established for its own use. Unresolved discrepancies or unsupported claims that affect the decision have a concrete stop or return.
+- [ ] If the recipient relies on a fallback, which service can it sustain? Who can authorize the switch? What triggers action if no report arrives? Can the participants recognize the need and complete recovery in time from each relevant intermediate configuration? Unresolved discrepancies or unsupported claims that affect the decision have a concrete stop or return.
 - [ ] Separately governed assurance, permission, release and specialist decisions retain their own grounds.
 - [ ] If later modernization or inquiry is selected, its separate comparison and choice justify the attainable contribution and burden. Otherwise the current result can finish.
 - [ ] Reopen conditions identify the configuration, use, evidence or relation whose change matters.

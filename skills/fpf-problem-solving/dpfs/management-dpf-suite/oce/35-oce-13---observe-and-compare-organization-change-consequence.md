@@ -216,7 +216,7 @@ Check whether the existing indicators omit a material burden. Obtain stronger ca
 
 ### OCE.13:12 - Relations
 
-[FPF C.16](../../../sections/09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md) supplies measurement and comparability distinctions. [FPF A.10](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) governs claim-bound provenance and gaps. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/54-c-28---causaluse-cal-causal-use-questions-identification-and.md) governs the support needed for a particular causal use. The applicable domain professional still supplies the measurement, interpretation or causal result.
+[FPF C.16](../../../sections/09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md) supplies measurement and comparability distinctions. [FPF A.10](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) governs claim-bound provenance and gaps. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/55-c-28---causaluse-cal-causal-use-questions-identification-and.md) governs the support needed for a particular causal use. The applicable domain professional still supplies the measurement, interpretation or causal result.
 
 Use OCE.1 and OCE.2 to recover the organization and actual work from the current arrangement when those facts are not already known. OCE.9–OCE.11 and LDR.1 keep the observations and corrections needed for their own bounded Methods; they need not wait for a wider OCE.13 comparison.
 

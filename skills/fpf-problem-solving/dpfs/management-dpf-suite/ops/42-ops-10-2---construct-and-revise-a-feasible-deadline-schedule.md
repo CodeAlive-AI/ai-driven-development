@@ -42,7 +42,7 @@ Recover the recipient’s result and deadline and the operations needed to deliv
 
 State the result that must be available, its deadline and its waiting origin. An internal completion can precede transport, approval or receiving acceptance. Include those operations when the promise needs them.
 
-Separate hard requirements from preferences. "Meet all three dates" asks for feasibility. "Finish the last order as early as possible" minimizes the last completion. "Obtain the first result sooner" can prefer a different order. If competing recipients cannot all receive their earliest possible result, OPS.7 supplies the priority and commitment choice.
+What limits on timing come from the work itself or from access to its resources? Which dates has the team agreed to meet, and what would it like to improve? “Meet all three dates” asks for feasibility. “Finish the last order as early as possible” asks for the earliest completion of all the orders. “Obtain the first result sooner” can favor a different order. If competing recipients cannot all receive their earliest possible result, use OPS.7 to decide priority and what to promise.
 
 For each remaining operation, recover its readiness event, required predecessors, duration or bounded scenario, eligible resources, and whether it can be interrupted. Include setups, transfers and known return work when they consume relevant time. Retain completed operations and work already under way as facts; estimate only their remaining requirements.
 
@@ -54,7 +54,9 @@ Keep the finite work list at the detail the decision needs. If a task requires a
 
 #### OPS.10.2:4.2 - Construct precedence, occupation and calendar conditions
 
-A precedence relation states which event must occur before another operation may begin. For a continuous operation i of duration p_i, finish f_i equals start s_i plus p_i. A finish-to-start relation from i to j with required delay l requires s_j >= f_i + l. At a join, every required predecessor must satisfy its relation. An actual partial handover can use an earlier event, provided the downstream work can use that partial result.
+**Which event has to wait?** Find the part of the work that uses the earlier result. What could begin without it? What could continue, and what could finish? For each dependency, name the two events and the minimum delay between them. A partial handover can move the first event earlier if the recipient can use what arrives. Now consider the receiving work. A decision needed to release a result can leave its preparation open.
+
+For an uninterrupted operation i with start s_i and duration p_i, its finish is f_i = s_i + p_i. A finish-to-start link with delay l puts the bound s_j ≥ f_i + l on the next start. A finish-to-finish link puts f_j ≥ f_i + l on the finish instead. With zero delay the linked events can coincide. Use the actual events also when the earlier one is a start. At a join, satisfy each incoming bound. If part of the receiving work needs the result earlier, link to that part.
 
 Resource sharing adds a different condition. Two operations requiring the same exclusive resource cannot occupy it at the same time. Their order is a choice unless the operation already fixes it. For a pool, check how many eligible members are needed simultaneously; one free but unqualified person does not supply the required capability.
 
@@ -74,11 +76,11 @@ MMP.10 supplies the joint formulation. Keep the operational reason for a conditi
 
 #### OPS.10.2:4.3 - Place the work and distinguish the resulting conclusions
 
-For a small case, start with operations whose required predecessors have been placed. Choose an eligible operation, find its earliest jointly available placement after readiness, reserve the required intervals, and continue. Several reservations may be made within one long machine operation when its attendance phases allow other work.
+For a small case with finish-to-start links, start with operations whose predecessors have been placed. Choose an eligible operation, find its earliest jointly available placement after readiness, reserve the intervals it uses and continue. Several reservations may fit within one long machine operation when its attendance phases allow other work.
 
 At a resource conflict, compare the competing orders. A near deadline or a long downstream continuation can guide the first attempt. Preserve alternatives when that first attempt fails or gives an inadequate result. Inserting work into a gap, leaving a resource temporarily idle, or changing an uncommitted order can permit a schedule that a simple dispatch rule misses.
 
-Once the relevant orders are fixed, calculate the earliest times consistent with them. With continuous availability and finish-to-start relations, each start is the maximum of its readiness and predecessor finishes plus their required intervening delays. Chosen resource-order relations also contribute predecessors. For partial attendance, connect the occupied phases, not the finish of an unrelated unattended phase. With calendars, move each proposed occupation to the next jointly permitted window and propagate the resulting finish.
+With a fixed order and continuous availability, work forward through the event bounds. For finish-to-start links, take the latest of the operation's own ready time and each predecessor's finish plus its delay. For a finish-to-finish link, subtract the receiving operation's fixed duration from the bound on its finish to obtain a bound on its start. When the earlier event is a start, count the delay from that start. For fixed durations, no interruptions and an acyclic order, the latest of the applicable lower bounds gives the earliest start. Include any chosen resource order. For partial attendance, connect the occupied phases. With calendars, find a window that fits and carry the new times forward.
 
 Check the complete candidate against every required operation, precedence, occupation, calendar and completion event. A feasible assignment is a witness that the modeled work fits; the participants must still have the stated access and capability.
 
@@ -101,7 +103,9 @@ Stop when a suitable plan or sufficient obstruction answers the decision. Contin
 
 First state the event against which reserve is measured. If the proposed final completion is C and its deadline is D, D-C is the plan's final margin. A negative value shows that this plan misses the deadline; it does not by itself exclude another plan.
 
-For a precedence network with fixed durations, continuous calendars and no binding resource contention, calculate early starts forward and latest starts backward. Start the backward pass from the selected final time T, retaining any earlier hard intermediate deadlines. For each successor, subtract the required intervening delay from that successor's latest start. The earliest of those bounds and any deadline on the operation gives its latest finish; subtract its duration to obtain its latest start. Latest start minus early start is its total float relative to those targets. Free float is the delay that leaves the successors' early starts unchanged, including their required intervening delays.
+For an acyclic network with fixed durations, continuous availability and no resource conflicts, use the early starts from §4.3. Work back from the selected final time T, retaining any earlier deadlines. **Which event on the receiving job sets the limit?** For a finish-to-start link, subtract the intervening delay from the successor's latest start. For a finish-to-finish link, subtract it from the successor's latest finish. Either gives a latest permissible finish for the preceding operation. If the link constrains its start instead, apply the bound to that start. Use the tightest of the applicable bounds, converting a finish to a start by subtracting the operation's duration.
+
+Latest start minus early start is the total float relative to those targets. For free float, ask how far you can delay the operation without moving any successor's early start. Retain the delays between the linked events and include delivery as a final event where appropriate.
 
 When only the final event governs this calculation, setting T to the earliest final completion identifies zero-float paths controlling that completion. An earlier intermediate deadline can instead give zero float to work protecting that intermediate event; identify which event the result concerns. Using a later final deadline adds delivery margin where other commitments permit it, so an operation on the longest precedence path can have positive deadline float. Several longest paths can exist. Serial operations may draw on the same margin, so their individual floats are not independent allowances to add together.
 
@@ -139,7 +143,7 @@ Recompute completion times, feasible postponement windows and protected reserve.
 
 #### OPS.10.2:5.1 - A deliverable with a join and shared deadline margin
 
-A report needs preparation P, taking four hours, and evidence extraction E, taking two. Different people can perform them concurrently from time zero. Review V takes three hours after both finish; release R takes one hour after review. These resources are independently available, durations are known, and release completes delivery. The deadline is hour ten.
+**Example of finding the last moment to supply evidence.** A report needs preparation P, taking four hours, and evidence extraction E, taking two. Different people can perform them concurrently from time zero. Review V takes three hours and can start only after both finish. Release R takes one hour after review. These resources are independently available, durations are known, and release completes delivery. The deadline is hour ten.
 
 | Operation | Predecessors | Earliest interval | Latest start for delivery at 10 | Total float |
 | --- | --- | --- | ---: | ---: |
@@ -154,7 +158,9 @@ P, V and R each have two hours of total float against ten, but they share those 
 
 To preserve one hour before the external deadline, use an internal delivery target of nine. The latest starts become P at one, E at three, V at five and R at eight. They jointly give one feasible deferred plan with the intended final reserve.
 
-Return to execution of the earliest-start plan. At hour two, preparation is found to need three further hours instead of two. E is already complete. Continue P to five, then V at 5-8 and R at 8-9. The new final margin is one hour. The changed estimate requires replanning the remaining preparation and its successors; E's completed result remains available.
+**When does the reviewer need the evidence?** Keep the ten-hour deadline, three uninterrupted hours of review and the one-hour release. Change only the point at which review needs the extract. Suppose the reviewer can perform the whole review without the extract but may sign off only once it is attached. Attachment and sign-off take no additional time. The reviewer signs at the end of the three hours. Review can still run from hour six to hour nine. The extract can arrive at nine, so extraction can start at seven. If only the last hour of review uses the evidence, the extract has to arrive by eight and extraction can start at six. When the whole review depends on the evidence, the original latest start of four applies. All three arrangements give the same earliest delivery at eight. That date alone cannot tell you how long extraction can wait.
+
+**Return to the original plan**, with both inputs needed at the start of review. At hour two, preparation is found to need three further hours instead of two. E is already complete. Continue P to five, then V at 5-8 and R at 8-9. The new final margin is one hour. The changed estimate requires replanning the remaining preparation and its successors; E's completed result remains available.
 
 #### OPS.10.2:5.2 - A failed short-task priority is not an impossible deadline
 
@@ -209,7 +215,7 @@ The examples assume that named people and machines are interchangeable only wher
 ### OPS.10.2:7 - Conformance Checklist
 
 - The completion event, waiting origin, deadlines and any optimization preference are explicit.
-- Required operations, precedence and partial resource occupations describe the work being planned.
+- Each dependency links the events that actually constrain one another. The plan includes the remaining operations and the intervals in which each resource is occupied.
 - Resource sharing, capability, calendars and interruption conditions are jointly respected.
 - A claimed feasible result includes an executable assignment of the required work.
 - An impossibility or optimality conclusion has the necessary bound or complete-search basis.
@@ -244,7 +250,9 @@ The operating construction supplies phase occupations, appointments, available w
 
 ### OPS.10.2:11 - SoTA-Echoing
 
-For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. A precedence-only forward pass is cheaper and sufficient when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
+For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. For an acyclic network of fixed durations and minimum delays with continuous availability, a forward pass suffices for earliest completion when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
+
+[Oracle Primavera P6, *About Relationships*](https://docs.oracle.com/cd/F88966_01/English/User_Guides/p6_eppm_user/6616.htm) distinguishes links between starts and finishes and the delay on a link. In §§4.2–4.4 use the event that actually depends on the other work. A finish-to-start account suffices when the whole receiving operation has to wait. In §5.1 that choice can misstate how late the evidence may arrive even when it predicts the right delivery date. Revisit the link when a handover, approval or use changes.
 
 For calendar feasibility, adopt the explicit distinction between elapsed interval and working duration in [IBM's Scheduling Tutorial, chapter 4](https://ibmdecisionoptimization.github.io/tutorials/html/Scheduling_Tutorial.html#Chapter-4.-Adding-calendars-to-the-house-building-problem). Its example permits suspension during days off and explains separate restrictions on starts, ends and occupied extent. Adapt :4.2 and :4.4 to choose the rule from the operation: :5.4 requires a whole uninterrupted occupation. Combining open hours would answer a different permitted-work question. The extra interval check is small and decides the example. Establish whether this test may pause from its operating conditions. Reopen when interruption, attendance or calendar rules change.
 

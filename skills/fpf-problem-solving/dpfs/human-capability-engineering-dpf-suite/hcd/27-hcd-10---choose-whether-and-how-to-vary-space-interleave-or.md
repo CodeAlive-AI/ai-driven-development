@@ -142,6 +142,8 @@ If the learner confuses similar categories or methods, place contrasting instanc
 
 A within-category block, a close comparison across categories and a mixed set answer different difficulties. Use subsequent responses to choose the next arrangement. If the common basis remains hidden, another within-category comparison may help. If the learner still confuses alternatives, a cross-category comparison may help. When the basic operation is unavailable, a worked example or stable supported practice may be needed before adding selection demands.
 
+**Which parts can the learner skip the second time?** When two languages or notations serve related work, compare what the learner can already do across them (HCD.6.1:4.4). Practise the missing operation where the learner can follow the rest of the work. If the learner can perform each operation once named, mix tasks in which the learner has to decide when to switch. Check whether moving to the other form still leaves that decision to the learner. Before starting, consider the reverse order and learning both together. Once a learner has tried one route, the other starts with whatever that practice changed. HCD.2:4.4 helps compare the total time.
+
 Keep cases together or close in time when the learner needs to perceive their relation. Choose the gap before revisiting the practice separately under §4.4. Long gaps between the members of one comparison can obscure what they share or change. Preserve legitimate tools and support. Once the learner performs the work, use their response to judge the order.
 
 #### HCD.10:4.6 - Progress Challenge and Support Conditionally

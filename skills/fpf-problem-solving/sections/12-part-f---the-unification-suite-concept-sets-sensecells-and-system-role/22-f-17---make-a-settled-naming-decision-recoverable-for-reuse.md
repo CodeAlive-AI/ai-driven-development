@@ -1061,6 +1061,8 @@ Start with the term sheet when tracing a name to its meaning. The rows cite no F
 
 The adjective *scaleless* has several uses in Library.Reference:6.2.2. Cite the row for cross-scale reasoning when the argument explains how a constraint or effect at one scale matters at another (C.39.SA:4.1). Cite scale invariance when a relation keeps its form under a specified physical transformation in a stated regime (C.29.PO:4.4).
 
+When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](../../library/reference/08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference732---which-structural-coordinates-do-i-need-to-track) distinguishes reasoning with several structural coordinates from the method of tracking them. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
+
 ### F.17:12.5 - Bias-Annotation
 
 F.17 blocks table-bias: a row does not make the named object real, global, reusable, equivalent, or authoritative. It also blocks label-bias: the public name is a designation for a governed value, relation, slot, or local concept, not a substitute for the rules that define or constrain it, the scheme-based local-sense coordinate, Bridge, admissible-use statement, or currentness condition.

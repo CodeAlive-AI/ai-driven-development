@@ -36,12 +36,12 @@ Recover the protected service → choose an auxiliary unit → construct its int
 
 Name the protected work, the event that can call the resource, and the condition that counts as ready. Readiness includes the capability, access, configuration and inputs needed for the next protected action. Moving a person back to a workstation may precede readiness if the person still needs a handover or must reconstruct the situation.
 
-Distinguish two common requirements:
+**When does the service need to be ready?** The answer changes how you assess an interval.
 
-- Be ready by a known time, with no earlier call included in the selected protection.
-- Be ready within a stated delay after a call that can arrive while auxiliary work is running.
+- For a fixed start, work back from the time the resource has to be ready.
+- For a response within a stated delay, identify the event that starts the clock. If an agreement sets that delay, use the event it specifies. When could a call come during the auxiliary work?
 
-A job that fits the first requirement may fail the second. Also retain the amount and duration of protected service needed after the return; a prompt start alone may not satisfy the commitment.
+Work that fits before a fixed start can still leave the team unable to respond to an earlier call. In either case, check how much service the team can sustain after the return and for how long.
 
 Separate capacity needed for this protection from capacity left over after it. An idle interval does not establish either amount. If several services rely on the same reserve, retain their relevant joint demand through OPS.10.1. Use OPS.12 to identify the human demands, recovery and relief conditions the allocation must preserve. Establish actual capability and availability from evidence for this work and period.
 
@@ -66,17 +66,17 @@ Retain effects outside the suspended activity. Stopping an AI computation does n
 
 #### OPS.8.2:4.3 - Construct the return to protected work
 
-Starting from a possible call, follow the actual operations until the protected resource is ready. Include detection, remaining work before a permissible interruption, preservation or disposal of auxiliary work, resource release, movement or handover, and restoration of the protected configuration or context.
+For a call, follow the actual operations from the event that starts the clock until the resource is ready. For a fixed start, work back from readiness to find when to initiate the return. How long does it take to detect a call or notice the time and recognize that the work has to stop? Is the performer already authorized to interrupt the work? Include any time still needed to secure that decision, reach a stopping point, preserve or discard unfinished work, release the resource, move or hand it over and restore the protected configuration or context.
 
-For a simple serial return with immediately available supporting resources, the elapsed time is:
+For a simple serial return with the supporting resources immediately available, add the times of the operations that apply.
 
-**return delay = detection delay + remaining time to interruption + release time + transfer time + protected-work restoration time.**
+**Return delay = detection and recognition time + time to obtain any further authorization + time to reach a permissible interruption + time to save or discard work and release the resource + transfer time + time to restore readiness.**
 
-Use each duration once. For example, a stop procedure that already saves and releases the auxiliary state does not need a second saving allowance.
+Count each duration once. For example, if stopping already saves the work and releases the resource, the time to stop covers both.
 
 Where operations can overlap or must wait for a performer, tool or access window, construct their precedence and resource placement through OPS.10.2. Adding durations alone then does not determine the return time. End the schedule when the protected work is ready to start. Include any restoration still required after a pause or transfer.
 
-Compare the resulting readiness with the protected requirement. For an anytime-call claim, cover the states in which the auxiliary work may be interrupted, including its longest indivisible segment and consequential calls during setup. For a known-time requirement, place completion and restoration before that time. Keep the information available when each decision must be made; an arrangement cannot choose the right auxiliary start using a later call's timing.
+Will the resource be ready in time for the protected work (§4.1)? If a call can come at any time, check how long the return can take from each stage of the auxiliary work, including setup and the longest segment that cannot be interrupted. For a fixed start, allow enough time to finish or interrupt the auxiliary work and restore the resource by that start. Use the information each participant can have at the time of the decision. For example, in a replay, choose when to start the auxiliary work before looking up when the next call came.
 
 Use a bound, a finite set of scenarios or a joint probability model according to the service question. A typical transition time does not establish a maximum or a percentile. OPS.10.1 supplies the corresponding uncertain-capacity comparison. If a material duration remains unknown, retain what the comparison does establish and decide whether obtaining a better estimate could justify or change the choice enough to warrant the work.
 
@@ -94,11 +94,23 @@ Choose the simplest adequate arrangement. The choice may favor a short useful un
 
 #### OPS.8.2:4.5 - Operate the start, recall and resumption conditions
 
-Before starting, establish that the protected service is covered under the selected conditions, the auxiliary unit can use the interval, and the recall or finish signal will reach the performer or controller in time. The existing queue and work instructions can carry the arrangement.
+Before starting the auxiliary work, check that it can occupy the interval while the protected service remains available when needed. The existing queue and work instructions can carry the arrangement.
 
-On recall, execute the selected interruption and restoration, then start the protected action when its inputs are ready. If the supporting resource or restoration condition has changed, apply an available authorized alternative or refer a proposed change of commitment to the party entitled to decide it. Base the new timing on conditions that can actually be provided.
+**How will you know when to stop?** Work back from readiness through the return in §4.3. For a fixed start, find the last usable stopping point and how the performer will recognize it in time. For a call, how much time is left to recognize it? What will the performer or controller be able to tell by then? Include a late or missing message if that can happen.
 
-When protected work permits auxiliary resumption, recover its actual state and any changes that occurred during the interruption. Continue from a still-valid checkpoint, revise the plan, restart or discard the unit according to the chosen arrangement. Preserve already incurred work and effects in that decision.
+**Could you begin before you know?** What preparation is allowed in every case the performer still has to consider? Try it in the schedule. When the performer can tell the cases apart, is there time to finish in each one? If no reply comes, what action is still allowed and protects the service in every case that remains possible? If the actions have to differ before the performer can tell the cases apart, find out who can distinguish them and whether they can decide or inform the performer in time (C.43:4.3, 5.2).
+
+Check who may release the resource. A standing rule can let the performer interrupt the work on recognizing the occasion. If someone else decides, include the time to reach that person, obtain the decision and communicate it to the performer. Check the return again with that delay (C.32.LCA:4.7–4.8).
+
+Establish in advance how late a change can still help and who may authorize it. If a resource or the work needed to restore it has changed, check the time again. Use an authorized alternative that still fits. If the service itself would have to change, take that question to whoever can decide it.
+
+If you plan to resume, decide before you leave what will bring you back in time. Count any time spent setting up a reminder or leaving a note in §4.3. The note might tell you where you stopped even if nothing prompts you to open it.
+
+On recall, carry out the selected interruption and restoration. Start the protected action when its inputs are ready.
+
+**When can you resume the auxiliary work?** Once the protected service can spare the resource again, find out where the auxiliary work stopped and what has changed since. Continue from a still-valid checkpoint, revise the plan, restart or discard the unit as the applicable rules or agreements allow. Account for work already done and any effects it has had.
+
+**What happened during the interruption?** This question can arise later even for work nobody planned to resume. Look for evidence of what the earlier action set in motion. For example, a saved plan can show what someone intended to send. To establish what the recipient actually received, follow the message to them ([A.15.8:4.2.1](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/22-a-15-8---work-performance-configuration-and-recovery-testing.md#a158421---recover-the-past-and-remember-what-to-do-in-time)).
 
 Reopen the arrangement when call timing, service demand, resource access, capability, auxiliary stopping behavior, restoration or repeated interruption costs change. Stop elaborating once the operation has a usable choice under the conditions it needs to protect.
 
@@ -106,27 +118,31 @@ Reopen the arrangement when call timing, service demand, resource access, capabi
 
 #### OPS.8.2:5.1 - Practice during an operator's reserve interval
 
-An already-qualified operator has a 45-minute interval during which a call can require a return to protected service within five minutes. Once back, the operator and required equipment can sustain that service. A proposed practice exercise uses an independent training setup and can be stopped at short points.
+**Example of working back from a response time.** An already-qualified operator has a 45-minute interval in which to practise. Whenever a service call comes during that interval, the operator has five minutes from the call to be ready at the protected workstation. Once back, the operator and equipment can sustain the service. The exercise uses a separate training setup and has frequent stopping points. The operator may stop on recognizing a service call.
 
 The constructed timing assumptions are maximum durations under this arrangement:
 
 | Return operation | Minutes |
 | --- | ---: |
-| Detect the call | 1 |
+| Detect and recognize the service call | 1 |
 | Reach a stopping point and leave the needed resumption note | 1 |
 | Move to the protected workstation | 1 |
 | Recover its current situation and prepare the next action | 2 |
 | Total, with these operations serial and no additional waiting | 5 |
 
-This exercise fits the stated response requirement. The calculation does not establish its learning value; its practice and feedback still need to serve the selected development question.
+With these bounds the operator can be ready within five minutes of the call. To judge the exercise's learning value, check what the operator can learn through the practice and feedback (§4.4).
+
+**Could the operator tell when to leave?** Suppose a warning and a recall sound alike. Under the standing rule the operator continues practising on a warning and can interrupt the exercise only on a recall. If the operator can tell which it is by reading a message within the first minute, the timing stands. Now suppose the operator can first tell the messages apart three minutes after the call. Suppose the remaining four minutes of work can begin only after recognition and all four are needed on this call. The operator will be ready after seven minutes. The dispatcher could label the two messages at the outset. Check whether the operator can notice and use that distinction within the first minute while practising.
+
+**What could the operator do while waiting?** In a different exercise, the operator records progress at a regular pause. Suppose that minute of work also prepares the resumption note, costs no practice time beyond the scheduled pause and leaves only the move and workstation preparation after a recall. Suppose the signal sounds at the start of the first minute. The pause occupies the second. If the operator learns which message it is by the end of that pause, the three remaining minutes suffice. If the operator has to wait until then to begin the note and needs the full four minutes in sequence, the response takes six minutes in all. Check where a call can fall relative to the pauses before promising this result for the whole interval.
 
 A live lesson with a 25-minute segment that cannot be left can exceed the entire five-minute allowance before transfer or restoration begins. Its fit within the 45-minute interval does not make it suitable for this anytime-call protection.
 
-Now suppose an allowed call requires the full minute to detect the call, one minute to stop and leave the resumption note, one minute to move and five minutes to restore the workstation, in the stated serial order. This response takes eight minutes and misses the five-minute requirement. If eight is only the sum of separate upper bounds, establish which delays can occur together before rejecting the exercise. Preparing a faster handover changes the arrangement. Include its time and cost when comparing that option with another activity or keeping the reserve free.
+**What if the return itself takes longer?** Suppose a call takes one minute to recognize, followed by one minute to stop and leave the resumption note, one minute to move and five minutes to restore the workstation. This return takes eight minutes and misses the deadline. If eight is only the sum of separate upper bounds, establish which delays can occur together before rejecting the exercise. Preparing a faster handover changes the arrangement. Include its time and cost when comparing that option with another activity or keeping the reserve free.
 
 #### OPS.8.2:5.2 - A free machine but an unavailable setter
 
-A machine must be ready for its protected job at 09:30. There is no earlier-call requirement in this case. An auxiliary trial needs five minutes of setup by a setter, twenty minutes of unattended machine time and five minutes of restoration by that setter. The setter is available from 09:00 to 09:20 and then from 09:40. The protected job's operator is available at 09:30.
+A machine must be ready for its protected job at 09:30. Readiness for an earlier call is unnecessary here. An auxiliary trial needs five minutes of setup by a setter, twenty minutes of unattended machine time and five minutes of restoration by that setter. The setter is available from 09:00 to 09:20 and then from 09:40. The protected job's operator is available at 09:30.
 
 The durations total thirty minutes. Setup at 09:00–09:05 and running at 09:05–09:25 leave restoration waiting until 09:40–09:45. The trial does not fit the protected start.
 
@@ -140,13 +156,13 @@ A protected computation needs an accelerator and its memory. A background job us
 
 A “suspend on arrival” rule therefore fails to provide the needed resource even if the suspension command is immediate. For example, Slurm's generic-resource documentation states that resources allocated to a suspended job remain unavailable to other jobs. Use a release mechanism supported by the actual application and scheduler, such as checkpointing followed by termination and later restart.
 
-For a constructed alternative, allow one minute to receive the call, checkpoint and terminate; one minute to release and clean up the allocation; and one minute to load the protected computation. With those serial bounds and resources available, the three-minute return fits a three-minute start requirement. The protected computation's subsequent capacity needs are also assumed to fit.
+Suppose the protected computation has to start within three minutes of the call. For example, allow one minute to receive the call, checkpoint the background job and terminate it. Allow another minute to release and clean up the allocation and a third to load the protected computation. With those serial bounds and resources available, the computation can start on time. The protected computation's subsequent capacity needs are also assumed to fit.
 
 Additional cleanup waiting can take the return past the deadline. A permitted run requiring the full three minutes of work plus that wait rules out the three-minute guarantee. When the separate maxima need not coincide, use a supported joint bound or examine the timing that remains possible. Include the cost of restarting the auxiliary computation and the consequences of any external actions already taken.
 
 ### OPS.8.2:6 - Bias-Annotation
 
-A utilization display makes idle time conspicuous while the protection it supplies may be invisible. Conversely, a label such as “reserve” can discourage useful work even when its full return fits the service requirement.
+A utilization display makes idle time conspicuous while the protection it supplies may be invisible. Conversely, a label such as “reserve” can discourage useful work even when the resource can return to service in time and sustain the work that follows.
 
 A successful short return can hide later costs. Repeated interruption may waste auxiliary progress, exhaust a person or occupy supporting resources. Assess the protected service and the auxiliary result over the relevant interval, including the costs of interruptions.
 
@@ -154,12 +170,12 @@ A successful short return can hide later costs. Repeated interruption may waste 
 
 ### OPS.8.2:7 - Conformance Checklist
 
-- The protected work has a recognizable readiness condition, response or start requirement, and sufficient continuing service.
+- The plan identifies what counts as ready, when readiness is due and how much continuing service the resource can provide.
 - The auxiliary unit has a usable completion, interruption, transfer or abandonment mechanism.
 - The return includes consequential resource release, supporting calendars and restoration.
 - The claimed protection covers the relevant call times and auxiliary states under the selected bound, scenario or probability model.
 - Auxiliary benefit is compared with transition, restart and continuing-service costs.
-- The decision to suspend or resume accounts for commitments already made and external effects already produced.
+- The person or controller who interrupts the work can recognize the occasion and has authority to act in time. Suspension and resumption account for existing commitments and effects already produced.
 - A changed return condition can change the start or recall decision.
 
 ### OPS.8.2:8 - Common Anti-Patterns and How to Avoid Them

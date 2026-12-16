@@ -162,7 +162,7 @@ The [full EC-417 application](../04-first-principles-framework-architectural-ref
 
 **Example of comparing changes to a Method when one participant would take over another’s work.** In EC-417 the project targets `D0` for releasing controller firmware and a harness change together. Software integration is scheduled for `D-21`. The team expects signed supplier pinout evidence at `D-8` and needs it before safety closure. Which way of coordinating this work is worth trying?
 
-[C.32.MWA.PP §5.3](84-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) supplies the timing and capacity comparison:
+[C.32.MWA.PP §5.3](85-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) supplies the timing and capacity comparison:
 
 | Alternative | Proposed way of working | Consequence for this decision |
 | --- | --- | --- |
