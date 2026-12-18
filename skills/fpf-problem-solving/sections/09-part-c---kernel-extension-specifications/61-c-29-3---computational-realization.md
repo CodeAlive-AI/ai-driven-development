@@ -85,6 +85,8 @@ For shared operation, determine how the same resource or state is accessed. Excl
 
 For repeated or timed operation, include completion, reset and ordering where they affect the result. Two relative increments add only when both are executed under the intended rule. Repeating an absolute target ordinarily asks for the same target again. An ongoing physical process can require a temporal model rather than a sequence of instantaneous assignments.
 
+**Can execution start before the entire input is known?** Work back from the last operation. For a guarantee, take each possible input and identify the intermediate states from which the remaining operations can still deliver the required result in time. Keep a first command only if every outcome it can produce under the stated assumptions leaves a state from which the task can still be completed. Among inputs that the performer cannot yet tell apart, look for a command that works for all of them. The same command can leave different devices in different states. At the next choice, group the possibilities again by what the performer can distinguish at that point, including observations they still remember or can retrieve in time. For each group, can the performer choose a common next action and still finish in time in every case? Repeat through completion (C.43 §4.3). A separate successful program for each input may require information the performer lacks when execution must start.
+
 A physical evolution can itself perform the computation. Determine which initial preparation, controls and interval make its readout useful. A sampler may use a stationary law; a finite-time estimator may use a transient. Choose the evolution and reading rule for the requested result.
 
 A.3.3 supplies the construction of state and permitted continuations. A.6.1:4.6 supplies the realization relation when a reusable operation declaration needs it. Their contributions leave the circuit, physical interaction or operating procedure to its subject method.
@@ -131,6 +133,8 @@ When adapting the formulation and the apparatus together could improve the resul
 
 Give the usable realization and the conditions that make its result interpretable. For an execution order, prepare the specified input, perform the operations and return the interpreted result. When designing continuing service, establish how preparation, operation and readout remain available across the admitted histories and how service can resume within the promised time. When entrusted with operating it, use the available observations to act or secure the required response from its responsible operator in time. Establish whether the promised behavior continued or was restored. A claim about service already provided needs evidence from the period concerned. A question confined to the design can be settled from its operating conditions.
 
+When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? For example, a service can compute a count from a wheel radius supplied by its caller. The count alone leaves open who established that radius and whether the controller used this reply or a value it already held.
+
 A conditional design can finish before a device is built. An observed execution can establish a result under its conditions. An identified incompatibility can stop an unsuitable implementation and open another. Further information or assurance is obtained when the receiving use requires its contribution.
 
 ### C.29.3:5 - Archetypal Grounding
@@ -166,6 +170,14 @@ One repair uses two completed commands of 31,831. Under the relative-addition ru
 If a command means "reach this absolute count," repeating 31,831 leaves the same target. For an absolute interface, reconstruct the target from the initial count and check that the resulting target is representable. B.5.MPC supplies the wider comparison when the motion model or the count's physical meaning also changes.
 
 A range restriction is another useful repair. The largest positive relative command corresponds to approximately 1.0294056648 m under this model. Whether that restriction is adequate depends on the requested motion. A deadline can make two commands unsuitable even when their displacements add.
+
+**What if the drive must start before the wheel size is reported?** Keep the two-metre target and the relative commands. In this variation, the installed wheel has a fixed effective radius of either 0.050 m or 0.049 m. The controller must deliver the nearest whole count for the complete trip. It has time for two positive commands. Either command can take any value from 1 through 32,767. The controller has no other way to distinguish the wheels. It learns the radius after committing the first command but in time to calculate and issue the second. Assume that both commands complete and that all intermediate positions on the way are allowed.
+
+The required totals are 63,662 and 64,961. Repeating a rounded one-metre count for the smaller wheel gives 32,481 twice, one increment too many. Keeping the earlier first command of 31,831 also fails. It leaves 33,130 for the smaller wheel, beyond the range of the second command.
+
+Instead, choose the first count by what must remain possible. For a total of 64,961 the first command must supply at least 64,961 − 32,767 = 32,194 increments. For 63,662 it must supply at least 30,895. Any first count from 32,194 through 32,767 leaves a positive remainder that fits in both cases. For example, send 32,194. When the report arrives, subtract that count from the required total. Send 31,468 for the larger wheel or 32,767 for the smaller one.
+
+Now suppose that with either wheel the report might arrive only after the second command is due. In its absence, the same two commands would have to produce different totals. That guarantee is impossible under these assumptions. An earlier report, a local way to identify the wheel or a change to the permitted procedure would reopen the calculation.
 
 The result is a command procedure with a stated input range and composition rule. To assess travel, determine whether the commands were completed and use a measurement or physical relation that accounts for consequential slip and effective radius.
 
@@ -253,7 +265,7 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 | --- | --- |
 | CC-C29.3.1 - Required result | The computation, admitted inputs and receiving equality, bound or continuing property. |
 | CC-C29.3.2 - Input preparation | A way to prepare each claimed input, with its range, initial state and consequential loss. |
-| CC-C29.3.3 - Executing actions | System actions and state changes that perform the operations, including relevant intermediate states and shared access. |
+| CC-C29.3.3 - Executing actions | System actions and state changes that perform the operations, including relevant intermediate states and shared access. Where input arrives in stages, each choice uses only distinctions available to the performer by then. |
 | CC-C29.3.4 - Interpretation | The obtainable state or indication and the relation that turns it into the result used. |
 | CC-C29.3.5 - Scope of comparison | The comparison of preparation, operation and readout has grounds for the claimed inputs or histories. A case can expose an uncertain connection. A claim about completed operation has evidence for the particular work. |
 | CC-C29.3.6 - Changed conditions | Which preparation, execution or interpretation must be reconsidered when range, timing, ordering or uncertainty changes. |

@@ -68,6 +68,16 @@ These are common entries. State what would answer the selected question: an alte
 
 A tentative assumption change lets you explore that question. Keep the conclusion conditional until the replacement premise or operation has the support its use needs. Reconsider a requirement explicitly when that is the selected change; a convenient answer to the changed requirement leaves the original one open.
 
+**Which decisions must we allow to differ?** Suppose every required result must stand. List the decisions and mark where the current design requires the same answer for two of them. Call that requirement a tie. Keep the compulsory ties with the other fixed requirements. Which optional ties could you release? Releasing a tie permits different answers. Choosing the same answer remains possible.
+
+* Find a group of ties that would make the requirements impossible even if you released all other optional ties. Every successful design must use different answers across at least one tie in that group. Keep the argument that shows why. Failure of one proposed design alone gives no such group.
+* Select ties to release so that your selection includes at least one from each group found so far. One release can serve several groups. Try constructing a design under all the requirements and all remaining ties.
+* If you can prove that no such design exists, the remaining ties themselves form another conflicting group. Narrow it if a shorter explanation helps. Reconsider the selection across **all** the groups. You may want to restore an earlier tie and release a different one. If even releasing every optional tie leaves the requirements impossible, examine the fixed premises or the available operations. If you simply ran out of time, the construction remains open.
+
+When you need the fewest releases, choose a smallest selection covering the known groups each time. Its size is a lower bound because every solution must cover those groups. As soon as you construct a design with that allowance, you have attained the bound. Each new group rules out the selection just tested. With finitely many ties and a decisive feasibility test, the process ends. Finding a smallest selection can itself be costly. For one satisfactory design, stop with the first one that works.
+
+Use this argument only while each release adds freedom under the same requirements and operations. If providing a second control consumes power, include that limit and the use of power in the construction from the outset. If you change the available controls, revisit the arguments that depended on them.
+
 #### B.5.QD.CF:4.4 - Construct a small answer and return it to the whole need
 
 Use a construction or argument that can answer the question. For a proposed way of working, establish what obtains the needed result under its intended conditions. A case that includes the changed condition can expose an obstruction. When one set of grounds applies throughout the proposed range, show how it covers that range. A mathematical witness supplies a possible configuration. Establish the means of realizing it when the work calls for a physical or organizational result.
@@ -113,6 +123,10 @@ Keeping the two requirements and reconsidering the equality produces a construct
 That answer is conditional. The device must be able to recognize the condition and reach the required setting in time, using the resources permitted by the task. If a transition takes three seconds while the retained requirement allows one second, this proposed transition fails. A faster operation, another construction or an authorized requirement change is needed.
 
 If instead both inequalities concern the same operation at the same time, separating their names would misrepresent the task. The inequality 6 ≤ p ≤ 2 remains impossible. The result then identifies the requirements that cannot both be retained.
+
+**An example with several ties.** Suppose a designer can choose a setting for each of four successive periods A, B, C and D. A and D require at least 6, C at most 2. B allows either value. The controller initially holds one setting throughout. At which boundaries must the designer enable a change? For this calculation assume that a change at any boundary is instantaneous and that all settings between 2 and 6 are available.
+
+Keeping the same setting across both A–B and B–C would make A and C share a value. At least one of those ties must go. Try enabling a change at B–C. Now C and D still share a value, which is impossible even with every other boundary open. This second conflict requires a change at C–D. The two conflicts concern disjoint sets of boundaries, so at least two changes are needed. Settings 6, 6, 2, 6 attain that bound. For a real controller, return to the time and means of switching in §4.4.
 
 #### B.5.QD.CF:5.2 - Replace an assumed means while retaining two outcomes
 
@@ -186,6 +200,8 @@ For the question **“How can incompatible demands reveal an alternative means?�
 For **“What does a diagnosed formal conflict establish?”**, **adopt** the distinction between an inconsistent subset and a correction subset from Gamba, Bogaerts and Guns, [*Efficiently Explaining CSPs with Unsatisfiable Subset Optimization*](https://arxiv.org/html/2303.11712v2), Definitions 1–3. Against treating a returned correction as the practical repair, :4.2 and :4.4 preserve its narrower meaning: removing those constraints permits consistency in that formal problem. **Adapt** the distinction to optional diagnosis here; subset minimality and optimization are required only when their extra result matters.
 
 The source's algorithms concern constraint problems, and their performance does not transfer to arbitrary disagreements. Reopen when a different constraint semantics changes what the diagnostic result means or a cheaper explanation suffices.
+
+For the fewest releases in §4.3, adapt [Chandrasekaran, Karp, Moreno-Centeno and Vempala, *Algorithms for Implicit Hitting Set Problems*, §2](https://arxiv.org/pdf/1102.1472#page=6). Each conflict gives a set of ties. The feasibility test either supplies a construction or identifies a set the proposed releases missed. This lets the designer start before enumerating all conflicts. A method for finding a small inconsistent explanation answers a different question. Here the size to minimize is the number of ties released across conflicts. A different cost for each change calls for a different comparison.
 
 For **“How should attempted construction change the problem?”**, **adapt** the problem–solution co-evolution account in Parsons and Shukla, [*Beyond Problem Solving: Framing and Problem–Solution Co-Evolution in Data Visualization Design*](https://arxiv.org/html/2508.07058v1), §§4–5 and 6.4. Against fixing the problem once and testing only proposed solutions, :4.3–:4.5 return a failed construction to the consequential premise and then to the original need.
 

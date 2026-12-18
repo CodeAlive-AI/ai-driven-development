@@ -71,6 +71,26 @@ A changed requested result can require working backward as well. Identify what t
 
 Compare the work of recovering and repairing the affected reasoning with the work of obtaining a fresh sufficient answer. A short new calculation can be cheaper and clearer. A maintained dependency account is useful when repeated revisions repay its cost; it is optional for an ordinary one-off question.
 
+##### B.5.RR:4.3.1 - Which losses would remove every ground for a conclusion?
+
+If you often have to reconsider the same conclusion, find the **minimal sets of premises that suffice**. This also works when you return to your own reasoning. One proof tells you what you can safely keep if its premises survive. To find out when you must reopen the question, you may need alternatives that proof never used.
+
+Fix the question, the rules and the facts that will hold throughout the comparison. List the premises that could vary, including ones you might acquire later. Work with a finite collection of claims and rules. Each rule gives a sufficient inference when all its premises hold together. Adding a premise must leave earlier inferences valid. Where a rule may cease to apply, include its applicability as a premise if you can establish that separately in each case.
+
+1. Give each variable premise one set containing just itself. A fixed fact needs no variable premise, so give it one empty set. For any other claim, start with **no sets**.
+2. For a rule, choose one set for each of its premises. Combine their members into one set for the conclusion, counting a shared premise once. Try every combination. A premise with no sets gives you no combination for that rule.
+3. Keep the alternatives from all rules for the same claim. Discard duplicate sets and any set that contains a smaller sufficient set. Whenever the list changes, use it again where the claim supplies a premise. Stop when no list changes.
+
+Each new set comes from a grounded argument. A cycle alone contributes nothing. Replacing a set with a smaller one preserves every use that could supply the larger set. Each change therefore lets some new combination of available premises support a claim, and there are only finitely many combinations. Take any finite argument for the conclusion. Starting at its premises, each step supplies a set or one already covered by a smaller set. The final list therefore covers every such argument. The empty set means the fixed grounds suffice. No sets means the given arguments fail to establish the claim.
+
+**To reconsider the conclusion**, look for a set whose members all hold in the case at hand. To see what you still need, remove the premises you have from each alternative and again discard duplicates and strict supersets. Which remaining requirements can you meet together, in time and at acceptable cost? The shortest list need not be the cheapest to satisfy.
+
+**To anticipate loss**, take the sets that suffice now. Losing grounds for at least one member of each set leaves no intact argument among them. To find the minimal such losses, choose one member from each set, combine the choices and discard duplicates and strict supersets. An empty sufficient set survives any loss of variable premises. If you can gain new grounds at the same time, evaluate the resulting case against the full list.
+
+Use these sets to recover what follows from the premises. To find out which argument someone actually used, recover their reasoning at the time. To assess a possible change, check which combinations can really occur. Establish separately whether two contributions can share a performer or a resource. If adding a fact can defeat a conclusion, resolve the conflict under the governing rule in each case and reconsider the affected reasoning (§4.3).
+
+Listing sets can cost more than repeating the inference. For example, if each of ten requirements has its own two independent alternatives, there are 1,024 minimal sets. Keeping the ten pairs and the rule that requires all ten lets you check a new case directly. Use the list when comparing the alternatives themselves earns that effort.
+
 #### B.5.RR:4.4 - Choose the result the present reasoning supports
 
 Relate the revised conclusion to the result requested in §4.1. It may supply the requested answer, a conditional answer, a bound or an obstruction. Say what the receiver can do with that result.
@@ -114,6 +134,8 @@ The key becomes unavailable. Following that change removes the local decryption 
 Now consider a different finding: the supposed remote alternative is encrypted with the key. Both routes need that key, so neither supplied route obtains the bytes. The next contribution is the key, another usable copy or a different way to obtain the report. A second storage location had concealed a shared prerequisite.
 
 If instead the viewer becomes unavailable, either route may provide the bytes. Reading needs a suitable viewer or format conversion. This repair preserves the obtained result and locates the different operation that the receiving use requires.
+
+**Example of deciding what to protect (§4.3.1).** Return to the case with two encrypted copies. Hold the decryptor and viewer available. The two minimal sets for reading the report are {key, local copy} and {key, remote copy}. A loss of the key alone suffices to block both. To block both while preserving the key, you must lose both copies. Protecting a third copy under the same key still leaves that first loss decisive. An independently readable copy would change the sets to check.
 
 #### B.5.RR:5.3 - A repeated conclusion loses its starting support
 
@@ -164,7 +186,9 @@ This is a method of obtaining and applying knowledge. Its result can also change
 
 ### B.5.RR:11 - SoTA-Echoing
 
-**Which part of an argument needs revision?** Adapt the assumption-sensitive reasoning of de Kleer's [*A General Labeling Algorithm for Assumption-Based Truth Maintenance* (1988), §2](https://cdn.aaai.org/AAAI/1988/AAAI88-034.pdf). Compared with discarding every conclusion that used a removed premise, §4.3 retains sufficient alternatives and their shared conditions. This historical computational method supplies a model of conditional support. The present method uses that insight without requiring an ATMS or exhaustive assumption labels for an ordinary inquiry.
+**Which part of an argument needs revision?** Adapt the assumption-sensitive reasoning of de Kleer's [*A General Labeling Algorithm for Assumption-Based Truth Maintenance* (1988), §§2–3](https://dekleer.org/Publications/Corrected%20AAAI88.pdf#page=2). Compared with discarding every conclusion that used a removed premise, §4.3 retains sufficient alternatives and their shared conditions. This historical computational method supplies a model of conditional support. The present method uses that insight without requiring an ATMS or exhaustive assumption labels for an ordinary inquiry.
+
+**How much reasoning should you retain?** Section 4.3.1 uses the positive case of sufficient fact sets in Bourgaux, Bourhis, Peterfreund and Thomazo, [*Revisiting Semiring Provenance for Datalog* (2022), Property 2](https://arxiv.org/pdf/2202.10766#page=7). It keeps enough to test support after an input change. Different proofs using the same premises can disappear in this representation. Fan, Koutris and Roy, [*Circuits and Formulas for Datalog over Semirings* (2025), §§1, 2.4](https://arxiv.org/pdf/2504.08914), explain how computations can share intermediate results. Keeping the rules and shared subarguments can avoid listing every alternative.
 
 **When is incremental repair cheaper than starting again?** Adapt the comparison in Hu, Motik and Horrocks, [*Optimised Maintenance of Datalog Materialisations* (2018), §§1–4](https://www.cs.ox.ac.uk/people/boris.motik/pubs/hmh18optimised-maintenance.pdf): eagerly finding alternative derivations can avoid unnecessary deletion, but that search can be costly; recursive support needs more than simple counting. Section 4.3 therefore compares recovery and repair with a fresh answer. These are results for Datalog maintenance; selecting subject premises and interpreting empirical change require further reasoning.
 

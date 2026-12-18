@@ -22,7 +22,7 @@ Develop a coordinate when the receiver needs its value. A direct qualitative com
 
 **What changes in practice.** A team can replace an unqualified creativity label with the comparison basis, practical criterion, supported difference, consequence, uncertainty, and stopping point. When numbers matter, it can also reproduce the complete result chain.
 
-**Not this pattern when.** Use `C.18` to generate candidates or maintain an Archive or Front, `C.19` to change pool treatment, `G.5` to declare selector-facing set results, `C.11` to make a choice, and `A.13` to characterize agency or autonomy. Use C.17 to report characteristics and bounded conclusions, not to generate, retain, rank, approve, fund, enact, make a service promise, classify a person as creative, measure a person's creative capacity, organize a team, or prescribe a workflow.
+**Not this pattern when.** To produce candidates, use the generation Method for the task. Use `C.40` when you need to develop and examine a variation. Use `C.18` for the generation account and for Archive or Front maintenance. Use `C.19` to change pool treatment, `G.5` to declare selector-facing set results, `C.11` to make a choice and `A.13` to characterize agency or autonomy. Use C.17 to report characteristics and bounded conclusions, not to generate, retain, rank, approve, fund, enact, make a service promise, classify a person as creative, measure a person's creative capacity, organize a team, or prescribe a workflow.
 
 Do not infer a person's or System's creative capacity from a C.17 result. Strong agency can still yield a weak result, while useful scaffolding can help produce a strong result; C.17 characterizes the bearer and evidence named in the claim.
 
@@ -312,7 +312,7 @@ The corpus, neighbour report, model calibration and derivation evidence support 
 2. State the smallest supported difference and consequence; stop if that answers the question.
 3. When numbers matter, select the space and specification and build each coordinate through C.16 or C.2.1.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
-5. Pass generation or retention questions to C.18, pool-policy questions to C.19, selector-facing declarations to G.5, and choice questions to C.11, with the result references each needs.
+5. If the evaluation exposes a missing alternative, check whether you can recover it from earlier work. If you still need to produce it, apply the relevant generation Method or develop a variation with `C.40`. Use `C.18` for generation and retention claims, `C.19` for pool policy, `G.5` for a selector-facing declaration and `C.11` for a choice. Pass on the results each use requires.
 
 #### C.17:10.1 - Optional one-page comparison brief
 
@@ -345,7 +345,7 @@ This brief is a representation of the selected configuration and results. It doe
 | `CC-C17-10` | Every used retained-set or applied reading identifies its bearer or set, local rule and Scale, and evidence. A claim of change identifies both collections and the comparison its Scale admits. `Diversity_P`, Illumination, retained-set readings, and Work readings do not silently become selection rules or characteristics of a different bearer. |
 | `CC-C17-11` | Uncertainty, evidence, time window, model or corpus drift, and any cross-source or cross-scale loss are visible at the claim that depends on them. |
 | `CC-C17-12` | Admit dated overall-assessment Work under A.15.1:4.1 with its Method enactment, extent, containing System and the A.13 basis for each claimed actual performer. Use F.6 when attributing the Work to an exact assignment. Do not infer an A.6.1 operation application from those facts. When an exact application or binding is separately claimed, satisfy the current A.6.1 application account and cite that application. Coordinate-measurement Work remains separate. |
-| `CC-C17-13` | Use C.17 to report characteristics and comparison results, C.18 for generation plus Archive and Front maintenance, C.19 for pool policy, G.5 for selector-facing declarations, and C.11 for choices. |
+| `CC-C17-13` | Use C.17 for characteristics and comparisons. Identify the Method that produces candidates when new ones are needed. Use C.18 for the generation account, Archive and Front, C.19 for pool policy, G.5 for selector-facing declarations and C.11 for choices. |
 | `CC-C17-14` | Earlier results retain their original editions and evaluation bases; an edition relation requires recoverable results and a recoverable continuity claim. |
 | `CC-C17-15` | A cold reader can tell what to inspect first, when to stop, and what additional evidence is required for the stronger branch. |
 
@@ -400,6 +400,7 @@ The following are research questions, not current requirements:
 - **Coordinates with:**
 
   - `E.10.LRN` for ambiguous learning-family wording;
+  - `C.40` when the evaluation calls for developing and examining a variation;
   - `A.13` for exact evaluator recovery and any separate agency or autonomy claim;
   - `F.9` for an actual Bridge;
   - `F.18` for lexical candidate-family diversity;

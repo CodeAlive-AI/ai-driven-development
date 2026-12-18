@@ -4,9 +4,9 @@
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative.
 
-**Use this when** a named framework-maintenance, edition-impact, comparison, publication/dependency-repair, or refresh task needs a stable row for a specific relation across patterns, framework editions, publication or access carriers, source packs, decisions, generated carriers, or quality results.
+**Use this when** you need to establish what two passages define or constrain for the same use, even if they currently give the same answer. You may also need a stable row for one relation when maintaining a framework, comparing editions, assessing a change, repairing a publication or dependency, or updating the work. The relation may concern patterns, framework editions, publication or access carriers, source packs, decisions, generated carriers or quality results.
 
-**Begin with the assertion.** State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. Stop there unless an identified maintainer or tool consumes standardized relation form.
+**Begin with the assertion.** State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. If two passages appear to set the same rule, compare their contributions (§3.1). Stop there unless an identified maintainer or tool consumes standardized relation form.
 
 **Primary object.** One already identified subject assertion, optionally represented by one `PatternFrameworkRelationRecord@Context` for a named framework-maintenance use.
 
@@ -32,7 +32,7 @@ Those claims differ in subject, predicate, identity, use, evidence, and change b
 
 ### E.4.PFR:1.1 - Problem
 
-Two opposite failures are common. Flattening everything into "related patterns" or "dependency" hides relation function and change effect. Requiring a PFR row for every load-bearing relation turns a readable assertion into a record-first ontology and encourages the mistaken claim that one pattern contains the defining content for the other content or governs it.
+Calling two patterns “related” can hide which rule an author would have to revise and whose work would be affected. Two passages can even give identical advice while their authors disagree on which change would put a new rule into effect. Requiring a PFR row for every reference adds work and can encourage readers to mistake a reference for authority.
 
 ### E.4.PFR:2 - Forces
 
@@ -56,7 +56,11 @@ Select the lightest lane that changes the named receiver's next action. Extra st
 
 Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and state the assertion’s polarity and the current facts or constituting history.
 
-A pattern id, heading, field, file, or carrier may locate that ClaimGraph but does not own the subject and creates no governance relation.
+A pattern identifier, heading, field, file or other carrier may help locate that ClaimGraph. None of these determines who can change the rule.
+
+**When two passages seem to define the same relation**, compare the participants, what makes the relation hold, what counts as the same occurrence and the use at issue. What does each passage settle? Distinguish a description from what it describes, a record format from the claim it carries, and the choice of a method from the result of applying it. For a specialization, identify the inherited rule and the narrower conditions. Follow a quotation to its source.
+
+If both still appear to set the rule for this use, suppose the passages diverge (E.9 §4.1). Under each proposal, which passage would guide a correction to the other? Where could a change to the rule originate? When would it take effect and which cases would a maintainer have to reconsider? If the two claims about what determines the rule cannot both hold, resolve that conflict in the architecture decision. Today's answers can agree while that dispute remains open. Defer only the change that depends on its resolution. If the rules themselves could require incompatible answers in an application, use A.7.2 §4.1.
 
 If no actual formal-premise use or criterion selection is claimed, omit Lane 3. In that case, stop after the subject assertion unless a named maintenance receiver needs Lane 2.
 
@@ -153,7 +157,7 @@ The form of FPF uses E.4.FPF and its `FPFEditionRebuildabilityRecord`. A manifes
 | --- | --- | --- |
 | Pattern-use recommendation | Recommends or sequences a candidate pattern use for a concern. Actual application remains separate. | `E.11.PUR` |
 | Specialization | Narrows parent content through exact inherited content plus child delta and stated use boundary. | parent content and `E.8` |
-| Framework-architecture answer: initial pattern-relation choices | Asserts each direct relation among selected initial patterns whose truth changes the selected architecture answer or its stated consequences, using the predicate that defines that relation. The one `E.9` answer records which choices were selected and why. Add a PFR row only when a named maintenance use needs a stable representation. | the pattern that defines or constrains each asserted relation, `E.9` for the selected answer, and `E.4.PFAD` for its framework-specific profile |
+| Framework-architecture answer: initial pattern-relation choices | Asserts each direct relation among selected initial patterns whose truth changes the selected architecture answer or its stated consequences, using the predicate that defines that relation. In the `E.9` DRR, state which relations were selected and why. Add a PFR row only when a named maintenance use needs a stable representation. | the pattern that defines or constrains each asserted relation, `E.9` for the selected answer, and `E.4.PFAD` for its framework-specific profile |
 | Publication relation | Makes selected content available through a publication occurrence, form, unit, view, carrier, readme, preface, card, or table of contents. | `E.11`, `E.17`, `E.24.PUB` |
 | Access relation | Describes bounded access to selected framework content or guidance through a skill pack, MCP-backed service, retrieval route, or assistant integration. | exact access claim plus `E.11`/`E.17`; `C.35`, `A.15`, `A.10`, `B.3`, `E.9`, or `G.11` only when their distinct output is current |
 | Framework edition dependency | States that one dependent edition's content or result for a named use requires exact content from one relied-on edition. Removing that content or changing it in a way relevant to the use would invalidate the dependent content/result or require that use to be reopened. The dependency assertion makes no compatibility claim. | E.4.PFR:3.4 for the defining predicate, `E.5.3` only for allowed direction and Core acyclicity, and `G.11` only for currentness and refresh |
@@ -282,11 +286,17 @@ After each assertion, ask which named next action consumes more structure. If no
 
 #### E.4.PFR:4.1 - Ordinary subject assertion without PFR
 
-In one CGUS position, `selectedConstituentRef` designates `result-42`. The exact C.11 `ChoiceResult` definition classifies that record from its stated disposition, selected option, comparison basis, rule, and stop-probing reason. A.22.CGUS constrains the position locator and selected-constituent reference.
+For example, suppose that `selectedConstituentRef` at a CGUS locus points to `result-42`. Check the locator, the membership of that result in the selected structure and its use at this locus under A.22.CGUS §4.2. To check whether it qualifies as a `ChoiceResult`, use C.11 §§4.2.3–4.2.5. Suppose a buyer asked for all nondominated offers, those for which no other offer is at least as good on every criterion and better on at least one. The chooser recorded `choose now` and explained, under the stated comparison rule, why exactly two offers qualify. One reference can point to the result of that comparison with both offers retained.
 
-The assertion about `result-42` is the first useful output. It adds no owner field, PFR row, actual-use predicate, or basis analysis.
+Correcting a misplaced reference leaves the comparison rule intact. Both judgements about `result-42` can stand as ordinary assertions. No owner field, PFR row, formal derivation claim or basis analysis is needed.
 
 If a later Core relation-function maintenance replay must enumerate every CGUS position whose constituent-kind assertion cites a defining ClaimGraph, add one compact row for this position with the governed use, subject assertion ref, and exact C.11 definition ClaimGraph ref. The named replay receiver needs a PFR row. The importance of the relation alone does not require one.
+
+**Example of a conflict about revision.** Consider a shortlist based on price and delivery. Suppose two teams each propose their own pattern as the sole place to define which offers to remove. Both would remove an offer if another costs no more, arrives no later and improves on at least one of those terms. Of two offers at the same price with delivery in two and three days respectively, buyers would retain only the two-day offer. Suppose only the first definition is amended to require improvement on both. For those same offers, buyers following the first proposal would now keep both. Those following the second would still keep only the two-day offer. The proposals already disagree on the effect of that single amendment.
+
+**Example with joint publication.** Suppose the rule takes effect only when the teams publish both passages together. One draft requires improvement on both terms. The other requires improvement on at least one with no loss on the other. The first team says to correct the second from the first. The second says to correct the first from the second. The editors face a conflict even while every buyer continues to use the previous edition.
+
+**Resolving the conflict.** Suppose the teams agree to define the rule in the first passage, use the second as an illustration and approve each revision jointly. Before joint publication, bring the illustration into line with the agreed definition. When the amendment takes effect, reconsider any shortlist that must meet the revised rule. A comparison made under a specified earlier edition can remain correct for that edition.
 
 #### E.4.PFR:4.2 - Framework edition dependency
 
@@ -393,7 +403,7 @@ The fourth drift is to mistake definition, citation, evidence, or later sufficie
 
 | Check | Passing condition |
 | --- | --- |
-| CC-PFR.1 Assertion first | Every load-bearing claim has an exact subject, relation function, defining or constraining ClaimGraph, polarity, and current basis. A PFR row is optional. |
+| CC-PFR.1 Assertion first | Every load-bearing claim has an exact subject, relation function, defining or constraining ClaimGraph, polarity, and current basis. Where two passages appear to set one rule, their respective effects on a revision are clear or the disputed choice is identified. A PFR row is optional. |
 | CC-PFR.2 Named row receiver | Every row names a framework-maintenance, impact, comparison, repair, or refresh use that changes action. Otherwise delete the row and retain the assertion. The optional blocked-reading fields follow §3.2. |
 | CC-PFR.2a Smallest receiver form | A cross-relation consumer uses the generic PFR row. A dependency-impact or refresh consumer uses the dependency-specific record. Provide each view its task requires. When both are used, even by different recipients, derive shared values from the same assertion and refresh them together. Link them where the receiving task uses that link. |
 | CC-PFR.3 No owner field | No generic subject-pattern relation, owner field, pattern agency, authority, receiver, or destination is asserted. |

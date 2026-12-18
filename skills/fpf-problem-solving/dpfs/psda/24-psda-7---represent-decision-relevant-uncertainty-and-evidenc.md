@@ -65,7 +65,7 @@ For a relied-on source result, identify its claim, subject, kind of result, edit
 
 Check that the evidence covers the relevant holder, intervention, environment and horizon. Distinguish observations, forecasts, expert judgements and extrapolations. To attribute an observed benefit to the intervention, use evidence that connects them.
 
-Use a qualified result within its limits. If a material premise remains missing, identify the particular claim, bound, interpretation or test it would affect. Use `A.15.9` where an outside contribution is needed and worth obtaining, or return the limit.
+Use a qualified result within its limits. If a material premise remains missing, identify the particular claim, bound, interpretation or test it would affect. Use `A.15.9` to identify any specialist work still due or worth adding. State the limit while the premise remains open.
 
 #### PSDA.7:4.4 - Preserve dependency and model disagreement
 

@@ -2,7 +2,7 @@
 
 To recognize a useful method, ask which formulation, model or comparison the question needs. To rely on a result, examine the evidence for its claim. A participant's corrected paraphrase can establish what they meant. Their causal explanation needs evidence for the mechanism. A hydraulic calculation depends on its physical premises, and permission depends on an applicable grant or rule.
 
-Check that subject, configuration, time, meaning and source scope fit across the combined results. Assign a probability to a scenario or a weight to a concern only on grounds that support that use. An omitted material consequence limits a ranking. Obtain the missing contribution when its expected use warrants the full cost, or return the narrower answer.
+Check that subject, configuration, time, meaning and source scope fit across the combined results. Assign a probability to a scenario or a weight to a concern only on grounds that support that use. An omitted material consequence limits a ranking. Return the narrower answer where it suffices. Identify what the commission still requires and whether any further investigation would justify its full cost.
 
 The feasibility and shared-evidence conditions below apply to the whole proposed combination; individually adequate contributions can still fail together.
 

@@ -98,7 +98,9 @@ Permission to inspect a source, interview a participant, or run a desk study doe
 
 #### C.40.OI:4.6 - Choose a worthwhile first result and enough inquiry
 
-Identify a result that could improve the answer or next inquiry. Depending on what is already known, it may be:
+Ask first what would still have to happen if you knew the answer now. A commission to find out whether a proposed change is feasible may be met by existing evidence. A commission to try the change under specified conditions may still require the trial. Establish who owes what, by when, and which means the agreement leaves open. If the work cannot proceed as agreed, report the obstacle to whoever can revise the undertaking.
+
+Then identify any further result that could improve the answer or next inquiry. Depending on what is already known, it may be:
 
 - a change-relevant characterization from `C.40.OC`;
 - materially different search leads from `C.40.NU`;
@@ -110,9 +112,9 @@ Say what plausible answers would change: the next question, a possible contribut
 
 Compare the attainable inquiry with what the present basis already supports. A narrower answer, smaller probe, different source, deferral or stop may serve the use better. Compare their whole burdens under §4.5 and the protections, not uncertainty alone. Use [C.11.DUA:4.1–4.4](../03-first-principles-framework-readme/_index.md) when the connection between the receiving question, evidence demand and worthwhile continuation needs development. Qualitative judgement is enough when it settles that choice.
 
-Select the affordable inquiry whose attainable contribution is worth that burden, or finish with the supported answer now. State what would be enough for this use before spending the selected budget: for example, one evidenced difficulty and a question that distinguishes two plausible contributions. This condition need not settle every unknown. If the inquiry cannot reach it within the permitted means, return the narrower supported result or gap; exhausting a budget supplies no missing evidence.
+When further inquiry is optional, select the affordable inquiry whose expected gain warrants the burden, or finish with the supported answer now. State what would be enough for this use before spending the selected budget: for example, one evidenced difficulty and a question that distinguishes two plausible contributions. This condition need not settle every unknown. If the inquiry cannot reach it within the permitted means, return the narrower supported result or gap; exhausting a budget supplies no missing evidence.
 
-For an outside-practice contribution, [A.15.9:4.1](../03-first-principles-framework-readme/_index.md), steps 2–3, connects reuse of an available answer with the decision to obtain more. When acquisition is worthwhile, its later steps bound the request and qualify the returned result for use. Asking for it does not supply it.
+Use [A.15.9:4.1](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md#a15941---follow-the-nine-step-bounded-result-sequence) to determine what an outside result settles, what is still due and what further work is worth requesting. Check the result when it arrives.
 
 Start at that selected contribution. Publication order does not require the earlier PatternIDs to be used.
 
@@ -201,7 +203,7 @@ A conforming use or companion account:
 3. **MUST** distinguish the inquiry's return time, available effort and relevant change or consequence horizon.
 4. **MUST** expose protected conditions before candidate selection.
 5. **MUST** distinguish qualified grounds, explicit hypotheses, supplier promises, and search leads.
-6. **MUST** select an inquiry budget from attainable contribution, whole burden, available means and permissions, or use a sufficient existing answer.
+6. **MUST** account for work already due and select any additional inquiry budget from attainable contribution, whole burden, available means and permissions. Reuse a sufficient existing answer where it fulfils the task.
 7. **MUST** identify the selected result, its owner or next pattern, and what makes the return sufficient for the present use.
 8. **MUST NOT** present the inquiry as a recommendation, choice, programme, Guide, performed Work, observed effect, or intervention authority.
 9. **MUST** preserve independent Construction and Advising entry; no PatternID order may be presented as a mandatory lifecycle.
@@ -224,7 +226,7 @@ A conforming use or companion account:
 
 ### C.40.OI:9 - Consequences
 
-The bounded inquiry identifies a useful next move and the effort it warrants. A person can explore without an adviser; an adviser can reuse an adequate boundary; and a missing premise remains an explicit question or condition. Request its answer only when the attainable contribution warrants acquisition.
+The bounded inquiry identifies a useful next move and the effort it warrants. A person can explore without an adviser; an adviser can reuse an adequate boundary; and a missing premise remains an explicit question or condition. When free to stop, ask for more only if the expected gain warrants the work.
 
 The cost is explicit incompleteness. The result may be only a question, blocker, or narrow source request. Naming the subject, horizon, protections, posture and budget exposes which proposed directions still lack support.
 

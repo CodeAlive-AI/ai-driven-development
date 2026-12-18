@@ -196,9 +196,15 @@ These are repair demonstrations, not a global replacement table.
 
 Source sentence: "The next mantra move is to compare the two patterns."
 
-For the demonstrative case, recover one E.11.PUA practice-continuation description inside a named post-qualification demonstrative slice. The description states its proposed use, expected result and kind, direct PatternID and name, current condition, and continuation disposition. That PatternID locates the applicable pattern. If the pattern choice is unresolved, the description may point to a separate nested selection question.
+**What justifies that wording?** From the sentence alone you cannot tell what is being compared or why. The speaker might be comparing two public entries to find a pattern to try (E.11). Or the group may already have examined both proposed uses and need to decide what to recommend (E.11.PUR). Find the question that is still open before you interpret “next”.
 
-Selected fields of an optional note; include `BlockedOverread` only for an observed or independently grounded misreading:
+**Example of the second reading.** In a seminar on architecture, suppose the group has already qualified the wider structure under A.22.CGUS. Its demonstration shows one way to proceed when an account of a system fails to explain how the parts work together. The group has examined two candidate uses. C.39.GA would restore an omitted inference. C.39.WA would help develop an account of how the parts jointly produce the result. The seminar asks which use, if any, to recommend first, given what the author already knows about those connections.
+
+In this demonstration the comparison is one continuation described under E.11.PUA. The group will use **E.11.PUR, Pattern-Use Applicability, Recommendation, and Coordination**. Suppose the authors intend to cite the recommendation in their revision plan. The expected result is an addressable recommendation about a candidate use (`PatternUseRecommendation@Context`). The group can still conclude that neither is worth recommending and give its reason. With both candidates examined and the choice still open, the disposition in the demonstration is `continue`. “Next” locates this comparison within the demonstration.
+
+To justify this reading elsewhere, recover the enclosing structure, the boundary of the demonstration and the proposed use, result and kind, pattern identifier and name, current condition and disposition from the description. Where these are missing, the phrase alone cannot establish them. If the comparison leaves open which pattern to try, take up that selection question under E.11. For a local teaching phrase see [§5.9](30-e-10-move---clarify-wording-about-moves-readiness-and-trajec.md#e10move59---reopen-when-a-local-mantra-is-not-cgus).
+
+Here is part of an optional note for the seminar example. Suppose a participant took “next” to mean that every project must perform the comparison. This gives grounds to include `BlockedOverread`.
 
 ```text
 WordingUseDispositionValue: boundedDemonstratedContinuation
@@ -206,7 +212,7 @@ SubjectPatternLocator: E.11.PUA
 RecoveredGovernedValueRef: PatternUsePracticeContinuationDescription@SeminarArchitectureUse
 RecoveredGovernedValueKindRef: PatternUsePracticeContinuationDescription@Context
 RetainedPlainWording: mantra move, only in the bounded CGUS-demonstrative context
-BlockedOverread: this bounded source phrase does not license a `U.Move`, performed Work, or universal sequence in the demonstrated receiving use
+BlockedOverread: the participant assumed that the order shown in the seminar was compulsory in every project
 RemainingReaderUse: inspect the shown candidate, Solution, expected result, and condition
 QualificationWindow: the current E.11.PUA continuation description and the named A.22.CGUS demonstrative slice
 CurrentnessBasis: the enclosing structure qualifies under A.22.CGUS, the slice shows this E.11.PUA description, and E.10.MOVE admits the bounded Plain wording

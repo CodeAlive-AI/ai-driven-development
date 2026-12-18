@@ -24,9 +24,11 @@ Examples of use include:
 1. Human-only: use it as a writing and review discipline for meetings, notes, decisions, and technical documents.
 2. Mixed team: use it to keep specialists, managers, safety leads, and AI assistants aligned around the same work.
 3. AI-assisted: attach or index the specification, ask for plain-language project help first, and use pattern names only when they make the answer easier to check.
-4. A provider commissioned to check a catalogue can authorize its deployed service to accept entries that meet an agreed rule. Give the service the rule and access to the evidence. Decide under the terms of the commission who can resolve the exceptions. Use the actual run to establish which entries the service checked.
+4. Suppose a catalogue owner commissions a provider to check entries. Who may accept them? Did the owner allow the provider to delegate acceptance? If so, did the provider actually authorize this service to accept these entries under the agreed rule? Check separately what evidence the service may use and can access. Establish who may resolve exceptions. Compare the service’s records of checks and acceptances with the owner’s record of what appeared in the catalogue.
 
-FPF can help with the evidence and decision questions that remain as AI becomes more capable. AI can generate fluent options quickly, but projects still need to decide what counts as evidence, which option is being compared, who may rely on an answer, when a claim is stale, what remains a guess, and what work is authorized. FPF helps make those boundaries explicit before the answer is used.
+An AI assistant can generate options quickly. What did it leave out? For example, a service that shows only offers whose names match the request can hide the very offer that would expose a flaw in this rule. See `F.18:4.3.2` for choosing which substitutions to examine. To find out who first proposed a test, compare the first proposal with the instructions and the options already shown to its author.
+
+For any proposal, establish what you are comparing, what evidence still supports the answer, what remains uncertain, who may rely on it and who may act.
 
 Core ideas in plain language:
 
@@ -42,7 +44,7 @@ Core ideas in plain language:
 - when relations or constraints change what can happen next, use `E.18.3`. Start with the continuation someone needs to judge. Identify what could make it possible, block it or leave it open. The proposed connection between two states can answer how a transition is designed. To establish feasibility or an actual passage, use the conditions or evidence required for that claim. A continuation that depends on several participants also needs the relation among them. Follow up the missing condition, occurrence rule or fact when it changes the answer.
 
   Use A.22/E.18 qualification when the named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure. Add a separate demonstrative-slice claim only if that use needs it. When no branch, connection or constraint affects the continuation question, an ordinary route description suffices.
-- keep several options alive until the comparison is clear enough to choose;
+- keep alternatives available until you can choose. Before letting a rejected design go, ask what else you might build from it. You may be able to reconsider the rejection from the record alone. Could the next developer also recover the design, change it and test the result? Find out while you can still secure the access and resources needed (C.40 §4.2).
 - say what "better" means before optimizing or scoring;
 - make trust depend on evidence, freshness, scope, and intended use;
 - use an existing view that serves the intended readers, or develop distinct views when their tasks differ. When issuing a view, establish the audience’s access and preserve the underlying claim.

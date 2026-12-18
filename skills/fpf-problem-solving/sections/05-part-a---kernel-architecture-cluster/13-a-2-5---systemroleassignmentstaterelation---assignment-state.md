@@ -230,10 +230,10 @@ SystemRoleAssignmentStateAssertion:
     Applicability: bearing inspection Work under InspectionShiftAssignment
     SemanticBasisRefs: omitted; these clauses use the direct subject predicates without another meaning-bearing edition
   assertionPolarity: affirmative
-  systemRoleAssignmentStateExtent: [2026-08-10T09:20, 2026-08-10T12:00]
+  systemRoleAssignmentStateExtent: [2026-08-10T09:20, 2026-08-10T12:00)
 ```
 
-A calibration report is a separate `U.Episteme`; an A.2.4 evidence-use relation can support reliance on this assertion. At noon calibration validity ends and the predicate becomes false, so the first state occurrence ends while the assignment continues. If recalibration at 12:30 makes the same predicate true again, a second occurrence begins under that assignment.
+A calibration report is a separate `U.Episteme`; an A.2.4 evidence-use relation can support reliance on this assertion. Calibration expires at noon. The first interval of readiness excludes noon, although the assignment continues. If an inspection requires readiness up to and including noon, this interval falls short. If recalibration at 12:30 makes the same predicate true again, a second occurrence begins under that assignment.
 
 #### A.2.5:6.2 - Drive Motor in a Pump Assembly
 

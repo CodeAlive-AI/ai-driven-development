@@ -211,6 +211,8 @@ Show what the changed position makes newly attainable. Formulate a worthwhile ne
 
 Compare the proposed continuation with what was attainable before the change. State the new problem, the capability or understanding it calls for, and which retained method, representation, evidence or provision now makes an attempt feasible. When two ways yield the same present result, the useful difference may be the next change one can make while retaining a required capability. C.40:4.7 and :4.11 help locate the constraint. A novel proposal can justify an inquiry into feasibility. An attainable problem requires a warranted path to an attempt. An initiated investigation additionally requires a performer, means and work actually begun.
 
+**Which earlier refusal could we now reconsider?** Take the new capability back to the reason an attempt stopped. If we could not generate the candidate, can we now produce it? If it was screened out, can it now reach examination? If we could produce it but could not tell whether it worked, what can the new test distinguish? Follow that change forward again. Can the next developer recover the attempt, get it examined and use the result in time to change what they try next? Recover an excluded alternative through C.40 §4.2. Use B.5.2.1 §10 when the old decision ruled out a test of an explanation.
+
 Finite observations qualify particular transitions and the means available for continuation. Stop an exhausted or harmful branch, preserve useful knowledge and take up another worthwhile problem when conditions warrant it. A provider's bounded contract can end while the recipient or independent cultural carriers continue.
 
 ### C.40.OD:5 - Archetypal Grounding

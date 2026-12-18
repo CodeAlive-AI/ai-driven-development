@@ -59,7 +59,7 @@ For example:
 
 Faster approval is a different benefit claim; automatic approval is a different contribution and authority question. Preserve those differences if they become live rather than silently extending the proposal.
 
-Retain rival problem formulations separately when they change the subject, boundary, evidence, intervention family or affected interests, and make those differences explicit. Obtain a bounded problem-structuring contribution through A.15.9 if the needed formulation cannot yet be constructed from the available grounds. A change of wording that leaves those consequences identical does not create another worthwhile problem.
+Retain rival problem formulations separately when they change the subject, boundary, evidence, intervention family or affected interests, and make those differences explicit. If the grounds do not yet support a formulation, identify what is missing. Use A.15.9 to decide whether to seek help with that part. A change of wording that leaves those consequences identical does not create another worthwhile problem.
 
 #### C.40.PC:4.3 - Establish what makes the problem worthwhile
 
@@ -90,7 +90,7 @@ Explain why the proposed result could address the missing receiving result. Mark
 
 When a consequential uncertainty remains, ask a discriminating question whose attainable answer warrants the inquiry. “Does the reviewer need a source-traceable account of unsupported claims, or is the delay caused by unavailable acceptance authority?” can redirect the contribution. “Would you like better AI?” cannot distinguish the problem from the preferred solution.
 
-Use existing adequate results before requesting new Work. When another practice must supply an answer, use [A.15.9](../03-first-principles-framework-readme/_index.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
+Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](../03-first-principles-framework-readme/_index.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 
 #### C.40.PC:4.6 - Return the account at the strength it supports
 

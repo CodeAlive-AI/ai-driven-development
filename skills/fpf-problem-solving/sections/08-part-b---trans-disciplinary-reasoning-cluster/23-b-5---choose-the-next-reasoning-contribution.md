@@ -121,7 +121,7 @@ Now use C.11.DUA to compare an attainable further inquiry with continuing on the
 
 For open research, the attainable contribution may be a new description, candidate explanation, observation technique or question. Explain why the chosen material and operation could yield that kind of contribution and why this bounded effort is worthwhile. Do not promise an identified discovery or require its practical consequences in advance. After the attempt, use the result to choose continuation, reformulation or stop. Discovery and justification remain separate: a newly generated explanation needs its applicable criticism and evidence.
 
-**Use available help.** Reuse a sufficient result within its scope. Apply A.15.9 to decide whether a missing contribution is attainable and worth requesting. In the request, state the available material and the intended use. When another contributor's work or response is unavailable, identify what can be examined independently and what conclusion must remain conditional.
+**Use available help.** Use A.15.9 to establish what a result already settles and what work remains due. For further help you are free to decline, check whether you can obtain it and what it would add at its full cost. In the request, state the available material and the intended use. When another contributor's work or response is unavailable, identify what can be examined independently and what conclusion must remain conditional.
 
 A smaller supported answer, a different available source, an agreed joint attempt or a deferred dependent choice can be useful. Do not attribute a completed judgement or commitment to an unavailable contributor. If independent mastery is the purpose, obtaining an external answer alone does not fulfil it.
 
@@ -215,7 +215,7 @@ Retain a construction or unresolved alternative when a named future inquiry make
 
 For calculation, conjecture, proof, explanation, criticism and question formation, choose which agents will do the work and which tools they will use. Base that choice on the participants' capabilities, available support, constraints and the evidence needed for the receiving use. Revisit it when those conditions change.
 
-When the question depends on a result from another practice, use [A.15.9][fpf-a15-9-ref] to use the available answer or select a worthwhile missing contribution. State the working question, available inputs, result needed and intended use in terms the receiver can check. When requesting a formal formulation, ask the provider to show how it corresponds to the working question.
+When the question depends on a result from another practice, use [A.15.9][fpf-a15-9-ref] to establish what you can reuse, what must still be supplied and whether to ask for more. State the working question, available inputs, result needed and intended use in terms the receiver can check. When requesting a formal formulation, ask the provider to show how it corresponds to the working question.
 
 Derive the required capability from the holder’s later work. What must the team, service or individual be able to understand, ask, construct, criticize or arrange with the assistance then available? A service can supply a checked proof through a specialist and a checking tool. An engineer asked to explain a proof needs to interpret its main idea. An engineer using a calculated mean to advise on overheating may need to recognize that it leaves the maximum temperature open. Constructing or modifying the theory calls for a different depth of mathematical study.
 

@@ -86,7 +86,7 @@ Refine, rephrase, split, merge, generalize, constrain, rename, add, and retire r
 
 **Direct bounded repair.** Use this route when a correction is commissioned and the defect and one non-dominated repair are understood. Make the repair, inspect its actual consumers, perform the selected focused checks, and stop. Do not generate dummy alternatives or a search record.
 
-**Alternative comparison.** Open this branch only when at least two materially plausible designs remain, a current SoTA choice can change the action, or a repeatable search is itself useful. State what the alternatives differ on and which intended use decides among non-dominated candidates. C.18 and C.19 may generate and retain alternatives when novelty or diversity is part of the question; E.22 and E.21 frame and evaluate pattern qualities.
+**Alternative comparison.** Open this branch only when at least two materially plausible designs remain, a current SoTA choice can change the action, or a repeatable search is itself useful. State what the alternatives differ on and which intended use decides among non-dominated candidates. If the available designs leave a use unsupported, try changing the feature that prevents it and test the result (C.40 §4.1). Use C.17 to judge novelty or diversity against the relevant basis. Use C.18 if you need to establish which alternatives were produced or retained. Use C.19 if you still have to decide which lines of work to pursue. E.22 and E.21 frame and evaluate pattern qualities.
 
 Keep hard constraints separate from quality comparisons. A failed identity rule, broken reference, missing required result, or unreadable first action is a defect to repair, not a low score to trade away. Compare readability, precision, assurance cost, breadth, or other qualities on their applicable scales. If the commission delegates selection, choose on the stated intended use and protected trade-offs. A commission to compare can end by reporting the alternatives those grounds leave open and what turns on the choice. Keep heterogeneous values on their declared scales.
 
@@ -166,7 +166,7 @@ A current research edition revises a limitation used by one SoTA decision. The p
 
 #### E.15:5.5 - A choice among three architectures
 
-A pattern could model a new distinction as a local value, a direct relation, or a selected structure, and each choice changes downstream use. No single repair is yet selected. The author records the alternatives in the DRR, uses subject-specific criteria and E.21/E.22 qualities, and may use C.18/C.19 to broaden the candidate set. For a commission to compare, the author can return competing non-dominated designs, their consequences and the conditions favouring each. If the commission also includes selection, the empowered participant chooses on those grounds. Authors need this search only under the conditions in §4.4.
+For example, an author compares three ways to describe review assignments. A yes or no value on each task can tell the reader whether it has a reviewer. To identify the reviewer, the author tries a direct relation between task and reviewer. To find tasks that share a reviewer, the reader groups tasks by reviewer and looks for groups with several tasks. The third design presents this selected structure explicitly. A reader with the complete list of assignments can already recover the groups. To find out whether showing them saves work, the author compares the effort of finding the same groups from the two presentations. The author records the alternatives in the DRR and compares them against the intended uses, subject criteria and E.21/E.22 qualities. For a commission to compare, the author can return competing non-dominated designs, their consequences and the conditions favouring each. If the commission also includes selection, the empowered participant chooses on those grounds. Authors need this search only under the conditions in §4.4.
 
 ### E.15:6 - Bias-Annotation
 
@@ -244,7 +244,7 @@ The selected method combines exact edition comparison with dependency-aware incr
 
 * **A.10.1** for the general move from a changed source claim to bounded actual uses when cross-use discovery is needed. E.15 is the FPF-pattern-edition specialization of that move: its primary object remains one exact existing FPF pattern edition and its successor, and its Delta-Class, predecessor-function continuity, proportionate pattern checks, and candidate-plus-change-account result remain intact.
 * **E.19** for pattern review, **E.21/E.22** for quality evaluation, and **E.23** for repeated improvement.
-* **C.18 and C.19** for optional candidate generation and explore/exploit control when the alternative-search branch is open.
+* **C.40**, **C.18** and **C.19** for developing variants, accounting for them and deciding how to allocate effort when the alternative-search branch is open.
 * **F.15** for applicable regression checks and **F.9** only when the changed use relates distinct local senses.
 * **B.4** for later evolution-loop scheduling when a named refresh trigger is worth maintaining.
 * **E.24.PUB** and the landing process for later publication and integration; neither follows from an E.15 result.

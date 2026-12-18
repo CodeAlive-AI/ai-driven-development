@@ -281,7 +281,7 @@ Open this didactic extension only for a fast DPF seed, and keep the source-use a
 
 If choosing a DPF, an access-only route, or stop must settle a downstream-used framework boundary, use `E.4.PFAD` to profile that framework-specific content in one `E.9` DRR; a cheap seed or route that settles no such boundary stops without that DRR.
 
-State each material initial pattern relation with the predicate that defines it, and use `E.4.PFR` only when a named maintenance use needs relation records. Using the `E.4.PFAD` profile adds no second decision or decision record.
+State each material initial pattern relation with the predicate that defines it. When two passages appear to define that relation for the same use, ask which would guide a correction to the other (`E.4.PFR` §3.1). Add a relation record only when a named maintenance task needs one. Using the `E.4.PFAD` profile adds no second decision or decision record.
 
 If the receiving use needs a way that the sources do not yet supply, develop it through `C.39`; for a framework contribution, use `E.4.CM` to develop the connected Methods and their explanation before allocating them to patterns. An adequate supplied way can be used directly.
 

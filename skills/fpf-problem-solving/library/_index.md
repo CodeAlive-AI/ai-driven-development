@@ -81,16 +81,16 @@ Recent editions and what they change for readers are recorded in the [FPF Librar
 
 ## What is available
 
-**FPF Core** contains 412 patterns in 20.155 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 412 patterns in 20.522 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](../dpfs/engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.312 |
-| [Management](../dpfs/management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.849 |
+| [Engineering](../dpfs/engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.331 |
+| [Management](../dpfs/management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.850 |
 | [Foundational Thinking](../dpfs/foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.106 |
-| [Human Capability Engineering](../dpfs/human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.330 |
+| [Human Capability Engineering](../dpfs/human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.347 |
 
 The [DPF catalogue](../dpfs/_index.md) lists the ten further frameworks and opens each Suite's files. Suite totals sum their constituent framework texts; separate Suite References and README pages are excluded. Character counts include spaces and original line breaks.
 
@@ -125,6 +125,12 @@ When you write a guide or a pattern, start with the work its reader should be ab
 For a precise reference, retain the complete PatternID or section address and enough context to identify the publication. [Using FPF Library: resolve a portable reference](USING-FPF.md#resolve-a-portable-reference) explains how this works across files, search and MCP. You need not learn document codes before choosing what to read.
 
 For an [issue or proposed improvement](https://github.com/ailev/FPF/issues), identify the publication and passage, the working situation, what failed or remains unavailable, and the change you propose. Use the relevant Architectural Reference to understand the current design. The broader FPF ecosystem can include independently authored DPFs, local frameworks (LPFs), guides, tools and services; this repository publishes FPF Library.
+
+**Which research question could your case help answer?** The [MIM research programmes](https://github.com/MimEcoSys/mim-strategy) describe proposals for the Library in Russian. For example, an agent can now revise a decision. What changed? The agent may have devised a new way to generate and test alternatives. A tool may have made a familiar operation easier. Even with the same tools and method, the agent may have spotted the occasion to act or received a reply in time. MIMDEV57 §8.7 considers how to distinguish explanations like these. MIMDEV58 §13 asks how to compare assistance with what the agent can do independently.
+
+When you report a case, link the proposal or earlier discussion if you know it. What changed, what stayed the same and which observation would help distinguish the explanations?
+
+For any proposal, look separately for a decision by the Library editors and a commitment from those who would do the work and provide the resources. A published proposal alone leaves both questions open. To see what you can use, look up the change in the [changelog](CHANGELOG.md) and check the method in the edition you have.
 
 ## Author, status and reuse
 

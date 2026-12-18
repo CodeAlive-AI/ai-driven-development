@@ -134,6 +134,8 @@ One predicate value is identified by the ordered candidate and required system-r
 
 Current assignments and any required A.2.5 state occurrences are inputs to the receiving check. They are not participants of the relation among kinds. Establish classification, assignment, capability, authorization, gate outcomes, and Work under their direct patterns as the receiving use requires them.
 
+**Can you use the result of one substitution in another?** Read the next condition. Does it require an assignment to the intermediate kind, or will it accept satisfaction of the earlier admission requirement? Substitution gives you the latter. Follow the chain only where each next rule accepts what you have established for this candidate, job and time. When several chains could qualify a replacement, identify their shared conditions before deciding which facts to recheck (B.5.RR §4.3.1).
+
 #### A.2.7:4.3 - Incompatibility
 
 Use the incompatibility family when assignments to two system-role kinds cannot be jointly admitted under one rule.
@@ -210,6 +212,8 @@ RelationSignature:
 The predicate is identified by the order-insensitive set, joint-admission and holder-allocation rule, applicability, and only meaning-changing semantic-basis editions. The predicate states which assignments may have the same holder, which require distinct holders, and how the receiving window is tested.
 
 Current assignments and the receiving window remain inputs to the later check. The bundle specifies a joint condition over distinct system-role kinds. Repeating the same kind in a set cannot express a requirement for two independent holders. Establish their number, assignments and independence under the receiving rule. Use the applicable direct pattern when assignment, team, or Work identity is needed. A list of labels without a joint-admission and allocation rule is not a bundle relation.
+
+To find an allocation, start from all the contributions required together. For each, identify who could supply it and when. If a substitute qualifies for two contributions, can the same holder supply both? If each contribution needs one available performer for one period and each such slot can serve only one contribution, try reallocating the holders (C.32.MWA.PP §4.7.1). First check whether you can decide eligibility for each pairing separately. Where one appointment changes who may take another, fix that appointment and compare complete allocations for the different choices.
 
 #### A.2.7:4.6 - Occurrence Identity and Continuity
 
@@ -296,7 +300,7 @@ Add a direct-species `RelationSignature` when reusable participant typing matter
 
 Start with the work for which someone seeks admission. Which assignment does the entry rule require, which assignment does the candidate hold, and on what grounds may one satisfy the requirement for the other? Look for a rule that permits this direction of substitution for the work and time in question. A more senior title alone gives no such permission.
 
-Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
+For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
 
 The direct species uses the local `PlantMaintenanceSystemRoleKindDomain`:
 
@@ -334,6 +338,8 @@ PlantPressureTestSubstitutionAssertion:
 ```
 
 The system performing admission checking resolves the candidate's A.2.1 assignment and its current `PressureTestReady` state occurrence. Those are inputs to the receiving rule, not substitution-relation participants. Capability is checked separately. For a claim about a performed pressure-test Work, identify the performer through A.13 and admit the occurrence independently through A.15.1; add F.6 when precise assignment attribution is needed.
+
+**Example of the limit on chaining.** Suppose a further rule admits anyone who meets that technician requirement for this pressure test to sign the setup sheet. A senior technician who qualifies by the substitution above meets that condition. If instead the rule requires an actual assignment to `HydraulicsTechnicianSystemRole`, check for that assignment. The substitution satisfies only the specified admission requirement.
 
 #### A.2.7:5.2 - Safety Separation of Duties
 
@@ -375,7 +381,7 @@ A verifier system applies the work-admission Method to two assignment occurrence
 
 #### A.2.7:5.3 - Clinical Joint Admission
 
-When admission depends on a group, find out which functions must be covered together. May one holder cover several of them? Must coverage last through the work or only until admission? The governing rule tells you which assignment records and times to check. A surgical MethodDescription states a joint rule: assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
+When admission depends on a group, find out which functions must be covered together. May one holder cover several of them? Must coverage last through the work or only until admission? The governing rule tells you which assignment records and times to check. For example, a surgical MethodDescription states a joint rule. Assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
 
 ```text
 OperatingTheatreThreeSystemRoleBundle :

@@ -1,8 +1,8 @@
 ## Practical entries
 
-Bring a working question, or use an ordinary occasion to discover what is worth asking. USING-FPF.md explains how to find an individual method or a connected application. The entries below illustrate the range. Search the Table of Contents or ask an assisting agent to compare plausible candidates. If unfamiliar wording or limited access hides what you need, `F.1:4.4` explains how to locate passages you can inspect and describe any remaining gap. Stop the lookup when a known source suffices.
+Bring a working question, or use an ordinary occasion to discover what is worth asking. USING-FPF.md explains how to find an individual method or a connected application. The entries below illustrate the range. Search the Table of Contents or ask an assisting agent to compare methods for your question. Before following a recommendation, ask what you could settle by using that method and what you would still have to decide. If unfamiliar wording or limited access hides what you need, `F.1:4.4` explains how to locate passages you can inspect and describe any remaining gap. Stop the lookup when a known source suffices.
 
-The ordinary examples start with one pattern and give any conditions for a later use. You can stop as soon as a result answers your question. A mantra can help you find a missing contribution. The Practical-Use Cards recall connected reasoning explained in the Methods.
+The examples suggest where to start and when to turn to another pattern. You can stop as soon as a result answers your question. A mantra can help you find a missing contribution. The Practical-Use Cards recall connected reasoning explained in the Methods.
 
 A mantra can also reveal a consequential gap before you notice a difficulty. [B.5.PI](../08-part-b---trans-disciplinary-reasoning-cluster/43-b-5-pi---initiate-inquiry-from-work.md) explains how to select one, apply its connections to a case and obtain a question or justified continuation. You can use this inquiry outside a project. A.1.STM applies it to systemic project reasoning and also traces an already noticed difficulty back to the use that gives it significance.
 
@@ -13,34 +13,34 @@ When choosing what to investigate, explain or change, or bringing a local result
 ### LIVE-WORK-STEERING — Choose the next action while Work is changing
 
 - **Situation:** Ongoing Work has an applicable domain Method, but a current fact can change what should happen next.
-- **Question:** What should the deciding System choose now, who will perform it, and when must they stop or look again?
-- **First useful result or blocker:** One bounded decision, intended performer, and feedback condition—or a named blocker due to missing or outdated action-guiding information, authority, capability, safety, applicability, or no current Work.
-- **Start with:** `A.15.7`.
-- **Stop or return:** Stop when the action, performer, and nearest return condition are clear. If ongoing Work is blocked by a missing or unsupported performer, support, or continuation-state relation rather than by candidate choice, use `A.15.8` to repair that configuration or stop, then return. If Work has not begun, use `A.15.2` for intended-work content, `A.15.5` for work-entry readiness, or `C.11` only when a known chooser must compare an already formed `OptionSet`.
+- **Question:** What should happen next? If a tool lists possible actions, what can the chooser infer from that list? Who can decide, when must the performer be chosen, and what would make you stop or reconsider?
+- **First useful result or blocker:** The selected action and its grounds, who will act or how that will be decided, and any stop or feedback condition needed. If blocked, say what is missing or no longer applies. Check the information, authority, capability, safety limits, Method and whether Work has started.
+- **Start with:** `A.15.7`. Follow a required action directly if no choice remains. For a familiar response, check that it fits and consider its consequences. If you still need to devise a suitable action, use the methods of your field. When a comparison of available actions can change the decision, use `C.11`. Once you have selected an action, return to `A.15.7` to establish who can act and when.
+- **Stop or return:** Stop once you have settled what matters now. If you leave the choice of performer until later, check that you can still meet the commitment. After an interruption, use `A.15.10` to recover the purpose, method or unfinished work if needed. Can the work continue with the performers and support available, given its present state? If this is in doubt, use `A.15.8` to check or repair the arrangement or establish where to stop. Return when you can decide. Before Work starts, use `A.15.2` for what is planned, `A.15.5` for readiness or `C.11` for a known chooser comparing an existing `OptionSet`.
 
-### METHOD-RECOVERY — Explain what reusable way several performances may show
+### METHOD-RECOVERY — What reusable way of working might the evidence reveal?
 
-- **Situation:** Several observations or records suggest a reusable way, but no Method has been established.
+- **Situation:** Evidence of performance suggests a reusable way, but the Method has yet to be established.
 - **Question:** What candidate explanation is supported, which rival explanations remain, and which uncertainty can change the intended use?
-- **First useful result or blocker:** One source-traceable provisional account per candidate with its rival explanations and relevant gaps—or a qualified record-only result. Include a useful distinguishing question when it changes recovery or receiving use; designing or undertaking a study is a separate choice.
-- **Start with:** `A.3.1.MR`.
-- **Stop or return:** Stop at the strongest supported account or lowering result. Continue to `A.3.1`, or to `RMP.10` for a needed empirical programme or `RMP.11` for a needed historical inquiry, only when that further use is current.
+- **First useful result or blocker:** A provisional account for each candidate, with its sources, rivals and gaps. Sometimes we can establish only what happened. If the difference between accounts matters, ask what would distinguish them. A study needs a separate decision.
+- **Start with:** `A.3.1.MR`. If several rules explain the order of earlier trials, see `FPF.Reference:16.7.2` to find out when the difference matters.
+- **Stop or return:** Stop at the strongest account the evidence supports. For a targeted trial, use `A.3.1.WT:4.1.1` to work out which task and observations could distinguish the alternatives. Use `A.3.1` to identify a Method, `RMP.10` for an empirical reconstruction programme or `RMP.11` for a historical inquiry when that further work is needed.
 
-### PROFESSIONAL-RESULT — Use one result from another practice without transferring the decision
+### PROFESSIONAL-RESULT — What do you need from another practice, and who may decide?
 
-- **Situation:** A decision needs a legal, safety, tax, privacy, engineering, scientific, or other outside-practice result, but the available source or request names only a title, department, document, approval, provider, or tool.
-- **Question:** What does the available result support for this decision, and would an obtainable additional contribution warrant its whole acquisition burden?
-- **First useful result or blocker:** The supported answer with its necessary use limit, a worthwhile bounded result request, or an identified blocker involving the source, Method, capability, authority, access, evidence or applicability.
+- **Situation:** You need a result from another practice, such as a safety limit or a tax calculation. The request may name only a department, an approval or a tool. Sometimes the answer is known and a separate assessment is due.
+- **Question:** What can you establish from the result in hand? What does the agreement still require? Who chooses the Method, gives the judgement and makes the decision?
+- **First useful result or blocker:** Give the answer within its limits, request the outstanding contribution or explain what prevents you from obtaining or using it.
 - **Start with:** `A.15.9`.
-- **Stop or return:** Use an adequate answer within the conditions it supports. A.15.9 distinguishes a separately commissioned contribution from an inquiry whose value must justify its cost. Apply the agreed allocation of method choice, professional judgement and decision authority.
+- **Stop or return:** Use a sufficient answer where the agreement permits. Complete any work still owed. For an optional inquiry, weigh what the answer could change against the full cost of obtaining and using it. If the specialist must devise the check independently, see what your instructions and attachments already give away.
 
 ### NAMING — Give one identified thing a usable name
 
-- **Situation:** One already identified thing needs understandable wording; later use may also require a stable, reusable name.
-- **Question:** Does ordinary wording suffice, or which durable name preserves the thing and avoids misleading alternatives?
-- **First useful result or blocker:** Use ordinary wording when it suffices. Return a local `NameCard` only when reuse needs a durable name. If the wording or name cannot be settled, identify what is missing about the thing, use, reader group, scheme, sense or candidate evidence.
-- **Start with:** `F.18` when the name must become durable. For one-off wording, keep the ordinary phrase and use the thing's direct pattern only if its meaning is unclear.
-- **Stop or return:** Stop without a card when ordinary wording answers the need; otherwise stop at the local naming settlement. Return when the thing, use, readers, scheme, or likely misunderstanding changes.
+- **Situation:** You need words for something already identified. You may also need to find the same naming decision again.
+- **Question:** What must someone using this name be able to pick out, tell apart or cite?
+- **First useful result or blocker:** Use a phrase or existing name that works for this purpose. If it fails, find what the reader would confuse and which difference matters in the work. Identify any missing facts about the thing, the use, the readers, the naming rules, the local meaning or how the proposed wording works.
+- **Start with:** For one passage, use `F.19`. If the subject is unclear, check the pattern that defines or tests it. For reuse, try the existing designation (`F.14`). Use `F.18` to settle a durable name. Which substitutions would the name lead you to make or overlook? Check them against the job (`F.18:4.3.2`).
+- **Stop or return:** Stop when the wording, reference or local naming decision (`NameCard`) serves the intended use. If you or others need to cite the naming decision, try the citation (`F.17:6`). Reuse or supply a term row only where needed. Reconsider the choice when the thing, use, readers, naming rules or likely misunderstanding changes.
 
 ### SYSTEM-RECOGNITION — Test systemhood only when it changes the decision
 
@@ -48,7 +48,7 @@ When choosing what to investigate, explain or change, or bringing a local result
 - **Question:** What decision depends on treating that entity as a System?
 - **First useful result or blocker:** Return to the non-system claim at issue; recognize or reject the System reading; or name the missing construction fact or test.
 - **Start with:** `A.1.SCR`.
-- **Stop or return:** Stop at that result or the identified blocker.
+- **Stop or return:** Stop at that result or the identified blocker. If the remaining question is what one system did through another and what the latter performed itself, use `A.15:4`.
 
 ### TIME — Determine what a timing claim establishes
 
@@ -80,7 +80,7 @@ When choosing what to investigate, explain or change, or bringing a local result
 - **Question:** Which situations must the answer distinguish? Choose quantities, objects and relations that preserve those differences. If several representations contribute, how do their results fit together, and which conditions must hold in the same case?
 - **First useful result or blocker:** A calculation, bound, construction, obstruction or distinguishing observation, with its interpretation; alternatively, the missing relation or operation.
 - **Start with:** `C.29:4.1`. Use an adequate local equation or algorithm directly when no representation question remains.
-- **Stop or return:** Stop when the consequence answers the present use. Return when a changed assumption, lost distinction or execution condition changes that consequence. Validate correspondence to a phenomenon when the intended reliance requires it under `C.29:4.5a`.
+- **Stop or return:** Stop when the consequence answers the present use. Return when a changed assumption, lost distinction or execution condition could change the answer or its justification. Validate correspondence to a phenomenon when the intended reliance requires it under `C.29:4.5a`.
 
 When the direct pattern is already known, open it: `E.11.PFP` for framework publication, `E.11.DSG` for the DPF Suite Reference when a question spans several DPFs, `A.15.6` when *project*, *process*, or *case* hides the subject, `A.1.1` for model-use organization, `C.22.PFR` for an actual-problem claim, and `A.6.REL` for an obtaining relation.
 
@@ -92,7 +92,11 @@ When the direct pattern is already known, open it: `E.11.PFP` for framework publ
 - **Start with:** [C.39:4](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394---solution) supplies the general construction. Use a sufficient existing Method directly and stop. No framework authorship or pattern format is required.
 - **Stop or return:** Stop when the intended use has its adequate explanation. Reopen connections affected by changed conditions; retain independent uses whose conditions still hold.
 
-For example, a corrected recording with a qualified movement–sound mismatch bound of 2.5 ms over the receiving interval meets the 3 ms tolerance for movement analysis and the 8 ms tolerance for viewing. Tightening the analysis tolerance to 2 ms reopens that branch without invalidating viewing. [C.39:5.3](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3953---build-and-change-connected-studio-methods-without-a-framework) develops the preparation, its independent professional premises and that return. If the result must become a framework explanation, [E.4.CM:5.4](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm54---apply-the-general-studio-construction-to-a-framework-publication) shows the additional public-content and pattern-form decisions.
+For example, a corrected recording with a qualified movement–sound mismatch bound of 2.5 ms over the receiving interval meets the 3 ms tolerance for movement analysis and the 8 ms tolerance for viewing. Tightening the analysis tolerance to 2 ms reopens that branch without invalidating viewing. [C.39:5.3](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3953---build-and-change-connected-studio-methods-without-a-framework) develops the preparation, its independent professional premises and that return. Suppose instead the new tolerance is 2.5 ms. This copy still qualifies. Can you count on the next one if a service chooses the correction? FPF.Reference §16.6 shows how to change what you ask the service to do.
+
+**What can I change with what I inherited?** If you need to know what the next developer would try independently, observe the first attempt before offering a suggestion. To find out where the old method falls short, try it on the changed job. Could the developer generate a proposal that would work? Would the old tests admit it? If the developer cannot produce one, try a suitable proposal from another source to see whether the tests would also exclude it (C.40 §4.2). What would reach the chooser in time, and what would the chooser do with it (A.15.7 §5.5)?
+
+If you also need to explain the method in a framework, [E.4.CM:5.4](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm54---apply-the-general-studio-construction-to-a-framework-publication) shows the additional public-content and pattern-form decisions.
 
 ### WORK-OPPORTUNITY — Find a useful continuation before proposing change
 
@@ -120,11 +124,13 @@ Compare with continuing as at present. Establish who can obtain the evidence, ex
 
 ### RESULT-TO-NEXT-MOVE — Route an obtained result to the next probe or option
 
-- **Situation:** A DPF or project calls something information gain, learning progress, or novelty, or has articulated a result from an earlier cue, and wants to use it to choose the next probe or option.
-- **Question:** What result actually exists, and which downstream question, if any, is current?
-- **First useful result or blocker:** The obtained result plus the first needed reliance disposition, characterization, possibility-space claim, configuration-relative comparison, `ChoiceResult`, or missing basis.
-- **Start with:** Name the obtained result and use its direct pattern. Use `E.10.LRN` when *learning* hides the result; separate ambiguous claims and return each to its direct pattern. Continue to `A.10` only for actual reliance, `C.17`/`C.18` only for characterization or space change, `C.11.CRC` only for a missing finite realizable-configuration comparison, and `C.11` only for a live choice.
-- **Stop or return:** Stop when the present question is answered. Observations, objectives, and characterizations retain their identities. Route the result articulated from a cue through its direct pattern; if its `A.16.1` cue pack remains current as a source or provenance, retain it separately.
+- **Situation:** You have a result to use in choosing the next probe or option. It may be described as information gain, learning progress or novelty, or you may have worked it out from an earlier cue.
+- **Question:** What have you established? Is it enough for the present use? If you need to choose, can you choose among the available options or must you still obtain or test an alternative?
+- **First useful result or blocker:** The supported result with the judgement, comparison, choice or next test it warrants, or the missing grounds.
+- **Start with:** Identify the result and apply the pattern for that result. Use `E.10.LRN` when *learning* could mean several things. Test each claim separately. If you need to resume a search, what did the last attempt make possible? For a discarded alternative, which grounds for rejecting it still hold? Use [C.40 §4.2](../09-part-c---kernel-extension-specifications/111-c-40---develop-branching-search-from-reusable-material.md#c4042---continue-without-losing-the-question-or-the-material) to work out what you can test again and where a new attempt would have to start.
+
+  Use `A.10` for reliance on evidence and `C.17` for characterization. Use `C.18` to establish what the search produced or retained, or how the space of possibilities changed. Use `C.19` to decide which lines to pursue, retain or drop. If the contribution of a proposed finite change remains unclear, compare it with continuing without the change (`C.11.CRC`). To choose among available options, use `C.11`. A completed comparison under the chosen rule yields a `ChoiceResult`.
+- **Stop or return:** Stop when the result answers the present question. Keep the observation, the objective and the judgement about the result distinct. If a cue led to the result, establish the result under its own pattern. Retain the `A.16.1` cue pack separately when you rely on it as a source or need it for provenance.
 
 ### ACTUAL-TEMPORAL-STRUCTURE — Recover what actually obtains before testing coordination
 
@@ -201,12 +207,12 @@ Use `A.3.3` to construct a missing state account and `C.16` for a needed measure
 
 #### OPTION-COMPARISON — Keep unlike option results distinct
 
-- **Situation:** Labels such as *build*, *buy*, *reuse*, *provider*, *internal*, *outsource* or *AI* need comparison; uncertainty blocks costly commitment; or advice demands costly or infeasible work.
-- **Question:** Do you need to form complete ways, compare or retain candidates, govern a pool, prepare options for another chooser, choose now, or repair an evidence demand?
-- **First useful result or blocker:** A sufficiently developed set of ways to obtain the same result, comparison or retained set, pool rule, prepared `OptionSet`, `ChoiceResult`, usable advice, answer to the blocking question or exact gap.
-- **Mantra:** Establish what the chooser must obtain, the alternatives in the commission and their conditions of use. Develop a label into a complete way when the comparison needs it. Compare like contributions on a common basis. For joint commitments, check that the promised results and their resource demands fit together. Keep worthwhile variants and consequential uncertainties visible. Return when a changed premise matters to the choice.
-- **Start with:** `C.11.DUA` for a demand's contribution or feasibility; `C.38` for incomplete ways; otherwise `A.19.ECS`, `C.18`, `C.19`, `G.5` or `C.11` for the current question. For costly commitment, select the current check in `A.10`, `B.3`, `A.20`, `A.21`, `C.28`, `C.11` or `A.15.5`.
-- **Stop or return:** Stop at the present question's result.
+- **Situation:** Labels like *build*, *buy*, *reuse*, *internal*, *provider*, *outsource* or *AI* need comparison. Uncertainty blocks a costly commitment, or advice proves costly or impractical.
+- **Question:** Develop, compare or retain alternatives, manage the pool, prepare options, choose now or revise an evidence demand?
+- **First useful result or blocker:** Comparable alternatives, a comparison, retained candidates, a pool rule, `OptionSet`, `ChoiceResult`, usable advice, an answer or a specific obstacle.
+- **Mantra:** What must the chooser obtain? Which alternatives must you consider? How would each deliver under the required conditions? Compare like contributions on a common basis. Can you meet joint commitments with the resources available? What uncertainty could change the choice? Before dropping a candidate, ask what you or a successor could build from it. Is it worth the cost of keeping the means to change and test it?
+- **Start with:** `C.38` to prepare comparable options for the chooser, `A.19.ECS` for criteria, `C.18` for retention, `C.19` to manage the live pool, `C.40` §§4.2 and 4.12 for further development, `G.5` to declare the shortlist, `C.11` to choose and `C.11.DUA` to weigh demands. For costly commitments select a check in `A.10`, `B.3`, `A.20`, `A.21`, `C.28`, `C.11` or `A.15.5`.
+- **Stop or return:** Stop with the answer needed. Reconsider when relevant premises change.
 
 
 
@@ -244,7 +250,7 @@ Use `A.3.3` to construct a missing state account and `C.16` for a needed measure
 - **Question:** What can the sources already answer, and what work remains?
 - **First useful result or blocker:** A comparison linking each claim to its source, edition, evidence and limits. State where the claims can be compared, what remains disputed and which part of your question is open.
 - **Mantra:** Fix the inquiry and freshness needed. Compare claims, methods and grounds. Keep consequential disagreements. Use the comparison if it suffices. For a remaining need, consider reuse, a contribution, another product or maintained guidance. If a DPF or LPF is warranted, develop and test its patterns and revisit them as evidence or use changes.
-- **Start with:** `G.2` for source comparison. Use `C.18`, `C.19` or `G.5` for options. For framework authoring, develop the practitioner’s explanations under `E.4.DPF`. Use `E.4.PFAD` for a product choice and `E.9` for its decision record when needed.
+- **Start with:** Use `G.2` to compare sources, `C.18` for retained alternatives, `C.19` to decide which lines to pursue and `G.5` to declare a shortlist. For framework authoring, develop the practitioner’s explanations under `E.4.DPF`. Use `E.4.PFAD` for a product choice and `E.9` for its decision record when needed.
 - **Stop or return:** Stop at the comparison when it answers the commission. For a usable practice or framework, carry the grounds into its construction and check what the practitioner can do. Recover a source construction lost in translation through `FPF.Reference:16.5`.
 
 #### SYSTEM-DELIMITATION — Separate parts, selected boundary, and crossings

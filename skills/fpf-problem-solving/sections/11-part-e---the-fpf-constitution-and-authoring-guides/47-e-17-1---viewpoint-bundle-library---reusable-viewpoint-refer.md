@@ -183,7 +183,11 @@ In FPF, an author can instruct a project to use an already defined viewpoint fam
 
 **Governance account: hypothetical family shape.** A project could bind local references for risk, control, compliance, and operations viewpoints in one catalogue declaration. The labels alone are not references or P editions. This example becomes reusable only after that project supplies complete `<G_L, K_L, R_L>`, bindings, and one ordinary family designator.
 
-For example, the S2 maintenance catalogue fixes two editions, one viewpoint for identifying equipment and one for tracing its service connections. Its local declaration S2-Maintenance resolves each reference to its specified edition. A second writer can therefore import S2-Maintenance as the same viewpoint family when requesting a parts account and a connections account of the skid. A neighbouring plant uses the same two headings but its connections viewpoint covers electrical feeds only. Matching the headings would leave the service connections in the second request unspecified. Whether either supplied account conforms still depends on its actual content.
+**Example of importing an existing family in a different field.** Now consider equipment maintenance. Two writers need the same rules for describing a skid. Can the second writer recover the viewpoints the first one used? The first writer cites the admitted catalogue edition S2, the family `S2-Maintenance` and the member reference used for each account. The second writer retrieves that declaration in S2. Under its resolution rule, the reference for the parts account identifies the viewpoint edition for identifying equipment. The reference for the connections account identifies the edition for tracing service connections. Both apply to this kind of equipment. The second writer can import both references and use each for the corresponding account.
+
+A neighbouring plant uses the same headings, but its connections viewpoint covers electrical feeds only. Copying the headings would leave the rest of the service connections unspecified.
+
+**What to reuse.** To request the same family again, recover the catalogue edition and the family declaration. Resolve the references you need under that edition’s rule. To repeat the choice for a particular account, establish which member was selected. Check the resulting account against that viewpoint separately.
 
 ### E.17.1:6 - Bias-Annotation
 

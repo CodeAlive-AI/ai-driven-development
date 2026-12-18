@@ -10,7 +10,7 @@
 
 **Use this when** useful opportunities would otherwise disappear because they are not today's strongest candidate, depend on a later condition, or require a preliminary step whose immediate result is modest. The working question is “what is worth keeping available, for which later use, and at what cost?”
 
-For an opportunity portfolio, name the later option that retention is meant to preserve, together with its contribution, conditions, lineage and next reconsideration. The first useful result can be two retained alternatives with one reason and reopen condition each; a large portfolio system is unnecessary. When no later opportunity can yet be named, the C.40 return in :4.2 handles retaining material for a worthwhile further inquiry.
+For an opportunity portfolio, name the later option that retention is meant to preserve, together with its contribution, conditions, lineage and next reconsideration. The first useful result can be two retained alternatives with one reason and reopen condition each; a large portfolio system is unnecessary. When no later opportunity can yet be named, the C.40 return in :4.2 handles retaining material for a worthwhile further inquiry. If you know which changes to prepare for, §4.4.1 shows how to tell whether a shortlist will still offer the choices you need.
 
 This pattern governs opportunity retention and path construction, including development opportunities. A *portfolio* here is the maintained set of opportunity descriptions and their relevant relations. It is not a funding allocation, selected development programme, recommendation, or permission to realize every member. A *stepping stone* is a candidate step retained for what it may enable later, not necessarily for being best now.
 
@@ -79,11 +79,51 @@ A path can preserve alternatives without selecting a programme. Human capability
 
 Preserve materially different candidates, including conditional directions and a useful baseline, when their retention reasons remain current. Keep a candidate ruled out for this use outside its live opportunity set, with enough explanation to avoid rediscovering the same defeated claim. Preserve other uses separately when their basis remains supported. A historical record can remain useful without being a live option.
 
+**Did we reject the part or the combination?** Take a contribution missing from every arrangement you kept. Could it meet its own requirements but have no place alongside the other contributions? Try changing just the condition you expect to reconsider. Look for a combination that would now work. Which earlier test tells you that each part can do its share? A record of complete solutions can omit that evidence even if it includes every former solution.
+
+For example, only two specialists are available for two simultaneous jobs. Each must take one job for which they qualify. Ana qualifies for both jobs. Ben qualifies only for the second. So Ana takes the first job and Ben the second. Now Ben qualifies for the first job too. Can he take it? Yes, because Ana can take the second. The old assignment alone would tell you nothing about that qualification. C.32.MWA.PP §4.7.1 shows how to find the chain of reassignments when more people are involved.
+
+**Test what you plan to keep.** Name the change a successor may need to make, such as using the newly qualified specialist for the first job while covering both jobs. Could two different sets of eligible contributions leave exactly the same record and give opposite answers about that change? If so, recover what distinguishes them while you still can. Even when the answer is yes in every situation the record leaves open, could the successor construct one arrangement that works throughout? If that fails, what would let them choose in time (C.39 §4.3.4)?
+
 Use a comparison for the question it answers. To establish non-domination, identify the eligible rivals and the declared comparator. For each rival, use supported values, bounds or another justified comparison to rule out its dominating the candidate. Name any rival whose unresolved comparison could change front membership. A useful stepping stone can be retained on the strength of what it enables. Different premises or horizons may support only a partial comparison.
 
 Make resource interactions visible when retention itself competes for scarce attention, expertise, access, or maintenance. If the available retention allowance cannot support the set, return the needed allocation or reduction decision to its authorized owner. Meanwhile, describe only what the available maintenance supports. Do not silently make every member “available” by naming it in the portfolio.
 
 Stop expanding the account when the next missing result belongs to a holder practice, a pool-treatment decision, or a local choice. The inquiry can return a useful partial set.
+
+##### C.40.OP:4.4.1 - Which alternatives will we need if a service becomes unavailable?
+
+Suppose you must decide now which ways of doing a job to keep available. You will choose one of them later. Can you drop some and still do as well in each case as you could with the full list?
+
+**Recover the choice the list must preserve.** What changes must you handle? Which ways could you actually use in each case? Apply the same requirements to all of them (C.38 §4.1). You may need any way that meets a deadline, a least-cost way in each case or every way tied for least cost. These promises can justify different lists. Include the unchanged case when it remains possible.
+
+**Construct the shortlist from the reasons for keeping its members.** For a finite comparison, try writing down one row for each possible case. Mark the ways that would meet the promise in that row. An empty row exposes a limit of the full list. If one way per case suffices and you can tell the cases apart in time, keep a selection with a mark in every row. One way may serve many rows. Check the selection as a whole. If two ways tie, each may be dispensable while the other remains. Removing both can leave a row empty. If you must report every way tied for first place, preserve the identity of each (C.18 §4.4).
+
+**What will the chooser know?** Group cases that look the same to the chooser when the decision falls due. For one choice with no further inquiry, the shortlist needs a way marked in every row of that group. Match each possible observation to such a way. To report the exact set of winners, you must be able to identify the same full set in every row of a group. If even the full list fails, ask what observation could arrive in time, what new way could serve the group or whether the choice could wait (C.39 §4.3.4). If jobs overlap, can you make the promised choices together with the resources available at the time? Check whether the proposed arrangements can be maintained together and at what cost (§§4.1–4.3). If keeping one way changes the price or availability of another, compare the resulting arrangements on their own terms.
+
+**Can we work from the alternatives instead of listing the cases?** Here is a useful special case. All the ways qualify at the outset. Each remains usable exactly while all the services it needs are available. These losses are the only changes, the costs of using the remaining ways stay fixed and the chooser knows which services are available. The aim is to keep a least-cost way for every allowed combination of losses, including none.
+
+Take a candidate. Which services could disappear while leaving it usable? Can one allowed combination of those losses disable **every** cheaper rival? If so, the candidate is cheapest in that case, possibly tied. If it alone wins there, you need it. If no such combination exists, some cheaper way survives whenever the candidate does. Different rivals can supply that reason in different cases. With distinct costs and timely knowledge of the losses, you need every candidate that can win because each wins alone in some case. Together they suffice because each feasible case has a winner. As before, check that the full list can serve every required case.
+
+When at most one service can disappear and any single loss is possible, look for a service all cheaper rivals need and the candidate can do without. If there is no cheaper rival, the case with no loss already settles the question. When several services can fail together, cross the candidate's own requirements off the list of services each cheaper rival needs. Each cheaper rival must lose at least one service among those left on its list. A single loss may count for several rivals. An empty list for any cheaper rival means it cannot be disabled without also disabling the candidate. Test the proposed losses together against what can actually happen. You have reversed the inquiry. From a disruption you can find a winner. From a candidate you can now work out which disruptions would make it a winner.
+
+**Which cases will the next developer have to test again?** You may be keeping a shorter list of ways to do the job. You can also shorten the list of cases you use to test them. These two choices have different consequences.
+
+Return to the table of cases and usable ways. Suppose any subset of the ways can be kept, their suitability stays fixed and one usable way per row suffices. Where a single choice has to serve several indistinguishable cases, first put their common ways in one row. Check that the chooser can tell the resulting rows apart in time to act. If one row lists every way in a second row, passing the second test guarantees passing the first. Merge duplicate lists. Drop any list that contains a shorter one in the table. For instance, if one row allows only A and another allows A or B, any shortlist passing the first passes the second. An empty row rules out all shortlists.
+
+Try the reverse test. Take a row you omitted. Does it contain all the marked ways of at least one retained row? If so, that retained test still covers it. Otherwise try a shortlist of **all the ways missing from the omitted row**. It passes every retained test and fails the omitted one. If some shortlists are forbidden, look for a permitted one that passes the retained tests while missing that row.
+
+**Example of a test worth recovering.** In three cases the usable machines are A alone, A or B, and A or C. The first test suffices for every shortlist of these machines. Suppose A is no longer available. The shop builds D, which passes the first test and exactly one of the others. Can the shop manage with B and D? It depends on whether D passes the third test. If D passes the second instead, the shop needs C for the third and can use C and D. The total number of successes tells the shop neither which pair to keep nor which jobs to send to D.
+
+Whenever you add a way, redo the inclusion test with its results. Can the new way pass a retained test and fail one it used to cover? If the new arrangement can affect the existing ways, check their entries too.
+
+**Can I work from the grouped rows alone?** Suppose you know exactly how the new way's suitability in each case depends on the list of old ways that work there. Say it succeeds in a case exactly when two particular old ways both succeed. You can add its mark to each grouped row that has both marks. Each of the two old ways must serve the whole group, so this works even if you have lost the individual cases.
+
+Try the same reasoning with a new way that succeeds whenever *at least one* of the two succeeds and fails otherwise. For example, a new machine detects which tool fits and can switch tools automatically even where the operator has no way of telling which tool will work. The operator can always do the job by hand. The first group has two cases. Only the first tool works in one and only the second in the other. Neither tool serves the group on its own. In a second group neither ever works. Both old rows show manual work alone. The new machine serves only the first group. Dropping the second test could now let you approve the machine on its own.
+
+**Can I tell in advance which rules will work on grouped rows?** Take two lists of working alternatives. Apply the proposed rule for adding a mark to the ways the lists have in common. Do you get a yes exactly when you would get a yes on **both** lists separately? If this holds for every pair of lists, including intermediate lists, repeat the argument to combine any finite nonempty group. The rule also preserves earlier inclusions. When one list includes another, their common part is the smaller one. A yes there then gives a yes on both.
+
+If applying the rule to the common part gives a different answer, compare two cases needing a common choice with a single case that allows only the ways common to both. Where both situations are possible, the same old row would call for different new marks. Before losing access to the cases, decide which ones you may have to reproduce.
 
 #### C.40.OP:4.5 - Use archive, front, and pool treatment only for the questions they answer
 
@@ -141,6 +181,27 @@ A preliminary exercise is only a candidate stepping stone toward independent rev
 
 When direction advice is requested, the bounded engagement and decision-support results remain separate from the authorized direction choice. The applicable programme-design Method then composes and compares human capability-development programmes when that is the selected question. An optional programme recommendation, authorized programme choice, and Guide realized through an applicable learning-material production Method remain further distinct results. If an adequate programme comparison already exists, the programme-level question can begin there; Mira need not reconstruct an opportunity portfolio to use it.
 
+#### C.40.OP:5.4 - Two cheap tests can depend on the same service
+
+**Example of preparing a shortlist.** A laboratory can use any of four tests to answer the same question. All meet the deadline when their required services are available. The laboratory can keep all four ready. It wants the shortest list that still lets it run a cheapest available test on each job. Keeping tests ready has a separate cost. For this comparison take the following fees per run as fixed.
+
+| Test | Required external service | Fee |
+| --- | --- | ---: |
+| A | X | 2 |
+| B | X | 3 |
+| C | Y | 4 |
+| D | Neither | 5 |
+
+**Under the first agreement** at most one service can be down. The laboratory knows the status of both services before choosing. Keeping the two cheapest tests would leave it with no test when X fails. Work from the dependencies instead. With both services, A wins. B always needs X, so A beats it whenever B is available. Both cheaper rivals of C need X. When X fails, Y must still be available and C wins. No single failure disables both A and C. That rules out D for this purpose even though neither A nor C can always replace D. Keep A and C. Those two winning cases require both.
+
+**Change the promise.** Suppose the laboratory only has to keep its worst fee as low as possible. It cannot guarantee less than 4 when X fails. Keeping B and C limits the fee to 4. Choosing B whenever X works costs an extra unit compared with A. Meeting a limit on the worst case can leave a saving unrealized on individual jobs.
+
+**Return to the original promise and change the possible losses.** Both services can now fail together. A and C still win their old cases. The reason for excluding D has gone. D alone can handle the joint failure. Keeping A, C and D suffices if the laboratory can still tell the cases apart.
+
+**Now check the information supplied with the tests.** Under the first agreement the laboratory could have chosen from a notice about X alone. Suppose that notice is all the selection program can use before it must decide. Under the new agreement a report that X is down leaves two cases. If Y works, choose C. If Y is down, choose D. Restoring D to the catalogue solves only part of the problem. Arrange to learn whether Y works before committing to a test when X is down. Verify that the laboratory can still run D. If a separate service approves requests, check that the program offers D and that the service accepts it when both X and Y fail. If one step blocks D, check the other separately, revise each step that blocks it and retest the original cases too (C.40 §4.2.1).
+
+**Back to retention.** Give the next developer the reason an alternative could be left out and the limits of that reason. When those limits change, recover the relevant alternative, the means of using it and the means of recognizing when to use it. Ask who will learn of the change while there is still time to restore the option. Reconsider the retained set under §4.6. To establish actual use, trace a particular proposal to the decision that relied on it (E.18.NET §4.7, FPF.Reference §6).
+
 ### C.40.OP:6 - Bias-Annotation
 
 Immediate-performance bias can discard a useful stepping stone; novelty bias can retain an attractive but unsupported one. Sunk-cost reasoning can keep a branch alive after its enabling condition disappears. A tidy stage sequence can conceal conditional starting states.
@@ -160,12 +221,14 @@ Ask what later use justifies retention now, what continuing burden it creates, a
 9. **MUST NOT** force one scalar winner, universal horizon taxonomy, selected programme, or work permission from a retained set.
 10. **MUST** localize changed-premise effects, retire defeated retention claims, and preserve unaffected independent opportunities.
 11. **SHOULD** return a discriminating question when its answer could change a retained opportunity or path, and keep the account no larger than its receiving use requires.
+12. When a shorter list is claimed to preserve a later choice, **MUST** establish what the chooser can still obtain with it across the stated changes, using what the chooser can know in time. Check joint omissions and any effect of retention on availability.
 
 ### C.40.OP:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
 | Keep only today's best | Later reachability and useful exploration can disappear with a currently weaker candidate. | State the retention reason independently of current-front membership. |
+| Strike out each alternative that has a substitute | Two exclusions can each rely on the alternative removed by the other. | Recheck the remaining choices together under each change that matters (§4.4.1). |
 | Keep everything | Retention consumes resources and loses its practical purpose. | Name the later use, cost, reconsideration trigger, and discard condition. |
 | Every step starts from today | Earlier gains are counted again and earlier obligations vanish. | Reconstruct each step from its own inherited configuration. |
 | First in the sequence means enabling | Temporal order is mistaken for a supported stepping-stone relation. | Use a qualified connection to the later option, or retain only a candidate stepping stone. |
@@ -193,6 +256,10 @@ Stage-specific configurations make the retained path intelligible. A later step 
 
 **Serious alternative and trade-off.** Retaining only the current front is useful when immediate comparison is the whole question. It loses a presently weaker candidate whose supported enabling relation matters to a later use. Keeping an unrestricted backlog avoids that loss but hides retention costs and defeated premises. At the modest effort of the index case, adding a retention reason and a stage-specific increment exposes both the possible later use and the extra maintenance burden. The cost is reconsidering conditions that a static list ignores; comparative efficiency has not been measured.
 
+**Choosing in advance what to make available later.** [Jannis Kurtz, *Bounding the optimal number of policies for robust K-Adaptability* (2026), §5, especially the construction following (9)](https://link.springer.com/article/10.1007/s10107-026-02329-1) shows how to cover a finite set of scenarios with policies prepared in advance. In problem (9), with no first-stage variable, a feasible policy can cover a scenario by costing no more in that scenario than the optimal worst-case value. Section 4.4.1 adapts that construction by asking what each case requires and what the chooser can distinguish. Requiring the cheapest way in each case can demand a different selection (§5.4). The test using shared services follows from the stated rule for losing a service.
+
+**Retaining tests for a changing set of alternatives.** [Schrijver, *Combinatorial Optimization*, §77.6, Theorem 77.1](https://www.lamsade.dauphine.fr/~cornaz/Enseignement/M2_MODO/DATA/C8.PDF#page=5) recovers the inclusion-minimal edges of a hypergraph from its minimal covers. Section 4.4.1 uses the complement construction from that argument to exhibit a shortlist that passes a reduced test and fails the original one. The construction applies to the ways and cases actually covered. Keeping the result of every old comparison can still leave the next developer without the case needed to test a new way.
+
 **Organization-specific source return.** [Proactive portfolio management in mission-oriented innovation policy, OECD, 2025](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/03/proactive-portfolio-management-in-mission-oriented-innovation-policy_6bc6df0e/1ee956a5-en.pdf), sections 2–4, supplies current guidance on complementary activities, development-stage dependencies, resource distribution, adaptation, and termination. This pattern **adapts** those interdependence and reconsideration concerns in `:4.1`, `:4.3`, and `:4.6`. The source's mission-management scope includes selection and funding; opportunity retention here supplies inputs to those separately authorized moves. It establishes neither a universal three-horizon rule nor a person- or AI-development mechanism.
 
 **Limits and reopen.** The constructed cases show what must be distinguished; they do not demonstrate future option value or intervention effectiveness. This is not a complete comparison of investment-portfolio or real-options methods. Return such a specialist comparison when the receiving use requires valuation or allocation. Reopen the affected retention rule when a serious alternative preserves the needed possibilities at lower burden, the enabling evidence fails, or the governing use, source, horizon, or resource condition changes.
@@ -203,6 +270,7 @@ Stage-specific configurations make the retained path intelligible. A later step 
 - **Uses C.40.JF and A.15.9:** joint reachability and external-result qualification for retained paths and stepping stones.
 - **Uses C.11.CRC:** finite step comparisons, inherited configurations, complete coordinates, transition burden, and future option effects.
 - **Uses C.18:** generation, archive, front, descriptor, lineage, and possibility-space claims.
+- **Uses C.38 §4.1 and C.39 §4.3.4:** what the alternatives supply on the same terms and what the chooser can do with the information available at the time.
 - **Uses C.19:** treatment of a live pool under its declared policy; local choice remains a different result.
 - **Supplies bounded advising and decision support:** retained alternatives and conditional paths for a bounded advising and decision-support question.
 - **Returns to programme design and learning-material production:** human programme comparison and later Guide realization; authorized choices and performed Work remain separate.

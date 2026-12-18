@@ -275,7 +275,7 @@ Keep the ordinary `E.9` grounds, sources, affected loci, rationale, and conseque
 
 When an initial pattern relation changes the selected architecture, state the relation and its participants as an ordinary assertion. For example: `Pattern A frames the recurring problem; Patterns B and C specialize its reusable move for two stated situations.` Use the pattern that defines or constrains each relation function.
 
-In the architecture answer, state what relation holds between the named participants. Use the predicate that defines that relation. Add an optional `E.4.PFR` row when a named maintenance use needs that representation.
+In the architecture answer, state what relation holds between the named participants. Use the predicate that defines that relation. If two patterns appear to define the same relation for the same use, establish how to reconcile divergent drafts and when a revision would take effect (`E.4.PFR` §3.1). Add an optional `E.4.PFR` row when a named maintenance use needs that representation.
 
 #### E.4.PFAD:4.4 - Keep the answer, DRR, authoring, and publication distinct
 

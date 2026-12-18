@@ -6,7 +6,7 @@ For a known source-to-use relation, use A.10 when it remains implicit or a neede
 
 | Changed premise | Bounded response |
 | --- | --- |
-| Human assessment no longer covers the target Work or current person | Remove that assessment's support from the affected capability or intervention claim; retain the useful advice at its remaining strength. Obtain an assessment for that Work and the person's current conditions only when its contribution warrants the whole burden. Preserve unrelated organization or AI claims. |
+| Human assessment no longer covers the target Work or current person | Remove that assessment's support from the affected capability or intervention claim; retain the useful advice at its remaining strength. Check whether reassessment is due for the changed Work or conditions. If optional, weigh its contribution against the full burden. Preserve unrelated organization or AI claims. |
 | AI model/scaffold A is replaced by B | Check which evaluation, safety and contribution premises cover B. Use applicable evidence, or state which claims about B remain open. Retain independently supported conclusions. |
 | Provider access or security condition changes | Reopen the affected provider or mixed-arrangement claim and any ranking that depended on it. Do not infer that internal development failed. |
 | Consulting scope, conflict or disclosure conditions change | Revisit the affected service boundary and permitted use. Keep independently grounded domain conclusions within their scope. |

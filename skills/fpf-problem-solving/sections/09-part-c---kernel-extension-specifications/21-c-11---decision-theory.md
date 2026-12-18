@@ -114,7 +114,7 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
 
 6. **Apply the `ChoiceRule` and report what it supports.**
    A completed comparison has one result form: `choose now`, `reject current set`, `probe again`, or `reroute because this is no longer local choice`. An open comparison can still inform the holder under §4.2.4.
-   For `choose now`, give the option or retained set and its grounds. State whether the alternatives in a retained set are equally preferred or incomparable, and which further decision, if any, remains.
+   For `choose now`, give the option or retained set and its grounds. For a set, identify ties and incomparable alternatives under the rule. Which choice, if any, still has to be made before acting?
    If the result is `reject current set`, name the reason no current option survives under the present basis and, when more work follows, the neighboring question that now takes over.
    If the result is `probe again`, name the next probe and the exact comparison defect it is supposed to repair.
    State the conditions under which the result follows from the rule. If another person or system must adopt the recommendation, the result can go to them now.
@@ -169,7 +169,13 @@ The following are not admissible in this `C.11` body:
 - treating unresolved cross-scale or cross-collectivity conflict as a settled local ranking before the aggregation question has been resolved;
 - using a record's form as a substitute for a stated comparison doctrine.
 
-A partial order can leave alternatives incomparable. Equal preference means that the rule treats two alternatives as tied. If the receiving task accepts a set, the `retainedTieSet` field can list the retained alternatives and state which of these conditions holds. If the task needs one course, identify the applicable tie-break or the decision still needed.
+**What does keeping several options mean?** Ask what the recipient needs to decide. The rule may treat two options as equally good. It may also leave them incomparable, even with complete information. When some facts are missing, check whether learning them could change either conclusion. Report any uncertainty that matters to the requested result.
+
+For example, a team asks for all the undominated bids. A bid beats another if it improves on price or delivery time and does at least as well on the other measure. The team treats the same price and delivery time as a tie. It has set no priority between a lower price and earlier delivery. Two bids cost 100 each and promise delivery in three days. A third costs 120 and promises delivery in two. These are the only bids and all qualify. The first two tie. Each costs less than the third but takes longer, so each is incomparable with it. The requested set contains all three. If the team instead needs to place one order, breaking the tie between the first two would still leave the choice between price and speed.
+
+Now suppose the team knows only that the third bid either matches the first two or offers delivery in two days for 120. All three bids stay in the requested set either way. The team can report the set now. If the third bid matches, all three tie. Otherwise the third remains incomparable with the first two.
+
+In general, establish which options the rule retains and why. When the recipient requires one course, identify the applicable priority, tie-break or decision still needed. A set can settle a request for alternatives while leaving a purchase or other action undecided.
 
 ##### C.11:4.2.2 - Probe-worthiness rule
 
@@ -207,7 +213,7 @@ A fifth soft result such as "keep thinking", "stay with the current view", or "t
 
 For `choose now`, the emitted `ChoiceResult` should show:
 
-- the selected option or retained tie-set and the comparison basis supporting it;
+- the selected option or the retained set when the task accepts one, with the comparison basis and grounds for retaining them. Distinguish ties, incomparability and uncertainty about the comparison;
 - the outcome of a live inquiry comparison or a limitation needed by the decision or its recipient, when applicable.
 
 For `reject current set`, the emitted `ChoiceResult` should show:
@@ -232,7 +238,7 @@ For `reroute`, the emitted `ChoiceResult` should show:
 The comparison may close as `choose now` only when all of the following are true together:
 
 - the current `OptionSet` is stable enough that no further options are being invented for this comparison;
-- the common basis and rule identify an eligible preferred option, or a set that the receiving task accepts. State whether the retained alternatives tie or remain incomparable;
+- the common basis and rule identify an eligible preferred option or a set that the receiving task accepts. Identify established ties and incomparable pairs. Where facts remain open, say which comparisons depend on them and whether they could change the requested set or its use;
 - no feasible optional probe offers enough expected improvement in the selection or its warranted use to justify its full cost, and the selection meets the applicable prerequisites;
 - the record still concerns local choice rather than pool policy, selector-result declaration, publication availability, or enactment.
 
@@ -289,12 +295,12 @@ ProbeDecisionValue(  # conditional as described above
 )
 ChoiceResult(
   choiceDisposition = choose_now | reject_current_set | probe_again | reroute,
-  selectedOption or retainedTieSet or rejectedCurrentSet or nextProbe or rerouteOwner,
+  selectedOption or retainedOptions or rejectedCurrentSet or nextProbe or rerouteOwner,
   grounds for this disposition under the current rule
 )
 ```
 
-Exact syntax is unnecessary. The chooser, options, shared comparison basis, `ChoiceRule` and `ChoiceResult` are required. Inquiry content is required only under the stated condition; an absent block requires no placeholder or omission explanation.
+Exact syntax is unnecessary. The chooser, options, shared comparison basis, `ChoiceRule` and `ChoiceResult` are required. Inquiry content is required only under the stated condition; an absent block requires no placeholder or omission explanation. Use `retainedOptions` when the task accepts that set. Say which comparisons are settled and how. If one option is required and no result is warranted, give the comparison so far, what is still needed and who can settle it (§4.2.4). If an existing record uses `retainedTieSet`, check its rule and grounds before treating any pair as tied. The field name alone cannot settle how the alternatives compare.
 
 Use branch language only when it changes the comparison being performed.
 
@@ -321,7 +327,7 @@ In this baseline, the options are being compared as evidence about what conseque
 
 Typical choice results are:
 
-- `choose now` because the current shared `BeliefState` and `OutcomeModel` already make one option or tie-set survive, and no still-feasible probe is worth its cost;
+- `choose now` because the shared `BeliefState` and `OutcomeModel` support a selected option or the requested set under the rule and no feasible optional probe is worth its cost;
 - `probe again` because one further observation, measurement, or comparison pass could still change the ranking without requiring a heavier causal, subjunctive, or context-order repair;
 - `reroute` because the current decision question is no longer comparing one fixed `OptionSet`, but has become search, pool policy, selector-result declaration, publication-availability, or enactment work.
 
@@ -499,19 +505,19 @@ A `C.11` decision record is complete only when it states:
 - what comparison doctrine currently governs the case: one explicit `ChoiceRule`;
 - when an inquiry alternative is live, an account of its feasibility, cost and possible contribution to the choice; when a decision or later use needs a retained inquiry limitation or reason, that minimum content in the same decision result.
 - what the current comparison concludes: one emitted `ChoiceResult` that says choose now, reject the current set, probe again, or reroute.
-  That result must name either the selected option, the retained tie-set, the rejected current set, or the next probe or reroute named by value.
+  That result must name either the selected option, the set of retained options, the rejected current set, or the next probe or reroute named by value.
 
 The result is usable when `ChoiceResult` follows from the stated comparison basis, `ChoiceRule` and any applicable probe decision value.
 
 A `C.11` pass is finished enough for practical use when all three conditions hold:
 
-- the current comparison basis is explicit enough to explain the stated `ChoiceResult`: why an option or tie-set survives, no current option survives, or probing or rerouting is needed;
+- the current comparison basis is explicit enough to explain the stated `ChoiceResult`: why the rule supports the selected option or set, no current option survives, or probing or rerouting is needed;
 - any live inquiry alternative has been resolved sufficiently to support the choice, and the result retains any inquiry reason or limitation needed by this decision or its recipient;
 - the next question is explicit: `choose now`, `reject current set`, `probe again`, or `reroute`.
 
 An inactive inquiry item adds no placeholder or omission account to this tuple or finish condition.
 
-If the current rule leaves alternatives tied or incomparable, report which and what that means for the receiving task. A result that retains several eligible options can supply a request for a set. Choosing one of them requires a rule or a decision by the designated chooser.
+For a retained set, distinguish ties, incomparability and comparisons the evidence leaves open. Does the set answer the question the recipient asked? If a required single choice remains open, give the alternatives, what would settle the choice and who can make it (§4.2.4).
 
 If those conditions are missing, retain the unfinished comparison and identify the premise or decision still needed.
 
@@ -572,7 +578,7 @@ This pattern is intentionally biased toward `Prag` and `Onto/Epist` discipline.
 
 It prefers a clear decision-theory EntityOfConcern, an explicit neighboring-question split, and a minimal mathematical floor over a less constrained notion of rationality that allows more variation in its formulation.
 
-That bias can feel too strict when the chooser, option set, or dependence structure is still changing. Address this by keeping the unfinished state explicit, rather than broadening the pattern into a general rationality account: retain a tie-set, a `probe again` result, or state the neighboring subject pattern that governs the question.
+When the chooser, option set or dependence structure is still changing, say which comparison remains open and why. A set of alternatives can be the requested result. Use `probe again` when a further inquiry meets §4.2.4, and name the neighbouring question when the work has moved beyond local choice.
 
 The family map also remains plural: causal, success-first, active-inference, and quantum-like repairs stay visible without being overpromoted into one default doctrine.
 
@@ -592,7 +598,7 @@ The family map also remains plural: causal, success-first, active-inference, and
 | `CC-C11.10` | Use `ProbeBudget` for inquiry while the choice or reliance on it can still change. Apply the relevant information or computation value. Once the choice and its use are settled, resources for performing the chosen work belong to execution planning. | Identifies which decision the inquiry informs. |
 | `CC-C11.11` | When the question shifts to declaring selector-facing set content, use `G.5`. For presentation or availability of an existing result, use `E.17` for its publication face and source return, and `E.24.PUB` for the publication occurrence and availability. | Preserves the boundary among local choice, selector-result declaration, and publication availability. |
 | `CC-C11.12` | When a further dependence layer or neighboring family is used, the comparison **SHALL** state the limitation it addresses and the resulting change in the comparison. | Prevents branch-name citation from replacing use-time doctrine. |
-| `CC-C11.13` | The result **SHALL** justify `choose now`, `reject current set`, `probe again` or `reroute` under the closure conditions; an unresolved comparison **SHALL** remain explicit. | Prevents the decision record from ending without a justified choice result. |
+| `CC-C11.13` | The result **SHALL** justify `choose now`, `reject current set`, `probe again` or `reroute` under the closure conditions. For a retained set, the grounds **SHALL** distinguish ties, incomparability and uncertainty about either and show why the set answers the request. An unresolved comparison **SHALL** remain explicit. | Prevents the decision record from ending without a justified choice result. |
 | `CC-C11.14` | The decision record **SHALL** make the chooser, option set, comparison basis, `ChoiceRule`, conditionally required inquiry content and `ChoiceResult` recoverable. Each result branch **SHALL** retain the content specified in §4.2.3. An inactive inquiry item creates no placeholder or omission record. | Keeps the pattern usable as one working decision record rather than one doctrinal memo. |
 | `CC-C11.15` | If a `ChoiceResult` is supported by a causal effect, counterfactual comparison, causal policy, or off-policy causal evaluation claim, it **SHALL** carry `ChoiceResult.causalUseSpec?` with the target rung, claim kind, relevant support-component refs, support-result ref when consumed, supported use, and unsupported use. | Prevents decision-theory vocabulary from certifying causal-use support. |
 
@@ -625,7 +631,7 @@ A result is usable when its recipient can recover the choice and the grounds on 
 | Keeps active-inference and quantum-like repairs visible without letting them silently replace the whole core. | Those lines stay load-bearing only when they change the actual `ChoiceResult`, unfinished state, or reroute logic; heavier formal packages still remain outside this body. |
 | Gives the recipient the choice and its basis. | A decision record must distinguish the reason to select an option from the reason to stop investigating it. |
 | Makes downstream work cleaner because search, pool policy, publication, and enactment can receive one explicit output instead of one blurred upstream "decision happened" claim. | Reroutes now require one named next subject pattern and one reusable part of the record instead of one vague upstream claim that deliberation happened somewhere. |
-| Keeps an unfinished comparison explicit through a tie-set or `probe again` result instead of forcing an unsupported winner. | Some outcomes will look less decisive because they state that the comparison is unfinished. |
+| Can settle a request for a set while preserving ties and trade-offs. | Choosing one member for use may require a further priority or an authorized decision. |
 
 ### C.11:10 - Rationale
 

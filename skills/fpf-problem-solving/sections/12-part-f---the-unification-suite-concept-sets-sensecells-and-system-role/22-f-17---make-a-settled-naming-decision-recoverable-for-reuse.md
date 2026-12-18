@@ -182,6 +182,8 @@ A.22.CGUS:4.4 permits a separately constituted demonstrative-slice episteme afte
 
 ### F.17:6 - When to create or update a UTS row
 
+**Try the later citation.** Start with the designation and reference already available. Follow the reference with the access the intended reader will have. Can the reader recover the value and its kind, the rule that identifies or constrains it and as much of the naming decision as this use requires? If so, reuse them within their admitted use. If two practices can change what they mean by the same word independently, try changing just one interpretation. Which citations would lead to the wrong rule? A reader who needs a stable way to recover the selected name together with its meaning, grounds and limits may need a row for just one of the two decisions.
+
 Create or revise one row only when all entry objects are exact and at least one receiving need is current:
 
 - public or Core-facing citation of the selected naming decision;
@@ -299,7 +301,9 @@ Recheck only the rows affected by the changed object, name, scheme, sense, Bridg
 
 One project has an exact local `DesignReviewerSystemRole` kind and another has an independently governed `ExternalAuditReviewerSystemRole` kind. Both local expressions say `reviewer`, but one classifies an admitted System that may perform design-review Work and the other classifies an admitted assurance System that may produce an audit report. Any actual assignment and Work are separately identified.
 
-Create two rows, one for each independently governed local reviewer kind. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that names direction, label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
+For example, suppose a joint handbook needs to cite each project's choice of name, local meaning and rule for classifying reviewers. The project rules describe the kinds but omit the naming decisions. Each project has recorded its decision on a local NameCard. The handbook needs a stable entry for each name that connects that decision to the applicable project rule. Given the exact inputs in §4 and no suitable entries, create two rows, one for each independently governed local reviewer kind. When making them available (E.24.PUB), check that the handbook's readers can reach both the rule and the decision from each entry. If a project keeps its card private, arrange permitted access or leave that citation unresolved. If an existing row covers one citation, reuse it and supply only the missing one. A request to identify who performed a particular review calls for the work record.
+
+The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that names direction, label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
 
 #### F.17:12.2 - Status label looks like a system-role-kind name
 

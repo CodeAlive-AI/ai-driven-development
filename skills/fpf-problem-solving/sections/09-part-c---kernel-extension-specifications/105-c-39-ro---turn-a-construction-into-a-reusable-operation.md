@@ -81,7 +81,9 @@ Keep the conclusion at that supported scope. Choose further proof, model develop
 
 Use the argument for the commissioned range. Where its assumptions leave a consequential alternative open, choose a changed input that distinguishes it and interpret what the operation returns. Work through an additional use when the recipient needs the demonstration or has commissioned a trial. With stipulated physical conditions, a calculation can give a required setting, a bound or a prediction. To report what an apparatus actually delivered, use evidence from that run, such as a calibrated measurement of the delivery.
 
-Compare the obtained result with the receiving question. If the operation returns a failure witness, use it to change the proposed action or question. If an assumption fails, repair the dependent part or narrow the application conditions.
+Compare the result with what the recipient needs. If a premise no longer holds, repair the operation that depends on it or limit where you use it (§5.3). A single failed attempt can leave the rest of the family open.
+
+If the operation rules out a whole family of answers, which assumption did every member share? Could you keep the part of the construction that works and change where you use it? For instance, a rule that gives one answer for a whole run may still give the best answer within each part. You now need an operation for deciding where to divide the run. Check what happens at the joins. If the assumption is compulsory, use the impossibility result to reconsider the proposed action or the question.
 
 A worked changed case can expose a defect in the proposed operation. The scope of a general conclusion comes from its argument or empirical basis. B.5.RR supplies local revision of that reasoning; B.5.QD develops a new question when the result calls for one.
 
@@ -90,6 +92,11 @@ A worked changed case can expose a defect in the proposed operation. The scope o
 What will the next practitioner do with the operation? To apply it, the practitioner needs to know what the inputs mean, which conditions to check, how to obtain the output and what decision the output supports. Sometimes a justified bound or an impossibility result already settles that decision. Give the practitioner the grounds and the conditions under which they hold.
 
 To adapt the operation, the practitioner also needs to know why it works, which assumptions the new use affects and which parts can still be used. To establish who constructed it, identify which choices the practitioner made and which an example, tool or colleague supplied. Seeing a practitioner apply a supplied operation establishes that performance. Evidence of the practitioner independently making the construction choices can establish authorship. Another practitioner's proof can establish that the operation works over the required range. If the commission also asks the author to justify those choices, obtain the author's reasoning.
+
+**Would even a proof of the old result be enough?** Fix the next developer’s task. Vary the inputs while preserving everything the developer will receive, including the reason for the earlier refusal. What could the developer still guarantee?
+
+* Take each possible case as if fully known. Could the developer construct the required result with the available means in time? A proof of impossibility can settle a feasibility question. To obtain the result itself in that case, something in the work must change.
+* If each case allows a construction, can the developer choose and carry out one that works across the whole group? If so, the missing detail may be dispensable. Otherwise, look for observations that separate the cases in time to choose. Repeat the test on the entire group left open by each possible report (C.43:4.2). C.39:4.3.4.2 shows how to choose observations when each can be made in advance without changing the work. Where would it be easier to make the choice, and who there has the means and authority to act?
 
 ### C.39.RO:5 - Archetypal Grounding
 
@@ -110,9 +117,25 @@ For a stipulated tolerance T, r at most T supplies a feasible constant correctio
 
 Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r = 4. For a tolerance of 3 milliseconds, every constant correction fails. The two extreme offsets differ by 8 milliseconds, while two residuals each within 3 could differ by at most 6.
 
-This failure witness lets the practitioner stop searching among constant shifts and consider another time correspondence or a changed use.
+That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-The derivation concerns the supplied marker offsets. Applying a correction throughout a recording also needs the relation between markers and a qualified editing operation; C.39:5.2 retains that receiving question. Unknown drift between markers remains unresolved by this finite calculation.
+**Derive the fewest changes at the markers.** Suppose the offsets are known in time order, the tolerance T is nonnegative, every gap permits a change and we count each change once. A pair of offsets more than 2T apart requires a change somewhere between those markers. Conversely, if every such pair has a division between its members, the smallest and largest offsets in each group differ by at most 2T. The midpoint rule then works throughout each group of markers.
+
+Start a group at the first marker and keep its smallest and largest offsets as you extend it. When the next marker would make their difference exceed 2T, close the group just before that marker. Use the midpoint of its extreme offsets and start the next group with the marker that would not fit. After the last marker, apply the midpoint rule to the final group. Each time you divide, the first marker that would not fit conflicts with a marker in the group you just closed. Every solution needs a change in one of the gaps between that pair. The next conflict you use starts at or after the new group's first marker, so it cannot use any of those gaps. Each division accounts for a separate required change, so no solution uses fewer. Other placements may work.
+
+For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
+
+**What can the next developer recover from a refusal?** Suppose the editing system allows at most one change of correction. To use that change, the developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
+
+| Offsets in time order (ms) | What the developer can establish |
+| --- | --- |
+| 40, 40, 45, 42, 45 | Markers 2 and 3 force a change after marker 2. Use 40 ms and then 43.5 ms. |
+| 40, 42, 40, 45, 45 | Markers 3 and 4 force a change after marker 3. Use 41 ms and then 45 ms. |
+| 40, 45, 42, 40, 45 | Changes are needed between markers 1 and 2, somewhere between 2 and 4, and between 4 and 5. Changing after markers 1, 3 and 4 suffices. |
+
+The editing system can execute either of the first two plans. No single gap works for both recordings. Recovering the order before the deadline enables the choice. In the third job even perfect information leaves the developer two changes short. It lets the developer justify a request for a different operation. In all three jobs the earlier refusal remains sound.
+
+This calculation settles the marker question. To use it throughout a recording, establish the offset bounds between markers, where the edit can take effect and what it does to timing across each join. C.39:5.3 follows those responsibilities into preparation and use. If the permitted changes have different costs or some gaps cannot be used, revisit the choice of divisions.
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 
@@ -131,6 +154,8 @@ Generalize from these four activities to any finite set with the same form of pa
 Add incompatibility AC. The triangle A-B-C-A is now an odd-cycle witness. Changing only the session labels cannot repair it. The receiving choice concerns another session, a changed incompatibility or a different activity arrangement.
 
 The reusable contribution is the composition of encoding, the available graph operation and interpretation. If session capacities or precedence constraints are introduced, this operation supplies only the pairwise-compatibility part of the allocation. Those additional constraints need their own construction.
+
+**Which grouping operation carries over?** Return to the third recording in §5.1, still at T = 2 ms. With free grouping, the two 40s could share a correction and the two 45s could share another. The 42 could go with either pair. Two groups suffice. In time order, the same incompatibilities require four consecutive groups. Before reusing a partition, recover which members may be brought together and what it takes to move from one group to the next.
 
 #### C.39.RO:5.3 - Retain a physical condition when reusing a dispensing operation
 
@@ -196,6 +221,8 @@ For the question “How does a useful construction become an operation another u
 For the timing case, compare carrying the earlier 42.5-millisecond correction with carrying the midpoint operation. Both use the same available marker data. Copying the constant is sufficient for the unchanged case; after the 48-millisecond marker is added it leaves a largest residual of 5.5 milliseconds.
 
 Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
+
+For a limit on the number of changes, §5.1 adapts the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each incompatible pair specifies an interval of gaps. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
 
 [Grand et al., LILO (2024), §3 and §4.1–4.2](https://arxiv.org/html/2310.19791v2) connect reusable program components with further synthesis. Their comparison also shows that components can be hard to use when their names obscure their operations; generated explanations can introduce semantic errors. Adapt this contribution in :4.3/:4.6: expose the operation and describe its meaning. Their experiments concern three programming benchmarks and earlier language models.
 

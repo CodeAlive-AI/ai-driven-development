@@ -123,6 +123,7 @@ Linked use-and-system concept proposal:
   concrete use claim:
   candidate system-concept claim:
   what could change either prediction, and how to tell:
+  if commitments are affected, which ones this work would fulfil, what else would be due and who could agree to a change:
   decision the linked concept supports, including an architecture question if one remains:
   reopen condition:
 ```
@@ -140,7 +141,7 @@ only when another condition could change the concept.
 
 When one proposal is meant to deliver several results together, trace what providing each result would leave for the others. Could an action for one use rule out an action another use needs, even with time and capacity to spare? Could another use take up a resource between the availability check and the time of use? What would keep it available, or supply a substitute in time? For a service that depends on a response during operation, identify combinations of demands that could leave too little time or capacity to act. Test those that can actually occur together. Which responses would still work? Could the operator tell in time which to use? Where several situations would look the same, test whether one response would serve them all (`SYSE.17:4.1`).
 
-Compare changing the design with revising the offer. What has already been promised, and who can agree to a change? Which earlier promises would the new arrangement fulfil, which would it replace by agreement and which would still need separate provision? Work out what more each alternative would take. Check that the current commitments can still be met if the change falls through.
+Compare changing the design with revising the offer. Start with the commitments in force. Suppose the team carried out the proposal exactly as described. Which promises would that work fulfil? For each remaining promise, find out what else would be due and whether the team could provide it as well. If the proposal would replace a commitment, who can agree to that change? When would it take effect and which work would it cover? Compare the extra work and resources each alternative would need. Check how the team could meet its current commitments while the proposal is under discussion or if it falls through.
 
 Use `A.6.F` when function-like wording carries a claim. State what the System would have to do for this use and which part or System could do it.
 Any remaining question—for example, about function, capability, Method, Work, module, interface, evidence, or
@@ -207,7 +208,7 @@ flows.
 
 Stop when the linked proposal answers the receiving concept question or identifies the missing premise that blocks it. If architecture work must follow, supply `C.30` or `C.32` with the required functioning, operating conditions, outside effects, relevant structures and evidence limits. A sound decision to retain a concept, or to set it aside because no permitted arrangement can supply the required use, can complete the commission here.
 
-If a use calls the shared design or permitted differences of a whole family into question, take the affected use, the proposed contribution and the reason for doubting it to `SYSE.22`. If the question is whether specific recipients may now use a configuration, carry the evidence about that configuration to `SYSE.14` with the proposed use and any terms the parties have agreed.
+If a use calls the shared design or permitted differences of a whole family into question, take the affected use and the proposed contribution to `SYSE.22` together with the reason for doubting it and any commitments that constrain the alternatives. If the question is whether specific recipients may now use a configuration, carry the evidence about that configuration to `SYSE.14` with the proposed use and any terms the parties have agreed.
 
 Use `C.30.ASV` only when a structural description and its adequacy for a selected architecture use are current.
 
@@ -220,7 +221,7 @@ Reopen the affected linked claims when:
 - an observation in use calls an assumed contribution, condition or effect into question; or
 - a specialist result changes permission, feasibility, harm, value, or the participating Work arrangement.
 
-**Which decisions relied on the assumption you now doubt?** A change in the way people work can call for a different design, a different way of using the same system or a change to what the parties agree to supply. Follow the assumption into the tests and decisions that relied on it (`SYSE.19:4.1.2–4.1.3`). If today's unit still works, would the same test also pass an unsuitable one? Could it exclude a suitable alternative? Compare the units the old and proposed rules would select differently. Who would gain or lose by the change (`C.11.DUA:4.3`)? For a test that might miss the difference, check the criterion and the means of applying it separately (`C.41.QC:4.1–4.2`).
+**Which decisions relied on the assumption you now doubt?** A change in how the work is done can call for a different design, a different way of using the same system or a change to what the parties agree to supply. Follow the assumption into the tests and decisions that relied on it (`SYSE.19:4.1.2–4.1.3`). If today's unit still works, would the same test also pass an unsuitable one? Could it exclude a suitable alternative? Compare the units the old and proposed rules would select differently. Who would gain or lose by the change (`C.11.DUA:4.3`)? For a test that might miss the difference, check the criterion and the means of applying it separately (`C.41.QC:4.1–4.2`).
 
 Return to `SYSE.1` when the failed claim changes the immediate engineering subject or the product and use grounds. Distinguish those returns: a changed local scope can preserve the product SoI.
 
@@ -261,9 +262,11 @@ the imported record still shows ten unreserved units, but eight have since been 
 order needs six, while only two remain unreserved. A successful date recalculation leaves the proposed commitment
 unsupported. The plan can still serve as a proposal while the planners seek current stock information.
 
-If checking and reserving stock are separate operations, the other line could claim eight units between them even when the stock reading was current. Suppose delivery on the earlier date would fulfil the original order. How many more units does the order need for that date? In one operation, credit any usable reservation for this order, allow for other orders including promises still awaiting reservations, and reserve the balance needed to reach six or report a shortfall. Coordinate competing claims against the same stock. For example, if four of the ten units are due to the other line and the remaining six are already held for this order and available in time, no additional stock is needed.
+Before crediting any reservation, check what the recipient is requesting. Would early delivery fulfil the original order, or does the recipient want six more units? If checking and reserving stock are separate operations, the other line could claim eight units between them even when the stock reading was current. Make the check and reservation indivisible with respect to competing orders. Count only reservations that apply to the requested delivery. Allow for other promises, including those still awaiting reservations. Reserve the balance needed to reach six or report a shortfall.
 
-Check production capacity on the same basis. Confirm the earlier date only if both resources are secured until use. If the parties keep the original date, release the extra holds and preserve the original delivery arrangements. The manufacturer could use `ERP-Runtime-E3` to propose a schedule and mark it unconfirmed. `Planner-A` would obtain the confirmations and reservations. Suppose the manufacturer authorizes `Planner-B` to make the promise once the planners have established that the manufacturer can meet the date. The software can convey an authorized decision. Letting it make that decision would call for the manufacturer to delegate it.
+For example, four of the ten units are due to the other line. The remaining six are already held for the original order and available in time. Moving that order forward takes no extra stock. A request for six additional units would leave a shortfall of six.
+
+Check production capacity on the same basis. Confirm the earlier date only if both resources are secured until use. If the parties abandon a proposed change of date, preserve the original arrangements. Release a hold made for that proposal only if no remaining commitment needs it. A separate order for early delivery can still need its own reservations. The manufacturer could use `ERP-Runtime-E3` to propose a schedule and mark it unconfirmed. `Planner-A` would obtain the confirmations and reservations. Suppose the manufacturer authorizes `Planner-B` to make the promise once the planners have established that the manufacturer can meet the date. The software can convey an authorized decision. Letting it make that decision would call for the manufacturer to delegate it.
 
 This changes the proposed arrangement from software alone to the runtime working with the two planners. Check whether their organization qualifies as the intended System `PlanningSystem-P1`. A list of the participants and their records leaves their interaction open.
 
@@ -289,6 +292,7 @@ For a given reduction and duration, which occupied room could leave the selected
 ```text
 use claim: maintain the selected temperature range in occupied rooms. For each accepted request, also sustain the stated load reduction for its duration. Preserve access for maintenance and keep noise within any applicable nighttime limits.
 system-concept claim: with ControllerConfig-C2, the controller would estimate how long the rooms could stay within range at reduced power, limit cycling, allow quieter operation and support a local override. Compare cabinet positions for inspection access.
+existing commitments: HeatCare-7 owes the building operator the inspection result before the design decision. Allow time for any specialist assessment the operator needs. The operator and the grid company have yet to agree which requests for a reduction the operator will meet.
 main uncertainty: what the operator can establish before accepting a request, how quickly the override would work and whether it would end the reduction early. Check which noise limits apply and how much space the maintenance work needs. Night noise and cabinet clearance remain unmeasured. Remote monitoring is still a proposal.
 architecture question: which sensors, controls, communications and equipment could deliver both results with the proposed operating arrangements?
 reopen condition: new evidence changes the feasible reductions, the thermal response or the provisions for noise, access or monitoring
@@ -314,7 +318,7 @@ preferred concept always succeeds; keep the use claim open to revision and retur
 | `CC-SYSE2-2` | It SHALL identify the participating and affected subjects as far as the decision needs and retain any uncertainty about their identities. It SHALL state each decision-changing relation through the applicable FPF pattern. |
 | `CC-SYSE2-3` | It SHALL distinguish parthood, placement, interaction, use, ownership, authority, and affectedness when more than one is current. |
 | `CC-SYSE2-4` | Function-like wording SHALL identify the functioning needed for the proposed use and proposed bearer through `A.6.F` before architecture use relies on it. |
-| `CC-SYSE2-5` | A conforming use SHALL distinguish intended changes, predictions, commitments and simulated results from actual transformations. An actual transformation claim SHALL satisfy `A.3.4`. |
+| `CC-SYSE2-5` | A conforming use SHALL distinguish intended changes, predictions, commitments and simulated results from actual transformations. If the proposal affects an existing commitment, show what would fulfil it, what else would be due and who could agree to any change. An actual transformation claim SHALL satisfy `A.3.4`. |
 | `CC-SYSE2-6` | A conforming use SHALL distinguish a ConOps, use case, scenario, requirements document, model, diagram or other representation from the claims it presents. |
 | `CC-SYSE2-7` | Conditional expansion SHALL add only information that can change the current concept, architecture question, evidence use, or return. |
 | `CC-SYSE2-8` | The stop SHALL return what the use–concept connection supports for the receiving question, including any material unresolved premise. When architecture work is needed, it SHALL expose the grounded `C.30` or `C.32` question. |

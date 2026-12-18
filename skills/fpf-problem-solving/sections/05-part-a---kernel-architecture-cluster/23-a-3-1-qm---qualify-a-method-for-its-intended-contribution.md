@@ -166,6 +166,6 @@ Revisit an individual qualification when its conclusion turns out to depend on a
 - C.32.MWA.PP receives retained subjects only when combined Method, Work, allocation, support, description, subject, or cultural structures change the decision.
 - B.1.5.CM resolves a proposed whole; A.3.1.QM qualification supplies no whole identity, compatibility, or `methodPartOf` fact.
 - `C.11` or the applicable domain decision Method consumes the bounded individual results when a choice is needed.
-- C.18 supplies candidate generation when needed; G.5 supplies bounded Method-family and selector results.
+- If the work needs another Method, identify which contribution it must make. Use C.39 to develop a way to obtain it or C.40 to vary a candidate and test the result. Use C.18 to establish which candidates were produced or retained. G.5 supplies bounded Method-family and selector results.
 
 ### A.3.1.QM:End

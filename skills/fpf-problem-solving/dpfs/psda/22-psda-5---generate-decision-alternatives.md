@@ -67,7 +67,7 @@ A combination is a distinct candidate where interactions can change its conseque
 
 Keep a promising proposal available for inquiry and identify the conditions for commitment. For example, it may be ready for a bounded comparison, require a stated qualification, or be excluded by an applicable constraint.
 
-Use an adequate specialist result where it exists. If a consequential feasibility, allocation, transfer or security premise remains open, identify the affected candidate. Seek an outside contribution through `A.15.9` if its attainable use warrants the full acquisition burden under `C.11.DUA`. A gap in one branch can leave the others available.
+Use an adequate specialist result where it exists. If a consequential feasibility, allocation, transfer or security premise remains open, identify the affected candidate. Use `A.15.9` to establish what the specialist owes for that candidate. For any proposed extension, weigh the expected gain against the full cost under `C.11.DUA`. A gap in one branch can leave the others available.
 
 Use `C.17` to characterize a claim about novelty, diversity or usefulness. Use `C.18` for open-ended generation or stewardship of an archive or front. Use `C.19` for a live-pool policy question. Seek each contribution where the task needs it. The decision holder chooses among alternatives on the applicable grounds.
 
@@ -170,7 +170,7 @@ Differences in a formulation matter to choice when they change the available act
 - `PSDA.1` supplies formulation differences for candidate formation, not selected actions. `PSDA.3` supplies discriminating model claims, not the obtaining conditions they represent. `PSDA.13` supplies shared and contested inquiry claims only where they change the set; dissent remains explicit.
 - `PSDA.6:4.2` distinguishes desired ends from proposed means. When a missing alternative requires a new means combination, `PSDA.8:4.2.1` supplies backward construction and its forward test; return the candidate and its conditions to :4.3. `PSDA.8` may then consume the set for the named consequence comparison. Generation does not select.
 - `C.17`, `C.18`, `C.19`, and `C.38` supply characterization, generation stewardship, live-pool policy, and same-result construction only under their own use conditions.
-- `A.15.9` supplies bounded use of an outside-practice result and selection of a worthwhile further request. Direct holder and domain practices supply feasibility, mechanisms, protected conditions, and evidence.
+- `A.15.9` supplies the method for using a specialist result and distinguishing work due from work worth adding. Direct holder and domain practices supply feasibility, mechanisms, protected conditions, and evidence.
 - Use `C.11` for a later local choice over an adequate option set. Use an applicable source to establish a missing premise or return the specific gap.
 
 ### PSDA.5:End

@@ -403,7 +403,7 @@ Storage, inspection, citation, attachment, production, graph membership, or adja
 
 Recover `S_dep` from `E_dependent`, `S_base` from `E_base`, and `S_decl` from D. They are three uses of existing `ReferenceScheme`, outside r and its RelationSignature. G may designate exact endpoints, claim values, and declared names through those schemes; designation is neither occurrence obtaining, truth, nor historical participation.
 
-Keep claim-scope `widen`, `narrow`, and `refit` under A.2.6 when no local-sense translation is needed. Use `translate` only when scope membership must be expressed between exact local senses: require an obtaining F.9 Bridge between their exact `SchemeSenseCell` values, the separate affirmative claim for that translation's direction, rule, and tolerance, and the current A.10 or B.3 reliance branch. Scheme difference, same spelling, token reuse, or translation intent triggers no Bridge.
+When comparing claim scopes under the same local senses, check both directions of inclusion (A.2.6 §7.6). A refit preserves the extension. A change can both add and remove slices. Use `translate` only when scope membership must be expressed between exact local senses: require an obtaining F.9 Bridge between their exact `SchemeSenseCell` values, the separate affirmative claim for that translation's direction, rule, and tolerance, and the current A.10 or B.3 reliance branch. Scheme difference, same spelling, token reuse, or translation intent triggers no Bridge.
 
 Use A.6.3.RT when the dependency use depends on a changed representation language or reasoning medium. Recover exact source and receiving epistemes and their construction, preservation, loss, and admissible use when that reliance-facing use requires them.
 

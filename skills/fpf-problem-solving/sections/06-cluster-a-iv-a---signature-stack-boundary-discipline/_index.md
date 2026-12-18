@@ -17,7 +17,7 @@
 - [A.6.3.RT.OE - Construct an Operative Expression](13-a-6-3-rt-oe---construct-an-operative-expression.md) (430 lines) — Normativity: Normative
 - [A.6.3.NAR - Structure-to-Narrative Rendering](14-a-6-3-nar---structure-to-narrative-rendering.md) (462 lines) — Type: Specialization pattern
 - [A.6.4 - EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities](15-a-6-4---entityofconcern-retargeting-judge-a-bounded-use-acro.md) (255 lines) — Type: Definitional pattern
-- [A.6.P - Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](16-a-6-p---relational-precision-restoration---recovering-direct.md) (560 lines) — Type: Architectural (A)
+- [A.6.P - Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](16-a-6-p---relational-precision-restoration---recovering-direct.md) (561 lines) — Type: Architectural (A)
 - [A.6.P.RI - Recover Agent-Relative References for Action](17-a-6-p-ri---recover-agent-relative-references-for-action.md) (196 lines) — Normativity: Normative unless marked informative
 - [A.6.P.WMR - Relation Recovery for Method and Work Claims](18-a-6-p-wmr---relation-recovery-for-method-and-work-claims.md) (473 lines) — Plain label: recover the relation hidden by input, result, and handoff wording
 - [A.6.RCD - Relation Claim Derivation and Relation-Kind Admission](19-a-6-rcd---relation-claim-derivation-and-relation-kind-admiss.md) (398 lines) — Type: Kernel relation-foundation pattern

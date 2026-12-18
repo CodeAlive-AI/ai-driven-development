@@ -117,7 +117,7 @@ Build the possibilities the inquiry needs for addressing the problem or realizin
 
 A direction should say more than “train,” “buy,” “automate” or “hire.” State the prospective contribution, the holder change if any, necessary access and support, protected conditions and the transition that would have to become possible. One option may develop a capability; another may make an existing capability usable through better access; a third may obtain a qualified external contribution.
 
-Use C.40.DC to construct materially different directions and their support configurations. Obtain qualified holder, organization, AI and other subject results through A.15.9 for what the proposed changes would require. After one result/use/acceptance premise is stable, an applicable organizational Method can compare whole organizational obtaining arrangements. Before that point, forcing every lead into the same-result comparison would conceal the still-open opportunity question.
+Use C.40.DC to construct materially different directions and their support configurations. Use A.15.9 to establish what the available evidence covers for the subject of the proposed change and whether to request more. After one result/use/acceptance premise is stable, an applicable organizational Method can compare whole organizational obtaining arrangements. Before that point, forcing every lead into the same-result comparison would conceal the still-open opportunity question.
 
 Retain the obtaining baseline, a smaller repair, a staged direction or no change when they answer the inquiry. Do not count a fragment as a complete direction merely to populate a table, and do not discard a potentially useful contribution only because its supporting arrangement is not yet designed.
 
@@ -128,7 +128,7 @@ Retain the obtaining baseline, a smaller repair, a staged direction or no change
 
 Identify the premises whose absence would block the proposed transition or change its value. Typical dependencies concern holder capability, usable access, available support, resources and time, supplier contribution, acceptance, authority, safety or continuing Work. State who owns each premise and what result is adequate for this use.
 
-Use those results through the [A.15.9 result-acquisition Method](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md); do not perform an unqualified diagnosis or invent a supplier's answer. Inspect adequate existing results and retain the useful conditional opportunity. Select a new request only when its obtainable contribution warrants the complete acquisition burden for this inquiry.
+Use [A.15.9](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) to assess the available results. Leave a specialist judgement to a qualified contributor. Check the undertaking. What work is due even if you already know the answer? For a further inquiry you can decline, compare what it would establish with the full burden of obtaining and using the answer.
 
 For each material transition, state the starting condition, the proposed change, the enabling premises, the evidence and uncertainty, and what could prevent completion within the horizon. Keep the joint condition visible: two individually feasible steps may compete for the same performer's time, data access or budget. A chain is not feasible merely because each box sounds feasible.
 
@@ -137,13 +137,13 @@ Use the strongest supported wording:
 | Basis | Reachability claim or return |
 | --- | --- |
 | Qualified premises cover the necessary transitions and their joint limits for this holder and horizon | State the bounded reachability supported by those premises, including residual uncertainty and protected conditions. This is not an observed effect. |
-| A worthwhile candidate depends on a missing access, capability, support or resource result | Retain the conditional opportunity and state which reachability claim cannot yet be made. That can complete this use; request the premise only when its attainable contribution warrants acquisition. |
+| A worthwhile candidate depends on a missing access, capability, support or resource result | Keep the opportunity conditional and say which claim about reaching it remains open. That can complete the account of the opportunity. Check separately for work still due. |
 | A qualified condition rules out the proposed transition | Reject or revise the affected direction for that use; preserve another direction whose basis is independent. |
 | The holder's starting condition, required changes or enabling conditions are unspecified | Return an unresolved candidate. Name the missing condition or change and the evidence needed to establish it before claiming a reachable next step. |
 
 A person's capability envelope, an access/expression differential and a recovery test answer different questions. None alone selects an intervention or proves learning transfer. An AI benchmark, an organization allocation result and a provider promise have equally specific boundaries. Do not transfer one holder's mechanism or evidence to another by analogy.
 
-Obtain the human, AI, engineering or other domain result establishing which changes are feasible for this holder and horizon; keep reachability conditional while that result is missing. A curriculum sequence, an archive entry or a “zone of proximal development” label can help identify a possibility to investigate.
+To claim that the changes are feasible for this holder and horizon, obtain the human, AI, engineering or other domain result that establishes feasibility. Keep reachability conditional while that result is missing. A curriculum sequence, an archive entry or a “zone of proximal development” label can help identify a possibility to investigate.
 
 
 
@@ -158,7 +158,7 @@ Claim a changed possibility space only when it matters and the earlier and candi
 
 When choosing which opportunity or question to consider next, declare the receiving policy: relevant value, burden, delay, protected conditions and uncertainty. A partial comparison can be enough. A C.19 pool policy is used only when that pool and policy exist; there is no default explore/exploit setting.
 
-Return the useful opportunity and the unresolved distinction that limits it. Where the recipient needs a next inquiry question, state what its plausible answers could change. Before recommending a probe or request, compare its attainable contribution with its full burden and alternatives through C.11.DUA and A.15.9. A selected probe retains its feasibility, exposure, authority, and execution conditions; an inactive probe creates no request or omission record.
+Return the useful opportunity and the unresolved distinction that limits it. Where the recipient needs a next inquiry question, state what its plausible answers could change. Before recommending an additional probe or request, compare its attainable contribution with its full burden and alternatives through C.11.DUA and A.15.9. A selected probe retains its feasibility, exposure, authority, and execution conditions; an inactive probe creates no request or omission record.
 
 #### C.40.OCN:4.7 - Return the opportunity and reopen the affected premise
 
@@ -179,9 +179,9 @@ The account may return a qualified candidate, a conditional candidate with a mis
 
 Reconsider an opportunity when a relied-on problem, promise, source, holder configuration, dependency, protection, horizon or comparison policy changes. Map the change to the candidate claim and any retained stepping stone or downstream advice that used it. Preserve independent claims.
 
-For example, suppose the data owner in the constructed model case later qualifies only a narrower source set. Retain the receiving need and the manual-index direction. Narrow the model-assisted candidate to the permitted set; remove the unsupported representative-use reachability claim and request missing evidence only if its obtainable contribution to that broader use warrants the whole acquisition burden. No earlier actual Work is erased by this change of knowledge.
+For example, suppose the data owner in the constructed model case later qualifies only a narrower source set. Retain the receiving need and the manual-index direction. Narrow the model-assisted candidate to the permitted set; withdraw the claim that the broader use is within reach. If still considering that use, weigh the gain from additional evidence against its full cost. No earlier actual Work is erased by this change of knowledge.
 
-If the new source set also excludes the region that a candidate stepping stone was meant to open, revise or remove that retention rationale. Another retained candidate does not become invalid by association. If the proposed question can no longer change the recipient's decision, drop it. Choose a replacement only if another open question matters to work the recipient intends to pursue. An answer that settles the commissioned inquiry can close it.
+If the new source set also excludes the region that a candidate stepping stone was meant to open, revise or remove that retention rationale. Another retained candidate does not become invalid by association. An unchanged decision can still need new grounds. Drop an optional question when its answer can no longer affect the decision, its justification or any other intended use. Carry out promised work unless the undertaking has been validly changed or discharged. Report any obstacle to the responsible party.
 
 A factual change in one application does not automatically change this reusable Method. Reopen the Method's claims when evidence or a stronger practice line shows that its search, problem/promise construction, dependency reasoning, reachability rule or stop omits a material action. G.11 supplies source refresh; C.40.RQ requalifies an affected opportunity. A recurring failure of this Method returns to its maintainer.
 

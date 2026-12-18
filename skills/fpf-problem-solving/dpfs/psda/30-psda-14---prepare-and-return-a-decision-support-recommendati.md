@@ -54,7 +54,7 @@ If a material mandate, competence, conflict or admissibility condition cannot be
 
 #### PSDA.14:4.2 - Recover what the available premises support
 
-For every premise that can change the disposition, recover its claim, exact subject and configuration, source or supplier, applicable window, intended use, uncertainty and reliance limit. Inspect available results first. Use `A.15.9` to reuse an adequate result, retain its useful limit, or select a worthwhile obtainable missing contribution; use `A.10` when the source-to-use account remains implicit or a needed reproducible account is missing.
+For every premise that can change the disposition, recover its claim, exact subject and configuration, source or supplier, applicable window, intended use, uncertainty and reliance limit. Use `A.15.9` to establish which results each assessor may see, what each must still supply and which further requests are worth making. Rely on an adequate result within its limits. Use `A.10` when the source-to-use account remains implicit or a needed reproducible account is missing.
 
 Read a comparison as a result over particular alternatives under particular values, evidence and assumptions. A `PSDA.9` robustness result contributes where it can affect the advice or its grounds for the same configuration and horizon. It neither entails the whole recommendation nor authorizes the later decision. Preserve the `PSDA.6`, `PSDA.7`, `PSDA.8` comparison basis needed to interpret it.
 
@@ -218,7 +218,7 @@ The practice question is **how to return useful advice from qualified analysis w
 - `PSDA.11` supplies the bounded engagement question for the same subject and receiving use. Establish any mandate needed for this recommendation on its own grounds.
 - `PSDA.13` supplies material shared and contested claims. They inform the recommendation without settling the later choice.
 - `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8` supply the candidate, value, uncertainty and comparison results needed to interpret the advice. `PSDA.9` supplies robust regions, reversals and information priorities where they can affect the advice or its grounds for the same configuration and horizon.
-- `A.15.9` supplies qualified use and selection of worthwhile acquisition for external results; use `A.10` when the connection between a source and its use is unclear or a needed reproducible account is missing. Holder practices retain facts, Methods, protected conditions and conclusion authority.
+- Use `A.15.9` for reliance on an external result, any outstanding commission and the choice of further work. Use `A.10` when the connection between a source and its use is unclear or a needed reproducible account is missing. The agreement and applicable practice determine who chooses the Method and who may issue a conclusion.
 - Use `A.2.9` to assess what the recipient can use and which institutional effects communication can have. A later choice belongs to the authorized holder under `C.11` or the domain rule. A plan, performed work and its effects have their own conditions.
 - Use `PSDA.15` to examine later decisions, consequences, signposts or changed premises where follow-up is needed. For a claim that a decision or implementation occurred, use evidence of that particular act.
 - `CGOV.11` may use the recommendation and unresolved disagreement for the named corporate matter. Only the authority-holding System supplies the authorization Work.

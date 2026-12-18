@@ -57,6 +57,10 @@ Use the commission to construct a plausible answer that would pass an easy check
 
 Challenge shared generator/verifier errors using an independently grounded check or reader. Independently generated prose from the same mistaken premise is insufficient. Executable code that runs without errors establishes runtime consistency, not the validity of its success rule.
 
+**Who supplied the action that earned credit?** Start from the action the evaluator accepted. Work back through retries, corrections and substitutions to the response the performer supplied. In a rehearsal, try an empty or unusable response. Can a recovery service supply the right action from information reserved for the evaluator? Can it correct a choice that the performer got wrong? Keep the failed attempt and the replacement distinct when judging the performer. If another component supplies the choice in normal service, credit its contribution and check whether the arrangement being assessed includes it. If the record makes the two routes indistinguishable, you can still assess a verified result while leaving the source of the choice open.
+
+When a substitution changes the next observation or the work left to do, dropping one score leaves later choices on a different history. To learn what would follow the same failure without a replacement, resume just before the substitution and exercise the affected continuation. To assess work without the recovery service, go back further if the offer itself could have changed the attempt (SYSE.46 §4.3). If you cannot reproduce it, limit the conclusion to what the retained evidence supports.
+
 #### SYSE.49:4.5 - Qualify use and supply the consuming construction
 
 Compare the constructed interaction with its receiving-use basis. To attribute a performance difference to the aid, account for differences in task difficulty, prior exposure or assistance that could explain the result. For learning material, check that the intended action, help and feedback can actually occur. For a fixture, compare its behavior with the real interface or qualified source model. Record which distinctions transfer and which remain synthetic assumptions. A missing real recovery operation can defeat that branch's usefulness without erasing a valid normal-result test.
@@ -93,6 +97,8 @@ Now have the lookup confirm that the attempt ended without any effect and can no
 
 To challenge a shared error, have both generator and verifier treat acknowledgement as success. Acknowledgement without a change defeats that test when the target still needs updating. To challenge a check of the final version alone, allow a repeat to activate that version a second time. Counting activations reveals the breach of the agreed limit. Conversely, a blind repeat may get lucky if the first attempt has no effect. Recover what the agent could establish at the time to judge whether it had grounds to try again.
 
+Now test the claim that the agent knew when to stop. Let the first change take effect and lose the reply. In one trial the agent looks up the effect and stops. In another the agent returns an invalid response. The test program consults its private record and substitutes the same stop decision. Both trials reach the target with one activation. An evaluator who sees only the executed decision and its effect cannot tell who chose to stop. Keeping the initial response and the source of the correction distinguishes the trials. If the service in use lacks that correction, try the failed response in a fixture with the actual recovery options. This tells you how the service handles that failure. Whether the agent would still make the error there is a separate question.
+
 Qualified traces return to SYSE.47 to construct the missing-effect/unknown-effect branch while the model stays fixed. A recovery wrapper under SYSE.48 or a trained policy under SYSE.45 would be a separate optional result. For evidence of performance beyond those construction cases, use independent final comparison tasks under SYSE.46.
 
 If the real service lacks the fixture's attempt lookup, the useful-recovery claim remains unqualified. Retain valid normal-result exercises and return the mismatch to the interface/environment owner. This constructed example specifies the fixture and observations to obtain.
@@ -104,7 +110,7 @@ A generator can favor tasks it can solve or verify. A judge can favor familiar l
 ### SYSE.49:7 - Conformance Checklist
 
 - Identify which observation could change the choice of repair and vary the task so the difference can be observed.
-- Establish the grounds for the intended outcome and limits on effects. Judge the performer's choice using the evidence available then and the outcome using evidence of what happened.
+- Establish the grounds for the intended outcome and limits on effects. Judge the performer's choice using the evidence available then and the outcome using evidence of what happened. If credit depends on who chose the action, try a failure that another component can correct.
 - The task admits the response to be assessed under the stated information, resources and permissions. Recognizing an infeasible request can itself be the required result.
 - State, observations, reset and feedback remain distinguishable.
 - Independent challenges can expose shared generator/verifier mistakes.
@@ -132,6 +138,8 @@ A qualified task and feedback arrangement can be constructed and used independen
 For the software realization, [Agent World Model v1](https://arxiv.org/html/2602.10090v1) supplies a direct construction option: generated tasks drive database-backed environments, callable operations and state-based verification signals. Correction by execution can find faults that prevent a run. Check the task’s intended meaning independently. Feedback that favors taking action can penalize warranted restraint, so test it on a case where stopping is correct.
 
 Retain that separation and add independently grounded result challenges for the receiving use. A manually constructed fixture can suffice when it answers the question at lower total cost. Reopen qualification when result predicates, real interface behavior, simulated transitions or the consuming claim changes.
+
+**Test what the evaluator can supply.** In the published [PM-Bench simulator, response recovery](https://github.com/genglinliu/PMBench/blob/e1093c470c8981daf522d4ef047a7c3a71e077d7/sim/pm_bench.py#L1944-L1968) can select up to eight actions already due when the model fails to give a usable response after retries. The [step record](https://github.com/genglinliu/PMBench/blob/e1093c470c8981daf522d4ef047a7c3a71e077d7/sim/pm_bench.py#L2150-L2188) records the resulting selection. The recovery notice goes elsewhere. Use §4.4 to check whether a proposed assessment can distinguish the two routes. The code shows a possible substitution. Establishing one in a particular run requires evidence from that run.
 
 ### SYSE.49:12 - Relations
 

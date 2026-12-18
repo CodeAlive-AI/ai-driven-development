@@ -116,7 +116,7 @@ The team stops widening within its allowance because receiver inquiry can now di
 
 Mira has four months to explore a next contribution in engineering Work. She contrasts evidence review, where the receiver needs unsupported claim-to-test links found, with interface coordination, where specialists need incompatible assumptions surfaced. Reading technical documents occurs in both; their receiving results differ.
 
-She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. Either conditional lead can finish this inquiry; request further evidence only when its obtainable contribution warrants acquisition through A.15.9 and C.11.DUA. A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. Mira can stop with these questions without engaging an adviser.
+She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. For a request to suggest one possibility, either lead can suffice. If asked to compare them, Mira should supply the comparison or report what prevents it. To decide whether to seek extra evidence, weigh the difference it could make against the work of obtaining and using it (A.15.9 and C.11.DUA). A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. If Mira is exploring possibilities for herself, she can stop here without engaging an adviser.
 
 #### C.40.NU:5.3 - An adequate facility set is reused
 
@@ -159,7 +159,7 @@ A conforming search return:
 | --- | --- | --- |
 | Five brands, one possibility | The receiving use and mechanism remain unchanged. | Vary the contribution, characteristic, or support that could alter the inquiry. |
 | Idea-count target | Quantity says nothing about decision-bearing differences. | Name the difference each retained lead exposes and stop at useful coverage or a gap. |
-| Analogy as permission | Another configuration's demonstration supplies no local access or safety basis. | Retain the conditional lead; obtain the receiving practice's result when its attainable contribution warrants the burden. |
+| Analogy as permission | Another configuration's demonstration supplies no local access or safety basis. | Keep the lead conditional. Identify any required local assessment. Weigh the gain and cost of any additional inquiry. |
 | Protected constraint deleted | The attractive lead depends on an unauthorized change. | Keep the limit or investigate a separately authorized alternative. |
 | Infinite ideation | Generation postpones the receiver or evidence question. | State which answer would retain, narrow or reject the lead; obtain it when worthwhile, or finish with the conditional result or gap. |
 | Archive as value verdict | Retention is mistaken for a useful or non-dominated opportunity. | Name the archive's retention basis and keep worth and comparison separate. |

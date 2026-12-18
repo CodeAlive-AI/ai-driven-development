@@ -56,11 +56,13 @@ When a pattern is the proposed address, cite its complete current body and recov
 
 If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](../03-first-principles-framework-readme/_index.md) and [A.3.2](../03-first-principles-framework-readme/_index.md). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
 
-For a person, connect the contribution to representative later Work. “Use A.15.9 to formulate and rely on a bounded outside-practice result in evidence review” can specify a contribution; “finish A.15.9” cannot specify capability or transfer. A capability or transfer claim needs qualified evidence about this person, the later Work and permitted support; obtain that result from the relevant capability and subject practice before relying on it.
+To specify what an agent needs to learn, start with the contribution in later Work. The agent may have to perform a prescribed calculation on supplied data. If the task includes choosing what to examine, who will have to notice that a specialist result is missing? Who will identify the result that could settle the question? Evaluating a report selected by a colleague and finding the relevant report call for different evidence. Reading A.15.9 alone establishes neither ability. For a claim about capability or transfer, obtain evidence from the relevant capability and subject practices for this agent, the later Work and the support permitted there.
 
 #### C.40.DC:4.3 - Construct materially different directions
 
 Vary the change that could make the contribution possible. Useful contrasts include developing a capability, making an existing capability usable through access or support, obtaining a qualified external contribution, changing the work or interface, or changing the proposed contribution itself. They are prompts, not mandatory candidate families.
+
+Where a proposal depends on the performer's own judgement, trace the choice back from the result. What had someone already selected by the time the performer faced that choice? A tool may flag the relevant difference during the work. A performer may retrieve an earlier comparison of their own. Judging the highlighted difference can still take skill. To learn who first identified it, trace the selection back to its source. For example, when the task involves choosing evidence, keep the task fixed and compare access to the permitted sources, a selection made by a colleague and a comparison already made by the specialist. At which point would the work first stall without that help? The answer can suggest better access, practice in making the judgement or continuing specialist support. Where a direction combines several changes, establish what each must supply and whether they can work together.
 
 Distinguish two questions:
 
@@ -118,23 +120,25 @@ Reopen only the affected contribution, support, transition, comparison, or downs
 
 This constructed case concerns Mira's four-month exploration of useful engineering-review Work. The case assumes permitted example packages and a maximum of two inquiry hours per week. The stipulated review record identifies recurring delays from missing outside-practice premises. Her current ability to recognize those missing premises in representative Work is unknown. Independent acceptance, confidentiality, and sustainable workload remain protected.
 
-Where does a reviewer's decision stall? In this case another practice holds a premise the reviewer needs. The delay could arise because the result is hard to obtain or because the reviewer cannot tell which result would settle the question. Those possibilities suggest different directions for Mira's work. To develop the second, look for a way to recognize a missing premise, find an adequate existing answer and decide when a further request is worth its cost. [A.15.9, Use or Request a Bounded Result from Another Practice](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) supplies these operations. Recover its contribution to the actual review:
+Where does a review stall? Mira may know what she needs and lack access to it. She may have access and miss the question the specialist must answer. Or a specialist may already be answering that question for her. [A.15.9, Use or Request a Bounded Result from Another Practice](../07-cluster-a-v---constitutional-principles-of-the-kernel/24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) helps identify the work in each case.
 
 | Contribution position | What Mira would need to recognize or do in later Work |
 | --- | --- |
 | Situation | A review decision depends on an outside-practice result, but the available request names only a department, document, or tool. |
-| Move | Inspect an existing answer; use its supported contribution and material limit. Select a further request only when its obtainable contribution warrants the whole acquisition burden; preserve the supplier/receiver judgement boundary. |
-| First result | A useful supported answer with its material limit, a selected worthwhile result request, or a blocker. |
-| Stop/non-use | Finish at the useful answer and its necessary limit; use the direct domain Method when the substantive specialist answer is the whole question. |
+| Move | Establish what the available answer covers and who must still do what. For an optional inquiry, weigh the gain against the full cost of obtaining and using the answer. Leave the decision with whoever holds it. |
+| First result | A supported answer and its limit, a specific request for work due or worth adding, or an obstacle that prevents the review from proceeding. |
+| Stop/non-use | A qualified answer can finish the reviewer's inquiry. Check separately for an outstanding commitment. Use the specialist Method directly if the substantive specialist question is the whole task. |
 
-The pattern supplies guidance for the proposed contribution, not evidence of Mira's capability. The applicable human-capability and review-domain practices must establish representative performance, support, and transfer.
+For example, suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
+
+Use these differences to decide what to develop. Use the applicable capability and review practices to establish what Mira can do under the proposed conditions and what carries to later work.
 
 Two directions now differ materially:
 
 | Configuration question | Supported capability-development direction | Access-and-specialist-support direction |
 | --- | --- | --- |
 | Finite change | Add bounded representative practice with qualified feedback to Mira's current review arrangement. | Add a usable existing-result index and access to a specialist's bounded result, without presuming a new human capability. |
-| Intended contribution | Mira distinguishes a useful qualified answer from a stronger unsupported claim and selects a precise request when its contribution warrants acquisition in later review Work. | Mira can use a qualified available result and obtain a further contribution when the review justifies its acquisition. |
+| Intended contribution | Mira identifies what a review still depends on, judges what the available results establish and frames any needed request. | Mira obtains an applicable result through the index or a specialist and uses it within its limits. Establish which judgements each contributor makes. |
 | Necessary support | Permitted cases, competent feedback, challenge appropriate to the person, time, and a transfer check. | Purpose-specific access, a current index, a qualified supplier result, and a usable review interface. |
 | Transition and resource burden | Practice and feedback consume time before later use; feedback availability is not yet established. | Index preparation and specialist response consume effort; continuity and response conditions are not yet established. |
 | Protected and affected conditions | Review independence and confidentiality remain; feedback burden on colleagues must fit the same resource boundary. | Source custody and confidentiality remain; specialist demand must not silently displace other required Work. |
@@ -164,7 +168,7 @@ The return is a conditional configuration and two decisive questions: can the ac
 
 A team says “improve the model,” but its receiving-use failure may arise from the retrieval corpus, tool permissions, escalation path, or operating support. The team constructs a parameter-change direction and a changed-retrieval-and-oversight direction, each naming its model edition, data, tools, evaluation, and environment.
 
-A bare-model benchmark does not by itself qualify either tool-enabled arrangement. The receiving engineering and evaluation practice must establish any transfer basis for the intended configuration, characteristic, and use under `C.40.OC:4.5`. Otherwise the reading remains unknown and the direction retains that limit. A corresponding request follows only when its obtainable contribution warrants acquisition. Human curriculum or learning-transfer evidence does not qualify either AI change.
+A bare-model benchmark does not by itself qualify either tool-enabled arrangement. The receiving engineering and evaluation practice must establish any transfer basis for the intended configuration, characteristic, and use under `C.40.OC:4.5`. Otherwise the reading remains unknown and the direction retains that limit. Obtain any evaluation already required under the applicable terms. For an additional evaluation, weigh what it could establish against its cost. Human curriculum or learning-transfer evidence does not qualify either AI change.
 
 #### C.40.DC:5.4 - Direct same-result arrangement work is enough
 

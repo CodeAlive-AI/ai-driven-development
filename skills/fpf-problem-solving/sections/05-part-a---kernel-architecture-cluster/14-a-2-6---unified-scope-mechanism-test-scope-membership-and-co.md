@@ -27,6 +27,8 @@ For example, a workshop report supports a claim about checks made with a specifi
 
 In “every team signed”, the teams are the domain of the quantifier. Which teams signed is part of the content of the claim. In USM, a `U.ClaimScope` specifies the context slices where that claim applies. A single slice may include a claim about many teams. Checking that a slice belongs to the scope leaves the signatures to be established. To interpret “every” in an utterance, use C.39.QR:4.1.1.
 
+**When a promise concerns a share of the work**, establish the conditions under which the promise applies. Then identify the unit that its terms count (A.2.3 §7). For example, ten requests can have the same context slice. If each eligible request counts, the set of distinct slices loses the number of requests. For your own acceptance rule, F.12 §6.2 shows how to judge a share when eligibility is still open for some cases.
+
 Use source terms such as *applicability*, *envelope*, *generality*, and *capability envelope* with their domain meanings. When they designate an FPF scope value, identify its kind through the names above.
 
 **Cross‑references.**
@@ -281,7 +283,7 @@ An evaluation of `member(x, S)` is also separate:
 * a separately current C.2.1 result episteme may state `true`, `false`, or `unknown`;
 * evidence and freshness claims remain under A.10 and their direct governors.
 
-`unknown` reports that the evaluation cannot currently decide because a required selector, designation resolution, or translation input is unavailable. It does not mean `false`, does not exclude the slice, and does not create a third world-side membership state. A receiving guard abstains, narrows the attempted use, or follows an explicitly governed reliance policy; it does not rewrite the predicate.
+`unknown` reports that the evaluation cannot currently decide because a required selector resolution, designation resolution or translation input is unavailable. It does not mean `false`, does not exclude the slice, and does not create a third world-side membership state. A receiving guard abstains, narrows the attempted use, or follows an explicitly governed reliance policy; it does not rewrite the predicate.
 
 One exact `U.ClaimScope` participates in `ModelApplicabilityRelation` when model applicability is current. A declared `ModelApplicabilityInterval` belongs to an assertion or occurrence description. The actual applicability occurrence uses the maximal continuous extent over which its predicate obtains, as governed by A.1.1; the interval is not another direct participant.
 
@@ -347,6 +349,12 @@ For exact slice `x` and scope `S`, evaluate `member(x, S)`.
 * `unknown`: the available evaluation cannot decide; the guard abstains or follows an explicitly governed reliance policy without asserting exclusion.
 
 For a finite target set `T : ContextSliceSet`, `coversSet(S,T)` abbreviates `for every x in T, member(x,S)`. Scope-to-scope `scopeSubset(S1,S2)` instead means `for every x, member(x,S1) implies member(x,S2)`. A target set is neither a scope nor a substitute for one. There is no “close enough” membership and no implicit widening.
+
+**What is still unknown?** First ask whether you can identify the slice. For example, suppose all the selectors of an installation are known except which of two interface editions it used. Test both candidate slices against the claim scope. If both are members, the claim covers either installation condition. If neither is a member, neither permits you to rely on the claim. If one is a member and one is excluded, find which edition the installation used or state the conditional answers. If a check itself is undecided, keep that possibility open.
+
+This argument by cases can establish coverage. If the receiving rule also requires the installation's actual edition, identify it separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
+
+For a decision about several jobs, follow each unresolved fact through all the jobs it affects. For example, if the installation ran only one edition throughout a shift, identifying the edition used for one job settles that question for every job there during that shift. In your own count of missed jobs, preserve any such dependence (F.12 §6.2).
 
 Membership evaluation work, its inputs and A.6.1 bindings, an optional C.2.1 result episteme, and a C.29 table remain neighboring objects.
 
@@ -416,15 +424,22 @@ Observed mismatch, calibration error, and counterexamples are evidence about the
 
 #### A.2.6:7.6 - Δ‑Operations (Widen, Narrow, Refit)
 
-* **Δ‑G+ (widen).** Monotone expansion: `S proper-subset S-prime`. Every added slice requires direct support under the receiving use; a Bridge and affirmative translation-use claim can define a mapping but supply no such support by themselves.
-* **ΔG− (narrow).** Monotone restriction: `S′ ⊂ S`. Often used to remove areas invalidated by new findings.
-* **Refit.** A different expression or parameterization designates the same extensional scope after normalization (for example, changing units or factoring common predicates). Refit MUST NOT alter membership and does not create another scope value.
+**What changes for earlier uses?** Compare the old and proposed scopes on the same interpretation of their slices. Check both directions of inclusion. Which slices would lose coverage? Which would gain it? A single counterexample settles the failure of one inclusion. To establish inclusion you need grounds covering the whole set. If the evidence leaves either inclusion open, say which slices you can decide.
 
-**Refit (normalization).** A refit **MUST preserve membership** exactly: `extension_RS(S_after) = extension_RS(S_before)`, so both expressions designate the same scope value. Any change that alters boundary inclusion through rounding, unit conversion, or discretization is a ΔG± change, not a refit.
+* **ΔG+ (widen).** Monotone expansion: `S proper-subset S-prime`. Every added slice requires direct support under the receiving use; a Bridge and affirmative translation-use claim can define a mapping but supply no such support by themselves.
+* **ΔG− (narrow).** Monotone restriction: `S′ ⊂ S`. Often used to remove areas invalidated by new findings.
+* **Gains and losses together.** If each scope contains a slice the other lacks, the scopes are incomparable by inclusion. Identify the retained slices, the losses (ΔG−) and the additions (ΔG+). This amounts to narrowing to the intersection and widening from there. The comparison describes the two changes even if no intermediate edition existed. Check which earlier uses lose their grounds and establish direct support for the additions. For retained slices, check whether the claim and its support still hold there.
+* **Refit.** A different expression or parameterization designates the same scope after normalization. Refit **MUST preserve membership** on every slice. A change of units can meet that condition.
+
+For a refit, `extension_RS(S_after) = extension_RS(S_before)`. Compare the actual boundary values after unit conversion, rounding or discretization. If even one slice changes membership, use the two inclusion checks above.
 
 **Edition triggers.** A changed extension identifies a different scope value. A changed predicate expression with the same exact extension preserves the scope value but is a content change in the declaration or claim-bearing episteme that carries the expression; its direct governor decides whether another episteme edition is needed.
 
-**Discriminating cases.** Under one effective reference scheme, `20 °C <= temperature <= 30 °C` and the exactly converted `293.15 K <= temperature <= 303.15 K` have the same extension and can be related as a refit while designating the same scope. Replacing the inclusive upper boundary with `temperature < 30 °C` removes every slice exactly at `30 °C`; that one membership-boundary change identifies another scope rather than a refit.
+**Examples of a refit and a loss of coverage.** Under one effective reference scheme, `20 °C <= temperature <= 30 °C` and the exactly converted `293.15 K <= temperature <= 303.15 K` have the same extension and can be related as a refit while designating the same scope. Replacing the inclusive upper boundary with `temperature < 30 °C` removes every slice exactly at `30 °C`; that one membership-boundary change identifies another scope rather than a refit.
+
+**Example of changing both boundaries.** On the same temperature scale, move the supported range from `[20,30]` to `[22,32]` °C, holding the other selectors fixed. A job at 21 °C loses coverage. One at 31 °C needs support for the addition. At 25 °C both scopes cover the job. If the revision also changes the required accuracy, check the performance claim again even there.
+
+**Back to the proposed use.** A change to a claim about a provider's capability can leave the provider's commitments in force. Find out which promised jobs would need a different means of delivery (A.2.2, A.2.8). Conversely, different jobs can arrive under an unchanged scope. To assess delivery, recover the actual cases under the terms for the period (F.12).
 
 #### A.2.6:7.7 - Invariants
 
@@ -502,11 +517,11 @@ Name the claim-bearing episteme, `U.ClaimScope`, and target slice. The episteme,
 
 **EG-2 - Formality or evidence, only when current.** A receiving state may separately require a C.2.3 condition on expression properties, possibly abbreviated by a justified local threshold, or an A.10 freshness judgment.
 
-**EG-3 - Unknown evaluation.** When a required selector, designation resolution, or translation input is unavailable, return `unknown` as the result binding of the exact `evaluateMembership` application, or as the result of the directly governed evaluation when no reusable application is current. Abstain or follow the exact receiving reliance policy; do not assert `member = false`. Add a C.2.1 result episteme only when a named receiving use needs the conclusion to persist. Use A.15.PROD only when the current claim is that dated work first constituted that episteme.
+**EG-3 - Unknown evaluation.** Bind the exact slice, scope and interpretation basis before invoking the declared operation (§6.0). Where a required selector resolution, designation resolution or translation input remains unavailable, return `unknown` as the result binding of the exact `evaluateMembership` application, or as the result of the directly governed evaluation when no reusable application is current. Abstain or follow the exact receiving reliance policy; do not assert `member = false`. Add a C.2.1 result episteme only when a named receiving use needs the conclusion to persist. Use A.15.PROD only when the current claim is that dated work first constituted that episteme.
 
 **EG-4 - Translation.** When exact local senses differ, require the obtaining F.9 Bridge and the separate affirmative C.2.1 claim naming this scope translation's direction, rule, and tolerance. After the exact A.10 or B.3 branch supports reliance for that use, derive the scope with `deriveTranslatedScope(SourceScope, ExactBridgeOccurrence, ExactUseClaim, TargetReferenceScheme)`, then use that returned scope in `evaluateMembership`. Scheme difference alone does not select this branch.
 
-**EG-5 - Scope-value versus declaration change.** Widen or narrow only when the extension gains or loses at least one independently identified slice; that extension change identifies another `U.ClaimScope`. A changed predicate expression with the same exact extension is a refit: it preserves the exact scope value and may require another scope declaration or claim-bearing episteme edition under its direct governor. A result-record, table, or selected-structure change alone changes neither the scope value nor its declaration.
+**EG-5 - Scope-value versus declaration change.** Any change in the extension identifies another `U.ClaimScope`. Check for losses and additions separately (§7.6). A changed predicate expression with the same exact extension is a refit: it preserves the exact scope value and may require another scope declaration or claim-bearing episteme edition under its direct governor. A result-record, table, or selected-structure change alone changes neither the scope value nor its declaration.
 
 #### A.2.6:10.3 - Method–Work guard families (capabilities)
 
@@ -655,7 +670,7 @@ USM counters three recurring biases. First, a vague domain phrase can imply univ
 | **CC-USM-5 No membership occurrence by default.** | A.2.6 admits no membership-relation kind. A receiving use requiring occurrence identity needs an independently admitted direct relation with exact participant meanings, obtaining condition, recurrence rule and occurrence identity under A.6.REL. |
 | **CC-USM-6 Structure separation.** | A bare scope, slice, membership outcome, or displayed boundary never enters A.22 identity. An exact `U.ClaimScope` remains a participant of its independently governed `ModelApplicabilityRelation`; selecting that exact occurrence contributes through the relation-occurrence discriminator. Separately, an exact applied constraint claim may refer to that scope and contribute through the applied-constraint discriminator. Neither path makes the scope a constituent, a membership occurrence, or a second delimiter. |
 | **CC-USM-7 Applicability interval.** | One exact `U.ClaimScope` participates in `ModelApplicabilityRelation`; a declared interval stays in assertion or occurrence-description content, while the actual occurrence extent is derived from maximal continuous obtaining. |
-| **CC-USM-8 Set algebra.** | Combine conditions on the same slice. For successive stages establish compatibility of the required intermediate outcomes. For a promised output, apply §7.2 to establish completion and any deadline across the histories allowed by the promise, under the decisions and information available to the performers. Coverage by cases retains shared premises. A claim of independently supported areas through `spanUnion` meets §7.3. Widening, narrowing and refitting keep their §7.6 meanings. |
+| **CC-USM-8 Set algebra.** | Combine conditions on the same slice. For successive stages establish compatibility of the required intermediate outcomes. For a promised output, apply §7.2 to establish completion and any deadline across the histories allowed by the promise, under the decisions and information available to the performers. Coverage by cases retains shared premises. A claim of independently supported areas through `spanUnion` meets §7.3. Use §7.6 to check both inclusions, including changes with losses and additions. A refit preserves the extension. |
 | **CC-USM-9 Translation boundary.** | `translate` uses an exact obtaining F.9 Bridge plus a separate affirmative C.2.1 claim naming the use, direction, rule, and tolerance. A receiving guard requires A.10 `pass` for ordinary reliance or, when an actual named assurance claim is current, a B.3 `AssuranceResult` for the same use with `disposition=supported-for-use`; scheme or label difference, a profile, or a card supplies none of these. |
 | **CC-USM-10 Representation boundary.** | A set expression, query, table, graph, or diagram is a C.29 representation of an independently identified scope or evaluation result. |
 | **CC-USM-11 Time only when material.** | Name `gammaTime` and its membership boundary when time changes membership; never use implicit “latest.” A time-independent predicate need not inspect `gammaTime`; retain every selector already declared in the slice, and do not add one merely to complete a new declaration. |
@@ -668,7 +683,7 @@ USM counters three recurring biases. First, a vague domain phrase can imply univ
 | --- | --- | --- |
 | Context label as membership | A project, room, domain, or model-use label does not supply the exact slice selectors. | Name the exact `U.ContextSlice` and evaluate `member(slice, scope)`. |
 | Evaluation-created membership | Performing work or writing a positive result is treated as making membership true. | Keep predicate truth, evaluation work, result episteme, and evidence separate. |
-| Unknown as excluded | Missing data is coerced to false. | Return an `unknown` evaluation result and abstain, narrow the use, or obtain the missing input; persist it only when a named receiving use needs a C.2.1 episteme. |
+| Unknown as excluded | Missing data is coerced to false. | Bind the required inputs first (§6.0). When evaluation returns `unknown`, abstain, narrow the use, or obtain the missing input. Persist the judgement only when a named receiving use needs a C.2.1 episteme. |
 | `ScopeDelimitationRelation` rebound | Included and excluded slices are reified as direct occurrences. | Use the primitive membership predicate; admit no occurrence without the full A.6.REL identity settlement. |
 | Unbounded complement object | Every non-member is gathered into an exclusion entity. | State predicate false for the tested slice; do not materialize the complement. |
 | Table-created obtaining | A row, edge, query result, or diagram is treated as membership or scope identity. | Treat it as a C.29 representation of an independently declared scope or evaluation result. |
@@ -698,7 +713,7 @@ A correct USM use makes scope checks reproducible: every judgment names an exact
 * **Make membership conditions explicit.** Name the parameters, ranges and standard editions that affect membership. Ordinary prose can express the predicate when its meaning is recoverable; name `gammaTime` only when time affects membership.
 * **Factor common conditions.** Use Refit to normalize units and factor shared predicates while preserving membership.
 * **Partition support lines.** If you plan a **SpanUnion**, document independence up front.
-* **Publish supported scope.** When widening is needed, add only supported slices (ΔG+).
+* **Publish supported scope.** Identify lost uses and justify every added slice (ΔG+), including in a revision that also removes slices.
 * **Prepare needed translations.** When the receiving use needs a translation, establish the F.9 Bridge, then state the proposed use with its direction, mapping rule, tolerated loss and evidence plan. Establish the §7.5 reliance condition before using the mapping.
 
 #### A.2.6:16.3 - Minimal DSL snippet for scope blocks (illustrative)
@@ -728,7 +743,7 @@ The specification does not mandate a particular syntax.
 **Rules.**
 * **P1 (Expansion).** Profiles are macros: guards **MUST** expand them to explicit predicates before evaluating `Scope covers TargetSlice`.
 * **P2 (Edition).** Profiles are editioned. A changed predicate expression changes the profile declaration even when the exact scope extension is preserved; a changed extension additionally identifies another scope value.
-* **P3 (Explicit widening).** A profile update MUST NOT implicitly widen a carrier’s published scope; ΔG+ must be explicit in that carrier.
+* **P3 (Explicit widening).** A profile update MUST NOT silently add slices to a published scope. It MUST make the additions (ΔG+) explicit in each affected publication even when the update also removes slices (§7.6).
 * **P4 (Translation awareness).** If a profile expands to predicates whose exact local senses require translation, name the obtaining F.9 Bridge and the separate affirmative C.2.1 claim for that translation's direction, rule, and tolerance. The receiving guard must recover the current A.10 or B.3 reliance branch; a different label, scheme, profile, or Bridge Card alone is insufficient.
 * **P5 (No hidden context container).** A profile expands to predicates; it is not a context object, scope pattern, or additional scope kind.
 
@@ -748,7 +763,7 @@ When a scope-aware decision needs durable audit evidence, its C.2.1 result epist
 * **Evaluation outcome.** Record `true`, `false`, or `unknown`, plus the evaluation method or work occurrence when replay needs it.
 * **Separate guard outcomes.** Record work measures, qualification windows, formality, or freshness only when the receiving use checks them; none is membership.
 * **Translation evidence, only when triggered.** Name the exact obtaining F.9 Bridge, the separate C.2.1 claim with its polarity, use, direction, rule, and tolerance, and the exact A.10 or B.3 reliance branch. Record any observed loss as evidence rather than a Bridge identity field.
-* **Scope change.** Say whether the declared set widened, narrowed, or remained identical under refit.
+* **Scope change.** Which slices did the revision add or remove? It may have done both. If you report a refit, establish that the extension is unchanged (§7.6).
 
 #### A.2.6:17.2 - Illustrative USM use configurations
 
@@ -769,7 +784,7 @@ The following descriptions identify different uses; select the one needed by the
 
 #### A.2.6:17.4 - Risk controls (informative)
 
-* **Silent widening.** Require ΔG+ review; flag any scope increase without new direct support. A Bridge may translate supported conditions but does not supply support.
+* **Silent widening.** Review every addition (ΔG+), including additions masked by losses elsewhere. Flag any added slice without direct support. A Bridge may translate supported conditions but does not supply support.
 * **Opaque slices.** Disallow “domain” placeholders; enforce addressable selectors.
 * **Time drift.** Require an exact `gammaTime` boundary only when the scope predicate itself changes membership across time; keep qualification, calibration, recertification, data-age, and evidence-freshness windows under their direct guards.
 
@@ -915,10 +930,10 @@ These comparisons suggest two useful questions: which conditions matter to the r
 | Capability applicability        | **`U.WorkScope`**                               | **Work scope**                       | —                    | “capability envelope”, “operational applicability”, “operation scope” |
 | Time selector                   | **`Γ_time`**                                    | **Time selector**                    | —                    | implicit “latest”                                                     |
 | Exact local-sense translation | **Obtaining F.9 Bridge + separate affirmative C.2.1 use claim + current A.10 or B.3 reliance** | **Bridge, translation rule and tolerance, checked reliance** | — | automatic Bridge use or treating a loss score as permission |
-| Coverage by cases | Set union of supported scopes | Cases covered under the stated premises | inferring independent evidence from different cases |
-| Independent parallel support | **SpanUnion** | Union of independently supported areas | omitting an essential shared premise |
-| Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | intersecting the input of one stage with the output of another before relating them |
-| Scope edits                     | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**  | —                    | implicit widening                                     |
+| Coverage by cases | Set union of supported scopes | Cases covered under the stated premises | — | inferring independent evidence from different cases |
+| Independent parallel support | **SpanUnion** | Union of independently supported areas | — | omitting an essential shared premise |
+| Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | — | intersecting the input of one stage with the output of another before relating them |
+| Scope edits | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**. For incomparable scopes name both losses and additions. | — | implicit widening |
 | Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail of the description and intended treatment of the kind** | **D / AT** | establish scope separately from either annotation |
 
 **Naming rationale:**
@@ -934,7 +949,7 @@ These comparisons suggest two useful questions: which conditions matter to the r
 * When time changes membership, name exact **`gammaTime`** and its membership boundary; never say “latest.” A time-independent predicate need not inspect `gammaTime`, but keep every selector already declared in the slice.
 * When combining scopes, say which conditions apply to the same input, which reachable outputs must meet the next conditions, and which cases cover the claimed area. Reserve **SpanUnion** for independently supported lines.
 * When exact local-sense translation is current, say: **“through an obtaining F.9 Bridge and a separate affirmative C.2.1 claim for this direction, rule, and tolerance; rely on it only through the current A.10 or B.3 branch, then evaluate membership on the returned scope.”**
-* When widening or narrowing, write **“ΔG+ / ΔG−”**. If support for the affected slices changed, say what support was gained or lost. Use **“Refit”** for unit/parameter normalization only when the exact scope extension is preserved.
+* When widening or narrowing, write **“ΔG+”** or **“ΔG−”** respectively. When the scopes are incomparable by inclusion, report both changes (§7.6). If support for the affected slices changed, say what support was gained or lost. Use **“Refit”** for unit or parameter normalization only when the exact scope extension is preserved.
 
 ###### A.2.6:20.1.3.3 - Source-phrase comparison summary
 

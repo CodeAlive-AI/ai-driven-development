@@ -123,7 +123,7 @@ Four related questions can be recovered without a separate selectable entry for 
 
 `LIVE-WORK-STEERING` and `METHOD-RECOVERY` are ordinary examples for the same reason: each begins at one direct pattern and may stop at its first useful result or blocker.
 
-`PROFESSIONAL-RESULT` is also ordinary: it starts with `A.15.9`, tests an already-available result before any new request, and can stop at bounded reuse, the smallest missing-result request, or a blocker without a cross-pattern mantra.
+`PROFESSIONAL-RESULT` is another ordinary entry. Starting with `A.15.9`, a reader can use an adequate answer, identify work still owed, choose a worthwhile further inquiry or explain what blocks the work. Each of these results is available without a cross-pattern mantra.
 
 `COMMUNICATION-FOR-USE` starts with the communication and its intended use. Its ordinary explanation distinguishes interpretation, response, later action and effect, then opens a wording, representation, evidence, causal or repair question only when that question is needed. The reader can stop at a supported use or an explicit blocker.
 
@@ -216,7 +216,7 @@ Choose the pattern for your question:
 | "Which public title and edition cue, unit order, logical index, and practical Readme entry form should this FPF publication use?" | `E.11.PFP` |
 | "How is this all-in-one FPF edition candidate rebuilt from its selected sources without changing unselected predecessor content?" | `E.4.FPF`; use `E.4.PFIP` when accepted-source integration or predecessor continuity is claimed |
 | "Does this whole-FPF object realize the Pillars for a declared use?" | `E.2.DA` |
-| "How do FPF, a DPF, and a local framework depend on one another?" | `E.4`. State the dependency. Use `E.4.PFR` only for a named maintenance consumer |
+| "How do FPF, a DPF, and a local framework depend on one another?" | `E.4`. State the dependency. Add a record under `E.4.PFR` only when a named maintenance task needs one. |
 | "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
@@ -333,7 +333,7 @@ The current practical-entry declaration and the internal FPF quality, dependency
 
 - **Specializes:** `E.4` for work on the form of FPF.
 - **Builds on:** `E.2` Pillars through `E.2.DA` for whole-FPF adequacy.
-- **Coordinates with:** `E.4.PFR` when a named maintenance consumer needs a reusable relation, edition, dependency, publication, access, deprecation, or supersession record. Otherwise state the relation.
+- **Coordinates with:** `E.4.PFR` §3.1 to compare two passages that appear to define the same relation. State the relation directly. Only add a reusable relation, edition, dependency, publication, access, deprecation, or supersession record when a named maintenance task needs one.
 - **Coordinates with:** `E.4.DPF` and `E.4.DPF.DA` as sibling patterns for domain and local frameworks, not as FPF-level substitutes.
 - **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11`, `E.17` for first entry, projection, and publication or access use.
 - **Coordinates with:** `G.2`, `G.11`, `C.33`, `C.34`, and `C.35` for source, currentness, structural preservation, and admission of generated or discovered results for architecture use.

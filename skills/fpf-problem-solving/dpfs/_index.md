@@ -19,10 +19,10 @@ A Suite brings together constituent disciplines and explains how their knowledge
 
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.312 |
-| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.849 |
+| [Engineering](engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.331 |
+| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.850 |
 | [Foundational Thinking](foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.106 |
-| [Human Capability Engineering](human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.330 |
+| [Human Capability Engineering](human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.347 |
 
 For a goal or OKR question, open [GOALS](management-dpf-suite/goals/_index.md) directly within Management. Its complete language includes organizational OKR/CFR, human professional goals and AI work.
 
@@ -32,9 +32,9 @@ These ten standalone frameworks have their own files here. A shared folder group
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Decision Design (PSDA)](psda/_index.md) · [Markdown](psda/_index.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 19 | 0.849 |
+| [Decision Design (PSDA)](psda/_index.md) · [Markdown](psda/_index.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 19 | 0.852 |
 | [Research Method Practice (RMP)](rmp/_index.md) · [Markdown](rmp/_index.md) | Frame and design research, obtain and criticize evidence, synthesize sources and return a warranted knowledge claim. Choose units and comparisons to suit the question. | 11 | 0.576 |
-| [Explanation Design (EXD)](exd/_index.md) · [Markdown](exd/_index.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.205 |
+| [Explanation Design (EXD)](exd/_index.md) · [Markdown](exd/_index.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.209 |
 | [Narrativization and Narrative Studies (NSTD)](nstd/_index.md) · [Markdown](nstd/_index.md) | Develop and interpret factual, hypothetical or fictional narratives. For a commissioned explanation, connect the subject grounds to what readers can infer or decide as the narrative unfolds. | 10 | 0.439 |
 | [Implementation Facilitation (IS)](is/_index.md) · [Markdown](is/_index.md) | Help participants introduce, adapt or continue a practice under local conditions. Arrange support they can use and help them develop their capacity to lead future changes when that is their aim. | 7 | 0.215 |
 | [Economic Reasoning and Coordination (ECO)](eco/_index.md) · [Markdown](eco/_index.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 10 | 0.156 |

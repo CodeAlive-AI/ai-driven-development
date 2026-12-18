@@ -288,7 +288,7 @@ Reopen this comparison when a direct-source correction removes a load-bearing co
 | `A.15.8` | Governs the performance configuration of a Work or WorkPlan and its recovery. Its observation may support a configuration disposition here; this pattern does not absorb its relation tests. |
 | `E.23.CDI` | Receives the result when a governing instruction or an authorized choice selects capability development under the observed conditions. It retains limiting-contribution diagnosis, intervention, protected conditions, and representative transfer. |
 | `E.23` | Uses this pattern first only when the proposed object under improvement remains ambiguous because a capability may be available but inaccessible, unexpressed, unadapted, or unenacted. It retains the repeated object-improvement loop. |
-| `A.15.7` | May use the disposition as current information for a light next action during ongoing Work. It retains chooser, performer, authority, action, and feedback. |
+| `A.15.7` | The chooser can use the finding as current information for a simple next action in ongoing Work. Keep the chooser, authority, action, any allocation made or left open and the feedback needed distinct. |
 | `C.11` | May use the disposition as a premise when a current chooser and `OptionSet` exist and comparison or another probe can change the choice. It alone emits the `ChoiceResult`. |
 | `E.22`, `A.10`, `B.3` | Govern an explicit evaluation frame, evidence reliance, and assurance when a receiving use needs them. The probe record is not evidence or assurance by form. |
 | `E.10.LRN` | Repairs ambiguous learning wording; it supplies no substantive differential probe or holder-specific learning Method. |

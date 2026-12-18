@@ -36,7 +36,7 @@ A.10 governs evidence reliance; A.19.ULSAM governs a numerical aggregation. This
 
 Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](126-c-41---select-checklist-questions-for-a-work-result.md) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](109-c-39-rq---derive-criteria-for-a-method-in-use.md) when the missing criterion concerns a Method contribution.
 
-Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain.
+Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain. If the recipient must put the work right, what will they need to learn even when they already know it failed?
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
@@ -53,6 +53,10 @@ Choose a challenge whose answer could change the proposed reliance. Use cases wi
 Predict which answers those differences support before inspecting the checker output. Then compare the outputs with adequate grounds for those expected distinctions. A false pass and a false failure can have different costs; inspect both where they affect the work.
 
 Where a rubric may drive the verdict independently of the subject, also hold the subject facts fixed and change the question. Establish what answer the new predicate supports before asking the checker. A reversed condition can call for the opposite answer; if only wording changes and the question stays the same, the expected answer stays the same. This distinction tests responsiveness to meaning without requiring every wording change to reverse a result.
+
+**Would the same verdict leave different work to do?** One sufficient objection can settle whether to return an item. When the recipient must correct all the faults in scope from the findings, start with a case that already warrants return. Work out one way to correct the first fault. Add a second fault that would survive that correction. The expected verdict stays the same. Before seeing the report, work out what the recipient must now be able to find and correct. If detection itself is under test, leave the location and number of faults for the checker to discover.
+
+Try the repair using only the findings and the resources the recipient will have. Recheck each affected use. Could the recipient follow the advice and still leave a necessary correction undone? In a second test, keep the repair assignment, the team's resources and the visible failures fixed. Vary which failures the same correction removes. One recommendation can suffice for several faults if following it remedies them all. Accept a different repair that meets the same obligations. If the check falls short, distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient could do with it (A.10:4.6b).
 
 When a decision about the judging arrangement depends on whether an alternative would give adequate answers with less effort or interference, compare the alternatives on the grounded cases. A question about whether the existing arrangement can be relied on may already be settled by its observations or by a known failure.
 
@@ -120,9 +124,13 @@ For stored data, an adequate comparison of its values remains the cheaper starti
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 
+**Example of qualifying the findings for repair.** Keep the requirements for both storage and lookup. This time the stored identifier is `1` and lookup by `A17` fails as well. In one installation the lookup index is rebuilt from the stored identifiers after each correction. In the other, changing the stored item leaves the old key in the separate index until the team requests an update. The team has access to both the stored item and the index in each installation. The checker rejects both imports and tells the team to restore `A17` in the stored item.
+
+Suppose the wrong key is the only obstacle to lookup. In the first installation the usual rebuild restores lookup. In the second the team can follow the advice and correct the stored field, yet the retailer still cannot retrieve the item using the earlier order. One way to close the gap is to ask the team to restore lookup by `A17` as well. The team could correct the separate entry or arrange to regenerate it. Try retrieving the item from the earlier order as well as inspecting the stored field. To qualify advice for repair, vary what the correction reaches even when the failures look the same.
+
 **Example of testing a proxy under the intended conditions of use.** For a workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
 
-In both constructed examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
+Across these examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
 
 ### C.41.QC:6 - Bias-Annotation
 
@@ -137,6 +145,7 @@ Inspect the qualification's claim and probes:
 - Which conclusion is needed about the subject? What does the criterion settle, and what can the checker actually establish?
 - What grounded comparison, subject rule or counterexample warrants reliance over the intended cases?
 - Have false passes, false failures and unresolved observation been interpreted at their costs?
+- When the recipient relies on the findings for repair, which faults could remain after following the advice? What happens when the same visible failures require separate corrections?
 - Which contributions must be independent, and what establishes that independence for the observations, the evaluators’ judgements or both?
 - Is the resulting reliance bounded, with material change and counterexample triggers for reconsideration?
 

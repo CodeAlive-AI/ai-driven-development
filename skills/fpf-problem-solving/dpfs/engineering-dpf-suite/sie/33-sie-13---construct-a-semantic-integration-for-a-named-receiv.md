@@ -163,7 +163,9 @@ An A-only answer requires `4 + 3 = 7` requests before retries. It is a candidate
 
 If matching implementation and use evidence establishes those remaining obligations, SIE.10 can qualify the A-only branch. The receiver then decides what action an incomplete answer permits. If both providers instead become mandatory, the same seven-request branch no longer answers the contract. Return the stop and the needed change: an access-owner decision altering the allowance, or a demonstrated implementation reduction that preserves the meanings and trace.
 
-If the allowance changes from ten to twelve, the full arrangement becomes possible on the stated minimum request count, but its retry and other service conditions still need comparison. Reuse unchanged semantic premises; reopen the affected realization and receiving-use evidence. These numbers are construction assumptions, not measured provider performance.
+**What if the buyer changes the question?** For example, the buyer might now ask only whether A had at least eight free at T under the stock rule in SIE.6:5. With twelve on hand, it suffices to establish whether at most four of those twelve units were reserved at T. In the seven-request arrangement above, can the service obtain that answer, keep the readings consistent at T and cover any extra trace and retries within the three remaining requests? Determine the cost from the permitted operations. A yes or no answer can take several requests. Even a successful check for A would leave B's quantity missing from the original comparison.
+
+For the original two-provider question, if the allowance changes from ten to twelve, the full arrangement becomes possible on the stated minimum request count, but its retry and other service conditions still need comparison. Reuse unchanged semantic premises; reopen the affected realization and receiving-use evidence. These numbers are construction assumptions, not measured provider performance.
 
 #### SIE.13:5.3 - An unchanged field with a changed meaning
 

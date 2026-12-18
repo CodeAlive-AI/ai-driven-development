@@ -48,7 +48,7 @@ The analysis described here narrows C.19.2's method claims to consequence-guided
 
 The normal short path uses the already selected A.7.1 analysis method as its one apparatus. It begins from an engineering subject, subject predicate, and the pattern content locating that predicate; subject and predicate are inputs and constraints, not apparatus candidates.
 
-Use `C.18` only when the work requires generating or reframing alternative analysis methods, models, formalisms, or other direct-kind apparatuses for the same declared use. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
+If the analysis needs a different method, model, formalism or other apparatus for the same declared use, identify what the alternative must let you establish. Use `C.39` to develop a missing way to establish it or `C.40` to change an available apparatus and examine what follows. Use `C.18` when you need to establish which alternatives were produced or kept, or which belong on the current front. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
 
 Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 when tool-call enactment planning is the remaining question.
 
@@ -173,7 +173,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 
 ### A.7.1:12 - Relations
 
-- **Description-level specialization:** A.7.1 narrows the method claims stated by `C.19.2` to ontology analysis. It retains the use, problem-facing result, guarantee, horizon, useful threshold and stop/reopen conditions. On the ordinary one-apparatus path, the selected analysis Method is the apparatus and the engineering subject and its rule are inputs. Alternative generation and choice use C.18/C.11 only under §4.1. Description membership and Work use the separate conditions in §0; this description-level relation alone establishes no relation between the described Methods.
+- **Description-level specialization:** A.7.1 narrows the method claims stated by `C.19.2` to ontology analysis. It retains the use, problem-facing result, guarantee, horizon, useful threshold and stop/reopen conditions. On the ordinary one-apparatus path, the selected analysis Method is the apparatus and the engineering subject and its rule are inputs. Section 4.1 distinguishes developing another apparatus, accounting for the alternatives and choosing among eligible ones. Description membership and Work use the separate conditions in §0; this description-level relation alone establishes no relation between the described Methods.
 - **Consumes:** `A.7.CP` claim content when load-bearing; uses `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs the reasoning-basis account under §4.4.
 - **Coordinates with:** `A.7.2` when a material cross-pattern premise conflict is current; neither method is the other's parent or source of premise truth.
 - **Returns to:** direct relation, local system-role-kind, assignment, System, state, capability, Method, Work, responsibility, evidence, temporal, structural, and domain patterns for the claim being repaired.

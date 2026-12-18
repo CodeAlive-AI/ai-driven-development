@@ -15,4 +15,6 @@ A boundary statement can be used to:
 
 If the participants, conditions or grounds of these claims remain unclear, recover those values before relying on the statement. Resolve factual disagreements using evidence about the disputed claim. Where the governing terms entrust a decision to a particular party, use its effective decision or obtain one when the commission calls for it.
 
+For example, can the replacement service in §13 itself check the full register? A provider could undertake to deliver the marks by the team's deadline and arrange for the registrar to supply them. To establish what happened, find who checked which edition of the register, who sent the marks, when the team received them and what it did with them. Who may authorize reuse of an earlier revision? In other agreements, separate these questions wherever they affect what the recipient can rely on.
+
 Use FPF’s boundary guidance, especially the `A.6` family, to distinguish the claim kinds and their grounds. Unpack a contract line, interface statement, API schema, compliance note or safety-case sentence into definition, admissibility, commitment, evidence, work effect, publication and decision components as needed. A compact statement is sufficient when the intended reader can recover its participants, conditions and practical effects.

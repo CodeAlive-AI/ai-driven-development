@@ -35,6 +35,8 @@ When candidate generation and qualification collapse, downstream mapping code in
 
 Separate candidate discovery, direct relation judgment, and bounded-use qualification. For each row, identify exact source-local endpoints, state the relation or incompatibility and orientation, establish it from the evidence applicable to those endpoints and use a counterexample when it distinguishes disputed relations, then decide whether that relation may support the named use under a stated loss boundary. Keep the direct relation and its use qualification independently inspectable.
 
+**Would the answer change if the definitions stayed fixed?** A new assignment in a plan can connect different items while both vocabularies stay the same. Establish that link from the applicable plan and qualify the items it identifies (SIE.5). To compare meanings across practices, identify what each expression means under its own rules. Where the comparison depends on a semantic relation between different local interpretations, use F.9. Identify the two exact sense cells, test the proposed relation and justify the direction and permitted loss for this use. The SIE row can refer to these results. A term row (F.17:6) serves a separate need to cite a naming decision.
+
 #### SIE.4:4.1 - Pattern-Use Unfolding
 
 1. **Take the question from the contract.** State the receiving answer and why this endpoint relation can change it.

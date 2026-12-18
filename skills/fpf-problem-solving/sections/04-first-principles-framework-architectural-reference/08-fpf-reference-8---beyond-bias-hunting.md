@@ -2,10 +2,14 @@
 
 Recognizing cognitive biases—such as confirmation bias, availability bias, planning fallacy, fixation and groupthink—can help diagnose recurring failures in judgement.
 
-Diagnosing a recurring error leaves a constructive question: what arrangement of reasoning and work would prevent it or expose it when it matters?
+When the same error recurs, ask how the work could produce it even with a careful performer. Where could someone prevent it or discover it while it still matters?
 
-FPF provides distinct accounts of method description, plan, performed work, evidence and result, with rules for relating them. For a dashboard, recover which claims it presents and what evidence, assurance, gate result or decision the intended use requires. For options, form candidates, compare their characteristics, choose when warranted and refresh retained alternatives.
+For example, a reviewer always recommends the incumbent design. Which alternatives reached the reviewer? A program may have generated only variants of the incumbent. A filter may have suppressed its rivals. Or the reviewer may have received the other designs and dismissed them. All three accounts fit the same recommendation. The incumbent might even deserve to win.
 
-The constructive task is to organize reasoning so that its subject, claim kinds, support, publication uses, decisions and Work remain distinguishable and connected. The relevant methods explain how to obtain and connect these contributions and how to revise them when their premises change.
+In a trial, take a design that qualifies for review. Can the program produce it? Submit the design to the filter even if the program omitted it. Can it reach the reviewer on its own? Could the filter drop it if the incumbent arrived first? Try the two together in each permitted order. With many designs, if the filter keeps just the first in each group, mark the eligible rivals. C.40 §4.2.2 shows how to find an order that suppresses all of them or establish that none can.
+
+With a rival in hand, how does the reviewer justify the recommendation? Compare that reasoning with the agreed criteria. More than one step can stand in the way. A successful trial establishes what can pass under those conditions. Use the submissions and decisions from the earlier review to establish what happened there. If only a dashboard survives, find out which events its figures count. Could different records of proposals and refusals give the same totals? What decision would those totals support (§16.7.2)?
+
+In general, distinguish what the method description allows, what the plan calls for and what the participants actually did. For each decision, establish what the evidence supports and who can act on the result. Revise the operation or the means of performing it where the loss occurs.
 
 The useful next result may be a clearer problem, a justified comparison, a workable method, a revised physical arrangement or an explanation another practitioner can use. Create a card, model or report when that is the result needed.

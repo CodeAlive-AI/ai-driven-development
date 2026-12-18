@@ -64,6 +64,8 @@ Include a source revision, a consequential exception, an unresolved effect and a
 
 When the task, applicable source, effect status, tool contract or receiving contribution changes, keep what still supports the next step and rebuild the affected material. Preserve the raw return needed to diagnose a failed summary and its permitted source access. If a needed original is missing, seek it from a source that can supply it or report what remains unavailable. A new summary cannot supply evidence from the missing original.
 
+**Did all the work due on this occasion survive?** Start with the commitments in force before the view was prepared. Compare them with what reached the performer and then with what the performer did. For example, give two current commitments the same trigger and include an obsolete version of one. Can the performer recover both current commitments without reviving the obsolete one? Hold the trigger fixed and change which version is in force. Then keep the version fixed and move the trigger. Finally cancel one commitment while leaving the other due. This can reveal a view that returns only the first match or treats cancellation of one item as cancellation of the occasion. If a current item reached the performer in usable form and in time but the action was missed, investigate recognition and execution before revising retrieval (A.15.8 §4.2.1).
+
 SYSE.46 qualifies wider configuration reliance. Stop when this working arrangement supports the bounded use, or return the precise unrepresentable or unavailable contribution. A successful next step alone establishes neither persistent memory quality, human acquisition nor parameter learning.
 
 ### SYSE.52:5 - Archetypal Grounding
@@ -111,7 +113,7 @@ A familiar author may reconstruct an omitted condition from memory and miss the 
 - Exact, summarized, pointed-to and omitted material have consequence-based reasons.
 - Source returns and decisive exceptions are recoverable within actual access and budget.
 - Tool filtering retains the applicable recovery path without inventing permission.
-- When a possible loss or changed condition matters, its effect on the next continuation has been checked or named as unresolved.
+- When a possible loss or changed condition matters, its effect on the next continuation has been checked or named as unresolved. When one event can bring several commitments due, check which of them reached the performer.
 - The fuller available account retains its promised content.
 
 ### SYSE.52:8 - Common Anti-Patterns and How to Avoid Them

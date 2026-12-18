@@ -31,7 +31,7 @@ Use `A.1.STM` when the project needs a connected account. Start with the use to 
 
 **What goes wrong if missed.** A claim attributes revision Work to a document, gives a theory physical ports, or treats a list as an organization. A lathe that changes a workpiece is treated as its containing whole without an obtaining part-whole relation. An architecture claim lacks the holon whose structure is selected.
 
-**What this buys.** FPF gets one compact part-whole foundation without turning every whole into a physical system: identity starts at `U.Entity`; part-whole treatment starts at `U.Holon`; acting work attaches to `U.System`; claim-bearing knowledge is carried by `U.Episteme`; method holonhood is governed by `U.Method`; other admitted holon kinds keep their own subject patterns.
+**What this buys.** You can start with the same part-whole test across fields, even when the whole you are studying is a theory or a Method. Identify the entity (`U.Entity`) and establish what makes it a whole with parts (`U.Holon`). Attribute action to a `U.System` and claim content to a `U.Episteme`. For a whole Method and its submethods, use `U.Method` under A.3.1. Other admitted holon kinds have their own subject patterns.
 
 **Not this pattern when.**
 
@@ -63,7 +63,7 @@ Other admitted holon kinds are not created by title, by filling one locally name
 Without A.1:
 
 1. **System-bias spreads.** Physical and operational assumptions are projected onto epistemes, descriptions, theories, documents, dashboards, and source records.
-2. **Epistemes become agents.** A document, model, theory, pattern, or report is said to decide, promise, authorize, perform work, or revise itself.
+2. **Epistemes become agents.** A document, model, theory, pattern, or report is said to know, decide, promise, authorize, perform work, or revise itself.
 3. **Collections become collectives by wording.** A collection is treated as an acting whole without establishing its constituent relations, assembly and acting eligibility.
 4. **Transformation becomes containment.** A system that changes another holon is treated as the larger whole containing it, or as standing in a part-whole relation to it, merely from that interaction.
 5. **Architecture loses its grounding holon.** A structure, view, graph, diagram, or architecture claim floats free of the holon whose selected structure is under concern.
@@ -73,8 +73,8 @@ Without A.1:
 
 | Force | Tension |
 | --- | --- |
-| Universal root vs domain comfort | Practitioners know words such as system, model, product, team, document, program, and discipline; FPF needs a cross-domain root that does not import one domain's assumptions. |
-| Identity vs composition | A thing can be individuated before FPF knows whether it has parts or belongs to a larger whole. |
+| Universal root vs domain comfort | Terms such as system, model, product, team, document, program and discipline are familiar within a field. A starting point for use across fields must leave open which of their assumptions apply. |
+| Identity vs composition | You can identify an entity before you know whether it has parts or belongs to a larger whole. |
 | Acting vs claim-bearing | Systems can be classified by local system-role kinds, perform Work, and participate in separately governed system-role-assignment, Method-enactment, plan-use, publication, citation, comparison, or reliance relations. Changed claim content identifies another episteme under C.2.1. |
 | Open-world modeling vs premature completion | A holon slot can be relevant even when not yet filled; omission means "not current or not recovered", not absence in the world. |
 | Collection usefulness vs collective agency | Collections can have characteristics of the whole without being acting systems. |
@@ -128,7 +128,7 @@ Dated classification work belongs to `A.15.1`. When a reusable typed recognition
 
 When another use must inspect or cite the judgment, identify an optional C.2.1 classification-assertion or evaluation-result episteme whose EntityOfConcern is the candidate. State the kind, criterion, evaluation frame, judgment and its grounds. A positive assertion needs the six components and the kind-specific condition. For `false`, show why the requirements cannot all hold for this candidate. A failed condition suffices. Evidence can also exclude every admissible way they could hold together while leaving open which individual condition failed. For `unknown`, identify what remains unresolved and how it limits the judgment.
 
-A person or system performing the receiving work separately decides whether to rely, decline to rely, defer, or reopen. Evidence and assurance relations support or warrant assertion claim content. Use G.11 to test whether the selected assertion edition is current. `B.2` addresses the different question whether the existing whole is no longer the right EntityOfConcern for a receiving use. A.1 recognition alone does not establish a B.2 whole-reidentification claim or select B.2.
+The agent responsible for the next decision can rely on the judgment, decline to rely on it, defer the decision or reopen the question. Evidence and assurance relations support or warrant assertion claim content. Use G.11 to test whether the selected assertion edition is current. `B.2` addresses the different question whether the existing whole is no longer the right EntityOfConcern for a receiving use. A.1 recognition alone does not establish a B.2 whole-reidentification claim or select B.2.
 
 Return the judgment to the original decision. Recognition can supply the systemhood premise for a project. If that premise is required and unestablished, the recipient can withhold reliance while membership remains open. A negative classification is warranted once the grounds exclude joint satisfaction. The identity of a particular missing component may remain open. Materialize an assertion only when the downstream task must inspect or cite it. A.1.STM takes up the separate project question.
 
@@ -146,7 +146,7 @@ Current accepted holon-kind examples are:
 
 A project-local holon classification names its concrete C.3 `U.Kind`, the A.1 criterion, any kind-specific criterion, and the direct patterns for the construction facts it uses. A proposed public `U.*` holon kind first passes `E.24.UK` and gains one subject pattern. Before relying on a claim that depends on the candidate being a holon, recover its candidate-side criterion.
 
-Candidate recognition is decided by the six candidate-side constructive components in A.1:4.2, not by agentivity, wording, evidence availability, or a B.2 whole-reidentification result. Grounding work selects the participating objects from the surrounding practice or world, fixes their boundaries, identifies constituents and part relations, recovers the assembly and reidentification rule, and tests the resulting characteristic of the whole and larger-assembly compatibility. Relations may arrange, constrain, assign, qualify, or describe constituents; those relations do not become constituents by that fact.
+To recognize a candidate as a holon, establish the six components in A.1:4.2 and any conditions for the kind you claim. A name, evidence of action or a B.2 finding alone cannot establish holonhood. Identify the participating entities and their boundaries. Establish which are constituents, how they form this whole and what preserves its identity. Test the resulting characteristic of the whole and compatibility with a larger assembly. What you can establish depends on the evidence available to you. What constitutes the whole can remain the same as that evidence changes. Relations may arrange, constrain, assign, qualify, or describe constituents; those relations do not become constituents by that fact.
 
 `U.Method` and a local system-role kind are not decided by whether they act. `U.Episteme` already shows that a non-agentive object can be a holon. `U.Method` is a non-agentive holon kind: submethods can compose into whole methods with their own preconditions, effects, invariants, interfaces, constraints, and assurance hooks, and a whole method can participate in a larger method. A step label or step description is not a method part by label: first recover a `U.Method` submethod rather than a method-description node, order relation, work-plan item, or work occurrence.
 
@@ -207,7 +207,7 @@ Use A.14 and the direct relation patterns to identify collection belonging and a
 
 Systems, epistemes, methods, dated work occurrences, and disciplines are admitted holon kinds under their direct patterns. C.13 may describe their construction only after those patterns identify the parts and whole-forming relations for the candidate. A selected `U.Structure`, including `BoundedModelUseStructure`, organizes already identified relations for a use; selecting or drawing that structure does not establish constructive part-whole relations or that its constituents form a holon; it supplies neither acting eligibility nor a B.2 whole-reidentification result.
 
-FPF avoids unrestricted composition. A set of nearby objects, graph, diagram, system-role-kind or assignment bundle, method algebra, work breakdown, or source table does not become a holon merely because it can be listed or represented as a whole. Several independently identified transformations likewise do not become parts of one composite transformation from shared timing, a changed referent, a method or work decomposition, or a C.13 trace. When the work requires positive transformation composition or transformation holonhood and no direct composition pattern supplies the candidate whole, constituents, contribution, compatibility, and reidentification rule, retain the blocker and stop before A.1 classification.
+The criterion excludes unrestricted composition. A set of nearby objects, graph, diagram, system-role-kind or assignment bundle, method algebra, work breakdown, or source table does not become a holon merely because it can be listed or represented as a whole. Several independently identified transformations likewise do not become parts of one composite transformation from shared timing, a changed referent, a method or work decomposition, or a C.13 trace. When the work requires positive transformation composition or transformation holonhood and no direct composition pattern supplies the candidate whole, constituents, contribution, compatibility, and reidentification rule, retain the blocker and stop before A.1 classification.
 
 #### A.1:4.9 - Slot Filling Does Not Create A Kind
 
@@ -261,7 +261,7 @@ This schematic illustration concerns Newtonian gravitation in one selected editi
 
 For a theory, supply the constituent identities and an independently obtaining direct episteme-part or claim-composition predicate before drawing the recognition conclusion (C.13:5.3). A textbook publication can make this edition available, but the publication form and the episteme that describes the composition method do not create the theory's compatibility or holonhood. Classification work may evaluate the criterion and a separate C.2.1 assertion may state the result; evidence, warrant, edition currentness, receiving reliance, and any B.2 whole-reidentification question remain separately governed.
 
-A system under a `U.SystemRoleAssignment` may explain, publish, compare, or use this episteme through separately governed Work and relation occurrences; the assignment alone establishes none of those acts. Revision Work yields another episteme, with any edition relation tested separately.
+A system under a `U.SystemRoleAssignment` may explain, publish, compare or use this episteme. Use the applicable Work and relation patterns to establish each act separately from the assignment. If a revision changes the claim content, identify the resulting episteme under C.2.1 and test any edition relation separately. Reprinting the same claims with the same meaning on different pages can leave the theory intact.
 
 #### A.1:5.3 - Fleet As Collection Or Acting Collective
 
@@ -271,9 +271,11 @@ If a source says "the fleet responded", determine whether it reports actions of 
 
 #### A.1:5.4 - Lathe Changing A Workpiece
 
-A machinist turns a bushing from 32 to 30 mm outside diameter. Both measurements refer to the same workpiece. The cut changes its outer surface. When the machinist removes the bushing, the lathe stays in the workshop; it was the means of machining it.
+A machinist uses a lathe to turn a bushing from 32 to 30 mm outside diameter. Both measurements refer to the same workpiece. The cut changes its outer surface. When the machinist removes the bushing, the lathe stays in the workshop. Using the lathe to cut the bushing establishes no part-whole relation between them.
 
-Use `A.3.4` to identify the bounded transformation from the changed referent, extent, boundary conditions, actual change facts, and continuity rule. Use the direct subject patterns for the lathe's participation, method, dated work, work-to-change facts, and evidence. Use A.14 or C.13 for part-whole only when a grounded part relation independently obtains.
+Use `A.3.4` to identify the bounded transformation from the changed referent, extent, boundary conditions, actual change facts and continuity rule. To connect this cut to the change in diameter, establish when the tool engaged this workpiece and what material it removed (A.12 §5.3). A feed command alone cannot establish contact.
+
+Who chose the feed? A machinist could have set it or used a program in which someone else had selected it. Trace the setting used for this cut back to whoever had and exercised that choice (A.15 §4). The finished diameter alone cannot tell you who chose the feed. If you also attribute Work to the lathe, establish its assignment and performance separately (A.13, A.15.1). Use A.14 and C.13 for any independent claim about how parts form a whole.
 
 #### A.1:5.5 - Stop Before A Whole Is Constructed
 
@@ -290,7 +292,7 @@ Relevant lenses: **Onto**, **Arch**, **Epist**, **Prag**, **Gov**, **Did**.
 This pattern intentionally resists:
 
 - **system-bias:** treating all objects as acting physical systems;
-- **episteme-agent bias:** assigning work, authority, or decision to claim-bearing epistemes;
+- **episteme-agent bias:** crediting an episteme with knowing, deciding, authorizing or performing work.
 - **collection-bias:** treating any collection as an acting collective;
 - **boundary-bias:** treating boundary words, diagrams, folders, or sections as holon delimitation by appearance;
 - **interaction-bias:** using one word for transformation, signal, source use, publication use, evidence relation, probe relation, and control relation;
@@ -312,7 +314,7 @@ This pattern intentionally resists:
 | `CC-A1-9` | Changing, controlling, teaching, measuring, or repairing another holon does not make that holon a part of the acting system; any actual containing-whole claim names a separately grounded part-whole relation. |
 | `CC-A1-10` | A.14 and the direct part-relation patterns identify obtaining parthood; C.13 may ground an assembly only from those facts and does not create them; use B.3.5 only for a named assurance use. |
 | `CC-A1-11` | Publication forms, construction traces, and descriptions of holons remain distinct from the holons and world-side construction facts they describe. |
-| `CC-A1-12` | A candidate `U.System`, `U.Episteme`, `U.Method`, `U.Work`, or `U.Discipline` may use constructive grounding only after its direct patterns identify parts and whole-forming relations; a selected dependent `U.Structure` is not a holon by selection or name. |
+| `CC-A1-12` | Before using C.13 to describe how a candidate `U.System`, `U.Episteme`, `U.Method`, `U.Work` or `U.Discipline` is put together, establish the parts and whole-forming relations under their direct patterns. Selecting or naming a dependent `U.Structure` does not make it a holon. |
 | `CC-A1-13` | Several actual changes are not classified as one composite transformation or holon without a direct transformation-composition governor; a missing governor neither proves composition nor proves atomism. |
 
 
@@ -332,7 +334,7 @@ This pattern intentionally resists:
 
 Positive consequences:
 
-- FPF can talk about physical systems, organizations, documents, theories, models, work occurrences, disciplines, research programs, and selected structures without making them all systems or holons.
+- You can describe physical systems, organizations, documents, theories, models, work occurrences, disciplines, research programs, and selected structures without making them all systems or holons.
 - Acting work stays attached to systems in roles.
 - Epistemes can be described, compared, published, and relied on; revision Work yields another episteme when claim content changes.
 - Architecture and selected-structure claims gain a grounding holon.
@@ -341,7 +343,7 @@ Positive consequences:
 Costs:
 
 - Practitioners pay the cost of replacing umbrella uses of "system", "boundary", "interaction", "level", "emergence", and "collection" with governed claims.
-- A reviewable holon-recognition claim states the constituents, construction, reidentification, larger-assembly compatibility, characteristic of the whole, admitted kind, and subject pattern on which it relies.
+- To support a positive classification, establish the six components in §4.2, the admitted kind and its additional conditions under the relevant subject pattern. For a negative or unresolved judgment, show what excludes joint satisfaction or what remains unknown.
 - Some familiar sentences need repair: "the document decided" becomes a claim about the deciding `U.System`, the direct decision relation or admitted Work, and an episteme or publication. A Work claim requires the A.13 performer core even when a short account leaves it recoverable rather than restating it; an ordinary direct decision or change account stays with its subject pattern.
 
 ### A.1:10 - Rationale
@@ -352,7 +354,7 @@ The recognition base cannot depend on a prior context object without recursion. 
 
 This also prevents ontology duplication. A theory under concern, a theory description, a publication of that description, and the system that edits the publication can all be named without turning the filling of one participant slot into a new kind. Architecture likewise starts from the holon recognized under an admitted kind whose selected structures matter; diagrams and structure descriptions remain epistemes.
 
-The constructional stance is conservative: FPF avoids unrestricted composition and uses A.14 and C.13 before a part-whole claim is relied on for another claim or work occurrence; B.3.5 is added only when a named assurance use elects its profile. This keeps holonic thinking useful without letting every collection, expression, graph, selected structure, or source label become a holon.
+Before relying on a part-whole claim in another inference or in work, establish the part relations under A.14 and the construction under C.13. Add B.3.5 only when the assurance task calls for its profile. This limits which collections, expressions, graphs and selected structures you can treat as wholes with parts.
 
 ### A.1:11 - SoTA-Echoing
 

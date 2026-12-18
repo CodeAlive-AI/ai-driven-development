@@ -86,7 +86,7 @@ If several Methods are coordinated and their joint arrangement answers the quest
 
 #### PSDA.4:4.5 - Assess the fragile premise and retain a stop
 
-Examine a premise that could change the assessment. For example, can a participant challenge an attribution, can the model use the proposed scenario, and do the outputs have compatible meanings? Use sufficient existing evidence. If a rehearsal, check or trial could improve the answer, compare its attainable contribution with its full cost, delay and burden through `C.11.DUA`. Use `A.15.9` if obtaining an outside contribution is worthwhile.
+Examine a premise that could change the assessment. For example, can a participant challenge an attribution, can the model use the proposed scenario, and do the outputs have compatible meanings? Use sufficient existing evidence. If a rehearsal, check or trial could improve the answer, compare its attainable contribution with its full cost, delay and burden through `C.11.DUA`. Use `A.15.9` for any outside contribution, including an agreed independent review.
 
 Qualify a trial by what happened under its conditions. A successful rehearsal can establish that a contribution was produced in that setting. Broader effectiveness or later implementation needs evidence for those claims. If a required participant, expertise, safeguard or input is unavailable, assess another Method, adapt within the allowed variation, narrow the result or identify the blocker.
 

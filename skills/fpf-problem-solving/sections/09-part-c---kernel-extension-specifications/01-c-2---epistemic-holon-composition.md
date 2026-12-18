@@ -12,7 +12,7 @@ Exports:
 
 1. Three distinct **assessment aspects**—**Formality F**, **ClaimScope G**, **Reliability R**—for one claim-bearing episteme and stated use.
 2. A **pairwise ladder** of **Congruence Levels (CL 0…3)**.
-3. Four **Δ-moves** (*Formalise, Generalise/Specialise, Calibrate/Validate, Congrue*).
+3. Four **Δ-moves** (*Formalise, Change the claim scope, Calibrate/Validate, Congrue*).
 4. **Composition rules** (Γ_epist) for aggregates.
 5. Propagation laws for CL through mappings and notation relations.
 
@@ -68,7 +68,7 @@ When local meanings cross semantic contexts, first test the F.9 Bridge predicate
 #### C.2:4.2 - Four Δ‑moves (epistemic motion)
 
 * **ΔF — Formalise.** Make the expression property needed by the receiving use explicit or stricter: resolve terms, supply a predicate or semantics, or express a required derivation. Name the changed property; a different calculus alone establishes no increase.
-* **ΔG — Generalise / Specialise.** Widen or narrow the **claim scope** (assumptions & scope). Changes to decomposition granularity are an **orthogonal view** and do not change **G** unless they alter the envelope.
+* **ΔG — Change the claim scope.** Which conditions does the new claim cover that the old one did not? Which are lost? Gains alone widen G (ΔG+), losses alone narrow it (ΔG−). When both occur, the scopes are incomparable by inclusion (A.2.6 §7.6). Changing the granularity of a decomposition affects G only if it changes the set of covered slices. For the level of abstraction of a model, use B.5.MR.
 * **ΔR — Calibrate / Validate.** Revise warrant through support that bears on the claim: proof or reasoning, calibration, severe tests, or monitoring as applicable. State what the contribution changes. A formalization alone is ΔF, not an R increase; choosing new inquiry is a separate decision.
 * **ΔCL — Congrue.** Establish or revise the congruence relation between **two** epistemes and state its warranted level (CL 0…3) under the declared correspondence rule.
   Moves compose into **paths**. A CL chain minimum retains only the ordered congruence meaning justified by the relation family; it is not a numerical reliability loss.
@@ -79,7 +79,7 @@ Let **Γ_epist** compose epistemes `{Eᵢ}` for one declared claim and use. B.1.
 
 * **R (Reliability).** First distinguish indispensable premises, alternative sufficient arguments, complementary evidence, different scope slices, and counterevidence. Identify duplicated data and shared assumptions or bias. A numerical fold requires warranted input meanings, compatible scales, dependencies, and a receiving model. Neither series nor parallel syntax supplies a default minimum or maximum, and there is no universal cap at the best support line. Where no common model is justified, retain separate contributions and limitations in a bounded reasoned synthesis.
 * **F (Formality).** Assess the expression properties needed from the essential constituents and their connecting inferences under C.2.3:15.1. The composition must preserve the claimed properties. A minimum is only a conditional bound on a shared local ordered scale with an established composition rule, not a universal value for the whole. Formalization changes its stated properties; neither an axiomatic mode nor a `line=formal` tag converts them into empirical warrant.
-* **G (ClaimScope).** Required premises compose only on their overlapping scope. Distinct supported slices may form `SpanUnion({G_path})` under A.2.6 and C.2.2's type-before-scope rule; retain their support separately and drop unsupported regions. A new source does not by itself generalise the claim. Scope change remains an explicit ΔG± move.
+* **G (Claim scope).** Intersect the conditions that required premises place on the same slice. For successive stages, trace the possible outputs to the next stage’s conditions and, for a delivery guarantee, establish completion by any promised deadline (A.2.6 §7.2). Keep the grounds for each supported area. Use `SpanUnion({G_path})` for independently supported areas under A.2.6 §7.3 and C.2.2's type-before-scope rule. A new source can strengthen the grounds on the same slices. Exclude unsupported slices and make any gains and losses explicit (§4.2).
 * **CL (Congruence).** Keep each traversed mapping and the ordered meaning of its declared CL visible. A chain minimum is usable where that relation's congruence rule justifies it. A notation, scope-translation, kind, plane, source-local, model-use, or evidence-reuse relation contributes only its own warranted loss. A numerical Φ needs its receiving model; a monotone table or clipped output does not supply one.
 
 For example, two necessary independent conditions with probabilities 0.9 each have conjunction probability 0.81, not minimum 0.9. Conversely, a limited complementary source need not reduce the support already available. A credible contrary result changes the affected conclusion. A theorem A ⇒ P remains valid as a formal result while evidence violating A can defeat its use as assurance of an actual system.

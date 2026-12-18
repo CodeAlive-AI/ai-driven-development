@@ -144,7 +144,11 @@ For a first practice attempt, retain or supply worked support when it helps the 
 
 When the purpose is to observe independent recognition, selection or adaptation, use an observation that shows the person made that choice, including adequate earlier work. Vary a condition when the changed response or the distinction from a remembered answer matters. Remove the Method name, recommended option, decisive calculation or next move when the person must supply that value. Retain references, calculators, AI and specialist results that are compatible with the intended contribution.
 
+**Could the learner get the answer from the way I present the task?** Before assigning it, try using only what the learner has already seen and what tells them which case comes next. Could they make the right choice without examining the feature they need to recognise? Keep that history and place in the sequence. Find two plausible tasks that would call for different choices there. Could the title, layout or timing alone still tell them which one they face? Keep the evidence they would have in their work. A sequence that helps someone learn a comparison can be useful even when it gives away the choice. Use [HCD.10:4.5](27-hcd-10---choose-whether-and-how-to-vary-space-interleave-or.md#hcd1045---choose-blocks-or-interleaving-from-the-needed-comparison) to choose the order for practice.
+
 State which help is permitted before the attempt. Distinguish the help planned for that attempt, what was available, what the learner received and what they used. If a teacher or AI supplies an answer-bearing cue, keep the attempt as supported practice and do not reuse it as evidence of independent recognition.
+
+If the learner made the reminder, find out what they chose while preparing it. For example, a learner may have put a comparison of the required and tested software versions on their own checklist. Following it later can show effective use. To assess who discovered the need for the comparison, return to the work that led to the entry. To observe fresh recognition, use another occasion where the learner still has that choice.
 
 #### HCD.6:4.4 - Design Decision-Bearing Variations
 
@@ -232,13 +236,15 @@ For an exercise in choosing a concept, give the learner a different job before n
 
 #### HCD.6:5.3 - FW7 Refusal and FW8 Continuation
 
-A practice designer wants to find out whether a learner can recognise when an earlier refusal still applies. Keep the release decision open. Give the learner evidence for a different configuration, then evidence for the intended configuration. Once that evidence applies, vary the resources for the remaining work. The responses now distinguish checking the evidence from simply remembering which answer was previously correct.
+A practice designer wants to find out whether a learner can recognise when an earlier refusal still applies. Keep the release decision open. Here is one sequence for teaching the comparison. First supply evidence for a different configuration, then evidence for the intended configuration. Once that evidence applies, vary the resources for the remaining work.
 
 The first engineering case supplies a vendor report for FW7 while the intended release configuration requires HW3/FW8/SCHED2. The correct action is to identify the mismatch and withhold that use.
 
-The varied case supplies a report for HW3/FW8/SCHED2, confirms mandatory checks, and leaves 24 test hours. Ten changes in three homogeneous batches require 23 hours. The person can propose ten of the twelve requested changes. If ten are accepted and the other two stay open, identify the work that carries over. Repeating the earlier refusal is now wrong because compatible evidence is present. When available time falls to 22 hours, promising ten changes becomes unsupported again.
+The next report covers HW3/FW8/SCHED2 and confirms the mandatory checks. The learner has 24 test hours. The twelve requested changes can be grouped into homogeneous batches of up to four. Each change needs two hours and each batch takes an hour to prepare. Ten changes take 23 hours in three batches. Eleven would take 25. The learner can now propose ten changes. If ten are accepted, two requests carry over. Ask the learner to account for that remaining work. Repeating the refusal on grounds of a mismatch would be wrong. Now reduce the allowance to 22 hours. Ten no longer fit, but nine take 21 hours.
 
-This task family tests whether the person checks the report configuration and then uses the available test time to decide what can proceed. The FW7 report, the compatible FW8 report and the shorter window warrant different responses.
+**What can we tell from those responses?** Refusing every time would fail. So would promising ten changes regardless of the time available. But someone who always sets aside the first report and then works only from the hours available could give the expected refusal and both counts without reading a single configuration.
+
+To test that shortcut, keep the first refusal. Allow 24 hours in either version of the second task. At the next decision either report could arrive. With FW7 the learner must again withhold reliance on the report. With the matching FW8 evidence the learner can propose ten changes. Give the learner the report and the work request without this example’s heading or a reminder to check the firmware. A record of which configuration they checked against the release requirement and how they used the result can distinguish the two ways of reaching the same proposal. If practice has already revealed the order, use [HCD.12:4.3](29-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1243---observe-the-first-attempt-under-its-declared-conditions) to judge what a later attempt can establish.
 
 #### HCD.6:5.4 - AI-Supported Practice without Attribution Drift
 

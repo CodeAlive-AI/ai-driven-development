@@ -99,7 +99,7 @@ Establish which work the engagement includes. Where its boundary is open or late
 | the boundary is too uncertain for the receiving work, or an agreed condition requires its revision | determine the relevant scope through `PSDA.2` |
 | the engagement is bounded but needs a model, a choice or combination of problem-structuring Methods, or facilitation | use `PSDA.3` for modeling, `PSDA.4` to qualify a Method or compare or combine Methods, and `PSDA.13` for facilitated inquiry as applicable |
 | the engagement is bounded and the live gap is alternatives, uncertainty, comparison, or recommendation | use the relevant method for the missing contribution among `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9`, `PSDA.14` |
-| a premise established by another practice affects the return | inspect or request the smallest bounded result through `A.15.9` |
+| a premise established by another practice affects the return | use `A.15.9` to check what the existing result covers, what is still due and whether to request more |
 | an authorized chooser already has an adequate option set and comparison basis | use `C.11` or the direct domain choice rule; stop treating engagement framing as the live question |
 
 Where several contributions are needed, the corresponding work can proceed concurrently if its inputs, resources and authority are available and compatible.

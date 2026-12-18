@@ -10,7 +10,7 @@ Use this pattern when a source, carrier, result episteme, credential, dashboard,
 
 **Primary EntityOfConcern.** The relied-on claim and bounded use. A.10 builds a descriptive evidence-provenance path that represents the independently established sources, carriers, work, result epistemes, provenance relations, currentness, and later-use relations needed to judge that use. The path is not a new world-side relation and its edges establish none of the facts they cite.
 
-**First useful move.** Name the selected claim `C` in episteme `E` and its bounded use `U`. Recover the cited sources, carriers, and direct relations `S`, and currentness `T` when it affects that use. Use §4.5 to determine the bounded A.10 disposition `D`, or name what is missing for that classification.
+**First useful move.** Name the selected claim `C` in episteme `E` and its bounded use `U`. Recover the cited sources, carriers, and direct relations `S`, and currentness `T` when it affects that use. For a report or display, use §4.6b to decide which conclusion the evidence supports. Use §4.5 to determine the bounded A.10 disposition `D`, or name what is missing for that classification.
 
 When `C` states a local result `R`, retain the rule that defines or tests `R` and the episteme stating it. Add a dated `U.Work` occurrence only when that Work is itself a current claim. If the account says that Work returned, produced, or obtained a value, name the A.6.1 application binding, one local A.15.PROD claim, or a direct subject relation under its own pattern; otherwise keep the Work and value as separate facts. Mark any missing rule or relation as a gap.
 
@@ -224,6 +224,12 @@ Add producing or interpreting `U.Work`, each performer's A.13 core, independent 
 
 
 #### A.10:4.6b - Local evidence-use classifier and `RelianceDisposition` for source-bearing carrier or display reliance
+
+**Which part of the work does this record establish?** Choose the action or conclusion that depends on the record. Could the same entry be present if the work you rely on had gone differently? Find the observation or rule that distinguishes those possibilities. A narrower claim can suffice when the distinction makes no difference to the intended use.
+
+For example, the repair team receives a report about one fault and finds a second fault in the same material. Was the second fault present in the version the checker saw? Compare the delivered report with the findings recorded during that check. An earlier finding about the second fault can establish that the checker identified it even if the report omits it. Silence in the report alone leaves that question open. Whether the reported correction also remedies the second fault is a further question. Check the affected use or obtain other adequate evidence of the result.
+
+For a check intended to guide repair, C.41.QC:4.2 shows how to test whether the findings convey enough to act on.
 
 Use this subsection when a visible carrier, publication face, selected source `U.Episteme` ref, `EpistemePublicationRelation` occurrence ref when availability is material, source relation ref, or display is being relied on for a named claim or act. First recover the claim kind, the pattern or source rule that defines or tests the claim, the source/provenance path, and the bounded use. Broad words such as `source`, `metric`, `confidence`, `conformant`, `safe`, `ready`, `certified`, `approval`, or `permission` are recovery prompts, not relation names.
 

@@ -54,6 +54,7 @@
     - [Which structural coordinates do I need to track?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference732---which-structural-coordinates-do-i-need-to-track)
     - [How can I combine ways of thinking and learn when to switch?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference733---how-can-i-combine-ways-of-thinking-and-learn-when-to-switch)
     - [How will the reader know how to reason here?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference734---how-will-the-reader-know-how-to-reason-here)
+      - [A reasoning prerequisite of a presentation](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7341---a-reasoning-prerequisite-of-a-presentation)
     - [What should I keep from an unsuccessful attempt?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference735---what-should-i-keep-from-an-unsuccessful-attempt)
 - [A worked connection across the Library](09-library-reference-8---a-worked-connection-across-the-library.md)
   - [Different contributions to one useful result](09-library-reference-8---a-worked-connection-across-the-library.md#libraryreference81---different-contributions-to-one-useful-result)

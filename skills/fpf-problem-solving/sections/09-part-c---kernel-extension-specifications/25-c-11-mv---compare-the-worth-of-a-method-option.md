@@ -108,6 +108,8 @@ This also makes stopping constructive. A `stop` can protect scarce Work or avoid
 
 The evidence for `ALT-M` includes the two earlier admitted A.3.1.WT occurrences of `M-Unit-Review-1` performed by the same qualified `Reviewer-17`: seven minutes on the ordinary same-unit report and twelve minutes plus one table lookup on the mixed-unit report; both decisions were correct and the mixed-unit release was stopped. A separate constructed matched replay of `ALT-L`, admitted as `W-L-Rep-1` and `W-L-Disc-1` under the same holder, team, report pair, and window, took five and six minutes. It accepted the ordinary report but failed to expose the mixed-unit mismatch.
 
+The missed mismatch shows why the team cares about the shortcut. Even if the reviewer had established common units on both reports, `ALT-L` would still permit the shortcut on the next one. Read the instruction in force to establish what the reviewer may do. To estimate how often reviewers take the shortcut, we would also need observations of their choices across the relevant reports (A.3.1.WT:4.1.1).
+
 The replay supplies no causal claim beyond these occurrences and no evidence about another holder or automated support route. The two earlier A.3.1.WT observations are not trials of the later representation repair in A.3.1.CC.
 
 | What is compared | `ALT-M` | `ALT-L` | `ALT-S` |
