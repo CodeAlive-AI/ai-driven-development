@@ -8,7 +8,7 @@
 > **Normativity:** Normative unless explicitly marked informative
 
 > **Builds on:** `C.2.1` episteme identity, `A.15.2 U.WorkPlan`, `A.6.5` relation-declaration SlotSpec discipline, `A.6.1` operation declarations, and the pattern that defines any other target member
-> **Used by:** plans that must remember a chosen future relation participant, operation argument, expected result, or another value tied to an already declared member before work begins
+> **Used by:** planners who need to record a future participant, operation argument, expected result or other value for a declared member
 
 
 **At a glance.** Use `SlotFillingsPlanItem` when a plan must preserve a choice before Work begins—for example, `Robot_8_Ref` as the planned holder for a future system-role assignment, with the assignment species named separately, or `Pump_37_Ref` as the planned `candidate` in a recognition operation. Point to the declaration member that already defines that position, and record the planned value and conditions. When a later question asks whether the choice was used, compare the established actual facts with the preserved plan. A field name, compatible type, Method phrase, form position, or plan label is not such a declaration.
@@ -46,7 +46,7 @@ Do not invent a SlotSpec, wrapper declaration, generic field, or actual-use rela
 
 ### A.15.3:1 - Context
 
-A WorkPlan may need more precision than *use this Method* or *perform this task*. An inspection plan may propose `Robot_8_Ref` for `HolderSystemSlot` in `InspectionRobotSystemRoleAssignmentSignature`; §5.1 shows the declaration needed for that typed choice. A recognition plan may need to remember that `Pump_37_Ref` is intended for the declaration-local `candidate` argument.
+A WorkPlan may need more precision than *use this Method* or *perform this task*. An inspection team may propose `Robot_8_Ref` for `HolderSystemSlot` in `InspectionRobotSystemRoleAssignmentSignature`; §5.1 shows the declaration needed for that typed choice. A team planning a recognition test may choose `Pump_37_Ref` for the declared `candidate` argument.
 
 The declaration already states the participant, argument, or result meaning. The WorkPlan states the intention. A.15.3 joins them only as plan content.
 
@@ -127,7 +127,7 @@ SlotFillingsPlanItem:
   laterComparisonPolicyRef?
 ```
 
-This block represents WorkPlan claim content. `targetMemberFamily` is an open local dispatch vocabulary, not a public kind or closed inventory. For an operation argument or result, `targetOperationDesignator` is required so the member resolves inside the cited mechanism episteme; it stays absent for relation SlotSpecs. The `memberDefinitionPattern` field points to the pattern that defines the member and its actual-use predicate. A.15.3 still states only the plan's intention.
+`targetMemberFamily` names the family in an open local vocabulary. It defines no public kind. For an operation argument or result, supply `targetOperationDesignator` to locate the member in the mechanism episteme. Omit it for relation SlotSpecs. Read the member and its actual-use predicate from the cited declaration and the pattern named in `memberDefinitionPattern`.
 
 Read the designation rule from the selected member instead of copying it into the plan. An A.6.5 member uses its `refMode`; an A.6.1 member uses its `bindingDesignationRule`. A ByRef value must use the concrete reference kind required there and resolve to the declared ValueKind. A generic `Ref`, `SpecRef`, stored token, or merely compatible value does not pass.
 
@@ -162,7 +162,9 @@ The row plans a value; it is not an application or binding. An actual argument b
 
 #### A.15.3:4.5 - Compare later use without changing the plan
 
-When actual use is compared with the plan, establish the relation participation under its obtaining predicate or the operation argument/result binding under A.6.1. A plan row, matching label, type or value supplies none of those facts by itself. Add an independently admitted A.15.1 Work identity only when the comparison also consumes that dated occurrence claim.
+Which planned choice applied to this use? Evaluate the conditions on each row before comparing values. When a condition fails, set that row aside for this comparison and look for an applicable alternative. If an unresolved condition matters, recover the missing fact or rule (§12b).
+
+Establish the actual relation participation under its predicate or the operation binding under A.6.1. Matching labels or values alone cannot establish either. Admit A.15.1 Work independently when the comparison needs that dated occurrence.
 
 If the team must state whether actual use matched the plan, name the comparison policy and the independently established actual facts. A one-off comparison may use A.6.RCD disposition 2 for a local compound assertion. Repeated parameterized comparisons may use disposition 3: keep a compound law subject-bounded when every reuse concerns one subject, or identify a reusable predicate-definition episteme when the rule is used across subjects. Do not admit a comparison relation kind unless a named receiving use needs distinct comparison occurrences as such; then name that use and follow relation-kind admission. None of these comparisons changes the WorkPlan or creates a universal planned-to-actual relation.
 
@@ -192,9 +194,9 @@ With that declaration available, the typed row points to its `HolderSystemSlot` 
 
 #### A.15.3:5.2 - Planned argument and expected result against A.6.1
 
-A team plans one Pump #37 recognition evaluation. It expects the application to use Pump #37 as `candidate` and return `true` if the cited criterion, construction facts, reidentification rule, interpretation basis, and required fastening-relation fact are available and determine satisfaction. The condition reference records that expectation; it makes none of those claims true. `Pump37-Classification-Plan-E1_Ref` identifies the WorkPlan, `HolonRecognitionMechanism-E1_Ref` identifies the cited A.6.1:5.7 mechanism episteme, and `Pump37-ExpectedTrue-Conditions-E1_Ref` identifies the separate condition claims.
+A team plans a recognition test. **Both rows below are conditional.** If the criterion, construction facts, reidentification rule, interpretation basis and required fastening fact are available at evaluation and establish satisfaction, the team intends to use Pump #37 as `candidate` and expects `true`. `Pump37-Classification-Plan-E1_Ref` identifies the WorkPlan, `HolonRecognitionMechanism-E1_Ref` the A.6.1:5.7 mechanism episteme and `Pump37-ExpectedTrue-Conditions-E1_Ref` the separate condition claims.
 
-The WorkPlan concerns the already admitted Pump #37, uses `PumpMaintenanceEvaluationScheme-E1`, and coordinates intended `HolonRecognitionEvaluation@FPF` during 10:00–10:15 UTC on 2026-07-21 with intended performer `RecognitionEvaluator_A`. These are planning claims; the later application below is established separately.
+The WorkPlan concerns Pump #37, already identified as a `U.Entity`. Under `PumpMaintenanceEvaluationScheme-E1` the team plans `HolonRecognitionEvaluation@FPF` for 10:00–10:15 UTC on 2026-07-21 with intended performer `RecognitionEvaluator_A`. The later application has its own grounds.
 
 The WorkPlan carries this copyable planning content:
 
@@ -227,9 +229,9 @@ SlotFillingsPlanItem:
 
 In that operation declaration, `candidate` accepts exactly one `U.Entity` through a `U.EntityRef`; `recognitionJudgment` returns exactly one carried-by-value member of `RecognitionJudgmentValue = {true, false, unknown}`. The rows cite those rules instead of redeclaring them.
 
-Later, A.6.1 identifies `Pump37RecognitionApplication-2026-07-21T100000Z`. The application binds Pump #37 as `candidate`, but a required fastening-relation fact is unavailable, so it returns `unknown`. **Comparison result:** the plan expected `true` under its cited conditions; the actual application returned `unknown` because one availability condition failed. An A.6.RCD disposition-2 local compound assertion may state that comparison from the preserved plan episteme, application, result binding, and failed condition. It neither rewrites a row nor admits a universal planned-to-actual relation.
+Later, `Pump37RecognitionApplication-2026-07-21T100000Z` binds Pump #37 as `candidate`. The required fastening fact is unavailable during evaluation, so the application returns `unknown` (A.6.1:5.7). **What can the team conclude?** The application used the named pump. Under these conditions neither row applied, so these rows alone supply no effective choice to compare with either binding. Preserve the plan and report the failed condition and both bindings in a separate local assertion (A.6.RCD disposition 2).
 
-The plan keeps the expected `true`; A.6.1 supplies the separately established application and its returned `unknown`. Use A.1 for the recognition criterion and C.2.1 if a separate result episteme is needed. Evidence and assurance remain governed by their applicable patterns.
+Suppose instead the team always wants Pump #37 tested. Omit `planningConditions` on the candidate row alone when making that plan. Compare the entity designated by the plan with the one bound in the application. Both are Pump #37. To settle the classification, recover the fastening facts for the relevant time and apply A.1. Use C.2.1 for a separate result episteme when needed. Evidence and assurance keep their own grounds.
 
 #### A.15.3:5.3 - Hardware-acceptance pseudo-slots rejected
 

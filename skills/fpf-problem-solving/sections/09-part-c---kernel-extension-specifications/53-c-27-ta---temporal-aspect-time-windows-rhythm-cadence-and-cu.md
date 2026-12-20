@@ -6,14 +6,7 @@
 
 ### C.27.TA:0 - Use This When
 
-Use this pattern when a project needs to state a positive temporal-aspect claim about one object or claim—for example, its time window, cadence, freshness, recovery timing, or currentness.
-
-Use it when the working question is:
-
-- which time window, interval, duration, latency, cadence, rhythm, synchronization, currentness, freshness, validity window, recovery timing, stabilization timing, trajectory, effort over time, inertia, or refresh condition matters;
-- which bearer has that temporal property: system, episteme, work plan, work occurrence, claim, source, benchmark, architecture-selected structure, method description, publication, or project-world object;
-- which temporal reference makes the statement reviewable: calendar time, clock time, event order, cycle, sprint, epoch, release train, sampling interval, follow-up interval, or domain-local timing reference; and
-- whether the property is merely stated, measured, used in a temporal claim, used in a transformation claim, or used in a work, evidence, or decision relation.
+**What is timed, against what reference and over what extent?** Use this pattern to state a temporal property of a system, claim, episteme, work plan, occurrence, source, benchmark, selected structure, method description, publication or another object. Choose a clock, event order, cycle or local reference that lets the recipient tell whether the rule holds. An order can matter even when dates are unknown.
 
 **Primary EntityOfConcern.** The `EntityOfConcern` is the independently identified bearer or claim being qualified. A temporal label such as *cadence*, *freshness*, or *recovery timing* is a predicate or qualifier in the ClaimGraph; it is not a second entity.
 
@@ -25,48 +18,19 @@ When the claim depends on another direct relation, cite that relation's declarat
 
 **First result.** A practitioner can state the timing claim: “CheckoutSystem-1 released at least once in each reporting week of R14.” This gives a colleague a criterion to apply. To report that it was met, check the release events against those weeks as in section 5.1.
 
-Open the fuller statement only when the receiving use also depends on measurement, a scheme or scope, a selected Structure, a source or use boundary, currentness, reopen conditions, coupling, another direct relation, or an explicit rule citation or blocked overread.
-
-**What goes wrong if missed.** A cadence has no bearer, a currentness claim has no reference date, or a recovery estimate omits its starting event. Readers then cannot tell which temporal claim could support the receiving action.
-
-**What this buys.** A practitioner can state one positive temporal-aspect claim before selecting `C.27`, `A.3.4`, `A.3.3`, `A.15.2`, `A.15.1`, `C.16`, `C.28`, `G.9`, or the relevant evidence, source, gate, or assurance pattern for the receiving use.
-
-**Not this pattern when.**
-
-- If the question is adequacy or supported use of an authored temporal claim, use `C.27`.
-- If the question is bounded transformation under conditions, use `A.3.4`.
-- If the question is a state-space and transition-law episteme, use `A.3.3`.
-- If the question is work planning or dated work, use `A.15.2` or `A.15.1`.
-- If the question is measurement construction, rate construction, scale, score, or metric comparability, use `C.16` and related characterization patterns.
-- If the question is causal use of an intervention or policy, use `C.28`.
-- If a fact could be current yet arrive too late for action, [C.27.RTA](54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta44---work-back-from-the-effect-then-forward-with-the-evidence) relates the opportunity to act to the time needed to obtain and use the evidence.
-- If the temporal phrase is ordinary prose and no practical use changes, do not introduce a C.27.TA statement.
+Use the full statement only for references or qualifications on which the conclusion depends (§4.2). For the methods that use it see §4.3. For a fact that might arrive too late to guide action, use [C.27.RTA](54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta44---work-back-from-the-effect-then-forward-with-the-evidence). Stop at ordinary wording when the timing makes no practical difference.
 
 ### C.27.TA:1 - Problem Frame
 
-Distinguish two concerns. One concern is temporal-claim adequacy: whether an authored claim about speed, rhythm, rate-change, recovery, or stabilization can carry a named use. The other concern is positive temporal subject matter: windows, duration, cadence, synchronization, freshness, currentness, inertia, effort over time, recovery, stabilization, and trajectory as aspects of objects or claims.
-
-C.27.TA addresses the second concern. It lets a practitioner state what temporal aspect is in play without immediately opening an adequacy card, a dynamics model, a work plan, a causal-use record, or a transformation statement.
+“The crew will check weekly” gives the intended cadence. “Weekly checks suffice to detect loss of alignment” also depends on what could happen between checks. Which recurrence rule (§4.4)? One check in each calendar week permits a gap of thirteen days (§5.1). An eight-day loss can go unseen. Compare the longest gap with how long the event remains visible (C.44 §4.5). To infer alignment throughout from spot readings, use C.27 §3.5.
 
 ### C.27.TA:2 - Problem
 
-Common failures:
-
-1. **Cadence and rhythm lack a bearer or timing.** A text says "release cadence" or "team rhythm" without naming the bearer, timing reference, or the extent to which the claim applies.
-2. **Freshness lacks a reference date or use condition.** A source, benchmark, dashboard, or claim is called current without a reference date or the conditions that make it current for the intended use.
-3. **Recovery and stabilization hide their interval.** A claim says "recover faster" or "stabilize" without saying after which disturbance, over what duration, and for which bearer.
-4. **Effort and inertia lack a subject or course of change.** A text speaks about momentum, residue, stored work, adaptation cost, or resistance without linking it to the relevant object and course of change.
-5. **Transformation statements leave timing implicit.** A transformation statement names a change but leaves timing and ordering implicit, so method, mechanism, work, evidence, and temporal claims get tangled.
+A cadence can lack a bearer, a freshness claim a reference date and a recovery estimate a starting event. Effort, inertia and residue can refer to different objects. A deadline for a transformation can leave open how to achieve it.
 
 ### C.27.TA:3 - Forces
 
-| Force | Tension |
-| --- | --- |
-| Positive temporal subject vs claim adequacy | Some temporal aspects merely need to be named; others become authored temporal claims whose adequacy must be judged by C.27. |
-| Bearer and interval | Interpreting a rhythm, latency, recovery time, or validity window requires its bearer and temporal reference. |
-| Local timing vs durable use | A local work note may need one interval; a public claim, benchmark, source use, or assurance relation may need currentness and refresh discipline elsewhere. |
-| Transformation and dynamics pressure | A temporal aspect can time a transformation or dynamics model without becoming the transformation or the dynamics episteme. |
-| Measurement pressure | Some temporal aspects require measurement construction; others only need a named temporal reference. |
+The same word can call for a simple calendar reference in one task and a measured duration in another. A local note can suffice today while a later use needs the conditions for renewal. State the timing before deciding what else to model.
 
 ### C.27.TA:4 - Solution
 
@@ -74,23 +38,7 @@ Common failures:
 
 A temporal-aspect claim says that an object or claim has a time-bearing or order-bearing property. Its temporal reference and extent must make that property interpretable: these may be a dated interval, a duration from an event, or a relation among recurring event types. For example, "each approval follows its corresponding review" specifies relative order without selecting a calendar window. A separate adequacy judgement under `C.27` is needed only when its answer could change the receiving use.
 
-Typical temporal predicates and qualifiers include:
-
-- `timeWindow`;
-- `duration`;
-- `latency`;
-- `freshness`;
-- `currentness`;
-- `validityWindow`;
-- `cadence`;
-- `rhythm`;
-- `synchronization`;
-- `trajectory`;
-- `recoveryTiming`;
-- `stabilizationTiming`;
-- `effortOverTime`;
-- `inertiaOrResidue`;
-- `refreshOrReopenCondition`.
+Typical predicates and qualifiers include `timeWindow`, `duration`, `latency`, `freshness`, `currentness`, `validityWindow`, `cadence`, `rhythm`, `synchronization`, `trajectory`, `recoveryTiming`, `stabilizationTiming`, `effortOverTime`, `inertiaOrResidue` and `refreshOrReopenCondition`.
 
 
 
@@ -167,9 +115,11 @@ A plain "release cadence" or "workshop rhythm" may remain ordinary prose. It nee
 
 #### C.27.TA:4.5 - Currentness, Freshness, And Validity Window
 
-A currentness or freshness claim identifies the bearer, the property asserted, and the reference time or edition for the intended use. State a validity interval when the claim promises or establishes validity over that interval. "The registry entry was current when checked on 3 June" establishes no later validity period. A source, benchmark, model, dashboard, or claim may be fresh enough for one use and stale for another.
+**Which report is freshest?** A delay can reverse the order. Suppose an observation made at noon arrives at 12:08. One made at 12:03 arrived at 12:05. At 12:09 the latest arrival concerns the older observation. If updates were generated at observation, the freshest received update is six minutes old.
 
-Add a source-use boundary, currentness condition, refresh condition, or reopen condition only when the receiving use changes when that value changes. Use the direct source, evidence, benchmark, assurance, or refresh pattern for the separate provenance, parity, assurance, or refresh-work claim.
+**Which report still supports the decision?** Fix what it must establish and until when. In [C.27 §3.5](52-c-27---temporal-claim-adequacy-state-readings-temporal-trend.md#c2735---did-the-limit-hold-between-readings), suppose the noon reading leaves twelve minutes of cover. The later, less precise reading leaves seven minutes from 12:03. At 12:09 the older one still covers three minutes ahead. The newer one covers only one. To act on either, check when it became usable by the person or device choosing and how long the action takes (C.27.RTA §4.4.1).
+
+Return to the intended use. A registry entry confirmed on 3 June may need a validity rule or a fresh check for 4 June. Name a source, edition, validity period, condition for review or refresh when the conclusion depends on it. Establish provenance, benchmark parity or actual updating separately.
 
 #### C.27.TA:4.6 - Recovery, Stabilization, Inertia, And Effort Over Time
 
@@ -195,7 +145,7 @@ Identify what each report needs to be current about for the comparison, the rele
 
 For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce the hours of lost capacity by the end of the next two release cycles.
 
-C.27.TA states the expected recovery timing for the selected structure discussed by the C.30 architecture claim, under the release-cycle reference and window. Use A.22 and the applicable architecture pattern to identify that structure independently; the claim episteme is not its proxy. Use A.3.4 for the proposed structure transformation and evidence/result patterns for any observed effect.
+Identify the arrangement in the station independently of its description (A.22, C.30). Apply §4.2 to the timing of the expected reduction. A.3.4 concerns the change itself. The following example keeps the questions separate.
 
 ```text
 TemporalAspectStatementClaimContent:
@@ -225,15 +175,7 @@ If the agreement instead gives each reviewer two days from receipt, assess the t
 
 ### C.27.TA:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-Distortions to watch for:
-
-- **unqualified rhythm:** rhythm or cadence appears without its bearer, timing reference or the extent needed to interpret the claim;
-- **freshness-as-permission:** currentness is treated as permission, evidence, or gate passage;
-- **time-as-transformation:** timing language is treated as the transformation relation;
-- **temporal aspect mistaken for dynamics:** a temporal aspect is treated as a state-space or transition-law episteme;
-- **temporal aspect mistaken for measurement:** a temporal aspect is treated as a completed measurement construction.
+**Onto, Prag, Epist, Arch, Gov.** A rhythm can lose its bearer or reference in retelling. A date can be mistaken for permission or evidence. An interval can be mistaken for a measurement, transformation or law of change. Recover the missing relation before drawing the stronger conclusion.
 
 ### C.27.TA:7 - Conformance Checklist
 
@@ -263,6 +205,7 @@ Distortions to watch for:
 
 | Source family | Contribution to C.27.TA | FPF decision |
 | --- | --- | --- |
+| [Yates et al., *Age of Information*](https://arxiv.org/abs/2007.08564) and [Liška et al., *Report Actionability Lifetime*](https://doi.org/10.3390/computation14120331) | The age of the freshest update uses its generation time. How long a report helps depends on uncertainty, change and the decision. | Keep both questions in §4.5. For a guarantee derive the time from supported bounds. A distribution of lifetimes answers a different question. |
 | Control and model-predictive practice | Horizons, constraints, update intervals, and feedback timing are distinct from the controlled object and the control law. | Express temporal aspects as predicates or qualifiers in claim content; use `A.3.3`, evidence, and control-related patterns for models and control claims. |
 | David Deutsch and Chiara Marletto, "Constructor theory of time" (`arXiv:2505.08692v3`). | A task or transformation specification need not itself specify duration or the internal course of performance; duration and dynamics can be recovered through timer and clock relations among attributes. Reopen this row if a later version changes the task/duration/timer/clock separation used here. | Require C.27.TA temporal aspects to name bearer and temporal reference. Use `A.3.4` for the transformation, `A.3.3` for dynamics episteme, and C.27 for an unresolved temporal-adequacy question that changes the receiving use. |
 | Dynamic treatment regimes and policy evaluation | Intervention timing, follow-up interval, policy window, and outcome window must be separated before causal or policy claims are made. | Use C.27.TA for temporal windows; use `C.28` and evidence patterns for causal-use and policy claims. |
@@ -271,11 +214,7 @@ Distortions to watch for:
 
 ### C.27.TA:10 - Consequences
 
-- C.27 addresses adequacy and supported use of authored temporal claims.
-- A.3.4 identifies the transformation; C.27.TA states its temporal aspect.
-- A.3.3 stays the dynamics episteme pattern.
-- Use the direct patterns for work planning, actual work, source currentness, benchmark parity, and evidence use.
-- Users gain one positive temporal-aspect claim before adequacy, dynamics, causal, benchmark, or assurance patterns are needed.
+Once the interval is clear, the parties can agree on the timing and still disagree on whether it was met or can be repeated. §4.3 locates the further results they may need.
 
 ### C.27.TA:11 - Relations
 

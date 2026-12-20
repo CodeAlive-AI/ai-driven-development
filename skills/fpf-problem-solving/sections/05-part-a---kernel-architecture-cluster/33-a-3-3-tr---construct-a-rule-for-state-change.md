@@ -45,7 +45,7 @@ Name what changes and the result needed from that change. Recover the admitted s
 
 Choose what counts as one step. A step can be one instruction, one transaction, an event, an observation interval or an interval of physical evolution. Say which intermediate effects the model retains. Declaring a read-and-write pair atomic is a substantive assumption about interference, as :5.1 shows.
 
-Retain the values needed to apply the rule. A saved read and an instruction position can matter even when neither is visible in the final output. A mechanical law can require velocities as well as positions. If two cases described by the same retained values require different continuations under the same inputs, return to the state choice or retain the unresolved alternatives. A.3.3 supplies the prediction-sufficiency comparison.
+Retain the values needed to apply the rule. A saved read and an instruction position can matter even when neither is visible in the final output. A mechanical law can require velocities as well as positions. If two cases described by the same retained values require different continuations under the same inputs, return to the state choice or retain the unresolved alternatives. When measurements refer to different times, follow §4.3.2 to find what the decision maker can still infer. A.3.3 supplies the prediction-sufficiency comparison.
 
 For evolution over an interval, establish what information about the inputs suffices for the requested observable. Predicting a full trajectory may require an input law together with the initial state. An end value can depend only on an accumulated input, and a bound can settle a threshold. One initial input value suffices over the interval when a justified condition such as a held input makes it sufficient.
 
@@ -78,6 +78,22 @@ When the model mixes continuous evolution and discrete events, state the flow la
 For a condition that triggers an immediate event, evolve only to its first occurrence. Stop the continuous segment, apply the event relations, and resume from the resulting state under the applicable law. Process an already-enabled immediate event before advancing time. If the reset enables another immediate event, resolve that event according to the model before resuming flow. Incompatible event relations or an unresolved sequence of instantaneous changes are reasons to return a model or computation limitation.
 
 An event that is merely permitted has a different timing rule: retain the allowed waiting and choice. Where simultaneous events can conflict, supply their joint relation or a justified priority. The thermostat in :5.4 uses mandatory immediate switching and a reset that preserves temperature.
+
+##### A.3.3.TR:4.3.2 - Can we use readings taken at different times to choose one action?
+
+Two readings can arrive together even though the subject changed between measurements. An earlier reading that arrives in time for the choice can still settle it if you can work out what remains true when you act. Start from the condition the action needs and the instant when it must hold.
+
+**Follow the subject and the record separately.** At each measurement, which states of the subject could give that reading? What could change before the next measurement? Which part of the record can the decision maker use by then?
+
+1. Start with the possible states. From each, follow the permitted changes up to the first measurement. Keep the states compatible with the reading. Follow their possible successors to the next measurement and apply its constraint there. Continue to the time the action must work.
+2. For a delayed reply, apply its constraint at the time of measurement. Follow the intervening changes again if needed. Allow the decision maker to use the reply only from the time it was available. If the request itself changes the subject, include that change. A later request can depend only on what its sender could tell at the time.
+3. Keep the parts of the history that affect later possibilities. For example, if at most one reply can be missing, an earlier omission rules out a second one. If the time of measurement is uncertain, keep every timing consistent with the evidence.
+
+**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group (C.43 §§4.2–4.3). If none works, keep histories that together rule out every action. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? To rule out a whole family of schedules, show how each can still produce a group with no common action (§5.5).
+
+**Try losing the last reply.** Suppose one final choice remains. Fix everything the decision maker could learn by then apart from the last reply. In each situation still possible, could the decision maker face the same silence at the deadline? Suppose so, and suppose losing the reply leaves the available actions and their effects unchanged. Any rule that guarantees success must cope with that silence. The action it takes then would work even if the reply arrived. If there is no such action, you can rule out every last request for which the same argument holds. Check this condition again after a different sequence of replies. An earlier loss might guarantee the next delivery.
+
+**What would a faster calculation change?** Check whether it would leave time to request another observation, choose which one to request after the first reply, or act before the subject can change again. Construct the corresponding steps and check what happens with each possible reply, including a late or missing one. Compare with using the same rule as before and obtaining the same forecast sooner. C.39 §4.3.4.1 helps choose the next question from the answer just received.
 
 #### A.3.3.TR:4.4 - Derive a change and test the required property
 
@@ -173,6 +189,20 @@ At minute 2, the upper-threshold event switches to OFF; the next segment uses T(
 
 Keeping the initial OFF law through the whole first interval would give 17.5 degrees. Checking the switch only at the interval's end describes a controller that samples at those times, with different behavior from the supplied immediate-event model. A real controller's sampling or delay therefore belongs in its modeled timing.
 
+#### A.3.3.TR:5.5 - Example of a guarantee lost between readings
+
+Return to the dispatch question in A.3.3.CC §5.5. In each round exactly one of three stations A, B and C is busy. In each of two fixed rounds the dispatcher asks one station whether it is busy. Each reply gives the status in that round. Either reply can be missing in any history of the stations, but at least one arrives. The dispatcher knows by the second request whether the first reply arrived. The dispatcher has to send the job to one station in the second round, just after the second reply or its timeout. The selected station must be free then. Station status can change only between rounds. No station can be reserved. The dispatcher has only these observations.
+
+Suppose first that the same station stays busy. One reply suffices. Send the job to the reporting station if it is free and to either other station if it is busy.
+
+**Can we repair the rule by changing the order?** Now allow any station to be busy in the second round regardless of which one was busy in the first. Suppose the first reply arrives and the second is missing. For any first reply and any choice of the second station, each of the three stations could now be busy. Each destination fails in one of those histories. Even choosing the second request in response to the first reply cannot give the guarantee. The limit comes from the missing second reading together with the allowed change.
+
+**Could the earlier reply still suffice under another law of change?** Suppose the busy position advances one place in the cycle A, B, C, A between requests. Use the second reply if it arrives. If it is missing, take the station named in the first reply and move one place along the cycle. Its successor now has the status that the first station reported. This gives one current status, enough to choose a destination.
+
+**How would you choose the first station under a different transition rule?** Try each first station. For each status it could report, find all stations that could be busy in the second round. If the list includes all three, the second reply could be missing and no destination would be safe. Reject that first station whatever you planned to ask next. Otherwise choose a station outside the list when the second reply is missing. When the first reply is missing, the second must arrive. A current reply always suffices. This test assumes that asking leaves the stations unchanged.
+
+**Back to the transition rule.** To justify using the older reading, derive the condition required at the time of action from the earlier reading and the permitted changes. In this example the dispatcher can guarantee acceptance without identifying the busy station on every run. For an actual dispatch, trace which replies the dispatcher used and which command reached the station (A.3.3 §5.1).
+
 ### A.3.3.TR:6 - Bias-Annotation
 
 The continuous example uses an ideal Newtonian model with supplied masses, forces and constraints. Its simplicity makes the common construction visible; another phenomenon needs its own interaction account. The concurrent example assumes atomic reads and writes and makes interleaving observable at that scale. Choose the granularity from the interactions and intermediate effects that can change the answer.
@@ -187,7 +217,7 @@ Finite examples can make complete exploration look inexpensive. Large state sets
 - **CC-A3.3.TR-4 - Subject contribution.** The physical interactions or operation semantics used by the rule are supplied, or their absence is the returned limitation.
 - **CC-A3.3.TR-5 - Worked consequence.** An application obtains a continuation, rate, behavior, obstruction or missing contribution relevant to the question.
 - **CC-A3.3.TR-6 - Required property.** A claimed invariant or progress property has the corresponding argument over the claimed cases. A failed induction step is distinguished from a reachable violation; testing and incomplete search retain their actual reach.
-- **CC-A3.3.TR-7 - Choice and likelihood.** A selection, progress or probability claim has its own needed conditions.
+- **CC-A3.3.TR-7 - Choice and likelihood.** A selection, progress or probability claim has its own needed conditions. For a choice based on readings, check which readings the decision maker can use and what could change between measurement and action.
 - **CC-A3.3.TR-8 - Changed use.** A change to granularity, constraints, inputs or subject laws reopens the affected rule and its consequences.
 
 ### A.3.3.TR:8 - Common Anti-Patterns and How to Avoid Them
@@ -226,6 +256,8 @@ For the interference question in :5.1, choosing one execution order loses the al
 **Constrained interaction.** Tong's [Classical Dynamics, §2.3](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) compares generalized coordinates and constraint-force treatment. The constraint-force treatment in :4.2 and :5.2 retains the exchanged force when it is needed. Reduced coordinates offer a simpler alternative for motion alone. The cart derivation is an authored Newtonian case with its idealizations stated; another physical theory must supply its own relations.
 
 **Coupled equations and events.** The [Modelica Language Specification 3.7, chapter 8](https://specification.modelica.org/maint/3.7/equations.html) supplies simultaneously satisfied equations, event semantics and consistent initialization. Its [DAE representation](https://specification.modelica.org/maint/3.7/modelica-dae-representation.html) separates continuous evolution and event processing: halt at a detected event, resolve its relations and restart integration. Sections :4.2–:4.3 keep joint relations distinct from evaluation order; :4.3.1 and :5.4 teach the continuous/event passage. Modelica supplies one explicit instantaneous-event convention; actual delays enter the model when consequential.
+
+**How can earlier readings constrain the current choice?** LaValle, [*Planning Algorithms*, §11.2.2, equations (11.29)–(11.31)](https://lavalle.pl/planning/ch11.pdf#page=10), propagates a set of possible states through a transition and intersects the result with the states consistent with an observation. Section 4.3.2 applies this construction at the time each reading describes. The decision maker may learn that reading later. For repeated choices Fu, Dimitrova and Topcu, [*Abstractions and sensor design in partial-information, reactive controller synthesis*](https://arxiv.org/pdf/1405.1630), use a failed control guarantee to investigate sensing limits and the model abstraction. The direct argument in §5.5 assumes the possible changes and omissions are known. In a coarser model check that the histories used to rule out a schedule are possible in the system of interest.
 
 Reconsider the construction if another one retains the same consequential continuations or interaction result at lower effort, or if an observed missing interaction, intermediate effect or event defeats the rule. Methods for efficient exploration, proof, differential-equation solution and protocol design can develop the result when the constructed rule requires that work.
 

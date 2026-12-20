@@ -6,17 +6,17 @@
 
 **Plain-name.** Pre-articulation cue pack.
 
-**Use this when.** Use this pattern when the first supported publication is a preserve-worthy cue nucleus that should remain visible while its interpretation and next use remain open.
+**Use this when.** There is enough evidence to preserve a cue while its interpretation and next use remain open.
 
 **What goes wrong if missed.** Early cues either vanish, become vague "signals", or are cited prematurely as a route decision, supported explanation, evaluation, method, or Work record.
 
-**What this buys.** One admissible preservation form for low-articulation but meaningful cue content, with enough witness, anchor, and route-candidate discipline for later successor publication without treating the endpoint as established.
+**What this buys.** A recipient can recover what stood out and why it was worth keeping, even before anyone has an explanation.
 
 **First output.** One `PreArticulationCuePack` with an explicit cue nucleus, preservation rationale, primary witness or anchor when one is load-bearing, and any early lane candidates or route-candidate hints that are already visible.
 
 **Typical next patterns.** Use `B.4.1` when route plurality or route selection becomes publishable; `B.5.2.0` for cue-derived abductive prompting; `A.6.P` when a relation-bearing claim needs repair for a named receiving use and you can name at least one grounded candidate relation, its participants, and a discriminating check; `A.6.A` to recover an unclear action-oriented claim or question and return it to its subject pattern; `C.16.Q` under its own entry conditions; and `A.16.2` when reopening or retirement is warranted. Use `C.2.4` for any additional local articulation threshold declared for a receiving branch.
 
-**Common neighboring-pattern mistakes.** Do not publish a cue pack as a selected-route decision, anomaly statement, evaluative ascription, claim or question recovered through `A.6.A`, or Work record; if route selection is already explicit, use `B.4.1`; if endpoint semantics are already stable, use the applicable endpoint pattern to test them and publish the corresponding form; if backoff or retirement is the active problem, use `A.16.2`.
+**When to move on.** Once a specific claim or question is clear, use its subject pattern to test and publish the result. See §4.2 for the limits of the cue itself.
 
 ### A.16.1:1 - Problem frame
 Some `U.Episteme` content is worth preserving before it is ready for route or prompt publication, relation or evaluative repair, wording recovery under `A.6.A` and the resulting subject-specific use, method or work use, or endpoint admission. `PreArticulationCuePack` therefore exists as an early publication form for such pre-threshold cue content. Keep it accessible for as long as the receiving use needs it.
@@ -200,7 +200,7 @@ Check any proposed inference from the cue pack to an endpoint result, publicatio
 A cue pack should make visible which continuations apply: keeping the cue open, later route publication, a split or merge of cue packs, or retirement of the cue, publication, or branch.
 
 #### A.16.1:19.2 - Preservation worthiness test
-Keep a cue pack only when its nucleus would likely be lost or distorted without it. If the same cue already lives stably in a later receiving form with more closure, a published route selection, and any needed endpoint-use disposition, the cue pack may have become redundant.
+Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Keep the earlier pack only where dropping it risks losing or distorting something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
 
 #### A.16.1:19.3 - Comparative preservation rule
 Compare cue packs for a named preservation use and criterion, recovering their nuclei and the grounds that criterion needs. Felt intensity or urgency may explain the need for attention; neither by itself establishes stronger warrant or endpoint admission.

@@ -6,31 +6,29 @@
 
 ### C.3:0 - Use This When
 
-Use this pattern when a claim needs a reusable kind, a subkind comparison, a judgment about whether one exact candidate satisfies one kind, or an optional representation of the candidates that satisfy it in one exact context slice. A kind may be used locally without receiving its own public `U.*` name; “local” describes the bounded use, not an identity component.
+Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A local kind needs no public `U.*` name. “Local” limits the use.
 
-**What goes wrong if missed.** A source type, practice label, programming class, schema label, mathematical set, or public `U.*` name starts doing several jobs at once. A source boundary splits one unchanged kind; several kinds inside one source collapse; the kind is confused with its declaration; evidence is treated as membership; a non-applicable request becomes `unknown`; or a current extension becomes ontology.
+**What goes wrong if missed.** Two catalogues both say “customer”. Their criteria may differ. Even if the criteria agree, one catalogue may omit a qualifying customer.
 
-**What this buys.** A practitioner can classify an admissible candidate under a known kind without confusing the kind, its declaration and the judgment. A represented set of current members remains available when a query needs it; the conditions being classified retain their own rules.
+**What this buys.** Establish membership, then decide whether a list can support the receiving use.
 
-**Primary EntityOfConcern.** One typed-reasoning question: the exact `U.Kind` individual, its intended candidate domain and membership distinction, any `U.SubkindOf` comparison needed by the claim, and the C.3.2 candidate question the use asks. The exact `KindSignature` edition makes its effective designation and interpretation rules recoverable; the scheme and practice/source provenance are not stored on the kind.
+**Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
 **First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running and was the exchanger’s only connected supply in that interval. The exchanger meter recorded coolant flow, so #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
 
-**Not this pattern when.** Use `E.24.UK` when the question is admission of another durable public FPF U-kind. Use the direct subject pattern when the question is whether a physical quality, relation, registration, certification, publication occurrence, Work, or other governed condition obtains. Use `A.2.6` for claim, work, or publication scope and `C.29` when a separate mathematical representation or transfer question remains.
+**Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
 ### C.3:1 - Problem Frame
 
-`U.Kind` is the admitted meta-kind whose individuals are reusable intensional classification distinctions. One kind individual is recovered by its declared candidate domain, the membership condition that distinguishes intended members from non-members, and the continuity rule for a material declaration change. A `KindSignature` states that content for repeated use but is not the kind itself. A current extension can change while the kind continues, and two different intensional kinds can happen to classify the same current candidates.
+`U.Kind` is the admitted meta-kind of reusable intensional classification distinctions. Establish identity from the candidate domain, the operative distinction between members and non-members and the continuity rule. Two distinct kinds can agree on all current candidates. A candidate can change membership while the kind continues.
 
-A practice, source, team, or locality tells a reviewer where meaning may have changed. It does not decide kind identity. When a typed use moves, compare the exact membership distinctions. Reuse the same kind when the candidate domain and operative distinction continue. If they differ, identify two kinds; only then can C.3.3 ask whether an exact directional `KindBridge` obtains.
-
-When local wording or interpretation also differs, F.9 may relate the corresponding F.17 cells, but it neither creates the kinds nor maps a reference scheme as a whole.
+A change of practice, team or source prompts comparison. Reuse the kind if the domain and distinction continue. If they differ, identify the kinds separately before considering a directional `KindBridge` (C.3.3). F.9 can relate F.17 cells when local senses differ. It neither creates kinds nor maps a scheme as a whole.
 
 A change to the declaration's effective reference scheme identifies another episteme under C.2.1. Judge its `U.Signature` membership under A.6.0 and its `KindSignature` qualification under C.3.2 separately; call it another edition only when the C.2.1 `EpistemeEditionRelation` obtains. C.3.1 separately decides kind continuity. A changed `U.ContextSlice` alone creates neither a kind nor a bridge.
 
 ### C.3:2 - Problem
 
-A project often needs classification before it needs another public ontology name. If the kind, its definition, the classified candidate, a record about the candidate, and a displayed set of current members are treated as one object, a label classifies by itself, evidence availability is mistaken for criterion satisfaction, missing information proves non-membership, a table becomes an entity set, or a plan row becomes actual Work. If locality is made an identity key, the same kind also fragments across teams and sources. C.3 keeps each conclusion at its direct pattern.
+Can we use this claim about a kind for this particular case? To decide, recover what makes the criterion hold. A record can supply evidence. Its absence might leave membership unsettled, or rule it out when registration itself is required.
 
 ### C.3:3 - Forces
 
@@ -72,13 +70,17 @@ To resolve an unfamiliar claim, ask what the speaker or the form classifies. If 
 
 When choosing the classification is your task, work back from the receiving use. A buyer ordering replacement fittings may need to distinguish two catalogue stools that take different fittings and group a compatible chair with one of them. Try cases on both sides of the proposed distinction. Keep the conditions that change the order or its required justification. Use the existing catalogue kind directly for a request stated in its terms. F.19:4.3.1 explains how to retain the distinction in working prose.
 
-1. **Recover the kind.** Name the candidate domain and the operative membership distinction: what an intended member must satisfy and what separates a relevant non-member. Record the continuity rule used when that distinction changes. Keep practice/source provenance as a cue to compare definitions, not as an automatic identity key. Do not store the current use, ClaimScope, context slice, or reference scheme on the kind.
-2. **Use C.3.1 for subkind and continuity.** A `U.SubkindOf` fact obtains through exact criterion entailment under an aligned interpretation or through exhaustive evaluation over a deliberately closed finite domain. The facts form a preorder. Opposite facts between distinct kinds may express classification equivalence for that applicability; a consumer may order the resulting equivalence groups without identifying the kinds.
-3. **Use C.3.2 for declaration and admissible judgment.** A repeated condition may justify a `KindSignature`. First check candidate `ValueKind` and applicability. Only an admissible application returns `true`, `false`, or `unknown`.
-4. **Let the governed criterion condition decide.** A direct quality, relation, construction, episteme, registration, certification, publication occurrence, legal status, or other governed condition makes the criterion hold when the criterion names it. An observation, record, or source used merely as evidence does not constitute an independently governed condition. Use each condition's direct pattern.
-5. **Keep four outcomes distinct.** `not-applicable` means the judgment should not be formed. For an admissible candidate, a satisfied criterion gives `true`, a known failed criterion gives `false`, and an unsettled criterion gives `unknown`. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard may decline use without rewriting any of these results.
-6. **Materialize an extension only for use.** A query, quantification, comparison, or review may need `KindExtension(k, slice)`. It represents admissible candidates judged `true`; notation, rows, or set membership do not create an ontic collection or classification relation.
-7. **Keep scope, formality, Work, and publication separate.** Formality characterizes the declaration episteme. Scope belongs to claims or capabilities. `U.Work` is a kind and `W : U.Work` is one independently grounded dated work occurrence. Plans, logs, cards, field bundles, carriers, and rows remain their own objects.
+**Can I work from the old list?** Take the new requirement first. Could something meet it without getting onto the list? Look both for an exception to the old criterion and for a case the supplier could miss even if it met that criterion. If every suitable item had to appear, search within the list. Now reverse the question. Does every listed item qualify? That would let you use those entries directly, even if you still had to look elsewhere for others.
+
+For example, to order fittings for **all** compatible seats, the buyer needs a way to find compatible chairs too. If the supplier recorded the mount on every seat, ask for a selection by mount. If the supplier only examined stools, who can check the other seats? For one replacement, finding a single suitable fitting may already settle the order. Return to the actual item and use before judging membership (§4, C.3.2 §7).
+
+1. **Recover the kind.** Name the candidate domain, membership distinction and continuity rule (§1). A source change invites comparison. It cannot decide identity.
+2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
+3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
+4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
+5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. Otherwise report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
+7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 
 Typed reasoning composes with F-G-R and USM in this order: recover kind compatibility; check claim-scope coverage; when the receiving use is candidate-bearing, check classification admissibility and, when admissible, the exact judgment; then apply support, assurance, freshness, and any justified bridge consequence required by the receiver.
 
@@ -86,23 +88,17 @@ Typed reasoning composes with F-G-R and USM in this order: recover kind compatib
 
 | Current question | Subject pattern |
 | --- | --- |
-| What kind does this claim quantify over, and what makes it the same kind later? | `C.3` and `C.3.1`; use candidate domain, membership distinction, and continuity rule |
-| Does one kind count as a subkind of another for this declared applicability? | `C.3.1`; distinguish criterion entailment, exhaustive closed-domain evaluation, classification equivalence, and kind identity |
-| May this candidate be evaluated under this declaration and slice? | `C.3.2` admissibility; `not-applicable` forms no three-valued judgment |
-| Does this admissible candidate satisfy this kind under this declaration edition and slice? | `C.3.2` returns `true`, `false`, or `unknown` |
-| Does a receiving use need the represented set of true members? | `C.3.2`; `C.29` when a separate mathematical representation or transfer issue affects the use |
-| Does the target slice belong to the assertion's declared claim scope? | `A.2.6` for its `U.ClaimScope`; do not attach that scope to the kind |
-| Did the practice, source, team, or other locality change? | Compare exact kind definitions. Reuse the same kind when its distinction continues. Use `C.3.3` only after two distinct kinds and a proposed correspondence are independently present |
-| Did only the declaration's effective reference scheme change? | `C.2.1` for another episteme and the separate edition-continuity test; `A.6.0` and `C.3.2` for signature qualification; `C.3.1` for kind continuity and any renewed subkind test; the scheme is not a kind or relation-occurrence identity key |
-| Did only the context slice change? | `C.3.2` for another applicability check, judgment input, and possible extension; the slice alone creates no bridge |
-| Is this kind proposed as another durable public FPF `U.*` kind? | `E.24.UK`, followed by applicable naming patterns |
-| Is a candidate, quality, relation, construction, episteme, status, publication occurrence, or Work being identified? | Its direct subject pattern; C.3 consumes that result and does not create it by classification notation |
+| Same kind after a change of source? | Compare the definitions (C.3.1 §6). For distinct kinds consider C.3.3. |
+| Does one criterion imply another? | C.3.1 §§4–5, including the alternative of a deliberately closed domain. |
+| Can we judge this candidate here? What is the answer? | C.3.2 §6. Separate `not-applicable` from `true`, `false` and `unknown`. |
+| Must we name every member? | C.3.2 §7 for lists and counts. C.29 for a further mathematical transfer. |
+| Does the assertion apply to this slice? | A.2.6 for its `U.ClaimScope`. |
+| Only the scheme changed? | §1 for the new episteme, its qualification and continuity. C.3.1 for renewed inclusion. |
+| Only the slice changed? | Recheck applicability, judgment and any extension (C.3.2). No bridge follows. |
+| Another durable public `U.*` kind? | E.24.UK before naming. |
+| What identifies the candidate or its decisive feature? | Its direct subject pattern. Classification notation cannot create it. |
 
-When a constructive trace or working model and a target kind or logical representation must be inspected together, explain their correspondence.
-
-The account identifies the source and typed or logical target, what the passage preserves or loses, and the supported reuse with its substitution limits. Name an F.9 Bridge or C.3.3 kind correspondence when the use claims or consumes one. Supply `CL` or `CL^k` when the consumed assurance or calibration account requires it. Evidence and proof retain their own subject patterns; a changed slice or notation alone supplies no Bridge.
-
-`B.3.5:4.1` provides an optional block for recording that account. C.3 supplies the kind, admissibility, judgment, subkind and kind-correspondence content needed. Use A.22 when the receiving question needs a selected structure, and A.22.CGUS for a remaining question about potential continuations and their conditions; test any required formal qualification under that pattern. For general diagnostic recovery of a subject construction from an inadequate account, use `A.7.1`.
+To compare a constructive trace or working model with its typed or logical representation, name both, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
 
 ### C.3:7 - Archetypal Grounding
 
@@ -117,7 +113,7 @@ The account identifies the source and typed or logical target, what the passage 
 
 ### C.3:8 - Bias-Annotation
 
-C.3 counters lexical, locality, document, and ontology-growth bias. A familiar word, source label, or practice boundary supplies neither kind identity nor membership. A record used as evidence does not create an independently governed condition, while an episteme, status, or relation directly named by the criterion keeps its own governor. The kind/declaration/admissibility/judgment/extension split and the readable first move keep the remedy usable.
+Names, apparent hierarchies, source boundaries and documents invite premature conclusions about identity and membership. Try the receiving criterion on the candidate (§5). Then ask what, if anything, makes registration itself part of the criterion.
 
 ### C.3:9 - Conformance Checklist
 
@@ -153,25 +149,21 @@ C.3 counters lexical, locality, document, and ontology-growth bias. A familiar w
 
 ### C.3:12 - Rationale
 
-The kind, its declaration, pre-judgment admissibility, one classification judgment when admissible, and a representation of current true members answer different engineering questions and change for different reasons. Keeping them separate lets a kind continue across compatible declaration revisions, lets candidate state change an extension without changing the kind, and lets evidence or a guard change reliance without changing what makes the criterion hold.
+A revised declaration can preserve a kind. A change of state can move a candidate out of its extension. A lost reading can prevent reliance even when the pump still runs. These call for different repairs.
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification, the ordinary conclusion in `C.3:0` can be sufficient. Creating a reusable declaration and an extension for every such answer adds products that the receiver may not consume. Keep the criterion, admissibility and needed support recoverable in the lighter answer. Add the corresponding declaration or extension when repeated interpretation or a set-consuming question needs it.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits all the desks.
 
 ### C.3:14 - Detail Map
-C.3 is the head pattern for typed reasoning. It leaves each detailed mechanism at its direct neighboring pattern while preserving a discoverable route to that mechanism.
-
-| Needed detail | Direct locus | Content carried there |
+| I need to… | Use | Recover |
 | --- | --- | --- |
-| Kind identity, subkind relation, and continuity | `C.3.1` | admitted `U.Kind` and `U.SubkindOf`, criterion-entailment or exhaustive closed-domain obtaining, preorder and classification equivalence, participant-determined relation identity, and operational before/after continuity. |
-| Declaration, candidate judgment, and extension | `C.3.2` | `KindSignature`, exact four-key judgment, `true`/`false`/`unknown`, optional `KindExtension`, and scope/formality/evidence boundaries. |
-| Cross-local kind use | `C.3.3` | Compare kind identities. Reuse the same kind directly. For reliance on a correspondence between distinct kinds, establish the directional `KindBridge`, its assertion, preservation and loss. For a candidate, use the grounds for its classification in the receiving case. |
-| Local adaptation without cloning a kind | `C.3.4` | A `KindUseAdaptationDeclaration` for one named local use of an exact base kind, its pinned base-kind judgment and additional candidate-feature constraints, the exact three-valued `KindUseAdaptationJudgment`, and any separately declared `KindUseAdaptationCorrespondenceDeclaration` between two exact adaptation declarations. |
-| Abstraction facet | `C.3.5` | `KindAT` as an editorial planning facet on one exact local kind, with no effect on the kind, declaration, judgment, extension, bridge assessment, guard, or F–G–R. |
-| Typed guards and applied examples | `C.3.A` | Declaration-level kind compatibility and exact candidate-use judgments kept separate across regulatory, assurance, ESG, and Method–Work uses, including the independently grounded actual `W : U.Work` boundary. |
-
-When a case needs detail on declaration, classification, extension, Bridge, kind-use adaptation, abstraction, or applied guards, use the neighboring C.3 pattern that defines or constrains that detail.
+| check continuity or inclusion | C.3.1 | Kind identity, the two ways to establish inclusion and its preorder. |
+| declare, judge or count | C.3.2 | `KindSignature`, admissibility, four-input judgment and optional `KindExtension`. |
+| transfer across kinds | C.3.3 | Directional correspondence, assertion, grounds and losses. |
+| tailor a use | C.3.4 | `KindUseAdaptationDeclaration`, `KindUseAdaptationJudgment` and any `KindUseAdaptationCorrespondenceDeclaration`. |
+| plan work on a kind | C.3.5 | The editorial `KindAT` facet. |
+| decide whether to allow use | C.3.A | Declaration and candidate checks for regulation, assurance, ESG and Method–Work. |
 
 ### C.3:15 - Relations
 

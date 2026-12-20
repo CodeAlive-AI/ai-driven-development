@@ -4,19 +4,17 @@
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Use this when.** Use this pattern when a recipient needs to design or apply an account that combines measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
+**Use this when.** You need to design or apply an account combining measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
 
-**Not this pattern when.** If the question is the Method as a way of doing, use `A.3.1`. If it concerns whether an episteme is a MethodDescription, or the use of its claims about a Method as a way of doing, use `A.3.2`. If it is a work plan, use `A.15.2`. If it is whether Work occurred or which Work temporal part, episode, operational part, retry, resumption, or later occurrence is current, use `A.15.1`. If it is work-entry readiness, full-kit condition, or resource readiness before work entry, use `A.15.5`. If it is bounded aggregation of already recovered temporal relations without resource accounting, use `B.1.4`. If it is a transformation claim, use `A.3.4`. If resource gain leaves whole identity in question, use `B.2`; use `B.2.P` only when emergence-family wording is unresolved.
+**Not this pattern when.** Use `A.3.1` to identify a Method, `A.3.2` for a MethodDescription or reliance on its claims, `A.15.2` for a WorkPlan. Use `A.15.1` for occurrence, temporal and operational Work parts, episodes, retries and resumptions, `A.15.5` for entry readiness including resources and full kit. For time relations alone use `B.1.4`, for transformations `A.3.4`, for whole identity `B.2` and for unclear emergence wording `B.2.P`.
 
 **What goes wrong if missed.** A convenient resource total is taken from a method description, plan, dashboard or phase label without warranted input values, identified accounting subjects and a combination rule that handles any overlap.
 
-**What this buys.** The practitioner can specify an appropriate resource account or justify its typed total, vector, interval or bounded estimate from its input values, included subjects, accounting scope, time basis and operative rules, and check whether the same resource contribution has been counted more than once.
+**What this buys.** Design the account or justify a total, vector, interval or bound. Establish which uses to count once and when an upper bound suffices.
 
 ### B.1.6:1 - Problem Frame
 
-Practitioners need resource totals across identified Work occurrences and their A.15.1 temporal parts or episodes. A non-Work carrier phase can enter the account when its identity and `PhaseOf` relation are established. The recurring error is to treat a method, method description, plan, phase label, dashboard, or expected efficiency as if it were measured performed Work or as if the label established a Work relation.
-
-Use `B.1.6` for the work-resource aggregation claim. Treat dated work occurrence, Method, MethodDescription, WorkPlan, resource ledger, holon delimitation, transformation, evidence, and whole reidentification as separate claims under their applicable patterns.
+One test can serve both selection and acceptance. Two trials may use one preparation. The resource question determines whether to count a contribution once, allocate it among users or find how much of it would be needed again. A Method, description, plan, phase label or dashboard alone establishes neither measured use nor the relations among the Works.
 
 ### B.1.6:1.0 - Problem
 
@@ -44,7 +42,7 @@ For a commission to design an accounting rule, specify the inputs and how they d
 
 For each input, retain its subject, resource Characteristic, Scale, applicable Unit, attribution basis and uncertainty relevant to the use. A claimed performed measurement retains its C.16 Work and result; an estimated or derived value retains the source values, model and conditions that warrant it. A ledger row supplies no missing basis merely by displaying the value.
 
-`WorkResourceAggregation@Context` is one possible descriptive outline for the aggregation claim. Use it when that organization helps the receiving use; ordinary prose or another adequate representation can carry the same content. Fields marked `?` are included when the corresponding claim or use needs them; the conditions below govern their required content:
+For a structured account, the following outline is optional. Ordinary prose or a table can carry the same information. Use fields marked `?` where the claim or use calls for them (§5.1).
 
 ```text
 WorkResourceAggregation@Context:
@@ -76,17 +74,7 @@ WorkResourceAggregation@Context:
 
 `stopOrReturnCondition` states when to stop or return to another pattern. Include `nonAdmissibleOverread?` only when it passes F.19's plausible-reader test. `groundedNonAdmissibleOverread?` is an alias for that same optional value.
 
-Recover the following content for the claims made and the use being proposed:
-
-- a **resource Characteristic** says which quantity or property is accounted for;
-- each **resource value** retains its attribution basis: a claimed performed measurement has C.16 measurement Work and a measurement-result episteme; an estimated or derived value keeps its source values, model and conditions. Retain Scale, applicable Unit, time stance, and the calibration and uncertainty basis needed for the use;
-- the **aggregation policy** states the inclusion rule and output kind, together with the conversion, normalization, weighting, missing-value, allocation, uncertainty and overlap rules needed to interpret or justify this result. Identify the policy edition when the result or its use depends on that edition;
-- when the claim asserts **dated aggregation Work**, or the receiving use needs that occurrence, A.13 identifies its performer and A.15.1 independently admits it as `U.Work`. If assignment-bound attribution is also needed, F.6 checks that relation separately. The Method, inputs through direct relations or A.6.1 bindings, resources and temporal extent retain their grounds;
-- an **application of the aggregation rule** returns the typed total, vector, interval or bounded estimate warranted by the input values, included accounting subjects and operative rules. A design for later applications specifies how the result will be obtained;
-- the **result statement** conveys the result, included subjects, rule, boundary, time basis, qualifications and relevant uncertainty. When the receiving claim or use needs a claim-bearing episteme, identify it through C.2.1 by its claim content, EntityOfConcern and effective ReferenceScheme. Keep the resource value, claim content, episteme and expression distinct; and
-- keep the **source basis** recoverable: the measurement or estimate sources, operative rules and derivations needed to justify the result. Use A.10 when source-to-use reliance must be replayable, and G.6 when that chain needs a stable address for citation, replay, audit or refresh. Apply G.11 when currentness affects the use.
-
-A ledger or other representation may describe this account. Establish each Work, participation, measurement, part/overlap or result-identity claim on which the proposed use depends under its predicate; an adequate existing representation can then carry the warranted result.
+Use §5.1 to recover the content needed for the claim, even in an existing ledger. Keep the resource value, claim content, episteme and expression distinct. Establish the Work, participation, measurement, overlap and identity claims on which the use depends under their own predicates.
 
 #### B.1.6:2.1 - Subject Pattern Map
 
@@ -113,25 +101,13 @@ Gamma_work(workResourceAggregationRecord, resourceBasis, aggregationPolicy)
   -> aggregationResultRef [, aggregationResultEpistemeRef when required by the receiving claim or use]
 ```
 
-The notation summarizes an aggregation whose required basis has been recovered: resource Characteristics and input-value grounds; included accounting subjects and any Work-part, temporal-overlap, resource-use or stock relations used by the account; a non-Work carrier phase's identity and `PhaseOf` grounds when that phase is included; accounting scope, time basis and operative rules; and the typed result with its qualifications. Any asserted measurement or aggregation Work keeps its independent occurrence grounds. The notation adds none of those facts.
+`Gamma_work` summarizes the inputs, rule and result in §5.1. Its use supplies no evidence for them.
 
 ### B.1.6:4 - Ledger Discipline
 
-A ledger can organize the grounds needed to reconstruct the aggregation. Whether using a ledger or another representation, retain for each resource component:
+Read a ledger from the requested total back to its components. Apply §5.1 to each contribution and to the combined account. Include polarity where it matters. Which rows could describe the very same use? Does the decision require identifying them or will a bound do (§5)?
 
-- resource Characteristic, Scale, applicable Unit, polarity when relevant, and accounting boundary;
-- the measured or estimated subject, time window, and included Work occurrence, non-Work carrier phase or other admitted accounting subject to which the value applies;
-- the attribution basis: C.16 measurement Work and its result episteme for a claimed performed measurement, or the source values, model and conditions for an estimated or derived value, including the calibration and uncertainty basis needed for its use;
-- every A.15.1 Work-part relation used by the ledger, every C.27.TA overlap fact used by it, and any current non-Work carrier `PhaseOf`, each independently established by its subject pattern;
-- which overlaps matter to the result: an exact total may require identification and deduplication, while a threshold can sometimes be decided by a bound that holds for every possible overlap;
-- any conversions, normalizations or imputations used, with the operative methods and rules;
-- the operative aggregation rule, its edition when the result or use depends on it, and the aggregation Work occurrence when that dated occurrence is asserted or required;
-- the typed aggregation result and its statement, with a separately identified C.2.1 result episteme when the receiving claim or use needs one; and
-- sources and derivations needed to justify the result; A.10/G.6 accounts under the conditions in §2; G.11 currentness when it affects use; and the admissible use, stop or reopen condition, with any guard justified by F.19's plausible-reader test.
-
-Keep visible which values are measured, estimated or planned, and which normalization, conversion or allocation has been applied. These descriptions can overlap: an estimated value may result from an indirect measurement. Its basis determines the claim.
-
-A planned value does not become a measurement result or performed-work resource use. A citation to a meter or invoice does not establish the measurement Work; a ledger row does not establish Work parthood or overlap.
+Keep visible which values are measured, estimated or planned and which normalization, conversion or allocation has been applied. An estimate can result from an indirect measurement. A planned value alone gives no measurement or performed use. A meter reference or invoice establishes neither measurement Work nor a Work-part relation.
 
 Use `PortionOf` only for a resource portion with its A.14 measure and additivity basis. Use `PhaseOf` only for a proper temporal restriction of one unchanged non-Work carrier after its identity rule and interval conditions hold. For Work, use A.15.1 `TemporalPartOf_work`, `EpisodeOf_work`, `OperationalPartOf_work`, or another admitted Work-part relation only between independently admitted Work participants after its predicate passes. Route interval overlap through C.27.TA. Use retry or resumption only through a locally declared species with the needed participant meanings, predicate, identity, cardinality, and applicability; otherwise keep separately identified occurrences. Belonging to a collection, common timestamps, shared identifiers, a phase label, or co-listing in the ledger establishes none of those relations.
 
@@ -139,35 +115,33 @@ Use `PortionOf` only for a resource portion with its A.14 measure and additivity
 
 **Typed resource basis.** Aggregate only values whose resource Characteristic, Scale, applicable Unit, subject and accounting boundary are compatible under the operative rule. Joules, hours, kilograms, currency, bytes and attention do not become one scalar by co-location.
 
-**Measurement before aggregation.** Use an accepted measurement result to the extent that its subject, scope and the accounting rule warrant its inclusion. For a claim about how the measurement was performed, establish the C.16 measurement Work and its result. Raw meter output, indication, resource stock, attributed value, aggregation input, and later efficiency verdict remain distinct.
+**Measurement before aggregation.** Use an accepted measurement result to the extent that its subject, scope and the accounting rule warrant its inclusion. Raw meter output, indication, stock, attributed value, aggregation input and later efficiency verdict remain distinct.
 
-**Included accounting subjects.** Establish which subjects the account covers, individually or through a rule that covers the whole requested scope. Identify an individual Work occurrence or phase when its resource use, identity or part relation is used in the inference or requested as a result. Parent–child, `TemporalPartOf_work`, `EpisodeOf_work`, `OperationalPartOf_work` and other admitted Work-part relations must already obtain between independently admitted Work participants under A.15.1 or their subject patterns. A non-Work phase keeps its carrier's identity and `PhaseOf` grounds. For temporal overlap, recover the participants, temporal reference and interval facts under C.27.TA; establish resource-use or stock overlap under its accounting rule. A Method, plan, epoch or phase label, invoice period or dashboard grouping does not establish these subjects or relations.
+**What is shared?** For an exact total, establish disjoint contributions or justify how any overlap is handled. For a bound, establish the direction in which overlap can affect the requested quantity. For example, the sum of the hours in two complete groups is an upper bound on the hours in their union if repeated contributions have nonnegative values and are measured on the same basis. That bound can settle a ceiling without identifying every shared contribution. For allocation among works, use the assignment rule for the resources in question. Reuse of one person, tool or meter across distinct resource contributions does not by itself duplicate those contributions.
 
-**Operative policy.** State inclusion and output kind, and the conversion, normalization, weighting, missing-value, boundary-allocation, uncertainty and overlap/deduplication rules needed to interpret or justify the result. Identify the edition when the result or use depends on it. A policy declaration remains distinct from its application and result.
+**What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §5.1).
 
-**Overlap and shared stocks.** For an exact total, establish disjoint contributions or justify how any overlap is handled. For a bound, establish the direction in which overlap can affect the requested quantity. For example, the sum of the hours in two complete groups is an upper bound on the hours in their union if repeated contributions have nonnegative values and are measured on the same basis. That bound can settle a ceiling without identifying every shared contribution. For allocation among works, use the assignment rule for the resources in question. Reuse of one person, tool or meter across distinct resource contributions does not by itself duplicate those contributions.
+For example, selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
 
-**Aggregation result and any asserted Work.** For a requested application, return the typed total, vector, interval or bounded estimate warranted by the input values, included subjects and rule, with its qualifications. A design for a class of jobs identifies how to select those inputs in each permitted case and why the rule will answer the receiving question. An ordinary statement or table can convey that result. When a claim-bearing result episteme is needed, identify it through C.2.1 as in §2, retaining the distinction between resource value, claim content and expression.
+**Return to the choice.** If a set of new tests shares one setup costing S, add S once to the sum of their separate running costs whenever at least one is needed. Include any unavoidable future commitment even with no tests. Compare with the cost of recovering earlier observations and establishing what they still warrant (B.1.5.CM §4.1). When choosing a combination of methods, C.40 §4.11.2 counts each new trial once even when several changes call for it.
 
-When a dated aggregation occurrence is asserted or required, use A.13 to identify the performer and A.15.1 to admit that Work independently. Add F.6 when assignment-bound attribution is needed. The Method, bindings, resources and time retain their separate grounds.
+**Apply the agreed rule.** Give the resulting value and qualifications (§5.1). A claim about who performed the aggregation needs its own grounds.
 
-**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the operative rule where it affects the result or use. Keep the necessary sources and derivations recoverable. Use A.10 for needed replayable source-to-use reliance and G.6 for a needed stable address of that chain, preserving any Work, measurement, policy-application and transformation facts the use requires.
+**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the rule where it affects the result or use. Keep the necessary sources and derivations recoverable (§5.1). A planned amount retains its planning basis. Keep resource readiness under A.15.5.
 
-**Estimates, plans and performed use.** An estimated or derived resource value retains its source values, model and conditions; a planned amount retains its planning basis. The same value may serve both uses. Keep resource readiness under A.15.5. Use A.15.1 and the measurement or aggregation predicates for performed Work and measured results.
-
-**Efficiency and yield.** A ratio or yield claim names its input resource results, output or domain result, attribution bases and applicable comparison rule. Any asserted dated aggregation Work retains its independent grounds. Explain a claimed gain through the measurement, accounting and domain-result grounds on which it depends; use B.2 when whole identity remains the question.
+**Efficiency and yield.** A ratio or yield claim names its input resource results, output or domain result, attribution bases and applicable comparison rule. Explain a claimed gain through the measurement, accounting and domain-result grounds on which it depends. Use B.2 for a remaining question of whole identity.
 
 #### B.1.6:5.1 - Aggregation obligations
 
 | Obligation | What must be named |
 | --- | --- |
-| Resource input | Characteristic, Scale, applicable Unit, subject, time basis, attribution grounds and uncertainty relevant to the use. A claimed performed measurement retains its C.16 Work/result; an estimate or derived value retains its sources, model and conditions. |
+| Resource input | Characteristic, Scale, applicable Unit, subject, time basis, attribution grounds, calibration and uncertainty relevant to the use. A claimed performed measurement retains its C.16 Work/result; an estimate or derived value retains its sources, model and conditions. |
 | Included subjects | Grounded coverage of the accounting subjects, and the identity of every individual occurrence whose attribution the conclusion uses or supplies; every Work-part, temporal-overlap, resource-use or stock relation used by this aggregation; and the identity and `PhaseOf` grounds for any included non-Work carrier phase. |
-| Policy | Inclusion and output kind; every conversion, weighting, missing-value, allocation, uncertainty or overlap rule needed for the result or use; and an edition when either depends on it. |
-| Dated aggregation Work, when asserted or required | Performer identified through A.13; dated `U.Work` independently admitted through A.15.1; a separate F.6 check when assignment-bound attribution is needed; separate Method, resources and direct/A.6.1 bindings. |
-| Aggregation result | For an application, the typed result, included subjects, rule, boundary, time basis and qualifications. For a design, the input selection and rule that will supply the required output under the stated conditions. When the receiving claim or use needs a result episteme, identify it through C.2.1 as in §2. |
-| Source basis and currentness | Recoverable sources and derivations; A.10 when source-to-use reliance must be replayable, G.6 when that chain needs a stable address, and G.11 when currentness affects use. |
-| Later use | The receiving claim, action or judgement and any premise, reference, argument or decision-use relation it requires. |
+| Policy | State inclusion and output kind. Include the relevant conversion, normalization, imputation, weighting, missing-value, allocation, uncertainty, overlap and deduplication rules. Identify the edition if it affects the result or use. |
+| Dated aggregation Work, when asserted or required | Performer identified through A.13; dated `U.Work` independently admitted through A.15.1; a separate F.6 check when assignment-bound attribution is needed; separate grounds for Method, resources, temporal extent and direct/A.6.1 bindings. |
+| Aggregation result | For an application, the typed result, included subjects, rule, boundary, time basis and qualifications. For a design, the input selection and rule that will supply the required output under the stated conditions. When the receiving claim or use needs a result episteme, identify it through C.2.1 by claim content, EntityOfConcern and effective ReferenceScheme. |
+| Source basis and currentness | Recoverable sources, operative rules and derivations; A.10 when source-to-use reliance must be replayable, G.6 when that chain needs a stable address for citation, replay, audit or refresh, and G.11 when currentness affects use. |
+| Later use | The receiving claim, action or judgement and any premise, reference, argument or decision-use relation it requires. State what the result warrants and when to stop relying on it or reassess it. |
 
 ### B.1.6:6 - Archetypal Grounding
 
@@ -218,15 +192,11 @@ Dated aggregation Work applies `ProgrammeResourcePolicy-v3`, which allocates war
 
 ### B.1.6:9 - Consequences
 
-This pattern grounds typed resource aggregation in attributed input values, identified accounting subjects, operative rules and the conditions of the receiving use. Measurement, performed Work, aggregation policy/application, result episteme, subject relations and provenance retain their separate grounds whenever claimed or needed.
-
-The cost is establishing the accounting basis. A comparison can then use totals whose value-attribution bases, boundaries and aggregation rules are compatible, within the limits of their evidence.
+The cost is establishing the accounting basis. A comparison can then use totals whose attribution, boundaries and aggregation rules are compatible, within the limits of their evidence.
 
 ### B.1.6:9.1 - Rationale
 
-`B.1.6` exists because a convenient total can hide different subjects, repeated contributions or incompatible value bases. A warranted result requires the input-value grounds, included subjects and relations, accounting scope, time basis and combination rule needed for that claim. Policy editions, dated aggregation Work and provenance accounts are added when the claim or receiving use depends on them. An adequate ledger or other expression can state this account.
-
-`Gamma_work` denotes the aggregation described by that account. A MethodDescription or WorkPlan can state expected yield or resource use; a claim about actual use needs evidence for the included subjects and their attributed resource contributions. Any claimed performed Work retains its independent occurrence grounds.
+A convenient total can hide different subjects, repeated contributions or incompatible value bases. A sufficient bound may answer a decision at much lower cost than resolving each attribution. A request for the actual allocation still requires its own grounds.
 
 ### B.1.6:9.2 - SoTA-Echoing
 

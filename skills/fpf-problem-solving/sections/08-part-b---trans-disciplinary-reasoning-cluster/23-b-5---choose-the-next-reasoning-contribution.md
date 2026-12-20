@@ -151,7 +151,9 @@ For example, a stand specification calls for a portable display. Its assembly ru
 
 If the supplied panel does not fit, the next contribution is a compatible panel, an adapter with its connection rules, or another assembly design. The construction result here is the assembly design; whether the erected stand is stable needs its physical-design argument.
 
-Construction and deduction can work together: an auxiliary object can make a proof possible, and a theorem can suggest a new construction. Novelty does not belong exclusively to one inference type.
+**When does one successful construction suggest a new method?** Suppose the result has to survive a new requirement. At the first choice it could upset, ask “What forced this choice?” Follow the argument both ways. Which other parts must change if you choose differently? What must *any* successful construction preserve? Try making the forced changes together. Check which choices are still free. You may have just devised an operation for generating alternatives (C.39.RO:4.6). If none of its outputs works, could a construction it misses still succeed?
+
+A construction can supply the missing object in a proof. A proof can supply the rule for a new construction. Novelty can arise in either contribution.
 
 For a hypothesis-led test, derive the consequences needed to interpret the test. Check whether those consequences conflict with retained premises, and follow their implications through the part of the model relevant to the question. Return inconsistent premises for revision before relying on their joint prediction.
 
@@ -213,13 +215,13 @@ Retain a construction or unresolved alternative when a named future inquiry make
 
 #### B.5:4.5 - Allocate and assess contributions to reasoning
 
-For calculation, conjecture, proof, explanation, criticism and question formation, choose which agents will do the work and which tools they will use. Base that choice on the participants' capabilities, available support, constraints and the evidence needed for the receiving use. Revisit it when those conditions change.
+Allocate question formation, calculation, conjecture, proof, criticism and explanation according to the work, the available capabilities, tools and constraints, and the evidence the recipient needs. Reconsider the allocation when these change.
 
-When the question depends on a result from another practice, use [A.15.9][fpf-a15-9-ref] to establish what you can reuse, what must still be supplied and whether to ask for more. State the working question, available inputs, result needed and intended use in terms the receiver can check. When requesting a formal formulation, ask the provider to show how it corresponds to the working question.
+Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what the result already settles. When requesting more, say what is given, what you need and how you will use it. Ask how a proposed formalization answers the working question.
 
-Derive the required capability from the holder’s later work. What must the team, service or individual be able to understand, ask, construct, criticize or arrange with the assistance then available? A service can supply a checked proof through a specialist and a checking tool. An engineer asked to explain a proof needs to interpret its main idea. An engineer using a calculated mean to advise on overheating may need to recognize that it leaves the maximum temperature open. Constructing or modifying the theory calls for a different depth of mathematical study.
+**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Check who was assigned each contribution against what they actually did on that occasion (A.15.1). An AI-assisted report can satisfy the commission even when the source of an inference remains unknown.
 
-Assess the capability at the scale the commission names. Examine how the service obtains the result with its available performers, tools and access. A service can arrange the required operations across a specialist and an automated checker, or provide them through a qualified running system. To assess a learner’s own judgement, leave the relevant choice to the learner with the permitted help and examine how they made it. An AI-assisted report can satisfy the delivery while leaving the author of a particular inference unknown.
+Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? A service may deliver a proof through a specialist and a checker or through an automated prover. Explaining the proof, recognizing that a mean leaves overheating unresolved and revising the underlying theory call for different capabilities. To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation.
 
 ### B.5:5 - Archetypal Grounding
 
@@ -253,9 +255,13 @@ For a worked traversal, take vertices A–F and edges AB, AC, BD, CE, DF and EF.
 
 A has depth 0, so the groups are {A,D,E} and {B,C,F}; each of the six edges crosses between them. Now add DE. Its endpoints both have depth 2. Their parent paths D–B–A and E–C–A, joined by DE, give the five-edge cycle D–B–A–C–E–D. The added edge therefore prevents the requested two-group partition.
 
-Parity and the parent paths establish what the procedure returns for an arbitrary graph in this class. To use it for allocation, establish which items the vertices represent and which assignments the edges exclude. Suppose three items may share a group in pairs but all three together are forbidden. No edge between those three items expresses that restriction faithfully. The allocation question can stay fixed while the model gains a condition on the triple. A particular colouring that also satisfies every such condition can supply one allocation. An odd cycle of mandatory pairwise incompatibilities still rules out a two-group allocation under the additional restrictions.
+**Change the question.** What can we do if a new conflict arrives after the graph becomes unavailable? Before losing it, keep one valid colouring and identify the connected component of each vertex. Within a component, choosing the group for one vertex forces every other choice along paths. Exchanging the two groups throughout that component works because no edge leaves it. These independent exchanges generate every colouring. An added conflict between vertices already apart needs no change. For two together, exchange one component if they belong to different ones. If they belong to the same component, the path between them forces them together in every two-colouring.
 
-The practice targets are to explain the obstruction, construct a partition or failure witness for another finite graph, and handle disconnected components. Assess those capabilities on a changed graph with the references and assistance permitted in the intended work.
+Suppose the supplier returned only the groups above. Before adding DE, the two paths A–B–D and A–C–E forced D and E together. With only edges AB, BD, AC and EF we could have received exactly the same groups and could separate D and E. Identical groups can thus conceal opposite answers about the added conflict. C.39.RO:5.2 asks what to prepare if the recipient may only choose among finished allocations.
+
+For allocation, establish which items and prohibitions the vertices and edges represent. If three items may share in pairs but never all together, no edge expresses that restriction. Retain it separately. A colouring meeting it can supply an allocation. A mandatory odd cycle still rules one out. Now check each proposed exchange against the added condition.
+
+For practice, change the graph. Include disconnected components. Ask for a partition or a witness of failure and an explanation of the obstruction, with the assistance permitted in the intended work. If the learner is to devise the revision method, give the new requirement before showing the exchange or supplying a program that performs it.
 
 #### B.5:5.2 - A physical question changes the representation
 
@@ -279,7 +285,7 @@ A separately qualified operational workaround may answer the immediate service q
 
 A planner must choose whole jobs for one worker's four-hour window. At most one A-job is available; it takes three hours and has stipulated value 5. At most two B-jobs are available; each takes two hours and has stipulated value 3. For this constructed problem the values and durations add, and the question is which choice satisfying the stated availability and time limits has greatest value. The reader needs elementary algebra and can enumerate the few integer choices.
 
-Let x and y count A- and B-jobs. The intended constraints are x in {0,1}, y in {0,1,2}, and 3x + 2y <= 4; maximize V = 5x + 3y. An AI-assisted calculation instead allows real x and y with 0 <= x <= 1 and 0 <= y <= 2. It returns x = 1, y = 0.5, V = 6.5.
+Let x and y count A- and B-jobs. Require x in {0,1}, y in {0,1,2} and 3x + 2y <= 4. Maximize V = 5x + 3y. Suppose an AI-assisted planning service sends a solver the same problem with real variables, 0 <= x <= 1 and 0 <= y <= 2. The solver returns x = 1, y = 0.5, V = 6.5. To find who dropped integrality, follow the requirement from the planner’s request through the service’s translation to the input actually solved.
 
 Recover what that calculation establishes. From the relaxed time constraint, y <= (4 - 3x)/2, so V <= 6 + 0.5x <= 6.5. The returned real-valued pair attains this bound. This is an optimum of the relaxation. The proposed half B-job is excluded by the intended whole-job condition.
 
@@ -289,7 +295,7 @@ The relaxation also answers a threshold question. Every allowed whole-job choice
 
 With five hours instead, the same argument gives V <= 7.5 + 0.5x <= 8. The choice x = 1, y = 1 attains value 8 in both formulations. The planner can use that relaxed optimum as the whole-job answer because this returned choice satisfies the integer conditions.
 
-Allocate the work according to the contribution sought. A planner can use assisted optimization while being able to state what counts as a whole job, recover the constraints solved, and distinguish an attainable choice from an upper bound. If the required work is to develop the optimization Method, its construction and proof become additional capability targets. To assess a learner's own capability, change the time window or the divisibility condition. With the assistance allowed in the exercise, the learner chooses the formulation and explains which result answers the question.
+A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. For an assessment, change the window or divisibility rule. Who chose the formulation this time? If the service chose it, the learner can still explain the bound. To observe the learner’s own choice, leave it open.
 
 #### B.5:5.5 - Understand which composition a theory permits
 

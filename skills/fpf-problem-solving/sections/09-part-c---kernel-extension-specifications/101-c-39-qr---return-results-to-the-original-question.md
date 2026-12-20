@@ -127,6 +127,12 @@ Synthesis connects contributions to obtain a result. Generalization widens the r
 
 Follow a changed encompassing condition to the contributions that relied on it. Follow a consequential finding in a contribution back to the encompassing account. Retain unaffected uses on the basis of their dependencies.
 
+**What decision follows from this finding?** Hold the finding fixed. Can a change in the recipient's circumstances reverse the recommendation? Find the premise on which it turns. Derive it, obtain it or show how the choice depends on it. Then go back from the proposed change to the evidence for that premise. If the work established a useful result but settled no programme choice, give the result its own standing.
+
+For example, two practices can derive their procedures from one rule. Should they share a course? Suppose both groups will encounter both tasks without warning. Each needs to learn when to switch or have that choice supplied in use. Now suppose each group trains for one of the tasks and a dispatcher reliably sends it only that task in service. The same rule can still be worth maintaining once, even when teaching both procedures to each group would displace practice they need. The evidence for maintaining the rule settles neither the assignment of the choice nor the value of joint training.
+
+Set the illustration aside. Can the recipient reconstruct the inference and apply it when that premise changes (C.39.GA:4)? Keep a case that supplies evidence, including a counterexample that defeats a general claim. To judge a revision, put the same change of circumstances to both versions. Which decision, grounds or limit can the recipient now recover?
+
 **Questions:** Which organization or connection does the requested result need? What governs the choice and change of the contributions? What missing content or support prevents the return?
 
 #### C.39.QR:4.5 - Perform the useful continuation and settle its reach
@@ -145,7 +151,7 @@ The work ends for this occasion when that decision is supported at the requested
 
 #### C.39.QR:4.6 - Put the return into ordinary work
 
-**When you choose the work.** *If I carry out this plan perfectly and on time, what could I still miss?* Work this out from the original words, the agreed changes and the use each recipient has for the result. Which subjects and situations does the request cover? What do you need to establish about each? If the answer has to hold for every case, could your plan miss a single exception? Which differences might disappear when you divide the work or choose a representation? What do you have to establish about the parts *together*? Can the same separate findings hold when that connection fails? Would you reject another way to meet the request just because it differs from your plan?
+**When you choose the work.** *If I carry out this plan perfectly and on time, what could I still miss?* Work this out from the original words, the agreed changes and the use each recipient has for the result. Which subjects and situations does the request cover? What do you need to establish about each? If the answer has to hold for every case, could your plan miss a single exception? Which differences might disappear when you divide the work or choose a representation? What do you have to establish about the parts *together*? Can the same separate findings hold when that connection fails? Would you reject another way to meet the request just because it differs from your plan? Now test the assumption you started with. Can you actually carry out the plan (A.3.1.QM:4.1.1)?
 
 When you deliberately take on only part of the work, settle who will use the answer, how they will connect it to what remains and what they will do if no answer comes. Keep a separately requested observation even if you can already reach the larger conclusion. If knowing what you suspect would change the observation, keep your own unfinished inference where *you* can recover it when the result arrives.
 
@@ -228,7 +234,7 @@ At the relevant occasion in section 4.6, answer from the work and its grounds:
 
 1. What material came with the request, and what must the answer establish or leave to the recipient? If it says “every”, every member of which domain, and what is asked about them?
 2. What relation connects the working construction to that subject?
-3. What does the partial result warrant, and what grounds permit the returned inference?
+3. What does the partial result warrant, and what grounds permit the returned inference? If the finding stands, what could change the recommendation?
 4. Does that warranted result supply the original use, including necessary connections and shared conditions?
 5. What constructive continuation follows from any gap, and has that contribution or responsible transfer occurred?
 6. If several questions shared a premise, which answers did you reconsider, which changed and what warrants retaining the rest?

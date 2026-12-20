@@ -51,7 +51,7 @@ Keep a simple stable place and means of addressing notes. A known capture place,
 
 #### B.5.WN:4.2 - Formulate a thought with its grounds
 
-Write the claim, question or conjecture in terms you can use in reasoning. For a source-derived note, recover the source's question, conditions and contribution before stating what follows for your own work. Distinguish the source account from your inference. A useful paraphrase preserves the source's limits; a quotation needs its context when that changes its meaning.
+Write the claim, question or conjecture in terms you can use in reasoning. Recover the source's question, conditions and contribution before drawing your inference. Where the wording fixes what was asked or agreed, copy it with the relevant context and develop your own formulation alongside it.
 
 Keep the reason with the thought. “These jobs have different total delays but equal bench occupation” needs the event choices and calculation that support it. “Delay comes from waiting” is a stronger explanation and needs another basis. Let the note retain the weaker result when that is what the material establishes.
 
@@ -73,7 +73,7 @@ Read the two thoughts with their grounds. Try the relevant operation:
 
 State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
 
-A resemblance can propose a question before it supports an explanation. Keep that difference in the note. If two cases lack the same result, their causes may differ. A consequential counterexample narrows or rejects the proposed relation; it need not erase the observations that prompted it.
+A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When a connection works, **try to use it without the help that first made it visible**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
 
 Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
 
@@ -89,13 +89,11 @@ Use the access arrangement available. A link that only the author can open does 
 
 #### B.5.WN:4.5 - Develop or defer the emerging question
 
-Follow a connection while it can yield a useful next result under the available means. The result may be a refined question rather than an answer. Ask what evidence or construction could distinguish the live possibilities. Continue with that contribution, or leave the question in a form that a later occasion can use.
+Follow a connection while it can yield a useful next result. Ask what evidence or construction could distinguish the live possibilities. If today's choice consumes the missing premise, obtain it, choose a supported alternative or withhold the dependent conclusion.
 
-Two kinds of return are useful. A known deferred intention can be recalled at its next occasion. A semantic entry can expose a relevant thought while following a different question, including when its author has forgotten that it exists.
+Otherwise consider deferral. In lazy evaluation, a later use can call for the work it needs. Can you still do that here? An interpretation can wait even when the chance to observe which cases a service discarded ends today. Secure that observation while you can if the intended comparison warrants it.
 
-For a deliberate deferral, retain the open question, the basis obtained and what would make continuation worthwhile or necessary. Use a reminder when there is a known occasion. Use a meaningful entry when the future occasion is not known.
-
-Compare deferral with the present reliance. If today's choice consumes the missing premise, obtain it, choose a supported alternative or withhold the dependent conclusion. If no current use consumes it, the question may remain open. This is the resemblance to lazy evaluation: work can wait until its result matters, provided the later use can recover the dependency and initiate the needed work.
+Retain the open question, grounds and occasion for continuing. A reminder can revive an intention. An entry by meaning can surface a forgotten note in a different inquiry and suggest a question nobody intended to pursue.
 
 #### B.5.WN:4.6 - Compose an argument for a recipient
 
@@ -149,15 +147,15 @@ The records already account for the 25-minute difference between receipt and res
 
 A writer is asked whether knowing that both of two real addends are irrational determines whether their sum is rational. The writer knows the usual proof that `sqrt(2)` is irrational. One note contains a theorem about a different pair of addends. Adding a rational number to an irrational one yields an irrational sum. If the sum were rational, subtracting the rational addend would make the other addend rational.
 
-A rough second note asks whether adding two positive irrational numbers must also yield an irrational number. Keeping the quantifiers in the formulation makes a counterexample searchable. The writer tries `sqrt(2)` and `2 - sqrt(2)`. Both are positive. The second is irrational, since making it rational would make `sqrt(2)` rational by subtraction. As a counterexample to the positive-irrational-sum conjecture, this pair suffices because its entries are positive irrationals and their sum is 2.
+A rough second note asks whether adding two **positive** irrational numbers must also yield an irrational number. To break the conjecture, the writer chooses a rational sum first. Split 2 into `sqrt(2)` and `2 − sqrt(2)`. Both are positive. If the second were rational, subtraction would make `sqrt(2)` rational. The writer keeps the pair with the short proof and links it to the earlier note. The earlier argument by subtraction now helps **construct** a counterexample.
 
-The new note retains the two values and that short justification. Its link to the first says: “The first proof requires a rational addend; replacing that condition by an irrational addend permits a rational sum.” Separating the counterexample from its positivity and irrationality grounds would make later use require reconstruction. A small connected note is sufficient.
+The writer also needs an irrational total. Take `sqrt(2)` twice. If `2sqrt(2)` were rational, division by 2 would make `sqrt(2)` rational. Both examples meet the stronger positivity condition. Together they settle the assignment.
 
-The writer also needs grounds that an irrational total is possible. A second pair satisfying the note’s stronger positivity condition suffices. Using `sqrt(2) + sqrt(2) = 2sqrt(2)` gives such a pair: if that sum were rational, division by the nonzero rational 2 would make `sqrt(2)` rational. The two cases support the bounded answer that the sum can be rational or irrational.
+A reader asks for **every attainable total with unrestricted signs**. An assistant suggests splitting the targets by rationality. The writer uses that suggestion. For a rational target `t`, replace 2 in the subtraction argument by `t`. For an irrational one, use `t/2` twice, since doubling a rational half would give a rational total. Every real total is attainable.
 
-The writer can now answer the assignment. Both examples satisfy its premises, and their sums have different rationality. The first note explains why its theorem cannot decide between them. If a reader asks for **every attainable total with unrestricted signs**, the same two examples supply only two totals. For any rational target `r`, take `sqrt(2)` and `r − sqrt(2)`, which are both irrational. For an irrational target `t`, take `t/2` twice. If `t/2` were rational, doubling it would make `t` rational. Thus with unrestricted signs every real total is attainable. The second question needs this argument across targets. The first can end with the two examples.
+The writer notices a new question. **Can I generate candidates without knowing which case applies?** Keep the subtraction and vary the first addend. Pair each of `sqrt(2)` and `2sqrt(2)` with its complement to `t`. If both complements were rational, their difference `sqrt(2)` would be rational. The list always contains a solution. One fixed first addend cannot suffice across all targets, since the target could equal that addend.
 
-A later question about squares can enter through the same concern with what an operation preserves. The present note does not answer it. The writer either develops that question through the relevant mathematics or retains the possible connection for another occasion.
+What if the recipient needs **one guaranteed pair**? Suppose the writer can pass on exact expressions in `t`, but must choose between these two first addends knowing only an interval of positive length containing `t`. For either choice, subtract it from the interval. The resulting interval contains a rational number, so the chosen complement could be rational. Generating a sufficient list and selecting a valid member require different help. That distinction is worth keeping with the proof.
 
 #### B.5.WN:5.3 - Carry a developing question into operational case work
 

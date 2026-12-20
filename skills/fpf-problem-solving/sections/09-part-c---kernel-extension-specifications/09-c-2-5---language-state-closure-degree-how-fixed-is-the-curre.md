@@ -36,11 +36,9 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Name the question or choice whose candidate space matters. Recover the live alternatives, any selected route or frame, and the reason that limits further choice. State the scope of that fixation and what would justify reopening it. The different sources of narrowing in :16.2 determine what must be reconsidered when conditions change. If every remaining explanation calls for the same action, that action may be settled while its explanation remains open. Results for a supplied list establish what follows within it. To extend the conclusion, establish that the list covers the admissible ways or give an argument that also governs ways omitted from it.
+Which choice matters? Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
-Use that ordinary account directly when it supplies the receiving decision's condition. Assign a `CD` reading when the work needs comparison on this Scale, a chart position or a test against a declared threshold. Match the narrowing and reopening conditions to :4.2; retain an unresolved reading when the available grounds do not establish them. A level does not replace the surviving alternatives or the reason for their treatment.
-
-The Scale's order describes greater fixity, not a universal improvement. Inquiry may need several alternatives kept live; a particular operational use may need one route fixed under a separately justified rule.
+An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
 C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. New evidence or a changed use can instead reopen one choice while other commitments remain fixed. Preserve the supported observations and surviving choices, then revise only the conclusions affected by the change, using A.16.2 when a publication move is needed.
 
@@ -118,10 +116,12 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
+Tonight’s duty order names Mira as the recipient of timeout alerts. The shift supervisor alone may amend the order on evidence of a roster change. This fixes the recipient under a guard (CD4). The choice of investigation can remain Mira’s. To establish delivery check the channel and what the dispatcher actually did (A.15 §4).
 
 #### C.2.5:13.3 - Reopen case
-The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
+A corrected roster shows Mira off duty. Only the North and West crews cover the site. Does that change the order? Here the correction gives the shift supervisor grounds to amend it. Only that supervisor can do so. Until then the assignment can stand even if Mira cannot be reached. Who will see the correction and reach the supervisor while the alert can still be acted on?
+
+Suppose the supervisor withdraws Mira’s assignment and leaves the choice open between those two eligible crews. Revise the published assignment under A.16.2. The newly restricted field supports CD2. The guard on changing the order still applies. If a different order assigned alerts automatically by roster, recover that rule and the inputs the dispatcher used.
 
 ### C.2.5:14 - Authoring and Review Guidance
 
@@ -162,7 +162,7 @@ A publishable `CD` claim should name what has narrowed:
 A bare claim such as "now settled" is insufficient when closure affects routing or authority.
 
 #### C.2.5:16.2 - Narrowing-source rule
-Closure may rise because evidence eliminates rivals, governance temporarily binds a route, or protocol requires fixation under time pressure. State the source of narrowing because different sources imply different reopen expectations.
+What narrowed the field? New evidence can exclude an explanation. A rule can bind a route for a shift or require a choice under time pressure. Distinguish the event that warrants a revision, the information that can reach the decision maker, and the act that changes the commitment. Find the last opportunity for each (C.27.RTA §4.4).
 
 #### C.2.5:16.3 - Partial-closure rule
 Closure may be local rather than global. A note can be closed enough for one route while remaining open about broader explanation or classification; a prompt may be fixed enough to hold one question steady while still open enough that rival answers remain live. Publish that locality explicitly.

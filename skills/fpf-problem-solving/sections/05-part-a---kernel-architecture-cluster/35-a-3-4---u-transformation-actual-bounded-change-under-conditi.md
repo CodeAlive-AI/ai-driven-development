@@ -8,7 +8,7 @@
 
 Use this pattern when a project must decide whether a change occurred and identify that one change. Ask: what continuing subject changed, where the change begins and ends, which facts differ before, during, and after it, and what rule makes this one occurrence rather than unrelated observations.
 
-**First useful move.** Name the continuing subject and where the change begins and ends. Write the subject facts that hold before, during, and after that boundary, then state the boundary conditions and the continuity or reidentification rule that make this one occurrence. A desired state, method, plan or model alone leaves occurrence unresolved. Use records or observations for the facts they support.
+**First useful move.** Name the continuing subject and where the change begins and ends. Write the subject facts that hold before, during, and after that boundary, then state the boundary conditions and the continuity or reidentification rule that make this one occurrence. A desired state, method, plan or model alone leaves occurrence unresolved. Use records or observations for the facts they support. If the same reading could result from a change in the subject or in the instrument, see §4.1.1.
 
 Missing information about a neighboring claim leaves that claim unresolved; it neither disproves nor establishes the transformation.
 
@@ -80,6 +80,26 @@ For example, two teams report a fall in pressure in the same vessel. The operati
 The rule for separating occurrences settles what to count. To attribute a particular change to work, establish how that work brought it about (§4.2.4).
 
 Treat a possible, desired, planned, predicted, modeled, asserted, or published change as claim content until the occurrence facts above hold. A formal transformation can be actual within an admitted formal substrate, but its formula or proof term remains a `C.29` representation of that independently identified formal change.
+
+##### A.3.4:4.1.1 - What changed when the reading changed?
+
+**Which earlier fact do you need?** A later inspection can show the present condition perfectly and leave the earlier change in doubt. Start with the distinction that matters under §4.1. For example, to count the pressure drops above, you need to know whether the pressure recovered between the two observations. Two histories can end at the same pressure and give different counts.
+
+**Reconstruct the possibilities together.** Which combinations of subject state and instrument condition could account for each report? Include gaps the recording process permits. Apply the constraints on combinations (A.3.3.CC §4.3.1) and the rules for change between observations (A.3.3.TR §4.3.2). Either the subject or the instrument can change, and both can change together.
+
+1. Work forward to the time in question. Retain each possible combination consistent with the record so far. Carry along the facts about earlier events that the question requires, even when their effects have disappeared.
+2. Work back from the later evidence. Which of those combinations could have led to it? Keep a combination only if the two parts of the history can belong to the same run. If you join them by matching states, include everything that restricts how the run can continue, such as a limit on how many readings can still go missing.
+3. If no combination survives, revisit the observations and assumptions. Otherwise, each survivor belongs to at least one complete history that fits the record. If the account covers what could have happened and the evidence warrants its application here, the facts common to all surviving histories can support the identification in §4.1. Establish only the extent and number of changes those facts distinguish.
+
+**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could any two histories with different answers still give the same report by the deadline, including silence? If so, the test might settle this case, but it cannot guarantee an answer. Otherwise each possible report identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
+
+**Example of testing the instrument after a change.** A technician has reconnected the position indicator of a sorting gate. The two leads may be reversed, so the indicator would show A for B and B for A. Assume it works correctly in all other respects. The gate starts in position A. During one cycle it can stay there or move once to B. The indicator reports B at the end of the cycle. With the correct connections the gate moved. With reversed connections it stayed at A.
+
+Leave the leads as they were. For the test, put the same gate at a stop independently known to be A. A reading of A now establishes that the indicator was wired correctly, so the gate moved to B during the earlier cycle. A reading of B establishes that the leads were reversed, so the gate stayed at A during that cycle. The test works even though it can undo the movement under investigation.
+
+Now suppose the technician reconnects the leads correctly before testing, without recording their earlier positions. Both histories give A. To find out whether the gate moved, look for evidence that survived the reconnection. For future cycles, arrange the check before anyone can erase the difference.
+
+In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
 #### A.3.4:4.2 - First-use transformation basis
 
@@ -336,7 +356,7 @@ This separation also distinguishes change from production. A claim that `U.Work`
 
 ### A.3.4:11 - SoTA-Echoing
 
-Four source contributions address different questions about change.
+The first four sources concern how to identify a change. The last two address what we can learn about an earlier change from observations.
 
 | Source and practice answer | Use in A.3.4 | Contribution and limits |
 | --- | --- | --- |
@@ -344,6 +364,8 @@ Four source contributions address different questions about change.
 | Deutsch and Marletto, ["Constructor theory of time"](https://arxiv.org/abs/2505.08692v3), 2025, arXiv edition `2505.08692v3` revised in 2026, shows within that branch why duration and dynamics need an account distinct from task possibility. | A.3.4:4.1 identifies the occurrence through its extent or formal ordering boundary and actual subject facts; 4.4-4.5 use `C.27.TA` for temporal aspects, `C.27` for temporal-claim adequacy, and `A.3.3` for dynamics; case 5.1 keeps the control-law episteme separate from the cooling-loop change. | Preserve the separation among task, duration, dynamics, and actual occurrence without importing constructor theory as FPF temporal ontology. Duration, a dynamics model, or a task specification alone leaves actual occurrence identity unresolved. |
 | Guizzardi, Benevides, Fonseca, Porello, Almeida, and Sales, ["UFO: Unified Foundational Ontology"](https://doi.org/10.3233/AO-210256), 2022, develops the UFO account through distinct micro-theories that include events, situations, participation, causation, and change. | A.3.4:4.1 and 4.3-4.5 keep actual-change identity, subject facts, participation or work-to-change facts, causation, assertion, and representation as separate questions; case 5.6 applies that split to a system in a flow. | These distinctions help formulate separate participation, causation and change claims. Event mereology requires its own construction basis. Identify one `U.Transformation` at the resolution needed by the use; open participation, causation, work, or representation only through the pattern for that claim. |
 | Borgo and Righetti, ["Towards Applied Constructional Ontology"](https://doi.org/10.3233/FAIA250480), 2025, argues that applied constructional ontology requires explicit choices about mereology, dependence, identity, and application concerns. | A.3.4:4.2 and the PumpSkid case 5.7 independently identify the local changes, reject composition by timing or representation, and return the missing basis for a positive composition claim. | Temporal inclusion, graph adjacency, a shared referent, a construction label, or a selected structure supplies neither transformation composition nor part identity. |
+| In [Estimation and Verification of Partially Observed Discrete-Event Systems](https://doi.org/10.1002/047134608X.W8400) (2019, Proposition 3 and Algorithm 4), Xiang Yin combines estimates from earlier and later observations. | §4.1.1 uses this construction to recover conditions at an earlier boundary. | To count occurrences, retain the relevant history even when different counts lead to the same present state. |
+| In [A Uniform Framework for Diagnosis of Discrete-Event Systems With Unreliable Sensors](https://doi.org/10.1109/TAC.2023.3266021) (2024), Weijie Dong, Xiang Yin and Shaoyuan Li model constraints on sensor behavior over sequences of events. | §4.1.1 asks which instrument histories can accompany a proposed change and what a later test can still distinguish. | In the gate example the wiring persists until reconnection. A different assumption can change the inference. The finite test concerns this occurrence and makes no claim that every fault can eventually be identified. |
 
 ### A.3.4:12 - Relations
 

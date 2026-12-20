@@ -9,9 +9,9 @@ Use this pattern when you need to understand, perform, teach, divide or change a
 
 Start from the work the recipient needs to explain, carry out or change. If the question starts from an action, ask what encompassing work is being done through it and how. If it starts from a delivery, an ongoing service or a shared performance, work back to the actions that constitute it and to the contributions it receives from elsewhere.
 
-The first useful result is an explanation you can use: the selected action, its relevant constituents and encompassing work, the connections that make the whole possible, and any difference that requires changing the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
+Show how the action and its constituents perform the encompassing work and what, if anything, needs to change in the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
 
-Use an already understood connection. This pattern does not require reanalysing every familiar act or finding the smallest possible action and largest conceivable whole. Stop where further detail would not change the present performance, learning, division of work or correction. Use B.1.5 when the separate question is whether identified Methods qualify as one composite Method; use C.32.MWA when several structures need to be synthesized into a practice architecture.
+Reuse understood connections. Stop where further detail would leave performance, learning, division of work and correction unchanged. Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
 
 ### B.1.5.EW:2 - Problem
 
@@ -44,9 +44,9 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
 
-For example, “Yesterday's selection of sampling points was part of the sampling operation, which in turn was part of receiving the shipment.” Sampling here is one performed operation, both encompassing work for the selection and a constituent of the receipt. If an earlier selection record was reused, date the original work and identify what the receiving crew actually did. The same written record can support a new decision without the earlier action being performed again.
+For example, a receiver can explain why choosing the sampling points was part of receiving a shipment. “On yesterday’s receipt we were assigned to choose the locations and draw samples there. Our work record shows us doing both on that assignment.” Sampling encompasses the choice and is itself part of receipt.
 
-A receiver can explain the evidence too. “For yesterday’s receipt we were assigned to choose the sampling locations and draw the samples there as part of the on-site acceptance operation. Our work record describes us carrying out those two actions on that assignment. This is why the choice of locations belongs to yesterday’s sampling work. If the same crew had prepared the same map earlier that morning on a separate survey order, then merely used that map to accept the shipment, producing the map would belong to the survey. Using it would belong to the receipt.” Both histories could give the receiver exactly the same list of locations. To distinguish them, establish when and for which job the locations were chosen.
+The same crew might have prepared the same map that morning on a separate survey order. Producing the map would belong to the survey. Using it would belong to the receipt. Either history gives the receiver the same locations. Establish when and for which job they were chosen.
 
 For an actual occurrence, this connection must concern the performed work. Merely intending to obtain a later benefit is insufficient. A contribution can constitute part of an ongoing attempt even when that attempt fails; successful completion is a further question.
 
@@ -62,9 +62,13 @@ A useful test is to explain the positive connection, not just what would fail if
 
 #### B.1.5.EW:4.3 - Follow constituent and encompassing work
 
-Follow the constituent–whole connections needed for the action, decision or explanation entrusted to the reader. Different work arrangements can produce the same output. Recover which one occurred when it matters who performed the work or how the participants coordinated. A known organizing rule can justify a connection across several scales. Inspect an intermediate whole where its arrangement could change that connection. If the action serves several wholes, include those whose conditions or outcomes bear on the question.
+Different arrangements can produce the same output. To establish who did what, follow each relevant use back to the action that supplied it. A known organizing rule and evidence of its application can settle several scales at once. Inspect an intermediate whole where its arrangement could change that connection.
 
-For a decision about who will perform the action or what the performer needs to learn, determine what they must be able to do and which contributions others may supply. A question about whether an action formed part of a completed Work can already be settled by the organizing rule and evidence about that occurrence. If a described construction remains unclear, use B.5.RC to recover its inputs, operations, conditions and a small execution. If you lack the domain know-how, obtain an explanation or demonstration. If you understand the operation but cannot perform it in the combination, practise with the encompassing conditions, obtain support or use another qualified contributor. Stop a branch at an understood operation or an available contribution sufficient for this use.
+**Which work used this test?** For example, a service built a test for “accept 10 and above”. A runner tried 9, 10 and 11 on several candidate methods. Which result did the developer use to choose a parent for the next attempt? Find who made the choice, which versions they compared and whose finding about the boundary at 10 they acted on, if any (A.22 §4.5). A finding first available to the selector after that choice could still have been used to accept the parent later. Even a timely result may have been ignored. Follow the chosen parent into the new proposal. Who tested that child, against which requirement? Acceptance alone does not tell us which report guided selection, which parent the developer used or how the child was tested.
+
+For each use, distinguish having the test built as part of that job from applying one supplied independently (§4.2). To replace the test, check the choices each use requires (B.1.5.RS §4.3).
+
+For assignment or learning, establish what the performer must be able to do and what others may supply. If a described construction remains unclear, use B.5.RC to recover its inputs, operations, conditions and a small execution. If you lack the domain know-how, obtain an explanation or demonstration. If you understand the operation but cannot perform it in the combination, practise with the encompassing conditions, obtain support or use another qualified contributor. Stop a branch at an understood operation or an available contribution sufficient for this use.
 
 These moves need not end in one tree. Nor does following several connections establish an unrestricted transitive parthood rule. Carry the conditions through the intervening wholes. A move from an action to its enabling tool, or from a Method to a more general Method, changes the relation; describe it accordingly.
 
@@ -152,7 +156,7 @@ Recovering these connections takes effort. Bound it by the action or explanation
 
 Work can be described at several grains without becoming several successive activities. Constitution explains why doing a part is already participating in doing the whole. Temporal order explains a different dependence, including order among those parts.
 
-A practitioner can explain how one occurrence is performed without first establishing a reusable composite Method. Recovering that connection is enough when it answers the working question; synthesizing several practice structures is useful when their different organizations affect the decision.
+One can explain an occurrence before qualifying a reusable composite Method. Synthesize several practice structures when their different organizations affect the decision.
 
 ### B.1.5.EW:11 - SoTA-Echoing
 
@@ -160,9 +164,9 @@ Craver and Bechtel's [mechanistic account](https://mechanism.ucsd.edu/bill/resea
 
 [Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions with different rates and recursively refinable organization. Their formal control constructions support the control example; they do not establish the constitution of every human practice. The practical recovery operation here is a methodological synthesis under FPF's Method and Work distinctions.
 
-For the practical question here—what larger work is being done through this action, and how the conditions of that work affect the action—a lifecycle account is a serious but incomplete alternative. It usefully preserves preparation and delivery, and the precedence relations between activities. It does not by itself explain why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 therefore adopt organized-participation recovery and a changed-whole-condition comparison, retaining the lifecycle account where order matters. A short explanation can settle this question without building a full practice architecture.
+A lifecycle account preserves preparation, delivery and precedence. It leaves open why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 recover organized participation and vary a condition of the whole. For an earlier-result dependency alone, keep the lifecycle account and stop.
 
-A fixed control-layer diagram is another useful alternative when the problem already has a justified controller/reference/plant interpretation. The Matni–Ames–Doyle account helps interpret such a case and its differing rates. Section 4.4 retains the distinction between inadequate execution and an infeasible reference; section 4.2 requires the constituent connection rather than inferring it from diagram depth. For non-control work, the source's formal constructions provide an analogy, not its ontology or a guarantee. Reconsider the proposed connection if its explanation rests only on causal influence or if the comparison contradicts the claimed dependence. Use a simpler subject Method when it supplies the same useful result. Where only an earlier-result dependency matters, keep that dependency account and stop.
+Use a control-layer diagram where the controller, reference and plant have been identified. The Matni–Ames–Doyle account helps interpret their differing rates. Section 4.4 distinguishes inadequate execution from an infeasible reference. For other work the diagram can suggest an analogy. Explain participation independently of diagram depth (§4.2). Reconsider the connection if only causal influence supports it or the comparison contradicts it. Use a simpler subject Method when it supplies the same result.
 
 ### B.1.5.EW:12 - Relations
 

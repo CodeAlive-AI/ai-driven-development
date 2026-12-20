@@ -32,27 +32,11 @@ Not this pattern when:
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.1 - What goes wrong if missed
 
-If this pattern is missed, interpretive-view work usually fails in one of four ways:
-
-- the substrate is forced to carry every inspection question itself, so `A.19.SOURCE-SET-SPACE-SUBSTRATE` starts reading as if it also governed interpretive views, atlas readings, or palette interpretation;
-- the word `view` appears as one fresh local theory, detached from existing `U.EpistemicViewing` and `U.MultiViewDescribing`, so viewpoint, view, and publication face start collapsing again;
-- one atlas-form reading quietly becomes the default meaning of the whole family, so a fuller interpretive form starts redefining the base palette or base source set;
-- or qualifier refs such as `OutcomeMapRef`, `SpaceMetricRef`, `TransitionRelationRef`, and `BridgeDistortionNote` either disappear into vague prose or are promoted into mandatory core everywhere.
-
-The reader then cannot tell whether a visible interpretation is one optional interpretive view, one fuller atlas reading, one publication face, or one new semantic head.
+The reader can mistake a front for the whole palette or read a display’s limits as limits on the candidates. A single rendering may then dictate the interpretation of every use.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.2 - What this buys
 
-An interpretation helps the reader inspect the declared substrate while keeping the following distinctions explicit:
-
-- the substrate remains the semantic center;
-- thinner interpretive views remain admissible when a full atlas form is unnecessary;
-- `DeclaredSubstrateAtlasView` remains available as one fuller reusable specialization, but not as the default head;
-- derived palette or tradition views keep their base palette and base source sets recoverable;
-- active set results, cited spaces, declared map refs, and qualifiers stay recoverable when the current reading uses them;
-- and publication, shipping, and pool-policy questions stay outside the view.
-
-The practical payoff is simple: the reader can use one interpretive view to understand the declared line better without mistaking that interpretive view for the line's ontology, output, or policy.
+Readers can check which conclusions follow from the view and return to the source for distinctions it leaves out. A direct explanation often suffices. Keep several views together when the inference depends on their connections.
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.a - TERM/LEX token-status guard (local-first)
 
@@ -104,16 +88,7 @@ Examples include:
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:2 - Problem
 
-How should one declare an interpretive view so that:
-
-1. it is explicitly one domain-specific use-site of existing `U.EpistemicViewing` and `U.MultiViewDescribing` law, not one fresh autonomous theory of views;
-2. it keeps the already-declared substrate recoverable instead of replacing it;
-3. it allows both ordinary thinner interpretive views and one fuller atlas-form interpretive view;
-4. it keeps `OutcomeMapRef`, `SpaceMetricRef`, `TransitionRelationRef`, and `BridgeDistortionNote` optional and substrate-side only;
-5. it keeps derived palette or tradition views recoverable through `DerivedViewKind` and `BasePaletteRef` when those are active;
-6. it does not mint new set-result family heads, selector policy, publication policy, or shipping semantics;
-7. it lets `G.2` keep `TraditionAtlasView` as one local specialization rather than as the generic head of the whole family;
-8. and it fails closed when the line would really be retargeting, new view-law work, substrate repair, publication, or policy?
+What must readers see together to answer their question? Where could the presentation conceal a difference they need, and how can they recover it without changing the underlying claim?
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:3 - Forces
 
@@ -132,25 +107,7 @@ Declare interpretive views as substrate-side only readings over one already-decl
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4.1 - Interpretive-view content and related work
 
-Use this pattern to declare:
-
-- one `DeclaredSubstrateInterpretiveView`, the ordinary/common head of this interpretive-view family;
-- one substrate-side only reading over one already-declared substrate-bearing basis: either one explicit `A.19.SOURCE-SET-SPACE-SUBSTRATE` line or one already-declared source set or declared set result whose declared spaces, declared map refs, and qualifiers remain recoverable through such a line;
-- the inspection question that makes this view worth showing;
-- the recoverable source set or source sets that the interpretive view is reading;
-- any active set result, derived view, or base palette that the current reading keeps in play;
-- any cited spaces or declared map refs that the current reading depends on, provided those remain recoverable through declared refs or the cited substrate-bearing line;
-- and any optional qualifiers that the current view genuinely needs.
-
-`DeclaredSubstrateAtlasView` is one fuller specialization inside that same family. It is not the common head.
-
-Do not use this pattern to declare:
-
-- `CharacteristicSpace` itself;
-- the substrate role/relation stack from `A.19.SOURCE-SET-SPACE-SUBSTRATE`;
-- selector outcomes, shortlist heads, or shipping outputs;
-- live pool policy or enactment policy;
-- or a new generic law for views, viewpoints, or publication faces.
+Start with the distinctions the reader needs. Choose the content under §4.2 and the profile under §4.4. Apply §4.8 for formal viewing and §4.10 for subsequent decisions about publication or retention.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4.2 - Minimal interpretive view declaration
 
@@ -164,13 +121,6 @@ A conforming interpretive view makes the following explicit:
 - which cited spaces and declared map refs, if any, the current reading depends on, and how they remain recoverable;
 - which optional qualifiers are genuinely doing work in the current case;
 - and any use boundary needed to distinguish this interpretation from a substrate revision, publication or policy decision.
-
-The minimum ordinary interpretive view declaration is therefore:
-
-1. one declared substrate-bearing basis from `A.19.SOURCE-SET-SPACE-SUBSTRATE`: either the explicit base substrate line or one declared source set or declared set result whose substrate remains recoverable with it;
-2. one explicit inspection question;
-3. one recoverable active source-set basis, plus any active set result drawn from it when the reading uses one;
-4. any cited spaces, maps and applicable uncertainty or distortion qualifications remain recoverable.
 
 These are content requirements. Existing prose or a model can supply them; a separate record or repeated boundary statement is unnecessary when the content and use are already clear.
 
@@ -318,7 +268,7 @@ One QD archive has a declared substrate. A reader asks which members of this arc
 
 In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable.
 
-The reader can recover why q is a neighbor and r is not. This grouping answers the inspection question; it does not itself select which candidates to retain. No fuller atlas is needed.
+This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). Try a permitted edit on p and follow its result into the candidate set. To exclude a target, find a condition the available edits preserve that the target violates. Absence from a sample of edits leaves the question open.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.2 - Episteme
 

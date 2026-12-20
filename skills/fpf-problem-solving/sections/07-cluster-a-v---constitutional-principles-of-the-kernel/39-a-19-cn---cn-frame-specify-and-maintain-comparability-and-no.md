@@ -57,7 +57,7 @@ CN‑Spec {
   edition           : <edition>
   bearer_ref        : <evaluated bearer or bearer kind>
   characteristic_space_ref : <CharacteristicSpaceRef>
-  characteristicSpaceDescriptionRef? : <U.EpistemeRef to the exact defining/description episteme>
+  characteristicSpaceDescriptionRef? : <U.EpistemeRef to the exact defining/description episteme>  // required for UNM and UINDM
   scope_ref?        : <ClaimScopeRef>
   window?           : <qualification interval>
   reference_or_comparison_basis : <corpus, baseline, reference state, or declared comparison set>
@@ -72,11 +72,11 @@ CN‑Spec {
   normalization?    : {
     UNM_id?,
     methods: [NormalizationMethodId],
-    instances?: [NormalizationMethodInstanceId],
+    instances?: [NormalizationMethodInstanceId],  // identify each instance used
     method_descriptions: [NormalizationMethodDescriptionRef],
     admissible_reparameterizations,
-    invariants,
-    fix?: <NormalizationFixSpec>
+    invariants,  // state what is preserved and what is lost
+    fix?: <NormalizationFixSpec>  // when a class representative is needed
   }
   comparability     : { mode ∈ {coordinatewise, normalization-based}, minimal_evidence }
   intended_use      : <claim, comparison, admission, or aggregation use>
@@ -351,7 +351,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 #### A.19.CN:11.1 - **SCR — Acceptance (first introduction)**
 
 * **SCR‑A19.4‑S01 (Completeness).** CN-Spec has every applicable mandatory value. Each cs_basis position declares its Scale and value meanings, Unit when that Scale has one, and any preference rule used for desirability ranking. Descriptive comparisons need no preference rule. The chart names its reference state and coordinate patch; measured values cite their C.16 measurement method/protocol, while evaluated or otherwise ascribed values cite the rule and basis that establish them, as required by CC-A19.D1-2 and CC-A19.D1-3.
-* **SCR‑A19.4‑S02 (Normalization clarity).** When normalization is used, `normalization` identifies the admitted mechanism and provides the normalization references required by A.19.UNM (methods / invariants / fix, and instances when used). If instances are referenced in assurance logs, their evidence/backing and validity constraints are handled by C.16, not by A.19.CN.
+* **SCR‑A19.4‑S02 (Normalization clarity).** Check CC‑A19.D1‑4. Resolve the configured instance and the description of its space for each application. If instances are referenced in assurance logs, their evidence/backing and validity constraints are handled by C.16, not by A.19.CN.
 * **SCR‑A19.4‑S03 (Comparability test).** Provide one worked coordinatewise or normalization-based comparison and the source/evaluation basis needed for its result. Use an Evidence Graph reference when that is how the required basis is represented.
 * **SCR‑A19.4‑S04 (Γ‑fold audit).** When aggregation is used, the rule states the intended result, law and applicability basis, with only the required property claims; the reviewer reconstructs the result on a toy set under that model.
 * **SCR‑A19.4‑S05 (Required certification).** Identify the receiving claim/control and relied-on CN-Spec edition or admission basis. If independent certification is required, apply the control to the actual participants, their work, the authority to issue and the disposition for this edition. When testing the separation rule itself, try successive same-holder assignments and overlapping different-holder assignments. When neither an independent-certification claim nor a control applies, keep the sufficiently grounded comparison; add a certification status only when it matters to the receiving use.
@@ -376,47 +376,9 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 ### A.19.CN:13 - Minimal CN‑Spec template (copy/paste, informational)
 
-This example arranges the information needed to specify the comparison basis. A.19.UNM defines normalization terms; A.19.UINDM defines indicatorization; C.16 governs measurement and evidence backing; G.0 supplies the applicable admission conditions.
+Copy the CN‑Spec block in §4.1. Keep the entries your use requires. For example, to compare the two offers in A.19.CHR:4.8.1, identify the characteristic space **and** the description that supplies its basis. For each normalization, recover the configured instance and the time for which it applies. Keep the indicator policy in the specification. Keep the positions actually selected with the result of applying that policy (A.19.UINDM).
 
-```
-CN‑frame: <Name>      Edition: <edition>      Bearer: <bearer or bearer-kind ref>
-ComparisonBasis: <corpus, baseline, reference state, or declared comparison set>
-ScopeAndWindow: <scope ref and qualification interval, when used>
-IntendedUse: <claim, comparison, admission, or aggregation use>
-characteristics:
-  - <CharacteristicName> : <Scale; Unit when applicable>  [Polarity, when used: <preference rule>]
-Chart:
-  reference_state: <text>
-  coordinate_patch: <domain/subset>
-  measurement_protocol_ref?: <applicable measurement MethodDescriptionId>
-  value_ascription_basis?: <applicable evaluation rule and evidence>
-Normalization (when used):
-  UNM: <UNMId?>
-  methods: [<NormalizationMethodId>… ]
-  method_descriptions: [<NormalizationMethodDescriptionRef>… ]
-  invariants: [<property>… ]           # what the selected transformation preserves; name losses too (A.19.UNM)
-  fix?: <NormalizationFixSpec>          # only for an established class whose receiving use needs a representative (A.19.UNM)
-Indicators (optional):
-  policy_ref: <IndicatorChoicePolicyRef>
-  resulting_indicators: [<IndicatorId>… ] // selection is policy‑defined; NCVs alone do not make an Indicator (see A.19.UINDM)
-Comparability:
-  mode: coordinatewise | normalization-based
-  minimal_evidence: <basis required for this comparison>  # admission conditions under G.0; measurement/evidence backing under C.16
-Aggregation (when used):
-  fold: <Γ_fold expr>   time_policy: <window, statistic>
-  WLNK/COMM/LOC/MONO: <only selected property claims, with their model and applicability basis>
-Acceptance:
-  checklist: [<observable criterion>… ]
-  window?: <qualification interval when required>
-  evidence_anchors: [<required observation, evaluation or other support refs>… ]
-Alignment (optional):
-  semantic_uses: [<obtaining Bridge, separate use claim, required reliance, kept/lost distinctions, applicable guards, optional CL>… ]
-  plane_relations: [<applicable plane relation>… ]
-MaintenanceAndDeprecation (for a maintained edition):
-  responsibility: <responsible holder or maintenance arrangement>
-  DRR_links?: [<DRR ids for decisions that need them>… ]
-  deprecation_plan: <short note>
-```
+To check a shorter account, try changing an omitted fact. Could another calibration reverse the latency ordering (§8.2)? Could a change of the intended comparison require a distinction the chart has lost? If so, keep the fact or a way to recover it.
 
 When producing a `StateAssertion`, an implementation should be able to cite the CN-Spec edition and evidence anchors used, along with any normalization instance and Bridge on which the assertion depends.
 

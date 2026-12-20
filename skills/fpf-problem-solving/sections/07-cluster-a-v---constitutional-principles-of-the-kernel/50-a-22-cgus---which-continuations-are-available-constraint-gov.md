@@ -44,12 +44,12 @@ The opposite repair is also harmful: authors replace the simple decision questio
 
 #### A.22.CGUS:4.1 - Ordinary branch
 
-Decide what would let this recipient act or answer. For example, a venue confirms that a room has been booked for the company’s rehearsal tomorrow and omits the room name. This establishes an existing booking. If the musicians must choose a building before boarding and cannot change it later, the organizer needs the building by departure. If the order asks for the booked room by name, the organizer also needs its identity by the agreed time. Confirmation for the East Room supplies that answer while leaving open whether the company also booked the West Room. For a complete list of its rooms, the organizer needs a booking record or rule that covers all of them. Confirmation naming East as the company’s sole room establishes the booking, identifies a booked room and completes the list. Giving directions to the right building also requires knowing where East is.
+Decide what would let this recipient act or answer. For example, a venue confirms a room for tomorrow's rehearsal. The booking exists. If boarding commits the musicians to one building, the organizer needs to know which building before they board. If asked for a booked room by name, the organizer can answer on confirmation of East. West might also be booked. A complete list needs evidence covering all rooms. Confirmation of East as the only booking settles existence, identity and completeness. The organizer may still need directions.
 
 1. State the question, the relevant case and time, and the range of results and circumstances it covers. For a decision someone must make, establish who can decide and by when. A question about whether a continuation exists can already have an answer even if no chooser has been designated.
 2. For a specified move, take it as the candidate. When finding a way forward is your task, work back from the result each move must make possible. Which change of arrangement, source, timing or actor would provide a genuinely different way under the constraints? Build or reuse candidate continuations on that basis. Where the route leaves a choice, establish who can choose and which information will be available in time. A continuation can also be fixed by its conditions or a schedule.
 3. State what must hold for each continuation on which the answer relies. Retain the distinctions that change availability or the grounds the recipient must explain, including dependencies between constituent actions under §4.1.1.
-4. Apply those conditions to the facts for this case and window. When the choice may wait for more information, establish what the chooser will know in time and which response will then be possible.
+4. Apply the conditions to the facts for this case and window. For a guaranteed choice, group the cases by what the chooser can tell in time. Does each group admit one action with a way to continue throughout that group as more becomes known (C.39 §4.3.4)? To test a proposed rule, look for a reachable case where its prescribed continuation is blocked. A common bound can establish availability for a whole range. Check that the chooser can compute the response from what is available then (A.3.1.QM:4.1.1).
 5. Return the conclusion requested. For an identified candidate, give `available`, `blocked` or `unknown` with its grounds. One enabled candidate suffices to establish existence. A rule may also establish existence without identifying the same available action in every case. For a complete set, justify that the candidates or the generating rule cover every admissible continuation and determine which satisfy the conditions. Report a partial set or the outstanding distinction where the grounds fall short. An evaluation error retains its own status.
 
 For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Acceptance needs both checks to pass. Repair needs at least one failed check and a repair proposal that concerns this design.
@@ -59,21 +59,15 @@ For example, suppose the rules of a design review permit exactly two review outc
 | Accept the design | Thermal check failed; service check passed. | `blocked — thermal check failed` |
 | Repair the design | A check failed and a repair proposal exists, but the proposal-to-design relation has not been established. | `unknown — proposal target not established` |
 
-That corrected card is already useful. It keeps both potential alternatives visible and refuses to invent the missing relation. Retain the rules, facts, and result when the ordinary answer must be reconsidered or compared later. Continue into formal qualification only when a named use depends on the organization's CGUS identity or membership.
-
-When retaining or handing over this card separately, include the two rules above or a usable return to them so the recipient can reconsider availability after the facts change.
+Keep both alternatives visible. If the card travels separately, include both rules or provide access to them. For reconsideration or later comparison, keep the rules, facts and result together or retrievable. Use §4.2 for claims about CGUS identity or membership.
 
 ##### A.22.CGUS:4.1.1 - Conditions through constituent and encompassing work
 
 When a continuation is a way of performing work, recover the constituent–whole relations in the relevant Method and Work structures that can change availability. For a design, work back from what the encompassing undertaking must supply to the constituent actions and their conditions. For an occurrence, recover what encompassing work was actually performed through those actions. B.1.5.EW supplies that recovery; knowing a Method's description does not supply the capability or resources to perform it.
 
-Distinguish conditions needed at entry, conditions that must remain satisfied during combined performance, and the result required by the encompassing use. In particular:
+Check conditions at entry, during combined performance and at the point of use. Can the performers coordinate individually possible actions with the resources they share? For a guarantee when they decide separately, group cases for **each** participant by what that participant can tell in time. Try choosing one contribution per group. Together the choices have to work in every possible case (C.32.LCA §4.4). A reviewer with all the reports may find a solution in each case even when no such local rules work.
 
-- a constituent may be individually performable but fail in the needed coordination;
-- adequate local resources may be insufficient when constituents share them;
-- a constituent result may satisfy its own postcondition while leaving the whole's result unresolved.
-
-For each relevant condition, state what it concerns and how it affects this continuation. Reuse an understood connection or adequate existing basis. Failure of a necessary condition blocks the dependent continuation. A missing fact leaves it unknown when the outstanding fact could change the result. An independent way to learn, obtain support or change the arrangement can remain available. Capability belongs to its performer and conditions under A.2.2; prospective resources and support remain prospective until available.
+Failure of a necessary condition blocks that continuation. A missing fact leaves it unknown if the answer turns on that fact. Identify whose capability under which conditions is needed (A.2.2). Obtaining help or changing the arrangement may itself be a continuation. Can the performer secure that support in time?
 
 In the formal branch, express these dependencies with the existing constituents, selected relations, applied constraints and continuation judgements. A temporal edge alone cannot express that one action constitutes part of another ongoing work. Nor does a nested flow position establish Method or Work parthood. A diagram may show the relations together when their meanings remain recoverable.
 
@@ -170,7 +164,7 @@ CurrentContinuationSetResult:
 
 A claim reference identifies the claim being applied; it does not show that the test applies or that its condition is satisfied. An obtaining relation is not a condition claim. Keep these two basis branches distinct and derive the case result only from completed judgements. Apply the candidate’s condition logic: for example, one false required conjunct can establish `disabled` despite another unknown conjunct. Retain that unknown basis value; it is not thereby satisfied. An evaluation failure yields `error` under the applicable test, not an invented fact about the candidate.
 
-The membership test concerns potential topology. Changed facts, evidence, test outcomes, or time windows normally change a judgement and the current set, not the structure. Reidentify the A.22 structure when a constituent, selected obtaining relation occurrence, applied constraint, or named use frame changes. Reapply CGUS membership when a locus binding or potential-continuation row changes.
+An empty list of known enabled candidates need not settle existence. In §4.1 the booking can be certain while the organizer still cannot name a room. Keep the covering rule or evidence with the existence finding. To report that no continuation is available, rule out the entire range.
 
 #### A.22.CGUS:4.3 - Four separate decisions
 
@@ -201,13 +195,15 @@ If a durable name or a relation between local senses is the question, use F.17, 
 
 #### A.22.CGUS:4.5 - Replay and change localization
 
-Replay structure identity from the four A.22 discriminators. Replay CGUS membership from the local locus bindings and potential topology. Replay the case result from each candidate's basis rows, retaining the values required by each applicable condition-evaluation or obtaining-relation branch in `4.2`, the relevant case inputs and facts or evidence, dependent occurrences, time window, continuation result, and reason.
+**What changed?** Recheck identity if a constituent, selected relation occurrence, applied constraint or use frame changed. Recheck membership if a locus binding or potential continuation changed. For a new fact, test result, evidence item or time window, replay the affected judgements and current set from their basis rows (CC-CGUS-4). For a changed omission, reconsider the use of the description. Check a changed neighboring claim under its own pattern.
 
-Localize change before reopening wider work. A changed constituent, selected occurrence, constraint, or use frame can reidentify the A.22 structure. A changed locus binding or potential-continuation row reopens CGUS membership. A changed fact, evidence item, test result, or time window normally reopens only the affected judgement and current set. A changed omission reopens the affected description use. A changed neighboring claim stays with the pattern that defines or tests it.
+**What will lifting a restriction make possible?** Where could it first have affected the work? For example, did the generator withhold a proposal or did the checker reject it? A complete list of submissions to the checker can omit proposals withheld earlier. For successive decisions to pass a proposal unchanged or stop it, C.40 §4.2.1 shows which answers can be inferred and which to obtain before losing access.
+
+**Back to your case.** With that restriction lifted, can the successor produce the missing input, arrange the trials and use the findings in time? A prediction may settle which proposal to pursue. If the agreement calls for every trial, establish each performance even when the first failure settles the verdict.
 
 ### A.22.CGUS:5 - Complete Worked Case
 
-Return to the design review from `4.1`. The team now needs to determine whether reviews across editions use the same qualified unfolding structure or a different one. Recover the formal basis below for that comparison.
+Return to the design review in §4.1. Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
 
 ```text
 selectedCGUSRef: DesignReviewAlternatives@DR-27
@@ -280,7 +276,9 @@ If the proposal-to-design relation cannot be established, this formal structure 
 
 A later passing thermal check is a different result episteme and supplies a new case input. With service still satisfied, acceptance becomes enabled and repair becomes disabled. The selected design, proposal, continuation candidates, proposal-to-design relation, constraints, use frame, loci and potential topology are unchanged, so the same CGUS remains available for that new case.
 
-Now hold the original facts fixed and change the review rule. In the second edition acceptance still requires both checks to pass. Under its remit the repair branch can take a targeted proposal only when the service check is violated. In DR-27 the thermal check failed and the service check passed. The first edition therefore makes repair available. The second makes neither acceptance nor repair available for this case. The applied repair constraint has changed. The second structure binds its four loci to the same design, proposal, acceptance continuation and repair continuation respectively. It keeps the proposal-to-design relation and the selection use. Its potential repair continuation now takes the service-violation constraint. The unavailable repair in this case remains a potential branch for a case with a service violation and a targeted proposal. A new printed edition that merely rephrased the original rule while preserving the selected constituents, relations, applied constraints, use frame, bindings and potential branches could still describe the same structure.
+Now keep the original thermal failure and service pass. In the second edition acceptance still requires both checks to pass, but repair with a targeted proposal requires a service failure. Neither continuation is enabled. Repair remains a potential branch for a case with a service failure.
+
+**Compare the editions.** Both bind the four loci to the same design, proposal and two continuations. Both keep the targeting relation and selection use. The changed repair constraint identifies a different structure. Rewording the first rule alone would leave the structure and its potential branches unchanged.
 
 #### A.22.CGUS:5.1 - A missing intermediate capability changes the continuation
 

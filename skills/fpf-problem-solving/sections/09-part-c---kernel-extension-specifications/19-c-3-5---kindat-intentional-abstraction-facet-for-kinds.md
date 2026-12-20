@@ -20,20 +20,12 @@
 
 Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction.
 
-KindAT records how one local kind is treated for catalogue and planning work. Comparing the levels of abstraction of two models requires a shared inquiry and interpretation (B.5.MR). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
-
-Use the governing objects for their respective decisions:
-
-- the local kind and its order remain under C.3/C.3.1;
-- the `KindSignature` remains a declaration episteme whose expression properties may change under C.2.3;
-- for an admissible request, `J(candidate, kind, signatureEdition, slice)` remains `true`, `false`, or `unknown`;
-- any `KindExtension` remains a pinned-edition representation of true candidates; and
-- bridge and kind-use adaptation objects retain the ontology assigned by C.3.3 and C.3.4.
+**K0–K3 describe the intended treatment of a kind.** To compare models on L0–L4, fix the question and interpretation ([B.5.MR §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/32-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr43---read-the-levels-of-model-abstraction-and-refinement)). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
 
 ### C.3.5:2 - Orthogonality and rationale
 
 - **G** says where a claim or Work use applies.
-- a **local kind** says what the declaration and claim are about.
+- a **local kind** supplies a membership distinction. An admissible candidate can receive `true`, `false` or `unknown`. An extension lists confirmed members under the selected declaration and slice.
 - a **KindSignature declaration episteme** states the reusable criterion; assess its formality under C.2.3 when the receiving use needs that assessment.
 - **R** says how well a receiving claim or use is supported.
 - **KindAT** is only a catalog and planning tag on the local kind.
@@ -142,7 +134,9 @@ These are planning cues, not default F values, R values, classification results,
 - **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
 - **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** For simple `UndirectedGraph` instances, a node relabeling gives the same graph when it pairs the vertices one to one and preserves adjacency in both directions. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
+- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. A distinct-kind correspondence still needs its own grounds under C.3.3.
+
+**Now change the use.** A builder can attach one new leaf only at a designated vertex. Two four-vertex paths still match as plain graphs. If the designated vertex is an end on one and internal on the other, only the first can grow into a five-vertex path in one step. Ask the supplier to identify the attachment point and match that too. If any vertex is available on both paths, the original pairing carries every choice across. [C.40 §4.12.1](111-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another) shows when one representative can support further changes.
 
 ### C.3.5:10 - Conformance checklist (normative)
 

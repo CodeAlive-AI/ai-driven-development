@@ -131,6 +131,18 @@ Plain `correspondence model` may name that claim-bearing episteme. It is not a p
 
 The viewing declaration cites the source epistemes and correspondence claims on which Y depends. If Y asserts facts about a correspondence episteme, evidence, or evaluation result, those assertions belong to Y's claim content and follow C.2.1's identity rule. The cited objects remain independently identified, and the assertions still require the support specified by the viewing law.
 
+**What must be the same across several claims?** Suppose a reader needs one configuration meeting several requirements. Start with the configurations linked to the first requirement as meeting it. For each further requirement keep only those that meet it too. Any survivor meets them together. To establish that none does, check that the configurations and links cover all possibilities (C.37.MM §4.2).
+
+**What if we have only totals?** Among the same `N` distinct configurations, `nᵢ` meet requirement `i`. How many meet them all?
+
+`max(0, N − Σᵢ(N − nᵢ)) ≤ number meeting all ≤ minᵢ nᵢ`.
+
+Each requirement rules out `N − nᵢ`. Together the exclusions can remove at most their sum. The smallest group meeting any one requirement limits the total. With only these totals, both bounds are attainable. For the lower bound, assign each requirement’s exclusions to distinct configurations, using those still eligible first. For the upper bound, use one fixed list. Let its first `nᵢ` meet requirement `i`. Known links can tighten either bound. See FPF.Reference §16.7.2 for a decision from trial counts.
+
+**Which combinations can we promise?** For example, a catalogue pools the complete lists of requirements met by each of a finite, nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request.
+
+Take the finite family of permitted requests from the catalogue. A configuration meeting a request meets any subset. Test each request that no other in the family strictly contains (C.29.PO §4.2.1). Each can use a different configuration. One failure defeats the promise. If any combination is allowed, just test the entire list. For a new request, reuse a configuration meeting a request that contains it, or return to the links (§5.5).
+
 #### A.6.3:4.6 - Keep mathematical construction, work, production, and publication distinct
 
 Describe querying, rewriting, modeling or rendering in ordinary practitioner terms. When the account claims a dated `U.Work` occurrence, establish its A.13 basis and A.15.1 admission; identify the system that performed the work and the method it used. The source epistemes, parameters, tools, and receiving entities participate only through their direct relations or A.6.1 operation bindings.
@@ -184,6 +196,10 @@ A later publication occurrence makes Y available through a TechCard form. Y is c
 Requirements episteme R and design episteme D concern system S. Realization relations connect requirements to design elements. A correspondence assertion episteme states those occurrences.
 
 Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
+
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+
+Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
 
 #### A.6.3:5.6 - Retargeting boundary
 

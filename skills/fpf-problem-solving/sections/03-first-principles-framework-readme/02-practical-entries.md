@@ -96,6 +96,8 @@ For example, a corrected recording with a qualified movement–sound mismatch bo
 
 **What can I change with what I inherited?** If you need to know what the next developer would try independently, observe the first attempt before offering a suggestion. To find out where the old method falls short, try it on the changed job. Could the developer generate a proposal that would work? Would the old tests admit it? If the developer cannot produce one, try a suitable proposal from another source to see whether the tests would also exclude it (C.40 §4.2). What would reach the chooser in time, and what would the chooser do with it (A.15.7 §5.5)?
 
+If priorities guide the search, rescoring old proposals can miss a method the new search would generate. Where would you first choose differently (C.40 §4.8.3)? Could you resume there? For parts of two methods with pairwise constraints, find which changes must go together (C.40 §4.11.1). Which combinations escape the earlier proofs of failure yet keep the predictions you need (§4.11.2)? Could the team choose the parts if the supplier stopped telling them which to use (§4.11.3)?
+
 If you also need to explain the method in a framework, [E.4.CM:5.4](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm54---apply-the-general-studio-construction-to-a-framework-publication) shows the additional public-content and pattern-form decisions.
 
 ### WORK-OPPORTUNITY — Find a useful continuation before proposing change
@@ -172,7 +174,7 @@ Each card offers an optional route for extended work. Use the keys to find cards
 
 ##### Expansion for PHYSICAL-RESULT
 
-**Connect the contributions the result needs.** One performer can supply them together. When work passes to another participant, pass on the result, what it denotes and the assumptions needed to use it. For the robot in `B.5.MPC:5.1`, the physical contribution supplies the motion model; the mathematical contribution relates distance to motor increments; the computational contribution produces an integer command and its rounding bound; the realization contribution checks what that command makes the controller do. Assign each contribution to a person, technical system or team with the capability and access to supply it.
+**Connect the contributions the result needs.** One performer can supply them together. When work passes to another participant, pass on the result, what it denotes and the assumptions needed to use it. For the robot in `B.5.MPC:5.1`, the physical contribution supplies the motion model; the mathematical contribution relates distance to motor increments; the computational contribution produces an integer command and its rounding bound; the realization contribution checks what that command makes the controller do. Assign each contribution to a person, technical system or team with the capability and access to supply it. What if the customer chooses the distance after calibration? For each distance find a command that works throughout the range still possible given the report and the order. If one distance has no such command, which values of travel per increment must the service distinguish while it can still measure them?
 
 Use `A.3.3` to construct a missing state account and `C.16` for a needed measurement relation. These are dependencies between results. A ready model or computation can be reused at its point of need. Slip may call for revising the motion model; numeric overflow may require another command representation; a timing change may require a different execution arrangement. A calculated displacement remains conditional on the model until actual motion is established.
 
@@ -192,7 +194,7 @@ Use `A.3.3` to construct a missing state account and `C.16` for a needed measure
 - **Question:** What makes the methods work together, and which connections can change while the practice still delivers?
 - **First useful result or blocker:** An account of how the practice holds together, a workable design, or a missing connection that affects the requested result.
 - **Mantra:** Follow the needed result across contributions. Distinguish operations of the same Method, results supplied by other methods, and Work that uses them together. Trace what would sustain the result after a replacement the practice allows. For an actual performance, follow the contributions that were used.
-- **Start with:** `C.32.MWA`; use `E.23.CDI`, `E.23`, or `C.36` only when the decision raises the corresponding question.
+- **Start with:** `C.32.MWA`; use `E.23.CDI`, `E.23`, or `C.36` only when the decision raises the corresponding question. If training has to start before the assignment is known, see `E.23.CDI:4.2.1`.
 - **Stop or return:** Return the explanation, design or finding about practice that the recipient needs. Reopen the connections affected when contributors or conditions change.
 
 #### WORKING-DOCUMENTS — Make a document support its intended uses
@@ -223,7 +225,7 @@ Use `A.3.3` to construct a missing state account and `C.16` for a needed measure
 - **Question:** Whose work is affected, under what conditions, and what would count as addressing the difficulty or realizing the opportunity?
 - **First useful result or blocker:** A formulation the recipient can use, a signal worth keeping, a question that distinguishes explanations, or the information still needed.
 - **Mantra:** Start with what the recipient is trying to accomplish. Trace the observation to the condition that matters for that work. Consider another interpretation of the same observation. What would change the problem or its criterion of improvement? Give the supported formulation. If only a signal is established, identify what could connect it to the problem.
-- **Start with:** `A.16.1` to preserve cues, `B.4.1` to direct inquiry, `B.5.2.0` to frame a question about explanations and `C.22.2` to formulate a ProblemCard. Use `C.22.PFR` to establish whether the conditions for a particular subject actually violate the criterion that applies to it.
+- **Start with:** Preserve cues (`A.16.1`). Direct inquiry (`B.4.1`). Frame an explanatory question (`B.5.2.0`). What else fits the observation? Test rivals (`B.5.2`) or build from a losing candidate (`B.5.2.1`). Formulate a ProblemCard (`C.22.2`). Test a claimed violation against the criterion for that subject (`C.22.PFR`).
 - **Stop or return:** A cue can complete a request to report what was noticed. Return the formulation to the work it was meant to support. If a deliverable has already been agreed, use the formulation to guide its production.
 
 #### IMPROVEMENT — Define better before repeating change

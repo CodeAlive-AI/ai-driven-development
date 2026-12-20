@@ -87,6 +87,16 @@ If the operation rules out a whole family of answers, which assumption did every
 
 A worked changed case can expose a defect in the proposed operation. The scope of a general conclusion comes from its argument or empirical basis. B.5.RR supplies local revision of that reasoning; B.5.QD develops a new question when the result calls for one.
 
+##### C.39.RO:4.5.1 - How often must we change a setting?
+
+Suppose one setting fails for a whole sequence. Can we reuse the operation on consecutive parts? For each position find the settings that work there. Plan from a known finite sequence. Each gap permits any change, the initial setting is free and a change affects neither later requirements nor the ability to switch again.
+
+Keep extending a group while some setting works throughout. When the next position would leave none, choose a common setting for the group and start again at that position. Finish the last group the same way. An empty set at a single position defeats even separate settings.
+
+**Why the fewest changes?** From the first position of each group to the first position that would not fit, at least one change is necessary. The next such stretch starts at that position or later. The stretches share no gaps. Each division therefore meets a separate requirement. Other placements may work.
+
+For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. All three together require one change. Use B twice, then A. For timing offsets (§5.1), intersect the intervals of acceptable shifts. For search weights (C.40 §4.8.3), check that the intersection of the winning intervals contains an allowed weight.
+
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 
 What will the next practitioner do with the operation? To apply it, the practitioner needs to know what the inputs mean, which conditions to check, how to obtain the output and what decision the output supports. Sometimes a justified bound or an impossibility result already settles that decision. Give the practitioner the grounds and the conditions under which they hold.
@@ -97,6 +107,21 @@ To adapt the operation, the practitioner also needs to know why it works, which 
 
 * Take each possible case as if fully known. Could the developer construct the required result with the available means in time? A proof of impossibility can settle a feasibility question. To obtain the result itself in that case, something in the work must change.
 * If each case allows a construction, can the developer choose and carry out one that works across the whole group? If so, the missing detail may be dispensable. Otherwise, look for observations that separate the cases in time to choose. Repeat the test on the entire group left open by each possible report (C.43:4.2). C.39:4.3.4.2 shows how to choose observations when each can be made in advance without changing the work. Where would it be easier to make the choice, and who there has the means and authority to act?
+
+**Should I ask for finished variants or learn how to make them?** Start with a choice the successful construction made for you. Change it and follow everything the retained requirements force you to change with it (B.5:4.2). Can you prove that the resulting operation keeps those requirements and that it can reach a suitable variant for every promised revision? If a supplier must finish the variants in advance, ask which revisions the *same* variant can serve.
+
+For example, a test developer can switch each of several independent parts of a procedure between recording absolute test inputs and recording their offsets from a known limit. A writer and its matching reader count as one part if they must switch together (C.40:4.11.1). Suppose every combination works. The original records absolute inputs throughout. A later comparison will require two named parts to exercise different conventions, in either order. Only one pair will be requested. We know which pairs may be named. If the developer can still edit and qualify the procedure in time, switch one member of the named pair. Suppose instead the recipient can only select complete procedures approved in advance. We can have any combination approved now. How many extra procedures must we supply?
+
+**Build the variants together.** Give each part a row in a table. Add one column per extra procedure, writing 1 where that procedure switches the part and 0 elsewhere. To serve a pair, find a column where its rows differ. Thus rows must differ on every pair that could be named. To invent the procedures, design the rows first.
+
+* If any two of `k ≥ 2` parts might be named, write the numbers 0 through `k − 1` in binary, padding on the left with zeros to the width of the longest row. Read each column as a procedure. Exactly `⌈log₂ k⌉` extra procedures suffice and fewer cannot work. With `b` columns there are only `2ᵇ` distinct rows. The original separates no pair.
+* For a restricted list, join two parts by an edge if they might be named together. Assign a colour to each part so neighbours have different colours (C.29.1:4.4). Encode the colours instead. The fewest colours `χ` give the exact minimum `⌈log₂ χ⌉` because the distinct rows of any successful table also serve as colours. A colouring you can find cheaply already gives a construction. To claim the minimum, rule out all shorter codes.
+
+**What if only certain columns can be approved?** The lower bound still holds. Mark which requested pairs each permitted column separates. Can you cover every pair with that many columns? For four parts the two columns below still suffice. If each procedure can switch only one part and any pair may be requested, you need three. Two parts left untouched could never be separated. Switching each of three in its own procedure suffices.
+
+For an explicit catalogue, start with pairs still unseparated. Use a permitted column separating as many of these as possible and remove those pairs. Repeat while the approval conditions allow those columns together. If independent approvals let you use the whole catalogue, a remaining pair with no column is impossible to separate. Otherwise a failed choice may call for a different earlier column. A completed selection gives a usable upper bound. Stop if that settles the request.
+
+**What changes if requests come together?** For four parts take rows `00, 01, 10, 11`. Only the second column separates the first part from the second. Only the first column separates it from the third. Neither procedure meets both requests. Switching the first part alone meets both. Return to which changes one procedure must make together before relying on the count. How much would it cost to prepare and approve those procedures? Would it pay to qualify the recipient to make the change instead?
 
 ### C.39.RO:5 - Archetypal Grounding
 
@@ -119,9 +144,9 @@ Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r =
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** Suppose the offsets are known in time order, the tolerance T is nonnegative, every gap permits a change and we count each change once. A pair of offsets more than 2T apart requires a change somewhere between those markers. Conversely, if every such pair has a division between its members, the smallest and largest offsets in each group differ by at most 2T. The midpoint rule then works throughout each group of markers.
+**Derive the fewest changes at the markers.** With offsets known in time order, nonnegative tolerance T and a free choice at each gap, use §4.5.1. For offset x the allowed corrections form the interval from x − T to x + T. The group admits one correction exactly when its extreme offsets differ by at most 2T.
 
-Start a group at the first marker and keep its smallest and largest offsets as you extend it. When the next marker would make their difference exceed 2T, close the group just before that marker. Use the midpoint of its extreme offsets and start the next group with the marker that would not fit. After the last marker, apply the midpoint rule to the final group. Each time you divide, the first marker that would not fit conflicts with a marker in the group you just closed. Every solution needs a change in one of the gaps between that pair. The next conflict you use starts at or after the new group's first marker, so it cannot use any of those gaps. Each division accounts for a separate required change, so no solution uses fewer. Other placements may work.
+Track the smallest and largest offsets. Close the group just before their difference would exceed 2T and use its midpoint correction. The two conflicting markers require a change between them. Continue from the marker that would not fit.
 
 For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
 
@@ -139,21 +164,15 @@ This calculation settles the marker question. To use it throughout a recording, 
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 
-A workshop has activities A, B, C and D and two sessions. Its stated constraints are pairwise incompatibilities: AB, BC and CD cannot share a session. Activities have no other scheduling or capacity constraints in this constructed case.
+For a workshop with only pairwise conflicts and two sessions, make each activity a vertex and each conflict an edge. Use B.5:5.1. The two colours assign sessions. An odd cycle cannot alternate between two sessions, so it explains a refusal. This works for any finite set of activities under those conditions. Check capacity or precedence separately if required.
 
-B.5 supplies a construction that returns either a two-colouring of a finite undirected graph or an odd-cycle witness. To make it usable for workshop allocation, construct the connection:
+For example, conflicts AB, BC and CD admit {A,C} and {B,D}. Add AC and the triangle A–B–C–A rules out two sessions. The organizer could change a conflict, rearrange activities or obtain another session.
 
-1. Make one vertex for each activity and one undirected edge for each incompatibility.
-2. Apply the two-colouring operation.
-3. Interpret the two colour classes as the sessions. If an odd cycle is returned, read its edges as the incompatible pairs preventing a two-session allocation.
+Now suppose the original conflicts were just AB and CD. The same allocation works initially. AC can now be met by exchanging the sessions for C and D together. In general each connected component can switch independently. A new conflict between components needs a switch on exactly one of them if the activities originally shared a session. If they were already apart, use the original. Within a component the original path settles the question.
 
-For the supplied path, the operation returns sessions {A,C} and {B,D}. Every incompatibility has endpoints in different sessions.
+Suppose we expect one new conflict. We have yet to learn which, and the recipient may only select finished allocations. Use §4.6 with one row per component. Join two rows if a possible conflict could force the components to switch differently. For each column, exchange sessions throughout every component marked 1.
 
-Generalize from these four activities to any finite set with the same form of pairwise constraint. The encoding preserves the stated prohibition on sharing a session. A two-colouring therefore yields an allocation satisfying every such prohibition. An odd cycle cannot alternate between two sessions all the way around, so it gives a failure witness.
-
-Add incompatibility AC. The triangle A-B-C-A is now an odd-cycle witness. Changing only the session labels cannot repair it. The receiving choice concerns another session, a changed incompatibility or a different activity arrangement.
-
-The reusable contribution is the composition of encoding, the available graph operation and interpretation. If session capacities or precedence constraints are introduced, this operation supplies only the pairwise-compatibility part of the allocation. Those additional constraints need their own construction.
+**What if a conflict can disappear?** With AB, BC and CD, dropping BC frees us to separate A and C. Had AD also been required, A and C would still have to sit opposite D. Both originals admit the same allocation with one connected component. Keep the underlying conflicts or a way to recover the new components if such revisions matter.
 
 **Which grouping operation carries over?** Return to the third recording in §5.1, still at T = 2 ms. With free grouping, the two 40s could share a correction and the two 45s could share another. The 42 could go with either pair. Two groups suffice. In time order, the same incompatibilities require four consecutive groups. Before reusing a partition, recover which members may be brought together and what it takes to move from one group to the next.
 
@@ -222,7 +241,9 @@ For the timing case, compare carrying the earlier 42.5-millisecond correction wi
 
 Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
 
-For a limit on the number of changes, §5.1 adapts the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each incompatible pair specifies an interval of gaps. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
+For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each stretch with no common setting specifies an interval of gaps. For offsets, each incompatible pair already does so. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
+
+Section 4.6 applies the bipartite cover theorem of Harary, Hsu and Miller, [*The biparticity of a graph*](https://doi.org/10.1002/jgt.3190010208) (1977). Each extra procedure separates the pairs across one cut. The colours distinguish what must be kept apart as in C.29.1:4.4. Here reading a bit position down the table prescribes a construction. With a restricted catalogue, check whether the permitted columns can attain the bound (§4.6).
 
 [Grand et al., LILO (2024), §3 and §4.1–4.2](https://arxiv.org/html/2310.19791v2) connect reusable program components with further synthesis. Their comparison also shows that components can be hard to use when their names obscure their operations; generated explanations can introduce semantic errors. Adapt this contribution in :4.3/:4.6: expose the operation and describe its meaning. Their experiments concern three programming benchmarks and earlier language models.
 

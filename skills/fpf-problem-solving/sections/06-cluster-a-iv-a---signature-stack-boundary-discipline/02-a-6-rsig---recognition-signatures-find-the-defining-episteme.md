@@ -7,7 +7,7 @@
 ### A.6.RSIG:1 - Problem frame
 
 **Use this when** an encountered description leaves it unclear which defining account to inspect. A boundary clause, method note, interface excerpt or pattern opening can identify a useful next reading if its purpose, applicability and defining source are recoverable.
-**First useful move.** State what the encountered description is for and identify its defining `U.Episteme`, using `definitionEpistemeRef` when a reference is needed. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
+**First useful move.** State what the encountered description is for and identify its defining `U.Episteme`, using `definitionEpistemeRef` when a reference is needed. If a fragment could point to several accounts, use §4.2.2 to find what would tell them apart. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
 
 This gives the reader a description to inspect before broader comparison or a decision to apply its contents. A summary or excerpt can guide that choice, while its source reference allows the reader to check the defining account.
 
@@ -65,7 +65,7 @@ Point to the defining `U.Episteme` through the available publication. Identify t
 - lexical repair, alias acceptance, or naming governance as such;
 - graph ontology, workflow sequencing, or runtime route semantics.
 
-#### A.6.RSIG:4.2 - Two-level description-recognition shape
+#### A.6.RSIG:4.2 - When to expand a short recognition cue
 
 **Reader-visible minimum.** Ordinary prose is sufficient when it makes these values recoverable:
 
@@ -104,7 +104,7 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
 2. Name the encountered carrier or projection if confusing it with authority is
    a live risk.
 3. State the applicability and any exclusion needed to choose the description.
-4. Name the defining `U.Episteme` to inspect first.
+4. Name the defining `U.Episteme` to inspect first. If the reference is missing or disputed, use §4.2.2.
 5. When the grounded-guard condition in §4.1 holds, name the nearby false
    description or wrong defining `U.Episteme` to reject.
 6. State the useful next inspection or the missing basis that prevents it.
@@ -113,6 +113,14 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
    stretching `A.6.RSIG`.
 
 The result is the recognition statement, its defining source reference and the useful next inspection or limitation. Include a false-neighbor correction only under §4.1.
+
+##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
+
+A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters.
+
+**To recover the source**, follow a surviving reference or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If several sources still fit, leave the origin open.
+
+**To continue the work**, use the question you need to answer now to choose the account worth inspecting. You can supply a new pointer for that use even when the original source is unknown. If it matters who recognized the need, recover what the performer had already chosen before the pointer appeared. A.15.11 §4.5 covers the origin and use of the cue.
 
 #### A.6.RSIG:4.3 - Common uses
 
@@ -252,6 +260,15 @@ With only the cue, first ask what the pairwise comparison is intended to determi
 6. `nearby_false_description_or_wrong_definition_episteme` = selection/publication doctrine
    treated as if the method note had already settled it.
 7. `first_admissible_entry_stop_or_reroute` = inspect the identified comparison description. Its applicability and any subsequent selection need their own conditions established.
+
+**Example of returning to your own note.** You find “Use pairwise comparison” in your notes on replacing two reports. Which things were you going to compare?
+
+* If you meant to check whether one report format includes every field in another, the pair consists of two sets of fields. Inspect the rule for inclusion in C.29.PO §4.2.
+* If you meant to check whether a reviewer could still establish an earlier finding, take a run in which the old reports established it. Pair that run with one where the finding would be false or the test would not apply. Could both give the reviewer the same evidence after the change? For independent changes by several providers, inspect A.6 §4.7.1.
+
+Suppose the next line in your notes reads “The fields can stay the same. Could the reviewer still tell which test failed?” The question is about distinguishing runs. You can now add “For each finding we need to retain, compare the runs the reviewer must still be able to tell apart. See A.6 §4.7.1.” You might have devised that comparison before ever reading A.6.
+
+**When repairing a cue**, supply enough of the question to identify the operation. If you are assessing whether someone would choose that operation unaided, preserve their first attempt before supplying the repaired cue.
 
 ### A.6.RSIG:6 - Bias-Annotation
 

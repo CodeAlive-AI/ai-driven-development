@@ -6,7 +6,7 @@
 
 **Plain-name.** Formality assessment.
 
-**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Assess the properties needed for its use, including the interpretation of terms, constraints, operations and inferences. These properties form a declared profile when several matter together; they do not supply a universal rank of languages, logics or tools.
+**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Select the needed properties of terms, constraints, operations and inferences. A profile preserves their separate meanings.
 
 ### C.2.3:1 - Problem frame
 
@@ -39,11 +39,11 @@ Formality is assessed on a named expression of an episteme's content. Establish 
 
 #### C.2.3:4.1 - Subject and representation of the assessment
 
-**F** names the formality assessment in an account that also uses G and R. It is not a globally ordered atomic `U.Characteristic`, and this pattern supplies no universal `U.Formality` value or `F0...F9` scale. The assessed subject is an exact claim, declaration, model or argument expressed by an episteme. State which parts and connecting inferences belong to that assessment.
+**F** in an account with G and R assesses the expression of a claim, declaration, model or argument. Identify the parts and connecting inferences in scope. There is no global atomic `U.Formality` or universal `F0...F9` scale.
 
-An ordinary assessment can be a sentence: “The budget condition has declared units, a typed variable and an explicit predicate; no derivation of its adequacy for the project is supplied.” That is enough when it answers the receiving question. For comparison, automation or repeated use, describe the selected expression properties and their values as a profile. The description remains an episteme; a reference such as `formalityRef` points to that assessment and its basis.
+For example, “The budget condition has units, a typed variable and an explicit predicate. Its adequacy for this project remains to be argued.” For repeated comparison or automation give a profile. This assessment is itself an episteme. A `formalityRef` points to it and its basis.
 
-If a `CharacteristicSpace` is used, each assessed Characteristic has its own declared Scale and slot under A.18 and A.19. A profile is not one Coordinate containing several unnamed characteristics. Record missing or unknown assessments separately from values; unknown precision is not evidence of low precision. Keep the relevant calculus, assumptions and interpretation recoverable alongside the property assessments.
+In a CharacteristicSpace each Characteristic has its own Scale and slot (A.18, A.19). Keep the interpretation, calculus and assumptions available. Distinguish a low reading from one missing or unknown.
 
 #### C.2.3:4.2 - Place beside G and R
 
@@ -57,9 +57,9 @@ A named assurance argument may consume F alongside G or R under B.3. The notatio
 
 #### C.2.3:4.3 - Comparison and local ordered summaries
 
-Compare profiles only after aligning the assessed properties, their meanings and relevant conditions. One expression can provide a formal predicate while another provides an executable procedure; neither fact alone makes one more formal for every use. A changed use may need both, or may need only one.
+For an ordered comparison declare the domain and rule. Align the assessed properties, meanings and conditions first. **Which requirements does each expression meet?** For that question, order the satisfied sets by inclusion, keeping uncertain readings open (A.19 §5.1.3). A specification can give the required invariant but no simulation procedure. A simulator can supply that procedure but omit the invariant. The profiles are incomparable in this order. A particular use may need one property or both. The comparison does not rank the languages.
 
-When an order is useful, declare its domain and comparison rule. For a fixed compatible basis of independently established requirements, an expression that satisfies all requirements satisfied by another and some additional ones can dominate it under that declared rule. This does not rank the entire languages or establish a preference for every use. Preserve incomparability when different requirements are satisfied; unresolved assessment is a separate result. Use A.19:5.1.3 for an order overlay when a CharacteristicSpace is involved.
+Can one grade support both checks by “at least” thresholds? The two expressions above rule that out. Each would have to outrank the other. C.29.PO §4.2.3 gives the construction when the checks are nested and shows how to group the others.
 
 A local ordinal summary is possible when its levels have nested criteria. For example, one team's specification-expression scale can require:
 
@@ -73,11 +73,9 @@ Arithmetic, averages and numerical differences are not licensed by an ordinal sc
 
 #### C.2.3:4.4 - Requirements for a receiving use
 
-Express a formality requirement through what the recipient needs to do. “The invariant has explicit types and semantics, and every inference needed for this proof is expressed in the selected calculus” is a recoverable condition. If checked validity is also required, name that separate evidence requirement. A local ordinal threshold can abbreviate the expression condition only when its named scale captures the required criteria.
+State the receiving condition in terms of what the recipient must do. For example, “The invariant has explicit types and semantics, and every inference needed for this proof is expressed in the selected calculus.” If checked validity is required, specify that evidence separately. A grade may abbreviate the expression condition under §4.3. Permission to act has its own grounds.
 
-Normative content must make the expression conditions needed for its intended use recoverable. A suitable ordinary explanation can do this without a separate score, profile document or formal proof. A richer assessment is required when a comparison, assurance argument or automated consumer relies on it. Neither a satisfactory formality assessment nor a threshold result grants permission to act.
-
-Improving an expression can change its assessed properties while preserving the episteme's claim content. Correcting an erroneous assessment can leave the expression unchanged. When the receiving requirement changes, return to the property, formal apparatus, derivation or external support it needs; do not automatically raise every part of the expression.
+Make the required expression conditions recoverable in normative content. Ordinary wording can suffice. Give the fuller assessment a comparison, assurance argument or automated use needs. Correcting an assessment can leave the expression intact. Improving the expression can leave the claim intact.
 
 #### C.2.3:4.5 - Assess and improve an expression
 
@@ -86,6 +84,12 @@ Improving an expression can change its assessed properties while preserving the 
 3. Inspect the expression. State which needed properties it provides and where interpretation, an operation or an inference remains unspecified. Keep a proposed derivation separate from the result of checking it.
 4. Test the receiving condition. A sufficient expression ends this inquiry. If a missing property prevents the use, repair that part or obtain a suitable expression. Use C.19.2 to choose and configure formal apparatus when that is the question; use C.39 when a way to obtain the needed result still has to be developed.
 5. After the change, repeat the affected use, including any connecting inference. Preserve unchanged scope and support assessments unless their own grounds changed. If the repaired expression reveals a different claim or assumption, assess that change explicitly rather than calling it a purely notational improvement.
+
+**Can the next developer change the method?** Start with a change the developer may have to make. Which old decision could become wrong? Before showing how to fix it, see what alerts the developer and what they try (FPF.Reference §16.8.4).
+
+* Hold the description fixed. Do two interpretations leave no change that serves both? Find who can settle which applies. Supply the distinguishing condition (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
+* If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available (§16.4)? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, change the way proposals are generated. Follow the variant through the revised test (C.40 §4.2).
+* Keep the same access and permission. If a service supplies the change, ask who will notice a change after handover. Watch what that developer can do on a fresh change with the help that will remain. Would a different expression let the developer construct it with familiar operations? If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.2). Attribute the revision to whoever made it.
 
 ### C.2.3:5 - Archetypal Grounding
 
@@ -188,7 +192,7 @@ Typed entities, bound variables, units where applicable, domains and an interpre
 
 #### C.2.3:13.6 - Executable semantics
 
-An expression can define how an interpreter or procedure produces results. Declare the relevant input meanings, operation and output interpretation. This enables a run under those conditions; it does not establish a separate invariant or substitute for its specification. A non-executable formal statement can remain sufficient for a mathematical argument.
+State how the interpreter proceeds and what its inputs and outputs mean. For a promised result establish that the recipient can supply the inputs, complete the computation and use its output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
 
 #### C.2.3:13.7 - Coupled formalisms
 
@@ -230,7 +234,7 @@ For repeated comparisons, use the same property meanings and conditions for ever
 
 - Replace unstable terms with explicit definitions and consistent references when interpretation is blocked.
 - State a necessary acceptance condition as a predicate with its types, applicable units and meaning when it must be evaluated or reasoned about.
-- Supply operational semantics when the result must be computed.
+- For a computation, give the procedure and establish that the input representation supports its operations and stopping test (C.29.2 §4.5).
 - State the relations and obligations joining formal subsystems when the whole must be analysed.
 - Express the missing derivation when the result depends on a conclusion from premises, then obtain the checking evidence required for that use.
 
@@ -274,9 +278,15 @@ A controller and plant model express discrete transitions, continuous evolution 
 
 #### C.2.3:16.4 - Decision policy
 
-A policy says in controlled prose that a request exceeding a thirty-minute planned-duration ceiling fails the budget condition. To evaluate that condition automatically, introduce a Plan variable p, define plannedMinutes(p) in nonnegative real minutes and state `meetsBudget(p) iff plannedMinutes(p) <= 30`. The expression now gives the needed domain, unit and predicate. Its evaluation can answer the budget question; it supplies neither the other eligibility conditions nor permission to proceed.
+A policy says that a request exceeds budget if its planned duration exceeds thirty minutes and meets this condition otherwise. For plan *p* with nonnegative real duration write `meetsBudget(p) iff plannedMinutes(p) ≤ 30`. This fixes the budget condition. **How can we automate it and later change the ceiling?**
 
-If “duration” later means elapsed duration rather than planned duration, retaining the formula's printed shape is insufficient. The input interpretation and therefore the condition have changed. Return to the affected policy meaning and uses.
+Suppose plans specify whole seconds *s* exactly. Compare *s* with 1,800. For a revised limit of *c* rational minutes compare *s* with `floor(60c)`, using arithmetic that can hold the operands and result. For a plan that already exceeded 30 minutes, a lower limit needs no new calculation. For a plan that passed, the old verdict cannot distinguish 29 from 30 minutes if the new ceiling is 29. A service retaining *s* and accepting new limits can answer both questions. The recipient might depend on that service.
+
+If instead the service rounds to the nearest second, 1,800 can represent both 1,799.9 and 1,800.1 seconds. The same program now accepts a plan the policy rejects. For a whole-second limit, ask the supplier to round the original duration **up** instead. The rounded duration exceeds the limit exactly when the unrounded duration does.
+
+What if the supplier guarantees only an interval containing the duration and can give any such interval of the requested positive rational width? Even arbitrarily narrow replies cannot guarantee an exact answer for every real duration (C.29.2 §4.5). Seek a different comparison or agree how to handle undecided cases. Changing what counts as acceptable needs a policy decision.
+
+Return to the plan. Has the input changed from planned to elapsed time? Who can notice and reopen the calculation? The formula's printed shape can survive a change in meaning. A budget verdict supplies only one eligibility condition. Permission to proceed is separate.
 
 #### C.2.3:16.5 - Proof-bearing algorithm
 
@@ -290,15 +300,15 @@ A training-and-evaluation recipe declares the inputs, parameters, operations and
 
 #### C.2.3:17.1 - For authors
 
-Make the expression sufficient for its intended use. State a remaining ambiguity, unspecified operation or missing derivation when it changes what a reader can do. An early informal expression can be the appropriate result. Improve the property that blocks the next use, and preserve its connection to the original question.
+What ambiguity, unspecified operation or missing inference prevents the intended use? Repair that contribution, keeping its link to the question. An early informal expression may already suffice.
 
 #### C.2.3:17.2 - For reviewers
 
-Read the assessed claim or argument and its expression. Check its terms, predicates, semantics and required inferences, including essential connections. Recover the basis for any claimed checking result. Keep missing expression, missing proof, weak empirical support and inadequate readability distinct, because they call for different repairs. A complete template or named tool answers none of those questions alone.
+Inspect the actual argument, its terms, predicates, semantics and connections. Verify claimed checks. Distinguish a missing expression, a missing proof, weak evidence and a reading difficulty. Each calls for a different repair.
 
 #### C.2.3:17.3 - For integrators and assurance leads
 
-State the expression properties a receiving operation consumes. For a composition or transfer, establish their preservation through its connections. Reuse a declared local scale when it captures those needs; retain the underlying meaning when several participants use different scales. Apply separate scope, evidence, authority and language-state conditions where they matter.
+Identify the properties a receiving operation uses and check their preservation across connections. Reuse an adequate local scale, align differing scale meanings and retain the applicable scope, evidence, authority and language-state conditions.
 
 ### C.2.3:18 - Glossary and notation
 
@@ -313,11 +323,11 @@ State the expression properties a receiving operation consumes. For a compositio
 
 #### C.2.3:19.1 - Recover the assessed meaning
 
-An earlier label such as F4 or F8 is a locator for an assessment, not enough information to use it. Recover the expression, criteria and basis. Preserve useful properties already established, such as explicit predicates, executable semantics or a checked derivation. Do not infer a new profile or admissibility result from the number alone.
+Use an earlier F4 or F8 label to find the assessed expression, criteria and grounds. Recover the explicit predicates, operations, derivations and any checking evidence directly.
 
 #### C.2.3:19.2 - Reuse a sufficient result
 
-When the same expression properties and conditions still answer the receiving question, reuse the assessment. If an earlier requirement was written only as a rank, recover what operation and guarantee it was meant to protect before replacing it with explicit criteria or a justified local threshold. A binding requirement is changed through its governing authority; a revised vocabulary does not silently waive it. Reassess only the properties or dependent conclusions whose basis has changed.
+Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. Replace a rank by explicit criteria or a justified threshold only within the authority to change that requirement.
 
 #### C.2.3:19.3 - Boundary to language-state facets
 

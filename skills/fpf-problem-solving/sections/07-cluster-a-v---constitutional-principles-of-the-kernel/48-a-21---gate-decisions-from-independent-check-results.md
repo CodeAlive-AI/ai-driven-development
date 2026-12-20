@@ -10,11 +10,11 @@
 
 ### A.21:0 - Use this when
 
-Use A.21 when a named gate must decide whether one bounded action or transition may proceed under an applicable profile rule. Identify every check that the rule requires, including the subject and criterion of each check.
+Use A.21 to decide whether a bounded action or transition may proceed under a named gate profile.
 
-**First useful move.** Name the action being decided and identify each check the applicable profile requires. Apply its rule to each available result or to the absence of a required result. Use the worst mapped value. A `block` that already follows from one requirement settles the gate value even while another check is outstanding. For a decision to start the work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
+**First useful move.** Identify the action and the rule that applies. For each check it requires, establish the subject and criterion. Apply the rule to each result or its absence. The worst mapped value wins. One `block` settles the value even while another check is outstanding. To start work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
 
-**Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires two checks: `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`, and `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks are evaluated and satisfied, so each maps to `pass`. The gate returns `pass` for this cycle before 16:00. If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
+**Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Both checks are performed and satisfied. Both results map to `pass`, so the gate returns `pass` (§5.1). If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
 
 If the state of `WorkshopEnclosure-2` is unknown, that check remains `unknown`. `WorkshopEntryProfile-E5` maps the uncertainty to `block`, not to `abstain`, so the cycle stays on hold until the enclosure is checked. A different policy may accept a bounded uncertainty only through an explicit rule that names the subject, tolerance, consequence, and validity window.
 
@@ -87,9 +87,9 @@ GateDecisionResult:
 
 `decisionSubjectRef` names the proposal, transition, crossing, or prospective work-entry claim being decided. `boundedActionRef` names what the practitioner may do or must hold. Neither identifies a later Work occurrence.
 
-One result is identified by the tuple containing the gate, decision subject, bounded action, profile application, canonical required and optional check-application identity sets, the consumed check-application result refs, scope, and qualification window. A changed rule edition, checked subject, criterion, case, result, scope, or window requires another result. The decision value and rationale are the content derived for that fixed tuple; a contradictory value for the same tuple is an error, not another result to merge.
+Identify the result by the gate, decision subject, bounded action, profile application, canonical sets of required and optional check application IDs, consumed result refs, scope and window. A change to any of these inputs requires a new result. Contradictory values for the same inputs indicate an error.
 
-The rationale identifies how each relevant result or absence bears on the decision under the profile. Retain each outstanding check and show why any unresolved mapping cannot change a value already decided. A `GateDecisionExplanation` may restate this rationale and its action consequence in ordinary language. The explanation is optional and refers to the same decision.
+Explain how each result or absence bears on the decision and why any outstanding check cannot change a settled value. An optional `GateDecisionExplanation` gives that rationale and action consequence in ordinary language for the same decision.
 
 #### A.21:4.2 - One check application
 
@@ -118,7 +118,7 @@ GateCheckApplicationResult:
 
 The pattern governing the source claim defines `sourceOutcome`. A.21 applies the profile’s mapping rule. State the reason for `notApplicable`. Use `notRun` when it is established that the named evaluation did not run. If its past performance is unestablished, retain the requirement and the missing source evidence. A gate-facing assessment made now can establish that a required report is unavailable without assigning an outcome or a performer to an earlier evaluation. An evaluated source can return `unknown` or `error` under its own rule.
 
-Identify a check application by its subject, criterion and edition, relevant rule application, case facts, scope and window. Include the occasion or result identity for an actual evaluation. Where the profile requires separate performances, identify each required contribution and establish who performed it, under what authority and with what independence the profile requires. Two copies of the same result supply one performance. Two independent assessors can legitimately disagree on the same subject and criterion. Apply the profile’s rule for their findings. If copies of one and the same result contradict one another, resolve the discrepancy before relying on it. Checks of different Systems or under different regulators or rule editions also retain their separate identity.
+Identify each application by subject, criterion and edition, rule application, case facts, scope and window. Keep checks of different systems or under different regulators distinct. Include the occasion or result identity for an actual evaluation. For separately required performances, establish who did each, with what authority and independence. Two copies of one finding supply at most one performance. Resolve discrepancies between copies. Independent assessors may disagree. Apply the profile to both findings.
 
 When a publication or selected structure needs a short `GateCheckRef`, that value refers to one identified `GateCheckApplicationResult`. It is not the old `{aspect, kind, edition, scope}` record and cannot omit the checked subject, criterion or rule application, case, scope, or window needed to resolve that result.
 
@@ -138,7 +138,7 @@ A.21 has no implicit default profile. A branch name, `PathSlice`, sentinel, publ
 
 #### A.21:4.4 - Complete check set and independent results
 
-Before aggregation, recover every required check from the profile application. Identify each by the requirement and the case, including each separately required occasion. Link an established result for that check when one is available. For a missing required result, retain its place in the required set and apply the profile’s missing-result rule. A required position can be known even when the past evaluation, its performer or its result cannot be established.
+Recover each required check from the profile, including every separately required occasion (§4.2). Link the finding or apply the missing-result rule. Keep the requirement visible even when you cannot identify the evaluation, performer or result.
 
 - `notApplicable` is allowed only when the application gives its scope or applicability reason.
 - `notRun` never becomes `abstain` or `pass`.
@@ -150,13 +150,13 @@ If a profile deliberately accepts known uncertainty, its mapping rule names the 
 
 #### A.21:4.5 - Aggregate and action meaning
 
-**The worst mapped value wins.** Account for every required check. Map each result or its absence under the applicable profile. If every completion consistent with the known facts and that profile gives the same worst value, that value is established. An established `block` therefore settles the value even with an outstanding check. Where possible completions give different values, leave the aggregate open. Record the unresolved checks and honor any separate duty to complete or report them. The order-independent join uses the order below.
+**The worst mapped value wins.** Map each required result or its absence under the profile. A value is settled when every completion consistent with the facts and profile gives that same worst value. One established `block` suffices. Leave the value open if it can still vary. Keep outstanding checks and duties to complete or report them. Combine values in this order.
 
 `abstain <= pass <= degrade <= block`.
 
 The join is associative, commutative, and idempotent. `abstain` is neutral and `block` absorbs other values, but those algebraic properties do not change the source results.
 
-The join determines the decision value; the profile rule also determines its action consequence. Identify the action this rule governs. A pass at one gate can settle the question asked of that gate. To infer that someone may start the complete operation, establish the authority for that actor, action and time and satisfaction of the other applicable entry conditions. One standing rule can supply the authority and make this gate sufficient. Retain every applicable action restriction unless an authorized rule changes it. For example, two checks may each map to `degrade`, one requiring reduced speed and the other supervision: the permitted action must satisfy both. Conflicting restrictions permit no action unless an applicable rule resolves the conflict; the shared `degrade` value alone supplies no permission.
+**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. Retain all restrictions unless an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
 
 | Decision | Meaning for the bounded action |
 | --- | --- |
@@ -172,7 +172,13 @@ An optional application affects the aggregate only when the cited profile rule s
 Compose check sets only through the profile applications that cover the decision subject and scope. A more specific application may add, replace, or remove a check only when its policy rule and applicability fact say so. Preserve parameterized identities such as regulator X and its rule edition.
 
 `lane`, `locus`, `subflow`, and `profile` may be used as scope values only when the selected structure or policy defines the corresponding boundary for this application. A scope label alone neither selects a profile nor merges check applications.
-When the decision subject, bounded action, profile application, required set, check application identity or result, scope, or window changes, establish what the effective profile implies for the current action. A decisive condition can determine that disposition across all still possible outcomes of the other checks. Retain their actual states, including deferred checks. Perform a new gate application when the profile or commission requires one. A refresh, edition bump, expired evidence window, changed crossing, or changed path slice matters here when it changes an input under its own pattern.
+When an input in §4.1 changes, establish the consequence under the effective profile. A refresh, new edition, expired evidence window or changed crossing or path slice matters when it changes such an input under its own rule. Preserve deferred checks. Apply the gate anew when the profile or commission requires it.
+
+**Which findings will we need after a change?** Before access ends, distinguish the gate value we want to predict from the action we need to choose. Which checks could cease to apply? What else would change with them?
+
+For example, a team wants to try a proposed method. A supplier ran three checks. Under the profile the result of check A bars the trial (`block`) and that of B limits it to a simulator (`degrade`). The team knows that C either requires supervision (`degrade`) or adds no restriction (`pass`). Only the supplier has that report. Predict the decision value with all findings available. Suppose any one check may be withdrawn and the other findings, mappings and restrictions stand. With A, predict `block`. Without A, B ensures `degrade`. To tell whether the profile would allow an **unsupervised** simulator trial then, get C’s finding while you can. If C could itself block the trial, even the value after withdrawal of A could depend on C.
+
+For your own proposal, find the checks that can still change the worst value (C.29.1 §4.4.2). Take the action you want. Which surviving checks could exclude it? At decision time apply §§4.3–4.5, including the rule for any report still missing. Who used the result in time to stop the proposal? If a check was deferred, find who can still run it. If a rule suppressed the proposal at generation, who can change the rule and generate it (C.40 §4.2.1)?
 
 #### A.21:4.7 - Optional LaunchGate use
 
@@ -200,19 +206,19 @@ If later Work is asserted, first establish its A.13 core: the performing System,
 
 #### A.21:4.10 - Publication, rationale, and reuse
 
-The ordinary one-time result needs the content in section 4.1 and a short rationale; existing descriptions may supply it without a new form. It does not require a Multi-View Publication Kit (MVPK) face, AssuranceLane, evidence bundle, Bridge apparatus, cache key, or equivalence witness.
+For one ordinary use, §4.1 with a short rationale suffices. Existing descriptions can supply it without a new form or publication.
 
-When publication is current, E.24.PUB defines the publication occurrence, form, carrier, audience, bounded use, and availability. Use E.17 when the result needs a source-backed reader face and return to source. A publication mode changes only that form; it neither selects a profile nor changes the required check set or aggregate. The published minimum is the result identity, decision subject, profile application, check-application refs, decision, action consequence, scope, window, and recheck condition. Crossing, evidence, regulation, safety, and assurance fields appear only when the corresponding claim is current.
+For publication under E.24.PUB show the result identity, decision subject, profile application, check refs, decision, action consequence, scope, window and recheck condition. Add crossing, evidence, regulation, safety and assurance details only for those claims. Use E.17 for a reader face with return to source. Changing the form leaves the profile, checks and decision intact.
 
-A `DecisionLog` is an optional audit or reuse record that cites one or more `GateDecisionResult` values. It may retain source outcomes, mappings, rationale, evidence refs, and change history; it neither creates nor changes the decision.
+An optional `DecisionLog` cites decisions for audit or reuse. It may retain outcomes, mappings, rationale, evidence refs and change history. It has no effect on the decision.
 
-Require an equivalence witness only when reuse, cacheability, or a stability interval is claimed. That witness covers every input whose equality is needed for the claimed reuse. A changed profile edition, required set, checked subject, criterion, case, source result, mapping, scope, or window defeats reuse and requires another decision.
+Only for a claim of reuse, cacheability or stability over an interval, require an equivalence witness for all inputs that must agree. A change of profile edition, required set, subject, criterion, case, source result, mapping, scope or window requires a new decision (§4.6).
 
 ### A.21:5 - Worked cases
 
 #### A.21:5.1 - Ordinary local pass
 
-The workshop case at the entry uses two required checks. Each application names its subject and criterion: `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`, and `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. `WorkshopEntryProfile-E5` maps both satisfied results to `pass`. Worst-result aggregation gives `pass` for the gate on starting `CalibrationCycle-17` before 16:00. Suppose the operating rule makes that pass the final condition for the assigned operator, whose authorization is current. The operator may start within the window. Where another release is required, those same two results settle the equipment gate and the operator still needs the release. No publication or replay record is required.
+At the workshop in §0, `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`. `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks were performed. The pass completes the assigned operator’s start conditions if the operating rule so provides and the authorization is current. Where a further release is required the same pass settles only the equipment question. Neither publication nor a replay record is required here.
 
 #### A.21:5.2 - Unknown and failed checks
 
@@ -272,7 +278,7 @@ The cost is explicit identity. A practitioner must name the decision subject, pr
 
 ### A.21:10 - Rationale
 
-Constraint truth, evidence about that truth, policy application, and bounded action are different claims. The source patterns define the claims and tests; their evaluations establish the check results. A.21 applies one current profile and records the consequence. Keeping those claims separate makes the decision independent of evaluation order and keeps failures useful for repair.
+A.21 combines policy consequences. The source methods establish the findings. Preserving each finding lets a practitioner revisit the action even when the aggregate stays the same (§4.6).
 
 The join lattice defines the aggregate for the complete effective check set. A partial evaluation can determine that value when the remaining possibilities all yield the same join. Applicability, the source results, and authority for the ensuing action have their own grounds.
 

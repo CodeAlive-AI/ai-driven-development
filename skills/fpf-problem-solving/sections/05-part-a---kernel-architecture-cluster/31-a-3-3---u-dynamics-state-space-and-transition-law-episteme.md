@@ -80,10 +80,11 @@ Use a contribution below when its question arises while constructing or using th
 | Question now requiring an answer | Contribution |
 | --- | --- |
 | Which reusable way is being identified, and does the episteme describe that way? | A.3.1 identifies the `U.Method`; A.3.2 tests whether an episteme substantively describes that admitted Method. |
+| Is the model meant to predict the effect of a control rule or to help choose one? | Follow the rule through the observations available at each choice (§4.4.1). To compare predictions across rules use A.3.3.PI §4.2.1. To construct a rule that secures the result use C.43 §§4.2–4.3. |
 | Does a proposed whole Method have the claimed parts and whole behavior? | B.1.5 establishes the part Methods, obtaining `methodPartOf` relations, whole-forming claims and constraints, whole semantics, boundary and reidentification. |
 | What work is planned, or what was actually performed? | A.15.2 identifies the `U.WorkPlan` episteme coordinating possible future Work; A.15.1 independently admits dated performed `U.Work` and establishes its actuals. |
 | Does the question concern a continuing role assignment or a particular state episode within it? | A.2.5 distinguishes the assignment from its `SystemRoleAssignmentStateRelation` occurrence: one maximal uninterrupted episode in which the specified predicate holds while that assignment remains in force. Select the subject the modeled change or prediction concerns. |
-| Is one actual bounded change established? | A.3.4 requires the changed referent, temporal extent under its continuity rule or formal ordering boundary, boundary conditions, actual characteristic-state and obtaining direct-relation facts, and continuity or reidentification. |
+| Is one actual bounded change established? | A.3.4 requires the changed referent, temporal extent under its continuity rule or formal ordering boundary, boundary conditions, actual characteristic-state and obtaining direct-relation facts, and continuity or reidentification. When the observations leave several histories open, use A.3.4 §4.1.1 to find which earlier facts the record establishes. |
 | Which independently selected organization of constituents and obtaining relations is being used? | A.22 identifies that Structure, including a selected transformation-flow organization. |
 | Which operation or law-governed application is admissible over the subject kind? | A.6.1 identifies the `U.Mechanism` episteme declaring the operation family, laws and admissibility conditions. Use E.20 when introducing or revising a mechanism definition in FPF. |
 | Which mathematical substrate or transferred representation supports the model? | Use the direct mathematical Method; use A.6.0 when the model needs a reusable formal-substrate declaration. Section :4.7 specifies the C.29 transfer question. |
@@ -138,7 +139,7 @@ For a proposed stochastic one-step law on aggregated coordinates, compare the ne
 2. **Describe allowed configurations.** Use A.3.3.CC to select the participants' retained differences, express compatible combinations, and choose independent coordinates, implicit constraints or finite enumeration for the receiving operation. Keep constraints on configurations separate from restrictions on rates or transitions. Sections :5.7 and A.3.3.CC:5 show how changed lengths, stock and job-order questions alter the description.
 3. **Recover the information needed for continuation.** Separate changing state from parameters held fixed by the model and externally supplied inputs. Determine the initial data required by the proposed law. A position may also need its velocity; a computation may need its instruction position and saved local values. For a field, name its argument domain and value quantities, then obtain the needed initial and boundary data from its law and the modeled arrangement.
 4. **Construct the transition.** Use the subject's laws or operation rules to relate admitted states under the inputs. A.3.3.TR constructs that rule: state local effects, combine jointly active relations separately from alternative actions, and derive a small case. Check that the proposed continuation respects the constraints. If a constraint leaves the next state unresolved, supply the missing interaction or operation rule, or retain the alternatives it permits.
-5. **Interpret the alternatives.** State who or what can select a continuation and under which conditions. Use a probability law when one is supplied or supported for that use. Counting possible continuations establishes their number; probabilities require a rule assigning them weights. The distinction changes the result in :5.9.
+5. **Interpret the alternatives.** State who or what can select a continuation and under which conditions. To predict the effects of a rule for choosing a later input, hold the rule fixed across the histories you compare. In each possible history, derive the observation available by then, use the rule to select the input and follow its effects. Check before replaying commands from a past run. Would the rule issue them again after these observations? For a family of response rules, see A.3.3.PI §4.2.1. If the model supplies only possible histories, report which outcomes they permit. To predict their frequencies, establish how the model assigns probabilities to the histories (§5.9).
 6. **Test the description and choose the return.** Apply the state-sufficiency comparison above to the prediction or observation needed now. A.3.3.PI constructs the retained state, usable history, predictive distribution or bound for that question and horizon. Return the state and transition account, a sufficient range or conditional conclusion, or the state distinction, law, input or observation still needed. Use C.11.DUA when choosing whether further information is worth obtaining.
 
 The construction can finish before a complete dynamics model exists: a useful result may identify the missing physical interaction or computational rule. Section :4.1 admits `U.Dynamics` only when the episteme substantively states both the state space and the transition law.
@@ -183,13 +184,17 @@ When a source label such as “process” or “model” leaves the asserted rel
 
 Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
-For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6. A control policy can determine the input from the observed state. Two policies that differ only outside the conditions of this run can supply the same command throughout it. For a forecast, use the input or policy assumed in the model. To decide which policy the controller applied, use evidence that distinguishes its application in that run. Selecting and describing the policy uses the Method contributions in :4.3.
+For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
+
+Suppose the controller can use a temperature forecast to set the next input. Under one rule the controller calculates the setting from the forecast. Under another it holds the previous setting. Both rules can produce the same commands throughout a run, even when the controller uses the forecast on every cycle. To tell the rules apart, find an operating condition where the first rule would call for a different setting. Calculate the response under each rule, taking account of when the controller would receive the forecast. Include the response to a late reading if that delay is possible.
+
+**Which rule ran?** A test under the new condition can distinguish the candidates. To attribute the earlier command, look for evidence from that run. Which rule was active? Trace the reading through the forecast and control calculation. Check also for an operator override or a fallback that supplied the command. If the record shows only the final setting, the choice can remain unresolved. To identify or describe the procedure, use §4.3.
 
 If the question concerns an actual regeneration of the catalyst bed, recover that event's boundary, observed bed conditions and continuity or reidentification under A.3.4. A proposed trajectory remains available for prediction; the actual-change claim needs the occurrence facts.
 
 #### A.3.3:5.2 - Reliability and operations
 
-A service team asks whether the queue can stay at or below 20 requests. There are 18 at the start of the next interval, ten more are due to arrive and the server can complete at most five during it. The backlog at the end will be at least 23. This balance already rules out the requested bound. A question about the probability of exceeding 20 under uncertain demand needs an arrival and service model.
+A service team asks whether the backlog can stay at or below 20 requests. It counts all unfinished requests, including any in service. There are 18 at the start of the next interval. Ten more will arrive. The server can complete at most five, and every request stays until completion. The final backlog is at least 23. This balance rules out the requested bound. With uncertain demand, estimating the probability of exceeding 20 requires a model of arrivals and departures.
 
 #### A.3.3:5.3 - Evolutionary architecture
 
@@ -251,7 +256,9 @@ Two participants A and B each read shared integer `x` into a local saved value, 
 
 There are six interleavings that preserve those local orders. Only `readA,writeA,readB,writeB` and its A/B reversal finish at 2. The other four finish at 1: both reads occur before either write, so each participant later writes 1. This enumeration identifies allowed histories that defeat the intended two-increment result.
 
-The six histories have no assigned execution probabilities. Inferring a probability of 2/3 for a lost increment from these counts requires a scheduler model that justifies equal likelihood for the six histories. To obtain the intended result for every allowed history, serialize the read-and-write pairs or supply an indivisible increment operation. If that repair introduces waiting, separately check the progress condition required by the use.
+**What determines the probability of a lost increment?** The six possible histories have no assigned probabilities yet. If the scheduler samples uniformly from them, the probability of a lost increment is 4/6, or 2/3. Now suppose that at each step the scheduler picks uniformly among participants with an operation left. After the first read, the two possible next operations are the same participant’s write and the other’s read. The increment is lost exactly when the next operation is the other participant’s read, with probability 1/2. The permitted histories are the same under both rules. A.3.3.TR §5.1 gives the probability of each history when the scheduler chooses uniformly among enabled operations at each step.
+
+**Back to designing the procedure.** To obtain the intended result for every allowed history, serialize the read-and-write pairs or supply an indivisible increment operation. If that repair introduces waiting, separately check the progress condition required by the use.
 
 ### A.3.3:6 - Bias-Annotation
 
@@ -275,7 +282,7 @@ A familiar equation or a well-fitting simulation can also encourage extrapolatio
 
 **CC-A3.3-7 (Constraints and applicability).** Before prediction or gate use, state the constraints, invariants, operating region, approximation regime, parameter range, horizon and scale window on which that use depends.
 
-**CC-A3.3-8 (Control or planning procedure).** When a reusable planning or control way uses the dynamics, identify that Method under A.3.1. Apply A.3.2 to an episteme claimed to describe it; the dynamics membership test remains :4.1.
+**CC-A3.3-8 (Control or planning procedure).** When a reusable planning or control method uses the dynamics, identify that Method under A.3.1. Apply A.3.2 to an episteme claimed to describe it. Use §4.1 for dynamics membership. When predicting the effect of a rule, derive the controller’s choices from the information it can obtain in time.
 
 **CC-A3.3-9 (Observed facts and calibration).** Attach resource actuals, timestamps and observations to the Work, measurement or source they describe. Relate them to the dynamics through :4.5. Apply its C.2.1 identity and edition conditions when calibration changes the model.
 
@@ -308,7 +315,7 @@ Constructing the model requires interpretable characteristics and a supported la
 
 ### A.3.3:10 - Rationale
 
-The needed prediction determines which state distinctions have to remain recoverable. The transition law expresses how those distinctions evolve, while the observation relation says which part of that state the available measurements reveal. Keeping these contributions explicit makes both successful prediction and a failure caused by lost information explainable, across different domain laws.
+The question to be answered determines which differences the model must retain. The transition law relates earlier and later states. The observation relation says what the available measurements can reveal. When a controller acts on a measurement, even a correct forecast for each fixed input can miss what the controller will achieve. Relate each possible measurement to the response it would prompt and the outcome that could then follow.
 
 ### A.3.3:11 - SoTA-Echoing
 

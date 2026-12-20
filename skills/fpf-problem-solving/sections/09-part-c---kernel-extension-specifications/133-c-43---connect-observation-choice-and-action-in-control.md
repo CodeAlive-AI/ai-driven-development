@@ -206,7 +206,7 @@ $$
 -\max_{a\in A}\mathbb E[u(a,\theta)\mid I].
 $$
 
-The expression compares choosing after the signal with choosing without it. It assumes the signal can be ignored and the former actions retained. Acquisition, interpretation, delay and displaced opportunities enter the net comparison. If the experiment changes the system or available actions, compare those changed continuations rather than subtracting a price from an otherwise unchanged formula.
+The signal can be ignored and the former actions retained here. Include acquisition, interpretation, delay and displaced work in the net comparison. When testing changes the system or the available actions, [rebuild the comparison for what each test leaves possible](21-c-11---decision-theory.md#c11422---probe-worthiness-rule). Then try withholding a distinction from the report alone. The two changes can have different remedies.
 
 The existing information matters. Two signals that are useful separately can repeat one another; a weaker isolated signal can be more useful alongside what is already known. Brooks, Frankel and Kamenica's comparison of signals provides the source basis for this dependence. Entropy reduction is not by itself a substitute for the receiving decision's gain.
 
@@ -408,7 +408,9 @@ Without another observation, either action has expected score 40. A test costing
 
 Testing pays when the workshop chooses by expected score. For a guarantee, consider what can happen on bad material. Even after a good report the material can be bad. Running fast then scores −25 after the test fee. Cautious operation scores 35. With these two operating choices, paying for the test would put a guaranteed 40 out of reach.
 
-Return to the expected score. If the workshop has to choose how to run the batch before it sees the report, either fixed choice gives an expected net score of 40 − 5 = 35. If testing instead consumes the only fast-operation window, the available post-test action is cautious and again gives 35. The same informational accuracy then has a different practical value because the continuation changed.
+**Return to expected scores. How can two different obstacles bring the expectation down to 35?** If the workshop must commit before seeing the report, either fixed choice gives `40 − 5 = 35` on average. If testing instead consumes the only fast-operation window, the operator has to run cautiously and earns 35 for certain.
+
+**Suppose both difficulties occur together.** Restoring the report alone still leaves only cautious operation. Restoring the window alone still forces a choice without the report. Restore both and the expected score rises by `53 − 35 = 18` before paying for the repairs. If we can skip the test, however, we can already earn 40. The two repairs together must cost less than 13 to make testing strictly preferable to that course. [Compare the two changes together](21-c-11---decision-theory.md#c11422---probe-worthiness-rule) before rejecting either for its performance on its own.
 
 Return to the case where both operating choices remain open when the report arrives. Now suppose outsourcing the batch is feasible, gives 55 under the same basis, and remains available after the test. Without testing, outsourcing is the best available continuation. With testing, choose fast operation after a good result and outsource after a bad one. The expected net score is 0.5 × 76 + 0.5 × 55 − 5 = 60.5. The net informational gain is now 5.5 because the workshop could already earn 55 by outsourcing. Comparing 60.5 with the 40 from cautious operation would wrongly attribute the benefit of outsourcing to the test. Adding a feasible alternative changes both the conditional policy and the value of testing.
 

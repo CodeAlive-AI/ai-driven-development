@@ -8,7 +8,7 @@
 
 Use this pattern when changing the representation language or the reasoning medium helps someone inspect, compare or calculate using the same material. A table shown in time order and the same table aligned by component can use one language while supporting different comparisons. Exporting the chosen table to another file can leave both the language and the reasoning medium unchanged.
 
-Start with the content that must survive and the action the new representation should support. The source can be givens, constraints and a partial construction while the answer is still unknown. If a target representation already exists, check it against that use. Retain sufficient content and choices, and construct or revise what the commission calls for. Compare the target with the source and state what was preserved, foregrounded, rearranged, lost or newly suggested. Exact episteme identities are not prerequisites for this ordinary first result.
+What does the user want to do by changing the representation of the same subject? Start with the source, even if it gives only constraints and a partial construction. What does the new form enable, make easier, hide or suggest without support? Exact episteme identities matter only for some uses.
 
 Plain starting vocabulary:
 
@@ -24,17 +24,17 @@ Plain starting vocabulary:
 | `use and return` | What the target supports, what it does not support, and when and where to return to source material. |
 | `representation worker` | The person, team or system doing the conversion. A dated Work claim follows A.13 and independent A.15.1 admission; use F.6 only when precise assignment-bound attribution matters. Doing the conversion grants no authority over the represented claims. |
 
-**First useful move.** Identify the operation the user needs and the content it depends on. For a supplied target representation, compare it with its source for that operation. Choose or construct a representation when that decision or construction is part of the commission. State the material preservation, loss and conditions of use. Add a rejected use or return condition when it changes what the reader should do.
+**First useful move.** Pick an operation the user needs. Which distinctions must survive? Use the supplied target or make one. Try the operation when that can settle its usefulness.
 
-**What goes wrong if missed.** A cleaner table, diagram, notation, or decoded rendering is treated as harmless formatting after it has hidden uncertainty, changed the concern, imported a new relation, weakened recoverability, or invited a stronger action than the source supports.
+**What can go wrong.** A neat row or edge can hide uncertainty, shift attention to a different subject or suggest a relation the source never established.
 
-**What this buys.** Users gain a representation suited to their task while preservation, reasoning affordances, loss, unsupported strengthening, and source return stay visible.
+**Practical gain.** You can decide what the new form supports and where to recover a missing distinction.
 
-**Ordinary use.** For inspection, comparison, source-finding, technical discussion, or reversible planning preparation, the target representation and compact note are normally enough.
+**Ordinary use.** For inspection, comparison, finding sources, discussion or reversible planning, a target and a short note usually suffice.
 
-**Exact claim identity.** Open the episteme-construction branch when a receiving use depends on exact claim identity or an explicit preservation construction. Independent citation, a consequential scheme crossing, disputed support or a decode-mediated claim can create that need. Recover source episteme `X`, receiving episteme `Y` and viewing construction `v : X -> Y`, together with the source claims and relations on which `v` depends, and the scheme relation, loss/recoverability or assurance needed by that use.
+**Exact claim identity.** Independent citation, a change of scheme, disputed support or reliance on a decoder may require exact claims or a proof of preservation. Recover the two epistemes and the construction `v : X -> Y` with its dependencies and limits (§4.1.a).
 
-**Later-specific occurrence.** Open `RepresentationTransitionRelation@Context` only when actual representation-transformation Work and the six participants defined in §4.1.b are themselves material. An exact `v : X -> Y` does not imply that occurrence.
+**Actual transition.** Use `RepresentationTransitionRelation@Context` when the Work and all six participants matter (§4.1.b). Showing how to construct the diagram leaves open who did it.
 
 **Not this pattern when.** Use A.6.3.CR for faithful restatement or translation when the receiver needs the same claims in other words or another language, A.6.3.NAR when reader-useful narrative ordering is primary, E.17.EFP when explanation adequacy is primary, A.6.4 when the EntityOfConcern changes, A.7 for carrier work or extraction that has not yet constituted a receiving episteme, and A.6.3.CSC when a narrower-use coarsened receiving episteme is primary.
 
@@ -62,20 +62,20 @@ Common failures:
 
 #### A.6.3.RT:4.1 - Ordinary representation move
 
-Work from the target the user needs. When a representation has already been supplied, compare it with the source and test the operation it is meant to support. Use the construction steps for the choices or repairs that the commission requires.
+Start with the supplied target if there is one. Build or repair only what the intended use requires.
 
-1. Name the user action the new representation should help: compare, inspect, traverse, calculate, communicate or replay. Identify the user's familiarity with the notation when that changes what they can do with it.
-2. Point to the source material. Recover the givens, constraints and partial construction, including the claims, commitments, uncertainty and source references that must survive. Keep unknowns identifiable as unknowns.
-3. Use the supplied target and medium when adequate, or choose a representation and a medium in which the user can perform the intended operation. When the target is an expression in a representation language, identify the formation and interpretation conventions it needs. A familiar notation may suffice. For a physical arrangement or a learned representation, establish how the user can obtain a reading or make a comparison and what warrants using it for this inquiry.
-4. Construct or repair the target where the present one leaves the action unsupported. Arrange its parts so they can be used together: for example, keep a shared element recognizable in two groupings, or align a sequence of signs with a temporal reference. Explain any meaning-bearing mark, position or timing whose interpretation is not already clear from the selected conventions. A.6.3.RT.OE develops this construction when the expression's parts must be prepared for the intended operation.
-5. Compare target and source. Mark what is preserved and foregrounded; what is rearranged, omitted or harder to recover; and which visible links or interpretations were added by the representation.
-6. Try the intended operation when a short trial can decide whether the representation is useful. Apply the relevant mathematical, physical or other subject Method. Use the result to judge or repair the representation.
-7. State the representation and reasoning-medium delta only as far as it changes use or blocks a likely overread.
-8. State the supported use. Add a non-admissible use or return condition when a source limitation, representation feature, observed misunderstanding or applicable risk gives a plausible reader a consequential reason to need it. Name the return destination when return is required.
+1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
+2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
+3. Choose a form and medium the user can work with. Establish how to form and read the expression. For a physical arrangement or learned representation, what makes a reading or comparison possible and warranted here?
+4. Arrange the parts for that operation. For example, make a shared element recognizable in two groupings or align signs with a time reference. Explain any unfamiliar use of position, timing or marks. See A.6.3.RT.OE for constructing the expression.
+5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
+6. Where a short trial can decide, perform the operation by the subject Method. Judge or repair the representation from the result.
+7. Describe changes in the representation and reasoning medium where they affect use or invite a stronger reading.
+8. State the supported use. What might a reader plausibly infer from the source or the representation that would change their action without grounds? Where that risk matters, say where to stop or what to reopen and when.
 
-A construction yields the target and its representation note. An assessment of a supplied target can end in the supported judgement about its use. When work with the representation establishes a new claim, its construction, observation or argument supplies the grounds for that claim. Attribute preserved claims to the original givens and newly established claims to the work that supports them, even when both concern the same entity.
+For a supplied target a grounded judgement can suffice. For a new one provide the target and its note. Credit the givens for preserved claims. A new finding about the same subject needs grounds in the construction, observation or argument that produced it.
 
-Choose another representation language when the current language cannot express a distinction that matters to the work. Developing new signs or formation rules is notational design. A.6.0 supports a reusable vocabulary and its laws, and A.6.1 the declaration of operations. Use the chosen conventions to construct the expression.
+If the language cannot express a needed distinction, change languages or design signs and formation rules. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
 
 The following questions can guide a compact note; retain only entries needed to interpret or use the target:
 
@@ -166,7 +166,7 @@ Publication may expose `X`, `Y`, the occurrence, or its description; forms, carr
 
 #### A.6.3.RT:4.2 - Progressive use and local vocabulary
 
-Use three levels, without copying one level's burden into another:
+What is the user relying on?
 
 - **Ordinary target:** target representation plus compact note.
 - **Exact construction:** add `X`, `Y`, `v`, endpoint schemes, source dependencies, and claim-level loss/return when the receiving use triggers them.
@@ -194,9 +194,9 @@ Both profiles retain the same EntityOfConcern. A correspondence by itself establ
 
 #### A.6.3.RT:4.4 - Recurring moves and useful deltas
 
-Recurring move shapes include tabulation, diagramming, structured-notation shift, and a same-EntityOfConcern correspondence-mediated representation shift.
+**Who chose the correspondence?** Follow one claim into the new form. For instance, what does a new edge mean and which way does it point? Does the source warrant that reading? If the target groups two items together, vary one feature it leaves out. Would a different grouping change a decision? Check which choices the instructions left open and what the performer did.
 
-In ordinary language, say what changed and why it helps: “the table foregrounds row comparison”, “the diagram foregrounds dependency shape”, or “the notation foregrounds explicit argument positions”. Add salience, topology, actionability, calibration, interactivity, or semiotic-mode detail only when it materially changes use or misuse risk.
+For example, one row per report may turn a second assessment into a second trial. If the next designer must regroup trials, recover which reports concern each trial (A.6.REL §4.2.1) and which features can affect the new test. A supplied table can already embody those choices. Trace a match back to the rule used and who chose it. For changing totals see C.29.1 §§4.4.1–4.4.2. For a change of notation or a diagram, show how to inspect an argument position or follow a dependency. Describe changes in salience, topology, apparent authority, calibration, interaction or use of signs where they affect the work.
 
 #### A.6.3.RT:4.5 - Preservation, loss, decode, and composition
 
@@ -216,15 +216,15 @@ Check each target-side connective against the source or same-EntityOfConcern cor
 
 ##### A.6.3.RT:4.5.b - Loss and recoverability
 
-State which distinctions, inspection possibilities, uncertainty cues, or local qualifiers are lost, foregrounded, rearranged, or harder to recover. The target may remain useful under a reliability claim bounded by the source or with an explicitly narrowed admissible use. If the target is admissible only for a declared narrower use with source return, A.6.3.CSC is primary.
+Check what the target makes easier or harder to inspect, especially local qualifiers and uncertainty. Limit reliance accordingly. For coarsening that requires narrower use and source return, use A.6.3.CSC.
 
-If the target omits a condition, establish how the recipient is to interpret the omission. An extract that says nothing about joint operation may leave the reader to consult the source. A replacement model that expressly permits the settings of two controllers to be chosen independently can admit a combination the source ruled out, even when each controller still has exactly the same settings. Compare the permitted combinations for the same inquiry under B.5.MR. For a claim of strict abstraction, establish that the source admits at least one completion. Show how every admissible source completion, read in the replacement's terms for this inquiry, satisfies the replacement's assertions. Then identify an answer the replacement permits that no source completion can produce. Comparing the two lists of individual settings alone can miss a change in which settings may be used together. When the target provides no answer to that inquiry, report the limit of the extract's use.
+What does silence about a condition mean? An extract may leave joint operation to the source. A replacement model that permits independent settings for two controllers can admit a forbidden combination even if each list of settings is unchanged. Compare combinations under B.5.MR. To establish strict abstraction for this inquiry, exhibit a source completion, show that every admissible source completion read in the new terms satisfies the replacement and find an answer it allows that no source completion can produce. If the extract leaves the question open, say so.
 
 ##### A.6.3.RT:4.5.c - Decode-mediated entry
 
-A latent or decode-mediated case stays bounded until it has source material for the same concern, a decoding or access relation, recoverability evidence for the intended use, and a supported use. State any needed user action, excluded use or source-return condition under §4.1. When exact reliance is claimed, recover source episteme `X`, receiving episteme `Y`, construction `v`, and the source dependencies of `v` defined in §4.2.
+For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Vary what it contributes while holding the encoded material fixed. A successful reading alone cannot locate that ability in the encoder.
 
-A latent region, embedding, probe result, decoded rendering or publication may help locate the case. To use an episteme endpoint, recover its C.2.1 identity rather than inferring it from a label or readable output. Missing recovery evidence leaves the affected use exploratory, report-only or unavailable, according to what the remaining grounds support.
+A latent region, embedding, probe, rendering or publication may suggest where to look. Bound use by the evidence (§4.1). Some readings remain exploratory, report-only or unavailable. For exact reliance establish C.2.1 identity at both ends and recover `v` and its source dependencies (§4.2).
 
 ##### A.6.3.RT:4.5.d - Composition and reopen rule
 
@@ -265,7 +265,7 @@ Reopen the affected account when source content, endpoint identity, recovery ass
 | --- | --- | --- | --- |
 | Service S | Evening batch | 3 | T-44, D-17 |
 
-The first result needs no endpoint dossier. The note says the service, window, count, recurrence, and pins can be inspected together; those claims survive; prose order is lost; no causal or severity claim is added; use is inspection; and any question about an omitted qualifier or causality returns to the source note and traces.
+**Inspection note.** The row and caption keep the service, window, count, recurrence and pins together. Prose order is lost. Do both pins identify the same three spikes? Only the service and window are shared by stipulation. Return to the note and traces for individual matches, omitted qualifiers, causes or severity.
 
 An independently cited target includes the recurrence caption. When the receiving use needs the exact preservation construction, identify source episteme `LatencyFinding-X` and receiving episteme `LatencyTable-Y`. Both concern `Service-S-during-W` under effective schemes `ServiceTelemetryScheme-4` and `TabularTelemetryScheme-2`. `TabulateLatency : LatencyFinding-X -> LatencyTable-Y` is the exact construction; it states claim construction, endpoint-scheme relation, same EntityOfConcern, preservation, omission and recoverability, prohibited strengthening, applicability, inspection-only use, and return to the source note and traces. The visible table form and file carrier are not `Y`.
 
@@ -283,13 +283,15 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 #### A.6.3.RT:5.2 - Positive later-specific table-to-diagram occurrence
 
-What would establish that someone actually turned a particular table into the particular diagram before you? Matching connection claims can establish agreement even when two people prepared the representations independently. To establish the transition, identify the work that used this table to produce this diagram and relate the two ways of reading the connections for the intended use. The endpoint, scheme, model-use, Work and binding facts below are hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
+Two authors can independently report the same connections. To establish a transition, find Work that used this table to produce this diagram and relate their interpretation rules. Take the following identities, bindings and Work as givens. Without the table, diagram and omitted qualifiers we cannot replay the preservation check.
 
 Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
 
 The epistemes `TabularPlantInterpretationRulesDescription-5` and `DirectedDiagramPlantInterpretationRulesDescription-3` identify the rules for reading the table and diagram respectively. Each describes the effective interpretation at one endpoint. Independently selected `CoolingLoopReviewModelUseStructure` satisfies A.1.1 because its model-use organization changes this review.
 
-A.13 identifies `PlantModelingTool-2` as the performer through the covering assignment. A.15.1 independently admits dated `CoolingLoopDiagrammingWork-18`. Because this example states precise assignment-bound attribution, its direct case fact says that the Work was performed under the same A.13 assignment, so the F.6 check is positive. If that direct fact were missing, attribution would remain unresolved. If the facts refuted an F.6 condition, that attribution would fail. Neither outcome alone overturns the independent Work admission. A finding that also invalidates a premise consumed by A.13 or A.15.1 reopens that premise and the dependent claims.
+A.13 identifies `PlantModelingTool-2` through its assignment. A.15.1 independently admits dated `CoolingLoopDiagrammingWork-18`. Here the Work was performed under that assignment, satisfying F.6. Missing evidence leaves attribution open. A refuted F.6 condition defeats it. Work admission stands unless the finding also undermines a premise it uses. Reopen any affected A.13 or A.15.1 premise and its consequences.
+
+Who decided which rows should become edges? A tool may have followed a plant engineer’s mapping. To credit the tool with choosing it, establish which choices it had and how it made them.
 
 The Work's A.6.1 bindings use all six participants. `DiagramCoolingLoop : X -> Y` is the exact construction; it states claim construction, endpoint-scheme relation, same EntityOfConcern, preserved connection claims, omitted table qualifiers and their recoverability, prohibited strengthening, applicability, topology-inspection use, and return to `X`.
 

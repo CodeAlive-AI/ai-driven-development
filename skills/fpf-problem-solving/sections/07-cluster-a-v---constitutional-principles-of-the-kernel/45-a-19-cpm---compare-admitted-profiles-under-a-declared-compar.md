@@ -7,44 +7,23 @@
 
 ### A.19.CPM:0 - At a glance (didactic, informative)
 
-CPM is the CHR comparison kernel. `CompareEligibility` establishes whether the team can compare two admitted profiles under the declared rule. When it can, `Compare` returns a **set of relation tokens** justified for that use.
+**Use this when** you have two admitted profiles and need to know how the options compare. Did they tie? Does each have an advantage the other lacks? If evidence is missing, which comparison can you still make?
 
-**Purpose.** What can we conclude about the relation between these profiles? Use scoring to obtain scores where the comparator needs them. Use selection to decide which candidates to retain.
+* What did we measure and under what conditions? Use C.16 for measurement, UNM for normalization and USCM for scores when required.
+* Who chose the comparison rule? Recover its ComparatorSpecRef and check admission in CG-Spec.ComparatorSet. Which numeric operations do the scales and SCP permit? What does the effective MinimalEvidence policy require?
+* Check the pair with `CompareEligibility`. On `pass`, apply the comparator. On `degrade`, make only the supported narrower comparison permitted by policy. On `abstain`, withhold the comparison result. Missing evidence earns no pass.
 
-**Use this when.** Two admitted profiles must be compared under a declared rule. Recover their value meanings, select the admitted comparator and test its use conditions. Return only justified relation tokens when comparison proceeds; retain the eligibility judgment and withhold a comparison result when it must abstain. If this answers the receiving question, stop without adding selection or authorization.
+**First output.** Read the relation or poset tokens returned in `ComparisonResultSlot`. Preserve ties and incomparability. Read comparator, comparison scope, predicate when used, plane, window, eligibility value, and evidence use from the operation application and their neighboring relations; they are not fields hidden inside the output.
 
-**What this buys.** A completed admitted comparison gives the practitioner one set-valued outcome that downstream selection can consume. The `Compare` application keeps the profile pair, comparator, claim scope and selected context slices, optional A.19 predicate, reference plane, evaluation window, policies, and output binding recoverable. Partial order, incomparability, missing evidence, and scale limits remain explicit instead of becoming a hidden scalar winner.
-
-**First output.** When comparison returns a result, read the by-value set bound to `ComparisonResultSlot`: only the relation or poset tokens. Read comparator, comparison scope, predicate when used, plane, window, eligibility value, and evidence use from the operation application and their neighboring relations; they are not fields hidden inside the output.
-
-**Manager quick checklist (before you trust a comparison):**
-* **Comparator is explicit:** do we have a `ComparatorSpecRef`, and is it admitted by `CG‑Spec.ComparatorSet`?
-* **Admissibility is declared:** do we cite CG-Spec and any required SCP, and restrict a degraded result to a lawful outcome explicitly permitted by the failure policy?
-* **Evidence is not faked:** are missing or unknown inputs treated as `degrade|abstain` under the effective MinimalEvidence policy (never as `pass`)?
-* **Partiality is preserved:** are we willing to accept incomparability and ties as first‑class outcomes (set‑valued result), rather than forcing a winner?
-
-* **Suite stage:** `compare` (pipeline order lives in `A.19.CHR:4.5`, not in the `mechanisms[]` enumeration).
-* **Input (conceptual):** left profile, right profile, `CN-Spec`, `CG-Spec`, an explicit `ComparatorSpec`, one `U.ClaimScope` with selected A.2.6 `U.ContextSlice` members, an optional A.19 `CharacteristicSpacePredicate` when the comparison depends on one, effective reference plane, explicit evaluation window, and optional `MinimalEvidence` override.
-* **Output (conceptual):** the by-value `ComparisonResultSlot` set of relation or poset tokens.
-* **Planned use:** an A.15.2 baseline selects ComparatorSpecRef editions and policy ids. A.15.3 and SlotFillingsPlanItem apply only to independently declared receiving positions under A.19.CHR:4.7.2. The Compare application carries its argument and result bindings under §4.1. Any dated comparison Work and A.10 evidence-provenance account retain their independent grounds.
-* **Reproducible comparisons:** for parity and benchmark style runs that require a stable run package plus report record (editions, windows, parity pins), use `G.9` (Parity and Benchmark Harness). CPM stays kernel-only.
-* **Core safety commitments:** admissibility gate via `CG-Spec.ComparatorSet` + `CG-Spec.SCP` + CSLC; tri-state admissibility (`pass|degrade|abstain`); unknown never coerces to “pass” or to a fabricated outcome; no silent scalarization or totalization.
-* **Where method details live:** in editions of `ComparatorSpec` and their SoTA wiring (Part G packs and extensions), not inside CPM’s kernel semantics.
-* **Quick rule of thumb:** use `USCM` when you need scores from a declared scoring method and `SelectorMechanism` when you need a selected candidate set. Obtaining measured values follows the C.16 measurement method; normalization follows UNM. CPM compares admitted profiles and returns relation tokens.
+Stop if this answers the question. To choose which options to retain, use A.19.SelectorMechanism. Authority to act needs separate grounds. For replay, recover the actual pair, bindings and evidence under §4.1. Use G.9 for parity and benchmark runs that require a stable run package and report.
 
 ### A.19.CPM:1 - Problem frame
 
-FPF's Characterization (CHR) suite treats comparison as a **distinct** mechanism stage (`compare`) with suite-wide conditions that forbid hidden scalarization or totalization, require tri‑state guards, and enforce admissibility declarations for numeric operations. Comparison must therefore be described as:
-
-* a **mechanism** (an operation declaration under `A.6.1`),
-* that is **suite‑conformant** (per CHR conditions and protocol closure in `A.19.CHR`),
-* whose profile admission and comparability follow `CN-Spec`, and whose comparator admissibility follows `CG-Spec`.
-
-Within suite protocols, CPM appears as the explicit `compare` stage: it consumes admitted left and right profiles, including scores and folded measures when those upstream stages are present, and produces an admissible, replayable comparison result that downstream selection can consume without CPM smuggling selection or scoring semantics into comparison.
+In the Characterization suite (CHR), one team may supply measured or scored profiles, another compare them and a third decide what to retain. CN-Spec governs admission and comparability of the profiles. CG-Spec governs which comparators and operations the team can use. In the canonical CHR protocol (A.19.CHR §4.5), comparison follows scoring and any optional fold and precedes selection. For a direct comparison the admitted profiles may already suffice. Membership alone fixes no order.
 
 ### A.19.CPM:2 - Problem
 
-Engineering teams frequently need to compare two options (designs, methods, vendors, trajectories, hypotheses, etc.) across multiple measures and under incomplete evidence. Without a comparison mechanism, teams fall into one or more of these failure modes:
+Engineering teams frequently need to compare two options across multiple measures and under incomplete evidence. Several shortcuts can change the result.
 
 * **Hidden scalarization:** forcing a single number (or a single winner) from multi‑criteria reality, erasing incomparability and ties.
 * **Silent totalization:** inventing an implied total order by convenience tie‑breakers or implicit thresholds, even when only a partial order is warranted.
@@ -60,27 +39,16 @@ CPM exists to make comparison explicit, admissibility-gated, set-valued, and rep
 
 1. **Usability vs correctness:** engineers want a "simple compare" function; correctness demands that admissibility, comparator choice, and handling of incomparability and unknown evidence be explicit.
 2. **Total order convenience vs partial order truth:** total orders simplify downstream selection; partial orders are often the faithful representation (especially in multi‑criteria settings).
-3. **Evolvability vs stability:** comparator methods evolve (SoTA churn); kernel semantics and slot field sets must remain stable and wiring‑friendly.
+3. **Evolvability vs stability:** comparator methods evolve (§11); kernel semantics and slot field sets must remain stable and wiring‑friendly.
 4. **Replayability vs speed of discussion:** teams want fast decisions; replay requires the `Compare` or `CompareEligibility` application, its edition, policy and argument bindings, and its returned value or explicit absence. Recover dated comparison `U.Work` and the A.10 evidence-provenance path when the account asserts them or the receiving use consumes them, under §4.1.
 5. **Cross-scheme reasoning vs Bridge and ReferencePlane discipline:** a comparison that relies on a semantic relation between two F.17 `SchemeSenseCell` values requires an obtaining F.9 `Bridge` and a separate C.2.1 bounded-use claim; a plane-only crossing requires the ReferencePlane relation and policy. Neither branch supplies scope, predicate, plane, or time from an umbrella context label.
 6. **Semantic consistency vs duplicate definitions:** suite references, `A.6.1` archetypes and Part G wiring need one governing CPM definition.
 
 ### A.19.CPM:4 - Solution
 
-CPM is an A.6.1 U.Mechanism declaration whose core commitments are:
+Choose the pair and identify the proposed use. Resolve the profile positions, scales and any needed mappings. Check whether the declared comparison is admissible. Preserve the distinctions the rule establishes even if the next task calls for only one candidate (§4.2).
 
-* **Comparator admissibility is declared and gated** (`CG-Spec.ComparatorSet`, and `CG-Spec.SCP` when numeric operations are involved; scale admissibility via CSLC).
-* **Results are set‑valued relation or poset tokens**; partial orders remain partial; no silent scalarization or totalization.
-* **Admissibility is tri‑state and fail‑closed** on missing admissibility and evidence; unknown never coerces into a fabricated outcome.
-* **Comparison remains distinct from selection**; CPM produces relation outcomes; `SelectorMechanism` consumes them.
-
-This pattern defines:
-1. a **stable mechanism boundary** for admissible comparison: `Compare(...) → ComparisonResultSlot` plus a tri‑state `CompareEligibility` guard;
-2. a **stable SlotKind field set** (by suite lexicon tokens) that downstream selection and Part‑G wiring can rely on without SlotKind drift;
-3. an **admissibility and evidence responsibility split**: admissibility is gated by `CG-Spec` (and CSLC), while admission and comparability relations are cited from `CN-Spec`;
-4. a minimal **replay basis**: the identified `Compare` or `CompareEligibility` application, its bound arguments and returned value or explicit absence, with an A.10 evidence-provenance path when the receiving reliance requires it;
-5. **planned and actual use:** on a P2W path an A.15.2 plan selects editions and policies; A.15.3 typed filling applies to independently declared receiving positions. Actual arguments and results belong to the comparison application; a dated U.Work claim is independently governed;
-6. a **comparison-use boundary**: claim scope, selected A.2.6 context slices, optional A.19 predicate, reference plane, and evaluation window are occurrence bindings, not generic context, comparator content, output fields, or an optional model-use structure.
+Use the CHR SlotKind lexicon for `Compare` and `CompareEligibility`. Bind actual arguments and results on their respective applications (§4.1). For planned use, an A.15.2 baseline selects comparator editions and policy ids. Apply A.15.3 and SlotFillingsPlanItem only to independently declared receiving positions (A.19.CHR §4.7.2).
 
 #### A.19.CPM:4.1 - Operation declaration (normative)
 
@@ -216,20 +184,19 @@ For example, an admitted Pareto comparison takes supplier A with cost 10 and qua
 
 #### A.19.CPM:4.2 - Interpretation notes — informative
 
-* **The output is a value, not a replay container.** The by-value set bound to `ComparisonResultSlot` contains relation or poset tokens only. Comparator, scope, predicate, plane, window, eligibility, evidence use, provenance, and currentness remain separate bindings or relations.
-* **Set-valued output is the default.** “Set‑valued” means CPM preserves incomparability, ties, and partiality as first‑class outcomes; it does not authorize silent post‑processing into a scalar or a single winner.
-* **Total orders are allowed only if declared by the comparator.** If a `ComparatorSpec` defines a total order, CPM still outputs a (singleton) set of relation tokens; the totalization is a property of the declared comparator, not an implicit kernel default.
-* **Normalization is not smuggled into comparison.** If `CN‑Spec.comparability` declares normalization‑based invariants for comparison, that dependence must be represented explicitly via the suite protocol and, where needed, Uses contours (CPM consumes admitted profiles; it does not silently normalize them).
-* **Thresholds and tie-breakers are never kernel constants.** If thresholds exist, they belong to explicit policies or specs such as `ComparatorSpec` and `AcceptanceClauses`. Keep their editions and effective use recoverable from the comparison application for replay.
+With a declared total order the answer can be a singleton set. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
+
+**Did they tie?** For a preorder ask in both directions, “Is this one at least as good as the other?” If both hold, the options tie under that rule. If both are false, the options are incomparable. If exactly one holds, it establishes a strict preference. Missing evidence may leave the answer open. If neither strictly dominates, a preorder alone allows a tie or incomparability. Under a total preorder that same finding establishes a tie.
 
 ### A.19.CPM:5 - Archetypal Grounding — informative
 
 #### A.19.CPM:5.1 - Tell
 
-**What can the team conclude about two options?** Identify the characteristics that could decide the comparison, how they were measured and which rule relates the two profiles. Then check whether the evidence supports that comparison. For example, under Pareto dominance one option dominates another if it is at least as good on every characteristic under comparison and better on at least one. If each option has a confirmed advantage on a different characteristic, neither dominates. Missing data alone cannot establish incomparability. Check what the declared rule permits you to infer from the comparisons you have.
+**What can the team conclude about two options?** Identify the characteristics that could decide the comparison, how they were measured and which rule relates the two profiles. Then check whether the evidence supports that comparison. Under Pareto dominance one option dominates another if it is at least as good on every characteristic under comparison and better on at least one. See A.19 §5.2.2.1.
 
-* For a comparison the evidence supports, apply the comparator specified in `ComparatorSpecSlot` to the two admitted profiles. Keep the grounds for comparability and the evidence policy with the application.
-* Where evidence is missing, find out whether the policy permits a narrower comparison that the available evidence supports. If so, record the limited use (`degrade`) and return only the relations justified for it. Where no permitted comparison can be made, return `abstain` from `CompareEligibility`. There is then no `Compare` result for the pair.
+For example, two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. Each wins on one workload, so they are Pareto incomparable. If the customer instead minimizes mean time with the second workload twice as frequent, both take two minutes on average. This tie follows from a different comparator. It establishes neither equal times on each workload nor interchangeable methods.
+
+Return to the rule the recipient needs. If evidence is missing, ask whether the policy admits a narrower comparison (§5.2). A trade-off needs grounds of its own.
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
 
@@ -250,21 +217,14 @@ The `Compare` result is a set of relation tokens. It can express a tie, an order
 
 **Example of choosing which claim about performance to compare.** A research lead compares two proposed methods for a system component. Both methods have performance estimates with uncertainty bounds (e.g., distributions or prediction intervals). What aspect of performance should decide the comparison? To compare mean latency on a common workload, look for grounds that bound the difference between the two means. A prediction interval for one future run answers a different question. If the claim is that A takes less time than B for every allowed pair, an upper bound for A below a lower bound for B suffices. Overlapping bounds alone leave that ordering open. Select the uncertainty quantification method, such as a conformal prediction method for a suitable prediction task, for the quantity actually needed.
 
-* `USCM` produces score profiles that are interval‑valued (or otherwise uncertainty‑annotated) rather than point estimates.
+* The team uses `USCM` to obtain interval-valued or otherwise uncertainty-annotated score profiles.
 * The chosen comparator is uncertainty‑aware and declared as a `ComparatorSpec` (edition‑pinned) in `CG‑Spec.ComparatorSet`.
 * Check `CompareEligibility`. If it returns `abstain`, there is no `Compare` result. When comparison proceeds, `Compare` returns the supported relations, such as `not worse` or `incomparable`, in `ComparisonResultSlot`.
 * The comparison or eligibility application, its effective comparator and evidence policy, and its returned value or explicit absence make the outcome recoverable. Use A.10 when the bounded source-to-use account must remain replayable. A dated Work account is additional only when asserted and independently grounded under §4.1.
 
 ### A.19.CPM:6 - Bias-Annotation — informative
 
-CPM makes comparator choices and failure behavior inspectable. This can expose hidden thresholds, tie-breakers or unknown coercion; the declaration alone does not establish that an application avoided them.
-
-Typical bias risks and mitigations:
-
-* **Comparator choice encodes value judgments.** Weights, priority orders, thresholds, and “tie‑break” conventions can encode organizational bias. Declare these choices in the selected `ComparatorSpec` or policy, using existing prose or code when it makes their meaning and edition recoverable.
-* **Systematic missingness.** If evidence is systematically missing for certain contexts or groups, naive “unknown → worse” is a bias amplifier. CPM’s tri‑state guard avoids coercion; but teams must still define policy‑bound failure behavior and be explicit when abstention is acceptable.
-* **Cross-scheme comparisons can embed structural unfairness.** A comparison that relies on a semantic relation between two F.17 `SchemeSenseCell` values cites the obtaining F.9 `Bridge` and its separate bounded-use claim; together they expose the tested correspondence or difference and tolerated loss. A plane-only crossing cites the ReferencePlane relation and policy. Neither branch replaces comparison scope, predicate, comparator, or time.
-* **Overconfidence via scalarization.** Collapsing partial orders into scalars often overstates certainty and hides tradeoffs. CPM makes set-valued outcomes available to a decision maker who needs to take those tradeoffs into account.
+Identify who set the weights, priorities, thresholds and tie conventions. Recover the effective edition from the prose or code that supplied them. Is one group systematically missing evidence? Counting unknown as worse could penalize that group. State the permitted failure response. Check which trade-offs a scalar would hide and which differences a cross-scheme interpretation might erase. Inspect the actual application and, where needed, the bounded-use claim (§4.1).
 
 ### A.19.CPM:7 - Conformance Checklist
 
@@ -292,61 +252,19 @@ Apply the declaration checks to a CPM publication and the application checks to 
 
 ### A.19.CPM:8 - Common Anti‑Patterns and How to Avoid Them
 
-* **Anti‑pattern: “Comparison returns a score.”**
-  *Symptom:* `Compare(x,y)` returns a numeric margin or a single rank position.
-  *Avoid:* keep numeric scoring in `USCM`; CPM returns relation tokens (set‑valued). If a numeric comparator is desired, it must be an explicit `ComparatorSpec` and still yields relation tokens as the kernel output.
-
-* **Anti‑pattern: “CPM picks the winner.”**
-  *Symptom:* comparison logic embeds winner selection or selected-set truncation.
-  *Avoid:* CPM only compares; selection is `SelectorMechanism`, which consumes comparison outcomes and remains policy‑bound.
-
-* **Anti-pattern: Implicit comparator choice.**
-  *Symptom:* comparator choice is implicit (e.g., “we usually do lexicographic by safety then cost”), not edition‑pinned.
-  *Avoid:* require an explicit `ComparatorSpecRef` from `CG-Spec.ComparatorSet`; the `Compare` application binds the effective edition.
-
-* **Anti‑pattern: “GateDecision leakage.”**
-  *Symptom:* the `compare` step emits or assumes GateDecision, GateLog, or DecisionLog records as part of suite closure, or uses reserved gate‑lexemes (`…Guard`) for mechanism‑level predicates.
-  *Avoid:* keep `CompareEligibility` as the mechanism-level tri-state predicate and assign gate decisions to their governing pattern.
-
-* **Anti‑pattern: “SlotKind drift.”**
-  *Symptom:* renaming or re‑purposing `LeftProfileSlot`, `RightProfileSlot`, `ComparatorSpecSlot`, or `ComparisonResultSlot` in CHR mechanism descriptions and their specializations.
-  *Avoid:* use the suite SlotKind lexicon (`A.19.CHR:4.2.1`) and keep SlotIndex as a derived projection.
-
-* **Anti‑pattern: “Smuggling plan‑binding into CPM.”**
-  *Symptom:* hard‑coding comparator editions, policy ids, or “launch values” inside the CPM intension or pattern prose.
-  *Avoid:* resolve the intended editions and policies, recording them in A.15.2 on a P2W path; use A.15.3 typed filling only for independently declared positions. Establish Compare bindings under §4.1.
-
-* **Anti‑pattern: “Tie‑breakers as hidden constants.”**
-  *Symptom:* forced total order via untracked thresholds, epsilons, or “if equal then compare cost” logic.
-  *Avoid:* make tie-break policy part of explicit comparator and acceptance policies, pin their editions, and keep their effective use in the `Compare` application recoverable.
-
-* **Anti‑pattern: “Unknown coerces to outcome.”**
-  *Symptom:* missing evidence treated as equal, zero, or worse, producing decisive comparisons from absent information.
-  *Avoid:* tri‑state guard; fail‑closed on missing evidence; explicit failure behavior via evidence policy.
-
-* **Anti-pattern: `ComparisonResultSlot` as a replay record.**
-  *Symptom:* comparator, scope, predicate, window, evidence, or currentness fields are placed inside the set-valued output.
-  *Avoid:* keep the output to relation or poset tokens; recover effective arguments from the operation application and neighboring relations.
-
-* **Anti-pattern: Using one F.9 Bridge rule for both semantic and ReferencePlane crossings.**
-  *Symptom:* an F.9 Bridge is required merely because reference schemes or planes differ; the separate C.2.1 bounded-use claim is absent; or `CL` and a bare `R_eff` penalty are treated as mandatory.
-  *Avoid:* cite an obtaining F.9 Bridge and separate bounded-use claim only for the semantic branch; cite the ReferencePlane relation and policy for the plane branch; state both when both facts are current. Make only consumed refs recoverable for the `Compare` application. Add `CL` only when needed. Open B.3 only for a named assurance claim, and use a local `R_eff` only if its declared domain model and calculation define it. Use A.2.4 for evidence-use classification and A.10 when the bounded source-to-use account must remain replayable; the crossing patterns establish their relations.
+* **A score or winner comes back from comparison.** Obtain scores with USCM, compare with CPM, select with SelectorMechanism. A numeric comparator still returns relation tokens.
+* **“We usually compare safety first.”** Recover the actual ComparatorSpecRef from CG-Spec.ComparatorSet. Identify the editions carrying priorities, thresholds, epsilons and tie rules. If missing evidence became zero, equality or a loss by default, return to CompareEligibility.
+* **The plan stands in for the invocation.** Resolve the planned baseline under A.15.2 and independent receiving positions under A.15.3. Recover actual bindings under §4.1. Keep scope, predicate, window, comparator and evidence outside ComparisonResultSlot.
+* **A specialization repurposes profile, comparator or result slots.** Use the A.19.CHR §4.2.1 lexicon and derive SlotIndex. Keep GateDecision, GateLog and DecisionLog with their own patterns. Use the `…Eligibility` suffix for mechanism predicates. Avoid the reserved `…Guard` suffix.
+* **Every difference of scheme or plane is called a Bridge.** Check the semantic endpoints, Bridge predicate and separate bounded use. Check the plane relation and policy independently. Cite both when both apply. See §4.1 for evidence use and reliance. Neither CL nor a penalty follows automatically.
 
 ### A.19.CPM:9 - Consequences
 
-* **Improved usability:** CPM gives a single, engineer‑readable place to learn “what admissible comparison means” and what it does *not* mean.
-* **Higher replayability:** comparison results remain traceable through the `Compare` application and its `ComparisonResultSlot` binding, any consumed obtaining F.9 `Bridge` with its separate bounded-use claim, and any ReferencePlane relation and policy. Recover dated comparison `U.Work` and the A.10 evidence-provenance path when the account asserts them or the receiving use consumes them.
-* **Reduced semantic drift:** teams cannot silently shift from Pareto to lexicographic to “weighted sum” without changing explicit comparator specs and pins.
-* **Explicit tradeoffs:** set-valued outcomes retain incomparability and uncertainty for downstream reasoning.
-* **Cost:** downstream consumers (notably selection) must handle sets, abstentions, and partial orders explicitly. This moves complexity from hidden heuristics into explicit policy‑bound mechanisms.
+A team can replay the comparison with the same rule and discover where another comparison is needed. A later selection must handle partial orders, uncertainty and abstention. For example, moving from Pareto comparison to a weighted sum requires an explicit change, admissible arithmetic and a fresh comparison.
 
 ### A.19.CPM:10 - Rationale
 
-1. **Set‑valued by design:** partial orders are common in multi‑criteria settings; pretending they are total creates false certainty and brittle decisions.
-2. **ComparatorSet gating:** declaring which comparisons are admissible, and under what scale or evidence rules, prevents “algorithm by convenience”.
-3. **Tri‑state guards:** explicit `pass|degrade|abstain` keeps unknown from being converted into an outcome.
-4. **Comparison, scoring and selection remain separate:** separating compare from score and select prevents hidden semantic coupling and improves evolvability (methods change via wiring; kernel stays stable).
-5. **Single governing pattern:** one governing definition lets other descriptions cite the comparison semantics they use.
+Keeping the evidence judgment separate lets a team distinguish “we know neither dominates” from “we cannot tell.” Keeping selection separate lets another team use that same comparison for a different decision. A single comparison declaration supports both uses while comparator methods evolve through declared editions.
 
 ### A.19.CPM:11 - SoTA-Echoing
 
@@ -354,10 +272,10 @@ The following research lines inform comparator choices. Their methods require th
 
 Concrete comparator-family SoTA packages are cited through their current Part G pack or claim sheet when one governs the use. CPM's kernel semantics remain unchanged.
 
-| Research contribution                                                                                                   | How it connects to CPM                                                                                                                                           | Adoption status in FPF                                                                                                |
-| ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| **Fair ranking and constrained ranking** (e.g., Zehlike et al., 2017; Biega et al., 2018)                                             | Reinforces the “no hidden tie‑breaks and thresholds” stance: fairness constraints belong in explicit comparator and acceptance policies, not as silent kernel constants. | Integrate via `ComparatorSpec` editions in `CG‑Spec.ComparatorSet` + policy pins; CPM remains unchanged.              |
-| **Uncertainty-aware and set-valued inference** (e.g., Romano et al., 2019; Barber et al., 2021)                                       | Prediction intervals or other uncertainty results retain their own semantics. A declared comparator determines which relation tokens follow; an interval is neither a CPM token set nor by itself a reason for abstention.                         | Model as comparator families (or supporting method families) packaged in `G.2`; wired into declared `ComparatorSpec`. |
+| Research contribution | How it connects to CPM | Adoption status in FPF |
+| --- | --- | --- |
+| **Fair ranking and constrained ranking** (e.g., Zehlike et al., 2017; Biega et al., 2018) | Reinforces the “no hidden tie‑breaks and thresholds” stance: fairness constraints belong in explicit comparator and acceptance policies, not as silent kernel constants. | Integrate via `ComparatorSpec` editions in `CG‑Spec.ComparatorSet` + policy pins; CPM remains unchanged. |
+| **Uncertainty-aware and set-valued inference** (e.g., Romano et al., 2019; Barber et al., 2021) | Prediction intervals or other uncertainty results retain their own semantics. A declared comparator determines which relation tokens follow; an interval is neither a CPM token set nor by itself a reason for abstention. | Model as comparator families (or supporting method families) packaged in `G.2`; wired into declared `ComparatorSpec`. |
 | **Differentiable sorting and learned comparators** (e.g., Grover et al., 2019; Blondel et al., 2020) | Replay and drift assessment use the learned `ComparatorSpec` edition and the comparison's policy, argument and result bindings. Add an A.10 evidence-provenance account when the bounded source-to-use grounds must remain replayable. | Use a sorting or learned-comparison component only under a ComparatorSpec that establishes the returned relation semantics and required conditions; an algorithm label is insufficient. |
 
 ### A.19.CPM:12 - Relations

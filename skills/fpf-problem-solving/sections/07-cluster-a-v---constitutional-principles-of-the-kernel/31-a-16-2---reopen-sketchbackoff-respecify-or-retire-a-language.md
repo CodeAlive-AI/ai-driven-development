@@ -54,16 +54,16 @@ Make the following content recoverable for each retreat or retirement move; add 
 - and successor information when the receiving use needs it. Identify a successor only under its applicable relation; distinguish a no-successor result supported by a negative criterion or complete closure basis from an unresolved successor question.
 
 #### A.16.2:4.3 - Status and relation discipline
-Reconsider each route selection, endpoint or gate conclusion, publication availability, current-use or retirement claim that depends on the changed basis. Revise the affected claims you are authorized to maintain. If another party controls a dependent decision, use §15.2 to bring the changed grounds to that party when its decision requires them. Preserve unaffected claims. A past test result remains a historical fact; distinguish it from whether its conclusion still applies to the current use. The move does not by itself establish a change in authority, responsibility, permission, or commitment. If one of those relations changes, establish the change under its direct predicate, with its participants and the scope, interval, or instituting or ending act the rule requires.
+Reconsider each route selection, endpoint or gate conclusion, publication availability, current-use or retirement claim that depends on the changed basis. Revise the affected claims you are authorized to maintain. For another party’s decision, use §15.2. Distinguish a past test result from the conclusion you can still draw from it. The move does not by itself establish a change in authority, responsibility, permission, or commitment. If one of those relations changes, establish the change under its direct predicate, with its participants and the scope, interval, or instituting or ending act the rule requires.
 
-If only one route claim, scope assumption or operational use fails, retain the surviving content. Follow its dependencies under §20 instead of resetting the entire publication.
+Follow affected uses under §20. Keep the unaffected claims.
 
 ### A.16.2:5 - Archetypal Grounding
 Backoff is admissible when the current publication form over-commits. Retirement is not erasure; it says that the cue, episteme, publication, or branch is no longer current for the named use while preserving its history.
 
 **System case.** On a rollback cue, a practitioner may reopen a prior decision path instead of pretending the original operationalization still holds, or retire one branch once a better-supported successor line has taken over.
 
-**Episteme case.** A formalized hypothesis may sketch-backoff to a cue pack when its framing collapses under new exemplars, or it may respecify its route specification while leaving slot-explicit epistemic precision repair to governing patterns.
+**Episteme case.** When new observations undermine a formalized hypothesis, the investigator can return to a cue pack or change the framing. Use the governing pattern for any separate precision repair (§4.1).
 
 ### A.16.2:6 - Bias-Annotation
 The pattern pushes against false linear progress narratives. The cost is that teams must expose when closure, route selection, endpoint-use disposition, publication availability, or current use is being relaxed, replaced, or retired.
@@ -109,7 +109,7 @@ An account recovered through `A.6.A` may assert more than its grounds support. F
 Withdraw the unsupported claim and any route selection or endpoint-use claim that depended on it. This changes the account; a change to the physical opportunity or an actual authority relation requires that subject's own predicate.
 
 #### A.16.2:13.3 - Respecify without repair-pattern drift
-A route-bearing publication may retain its intended use but replace one framing or route specification with another. That is `respecify`; make the replacement and its grounds visible. Apply the governing pattern separately if a semantic slot also needs precision repair.
+To retain the inquiry but replace its framing or route specification, use `respecify`. Make the change and its grounds visible. Apply the governing pattern separately if a semantic slot also needs repair.
 
 #### A.16.2:13.4 - Retire an obsolete branch
 A route-bearing branch may later become obsolete because another branch now carries the governing pattern and witness support for the current use. The admissible continuation is explicit `retire`, not silent disappearance.
@@ -120,7 +120,7 @@ A route-bearing branch may later become obsolete because another branch now carr
 Older language often talks about "going backwards" or "regressing". The preferred migration is to name whether the change is reopen, sketch-backoff, respecify, or retire, and which route, endpoint, publication, current-use, or actual relation claim changes.
 
 #### A.16.2:15.2 - Integration reminder
-When retreat affects a subject result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15`, identify which action claim, question, evaluation, Work hook or current use relied on the withdrawn ground. Revise the conclusion you are authorized to maintain. Where another party controls the decision or publication, communicate the changed basis through the applicable route if that party needs it for the affected use. Preserve the earlier act as history and identify any new decision when made.
+When a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes, which action claim, question, evaluation, Work target or current use depended on it? If another party needs the correction, send it through the applicable channel. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](25-a-15-10---resume-work.md#a151045---continue-far-enough-to-use-the-recovered-basis)). Keep the earlier act and any new decision distinct.
 
 ### A.16.2:17 - What each retreat preserves and withdraws
 
@@ -128,7 +128,7 @@ When retreat affects a subject result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15`
 `reopen` retains the inquiry or intended use while withdrawing closure. It reintroduces rival possibilities and preserves the other supported claims; the entire earlier publication need not have been inadmissible.
 
 #### A.16.2:17.2 - Sketch-backoff
-`sketchBackoff` withdraws the closure, route selection or stronger-use disposition that the available grounds no longer support; it preserves the historical fact of any earlier test. It typically preserves witnesses, exemplars, or cue anchors while withdrawing the over-committing publication form. Establish any change in authority under its own predicate and facts, including an act when required; a changed publication form alone does not establish that change.
+In `sketchBackoff` withdraw the publication form and any closure, route selection or stronger use that the grounds no longer support. Typically the witnesses, exemplars and cue anchors survive. Preserve past test results and establish any change of authority separately (§4.3).
 
 #### A.16.2:17.3 - Respecify
 `respecify` retains the inquiry or intended use but changes its framing, route specification or facet-profile reading. Retain the supported content and identify any changed episteme under C.2.1. Assert continuity only when its relation obtains; apply governing patterns for semantic slot repair.
@@ -139,7 +139,7 @@ When retreat affects a subject result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15`
 ### A.16.2:18 - Worked Recovery Cases
 
 #### A.16.2:18.1 - Reopening a routed evaluative note
-Use the reopening in A.16.2:13.1. Keep the witnesses that still support the question when its former answer comes back under review.
+For §13.1 keep the witnesses that still support the question. For example, return to the [restart incident](29-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md#a16014---filled-history-a-restart-incident-loses-its-scope). The next shift can now consider both explanations again. Suppose a buyer ordered extra capacity on the strength of the original briefing. The correction shows why the incident did not justify the order. Even if the buyer received it, can anyone still change the order? Check the terms and what the authorized party actually did.
 
 #### A.16.2:18.2 - Sketch-backoff from prompt to cue pack
 An abductive prompt may later prove over-committed because its open question was formulated before the cue anchors had stabilized. The admissible recovery is to sketch-backoff to `PreArticulationCuePack`, preserving the cue carriers while withdrawing the prompt-readiness and current-use claims.
@@ -155,7 +155,7 @@ For the last use of a superseded branch and the grounds for its retirement, see 
 A reviewer can test retreat integrity with five questions:
 
 1. **Was the trigger explicit?** If not, the retreat risks becoming retrospective narrative repair.
-2. **What changed for each dependent claim?** Establish which route selection, endpoint admission, gate result, publication availability, current use, evidence-use basis or authority relation the retreat affects. Revise claims within your remit under their direct pattern. Where another party must decide, identify the consequence and how it reaches that party. An earlier decision can remain an established historical fact even as its grounds for present use change.
+2. **What changed for each dependent claim?** Apply §§4.3 and 15.2, including any change in the grounds for using earlier evidence. Did the correction reach the decision it could affect in time?
 3. **Did valid witnesses survive?** If all earlier grounding disappeared without reason, the retreat probably became erasure.
 4. **Was the move kind correctly named?** Reopen, sketch-backoff, respecify, and retire solve different problems; confusing them obscures what changed.
 5. **If the next use needs successor information, is its basis clear?** Distinguish an obtaining successor relation, a supported no-successor result and an unresolved question.
@@ -163,10 +163,10 @@ A reviewer can test retreat integrity with five questions:
 ### A.16.2:20 - Required Downstream Repairs
 
 #### A.16.2:20.1 - Stale downstream publication/work-target rule
-A retreat or retirement often leaves stale downstream publications or Work targets behind: prompts, claims or questions recovered through `A.6.A`, evaluative notes, requirement candidates, or Work hooks that were admissible only under the prior closure, route selection, or endpoint-use disposition. A conforming retreat should therefore name which downstream publications or Work targets remain valid, which must be revised, and which must be withdrawn.
+Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
 
 #### A.16.2:20.2 - Narrow retreat propagation
-Retreat propagation should be as narrow as truth permits. If only one framing scaffold failed, then only the downstream publications or Work targets that depend on that scaffold need revision. Over-broad rollback is wasteful; under-broad rollback leaves false route, endpoint, publication, or current-use claims in circulation.
+If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](../09-part-c---kernel-extension-specifications/111-c-40---develop-branching-search-from-reusable-material.md#c40421---which-part-of-the-search-must-we-be-able-to-change)).
 
 #### A.16.2:20.3 - Retreat timestamping and witness continuity
 Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.
@@ -174,7 +174,7 @@ Where several revisions exist, the changed publication or accompanying note shou
 ### A.16.2:21 - Comparative Retreat Rule
 
 #### A.16.2:21.1 - Retreat kinds are not interchangeable
-`reopen`, `sketchBackoff`, `respecify`, and `retire` solve different problems. Comparing them as if they all meant "we stepped back" erases the closure, framing, route, endpoint-use, publication, or current-use change each one makes.
+Use the differences in §4.1 to compare revisions. A change of form can leave the original question open. Ending a use can leave the original answer valid.
 
 #### A.16.2:21.2 - Honest recovery over softening prose
 Authors in a context may prefer softening language such as "refined further" or "adjusted slightly" even when a retreat or retirement occurred. `A.16.2` rejects that habit. If closure dropped, framing was withdrawn, route selection or endpoint use changed, or a branch was retired, name the move directly.

@@ -161,6 +161,7 @@ Discovery and reach classification prepare the branch for subject judgment. Appl
 | Source and claim identity | `C.2.1` |
 | One bounded evidence or source reliance use | `A.10` |
 | Truth claim or measurement, formal, causal, diagnostic, conformance, comparison, or acceptance result | The direct definition or test: `C.16` for measurement, `C.28` for causal support, `A.19.CPM` for comparison of admitted CHR profiles under an explicit comparator, `A.19.SelectorMechanism` for selection from admitted candidates under explicit criteria after comparison, `G.4` for an acceptance-clause application, and the applicable truth, formal, diagnostic, or conformance pattern. |
+| Does an earlier finding settle the revised question? | `A.6.0:4.10.1` for what the old observations establish. For a rejected design, `C.40:4.2.1` shows how to reassess the trials and when to recover the design itself. |
 | Choice or decision | `C.11` or the applicable subject decision pattern |
 | Assurance | `B.3`, only when a named assurance claim is current |
 | Authority, responsibility, commitment, permission, gate, or release | The direct authority, commitment, permission, gate, or release pattern |

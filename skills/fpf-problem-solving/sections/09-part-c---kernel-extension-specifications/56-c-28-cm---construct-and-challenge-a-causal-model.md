@@ -6,13 +6,11 @@
 
 ### C.28.CM:1 - Problem frame
 
-Use this pattern when you need to explain an outcome and the mechanism is open, or when you have a proposed cause and need to work out its consequences. Begin with the outcome and the work or process that could have produced it. Trace the conditions, actions and connections that could account for the observed difference. Use subject knowledge and observations to develop a candidate mechanism or challenge one already proposed.
+Use this pattern when the mechanism behind an outcome is open or you need to challenge a proposed cause. Start with the contrast, observations and subject knowledge. Trace the work or process that could produce the difference. Where two credible accounts differ, derive a consequence that could distinguish them or name the missing premise. An annotated sketch and a conditional explanation may suffice.
 
-Begin with one outcome, the contrast that matters, and the relevant observations and subject knowledge. Express two materially different accounts when both remain plausible. Work out a consequence on which they differ, or identify the premise that prevents that comparison. An annotated sketch and a conditional explanation can be the first useful result.
+The object here is the causal model or family of models for this question. Separate the proposed mechanisms and conditions from what happened, what was observed and what warrants each relation. Neither a literature review nor a numerical model is always needed.
 
-The object is the causal model, or family of alternative causal models, being constructed for that question. This is the causal branch of broader modeling and explanation work. The model describes proposed mechanisms and the conditions of a consequence; it remains distinct from the situation, its observations and the evidence for those mechanisms.
-
-Use a sufficient existing model directly. A calculation under known physical relations can finish in B.5.FM or C.28.MR. A disagreement about whose objective should govern needs that practical or normative decision; constructing more causal arrows will not supply it. If a subject relation cannot be recovered, ask for that relation or retain the missing premise. Neither a literature review nor a numerical model is a universal prerequisite.
+Reuse a sufficient model directly. Known physical relations may take you straight to B.5.FM or C.28.MR. Comparing consequences for different objectives can inform the choice. Whose objective should govern remains a separate practical or normative question.
 
 ### C.28.CM:2 - Problem
 
@@ -64,15 +62,20 @@ For an equation-based model, write the relevant mechanisms in a form such as Y=f
 
 #### C.28.CM:4.4 - Inspect the whole relevant structure
 
-Follow possible paths between the proposed cause and outcome. Look for common causes, intermediate mechanisms, measurement processes and selection of cases. A common cause can coexist with a causal path. The role of a node is relative to a path and question, not a permanent label attached to the variable.
+For a **directed acyclic graph (DAG)**, trace paths between distinct endpoints, allowing travel either way along an edge and no repeated nodes. Include common causes, intermediate mechanisms, measurement and selection. A common cause can coexist with a causal path. Two arrowheads meeting at an internal node make it a collider on that path. Its role may differ on another path.
 
-For a **directed acyclic graph (DAG)**, the following path test makes that inspection precise. A path joins distinct nodes along edges, ignoring arrow direction when finding the path. At an internal node, two arrowheads meeting there make it a collider on that path; other internal nodes are noncolliders.
+Given a conditioning set W disjoint from the endpoints, a path is open if every internal noncollider is outside W and every collider is in W or has a descendant in W. With no open path the endpoints are d-separated. Under the graph's Markov property this implies conditional independence. An open path permits dependence. Inferring structure from independences needs adequate data and further assumptions, often faithfulness (no extra independences).
 
-Given a conditioning set W disjoint from the endpoints, a path is open when every noncollider on it is outside W and every collider is itself in W or has a descendant in W. Otherwise it is blocked. If every path between two variable sets is blocked, the sets are d-separated by W. For a distribution satisfying the graph's Markov property, d-separation implies the corresponding conditional independence. An open path permits dependence; it does not guarantee it for every parameter choice. Inferring graph structure from observed independences needs further assumptions, often faithfulness (no extra independences beyond those entailed by the graph), as well as adequate data.
+**Check the graph without listing paths.** Include selection in W, even if “reported” is absent from the regression but only reports enter the sample. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
 
-Apply this rule to all relevant paths, including those opened by the way the sample was selected. Conditioning on an incident being reported can matter even when “reported” is absent from the regression.
+| Arrive from | Send the search to |
+| --- | --- |
+| A child | Outside W, to all parents and children. In W, stop this visit. |
+| A parent | To children if outside W. Also to parents whenever marked, including in W. |
 
-Consider the complete graph:
+Only turning from one incoming arrow to another needs the collider mark. All other passages require staying outside W. Reaching any target establishes an open connection. Exhausting the search without reaching one gives d-separation. With parent and child lists, marking and both visits together take work linear in nodes plus edges.
+
+For example, take the following DAG with no other edges:
 
 ~~~text
 Z → X → M → Y
@@ -81,11 +84,11 @@ X → S ← Y
 S → D
 ~~~
 
-There are three simple X-to-Y paths. X → M → Y carries the proposed causal mechanism; X ← Z → Y carries a common cause; X → S ← Y is blocked at S before conditioning. Conditioning on Z blocks the common-cause path and retains the causal path. Conditioning on M blocks that causal path. Conditioning on S, or its descendant D, opens the collider path. Inspecting only the fork would miss that selection effect.
+Condition on Z to block X ← Z → Y while retaining X → M → Y. Add M and both routes close. On X → S ← Y the visit from X cannot turn to Y until S is marked. Selecting on S or on its child D marks S and opens the third route.
 
-For a total effect in an appropriate causal DAG, the back-door criterion provides one sufficient adjustment rule: choose measured covariates that are not descendants of X and block every path entering X through an arrowhead. This leaves the directed causal paths available. The resulting identification relies on the model's causal interpretation, suitable data and support for the required comparisons. Failure of this sufficient criterion is not proof that the effect is unidentified. Use C.28 for the identification question rather than inventing an adjustment from one recognizable three-node shape.
+For a total effect, one sufficient back-door test uses measured W excluding descendants of X in the original causal DAG. Run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Failure leaves other identification methods open (C.28).
 
-The ordinary d-separation rule above applies to DAGs. If feedback matters, distinguish times: an outcome at t may affect workload at t+1. A finite time-unfolded model needs its initial conditions and omitted influences justified. An equilibrium with simultaneous causal feedback needs an appropriate cyclic model, its solution conditions and its separation rule. Do not erase feedback merely to obtain an acyclic picture.
+For feedback, separate times where justified. An outcome today can affect tomorrow's workload. Check initial conditions and omitted influences. Simultaneous feedback at equilibrium requires an appropriate cyclic model, solution conditions and separation rule.
 
 #### C.28.CM:4.5 - Derive a consequence that can distinguish the accounts
 
@@ -176,23 +179,25 @@ Return to the original two accounts, before either reset. Now suppose an automat
 
 #### C.28.CM:5.3 - Separate AI assistance from assignment and selection
 
-A team reports that AI-assisted tasks had a higher success rate. The question is the effect of using assistance A on success Y for the same eligible task population. Let D denote pre-existing task difficulty and H the worker's prior skill.
+A team reports more successes on tasks using AI assistance A. Would using A improve success Y for the same eligible tasks? Include prior difficulty D and skill H, each affecting both use and success. Compare the account with A → Y to the one without that arrow. Both can fit the report. Adjusting for D and H needs grounds that they block the common causes, comparable versions and adequate overlap. An unmeasured expectation of difficulty affecting use and predictive of success could defeat the adjustment.
 
-One model contains A → Y, D → A, D → Y, H → A and H → Y. The rival keeps the assignment and difficulty/skill relations but omits A → Y: the observed difference could arise through who used assistance and on which tasks. Success rates alone do not settle that difference.
+Selection for a showcase S by both use and success opens A → S ← Y. Recover the eligible population and inclusion process. Randomizing an offer while leaving use voluntary addresses the effect of the offer. If the offer itself teaches a technique, it can improve success even without use. That breaks the exclusion needed to use the offer as an instrument for A. More selected cases cannot fix either defect.
 
-The models permit different intervention consequences even when they fit the same aggregate report. Under the explicit assumption that D and H suffice to block common-cause paths, with comparable treatment versions and adequate overlap, adjustment might identify the chosen effect. Those conditions are additional premises, not results of drawing D and H. If workers choose assistance using an unmeasured expectation of difficulty, preserve that possible influence and return the identification gap.
+**Does asking for the first choice change it?** Look for a draft already produced in ordinary work before advice. Check whether the performer could still revise it, whether the draft governed ordinary action and whether anticipation of review changed its production. The analyst may have a trace that the adviser could never obtain in time. Where feasible, assign advice only after an ordinary choice is available, without advance clues to assignment. Check receipt, use and actual action separately (C.26.2:4.3.1). An on-time message can coincide with a scheduled action. To compare sending early and late, randomize dispatch time where feasible, keep other conditions comparable and follow all assigned tasks. Comparing only messages read in time selects on the response.
 
-Suppose inclusion in the showcase S depends on both use of assistance and success. A → S ← Y adds a selection path; conditioning on showcased tasks opens it. Reconstruct the eligible set and inclusion process before using the selected comparison for the population question.
+If you must ask, compare ordinary work with asking and carrying out the reported choice. To evaluate reversing the **reported** choice, use :4.10.1 of C.28 with that second mean and both fixed-action means under the same request. Hold the request fixed and settle the report before the routing rule can affect it. If routing itself affects performance beyond the action, compare the complete procedures.
 
-Now randomize an offer Z while leaving use A voluntary. The offer's effect is a different estimand from the effect of A. If the offer also teaches a technique used without the AI, Z has a route to Y outside A. Using the offer as an instrument to learn the effect of use would require it to affect success only through use, among other assumptions. The additional route violates that requirement. The model returns the identification question and keeps observed performance descriptive until the required result is available.
+For example, suppose there are two repair routes, each uniquely right for half the jobs. Asking prompts reconsideration. In each group the share choosing correctly rises from a quarter to three quarters. The route totals stay equal. Reversing the reported choice now succeeds on a quarter, even with unchanged fixed-action outcomes. Looking only at how often each route was chosen would miss the reversal of the recommendation.
 
-The useful return can be a revised comparison population, a retained unmeasured cause, or a direct-effect route that invalidates a proposed design. A larger benchmark or more detailed simulation does not resolve those missing premises by itself.
+**Which attempts reached the test?** In a search for better methods, work from the same starting tasks. For each rule distinguish “tested” from “tested and successful”. Dividing the second rate by the first, when the first is positive, describes success among those tested. An untried variant has no observed test result. A lost report may conceal an actual test. For a defined yes/no outcome, a known success share s and unresolved share u of all starts give limits s to s + u. For example, if timely advice yielded a recorded success share 0.6 with 0.2 unresolved, and later advice 0.5 with 0.3 unresolved, the difference could range from −0.2 to +0.3 given just those shares. Those are bounds for the assigned groups. A causal inference still needs its design and uncertainty assessment.
+
+Count rejection as zero only for a goal it really precludes, such as delivery through that test. A different generator may offer different variants. Return to the first changed choice and obtain the missing continuations (C.26.1:4.4.1, C.28.MR:4.3).
 
 ### C.28.CM:6 - Bias-Annotation
 
 The scope is construction for a bounded causal question. Epistemic discipline separates a mechanism proposal from its evidence; pragmatic discipline stops at a useful conditional result; ontological discipline separates variables, their values, observations and the subject being changed.
 
-Narrative closure favors the first fluent explanation. Diagram authority favors a tidy graph. Observed-variable bias omits causes that were not measured. Remedy these tendencies by constructing any materially plausible rival, explaining consequential omissions, and checking how observations and case selection were produced. Retaining every imaginable model can also prevent useful work; narrow the family by subject grounds and the receiving question.
+Test a fluent story or tidy diagram against credible rivals. Check omitted causes, including unmeasured ones, and how cases and observations were selected. Use subject grounds and the question to limit alternatives.
 
 ### C.28.CM:7 - Conformance Checklist
 
@@ -226,9 +231,7 @@ The cost is recovering mechanisms, meaningful variables and competing assumption
 
 ### C.28.CM:10 - Rationale
 
-Constructing a causal account and judging its support answer different questions. A coherent hypothetical model can expose a decisive experiment or invalidate an inference without establishing that the model describes the subject. Preserving both the constructive and evidential questions makes that intermediate result usable.
-
-A model family preserves a live disagreement when the available grounds do not select one account. Explicit measurement and selection processes prevent uncertainty about observing from disappearing into a confident story about the subject. Time distinctions make the same discipline usable when an initiating event and an ongoing mechanism differ.
+Even a hypothetical model can rule out an inference or expose a decisive experiment. Keep live alternatives and model selection and measurement explicitly. Distinguish what initiated a change from what sustains it. These moves can guide action while the empirical question remains open.
 
 ### C.28.CM:11 - SoTA-Echoing
 
@@ -238,6 +241,8 @@ The comparison concerns usable construction and criticism for a bounded causal q
 | --- | --- | --- |
 | How can a working account become explicit causal assumptions? **Adapt** extraction, translation and critical integration of subject claims. | Directly drawing the preferred story is cheaper but can hide missing or conflicting premises. :4.2–4.3 recover meanings and alternatives; a full evidence synthesis is reserved for questions that need it. | [Ferguson et al., 2020, Table 1 and Discussion](https://pdfs.semanticscholar.org/cb52/45fd90f7942f734911ebd1492c3d3e5a4e24.pdf) supplies a developed construction comparator. Its integration heuristics do not establish causal truth. Reopen when this extraction loses a subject mechanism or a simpler adequate construction is available. |
 | Which conditioning changes the causal question or opens a misleading path? **Adopt** whole-graph path inspection; **reject** deciding from a variable's name or one three-node picture. | Classifying a few familiar motifs is quicker but can miss another open path or conditioning through selection. :4.4 works the entire graph and :5.3 preserves assignment and selection. | [Geiger, Verma and Pearl, 1990](https://ftp.cs.ucla.edu/pub/stat_ser/r116.pdf) gives the formal separation basis; [Cinelli, Forney and Pearl, 2022](https://ftp.cs.ucla.edu/pub/stat_ser/r493-reprint.pdf) supplies a practice comparison for controls. These are conditional graphical results, not tests of omitted subject premises. Change the rule when the graph class or estimand changes. |
+| Must we enumerate paths? **Adapt** directional reachability in :4.4. | Tracing by hand explains a small DAG. Marking ancestors and recording directions bounds the work on larger ones. | [Shachter, Bayes-Ball](https://arxiv.org/pdf/1301.7412#page=4) and [van der Zander and Liśkiewicz, §5](https://proceedings.mlr.press/v115/van-der-zander20a/van-der-zander20a.pdf#page=6) inform the search. We test ordinary d-separation, without exploiting deterministic relations. |
+| Does a proposal precede assistance? **Adapt** prior commitment as an intervention. | Asking for an initial answer makes it recordable but can change the process we want to observe. In :5.3 retain an ordinary draft when possible. | [Buçinca, Malaya and Gajos](https://arxiv.org/pdf/2102.09692#page=7) study an explicit initial decision before advice. Its effect in another task or on another kind of agent requires separate evidence. |
 | How can a change reveal or erase evidence about the past? **Adapt** the distinction between identifying the initial state and identifying the state reached by an experiment. | A test of the final state can be enough for restoration. For the earlier state, §4.6.1 follows what can still be observed across the change. A surviving record outside the system can resolve a difference lost inside it. | [Kushik, El-Fakih, Yevtushenko and Cavalli, *On adaptive experiments for nondeterministic finite state machines*, §1](https://doi.org/10.1007/s10009-014-0357-7) distinguish the two experiments. Here we use that question about time. Neither a finite machine nor causal attribution follows from a list of observed states. |
 | What if the graph itself is uncertain? **Adapt** comparison of the causal query over admissible structures. | Selecting one convenient graph simplifies calculation but can suppress a result-changing rival. :4.5 retains the remaining family and states its shared or differing consequences. | [Padh et al., 2025, §§2 and 6](https://arxiv.org/html/2502.17030v2) supplies a computational line with explicit structural uncertainty; its procedure assumes no hidden confounding and has optimization limitations. [Peters et al., 2014](https://jmlr.org/papers/volume15/peters14a/peters14a.pdf) shows how additional model assumptions can identify structure. Neither licenses assumption-free discovery. Reopen when a qualified result excludes a live rival or reveals another. |
 | How should feedback affect construction? **Adopt** temporal distinction where it answers the query; otherwise request a suitable cyclic model. | Forcing an equilibrium loop into a DAG can delete the operative mechanism. :4.4 and :5.2 retain the horizon and the controller dependency. | [Bongers et al., 2021](https://staff.fnwi.uva.nl/j.m.mooij/articles/21-AOS2064.pdf) supplies existence and interpretation conditions for cyclic structural models. Its theory makes a cyclic alternative available under conditions, not automatically solvable. Reopen when the chosen temporal resolution or equilibrium premise changes. |

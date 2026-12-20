@@ -10,11 +10,11 @@ Use this pattern when available source claims about the same EntityOfConcern nee
 
 **Primary governed case.** One textual re-expression of already available source claims whose resolved EntityOfConcern remains the same. The source and receiving epistemes concern that entity; the textual rendering expresses the receiving claims.
 
-**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Select the claims and qualifications needed under that reading, and write the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, identify a loss that changes the intended use and restore the needed distinction where the source supports it.
+**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Select the claims and qualifications needed under that reading, and write the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, identify a loss that changes the intended use and restore the needed distinction where the source supports it. When rewriting a method for someone who may have to revise it, try a change that person may need to make (§§4.2.b, 4.4.a).
 
 **What goes wrong if missed.** A summary, translation, or manager-readable rewrite is treated as harmless editing after it has started hiding explanation work, bridge work, changed authority relation, or a narrower admissible use.
 
-**What this buys.** A same-entity textual rewrite with visible source-relation tether and omission or loss notes, and a repair or next-pattern route when conservativity fails.
+**What this buys.** The reader can tell what the source supports, which choices remain open and what to recover before using the account for a different purpose.
 
 **Ordinary use.** A short source-to-result statement can suffice when the source relation, material omissions and intended use remain recoverable.
 
@@ -35,7 +35,7 @@ Without a dedicated pattern for conservative textual re-expression:
 
 - **Same entity, different wording.** Readers need different textual forms without reopening the EntityOfConcern.
 - **Compression vs loss visibility.** Shorter or plainer forms are often useful, but omissions and source-loss modes that affect interpretation or intended use must stay visible.
-- **Direct vs correspondence-mediated rewrites.** Some rewrites use one source episteme; others depend on claims about relations among sources.
+- **Direct vs correspondence-mediated rewrites.** A direct rewrite draws on one source episteme and a fixed configuration. Other rewrites depend on several sources or on how their claims correspond.
 - **Restatement vs another construction.** Explanation, a material representation change and retargeting need their own conditions even when their outputs include text.
 - **Publication discipline.** Admissible MVPK faces and publication renderings matter for textual rewrites.
 
@@ -99,6 +99,12 @@ When writing a new text, work back from the purpose to the distinctions the read
 5. Is the source merely pointed at, was it actually used, are the rewritten claims recoverable from it, and is the result admissible for the intended use?
 6. If any answer is doubtful, is the problem a missing source or condition, a repairable preservation defect, or a changed claim needing another pattern?
 
+**Could someone revise the method from your account?** Choose an operation a developer may need to replace. Hold the others fixed. What does each account say about who can choose, what they can learn and when they have to decide? Try to describe a way of doing the work that fits the source but contradicts the rewrite. If you can, check where the rewrite has ruled out a possibility or assigned a choice to someone. Now try the reverse. An extra possibility can reveal a lost condition. Check the source for any other claims the rewrite adds.
+
+Would the proposed change still work? Look for two ways of doing the work that fit the new wording and give the same current results but would respond differently to the change. Did the source distinguish them? If so, restore the deciding condition for a reader who needs it. If the source left the question open, preserve that uncertainty. A reader who needs just one workable change may still have an option that works throughout. To tell a developer which steps can stay, check each proposed replacement. Include a joint change if the developer can replace several steps together (§4.4.a).
+
+For a report of past work, hold the reported result fixed. Could someone else have made the choice, supplied a correction or selected which attempts the performer saw? Check the account of the actual attempt before assigning credit. A rule can tell you who was supposed to make a choice. To establish who made it, use §4.5.c.
+
 If omissions, softening, or filtering are admissible only because the published result is coarsened, tied to narrower admissible use, non-admissible for downstream use, and tied to source-bearing return, the case has crossed out of ordinary conservative retextualization even if the prose still looks like a summary. Use `A.6.3.CSC Controlled Semantic Coarsening` for that source-to-rendering relation.
 
 Here, **source-bearing return** means returning to the source-bearing content. First identify any missing source or condition and repair and recheck a preservation defect within CR when the intended restatement can be restored.
@@ -141,14 +147,14 @@ Default admissibility for ordinary entityOfConcernRef-preserving textual cases:
 #### A.6.3.CR:4.4 - Direct and correspondence-mediated profiles
 
 **Direct ConservativeRetextualization**
-- source slice and published slice are textual re-expressions of one source episteme;
-- no `CorrespondenceModelRef` is needed;
-- the short account identifies the source and any material loss or provenance condition.
+- The writer derives the receiving claims from one source episteme and the fixed configuration alone (A.6.3 §4.5). The two texts can express the same episteme. Selecting only some of the claims can also change the claim content and hence the episteme (C.2.1 §4.1).
+- No `CorrespondenceModelRef` is needed.
+- The short account identifies the source and any material loss or provenance condition.
 
 **CorrespondenceConservativeRetextualization**
-- the receiving text depends on claims about governed relations among epistemes or views concerning the same EntityOfConcern;
-- identify those relations and the supporting claims; when a reference to their describing episteme is needed, local `CorrespondenceModelRef` designates that episteme under A.6.3:4.5, without introducing a U-kind;
-- every receiving assertion remains supported by the named sources and admitted correspondence claims, with the same EntityOfConcern and declared material loss.
+- The receiving text depends on several source epistemes or on relations between their claims about the same EntityOfConcern.
+- Identify the sources and any relations their joint use requires. When a reference to their describing episteme is needed, local `CorrespondenceModelRef` designates that episteme under A.6.3:4.5, without introducing a U-kind.
+- Every receiving assertion remains supported by the named sources and admitted correspondence claims, with the same EntityOfConcern and declared material loss.
 
 Cross-language translation is not automatically direct. If the translation depends on declared correspondence, reference-scheme mediation, or bounded equivalence notes, it must be treated as correspondence-mediated.
 
@@ -161,6 +167,16 @@ Examples of textual moves that can preserve the same EntityOfConcern include:
 - **Correspondence-mediated textual synthesis** — one text combines supported claims through identified relations among the sources; any separate Bridge or substitution claim keeps its own conditions.
 
 Each example remains under A.6.3 only while the same-entity and conservativity laws hold.
+
+**Example of summarizing a selection rule.** A shop has a generator that decides whether to offer a drawing for each load and a checker that can reject its use with a particular batch of fittings. The shop accepts exactly those orders for which the generator offers the drawing and the checker approves it. Suppose orders specify a light or heavy load. The generator can tell the two loads apart. Only the checker can also tell whether the fittings have a standard or high rating. Here is the rule for one installation in C.40 §4.2.1.
+
+> The generator offers the drawing for every light load and for no heavy load. The checker accepts either rating for a light load. For a heavy load it would accept high-rated fittings and reject standard ones.
+
+For the full list of orders the shop accepts, “Light loads only, with either rating” gives the answer. Now a developer asks whether enabling the generator for heavy loads would suffice to add just the heavy orders with high-rated fittings. Under the rule in the source, the checker would admit exactly those additional orders. But a checker that rejects every heavy order would give the same list. So would one that accepts every heavy order. Enabling both loads would yield no new orders in one case and admit an unwanted combination in the other.
+
+For the developer, write “The generator offers this drawing for all light loads and no heavy ones. The checker accepts both ratings for light loads. For heavy loads it would accept high-rated fittings only.” The conditional matters. The source gives the rule for an order the checker never sees in this installation. It supplies no record of the checker turning one down.
+
+**Back to the rewrite.** If the source itself says only which orders go through, leave open where the restriction lies. To settle it, obtain the rule for each step or test the steps separately (C.40 §4.2.1). If both steps can be replaced, the developer can have the generator offer the drawing for both loads and install the stated rating test. That pair works wherever the old restriction lay. Preserve the old rules when the task is to find out which step can stay.
 
 #### A.6.3.CR:4.5 - Shared conservative retextualization rule bundle
 
@@ -195,7 +211,7 @@ For borderline textual rewrites, the user treats the case as conservative only w
 - **Caveats and qualifications.** A rewrite may not quietly remove conditions, exception notes, uncertainty markers, or temporal qualifiers that still matter for interpreting the same source.
 - **Reliability assessment.** Cleaner prose, better ordering, or manager-facing polish may not silently raise confidence, warrant claim, or readiness for action.
 - **Bridge and receiving-use boundary.** Same-entity textual fluency may not establish a semantic Bridge between local senses, bounded-use suitability, current reliance, authorization, or a comparative-review occurrence. Open only the F.9, A.10 or B.3, authorization, or occurrence branch that the later use needs; recover an asserted occurrence under its direct obtaining or admission rule.
-- **Alternative preservation.** A rewrite may not collapse open alternatives, rival hypotheses, or declared plurality into one apparently settled interpretation unless the loss is stated and still admissible under this pattern.
+- **Alternative preservation.** Keep the alternatives that affect the reader’s question. A report can omit alternatives immaterial to its use. Declaring an omission cannot establish that one of several possible explanations is correct.
 
 This witness is local to `ConservativeRetextualization`. It does not replace the broader conservativity invariants of `A.6.3`; it makes them inspectable for textual rewrites where fluent prose can otherwise hide strengthening.
 
@@ -204,18 +220,18 @@ This witness is local to `ConservativeRetextualization`. It does not replace the
 #### A.6.3.CR:5.1 - Same-EntityOfConcern report rewrite
 
 Compare the latency note with the report to see what a rewrite must preserve for two readers: one reports a threshold crossing, the other chooses a cause to investigate.
-**Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. Two low-confidence hypotheses remain open.`
+**Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. We have little confidence in either of the two remaining hypotheses, a queue at the database or a delay in the network.`
 
-**Published report slice.** `Evening-batch latency for Service S exceeded the threshold. Source pins: Trace T-44, Dashboard D-17. Low-confidence hypotheses are omitted here and remain in the pinned source note.`
+**Published report slice.** `Service S exceeded the threshold for evening-batch latency (T-44, D-17). The source note lists two tentative explanations.`
 
-For a reader reporting whether Service S exceeded the evening threshold, the rewrite preserves the occurrence, subject, time window and access to its grounds. If the reader must choose an investigation, the two competing hypotheses and their low confidence may change that choice. Include them or make them recoverable in time for the reader’s decision. Acknowledging the omission alone would leave that reader without the needed comparison.
+For a reader reporting whether Service S exceeded the evening threshold, the rewrite preserves the occurrence, subject, time window and access to its grounds. If the reader must choose an investigation, the two competing hypotheses and their low confidence may change that choice. Include them or make them recoverable in time for the reader’s decision. Acknowledging the omission alone would leave that reader without the needed comparison. Try the same rewrite if the source said only “Two low-confidence hypotheses remain open.” You could report their number and confidence. To promise that the reader will find both explanations there, first check that the note actually names them.
 
 #### A.6.3.CR:5.1.a - Ordinary inherited-pin summary
 **Pinned source cluster.** `In this example, N-14 is the source note in §5.1; N-14, trace T-44, and dashboard card D-17 are already published together under one incident review bundle.`
 
 **Published stand-up slice.** `Evening-batch latency exceeded the threshold for Service S. See N-14 / T-44 / D-17 for the pinned source cluster.`
 
-For reporting the threshold exceedance, this short slice may inherit the published pins and omit the separate hypotheses because it asserts no cause. A causal decision would need the hypotheses and their qualifications from N-14. The source remains reachable to the reader.
+For reporting the threshold exceedance, this short slice may inherit the published pins and omit the proposed causes because this audience only needs to know whether the threshold was crossed. A causal decision would need the hypotheses and their qualifications from N-14. The source remains reachable to the reader.
 
 #### A.6.3.CR:5.1.b - Benign omission that stays ordinary
 **Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. The note also lists two low-confidence hypotheses for separate investigation.`
@@ -226,11 +242,11 @@ This stays ordinary `ConservativeRetextualization` because the omission is decla
 
 #### A.6.3.CR:5.1.c - Functional-description textual summary
 
-**Source note slice.** `The principle scheme says: choose method family MF-2 for small-batch mixing when material X remains below threshold T; selected method M-2 still requires work plan WP-17 and result measurement RM-4.`
+**Source note slice.** `The principle scheme says to choose method family MF-2 for small-batch mixing when material X remains below threshold T. For this batch the selected method M-2 belongs to MF-2 and requires work plan WP-17 and result measurement RM-4.`
 
-**Published summary slice.** `For small-batch mixing, choose method family MF-2 when material X remains below T. Selected method M-2 still requires work plan WP-17 and result measurement RM-4.`
+**Published summary slice.** `For small batches with X remaining below T, the scheme specifies the mixing family MF-2. M-2 from this family was selected for this batch. It requires plan WP-17 and measurement RM-4.`
 
-This remains `ConservativeRetextualization` because it restates the source's selection rule and preserves the stipulated plan and measurement for M-2. The summary supports interpretation and source-finding. Keep WP-17 and RM-4 recoverable whenever they affect the stated interpretation, decision or performance; when carrying out M-2, follow plan WP-17 and measure the result by RM-4.
+Try “The scheme selects M-2.” Could a planner have picked M-2 from several methods in MF-2? The source leaves that possibility open. Restore the family rule and the batch selection separately. The note does not say who selected M-2 or whether anyone followed WP-17 and took the measurement. For someone assigned to carry out M-2, keep the instructions for following WP-17 and measuring the result by RM-4 available.
 
 A shorter summary used only to select a method family may leave out the instructions for performing M-2 when that omission does not mislead the reader about the summary's scope or make M-2 appear ready for execution.
 
@@ -282,9 +298,9 @@ This remains in `ConservativeRetextualization` only if the translation is tether
 #### A.6.3.CR:5.2.c - Boundary to controlled coarsening
 **Source slice.** `Vendor bulletin VB-7 requires rollback when pressure drift exceeds 2.5%, and it keeps two equipment-specific exceptions in the pinned annex.`
 
-**Published coarsened slice.** `Pressure drift above 2.5% is a warning condition in the bulletin. Check the pinned bulletin and annex before treating the note as rollback guidance.`
+**Published coarsened slice.** `VB-7 has a rollback rule for pressure drift above 2.5%. Consult VB-7 and its annex for the two equipment-specific exceptions before deciding whether to roll back.`
 
-This does **not** remain ordinary `ConservativeRetextualization`. The coarsened slice drops equipment-specific exceptions and remains only an orientation warning: it is not an executable rollback command. It is admissible only through narrower admissible use, non-admissible downstream use, and source-bearing return to the bulletin. Once that narrower-use boundary becomes primary, the case leaves ordinary same-entity rewrite and must use `A.6.3.CSC Controlled Semantic Coarsening`.
+Use this note to locate the applicable rule. It cannot tell an operator whether a particular unit qualifies for an exception. A reader who encounters drift above the threshold can tell when to retrieve the full rule. For an operating decision, the bulletin and annex must still be available in time (A.6.3.CSC §4.5.1). Calling the threshold a “warning condition in the bulletin” would add a classification the source never gave. Even for orientation, remove that addition.
 
 #### A.6.3.CR:5.3 - Boundary to explanation-facing renderings
 
@@ -310,7 +326,7 @@ This pattern biases toward same-entity conservativity and away from explanation 
 5. **CC-CR-5 — Correspondence witness is named where needed.**
    If correspondence-mediated, identify the relations and supporting claims; use `CorrespondenceModelRef` when their describing episteme must be cited.
 6. **CC-CR-6 — Local conservativity witness remains satisfied.**
-   The reviewed case does not silently widen modality, remove caveats, raise reliability assessment, add an F.9 Bridge or bounded-use suitability claim, establish current reliance or authorization, claim that receiving use occurred, or collapse declared alternatives beyond stated loss notes.
+   The reviewed case does not silently widen modality, remove caveats, raise reliability assessment, add an F.9 Bridge or bounded-use suitability claim, establish current reliance or authorization, claim that receiving use occurred, or conceal alternatives the reader needs. Where the reader must be able to revise the method, check the proposed change under each arrangement the rewrite leaves possible (§4.4.a).
 7. **CC-CR-7 — A missing condition, preservation defect, or changed claim is explicit on failure.**
    If the case fails a check, name the missing source or condition, the repairable preservation defect, or the changed claim. Repair and recheck within CR when the intended restatement can be restored. For a different claim or use, name the pattern to use next (`ExplanationFaithfulnessProfile`, `RepresentationTransition`, `A.6.4`, `B.5.2`, or another applicable pattern).
 8. **CC-CR-8 — Working-model first remains intact.**
@@ -353,7 +369,7 @@ For source recoverability, independent-verification claims and reopening, use th
 ### A.6.3.CR:12 - Relations
 
 - **Builds on:** `A.6.3`, `A.6.2`, `A.7`, `E.10.D2`, `E.17.0`, `E.17`, `F.9`, `F.18`, `E.10`
-- **Coordinates with:** `ExplanationFaithfulnessProfile`, `RepresentationTransition`, `E.17.ID.CR ComparativeReviewUnit`, `A.6.4`, `B.5.2`, `A.15`
+- **Coordinates with:** `ExplanationFaithfulnessProfile`, `RepresentationTransition`, `E.17.ID.CR ComparativeReviewUnit`, `A.6.4`, `B.5.2`, `A.15`, `A.3.2.DE`, `C.40`, `A.6.3.CSC`
 - **Failed conservativity:** name the missing source or condition, repair and recheck a preservation defect within CR when possible, or apply the pattern for the changed claim or use. Retargeting uses `A.6.4`, abductive work uses `B.5.2`, and action or work claims use the applicable `A.15` pattern; explanation, representation change, and other live claims keep their own routes.
 - **Boundary notes:** explanation-facing cases apply `ExplanationFaithfulnessProfile`; changes of representation language or reasoning medium material to the operation apply `RepresentationTransition`; bounded comparative review cases apply `E.17.ID.CR ComparativeReviewUnit`; EntityOfConcern changes apply `A.6.4`.
 

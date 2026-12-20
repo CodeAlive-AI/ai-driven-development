@@ -8,22 +8,15 @@
 
 Use this pattern when you need to decide whether identified Methods constitute one reusable Method, or to find which larger Methods, if any, include a known operation. Their contributions may depend on order, guards, joins, shared constraints or satisfying distinct requirements of the whole. If the recipient must devise the arrangement, begin with B.1.5.CM and use the qualification below on the resulting proposal.
 
-Typical moments:
-
-- a procedure, algorithm, or protocol has named steps or branches;
-- changing the order of two candidate submethods changes the result or the admissible conditions of use;
-- a diagram or code file looks like a method, but it may be only a method description, a work plan, a dated work trace, a selector registry, or a mathematical lens;
-- a larger method must expose some interactions at its boundary while hiding internal steps;
-- assurance needs to know which joins, adapters, cutsets, or exposed interfaces make the composite method reliable enough to enact.
-- a source presents Methods as a first–then list even though representative Work may also require several of them to contribute at the same time.
+A change of order can invalidate a protocol. A caller can depend on an interaction the implementer meant to hide. A “first–then” list may include contributions needed together. Look for the joins, adapters, cutsets or exposed interfaces on which the result depends.
 
 **Primary EntityOfConcern.** When qualifying a proposed composition, take one candidate `U.Method` identified under A.3.1. Whether its part Methods and whole-forming facts qualify it as composite is a further claim. A C.2.1 episteme can carry that claim in its ClaimGraph with the candidate Method as its EntityOfConcern under the effective ReferenceScheme. An inquiry that starts with a known operation takes its search range from the question. Within that range it can identify several encompassing Methods or establish that none includes the operation.
 
-**First useful move.** Establish whether the recipient wants to test a proposed composition, construct a way to obtain a whole result, or find which larger Methods include an operation already known. For construction use B.1.5.CM. To find which Methods include the operation, start at §4.1 with the known operation and the uses whose rules matter. A step, plan item, dated action, diagram position or registry entry can lead to relevant evidence. Determine what it denotes before using it as a Method or a part of one.
+**First useful move.** For a proposed whole, take one contribution and locate the rule admitting it. To find the wholes that include a known operation, follow its uses (§4.1). For construction use B.1.5.CM.
 
-**What goes wrong if missed.** A flowchart becomes the method, a plan item becomes a submethod, an event log becomes proof that a method was enacted, an order edge becomes a part, or a registry of alternatives is treated as one composed method. Then work starts from a description or label whose method identity, joins, interfaces, and failure conditions were never recovered.
+**What goes wrong if missed.** A flowchart becomes the method, a plan item a submethod, a log proof of enactment, an order edge a part, or a registry of alternatives a composite. A successor may then receive test reports without the means to test a revision.
 
-**What this buys.** A practitioner can qualify a proposed composite Method or establish which of the larger Methods under consideration actually include an operation. A description, plan, identified structure or selector result can remain useful when the composition claim lacks grounds. Use `A.15.4` when the claim depends on appearances.
+**What this buys.** Decide which operations belong to each Method and what a successor must be able to obtain. Retain a useful description, plan, structure or selector result even if composition is unresolved. Use A.15.4 for reliance on appearances.
 
 **Not this pattern when.**
 
@@ -36,15 +29,9 @@ Typical moments:
 
 #### B.1.5:1.1 - Composition Question And Object Boundaries
 
-`U.Method` is a non-agentive method holon kind. A method can have submethods and can participate as a submethod in a larger method. This does not mean every step-looking node, document section, file module, graph edge, work-plan item, or work occurrence is a method part.
+`U.Method` is a non-agentive holon kind. A Method can have submethods and belong to several larger Methods.
 
-For a proposed composition, ask:
-
-```text
-Given independently recovered U.Method parts,
-which methodPartOf occurrences, whole-forming claims, and constraints qualify one already identified candidate as composite,
-and what commitments for the whole let a practitioner identify, reidentify, and enact that method?
-```
+Given independently identified Methods, which `methodPartOf` occurrences, claims and constraints qualify a candidate as composite? Which commitments let a practitioner identify, reidentify and enact the whole?
 
 The whole method is not the diagram, code, schedule, event log, card, or work history that may describe, plan, record, or evidence it. Work enacts the method; the method does not perform work. An A.22-selected `U.Structure` may organize several methods and obtaining relations for one use without constructing another method.
 
@@ -77,7 +64,7 @@ When the objects and composition grounds are left unclear:
 
 ### B.1.5:4 - Solution
 
-For qualification of a proposed composite, A.3.1 identifies the candidate `U.Method` and the Methods proposed as parts. Examine their contributions, relations and boundary to decide whether they constitute the claimed whole. When the inquiry starts with one known operation, §4.1 helps discover possible encompassing Methods and establish each inclusion that matters. It can also show that the operation is used only through a result already available.
+A.3.1 identifies the candidate `U.Method` and each proposed part. For the reverse question, start with one operation in §4.1. A larger Method may use only its result.
 
 If the parts and arrangement are still yours to choose, use B.1.5.CM:4.1 to work from the whole result to the contributions and their conditions. Return here to test the resulting composition claim:
 
@@ -87,53 +74,17 @@ If the parts and arrangement are still yours to choose, use B.1.5.CM:4.1 to work
 4. Add stable relation-occurrence identity, typed declarations, publication, or assurance only when a named dependent use consumes that extra result. Submit any relation-kind candidate to the E.24/E.24.UK admission predicates rather than admitting it here.
 5. If the whole action, boundary, contribution, or reidentification rule is still missing, stop the composite claim. Retain any independently supported description, plan, structure, or other result under its subject pattern.
 
-**Minimal positive.** `BuildAndVerifyPumpUnit` is already an A.3.1 Method. Its construction rule requires frame assembly, motor installation, connector adaptation when the installed connector does not meet the test precondition, and functional testing; installation and any required adaptation must finish before testing, and adapter failure stops the whole before test. These plain claims, `methodPartOf` facts, and the whole identity rule can warrant the composite-method qualification without minting one relation kind per arrow.
+**Minimal positive.** `BuildAndVerifyPumpUnit` is already an A.3.1 Method. Its construction rule requires frame assembly, motor installation, connector adaptation when the installed connector does not meet the test precondition, and functional testing. Installation and any required adaptation must finish before testing. Adapter failure stops the whole before test. These plain claims, `methodPartOf` facts, and the whole identity rule can warrant the composite-method qualification without minting one relation kind per arrow.
 
 **Discriminating non-composite.** `AssessVitals`, `ClassifyUrgency`, and `RouteToCare` can support result-to-precondition and guarded-dispatch claims while still lacking one reusable whole action, complete boundary, and whole reidentification rule. Keep those claims local and do not call their organization a composite Method. Select an A.22 `U.Structure` only if a receiving use needs a selected organization.
 
-When a receiving use relies on the composition account—for example, planning, Method substitution, or assurance—check the questions below. They guide reading; they do not declare a schema or relation signature.
-
-```text
-Composite-method qualification:
-  candidate whole method: one U.Method already identified under A.3.1
-  part methods: a non-empty set of U.Method values already identified under A.3.1
-  method-part occurrences defined in B.1.5: methodPartOf(part method, whole method)
-  other whole-forming claims and constraints:
-    order, independence, guard, iteration, fallback, adapter, and join meanings used here
-    each closed at A.6.RCD's lightest sufficient disposition
-  whole semantics:
-    generic participants, applicability, preconditions,
-    intended effects or preserved conditions, invariants, bounds,
-    accepted inputs and outputs, failure and stop conditions
-  boundary decisions:
-    exposed, forwarded, and encapsulated interactions
-  identity and reidentification:
-    what keeps this whole the same and what identifies another method
-  enactment boundary:
-    U.Work may enact the method only through A.15.1 enactsMethod
-  other independently supported results if composition is incomplete:
-    for example, a description, plan, selected structure, selector result, or Work claim
-    use A.15.4 when reliance on appearance needs repair
-```
+For planning, substitution or assurance, check the contribution of each Method (§4.1), the whole action, its conditions and identity (§4.2), the interactions a caller can rely on (§4.4) and any claimed enactment (§4.5).
 
 #### B.1.5:4.1 - Recover Parts Before Composition
 
-Do not start from the word "step". Start from the object claim.
+What does “step” denote here? Only an independently identified `U.Method` can be a method part. A constituent of a `U.MethodDescription`, an item in a `U.WorkPlan`, a dated `U.Work` or a work part has its own identity. The label can also indicate order, fallback, a selector, a mathematical representation, mechanism or formal substrate, or simply quote someone's words.
 
-An apparent step can be:
-
-- a `U.Method` submethod;
-- a description constituent inside `U.MethodDescription`;
-- a plan item inside `U.WorkPlan`;
-- a dated `U.Work` occurrence or work part;
-- an order, fallback, or selector claim among independently identified objects;
-- a mathematical or representation lens over selected relations;
-- mechanism or formal-substrate material;
-- quoted wording that does not yet carry a method claim.
-
-Only an independently identified `U.Method` can be a method part; keep the other objects under their patterns.
-
-A peer explanation can keep the method names and their roles together. “Sampling is a **submethod of our delivery-acceptance method** on the branch whose procedure calls for us to select locations and draw samples from this lot. The acceptance decision on this branch uses their measured quality. Within sampling, selecting the sample locations is itself a **submethod**. Its result tells the sampler which parts of this lot to test. If selection covers only the accessible edge, even an accurate edge measurement needs a separate ground to support acceptance of the whole lot.” General acceptance can admit a supplier’s existing test result instead. The relationship between these Methods says what the design admits. The actions performed for a particular delivery are established from the work. If the author calls sample specification and sample collection *layers*, ask what result one supplies to the other and which methods each grouping contains.
+**Example.** “Sampling is a **submethod of our delivery-acceptance method** on the branch whose procedure calls for us to select locations and draw samples from this lot. The acceptance decision on this branch uses their measured quality. Within sampling, selecting the sample locations is itself a **submethod**. Its result tells the sampler which parts of this lot to test. If selection covers only the accessible edge, even an accurate edge measurement needs a separate ground to support acceptance of the whole lot.” Another branch can admit a supplier’s existing test result instead. The relationship between these Methods says what the design admits. The actions performed for a particular delivery are established from the work. If the author calls sample specification and sample collection *layers*, ask what result one supplies to the other and which methods each grouping contains.
 
 B.1.5 governs `MethodPartOfRelation`, expressed in Plain register as `methodPartOf(partMethod, wholeMethod)`. Both participants are `U.Method` values already identified under A.3.1. The predicate obtains exactly when the whole Method's stable construction rule names the part Method as a required contributor or as an admitted alternative for a required contribution, and that contribution participates in the whole's reusable action. It establishes neither A.14 structural-component parthood, a work part, nor a transformation part.
 
@@ -143,9 +94,21 @@ If the construction rule changes so that a part is newly admitted or no longer a
 
 The same part Method may also stand in `methodPartOf` relations to several whole Methods. Test every pair against the construction rule of its whole. Each whole keeps its reusable action, applicability, boundary, constraints, interfaces, accepted variations, and reidentification rule. One supported pair says nothing about another and creates no unique containing Method, discipline-wide whole, kind inheritance, transitivity, fusion, or common-whole closure.
 
-**From a known operation to its possible wholes.** Find which larger tasks use or require the operation and what it contributes to them. An instruction can require it before the first run. A service can call it under a standing rule. Examine the rule, ask a practitioner or trace how a result was obtained. An observed performance can suggest a candidate whole. Its stable rule can establish an inclusion even before the first performance. For each candidate, ask what contribution its reusable action requires and whether this operation is required or admitted for that contribution. A recipient who can take a result already in hand may use the result with no requirement to perform the operation that produced it. For a question about one named pair, its construction rule can settle inclusion. For a list of all applicable encompassing Methods, bound the population by the commission and establish coverage of its eligible members. A complete registry for that domain or a rule applying throughout it can suffice. If coverage is partial, report the established inclusions and what remains unexamined. A search that has found none so far leaves open whether any exist beyond it.
+**From a known operation to its possible wholes.** Look for tasks whose rules require or admit the operation and for tasks that use its result. Ask a practitioner, read an instruction or follow a service call. A performance suggests a candidate. The stable rule can establish inclusion even before the first performance. What contribution does the whole require? Does the rule require or admit this operation for that contribution? A recipient may simply use an existing result.
+
+For one pair, its construction rule can settle inclusion. For all applicable wholes, bound the population by the commission. Establish coverage through a complete registry or a rule applying throughout, for instance. With partial coverage report the inclusions and what remains unexamined, even if you found none.
 
 Work back from the uses relevant to the decision. For each established inclusion, what does the larger Method require the part to preserve? An external user can also require a result with particular properties, and a proposed whole can impose design constraints before anyone uses it. Preserve the basis of each requirement when deciding how the operation should work and which choices remain open. A common operation may meet all those requirements. Incompatible requirements may call for different variants or a change to an encompassing Method. B.1.5.CM helps construct a workable combination, and B.1.5.RS compares a proposed replacement across its affected uses. If nobody knows how to obtain the required contribution, C.39 helps develop a way. If the way is understood, find out whether the next performer needs its description, access to a suitable implement or coordination with another participant. C.32.MWA.PP develops the performance arrangement when that is the task. Return a resulting constraint to each use it affects.
+
+**What must the successor be able to repeat?** Vary an input that could change the next result. Where reusable inputs suffice, can the successor produce the new result from that operation's inputs and the supplies still available (B.1.1 §4.4)? Trace the first missing contribution back to the rule for the whole.
+
+* If the Method starts with a qualifying result, secure a fresh one when the change requires it.
+* If the rule calls for ordering and checking a result, recover what the caller can specify and what the supplier may choose (B.1.2 §4.3). If any means of production will do, the supplier's particular technique can stay outside the Method.
+* If the rule requires a particular Method for producing the result as part of the whole, establish who can perform it, including any supplier allowed to do so. A change of performer can leave the part Method intact. Replacing the operation with an order for its output changes the whole if that substitution lies outside its permitted variations.
+
+**Example.** A team tests a program at input 10. Its rule requires deriving the expected answer from the approved requirement and comparing it with the actual answer. A supplier can perform the derivation. Suppose the program accepts 10 and the requirement says “10 or above”. Recording the program's answer as the expected answer would give the same expected value today. Change only the requirement to “above 10”. A fresh derivation now demands rejection. Copying the program's answer would still pass it. Conversely, keep the old requirement and change only the program to reject 10. Again the shortcut hides the error. Here the expected answer must change with the requirement and stay fixed when only the program changes.
+
+**Back to the handover.** If the supplier leaves, can another authorized performer obtain the governing version, apply the rule and get the answer to the user in time? Decide which operation to teach, which provision to secure or which boundary to revise. For the actual contribution, establish who selected the rule, who produced the answer and who used it (§4.5 and A.22 §4.5).
 
 A source label, list membership, diagram containment, shared name, registry entry, description membership, plan position, or work decomposition does not make `methodPartOf` obtain. When the test fails, keep the apparent step under its subject pattern and do not add a negative part merely to complete a diagram.
 
@@ -184,9 +147,9 @@ Changed predicate-definition or signature content identifies another episteme un
 
 The changed content triggers review of dependent claims; it does not by itself prove another relation kind or relation occurrence. If a relation kind is independently admitted, its pattern or declaration defines applicability and occurrence identity, while case facts establish obtaining, continuation, or cessation where relevant.
 
-When the receiving use needs to combine order information, apply B.1.4 to the selected inputs, combining rule, and required order, join or independence conditions. State the `OrderSpec`, the required ordering over the identified positions, in adequate prose or the representation consumed by the receiver; identify each claimed relation occurrence under its predicate.
+For order aggregation use B.1.4. State the inputs, combining rule, required ordering (`OrderSpec`), joins and independence conditions. Identify each claimed relation occurrence under its predicate. Ordinary prose can suffice. Add a record only where needed. Neither notation nor record changes Method identity or creates a relation.
 
-An adequate explanation or existing account may suffice. Materialize a separate aggregation record only when the receiver needs it. The account and optional notation describe the composition facts; they add no Method identity discriminator and make no relation obtain.
+If a required result can expire, can a replacement leave a gap at the decision (B.1.4 §2.1)? If so, identify who could secure earlier receipt. Requiring a receipt before deciding can prevent use of an expired result while leaving no way to decide by the deadline.
 
 The composite-method qualification holds only when the candidate Method also has its reusable semantic action, generic participant meanings, applicability, preconditions, intended effects or preserved conditions, invariants, bounds, accepted inputs and outputs, failure and stop conditions, and interface decisions. Its identity includes the part Methods and construction architecture on which those semantics depend.
 
@@ -228,15 +191,7 @@ When a receiver needs the published account, say which MethodDescription edition
 
 For disputed availability or publication identity, recover E.24.PUB's five participants `<description edition, audience declaration, bounded-use declaration, expression, carrier>`, its supporting expression and bearing relations, and the maximal continuous availability interval. If form conformance is used, the same expression must support the form-mediated claims. Publication activity is separate; identify dated publication Work only when that occurrence is asserted. Names and links retain their designation meaning.
 
-Optional prompts for the receiving account:
-
-- the described Method and the description edition used;
-- exposed and forwarded interactions, accepted input meanings, preconditions, intended results or preserved conditions;
-- required invariants, failure routes and stops;
-- order or join conditions, adapters and applicable bounds that affect the receiver's use;
-- the audience and bounded use when the account is published.
-
-Use an existing adequate account without adding a form. These presentation prompts supply no Method parts or composition facts.
+An existing account can suffice. Check that it covers the described Method and edition, the applicable invariants, interactions, joins, limits and any publication conditions above. Its presentation supplies no Method parts or composition facts.
 
 #### B.1.5:4.5 - Keep Method Qualification And Work Occurrence Separate
 
@@ -269,7 +224,7 @@ For a working question—what larger work is being done through this action now�
 B.1.5 has three common use positions, but they are positions in use, not U-kinds:
 
 - **Planning or description-side use.** To plan enactment, recover the Methods, `methodPartOf` facts, other whole-forming claims at their A.6.RCD dispositions, needed order and joins, interface boundary, invariants, and commitments for the whole. A resulting `U.WorkPlan` uses A.15.2 and may cite the MethodDescription edition on which it relies. Identify dated planning Work under A.13 and A.15.1 only when that occurrence is asserted; planning and its product remain separate from Method identity.
-- **Performed-work use.** Recover each performer through A.13, let A.15.1 independently admit the Work, and recover the `enactsMethod` occurrence for the whole Work. A.13 already requires a covering A.2.1 assignment. Apply F.6 if you must attribute this Work to that assignment. Missing or failed attribution alone leaves independently grounded Work and enactment intact. If the same finding invalidates a premise consumed by A.13 or A.15.1 admission, recheck that premise and its dependent conclusions while preserving independently grounded history and relations.
+- **Performed-work use.** Apply §4.5 to the Work as a whole, including its performer, `enactsMethod` relation and any assignment attribution the claim uses. A.13 already requires a covering A.2.1 assignment.
 
   Check capability fit or admission only when the work-entry decision consumes those claims; then check preconditions, order conformance, and exposed or forwarded interactions through their subject patterns. State resource use, evidence, and results only through their obtaining relations. None becomes part of the method.
 - **Assurance use.** Identify cutset submethods, fragile typed joins, adapter points, mapping congruence or CL-sensitive edges, and the envelope or scope in which the composite method is expected to hold. B.3 and related assurance patterns evaluate those hooks; B.1.5 only makes them visible.
@@ -430,7 +385,7 @@ The cost is proportionate explicitness: Methods, `methodPartOf` occurrences, who
 
 ### B.1.5:10 - Rationale
 
-The rationale is object separation. Paying this explicitness cost exposes brittle joins and accidental external dependencies at Method boundaries before someone relies on the composite claim. Order is semantic but not structural parthood. A method can be a non-agentive holon, but a step label, graph node, phase, source section, description constituent, plan item, or work part is not a method part until the `U.Method` and `methodPartOf` occurrence are recovered. `Gamma_method` concerns ways of doing; `Gamma_work` supports occurrence-side resource analysis; B.3 evaluates assurance; A.22 selects useful relation organizations; B.2 handles a separate question about the identity of the whole. None of those neighboring objects replaces the B.1.5 construction facts.
+Tracing a part to the construction rule exposes brittle joins and accidental external dependencies before anyone relies on the Method. Order can decide whether an output will still be usable. The rule decides whether producing it belongs to the Method. `Gamma_method` concerns ways of doing. For resources actually used apply `Gamma_work`, for assurance B.3, for a selected organization A.22 and for a separate question of whole reidentification B.2.
 
 ### B.1.5:11 - SoTA-Echoing
 

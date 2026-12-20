@@ -18,17 +18,10 @@ Evidence and measurement support, challenge, or leave unresolved the claims abou
 
 **Not this pattern when.**
 
-- If the claim is ordinary capability, use `A.2.2`; use `C.16` for its measured-characteristic claims.
-- If function-like wording hides the claim, use `A.6.F` to recover its subject pattern; an already precise functioning claim returns to that pattern.
-- If the claim is transformation or transformation-flow structure, use `A.3.4` or `E.18` respectively; use `C.30.TFS-REL` for the selected structure's bounded architecture use.
-- Use `A.3.1` for Method identity, `B.1.5` for Method composition, `A.3.2` for a MethodDescription, `A.15.2` for a WorkPlan, and `A.15.1` for a Work occurrence; `A.15` aligns roles, Methods, and Work.
-- If bearer allocation is the question, use the allocation or parthood pattern. Use `A.6.M` only for unresolved module/interface wording, and `C.30`, `A.22` or `C.30.ASV` only for the architecture, selected-structure or architectural-view claim.
-- If the claim is measurement, threshold, score, robustness, quality, or a characteristic of the whole, use `C.16` and `A.19` for their respective subject questions. Use `A.10` when a replayable source-to-use account is needed.
+- For capability alone use `A.2.2`. For an ordinary functioning, transformation, flow, Method, Work, allocation or measurement question, use the corresponding row of :4.2. Use B.1.5 for Method composition. Recover hidden function or module claims with `A.6.F` or `A.6.M`.
 - If the wording is ambiguous emergence, synergy, or title-mnemonic language, use `B.2.P` before selecting B.2.4.
 
 ### B.2.4:1 - Problem Frame
-
-A new capability is not automatically a new whole. A function-like relation is not automatically a part-whole relation. A transformation-flow structure is not automatically MHT.
 
 B.2.4 is the narrow B.2 specialization for cases where capability, functioning, or transformation-flow facts raise a consequential question about retaining or reidentifying the existing whole. Evidence bears on claims about those facts.
 
@@ -86,28 +79,15 @@ Begin by testing whether the facts are already explained under an applicable sub
 
 Perform B.2:4.2's ordinary existing-whole comparison for the named receiving claim or use and the established whole's identity rule. Distinguish a supported explanation, established insufficiency, and an unresolved comparison. Materialize its optional `ExistingWholeExplanationResult` only when another use must inspect or cite the outcome. If no prior holon has been established, use B.2:4's first-constitution or recognition return to A.1 and the applicable subject pattern.
 
-Subject-pattern explanations that often stop B.2.4 include:
+**Who gained the ability to revise a method?** A supplier may have changed both the service and what the team may do with it. Compare the two services under the same permissions, then vary the permissions on one service. Keep the task, time and other help comparable. Include only feasible comparisons. If the old service could have delivered under the new terms, access alone may explain the gain. If the two changes are inseparable, qualify the gain for the arrangement you can establish.
 
-- better measurement or benchmark normalization;
-- improved component capability;
-- corrected function-like wording;
-- a clearer method relation or method family selection;
-- a new method description without corresponding in-life capability or work facts;
-- better work coordination inside the same whole;
-- module allocation repair;
-- architecture-view or transformation-flow-structure repair;
-- better evidence, measurement, or source currentness for an unchanged world-side claim.
+Who diagnosed the failure, chose the revision and put it to work? To test the team's choice, retain the evidence without giving away the supplier's answer (A.2.2:2.1). To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing the next requirement, use C.40:4.2.3.
 
-If one of these explanations is sufficient for the receiving use, retain the existing whole and finish B.2.4. Use the subject pattern for any remaining question. The same performance records may leave it open whether the holder could repeat that result when support is unavailable. Conversely, a binding provision for support and a suitable operating arrangement can establish a conditional ability before the next performance. Use the applicable identity criterion if the conclusion also names a continuing holder.
+If the same holder with a different allocation or better coordination suffices, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may even leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. A promise without that help needs its own grounds.
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 
-Use B.2 when subject-pattern explanations leave a consequential question about whether the existing whole can carry the subject claim. The comparison can retain that whole, establish the need to test a proposed new whole, or remain unresolved. Examples:
-
-- a production cell has a capability envelope, obtaining coordination and functioning relations, a selected in-life transformation-flow structure, and external commitments that cannot be explained by individual machines or the old aggregate;
-- a service platform has an obtaining functioning relation and external commitments that cannot be assigned to one service or module;
-- coordination and work facts concerning a team, a toolchain, and the enacted Methods from a method family make a result-system candidate live; or
-- a candidate episteme has constitution and explanatory-use facts that leave an episteme whole-reidentification question.
+Which necessary contribution cannot be obtained while preserving the existing whole? For example, an operating cell may need coordination and external commitments beyond what the old aggregate can provide. A platform can have commitments that no one service can carry. For a team and its toolchain, trace who can change the enacted Methods. For a theory, test what its interpreted claims can explain.
 
 Use B.2 for the remaining comparison and, when required, the test of a candidate new whole. When needed, preserve the comparison in its optional result episteme or an established new whole in its reidentification record.
 
@@ -117,15 +97,11 @@ An unresolved comparison requires its missing grounds; it does not establish tha
 
 #### B.2.4:5.1 - Production Cell Capability
 
-A milling machine, robot arm, fixture, and inspection station can remain a collection of assets even when a scheduling rule for their use is available. A proposed production-cell whole becomes current for B.2's comparison when the capability, functioning, coordination and transformation-flow facts leave a consequential question about retaining or reidentifying the existing whole. Cell-level cycle time and tolerance measurements may support the claim; they do not create the candidate or those facts.
-
-Use A.6.F for unresolved function-like wording, A.3.4 for transformations, E.18 for transformation-flow structure and C.30.TFS-REL for its bounded architecture use, A.15.1 for performed work, C.16 for cycle-time and tolerance characteristics, and B.2 when those facts leave a consequential question about retaining or reidentifying the cell whole.
+A milling machine, robot arm, fixture, and inspection station can remain a collection of assets even when a scheduling rule for their use is available. A proposed production-cell whole becomes current for B.2's comparison when the capability, functioning, coordination and transformation-flow facts leave a consequential question about retaining or reidentifying the existing whole. Cell-level cycle time and tolerance measurements may support the claim; they do not create the candidate or those facts. Use :4.2 for the flow, performed work and measurements.
 
 #### B.2.4:5.2 - CI/CD Capability
 
-A team may have methods for coding, testing, and releasing. That does not by itself create a new whole. Use the Method and Work patterns for the method relations and performed release work.
-
-B.2.4 becomes current when capability, coordination, commitment, and work facts raise a consequential question about whether the existing team or platform carries the receiving claim. Evidence may support that claim; an automated delivery label or score does not decide the ontology.
+A team may have methods for coding, testing, and releasing. Has the team acquired the means of testing a new release? Who decides which tests to run? A provider may still choose them. A release score alone cannot settle either question. Apply :4.3 before proposing a new whole.
 
 Suppose each of two teams can obtain a whole shift on a shared test bench when the other team is idle. One release yesterday establishes a performance. To decide whether both can be promised a release on the same shift, recover the test each release requires and the bench time they can use together. Suppose each release requires a separate test occupying the bench’s sole fixture for the entire shift. The fixture cannot hold both specimens at once, so these tests cannot support both releases on this shift. A two-channel bench capable of running the two tests concurrently would remove that particular conflict. If one test is valid for both releases and the teams may use the same result, that part of the promise can be met in one shift. Determine separately whether the other conditions for both releases hold. The decision can turn on the Method and the rights to use the result while both teams retain their identities.
 
@@ -168,29 +144,15 @@ This does not assign an A.2.2 capability to the episteme. B.2.3 tests the candid
 
 ### B.2.4:8 - Consequences
 
-Positive consequences:
-
-- Capability and functioning facts can make whole reidentification current, while evidence bears only on the associated claims.
-- Subject patterns remain visible, so local improvements are not overclaimed.
-- Method, work, function, module, and architecture distinctions survive high-pressure capability language; each claim remains with its subject pattern.
-
-Costs:
-
-- Teams must test the applicable subject-pattern explanations before declaring that whole reidentification is needed.
-- Many impressive capability claims will stay outside MHT.
-- B.2.4 depends on B.2 for the whole-reidentification result and any durable record required by the receiving use.
+The team can decide which contribution needs a different holder and which it could secure by changing a Method, assistance or permissions. The cost is testing the old arrangement against the actual demand. Some apparent gains turn out to depend on help that will end before the next use.
 
 ### B.2.4:9 - Rationale
 
-Capabilities and functioning relations are often where a new-whole question first becomes visible. Their facts, not the availability of supporting evidence, determine whether the existing-whole explanation still works.
-
-B.2.4 asks whether the capability and functioning facts can be explained while retaining the existing whole. Use B.2 for the whole-identity question that remains, including a deciding ground that is missing. This keeps local capability improvement available without overlooking a change of whole.
+Capabilities and functioning relations are often where a new-whole question first becomes visible. Their facts, not the availability of supporting evidence, determine whether the existing-whole explanation still works. B.2 resolves the remaining question of identity.
 
 ### B.2.4:10 - SoTA-Echoing
 
-FPF's construction in B.2.4 preserves capability and functioning claims while deciding whether whole reidentification is needed (B.2.4:4.1–4.3). The A.2.2 capability claim concerns the named System holder's ability under the conditions in its capability envelope and at the stated attained bounds. Evidence and source-use relations support or challenge that claim and qualify reliance on it.
-
-Obtaining functioning relations and selected in-life flow structures can make a new-whole question live; descriptions and diagrams remain distinct from those facts. Method, method description, work plan, and performed work occurrence must stay separate when capability evidence is interpreted.
+A.2.2 relates ability to a System, a work family, conditions and performance bounds. B.2.4 uses that qualification in the comparison of wholes. C.43:4.8 explains why developing a judgement and arranging for a provider to supply it can produce the same answer today yet call for different work tomorrow. Apply :4.3 to locate that difference.
 
 When a receiving use consumes agency-characteristic values, select the needed characteristics from A.13's profile and retain the grounds and uncertainty of those values. Use the applicable characteristic and measurement patterns; a measurement keeps C.16's measurement conditions. State a concern-specific threshold when the use makes a threshold judgment. B.2.4 does not create a binary agency kind. A.13:8 identifies the profile's FPF engineering choices and its research motivation.
 

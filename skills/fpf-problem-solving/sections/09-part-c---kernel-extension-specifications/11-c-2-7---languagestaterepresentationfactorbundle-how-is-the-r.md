@@ -6,11 +6,11 @@
 
 **Plain-name.** Language-state representation-factor bundle.
 
-**Use this pattern when.** Use C.2.7 when a comparison or use depends on how an episteme is represented: the distribution of its code, its sparsity or its symbolic structure. Identify the representation and the units being assessed. An ordinary description can suffice when the receiving use needs no factor-bundle claim.
+**Use this when** choosing a code, comparing representations or deciding what a recipient must be able to read. Identify the representation and its units. Describe them directly if that suffices.
 
-**What goes wrong if missed.** One representation label such as `symbolic`, `distributed`, or `encoding basis` starts doing too much work: it hides articulation, closure, source or use conditions, Bridge loss, or comparison assumptions.
+**What goes wrong if missed.** Two codes with the same fraction of units active can call for very different observations. A label such as “symbolic” can conceal a missing interpretation.
 
-**What this buys.** A comparison of representation factors on explicit bases, while keeping articulation, closure and source or use claims independently grounded.
+**What this buys.** Find which units carry the distinction a recipient needs, even when the rule for acting on it will be chosen later (§4.1.2).
 
 ### C.2.7:1 - Problem frame
 Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
@@ -26,17 +26,11 @@ Using `EncodingBasis` without its underlying factors collapses several independe
 | **Representation vs source and use** | Describe how information is represented while retaining the distinct claims about its source and use conditions. |
 
 ### C.2.7:4 - Solution
-`LanguageStateRepresentationFactorBundle` is a factor bundle, not one scalar characteristic. The core starter set for the comparison questions below is:
-
-- `LocalityDistribution`
-- `Sparsity`
-- `Symbolicity`
-
-A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
+Keep the factors of `LanguageStateRepresentationFactorBundle` separate. A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
 
 #### C.2.7:4.0a - Factors and their readings
 
-`LanguageStateRepresentationFactorBundle` groups readings of distinct representation Characteristics. Each factor needs its own meaning and Scale, and the declared chart binds these under A.18/A.19. The bundle describes the representation identified in the position claim; a factor reading is distinct from that representation or its publication form.
+Each factor has its own Characteristic and Scale, bound in the chart under A.18/A.19. Distinguish the representation being assessed from its factor readings and the form in which you publish them.
 
 #### C.2.7:4.1 - Minimal factor readings
 | Factor | Question it answers | Typical values |
@@ -47,25 +41,31 @@ A local alias such as `EncodingBasis` shall identify the factors and readings it
 
 Before comparing factors, identify the representation and the units being described. A model-side code and its written summary need not have the same factors.
 
-For example, one scheme represents four states by four distinct units, with one unit active at a time. Another represents 28 states by the unordered pairs of eight units, with two units active at a time. Which unit is active identifies the state in the first scheme. Which pair is active identifies it in the second. The active-unit fractions are equal, `1/4 = 2/8`, although locality differs. These fractions do not define a universal sparse/dense threshold. Suppose the recipient routes pairs containing unit 2 to one queue and all other pairs to another. Reading unit 2 alone decides the route. Identifying the exact state still requires the pair. Select the value the recipient needs to recover before attributing locality to its code.
+For example, four lights can represent four states with one light on. Eight lights can represent 28 states with a different pair on for each state. The active fractions agree, `1/4 = 2/8`. Neither sets a universal sparsity threshold. One lit position identifies the first code's state. In the second code you need the pair. Yet if you route alarms with light 2 on to one queue and all others to another, reading light 2 alone suffices. **Locality for which distinction?**
 
-In the second scheme, `[0,1,0,0,0,0,1,0]` and the list of active positions `{2,7}` express the same code: positions 2 and 7 are active and the other six are inactive. Suppose decoder D1 assigns that pair to state S. Both inscriptions then denote S. If decoder D2 assigns the same pair to state T, the interpretation has changed despite the unchanged list. The shorter inscription alone changes neither the underlying code nor its factors.
-
-When the list travels separately, supply the unit order and decoding rule needed for its next use, directly or through an accessible return to the exact source content. Counting written marks instead of active units requires a different comparison basis.
+The list `{2,7}` and the vector `[0,1,0,0,0,0,1,0]` express the same pair. If decoder D1 assigns that pair to S and D2 assigns it to T, the interpretation changes even with the same list. Preserve access to the unit order and applicable decoder. Rewriting the vector as a list leaves the underlying code and its factors intact. Counting written marks would change the comparison.
 
 ##### C.2.7:4.1.1 - Why begin with these factors?
 
-The starter set separates three questions that often change how a representation can be read or transferred.
+The three questions separate where to look, how many units are active and what rules give symbols their meaning. Use only the factors that matter (§16.1). They can vary separately without being statistically independent. To compare reconstruction errors, robustness or effects of interventions use the corresponding Characteristics directly. Add a factor under §4.3 if a further property of the representation matters.
 
-- **LocalityDistribution** concerns whether one selected unit distinguishes a represented value or whether a combination is needed.
-- **Sparsity** concerns how much of the declared unit set is active or used; its reading depends on what is counted and on the local comparison criterion.
-- **Symbolicity** concerns the explicit tokens and structures available to the receiving interpretation, including the applicable decoding or composition rules.
+##### C.2.7:4.1.2 - Which positions must we record before we know the rule?
 
-These questions can matter separately: locating a report, estimating the units used to express it and recovering its interpretation require different information.
+The designer can wire a fixed selection of lights to a recorder. Later the operator will choose a routing rule. Which positions let the operator apply **any of the proposed rules** to a past alarm? Count exact on/off readings. Assume every set of *k* lights among *n* can occur, exactly *k* are on in each snapshot and there is no other source.
 
-The pair code in :4.1 explains why a count of active units cannot settle locality and why a compact inscription needs its decoder. The starter bundle keeps these distinctions available without requiring a complete model of the representation. Select only the factors that affect the receiving question, as :16.1 permits. Preserve the representation and unit basis for each reading; factors of a source model and factors of its explanation concern different representations.
+Each rule asks whether at least *h* lights are on in a specified set *S*, for a whole number *h*. For *r* positions in *S*, the count ranges from `max(0, k + r − n)` to `min(k, r)`. At most `n − r` lights can be on outside. Ignore rules with constant answers.
 
-An assessment aimed at reconstruction error, robustness or the effect of a causal intervention may need other Characteristics directly. Use those Characteristics when they answer the question; retain a starter factor only when its reading contributes. The gain from the shared triple is a reusable starting vocabulary for code organization, use of units and explicit symbolic structure. It is not an exhaustive representation-quality model, and it supplies no universal thresholds or empirical claim that the factors are statistically independent. Add a needed factor under :4.3 while keeping the meanings of the factors already used.
+**Start with all positions together. For each remaining rule split each group into positions inside and outside its set. Leave a largest final group unrecorded.** If its size is *b*, wire the other `n − b` positions. Subtract their active count from *k*. This gives the count in the omitted group, which each rule includes in full or ignores. The splits take at most one membership test per position per rule. Verify that the chosen positions can be read together.
+
+**Could fewer readings suffice?** Suppose two omitted positions fell on opposite sides of a split. Turn on `h − 1` other lights inside that set and `k − h` others outside. The count bounds for a nonconstant rule ensure room on both sides. Turn on either omitted light. The recordings agree and the routes differ. So all omitted positions must belong to one group.
+
+If the designer learns the rule before wiring, a single nonconstant test splits the positions into just two groups. Record the smaller, using `min(r, n − r)` positions. To be equipped for whichever test comes first, allow the largest such minimum if you can choose the wiring then. Constant answers cost no readings.
+
+For the pair code, take “any light in 1–4” and “any light in 3–6”. Either rule known in advance needs four fixed positions. Together they split the panel into four pairs. Record, for instance, positions 1–6. **Six** are necessary even though only two lights are on. If the supplier can instead send both active addresses, the operator can also try a rule outside this family. That changes the operation at the source. Compare its cost and availability before changing the recorder.
+
+The supplier might send just the two verdicts. Together they tell us whether any light in 1–6 was on. Can we tell whether light 1 was on? A negative first answer rules it out. But “yes, no” fits both `{1,7}` and `{2,7}`.
+
+**Can I change the rule after recording individual positions?** For the same code a new nonconstant threshold works on *all* recordings exactly when its set keeps the omitted positions together. Splitting 7 from 8 can lose an answer. Yet on one recording you may know both are off. In general let *m* of the *b* omitted positions be on. If the new set contains *u* omitted positions, add between `max(0, m + u − b)` and `min(m,u)` to the observed count inside the set. Both ends are possible by filling outside or inside first. If the answers agree, use that answer. Otherwise the recording leaves this case open.
 
 #### C.2.7:4.2 - Non-collapse rules
 
@@ -135,39 +135,39 @@ What must the recipient distinguish, and which units and decoding rule are avail
 - which additional factor changes the intended comparison or use?
 
 #### C.2.7:14.2 - Review prompt
-Check whether the reported factors support the intended comparison. Do not infer unreported factors from one label without a relation that establishes them.
+Which comparison do the reported factors support? Can the same readings call for different inspections (§4.1)?
 
 #### C.2.7:14.3 - Cross-facet reminder
-Assurance readers should also watch for silent replacement of the source and use claims recovered through C.2.6, `AE`, or `CD` by representation talk.
+Check expression, closure, source and use on their own grounds (§4.2).
 
 ### C.2.7:15 - Extension and Migration Notes
 
 #### C.2.7:15.1 - Local extension rule
-Authors may add extra local factors, but each added factor should answer a distinct question rather than duplicating locality, sparsity, or symbolicity under another label.
+A new factor needs its own question. Test it under §18.2.
 
 #### C.2.7:15.2 - Migration from alias-heavy prose
-Aliases such as `EncodingBasis` should be unfolded into explicit factor dockings before they are relied upon for comparison, bridge claims, or downstream use.
+Expand aliases before comparisons, Bridge claims or later use (§16.3).
 
 #### C.2.7:15.3 - Boundary reminder
-`LanguageStateRepresentationFactorBundle` describes representational organization only. Admissible use, closure and source or interaction claims retain their own conditions and grounds.
+A change of code can leave the permitted use unchanged. Check its conditions (§17.2).
 ### C.2.7:16 - Factor-Bundle Publication Discipline
 
 #### C.2.7:16.1 - Minimal representation package
-A bundle claim should show the readings relevant to its stated use, using the starter factors and any declared additions. A partial bundle can suffice; identify an omitted or unresolved factor when it could change the comparison or continuation. An alias must not imply that an unreported reading is known.
+Show the relevant readings, including local additions. Identify gaps that could affect the comparison or next action. An alias must not imply that an unreported reading is known.
 
 #### C.2.7:16.2 - No hidden scalar rule
-Compact overlays such as "sparse-symbolic" are admissible only when they dock to the underlying factor bundle. No compact label may behave as a hidden master score for comparison, bridge comparison, or stage/progression talk.
+“Sparse-symbolic” may summarize identified readings. It cannot serve as a single score for ranking, Bridge comparison or progression.
 
 #### C.2.7:16.3 - Alias docking rule
-Local aliases such as `EncodingBasis` are admissible only when their docking to the bundle's factors is explicit and stable. If an alias compresses several factors, the compression should remain visible.
+Keep the mapping from a local alias to each factor it summarizes explicit and stable.
 
 ### C.2.7:17 - Factor Interaction and Cross-Facet Reading Rule
 
 #### C.2.7:17.1 - Interaction rule
-Representation factors may be related under a particular code or model. State that relation and its conditions before inferring one reading from another. Locality and active-unit fraction are distinct, as :4.1 shows. Publish the readings needed for the comparison; assess articulation independently under C.2.4.
+Before inferring one factor from another give the relation and the code or model conditions that justify it (§4.1).
 
 #### C.2.7:17.2 - Cross-facet non-substitution
-Representation talk must not silently replace `AE`, `CD`, or the source and use claims recovered through C.2.6. A symbolic account of a distributed code may be easier to read while leaving interpretation unclear, closure open or an operator acknowledgement still required.
+A symbolic account can still be unclear (C.2.4), leave a choice open (C.2.5) or require acknowledgement by an operator (C.2.6).
 
 #### C.2.7:17.3 - Bridge reminder
 If a representation shift matters in transport across contexts, note that the shift may alter what is preserved or salient. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
@@ -183,12 +183,12 @@ An assurance reader should ask:
 - has representation talk started to replace articulation, closure, or source and use claims.
 
 #### C.2.7:18.2 - Local extension test
-An additional factor is justified only if it captures a distinct representational question that cannot be reduced to locality, sparsity, or symbolicity. The extra factor should extend the bundle, not become a master factor.
+Does the proposed factor ask something the three existing factors cannot settle? Keep it distinct (§4.3).
 
 #### C.2.7:18.3 - Migration test for source terminology
 For a source term such as "symbolic", "distributed" or "encoding basis", retain its source-local meaning and scope. If an FPF comparison needs factor readings, establish which factors the source supports and leave the others unresolved. Mere citation of the source term needs no reconstruction into a complete bundle. Test any further cross-facet claim separately.
 
 #### C.2.7:18.4 - Bundle-comparison reminder
-Representation bundles may be compared across contexts only after the compared factors are explicit. If one context uses a compact local alias and another publishes the full factor bundle, require explicit docking before treating the two descriptions as commensurable.
+Compare across contexts only on identified factors. If one context uses an alias, recover its mapping before claiming comparability.
 
 ### C.2.7:End

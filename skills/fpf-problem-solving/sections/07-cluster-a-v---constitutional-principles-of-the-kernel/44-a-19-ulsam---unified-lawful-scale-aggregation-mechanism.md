@@ -4,7 +4,7 @@
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-`ULSAM.IntensionRef` identifies the `U.Mechanism` declaration in §4.1 under A.6.1. CHR resolves its optional fold_Γ? stage to the local Fold_Γ operation; the declaration supplies the meanings and application/binding rules below.
+**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, stop without folding. Make the actual contributors recoverable. A separate ContributorSet result is optional.
 
 ### A.19.ULSAM:0 - At a glance (didactic, informative)
 
@@ -14,41 +14,15 @@
 * **Non‑goals:** no scoring, no comparison, no selection, no “method catalog”, no hidden defaults, no hidden thresholds.
 * **P2W seam:** an A.15.2 baseline selects the fold, evidence policy and their editions. A.15.3 typed filling applies only to independently declared receiving positions under the CHR P2W hook. Fold arguments bind under §4.1; a planned value does not establish that binding.
 * **Failure mode:** tri‑state guard `GuardDecision := {pass|degrade|abstain}`; unknown/insufficient evidence never coerces to “pass”.
-* **Rule of thumb:** if you are about to “average/sum/roll up”, you probably need a ULSAM `Fold_Γ` stage (or a justified decision to *not* fold).
-
-**What this mechanism is.** `ULSAM` is the CHR mechanism that makes **aggregation explicit**: it performs a **Γ‑fold** over a set of **admitted measures**, producing an **aggregated measure** (and optionally a contributor surface) under **declared admissibility**.
-
-**Use this when** the receiving use needs an aggregate measure:
-- You want to “roll up” multiple measures into one measure (e.g., an overall reliability/assurance coordinate, a single aggregated risk measure, an aggregate score coordinate).
-- You need the fold to be **auditable** (what contributed; what was excluded by evidence/admissibility).
-- You need the fold to be **scale-lawful** (no ordinal arithmetic; no illegal mixing of units).
-- You need the fold to be **policy-bound and edition-stable** (replayability and pin traceability).
-
 **Choosing the fold.** If the law for the intended result or a required property is unresolved, use A.9 or reuse a sufficient domain result. When the result selects a fold, its law and conditions supply the basis for the fold reference; ULSAM still governs admission of the measures, scale lawfulness and the mechanism operation.
-
-**Where it sits in CHR.**
-- In the CHR suite protocol, ULSAM corresponds to the optional stage `fold_Γ?`, never hidden inside `score/compare/select`.
-
-**First useful move.** State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, stop without folding. Make the actual contributors recoverable; a separate ContributorSet result is optional.
 
 ### A.19.ULSAM:1 - Problem frame (normative)
 
-Within CHR, teams frequently need an **explicit aggregation step** (Γ‑fold) to produce an aggregated measure that is later consumed by comparison and/or selection. Without a dedicated mechanism boundary, aggregation tends to:
-- leak into scoring (“the score function also averages everything”),
-- leak into selection (“the selector silently computes a scalar”),
-- become an “implementation default” rather than a declared policy,
-- violate scale lawfulness (especially via ordinal arithmetic or unit-mixing),
-- become unauditable (“what got folded, and under what evidence posture?”).
+A team needs a total, risk measure or aggregate score for comparison or selection. An existing score may already conceal an average. A selector may silently add measures with different units or average ranks. Before using the resulting number, establish which measures contributed, which were excluded, and what rule and evidence justified combining them.
 
 ### A.19.ULSAM:2 - Problem (normative)
 
-How do we define an aggregation step that:
-1) is **explicit** (separate from scoring/comparison/selection),
-2) is **scale-lawful** and admissibility-gated (`CSLC` + `CG-Spec.SCP`),
-3) is **Γ‑fold-policy-bound** (`CG‑Spec.Γ_fold` or explicit override),
-4) is **evidence-gated** with tri‑state guards (no `unknown → 0/false` coercions),
-5) is **auditable** (editions, effective fold, contributor surface),
-6) preserves **kernel stability** while allowing SoTA evolution via wiring.
+How can a team change the aggregation method while keeping the CHR operation stable, separate from scoring and selection, and able to explain the result? It needs an explicit fold policy, admissible scales, recoverable contributors and a way to handle insufficient evidence.
 
 
 ### A.19.ULSAM:3 - Forces (normative)
@@ -64,13 +38,7 @@ How do we define an aggregation step that:
 
 ### A.19.ULSAM:4 - Solution (normative)
 
-ULSAM is the **canonical scale‑aggregation mechanism** in the CHR suite. It defines:
-* a stable **mechanism boundary** (`fold_Γ?` is a stage with its own operation and eligibility predicate),
-* a stable **SlotKind surface** (via the suite lexicon),
-* a **tri‑state admissibility guard** (fail‑closed on missing admissibility/evidence),
-* and an **audit minimum** (admitted set and membership basis, fold and policy editions, scope and window, evidence, contributors, result, and any relation used).
-
-Method semantics (“which aggregation family to use”) remain out of suite core: they belong in SoTA packs (`G.2`) and wiring‑only extension modules (`GPatternExtension` blocks), while ULSAM remains the stable mechanism boundary.
+Resolve the fold and policy editions. Use `FoldEligibility_Γ` to check the grouping, contributors, scales and evidence before applying `Fold_Γ`. Make the actual calculation recoverable under §4.1. Method families can come from `G.2` packs. Wiring extensions (`GPatternExtension`) cite the governing content.
 
 #### A.19.ULSAM:4.1 - Operation declaration (normative)
 
@@ -120,7 +88,7 @@ An argument's **bindingPredicate** holds when that application uses the resolved
 
 **ApplicationExtentRule.** The fold extends from use of its operands and rule through aggregate/contributor return or termination. The guard extends from proposal assessment through judgment or termination. An unfinished invocation has an open extent and no unreturned result binding. A time window qualifying the measures or a declared time-fold does not supply the occurrence interval of the calculation that processes them. Ordinary folding mathematics needs no asserted dated U.Work.
 
-For example, two separate lawful sums of admitted 2 kg and 3 kg measurements under the same fold, grouping and policy both return 5 kg, with contributor set {2 kg, 3 kg} if requested. Law 5 holds for both contents. The first and second operand-to-return episodes nevertheless supply different aggregate/contributor bindings. A copied pair (5 kg, {2 kg, 3 kg}) is not evidence of another performed sum; two descriptions of the first sum still describe one application.
+For example, sum the admitted masses of boxes A and B twice under the same grouping, fold and policy. Each sum returns 5 kg. If requested, both contributor sets identify the same entries, A at 2 kg and B at 3 kg (Law 5). The two calculations have distinct result bindings. A copy or a second description of the original return establishes no second calculation.
 
 * **LawSet** (minimum; explicit, scale‑lawful folding only):
   1. **No hidden aggregation:** any Γ‑fold MUST be explicit as `Fold_Γ` (no folding hidden inside `Score/Compare/Select`).
@@ -169,29 +137,17 @@ For example, two separate lawful sums of admitted 2 kg and 3 kg measurements und
 
 #### A.19.ULSAM:5.1 - Tell
 
-- What does the recipient need to know about the whole, and how do the proposed contributions determine that quantity? In CHR the optional aggregation stage `fold_Γ?` makes this operation explicit: if a pipeline wants folding, it invokes `ULSAM.Fold_Γ`; otherwise it skips the stage. Folding MUST NOT be smuggled into `USCM.Score`, `CPM.Compare`, or `SelectorMechanism.Select`.
-- For a `U.System` decision: ULSAM folds the admitted measures about the named System, under the declared grouping or membership basis and CG-Spec fold policy, only when that aggregate result is needed.
-- For a `U.Episteme` assessment: ULSAM folds the admitted evidential or measurement set about that episteme into an aggregate coordinate, using an aggregation model justified for that quantity and support dependence; reliability-like wording alone supplies no weakest-link law.
+For a `U.System`, what do the contributions establish about the whole under the declared membership and fold policy? For a `U.Episteme`, what model of the quantity and dependence between sources warrants the aggregation? Reliability-like wording alone supplies no weakest-link law. Before using either result for another comparison, test what it preserves (A.19.CHR:4.5.1).
 
 #### A.19.ULSAM:5.2 - Show
 
 **Does adding the reported counts answer the readiness question?**
-1. A CHR pipeline produces a set of admitted measures (post-`USCM` or directly from characteristic measures):
-   `MeasureSetSlot = {m₁, m₂, …, m_k}`.
-2. The team wants a single “readiness” measure `m_ready` to be used as an input to later comparison/selection.
-   Define the question this aggregate would answer and its acceptance or comparison use; a readiness label supplies no aggregation law.
-3. Before folding, answer:
-   - **Admissibility:** Is the fold admissible under `CGSpecSlot.SCP` (units/scale) and `CGSpecSlot.Γ_fold` (declared fold kinds)?
-   - **Evidence:** Is the evidence posture sufficient under `MinimalEvidence`? If not, do we `degrade` or `abstain`?
-   - **Policy identity:** What is the identity of the fold (which ΓFoldRef, which edition)?
-4. When those conditions hold, the application computes:
-   `Fold_Γ(MeasureSetSlot, CNSpecSlot, CGSpecSlot, GammaFoldSlot, MinimalEvidenceSlot?) → (AggregatedMeasureSlot, ContributorSetSlot?)`.
-   The audit records ΓFoldRef and makes the actual contributors recoverable, with the optional contributor output when needed. If no justified fold answers the readiness question, retain the separate measures and their criteria.
+A team has admitted measurements or scores. It wants one readiness measure for comparison or selection. What counts as ready, for which set and at what time? Identify the fold and edition, check the scale and admissibility rules, then apply the evidence policy (§4.1). Record the actual contributors or how to recover them. If no justified fold answers the question, keep the measures and their criteria separate.
 
 Suppose the dispatch supervisor asks how many parcels are ready at the cutoff. The two packing stations cover the complete dispatch, apply the same readiness criterion at that cutoff and report 18 and 12 ready parcels. Their checked lists identify disjoint parcels. The station counts are additive contributions to this dispatch total under the declared count scale and membership rule, so the supervisor can report 30 ready parcels. If three parcel identifiers occur on both lists and all other entries are distinct, the same question asks for 27.
 
 **Do the proposed contributions have a common basis for aggregation?**
-- A project tries to fold measures with different bearers, membership rules, scales, comparison bases, or reference planes. ULSAM first checks whether one admitted set and lawful fold can be stated. If the conclusion relies on an F.9 Bridge, kind relation, aggregation or membership relation, or plane relation, the project cites that obtaining relation and its loss. If a required relation is absent or unresolved, keep independently supported folds separate or abstain from the dependent fold.
+- Suppose the team wants to combine measures with different bearers, membership rules, scales, comparison bases, or reference planes. The team first checks whether one admitted set and lawful fold can be stated. If the conclusion relies on an F.9 Bridge, kind relation, aggregation or membership relation, or plane relation, the team cites that obtaining relation and its loss. If a required relation is absent or unresolved, keep independently supported folds separate or abstain from the dependent fold.
 
 ### A.19.ULSAM:6 - Bias-Annotation (informative)
 

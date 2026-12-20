@@ -7,7 +7,7 @@
 - [E.2.DA - Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)](03-e-2-da---evaluate-how-fpf-realizes-its-pillars.md) (279 lines) — Use E.2.DA when the object under improvement is an FPF-level object and the question is whether it realizes the E.2 Pillars adequately for a declared use. The object may be an FPF edition or release...
 - [E.3 - Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)](04-e-3---principle-taxonomy-precedence-and-agent-autonomy-profi.md) (181 lines) — When several provisions govern a decision, start with [the decision and the applicable provisions in §4.2](#e342---precedence-stack). Establish whether you can meet them together, which rule takes...
 - [E.4 - FPF Ecosystem Architecture: Framework Families, Products and DPF Suites](05-e-4---fpf-ecosystem-architecture-framework-families-products.md) (407 lines) — Type: Architectural (A)
-- [E.4.CM - Develop Connected Methods as Framework Contributions](06-e-4-cm---develop-connected-methods-as-framework-contribution.md) (506 lines) — Normativity: Normative
+- [E.4.CM - Develop Connected Methods as Framework Contributions](06-e-4-cm---develop-connected-methods-as-framework-contribution.md) (508 lines) — Normativity: Normative
 - [E.4.FPF - FPF Edition Assembly: Publication Forms, Carriers and Access Routes](07-e-4-fpf---fpf-edition-assembly-publication-forms-carriers-an.md) (343 lines) — Type: Architectural (A)
 - [E.4.PFAD - Principle-Framework Architecture Decision](08-e-4-pfad---principle-framework-architecture-decision.md) (530 lines) — Type: Architectural (A)
 - [E.4.DPF - Domain and Local Principle Frameworks: Whether and How to Author and Publish](09-e-4-dpf---domain-and-local-principle-frameworks-whether-and.md) (845 lines) — Type: Architectural (A)
@@ -32,7 +32,7 @@
 - [E.10.INT - Recovering What Interest or Curiosity Means Here](28-e-10-int---recovering-what-interest-or-curiosity-means-here.md) (174 lines) — Type: lexical and ontological precision restoration (E)
 - [E.10.DEV - Recovering What Development or Evolution Means in the Current Claim](29-e-10-dev---recovering-what-development-or-evolution-means-in.md) (231 lines) — Type: Part E precision-restoration pattern
 - [E.10.MOVE - Clarify Wording About Moves, Readiness and Trajectories](30-e-10-move---clarify-wording-about-moves-readiness-and-trajec.md) (391 lines) — Type: Part E precision-restoration pattern
-- [E.10.ARCH - Architecture for Recovering Ontological Meaning in Wording](31-e-10-arch---architecture-for-recovering-ontological-meaning.md) (451 lines) — Type: Architectural (E)
+- [E.10.ARCH - Architecture for Recovering Ontological Meaning in Wording](31-e-10-arch---architecture-for-recovering-ontological-meaning.md) (449 lines) — Type: Architectural (E)
 - [E.10.ROLE - Recover What “Role” Means in This Claim](32-e-10-role---recover-what-role-means-in-this-claim.md) (198 lines) — Type: Lexical and ontological precision restoration (E)
 - [E.10.P - Conceptual Prefixes policy & registry](33-e-10-p---conceptual-prefixes-policy-registry.md) (33 lines) — Intent. This compact, notation-neutral registry lists conceptual prefixes, the short labels that identify Core vocabularies and constructs in use. The minting policy governs the introduction of new...
 - [E.10.D1 - Recovering What “Context” Means in Use](34-e-10-d1---recovering-what-context-means-in-use.md) (177 lines) — Normativity: Normative when context carries meaning needed by an FPF claim; informative for quoted source wording and ordinary prose that already makes its meaning clear.
@@ -66,7 +66,7 @@
 - [E.21 - FPF Pattern-Quality Evaluation CharacteristicSpace](62-e-21---fpf-pattern-quality-evaluation-characteristicspace.md) (675 lines) — Use E.21 to evaluate the quality of an authored FPF pattern edition or bounded version for a named use. Its result can guide ordinary practitioner use or supply input to authoring, landing, release,...
 - [E.22 - Improvement-Oriented Quality Evaluation Question Framing](63-e-22---improvement-oriented-quality-evaluation-question-fram.md) (476 lines) — Use E.22 when a request such as “review this” leaves it unclear what the recipient needs to learn about an object version. A floor check, a search for further improvement and a check of applied...
 - [E.23 - Quality Improvement Loop Method](64-e-23---quality-improvement-loop-method.md) (654 lines) — Type: Method-description pattern
-- [E.23.CDI - Developing Capability for a Named Work Family](65-e-23-cdi---developing-capability-for-a-named-work-family.md) (251 lines) — Tech-name: WorkFamilyCapabilityDevelopmentMethod
+- [E.23.CDI - Developing Capability for a Named Work Family](65-e-23-cdi---developing-capability-for-a-named-work-family.md) (275 lines) — Tech-name: WorkFamilyCapabilityDevelopmentMethod
 - [E.23.CAE - Capability Access and Expression Differential Probe](66-e-23-cae---capability-access-and-expression-differential-pro.md) (299 lines) — Tech-name: CapabilityAccessAndExpressionDifferentialProbeMethod
 - [E.24 - U.Ontic and Ontic Introduction Discipline](67-e-24---u-ontic-and-ontic-introduction-discipline.md) (795 lines) — Type: Part E FPF authoring discipline pattern
 - [E.24.CD - Ontic Candidate Detection and First-Use Disposition](68-e-24-cd---ontic-candidate-detection-and-first-use-dispositio.md) (356 lines) — Type: Part E FPF authoring discipline pattern

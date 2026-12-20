@@ -102,11 +102,13 @@ When the rule supports a project-focus decision, give the grounds and result in 
 
 Keep any inquiry limitation or reason needed by the decision or its recipient in the same result; inactive inquiry adds no placeholder or omission account.
 
-Apply `C.11:4.2.4` to the current options. If the task accepts a set, `choose now` can retain several options. State what the comparison establishes about ties and incomparability and what remains uncertain. Choosing a problem can still leave its direct subject open. In that case name the next question. Use `reject current set` when the rule excludes every option.
+Apply `C.11:4.2.4` to the current options. Where a set is acceptable, `choose now` can retain several. Explain ties, incomparability and remaining uncertainty. If the chosen problem leaves its direct subject open, name the next question. For `reject current set` show how the rule excludes each option.
 
 Before choosing or rejecting, check that the current set is stable enough for the local choice. Could a feasible optional inquiry improve the decision or what the recipient could justifiably do with it? If the expected gain warrants the cost, use `probe again` and name the inquiry that fits the remaining budget. Use `reroute` when the question changes.
 
-If none of these results is warranted, return the comparison so far. For example, the team may have all the facts it needs to choose one project but lack agreement on which benefit takes priority. Identify the alternatives, the missing fact, priority or decision and who can settle it. The comparison remains open. If the set itself needs reframing, return to option formation.
+**What did the previous team rule out?** Find where their argument limits the options, the tests or the means of acting. Could all their findings stand even if a newly permitted method worked (C.39:4.3.5)? If the argument covers only proposals the supplier could generate, look for a permitted construction outside that family (C.40:4.2). Which limit has changed? Who can now alter the way proposals are generated or tested, and who may authorize that change?
+
+If no `ChoiceResult` is warranted, return the comparison so far. For example, the team may have all the facts it needs to choose one project but lack agreement on which benefit takes priority. Identify the alternatives, the missing fact, priority or decision and who can settle it. The comparison remains open. If the set itself needs reframing, return to option formation.
 
 Record a `ChoiceResult` only when the rule supports it. Show why it follows. Changing the selected problem, `OptionSet`, comparison or acceptance basis, direct-subject disposition, `ChoiceRule`, `ChoiceResult`, or receiving decision changes the identity-bearing claim content and therefore identifies another episteme even when the chooser remains the same. Another supporting item, evaluation, or publication does not reidentify the focus episteme unless claim content, `EntityOfConcern`, or effective scheme also changes.
 
@@ -286,17 +288,18 @@ Use `projectWorkOccurrenceRef` only for the identified project-work occurrence.
 
 #### A.15.6:4.6 - Apply work continuity rather than label or focus continuity
 
-Project-focus succession and actual-project Work continuity are different questions. A changed focus-defining claim, `EntityOfConcern`, or effective scheme identifies another C.2.1 episteme. It becomes another focus edition only through an obtaining `EpistemeEditionRelation` under the project-focus continuation rule in 4.0a; a same chooser or label is insufficient. Neither another focus episteme nor an edition relation continues or reidentifies performed Work. Conversely, one composite Work may continue under its declared A.15.1 policy while its focus episteme changes.
+A new focus can guide the same project Work. A change to the focus claims, `EntityOfConcern` or effective scheme identifies a new episteme. Section 4.0a gives the rule for recognizing another edition. Even an established `EpistemeEditionRelation` leaves the identity of the Work to A.15.1.
 
-For interrupted, resumed, split, merged or performer-changing project Work, recover the actual history and apply A.15.1's identity and Work-part rules. Use a continuity policy when the named use needs a boundary judgment:
+Recover the actual history. Use a continuity policy only for a remaining boundary question that matters to the receiving use.
 
-- performer or team replacement changes participation and A.13/F.6 bases but need not change parent-Work identity;
-- interruption and resumption may be episodes of one parent Work or later occurrences; establish their identities and the applicable part or locally declared resumption relation, using a continuity policy only for the remaining ambiguity;
-- split and merge require independently identified Works and the obtaining Work-part or other direct relations claimed; predecessor or successor wording needs its own governed predicate;
-- failed or terminated Work remains actual project Work even when its intended result is absent or adverse; and
-- continuous operations qualify as a project only when one finite composite Work first passes independent A.15.1 admission and obtaining work-parthood, then passes the five project-specific qualifications; any precise assignment-bound performer attribution is a separate later F.6 result.
+- After completion or termination, a fresh start belongs to a later Work occurrence. Both may be parts of a larger Work if each part relation holds (A.15.1:5.5).
+- After an interruption, establish whether the performances are episodes of one parent or separate occurrences. Ground each part or locally defined resumption relation.
+- A new performer changes participation and the A.13 and F.6 grounds. The parent Work may continue.
+- For a split or merge identify the Works independently. Establish the part relations or other direct links claimed, including the predicate for any claimed succession.
+- Failed or terminated project Work still took place. Its intended result can be missing or adverse.
+- To identify a project within continuous operations, find a finite composite passing A.15.1 with actual Work parts and all five tests in §4.1. Apply F.6 separately for precise assignment-bound attribution.
 
-The organization performing or coordinating project Work is a neighboring `U.System`. Organization, project-focus, DecisionSubject, or label continuity does not decide project-Work continuity.
+The coordinating or performing organization is a `U.System`. The same organization, chooser, `DecisionSubject`, focus or label can recur across projects.
 
 #### A.15.6:4.7 - Use the recovered subject and stop
 
@@ -328,35 +331,20 @@ Apply section 4.2 to the process question. `BearingDiagnosisMethod-4` is the reu
 
 Expected and actual results remain apart. A vibration target in the plan is intended. A pump Transformation, production result, evaluation episteme, delivery, acceptance, and later use each need their own pattern and facts. If result wording hides the relation, apply A.6.P.WMR and return its one applicable outcome. Whole-project roll-up requires an obtaining Work-part basis and one policy for the stated relation and measure.
 
-After the project completes, `PumpingRunWork-8` is separate Work unless an obtaining Work-part relation says otherwise. Likewise, controller-production and pump-test transformation-flow structures remain independent. Select an E.18.NET network only when the engineering question needs both and the required cross-boundary relation occurrences obtain. The selected network has its own A.22 structure identity.
+Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has ended. Even with the same crew and pump, the run is later Work (§4.6). The controller production and pump test also have distinct transformation-flow structures. Select an E.18.NET network with its own A.22 identity when their connection matters and the cross-boundary relations hold.
 
 **Receiving decisions.** A cost question requires the resource-use facts and accounting rule in addition to Work parthood; this case supplies no cost ledger, so the total remains open. To improve diagnosis across upgrades, the team compares outcomes of independently grounded `BearingDiagnosisMethod-4` enactments under the same diagnosis criterion. To decide whether PumpUnit-3 may return to service, it applies the pump case's acceptance and release conditions. If the final vibration test fails, that last use remains blocked while the performed upgrade and diagnosis observations remain available. Repair is planned from the failed condition; the failure does not erase earlier Work or establish a new Work-part relation.
 
-**Construction case: bricks become a wall.** Vasya performs one bounded wall-building occurrence. For the project question, the stipulated full A.15.1:4.1 basis admits that occurrence as composite `U.Work`; its independently admitted parts and obtaining Work-part relations support the project qualifications in section 4.1. Keep the intended wall description, resources, completion condition, and any actual-change, identity-inception, or completion claim separate.
+**Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-For the process question, select the repeatable bricklaying `U.Method`; use an A.22-selected `U.Structure` only when its four discriminators make method-side organization matter, or `TransformationFlowStructure` when transformation-flow organization matters. Vasya's Work supports an enactment observation only when A.15.1 states that it enacts the Method. A declared operation application instead needs its A.6.1 declaration and typed binding.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. Start the process inquiry with the reusable Method. When its organization matters, use §4.2 to select a method-side structure under A.22 or a transformation-flow structure, according to the question. For each observation of practice, establish actual enactment under A.15.1 or the declared operation and typed application bindings under A.6.1, as the claim requires.
 
-For the case question, follow the subject named by closure: pre-existing bricks or other continuing materials for actual A.3.4 changes, a production or identity-inception claim while the wall comes to exist, or the continuing wall only after inception. Do not give a not-yet-existing wall a transformation history. These are related project, process, and case subjects, not three kinds of one object.
+* **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
+* **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner actually mastered separately.
+* **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
-**Medicine case: a patient episode.** Consider a hospital improvement initiative whose composite occurrence passes the full A.15.1:4.1 test and whose independently admitted Work parts are connected by obtaining Work-part relations. It introduces and evaluates a new care arrangement; apply section 4.1's five tests to qualify it as project Work.
-
-The clinical-pathway concern selects `U.Method`, an A.22-selected `U.Structure` only when its four discriminators make care-method organization change the next action, or `TransformationFlowStructure` when the question concerns care-flow organization. Evaluation across Work occurrences uses only occurrences for which A.15.1 states the enacted Method, or for which a declared A.6.1 operation and typed application binding support the observed fact.
-
-One patient's changing condition is the case concern only when that is what the claim asserts; diagnostic claims, treatment Work, evidence, and decisions remain separate subjects and relations. The improvement plan, care team, patient record, and performed clinical Work likewise retain their own identities.
-
-**Learning case: a course redesign.** The finite redesign effort is composite project Work when its occurrence passes the full A.15.1:4.1 admission test and section 4.1's project qualifications, with independently admitted parts and obtaining Work-part relations.
-
-The teaching `U.Method`, an A.22-selected `U.Structure` used only when its four discriminators make teaching-method organization change the next action, and `TransformationFlowStructure` for learning-flow organization are distinct possible process subjects tested across cohorts.
-
-One learner's changing mastery is a case concern only for claims about that learner or condition. Use C.2.1 and E.24.PUB to distinguish the epistemes and publications encountered through a syllabus, progress card, and course dashboard; none is the performed redesign, teaching Method, structure, or learner.
-
-**Research case: an experimental materials campaign.** The finite campaign prepares alloy specimens, performs load tests, and analyzes measurements. Admit its composite occurrence under the full A.15.1:4.1 test, then assert the grounded relations to independently admitted preparation, testing and analysis Work parts and apply section 4.1's five project qualifications.
-
-Identify the reusable experimental `U.Method` separately from the protocol episteme; the latter is a MethodDescription only under A.3.2. The selected preparation-test-analysis organization is a transformation-flow structure only when that organization changes the research decision. Each specimen remains the affected referent followed through preparation and testing. Identify the claim-bearing epistemes under C.2.1, keeping the hypothesis, preregistration claims and measurement results distinguishable. Use E.24.PUB to identify their expression and publication uses, including the article. A surprising measurement becomes a Problem only when the C.22.PFR condition and applicability relations obtain.
-
-Project progress, protocol improvement, specimen history, result interpretation and publication can therefore change independently.
-
-A grounded result that rejects the proposed alloy hypothesis can meet the research acceptance criteria. If the campaign informs a product or creator-capability decision, assess that contribution separately; it establishes neither a usable product nor the capability itself.
+**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which one does the next decision require?
 
 **Situation-wording contrast.** The Plain word *situation* does not select one common kind.
 
@@ -430,9 +418,9 @@ A team can name the temporary work, its local subject and intended result, the p
 
 ### A.15.6:10 - Rationale
 
-Admit actual project Work through the full A.15.1:4.1 test for the same candidate occurrence, with every actual performer's A.13 core and any conditionally required profile. Independently grounded common construction and Work-specific facts support membership; typed enactment, containment and Work-part assertions follow under their own predicates. Use F.6 afterward for any precise assignment-bound attribution. Add an episode, continuity or aggregation claim only when the project use needs it. A short project account may omit assignment identifiers or further valid boundaries its receiving claim does not use.
+One plan can fit no attempt, a failed attempt or two separate attempts. Start with what happened (§4.1). Apply A.15.1:4.1, including common construction and each performer's A.13 grounds. The five project tests qualify that same Work. Its plans, performing organizations, Transformations and descriptions retain their own identities.
 
-State resource use, Work-to-referent facts, change, production, evaluation, delivery, acceptance and later result use as separate claims, each under its predicate and case basis. The five project-specific tests qualify that admitted Work. This preserves the performed whole's identity while keeping its plans, performing organizations, Transformations and descriptions distinguishable.
+Ground enactment, containment and Work parts separately. Then use F.6 for attribution under a specific assignment. Include assignment identifiers, further boundaries, episodes, continuity or aggregation as the claim requires. Resource use, changes, production, evaluation, delivery, acceptance, later use and other Work-to-referent claims each need their own grounds.
 
 Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
 

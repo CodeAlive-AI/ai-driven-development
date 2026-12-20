@@ -10,25 +10,15 @@
 
 **What this buys.** Working-Model relations stay readable, while an elected assurance branch supplies the right inspectable account without changing the relation kind.
 
-**Not this pattern when.** Not this pattern when a relation claim is sufficient and no publication choice or requirement elects this assurance profile. Also not this pattern when the question is how to construct the trace (`C.13`), which mereology relation kind is intended (`A.14`), whether a whole must be reidentified (`B.2`), or whether a candidate name deserves durable U-kindhood (`E.24.UK`).
+**Ordinary boundary.** Stop with a sufficient relation claim where no profile is elected. Use `C.13` to construct a trace, `A.14` to distinguish mereological relations, `B.2` to reidentify a whole and `E.24.UK` to consider durable U-kindhood.
 
-> **One‑line summary.**
-> CT2R-LOG keeps **ComponentOf**, ordinary belongs-to sentences, **PortionOf**, and **AspectOf** readable while respecting their different relation kinds. When this assurance profile is elected, structural parthood uses its applicable construction account; collection belonging uses a current `C.13 set` trace. The relation pattern supplies the conditions for each relation, including any separately claimed parthood.
+> **One‑line summary.** State the relation the reader needs. For covered claims let the reader follow each assertion to the grounds required for that kind of relation (§4).
 
 ### B.3.5:1 - Intent
 
 *Keep **Working-Model** relations readable and, when this profile is elected, connect each covered assertion to inspectable grounding and a declared validation posture.*
 
-**What you get (manager/engineer view).**
- The same relations (e.g., **ComponentOf**) remain the **public relation vocabulary**.
-
-**What changes when the profile is elected (auditor/ontologist view).**
-* Each covered published edge carries two additional commitments:
-
-  1. **`tv:groundedBy`** → points to the support required by the relation's branch: the applicable `sum` or `slice` trace for structural parthood, one current `C.13 set` trace for the collection's belongs-to relation, or an admissible argument or evidence object for another permitted claim.
-  2. **`validationMode ∈ {axiomatic, inferential, postulate}`** → declares how the author justifies the assertion.
-
-The pattern that defines the relation decides when it obtains. CT2R-LOG records the branch-specific support link and declared assurance posture. An optional `tv:AliasOf` declaration resolves a local relation label to its accepted Tech designation under E.10 and Lang-CHR.
+Engineers can keep using the same relation names, such as **ComponentOf**. For each covered assertion the reviewer can inspect the grounds through `tv:groundedBy` and see which kind of justification the author declares through `tv:validationMode`. The pattern that defines the relation decides when it obtains. An optional `tv:AliasOf` declaration resolves a local designation to its accepted Tech designation (§5).
 
 ### B.3.5:2 - Problem Frame
 
@@ -38,7 +28,7 @@ B.3.5 exists where a readable Working-Model relation must remain usable by pract
 
 Working-Model relations such as **ComponentOf** and an ordinary belongs-to sentence are easy to use but not self-justifying. Their declarations alone do not show which participants and occurrences obtain, which rule defines the relation, or what identifies the whole or collection. Conversely, exposing construction traces everywhere makes the graph unreadable to non-specialists.
 
-**We need**: a stable **public relation layer** for relations and, where this profile is elected, a required, **reconstructible** **grounding channel** plus a visible **validation intent** that downstream assurance can reason about. The relation layer does not depend on electing the profile.
+Keep the statement usable on its own. For each covered claim make its grounds and the author’s justification recoverable.
 
 ### B.3.5:3.1 - Forces
 
@@ -76,12 +66,18 @@ The applicable branch above selects the allowed modes and grounding targets. The
 
 > **Relation, grounding, and assurance.**
 > **Published relation claim:** `:PumpA ut:ComponentOf :Skid12`. Assess its expression properties under C.2.3 when that assessment matters to the use.
-> **Grounding account:** the assertion links to `:trace_Γm_sum_456`, a C.2.1 episteme about the construction facts.
+> **Grounding account:** the assertion links to `:trace_Γₘ_sum_456`, a C.2.1 episteme about the construction facts.
 > **Assurance posture:** `tv:validationMode=axiomatic` is the author's declaration. B.3.3 assesses the grounding for the receiving claim and use; a level is published only through an applicable justified profile. The declaration does not alter formality or establish empirical adequacy.
 
 #### B.3.5:4.1 - Inspect correspondence to a target kind or logical representation
 
 When a constructive trace, Working-Model relation and target kind or logical representation must be used together, state the question and the direction of the inference. Consider the permitted source arrangements that a target description can represent. If it describes two different arrangements alike, see whether that difference could change the required answer. A dated entry certifying the installation of a pump of an approved class can establish that class for the installation. If it omits the unit identifier, several individual pumps may still fit the entry. For a claim about that unit, find its binding to the installation or give the narrower conclusion. A difference lost in the mapping can be immaterial to another question. An argument covering the relevant arrangements settles whether the inference holds.
+
+**Can the next developer reuse a trial after changing one operation?** If an argument covers every method in a family, establish that the revised method still qualifies and the trial conditions fall within its scope. A register of candidates (G.5) alone supplies no such argument. For a prediction from a particular run, follow the answer to what produced it.
+
+For example, both versions of a method prescribe a fallback on timeout. Only the fallback changes. Predict what the revised method would have returned on the old input with the same external replies and timing. The former trial returned 10. The primary service might have answered in time, or the old fallback might have supplied the same 10. One description of the old method and its family, even with the final answer, fits both histories. In the first, the answer carries over if the same request and timely reply still determine it. In the second, find what the new fallback would return. If the two histories lead to different predictions, seek the old timing and source. Protect the opportunity to test the new fallback if the present choice needs it (B.3.4:4). A new run alone cannot identify the earlier path.
+
+**Back to the relation claim.** Distinguish inclusion in a collection, `methodPartOf` in a reusable Method (B.1.5), and what a performer actually did (A.15.1). A Method can include a submethod that a performer skips on a particular input. Even an invocation may leave the answer unaffected. Establish the dependence needed for the prediction (B.1.5.CM §4.1). Under this profile the collection’s `set` trace serves the inclusion claim. Keep submethods and their performances out of structural component trees (A.14).
 
 The optional block records the correspondence and its limits. Use `A.22.CGUS` for a remaining question about potential continuations and their conditions.
 
@@ -133,13 +129,13 @@ Evidence linkage remains with B.3 evidence and assurance subject patterns; proof
   When distinct local meanings require a semantic correspondence, use F.9; matching words alone leave that correspondence unresolved.
 
 * **Grounding (per‑edge).**
- When this profile is elected for structural parthood, `tv:groundedBy` points to the applicable current C.2.1 construction trace and `validationMode=axiomatic`. When elected for collection belonging, it points to one current `C.13 set` trace under the collection's own rule and also uses `validationMode=axiomatic`. Other epistemic or constitutive claims may use a logical argument or evidence object under their permitted mode. Every target lets a reviewer inspect the assertion's basis.
+ `tv:groundedBy` points from the assertion to the account required for its branch (§4, S‑3). A reviewer must be able to inspect the basis of this particular claim.
 
 * **Trace family.**
   `Γ_m.sum`, `Γ_m.set`, and `Γ_m.slice` are the C.13 forms used by the covered branches. `sum` and `slice` report structural-parthood constructions; `set` reports an already grounded collection and the belongs-to occurrences established under its own rule. Temporal and workflow claims retain their own patterns.
 
 * **Validation flag.**
- `tv:validationMode ∈ {postulate, inferential, axiomatic}` is required on every claim covered by this elected profile. Structural parthood and collection belonging use `axiomatic` with their branch-specific current trace. A relation outside the profile has no B.3.5 field obligation.
+ `tv:validationMode` states the author’s basis under §4. Only covered claims require it.
 
 ### B.3.5:6 - Archetypal Grounding - Running example
 
@@ -183,12 +179,8 @@ Begin with what the recipient must learn from the relation account.
 
 1. **State or choose the relation.** Work from the question to the relevant participants, their relation and its conditions. Say, for example, “Impeller ComponentOf Pump” for an assembly claim, or “Vehicle 12 belongs to Fleet North under its registration rule” for an enrolment claim. Establish the asserted relation under its defining rule. For a broader conclusion, explain how the required assertions combine. When the supported readable claim completes the commission and the profile has not been elected, publish it directly.
 
-2. **When CT2R-LOG is elected, attach `tv:groundedBy`**:
-
-   * Structural parthood → the applicable current construction trace and `validationMode=axiomatic`.
-   * Collection belonging under the collection's own rule → one current `C.13 set` trace and `validationMode=axiomatic`.
-   * Another permitted epistemic or constitutive claim → the evidence object, argument or qualifying C.13 account used, with its corresponding mode from :4.
-3. **Declare the selected `tv:validationMode`** for every covered claim.
+2. **Attach `tv:groundedBy`** for each assertion covered by CT2R-LOG. Select the account by relation kind (§4, S‑3).
+3. **Declare the selected `tv:validationMode`** for each such assertion.
 
 
 > The public graph retains its relation vocabulary. For each assertion covered by the profile, a reviewer can follow the grounding reference to its construction or evidence account.
@@ -196,7 +188,7 @@ Begin with what the recipient must learn from the relation account.
 ### B.3.5:8 - Compatibility & cross‑references
 
 * **B.3 and the proof or mathematical pattern.** CT2R-LOG makes the relied-on construction or support account inspectable; B.3 judges its contribution to the assurance claim. State the logic and proof basis when a formal conclusion is used.
-* **B.3.3 (Assurance subtypes and levels).** The declared `validationMode` and `tv:groundedBy` account contribute only what they establish for the receiving assurance claim. They do not compute a universal L0–L2 progression; a published level requires an applicable justified profile.
+* **B.3.3 (Assurance subtypes and levels).** Assess what the cited grounds establish. To endorse an assurance level, justify the profile and show how the evidence meets its criteria. Reporting a past assignment requires its own grounds.
 * **B.3.4 (Evidence ageing and currentness).** A relation assertion, its construction-trace episteme, and the warrants or evidence used for it retain their own editions and currentness. `validationMode=axiomatic` does not freeze a trace or make described world-side facts timeless; changed participants, relations, rules, or identity conditions require reinspection.
 
 ### B.3.5:9 - Rule‑set — CT2R‑LOG (conceptual, human‑first)
@@ -205,29 +197,24 @@ Begin with what the recipient must learn from the relation account.
 
 #### B.3.5:9.1 - Vocabulary and meanings in this pattern
 
-* **Working-Model relation.** A human-oriented relation statement using a public name such as `ut:ComponentOf`, `ut:PortionOf`, or `ut:AspectOf`, or an ordinary sentence such as “this edition belongs to this product series.” It is the canonical public layer for readers; the relation's defining pattern keeps the relation meaning fixed.
+* **Working-Model relation.** Use a public relation name (§5) or an ordinary sentence such as “this edition belongs to this product series.” Its defining pattern supplies the meaning in either form.
 
 * **Assurance Layer.** Within the branch requirements, an author may combine these grounding contributions:
 
   * **Constructive** grounding: an inspectable account in one of the three C.13 forms (`Γ_m.sum | Γ_m.set | Γ_m.slice`). It names independently grounded participants, direct relation occurrences, the applicable construction rule, and identity or reidentification conditions. No formal notation is required, and the account does not create the relation it reports.
   * **Logical** grounding: a *reasoned* chain (think KD‑CAL style arguments) that shows why the relation follows from stated premises.
   * **Mapping** grounding: support for interpreting a relation designation or for a claimed correspondence between meanings. E.10/F.18 govern a same-meaning alias; F.9 governs a required correspondence between distinct local meanings.
-    These contributions can be combined. Mapping supports interpretation or cross-context use; the assertion needs the construction account, argument or evidence required by its branch in :4.
+    Combine these contributions where needed. A mapping helps interpret the claim. Keep the grounds for the assertion itself (§4).
 
 * **Empirical Validation.** Observations and calibration results support claims about the relation under the applicable conditions. Assess their contribution under B.3.
 
 * **Grounding vocabulary (`tv:`).**
 
   * `tv:AliasOf` — links a local relation designation to the accepted Tech designation of that same relation under :5.
-  * `tv:groundedBy` — links the covered assertion to the **author’s grounding account** required by its branch in :4. Interpretation or correspondence support may accompany that account; it cannot replace the branch’s required basis for the asserted relation. When a construction trace is recorded, it is a C.2.1 episteme with its own edition and currentness.
+  * `tv:groundedBy` links the assertion to the account required in §4. A construction trace is a C.2.1 episteme with its own edition and currentness.
     The `tv:` namespace is part of the Core conceptual lexicon; it is **notation‑agnostic** and **tool‑agnostic**.
 
-* **`tv:validationMode ∈ {postulate, inferential, axiomatic}`.** A **declaration by the author** of the *justification posture* for a relation instance:
-  *postulate* — a pragmatic working claim;
-  *inferential* — a reasoned consequence;
-  *axiomatic* — the author declares that a constructive account is the assurance basis for this assertion. Assess that account under the relation's conditions and its receiving use.
-
-> Use these terms consistently across notations; their meanings do not depend on one notation or execution environment.
+* **`tv:validationMode`** declares which basis the author uses (§4). The meanings of the three modes hold across notations and execution environments.
 
 #### B.3.5:9.2 - Normative rules (MUST/SHALL clauses for thinking‑and‑writing)
 
@@ -251,11 +238,7 @@ For every relation instance covered by an elected B.3.5 profile, the author **MU
 * **S‑3.e Collection belonging.** A covered belongs-to assertion uses the rule defined for that collection and requires `validationMode=axiomatic` and one current C.13 `set` trace. The trace reports already established belonging and collection identity. A logical argument or evidence object may support the inclusion decision separately, but neither substitutes for the elected set trace, turns belonging into parthood, or prohibits a separately grounded part claim.
 
 **S-4 (Relation-kind sense-making).**
-* For structural `ComponentOf`, `PortionOf`, and `AspectOf` claims, the elected profile requires the applicable current construction account and `validationMode=axiomatic`.
-
-* For collection belonging, the elected profile requires one current `C.13 set` trace and `validationMode=axiomatic`. The collection's own rule decides whether the occurrence obtains.
-
-* For other epistemic or constitutive links, constructive grounding remains optional and the branch may prefer inferential or postulate reasoning with empirical cues.
+Apply S‑3.d and S‑3.e according to the relation asserted. For other permitted epistemic or constitutive links a construction account is optional. Use the applicable basis in S‑3.a–c.
 
 **S‑5 (Order and time do not establish parthood).**
 Execution order, parallelism or interval inclusion alone **SHALL NOT** establish a part-whole relation. State Method composition under B.1.5 and temporal facts under C.27; use B.1.4 when those recovered relations must be aggregated. Independently established A.15.1 Work-part relations and A.14 proper-phase relations for unchanged non-Work carriers remain admissible under their own rules.
@@ -278,18 +261,12 @@ Core prose **MUST NOT** introduce CI/CD terms, file formats, APIs, or machine‑
   Any machinery that *executes* checks; any binding to specific notations; any process/workflow mechanics; any discussion of file formats. (Those belong to tooling publications, pedagogy publications, and companion records; they SHALL NOT be imported by the Conceptual Core.)
 
 * **Edge placements.**
-  Choose the contribution for the question: resolve a same-meaning alias under E.10/F.18; use **Mapping** under F.9 for a required correspondence between distinct local meanings; use **Logical** grounding for an inference from premises and **Constructive** grounding for an account of a whole from its parts. Combine contributions when needed, retaining the claim support required by the elected branch, including its structural-parthood or collection-belonging trace.
+  For an alias use E.10/F.18. For distinct local meanings use F.9. Choose the contributions in §9.1 while retaining the grounds required by S‑3, including the relevant trace for structural parthood or collection belonging.
 
 #### B.3.5:9.4 - Author’s working moves
 
 **M‑1.** Identify the decision and state the relation it needs in Working-Model form. If the choice is yours, vary how the participant belongs to a collection, fits an assembly or contributes to an action as relevant. Select the relation whose difference changes the answer. Where the decision depends on several relations, follow them back to that decision.
-**M‑2.** Establish which covered assertions require this profile under the publication choice or requirement. For each of those assertions, select the grounding branch and its `validationMode`. Use an adequate readable claim directly where no profile is elected.
-
-* For a permitted exploratory claim, choose **postulate**, link its empirical support, and state scope plus challenge cues.
-* For a permitted conclusion from known statements, choose **inferential** and link the followable argument.
-* For structural parthood covered by the profile, choose **axiomatic** and link the applicable current construction account.
-* For collection belonging covered by the profile, choose **axiomatic** and link one current `C.13 set` trace that reports the already established relation under the collection's own rule.
-* For another permitted epistemic or constitutive claim whose chosen basis is a qualifying C.13 account, choose **axiomatic** and link that account.
+**M‑2.** Establish which assertions the publication choice or requirement covers. For each, select its grounds and mode together (§4, S‑3). Can a reviewer inspect the right occurrence, rule and participants? Use an adequate readable claim directly where no profile is elected.
 
 **M‑3.** When an alternative designation helps readers, link that designation through `tv:AliasOf` to the accepted Tech designation of the same relation. State its local use and cite the definition; apply :5 when the meaning or participant order differs.
 **M‑4.** When the arrangement of work affects the claim, distinguish the operations prescribed by the Method from the performances that made up the actual job. If assembly used two parallel lines, establish how their work contributed to the assembly and which relations obtain between the assembled parts when the decision needs them.
@@ -335,10 +312,9 @@ Core prose **MUST NOT** introduce CI/CD terms, file formats, APIs, or machine‑
 
 **Benefits**
 
-* **Cognitive clarity for authors and readers.** Working-Model relations remain canonical while assurance accounts stay beneath them. Every claim covered by the elected profile carries only its branch-specific support account; ordinary claims remain lightweight. CT2R preserves an inspectable assurance account while keeping collection belonging, constructive parthood, and order or temporal relations distinct. Order and time may organize a structure without establishing parthood.
-* **Use-specific assurance without tooling commitments.** Teams choose the grounding that the relation's elected branch and receiving claim require. The declared modes distinguish justification postures; they are not an ascending scale of empirical confidence.
-* **Mapping fit.** Inspect the mapping and its losses before relying on a composed claim. Its limitations can qualify, narrow or block that conclusion; a quantitative effect requires the declared receiving model.
-* **Distinct relation kinds.** Distinguish collection belonging, parthood, Method composition and temporal relations by their rules. Their separate meanings can coexist in one inspected account without inferring one relation from another.
+* **Readable claims.** Engineers can follow the relation without reconstructing every assurance argument. Reviewers can inspect the support for covered claims.
+* **Distinct relation kinds.** One account can show collection belonging, parthood, Method composition and timing together. Each keeps its own grounds.
+* **Mapping fit.** A lost distinction can limit or block a conclusion. Any quantitative effect needs a justified receiving model.
 
 **Trade‑offs & mitigations**
 
@@ -355,11 +331,7 @@ CT2R-LOG puts a readable, task-appropriate relation claim first in the published
 `tv:AliasOf` connects designations so a reader can recover which relation an expression names. `tv:groundedBy` connects a covered assertion to the account supporting that assertion. An agreed glossary meaning can remain stable while a component is removed and the earlier construction account ceases to support the current claim. Conversely, a changed glossary can require a new interpretation while the physical assembly stays unchanged. Keeping these subjects distinct tells the author what to re-examine. Both links can be expressed in prose or another suitable notation.
 
 **14.3 Why a triad of `validationMode`?**
-The triad **{postulate, inferential, axiomatic}** distinguishes permitted justification postures, not stages of formality or increasing confidence. The relation kind and elected profile determine which posture and support are appropriate for the receiving claim and use. A sufficient calibration account in a branch permitting `postulate` needs no mode promotion; an elected structural-parthood or collection-belonging claim requires its respective current construction trace.
-
-Where a load-bearing claim needs stronger proof or an empirical check, select that contribution for the assurance gap it can resolve, not to advance through the three labels.
-
-The mode declaration changes neither the canonical relation nor the strength of its support.
+The three modes direct attention to different grounds. A sufficient calibration in a branch permitting `postulate` needs no promotion. A covered collection claim requires its current `set` trace even with strong empirical support. Strengthen a weak premise with the proof or observation it needs. Changing a mode alone leaves the relation and the strength of its support unchanged.
 
 **14.4 Why recover parthood independently of order and time?**
 Order and temporal coverage answer different questions from parthood. A chronology or diagram supplies no part relation by itself. A.15.1 can independently establish a Work temporal part, and A.14 a proper temporal phase of an unchanged non-Work carrier. Preserve those relations alongside the applicable Method and temporal claims; B.1.4 aggregates only the relations recovered.
@@ -370,7 +342,7 @@ The three C.13 forms—**sum, set, slice**—are sufficient to report the recurr
 A truthful account carries participants, direct relation occurrences, the applicable rule, and identity or reidentification conditions: the same inputs under another assembly can form another whole, while a permitted replacement can preserve one whole.
 
 **14.6 Why mental obligations rather than process mandates?**
-These obligations govern how a relation claim is justified and published: declare a permitted mode for an elected profile, supply the branch's required support, and keep order and temporal claims distinct from parthood. A tool can help inspect that account; its successful execution does not replace the relation's grounds. The requirements concern the claim's justification, not attainment of an axiomatic strength level.
+A tool may construct or check the grounds. What does its result establish about the particular relation? A successful run might establish only that the account can be read. For covered assertions the author must still declare the applicable mode and supply the grounds required by that branch.
 
 ### B.3.5:14.7 - SoTA-Echoing
 
@@ -383,9 +355,7 @@ The assurance profile uses the following contributions. The W3C recommendations 
 | NIST's [Digital Thread for Manufacturing](https://www.nist.gov/programs-projects/digital-thread-manufacturing) programme | **Adapt** traceable model-based information, validation, and conformance across engineering, manufacturing, and quality. **Reject** a shared model, thread, exchange, or passing syntax check as proof of a world-side relation. | `tv:groundedBy`, the trace-family rule, and the two worked cases keep the support account versioned and inspectable while the relation and its own rule decide what obtains; a trace or evidence item creates neither the relation nor its identity. |
 | [SKOS / SKOS-XL (W3C, 2009)](https://www.w3.org/TR/skos-reference/#xl-label-relations) and [OWL 2 Direct Semantics (W3C, 2012)](https://www.w3.org/TR/owl2-direct-semantics/#Object_Property_Expression_Axioms) | **Adopt** the distinction between labels, relations between labels, and the relations they designate. OWL distinguishes equal property extensions from inverse properties with reversed participants. **Adapt** a directed local alias under E.10; neither a generic SKOS-XL label relation nor property equivalence supplies that declaration’s complete meaning. | :5 defines designation endpoints, local use and participant positions. The assembly-glossary case shows why changing the label’s meaning and changing the assembly require different reconsideration. |
 
-B.3.5 starts with a readable relation and adds the branch-specific account when the publication elects the profile. Keep the assertion and its support current under their applicable relation and assurance rules.
-
-Reconsider the affected assertion when its member, rule, trace, or evidence changes. Use the applicable relation and assurance rules when their editions change.
+When participants, rules, traces or evidence change, reconsider the affected assertion under the applicable editions of the relation and assurance rules.
 
 ### B.3.5:15 - Relations
 

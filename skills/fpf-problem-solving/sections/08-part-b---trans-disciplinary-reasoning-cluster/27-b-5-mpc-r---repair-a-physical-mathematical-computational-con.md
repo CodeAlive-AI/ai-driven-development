@@ -70,13 +70,15 @@ Keep a common premise visible across different contributions. An analytical calc
 
 #### B.5.MPC.R:4.3 - Locate the incompatibility without guessing its cause
 
-Work a small instance or derive a consequence that distinguishes the competing accounts. If a command is outside the admitted range, its value and range establish that incompatibility. If two physical inputs produce the same represented data but require different answers, exhibit those two inputs and their common representation.
+Derive a consequence that distinguishes the accounts. A value outside the admitted range rules out that command. A value within range can still have the wrong unit or origin (§5.4). Two physical inputs that produce identical data but need different answers expose a limit of inference.
 
-When several explanations remain, compare what each would require you to change. A motion discrepancy might come from calibration, a retained command or an incorrectly interpreted position. Recover an available observation that distinguishes those accounts, or choose a worthwhile further observation through C.11.DUA. An investigation is unnecessary when a sufficient bound or conditional answer settles the decision.
+**Can I use the reason for the ambiguity to design a measurement?** For each answer that matters, work out which readings it could produce. Keep the instrument settings at which conflicting answers cannot give the same reading (§5.2). Allow for error and check what the recipient would actually receive. An instrument may separate the readings and its report merge them again.
+
+If several actions are acceptable, look for one that works throughout each group left open by a report (B.5.MPC:4.3). A sufficient bound can end the inquiry. Otherwise compare the cost of obtaining another observation with what it could change (C.11.DUA).
 
 Account for what the observation does. Identify which processes continue during measurement or debugging, which input remains applied and which state is changed by the probe. Use A.3.3 for the state and C.16 for the measurement relation when that construction is unresolved.
 
-A mathematical account may support several physical interpretations. Compare their additional physical assumptions and the observations or interventions that distinguish them. Retain an unresolved difference when the available observations do not decide it; use the consequences shared by those interpretations when they suffice.
+For instance, a motion discrepancy could arise from calibration, a retained command or the interpretation of position. Which observations or interventions would tell these causes apart? What could you still infer if the causes remain unresolved?
 
 #### B.5.MPC.R:4.4 - Construct the repair that the receiving use needs
 
@@ -96,19 +98,15 @@ Compare the repair with a sufficient alternative. Changing a deadline may be che
 
 Use B.5.RR to derive the affected consequences. Reuse contributions whose conditions and meanings fit; revise each needed use of a changed shared premise.
 
-Compare the repaired contributions on the input or physical case. For a mathematical change, derive the needed property. For numerical work, carry the error relevant to the physical question. For an execution claim, compare the prepared state, operation and interpreted observation with the intended result.
+For a mathematical change, derive the needed property. For numerical work, carry the error relevant to the physical question. For an execution claim, compare the prepared state, operation and interpreted observation with the intended result. A prediction under stated assumptions can settle a design choice. Actual performance requires evidence from the run.
 
-Keep the comparison at the claim's scope. A conditional calculation can establish what a proposed arrangement would do under its assumptions. Actual performance requires the observations and inference appropriate to that use.
-
-If the comparison fails, follow the remaining disagreement. Seek information that can distinguish the alternatives that change the answer. If the means available cannot settle the commissioned question, return the supported result and the remaining gap. A proposed change of question then carries that information to whoever can choose the continuation.
+If the comparison fails, follow the remaining disagreement. Return the supported result and the gap to whoever can choose whether to obtain more information or revise the question.
 
 #### B.5.MPC.R:4.6 - Return the physical consequence and the next useful action
 
 State what can be understood, constructed or changed. Return a usable command, corrected interpretation, realizability bound or a remaining ambiguity with its effect on the receiving decision.
 
-When work is divided, give the next contributor the quantities and conditions at the unresolved connection, the result needed and how it will be used. The receiver must be able to reconnect the supplied contribution to the physical question. A.15.9 helps obtain that contribution.
-
-The repaired reasoning may reveal another worthwhile problem: extending an operating regime, constructing a more informative measurement or developing an operation for a changed class of questions. Carry that possibility into B.5's next inquiry when pursuing it would enable further work.
+When dividing work, identify the quantity, conditions and contribution needed at the failed connection (A.15.9). Who chose the observation, who could change the apparatus and what did the recipient use? If the answer came from a supplier, recover the operation needed to design the **next** observation. Can the developer perform it, arrange the measurement and obtain the result in time? A missing operation can become the subject of the next inquiry (B.5).
 
 ### B.5.MPC.R:5 - Archetypal Grounding
 
@@ -116,43 +114,28 @@ These are constructed cases under stated models. They demonstrate different repa
 
 #### B.5.MPC.R:5.1 - A robot receives a new deadline, then keeps moving during a pause
 
-A robot must travel d=1 m along a straight guide. In the stipulated regime, constant speed obeys v=k\*u, where u is a dimensionless command and k=0.2 m/s. The model initially idealizes starting and stopping as immediate. The available command range is 0<u<=0.8.
+Return to B.5.MPC:4.3. A robot must travel 1 m along a straight guide. Speed is `v = 0.2u` m/s with `0 < u ≤ 0.8`. Start and stop are immediate. At `u = 0.5` the trip takes 10 s. For a deadline T solve for the command instead. At 5 s, `u = 1/(0.2 × 5) = 1` lies outside the range. The shortest duration is `1/(0.2 × 0.8) = 6.25` s. The requester can change the deadline or seek a different drive.
 
-With u=0.5, the relation d=v\*T gives T=d/(k\*u)=10 s. The question then changes: find the command for T=5 s. Keep the relations but choose u as the unknown:
+Suppose the requester chooses 8 s. The controller applies `u = 0.625`, giving 0.125 m/s, counts eight seconds of active program execution and issues stop. During diagnosis a debugger freezes the program and its timer for three seconds. The output stays active. Motion lasts eleven seconds and covers `0.125 × 11 = 1.375` m.
 
-u=d/(k\*T)=1/(0.2\*5)=1.
+The discrepancy leaves the calculation for eight seconds of motion intact. If pauses can occur in service, what can still stop the motor? For example, start an independent timer with the command. If it keeps running through the pause and cuts off the command after eight seconds of physical time, the robot travels `0.125 × 8 = 1` m even with that pause. Without such a means, obtain a different control arrangement or revisit the requirement.
 
-The algebra supplies a value outside the available range. The corresponding lower bound on duration is T>=1/(0.2\*0.8)=6.25 s. This answers the feasibility question before another controller is written. Changing the deadline or the available motion capability is a choice.
-
-Suppose the requester chooses T=8 s. The required command is u=0.625, giving v=0.125 m/s. A controller applies that command, counts eight seconds of active program execution and then issues stop.
-
-During a diagnostic run, a debugger freezes the program and its timer for three seconds. In this example the output retains u=0.625 and the motor continues to run. The stop is therefore issued after eleven seconds of physical operation, giving d=0.125\*11=1.375 m under the model.
-
-The disagreement concerns execution timing. The equation and chosen command remain appropriate to eight seconds of motion. For a prediction about uninterrupted operation, use the eight seconds of motion under the stipulated model. For a claim about an actual uninterrupted run, establish its timing and displacement from evidence about that run. If such pauses can occur in the required operation, provide a stopping mechanism whose elapsed-time behavior survives the pause, or revise the control arrangement accordingly. Test its physical completion at the condition the use needs.
-
-For example, suppose an independent timer can remove the motor command and continues to run while the controller is paused. As the motor’s stop control, this independent timer can end the command after eight seconds of physical time if it starts with the command and continues to run during the program pause. Under the example's immediate-start/stop model, motion then lasts eight seconds and covers 0.125\*8=1 m, including a run with the three-second program pause.
-
-Compare the timer's actual behavior with those conditions before relying on that performance. If no such mechanism is available, the next contribution is a way to stop motion with that timing or a revised operating requirement.
-
-A stopping delay or speed transient would be another changed premise. Incorporate it when predicting final displacement; acknowledging stop does not measure that displacement. The example's next useful result is a duration bound or a repaired timing design with an identified performance question.
+For actual operation check the applicable timing and displacement, including uninterrupted operation when claimed. A stopping delay or speed transient would change the prediction. Acknowledging stop does not measure displacement.
 
 #### B.5.MPC.R:5.2 - A correct spectrum calculation answers an ambiguous physical question
 
-A measurement uses uniformly spaced samples at f_s=100 samples/s. The earlier physical account admits a single sinusoidal signal with frequency below 50 Hz. A spectrum calculation returns a 10 Hz component, interpreted under that restriction.
+A spectrum calculation returns a 10 Hz component from uniform sampling at 100 samples/s. The earlier account admitted a single sinusoid below 50 Hz. After an apparatus change, frequencies from 0 to 120 Hz are possible. What does the same sampled sequence now establish?
 
-The apparatus is changed and the admitted frequency range becomes 0 to 120 Hz. The same interpretation is in question. For ideal samples of a unit-amplitude cosine at times n/100 seconds:
+Consider an ideal unit cosine `cos(2πft)` with known time origin and phase. At `t = 1/100` s the reading requires `cos(2πf/100) = cos(2π·10/100)`, hence `f = 100k ± 10` Hz for integer k. Only 10, 90 and 110 Hz remain. Each gives the same samples at **every** integer multiple of 1/100 s by periodicity and evenness. More samples on that grid or a more precise spectrum calculation cannot separate them. All exceed 5 Hz. Do they exceed 50 Hz?
 
-cos(2π\*90\*n/100)=cos(2π\*10\*n/100)
+**Suppose the developer can request one extra sample from the same signal.** For any two remaining frequencies f and g the readings coincide exactly when `(f − g)t` or `(f + g)t` is an integer. This is the same cosine identity that exposed the ambiguity. Now use it to choose the sampling time.
 
-for every integer n. This follows because 90/100=1−10/100 and cosine is periodic and even. A 110 Hz cosine gives the same samples as well.
+* At 1/200 s the sign answers the 50 Hz question. It is positive for 10 and negative for 90 and 110. The latter two readings coincide because the frequencies sum to 200 Hz.
+* To identify the frequency, suppose the instrument offers delays of the form `1/m` s for positive integers m. Cross out every m that divides a pairwise difference (80, 100, 20) or sum (100, 120, 200). If 160 is available it survives, so request 1/160 s. The three readings differ. A service reporting just the sign still merges 90 and 110. Ask for the distinguishable readings while they are available.
 
-Consequently, the sampled sequence fits physical frequencies 10, 90 and 110 Hz in the new range. The spectrum calculation can remain correct for its input. Increasing its arithmetic precision or collecting more samples at the same times leaves this ambiguity.
+These times are relative to the original phase. If the first opportunity has passed, adding any whole number of tenths of a second preserves the three predictions while the signal continues unchanged. If only the old record survives, the ambiguity remains.
 
-To determine which frequency is present, change a contribution that distinguishes those cases. For the stipulated single-tone model, sampling at 300 samples/s places the whole admitted range below half the sampling rate. A three-second record of a 90 Hz signal then contains 270 cycles; the spectrum can return 90 Hz under the stated ideal timing and signal assumptions.
-
-For a physical measurement, obtain the needed sampling and input-conditioning behavior from the instrument account. Frequencies outside the admitted band, timing error and an unsuitable analog input path can reopen the interpretation. A filter that removes the signal of interest changes the measurement question rather than recovering its frequency.
-
-The new record identifies the frequency during its own acquisition. To use it for the earlier signal, establish that the source kept the same frequency or recover independent information about the earlier interval. For the ideal unit cosine above, the original sample at n=1 requires cos(2πf/100) = cos(2π·10/100). Thus f = 100k ± 10 Hz for an integer k. In the admitted range only 10, 90 and 110 Hz remain. All exceed 5 Hz, so the old record already settles that threshold for its own interval. They straddle 50 Hz, leaving that threshold and the exact original frequency open.
+For a new acquisition across the whole band, sampling at 300 samples/s places it below half the sample rate. Three seconds at 90 Hz contain 270 cycles, giving a 90 Hz component under the ideal conditions. To infer the earlier frequency, establish its persistence or obtain independent evidence about that interval. Check the input path, timing, phase assumptions and whether reading errors can erase the separation. Filtering out the signal of interest changes the question.
 
 #### B.5.MPC.R:5.3 - The voltmeter changes the circuit being inferred
 
@@ -202,7 +185,7 @@ A visible software failure can attract attention even when the computation is co
 - Shared premises remain visible across calculations, simulations and observations.
 - A diagnosis establishes where the connection fails or what the available evidence can distinguish. A commissioned repair changes the responsible connection, procedure or realization, or obtains agreement to a revised result.
 - The recipient can tell what follows for the original question. Where a repair changes dependent conclusions, they are reworked and returned at the supported scope.
-- The receiver can perform the next action or identify the contribution needed.
+- The receiver can perform the next action or identify the missing contribution. For a new measurement, the distinction needed must survive both acquisition and reporting.
 
 ### B.5.MPC.R:8 - Common Anti-Patterns and How to Avoid Them
 

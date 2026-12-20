@@ -15,7 +15,7 @@ Start from the use that calls for a structural account. Which change of arrangem
 3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the required action or its justification, retain the distinction or find a sufficient premise for the original question.
 4. State the selection-use frame, the constraints applied, the selected organization and the conclusion it warrants. A design can describe how proposed relations would meet the requirement. Establish that they obtain before using them as the actual structure of an installation.
 
-When the account asserts dated selection Work, establish its independent grounds under §4.1. Those facts explain the performed selection and remain outside `U.Structure` identity. If the judgment must persist, identify a separate C.2.1 result episteme whose claim content designates the selected structure.
+When the account asserts dated selection Work, establish its independent grounds under §4.1. The act of selecting an organization gives the selector no automatic place in it. If the judgment must persist, identify a separate C.2.1 result episteme whose claim content designates the selected structure.
 
 The four identity discriminators in §4.1 can be stated in ordinary prose or recovered from an existing description. The following optional aid also keeps use limits and any separately needed claims visible:
 
@@ -55,23 +55,9 @@ For unresolved wording: when the wording still may name a structure, a structure
 
 ### A.22:2 - Problem
 
-FPF needs a selected-structure EntityOfConcern that is usable across domain ontologies, mathematical formalisms, architecture notations, and publication forms. Working projects often notice that "the structure" is doing work:
+A dependency recurs across cases. A description of a method may hide it. A model that compresses a trace may preserve one relation and lose another. An architect may need the organization of a holon before describing its architecture.
 
-- dependencies repeat across cases;
-- a method or work description hides an invariant relation;
-- a model compresses a trace by preserving one relation class and losing others;
-- a diagram shows an arrangement but is mistaken for the arrangement itself;
-- a mathematical lens exposes preserved structure but is then overread as ontology;
-- an architecture discussion needs selected structure over a holon before it can describe architecture.
-
-How can FPF let a practitioner name structure as an EntityOfConcern while preserving the distinction between:
-
-- selected structure and the source-description relation, source-use relation, evidence relation, lens output, simulation, generated representation, or declared substrate from which it was inferred or declared;
-- structure and a Description episteme or view of that structure;
-- structure and a publication face, diagram, table, graph, or publication form;
-- structure and mathematical-lens application;
-- structure and another FPF claim kind whose definition or test remains in the cited pattern;
-- structure in general and architecture-specific structure selected by `C.30`.
+How can we identify that organization as an `EntityOfConcern` across domain ontologies, notations and mathematical formalisms? Which changes affect it, and which affect only our evidence, the way we recovered it, a view or its publication? Use §4.7 to separate the claims.
 
 ### A.22:3 - Forces
 
@@ -92,9 +78,9 @@ The constituents keep their identities and kinds. Every selected relation occurr
 
 The applied constraints are the constraint claims used in the selection judgment, not the identity of the document, table, rule card, or constraint episteme that carries them. A usable frame states the question, admissible action, and stop or return condition. A generic phrase such as “current use” or “appropriate structure” is not a use frame. Any optional explanatory overread follows F.19:4's plausible-reader test and remains outside structure identity.
 
-Ordinary structure selection needs the four discriminators below. An account of dated selection Work additionally uses its admission grounds; a durable result episteme, operation binding, direct participation relation or decision also retains its identity outside the structure.
+For identity, use the four discriminators below. For the work of selecting, establish its own grounds (§4.1). A durable result episteme, operation binding, direct participation relation or decision keeps its own identity.
 
-A diagram, graph, table, model, description, view, or publication may designate, represent, or describe the selected organization and its already identified constituents. Use C.2.1 for the describing episteme, E.17.0 for claimed view membership, and the publication or source-use patterns for those claims. Use C.29 when a mathematical representation-choice, transfer, or reliance question remains unresolved; the participant and relation predicates remain the obtaining basis.
+For a diagram, graph, table, model or publication, identify what it represents. Use C.2.1 for a description, E.17.0 for view membership, the relevant publication or source-use pattern for those claims, and C.29 for unresolved mathematical representation, transfer or reliance. Test the relations themselves under their own predicates.
 
 #### A.22:4.1 - Base `U.Structure` Identity and Selection
 
@@ -150,7 +136,7 @@ StructureSelectionUse:
   selectionDecisionRef?, when an accountable choice is current:
 ```
 
-`StructureSelectionUse` is used when that dated performance is asserted; it records how the system performed the selection and reached the judgment. `SelectedStructureBasis` records the four identity discriminators plus the use-return boundary. Do not copy the system, work, method, result episteme, or decision into the structure basis.
+`StructureSelectionUse` records how the system performed the selection and reached the judgment. Enter the system, work, method, result episteme or decision in `SelectedStructureBasis` only if it independently figures in one of the four discriminators. For example, a team choosing which supply relations to study might itself be a supplier in one of them.
 
 A `U.ClaimScope`, effective reference scheme, or model-use structure that merely qualifies a claim about either record does not enter base identity. A scope referenced by an applied constraint or a model-use structure selected as a constituent enters only through that already declared discriminator. `stopOrReturnCondition` is another name for `stopOrNonAdmissibleUse`, not an independently filled value.
 
@@ -275,7 +261,7 @@ When reliance is on a named claim, `U.EpistemeRef` resolves the C.2.1 claim-bear
 
 Use *vertical*, *horizontal*, *above*, *below*, or *at the same level* as structural shorthand only when the reader can recover **which object's structure is represented, which relation is shown, and how the drawing or ordering convention represents it**. These words can make an explanation easier to follow. Their useful content comes from the named structure and convention.
 
-For example, a diagram of a Method's composition may place encompassing Methods above their constituents and draw each established `methodPartOf` connection upward. A diagram of result use may place a supplying Method to the left of a receiving Method. The second diagram needs to state what result is used and under what conditions; its horizontal arrow supplies no parthood claim. Rotating either diagram changes its orientation, not those relations. Conversely, two boxes at the same height need not denote peers, independent participants, objects of one kind, or simultaneous work.
+For example, a diagram of a Method's composition may place encompassing Methods above their constituents and draw each established `methodPartOf` connection upward. A diagram of result use may point from a supplying Method on the left to a receiving Method on the right. State which result the receiving Method uses and under what conditions. For an actual run, trace who produced that result and who used it. The horizontal arrow establishes no parthood. Rotating either diagram changes its orientation, not those relations. Conversely, two boxes at the same height need not denote peers, independent participants, objects of one kind, or simultaneous work.
 
 Recover the relation before choosing an axis:
 
@@ -361,25 +347,23 @@ StructuralCoarseningDescription@Context ::= {
 
 #### A.22:4.5 - Structure-use return
 
-`StructureUseReturnCondition` states when to return to the fuller basis because an extracted, coarsened or reused account hides a distinction needed by the receiving action or judgement. Name the hidden distinction, the use that needs it, and the condition that requires returning before that use proceeds.
+What would you do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices.
 
-Do not make structure-use return mandatory for ordinary local recognition when no hidden distinction is being used for action.
+**For example, who can change a test?** The same report can come from a service that builds tests from a requirement or one that runs tests supplied ready-made. Follow one expected answer back to the work that put it in the test. Who chose the rule? Who built the means of applying it? Who ran the test? If the tested program supplied its own expected answer, agreement can hide the fault. Who received the actual answer and could check it against the requirement? Trace what the reviewer concluded and who acted on it. The next developer may need access to the builder even when the service can repeat every run.
+
+**To change views**, keep the work and the particular result fixed as you go from performers to methods and back (E.18.NET §4.7). Where could a different choice still have been made (A.3.1.MR §4.2.1)? Establish separately who made it then and who has the means and authority to change it now.
 
 #### A.22:4.6 - Relation to architecture
 `StructuralAspectDescription@Context` describes one selected structural aspect under A.22. It is not an `ArchitectureStructureKindRef` by itself. `ArchitectureStructuralView@Context` is a C.30.ASV view over the architecture claim or selected architecture-relevant structures. An asserted architecture relation is an independently obtaining C.30 `ArchitectureRelation` between a holon and a selected structure.
 
-A.22 is upstream of C.30. Architecture uses structure; structure does not import architecture as a parent.
-
-`C.30` uses A.22 to identify one selected architecture-relevant structure, then tests the `ArchitectureRelation` between that structure and one holon. `C.30.ASV` separately defines and tests an architecture structural view. A reference from an architecture description establishes neither the relation nor view conformance.
-
-C.30 and its subpatterns supply the architecture-specific description, view and adequacy rules. Select the one that defines or tests the architecture claim.
+A.22 identifies the selected organization. C.30 tests the `ArchitectureRelation` between it and one holon. C.30.ASV tests an architecture structural view. Apply the relevant C.30 subpattern for description and adequacy. A reference in an architecture description establishes neither the relation nor view conformance.
 
 #### A.22:4.7 - Boundary and repair table
 
 | Tempting collapse | A.22 repair |
 | --- | --- |
-| The reliance relation is treated as the structure. | Recover the constituents, selected obtaining relation occurrences, applied constraints, and named use frame. When a neighboring source-description, source-use, base-dependence, grounding, evidence, lens, simulation, extraction, or representation reliance claim is current, name that relation and the content that defines or tests it separately. |
-| The diagram, graph, table, dashboard, or publication form is the structure. | Recover the description or view and its publication occurrence, form, or carrier when relevant. If the account claims a source-description, base-dependence, grounding, evidence, lens, simulation, extraction, or representation relation, identify and test that relation separately. |
+| A reliance relation is taken for the structure. | Identify the structure by §4.1. Establish any claim about source description, source use, base dependence, grounding, evidence, lens use, simulation, extraction or representation separately under its own test. |
+| A diagram, graph, table, dashboard or publication is taken for the structure. | Recover the description or view and, where relevant, its publication occurrence, form or carrier. Test reliance as above. |
 | A transformation-flow graph expression is the structure in every sense. | Use `E.18` for one selected TFS and its internal paths, crossings, and valuations; use `E.18.NET` for a selected network of independently identified TFS members and cross-member relations; use `E.18.2` for the graph expression and `C.29` only when a mathematical representation-choice, transfer, or reliance question remains unresolved. A.22 supplies only the selected-structure identity, and `C.30.TFS-REL` defines and tests the architecture-to-transformation-flow relation claim. |
 | A mathematical lens output is the structure. | Use `C.29` for lens-use result and admissibility, and cite `MathLensUseOutputRef` only through C.29 lens-use result, preserved structure, lost structure, and stop-condition discipline. |
 | A structure is cited as sufficient basis for evidence reliance, assurance, safety, causality, or gate passage. | Use `A.10` for claim-bound evidence reliance, `G.6` when a citable evidence-provenance path is needed, `B.3` for a named assurance claim, the safety pattern for safety, `C.28` for causal use, `A.20` for internal-constraint validity, and `A.21` for a gate decision. |
@@ -451,7 +435,7 @@ Use the checklist to inspect the selected structure claim and only the neighbori
 | --- | --- | --- |
 | **CC-A22-1 Base identity.** | The selected `U.Structure` is recoverable from independently identified constituents, selected obtaining relation occurrences, constraints as applied, and one named selection-use frame. | Recover the missing discriminator. If a constituent lacks its defining identity content or a relation lacks its predicate or occurrence rule, stop at that blocker rather than naming a structure from a graph or record. |
 | **CC-A22-1a Independent grounding.** | Every constituent and selected relation occurrence keeps its identity; a collection, constraint episteme, graph, table, description, view, or publication neither creates them nor makes a relation obtain. | Apply the constituent and relation patterns first; treat the visible artifact as a C.29 representation or C.2.1 episteme only when that is what is present. |
-| **CC-A22-1b Selection work and result separation.** | When dated selection Work is asserted, establish the complete A.13 core and A.15.1 admission in §4.1 and the method-enactment relation. Establish any direct participation or A.6.1 binding relation needed by the receiving claim separately. Any durable result is a separate C.2.1 episteme, and any accountable choice uses its decision predicate and test. | Name the acting system, method and work separately from structure identity; identify any binding, result or decision needed by the current claim under its grounds. |
+| **CC-A22-1b Selection work and result separation.** | When dated selection Work is asserted, establish the complete A.13 core and A.15.1 admission in §4.1 and the method-enactment relation. Establish any direct participation or A.6.1 binding relation needed by the receiving claim separately. Any durable result is a separate C.2.1 episteme, and any accountable choice uses its decision predicate and test. | Establish the acting system, method, work and any needed binding, result or decision. If one also figures in the structure, establish that relation separately. |
 | **CC-A22-1c Reidentification.** | A changed designator, method, work, result episteme, graph, description, or publication leaves the structure unchanged when all four identity discriminators remain unchanged; a changed discriminator reopens identity. | Compare the four discriminators and apply each selected relation occurrence's identity rule before reapplying A.22. |
 | **CC-A22-1d Transformation-flow network profile.** | An E.18.NET value applies all four A.22 discriminators to TFS or nested-network constituents, cross-member relation occurrences satisfying their predicates, the E.18.NET constraints as applied, and one named network-use frame. A constituent row supplies no generic membership occurrence, and A.22 carries no duplicate network fields. | Recover any missing member, relation predicate, or identity rule, then apply E.18.NET. If a separate membership relation is needed, state its participants and apply its predicate rather than inferring it from the constituent list or graph. |
 | **CC-A22-2 Non-agentive structure.** | Any claimed action has a recoverable capable actor. Use F.19:4 to test literal or metonymic action wording; apply the relevant proof, decision, warrant, or adaptation predicate when that claim is current. | Recover the actor and action; identify System and Work only when the claim needs their identity. For another claim, use the pattern that defines or tests its result. |

@@ -8,18 +8,13 @@
 
 Use this pattern to describe two-sided feedback between one supervising acting system and one or more supervised holons, or to specify that coupling in a proposed control arrangement. If the supervision is conditioned by a local system-role kind or assignment, recover that classification and assignment separately.
 
-First identify the decision for which feedback matters. Is the question about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Use the observations and actions that could change that decision to select the relevant participants, scope and interval. For a claim about an exchange that took place:
+First identify the decision for which feedback matters. Is the question about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Use the observations and actions that could change that decision to select the relevant participants, scope and interval.
 
-1. Name the supervised holons and the admitted system supervising them.
-2. State the feedback use, policy, and time window. Add a local supervisor system-role kind and assignment when that classification matters.
-3. Identify the observation, report, signal, publication, or source relation that conveys state.
-4. Identify the influence, constraint, objective, mode, or Work change returned to each holon.
-5. State the rule and case facts coupling each return to its observation.
-6. Separate any additional transformation, Work, architecture, evidence, assurance, timing, or causal claim.
+**Follow one observation into the choice, then follow the response back.** Whose state was reported? Did the response reach that same holon? Which rule connected them on that occasion? For a claim about every member, apply §4 to each.
 
 **What goes wrong if missed.** A control diagram, policy note, dashboard, publication channel, or supervisor word starts carrying part-whole, agency, safety, assurance, timing, gate, or architecture claims that belong elsewhere.
 
-**What this buys.** B.2.5 gives a compound claim: for each named holon, this system receives the stated observation and returns an influence coupled to it under the applicable rule. The observation, influence and coupling facts remain separately governed; the assertion can support a control description without introducing a fused feedback occurrence.
+**What this buys.** A compound claim about the participants can support a control description. Each observation, influence and coupling retains its own grounds.
 
 **Not this pattern when.**
 
@@ -98,6 +93,8 @@ Evidence supports the assertion under A.10; its adequacy and the obtaining of th
 
 Trace the observation into the choice made under the applicable rule and the resulting influence to its recipient. An observation can enter the choice even when another reading in the same range would yield the same action. A matching schedule and a copy of the observation show no such use by themselves. A record that identifies the actual input, executed rule and delivered result can settle the question directly. For one-way reporting, retain the established observation.
 
+**Did a refusal change the next attempt?** Recover what the supervisor learned about the previous attempt, which restriction it returned or lifted and where that intervention took effect. To explain the next proposal, compare it with what the generator would have offered under the previous rule in the same conditions. Use a retained rule and inputs or a justified reconstruction. A fresh run can show what happens now while leaving the cause of the earlier choice open. If its inputs also changed, follow that change back to its source (B.1.5.EW:4.3). A command received after that choice may still matter to the next one. An unchanged proposal may conceal a change in which alternatives the generator can offer. Use C.43:4.1.1 for the control explanation and C.28 to attribute an effect.
+
 A confirmed failure of a condition required by the claim, such as a return to a named supervised holon, rules out that claim for the stated interval. When the remaining decision depends on an unspecified coupling rule, identify the missing rule. If the rule is applicable and a required fact is undecided, identify the information that would settle it. Check the rule’s requirement for a nonempty supervised set before an affirmative assertion.
 
 Keep the base occurrences and their extent and continuity rules. A communication break can make an interval-qualified feedback assertion fail without ending a supervisor assignment. Reconnection requires current observation, return and coupling facts.
@@ -108,21 +105,17 @@ Reopen the dedicated relation-kind alternative only when a receiving use needs t
 
 #### B.2.5:4.2 - Part-Whole Boundary
 
-A supervised holon may be part of a larger holon, but supervision and parthood are different relations. The supervising entity must be independently admitted as `U.System`; it may supervise under a system-role assignment without being a physical part of the supervised holon. A method, policy, or review practice can structure the supervision work; it does not supervise by itself.
-
-Use `A.1` for holon recognition, `A.14` for the mereological claim, and `B.1` or `C.13` for the applicable construction account. Use B.2.5 for the compound supervisor-subholon feedback claim.
+Supervision and parthood are different relations. The supervising System can act from outside the supervised holon. Use `A.1` for holon recognition, `A.14` for parthood and `B.1` or `C.13` for construction.
 
 #### B.2.5:4.3 - Acting-System Boundary
 
-The supervising participant is an admitted acting system. When local classification matters, A.2 supplies the supervisor system-role kind and A.2.1 supplies the obtaining assignment. Distinguish that system from an episteme it uses, such as a policy or report.
-
-For acting-side externalization, use `A.12`. For transformation, use `A.3.4`. For Work, use `A.15.1`. For system-role kind and assignment, use `A.2` and `A.2.1`.
+The supervising participant is an admitted acting system. When local classification matters, A.2 supplies the supervisor system-role kind and A.2.1 supplies the obtaining assignment. Distinguish that system from an episteme it uses, such as a policy or report. A Method can structure the work. Use `A.12` for the acting side, `A.3.4` for transformation and `A.15.1` for Work.
 
 #### B.2.5:4.4 - Control-Structure View Boundary
 
 When feedback is drawn as planner, controller, observer, plant and supervisor structure, B.2.5 states the compound claim and `C.30.LCA` governs the control-structure view. The view can cite both the assertion and the independently obtaining base relations. Its arrows alone establish neither their obtaining nor the coupling.
 
-To design the feedback, start with the decisions the responsible system must be able to take. Which changes of state would require different action, and by when can that system observe the difference and act? Several arrangements of the parts can give the same indication for the whole. For each indication available before the decision, choose a permitted response that serves every admissible arrangement still consistent with it. If no such response exists, seek a timely observation that separates cases sufficiently for that choice, or revise the proposed policy. The aggregate can suffice when the same response serves the entire group. Specify the participants, observation, return and coupling for the required uses. This conditional result can complete a design commission. An assertion about an actual interval still uses :4.1.
+To design the feedback, start with the decisions the responsible system must be able to take. Which changes of state would require different action, and by when can that system observe the difference and act? Several arrangements of the parts can give the same indication for the whole. Try a response the system can select from the indication in time. Can any admissible arrangement producing it defeat that response? A bound on the combined effect over a whole range of indications can establish the rule without enumerating arrangements. Look for a response serving every compatible arrangement. If none exists, change what reaches the chooser in time or revise the policy. For a team with separate decisions, use C.32.LCA:4.4. To decide which findings can trigger the same revision to a selection rule, use C.40:4.2.4. The aggregate can suffice when the same response serves the entire group. Specify the participants, observation, return and coupling for the required uses. This conditional result can complete a design commission. An assertion about an actual interval still uses :4.1.
 
 #### B.2.5:4.5 - Neighboring Claim Boundary
 
@@ -160,17 +153,17 @@ A C.30.LCA description consumes the report and command relation references plus 
 
 #### B.2.5:5.2 - Scientific Theory Revision
 
-Research groups publish findings. A community can examine an anomaly and retain its theory. To report a revision, identify what changed in the theory and, when attribution matters, who made or adopted that change.
+Research groups publish findings. A community can examine an anomaly and retain its theory. Comparing editions can establish what changed. To credit a revision, identify who made or adopted it.
 
-B.2.5 can state feedback around review and revision when the reviewed object is independently admitted as a Holon and the report, returned revision influence and coupling rule are established. Otherwise retain the independently supported review or source-use claims.
-
-A comparison of the two editions can establish the change in the theory. For a claim about who reviewed or revised it, establish the contribution of the performing System or Systems. Identify their local system-role kinds and assignments when the claim depends on them. The theory remains the reviewed or revised episteme.
+For feedback on a theory, which finding prompted which intervention? Check that the observation and the return concern the same independently identified holon. A changed ClaimGraph can give a different episteme (B.2.3). A finding about the first and a change confined to the second would not suffice. A report to a research group may instead change the group's next experiment. In that case test the claim about the group. Retain the established review or source use even if the return remains unknown.
 
 For publication channels, journals, datasets, reports, and review records, keep each object's identity distinct from its publication or source-use relation; recover content, form, representation, or carrier only when the case depends on that distinction.
 
 #### B.2.5:5.3 - Product Platform Policy
 
-A product platform constrains component teams through interface rules and release gates. B.2.5 states the component reports, returned constraints and rule coupling those constraints to the reports for the admitted platform or governance system; a system-role kind or assignment is added only when separately current. For example, a release coordinator may change the shared release window in response to the total backlog. The total can support that common decision even when the same total arises from backlogs at different teams. To choose which team can release its own change, the coordinator may instead need its outstanding checks. A total that leaves that choice open can still settle the window question. What the coordinator actually used in yesterday's decision requires grounds for that occasion.
+A product platform can constrain component teams through interface rules and release gates. For example, a release coordinator may change the shared release window in response to the total backlog. The total can support that common decision even when the same total arises from backlogs at different teams. To choose which team can release its own change, the coordinator may instead need its outstanding checks.
+
+Suppose the coordinator receives a report about a platform's test generation service. A required boundary test is missing from the service's output. Under the platform policy a missing test calls for reopening its class of inputs. The coordinator acts on the finding and the service receives that instruction. This establishes the exchange for the service. To credit a repair, check which filter the service applied and what reached the next test run. Had the coordinator only delayed the release without any return to the service, the finding could still have mattered to the platform.
 
 Work alignment uses `A.15`; a separate work-authority claim needs its pattern; use the lookup in `A.15.4:3.5` when the required permission or authority claim is unclear.
 
@@ -201,39 +194,25 @@ Gate passage uses `A.21`; `A.6.M` restores interface wording before the commitme
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| Unspecified supervisor-subholon feedback | Subholons are said to be coordinated through supervisor-subholon feedback, but no supervising acting system, medium, or feedback relation is named. | Recover the supervised holons, supervising System, observation side and returned influence side. Record that claim only when the receiving use needs it; add a system-role kind or assignment only when independently current. |
+| Unspecified supervision | The team is said to have received feedback. | Name the supervisor, the observed holon, the medium and the coupled return. Check their scope under §4. |
 | Functional layer as component | A diagram places planning above tracking and the groupings are taken to be two physical parts of the installation. | Identify the responsibilities actually assigned or those proposed by the designer. Establish which devices perform them; one device can perform both. A grouping made for the analysis has its own stated purpose. Use `C.30.LCA` for the structural view. |
 | Perfect communication | State access is assumed instant, complete, or lossless. | Name medium or publication limits; use `C.27`, `A.3.3`, or evidence-use patterns for timing and information claims. |
 | Episteme acts | A claim-bearing episteme is assigned sensing, judging, planning, or adaptation that a system performs. | Name the acting System and distinguish it from the episteme it uses. If the account asserts a dated Work, recover the acting System through A.13 and let A.15.1 independently admit that Work. Add F.6 only when the account consumes precise assignment-bound attribution through the obtaining A.13 assignment; F.6 identifies neither assignment nor performer; missing or failed attribution alone leaves independently admitted Work intact. If the same finding invalidates an A.13 or A.15.1 premise used for admission, recheck that premise and the conclusions that depend on it. A short sentence may omit an unused assignment identifier. Name the Method or review practice structuring the Work when relevant, and any publication or source-use relation. This Work rule does not make assignment or system-role classification a condition of the feedback claim itself. |
 | Relation certifies safety | The feedback relation is treated as evidence, assurance, gate, or safety result. | Keep the relation and use the pattern for the stronger claim. |
 
-A signed as-built diagram may be evidence of a particular connection. An operator following a displayed diagram, or a controller interpreting an executable configuration, may use that representation in actual control. To establish the feedback episode, identify the observation the supervisor actually used, the rule that coupled the returned command or constraint to that observation, and how that return reached the supervised system. Identify the rule’s edition when it changes that inference. To report a speed reduction, compare the measured speeds across the command interval. To attribute the reduction to the supervisor when a local limiter could have produced it, inspect the drive’s source selection and the response to the command it accepted.
+A signed as-built diagram may be evidence of a particular connection. An operator following a displayed diagram, or a controller interpreting an executable configuration, may use that representation in actual control. For the actual exchange use :4.1 with the applicable edition of the rule. To report a speed reduction, compare the measured speeds across the command interval. To attribute the reduction to the supervisor when a local limiter could have produced it, inspect the drive’s source selection and the response to the command it accepted.
 
 ### B.2.5:8 - Consequences
 
-Positive consequences:
-
-- Supervisor-subholon language stays useful without creating false acting objects or false part-whole claims.
-- Control diagrams, publication channels, and feedback relations can be coordinated without being collapsed.
-- Stability, safety, assurance, gate, timing, and evidence claims stay inspectable.
-
-Costs:
-
-- A compound feedback description is only the beginning of stronger analysis.
-- Some control diagrams need qualification because their stronger claims remain unproven.
-- Episteme examples require naming the acting systems for review and revision.
+The observation and command channels may remain available throughout a period in which the coupling fails. Testing them together can locate the break. The cost is recovering what was actually used, by whom and when. Stronger conclusions such as stability require further work.
 
 ### B.2.5:9 - Rationale
-
-Supervisor-subholon feedback is a recurring relation in control, organization, architecture, and epistemic revision. It becomes precise only when separated from part-whole composition, control-structure views, publication and source-use relations, and stronger assurance claims.
 
 The compound assertion supplies the description use. A reusable feedback predicate or a dedicated relation kind is a further choice under A.6.RCD when a receiver needs it and the additional semantics are available. A mathematical loop remains a separately selected lens or structure.
 
 ### B.2.5:10 - SoTA-Echoing — establish the feedback claimed for this interval
 
-**Practice question.** What is enough to say that a named controller and holon participated in feedback during a specified interval? The selected line requires observation, returned influence and their rule-governed coupling.
-
-A cheaper alternative describes the intended controller, feedback channel and command channel in a functional control structure. That description can answer a design question before any operation occurs; it cannot alone settle an assertion about an actual interval.
+**Practice question.** When does a control diagram suffice, and what more establishes feedback during a specified interval?
 
 [Åström and Murray's Feedback Systems, Chapter 1 summary](https://fbswiki.org/wiki/index.php/Introduction) supplies the selected control-theoretic line: feedback involves reciprocal influence, and sensing, computation and actuation form the basic control loop. The source treats stability and useful closed-loop behavior as further design questions.
 
@@ -241,11 +220,9 @@ A cheaper alternative describes the intended controller, feedback channel and co
 
 The [STPA Handbook, MIT-STAMP-001, March 2018, Chapter 2, pp. 22–25 and 45–48](https://psas.scripts.mit.edu/home/get_file.php?name=STPA_Handbook.pdf) supplies the control-structure comparator and failure analysis. It distinguishes a functional structure of possible information flow from physical structure, and examines missing, delayed or incorrectly used feedback.
 
-**Adopt** those distinctions for the view boundary in §4.4 and the interruption cases in §5.1. **Reject** using the diagram alone as an actual-interval witness; that shortcut is not a claim of the handbook. The handbook remains a source for analysis of control and unsafe scenarios, not a certificate that B.2.5's assertion establishes safety.
+**Adopt** those distinctions for §4.4 and the interruptions in §5.1. A functional description can settle a design question. At ticks 10–14 the diagram can stay unchanged through an unrelated broadcast, an absent command and a broken link. §4.1 and `CC-B2.5-2–3` add the cost of checking the relevant observation and return against the rule. When the trace runs out, a claim about one tick may remain unresolved even after another tick rules out uninterrupted feedback.
 
-The difference is visible at ticks 10–14 in §5.1. The intended diagram can stay unchanged while a delivered broadcast is unrelated to the observation, a command is absent, or the link is broken. Testing the three propositions distinguishes those cases and treats an unavailable trace as unresolved. The comparison therefore governs §4.1's coupling and absence tests and `CC-B2.5-2–3`, while leaving C.30.LCA to describe the structure.
-
-For an operational claim, both approaches can reuse the controller rule and available trace; checking the relevant observation/return pair adds local work but closes a question the diagram leaves open. For an intended design, retain the cheaper structural description. A full dynamics model or STPA analysis costs more and answers stronger questions; it is needed only when those questions are selected.
+Use a dynamics model or STPA analysis for the further questions that call for one. The exchange alone cannot certify safety.
 
 Reopen when the coupling rule, interval or member set changes, or a receiving use needs to reidentify one feedback occurrence across interruptions. These sources do not supply that new occurrence's identity rule or establish the FPF Holon classification of an organizational example.
 

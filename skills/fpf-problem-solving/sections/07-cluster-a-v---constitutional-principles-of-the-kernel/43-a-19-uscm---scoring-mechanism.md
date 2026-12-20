@@ -6,8 +6,6 @@
 
 **Use this when** admitted values need a declared valuation for comparison or selection. Select the scoring rule and recover its input basis, output meanings and permitted use before calculating. If the receiving comparison can use the admitted values directly, scoring is unnecessary.
 
-`USCM.IntensionRef` identifies the `U.Mechanism` declaration in §4.1 under A.6.1. CHR resolves its score stage to the local Score operation; the declaration supplies the meanings and application/binding rules below.
-
 ### A.19.USCM:0 - At a glance — didactic, informative
 
 * **Suite stage:** `score` (ordering lives only in `A.19.CHR:4.5` / `suite_protocols`; suite membership is a set in `A.19.CHR:4.2`).
@@ -20,19 +18,7 @@
 
 ### A.19.USCM:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats scoring as a **mechanism boundary** (authoritative membership: `A.19.CHR:4.2`). Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite conditions (`A.19.CHR:4.3`).
-
-Within the canonical suite-closed protocol, USCM appears as the `score` stage (after `normalize` and `indicatorize`, before comparison and selection). USCM’s surface is admissibility-first: it produces **score measures** from admitted profiles while remaining constrained by the ScaleComplianceProfile (`CG-Spec.SCP`) and by scale-lawfulness (CSLC).
-
-USCM exists to keep a distinction between:
-
-* **normalization** (UNM),
-* **indicatorization** (UINDM),
-* **scoring** (USCM),
-* **aggregation/folding** (ULSAM), and
-* **comparison/ordering/selection** (CPM + SelectorMechanism),
-
-so that each commitment has a single place to live, can be audited, and can evolve without smuggling extra semantics into adjacent steps.
+In the CHR suite (A.19.CHR §§4.2–4.5), membership fixes no order. The canonical protocol scores admitted profiles after normalization and indicator choice, before optional aggregation, comparison and selection. Each operation can be checked and changed separately. The scoring rule must satisfy the ScaleComplianceProfile (`CG-Spec.SCP`) and scale lawfulness (CSLC).
 
 ### A.19.USCM:2 - Problem
 
@@ -62,15 +48,7 @@ Engineering teams often need to convert an admitted (indicator or NCV) profile i
 
 ### A.19.USCM:4 - Solution
 
-USCM is the **canonical scoring mechanism** in the CHR suite. It defines:
-
-* a stable **mechanism boundary** (`score` is its own stage with a canonical `Score` operation and a tri‑state eligibility predicate),
-* a stable **SlotKind surface** (via the suite lexicon),
-* an admissibility‑first **LawSet** anchored in `CG‑Spec.SCP` and CSLC,
-* an **anti‑smuggling rule** (no implicit normalization), and
-* an **audit minimum** (the evaluated bearer and input profile, editions, criteria, comparison basis, evidence used, effective evidence policy, result use, any scope or window that qualifies that use, and any relation used).
-
-USCM does not embed GateDecision/GateLog or perform publish/telemetry steps. It cites relation pins only when the score or its receiving use depends on an obtaining relation; assess loss under the applicable receiving-use rule.
+For the evaluated bearer and intended comparison, recover the input profile, criteria, evidence and applicable editions (§4.1, Audit). Check `ScoreEligibility` against `CG-Spec.SCP`, CSLC and the effective evidence policy. Apply the declared `Score` rule on the admitted branch. Keep normalization explicit. Gate decisions, publication and telemetry remain separate.
 
 Scoring-method semantics remain outside the suite core. The selected `ScoringMethodDescription` supplies them; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
 
@@ -178,26 +156,16 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 * **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations.
 
-* **USCM does not order; it scores.** USCM produces score measures. Any ordering, dominance, or set‑valued comparison is performed by CPM and SelectorMechanism (and any optional aggregation is made explicit via ULSAM). Treating the score as “the decision” is a category error in CHR terms.
-
+* **Who orders the results?** Use CPM and SelectorMechanism for comparison and selection. Make any fold explicit in ULSAM. A score alone supplies no decision.
 * **ScoringMethod is explicit (no hidden defaults).** USCM requires `ScoringMethodDescriptionSlot` with its selected edition. A formal A.3.2 U.MethodDescription claim requires an independently admitted A.3.1 Method as EntityOfConcern and substantive content about that Method as a way of doing. This keeps “how we score” evolvable (wired via method packs) without making it implicit or accidental.
-
-* **No implicit UNM is a boundary guard.** This discourages convenience implementations that “just normalize inside scoring.” USCM forbids that: if comparability requires normalization‑based routing, the UNM step is explicit in choreography (Uses/pins) and visible in audit surfaces.
-
-* **Evidence policy is explicit and auditable.** `MinimalEvidenceSlot?` is an optional override; otherwise the effective policy is `CGSpecSlot.MinimalEvidence`. Failures do not disappear; they must show up as `degrade/abstain` and be traceable.
-
-* **Relations are explicit; loss is judged for the receiving use.** When a score or receiving conclusion depends on another source-local meaning, bearer kind, or reference plane, cite the obtaining relation and supported loss. Apply the receiving rule and tolerance; a numerical assurance penalty needs the applicable B.3 domain model. A changed bearer, scope, method, basis, or use is not by itself a crossing.
+* **Check what reached the scorer.** Recover any required upstream UNM result and the effective evidence policy under §4.1. Follow its failure rule.
+* **Check what changed.** A changed bearer, scope, method, basis or use needs a new eligibility decision (§7 item 9). By itself it establishes no crossing. Use §4.1 for the actual relation and loss.
 
 ### A.19.USCM:5 - Archetypal Grounding — informative
 
 #### A.19.USCM:5.1 - From admitted measurements to scores
 
-Think of USCM as **admissibility‑gated scoring**:
-
-* Input: “an admitted profile of measures for this bearer, criteria, comparison basis, evidence policy and result use, with any scope or window that qualifies that use, plus the CN-Spec and CG-Spec editions that declare those bounds”
-* Output: “a set of score measures that downstream steps may compare/select on”
-
-**USCM is allowed to transform measures only within the admissibility surface (SCP+CSLC), and it must not hide normalization, aggregation, or ordering.**
+What did the method assign to these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in §4.2, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
 
 #### A.19.USCM:5.2 - Evaluating plans for a product rollout
 
@@ -205,7 +173,7 @@ A program manager evaluates competing rollout plans for a product launch.
 
 * The admitted profile includes measures like `{Cost, LeadTime, Reliability, RiskExposure, CarbonPerUnit}`.
 * The CG-Spec's SCP states the allowed transforms and their output meanings. A rescaling that preserves a ratio chart uses a positive factor; an interval-chart conversion uses its admissible affine rule. A different scoring function declares its score Scale and valuation instead of claiming that any monotone function preserves the original quantity.
-* USCM runs `Score(...)` and outputs a score profile such as `{UtilityScore, RiskScore}` rather than forcing a single number.
+* The manager uses the declared scoring method to obtain a profile such as `{UtilityScore, RiskScore}`. Both dimensions remain available for comparison.
 * A plan lacks sufficient evidence for RiskExposure. In this constructed case the declared method can return a bounded risk-score interval from the available inputs, and the effective failure policy permits that qualified output. ScoreEligibility returns degrade only if the non-evidence conditions still hold. Audit retains the interval meaning, limitation and CN/CG editions. If the method has no defined result on the available inputs, the result is abstain instead.
 
 A downstream comparison can use that interval only under a rule that accepts its meaning and uncertainty. The audit identifies the grounds; it does not supply a missing comparison rule.
@@ -288,12 +256,7 @@ A USCM publication or use is conformant if it satisfies:
 
 ### A.19.USCM:10 - Rationale
 
-Scoring can lose semantic precision through hidden normalization, illegal arithmetic, implicit thresholds or uncertainty coercion. USCM requires the following commitments to remain explicit:
-
-* **Admissibility first:** transformations satisfy the restrictions in `CG‑Spec.SCP` and CSLC.
-* **No hidden steps:** normalization is explicit (UNM), aggregation is explicit (ULSAM), ordering is explicit (CPM/SelectorMechanism).
-* **Uncertainty is visible:** admissibility is tri‑state; unknown is not coerced.
-* **Recoverable audit basis:** effective editions and the effective evidence policy remain traceable.
+A lawful score can still conceal a distinction the next comparison needs. Trace that loss to its first occurrence (A.19.CHR:4.5.1). Keeping the method, inputs and admission evidence recoverable (§4.1) lets a later user recalculate under a different valuation. Changing the valuation cannot repair a missing observation.
 
 
 

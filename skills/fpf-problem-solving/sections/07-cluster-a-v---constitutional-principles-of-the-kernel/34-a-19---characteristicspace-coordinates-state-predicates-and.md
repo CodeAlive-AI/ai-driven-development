@@ -238,11 +238,9 @@ Two states can be compared **coordinatewise** only under the conditions below. E
 
 -   **Predicate and use congruence.** When comparison depends on a category predicate, both values use the same `CharacteristicSpacePredicate` by value. CPM still states the comparison scope, comparator, reference plane, and evaluation window; A.19 does not infer them from matching labels.
 
-When these conditions are met, one can define a **coordinatewise preorder** over states. Common patterns include:
+**Compare states.** For example, choose the relevant ordered slots and a preferred direction for each (A.18 §4.2). With higher values preferred after orientation, write `x ≼_coord y` exactly when `a(x) ≤ a(y)` for every chosen slot `a`. This is a preorder. Distinct states can agree on all chosen slots. Under this Pareto rule, `y` strictly dominates `x` when `x ≼_coord y` and `y` is better in at least one chosen slot. Changing the preference can change which state wins while leaving the readings intact.
 
-- **Dominance:** For a given set of “higher is better” slots, we say state *x* $≼_{\mathrm{coord}}$ state *y* if and only if for *every relevant slot a*, the coordinate $a(x) \le a(y)$ (**after orienting all slots to the declared polarity for that slot**). In other words, *y* is as good or better on all enforced criteria. This defines a Pareto-like ordering (often partial, not total).
-
-- **Predicate-region inclusion:** Predicate-defined categories denote regions of the declared space. Compare their regions by inclusion: `Region(P) subseteq Region(Q)` means every point satisfying `P` also satisfies `Q`. For example, speed > 120 and accuracy > 95% implies speed > 100 and accuracy > 90%. Two points satisfying the same category predicate need not be ordered; ordering those points requires the separately declared coordinate comparator.
+**Compare conditions.** Here the operands are regions of the space. `Region(P) ⊆ Region(Q)` means every point satisfying P also satisfies Q. For example, on the same scales, speed > 120 and accuracy > 95% imply speed > 100 and accuracy > 90%. This inclusion tells us nothing about which of two states satisfying P to prefer.
 
 By default, **no comparability** is assumed unless proven. If any of the above congruence conditions fails, one must **not** fall back to ad-hoc comparisons (like matching by name or normalizing without declaration). Use an admissible normalization-based regime or return the missing comparison basis. Declare states incomparable under the declared preorder only when neither direction holds; missing support alone establishes no such result.
 

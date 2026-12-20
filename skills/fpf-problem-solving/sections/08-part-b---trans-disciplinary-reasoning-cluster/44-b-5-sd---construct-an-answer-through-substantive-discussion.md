@@ -69,7 +69,7 @@ At intervals, have the receiver or another capable participant trace a consequen
 
 #### B.5.SD:4.4 - Work with objections as contributions to the answer
 
-Give participants the agreed opportunity to question the result. They may find the explanation adequate as it stands. When someone raises an objection, ask which claim, relation or consequence it challenges and why it matters to the receiving use. Restate the objection in terms they recognize before trying to answer it. Preserve an unfamiliar but potentially consequential objection long enough for a qualified contributor to examine it.
+Give participants the agreed opportunity to question the result. They may find it adequate. When someone objects, start with their own words where disclosure permits. Which claim, relation or consequence do they challenge? Why does it matter here? Check your reading against their example or with them. Keep an unfamiliar objection available for qualified examination. Could two objections leave the verdict unchanged but require different repairs ([C.41.QC §4.2](../09-part-c---kernel-extension-specifications/131-c-41-qc---qualify-checklist-criteria-and-checking-means.md#c41qc42---construct-a-discriminating-challenge))?
 
 Distinguish several responses. A misunderstanding can need explanation. A factual conflict can need source comparison or observation. An unsupported inference can need a model, test or narrower conclusion. A disadvantage can require another proposal. A value conflict can need D.4 or a governing decision. An incompatible contribution belongs with LDR.2. These are different continuations, not labels for dismissing the objector.
 
@@ -83,7 +83,7 @@ Locate the consequential gap. Identify the question an additional calculation, e
 
 Consider several continuations. A joint test may answer the interaction question. A narrower claim may be sufficient for current use. A revised design may remove the uncertain interaction. Another available result may apply. Deferral may be warranted if the required basis cannot be obtained. Use present adequate knowledge before demanding new evidence.
 
-Arrange the selected inquiry's method, capable provider, resources and permission. Its completion does not imply permission for the later action. Return its findings through their conditions of applicability, then reconstruct the connected answer. If the new evidence changes a premise that affects other conclusions, use B.5.RR to follow and revise the affected reasoning while preserving independent support. Then return that revised contribution to the connected answer.
+Arrange the inquiry's method, capable provider, resources and permission. Check permission for any later action separately. Return the findings with their limits. If a premise changes, use B.5.RR to revise the affected reasoning, preserve independent support and reconnect the answer.
 
 A useful result can be an open question with a feasible next construction. State what is already supported and what cannot yet be relied on. Do not call the whole issue resolved because the group agreed how to investigate it.
 
@@ -97,11 +97,9 @@ Finish when the receiving question has a warranted answer and feasible continuat
 
 #### B.5.SD:4.7 - Use AI for substantive construction within its competence
 
-A qualified AI can be the integrator rather than a minute-taker. Give it the receiving question, permitted sources, applicable methods and decision boundary. Require the same usable reasoning and scope that the task needs from any performer. An agent's fluent synthesis can be examined through its grounds and the receiver's use; fluency alone supports no technical claim.
+A qualified AI can integrate the answer. Supply the receiving question, permitted sources, applicable methods and decision boundary. Require the same usable reasoning and scope as for any performer. Fluency alone supports no technical claim. If capability and authority extend to acting on the answer, the agent may do so without a human repeating the work. Obtain any missing access, independent judgement or reserved decision. Repeating one mistaken source through several agents gives no independent confirmation.
 
-If its demonstrated capability covers the subject inference and the effective arrangement permits autonomous action, it may construct and use the answer without a human repeating every step. If independence, access or a reserved decision remains necessary, obtain that contribution. Several agents derived from the same mistaken source do not automatically supply independent evidence.
-
-Cheap computation can justify exploring more alternatives internally. It does not justify sending the receiver a larger unfiltered pile of suggestions. Compare the decision value and burden of presenting a result. Retain the answer that improves the receiving work, together with the limitation needed for its use.
+Cheaper computation may make a different investigation possible. Could the agent now derive a bound the participants had to estimate? Check who proposed the change, who carried it out and who used the result. Weigh the benefit of showing further alternatives against the work of reading them. Keep what the receiver needs to reopen a consequential objection.
 
 ### B.5.SD:5 - Archetypal Grounding
 
@@ -113,11 +111,13 @@ The integrator asks the relevant specialist which parameter changed and whether 
 
 The participants construct three continuations. They could test the joint configuration, narrow the acceptance claim to the already supported use, or redesign the interface so the earlier evidence becomes applicable under justified conditions. A qualified engineer supplies the required model and test judgement. The lab can provide a window for the first option, and the decision maker accepts the inquiry cost.
 
-The reviewer can now answer the question about the evidence in hand. It supports the reported component results under their test conditions and leaves C7's joint behaviour under load open. The accepted inquiry specifies which interaction to observe in C7, under what load, and how the outcome would bear on acceptance. Commissioning the test settles the plan for obtaining that evidence.
+The reviewer can support the component claims under their test conditions. C7's joint behaviour remains open. The inquiry specifies what interaction to observe, under what load and how the result bears on acceptance.
 
-Now remove the lab window. The account exposes the dependent test and decision. The group revisits the narrower claim, another provider or a later release; it does not preserve an unavailable test by leaving it in the minutes. The component results remain useful for the claims they support.
+Now another participant objects. “Our only gauge tops out at 80 N. How will you know you reached 100 N?” Assume the reading stays at 80 N for every higher load. The reviewer's conclusion stands. The proposed test changes. Running both modules together with a reading of 80 N would still leave loads of 80 and 100 N indistinguishable. Obtain a suitable gauge or an independent way to establish the load before using the window.
 
-Suppose instead that a C6 result had established the required joint behaviour. The earlier joint test can serve as evidence for C7 if a qualified comparison shows that C7 preserves the configuration and load conditions on which the tested behaviour depended. A comparison confined to the tested module can justify reuse of a result about that module if it establishes that the conditions supporting that result still hold. A joint test can depend on another module or its interface even when the tested module itself is unchanged.
+Back in the original case, if the window disappears, revisit a narrower claim, another provider or a later release. The component results keep their original uses.
+
+Suppose instead a C6 test had established the required joint behaviour. To reuse it for C7, show that C7 preserves the configuration and load conditions on which the result depended. Checking just one module may suffice for a claim confined to it if the comparison establishes that its test conditions still hold. Joint evidence can also depend on its neighbour and their interface.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 
@@ -174,11 +174,11 @@ The practice question is how a discussion produces a usable substantive result. 
 
 **Adopt** the distinction from the IAF [Core Competencies, revised 2021](https://iaf-world.org/wp-content/uploads/2025/09/Revised-IAF-Core-Competencies-December-6-2021.pdf): facilitation includes helping a group obtain useful outcomes, inquire into underlying issues and select suitable methods, while respecting professional boundaries. **Adapt** the contribution in sections 4.2–4.6 by making the subject inference, receiver and consequential variation explicit.
 
-The practitioner essay [the author’s essay on facilitators (2020)](https://ailev.livejournal.com/1520610.html) provides a critical case of orderly communication substituting for connected thought. **Adopt** its distinction between constructing a connected model and checking whether important concerns have been considered and related. **Adapt** that distinction in 4.3. Assess subject competence independently of the professional title, and examine the construction's reasoning rather than relying on checklist completion. A competent facilitator can also perform subject integration. The essay is conceptual criticism, not comparative effectiveness evidence.
+[The author’s essay on facilitators (2020)](https://ailev.livejournal.com/1520610.html) provides a critical case of orderly communication substituting for connected thought. **Adopt** its distinction between constructing a connected model and checking whether important concerns have been considered and related. **Adapt** that distinction in 4.3. Assess subject competence independently of the professional title, and examine the construction's reasoning rather than relying on checklist completion. A competent facilitator can also perform subject integration. The essay is conceptual criticism, not comparative effectiveness evidence.
 
-Against a meeting that already produces the required answer, no additional procedure is selected. Against a missing relation, the additional subject work is justified by the receiving use; its cost is made explicit. Reopen if the answer is adequate, if an unexamined condition defeats the result, or if another construction supplies the same warrant with less burden.
+Keep a meeting that already supplies the warranted answer. Reconsider the extra work when its cost outweighs the receiving gain, an overlooked condition defeats the result or a simpler construction suffices.
 
-B.5.RA supplies argument recovery and examination, including reasoning expressed in dialogue; B.5.RR supplies revision after a premise or question changes. C.39 supplies development of a missing obtaining operation or connection. These are sufficient returns when they answer the whole question. This Method retains the different joint-construction question: how capable contributors produce one usable substantive answer, route objections to the needed work and return that answer through its receiving use.
+Argument recovery (B.5.RA), revision (B.5.RR) or developing a missing operation (C.39) may answer the whole question. Where several contributors are needed, the further work is to connect their reasoning, address objections and return an answer the recipient can use.
 
 ### B.5.SD:12 - Relations
 

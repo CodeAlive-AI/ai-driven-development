@@ -8,13 +8,9 @@
 
 **Technical alias.** `LanguageStateFacetProfile` names the optional record form below. A filled profile is an assessment account governed by C.2.1.
 
-**Use this pattern when.** Use C.2.LS when the next use of a published `U.Episteme` needs selected language-state readings to be interpreted, compared or reused together. Select the required formality, articulation, closure and representation readings, together with any source or use conditions needed to interpret or apply them.
+**Use this pattern when.** You need to interpret, compare or reuse several language-state readings together. Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
 
-**Sufficient result and non-use.** The profile can point to existing readings and include only the facets needed together. If ordinary wording, one direct facet reading or an applicable existing profile already serves the receiving use, use it without constructing another bundle.
-
-**What goes wrong if missed.** Teams replace the facet profile with a maturity adjective such as `ready`, `raw`, or `stable`, then use that label to choose routes, decide whether to reopen, interpret Bridges, or make publication decisions. The label hides the facet values.
-
-**What this buys.** A decomposable profile bundle: each facet keeps the definition and tests supplied by its own pattern, while the profile gives authors, assurance readers, and integrators one place to publish selected readings and the conditions on their joint use.
+**When to stop.** Reuse an adequate description, reading or profile. Cite existing assessments. Include only what the receiving use needs.
 
 ### C.2.LS:1 - Problem frame
 When several language-state readings are needed together, collect their references, assessment scopes, grounds and use conditions in one recoverable account. This makes their separate contributions to the receiving judgement inspectable. If that judgement needs a language-state chart position, its declared `U.CharacteristicSpace` supplies the basis.
@@ -30,7 +26,7 @@ When authors need several facet readings together, a vague maturity label can co
 | **Local thresholds vs cross-context comparability** | Receiving uses can require different local thresholds; facet meanings must remain recoverable for comparison, bridge work and viewpoint bundles. |
 
 ### C.2.LS:4 - Solution
-A language-state facet profile records selected readings and use conditions about one identified episteme edition. Use C.2.2a:0 and :4.2–4.5 to select the needed facets, obtain readings and grounds, and identify any conditions used by the receiving action. The profile brings those results together and can refer to existing readings or to the source and use account supplied by C.2.6. Each Characteristic reading retains its meaning, Scale, value, assessment scope and grounds. A source or use claim retains its predicate, participants and grounds. Use a declared language-state chart over `U.CharacteristicSpace` when the receiving use needs a position or an operation in that chart. The optional fields below can refer to the readings and accounts that supply these contributions:
+For one episteme edition use C.2.2a §§0, 4.2–4.5 to obtain the readings and thresholds. Keep each Characteristic’s meaning, Scale, value, scope and grounds. Preserve the predicate, participants and grounds of separate source or use claims. Use a declared chart when you need a position in it. The following optional fields can point to existing results.
 
 - `formalityRef` -> the expression-property assessment governed by `C.2.3`, including its selected basis and any justified local ordered summary
 - `articulationExplicitnessRef` -> the articulation reading governed by `C.2.4`
@@ -40,47 +36,28 @@ A language-state facet profile records selected readings and use conditions abou
 - `thresholdRefs?` -> context-local threshold declarations over the named facets
 - `routeNotes?` -> informative notes that help interpret routing or reopening decisions
 
-`C.2.LS` therefore defines only the **profile bundle**; it defines neither an individual characteristic nor a trajectory. A formality assessment or representation-factor bundle can contain several Characteristics. If placed in a CharacteristicSpace, each of those Characteristics receives its own declared Scale and slot; the reference to the assessment is not itself a Coordinate. The C.2.6 account is likewise separate from those slots; a local summary needs its own declared Characteristic and Scale before it can supply a Coordinate. `A.18/A.19` supply characteristic semantics, `A.16` defines admissible moves, and `E.18` governs an independently selected TransformationFlowStructure.
+A formality or representation profile may refer to several Characteristics. In an A.19 space give each its own slot. A reference supplies no Coordinate. For a local summary of a C.2.6 account apply C.2.2a §4.3. Use A.18/A.19 for Characteristics, A.16 for moves and E.18 for an independently selected TransformationFlowStructure.
 
 #### C.2.LS:4.0a - Kind and profile-bundle boundary
 
-The optional `LanguageStateFacetProfile` form expresses an ordinary C.2.1 assessment account. The episteme edition being assessed is its EntityOfConcern. Its claims give the selected readings and their grounds within the assessment scope, using a declared chart when the receiving use needs one, together with any required source or use conditions and any thresholds used in the assessment. C.2.1 governs the account's identity; E.24.PUB governs its expression and publication. No additional profile individual or dependent U-kind is needed for this use.
+The optional `LanguageStateFacetProfile` expresses an assessment under C.2.1. Its EntityOfConcern is the episteme edition assessed. E.24.PUB governs publication. No further individual or U-kind is needed.
 
-Distinguish the **selection of facets** from the **filled assessment**. A selection identifies the Characteristics and Scales needed by the receiving use and any separate C.2.6 questions. If a chart is needed, bind those Characteristics and Scales in its A.19 basis. The same selection can be used for several assessments, just as the same record form can express them.
+**What can we reuse?** The selection identifies Characteristics and Scales, their chart slots where needed, and any separate C.2.6 questions. Many assessments can use it. The filled assessment states readings and relations about one edition in scope. A change to those claims changes its content even when all definition references stay the same.
 
-A filled assessment states readings about its identified episteme edition and scope; changing a reading or a stated relation changes that claim content even if every definition reference stays the same.
-
-An A.19 `CharacteristicSpacePredicate` has its own by-value identity under A.19:5.1.8. Reusing readings with a different predicate requires a new evaluation of that predicate, while the readings can remain unchanged.
-
-For reuse, recover the assessed edition, facet meanings, any chart basis needed by the use, scope, readings and relied-on grounds from the profile or its applicable cited source. Recover a threshold or a separate source or action condition and its receiving use when the conclusion relies on it. Saying which of the selection, readings, threshold or whole assessment is being reused prevents an unchanged label from concealing changed content. Rearranging the same claims in a dashboard or table leaves their meanings available under the same account-identity rule.
+For a new decision recover the applicable edition, scope, meanings, chart basis, readings, relied-on grounds and conditions, directly or by reference. Changing the predicate calls for a new evaluation (A.19 §5.1.8). The readings can stay the same. Rearranging the same account in a table can preserve both claims and predicate.
 
 **Choose direct readings or a shared profile.**
 
-Use direct facet readings when they already provide the inputs for the receiving judgement. A shared profile is useful when several readings and their conditions must be interpreted, compared or reused together: recover their joint scope and how each contributes to that judgement.
-
-When readings concern different expressions or components, keep that distinction visible. Identify which readings or relation claims each receiving condition uses, including any local threshold, and report that condition as met, not met or unresolved as its grounds warrant. This saves reassembling dispersed references. The profile adds no stronger warrant to the readings. Keep it partial when the task needs only part of the facet family, and reuse an existing applicable assessment rather than writing another.
+Use direct readings when they suffice. To interpret several together, show which expression or component each concerns. State which facts each condition uses and whether it holds, fails or remains unresolved. A shared profile saves reassembly. It adds no warrant.
 
 #### C.2.LS:4.1 - Contribution boundary
-`C.2.LS` defines only profile composition and requires the language-state facets to remain explicit and non-collapsed. It does **not**:
-
-- redefine `F`;
-- invent a universal formality progression or an undeclared local summary;
-- redefine the scale semantics of `AE`, `CD` or the representation factors in `C.2.7`, or replace the direct predicates recovered through C.2.6;
-- define reopen/backoff moves;
-- define endpoint classification or bridge kinds.
+Use the definitions of F, AE, CD and representation factors in §4’s cited patterns. Keep C.2.6 relations separate. The profile supplies no universal rank, reopening or backoff rule, endpoint class or Bridge kind.
 
 #### C.2.LS:4.2 - Threshold publication discipline
 When the receiving use relies on a threshold, make its condition and input readings recoverable from the profile or an applicable cited source. Do not describe hidden sub-levels of `F` when the issue is articulation, closure, a source or use condition, or the representation-factor bundle. Test a required relation under its direct predicate. An A.19 `CharacteristicSpacePredicate` retains its declared space, Characteristic and Scale bindings, domain and test under A.19:5.1.8; only declared Characteristic readings supply its slot values.
 
 #### C.2.LS:4.2.a - Local profile-reading witness
-For this pattern, a published facet profile is reviewable when:
-
-- the assessed episteme edition, any chart used, scope, selected refs, readings and any relied-on source or use claims are explicit or recoverable from a cited applicable upstream publication;
-- any threshold-bearing use identifies the threshold and the readings it consumes;
-- route notes or local overlays remain informative and visibly docked to the explicit facet bundle;
-- and any claimed move, Bridge, gate state or downstream result retains its own governing definition and test.
-
-A polished label, one strong facet, or one memorable route note does not by itself yield an admissible profile reading. The profile remains conformant only when the named facets stay explicit and decomposable.
+Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
 For a diagnostic note, ask what the wording lets a reader identify and which explanations the observations still permit. A note can name two sensors, their readings and the time window precisely while leaving both a calibration fault and a sampling delay open. Cite the trace from which the readings were derived. If the decision also depends on how the sensor encodes them, inspect that encoding. A table listing the two readings can supply the user with symbolic labels while leaving the internal code unknown.
@@ -144,7 +121,7 @@ In this constructed case, the console publishes `Pump-alert-21` for an operator 
 
 For this comparison, the three candidates have these stated implications:
 
-| Candidate | Distinguishing implication in this case |
+| Candidate | What must hold if this explanation applies |
 |---|---|
 | Sensor bias | An accepted independent reference gauge would read at least 90 kPa despite the indicated 70 kPa. |
 | Low supply | The reference gauge would read below 90 kPa and the upstream pressure below 80 kPa. |
@@ -164,7 +141,11 @@ The profile states:
 
 **Changed condition.** Suppose an accepted reference-gauge reading for the same sample t21 becomes available: 72 kPa. Under the stated case implications it excludes sensor bias, while low supply and an open bypass remain live. The meaningful reduction from three candidates to two supports `CD2`; it selects neither remaining route. The updated diagnostic question still has its complete expression, and the pressure vocabulary, alarm predicate, indicator code, and operator-loop connection are unchanged. Apply the receiving pattern's own conditions when choosing the next question, check, or endpoint use.
 
-The alert has a complete question and still-open diagnostic alternatives. Its code factors and operator-loop connection answer different questions; no one facet replaces the others.
+**Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
+
+If the limit rises to 95 instead, every old alert qualifies. Which other samples would have triggered it? Suppose an unlogged sample could have read either 91 or 96. Even exact readings in an alerts-only log leave that difference invisible. Seek a trace before filtering. To try the new rule on future samples, arrange access there before the next run (C.40 §4.2). Read each code under the rule then in force. Recheck what it communicates after a rule change.
+
+Back in your own work, trace the first choice that could have kept a needed case out of view. Who can change it and test the new version? Can the person or system choosing the next check also change what gets recorded?
 
 #### C.2.LS:13.2 - Research cue before lexical repair
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
@@ -177,11 +158,9 @@ For the formality comparison, ask whether each note gives an explicit threshold 
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
-In :13.1, the facet definitions and record form remain available after the reference-gauge reading arrives. The closure assessment changes from `CD1` to `CD2`; retain the assessed alert edition and the new grounds in the updated assessment. This is reuse of the facet selection with changed claim content, not reuse of the earlier closure reading.
+After the reference reading in §13.1 the facet selection and form still apply. Keep the alert edition and cite the new grounds for CD2 in the revised assessment.
 
-Consider two uses of that assessment. A diagnostic meeting needs an explicit question and contrasting explanations. The `AE4` reading meets that condition. A dispatcher asks which check the operator chose next. At `CD2`, low supply and an open bypass are both still possible. If the protocol prescribes a check of upstream pressure, it establishes what the operator was required to do. A record of the operator’s choice can answer the dispatcher. Without evidence for that choice, it remains open.
-
-The same facet readings can therefore support the diagnostic meeting while leaving the dispatcher’s question open. Cite the common readings once if both accounts use them. The receiving purpose determines which additional grounds matter.
+A diagnostic meeting needs the explicit question and contrasts supplied at AE4. A dispatcher asks which check the operator chose. CD2 still allows low supply and an open bypass. A protocol prescribing an upstream measurement tells us what was required. Look for evidence of the choice. Without it the dispatcher's question remains open.
 
 ### C.2.LS:14 - Authoring and Review Guidance
 
@@ -206,20 +185,13 @@ Integrators should preserve the profile references. A local alias is acceptable 
 Contexts may extend the profile with local threshold refs, route notes, or additional descriptive aids, but they shall not add a new master facet that collapses the named facet set into one summary factor.
 
 #### C.2.LS:15.2 - Migration from surrogate prose
-When a stage label carries a claim used in routing, comparison or another decision, recover the readings and conditions it abbreviates. Examples include:
-
-- "the episteme is still early",
-- "the issue is not mature enough",
-- "the note is ready",
-- "the cue is still raw".
-
-For that use, state the relevant readings or relation claims and their grounds, whether any relied-on threshold is met, and the governing rule for the resulting move. An ordinary description with no such operational claim needs no profile expansion.
+When “early”, “immature”, “ready” or “raw” affects a decision, recover the readings, conditions and grounds behind it. Test any threshold and recover the rule for the move. For a change of use start with C.2.2a §4.10. Ordinary descriptions without such a claim need no expansion.
 
 #### C.2.LS:15.3 - Boundary reminder
 Use the profile to refer to facet readings and applicable thresholds. Definitions and tests for moves, Bridges, Scales and bundles remain with their governing patterns.
 #### C.2.LS:15.4 - Use a facet selection in an assessment
 
-A record containing only references to facet definitions supplies a selection of Characteristics and any separate source or use questions to be answered. To use it for a position assessment, add or cite the required readings and relation claims, identify the episteme edition being assessed and state the assessment scope. Retain the definition references so the meaning of each reading remains recoverable.
+To turn a selection into an assessment, retain its definition references. Add or cite the assessed edition, scope, readings and relation claims.
 
 ### C.2.LS:16 - Profile Publication Package Discipline
 
@@ -234,9 +206,7 @@ A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 One-line publication is admissible only if the applicable facet definitions and tests, and the grounds of any relation claims, remain recoverable.
 
 #### C.2.LS:16.2 - Partial-profile rule
-A partial profile identifies its selected facets and any missing reading that could change the receiving judgement. Publishing `AE` and `CD` can suffice when a source or interaction condition is irrelevant to that use. When such a condition matters, state the relation and its grounds or the decision-relevant unknown under C.2.6:4.3. For an independently defined local Characteristic, use C.2.2a:4.2 for its reading and uncertainty.
-
-One facet can be sufficient for the named use. Refer to other readings only when that use needs them; no note about irrelevant omissions is required.
+Include just the necessary facets. One can suffice. If AE and CD settle the question, leave unrelated conditions out. Mark consequential gaps in readings (C.2.2a §4.2) and relations (C.2.6 §4.3) separately.
 
 #### C.2.LS:16.3 - Overlay discipline
 Local overlays such as "explicit-but-open", "derived from trace T", or "requires operator acknowledgement" are admissible only when their meanings are recoverable from the readings or relation claims stated or cited in the profile. Overlays remain secondary to the declared profile and must not replace the facet bundle.
@@ -247,10 +217,10 @@ Local overlays such as "explicit-but-open", "derived from trace T", or "requires
 Do not infer the whole language-state profile from one facet. High `AE` does not entail high `CD`; an operator acknowledgement condition does not fix `AE` or `CD`; symbolic representation does not establish the expression properties needed by the receiving use; low `CD` does not imply low operational consequence.
 
 #### C.2.LS:17.2 - Threshold interaction rule
-For a threshold expressed over one facet, identify any other facet readings or relation conditions that also constrain the receiving use. A local rule may require sufficient `AE` for an explicit open explanatory question for `B.5.2.0` and cap `CD` so rival explanations remain live. Another may require `AE3+` and an open-interpretation `CD` condition for an exploratory `A.6.P` use of a relation that needs clarification. Apply these thresholds to the named semantic branch under the receiving pattern's entry conditions. If the readings are uncertain, use C.2.2a:4.2 to check what their joint constraints establish. A bound can settle the condition. If the answer still differs between possible combinations, identify the difference the receiving use needs. Any binding consequence retains its own governing rule and authority.
+For each threshold recover the other conditions on the same use. For example, entry to B.5.2.0 may require an explicit question and enough openness for rivals to remain live. A local A.6.P rule may require AE3 or above and an open interpretation of the relation. Check the named branch and joint constraints (C.2.2a §4.2). A bound may suffice. If the verdict can change, seek the difference it depends on. Check the authority for any binding consequence.
 
 #### C.2.LS:17.3 - Transition reading rule
-Read changes in the profile's readings and source or use conditions separately. A note may become more explicit without becoming more closed. Replacing direct access to an observation with access to its written report can leave closure unchanged while changing which check the recipient can perform. A representation may become more symbolic without adding the expression properties needed by its receiving use. Use the applicable move rule to determine which current readings and source, use or route conditions must hold. State any changes to them that the transition makes.
+A clearer note can leave the choice open. More symbolic notation can leave a predicate unspecified. Receiving a report in place of direct access can leave CD unchanged and prevent a check. Establish the readings, source, use and route conditions required by the move, then determine what it changes.
 
 ### C.2.LS:18 - Review Matrix and Migration Tests
 

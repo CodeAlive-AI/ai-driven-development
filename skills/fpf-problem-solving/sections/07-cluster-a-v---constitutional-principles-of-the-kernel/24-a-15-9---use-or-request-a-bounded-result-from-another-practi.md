@@ -6,21 +6,19 @@
 
 ### A.15.9:1 - Problem frame
 
-**Plain name.** Use the outside-practice result the recipient needs. Obtain a new contribution when it is owed or worth obtaining for the decision.
+**Plain name.** Use a result from another practice or ask for the contribution still needed.
 
 **Use this when.** An agreement requires an outside contribution, or a decision or piece of Work can change because of a legal interpretation, safety limit, tax consequence, privacy condition, calculation, objection, observation, or another result governed by a different practice. A title, department, document, meeting, approval, provider or tool may be all the request identifies. Even with the answer in hand, you may need to establish who must examine the matter independently or who can act on the result.
 
 **Reader.** The person, team, organization or other System responsible for obtaining or using the outside contribution. When you need a supplier, look for a System capable of producing the result under the rules of the supplying practice. The words *supplier*, *specialist*, *profession* and *professional result* introduce no new FPF kinds.
 
-**First useful result.** Give the useful answer the present basis supports, with the limitation that changes its receiving use. A conditional conclusion or an available action can settle a commission that calls for it. If a related action remains possible while the requested fact is unknown, give that distinction to the recipient.
+**First useful result.** Give the answer the available grounds support and the limit that matters. A conditional conclusion may suffice. If a question remains open, what can the recipient already do?
 
-A missing result can limit an answer. When further inquiry is discretionary, choose the contribution by what it would enable and what it would take the supplier and recipient to obtain and use it. A more complete return may spare them a second inquiry or substantial reconstruction. If the commission requires a new examination or a particular supplier’s judgement, arrange it under that commission or report the actual obstacle. An adequate existing result can settle a question about the subject.
+**What changes in practice.** Decide separately what the current result settles, who may advise, decide or act, and what work is still due. Arrange an agreed second opinion even if the action is settled. If further inquiry is optional, compare what it could enable with the cost of obtaining and using it. A fuller answer can save a second inquiry or substantial reconstruction.
 
-**What changes in practice.** The receiver establishes what an existing result supports and who may advise, decide or act under the order. It can finish a question about the subject or supply grounds for part of the work. If a second opinion is owed, arrange it on the agreed terms even where the recipient's next action is already settled.
+**When to go directly elsewhere.** Use a sufficient current result within its permitted limits. For evidence, currentness or bounded reliance alone use A.10. For the next question after a result use `RESULT-TO-NEXT-MOVE`.
 
-**Cheap non-use.** Do not open this pattern merely because another practice originally produced a source. If the current result, its limits and its permitted use already settle the receiving work, use the result under the pattern governing it and stop. Use `A.10` directly when the only open question is evidence, currentness, or bounded reliance. Use the `RESULT-TO-NEXT-MOVE` entry when a result already exists and only its next downstream question is open.
-
-**Not this pattern when.** Use the supplier's domain Method for the specialist answer itself; `A.2.2` for capability; `A.13` for agency; `A.15.1` for dated Work; `A.2.9` for communication; `C.11` for a live choice among an existing `OptionSet`; and `C.38` only when the question has changed from one bounded contribution to several complete ways of obtaining the same receiving result.
+Use the supplying practice for the specialist answer, A.2.2 for capability, A.13 for agency, A.15.1 for dated Work, A.2.9 for communication and C.11 for a choice among existing options. C.38 compares complete ways of obtaining the same receiving result.
 
 ### A.15.9:2 - Problem
 
@@ -28,7 +26,7 @@ A receiver often asks for *legal approval*, *a safety review*, *an architect sig
 
 The opposite failure is to rebuild an organization around a small question. A reversible exchange acquires a fixed role catalogue, responsibility matrix, approval workflow, supplier account, and mandatory record even though an existing qualified answer could have closed the issue. The administrative apparatus grows while the result remains vague.
 
-Start with the receiving decision and the available grounds. Reuse a sufficient result. Identify any separately owed examination, judgement or action. For a discretionary inquiry, compare the contribution it can obtain with its full burden. The agreement and applicable practice determine who chooses the Method, performs the work, issues a conclusion and may decide on its use. A request, a plan, actual Work, a communicated result, acceptance and the receiving decision each need their own grounds when claimed.
+Which question can the other practice settle? Which choices and obligations survive the answer? The same signed conclusion may satisfy a request for an opinion yet leave its recipient unable to check an exclusion or adapt the choice.
 
 ### A.15.9:3 - Forces
 
@@ -44,55 +42,73 @@ Start with the receiving decision and the available grounds. Reuse a sufficient 
 
 ### A.15.9:4 - Solution
 
-Begin with the result the recipient is owed or the decision the outside contribution would support. An independent judgement may itself be the deliverable. Where several contributions are needed together, establish what makes them jointly sufficient under the receiving rule. Determine what the available grounds already settle, then obtain the outstanding commissioned work or the further contribution worth its cost. Identify who may give each judgement and what decision the recipient can make with it.
+Start from the decision or the work owed. An independent judgement may itself be the result. Use the following steps as needed. An adequate answer can finish the job at step 2 when no other contribution is due.
 
 #### A.15.9:4.1 - Follow the nine-step bounded-result sequence
 
 1. **Name the receiving decision or Work.** Who needs the result, for which action, explanation or commissioned assessment, and by when? If its use depends on another contribution, identify the condition they must satisfy together.
-2. **Establish who can use the available result and when.** Ask what must be independent and which material the assessor may use. For a blind or unprompted judgement, withhold the earlier conclusion until the assessor has reached their own. An assessor may also know that conclusion and be commissioned to reach a judgement on their own grounds. When the task is to examine the first assessor’s reasoning, supply the argument itself.
+2. **Who can use the available result and when?** Establish what must be independent. For a blind judgement, keep the earlier conclusion and other excluded material out of view until the assessor has judged. An assessor may instead be asked to reach a judgement on their own grounds knowing that conclusion. To examine the first assessment's reasoning, they need the argument itself.
 
    Identify the result or claim, its subject, conditions, source, date or window, qualification, and intended use. Apply `A.10` only to the evidence, currentness, provenance, and bounded reliance needed. Use the result where adequate and retain the limit that matters.
 
-   Check whether the result applies to this claim and configuration. When you have only a summary, try changing the facts behind it while keeping the summary true. Can the answer to today's question change? If the recipient must choose now and needs a guarantee, which action, if any, works in every case that fits the summary and the other evidence? Even a conclusive answer about feasibility can leave that choice open. Work back from the choice. What could rule out the action you propose? If that evidence is available, recover just enough to support a choice. Otherwise identify what remains unresolved. Use step 3 to decide whether to request that evidence or ask a specialist to settle the question. See `C.39:4.3.4.1` when further choices depend on what will become known later.
+   Keep the summary true and change what lies behind it. Can today's answer change? For a guaranteed choice now, find an action that works in every case consistent with the summary and other evidence. Knowing a choice exists can still leave you unable to name one (§5.1). What could rule yours out? Recover enough evidence to settle that point or identify the gap. Use step 3 to decide whether to ask for evidence or a specialist judgement. For choices that depend on what becomes known later, see C.39:4.3.4.1.
 
-   A narrower result can settle the use when the receiving decision only needs that result. If the order also requires a new performance, delivery or signed decision, use the existing answer as a premise where permitted and complete the outstanding work under the agreement.
-3. **Determine what must be obtained.** For a new contribution owed under the agreement, identify the required work, performer, independence and timing as applicable. When a further inquiry is discretionary, use `C.11.DUA` to compare an obtainable calculation, interpretation, limit, objection, observation, decision, or other contribution with the present answer, narrower action, alternative, deferral, or stop. Include formulation, qualification, delivery, supplier Work, interpretation and use, delay, displaced work, and downside within the receiving horizon.
-
-   For a discretionary inquiry, ask how its return could change what the recipient may decide, do or justify. Weigh that gain against the burden. Frame the request around the contribution required. A supported answer, a bounded objection or a stated obstacle may each guide the next move. A second independent opinion can still be owed when its conclusion is already known.
+   An answer can settle a narrower question. For a new performance, delivery or signature still due, use that answer as a premise where permitted.
+3. **What must you obtain?** Arrange any required contribution on the agreed terms, including performer, independence and timing, or report the obstacle. For an optional inquiry, how could an obtainable calculation, interpretation, limit, objection, observation or decision change what the recipient can do or justify? Compare with the present answer, narrower action, alternative, deferral or stop. Include preparation, qualification, supplier Work, delivery, interpretation and use, delay, displaced work and downside within the receiving horizon (C.11.DUA).
 4. **Bound the subject and use.** Specify the situation, relevant interval and what counts as fulfilling the order. Is the supplier to report a fact, recommend a choice, or decide within a mandate? Establish who holds the choice at the point an action becomes binding and which decisions remain with the client.
-5. **Recover what the supplying practice is to choose or perform.** Apply the agreed or mandated Method when the commission specifies it. Leave the supplier the choices entrusted to them within the stated conditions. Establish what conclusion or disposition the supplier is authorized to give and who owns the decision that uses it. If a required Method or source is unknown, identify what is missing. Use step 3 for discretionary further inquiry.
+5. **What is the supplier to choose?** Apply any prescribed Method and leave the supplier the choices entrusted to them. Identify missing sources or instructions and use step 3 for discretionary inquiry. An independent judgement using a prescribed calculation may fulfil the order.
 
-   If the supplier must devise a check independently, try doing it from the materials you plan to send. Which comparison did you already choose in selecting the cases or arranging the figures? Could the supplier make a different comparison from what you supplied? Give the supplier the question and constraints, access to the evidence they may use and time to choose. Keep required safeguards in place. Where the order calls for an unprompted choice, obtain the supplier's approach before showing yours. If the material has already been seen, establish which choices remained open. An independent judgement using a prescribed calculation can still fulfil an order for that judgement.
+   **To leave the check itself open**, try working from the proposed request and attachments. Which comparison has the sender already made by selecting the cases, arranging the figures or setting the tool's defaults? What could the assessor use to discover that a discarded case matters? If their only evidence comes from the disputed filter, restore permitted access to the earlier material or obtain an independent basis for its coverage.
+
+   Give the question, constraints, safeguards, access and time the work requires. Where unprompted choice matters, preserve the supplier's first approach before suggesting yours. If the conclusion too must be unprompted, wait for that judgement before disclosing yours or its grounds. The assessor can then examine your argument. If material has already been seen, establish what remained open.
 6. **Recover performer and authority only when reliance needs them.** A small exchange may not need either. When they matter, establish capability, access, conflict, assignment, permission, authority, responsibility, and commitment under the patterns governing them.
 
    When the receiving claim identifies a dated supplier Work, recover each performer through `A.13`, let `A.15.1` independently admit the dated Work, and use `F.6` afterward only if the receiving use also needs to say under which assignment the Work was performed.
 
    Failure of that attribution alone preserves independently admitted Work and separately supported results. If the finding also questions an admission or result premise, recheck that premise and its dependents.
-7. **Keep request, Work, communication, and result distinct.** State the request content separately from the act of requesting or communicating it. Identify a request episteme when the use needs that content separately referable. A WorkPlan, assignment, commitment, communicative Work, dated supplier Work, source or returned result, evidence, delivery, acceptance, and later effect each require their own basis. Sending a file or holding a meeting establishes none of the stronger facts by itself.
-8. **Assess and use the result.** Check the subject, conditions, provenance, evidence, uncertainty, qualification, dissent, currentness, and authority boundary that matter to this use. Rely within the supported limit, reject the unsupported use, or keep the blocker. Select any repair request or other new contribution through step 3. The supplier does not make the receiving decision merely by supplying the result.
+7. **Separate the request from its execution.** Identify the content apart from the act of asking. Use a request episteme when that content must be separately referable. What was planned, assigned, promised, performed, sent, received, accepted or used? Establish each claim you need on its own grounds. A meeting can settle one and leave the others open.
+8. **Assess and use the result.** Check the relevant subject, conditions, provenance, evidence, uncertainty, qualification, dissent, currentness and authority. What reached the recipient in time? Which result actually informed the decision? Who had the authority to take it? Rely within its limits, reject the unsupported use or name the obstacle. Select further inquiry or repair through step 3.
 
    For example, a supplier says it forwards every test report to the release officer. It also chooses which tests to run. Could it omit a test without anyone noticing? Start with the tests required for this revision and occasion. Establish who can change that list. A list the supplier can silently shorten may hide a missing test.
 
    For each required test compare an independent record of runs and results with what the supplier actually sent and what the officer received by the deadline. If the record covers every run through the deadline and contains no run of that test, the test did not run by then. A recorded result missing from the material sent calls for examining how that material was selected. If it was sent in time but arrived late, investigate delivery. If it was dispatched too late, trace the delay back through preparation and testing. A missing report alone need not tell us which happened. For a gate, keep the requirement visible and apply the profile’s rule for missing results (A.21 §§4.2–4.4). Who still has the time and authority to intervene (C.27.RTA §4.4)?
-9. **Reopen locally.** Name the source, Method, subject configuration, use, capability, authority, conflict, evidence, or later observation whose change can alter the disposition. Reopen only the affected request, result, reliance, or receiving decision.
+9. **Reopen locally.** Which change of source, Method, configuration, use, capability, authority, conflict, evidence or observation would alter this conclusion? Revisit the affected request, result, reliance or decision.
 
-The sequence is logical, not a compulsory workflow. Step 2 can close a useful narrower answer as well as full reuse. Step 3 opens when acquisition is live, and the later steps only when their qualification, request, return, or reliance question is current. Several independent contributions may proceed concurrently, and one receiver may use one result while another claim remains blocked.
+Independent contributions can proceed together. One receiver may use a result while another claim remains open.
 
 #### A.15.9:4.2 - Return the first result in ordinary language
 
 For a small reversible use, give the result and what the recipient needs to use it. Who is to make the choice? For example, a payroll specialist asked for an eligible date can supply one. If also entrusted with choosing and booking that date, the specialist can complete the booking. Section 5.1 works through a change of date and the evidence needed to choose one.
 
-When acquisition has been selected under §4.1, a compact request may read:
+When a request is warranted, it can be as short as this.
 
-> For [receiving use], please [report, recommend, or decide as authorized] on [question] for [subject, conditions and interval]. Give the result and its grounds, or the material objection or missing basis. Where a decision or action is delegated, specify its limits and what counts as completing it.
+> For [use], please [report, recommend or decide] on [question about subject] under [conditions and dates]. Give your grounds or the objection or missing evidence that prevents an answer.
 
-Do not add a field merely because it appears in a larger case. Add the supplier, Method, performer, Work, evidence, authority, acceptance, or reopen detail only when it changes or supports the receiving use.
+For a delegated decision or action, specify its limits and completion condition. Add detail only where it changes or supports the use.
 
 #### A.15.9:4.3 - Persist only what another use must recover
 
-If several contributions, audit, dispute, or consequential reliance require a durable account, use one or more ordinary `C.2.1` epistemes. Each account identifies its EntityOfConcern and effective reference scheme, then designates only the request, Work, result, relation, evidence, disposition, and reopen facts used. This pattern adds no professional-contribution kind, universal account schema, profession taxonomy, or approval record.
+For continued reliance, audit or dispute, use ordinary `C.2.1` epistemes. Give each its EntityOfConcern and effective reference scheme. Preserve the request, Work, result, relation, evidence, disposition or grounds for reconsideration that later users need. Distinguish the supplier's Work, the subject of a conclusion and the file carrying it. Use A.10 for reliance on evidence and the subject practice for identity and validity.
 
-Keep incompatible focuses separate. An account about the receiving decision is not the supplier Work; an account about a returned result is not the world-side subject it concerns; a file carrying either account is not the result or authority. Use `A.10` for source-to-use reliance on evidence and the subject pattern for the result's own identity and validity.
+**How short a list will still let the customer choose?** Choose any subset of a finite catalogue. Only listed offers can be used. The customer may drop any set R of up to k requirements. The other verdicts stand. Whenever an original offer qualifies, the customer must be able to name one from the list in time. Assume the recipient can identify and present any qualifying listed offer in time once R is known.
+
+To calculate the minimum from known results, list the requirements each offer x fails. It qualifies exactly when `B(x) ⊆ R`, where B(x) is its failure set. Ignore sets larger than k. **Keep one offer for each distinct failure set that has no proper subset among the original failure sets.** Every R admitting an offer contains such a minimal set. Dropping exactly that set forces the use of one of its representatives, proving the minimum. One offer with no failures suffices if any exists.
+
+**Check omissions against the original catalogue.** Verify the retained failure sets. Stop testing an omitted x once it fails k + 1 distinct requirements or fails every requirement failed by a retained offer. That substitute qualifies whenever x does. If neither holds after full testing, drop exactly B(x) to show the supplier the gap while x can still be restored. Replacing a substitute by another with a subset of its failures preserves earlier substitutions.
+
+**Can a partly tested offer replace another?** Let U include every requirement the new offer might fail, including known failures, and L list the old offer's known failures. If `U ⊆ L`, the supplier can replace the old offer since `B(new) ⊆ U ⊆ L ⊆ B(old)`. Can the recipient finish the tests needed to certify the new one in time?
+
+**What if offers can disappear too?** Suppose any set of up to f original offers can be withdrawn independently of which requirements go. The surviving offers keep their verdicts. After learning the losses and R, name one qualifying survivor whenever the original catalogue still has one. Assume timely access to each listed survivor. One substitute no longer justifies stopping the tests if it could disappear. For each omitted x with at most k failures, retain **f + 1 distinct substitutes** with failure sets contained in B(x). At least one survives. With fewer, drop exactly B(x) and withdraw those substitutes. Then x survives and the list fails.
+
+For a shortest list, group the originals by failure set B of size at most k. Let n count that group and d count all original offers with failure sets strictly contained in B. Keep this many from the group:
+
+`min(n, max(0, f + 1 − d))`.
+
+Keeping fewer would leave an omitted member with too few substitutes even if all d were kept. To see why these counts suffice, process groups by increasing set size. If all d were kept, they and the new selection cover any omission here. Otherwise one of those d was omitted earlier and already has f + 1 retained substitutes. They work here too.
+
+For example, the supplier offers five designs. One fails only requirement 1. Four others each fail exactly 1 and 2. With k = 2 and at most one withdrawal, keep the first design and any one of the four. If both requirements go and the first offer is withdrawn, the second matters.
+
+Recheck the minimum if some requirements can only be dropped together. If one event can remove a supplier's entire stock, check which substitutes can disappear together (C.18 §4.4.1). Choosing the best, preserving all eligible options and constructing new designs can require more (C.18 §4.4.3).
 
 #### A.15.9:4.4 - Separate recognition from assurance
 
@@ -109,7 +125,9 @@ The answer about Friday is still open. The employee calendar would read the same
 
 **When would a summary settle feasibility and still leave the date open?** Consider a different scheduling request. Two groups must submit on the same day. Of three possible dates, each group can use exactly two. Each rules out only one date, so at least one of the three must work for both. Yet either group could rule out the particular date the administrator names. To schedule the submission, the administrator can ask payroll to confirm a date for both groups. Now change the summary. If one group can use all three dates, a date confirmed for the other group suffices.
 
-**Who devised the check?** In this example, a worksheet that already counts eligible groups for each date gives the specialist a way to find a common day. A count of two identifies a common day. The specialist can independently verify the counts against the calendars. To find out how the specialist would devise a check, give the scheduling requirement and access to the calendars before offering the worksheet. In any such request, identify the choice you need the specialist to make and check whether you have made it in preparing the material.
+**Who devised the check?** A worksheet counting eligible groups by date already offers a method. A count of two identifies a common day. The specialist could verify the counts independently against the calendars. To observe which check the specialist devises, give the scheduling requirement and access to the calendars before offering the sheet.
+
+**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. By §4.3, retaining Tuesday alone suffices to name one day even if either group withdraws. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
 
 #### A.15.9:5.2 - A heat-pump choice needs one acoustic result
 
@@ -151,16 +169,16 @@ In either case, evidence that the tool or another Agent performed a particular p
 
 A use conforms only when the checks needed by its claimed result pass:
 
-1. A reader can identify the recipient, the work or decision and the contribution it requires. When that contribution can have its intended effect only together with another result, the account explains the relevant condition.
-2. An adequate result is used where available and permitted. For an independent judgement, the assessor receives only the material permitted before that judgement. For a claim of independent Method choice, establish which choices the material supplied and which the assessor made. A further discretionary inquiry has a reason that warrants its cost.
-3. The first result gives the useful supported answer and its material limit or blocker. For an outstanding commitment, the request covers the contribution owed. A discretionary request is justified by its obtainable value against the whole acquisition burden under `C.11.DUA`.
+1. The recipient, receiving work or decision and required contribution are clear, including any condition on their joint use with other results.
+2. Use adequate permitted results. For an independent Method choice or judgement, establish what the assessor actually received before each, whether it was permitted and what they chose or concluded.
+3. Return the supported answer and material limit or blocker. Arrange work still due. Justify discretionary inquiry by its obtainable value and full burden (C.11.DUA).
 4. Subject, configuration or situation, interval, assumptions, intended use, and non-use boundary are present at the grain that can change the answer.
 5. The supplier uses the applicable Method and evidence standards. Any recommendation, binding decision or further action falls within the powers actually assigned to the supplier or client.
 6. Request, WorkPlan, assignment, communicative Work, dated Work, result, evidence, delivery, acceptance, reliance, authority, and receiving decision are not collapsed.
 7. A performer, capability, assignment, authority, or Work claim appears only when its basis is current. Performer recovery follows `A.13`, independent Work admission follows `A.15.1`, and `F.6` applies after that admission when the receiving claim requires assignment-bound attribution.
 8. `A.10` governs evidence, provenance, currentness, and bounded reliance rather than being copied here.
 9. A supported result, bounded objection, and blocker are all usable returns; an approval-looking label cannot erase a blocker.
-10. The reopen condition names the smallest changed fact that can alter this use, not a ritual periodic review.
+10. Identify the smallest change or combination of changes that could require reconsideration. Check omissions against the original range. Which substitutes could disappear together?
 
 **Recognition check.** Give a reader a request that mentions only a department, document, approval or tool. Can the reader establish what the result will be used for or identify what is still missing? Let the reader consult the relevant records. Keep the available answer, likely benefit and cost the same across two cases. In one the agreement requires a new examination. In the other a further inquiry is optional. Can the reader tell who may decide, what remains due and whether the optional inquiry is worthwhile? To observe independent recognition, leave the reader to discover the difference from the records before you point it out.
 
@@ -191,9 +209,11 @@ A use conforms only when the checks needed by its claimed result pass:
 
 ### A.15.9:10 - Rationale and SoTA use
 
-The Method starts with the result and its receiving use: define what the receiving decision needs, reuse a qualified result when possible, retain a useful narrower answer, identify work already owed or worth obtaining, and respect the allocation of method choice, professional judgement and decision authority. `SYSE.9` demonstrates the bounded-request, specialist-Method, authority-split, and receiving-use parts of this move in engineering, while `C.11.DUA` governs acquisition value and feasibility; the unlike administration, finance, and governance cases show that the boundary transfers while their domain content does not.
+SYSE.9 illustrates this division of judgement and authority in engineering. For an optional inquiry weigh the contribution to the recipient's decision against the cost of obtaining and using it (C.11.DUA). Each supplying practice determines what supports its own answer.
 
-`A.10` already owns evidence, provenance, currentness, and bounded reliance, while `RESULT-TO-NEXT-MOVE` already routes an obtained result to the downstream question that is current. `A.15.9` contributes only the cross-practice receiving-decision boundary, the existing-result stop, the bounded request after acquisition is selected, the supplier/receiver authority split, and local reopen.
+[Quigley-McBride et al. (2022)](https://www.sciencedirect.com/science/article/pii/S2589871X22000018) examine how to order information in forensic assessment. Apply the distinction between what must be available for a judgement and what can be introduced later. The grounds for attributing a Method choice depend on the actual assignment and attempt.
+
+[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For an infeasible request over a fixed catalogue, §4.3 uses that distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one offer, §4.3 can also use another with the same failures.
 
 ### A.15.9:11 - Relations
 

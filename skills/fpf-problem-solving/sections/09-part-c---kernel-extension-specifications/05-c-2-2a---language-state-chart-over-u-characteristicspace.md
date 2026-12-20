@@ -12,13 +12,9 @@
 **Used by.**
 `C.2.LS`, `C.2.3`, `C.2.4`, `C.2.5`, `C.2.6`, `C.2.7`, `A.16.0`, `A.16`, `A.16.1`, `A.16.2`, `B.4.1`, `B.5.2.0`, `F.9.1`, `A.6.P`, `C.16.Q`, `A.6.A`.
 
-**Use this pattern when.** Routing, comparison or publication needs a language-state position, a comparison on declared Characteristics and Scales, or an evaluation of a slot predicate. Recover the separate readings and conditions hidden by labels such as `early`, `ready` or `settled`.
+**Use this pattern when.** A comparison, routing or publication decision depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
 
-**First question.** Which expression, articulation, closure or representation readings can change the next action, and which source or use conditions must be stated beside them?
-
-**What goes wrong if missed.** Teams flatten the relevant Characteristics, source and use conditions, grounds for assessment and publication lane into one maturity adjective. A polished document can then look ready although the claim is still open, or a useful early cue can be rejected because it is not yet polished.
-
-**What this buys.** A recoverable position claim that shows the distinctions needed by the next action while keeping the episteme publication separate from its grounds, publication form and carrier.
+**Which readings change the next action?** Recover the expression, articulation, closure or representation properties it needs, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
 
 ### C.2.2a:0 - First useful chart
 
@@ -30,20 +26,14 @@ When a chart position is needed, make the following content recoverable; a row i
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
-**Filled example.** `Pump-alert-17` is the alerting episteme publication being positioned. Its affected asset and discrepant reading are visible, but the claim structure is not yet complete; rival diagnostic routes remain open; the alert enters the operator's acknowledgement-and-check procedure; and its representation mixes text with telemetry. Formality is omitted because the present routing decision does not depend on it. The grounds are trace `T-17` and operator note `N-4`. The local rule permits routing to the diagnostic-question seam once the affected asset and discrepant reading are explicit. Form, face, and carrier are omitted because none changes that decision.
+**Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
 
-**Sufficient result and non-use.** Use an ordinary account, a direct facet reading or an existing chart directly when it supplies the distinctions, grounds and conditions required by the receiving use. Where that use needs a chart position, comparison or predicate evaluation not yet supplied, declare or reuse the needed chart basis and state the missing readings or result.
-
-**Practical result.** The position account helps the practitioner decide whether to continue, stop, or route the publication to the pattern that governs the next question; it does not itself authorize that action.
+**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the decision needs them. The position informs the decision. Authority to act has its own grounds.
 
 ### C.2.2a:1 - Problem frame
-In engineering, inquiry, operator, and management practice, teams often need to say where a `U.Episteme` publication stands before it has reached an endpoint subject pattern. That publication may appear through several cue-bearing, route-bearing, or endpoint-bound publication forms. The chart claim remains about the `U.Episteme` publication rather than about a local alias or a carrier lane.
+Practitioners often need to place a published `U.Episteme` before they know which subject pattern will use it. A disturbance, bodily tension, model output or discrepancy with telemetry can prompt the assessment or supply evidence for it. The question here concerns the episteme.
 
-Reusable arrangements or notations for cue packs, routed cue sets, abductive prompts, typed route-bounded projection publications, partial normal forms, and endpoint records are publication forms. A completed cue or record can express the episteme being assessed; its arrangement does not determine its chart position. An MVPK face is a selected publication form under E.17; it remains separate from the episteme, publication occurrence and carrier under E.24.PUB.
-
-By contrast, a service disturbance, a model-vs-observation discrepancy, a bodily tension, a telemetry trace, a model output, or a carrier document may trigger, witness, or carry that episteme, but none of those is itself a coordinate in the space.
-
-Practitioners still have to determine the relevant readings, any threshold used, the publication form needed and the claims those readings support. Labels such as `raw`, `early`, `settled`, or `ready` can hide these separate values and decision conditions.
+A cue pack, routed cues, abductive prompt, typed projection, partial normal form or endpoint record can express that episteme. Distinguish the completed record from the reusable arrangement or notation. Neither the form nor a change of carrier determines the chart reading.
 
 ### C.2.2a:2 - Problem
 When relevant facets and use conditions remain implicit:
@@ -73,13 +63,7 @@ The space declaration identifies the chart and makes its basis, optional overlay
 Changing a slot's Characteristic, Scale or position requires a changed space declaration under A.19. Revising a reading changes the position claim and can use the same space. Changing a threshold changes the predicate under A.19:5.1.8. Changing only the form or carrier of these unchanged contents changes neither the space, reading nor predicate.
 
 #### C.2.2a:4.1 - Core use
-Use the declared chart to answer five questions:
-
-- which basis slots define where the episteme stands;
-- what a position claim in that chart means;
-- which thresholds are locally declared over those slots;
-- what comparisons are admissible without cross-facet collapse;
-- and how the same position claim stays distinct from the publication form expressing it.
+Start with the next use. Select the slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
 
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
@@ -103,40 +87,20 @@ The selected basis slots together define the chart under A.19. Each Characterist
 C.2.6 supplies the source, evidence, access and action-condition account needed beside the coordinates. That account contributes no slot by itself. A local summary contributes a slot only when its one aspect and Scale are defined under C.2.6:15.1 and A.18/A.19; changing that basis requires an explicit chart change.
 
 #### C.2.2a:4.4 - Position, grounds and publication
-Keep the positioned episteme publication separate from the grounds for its assessment and from its publication form and carrier:
-
-- **positioned episteme publication** - the `U.Episteme` publication whose current position is being claimed;
-- **grounds / witnesses** - disturbances, discrepancies, traces, model outputs, bodily tensions, exemplars, or contrasts that justify the current reading;
-- **publication forms** - arrangements or notations used for publications such as cue packs, prompts, typed projections, partial normal forms and endpoint records; an MVPK face is a selected publication form, identified when that distinction matters;
-- **carriers** - physical or digital media, such as a paper sheet, file or console display, that bear the selected form.
-
-C.2.2a governs the coordinate reading of the position claim. Keep that claim distinct from its grounds, publication form and carrier. C.2.6 also distinguishes a reading's derivation from evidence for its target claim and from the conditions under which someone uses it.
+What does the assessor position? Which disturbance, trace, discrepancy, model output, bodily tension, example or contrast supports the reading? Where can the recipient find it? Keep the published episteme, grounds, reusable form (including any E.17 MVPK face), publication occurrence and physical or digital carrier distinct (E.24.PUB). C.2.6 separates the derivation of a reading, evidence for a claim and conditions of use.
 
 #### C.2.2a:4.5 - Position publication rule
 
-A published position identifies the episteme publication, states the facet readings relevant to the present use, and gives their grounds. A decision-relevant unknown is stated as `unknown`; unrelated facets need not be filled merely to complete a form.
-
-For a movement, routing, comparison or endpoint use, name the receiving action and any language-state threshold it uses. If that action also requires a source, evidence or interaction condition, state or cite its predicate beside the facet readings; the condition does not become a Coordinate by being included in the same account. Add publication form, MVPK face, carrier, or SCR/RSCR lane only when that distinction affects interpretation, preservation, distribution, or the next action.
-
-The position is reviewable when the named or inherited episteme publication, relevant readings, grounds, and any relied-on threshold are recoverable, and when any form, face, or carrier mentioned remains distinct from the positioned episteme publication. A polished note or better carrier does not by itself prove a new chart position.
+Identify the edition, relevant readings and grounds (§0). Mark a consequential unknown. For a move, comparison, routing or endpoint decision, state the receiving action, its threshold if any, and any separate source, evidence or interaction predicate. Cite applicable declarations when available. Include form, MVPK face, carrier or SCR/RSCR lane where it affects interpretation, preservation, distribution or the next action.
 
 #### C.2.2a:4.6 - Non-substitution of `F`
-The formality assessment supplies the selected expression Characteristics, each with its own basis slot. A justified local summary may occupy one slot; a multi-property profile does not. These readings describe only the expression properties selected under C.2.3.
-
-A conforming account shall not infer:
-
-- closure from formality alone;
-- source or use relations from publication-face format alone;
-- representation factors from articulation alone;
-- or routing admissibility from a lone `F` statement.
-
-Where operationally meaningful thresholds exist, they must be published on the relevant slots rather than being disguised as informal `F` sublevels.
+A formality profile contributes one slot per selected Characteristic. A justified local summary can supply a single slot (C.2.3). Name any further reading the action uses. Formality alone settles neither closure nor routing. Assess source and use relations independently of the publication face, and representation factors independently of articulation.
 
 #### C.2.2a:4.7 - Position versus publication form
 Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment table can preserve every reading about the earlier alert. Rewriting the alert can change its articulation even if the assessor uses the same table. Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
 
 #### C.2.2a:4.8 - Threshold publication discipline
-If a threshold is used to justify a move or endpoint entry, that threshold shall be stated on explicit basis slots in the chart. Statements such as `this is now ready`, `this has matured`, or `this is still too early` are non-conformant when they substitute for undeclared slot conditions.
+For a move or endpoint entry, state each chart condition on its slots. Who selected the properties, who set the threshold, who implemented the comparison and who relied on its result? Trace each choice that matters to the change (A.15 §4). A service may have applied a rule its operator cannot change.
 
 #### C.2.2a:4.9 - Comparison and bridge note
 
@@ -146,7 +110,13 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 
 #### C.2.2a:4.10 - Use the recovered position
 
-Use the position facts for the named receiving question. If the next action uses a local threshold, compare the relevant readings with it and state whether they meet it, fail it or leave the result undecided. Use the supported result to decide whether to keep the publication where it is, route it through a seam or prompt pattern, or open a facet or endpoint question. An unknown reading prevents only the action or conclusion that requires it. The receiving pattern governs the route, comparison or publication decision.
+Apply the receiving rule. Does the position meet the threshold, fail it or leave the answer open? Retain, route or investigate accordingly. An unknown reading blocks only conclusions that need it.
+
+**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? For a new question, first try to justify the same action throughout that range (C.39 §4.3.4).
+
+Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
+
+**What should I ask for while the assessor is available?** For reports on sets of mandatory properties, use C.29.PO §4.2.4 to find which properties still need checking. Seek a distinction the assessor can actually supply. If even the full profile leaves the same difficulty, try holding it fixed and varying access to evidence, tools or an opportunity to act (C.2.6 §4.1.1). To change how the next variant is built and checked, continue with C.2.3 §4.5.
 
 ### C.2.2a:5 - Archetypal Grounding
 One note can be used in an operator's acknowledgement procedure yet still have low closure. Another can report an architecture document's assertions in symbolic form while its route choice remains open. Both notes have positions in one language-state chart, but not on one maturity progression.
@@ -190,11 +160,7 @@ The external comparisons below concern publication distinctions and scoped profi
 | Distinguish the represented subject from its description and chosen description conventions. | The 2022 standard distinguishes architecture from an architecture description and specifies requirements for architecture-description frameworks, languages, viewpoints and model kinds. | [ISO/IEC/IEEE 42010:2022, official abstract](https://www.iso.org/standard/74393.html) | The analogous FPF question is which episteme a position claim concerns and how it is expressed. C.2.1, A.19 and E.24.PUB supply those distinctions here. | **Adapt, bounded comparison.** |
 | Select profile content for the named use. | AI RMF 1.0 §6 describes use-case profiles based on requirements, risk tolerance and resources, and comparison of Current and Target Profiles. It leaves profile templates open. | [NIST AI RMF 1.0 (2023), §6](https://airc.nist.gov/airmf-resources/airmf/6-sec-profile/) | This supplies a comparison for tailoring selected readings to the receiving use. FPF chart slots and any threshold predicate follow A.19 and the applicable facet rule. | **Adapt, bounded comparison.** |
 
-**FPF architecture-description use.** Keep the position claim and the expression, selected form and carrier through which it is published distinguishable when their identity changes interpretation or use, under C.2.1, A.19 and E.24.PUB.
-
-**Characteristic-space and profile discipline.** The multi-facet chart is grounded in FPF `A.19` and the Characteristics defined in `C.2.3`–`C.2.5` and `C.2.7`. The cited NIST profile method supplies the narrower comparison of tailoring an account to a specific use.
-
-**Local stance.** When the receiving use needs a chart position, use A.19 with the selected facets, any threshold used, and the publication distinctions that affect that use. The ISO and NIST contributions above are bounded comparisons; A.19 and the facet patterns govern this chart.
+For chart readings use A.19 and C.2.3–C.2.5 and C.2.7. The two comparisons concern what is described and which information a particular use needs.
 
 ### C.2.2a:12 - Relations
 - Builds on: `A.19`, `E.10`, `F.18`.
@@ -227,14 +193,12 @@ A prose rewrite may look cleaner, more compact, or more manager-readable than th
 
 ### C.2.2a:14 - Position Publication Package Discipline
 
-An account of a chart position identifies the episteme publication, the decision-relevant facet readings or intervals, their grounds, and any local threshold used by the named next action. Add form, face, carrier, freshness, or inherited pins only when the receiving use relies on them.
+Make any relied-on freshness or inherited references recoverable. Check the account in §0.
 
-Minimum self-check:
-
-1. Does the account name the positioned episteme publication rather than a ground, form, face, or carrier?
-2. Does it state every facet that can change the named next action and mark a relevant unknown as unknown? Does it preserve the combinations on which the action depends?
-3. Are the grounds and any relied-on local threshold recoverable?
-4. Does the account supply the position facts needed by the receiving question and, if a local threshold is used, say whether the readings meet it, fail it or leave the result undecided, while the receiving pattern governs the action?
+1. Can the recipient identify the episteme edition through changes of form or carrier and distinguish it from the evidence?
+2. Are the relevant readings, uncertainties and dependencies available together?
+3. Can the recipient recover the grounds and local threshold?
+4. Can the recipient distinguish meeting that condition, failing it or lacking evidence from the decision that uses the result?
 5. If the use depends on distinct local meanings, was F.9 tested on the two exact local senses rather than inferred from similar wording?
 
 ### C.2.2a:15 - Extended corridor map

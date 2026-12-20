@@ -65,19 +65,14 @@ Without this repair:
 
 ### C.2.P.DR:4 - Solution
 
-Repair declarative-representation overread by separating the visible expression, the direct object or relation, and any representation use before naming the subject pattern for the current claim.
+**What are you looking at? What does it say? What, if anything, does it represent? What conclusion would someone act on?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
 
-The repair order is:
+1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
+2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
+3. State the disputed inference. Is someone classifying, planning, authorizing or reporting an action? Apply the rule for that claim (§4.2). Keep the supported use. A graph can settle a comparison while permission remains unknown. Distinguish missing evidence from an actual prohibition.
+4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
-1. **Read the expression under the conventions used to produce it.** Identify the filled row, solver constraint or other construction and recover the assertion it expresses. Use the column definitions, bindings, units or interpretation that determine its meaning. If the same marks admit two readings with different consequences, obtain the convention needed to choose between them or leave that claim open.
-2. **Recover the object or relation at issue.** For example, distinguish a graph path, an evidence relation and a reported state value. Use its subject pattern when that rule is already clear; the selection table below helps when it is not.
-3. **Distinguish the direct object from any representation or correspondence use.** When the visible expression represents a separately identified object or claim, name the exact relation and target. When the direct object or relation itself is current and no separate representation claim is needed, keep that direct use; do not relabel the direct object as a representation kind. Record `none` only when the receiving use needs an inspectable account of that distinction.
-4. **Recover a source or publication relation when it matters to this claim.** Use the pattern governing that relation and its actual participants.
-5. **State the disputed inference.** Identify what someone would classify, conclude, plan, carry out or authorize on the strength of the expression.
-6. **Apply the claim's subject pattern.** Establish its required grounds or identify what is missing. An actual permission or gate condition comes from that rule.
-7. **Preserve the supported use.** The graph may still support a comparison, for example, while leaving action permission unresolved.
-8. **Delimit the unsupported claim.** Do not assert the stronger result from appearance alone. Distinguish that missing basis from a use blocked by an applicable rule; a separately established result remains usable under its own conditions.
-9. **Stop or reopen.** Stop when the repaired statement supports the intended use or the subject pattern supplies the remaining question. Reopen when a changed source, correspondence or intended use can invalidate that result.
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Could the same record survive a change in any of those answers? Find the earliest choice the developer must be able to vary. Can the developer reach it, obtain the alternatives and check a different result (§§4.5, 5.6)?
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -96,9 +91,7 @@ DeclarativeRepresentationRepair:
   StopOrReopenCondition:
 ```
 
-The ordinary result is the repaired statement and any unresolved condition that changes its use. In the optional note, give the disputed inference and say what the available grounds establish. If a classification remains open, identify the missing criterion or fact. If an applicable rule prohibits an action, identify the rule and the condition that triggers it. Reuse a suitable subject-pattern record without copying it into another repair note.
-
-Use four plain questions before the claim-and-pattern table: What visible thing am I looking at? What direct object or relation is current? What, if anything, does it represent? What further conclusion is being drawn, and do the interpreted content and governing rule establish it?
+Normally return the repaired statement and any remaining condition that changes its use. In the optional note, mark an absent representation use as `none`. For an open classification name the missing criterion or fact. For a prohibition identify the rule and its triggering condition. Reuse an adequate subject record.
 
 | Visible expression or artifact | Direct object or relation at issue | Representation or correspondence use | What the interpreted content establishes and what else the inference requires |
 | --- | --- | --- | --- |
@@ -234,9 +227,9 @@ Repair: the release instruction requires a passing test report and the publisher
 
 Wording: "The query plan calls the production work sequence."
 
-Repair: in the optimizer’s proposed plan, `Index Scan` selects an access operation for this table. An engineer comparing proposed ways to evaluate the query can use that selection directly. To find out how the query actually ran, examine the matching execution record for the operations and counts observed in that run.
+Repair: the optimizer proposes an `Index Scan` for this table. An engineer can compare plans on that basis. To establish what ran, find the operations and counts in the matching execution record (A.15.1).
 
-Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescription membership or a use of the method claims is the question; apply the test in 4.4 and retain its positive, negative or unresolved membership result. Use A.15.1 for a performed query run, together with the exact evidence or source-use relation when that later claim is current.
+**Can the successor try a different plan?** Changing a condition in the query can change which rows qualify. To compare access methods instead, hold the query meaning and data fixed. Can the engineer get the optimizer to consider another access path, establish which plan was selected and observe its execution? A saved plan may leave all three questions open. For a reusable method use A.3.1. For a claim about its description return to §4.4.
 
 #### C.2.P.DR:5.4 - Dashboard predicate
 
@@ -254,11 +247,13 @@ Repair: if the current relation is "use `A.10` when the source-to-use account mu
 
 Wording: "The solver algorithm is the mechanism."
 
-Repair: a planning group needs the fastest feasible schedule. Its MILP states the constraints and how finishing times compare. The solver uses branch-and-bound. It has found a feasible 12-hour schedule and has certified that every schedule in one branch takes at least 13 hours. It can prune that branch while preserving the best achievable finishing time. This gives the author a law for the pruning operation. To identify the A.6.1 mechanism, inspect the declaration of the operation family, its typed arguments and the conditions under which the bound justifies pruning.
+Repair: a planning group wants the shortest schedule. Its mixed integer linear program states constraints and the objective. The solver uses branch and bound. It has a feasible 12-hour schedule and a certified lower bound of 13 hours for one branch. It can skip that branch without losing a fastest schedule. A trace can show whether it did.
 
-The reusable semantic way of solving may be `U.Method`; the MILP formulation may expose a formal substrate; a declaration episteme for a reusable operation family, with its required laws and applicability, may qualify as `U.Mechanism` under A.6.1; a solver run may be `U.Work`; and a run result may support another claim through its direct evidence relation.
+**May the next developer skip it too?** Recover what proves the bound and check that a feasible schedule matching or beating it is still available. Adding a constraint can rule out the 12-hour schedule while leaving the bound valid. Relaxing one can admit a faster schedule in the branch.
 
-Use A.6.1 to recover and test the proposed declaration. Use E.20 when an FPF introduction or revision triggers its protocol.
+Suppose only the objective changes. Minimize hours plus a penalty of `p` hours per handover, `0 ≤ p ≤ 2`. Every schedule in that branch needs at least two handovers. Hence `13 + 2p` bounds its cost below even if no schedule attains both minima. The 12-hour schedule has four handovers. Another available schedule takes 14 hours with none. The first beats or matches the bound through `p = 1/2`, the second from there on. Together they let the developer skip the branch when seeking **one** optimum for any specified penalty (C.18 §4.4.4). If tied optima matter, check whether the branch actually attains a winning cost at equality. Keep the schedules or a way to recover and verify them.
+
+Return to the wording. The pruning argument supplies a law. For a `U.Mechanism`, inspect the declaration of the reusable operation family, its typed arguments, laws and applicability under A.6.1. Apply E.20 for an FPF introduction or revision in its scope. The formulation, reusable way of solving, solver run and use of its result as evidence each have their own grounds (§4.4).
 
 #### C.2.P.DR:5.7 - Reactor-cooling flow graph
 

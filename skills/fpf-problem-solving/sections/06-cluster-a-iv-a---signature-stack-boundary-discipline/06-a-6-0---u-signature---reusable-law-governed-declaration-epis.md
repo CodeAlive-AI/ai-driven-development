@@ -15,7 +15,7 @@ Different accounts may rely on the same terms and laws. To reuse their meaning a
 
 Use this pattern only when the thing being written or reused is itself a reusable declaration. A description, rule, policy, work plan, or specification does not qualify merely because it contains terms or constraints that recur elsewhere.
 
-To find what needs a shared declaration, try using the term or law in another account. Which inference would change if a term had a different meaning there or the law were used outside its conditions? Work back to what both users must be able to establish.
+To find what needs a shared declaration, try using the term or law in another account. Which inference would change if a term had a different meaning there or the law were used outside its conditions? Work back to what both users must be able to establish. When a rule changes, which earlier findings still settle the question? Use §4.10.1.
 
 > What subject does this declaration cover? What values or results does it speak about? Which terms and laws may another use rely on? Where do those laws apply?
 
@@ -271,6 +271,8 @@ Let F contain all and only established candidates. Keep independently sufficient
 
 An unknown axis on an already defeated candidate is not unresolved establishment. With fewer than two established candidates, no required pair exists and the all-compatible pair condition is vacuously true. The supported needed-content claim retains its reconsideration condition. A closed empty universe alone proves no missing need. Without a named receiving analysis need, take E.4.PFR's no-analysis exit before this operation.
 
+As in E.4.PFR §3.6, `established-compatible` covers the required pairs. If the next step depends on realizing three or more conditions together, establish that joint possibility separately.
+
 R8's succession claim names R7, R8, `changeClass = reusable-law-change`, the added sufficiency/required-axis/conjunction/minimality/partition laws and `inheritedAcceptanceOrUse = none`. A dependency pin chooses the exact definition edition; R8 does not retarget R7 consumers. The result remains a non-permissive analysis assertion under C.2.1.
 
 #### A.6.0:4.7 - Keep declaration, realization, and use under their direct patterns
@@ -300,15 +302,15 @@ The rows name the direct patterns that define or constrain these common adjacent
 
 #### A.6.0:4.8 - Add explicit objects only for a named receiving use
 
-Make three decisions by naming the next sentence, comparison, tool, or declaration that must work:
+Decide what you need to say or do next. Several of these uses can arise together.
 
 1. **State the direct relation and stop.** Use this branch when the task only asks whether one direct relation's predicate holds for its participants under its subject pattern's conditions. State the affirmative or negative claim under that pattern, or a governed modal claim when that family is current. For example, `During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17` is a complete current A.2.1 assertion when the direct `MaintenanceInspectionAssignment` predicate holds. Add an A.10 or receiving-evaluation reliance judgment only when the task separately asks whether to rely on the assertion.
 2. **Share one declaration.** Reuse or author a signature when the receiving use needs reusable participant meanings, vocabulary, laws or applicability. The declaration can be useful before a second consumer appears. For example, a staffing assertion and an F.6 Work-attribution consumer can cite the `MaintenanceInspectionAssignment` `RelationSignature` when both need its `HolderSystemSlot`, declaration-local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as ValueKind and `ByValue` as refMode, any species-specific participants and the direct predicate. In `InspectionAssignment-17`, `InspectorSystemRole` is the assigned-kind participant value. Repeating the word `assigned` alone creates no declaration need. C.2.1 identifies an authored episteme through its claim content, EntityOfConcern and effective reference scheme; A.6.0 then judges signature membership.
-3. **Distinguish one occurrence.** Open occurrence identity only when a later claim must refer to that same occurrence, compare or qualify it, track its beginning, continuation, cessation, or change, or use it as a participant of another relation. For example, F.6 work attribution must cite the covering assignment episode, and a staffing history that compares Shift-17 with a later reassignment must apply A.2.1's uninterrupted-obtaining same-versus-new-occurrence rule. A roster-row identifier that merely designates an assertion identifies neither the assignment occurrence nor a new occurrence; use F.18 only after A.2.1 has distinguished the occurrence to which a reference should resolve.
+3. **Apply the occurrence-identity rule.** For a count, determine what makes one occurrence distinct from another. A lower bound may suffice even when some matches remain open (A.6.REL §4.2.1). To refer to a particular occurrence, compare or qualify it, track its history or use it as a participant in another relation, establish which one it was. For example, F.6 attribution needs the assignment covering the work. A staffing history comparing the assignment in Shift-17 with a later reassignment needs grounds for an interruption under A.2.1. A roster row may identify only an assertion. Use F.18 for stable reference once the assignment is distinguishable.
 
-These are the `receiving-use` thresholds. They concern three different objects and are not stages that construct a relation or episteme from need.
+One engineer may need several of these results. The relation can hold before the engineer writes a declaration or identifies an occurrence.
 
-The stop is observable: the target direct assertion, shared declaration for the named consumers, or occurrence-referencing claim can be written without another unresolved object. That target motivates authoring, selection, reuse, or explicit individuation.
+Stop once you have the direct assertion, reusable declaration, count or reference you need. Leave any unsupported conclusion open.
 
 Apply C.2.1 to episteme identity and the direct relation pattern to occurrence identity. Selecting or reusing an unchanged episteme leaves its identity unchanged.
 
@@ -355,6 +357,22 @@ When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, 
 
 Do not revise the signature merely because a realization, work occurrence, measurement, Bridge use, evidence-use relation, publication, provider currentness, or G.11 selection changed. Update that neighboring object under its subject pattern, and reopen the signature only if its own claim or dependency content must change.
 
+##### A.6.0:4.10.1 - Which earlier findings still settle a question under a revised rule?
+
+The test rig is gone. Can a verdict under the old declaration settle the revised question? Sometimes only a failure carries over.
+
+**Read the original declaration.** Recover what was tested, the conditions, the evaluator’s rule (§4.6a) and what each entry meant. Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
+
+**Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Where both rules apply, could two performances consistent with that finding and its conditions yield different revised answers?
+
+* If so, look for a distinguishing observation, condition or correction. What would each possible entry settle across the remaining performances?
+* If at least one performance fits and all that fit give the same answer, the finding suffices. Before choosing a record, test every possible entry, including missing observations (C.29.1 §4.4).
+* If nothing fits, revisit the premises. If you sampled possibilities, establish why unexamined ones cannot reverse the answer.
+
+**Pass or fail.** If every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Compare the same performances. A change of population, load or first versus final attempts may break the argument.
+
+**Another trial?** Reapply the rule when the observations suffice. If the old test influenced what was tried, which help arrived or what happened next, find what the revised test needs that the evidence omits. Could a withdrawal reopen the verdict (C.29.1 §4.4.2)? E.23 §4.1a separates rescoring from obtaining evidence. For missing trials see C.40 §§4.8.1–4.8.2. To explain the original choice, establish which result reached the chooser in time and how it was used.
+
 ### A.6.0:5 - Archetypal Grounding
 
 #### A.6.0:5.1 - Physical modeling: connector-equation FormalSubstrate
@@ -389,6 +407,16 @@ Changing the publication form or making another publication occurrence for the u
 
 Practical payoff: two assessors or curriculum tools can reuse the same declared criterion and its performance-and-result meanings while making separately identified competence claims about separately observed performances.
 
+##### A.6.0:5.3.1 - Example of revising the criterion for those two diagnoses
+
+Suppose the original criterion requires the learner’s final diagnosis and choice of corrective action to be correct in both cases. It permits hints. The assessor can still recover the verdict, but some records of the exercise are missing.
+
+**Keep the same responses.** The revised criterion adds one condition. For each case, the final answer counts only if the learner received no hint about that case before submitting it. An earlier failure on the answers still establishes failure. For a pass such as the one awarded to `Learner_17`, check the delivery times against the submission times. A hint service could have been available throughout and delivered nothing. Delivery before the corresponding submission defeats the added condition, even if the learner ignored the hint. A complete record showing no such delivery establishes that the extra condition was met. If the record is incomplete and both histories fit, leave the result open.
+
+**Change which responses count.** Suppose instead that the assessor must judge the first answers in both cases. In each case the learner was free to revise the first answer and could have changed it from wrong to right or from right to wrong. Neither final verdict determines the new result. Look for the first submissions, including any response that a service replaced. If the entry shows only a service’s correction, establish what the learner actually submitted before crediting the learner. A fresh exercise can test performance now. To recover a lost first answer, look for another record of the original attempt.
+
+**For other criteria**, ask which earlier outcomes force an answer under the new rule. For the remaining outcomes, find out whether the missing distinction was ever observed.
+
 #### A.6.0:5.4 - Formal work: length-indexed zero-vector operation
 
 An engineer declares the reusable operation `zeroVector(n)` in ordinary language: give it a natural number `n`; it returns a vector of `n` real-valued entries, every one zero. In the A.6.1 `OperationDeclaration`, argument `lengthIndex` means the requested component count and has ValueKind `NaturalNumber`. Result `zeroVectorResult` means the returned zero vector and has the indexed result family `FiniteVector(RealScalar, n)`. The application predicate says that one application binds one `n` and returns that vector. The dependency law states `length(zeroVector(n)) = n`, and the zero law states that every indexed entry equals scalar zero. Applicability limits this declaration to finite vectors over the declared `RealScalar` field.
@@ -417,9 +445,9 @@ The sentence `During Shift-17, Robot-7 is assigned as inspector through Inspecti
 
 If a staffing assertion and an F.6 Work-attribution consumer must reuse the same participant meanings and assignment laws, cite that direct species' existing `RelationSignature`.
 
-If later Work attribution or history must distinguish this assignment from a later reassignment, apply A.2.1's direct occurrence-identity rule and refer to the distinguished episode.
+A count of assignments depends on the A.2.1 continuity rule. In A.6.REL §5.1.1 the evidence establishes at least two assignments even though each pair of extracts could concern the same one. To attribute particular inspection work to Robot-7 under `InspectionAssignment-17`, establish the link between that work and that assignment (F.6).
 
-A roster-row id that merely points to the assertion opens neither branch. Each result is complete for its stated task; the shorter result is not an incomplete signature.
+A roster row that merely points to the assertion settles neither question. Each answer can stop once it supplies what the recipient needs.
 
 ### A.6.0:6 - Bias-Annotation
 
@@ -427,7 +455,7 @@ A roster-row id that merely points to the assertion opens neither branch. Each r
 
 - **Gov.** Favors making the direct governor of declaration membership, declared content, and neighboring claims inspectable, together with explicit dependencies. Counter-risk: declaration administration can grow beyond reuse value. Mitigation: add `SignatureManifest` only for dependency.
 - **Arch.** Favors a small declaration core with direct neighboring patterns. Counter-risk: the signature becomes a central container. Mitigation: keep realization, work, evaluation, and publication with their direct patterns.
-- **Onto-Epist.** Favors separation of declaration, subject, occurrence, assertion and representation. Counter-risk: excessive explicitness. Mitigation: keep the direct assertion unless the receiving use needs reusable declaration content or explicit occurrence identity.
+- **Onto-Epist.** Favors separation of declaration, subject, occurrence, assertion and representation. Counter-risk: excessive explicitness. Mitigation: keep the direct assertion unless the receiving use needs a shared declaration, a count or identification of a particular occurrence.
 - **Prag.** Favors reusable named SlotSpecs and laws. Counter-risk: one-off work becomes formal paperwork. Mitigation: ordinary direct sentences remain sufficient.
 - **Did.** Favors the four content groups and local mantra. Counter-risk: readers treat the mnemonic order as a required execution order. Mitigation: use A.22.CGUS for a question about continuation conditions; actual execution remains a separate Work or Transformation claim.
 - **Context transport.** Interpret the signature's claims under the effective `ReferenceScheme` and use them within their stated scope. Counter-risk: the same label in another context is treated as equivalent or safely substitutable. Mitigation: when a proposed reuse relates two F.17 local senses, test the direct F.9 predicate and cite a Bridge only when it obtains; state direction, rule, tolerated loss, and polarity in a separate bounded-use claim. Without the needed semantic relation and use claim, do not transport the claim by label alone.
@@ -449,10 +477,10 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 9. **Semantic locality.** Meaning uses the effective reference scheme; applicability uses the claim scope and only qualifiers current for the declaration, such as a relevant time interval, selected `CHR:ReferencePlane`, or current model-use structure.
 10. **Dependency truth.** Every import names the provider and exact term or law without which interpretation or law replay fails; every provide entry names a dependent declaration that relies on the introduced term or law. Citations and list order do not qualify. SM-1 through SM-4 hold, including E.5.3 acyclicity for explicit imports. A cycle in another semantic relation is judged under that relation's own governor.
 11. **Realization boundary.** Mechanism behavior and admission conditions remain with A.6.1.
-12. **Progressive elaboration.** A direct assertion suffices when the task only asks whether the predicate holds. A signature opens when a receiving use needs reusable declaration content. Occurrence identity opens for same-occurrence reference, comparison, qualification, history/change or relation participation. A log or assertion identifier alone opens none of them.
+12. **Progressive elaboration.** A direct assertion suffices when the task only asks whether the predicate holds. A signature opens when a receiving use needs reusable declaration content. A count needs the identity rule. Reference to a particular occurrence, comparison, qualification, its history or its participation in another relation can also require identifying it. A log or assertion identifier alone opens none of them.
 13. **CGUS boundary.** Use the ordinary branch to clarify continuation conditions; continue to formal qualification only when a named later use needs structure identity or replayable results, using the structure and continuation conditions stated in §4.
 14. **Profile boundary.** FormalSubstrate and PrincipleFrame remain profiles of `U.Signature` rather than new root kinds. A PrincipleFrame names its postulates and the observable distinctions needed to check them, leaves operation and gate admission with their subject patterns, and uses F.9 for a relation between two F.17 local senses, citing a Bridge only when its direct predicate obtains.
-15. **Changed object.** Changed claim content carried by the ClaimGraph, EntityOfConcern, or effective reference scheme identifies another episteme. Judge A.6.0 membership for that episteme independently, and assert edition, refinement, supersession, or another relation only when its own predicate obtains. A changed use, identifier, publication form, carrier, provider currentness, or G.11 refresh state does none of those things by itself.
+15. **Changed object.** Changed claim content carried by the ClaimGraph, EntityOfConcern, or effective reference scheme identifies another episteme. Judge A.6.0 membership for that episteme independently, and assert edition, refinement, supersession, or another relation only when its own predicate obtains. A changed use, identifier, publication form, carrier, provider currentness, or G.11 refresh state does none of those things by itself. When reusing an earlier finding, establish what the earlier outcome entails under the revised declaration for the case in question (§4.10.1).
 16. **F.19 self-application and reader use.** Apply F.19 by value to every materially changed technical declaration, mantra, checklist instruction, and worked case; revalidate the changed span with its meaning-dependent neighbours. The cold intended reader must be able to recover the same governed object, subject pattern, admissible use, and practical claim or action, including any result that changes that use. Keep ordinary technical wording when it already carries the needed distinctions; unpack terms or add an explanation only when recovery needs it. Use E.10:11 item 16 when the value-substitution question is selected. State a nearby non-use or contrasting case only when F.19:4's full guard test warrants it. A `Plain` label without that reader-visible recovery does not pass.
 17. **Case-level witness.** Each worked case names its EntityOfConcern, the direct pattern that defines or constrains the claim being made, and what the practitioner can now write, decide, or inspect. State the nearest category error it rejects only when F.19:4's full guard test warrants that contrast. A domain label or the presence of several case headings is not evidence of cross-domain fit.
 
@@ -461,7 +489,7 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 | Failure mode | Why it fails | Repair |
 |---|---|---|
 | Signature as publication template | Visual rows and publication metadata become signature identity. | Recover the declaration content and C.2.1 identity; govern publication separately. |
-| Relation signature as relation occurrence | Declaring participant meanings and laws is treated as evidence that the relation obtains. | Evaluate the direct predicate for the participants, state affirmative or negative assertion polarity under the direct claim family, keep supported, refuted, or unresolved reliance with `A.10` or the receiving evaluation, and use A.6.REL only when a receiving use needs occurrence identity. |
+| Relation signature as relation occurrence | Declaring participant meanings and laws is treated as evidence that the relation obtains. | Evaluate the direct predicate for the participants, state affirmative or negative assertion polarity under the direct claim family, keep supported, refuted, or unresolved reliance with `A.10` or the receiving evaluation, and use A.6.REL when a count or a particular occurrence matters. |
 | Applicability as context label | One undefined context word hides reference scheme, claim scope, time, selected `CHR:ReferencePlane`, and model use. | Recover each current qualifier under its direct kind or relation. |
 | Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Remove the candidate provider: if the consumer can still interpret every required term and replay every stated law, keep a citation rather than an import. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
 | Mandatory maximum form | Every sentence receives SlotSpecs, dependencies, editions, and occurrence records. | Name the receiving use and include only the declaration or occurrence-identity objects it needs. |
@@ -482,7 +510,7 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 
 **Costs and trade-offs.**
 
-- Before choosing a form, determine which result the receiving use needs: a direct assertion, reusable declaration or explicit occurrence identity. These are different contributions; a second consumer or repeated episode is not a universal prerequisite.
+- Before choosing a form, determine which result the receiving use needs: a direct assertion, a shared declaration, a count or identification of a particular occurrence. One consumer may need a reusable declaration. A single occurrence may already need to be identified.
 - Authors must recover the declared subject and effective reference scheme; a familiar label is not enough.
 - A `RelationSignature` case also requires an already admitted relation kind, direct governor and predicate, participant meanings, Applicability, occurrence-identity rule, and an ordinary assertion. Without that settlement, the author keeps a local claim, predicate definition, or missing-governor blocker instead of inventing SlotSpecs.
 - Typed reuse adds authoring effort for A.6.5 relation SlotSpecs or A.6.1 operation declarations, plus A.6.0 dependency declarations only when another signature relies on named terms or laws.

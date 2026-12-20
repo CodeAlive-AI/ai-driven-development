@@ -1,6 +1,6 @@
 ## C.3.3 - KindBridge and CL^k — Correspondence between Distinct Kinds
 
-> **Summary.** A changed practice, source, team, or scheme first triggers a comparison of kind definitions. If the same kind continues, reuse it without a `KindBridge`. When the receiving use is candidate-bearing, evaluate the candidate under the receiving declaration. When two independently identified kinds are distinct and a directional correspondence predicate holds, one `KindBridge` direct relation may obtain. A separate bridge-assertion episteme states direction, paired declaration editions, preservation or loss, evidence, and admitted use, with `CL^k` when the consumed assurance or calibration account requires it. It never transfers source classification truth.
+> **Use this when** a claim about one kind has to serve a purpose stated in terms of another. Compare their definitions first. A change of language or supplier can leave the kind intact. For distinct kinds establish the directional correspondence, then check what the recipient can conclude about a candidate (§5) or obtain for a whole population (§7.2).
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.3**.
 
@@ -19,11 +19,11 @@
 
 ### C.3.3:1 - Purpose and Audience
 
-Typed reuse can fail because a claim's scope changed, because the receiving use employs another kind, or because wording changed meaning. These are separate questions. C.3.3 handles only a claimed directional correspondence between two distinct kind individuals. It lets a team state, for example, that source `Vehicle` corresponds to target `TransportUnit`, which distinctions are preserved or collapsed, and what loss a receiving use accepts.
+A catalogue editor importing `Vehicle` as `TransportUnit` needs to know which distinctions survive (§9.1). A change in claim scope or word sense calls for a separate check (§7.1).
 
 ### C.3.3:2 - Context
 
-Different sources or practices may use the same kind, or different kinds may coexist inside one source. Names, source labels, compatible schemes, and matching current extensions decide neither. First compare the candidate domains and membership distinctions under C.3.1. Same-kind reuse needs no bridge. Distinct-kind reuse may need a `KindBridge` when its correspondence predicate can be established. F.9 is additional only when distinct local senses and their bounded use are current.
+One source can use different kinds, several sources the same kind. Names, compatible schemes and even identical current extensions leave kind identity open.
 
 ### C.3.3:3 - Problem
 
@@ -47,13 +47,13 @@ Different sources or practices may use the same kind, or different kinds may coe
 ### C.3.3:5 - Solution — Compare Identity, Then Relate Distinct Kinds
 
 1. **Compare kind definitions.** Recover source and receiving candidate domains, membership distinctions, and continuity rules. A changed locality or scheme prompts this check; it does not decide it.
-2. **Stop on same-kind reuse.** If the same kind continues, use the declaration edition selected for the receiving use. When that use is candidate-bearing, establish admissibility and the judgment for that candidate, criterion and slice. Use an applicable judgment or other sufficient grounds. A separate requirement for an independent or current examination governs the work to be done. No `KindBridge` obtains merely because source, practice, team, wording, or scheme changed.
+2. **Stop on same-kind reuse.** Use the receiving declaration and KB-04. A separate requirement for a current or independent examination still governs the work. Changing practice, team, source, scheme or wording alone requires no bridge.
 3. **Open a bridge only for two distinct kinds.** A `KindBridge` occurrence is an obtaining direct relation between one source kind and one target kind. Its directional predicate states the correspondence and definedness required by the named receiving use. Identify each kind independently under C.3.1.
 4. **Keep the assertion separate.** A C.2.1 bridge-assertion episteme designates the relation when needed and carries paired `KindSignature` editions, mapping rule, selected order-preservation results, loss notes, evidence, and admitted use. Include `CL^k` when the consumed assurance or calibration account requires it. A card, row, F.9 relation, or publication does not make the bridge obtain.
 5. **For candidate-bearing use, evaluate the receiving candidate.** First check admissibility under the receiving signature and slice. For an admissible request, return `true`, `false`, or `unknown` from the target criterion. A supported source fact can determine that answer if its implication for this candidate, criterion and slice is established. Reuse those grounds. Where the mapping loses a difference the target criterion needs, retain the uncertainty or obtain the missing fact.
 6. **Route consequences narrowly.** When a receiving claim relies on the obtaining bridge, apply only the justified `CL^k` consequence to R. Scope and any sense relation retain their own objects and rules; F and G do not change.
 
-The kinds are the direct relation participants. Scheme and signature editions qualify interpretation, applicability, and the assertion. They do not identify the occurrence. For the ordered kind pair, the direct relation is participant-determined. An aligned scheme-edition change prompts reevaluation of whether the same relation still obtains; it does not mint another occurrence.
+The ordered kind pair determines the relation occurrence. A new scheme or signature edition can call for a fresh test of the correspondence (§6.2).
 
 `KindBridge` is the direct relation kind governed here under A.6.REL. This spelling does not by itself admit a public dependent U-kind named `U.KindBridge`. If admission later matters, E.24.UK must close it separately.
 
@@ -118,7 +118,17 @@ Open only the channels the receiving claim consumes. Keep their definedness, los
 
 #### C.3.3:7.2 - With Receiving Classification
 
-After same-kind reuse or an obtaining bridge, use the receiving `KindSignature` edition. Check candidate and slice admissibility. If admissible, evaluate the receiving judgment. If a mapping motivates another signature, author that declaration episteme separately. Use KB-04 to decide whether the source judgment already settles the receiving question.
+For a named candidate apply KB-04 under the receiving `KindSignature`. Author a new signature separately if the mapping calls for one.
+
+**Who else could qualify?** Which members of the receiving kind could the supplier miss? Find out how each needed candidate could reach you (C.3 §5). Suppose the supplier only releases whole groups. If there is one partition, request each group that could contain a required case. With two partitions, you may be able to pay less.
+
+* There are finitely many batches. Each case belongs to one row and one column. Its record comes with either batch and bears the same identity in both. These are the only sources. You must obtain every required record. Choose once, before learning which cases occur. All requests can be met together at fixed additive nonnegative fees.
+* Mark each crossing where a required case can occur. Request rows and columns covering every mark. This suffices, counting duplicate deliveries once. It is necessary because an uncovered mark allows a missing case. Establish that the source itself would receive the case.
+* With many marks, use the [minimum cut in C.40 §4.11.2](111-c-40---develop-branching-search-from-reusable-material.md#c404112---which-child-can-we-test-with-the-means-we-still-have). Give each row an arrow from the source at its fee and each column an arrow to the sink at its fee. At each mark add a compulsory arrow from row to column, with capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A compulsory arrow crosses forward exactly when neither is bought. Every cover therefore gives a cut at its price and every minimum cut gives a cheapest cover. Buying all rows costs less than one compulsory arrow.
+
+**What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
+
+If a source cannot supply a missing candidate at all, change where you look or what you can generate (C.40 §§4.2.1, 4.11). If only counts are available, [C.3.2 §7](16-c-3-2---kind-intent-membership-judgment-and-extension.md#c327---extension-as-representation) examines what can still be inferred. Inferring membership cannot meet an order for an original record.
 
 #### C.3.3:7.3 - With Kind-use Adaptations
 
@@ -132,12 +142,10 @@ A typed receiving guard first determines whether the same kind continues or a di
 
 #### C.3.3:8.1 - Authoring a KindBridge assertion
 
-* **Compare identity before authoring a bridge.** For a changed locality, source, team, spelling, or scheme, first repeat the kind-definition comparison under C.3.1. Stop without a bridge when the same kind continues.
-* **Declare the needed correspondence and order facts.** For two distinct kinds, declare only the directional correspondence and subkind facts the receiving use relies on; mark any required but unsettled order result unknown.
-* **Prefer an existing suitable target kind.** If the target already has a suitable kind and declaration edition, relate that kind directly. If a new target declaration is required, author it separately before asserting bridge obtaining; list what the mapping predicate preserves, relaxes, or drops.
-* **Write loss notes in plain language.** Example: “EV vs ICE subkinds collapsed; battery‑health invariants dropped.”
-* **Fix the definedness area.** Bind to target Standards/versions and any environment selectors essential to classification.
-* **When `CL^k` is required, assess it from exemplars.** Calibrate on concrete counter-examples and preserved properties; resist optimistic ratings.
+* Compare kind definitions first (§5). For distinct kinds prefer a suitable existing target. Author a needed new declaration before asserting the bridge.
+* Name the relevant standards, editions and environmental conditions. Give the direction, the properties preserved, relaxed or lost and the order facts needed. Mark unresolved order claims `unknown`.
+* Say what the loss changes. For example, “The catalogue groups electric vehicles with combustion vehicles. The import also drops battery readings, so we can no longer select by battery health from these data.”
+* Calibrate any required `CL^k` against preserved properties and concrete counterexamples.
 
 #### C.3.3:8.2 - Review prompts
 
@@ -150,31 +158,33 @@ A typed receiving guard first determines whether the same kind continues or a di
 
 #### C.3.3:8.3 - Rating `CL^k` (rules of thumb)
 
-* **High `CL^k`**: signature equivalence or **up‑to‑iso**; `⊑` fragment preserved; only cosmetic losses.
-* **Medium `CL^k`**: some invariants relaxed or lost; selected subkinds collapsed; the source-order facts required by the use remain preserved.
-* **Low `CL^k`**: name-only correspondences; properties diverge; order not preserved. Establish that the KB-01 correspondence predicate holds before bridge use, even for a name-only match. Determine which inferences remain justified; narrow the use or repair the correspondence if a required distinction is lost. A numerical R penalty requires the receiving model under C.2.2/B.3.
+* **High.** Equivalent signatures for the use, possibly up to isomorphism. Required order preserved, losses cosmetic.
+* **Medium.** Some invariants relaxed or lost, some subkinds collapsed, required order facts preserved.
+* **Low.** Properties diverge, order lost or only names match. A bare match of names still needs a correspondence predicate that holds (KB-01). Narrow the use or repair the correspondence if needed. For a numerical effect on R apply KB-09 and the receiving model (C.2.2, B.3).
 
 ### C.3.3:9 - Worked Examples (informative)
 
 #### C.3.3:9.1 - Vehicle → TransportUnit (manufacturing)
 
-A catalogue editor is importing a factory's vehicle classifications. Two catalogue queries may depend on different distinctions. Can a query over transport units include entries classified as passenger transport units? Can the same import distinguish units by battery health? For each question, trace the receiving distinction back to the source definition and look for the relation that preserves it.
+A catalogue editor imports a factory's vehicle classifications. Can a query over transport units include passenger transport units? Can the editor select units by battery health?
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
 The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
 
-A candidate is first checked for admissibility and, if admissible, then classified by the receiving declaration; source classification is not copied. If the receiving claim also relies on an independently established scope translation, that relation's consequence remains separate from the kind-bridge consequence; the kind-bridge consequence leaves F and G unchanged.
+The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 
-The preserved subkind relation lets the editor include receiving passenger transport units in a query over transport units. Two source entries with different battery health can have the same receiving classification. For a query that depends on battery health, the editor needs a source that retains that distinction.
+**Now require the original battery test record for each unit that could need service.** Two units with different battery health can have the same imported classification. The factory supplies records in batches by model or by depot (§7.2). Suppose the only possible model and depot pairs for the affected units are R–D, R–E and S–D. The R and D batches cost 2 each. S and E cost 5 each.
+
+Request R and D for 4. Match duplicates by unit and test. Can we spend less? R–E requires R or E, and S–D requires S or D. These two demands share no batch, so together they cost at least 4. If S could also have reached E, our order could miss a test record. Order both models for 7. Covering the disjoint pairs R–D and S–E costs at least that much. If S at E was never tested, no choice of batches can recover that missing result.
 
 #### C.3.3:9.2 - Same AuthenticatedRequest kind across services — no bridge
 
-Frontend and gateway services use the same `AuthenticatedRequest` kind: the candidate request domain, signature-validity condition, and intended member/non-member distinction are aligned. Each service uses the declaration edition and conditions that apply at its boundary. A trusted earlier judgment can settle the gateway’s question when it concerns the same request and covers the gateway’s criterion and validity window. A rule requiring the gateway to run its own check still calls for that check. The gateway spelling `x-auth` may require a C.3.4 vocabulary binding when that wording use is relied on; an F.9 sense relation is added only if that use also needs a relation between distinct local senses. The service boundary and spelling alone create neither another kind nor a `KindBridge`.
+The frontend and gateway use the same request domain, signature-validity condition and membership distinction. A trusted earlier judgment suffices for the same request if it covers the gateway’s criterion and validity window. A requirement for the gateway's own check still stands. The name `x-auth` may need a C.3.4 vocabulary binding. Use F.9 only for distinct local senses. Neither spelling nor the service boundary creates a kind or bridge.
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 
-The obtaining bridge relates source kind `AdultPatient` to independently identified target kind `AdultPerson_Y`. In this example the source age threshold is 18 and the target threshold is 21. The assertion gives `CL^k=1` and states the jurisdictional editions and the age distinction lost in the correspondence. For an admissible candidate who meets the other target conditions, a verified source classification at 18 or older leaves the target age condition open if both 20 and 22 are possible. A verified lower age bound of 22 on the target date settles it without an exact date of birth. The receiving guard can refuse a use that requires positive classification while the age condition is unresolved. A later request for classification can use any evidence admitted by the target rule that settles the threshold. A separately required birth-date record remains a distinct deliverable.
+In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion gives the jurisdictional editions, the age distinction lost and `CL^k=1`. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
 
 ### C.3.3:10 - Anti‑patterns & Remedies (informative)
 

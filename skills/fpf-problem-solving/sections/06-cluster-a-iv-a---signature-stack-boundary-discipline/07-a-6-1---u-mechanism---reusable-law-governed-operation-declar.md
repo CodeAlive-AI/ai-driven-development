@@ -247,6 +247,16 @@ Treat a claim about dated Work separately from the application and its bindings.
 
 Any additional enactment, participation, resource-use, continuity or Work-mereology claim needs its own obtaining predicate. For the claimed participation at the required granularity, distinguish a missing subject-relation or declaration-local binding rule, a known predicate failure and missing case facts.
 
+##### A.6.1:4.5.1 - Did the selector consider the missing candidate?
+
+Which candidates did the team need to consider? Recover the requirement or the original proposals independently of the shortlist. If the requirement covers every feasible design, try to construct one that the generator could never offer (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
+
+If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
+
+To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Could both calculations give the reported answer? If so, seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. A service could have supplied an earlier set after the call failed.
+
+**Who made each choice?** The designer may have fixed the rule, a service may have applied it and another participant may have chosen among the returned options. At each choice, identify what the participant could still vary. If a service had already narrowed the list, who set that filter? Look for the instruction or setting in force and what that participant actually did with the result while the choice was open. When attributing a revision, recover the developer’s first proposal and what the developer had already received. Helping a developer locate the omission can change which discovery you can credit to that developer (C.39.QR §4.6).
+
 #### A.6.1:4.6 - State realization as a direct relation
 
 Use the readable direct form first:
@@ -270,7 +280,7 @@ A refined mechanism declaration may narrow Applicability or strengthen laws or a
 
 If a claimed realization relaxes a declared law, bypasses an admission condition, or relies on undeclared operation meanings, return to the realization predicate. State that the relation does not obtain when that predicate is known false; leave the claim unresolved when required meanings or case facts are unavailable.
 
-The non-derived participants are the declared mechanism, realizing entity, and realization scope. When a later use needs one occurrence distinguished from another, its direct identity is `<declaredMechanism, realizingEntity, realizationScope, maximalContinuousRealizationInterval>`. The interval is derived as the maximal continuous interval over which the realization predicate obtains. A new evaluation window or a gap in available evidence does not split the occurrence; demonstrated cessation followed by later realization does.
+The non-derived participants are the declared mechanism, realizing entity, and realization scope. When a later use needs one occurrence distinguished from another, its direct identity is `<declaredMechanism, realizingEntity, realizationScope, maximalContinuousRealizationInterval>`. The interval is derived as the maximal continuous interval over which the realization predicate obtains. When realization ceases and later resumes, there are two occurrences. A new evaluation window leaves their boundaries unchanged. A gap in the evidence can leave the number of occurrences open.
 
 Ordinary use stops at the readable sentence. If another claim must refer to or compare one realization occurrence, the direct relation pattern and A.6.REL govern explicit occurrence identity. Evidence, evaluation, application, and binding occurrences remain supporting or use-side neighbors rather than realization participants.
 
@@ -290,7 +300,7 @@ One project concern can need several linked values. Recover each by its working 
 | What supports a claim about admission, application, result, or realization? | Domain-local evaluation, measurement, evidence, assurance, and currentness relations under their direct patterns. |
 | How is the mechanism represented or published? | A.6.3, A.6.3.RT, and E.24.PUB. |
 
-A MethodDescription may cite a mechanism declaration; that citation alone establishes no Method-selection result. When a selection result is claimed, establish it under its direct rule. If an actual A.6.1 application supplies the result, its declared selector operation and obtaining result or `SelectionSlot` binding identify the selected Method. A direct constraint relation may separately constrain the Method. An operation may take or return a `U.Method` only under its declared argument or result meaning; an actual binding must satisfy that meaning.
+A MethodDescription may cite a mechanism without selecting a Method. For a selection, check the actual result binding under the declared rule. An operation taking or returning a `U.Method` must respect its declared argument or result meaning. In A.19.SelectorMechanism §4.1 a completed `Select` returns a **set** in `SelectionSlot`. On abstention there is no such binding. Check for a single member before reporting a sole choice. To tell which Method anyone used, follow the choice into the work. A direct constraint relation can separately constrain the Method.
 
 Planned assignment and actual `enactsMethod` remain separate claims. For a dated Work that uses the application, apply the A.13/A.15.1 conditions and conditional same-assignment F.6 in §4.5. Add resource use, affected referents, continuity and consequences only when asserted and independently established.
 
@@ -407,9 +417,15 @@ If a later claim needs this positive realization occurrence, its identity is `<F
 
 **Runtime contrast.** `FixtureSelectorRuntime-12-FastPath-E4 : U.System` exposes the same three operation names but accepts a loading-envelope comparison when `MeasurementQualificationCurrent` is false. It therefore bypasses one declared admission condition and does not realize `FixtureSelectionMechanism-E3` for that scope, even if its returned candidate set happens to match E3 in one run.
 
-A missing audit-log segment for E3 instead reopens evidence and warrant under A.10. Without demonstrated cessation or bypass, that gap does not make the world-side realization predicate false or split its occurrence, although the project may have to withhold its positive assertion until warrant recovers. Demonstrated cessation followed by later restored conformity would create a later maximal-continuous realization occurrence.
+A missing audit-log segment for E3 instead reopens evidence and warrant under A.10. Without demonstrated cessation or bypass, that gap does not make the world-side realization predicate false or split its occurrence, although the project may have to withhold its positive assertion until warrant recovers. If the runtime ceased to realize the mechanism and later resumed, the second interval would belong to a new realization occurrence.
 
-Practical payoff: the team can replace the implementation while preserving the declared partial-order law, and reject a look-alike implementation that fails the declaration's conditions.
+**Did the team compare every proposed fixture?** Suppose the cell needs to accommodate several load cases. Among otherwise eligible fixtures, one dominates another if it accommodates every case the other does and at least one more. The team requests every nondominated fixture among three eligible proposals. X covers cases a, b and c. Y covers b, c and d. Z covers a and b. The service reports X and Y.
+
+X dominates Z. The same return would follow if the service received only X and Y. To establish whether the team compared Z, check which fixtures entered each comparison. The filter could have removed Z from an initial list of three. If a previous comparison of X and Z was available for reuse, did this calculation use it? Distinguish using that result again from comparing the fixtures again.
+
+Now suppose X becomes unavailable. Y and Z each cover a case the other cannot, so both belong on the revised front. Rerunning the calculation on the former result alone would lose Z. C.18 §4.4.1 shows which exclusions to reconsider. If the planning service displays only Y, the machinist can accept Y without ever seeing the choice between Y and Z. Who set that display rule? To learn who decided what to install, compare the instructions with what each participant saw and did.
+
+**Back to the declaration.** The team can replace the implementation while preserving the partial-order law. It can reject an implementation that bypasses admission even when the returned set looks right. Establishing coverage of the proposals in one run also requires the link from those proposals to the inputs used in that run.
 
 #### A.6.1:5.4 - FPF scope and normalization declarations
 
@@ -465,7 +481,7 @@ The candidate application binding above can establish Pump #37's participation i
 
 Any materialized classification-assertion or evaluation-result episteme remains under C.2.1. Evidence and assurance support or warrant its claim content through their own relations, and G.11 tests edition currentness. The result binding relates this application to the judgment it returned. Work and episteme identity, evidence and warrant, world-side criterion satisfaction, and B.2 whole reidentification each remain independently governed.
 
-Practical payoff: another evaluation can reuse the same typed operation while binding another candidate or basis, and evidence loss can change the returned value to `unknown` without rewriting the candidate or criterion.
+The team can reuse the operation with a different candidate or evidence. An evaluation that lacks a decisive fact may return `unknown` even when a previous evaluation settled the question. Losing the record after an evaluation can instead leave the team unsure what it returned. In this example the first evaluation returned `unknown` at 10:00:04, whatever the team discovers later.
 
 ### A.6.1:6 - Bias-Annotation
 
@@ -484,7 +500,7 @@ Practical payoff: another evaluation can reuse the same typed operation while bi
 3. **Signature dependence and family-level anchors.** The mechanism uses A.6.0 signature content and adds operation and admission semantics without becoming a second root beside `U.Episteme`. One truthful family-level `SubjectKind` and `RangedValueKind` pair is connected to the argument or result meanings that realize those declarations; optional `ResultKind` is present only for one distinct family-level result kind. Additional operation-local ValueKinds remain local. If no common pair exists, split the declaration or stop instead of using a union or generic input or output list.
 4. **Typed operation declarations.** Every reused operation has declaration-local argument and result meanings, ValueKinds, binding designation rules, and semantic cardinalities when needed. None is an A.6.5 SlotSpec.
 5. **Application semantics.** Every claimed application has an application predicate, identity rule, extent rule, and recoverable occurrence boundary.
-6. **Actual bindings.** Every claimed actual argument or returned result has an obtaining declaration-local binding with the application and bound value; a record can establish the binding when it identifies this application and the argument used or value returned under the declaration. A planned filling, compatible type or matching token alone leaves the actual binding open.
+6. **Actual bindings.** Every claimed actual argument or returned result has an obtaining declaration-local binding with the application and bound value. A record can establish the binding when it identifies this application and the argument used or value returned under the declaration. For a coverage claim, account for proposals that could have gone missing before the operation (§4.5.1). A planned filling, compatible type or matching token alone leaves the actual binding open.
 7. **Binding identity.** The application, mechanism episteme, operation designator, argument or result designator, bound value, and maximal continuous binding extent distinguish the binding occurrence.
 8. **Recognition result.** A recognition-evaluation declaration uses `true | false | unknown` with the A.1 meanings; `unknown` records that the governed evaluation determined neither satisfaction nor failure. The application and candidate facts remain separately governed; candidate state, evidence status, episteme currentness, and receiving-work disposition use their direct kinds.
 9. **Law and admission split.** Reusable laws, proposed-application admission predicates, and the operation's own returned value remain distinct.

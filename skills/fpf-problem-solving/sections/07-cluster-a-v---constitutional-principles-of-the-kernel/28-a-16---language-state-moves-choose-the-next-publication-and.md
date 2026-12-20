@@ -88,7 +88,9 @@ The same discipline applies to project records through their own identity patter
 
 #### A.16:4.4 - Minimum content for a move
 
-Make the following content recoverable in the publication or, where needed, a short move note. Include conditional details only when they change the use:
+**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, preserve access to the difference or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
+
+In the publication or a short note make the following recoverable to the extent needed for that use.
 
 | Field | Minimum content |
 | --- | --- |
@@ -103,11 +105,11 @@ Add an `EpistemePublicationRelation` occurrence only when bounded availability m
 
 #### A.16:4.5 - Work crossing and actual relation changes
 
-Some `formalize` and `operationalize` moves only re-express available content. Others require measurement, experiment, installation or use of instrumentation, or execution. Expose the needed action and use the applicable measurement, experiment, gate, or endpoint pattern. If the receiving claim requires a distinct dated `U.Work`, establish its A.13 basis and independent A.15.1 admission; use F.6 afterward only for precise assignment-bound attribution. A.16 records the pending or separately established crossing; it does not establish that the action occurred or produced a result.
+A `formalize` or `operationalize` move can just re-express content. If it needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
 
-A recipient can use the content or start work under existing authority, responsibilities, permissions and commitments. If one of those relations changes, record it as a separate claim: the relation under its governing pattern; participants in that relation's own roles, including giving and receiving admitted systems when its predicate requires them; any `U.SystemRoleAssignment` occurrences through which they participate; its object or action, scope, and effective interval; and the assigning, instituting, revoking, or superseding act when its pattern requires one. A.2, A.2.1, and the applicable deontic or authority pattern establish and test that claim.
+A recipient may already have authority to act. Establish any change of authority, responsibility, permission or commitment separately under A.2, A.2.1 and the governing pattern. Identify the participants in that relation's roles, including any required giving and receiving admitted systems and the `U.SystemRoleAssignment` occurrences through which they participate. Specify the object or action, scope, effective interval and any required act of assignment, institution, revocation or supersession.
 
-Use `A.16.0` when deciding who retained or acquired responsibility depends on the sequence of earlier moves or editions. When local evidence settles the receiving question, use it directly.
+Use local evidence when it settles responsibility. If the answer depends on earlier moves or editions, use A.16.0.
 
 #### A.16:4.6 - Keep coordination claims separate
 
@@ -144,7 +146,11 @@ A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a control
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-Two vibration spectra each show a peak at 50 Hz. The analyst proposes that the peak follows the shaft once per revolution. To examine that interpretation, recover the shaft speed recorded during each measurement. The tachometer gives 25 revolutions per second in the first run and 50 in the second. The peak matched the once-per-revolution frequency in the second run only. Withdraw the proposed explanation for the two runs together, retain the spectra and speed records, and investigate why the 50 Hz component persisted when shaft speed changed.
+Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the tachometer reading taken during each spectrum measurement. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
+
+Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. A further run at 40 revolutions per second with the same peak would do so. The summary “each failed somewhere” would still be true.
+
+Suppose readers may select any subset of the hypotheses. They need one surviving run contradicting them all whenever such a run remains in the original collection. To choose runs for publication, use A.15.9 §4.3. The runs play the part of offers. For each run list the hypotheses it **fails to rule out**. It qualifies if the reader leaves every hypothesis on that list out of the selection. For k use the number of hypotheses. If reports can be withdrawn, count how many runs could become unavailable together. The minimum in §4.3 assumes any losses up to that count are possible. For a new hypothesis even previously interchangeable runs may differ. Keep access to the original measurements if that question matters.
 
 #### A.16:5.3 - Three identity cases in one line
 
@@ -198,8 +204,8 @@ Use this checklist for authoring and review:
 6. Route plurality or selection, endpoint disposition, publication availability, and current-use or retirement claims remain separate.
 7. A multi-route publication is not called a lineage fork. A fork names separate successor identities, losses, and lineage relations.
 8. Reopen, backoff, respecify, and retire say which witnesses remain and which closure, route selection, endpoint use, publication, or current-use claim changes.
-9. Any dated Work and Work-result claim is established separately under its own patterns.
-10. When content passes into a later task or work begins, establish any claimed change of authority, responsibility, permission or commitment on its own grounds. A change names the relation and its own participants, object or action, scope, interval, and any instituting or ending act required by its governing pattern. An unchanged-relation claim requires an applicable negative criterion or complete closure basis.
+9. Establish dated Work and its result separately. When crediting a discovery, distinguish who selected the evidence from who drew the inference (§4.4).
+10. Check each claimed change of authority, responsibility, permission or commitment under §4.5. Claim continuity only with an applicable negative criterion or complete closure basis.
 11. Use `EndpointAdmissionProfile` to decide whether content qualifies as input for the later task. Apply all conditions of the pattern governing that task.
 12. Sufficient local publication content stands alone. A.16.0 opens only at the §4.7 threshold, and E.18 opens only for an independently selected TransformationFlowStructure.
 13. A summarized chain leaves intermediate move identities, endpoint-rule changes, losses, and material status changes reconstructible.

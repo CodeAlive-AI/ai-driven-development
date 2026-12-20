@@ -4,25 +4,25 @@
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Use this when.** Use this pattern to specify how order or time is to affect an aggregate, or to determine such an aggregate from the relevant relations. Typical cues are ordered steps, order-sensitive argument chains, asset histories, proper temporal restrictions of one enduring carrier, rolling windows, use-bounded roll-ups, time-sliced evidence, or a bounded chronology over C.2.1 episteme identities and already obtaining edition relations.
+**Use this when.** Which result depends on the order, timing or coverage of the inputs? Specify the rule or use it to combine ordered steps, arguments, asset histories, phases, rolling windows or time-sliced evidence. For instance, could a replacement arrive too late even if issued before its predecessor expires (§2.1)?
 
-**Not this pattern when.** If the question is ordinary part-whole or collection admission, use `B.1`, `A.14`, and `C.13`. If it is episteme identity or historical edition continuity, use `C.2.1` before any aggregation. If the question is the method as such, method description, work plan, dated work occurrence, or Work temporal part or episode, use `A.3.1`, `A.3.2`, `A.15.2`, or `A.15.1`. If the question is work-resource accounting, use `B.1.6`. If the question is changed identity, use the pattern that defines the subject's identity or change; for a clear whole-reidentification question, use `B.2` directly to test whether the existing whole suffices or a new whole must be reidentified. Use `B.2.P` first only when emergence-family wording hides the claim kind. If the question is temporal adequacy of a claim, use `C.27`.
+**Not this pattern when.** For ordinary parts and collections use B.1, A.14 and C.13. For episteme identity or edition continuity start with C.2.1. For a method, its description, a plan, dated Work or a Work temporal part or episode use A.3.1, A.3.2, A.15.2 or A.15.1 respectively. B.1.6 covers work-resource accounting and C.27 temporal adequacy of a claim. For changed identity use the subject pattern. For whole reidentification test the existing whole under B.2. Use B.2.P first only when emergence wording hides the claim kind.
 
 **What goes wrong if missed.** A reader may mistake an ordering for parthood, a planned sequence for performed work, a phase for a new whole, or temporal coverage for evidence currentness.
 
-**What this buys.** The practitioner can specify or compute the order-sensitive or temporal aggregate needed by a receiving use, with its combining rule and limits. Method, Work, transformation, work-resource, temporal-adequacy and MHT claims retain the patterns that define or test them.
+**What this buys.** Determine what the order already settles, which timing differences matter and whether one additional precedence suffices. Use the same intervals to distinguish covered time from elapsed span.
 
 ### B.1.4:1 - Problem Frame
 
 Many useful aggregates are not simple unordered wholes. A manufacturing sequence changes meaning when steps are swapped. An argument chain depends on which premise is used before which lemma. A turbine or another enduring individual with a stated identity rule may be considered across proper temporal restrictions. An unchanged paper or dataset episteme may also be restricted to a proper interval only while its complete C.2.1 identity triple remains fixed; changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme, with edition continuity tested separately. To define the operation, establish which relations enter and how order or temporal coverage affects the answer. To apply it to a history, establish the relevant relations in that history.
 
-`B.1.4` asks what result the receiving use needs, which inputs and independently established relations it uses, and which operation combines them. Order, temporal reference, window, coverage and overlap qualify that operation when they affect its result. A stronger claim keeps its subject grounds.
+Order, temporal reference, window, coverage and overlap matter insofar as they affect the result for this use.
 
 ### B.1.4:1.1 - Problem
 
-Confusing these relations produces four recurring errors. First, `SerialStepOf` or another ordered relation is read as ordinary parthood, so changing the order looks harmless even when the aggregate meaning changes. Second, a phase label is read as a difference in composition scale or the appearance of a new whole, so identity change is hidden instead of handled by whole reidentification. Third, design-time plans, possible method order, run-time histories, and evidence windows are folded together as one sequence. Fourth, a user treats mathematical notation as the represented object or relation, without establishing the correspondence needed for the bounded use.
+A `SerialStepOf` relation read as ordinary parthood can hide the effect of swapping steps. A phase label can suggest a change of composition scale or a new whole, or hide a real change of identity. A single timeline can mix the plan, possible method order, actual Work and evidence windows. A mathematical expression can conceal a missing correspondence with the subject.
 
-The resulting aggregate is unusable for the proposed claim: the user cannot tell which carrier is being followed, which positions or phases are included, which relation is ordered, which time window is covered, whether gaps or overlaps matter, or which pattern must carry a stronger work, resource, transformation, evidence, or whole-reidentification claim.
+Which bearer and positions does the aggregate cover, which relation orders them, and which gaps or overlaps change the answer?
 
 ### B.1.4:1.2 - Forces
 
@@ -40,8 +40,8 @@ Start with the receiving question and the result it needs. An already adequate a
 
 1. **Identify what enters the aggregate.** When designing a rule, specify which positions, values, intervals or phases will qualify, how to identify their bearers and what establishes inclusion. For a temporal rule, specify the reference and how the window will be set. When applying the rule, recover the inputs for this use and ground their identity and relations in the relevant facts. Use a justified conversion when relating different time references.
 2. **Choose the combining rule and result.** State the operation and what it returns: for example, an ordered relation structure, a combined value, the union of covered intervals or their elapsed span. When the rule is yours to design, change a possible history while holding the proposed summary fixed. Moving a gap can preserve total coverage while moving the last completion beyond a deadline. Use the events, intervals or joint conditions that distinguish the answers the recipient needs. Supply the order, join, independence, coverage and overlap conditions that this operation uses. If the rule needed by the question is missing, retain that gap rather than naming an unsupported aggregate.
-3. **Obtain the requested result.** A specification can be sufficient when the task asks how the aggregation is to be performed. When a computed result is needed, apply the selected operation and interpret its result under those conditions. Distinguish an order structure from the result of applying the operations it represents. Section :5 shows why the same inputs can support different warranted results.
-4. **Bound the use and stop.** State the supported use and any condition whose failure or uncertainty changes it. Narrow the result or leave the affected conclusion unresolved when its required basis is missing. Use another pattern when a distinct claim needs that pattern's contribution. Stop with the sufficient ordinary answer.
+3. **Obtain the requested result.** A specification can suffice. For a computed result apply the operation under the stated conditions. Distinguish an order structure from the result of applying the operations it represents (§5).
+4. **Bound the use and stop.** Name any uncertainty or failure that changes the answer. Narrow or withhold the affected conclusion. Follow §2.2 when a distinct claim matters.
 
 When the receiving use needs an inspectable account, reuse an adequate account or materialize a `ContextTemporalAggregation@Context` record. It can state the input conditions and result specification for a proposed rule, or the independently established inputs and result of an application; it does not establish their subject facts:
 
@@ -91,6 +91,43 @@ The aggregation concern is the receiving question; the EntityOfConcern is the in
 | Temporal aggregation | Interval or time-indexed facts about named bearers or occurrences. | Specify which bearers and intervals qualify, how to place them on a common time reference and select the `TimeWindow`, and how to combine them with coverage and overlap accounted for. A claim about an occurrence identifies the actual inputs and their temporal relations. The proper-phase profile additionally requires one continuing carrier and the phase relation. | Work-interval union or elapsed span, asset phases, observation windows, or chronology over episteme identities. For proper phases of one episteme, its complete C.2.1 identity triple stays fixed; distinct editions require their identities and any claimed edition relation. |
 
 When a use combines order and temporal claims, distinguish what each contributes and state the correspondence on which the joint result relies; one sufficient account may contain both. A Method may have an ordered relation structure. Work that enacts it may have A.15.1 temporal parts, episodes, operational parts or separate occurrences, while C.27.TA supplies any independently declared overlap or other interval relation. Aggregate those inputs under the chosen rule. Use `PhaseOf` only for the proper-phase profile of one enduring carrier, not as a substitute for Work or temporal relations.
+
+**Will any alternative still work at the decision?** A replacement may be ready at the source before the old result expires. Will the recipient have a usable result when the choice has to be made? Fix one requirement. For each alternative, list the events that must all have happened before decision D. Include receipt and clearance wherever needed. Assume these suffice unless one specified event, such as withdrawal, has already ended its use. An alternative may have no such end.
+
+Take a finite set of distinct events, including D, with a strict partial order of required precedence. Each prerequisite and end is distinct from D. Suppose the possible histories are exactly the sequences that contain each event once and respect that order, without ties. To see whether **one particular alternative could work**, require its prerequisites before D and its end, if any, after D. This is possible exactly when adding those requirements leaves no cycle. Then repeatedly taking an event with no outstanding predecessor gives such a history.
+
+**Could all alternatives fail together?** Return to the original order. Use B.1.1 §4.4 to mark what would have to come **before D** in any such failure.
+
+1. Mark the required predecessors of D. For every marked event, mark its required predecessors too.
+2. Whenever all prerequisites for one alternative are marked, even if it needs none, mark its end. Without an end the alternative would work, so the assumed failure is impossible. Repeat both rules until no mark can be added or failure proves impossible.
+3. Marking D itself would put D before D. This too rules out failure. Otherwise put all marked events first, then D, then the rest, respecting precedence within each group. Every predecessor needed in the first group is there, as is every predecessor of D. At D each alternative lacks a prerequisite or has already ended. This constructs a permitted sequence with a gap.
+
+**Which extra precedence could close the gap?** Try adding just X before Y, keeping the events and conditions of use fixed. Reject changes that create a cycle. If Y is neither D nor marked, the same first group still works. Y can go after D, and if X is also in the last group it can go before Y there. If Y is D or marked, any gap now requires X before D. Mark X and continue. The change closes the gap exactly when this rules out failure. If the marks settle without contradiction, the new first group gives a gap as before.
+
+When a gap is possible and you have many proposals, let S be the final set of marks in the original gap test. Let T consist of those events X for which marking X as well and applying the same rules leads to a contradiction. For feasible single changes,
+
+`X before Y closes every gap  ⇔  X ∈ T and Y ∈ S ∪ {D}.`
+
+Compute the answer just once per proposed X. Retest a combination as a whole. Two changes that do nothing separately could complete the prerequisites together.
+
+**Example.** One report is usable from the start until withdrawal W. The team needs a report at release decision D. A new report on the same test is issued before W. It becomes usable on receipt R and stays usable. Receipt follows issue. With just these constraints, failure forces W and hence issue before D. Receipt can still follow D. Even requiring issue before D leaves this gap. Securing receipt before W closes it. Now a gap would force R before D and the new report would work. Yet D could precede R, leaving only the old report, or follow W, leaving only the new one. A reviewer who must name one report at D and cannot distinguish these cases can still be wrong. Knowing whether receipt has occurred suffices here. If it has, cite the new report. Otherwise the old one still holds.
+
+**Back to the work.** For several required points with independently usable evidence, apply the test to each group in B.1.3 §4.5. A gap in any one defeats the promise. If durations, shared resources or other constraints exclude some sequences, a guarantee over the larger set still holds for the feasible ones. Check feasibility before promising delivery or using a proposed gap to refute it (A.22.CGUS). For missing events, ties or several possible ways to end use, establish the applicable cases first.
+
+A participant choosing what to order may have to commit before learning which alternative will last. At each choice check what that participant can distinguish and do in time (C.27.RTA §§4.3–4.4). To establish who actually used a report, follow the work (A.22 §4.5).
+
+**What if the decision follows the first k reports?** The count now constrains the order. Take n reports received one at a time. As above, allow exactly the orders respecting required precedence. Can the first k include every report in I and none in O?
+
+* Mark I and all their predecessors as needed early (L). Mark O and all their successors as needed late (U). Count each report once in each set.
+* A suitable order exists exactly when `L ∩ U = ∅` and `|L| ≤ k ≤ n − |U|`. The marks are necessary. For sufficiency list L first, then the unmarked reports, then U, respecting precedence within each group. No required predecessor of an early report lies outside L. No required successor of a late one lies outside U.
+
+For a particular report, putting only its required predecessors before it gives its earliest position. Leaving only its required successors after it gives its latest. Thus a report with p predecessors and s successors can first arrive at position `p + 1` and must arrive by `n − s`. Count all indirect dependencies too. B.1.5.RS §4.3 uses these bounds to decide when to select a parent.
+
+**Do several such accounts fit one order?** Start each report with possible positions 1 through n. Each claim “among the first k” caps its latest position at k. Each “still missing after k” raises its earliest to at least k + 1. Along each required precedence, raise the later report’s earliest position to at least one past the earlier report’s, working forwards. Working backwards, lower the earlier report’s latest position to at most one before the later report’s. An empty interval rules out the account.
+
+Fill positions in turn. Among remaining reports whose earliest position has been reached take one with the smallest latest position. The account is impossible if none is available or an unplaced report is overdue. Why does this work? Even ignoring precedence, in any fitting list we can exchange the chosen report with the one here. The displaced one is available now and can go at least as late. And the resulting procedure respects precedence. Any missing predecessor would be available with a strictly earlier limit and would have gone first.
+
+Use this test for joint claims about one fixed stream. These positions count receipts. A deadline in clock time needs a separate calculation. As in the gap test, check that any order used as a counterexample is feasible. If the first decision changes which reports can arrive, follow its consequences before setting bounds on later choices.
 
 #### B.1.4:2.2 - Where Stronger Claims Go
 
@@ -143,7 +180,9 @@ For a temporal rule, establish how its user can determine the bearers, intervals
 - a changed identity is represented as a distinct input when appropriate, rather than hidden as another phase of the same carrier;
 - work-resource claims use `B.1.6`; positive temporal-aspect claims use `C.27.TA`, while a separate temporal-claim adequacy question uses `C.27`. Currentness uses `G.11`, and `A.10` recovers provenance and bounded reliance when needed.
 
-**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and selected operator justify it. A unique computed contextual result requires the operation, permitted order and join or independence conditions to determine that result. Before promising an execution or its result, establish that the applicable constraints admit an execution. When admissible orders give different values, check the requested conclusion across them. A bound on all returned values can establish a condition on those values. For a promise to deliver the result by a deadline, also establish timely completion under the choices the promise covers, using a feasible decision rule if those choices are entrusted to the performer. To refute a guarantee with an adverse order, establish that the order can occur. For an exact value, retain the supported alternatives or establish the additional ordering or selection that determines it. An order structure can be a sufficient aggregate without asserting a unique execution outcome.
+**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and operator justify it. A unique prediction needs one value across all admitted orders, joins and choices or a further condition selecting it. Otherwise retain the supported alternatives. A bound can still settle a question across them (§5). An order structure can itself be the requested result.
+
+Before promising execution, establish feasibility. A delivery guarantee also requires timely completion under the covered choices and a feasible rule for any choices entrusted to the performer. To refute the guarantee with an adverse order, establish that it can occur (§2.1).
 
 Temporal aggregation follows its selected rule, temporal reference, coverage and overlap policy; one-carrier continuity is additionally required by the proper-phase profile.
 
@@ -173,7 +212,7 @@ Weakest-link and monotonicity claims name the characteristic and model being bou
 
 Any cross-basis conversion or comparison retains its operation rule and loss or uncertainty conditions. Use `C.29` when a separate mathematical correspondence or reliance question remains. If the required compatibility is unestablished, retain separate results or narrow the claim rather than pool them as one supported aggregate.
 
-**Order-dependent calculation.** In this constructed case, start with `x = 1` and combine `f(x) = x + 1` and `g(x) = 2x` by sequential application. Applying f then g gives `g(f(1)) = 4`; applying g then f gives `f(g(1)) = 3`. An OrderSpec permitting both orders does not establish one numerical answer or the independence needed to ignore order. For a unique prediction, establish which order applies or that every permitted order gives the same value on the input in question. In this example the two attainable values establish that the result is at least 3. A trusted observation of the final value can answer a question about an actual run even if its order is unknown. To explain how that value arose, establish the facts on which that explanation depends. If the task needs only the partial-order specification, that specification already answers it.
+**Order-dependent calculation.** For example, start with `x = 1` and combine `f(x) = x + 1` and `g(x) = 2x` by sequential application. Applying f then g gives `g(f(1)) = 4`. Applying g then f gives `f(g(1)) = 3`. An OrderSpec permitting both orders suffices to predict at least 3. Neither one answer nor independence follows. Here an exact reading of the result identifies the order. Now let `g(x) = x + 2`. Both orders give 4. The same reading leaves open which intermediate value occurred.
 
 **Work-interval aggregate.** In this constructed case, independently admitted Work occurrences W1 and W2 occupy `[0,2)` and `[3,5)` hours under one declared clock reference, within window `[0,5)`. For covered time, take the union `[0,2) ∪ [3,5)`: its duration is 4 hours. For elapsed span from first start to last end, take the convex hull `[0,5)`: its duration is 5 hours, including the gap. These are different warranted answers to different questions, following the A.15.1:9.1 Work-interval profile.
 
@@ -215,19 +254,19 @@ The practitioner obtains the aggregation specification or result needed by the r
 
 ### B.1.4:8.1 - Rationale
 
-Order-sensitive and temporal aggregation combine already grounded inputs under a selected operation. One continuing carrier may be considered through proper phases; separate Work occurrences or observations may supply intervals for a different temporal aggregate; and an order structure may be the desired result or an input to a further calculation.
+One continuing carrier can supply proper phases (A.14). Separate Work occurrences (A.15.1) or observations can supply intervals without a common carrier. Episteme histories depend on C.2.1 identity and edition relations. Each temporal aggregate needs the corresponding temporal facts (C.27.TA).
 
-Each case keeps its grounds: carrier identity and `PhaseOf` for proper phases, C.2.1 identity and obtaining edition relations for episteme history, A.15.1 for Work, C.27.TA for temporal facts, and the ordered relations, operation and conditions for the aggregate. Resource, transformation, evidence and whole-reidentification claims retain their rules.
-
-Distinguish design-time possible order from run-time history. When both contribute to one use, state the correspondence between their claims; keep one or several accounts according to what that use needs.
+An order structure can be the result or an input to a further calculation. When design-time order and run-time history both matter, establish the correspondence between them. Keep one or several accounts as the use requires.
 
 ### B.1.4:8.2 - SoTA-Echoing
 
-For the question "which aggregate answers this receiving use?", B.1.4 adopts A.15.1:9.1's Work-interval distinction: union answers covered time, while convex hull answers elapsed span. C.27.TA:0 and :4.2 explain how to state the bearer, temporal reference and interval on which either calculation relies. The operation and its conditions, rather than a generic total or operator label, decide the result.
+For Work intervals, A.15.1:9.1 distinguishes union for coverage from convex hull for elapsed span. C.27.TA:0 and :4.2 supply the bearer, time reference and interval. In §5 these yield four and five hours respectively. Likewise a partial order may answer one question while leaving the numerical result of applying the operations open.
 
-In the Work-interval case above, the same inputs give a justified 4-hour covered duration and a justified 5-hour elapsed span. Either can be sufficient for its question; using an unqualified total would hide which question was answered. The order-dependent calculation similarly distinguishes a usable partial-order specification from a unique numerical result that its permitted orders do not yet determine. Sections :2-:4 therefore require the rule, result kind and applicable conditions while allowing the ordinary sufficient answer.
+The gap test in §2.1 uses two established results. A history up to a decision contains every predecessor of each event it includes, the **consistent cut** condition of [Mittal et al., §2](https://users.ece.utexas.edu/~garg/dist/ipdps04.pdf#page=5). The implications can be applied by forward chaining as in [Dowling and Gallier](https://www.sciencedirect.com/science/article/pii/0743106684900141). The extra implication from all prerequisites to withdrawal follows here from **assuming failure**. It would be wrong as a claim about normal operation.
 
-The additional burden is recovering those inputs, rules and conditions; an inspectable record is needed only for a receiving use that consumes it. These constructed comparisons support the stated mathematical and subject distinctions. They do not establish empirical effectiveness or a ranking of external engineering notations. Reopen the operation or result choice when the receiving question, input identities, temporal reference, relation facts or applicable operation law changes.
+For a fixed count, the proof of [Amarilli et al., Lemma 21](https://pierre.senellart.com/publications/amarilli2019computing.pdf#page=12) uses the same property of prefixes closed under predecessors. The two sets of marks suffice for one count. For several counts, §2.1 adapts [precedence constraints and earliest deadlines](https://people.cs.pitt.edu/~melhem/courses/3530/L1.pdf#page=5) to one position per report. The exchange argument establishes feasibility for these position intervals.
+
+Revisit the rule when the question, input identities, time reference, relations or law of combination change. The examples establish conditional results, without comparing the empirical effectiveness of notations.
 
 ### B.1.4:9 - Relations
 

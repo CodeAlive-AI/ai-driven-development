@@ -19,13 +19,14 @@ Typical moments:
 * a team infers method identity solely from code, a BPMN diagram, or a solver model, or treats a workflow description as evidence of performed Work;
 * a practice, procedure, protocol, proof script, optimization model, control strategy, or recipe is intended for reuse across many runs;
 * two descriptions look different but may describe the same way of doing;
-* a graph, query, table, dashboard, checklist predicate, or mathematical representation is being interpreted as if it were an instruction sequence;
+* a graph, query, table, dashboard or checklist predicate is read as a sequence of instructions;
+* a developer needs to revise a method and has only the instructions for using it (§4.5.1).
 
 **Primary EntityOfConcern.** The `EntityOfConcern` is the `U.Method`: one reusable semantic way of doing under stated participant meanings, applicability, preconditions, intended effects or preserved conditions, and bounds. Cite an exact effective reference scheme and local senses only when their variation changes that method meaning.
 
 `U.Method` is a non-agentive holon kind: methods can have submethods, compose into whole methods, and participate as submethods of larger methods. A step label or step description is not a method part unless the recovered object is itself a `U.Method`.
 
-**First useful move.** Ask what the performer needs to accomplish, under which conditions, and which choices the performer must make. If the way is missing, work back from that result to the operations and conditions that can produce it. If it is given, state what it does, for which participants, where it applies, and what preserves or changes its identity. Cite the effective reference scheme and local senses when their meanings affect that answer.
+**First useful move.** Ask what the performer needs to accomplish, under which conditions, and which choices the performer must make. If the way is missing, work back from that result to the operations and conditions that can produce it. For a known method, say how the performer obtains the result. Which participants does the method require? Where does it apply? What can vary while the way of doing the work stays the same? Cite the effective reference scheme and local senses when their meanings affect that answer.
 
 **What goes wrong if missed.** Readers may mistake a diagram for work authorization, a query plan for performed work, a program for proof of operational success, or a graph path for a route actually followed.
 
@@ -37,7 +38,7 @@ Typical moments:
 
 When the reusable way of doing remains unclear, method-like wording can hide different claims:
 
-1. **Description as method.** A SOP, code repository, proof script, BPMN diagram, SQL query, solver model, or protocol is treated as the method itself.
+1. **Description as method.** An SOP, code repository, proof script, BPMN diagram, SQL query, solver model, or protocol is treated as the method itself.
 2. **Plan or run as method.** A calendar plan, access plan, run log, telemetry trace, or work-result record is called the method.
 3. **Mechanism or formal substrate as method.** A mathematical object, formal substrate, mechanism declaration, causal model, or control structure is used as if it already selected the way of doing work.
 4. **System-role or capability leakage.** The identities of particular performers, their permissions, their system-role assignments, or their capability assessments are baked into the Method instead of remaining with their direct classification, assignment, authority, capability, or gate patterns.
@@ -61,7 +62,7 @@ It is a non-agentive holon kind. Part methods can be selected, bounded, ordered,
 
 A `U.Method` is:
 
-* **semantically local**: its identity uses the declared participant meanings, applicability, conditions, intended effects or preserved conditions, and bounds; add an effective reference scheme and local senses only when a meaning difference would change the method identification or a stated comparison;
+* **semantically local**: its identity depends on the reusable action and the declared participant meanings, applicability, conditions, intended effects or preserved conditions, and bounds; add an effective reference scheme and local senses only when a meaning difference would change the method identification or a stated comparison;
 * **concern-explicit**: it states what a future enactment is intended to do or decide and its intended effect or preserved condition;
 * **description-independent**: one method may be described by several `U.MethodDescription` epistemes;
 * **run-independent**: one method may be enacted by many Work occurrences admitted under `U.Work`;
@@ -112,6 +113,7 @@ The following Plain identification aid is optional and is not a data schema. Omi
 ```text
 Method identification aid:
   MethodRef:
+  ReusableAction:
   SemanticBasisIfMeaningVaries:
   Applicability:
   GenericParticipantMeanings:
@@ -144,7 +146,7 @@ Do not decide from words such as *method*, *algorithm*, *process*, or *mechanism
 
 | Plain question | Answer and pattern to use |
 | --- | --- |
-| What reusable way of observing, deciding, deriving, changing, or preserving is meant? | State the `U.Method` under A.3.1: participants, applicability, conditions, intended result or preserved condition, and boundary. |
+| What reusable way of observing, deciding, deriving, changing, or preserving is meant? | State the `U.Method` under A.3.1 by its action, participants, applicability, conditions, intended result or preserved condition, and boundary. |
 | What reusable family of operations and laws is declared? | State the separate `U.Mechanism` declaration under A.6.1: its concern, subject and range meanings, operation algebra, laws, admissibility conditions, and Applicability. |
 | What happened on this dated occasion? | Recover every exact actual performer and its obtaining system-role assignment through A.13, then identify the dated Work occurrence independently under A.15.1. Its enacted Method, extent, containing System, bindings, and resources are occurrence-side facts. Add F.6 attribution through that same assignment only when the receiving claim expressly consumes precise assignment-bound attribution; missing or failed F.6 attribution does not erase the independently admitted Work. |
 | What correspondence, realization, or support claim is being made around those objects? | Name the relation, its participants, predicate, current facts, and subject-pattern locator. If no such predicate is defined, keep the objects separate and stop rather than implying the relation. |
@@ -176,7 +178,8 @@ A useful `U.Method` statement can usually answer these questions in ordinary pro
 
 | Field | What to name |
 | --- | --- |
-| Method name | the reusable semantic way of doing |
+| Method name | how to refer to this way of doing |
+| Reusable action | how the performer obtains the result, which intermediate results are supplied and what rules govern the choices left to the performer |
 | Semantic basis when needed | the effective reference scheme and local senses whose variation would change the method meaning |
 | Applicability | the candidate family, conditions, limits, and qualification window under which the way of doing applies |
 | Method concern | what future enactments are intended to do or decide; this is reusable semantic content, not an actual occurrence |
@@ -207,6 +210,20 @@ Use §4.2 for cross-context correspondence, bounded-use, assurance, and mechanis
 
 Thus *algorithm* and *practice* remain source cues. “The SQL query is the method” fails unless the project can state the reusable way of querying, its admissible inputs, intended result, and stop independently of that query text. “Our review practice is the method” fails when the sentence is about a team assignment, dated review, discipline, tradition, evidence record, or publication.
 
+##### A.3.1:4.5.1 - Can you revise the method from the instructions for using it?
+
+A description may tell you how to make every decision in the present job. When the job changes, can you derive the revised way of doing it from those instructions alone?
+
+First identify the present method under §4.7. Separate the instructions for doing the work from any account of how the developer derived them. State the rule for revising the method. **Hold the change fixed and vary the source from which the instructions could have been drawn.** Work back from a choice in the revised method. What fact about the source would settle that choice? Try to recover it from the present method. If you can derive the entire revised method this way, you have a procedure for making the change.
+
+For a test in the other direction, find two sources that specify the same current method. Apply the same revision to each. Could the revised methods require different actions under the same conditions? If so, the developer needs a way to tell those sources apart. To decide what to keep, group the sources by the revised method they yield. Keep enough to distinguish sources in different groups. If several revisions matter, split a group whenever one of those revisions gives different methods within it (§5.4.1).
+
+For a fixed rule that gives a single revised method for every permitted source, the present method determines the new one exactly when **all** sources specifying the same present method yield the same revised method. You can then use any source for that present method to derive the same revision (C.29.1:4.4). Finding a way to carry out the revision with the available means can still take work.
+
+If the developer must also decide *which change to try*, recover the alternatives they could generate and their grounds for choosing (C.39:4.3.4). A supplied revision rule already makes part of that choice.
+
+**Who noticed the need to reason differently?** When working alone, you may be following your own earlier instructions. Compare two accounts of how you developed the method. What did you take as given? How did you generate alternatives and justify the choice? If only the notation changed, which alternatives would you still try? If you reasoned differently, which ones could you now rule out before trying them? Find a change of task for which the accounts predict different attempts. Keep the task and available information the same for both predictions. Compare them with work done before a hint or earlier note supplied the decisive question. If both accounts still fit, leave the choice between them open. C.39:4.3.4 takes up the recurring pattern across tasks.
+
 #### A.3.1:4.6 - Constructor and process-theory settlement
 
 When a method concerns change, its statement says what change a future enactment is meant to achieve; it does not assert that any referent changed. The same identification rule applies to other concerns, such as observation or proof.
@@ -227,8 +244,9 @@ Apply the same distinction across physical, informational, organizational, and m
 
 #### A.3.1:4.7 - Semantic identity and variants
 
-Two `U.MethodDescription` epistemes describe the same `U.Method` when their EntityOfConcern references resolve to the same A.3.1 identity. For the proposed comparison or reuse, compare their claims about the following method bases separately:
+Two `U.MethodDescription` epistemes describe the same `U.Method` when their `EntityOfConcern` references identify the same reusable way of doing. One description may still be incomplete or mistaken. For comparison or reuse, check the claims of each description against that method. Compare the following separately:
 
+* the reusable operations, what they require as inputs and the rules for choosing or combining them;
 * effective reference scheme and local senses, when a meaning difference matters;
 * generic participant meanings and declared applicability;
 * compatible preconditions;
@@ -237,15 +255,19 @@ Two `U.MethodDescription` epistemes describe the same `U.Method` when their Enti
 * accepted nondeterminism or search behavior; and
 * the same work-facing acceptance relation, when that relation is part of the comparison.
 
+**Try to separate two ways of getting the same result.** Start with the same task. Does one way depend on someone else supplying a result that the other way includes obtaining? Where would one way require an operation that the other would rule out? If the difference concerns how to implement an operation, check what variation the method allows there. The same whole method can admit different methods for a part. If both descriptions refer to one method but disagree about a required action, resolve the discrepancy before relying on that action. An omission alone leaves the question open.
+
 Different control flow, proof notation, programming paradigm, diagram notation, or prose does not by itself make a different method. The converse also holds: the same name, repository, supplier label, or diagram family does not prove identity.
 
 Keep one method across parameter ranges, equipment envelopes, or representation variants only when its declared applicability and the bases used by the comparison admit that variation. A change to an intended result, participant meaning, safety bound, semantic basis, or acceptance criterion that matters to identity requires reconsidering the Method identification under §§4.7–4.8 before asserting refinement, substitution, or a distinct Method.
 
 A discipline may teach a family of methods or one method with variable inputs. To choose for a particular job, identify the required effect, conditions that exclude a candidate, and preferences that distinguish the remaining candidates. State which member you selected and why, or keep the admissible candidates when that is all the receiving decision needs. Binding a value already admitted by the selected way selects a setting of that method. If a required operation changes, compare its meaning and applicability with the original and examine the proposed variant under A.3.1.MV where appropriate. Assigning a date, resources and a performer makes a plan for the job. Its performance is Work. G.5 supplies a grouping or selector when the repertoire needs one. C.11 supports the local choice.
 
-**Same-name methods.** An emergency-department `Triage` method applies to patient presentations awaiting clinical assessment; a clinician enacting it uses clinical signs to assign urgency, escalates unsafe cases, and stops when the evidence cannot support that assignment. A software-defect `Triage` method applies to defect reports awaiting product handling; a product team enacting it uses reproduction evidence, severity, and ownership to choose routing and release impact, and stops when the report cannot support that choice. The shared label identifies neither method. Their participants, applicability, local senses, intended results, and stops distinguish them without a generic context object.
+**Example of two methods with one name.** An emergency-department `Triage` method applies to patient presentations awaiting clinical assessment. A clinician uses clinical signs to assign urgency, escalates unsafe cases, and stops when the evidence cannot support that assignment. A software-defect `Triage` method applies to defect reports awaiting product handling. A product team uses reproduction evidence, severity, and ownership to choose routing and release impact, and stops when the report cannot support that choice. The shared label identifies neither method. Their participants, applicability, local senses, intended results, and stops distinguish them without a generic context object.
 
-**A method without an extra locality object.** `EuclideanGCD` over positive integers closes as one method when the integer meanings, division-with-remainder rule, positivity precondition, decreasing-remainder invariant, and greatest-common-divisor result are stated. If those facts answer the comparison, add no claim scope, context slice, model-use structure, or other locality object.
+**Example of one result obtained by different methods.** Given two positive integers, use `EuclideanGCD`. Replace the pair by the second integer and the remainder on division of the first by the second. Repeat while the second integer is positive. The common divisors stay the same. The second integer decreases until it reaches zero, when the first is the greatest common divisor. A program may compute each remainder by repeated subtraction. The method admits that implementation. Listing all divisors of each original integer and taking the greatest one common to both gives the same answer without using the required reduction. It is a different method.
+
+When the operations and the stated conditions settle the comparison, stop there. Add a claim scope, context slice or model-use structure only if the comparison depends on it.
 
 #### A.3.1:4.8 - Method relations, composition, and Work enactment
 
@@ -310,7 +332,9 @@ Across the slices below, recognize a `U.Method` by a stable project answer to th
 For these kinds of participants and conditions, what reusable way should a future enactment follow, what result or preserved condition is intended, and when should it stop?
 ```
 
-**Comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release when both contain the required symptom and version data. An evaluator enacting it compares those fields and records `same incident`, `different incidents`, or `insufficient information`; missing version data is a stop. These facts identify the reusable comparison method.
+**Example of identifying a comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release. Both must include symptom and version data. Stop if either is missing. Comparing symptoms and versions alone can leave repeated incidents indistinguishable. Which comparison can settle the question?
+
+Suppose the service logs every incident once with a unique identifier. Each report refers to a logged incident and gives its symptoms and version accurately. For each report, find all log entries consistent with its symptoms and version. If each report identifies exactly one incident, compare the identifiers and record `same incident` or `different incidents`. Otherwise record `insufficient information`. The rule for handling several matches helps identify this method. Another evaluator might be required to investigate further before returning that verdict.
 
 **Actual-transformation branch.** The `Etch_Al2O3` case in 5.1 closes the reusable method without actual-change facts. If a later assertion says that `Wafer-22` changed during Work `W-143`, identify the Work under A.15.1 and the actual transformation of `Wafer-22` under A.3.4 separately; connect them only through a declared predicate or return `missing-governor[work-to-change]`.
 
@@ -332,6 +356,7 @@ SemanticBasisIfMeaningVaries: FabProcessScheme-2026 (`Al2O3`, `target depth`, an
 Applicability: alumina-coated silicon wafer; RecipeWindow-Al2O3-3; qualified PE-4 family
 GenericParticipantMeanings: wafer surface; qualified etcher; admitted gas mixture; target-depth parameter
 MethodConcern: remove the admitted alumina layer to the declared target-depth stop
+ReusableAction: hold pressure and temperature within the declared limits, adjust exposure and stop at the target depth
 Preconditions: material and coating range known; calibration current; gas and safety setup available
 IntendedResultOrPreservedCondition: target depth reached; substrate and maximum-temperature bounds preserved
 ```
@@ -342,13 +367,15 @@ For another pair of instructions, compare their operative choices and constraint
 
 #### A.3.1:5.2 - Optimization model
 
-**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. A planner or solver system enacting it constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the selected schedule, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Missing precedence data, an unstated objective, or incompatible machine eligibility is a stop rather than permission to guess a method variant.
+**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. The planner or solver constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the selected schedule, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Missing precedence data, an unstated objective, or incompatible machine eligibility is a stop rather than permission to guess a method variant.
 
-This identification lets a planner compare two solver packages as descriptions of the same scheduling method. The MILP formulation and solver configuration are `U.MethodDescription` or formal-substrate candidates according to the claim. A feasible schedule can answer a question about what the machines could produce. It qualifies as a `U.WorkPlan` under A.15.2 when it specifies enough of the intended Work to coordinate it, such as the jobs a work centre is to run in each time window. Adoption of the plan may still be open. The dated solver run is Work, and its decision record is a separate result episteme. To establish production, use evidence of what was actually produced for the relevant jobs and period.
+To decide whether the instructions for two solver packages describe the same method, compare their rules for generating and discarding assignments. A solver that receives only a shortlist might rank it exactly as the other does. Who would generate that list after a replacement? If a package specifies only the objective and constraints, you still need to find out how the solver works.
+
+The MILP formulation and solver configuration are `U.MethodDescription` or formal-substrate candidates according to the claim. A feasible schedule can answer a question about what the machines could produce. It qualifies as a `U.WorkPlan` under A.15.2 when it specifies enough of the intended Work to coordinate it, such as the jobs a work centre is to run in each time window. Adoption of the plan may still be open. The dated solver run is Work, and its decision record is a separate result episteme. To establish production, use evidence of what was actually produced for the relevant jobs and period.
 
 #### A.3.1:5.3 - Proof or derivation
 
-`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system enacting it applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations must take another permitted step at this pivot. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
+`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations must take another permitted step at this pivot. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
 
 Recover the claim-bearing episteme expressed by a textbook explanation, proof-assistant script, or formal rule set; apply A.3.2's membership test for `Gauss_Elimination`. A concrete proof-assistant run is Work, and the algebraic structure may be a formal substrate. Using the resulting proof for a project decision additionally needs an evidence or assurance relation.
 
@@ -358,9 +385,25 @@ A graph path, SQL query, checklist predicate, or dashboard table may itself be t
 
 Ordinary wording such as a graph “routes” or a query “calls” is usable when the operation and its participants are recoverable. Apply C.2.P.DR when a representation's form or layout is treated as sufficient to establish method order, dated Work, gate passage, or authority.
 
+##### A.3.1:5.4.1 - Example of a revision that depends on how the instructions were derived
+
+Suppose a product qualifies if and only if it passes at least two distinct tests from one approved group. The developer publishes a table of all qualifying pairs. Given complete results, the operator accepts if a listed pair passed and rejects otherwise. This lookup and the fixed table define the method in use. Preparing the table is separate work.
+
+Two manuals give the same lookup instructions and the same table. Their appendices explain how to regenerate it. Let A, B, C and D name four tests. In one manual the approved group is ABCD. In the other the groups are ABC, ABD and ACD. Both yield all six pairs. The developer now takes each manual in turn, raises the minimum to three passes within one approved group and rebuilds the table for triples. What if only B, C and D pass? The operator accepts under the first revision and rejects under the second. Each pair occurs together somewhere, yet no group in the second manual contains all three.
+
+**Which questions must the developer ask?** Start from the revised rule. For each possible triple, look up its three pairs. A missing pair rules the triple out. For each triple left, establish whether one group contains it. If the groups are otherwise unrestricted, *any* selection of the remaining triples could be right. Make each selected triple a group and make each uncovered listed pair a group of its own. You recover the old table exactly. So even knowing the answers for all the other triples cannot settle the last one. If just those three tests can pass together while the others fail, the answer changes the verdict on that outcome.
+
+If the approving body guarantees that any three tests whose pairs are all listed share at least one group, the developer can issue the new table directly. Include every triple that passes the three pair checks.
+
+**What might reveal a change of reasoning in this example?** Suppose the developer has only the six pairs and this guarantee. Counting a triple as approved whenever all its pairs appear gives the right list. Now consider another job with the same table and no such guarantee. A developer who treats the pairs as sufficient would approve all four triples. One who investigates what the table leaves open can now explain why several incompatible lists fit it and ask for a ruling on a particular triple. If the assignment itself says “check joint approval”, you can observe how the developer checks it. You have already chosen to look beyond pairs.
+
+**Which groups should you keep for repeated changes of threshold?** For this question, start from the original finite list of nonempty groups. Drop each group strictly contained in another. Every pass counted in a smaller group counts in the larger one too. This suffices for any common minimum. Conversely, suppose any set of passes is possible and every positive threshold up to the number of tests is of interest. Take any nonempty set, let exactly those tests pass and require that many passes. Acceptance tells you that the whole set lies in a group. Keep the accepted sets for which no strictly larger set containing them passes its own test. These are exactly the groups retained above. This identifies the distinctions required, regardless of how you store them.
+
+**Back to the development task.** Derive the distinctions to retain from the revisions you want to support. For a choice the instructions leave open, ask which fact about their derivation would change the answer. If operators themselves must establish which tests belong together, compare how they do that as part of the present methods.
+
 #### A.3.1:5.5 - Clinical triage protocol
 
-`SepsisTriage_v3` applies to adult emergency-department presentations inside its declared population and assessment window. A clinician enacting it evaluates the stated signs and measurements, assigns an urgency class, and selects the next clinical response. Insufficient evidence, a patient outside the admitted population, or a presentation requiring another protocol is a stop. The visible result here is the reusable triage method and its boundary.
+`SepsisTriage_v3` applies to adult emergency-department presentations inside its declared population and assessment window. A clinician evaluates the stated signs and measurements, assigns an urgency class, and selects the next clinical response. Insufficient evidence, a patient outside the admitted population, or a presentation requiring another protocol is a stop. The visible result here is the reusable triage method and its boundary.
 
 Recover the claim-bearing episteme expressed by the protocol PDF, order-set screen, or decision-support rule and apply A.3.2's membership test for `SepsisTriage_v3`. Keep its carrier and publication form separate. A clinician's dated assessment is Work. The physiological model or score formula may be a formal substrate or mathematical lens. Admission policy, treatment release, and evidence that triage reduced harm remain neighboring claims under their own patterns.
 
@@ -382,7 +425,7 @@ Use one concrete test in every case: can the reader state the reusable action, i
 
 **CC-A3.1-1 (Method identity).** `U.Method` is one reusable way of doing under a stated concern, participant meanings, applicability, preconditions, intended result or preserved condition, and bounds. If the sentence also makes a claim about an actual participant, A.3.4 transformation, description, plan, dated Work occurrence, evidence relation, system-role assignment, capability, mechanism declaration, formal declaration, publication face, or pattern relation, write that claim under its direct pattern and state only the relation to the Method that obtains. When the work was to construct this way, the account also explains how its operations can produce the intended result under those conditions. When two descriptions are at issue, it gives the supported identity judgment or its unresolved premise.
 
-**CC-A3.1-2 (Semantic locality).** State the applicability, participant meanings, conditions, intended result, and bounds that distinguish the method. Add an effective reference scheme and local senses only when different meanings would change the identification. Add a claim scope, context slice, selected structure, or model-use relation only when its identity and conditions are established under its applicable pattern, any asserted relation obtains, and changing that object would change the identification or the stated later decision.
+**CC-A3.1-2 (Semantic locality).** State the reusable action, applicability, participant meanings, conditions, intended result, and bounds that distinguish the method. Add an effective reference scheme and local senses only when different meanings would change the identification. Add a claim scope, context slice, selected structure, or model-use relation only when its identity and conditions are established under its applicable pattern, any asserted relation obtains, and changing that object would change the identification or the stated later decision.
 
 **CC-A3.1-3 (Method-description membership and use).** When work, assurance, gate, or audit reliance depends on a method description, name the exact episteme and verify that it meets A.3.2 membership for this Method. If several epistemes are treated as descriptions of the same Method, their `EntityOfConcern` references must resolve to the same A.3.1 identity; compare their claim sets separately for the proposed use.
 
@@ -394,7 +437,7 @@ Use one concrete test in every case: can the reader state the reusable action, i
 
 **CC-A3.1-7 (Mechanism and formal-substrate separation).** A formal substrate, mathematical lens, mechanism declaration, realizer, or control model can constrain or help explain a method only through a relation with stated participants. Use `E.10.ARCH:3.1` to classify that neighboring claim. It does not identify the method until the reusable action, applicability, intended result, and boundary are stated.
 
-**CC-A3.1-8 (Programming-paradigm neutrality).** Imperative, functional, logical, constraint, object-centric event, effect-handler, and hybrid forms remain descriptions or representations until the reusable way and its boundary are stated.
+**CC-A3.1-8 (Programming-paradigm neutrality).** Imperative, functional, logical, constraint, object-centric event, effect-handler, and hybrid forms remain descriptions or representations until the reusable way and its boundary are stated. When relying on that identification to revise the method, establish which changes you can derive from it and which require further information from the source (§4.5.1).
 
 **CC-A3.1-9 (Graph and representation guard).** A graph path, path slice, query, predicate, table, dashboard, publication face, or pattern relation is not a method or work sequence by layout. Use `C.2.P.DR` when representation wording is overread as imperative action.
 
@@ -402,7 +445,7 @@ Use one concrete test in every case: can the reader state the reusable action, i
 
 **CC-A3.1-11 (Practice wording recovery).** For a source word such as *practice*, ask what the sentence lets the reader do: reuse a way, inspect a description, schedule or report Work, allocate a holder, classify a discipline or tradition, cite evidence, or merely quote a label. Choose the corresponding subject pattern only when that action is stated; otherwise retain an unresolved source cue.
 
-**CC-A3.1-12 (Parameter and variant discipline).** Parameters may be method semantics or content of a `U.MethodDescription`. A `U.WorkPlan` may name planned values only against the declaration that gives those values their meaning. An actual value or participant requires an obtaining direct subject relation or A.6.1 application binding. Effects, bounds, participant meanings, applicability, and any semantic basis used by the comparison determine variant identity.
+**CC-A3.1-12 (Parameter and variant discipline).** Parameters may be method semantics or content of a `U.MethodDescription`. A `U.WorkPlan` may name planned values only against the declaration that gives those values their meaning. An actual value or participant requires an obtaining direct subject relation or A.6.1 application binding. Required operations and choices, effects, bounds, participant meanings, applicability, and any semantic basis used by the comparison determine variant identity.
 
 **CC-A3.1-13 (Evidence and assurance boundary).** A method or method description does not by itself prove that work happened, that a result is warranted for the claimed use, that a gate is passed, or that action is authorized. Those claims use the relevant evidence, assurance, gate, temporal, authority, work-plan, or work patterns.
 
@@ -410,7 +453,7 @@ Use one concrete test in every case: can the reader state the reusable action, i
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Treating executable text as sufficient Method identity. | If the claim concerns the reusable way, name its participant meanings, applicability, effects, and bounds under A.3.1. When a method-description membership claim is needed, recover the claim-bearing episteme expressed by the executable text and apply A.3.2's membership test. |
+| Treating executable text as sufficient Method identity. | If the claim concerns the reusable way, state how to perform it and name its participant meanings, applicability, effects, and bounds under A.3.1. When a method-description membership claim is needed, recover the claim-bearing episteme expressed by the executable text and apply A.3.2's membership test. |
 | Treating a workflow diagram as the dated Work occurrence. | For a claim about planned work, use A.15.2; for a claimed dated occurrence, use A.15.1 and its occurrence basis. Route the diagram by what it describes; apply A.3.2 when a method-description membership claim is needed. |
 | Inferring prescribed action from graph layout. | Use the pattern that defines the represented structure, such as E.18 for a transformation flow, and C.29 for a mathematical representation claim. Apply C.2.P.DR when layout is being made to prescribe action. State any gate passage or authority claim separately under its own rule. |
 | Leaving the optimization-model claim unresolved. | Ask whether the sentence states a formal object, a method description, a reusable way, a work plan, dated Work, or evidence; then keep only that claim in the method position. |
@@ -432,7 +475,7 @@ Keep a source word such as *practice* unresolved when the sentence does not reve
 
 Repair locally:
 
-* If the reusable way is recoverable, rewrite its identification with the missing applicability, participant meaning, condition, result, or stop.
+* If the reusable way is recoverable, rewrite its identification with the missing action, applicability, participant meaning, condition, result, or stop.
 * If a description, plan, Work occurrence, mechanism, representation, evidence claim, or result has occupied the method position, handle that claim under its subject pattern. State a relation back to the method only if that pattern defines it and the current facts satisfy it; otherwise keep the two objects separate.
 * If a relied-on episteme no longer meets A.3.2 membership, or its cited edition, claim set, acceptance relation, semantic basis, or variant condition changed, review that changed basis and the comparisons that used it; do not invalidate every use of the method.
 
@@ -451,9 +494,10 @@ A method claim states the reusable way of doing, participant meanings, applicabi
 | Constructor-theory and process-theory bridge, with a time treatment | Gogioso, Wang-Mascianica, Waseem, Scandolo, and Coecke, ["Constructor Theory as Process Theory"](https://arxiv.org/abs/2401.05364), EPTCS 397, 2023; Deutsch and Marletto, ["Constructor theory of time"](https://arxiv.org/abs/2505.08692), arXiv v3, revised 2026-06-05. | Use the separation between a transformation specified as possible or impossible and a concrete process that realizes it. The FPF identification extends beyond physical tasks: an FPF method states a reusable way of addressing a declared concern, with generic participant meanings, applicability, conditions, intended effects, and bounds, without asserting an actual A.3.4 transformation. A concrete realizer is connected to a mechanism declaration by a separate realization relation; any actual changed referent and change occurrence belong to A.3.4, and dated enactment belongs to work. The 2023 paper is a formal bridge and the 2026 paper is a later extension, not evidence that constructor theory alone supplies a universal method ontology. | The pattern starts from the method concern and separates method, actual transformation, mechanism, mechanism realization, description, plan, and work. In the manufacturing case, equipment equations and one tool run do not identify the reusable Method or prove an actual change. |
 | Scoped effects, handlers, and semantic non-uniqueness | Bosman, van den Berg, Tang, and Schrijvers, ["A Calculus for Scoped Effects & Handlers"](https://arxiv.org/abs/2304.09697), LMCS 20(4), 2024; Matache, Lindley, Moss, Staton, Wu, and Yang, ["Scoped Effects as Parameterized Algebraic Theories"](https://arxiv.org/abs/2402.03103), ESOP 2024 extended version; Kura, ["On Complete Categorical Semantics for Effect Handlers"](https://arxiv.org/abs/2602.03275), 2026 preprint. | Use the separation among operation syntax, handling semantics, scope, resources, equations, and type-and-effect information. Kura's result strengthens the guard: even a sound formal account need not be the only semantic model of the same handling constructs. Use only as a software-derived stress test; these calculi do not define methods in manufacturing, medicine, or organizational work. | The pattern refuses to repair `algorithm`, `program`, `function`, handler syntax, or one semantic model to `U.Method` merely by programming-paradigm label. The proof and optimization cases ask for the bounded way of doing before admitting a method identity. |
 | Graph, binding, and persistent-equivalence representations | Tiurin, Barrett, Ghica, and Hu, ["Equivalence Hypergraphs: DPO Rewriting for Monoidal E-Graphs"](https://arxiv.org/abs/2406.15882), revised 2025-05-20; Tiurin, Ghica, and Hu, ["Categorical E-Graphs for Lambda Calculi"](https://arxiv.org/abs/2505.00807), revised 2026-06-25; Merckx et al., ["E-Graphs as a Persistent Compiler Abstraction"](https://arxiv.org/abs/2602.16707), 2026 preprint. | Use the demonstrated distinction between represented equivalence or rewriting structure and an ordered instruction sequence. Binding-aware hierarchical hypergraphs and equivalence state preserved across several intermediate-representation levels show why neither graph layout nor one representation level establishes the semantic method or dated work order. These sources are compiler and formal-representation results, not a general ontology of project methods. | Graph paths, queries, tables, rewrite graphs, and persistent compiler structures remain descriptions or formal lenses until a direct method, method-relation, work, evidence, or gate claim is recovered. The graph-overread case and `C.2.P.DR` exit carry this safeguard. |
+| Recovering a rule from a projection | Wang and Kleinberg, [From Graphs to Hypergraphs](https://proceedings.iclr.cc/paper_files/paper/2024/file/e92b8441b702d142435f243806f9ec5a-Paper-Conference.pdf#page=3), ICLR 2024, Theorem 1. Benedikt et al., [Monotone Rewritability and the Analysis of Queries, Views, and Rules](https://proceedings.kr.org/2024/11/kr2024-0011-benedikt-et-al.pdf), KR 2024. | Even complete pair information can lose group membership. In query processing, determination of an answer and the means of expressing a computation over views are separate questions. | §4.5.1 asks which revisions follow from the method in use. §5.4.1 derives what to keep for threshold changes. A developer can support all these changes without recovering every original group. |
 | Historical declarative versus imperative programming contrasts | Codd 1970; Kowalski 1979; Selinger et al. 1979; van der Aalst, Pesic, and Schonenberg 2009; Van Roy and Haridi 2004; Deutsch 2013; Deutsch and Marletto 2015. | Historical lineage and comparison cases; these anchors do not establish the current state of their fields. | Treat slogans such as *declarative versus imperative* as recognition cues. Ask what the source phrase names—a reusable way, description, formal object, or dated Work—before assigning an FPF value. |
 
-Review a project's `U.Method` identification when a change in participant meaning, applicability, precondition, intended result, preserved condition, safety bound, effective scheme, selected structure, model-use relation, or work-facing acceptance criterion could make a reader identify a different method or allow a different case. If only a description edition, Work occurrence, transformation, representation, measurement, or evidence relation changed, review that neighboring claim unless the change also alters one of those method bases.
+Review a project's `U.Method` identification when a change in the operation, choice rule, participant meaning, applicability, precondition, intended result, preserved condition, safety bound, effective scheme, selected structure, model-use relation, or work-facing acceptance criterion could make a reader identify a different method or allow a different case. If only a description edition, Work occurrence, transformation, representation, measurement, or evidence relation changed, review that neighboring claim unless the change also alters one of those method bases.
 
 Use G.11 when a later decision depends on the freshness or edition of a cited method description or source. A newer paper, implementation, or run is a reason to inspect the relation that cites it, not automatic evidence of a new method.
 

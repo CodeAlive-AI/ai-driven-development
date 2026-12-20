@@ -60,37 +60,9 @@ Recover the enacted pattern before asking how it arose:
 
 This separates two questions: what the collective was doing, and why it did so. The account need not posit an unexplained coordination residue.
 
-Start with these recognition questions. Ordinary prose is sufficient when it retains their answers.
+*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → What could the recipient infer or do if the report lost that connection?*
 
-| Mini-entry | Question |
-| --- | --- |
-| Collective bearer | Whose coordinated work or behavior is being read: which team, organization, service mesh, market slice, or other declared collective system? |
-| Carriers / window | Which observations or records of the coordinated work support the reading, and during which window? Distinguish the observed work or commitment from its evidence carrier. |
-| Minimal state reading | What is the minimal state reading supported by the coordinated work or behavior, or by the trace pattern? |
-| Live alternative, if any | Which plausible reading would change the state claim or its use, and what available observation distinguishes it? |
-| Practical change | What can be done now without exceeding the evidence: adjust communication, triage, routing, planning, probe design, or return to a fuller evidence record? |
-
-Use the fuller EDSE record below when the receiving claim or action needs distinctions that the recognition note does not retain. Reuse adequate existing content; publication, reuse, or leaving the immediate discussion alone does not require a fuller record.
-
-Full EDSE record:
-
-| Field | Question |
-| --- | --- |
-| Collective bearer | Which declared collective `U.System` is being described? |
-| Observed coordinated work, behavior, and trace pattern | Which role-work, service behavior, market participant traces, routine, commitment, artifact use, or coordinated action is observed? |
-| State reading | Which minimal state reading is consistent with the work? |
-| QL cue or formal cue if retained after ordinary work, evidence, or routine explanation | Which named contextual-model obstruction survives ordinary work/evidence explanations and meets C.26's activation test? Omit this field for an ordinary EDSE use. |
-| Evidence carriers | Which logs, trace records, commitment records, artifacts, dashboards, API responses or documents support the reading? |
-| Probe or measurement approximation | Which survey, dashboard, API read, interview, trace query, metric, or publication approximates the state, and how may that probe change, thin, or frame the state reading? |
-| Attempted export and faithful-enough criterion | What export was attempted, and what would count as faithful enough for the current decision? |
-| Loss cause and higher-fidelity export | Does the available account preserve what this use requires? If a consequential distinction was lost, what caused the loss, and which observation or representation could recover it? |
-| Time window | During which window does the claim hold? |
-| Persistence posture | Is the reading momentary, recurring, stabilized for the incident/release/window, or expected to persist under stated conditions? |
-| Decay and refresh condition | What would make the reading expire, refresh, lose support, or need a new probe? |
-| Rival interpretation, when material | Which plausible interpretation remains possible and changes the claim or receiving action? |
-| Rival explanation not ruled out | Which ordinary explanation remains possible? |
-| Minimal supported claim | What may be said without exceeding the evidence, carrier set, time window, or export limit? |
-| Supported action or use | Which planning action, communication action, incident action, routing action, bridge use, evidence use, or decision use may now be taken without exceeding the claim? |
+Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and practical alternative to the attempted export (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
 #### C.26.2:4.1 - Minimal claim principle
 
@@ -127,6 +99,18 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 | Dashboard-following, metric gaming or social desirability | Determine whether the output evidences the claimed state or behavior induced by the reporting arrangement. Use `C.26.1` for the unresolved probe question. |
 | Copied artifact, template, policy sentence or API response | Copying the statement does not establish its enactment. Locate the observed actions and any export loss. Use `F.9` only for a cross-context sense correspondence, and the publication pattern only for a publication question. |
 | Diffusion, contagion, media amplification or signaling | Keep the observed pattern and qualify the proposed mechanism or expectation claim according to its grounds. |
+
+##### C.26.2:4.3.1 - Did the next participant use the result?
+
+The two stations may have a common schedule and also check admission. Which decision, if any, used the first result? Recover the rule in force and follow the answer through dispatch and receipt. Which value did the chooser actually use, and when? Look for an applied rule branch or the grounds of an actual decision. A copied identifier can connect records while leaving use open. A result can also be used when a separate condition already settles the verdict.
+
+For example, one team tests compatibility and another measures performance. A shared morning list and independent checks could yield the same afternoon list of joint successes as screening by the first team. Pick a proposal that failed compatibility. If performance testing started before the compatibility result existed, that result could not have admitted the proposal. It could still have affected a later choice. A later start alone leaves both accounts open.
+
+A trace of the scheduler reading the result and applying the admission rule establishes use by the scheduler. The second team may receive only the filtered queue. Recover who chose the rule, who configured it and who can change it. To assess a replacement, first keep the rule and change the performer, then keep the performer and vary the rule. Follow the result to its use each time (E.18.NET §4.7, B.1.5.EW §4.3).
+
+**If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
+
+For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. Check whether the recipient can revise or replace the rule and obtain the missing trial. Distinguish that ability from actually resuming the search.
 
 #### C.26.2:4.4 - Export-loss discipline
 

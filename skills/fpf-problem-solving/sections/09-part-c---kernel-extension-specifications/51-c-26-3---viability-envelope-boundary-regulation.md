@@ -70,36 +70,9 @@ Recover whether the proposal concerns a Method or description, setting proposal,
 
 Use C.26.3 when the work must regulate a multi-characteristic viability envelope under disturbance. Use `C.25`, `U.Dynamics`, measurement, boundary, causal, and work patterns to state the qualities, changes, observations, relations, and Work on which the envelope claim relies. Add `C.26` / QL only under the residual-obstruction condition in §1. If no such obstruction remains, omit the QL fields and checks and retain an otherwise useful envelope-regulation result.
 
-Start with these recognition questions; ordinary prose can supply the answers.
+*What must remain possible, for whom and under which disturbance? → Which combination of conditions protects it? → What can I still observe or change? → While I do that, which other condition could fail? → How will I know the protected result was maintained?*
 
-| Mini-entry | Question |
-| --- | --- |
-| Viability bearer | Is it one System with its A.1 identity, one A.22 `U.Structure` with constituents, selected obtaining relations, applied constraints, and a named selection-use frame, or a population/market slice with its own declared basis? A list of system-role kinds and assignment occurrences is not a bearer. |
-| Protected promise / function | Which `U.PromiseContent`, stakeholder value, function, operating regime, commitment payload, or delivery promise is protected? |
-| Envelope variables | What would prevent the protected work or result, which quantities or conditions reveal that failure, and what requirement or resource limit sets their admissible bounds? |
-| Disturbance | What pushes the identified viability bearer outside the declared envelope? |
-| Sensor / probe / candidate intervention | What reads the situation? What change is proposed, which object carries that proposal, and what actual Work, transformation, relation, or resulting state exists, if any? |
-| Trade-off / failure | What gets worse, what cost is paid, and what failure would show the envelope move did not work? |
-
-Use the fuller account below when the receiving viability decision needs distinctions missing from the recognition note. Reuse adequate existing content. A supported diagnosis can finish without an intervention proposal.
-
-Full envelope-regulation record:
-
-| Field | Question |
-| --- | --- |
-| Viability bearer | Is it one System with its A.1 identity, one A.22 `U.Structure` with constituents, selected obtaining relations, applied constraints, and a named selection-use frame, or a population/market slice with its own declared basis? A list of system-role kinds and assignment occurrences is not a bearer. |
-| Protected promise / function | Which `U.PromiseContent`, stakeholder value, function, operating regime, commitment payload, or delivery promise is protected? |
-| Current service/access claims, if any | Which independently governed service/access claims are current, and what subjects, relations, and subject patterns do they name? |
-| Envelope variables | Which characteristics or quality-bundle dimensions define viability? |
-| Viable region / bounds | Which requirements, safety or operating limits, commitments or available resources determine acceptability for this use? Distinguish those criteria from observed values and provisional targets. |
-| QL cue or formal cue if retained | Which probe, order, export, coarsening, incompatible-frame, open-information-system update law, probe-frame relation, export admissibility, or measurement-changing-state cue remains after ordinary viability patterns are active, and what specific contextual-model obstruction does it leave for inference or use? |
-| Disturbance | What pushes the identified viability bearer outside the declared envelope? |
-| Sensors / probes | Which metric, dashboard, alert, health check, review, trace query, observation setup, or probe reads the envelope, and can it change behavior or hide unmeasured dimensions? |
-| Candidate intervention and recovered direct object | What change is proposed? Recover whether the proposal concerns a Method or description, setting proposal, `U.WorkPlan`, access or permission claim, or Bridge proposal or description. Separately identify any dated `U.Work`, independently grounded `U.Transformation` or other actual change, obtaining relation occurrence, or resulting state already claimed to exist. Which objects are current, and under which subject patterns? |
-| Boundary condition preserved / changed | Which access, ownership, context, interface, promise, or environment condition matters? |
-| Trade-off condition | Which envelope dimension is protected, relaxed, delayed, made more expensive, or deliberately held constant? |
-| Adaptation cost | What is spent, delayed, damaged, risked, or made harder by the adaptation? |
-| Failure mode | What breakdown, drift, unsafe persistence, or loss of viability shows that the move failed? |
+Identify the viability bearer (§1) and protected promise or function. Derive the envelope variables and bounds together with their subjects (§4.5). Recover any service and access claims separately. Locate the disturbance, the sensors and the effects of probing. Follow the proposed intervention to the direct object and any change in access, ownership, interface, promise or environment. State the trade-off, cost of adaptation and failure that would expose it (§§4.6–4.7). A short account can suffice. Use C.26 only for a further contextual-model obstruction.
 
 #### C.26.3:4.1 - Homeostasis and allostasis reading
 
@@ -164,13 +137,31 @@ Envelope-regulation sequence:
    A historical average describes performance; it does not set acceptable performance. If a needed limit is absent, recover it with the party entitled to set the requirement or make the trade-off. Until then, a proposed threshold remains a scenario assumption: return the effects or feasible range and identify the unresolved acceptability question.
 4. Identify the disturbance or regime change and the observations needed to locate the current state against those bounds. Use existing observations where adequate. Recover what each sensor or probe measures, including timing, coverage and a supported behavior-changing effect; use `C.26.1` for a material unresolved interpretation. Match the observation to the time covered by each bound. An hour's total can settle a limit on that total. One verified breach in a five-minute interval defeats a bound required in every interval. To confirm compliance throughout, cover all the intervals by observations or by a justified bound on the unobserved ones.
 5. If regulation is needed, trace the failure to an available change in the mechanism, resource, operating rule or boundary condition. Reuse a suitable domain Method. When the dependency is unresolved, `C.28.CM` develops the causal account; `C.28.MR` derives consequences of a specified mechanism change, and `C.29` contributes when formulation or transfer needs mathematical work. Recover the proposal's object and distinguish it from any performed Work, actual transformation or obtaining relation. An F.9 endpoint/profile change requires testing the resulting Bridge candidate; Work does not revise a fixed Bridge occurrence.
-6. Follow each proposed change to every affected constraint, including displaced work, transition time and adaptation cost. Use a calculation, simulation, case evidence or other justified account appropriate to the decision. Keep its assumptions and uncertainty visible. Improving one variable is sufficient only if the remaining required conditions also hold.
+6. Follow the proposed change to every affected constraint, including displaced work, transition time and adaptation cost. First derive what the constraints imply. For remaining effects use an appropriate model, case evidence or other justified grounds. State the conditions and uncertainty of a prediction. Claims of actual change and outcome require evidence of those events. Improving one variable suffices only when the remaining requirements also hold.
 7. Return the supported diagnosis or conditional proposal. A known violation can rule out restoration of the envelope even while another effect remains unknown. A positive viability claim needs all its required conditions supported; an unresolved limit or effect may instead warrant a restricted action, further inquiry or no change. New inquiry is conditional on its attainable contribution to the receiving decision, not a required extra step.
 8. Add rate, inertia, damping, latency, resistance, acceleration or a reprobe condition only when it changes that result.
 
 Ordinary output: explain the viability bearer, variables and bounds, disturbance, observations and failure condition. When regulation is proposed, add the identified proposal, trade-off and adaptation cost. A record is useful when its layout helps recover those distinctions; ordinary prose can preserve them.
 
 For a diagnosis, return the supported state and any limit on that conclusion. To design a way to regulate the service, work back from a threatened condition to a change within the responsible performer's reach. Establish which observations can arrive before action is needed. For a guarantee, determine whether an available response protects the result across the situations still indistinguishable at that time. If they require different responses, find a timely distinguishing observation or another way to protect the result. For a risk or frequency target, assess the response under the conditions and tolerance that target specifies. A qualified existing operating method may already supply the answer. For an operating assignment, use the resulting method in the work, observe the protected result and respond to departures while the obligation lasts. The proposal, its actual performance and the service obtained each have their own grounds.
+
+##### C.26.3:4.5.1 - Can we afford to find out?
+
+If several actions are individually possible, **look for one the performer can choose with the information already available**. When none protects every remaining case, ask which observation would separate cases needing different actions. Check the envelope throughout the observation and the continuation, including the cases that reach no second check (C.26.1 §4.4.1). A check can use up the very capacity a response needs.
+
+**Fix one attainable preparation before comparing responses** (C.24 §4.1, A.3.1.QM §4.1.1). Which observations, reports and responses will still be possible after that preparation? If the preparation changes, redo the comparison, including the remaining capacity.
+
+For one limiting resource, use a finite table when available. For each distinguishable report y, group all possible situations after that observation in G(y). Include silence when possible. For each response d available from this preparation, enter the capacity c(d,s) it needs in situation s. Cross it out for the group if any member rules it out on other grounds. Take the largest requirement across the group, then the smallest such amount among the remaining responses. Keep the response that achieves it.
+
+    R(y) = min over d of [max over s in G(y) of c(d,s)].
+
+If a group has no response, this preparation fails. If the same reserve r remains after observation and other commitments in every case, it suffices exactly when r ≥ max over y of R(y). Less fails for at least one report. At that reserve, the retained response for each report works. This assumes attainable requirements, that extra capacity can be left unused and that the performer can identify the row and implement its response. Include the cost of doing so. Once the entries are known, one scan suffices.
+
+For example, each of two signals has a response costing one unit, but they require different programs. Only one program fits and loading ends before diagnosis. Suppose a fallback available with either program handles both signals for two units. A reserve of one fails with either preparation. Two suffice. With several resources keep the requirements of the same response together.
+
+For example, suppose three spare channels are available. Exactly one of two faults occurs. Each calls for a different rerouting action needing two channels. Both are ready to use. The only common fallback needs all three. A diagnostic occupies one channel until rerouting finishes. If it distinguishes the faults reliably, two channels remain and suffice. Now suppose **each** fault can leave it silent, and silence is recognizable in time to act. The silent group needs three. Use the fallback directly or arrange to release the diagnostic channel in time. Confirm release under both faults and check the other operating bounds.
+
+An existing operating rule can give a sufficient reserve without a search for the least one. A single admissible case exceeding a hard limit can rule out that response. If a search stops short, say which guarantee is still open (C.16.IR §4.3).
 
 #### C.26.3:4.6 - Viability envelope record
 

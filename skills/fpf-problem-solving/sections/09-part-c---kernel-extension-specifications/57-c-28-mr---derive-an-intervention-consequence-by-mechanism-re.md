@@ -6,21 +6,15 @@
 
 ### C.28.MR:1 - Problem frame
 
-Use this pattern when a causal model is available and the working question asks what follows if a mechanism is replaced: a controller uses a different rule, a variable is held at a chosen value, or an action occurs at a specified event. The model may be small enough to calculate by hand.
-
-The subject is the intervention query in that model. The Method constructs the modified model and derives the requested value, distribution, contrast or bound under its assumptions. The practitioner needs the subject meaning of the variables and enough mathematical or computational help to solve the relevant equations.
+Use this pattern with a causal model to derive what would follow from replacing a mechanism. For example, a controller changes rules, a quantity is held fixed or an action occurs at a specified event. Recover what the variables mean, change the model and derive the requested value, distribution, contrast or bound under its assumptions. Use computational help if needed. A hand calculation may suffice.
 
 **First useful move.** Point to the equation that represents the proposed change. Replace that equation and re-evaluate the variables needed for the question. If a display merely reports voltage, changing its displayed number leaves the supply equation in place. Changing the supply command replaces an input to regulation. Recalculate the delivered voltage and the current through the load. Two commands can yield the same output when the supply is at its current limit.
 
-Use an adequate existing derivation directly. Observational reporting can finish without this transformation. If only an observed joint distribution is available, recover a causal-model assumption or an identification result through C.28 before claiming a particular intervention consequence. Identifying an effect from data is a separate task from deriving it in a supplied model.
+Reuse an adequate derivation. Observation alone needs no replacement. To infer the effect from an observed distribution recover causal assumptions or an identification result through C.28.
 
 ### C.28.MR:2 - Problem
 
-An observed value tells us something about how the existing mechanisms operated. An intervention changes a mechanism. Conditioning on the observed value can therefore answer a different question from imposing that value.
-
-A second difficulty appears when a mathematical or software operation has an unclear physical interpretation. Assigning a value to an indicator, replacing a controller and forcing a physical quantity can change different mechanisms. Reusing the same variable name hides that difference.
-
-Even a clearly specified replacement can change the solvability of a model or its subsequent dynamics. The useful result requires both the model transformation and a derivation for the question asked.
+Observing a value tells us about the mechanisms in operation. Imposing that value can change them. A software assignment to an indicator, replacement of a controller and forcing a physical quantity can share a variable name yet affect different mechanisms. Even a precise replacement can change solvability and later dynamics.
 
 ### C.28.MR:3 - Forces
 
@@ -40,11 +34,9 @@ These moves form a derivation. A few equations can carry the complete result.
 
 #### C.28.MR:4.1 - Specify what is changed and what is asked
 
-Name the modeled variable or mechanism, the proposed replacement and the result needed for use. Include the time or horizon when it changes the question. “Set the alarm to zero now” and “keep its output at zero for the next hour” describe different interventions in a model with later feedback.
+Identify the target and desired result. `do(X=x)` replaces X's equation by x. For a rule give its allowed inputs, such as readings available before the command (C.28:4.10). Specify the horizon. Setting an alarm to zero now differs from holding it there for an hour with feedback.
 
-For a constant intervention, use `do(X=x)` to mean replacing the equation for X by the constant x. For a changed rule, state that rule and the information it may use: for example, a controller's command as a function of the readings available before the command. C.28:4.10 distinguishes the relevant action-policy families when that choice matters.
-
-Specify a comparison only when one is wanted. A value under one intervention, a difference between two interventions and a difference from natural behavior have different required inputs. A question about the same historical case under another action also needs the factual observations and the resulting information about that case's underlying inputs. Infer those inputs using the factual mechanisms and observing procedure before replacing the mechanism. Carry the inferred distribution or compatible possibilities into the alternative calculation, preserving the dependence that makes it the same modeled case. C.28 governs what supports that counterfactual use; a population intervention average can answer a different question.
+Does the question need one value, a comparison with another intervention or a comparison with ordinary behavior? For the **same historical case** first infer its underlying inputs from factual observations using the original mechanisms and observation procedure. Carry the compatible inputs or their distribution, with dependencies intact, into the alternative calculation. C.28 governs support for that counterfactual. A population mean alone may leave it open.
 
 #### C.28.MR:4.2 - Recover the model that gives the replacement meaning
 
@@ -58,13 +50,13 @@ Recover only the mechanisms needed to determine the queried consequence and thei
 
 #### C.28.MR:4.3 - Construct the modified model
 
-Replace each targeted mechanism by its stated constant or function. Retain the other mechanism functions and the supplied input law. Then let their output values follow from the new inputs to those functions.
+Replace each targeted mechanism by the specified constant or function. Keep the other functions and joint input law. For randomization give the law and any dependence on existing inputs. Include changes of environment or population explicitly. State which updates or events trigger replacement (A.3.3.TR).
 
-For a randomized replacement, give its randomization law and its dependence on existing inputs. An independent randomizer is one possible specification. If the proposed change also alters the environment or population, include that change in the compared model instead of treating it as part of a constant intervention.
+**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If eliciting N changes the mechanism, represent that change (C.28.CM:5.3).
 
-Keep a replacement's scope visible in time. In a discrete-time model, identify the affected update steps. In an event-driven model, identify the triggering condition and the state change it initiates. A.3.3.TR helps construct the relevant continuation rule from interactions, events and subject laws when that rule is missing.
+For example, after changing which prototypes go to trial, recompute the next recommendation from the results the revised search would receive. Reclassifying past results answers a historical question. You can also apply a new admission rule to the old queue if you retained its rejected proposals and required observations. But once an earlier admission changes how later proposals are generated, the old queue no longer supplies that continuation. Keep the old proposal only where its determining conditions still hold.
 
-For physical interpretation, ask whether the proposed action also changes another modeled mechanism. Changing a supply command and attaching a device that forces its output can have different consequences for current limits and other connections. Add the relevant effects before using the modified model to answer that physical question.
+For physical interventions recover all affected mechanisms. Changing a supply command and attaching a device that forces its output can have different effects on current limits and other connections.
 
 #### C.28.MR:4.4 - Solve what the intervention query requires
 
@@ -82,17 +74,15 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 `E[Y_g] = sum_u p(u) Y_g(u).`
 
-Use the corresponding integral for a continuous input law when it exists. For a contrast between g and h in the same population, evaluate both under that population's law. A paired simulation can reuse each joint input u for both computations. Preserve the dependence of inputs within each computation.
-
-A symbolic expression, an inequality or a bound can be sufficient. Numerical precision should serve the receiving choice or explanation. If an estimate is required, distinguish its computational or sampling error from uncertainty about the causal model and its parameters.
+For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
 
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
-Return the consequence together with the replacement, model assumptions and comparison or horizon needed to interpret it. The equations and answer already produced may suffice. Use C.28's reusable support form only when another use needs a referenced conclusion.
+Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
 
-Keep the mathematical result conditional on the supplied causal account. When the receiving question concerns an actual device or organization, connect the proposed action to the modeled replacement and ask which unmodeled interaction could change this result. Obtain further evidence only when that unresolved question can change the use. B.5.MPC connects the physical account, mathematical construction, computation and observation when this passage needs work.
+For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 
-When a parameter, intervention scope or mechanism changes, revisit the dependent derivation. Preserve unaffected relations and calculations. A changed event time can require another continuation; a changed source of disturbance can require another joint input law. Stop when the requested result or a useful supported limit is available.
+Revisit only the affected derivation when parameters, scope or mechanisms change. A new event time may change the continuation, a different disturbance the joint input law. Stop at an answer or useful supported limit.
 
 ### C.28.MR:5 - Archetypal Grounding
 
@@ -168,21 +158,15 @@ The examples illustrate derivation under supplied assumptions. They do not estim
 
 ### C.28.MR:9 - Consequences
 
-The practitioner obtains a reproducible model-based consequence and can locate which proposed change produces it. This supports comparisons of control rules, experimental proposals and organizational mechanisms under their stated assumptions.
-
-The method also exposes useful partial results. A fixed intervention outcome may be available when a baseline contrast is not. A bound may already separate two choices. These results preserve progress without requiring a complete empirical programme.
-
-The main effort lies in recovering the mechanisms and conditions needed to answer the query. More elaborate equations can increase solving cost while leaving a decisive omitted interaction untouched. A small model is preferable when it already resolves the receiving question under adequate assumptions.
+The derivation locates the change that produced a difference between control rules, proposed experiments or organizational mechanisms. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
 
 ### C.28.MR:10 - Architectural Rationale
 
-The construction works on mechanisms because the question concerns what would change if a different way of determining a variable operated. Statistical conditioning instead uses information about values generated by the current ways. Both operations are useful; :5.1 shows when they answer different questions.
+Conditioning uses information generated under the existing mechanisms (:5.1). Replacing one mechanism and recomputing values through the others propagates the modeled change. Keeping the joint inputs preserves the comparison population and common causes.
 
-Retaining functions while recomputing values carries the effects of a local replacement through the model. Keeping the input law retains the population and common causes against which those effects are compared. This makes the difference attributable to the specified modeled change rather than a change of background.
+Acyclic substitution is the simplest case. With coupled constraints and dynamic events check solutions of the changed system. They may agree on the quantity asked for despite other ambiguities.
 
-Acyclic evaluation is the simplest executable case. Coupled constraints and dynamic events require attention to the transformed system's solutions. Query-specific determinacy keeps that requirement proportionate: the relevant question can have one answer even when another part of the model is unresolved.
-
-Physical enactment, empirical identification and model-based derivation provide different needed results. A supplied model is enough for the conditional derivation. Applying that consequence to the world additionally needs a suitable connection between action, model and observations. This arrangement lets a theoretical construction contribute immediately while exposing the particular additional result its physical use needs.
+A supplied model permits a conditional derivation. To enact the change or identify an effect empirically, establish the relevant links between action, model and observations.
 
 ### C.28.MR:11 - SoTA-Echoing
 

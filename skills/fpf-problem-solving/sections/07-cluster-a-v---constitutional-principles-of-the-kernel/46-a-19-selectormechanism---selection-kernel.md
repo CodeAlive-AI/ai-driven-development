@@ -7,90 +7,47 @@
 
 ### A.19.SelectorMechanism:0 - At a glance — didactic, informative
 
-* **What it is.** The selection kernel checks whether the available comparisons support selection under a declared rule. When they do, it returns a **selected set**.
-* **Why it exists:** to prevent three recurring failure modes: **hidden thresholds**, **silent scalarization**, and **winner‑take‑all defaults** under partial orders and uncertain evidence.
-* **Use this when:** the commission calls for selection from a declared comparison basis. Identify the candidates and the rule for retaining them. Establish which comparisons the rule needs and whether each is available for this use. For a question about which candidates meet the criteria, an applicable prior selection or an argument covering the candidate set can suffice. Establish a new selection operation when the commission calls for that performance. Report a comparison directly when it answers the question. Authority to act requires its own grounds.
-* **What this buys.** The team can explain each inclusion or exclusion and identify when the evidence leaves selection open. Reconstruct the choice from the criteria, finite set of upstream binary CPM applications, coverage of required pairs, source of the comparison tokens, claim scope, any governing A.19 predicate, reference plane, evaluation window and policies.
-* **First output.** Read the result of `SelectEligibility`. On `abstain` there is no selected set. On `degrade` recover the permitted restrictions. When `Select` runs, read the candidate set bound to `SelectionSlot`. To explain it, recover the candidate universe, upstream comparisons, required coverage, union of their tokens, criteria, scope and context slices, plane, window, eligibility and evidence use from the application and the relations in §4.1.
-* **How it evolves:** method semantics and SoTA algorithm families connect via `G.2` packs and wiring modules; the kernel signature stays stable and teachable.
-* **Suite stage:** `select` (ordering lives only in `A.19.CHR:4.5` and `suite_protocols`; suite membership is a set in `A.19.CHR:4.2`).
-* **Inputs (conceptual):** admitted candidates; a finite by-value basis of upstream binary CPM applications, each with its pair, realized `GuardDecision`, and own `ComparisonResultSlot` binding when produced; the union of justified relation or poset tokens from those bindings; explicit `CriteriaSlot`, `CNSpecSlot`, `CGSpecSlot`; one `U.ClaimScope` with selected A.2.6 `U.ContextSlice` members; the same A.19 predicate basis when one governs the comparisons or selection criteria; effective reference plane; explicit evaluation window; and optional TaskSignature and MinimalEvidence policy refs.
-* **Output (conceptual):** the by-value `SelectionSlot` candidate set. A singleton is allowed when the explicit criteria determine one candidate; a total order supplies comparison information but needs a choice rule. The output is not a decision log, guard value, result episteme, generic result relation, publication, or replay record.
+**Use this when** the team needs to select candidates from comparisons already made. Identify the candidates and the rule for retaining them. Establish which comparisons the rule needs and whether each is available for this use. For a question about which candidates meet the criteria, an applicable prior selection or an argument covering the candidate set can suffice. Establish a new selection operation when the commission calls for that performance. Report a comparison directly when it answers the question. Authority to act requires its own grounds.
+
+**First output.** On `abstain` from `SelectEligibility` there is no selected set. On `degrade` recover the permitted restrictions. When `Select` returns, read the candidate set in `SelectionSlot`. A singleton requires criteria that determine one candidate. Even a total order needs a choice rule.
+
+**For each inclusion and exclusion**, recover the candidates, criteria and effective policy. Which pairs had to be compared? Identify their binary CPM applications, eligibility judgments and returned tokens. Check evidence, scope and context slices, predicate, plane and evaluation window under §4.1. If the supplier already chose which candidates to offer, whose choice can you still explain (§5.1)?
+
 * **Planned use:** on a P2W path, an A.15.2 baseline selects editions and policies. A.15.3 and SlotFillingsPlanItem apply only to independently declared receiving positions under A.19.CHR:4.7.2. The Select application carries its effective arguments and SelectionSlot binding under §4.1. Dated selection Work and an A.10 provenance account retain their independent grounds.
 * **Transformation-flow use:** when selection is represented by an E.18 node, that node cites this declaration. Planned refs use A.15.3 typed filling only for independently declared receiving positions; Select bindings remain governed by §4.1.
-* **Failure mode:** tri‑state guard (`pass|degrade|abstain`); missing or unknown evidence never coerces to `pass`.
-* **How to read a result.** `SelectEligibility` governs whether `Select` can proceed. `Select` applies the declared criteria to the comparison outcomes. It can select a single winner when those criteria determine one. Eligibility values belong to the check on selection.
 
 ---
 
 ### A.19.SelectorMechanism:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats selection as a **mechanism boundary** within the suite (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set**; order has no semantics. Any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under suite conditions (`A.19.CHR:4.3`).
+The Characterization (CHR) suite places `select` after admissible comparison. Only A.19.CHR §4.5 governs ordering and optionality. The order of the members listed in A.19.CHR §4.2 has no significance. Specializations and wiring modules use the lexicon in A.19.CHR §4.2.1.
 
-Within the suite‑closed protocol, `SelectorMechanism` appears as the `select` stage (after admissible comparison; optional stages remain optional per `suite_protocols`). Under CN-Spec and CG-Spec, the declared `Select` operation:
+Under CN-Spec and CG-Spec, the declared `Select` operation:
 
 * consumes **admissible** comparison outcomes without collapsing them into a hidden scalar,
 * applies **explicit** criteria and policy references, and
 * returns a **selected-set** result under policy-bound defaults, with the `Select` application and its argument and result bindings recoverable; dated Work and evidence-provenance grounds enter when the account asserts them or the receiving use consumes them.
 
-The kernel uses the CHR suite SlotKind lexicon (`A.19.CHR:4.2.1`) to prevent SlotKind drift in specializations and SoTA wiring modules.
-
 ---
 
 ### A.19.SelectorMechanism:2 - Problem
 
-Engineering teams regularly need to make “a selection decision” under conditions that are normal in projects:
-
-* comparisons are partial, multi‑criteria, or set‑valued,
-* evidence is incomplete or policy‑gated, and
-* different stakeholders ask for different “best” notions.
-
-If selection is not a first‑class mechanism boundary with stable semantics, the same high‑risk drift happens repeatedly:
-
-* **Silent winner forcing:** partial orders get collapsed to a single winner by ad‑hoc tie‑breakers or hidden weights.
-* **Hidden thresholds and constants:** thresholds, weights, dominance regimes, and default `PortfolioMode` fields get smuggled into implementations and become invisible in discussion and audit.
-* **Scalarization by convenience:** set‑valued comparison outcomes get replaced by a scalar “score summary” that is treated as decision‑relevant without being declared as such.
-* **Evidence coercion:** missing or unknown evidence gets treated as “good enough” (implicit pass) rather than yielding explicit `degrade` or `abstain`.
-* **Boundary erosion:** selection performs comparison, scoring, aggregation, or publishing.
-* **Selection-boundary drift:** a selected-set label is reused after candidate universe, finite upstream comparison-application basis or its required coverage, selection conditions, A.19 predicate, claim scope, selected context slices, reference plane, or evaluation window changed.
-* **Guard-output collapse:** `degrade` or `abstain` is treated as a selected-set member or as a generic selection result.
+A team wants a single winner, another wants every nondominated candidate and a third needs several that work together. The same comparison results may support only some of these requests. Did the supplier silently choose weights or discard a candidate? Did a missing comparison become a tie? Can the old shortlist still be used after the customer changes the criteria?
 
 ---
 
 ### A.19.SelectorMechanism:3 - Forces
 
-1. **Set‑valued reality vs single‑winner convenience.** Many admissible comparisons are partial orders. The kernel must preserve set‑valued semantics while still allowing single‑winner outcomes when requested by criteria.
-
-2. **Policy primacy vs method freedom.** Criteria and defaults must be explicit and policy‑bound, while multiple method families and decision styles must remain add‑able without mutating the kernel.
-
-3. **No hidden thresholds vs usability pressure.** Engineers often want “just pick one.” If the spec does not constrain this, hidden thresholds and tie‑breakers become de facto policy.
-
-4. **Evidence discipline vs delivery pressure.** Under uncertainty, teams default to coercion (unknown → pass). The kernel must enforce tri‑state eligibility and fail‑closed discipline.
-
-5. **Replayability vs conceptual minimalism.** The mechanism declaration stays small. Replay recovers the `Select` application, its argument and `SelectionSlot` bindings, effective editions, policies, candidates, and selected set. Dated selection Work and evidence-provenance retain their independent grounds when asserted by the account or consumed by the receiving use.
-
-6. **Evolvability vs didactic usability.** The kernel must be stable enough to support SoTA wiring and specialisation chains, but also teachable: one place states the mechanism boundary, laws, eligibility behavior, and the neighboring replay basis for realized use.
-
-7. **Planned use and gate/guard separation.** On a P2W path, A.15.2 carries the intended baseline; A.15.3 typed filling is conditional on independently declared positions. Selection must not mutate into a gate pattern: no GateDecision or decision logs inside the mechanism boundary.
-
-8. **No competing defaults.** If defaults exist for `PortfolioMode`, dominance regime, or archive policy, cite their declared sources rather than re-declaring them in the kernel.
-
-9. **Scope continuity vs legitimate reselection.** Selection may narrow candidates or apply explicit policy, but it may not change the finite upstream comparison-application basis, its required pair coverage, any member's predicate basis, claim scope, selected context slices, reference plane, or evaluation window. A justified change is a new selection application and may require new binary comparisons.
+1. **One decision or several candidates?** Many admissible comparisons are partial orders. The kernel must preserve set‑valued semantics while still allowing single‑winner outcomes when requested by criteria.
+2. **Defaults and method choice.** Use declared sources for `PortfolioMode`, dominance regime and archive policy. Expose weights and tie-breakers. Keep method families free to evolve under the same declaration.
+3. **Evidence and urgency.** Missing or unknown evidence cannot earn a pass. A timely reduced use requires explicit conditions and sufficient evidence for that use.
+4. **Replay and reselection.** Selection may narrow candidates or apply explicit policy, but it may not change the finite upstream comparison-application basis, its required pair coverage, any member's predicate basis, claim scope, selected context slices, reference plane, or evaluation window. A justified change is a new selection application and may require new binary comparisons.
 
 ---
 
 ### A.19.SelectorMechanism:4 - Solution
 
-`SelectorMechanism` is the **selection kernel** for CHR and for selector specializations. It provides:
-
-* a stable mechanism boundary for `select`,
-* a stable SlotKind field set (via the CHR lexicon),
-* a minimum law set that preserves set‑valued semantics and forbids hidden thresholds and hidden scalarization,
-* a tri‑state admissibility guard that is fail‑closed under missing admissibility or evidence,
-* a replay basis that separates effective occurrence bindings, the selected-set result, and supporting evidence from reusable selector semantics;
-* a selection-use boundary that keeps candidate universe, the finite upstream comparison-application basis and required coverage, the derived token union, selection conditions, scope, predicate basis, plane, and window distinct; and
-* output discipline: `SelectionSlot` contains only the selected candidate set, while eligibility, evidence use, provenance, currentness, result epistemes, and publications remain separate.
+Identify the candidate set, selection conditions and effective policy. Derive the required pairs. For each one, recover the actual CPM application, eligibility and returned relations. Check the coverage and the source of each token, then establish whether selection can proceed (§4.1). Apply the criteria to those results (§4.2). If the team also needs to develop a new candidate, check what the recipient can actually build (§5.1).
 
 Method semantics and SoTA algorithm families do not live inside the kernel: they connect via `G.2` SoTA packs and wiring modules, and via declared specializations subject to the local restrictions in CC‑A19SelectorMechanism‑10. A claimed refinement, conservative extension or equivalence uses its own comparison test in `A.6.1 §4.8`; the labels `⊑` and `⊑⁺` do not supply that test.
 
@@ -159,7 +116,7 @@ A.6.1 governs each binding's identity and continuous extent within the applicati
 
 **SlotIndex (derived projection).** Project the designators, ValueKinds, designation and cardinalities above. Historical Slot names support CHR lookup. The other local names declare operation arguments, not new U-kinds or CHR SlotKinds; A.6.5 relation SlotSpecs supply none of their semantics.
 
-**OperationAlgebra.** The select stage resolves to Select with the declared candidate/token, criteria/specification and selection-use arguments, returning SelectionSlot. SelectEligibility evaluates that proposal under the guard below. ComparisonResultSlot contains only the token union; application references, coverage, scope and provenance remain separate arguments. A CPM abstain with no output contributes no token. Every required comparison must be discharged by a basis member; degraded selection names excluded candidates under the bound failure behavior and retains complete coverage for its reduced use.
+**OperationAlgebra.** The select stage resolves to Select with the declared candidate/token, criteria/specification and selection-use arguments, returning SelectionSlot. SelectEligibility evaluates that proposal under the guard below. ComparisonResultSlot contains only the token union; application references, coverage, scope and provenance remain separate arguments. A completed Compare can return an empty set under a declared rule (§5.2). If CompareEligibility abstains, there is no Compare application for that attempt. In the eligibility proposal identify the missing comparison and, where available, the guard return that explains its absence. Neither supplies a basis member. Every required comparison needs a producing member. A reduced use retains complete coverage under its declared failure policy.
 
 **ApplicationPredicate.** Select obtains when a selection act applies the bound criteria and effective policy to the candidate universe using the bound justified CPM outputs and use restrictions, with pass or an explicitly permitted degrade outcome under SelectEligibility. It returns the resulting set; on abstain no Select act proceeds. SelectEligibility obtains when an evaluation checks that proposal's coverage, provenance, admission and evidence conditions and returns the corresponding judgment. A valid proposal or an equal saved selected set does not establish that selection act.
 
@@ -187,7 +144,7 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
   * `pass` requires: (i) every basis member's pair lies inside `CandidateSetSlot`; (ii) the basis covers every binary comparison required by the candidate universe and explicit selection conditions; (iii) every consumed relation token traces to a member's own output binding; (iv) explicit selection conditions and tie-breakers; (v) compatible claim scope, selected A.2.6 context slices, reference plane, and evaluation window across the basis and selection, together with any A.19 predicate governing the comparisons or selection criteria; (vi) coherent CN-Spec and CG-Spec editions; and (vii) satisfied admission, acceptance, and effective MinimalEvidence predicates under their owners.
   * If `MinimalEvidenceSlot` is absent, `SelectEligibility` MUST evaluate evidence against `CGSpecSlot.MinimalEvidence`, and missing or unknown evidence MUST NOT yield `pass`.
   * A basis member with `GuardDecision = degrade` may support a reduced set only when a current selector policy names the candidate-level failure behavior and the remaining basis still covers the comparisons required for that reduced use. The selection application binds that policy and its own realized eligibility value.
-  * A missing required comparison, untraceable token, or required basis member with `GuardDecision = abstain` makes `SelectEligibility = abstain`; selection does not proceed and no selected-set output is created.
+  * If a required comparison lacks a completed Compare application (including abstention by CompareEligibility), or a consumed token cannot be traced, `SelectEligibility` returns `abstain`. There is no selected set.
 
 * **Applicability:**
 
@@ -219,7 +176,7 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
   To replay the selection, recover:
 
-  * the candidate set and required binary comparisons; for every basis member, the CPM application, pair, realized `GuardDecision`, and its own output binding or explicit absence; and the trace from every consumed token to its producing member;
+  * the candidates, required pairs and any missing results, including known abstentions by CompareEligibility. For each basis member recover the CPM application, pair, realized GuardDecision and returned token set or explicit absence. Trace each consumed token to its producing member.
   * one `U.ClaimScope`, selected A.2.6 context slices, the optional A.19 predicate basis (explicitly absent when none governs), effective reference scheme and plane, and evaluation point or interval shared as required by the selection conditions;
   * `CNSpecRef.edition`, `CGSpecRef.edition`, and `TaskSignatureRef.edition` when TaskSignature is used;
   * the effective MinimalEvidence policy, either the explicit override or `CGSpecSlot.MinimalEvidence`;
@@ -232,11 +189,11 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
 #### A.19.SelectorMechanism:4.2 - Selection boundaries and dependencies
 
-0. **Selection conditions are explicit values, not a new object kind.** The application binds `CriteriaSlot` plus effective selector-policy refs, defaults, and `degrade` failure behavior. Acceptance and admission predicates remain separate. `SelectionSlot` contains only the resulting candidate set; eligibility, conditions, scope, evidence, and replay metadata stay outside it.
+0. **Use explicit selection conditions.** Bind `CriteriaSlot`, effective policy refs, defaults and failure behavior. `SelectionSlot` contains only the selected candidates. Eligibility, scope, conditions, evidence and replay metadata stay outside that value.
 
 1. **Selection consumes a traceable finite basis of upstream CHR products; it does not invent them.** Any indicator-derived scoring or comparison input retains its A.19 basis and the UINDM positions selected under that declaration. A changed basis requires rechecking affected upstream position resolutions and dependent results, preserving reuse where their grounds still hold; the selector cannot carry old naked indices into the new declaration.
 
-   The selection application binds binary CPM applications separately and supplies `ComparisonResultSlot` only as the union of their justified outputs. The kernel MUST NOT perform normalization (UNM), indicatorization (UINDM), scoring (USCM), folding (ULSAM), comparison (CPM), batch-result fabrication, or missing-pair completion inside `Select`. If a scalar “overall score” is desired, it must be declared upstream as an admissible scoring or comparator choice, not invented inside selection.
+   The selection application binds binary CPM applications separately and supplies `ComparisonResultSlot` only as the union of their justified outputs. If two comparisons both report “left wins”, read each result with its own pair. A union containing those words once cannot identify the two winners. The kernel MUST NOT perform normalization (UNM), indicatorization (UINDM), scoring (USCM), folding (ULSAM), comparison (CPM), batch-result fabrication, or missing-pair completion inside `Select`. If a scalar “overall score” is desired, it must be declared upstream as an admissible scoring or comparator choice, not invented inside selection.
 
 2. **Threshold discipline (acceptance is not selection).** Acceptance and admission thresholds are not selection criteria: they remain in their governing declarations and are applied only through `SelectEligibility`. Selection-level tie-breakers, `PortfolioMode`, and selected-set constraints may exist, but they MUST be explicit in current criteria or policy refs and bound by the selection application, never hidden as unnamed constants.
 
@@ -261,9 +218,15 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
 **Which candidates does the rule tell you to retain?** Start with the intended use. Retaining every nondominated candidate, choosing one and forming a portfolio can call for different comparisons of the same candidates. Use `CriteriaSlot` and the applicable policy to identify the pairs needed and what to do if evidence is missing.
 
-For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If `CompareEligibility` returned `abstain` for any required pair, selection stops on this basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
+For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If a required pair lacks a comparison because `CompareEligibility` returned `abstain`, stop on this basis. Using a later comparison requires a new basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
+
+**If an option disappears, which exclusions should you revisit?** For a rule retaining every nondominated candidate, use C.18 §4.4.1 to find out what still follows from earlier comparisons. To perform `Select` on the changed universe, establish the required comparison basis and eligibility for that universe (§4.1, Law 6). A proof about the revised front supplies no missing CPM return.
+
+**Can I develop the next method from any winner?** Find out which alternatives reached the developer before the choice. Who set the priorities, who carried out the selection and which method did the developer actually use? Try a change of priority. Would the same alternatives even be offered (C.40 §4.8.3)? Check access to parts and permission to change them.
+
+For example, the methods in A.19.CPM §5.1 tie on mean time. Suppose the only permitted edit adjusts a test limit and applies only to the second method. Either meets an order for one fastest method at the old weights. If the supplier sends only the first, could the developer still obtain or build the second? Without it the developer cannot make that edit. For a general test before dropping tied inputs, see C.18 §4.4.3.
 
 #### A.19.SelectorMechanism:5.2 - Deployment options
 
@@ -284,7 +247,7 @@ Use `SelectEligibility` to check admission, acceptance, evidence and coverage un
 **Outcome.**
 
 * `SelectEligibility` returns `degrade`. The attestation rule excludes OptionC from this shortlist. The comparison of A with B covers the remaining pair. Neither dominates the other, so `Select` returns `{OptionA, OptionB}` in `SelectionSlot`. The team can explain the exclusion without claiming that C has higher regulatory risk.
-* Suppose `CompareEligibility` instead returns `abstain` for either required pair involving OptionC. That pair has no `Compare` result. `SelectEligibility` returns `abstain` and there is no selected set. The two eligibility judgments remain separate from the comparison and selection results.
+* Suppose `CompareEligibility` instead returns `abstain` for either required pair involving OptionC. With no other comparison available for that pair, the basis has a gap. `SelectEligibility` returns `abstain` and there is no selected set. The two eligibility judgments remain separate from the comparison and selection results.
 * The selection or eligibility application, finite CPM application basis, policies and returned value or explicit absence preserve the branch taken. An A.10 provenance account is added for the bounded reliance at issue; any dated Work claim requires the independent grounds in §4.1. Before deploying a shortlisted option, identify who can authorize deployment and check the decision for that option.
 
 #### A.19.SelectorMechanism:5.3 - Analysis-method families
@@ -308,12 +271,7 @@ Use `SelectEligibility` to check admission, acceptance, evidence and coverage un
 
 ### A.19.SelectorMechanism:6 - Bias-Annotation — informative
 
-This pattern biases selection authoring toward explicitness and admissibility.
-
-* **Governance bias.** Bias toward explicit criteria and policy-reference records rather than implicit constants. Risk: perceived overhead. Mitigation: use existing prose or code when it makes the criteria recoverable, and centralize defaults via `TaskSignatureSlot` when used.
-* **Architecture bias.** Bias toward set‑return semantics and against forced total orders. Risk: consumers may expect a single winner. Mitigation: make the choice rule explicit; a declared total order alone does not choose a candidate.
-* **Epistemic bias.** Bias toward fail‑closed evidence handling and against unknown coercion. Risk: more `degrade` or `abstain` early. Mitigation: improve evidence pins and policy clarity; do not relax the kernel.
-* **Practice bias.** Bias against embedding telemetry and publication into selection. Risk: teams want one step to select and report. Mitigation: keep those relations under their governing patterns; retain replay through selection bindings and the separately applicable Work, evidence and currentness relations in §4.1.
+A team under pressure may demand one winner or treat a diversity report as a choice rule. Ask who chose the criteria and defaults. Recover them from existing prose or code and, when used, TaskSignatureSlot. Check which groups lack evidence. Clarify the permitted use or obtain better evidence. Keep eligibility, selection and publication distinct.
 
 ---
 
@@ -338,52 +296,35 @@ This pattern biases selection authoring toward explicitness and admissibility.
 | **CC-A19SelectorMechanism-14** | **Output separation:** `SelectionSlot` contains only the by-value selected candidate set. On `abstain` no output is fabricated; a reduced set under `degrade` requires explicit current policy. |
 | **CC-A19SelectorMechanism-15** | **Comparison continuity:** selection cites the finite basis of binary CPM applications and may not change its membership, required coverage, member pairs, eligibility or output bindings, predicate basis, scope, selected slices, plane, or window. A justified change is a new application and may require recomparison. |
 | **CC-A19SelectorMechanism-16** | **No generic result relation:** the A.6.1 operation application binds `SelectionSlot`; C.2.1 governs a durable selected-set episteme when needed; subject patterns govern other result relations. |
-| **CC-A19SelectorMechanism-17** | **Finite comparison-basis coverage:** selection conditions derive the required binary comparisons; each is discharged by a CPM application, and every consumed relation token traces to its producing member output. A missing pair, untraceable token, or required member that abstains forces selector abstention rather than a fabricated batch result. |
+| **CC-A19SelectorMechanism-17** | **Finite comparison-basis coverage:** selection conditions derive the required binary comparisons; each is discharged by a CPM application, and every consumed relation token traces to its producing member output. A missing required result, including one withheld on CompareEligibility abstention, or an untraceable consumed token forces SelectEligibility to abstain. |
 
 ---
 
 ### A.19.SelectorMechanism:8 - Common Anti-Patterns and How to Avoid Them — informative
 
-| Anti-pattern                 | What it looks like                                                              | Remedy                                                                                                                                              |
-| ---------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GateDecision leakage | `Select` emits `GateDecision` or writes a decision log | Keep gate decisions in their governing patterns. `SelectEligibility` remains the mechanism predicate; the application retains its realized eligibility value and replay basis. |
-| Forced single winner | `Select` always returns exactly one candidate even under incomparability | Return a declared selected set. If a singleton is required, state the choice rule in `CriteriaSlot` and derive that result from the admitted comparison basis; any ordering used must be declared and admissible. |
-| Hidden tie-breakers          | “If incomparable, pick lower cost” without declaring that as policy             | Move tie-breakers into explicit criteria or into declared comparator policies; never embed inside the kernel                                        |
-| Scalarization by convenience | Replace set-valued comparison with a scalar “summary score” treated as decisive | Keep summaries report-only unless declared as admissible comparator outputs                                                                  |
-| Unknown coerced to pass      | Missing evidence treated as acceptable                                          | Use tri-state `SelectEligibility`; unknown maps to `degrade` or `abstain`                                                                           |
-| Selection does comparison    | Selection stage recomputes scoring or comparison internally                     | Keep comparisons upstream; `SelectorMechanism` binds CPM applications and consumes only their justified-token union in `ComparisonResultSlot` |
-| One binary comparison treated as a batch | One `Compare(left,right)` application is said to cover three or more candidates, or a token union loses its producing applications | Bind a finite basis of binary CPM applications, derive required pair coverage from the selection conditions, and trace every consumed token to a member output |
-| Selected set as replay record | Candidate universe, comparison ref, criteria, scope, evidence, or currentness are placed inside `SelectionSlot` | Keep `SelectionSlot` to selected candidates; bind use arguments on the application and use evidence, provenance, and currentness relations |
-| Boundary drift | Selection reuses a token union after comparison-basis membership, coverage, member pair or eligibility, predicate, scope, selected slices, plane, or window changed | Treat it as another selection application and perform the required binary comparisons again when their governed basis changed |
-| Publish inside selection | Selection emits a publication or telemetry relation as part of mechanism semantics | Keep publication and telemetry under their governing patterns; application bindings and applicable relations retain replay |
+| Misleading result | What to check |
+| --- | --- |
+| The selector authorizes deployment or writes a decision log. | Keep GateDecision and DecisionLog with their governing patterns. Recover SelectEligibility and the actual selection separately. |
+| One winner every time, even for incomparable options | Locate the rule in CriteriaSlot. “Take the cheaper one” requires explicit criteria and an admissible comparison. |
+| A summary score decides. | Obtain scores upstream. Compare under the declared rule. Use the returned relations for selection. Keep other summaries as reports. |
+| A missing value passes. | Apply the declared restricted use or abstain. |
+| Select computes comparisons, or one binary result stands for a batch. | Recover the upstream pair and producing application for every required result. Check coverage against the criteria. |
+| A token union survives a change to the basis, pair, eligibility, predicate, scope, slices, plane, window or conditions. | Establish a fresh selection. Recompute affected comparisons. |
+| SelectionSlot includes replay data or telemetry. | Bind use conditions on the application. Preserve the selected set alone in the result. Govern publication and telemetry separately. |
 
 ---
 
 ### A.19.SelectorMechanism:9 - Consequences
 
-**Benefits**
+Teams can retain incomparable candidates, inspect the effects of weights and thresholds and introduce new method families through declared specializations. For replay of the old choice, recover the original rule and its basis (§4.1). Existing descriptions may suffice.
 
-* Preserves incomparable candidates when the criteria require them.
-* Makes thresholds, weights and scalarization choices inspectable; correct selection still depends on applying the admitted criteria to the justified inputs.
-* Supports replay through application bindings and the relations that the receiving use consumes.
-* Supports evolvability: new method families and selection styles can be wired without changing the kernel signature.
-
-**Costs and trade-offs**
-
-* Selected-set results can require downstream handling when a single decision is needed.
-* Evidence discipline increases early `degrade` or `abstain` until criteria and evidence policies are explicit.
-* Teams must make the selection criteria recoverable; existing descriptions may already suffice.
+A selected set can leave the decision maker with several options. Incomplete evidence or unclear policy may delay selection or restrict its use.
 
 ---
 
 ### A.19.SelectorMechanism:10 - Rationale
 
-Selection is where many systems accidentally convert admissible but nuanced information into an unjustified scalar decision. Making selection a separate, explicit mechanism boundary achieves two things that matter for engineering management:
-
-1. **Technical integrity:** the declared guard tests the admissibility and evidence conditions needed by this selection.
-2. **Organizational clarity:** it makes defaults and thresholds discussable, reviewable, and maintainable as explicit policy references.
-
-The set‑returning default is not a preference for large retained sets; it is a correctness safeguard when the order is not total. Single-winner outcomes remain possible when the criteria select one candidate from the admitted comparison outcomes.
+A set accommodates several incomparable candidates and a single determined winner. Which result is warranted depends on the criteria and on the comparisons actually available. Keeping the eligibility judgment separate lets the team tell a deliberate exclusion from a missing basis for selection and change the relevant policy or obtain the missing comparison.
 
 ---
 
@@ -395,8 +336,8 @@ Selector-family SoTA packages are cited through their current Part G pack or cla
 
 #### A.19.SelectorMechanism:11.1 - SoTA alignment map (normative)
 
-| SoTA practice pointer, post‑2015+                                                                               | Primary source examples, post‑2015+                                                                           | Where it connects to SelectorMechanism                                                                             | Adoption status |
-| --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | --------------- |
+| SoTA practice pointer, post‑2015+ | Primary source examples, post‑2015+ | Where it connects to SelectorMechanism | Adoption status |
+| --- | --- | --- | --- |
 | Retain several candidates under explicit criteria | Pugh, Soros and Stanley (2016), [Quality Diversity: A New Frontier for Evolutionary Computation](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2016.00040/full), §4.2 | QD supplies retained-set application families with different niche and retention rules. Declare the choice rule in each use; an archive rule is not the general Pareto-selection rule. | Adapt |
 | Use declared archive-insertion criteria | Vassiliades, Chatzilygeroudis and Mouret, [Using Centroidal Voronoi Tessellations to Scale Up the Multi-dimensional Archive of Phenotypic Elites Algorithm](https://arxiv.org/abs/1610.05729v2), author manuscript revised 2017 | CVT-MAP-Elites assigns a candidate to its nearest region and replaces a less-fit occupant. An FPF adaptation states the region and quality criteria; auxiliary telemetry supplies no undeclared dominance rule. | Adapt |
 | Organize candidates as environment–solution pairs | Wang et al. (2019), [Paired Open-Ended Trailblazer (POET)](https://arxiv.org/abs/1901.01753v3) | POET pairs generated environments with optimized agents and transfers solutions between environments. Candidate and criteria structuring is an FPF adaptation; the source does not establish this kernel's laws or FPF Method membership. | Adapt |

@@ -18,7 +18,7 @@
 A `U.Episteme` may be produced from observations, refer to a model state, report another document's assertions and participate in an operator's decision. These facts answer different questions about the same episteme. Their importance changes with the receiving use.
 
 ### C.2.6:2 - Problem
-A common label can conceal the particular relation on which a use depends. Knowing that a reading was computed from a trace establishes its provenance; using that trace as evidence for a claim also requires the relevant observation and target claim to match. Publishing the reading in a document supplies access to its expression. A separate interaction may make the reading available for an operator's next check.
+Deriving a reading from a trace establishes provenance. To use it as evidence match the observation to the target claim. A document can carry the reading. Who can obtain it and use it at the next check?
 
 ### C.2.6:3 - Forces
 | Force | Tension |
@@ -81,7 +81,7 @@ A felt cue, a controller-side probe score and a textual design note can all help
 
 A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
-A model probe produces a score from an identified internal state. A later prose account reports that result. Recovering the state and probe establishes the derivation; the account's interpretation needs its own stated grounds.
+A prose account reports a score. An analyst reproduces it by applying a probe to a model state. Could another probe have returned that number? To attribute the score, find which probe the original run used on which state. Its interpretation needs separate grounds.
 
 ### C.2.6:6 - Bias-Annotation
 The questions favour explicit source and use claims when they affect a decision. Statements about bodily experience need an obtainable witness or other appropriate basis for the claim being made; describing that experience does not require reducing it to a document property.
@@ -99,7 +99,7 @@ The questions favour explicit source and use claims when they affect a decision.
 - **Common-word classification.** Grouping provenance, evidence and interaction as alternative values because each has been called "anchoring". Establish the predicate before choosing a Scale.
 
 ### C.2.6:9 - Consequences
-The recipient can inspect the facts that make the proposed use possible and return to the particular missing basis. This requires enough source and interaction detail for that use. An account can cite existing adequate descriptions; repeating them or filling every row of :4.1 adds no necessary assurance.
+A recipient can see which conditions for use hold and seek a missing one. Cite adequate accounts directly. Only the relevant rows of §4.1 need answers.
 
 ### C.2.6:10 - Rationale
 `A.16.0`, `A.16.1`, `B.4.1` and an applicable F.9 use need to preserve different facts when a cue is expressed or used elsewhere. An observation may remain the source after it is reported in text, while the recipient has access only to that report. An operator's interaction can change independently of either. Direct statements preserve these distinctions and explain which continuation changes.
@@ -151,7 +151,7 @@ If a changed source, access or interaction raises a semantic-correspondence ques
 #### C.2.6:15.1 - Local summary rule
 A repeated comparison may benefit from a nominal Characteristic summarizing one aspect of the recovered facts. Define that aspect and its subject/input signature, the Scale, the rule mapping the relevant facts to a value, and the receiving comparison that uses it under A.18/A.19. Account for jointly satisfied conditions and keep incomplete information separate from a value. A new relation is not automatically a new value of an existing Scale.
 
-A team can compare whether a designated check is available to a particular recipient at a given time. Define the nominal Characteristic for the tuple (claim, check, recipient, time). Establish that the recipient has the capability, access and other necessary conditions to conclude they can perform the check then. One known missing prerequisite can settle that they cannot perform it then, even if their skill is unknown. Where either answer is still possible, leave availability open. The missing condition determines whether access, assistance or learning is useful. For a question about the underlying claim, existing evidence may already suffice.
+For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer show how the recipient can meet the requirements **together** (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
 
 When the summary is used in a language-state chart, declare its Characteristic as its own slot. A changed aspect or Scale changes that chart's meaning under A.19:5.1.2; preserve or establish an explicit mapping when an old position must be compared with it. C.3.2 governs any separate classification using these readings.
 

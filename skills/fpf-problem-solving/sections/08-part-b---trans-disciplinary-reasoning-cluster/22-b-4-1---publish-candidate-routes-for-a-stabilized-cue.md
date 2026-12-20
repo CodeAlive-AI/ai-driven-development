@@ -27,11 +27,13 @@ Begin with the decision the recipient can make and the time they have to make it
 
 Choose how far to follow the cue. Hold the local observation fixed and vary its use elsewhere. Then hold an overall reading fixed and vary the affected parts or occasions. Which variation changes someone’s next decision or invalidates its grounds? Retain that distinction and the link to the recipient’s use. A common instruction applicable to all remaining cases can settle the action while their identities or causes remain open. Where the answer differs, look for a timely way to distinguish the cases, state the condition to the recipient, or identify what remains undecidable on the available evidence.
 
+**What would make the recipient choose differently next time?** If the recipient will have to choose again, vary a ground for today's choice while keeping the published result fixed. What would tell them it had changed? Check that following the proposed route leaves them a way to learn that in time (§20.2).
+
 Some continuations are alternatives. Others supply different results the recipient needs together. In that case establish how those results could be combined, by whom and by when. Choices that each participant could carry out alone may require the same unavailable hour or depend on information the participants cannot share in time. If asked for one justified continuation, give it with its grounds. If asked to identify every admissible continuation, establish why the set covers them. The publication sequence for a stabilized cue is:
 
 `Observe -> Notice -> Stabilize -> Route`
 
-For the requested or needed route publication, use the `RoutedCueSet` form, normally downstream of `PreArticulationCuePack`. `RoutedCueSet` names the reusable publication rules defined below. The filled account states candidate routes and selection claims; C.2.1 governs its episteme identity. Its expression follows the route-form rules and, when selected, the presentation rules of an MVPK face under E.17.
+For publication use the `RoutedCueSet` publication rules below, normally after `PreArticulationCuePack`. The resulting account states the routes and selection claims. C.2.1 governs its identity. Apply E.17 for any selected MVPK face.
 
 The route publication should identify:
 
@@ -43,7 +45,7 @@ The route publication should identify:
 - any **conditions that would change the candidate set or its selection**,
 - and any published **typed downstream publication**.
 
-Use an existing publication if the intended users can obtain what they asked for in the agreed form. They may need one way to proceed, a comparison of alternatives, a recommendation with its grounds or an account of who selected a route and why. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
+Reuse a publication that meets the agreed need and form. Establish separately any claims of an authorized choice, delivery of a recommendation, availability of the publication or actual intervention.
 
 For specialization-sensitive routes, state the declared task family or utility target, any budget condition that qualifies the proposed continuation, any unresolved fact needed for its use or selection, and the downstream subject pattern with its entry conditions.
 
@@ -65,15 +67,15 @@ A conforming route account may include these fields:
 
 `RoutedCueSet` is not the late endpoint. `articulationThresholdStatus` and `closureStatus` report guard state only; their governance remains with `C.2.4` and `C.2.5`, and route discrimination may cite `C.2.6` or `C.2.7` when source or use conditions or representation-factor differences affect the route choice.
 
-`candidateRouteSet` is the core here. When reporting a selection, use `routeDecision`, `selectedRoute`, `routeRationale` and `routeSelectionStatus` to distinguish the decision, its status and what is known about its grounds. A record can identify a past choice while leaving the chooser's reasons unknown. They do **not** belong in `PreArticulationCuePack`.
+`candidateRouteSet` is the core here. When reporting a selection, use `routeDecision`, `selectedRoute`, `routeRationale` and `routeSelectionStatus` to distinguish the decision, its status and what is known about its grounds. A record can identify a past choice while leaving the chooser's reasons unknown. Route decisions and their grounds do **not** belong in `PreArticulationCuePack`.
 
 The status reports which candidate routes remain live and any selection made; endpoint admission, publication availability, current use or retirement, and any authority relation remain separate claims under A.16 and their patterns.
 
 Use `sourceCuePackRef` when the originating early form is a cue pack; otherwise identify the equivalent early form and the stabilized cue it preserves.
 
-Use `publicationFaceRefs` when publication or review needs to identify the selected MVPK face forms. An expression of the route account or a later typed account follows its content form's rules and the presentation rules of any selected MVPK face. Selecting a face alone does not establish that the content rules are satisfied.
+Use `publicationFaceRefs` to identify any MVPK faces needed for publication or review. A face supplies rules of presentation. Check the route or downstream content against its own form.
 
-One `RoutedCueSet` can describe several candidate routes. A lineage fork requires distinct successor epistemes or project records under their identity and lineage rules. Use `C.2.1` for episteme identity; publication availability remains separate under `E.24.PUB`.
+One `RoutedCueSet` can describe several routes. For a lineage fork see §20.3. For publication availability use `E.24.PUB`.
 
 #### B.4.1:4.2 - Starter route family and conditional extension species
 The candidate route set may contain, among others:
@@ -117,9 +119,9 @@ For a proposed downstream projection, if no applicable typed publication form ca
 ### B.4.1:5 - Archetypal Grounding
 Route publication requires a stabilized cue and a stated candidate route set.
 
-**Service alert.** A latency rise after a configuration change gives the investigator a reason to examine that change. The duty manager needs the service, window and trigger specified in the response-time clause before assigning the required response. Follow both continuations in B.4.1:13.1.
+**Service alert.** A latency rise warrants investigating the recent configuration change. Check the service, window and trigger for a duty under the response-time clause (§13.1).
 
-**Two latency reports.** The report editor can distinguish submission-to-reply time from worker-start-to-reply time as soon as the clock boundaries are known. The investigator can estimate queueing time from the two start timestamps for the same request. B.4.1:13.2 shows when existing records suffice.
+**Two latency reports.** Distinguish the two starting events. Which earlier measurements can still be recovered and what will the next investigator be able to tell (§13.2)?
 
 ### B.4.1:6 - Bias-Annotation
 The pattern favors preserving low-articulation cues and exposing real alternatives. In a route publication, state the grounds for each live route and for any asserted selection. A single decisive ground can warrant the requested continuation across the whole relevant range.
@@ -145,9 +147,7 @@ Recipients can inspect candidate continuations, their grounds, and any selection
 Cue preservation and route choice answer different questions. A separate route publication makes the proposed continuations inspectable while retaining the cue pack as the account of the stabilized cue.
 
 ### B.4.1:11 - SoTA-Echoing
-For the operator question in §13.1, the response-time clause and the latency rise support different possible continuations. Calling the alert an established duty would settle clause applicability without grounds; retaining only the cue would leave the proposed continuations implicit.
-
-Adapting A.16's distinction between preservation and routing, §4 publishes those continuations and the grounds needed for any choice, while §13.1 retains intervention and inquiry alongside the duty question. This comparison supports that bounded gain at the cost of publishing and maintaining the route account.
+The latency rise in §13.1 cannot establish whether the response-time clause applies. Preserving the cue under A.16 leaves the possible responses implicit. Publishing them under §4 lets the operator explain an intervention while leaving the cause and the duty open.
 
 Existing content can serve as that publication when it exposes the needed distinctions. Reconsider the route set when its grounds or the receiving question change.
 
@@ -161,7 +161,7 @@ Existing content can serve as that publication when it exposes the needed distin
 #### B.4.1:13.1 - Multi-route operator case
 **Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
 
-An operator is asked what a service-latency alert warrants. As a cue for investigating the delay, the rise recorded after the configuration change warrants asking what caused it. The response-time clause may apply to a particular service and incident window. To compare possible continuations for the recipients, the operator may publish a route set containing:
+After a configuration change, reported latency rises. The operator can publish three routes for the recipients of the alert:
 
 - `ActionInvitationRoute`,
 - `ProblemAbductionRoute`,
@@ -172,13 +172,15 @@ The investigator would need grounds for explaining the delay. The duty manager w
 Suppose the only question now is whom to notify. The record establishes that the trigger was reached at one of two service desks during the covered window, but leaves the desk unidentified. If the current rule sends alerts from both desks to the same manager, the operator can notify that manager now. If the rules require different recipients and restrict disclosure to the responsible one, the same record leaves the choice open until the desk can be identified or an authorized disposition valid in both cases is found. A commission to publish the continuations for later shifts still requires an available publication. Neither a route choice nor its publication establishes that the notification was sent.
 
 #### B.4.1:13.2 - Inquiry case
-Two service reports use “latency” for different intervals. One measures from submission to reply; the other starts its clock when a worker takes the request. Tell the investigator which timestamps each report used. If the event records are available, subtract the two start times for the same request to recover its queueing time. That may explain the discrepancy without running a new test. A test that records both timestamps can resolve the question for later requests when the old records omit one. The report editor can label the two intervals as soon as their definitions are known.
+Two service reports use “latency” for different intervals. One measures from submission to reply. The other measures from worker start to reply. Tell the investigator which timestamps each report used. Subtract submission time from worker start for the same request on a common time base. That interval may explain the discrepancy. If either timestamp is missing, capture both on the next test. To isolate time in the service queue, measure from entry into that queue to worker start. The report editor can label the two intervals as soon as their definitions are known.
+
+Suppose a queue warning prompted the team to move waiting requests to another service. The next shift inherits the change and its rationale. If the new service records only worker start and reply, a long wait and no wait can now look alike. Match starts to original submissions to recover the full delays to start. To intervene within five minutes, the shift could use a warning from the submission service while the request is still waiting. Allow time for action after the warning. The recipient may never need the timestamp. To establish excessive **total** delay afterwards, submission and reply times alone may suffice.
 
 #### B.4.1:13.3 - Invalid jump
 It is invalid to treat a routed cue set as if it were a hypothesis, a gate, or a work plan. The route account records candidate continuations; the subject pattern governs the downstream result.
 
 #### B.4.1:13.4 - Specialization-route and nonhuman-utility split
-A routed cue set for a new task family may keep `ProblemAbductionRoute`, `TaskFamilySpecializationRoute`, and `NonHumanUtilityRoute` live together. The point is to preserve the declared task family, utility target, any qualifying budget conditions, any unresolved facts needed for use or selection, and any relevant corridor-entry conditions without presenting those candidates as a justified prompt, selector, or policy choice.
+For a new task family, `ProblemAbductionRoute`, `TaskFamilySpecializationRoute` and `NonHumanUtilityRoute` may all remain live. Retain the facts required by CC-B.4.1-6 and any corridor entry conditions. The routes leave the prompt, selector and policy to be justified.
 
 ### B.4.1:14 - Keeping route plurality useful
 
@@ -188,19 +190,19 @@ State the grounds for the live route or routes, the selection status, and the ba
 Use the minimal route package in §4 (Solution).
 
 #### B.4.1:14.2 - Selected route is not endpoint governance
-When one route is selected, the routed cue set states the route choice. If the receiving work calls for a further claim or result, apply its subject pattern under that pattern's entry conditions. Publishing the routes and selection can be the sufficient result.
+Publishing the choice can complete the commission. For a further result apply the receiving pattern under its own conditions (§15.4).
 
 #### B.4.1:14.3 - Review prompt and threshold reminder
-Review what the cue supports and the grounds for any recommendation or reported choice. Explain an exclusion when claiming that another route ceased to be suitable. Selecting a suitable route can leave other routes suitable. Which question, commitment or claim about work does the proposed next step depend on? State it and check the conditions for the proposed form under §4.3. If they are unmet, keep the route account in `RoutedCueSet`.
+Review the grounds for the recommended or reported choice. Choosing one suitable route can leave others suitable. Justify any exclusion. Which question, commitment or claim about work underlies the next step? Check the proposed form under §4.3.
 
 #### B.4.1:14.4 - Deferred selection and route splitting
-In a route publication, describe deferred selection through the live candidates, their grounds and any unresolved condition that matters to the recipient. Attribute an actual selection when one has been made.
+For deferred selection give the live candidates, grounds and consequential open conditions. Attribute an actual selection under CC-B.4.1-3.
 
-One cue cluster may also split into several routed cue sets if different sub-cues support different destinations. Explain a split to later readers when their decision depends on how the sub-cues and destinations relate.
+If different cues in a cluster lead to different route sets, explain the split wherever a later choice depends on it.
 
 ### B.4.1:15 - Migration and worked continuation boundaries
 
-`B.4.1` governs route publication. Use the subject pattern under its entry conditions when the receiving work needs further abductive reasoning, lexical repair, an inquiry into a need or a commitment, or work execution.
+Use §15.4 to identify the subject pattern and its entry conditions for any further work.
 
 #### B.4.1:15.1 - Migration from anomaly-first prose
 If a publication labels a cue as an anomaly before the anomaly's entry conditions hold, recover the stabilized cue. Publish its candidate routes when the receiving question needs them.
@@ -211,7 +213,7 @@ An operator-facing disturbance may support both:
 - an immediate intervention-oriented route,
 - and a slower explanatory route.
 
-A publication for both needs preserves the two continuations with their grounds and selection conditions. For an immediate response alone, act on the grounds for that response when authorized. The explanatory question can remain open.
+For both needs publish both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
 
 #### B.4.1:15.3 - From a request to a question about commitment
 A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.
@@ -231,10 +233,10 @@ For a selected further question or task, continue under the subject pattern when
 ### B.4.1:20 - Route Evidence and Discrimination Package
 
 #### B.4.1:20.1 - Evidence-per-route rule
-Each live route in a routed cue set should cite the cue grounds that support it and any further grounds used to keep it live. Where those grounds are not published, complete the route account so readers can assess the support.
+Each live route should cite the cue and other grounds supporting it. Supply any missing grounds so readers can assess them.
 
 #### B.4.1:20.2 - Discriminator publication
-When further information is needed to decide a route's use or selection, name the missing fact or condition and which question it would resolve. Several routes may remain live because they support different needed contributions.
+Name any missing fact and the question it would resolve. For a recurring choice compare two uses that need different responses. Can the next recipient still tell them apart after the proposed change (§13.2)? Check the whole group when several responses may work (§4). If no observation survives, identify where to retain one or who could intervene earlier (B.4 §4.4).
 
 #### B.4.1:20.3 - Multi-route state is not yet a lineage fork
 One routed cue set may keep several candidate routes live without forking lineage. A fork claim requires distinct successor epistemes or project records and the lineage relation under their identity and lineage rules. State the preserved and lost content needed for that claim. Publication availability and any responsibility or authority handoff remain separate claims.

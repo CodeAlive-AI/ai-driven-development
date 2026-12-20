@@ -3,7 +3,7 @@
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Primary working result:** a bounded composition result whose whole, participants, and load-bearing relations are independently supported; a **prospective candidate Method account**; or a useful narrower claim. Include the proposed relation sets, conditions and unresolved questions needed by the receiving use. Writing the account creates neither the Method nor an obtaining architecture.
+> **Primary working result:** a **prospective candidate Method account** showing how the parts would work together, a supported composition result for the stated use, or a narrower conclusion that settles the question. Include the relations, conditions and open questions that affect use.
 
 ### B.1.5.CM:0 - Use This When
 
@@ -11,9 +11,9 @@ Use this pattern when someone needs a reusable way to achieve a result or mainta
 
 Begin with what the recipient must be able to do or rely on, the circumstances covered and the choices entrusted to the designer. If an arrangement is already proposed, recover its semantics and the relations that carry its contributions. If construction is commissioned, use §4.1 to choose those contributions and organize them into a candidate.
 
-The first useful result is two-branched. If the whole and participant Methods are identified and the required relations are shown to obtain, record the bounded composition result. Otherwise return the prospective account or partial claim supported by the evidence. That account can finish a present design comparison while whole identity or relation truth remains unresolved. For a discretionary trial, compare its attainable contribution with its burden and feasibility. A separately commissioned realization or trial remains due on the agreed terms.
+A design comparison can finish with a prospective account. To conclude that the parts form one Method, identify the whole and the participant Methods and establish the relations that carry their contributions. A separately commissioned realization or trial remains due on its agreed terms.
 
-Do not require prior performance of C.32.MWA.PP when equivalent proposal content is already available. Do not treat a coherent description, selected architecture, WorkPlan, tool implementation, or successful first trial as Method construction or identification by itself.
+Use a proposal from C.32.MWA.PP or equivalent content directly. A coherent description, selected architecture, WorkPlan, tool implementation or successful first trial alone leaves the Method’s identity open.
 
 #### B.1.5.CM:0.1 - Working Distinctions
 
@@ -35,9 +35,7 @@ A proposal can state an invariant, guards, variants, participant contributions, 
 
 ### B.1.5.CM:2 - Problem
 
-One failure declares a whole whenever a document gives several steps a shared name. Another refuses to state anything useful until a mature Method has already been identified. A third treats participant co-use, Work order, or a successful tool integration as sufficient evidence for `methodPartOf`.
-
-The first error overclaims, the second prevents learning, and the third confuses several relation structures. A prospective or partial account can support present comparison or later realization while keeping uncertainty explicit.
+One failure declares a whole whenever a document gives several steps a shared name. Another refuses to state anything useful until a mature Method has already been identified. A third treats participant co-use, Work order, or a successful tool integration as sufficient evidence for `methodPartOf`. A prospective or partial account can support comparison or later realization while keeping uncertainty explicit.
 
 ### B.1.5.CM:3 - Forces
 
@@ -51,22 +49,28 @@ The first error overclaims, the second prevents learning, and the third confuses
 
 ### B.1.5.CM:4 - Solution
 
-B.1.5 supplies the composition test. This construction supplies the candidate whole, constituent contributions, interfaces and grounds to which that test applies; it can also return a useful relation account below the whole-Method threshold. Use an already complete B.1.5 result directly rather than reconstructing it.
-
-From the required result, construct the missing arrangement or recover the arrangement to be assessed. Test whole and participant identity separately from whether their proposed relations obtain. Return the design or the judgement the recipient needs under the conditions established.
+Work back from the required result. Construct the missing arrangement or recover the one to be assessed. Test whole and participant identity separately from whether their proposed relations obtain (B.1.5). Use an already complete result directly.
 
 #### B.1.5.CM:4.1 - Pattern-Use Unfolding
 
 1. **Name the receiving use.** State the result or preserved condition, situation family, intended users or performers, and consuming decision. Identify the configuration or edition and time window when they change the claim or its use.
-2. **Develop the whole action.** For each admissible use, ask what must be achieved, preserved or available by the next decision. Work back to what must be done within the Method and what the caller or another provider may supply. A needed input can be obtained externally. When obtaining or checking it is itself part of the promised way of working, provide an operation for it. Combine or separate candidate Methods where their variation changes the whole action, an interface or a condition the caller relies on. Identify the entry and exit conditions, permitted variations, bounds, stops and reidentification rule the claim needs. Use an existing construction or invariant where it supplies these grounds. State which conditions are proposed and which are independently established.
+2. **Develop the whole action.** For each admissible use, ask what must be achieved, preserved or available by the next decision. Work back to what must be done within the Method and what the caller or another provider may supply. If the promised method includes obtaining or checking an input, supply that operation (B.1.5 §4.1). Combine or separate candidate Methods where their variation changes the whole action, an interface or a condition the caller relies on. Identify the entry and exit conditions, permitted variations, bounds, stops and reidentification rule the claim needs. Use an existing construction or invariant where it supplies these grounds. State which conditions are proposed and which are independently established.
 3. **Preserve participant statuses.** Identify each Method under `A.3.1` where supported. Keep candidate accounts and other subjects at their existing statuses.
 4. **Name the relation sets.** State every load-bearing proposed or obtaining relation, including Method composition, Work order or overlap, result use, allocation, support/provider access, authority, and description correspondence as applicable. Do not infer one relation from another.
 
    Carry a permitted situation through the proposed arrangement. Can its participants deliver the required result together under the available information, resources and authority? Hold the result of one part fixed and vary its timing, its use or another part's choice if that can change the whole result. Follow such a difference into the constituent or enclosing Method that governs it. Keep model distinctions needed for the caller's action and for explaining why it is supported. An argument covering the permitted variations can establish this fit for the design before any enactment.
 5. **Test the positive branch.** Record an obtaining composition only when the whole and parts are identified as Methods and the required `B.1.5` relations are shown to obtain within the bounded claim.
-6. **Return the prospective branch when needed.** State the candidate whole, participant statuses, proposed relation sets, guards, adapters, alternatives, recovery, variation points, burdens and unresolved conditions needed for the receiving use. For a design commission, supply how the chosen contributions work together and under what variation the proposed Method will still serve the caller. For an evaluation, an identified incompatibility may itself decide the question.
-7. **Settle the commission at the supported scope.** A grounded fragment or an incompatibility can complete a question about that relation or about the feasibility of a proposed arrangement. If a required contribution or connection is still yours to design, construct it. Where a necessary condition cannot be provided, state what the supported part delivers and what prevents completion.
-8. **Choose a useful continuation when needed.** For a discretionary implementation or trial, use C.11.DUA to compare its attainable contribution with access, allocation, authority, time and other burdens. If the commission requires that performance, carry it out under its conditions or identify what prevents it and who can resolve the obstacle. When that Work is selected, name its observations, acceptance and failure conditions, any required authority, and the reconsideration rule; prepare a WorkPlan where coordination needs one. Otherwise finish with the supported account or partial result and the limitation that matters to its recipient.
+6. **Return a prospective account where needed.** Show how the chosen contributions fit and which variations still serve the caller. Retain the conditions and open questions in §4.2 that affect that use.
+7. **Settle the question.** A supported fragment can settle a question about one relation. One incompatibility can decide feasibility. If a required contribution or connection is still yours to design, construct it. If blocked, explain what the supported part delivers and what prevents completion.
+8. **Decide what to try.** For optional work compare what a realization or trial can settle with access, allocation, authority, time and cost (C.11.DUA). Carry out required work or identify the obstacle and who can resolve it. For selected work establish observations, authority, acceptance, failure and reconsideration conditions. Prepare a WorkPlan where coordination needs one.
+
+**Which tests need doing again?** Separate the observed answer, the answer required and the decision. Who builds the test, who runs it, who uses the comparison (B.1.5.EW §4.3)? Can the successor still do each of these or obtain the contribution in time? A change to a requirement can call for a new comparison with the old observation (A.6.0 §4.10.1). When the procedure changes too, what could have changed the observation itself?
+
+For a deterministic calculation, hold the starting input and the rule for calling parts fixed. Mark every part used, including those that chose what to consult next. Compare the versions of the marked parts, their initial state and all external replies, even “no override found”. If these agree and the account covers everything that could influence that execution, the old answer follows. At the first supposed difference the same preceding answers would have led to the same next operation with the same inputs, hence the same answer.
+
+For example, a test generator consulted the approved requirement because it found no local override. Adding an override can change the generated test even though the approved text is intact. Reestablish the generated inputs and expected answers. If only the latter changed and the program ran independently of them, compare the recorded responses again. If the program itself changed, establish which responses carry over separately.
+
+**Return to the design.** Supply another derivation or obtain the missing observation where needed. A required new run remains due even if predictable. A changed search can call for a trial outside the record (C.40 §4.8.1). To design a combination that preserves the grounds for predicting several results at once, use C.40 §4.11.2.
 
 #### B.1.5.CM:4.2 - Record the Result
 
@@ -81,7 +85,7 @@ From the required result, construct the missing arrangement or recover the arran
 
 #### B.1.5.CM:4.3 - What Changes in Practice
 
-Practitioners can write and test a coherent proposed Method without pretending that documentation created it. A positive composition claim becomes stronger because its identity and relation evidence are explicit; a prospective account remains useful for comparison through its guards, variation, recovery and stated limits. A selected implementation or trial adds the continuation needed to learn more.
+A designer can compare two proposals before either is tried. A successor can locate the first test for which the earlier results no longer suffice and arrange to perform it before losing access to the means of testing.
 
 ### B.1.5.CM:5 - Archetypal Grounding — `C-EC-Release-v2`
 
@@ -138,7 +142,7 @@ After two distinct failed trials, `ReleaseDecider-17`, within `AUTH-ReleaseDecis
 
 Suppose an earlier design use asks whether this release-coordination proposal preserves signed-before-closure, confidentiality and the A/B2/R distinctions well enough to compare with another proposal. The sources support that account, but whole identity and composition relations remain unresolved, and the team has no rig access, allocated effort or trial window. Return the traceable prospective account with those identity and relation limits. The receiving designer can compare the proposals and finish that question on the available content.
 
-If the assignment is instead to devise a release procedure, start from what the release decider must establish at closure. Early integration from provisional information leaves a possible difference from the signed edition. Work back to the need to detect that difference, determine which checks it affects and supply their results before authorization. Waiting for signed evidence can remove the provisional-to-signed comparison while changing the time available for integration. Choose an arrangement that satisfies the applicable time, access and authority conditions. State which evidence can be supplied from outside the Method and which verification the proposed rule requires within it.
+If the assignment is instead to devise a release procedure, start from what the release decider must establish at closure. Early integration from provisional information leaves a possible difference from the signed edition. Work back to the need to detect that difference, determine which checks it affects and supply their results before authorization. Use §4.1 to identify the observations still usable in that comparison. Repeat every check required at closure even where its result is predictable. Waiting for signed evidence can remove the provisional-to-signed comparison while changing the time available for integration. Choose an arrangement that satisfies the applicable time, access and authority conditions. State which evidence can be supplied from outside the Method and which verification the proposed rule requires within it.
 
 A later opportunity with useful obtainable observations can warrant implementation or a trial and its coordination plan. The already selected three-release case above retains its WorkPlan, observations and stops.
 
@@ -154,7 +158,7 @@ A later opportunity with useful obtainable observations can warrant implementati
 
 ### B.1.5.CM:7 - Conformance Checklist
 
-- [ ] The returned claim states the whole semantics it needs: intended result or preserved condition, situation, reusable operations/invariant, applicability, participants and relevant variation, bounds and reidentification conditions. When construction was commissioned, the proposed arrangement shows how the designer selected and connected the required contributions for the admitted uses. A supplied list of participants supports only the choices actually made from it. Missing grounds remain explicit in a prospective or partial result.
+- [ ] Does the result supply the whole semantics in §4.2? For commissioned construction, show how the designer selected and connected contributions across the admitted uses. A supplied list of participants supports only the choices actually made from it.
 - [ ] Whole and participant identification are judged separately; candidate and unresolved statuses remain explicit.
 - [ ] Method composition, Work order/overlap, result use, allocation, support, authority, and description relations are not inferred from one another.
 - [ ] The positive branch requires identified whole and parts plus obtaining `B.1.5` relations.
@@ -175,15 +179,11 @@ A later opportunity with useful obtainable observations can warrant implementati
 
 ### B.1.5.CM:9 - Consequences
 
-Projects can move from architecture proposal to realization and learning under identity and relation conditions. An established composition and a supported proposal remain distinguishable, and either can support the use for which its grounds are sufficient.
-
-The cost is a visible open identity or relation question. Some proposed methodologies will remain candidate accounts after useful trials, and some will split into several Methods or a relation structure instead of maturing as one whole.
+The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
 
 ### B.1.5.CM:10 - Rationale
 
-Construction and description can change epistemes and WorkPlans immediately; they do not create a reusable way of doing in the world by assertion. The two-branch result preserves this difference while letting possible-future content guide real Work.
-
-B.1.5.CM does not depend on applying C.32.MWA.PP first. C.32.MWA.PP is one common source of proposed relation sets, but any equivalent content can enter B.1.5.CM directly.
+Writing a proposal can change an episteme or WorkPlan immediately. The reasons why the proposed arrangement would work can guide its realization. Establishing that the arrangement obtains requires independent grounds.
 
 ### B.1.5.CM:11 - SoTA-Echoing
 
@@ -191,6 +191,7 @@ B.1.5.CM does not depend on applying C.32.MWA.PP first. C.32.MWA.PP is one commo
 | --- | --- | --- |
 | Henderson-Sellers and Ralyté, [Situational Method Engineering review](https://opus.lib.uts.edu.au/handle/10453/13456) | Construction and adaptation of Methods for situations. | Source-local fragment, process, role, and assembly concepts do not establish FPF identity or composition. |
 | Gericke, Eckert, and Stacey, [Elements of a design method](https://doi.org/10.1017/dsj.2022.23) | Intended use, procedure, representation, tool, ecosystem, and adaptation conditions for a coherent proposal. | Conceptual completeness does not prove world-side Method existence or relations. |
+| [Rothermel and Harrold, §3.1.2](https://www.cs.purdue.edu/homes/xyzhang/fall07/Papers/p173-rothermel.pdf#page=13) and [Mokhov, Mitchell and Peyton Jones, §§5.2–5.4](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf#page=26) | For §4.1, follow the earlier execution and check the dependencies of the result to be reused. | Controlled regression testing and reuse of build results each have their own assumptions. An incomplete record can miss what determined the next operation. |
 | Current FPF `A.3.1`, `A.22`, `B.1.5`, and `C.32.MWA` | Method identification, selected structures, Method composition, and several-structure synthesis. | B.1.5.CM adds the whole-versus-prospective-account resolution and realization continuation. |
 
 Reconsider the account when its content fits none of these supported results, when variation defeats its reidentification rule, or when the claimed composition depends only on Work order or co-use.

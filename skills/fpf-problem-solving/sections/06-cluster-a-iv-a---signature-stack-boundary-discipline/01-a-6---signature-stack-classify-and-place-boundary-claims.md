@@ -109,12 +109,12 @@ These confusions can defeat substitution behind a stable signature: an implement
 
 ### A.6:4 - Solution — A stack + a classification matrix
 
-#### A.6:4.1 - Why “stack”: what is stacked, and what “higher and lower” means
+#### A.6:4.1 - What depends on what in the Signature Stack?
 
-The **Signature Stack** orders reusable boundary declarations and the more use-specific claims that depend on them. Its purpose is to allow a realization or evidence arrangement to change while preserving the declarations and constraints that its use still requires. “Higher” and “lower” name this relation:
+The **Signature Stack** arranges boundary claims by their dependence on reusable declarations. To decide what can change, follow the dependencies in both directions.
 
-* **Higher in the stack** = closer to *public, reusable boundary intent*.
-* **Lower in the stack** = closer to *execution, implementation, and evidence* (what is done and observed).
+* From a claim about a particular implementation or observation, find the public declaration it relies on. Which definition, law or condition matters to this use?
+* From a proposed change, find the claims that would need new grounds. An implementation or a way of collecting evidence can change while the declaration stays in force. Check which constraints the replacement must still meet (§4.7).
 
 The first four positions below classify boundary claims; the final two distinguish their actual subjects and publication uses:
 
@@ -147,13 +147,13 @@ An MVPK **AssuranceLane** is a publication face that teaches a specific audience
 Minimal content (suggested):
 - **Scope:** boundaryRef, version; viewRef and viewpointRef when view or viewpoint identity matters.
 - **Carrier inventory:** carrier-class and carrier-schema refs (A.7 Carrier) + where to obtain them.
-- **E‑claim map:** a table keyed by `E-*` ID with: measurement conditions, carrierRef(s), join and correlation keys, and a reference to the canonical `E-*` text that defines pass or fail criteria.
+- **E‑claim map:** for each `E-*` ID, give the measurement conditions, carrier references, join and correlation keys, and a reference to the canonical claim. Cite the governing criteria for a pass or fail judgement where one is needed.
 - **Operational policies:** references to relevant `D-*` duties (retention, access control, exposure), without redefining them.
 - **Limitations:** sampling, redaction, missing signals, expected false negatives and false positives.
 
 An `AssuranceLane` explains adjudication. Add a new boundary claim to its governing source before using it in that face; a permission-looking claim needs its selected `A6-AW-*` object and basis.
 
-Example (conceptual; uses view/viewpoint identity and the additional hypothetical header case in §4.2):
+**Example of checking a claim about one request.** In the header example in §4.2, suppose a request register (`Carrier.AuthorizationRecord`) lists each attempt and whether it carried header `X`. Within one trace the register assigns each attempt a distinct `requestId`. The audit log uses the same identifiers. The auditor checks for an entry bearing that pair of identifiers and the required code. In this example `D-RET-1` refers to the retention rule.
 
 ```
 AssuranceLane:
@@ -169,12 +169,12 @@ AssuranceLane:
         vantage: "Operator and auditor pipeline"
         correlation: ["traceId", "requestId"]
       adjudication:
-        check: "query audit stream for code=NotAdmissible and join to traceId"
-        criteriaRef: "E-OBS-1 (pass or fail criteria live canonically in the E-claim)"
+        check: "For each attempt lacking X, look for NotAdmissible with the same traceId and requestId."
+        criteriaRef: "E-OBS-1 in §4.2 (NotAdmissible entry for the selected request)"
       references: [A-AC-1, D-RET-1, Mechanism.AuditObservability]
 ```
 
-The absence condition also covers a request that was not rejected. A claim of complete coverage requires the relevant request population to be accounted for separately from individual query joins.
+Two attempts in one trace could both lack `X` while only one has a log entry. Matching on `traceId` alone would associate the entry with both. Start with all requests lacking the header, including any the system failed to reject. Keep attempts without a match in the comparison. If no entry matches, could sampling, delay or loss explain its absence? Before concluding that the system failed to log the event, show that any such entry would have been visible to the auditor. To claim complete coverage, also establish that the register covers every relevant request.
 
 Default placements (quadrant → stack layer / section):
 
@@ -385,10 +385,32 @@ Start with the receiving use: which clients, operations and observations must co
 1. **Recover what the receiver relies on.** Include the meaning of inputs and results, admitted inputs, relevant interaction order and state changes. Add a duty, grant or evidence requirement when this use depends on it. Preserve the conditions and exceptions attached to each claim.
 2. **Identify what changes.** Distinguish changing a definition, an admission condition, normative content, an implementation or an observation method. A change can affect several of these. Use the claim references to follow the consequences to the receiving use, including an A predicate that consumes a current D grant or E finding under A.6.B:6.4.
 3. **Compare the old and proposed behavior in that use.** For a replacement offered to existing clients, determine whether previously admitted inputs remain admitted and whether the results, interactions and state changes still satisfy the old claims. When representations differ, state the correspondence used for this comparison. A stronger entry condition can exclude an old valid call; a weaker result condition can remove a property its client needs. Preserving a protocol or mutable state also requires its own sequence or history conditions.
-4. **Establish the affected claims on their own grounds.** A declaration comparison can establish a conditional compatibility argument. Claims about an actual implementation, obtained grant, observed result or retained evidence need their corresponding grounds. A changed telemetry format can leave the operation semantics intact while breaking the auditor's ability to check a result.
+4. **Establish the affected claims on their own grounds.** A declaration comparison can establish a conditional compatibility argument. Claims about an actual implementation, obtained grant, observed result or retained evidence need their corresponding grounds. A changed telemetry format can leave the operation semantics intact while breaking the auditor's ability to check a result. When several providers can change their reports, use §4.7.1 to decide how to divide the work of preserving the evidence.
 5. **Choose and communicate the continuation.** Preserve the old boundary, adapt the receiver or supply an adapter with a justified correspondence, or expose a changed contract and its affected uses. Reuse unaffected claims and evidence while their conditions hold. Keep an unresolved compatibility premise explicit.
 
 Use the smallest description that carries these dependencies. For one operation whose meaning and use are already clear, its existing preconditions, postconditions and invariants can supply the comparison. A protocol specification can carry the interaction constraints; a policy and its evaluation interface can carry an authorization decision. Add the L/A/D/E organization where connected semantic, admission, governance and evidence claims otherwise obscure what a change affects. The labels organize those claims; the relevant contract, protocol, policy or subject Method supplies the preservation test.
+
+##### A.6:4.7.1 - Which sources of evidence can change independently?
+
+A recipient may need several reports to establish one fact. Replacing any one report while keeping the rest can preserve that ability. Could several replacements together destroy it? Before choosing implementations, decide which differences to preserve and where.
+
+**Find the cases the recipient must still be able to tell apart.** Fix the question, the possible cases and the deadline. Consider changes to reporting that leave the underlying cases unchanged. If reporting affects how the system operates, first derive the possible runs under each rule (A.3.3 §4.4.1).
+
+Take one case in which the old evidence established an answer. Pair it with every case in which the answer differs or the conditions for applying the test fail, even if the old evidence was inconclusive there (A.4 §4.2). Repeat for every case the old evidence settled. Set aside pairs the recipient can still distinguish by the deadline without any of the reports under review.
+
+**Test independent replacements.** Suppose each source has a known set of allowed versions. All combinations are allowed in every case. Fix the case and the version of one source. What the recipient gets from that source is then determined, whatever versions the other sources use. Include silence by the deadline as a possible report. By then the recipient knows which version each source used and how it encodes its report.
+
+1. Take one pair of cases. For each source, which of its versions give the same report in both cases?
+2. If every source has such a version, choose one such version at each source. This gives an allowed combination in which the recipient gets identical evidence in both cases. The recipient can no longer establish the old finding in the first case.
+3. Otherwise at least one source distinguishes the pair in **every** one of its versions. Find such a source for each pair. Different pairs can rely on different sources.
+
+**Why step 3 works.** Consider any case that would contradict an old finding or make the test inapplicable. Either the recipient can already rule it out using other information, or the source found in step 3 rules it out whatever versions the providers choose. To recover the answer, keep the cases consistent with everything received in time, using the reporting rules for the versions in use. If none fit, recheck the evidence and the model. Otherwise give an answer only if it holds in every remaining case.
+
+**Use the result in design.** For a pair that could still be confused, find a provider able to observe the difference in time. Specify what its reports must distinguish in every allowed version, or restrict which versions may run together. Check the proposed reporting rules against all the pairs (§5.4). Can the recipient actually make the comparison in time? If the recipient must keep using a particular program, also check that it can recover the answer from the new reports. If the argument relies on what a provider has promised, check which options the terms leave open (A.6.C §4.3.1).
+
+**When choices are linked or versions are unknown.** With restrictions on combinations, look for an allowed combination composed entirely of versions that fail to distinguish the pair. If versions can be hidden, deliveries can vary or sources can affect one another, list the possible **joint** reports for each case (C.29.1 §4.4). Include what the recipient can tell about the versions. Could the same evidence arrive in both cases, even under different combinations of versions? If so, the old finding is at risk.
+
+**What if the recipient only needs to act?** Several actions may be acceptable. Look for one that works across the whole group of cases still possible (A.3.3.CC §4.3.1).
 
 ### A.6:5 - Archetypal Grounding
 
@@ -396,7 +418,7 @@ Use the smallest description that carries these dependencies. For one operation 
 
 #### A.6:5.1 - Apply the same classification to different boundary subjects
 
-The two cases below distinguish declaration, admissibility, governance and actual effect or evidence claims. Classification determines where a claim belongs; its subject pattern determines whether the claimed object or relation obtains. Keep that object distinct from the episteme stating the claim and its publication carrier.
+The payment and evaluation cases below distinguish declaration, admissibility, governance and actual effect or evidence claims. Classification determines where a claim belongs; its subject pattern determines whether the claimed object or relation obtains. Keep that object distinct from the episteme stating the claim and its publication carrier.
 
 #### A.6:5.2 - Payment-processing System and its API boundary
 
@@ -460,6 +482,18 @@ Alternatively, suppose the replacement adds `hasHeader(Idempotency-Key)` to the 
   * AssuranceLane for auditors: evidence map (which carriers support which occurrence claims) and adjudication steps keyed by `E-*` IDs.
 
 This protocol description connects metric definitions with conditions for an evaluation and interpretation of its report. The signature stack keeps those claims available to their different uses.
+
+#### A.6:5.4 - Example of two replacements that work separately and fail together
+
+Suppose the evaluation in §5.3 compares each of its two metrics with a fixed limit. For a particular run, the reviewer needs the reported answer to each question. Did the first metric meet its limit? Did the second? All four combinations are possible. Two reporting systems read the same evaluation result. Each currently sends both answers. All versions include the run identifier. The reviewer has no other evidence and knows which versions sent the reports. Both reports arrive in time.
+
+Each provider proposes to send only the first answer. Either change works while the other system still sends both. Hold the run identifier fixed. Consider two possible results with the same first answer and different second answers. If both providers change, the reviewer gets identical reports in these two cases.
+
+**How to design a compatible change.** Suppose the first system will always send the first answer. That separates every pair of cases where the first answers differ. For the remaining pairs, hold the first answer fixed and vary the second. What could the second system report that would change each time? It could send the second answer. It could also report whether the two answers agree. That report also changes whenever the second answer alone changes. The reviewer can copy the first answer on agreement and reverse it on disagreement. The two providers can now change versions independently.
+
+**What if the reviewer learns the version too late?** Now allow both ways of shortening the second report. Suppose the first system sends just the first answer, “no”. The second sends “yes”. If it sent the second answer, that answer was yes. If it reported agreement, the second answer was no. A version identifier delivered after the review cannot settle the question in time.
+
+**Back to the receiving use.** Recovering both answers establishes what the evaluation reported. To establish who selected the criteria, who ran the evaluation and who used its result, follow the evidence for each claim (§4.4). If a correction could have supplied the answer, recover the first assessment. What had reached the evaluator by then, and what did the evaluator do with it (C.44 §4.6)?
 
 ### A.6:6 - Bias-Annotation
 
@@ -533,6 +567,8 @@ Reusable declarations constrain their realizations, while observations and evalu
 * **DDD bounded contexts and microservice contract-language practice.** Architecture practice keeps meaning local and makes crossings explicit. A.6’s stack and L/A/D/E claim-classification discipline provide a placement scheme for what belongs to the context boundary claim set, what belongs at the entry gate, what belongs to governance duties, and what belongs to observability evidence.
 
 * **Observability as evidence discipline.** [OpenTelemetry Trace API](https://opentelemetry.io/docs/specs/otel/trace/api/) and [Trace SDK](https://opentelemetry.io/docs/specs/otel/trace/sdk/) distinguish span identity, recording and export; sampling or dropped records can limit available observations. The [Metrics Data Model](https://opentelemetry.io/docs/specs/otel/metrics/data-model/) makes aggregation explicit. These are current specification contributions, not proof of a payment result. [Google SRE, *Monitoring Distributed Systems* (2016)](https://sre.google/sre-book/monitoring-distributed-systems/) supplies a historical practical distinction between a successful transport response and correct service content. A.10 connects the chosen observations to the claim and use; retention and exposure prescriptions belong to their own D claims.
+
+* **Choosing what must remain distinguishable.** In [*Sensor Placement for Fault Detection and Isolation based on Structural Models*, §4.3, equations 15–16](https://www.iri.upc.edu/files/scidoc/1345-Sensor-placement-for-fault-detection-and-isolation-based-on-structural-models.pdf#page=4), Rosich selects sensors that together distinguish the required fault pairs under a structural model. Section 4.7.1 adapts the pair comparison to changes in reporting. The argument for independent version choices uses the combination and visibility assumptions stated there.
 
 * **Zero Trust, dynamic authorization, and policy as code.** Authorization practice separates policy, API, or schema text from a decision over subject, requested policy operation or work class, affected resource or work target, context, policy or gate version, decision source, and evidence. [Cedar's authorization semantics](https://docs.cedarpolicy.com/auth/authorization.html) separates a request's principal, action, resource and context from policies and entity data, policy evaluation, and the combined `Allow` or `Deny` response with diagnostics. The historical architecture in [NIST SP 800-207 (2020), §2.1 and §3](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf) also distinguishes the policy decision from administration and enforcement, using policy and observable state as inputs. An institutional grant used by an FPF gate retains its own obtaining conditions. A.6 keeps the corresponding L/A/D/E claims connected; use A.15.4 when appearance leaves an action prerequisite unrecovered, and A.15 for enactment alignment.
 

@@ -430,11 +430,11 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 ##### C.29:4.4.2 - From lens to local action
 
-Use the mathematical consequence at the point where the recipient needs it. For example, to explain a line’s throughput limit, follow the jobs to a station each must visit and derive the maximum rate at which that station can serve them. Attaining that rate also requires a compatible flow through the other stations. To construct a schedule for successive jobs in a given order, carry forward each station’s next available time and start a job when it has arrived and the station is free. For a question about actual deliveries, a complete dispatch record may directly establish the count. These uses concern the same line and draw on different grounds. Where a separate subject practice supplies a missing contribution, use the corresponding entry in :4.4.6 and bring its result back to the work.
+Use the mathematical consequence where the recipient needs it. For example, on a line where every job visits the same station, derive a throughput limit from that station’s maximum service rate. Attaining that rate requires compatible flow elsewhere. To schedule successive jobs in a given order on an unblocked line with no other constraints, carry forward each station’s next free time and start each job when both job and station are available. For actual deliveries, a complete record of arrivals may settle the count directly. Bring missing subject results back from :4.4.6.
 
-**Worked local bottleneck: dense-state storage.** A proposed dense pure-state representation for 50 qubits contains `2^50` complex amplitudes. At a stipulated 16 bytes per amplitude, its array alone requires `16 × 2^50 = 2^54` bytes, or `16,777,216 GiB`. A 64 GiB implementation cannot hold it. Counting the representation's elements and multiplying by storage per element identifies this bottleneck before implementation.
+**What if the next question comes later?** Take whole lots. A total can settle how much passed. To say how much of that could have come from one site, [recover the possible contributions](59-c-29-1---mathematical-result-transfer.md#c2914412---what-can-i-still-decide-from-a-total-for-whole-lots). To plan a delivery, [find the attainable quantities](60-c-29-2---computational-formulation.md#c292431---when-does-capacity-tell-me-every-attainable-amount) and [choose what to ship before the final order](61-c-29-3---computational-realization.md#c293431---which-lots-can-i-commit-before-i-know-the-order). Regrouping the same lots by dispatch time can change the decision.
 
-Recover the requested observable or property, then reconsider which structure must be represented. A restricted case, another representation or a justified approximation may change the resource demand; estimating each candidate's storage and work can change the choice. When a particular representation change has been chosen, [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref] supplies the conversion and preserved/lost-content check. Until a suitable domain algorithm is supplied, the present result is rejection of the dense implementation and a specific representation question. Ordinary storage arithmetic alone needs no lens card.
+**Dense storage.** At 16 bytes each, `2^50` complex amplitudes for 50 qubits require `2^54` bytes, or 16,777,216 GiB. This rules out that dense array in 64 GiB. Ordinary storage arithmetic needs no lens card. What observable is required? [C.29.2:5.3](60-c-29-2---computational-formulation.md#c29253---count-a-dense-state-before-allocating-it) derives a smaller representation under restricted operations. For another domain or approximation, obtain the algorithm, cost and accuracy. Check conversion and losses through [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref].
 
 ##### C.29:4.4.3 - No-lens entry: choosing a first candidate lens
 
@@ -642,35 +642,18 @@ For causal explanation through a learned representation, state which variables a
 
 #### C.29:4.5c - Reopen a used result
 
-C.29 output-change conditions:
+**What changed since the last use?** Follow each affected inference to its next use. Retain independent results.
 
-| New condition | Required result |
+| Change | What to reopen |
 |---|---|
-| validation slice fails, degrades, or no longer matches the stated regime | Change `LensUseBoundaryValue` to the updated boundary value, update the failure case, narrow the declared lens use, or block prediction-facing use. |
-| a principal rival lens changes the next lens-use action | Add `PrincipalRivalLens?` and `RivalLensRelation?`, or replace the lens for that use. |
-| the intended use or reliance changes | Reapply :4.4's single rule. Keep a conditional explanation small when its conditions and use are unchanged; use FullCard plus the relevant validation/receiving result for phenomenon-model or consequential reliance. |
-| source-use relation becomes outdated, contradicted, or demoted to background only | Change the `SourceUseRelation`, update the lens-use boundary value, or retire the lens from claim-bearing use. |
-| bridge, causal, measurement, scale, temporal, evidence, assurance, selector, or benchmark claim is being made | Name the governing neighboring pattern and keep C.29 to the declared lens-use part. |
-| abstraction, compression, coarse-graining, or latent representation drops a distinction now needed for the declared use | Add `SourceReturnCondition?`, narrow the use, or block the compressed-lens claim. |
+| Validation fails, weakens or leaves the intended regime | Update `LensUseBoundaryValue` and the failure case. Keep predictions within the revised limit. Narrow or stop use where the grounds no longer suffice. |
+| A rival changes the next action | Add `PrincipalRivalLens?` and `RivalLensRelation?` or replace the lens for that use. |
+| New purpose or reliance | Reapply :4.4. Keep unchanged conditional explanations small. For a phenomenon model or consequential reliance use FullCard with the relevant validation or receiving result. |
+| A source changes the choice of lens, limitation, validation or use | Under :4.5d mark superseded or contradicted uses. Update `SourceUseRelation`, `LensUseBoundaryValue` and `OutputChangeCondition?`. Replace, narrow, demote or retire claims that lost their basis. |
+| Compression loses a needed distinction or you can no longer recover what survived from the variables, cases, observations, mechanism or episteme | Block the unsupported use. Where possible recover the missing basis (`SourceReturnCondition?`) and restate `PreservedStructure` and `LostStructure`, or narrow the use or lower the output class. |
+| A new or changed claim or basis in measurement, time, causation, bridging, scale law, evidence, assurance, selection, benchmarking, decision, release or work | Name the governing subject pattern (:4.4.6) before giving any C.29 result. Apply it for that claim. Otherwise return just the mathematical prediction under its conditions, distinction, obstruction, diagnostic limit or stop. |
 
-Smallest source-return and output-change conditions:
-
-| Condition | Required result |
-|---|---|
-| source material or a source family changes the lens family, validation boundary, limitation, or stated use used by this C.29 output | Update `SourceUseRelation`, `LensUseBoundaryValue`, and `OutputChangeCondition?`; narrow, replace, or retire claim-bearing use when the new source-use row no longer fits the declared use. |
-| a later source supersedes or contradicts the source-use decision that bounded the lens use | Mark the source-use decision as superseded or contradicted for that use, then select a new source-use relation, lower the output class, or block claim-bearing use. |
-| a neighboring subject pattern changes the declared lens-use boundary for measurement, evidence, causal use, assurance, Bridge semantics, scale law, selector, benchmark, decision, or work | Keep C.29 only for the declared lens-use part and apply the changed subject pattern to the neighboring claim before the C.29 output is reused. |
-| the same lens family starts carrying validation, causal-use, evidence, assurance, selector, benchmark, release, or work claim | Add the subject-pattern application, or narrow the C.29 result to lens-bounded prediction, distinction, obstruction, diagnostic boundary, or stop condition only. |
-| preserved structure or lost structure can no longer be replayed from the source-domain variables, observations, cases, mechanism, or episteme | Add `SourceReturnCondition?`, restate `PreservedStructure` and `LostStructure`, lower the output class, or block the compressed-lens claim. |
-
-
-AI-assisted thin-echo result rule:
-
-| Thin echo or query shape | Required result |
-|---|---|
-| `field-like`, `quantum-like`, `category-like`, `manifold`, `entropy`, `RG`, `graph`, `embedding`, or another mathematical term appears alone | Do not answer from the family label. First name the use under repair or state that no C.29 use is being made. |
-| claim being made is causal, measurement, bridge, evidence, temporal, work, assurance, selector, or benchmark-facing | Name the governing FPF pattern before any C.29 output. |
-| C.29 still applies after the subject-pattern check | Return at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction`, and `StopCondition`, or downgrade to `LensCandidateNote` or `NoMathLensUseNeededNote`. |
+For AI-assisted work, apply the same subject boundary first, even for a full question. **Given only a term** such as *field-like*, *quantum-like*, *category-like*, *manifold*, *entropy*, *RG*, *graph* or *embedding*, first recover the intended use. If C.29 applies, give at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction` and `StopCondition`. For an initial suggestion use `LensCandidateNote`. Where no lens is needed, say so (`NoMathLensUseNeededNote`).
 
 C.29 edge-case boundary results:
 

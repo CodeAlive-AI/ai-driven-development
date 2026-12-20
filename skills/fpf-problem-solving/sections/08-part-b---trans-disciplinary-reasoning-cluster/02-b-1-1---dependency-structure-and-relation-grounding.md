@@ -6,20 +6,11 @@
 
 ### B.1.1:0 - Use This When
 
-Use this pattern when an aggregation, architecture, assurance, or construction claim depends on how candidate parts, members, phases, portions, or external relations depend on each other.
+Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-Typical moments:
+**First useful move.** What change could reverse the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
-- a dependency diagram is used to justify a claim about the whole;
-- a graph mixes parthood, mapping, order, time, resource, and boundary-crossing relations;
-- a project needs to know whether a relation is part-whole, dependence, representation, influence, source use, publication use, or evidence relation;
-- a selected dependency structure will be expressed with a graph, table, matrix, or another mathematical or representation lens.
-
-**First useful move.** Start with the decision and what would make its answer differ. Identify the participants and the relation that could transmit that difference before choosing graph notation. Use B.1.1:4.3 to distinguish common relation kinds, then follow the pattern that defines or tests the relation in question.
-
-**What goes wrong if missed.** A generic "depends on" edge can conceal different relations. External influence, order, or temporal dependence may be mistaken for parthood, and mathematical checks may appear precise while the relation being checked remains unclear.
-
-**What this buys.** The practitioner can use dependency evidence in a B.1 aggregation claim while keeping the relations distinct from their graph representation.
+**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 
 **Not this pattern when.**
 
@@ -31,19 +22,15 @@ Typical moments:
 
 ### B.1.1:1 - Problem Frame
 
-B.1.1 separates dependency structure from graph representation.
-
-A dependency structure can be ontology-side when a pattern has selected the relation under concern. A dependency graph describes that selected relation structure. The facts and rules governing the relations supply the grounds for the claim about the whole.
+A graph can show how the parts are connected. To rely on it, establish which relations its edges represent and what those relations imply for the whole.
 
 ### B.1.1:2 - Problem
 
-When these distinctions are missed:
-
-1. **Edge drift spreads.** `ComponentOf`, a collection's belongs-to relation, `PhaseOf`, `SerialStepOf`, `RepresentationOf`, source use, evidence relation, and control relation all become generic graph edges.
-2. **Boundary crossing becomes parthood.** A power grid, supplier, teacher, measuring instrument, model, or source record is drawn as a part because it affects the holon.
-3. **Design and run objects mix.** Planned structure, design description, work occurrence, and telemetry are placed in one dependency expression without a DesignRunTag or a distinction among the patterns that define those claims.
-4. **Acyclic graph discipline overclaims.** A graph property is used to support a claim about the object without grounding the represented relation.
-5. **Mappings become parts.** A reader counts a digital twin, dashboard or diagram as a component solely because it represents the system. A display installed as part of the system can also represent it. Installation and representation each have their own grounds.
+1. **Ambiguous edges.** A single “depends on” obscures `ComponentOf`, collection membership, `PhaseOf`, `SerialStepOf`, `RepresentationOf`, source use, evidence or control.
+2. **External suppliers counted as parts.** Supplying power, instruction or measurements can affect a holon from outside.
+3. **Plans taken for performances.** Design, description, work and telemetry can share labels.
+4. **Graph properties transferred without grounds.** For example, what does acyclicity tell us about the plant?
+5. **Mappings treated as parts.** A display can both represent the system and be installed in it. Establish each relation separately.
 
 ### B.1.1:3 - Forces
 
@@ -56,7 +43,7 @@ When these distinctions are missed:
 
 ### B.1.1:4 - Solution
 
-Work back from the proposed conclusion to the dependencies it uses. If one input changes, ask which result can change, by what interaction and under which conditions. Keep an external supplier in the account when its delivery matters. Follow a part into its own constituents when different internal arrangements can change the answer. For a proposed design, use the stipulated relations to reach a conditional conclusion. For a claim about the actual whole, establish which of those relations obtain. A diagram is useful when representing their organization helps the recipient decide.
+Work back from the conclusion. Which input could change the result, by what interaction and under which conditions? Include external deliveries that matter. Look inside a part when its arrangement could change the answer. Stipulated design relations give a conditional conclusion. For an actual whole, establish which relations obtain.
 
 #### B.1.1:4.1 - Dependency Structure Frame
 
@@ -83,7 +70,7 @@ DependencyStructure@Context:
   definingOrTestingPatternRefs:
 ```
 
-This frame records the relations established about a subject or stipulated for a proposed arrangement. In a design comparison, the stipulated dependencies can warrant a conditional result before the design is realized. The frame can also refer to a selected `U.Structure`. When the receiving use needs one selected dependency structure, recover all four A.22 identity discriminators: constituents, obtaining relation occurrences, applied constraints and named selection/use frame. The record refers to that structure and to the patterns defining its relations.
+Use this frame for established relations or for conditions of a design. To refer to one selected `U.Structure`, identify the constituents, obtaining relation occurrences, applied constraints and named use frame (A.22). Give the grounds for each relation.
 
 #### B.1.1:4.2 - Graph Representation
 
@@ -99,7 +86,7 @@ DependencyGraphRepresentation@Context:
   publicationOrViewRef?
 ```
 
-Use the graph to examine properties such as acyclicity, reachability, cutsets, weak links, flow, or traceability. These checks concern the graph expression; their results bear on the selected relation only when its rule admits the mapping. State the mathematical representation correspondence, preserved and lost distinctions, and validation boundary on which that inference depends. Use C.29 when a mathematical representation-choice, transfer or reliance question remains unresolved.
+Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To use a finding about the subject, state the correspondence, what it preserves or loses and where it holds. For unresolved questions of mathematical representation, transfer or reliance use C.29.
 
 #### B.1.1:4.3 - Relation Grounding Guide
 
@@ -111,19 +98,29 @@ Use the graph to examine properties such as acyclicity, reachability, cutsets, w
 | ordered step or branch | method, process-view, Work, or order relation | `A.3.1`, `A.3.2`, `A.15.1`, or the pattern that defines the order relation; `B.1.4` for an order-sensitive or temporal aggregation claim; `C.29` when a mathematical representation-choice, transfer or reliance question remains unresolved |
 | performed work part | work occurrence relation with evidence and timing | `A.15.1` |
 | external influence, signal, supply, measurement, or control | the obtaining relation and its participants, with the support required by the receiving claim | `A.3.4` for an actual transformation, `C.16` for measurement, and the defining pattern for the supply or control relation; `A.10` when the claim needs a source-to-use account for provenance or bounded reliance |
+| a result used in further work | who produced it, who used it, in which work and by which method. Establish separately who chose the rule or could change it. | E.18.NET §4.7, A.22 §4.5 |
 | representation, dashboard, digital twin, or architecture description | description or representation relation. Establish physical or epistemic parthood separately if the use requires it | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
 
 #### B.1.1:4.4 - Graph Checks Are Conditional
 
-Run graph checks only after selecting the graph as a lens over the dependency structure.
+Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
-Do not infer:
+**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
 
-- parthood from graph adjacency;
-- independence from graph separation without a rule that makes the selected relation support that inference;
-- performed work from a planned step graph;
-- whole reidentification from a graph property without B.2;
-- architecture from a graph without a described holon, selected structure, and architecture relation or claim.
+**For reusable inputs**, try this calculation. Fix finitely many items and operations for the comparison. Suppose an authorized performer can always deliver the stated output given all the inputs of an operation. Results stay available together. Extra items cannot interfere. Include a distinct version or source wherever it changes usability.
+
+1. Mark what the successor can use at the start. Whenever all inputs of an operation are marked, mark its output. Record which operation and earlier marks justify each new mark. Stop at the goal or when no more marks follow. For a large list, start each count at the number of inputs to one operation. On the first mark of any item, including a starting item, subtract one for each operation needing it. An operation is usable as soon as its count is zero.
+2. Follow the marks back to recover a construction. To rule one out, run to a standstill with all permitted operations for that start. If a construction produced an unmarked item, the first such item would have all its inputs marked. The procedure would have marked it too. A cycle alone supplies no first result.
+
+**Can we preserve every construction's result?** Suppose a future job can supply exactly the inputs of any old operation and request even an intermediate result. Use the same meanings for inputs and outputs. Treat a standing supply as an operation with no inputs. Write `N(I)` for everything the successor can obtain from its standing supply and inputs `I`. For each old operation `I → y`, test `y ∈ N(I)`. A failure with all permitted ways considered gives a lost job. Success on every operation suffices. In any old construction substitute the new ways in the order the old results became available.
+
+For a narrower job, start with its actual inputs and ask for the required outputs. A successor might bypass a lost intermediate. To choose what to keep for several possible jobs, see C.18 §4.4.3. If inputs are consumed, choices conflict or time matters, check the combined work under those limits (C.40.JF §§4.3–4.4).
+
+**Which alternatives must we compare?** Sometimes we already know the sufficient combinations. Think of several lists of inputs. The supply suffices exactly when it includes every item on at least one list. How can we replace the lists without ruling out any supply that used to suffice?
+
+Take each old list in turn as the entire supply. Can you find a new list contained in it, possibly the same list? If every old list passes, any supply that worked still includes a new list. A failed comparison gives the very supply that would be lost, provided that supply can occur. For equivalence check both directions. With finitely many lists, first keep one copy of each distinct list, then strike out every list that contains a smaller one in full. Why must any equivalent collection include each remaining list if every supply is possible? Offer just the items on that list. Some list in the replacement must fit. If it omits even one item, its own supply would pass where it used to fail.
+
+Keep a way to use each surviving combination if someone must do the work. Two ways needing the same inputs may differ in who can perform them. In B.1.2 §4.3 the lists specify what a supplier might deliver. In B.1.3 §4.5 they can specify which withdrawals together would break an argument. In each case establish what including a whole list means before comparing.
 
 ### B.1.1:5 - Archetypal Grounding (Worked Cases)
 
@@ -145,13 +142,15 @@ Source graph: `Prep -> Weld -> Paint`.
 
 The shop foreman needs to know whether this bracket can go to paint. In the routing sheet the arrow means that welding must precede painting. Suppose that sheet releases the bracket to paint upon weld completion. A completion entry for the weld on this bracket then lets the foreman send it on. In an execution view, link the dated entries to the work they report.
 
+**Change the route.** Suppose the welding station also translates the job's colour code into a mixing recipe. A supplier now delivers welded brackets with the code alone. The shop no longer has its welding station. The shop can translate between two recipe formats in either direction. Suppose these conversions are all it has. Can it start mixing? Neither conversion gives it the first recipe. Secure a recipe for this job or a way to derive it from the code. A supplied recipe can cover today's order. A translation from codes can serve new orders throughout its range.
+
 ### B.1.1:6 - Bias-Annotation
 
 | Bias risk | Failure | Mitigation |
 | --- | --- | --- |
 | Graph as ontology | A graph node or edge is treated as the represented object or relation. | Recover the dependency structure and the relations, then use the patterns that define or test them before graph expression. |
-| One-edge-fits-all | `depends on` carries parthood, order, representation, source use, evidence, and influence at once. | Split the relation kinds and name the pattern that defines or tests each one. |
-| External influence as parthood | Supply, measurement, teaching, source use, or control is drawn as a component relation. | Use the boundary-crossing, evidence, source-use, publication-use, transformation, supply, or control relation and its defining pattern. |
+| One-edge-fits-all | `depends on` hides several contributions. | Separate them under §4.3. Could one disappear while another remains? |
+| External influence as parthood | Supply, measurement, teaching, source use or control is drawn as a component. | Establish what crosses the boundary and test parthood separately. |
 | Design-description and run-occurrence collapse | A planned dependency graph is treated as evidence of performed work. | Separate design description, work occurrence, and evidence relations. |
 
 ### B.1.1:7 - Conformance Checklist
@@ -170,37 +169,24 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | DependencyGraph as ontology | The graph is treated as the thing being built. | Name the dependency structure and relations first. |
-| External supplier as part | A supplier or infrastructure system is drawn inside the product. | Use the boundary-crossing, supply, commitment, evidence, publication-use, source-use, or other relation; use parthood only for admitted parts. Use `A.6.C` only when the source's contract wording must be unpacked. |
+| External supplier as part | Drawing a supplier inside the product is used to justify parthood. | Apply §4.3. To unpack contract wording use `A.6.C`. |
 | Mapping as parthood | A model, dashboard, or digital twin is a node inside the asset. | Use the representation, publication, architecture-description, or evidence relation. |
 | Order as component | A subsequent step is represented as a component of an earlier step. | Use the pattern that defines the order, method, description, or Work-occurrence claim. |
 | Acyclicity as adequacy | The graph has no cycles, so the model is accepted. | Check whether the selected relation is grounded and whether graph checks answer the current concern. |
 
 ### B.1.1:9 - Consequences
 
-Positive consequences:
-
-- Dependency views expose the relations they represent.
-- External influence and parthood are assessed as separate claims.
-- Graph checks keep their value and their limits.
-- B.1 aggregation can rely on grounded part-whole inputs.
-
-Costs:
-
-- Name the relation kinds and the patterns that define or test them, in the diagram or its accompanying explanation.
-- Some compact dependency graphs need multiple relation layers or views.
-- Graph-based checks may need C.29 when the mathematical lens is relied on.
+The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
 
 ### B.1.1:10 - Rationale
 
-Dependency is a useful starting term for several kinds of connection. To use it in a claim about the whole, distinguish the relation, the selected structure, and the mathematical or published expression. The facts and rules that make each relation obtain supply the grounds; a graph expresses the selected structure.
+The same path may carry permission to proceed and material for the next operation. Changing one can leave the other necessary. Reconstructing the production of that material tests the claim about the whole.
 
 ### B.1.1:11 - SoTA-Echoing
 
-For the question "what claim about the whole follows from this dependency graph?", a generic graph can answer a reachability or cycle question about its edges. A claim about the represented system additionally needs the edge relation and its correspondence. A.14:4 and C.13:4.1 supply the part-whole and collection criteria used here; A.22:4.1 supplies the selected organization's identity discriminators.
+A graph can settle reachability along its edges. To infer supply or parthood in §5.1, recover the relation itself. A.14 §4 and C.13 §4.1 supply the part and collection criteria. A.22 §4.1 identifies the selected organization. Recheck the correspondence if the relation or use changes.
 
-In B.1.1:5.1, the arrow `PowerGrid -> Plant` alone does not distinguish supply from parthood. Supply leaves parthood undecided; an independently grounded internal power subsystem can be both supplier and part. The generic edge account is sufficient for a graph property that does not depend on that distinction, but insufficient for a plant-parthood conclusion. Sections B.1.1:4.1–4.3 retain the graph calculation and add the relation facts, identity rule and correspondence required by the intended inference.
-
-The additional work is to recover those facts and rules, using the diagram or an accompanying explanation when the receiving use needs them inspectable. This conceptual comparison supports the distinction in these cases; it does not establish superiority over named engineering notations. Reconsider the required account when the relation, correspondence or intended inference changes.
+For §4.4 adapt the implication test in [Maier, *The Theory of Relational Databases*, §5.1, Lemma 5.1 and Algorithm 5.1](https://www.inf.fu-berlin.de/lehre/SS10/DBS-Intro/Reader/MAIER/C05.pdf#page=2). One direction of the comparison suffices to preserve results. Knowing that some attributes determine another leaves open how to obtain its value. Establish the executable operation separately.
 
 ### B.1.1:12 - Relations
 

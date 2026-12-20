@@ -10,7 +10,7 @@ The problem starts when the familiar word substitutes for identifying what the l
 
 ### B.5.3:2 - **Problem**
 
-How can FPF let project teams keep domain vocabulary while preserving the FPF ontology? A dictionary-style alias is too weak because it only says that two labels are being associated. It does not determine what the local claim asserts or which FPF kind or relation that claim needs.
+How can teams keep their vocabulary and still say which FPF kind or relation a claim needs? An alias gives another name for the same thing. What does the source assert here?
 
 ### B.5.3:3 - **Forces**
 
@@ -23,25 +23,19 @@ How can FPF let project teams keep domain vocabulary while preserving the FPF on
 
 ### B.5.3:4 - **Solution**
 
-Use this interpretation move when domain vocabulary leaves the FPF claim unclear.
+1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). **Who chose this reading?** A translation can already pick the process to explain. Hold the observation fixed and try another boundary. Would you have to investigate something else? Recover the investigator's own question before crediting them with that choice.
+2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
+3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
+4. Recover any F.17 cell the claim needs and test its basis relation. To relate two distinct local meanings, test the proposed Bridge between their cells (F.9). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
 
-1. Start from the expression, source, edition, and relevant passage. Use F.0.1 to recover the source-local claim. Recover an F.17 cell and test its basis relation when the FPF claim needs them, including when an F.9 Bridge is claimed. Add a durable term row only when the receiving use needs that packaging under F.17.
-2. Ask which FPF value or relation the claim needs, then use the pattern that defines or constrains it. For example, the answer may concern a System, characteristic, Method, Work occurrence, episteme, system-role assignment, or evidence-use relation.
-3. Use C.3 when the claim needs a kind: recover its candidate domain and membership distinction. Use E.24.UK when another durable public FPF U-kind is proposed.
-4. If the recovered source-local claim answers the question, return it and stop. If a receiving use must relate two distinct local-sense claims, use F.9 to test whether a Bridge between their F.17 cells obtains. Shared spelling alone proves no such relation.
-5. For an F.9 bounded-use claim, state the proposed use, direction, correspondence rule, loss tolerance, and whether the claim is affirmative or negative. Evidence reliance requires the A.10 path, obtaining relations, and local RelianceDisposition for that use under F.9:4.2; apply B.3 when a named assurance claim is current. State other applicability or reopen conditions when they qualify the use. The semantic relation alone neither authorizes nor performs the use.
-6. When *role* wording is material, use E.10.ROLE and A.2 to distinguish a local system-role kind, classification, assignment, participation, responsibility, or ordinary language before making the claim.
-
-The result can be one sentence. Use a note, row, or card only when a later reader or tool needs durable packaging. The package describes the result; it does not create the FPF value, local meaning, relation, or permitted use.
-
-An alias says only that `L` is another name for `V`. A B.5.3 move instead says what the source means here, which FPF value the FPF claim uses, whether any relation obtains, and what the named receiving use may rely on. Thus a component called "sensor" may lead to a System claim, measurement-capability claim, publication claim, or system-role-assignment claim; the expression alone chooses none of them.
+The result can be one sentence. A note, card or durable term row (F.17) can help a later user recover it. Neither the packaging nor the semantic relation authorizes or performs the use.
 
 ### B.5.3:5 - **Archetypal Grounding**
 
 An engine report uses “system” for the working gas. The equipment register uses it for the engine. Which energy transfers belong in the engineer’s balance? First recover the boundary used in the source.
 
 * During a closed-valve part of the cycle a fixed mass of gas expands against the piston. For a balance on that gas, work done on the piston crosses the system boundary. For a balance on gas and piston together, the same exchange is internal. Use the boundary of the subject whose energy change the engineer needs.
-* "Macrostate" makes a source-local claim about a state description or characteristic bundle over, for example, pressure, volume, temperature, and particle amount. State the scheme and units; recover an F.17 cell and its basis relation when the receiving claim needs them, and add a durable term row only when reuse needs one.
+* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units.
 * In [Reynolds and Colonna's control-volume formulation](https://www.cambridge.org/core/books/abs/thermodynamics/control-volume-energy-analysis/420AFDFE9F5A1CA8ACE69378F42A4F2A), "control volume" denotes a selected region of space. Identify its boundary and the matter and energy transfers across it considered by the model. An engineer could say, “If we choose the outer surface of this casing as part of our control-volume boundary, heat leaving through that surface counts as an outward transfer in our energy balance.”
 
 
@@ -50,13 +44,14 @@ Physical-system claims in this example use `A.1` for system identity. `A.14` dis
 The control-volume boundary and exchange claims require the thermodynamic rule. If that rule is unavailable, retain the local description and name the missing rule rather than asserting the relation.
 
 
-What this achieves:
+The reports may concern the same engine. The gas and the gas with the piston are different subjects of the balances. A change of label cannot move the work term across that boundary.
 
-* Domain constraints become reviewable without turning every domain word into a root kind.
-* Verification can use the pattern that defines or constrains the recovered value: boundary discipline for a control volume, characteristic-space discipline for state variables, system-role-assignment discipline when an assignment is claimed, and publication-use or evidence-use discipline for reports and dashboards.
-* The heat engine remains the same System across the accounts that discuss it. Any F.9 relation states how two distinct local meanings correspond; the named receiving-use claim states which losses block that use.
+**Which process slowed down?** Return to the rise from 8 to 40 ms in [B.5.2.0 §13.5](39-b-5-2-0---question-form-for-entering-abduction.md#b520135---same-question-revised-account-and-reused-form). Suppose a monitor labels the interval from sending a request to receiving the reply “service delay”. For two comparable requests let that time be processing plus the rest of the trip, with no overlap. Even exact readings allow either of these changes.
 
-The same expression can be reused in an architecture view, a requirements document, and a simulation model only after each local claim identifies its value. If the claims use distinct local meanings, test any required F.9 relation and its receiving use separately.
+* Processing stays at 6 ms and the rest grows from 2 to 34 ms.
+* Processing grows from 6 to 38 ms and the rest stays at 2 ms.
+
+The change in processing time plus the change in the rest of the trip is 32 ms. If the rest of the trip grew by less than 32 ms, processing took longer. An upper bound of 32 still admits the first account. Before asking why processing slowed, recover the events timed and what limits the rest of the trip.
 
 **Conformance Checklist**
 
@@ -79,8 +74,8 @@ The same expression can be reused in an architecture view, a requirements docume
 
 | Benefits | Trade-offs / Mitigations |
 | :--- | :--- |
-| **Domain language stays usable:** Experts keep familiar words without forcing every word into the kernel. | **Recovery overhead:** A load-bearing expression needs its source-local claim and FPF value. Keep the returned explanation short; recover F.17 cells and their basis relations for claims that need them, including F.9 Bridges, and add durable rows only when reuse needs them. |
-| **Kind claims have grounds:** A kind's candidate domain and membership distinction are recovered under C.3; another durable public FPF U-kind requires E.24.UK admission. | **Modeling choices:** The bridge may reveal that one local word hides several FPF values. Split them before they drive work. |
+| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, requirements and simulations. |
+| **Kind claims have grounds.** | Split different values hidden by one word before using them. |
 | **Cross-document clarity:** Accounts can be compared while keeping their represented values and uses distinct. | **Need for a use boundary:** Do not reuse a source-local claim or semantic relation in another project, scheme, scope, or action without checking the changed values, tolerated loss, and reliance basis. |
 
 ### B.5.3:7 - **Rationale**

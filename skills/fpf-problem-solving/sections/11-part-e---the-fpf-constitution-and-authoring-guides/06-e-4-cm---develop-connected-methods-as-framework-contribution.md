@@ -71,7 +71,9 @@ For framework authoring, distinguish two gaps. An operation or relation may be m
 
 Follow the construction to its receiving use and include necessary preparation, performer capability, means and access. Unknown facts, wrong object distinctions, missing operations and incompatible demands call for different remedies. Two of them may arise at the same join. General authoring guidance can explain the needed contribution without possessing a professional means to supply it; name what is missing instead of promising that the action can be carried out.
 
-Then identify what the public framework must carry: the reusable action or relation, its reason, applicability and limits, and an obtainable return to each supplied explanation. Preserve source constructions as well as their ingredients. A familiar set of operations can still have a useful new organization through selection, joining, coordination, adaptation or return.
+**What must a practitioner be able to reconstruct?** Show how the operations fit together in the source and why. A new method can come from changing how familiar operations are selected, joined or coordinated. Give the formula when available. Derive it in the terms of the practice. Where does each value come from? Under what conditions does the result change a choice? For example, C.39.SMS:4.2 connects a sampling interval to a bound on how fast tracking error can change. A sample mean alone leaves the interval open.
+
+If an exact answer seems out of reach, derive what the premises do entail. Could identical readings call for different settings? Identify the missing observation or premise. Give a bound or conditional rule if it settles the choice. Explain what still needs observation before offering a heuristic. Show how to return to each contributing explanation and who can use the result when.
 
 #### E.4.CM:4.3 - Apply the relations at the framework's chosen scale
 

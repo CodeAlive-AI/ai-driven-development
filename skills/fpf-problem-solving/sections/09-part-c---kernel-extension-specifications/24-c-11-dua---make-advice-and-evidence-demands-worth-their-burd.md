@@ -67,9 +67,9 @@ If the relevant distinction or possible result is not yet expressible, use B.5:4
 
 For an optional inquiry, identify a plausible result that would change the conclusion, choice or warranted use. Compare it with using present knowledge, taking a smaller reversible step, using a different source, narrowing the claim, deferring or stopping. For a binding inquiry, identify the work due, its recipient and the evidence or report owed under the governing rule. Compare permitted ways of meeting it. If the rule requires a property to be established, other qualified evidence may suffice. If it also prescribes a procedure, that procedure remains due unless the rule permits a substitute or the responsible authority approves a change. A duty to measure and report can hold whatever the reading is.
 
-Include the attainable inquiry's cost, delay, displaced work and downside. Compare what it adds to the present configuration and horizon; `C.11.CRC` supplies that missing comparison when needed. A large uncertainty is not sufficient reason for a large study. Ask how resolving it could improve this use. A cheap probe that can change an irreversible commitment deserves a different answer from an expensive check whose plausible results leave the useful answer unchanged.
+Compare what the inquiry adds over the same horizon (C.11.CRC). Allow for cost, delay, displaced work and downside. **What could the recipient still do after finding out that way?** If a test closes an option, compare another way to learn the same thing. If the tester knows more than the chooser, [try choosing with the report](21-c-11---decision-theory.md#c11422---probe-worthiness-rule) and only the other information the chooser will have in time.
 
-Qualitative or ordinal judgement often suffices. A numerical value-of-information or computation model is useful when it improves the choice; do not demand probabilities or a common scalar merely to fill a form. If plausible differences in judgement could reverse an important recommendation, examine those differences at proportionate effort. Keep distinct consequences visible when a scalar would hide the trade-off.
+Qualitative or ordinal judgement often suffices. Where plausible judgements could reverse important advice, examine them at proportionate effort. Estimate the value of information or computation when that helps. Keep distinct consequences visible where a single score would hide the trade-off.
 
 An inquiry can be useful even if the physical action stays the same. It may establish which claim is warranted, meet an applicable evidence condition or make a proposed use admissible. Conversely, inability to obtain evidence does not make the stronger claim true or admissible.
 
@@ -145,29 +145,20 @@ The distinction between the two quantities answers the colleague’s question. T
 
 #### C.11.DUA:5.2 - A completed choice with conditional inquiry content
 
-**Example of deciding whether more information could improve a choice.** A research team chooses among feasible plans A, B and C. Two calibration states, s1 and s2, have equal weight. The team prefers the plan with the lowest expected residual loss. It prefers the shorter plan in a tie. The loss figures below are on a common cardinal scale.
+**Should we ask the research team for a calibration budget?** Suppose the team can choose any of three plans. It minimizes expected residual loss, preferring the shorter plan in a tie. Compare two models on a common cardinal loss scale. In each, the two states are equally likely. Calibration reveals the state and leaves both plan availability and losses unchanged.
 
-| Present model T0 | A | B | C |
-| --- | --- | --- | --- |
-| Residual loss in s1 | 6 | 2 | 4 |
-| Residual loss in s2 | 8 | 3 | 5 |
-| Expected residual loss | 7 | 2.5 | 4.5 |
+| Model and state | A | B | C |
+| --- | ---: | ---: | ---: |
+| T0, s1 | 6 | 2 | 4 |
+| T0, s2 | 8 | 3 | 5 |
+| T0, expected | 7 | 2.5 | 4.5 |
+| T1, s1 | 0 | 3 | 5 |
+| T1, s2 | 8 | 3 | 5 |
+| T1, expected | 4 | 3 | 5 |
 
-**Decision under T0.** “We choose B for this experiment. With equal weights, expected losses for A, B and C are 7, 2.5 and 4.5. We minimize expected residual loss and use duration to break ties.” Keep T0 with the decision. B has the lowest loss in either state, so learning which of the two states holds would leave the choice unchanged.
+**With T0.** “We choose B. It has the lowest loss in both states.” Keep the rule and T0 with this decision. By [C.11 §4.2.2](21-c-11---decision-theory.md#c11422---probe-worthiness-rule), merging the rows costs nothing for this choice. Spare the team a budget calculation. If a colleague proposes B in another calibration range, check the possible states and losses there. “Use B” alone leaves out why the decision held here.
 
-The team can record the decision and the table together. Asking it to fill in a budget and estimate information or computation costs for a calibration it has ruled out would add work without improving this choice.
-
-**When the state would change the choice.** Change the loss model to T1 below. A specified one-day calibration can distinguish the states perfectly, an available technician can perform it, and two days remain. The team accepts that delay for a reduction in expected loss.
-
-| Changed model T1 | A | B | C |
-| --- | --- | --- | --- |
-| Residual loss in s1 | 0 | 3 | 5 |
-| Residual loss in s2 | 8 | 3 | 5 |
-| Expected residual loss | 4 | 3 | 5 |
-
-**First decision under T1.** “Use the one-day calibration. Choosing B now gives expected loss 3. After calibration we could choose A in s1 and B in s2. Their losses, 0 and 3, give an expected loss of 1.5. We have the day and the technician available and accept the delay for that gain.” Keep T1 with this decision to investigate (`C.11` probe-again). The team still has to perform the calibration and use the result to choose the plan.
-
-**Example of preserving the reason for a choice.** Return to T0. A colleague wants to use B in another calibration range. Pass on T0 with the explanation that B wins in both states it covers. For the new range, check which states can occur and what losses each plan would incur there. This is why the reason for the choice belongs with it even when no further investigation was needed for the first experiment.
+**Change to T1.** “Use the one-day calibration. Choosing B now gives expected loss 3. With the state known, A in s1 and B in s2 give `(0 + 3)/2 = 1.5` on average. The run distinguishes the two states exactly. The technician is available, two days remain and we accept the delay for that gain.” Keep T1 with this `probe again` decision. The technician still has to determine the state and get it to the team before the team chooses.
 
 #### C.11.DUA:5.3 - Repair a study demand in an external report
 

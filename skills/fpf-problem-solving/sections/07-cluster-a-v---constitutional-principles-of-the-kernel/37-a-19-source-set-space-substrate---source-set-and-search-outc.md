@@ -29,27 +29,11 @@ Not this pattern when:
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:0.1 - What goes wrong if missed
 
-If this pattern is missed, authors usually collapse several different things into one vague "space" or one vague "projection":
-
-- the declared source set disappears behind bare words such as `front`, `archive`, `palette`, or `portfolio`;
-- `SearchSpaceRef` and `OutcomeSpaceRef` never become explicit, or `SpaceRefRelationKind` never becomes explicit, so one line hides whether search and outcome use one declared space twice or two different declared spaces;
-- `DescriptorMapRef` or `DistanceDefRef` gets mistaken for the space itself rather than one representation or metric qualifier;
-- publication metadata in `G.5` or `G.10` starts standing in for substrate semantics;
-- and distortion, uncertainty, or error is either hidden or treated as if every non-trivial case were only one bridge-loss story.
-
-The result looks tidy, but the reader cannot tell what is being searched, what is being evaluated, what is only being published, and where uncertainty enters.
+A published front can hide which candidates were examined. A descriptor or distance can tell you how two candidates compare without telling you which changes could produce one from the other. A learned map can add uncertainty even when both uses refer to the same space.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:0.2 - What this buys
 
-This pattern buys one conservative but expressive substrate declaration:
-
-- the source set stays visible;
-- the search-side and outcome-side references over `A.19` spaces stay distinct;
-- the relation between those refs becomes inspectable instead of being hidden in one overloaded noun or verb;
-- heavier qualifier refs remain available without being forced into every case;
-- and interpretive-view or publication neighbors can reuse the substrate without changing what it means.
-
-The practical payoff: readers can tell what the line is acting on, what relation between the two space refs it assumes, what kind of qualification they must keep in view, and which neighboring pattern governs the next use or action if that requirement grows.
+Readers can recover the source set, both space uses and the limits of the mapping. They can tell which conclusions survive a change of presentation and which require another assessment.
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:0.a - TERM/LEX token-status guard (local-first)
 
@@ -88,29 +72,11 @@ A descriptor map or distance definition supplies one part of this account; it do
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:1 - Problem frame
 
-A search, comparison or synthesis may depend on several source sets and spaces. Make the following information recoverable:
-
-- one declared source set, such as a front, archive or palette, or a composition of identified source sets;
-- one search-side reference to an `A.19` `CharacteristicSpace`;
-- one outcome-side reference to an `A.19` `CharacteristicSpace`;
-- one `SpaceRefRelationKind` over those two references, stating whether they resolve to the same declared space or to two different declared spaces;
-- one relation from the source-side line into the outcome-side line;
-- and one declared posture about whether that relation is transparent, approximate, learned, lossy, uncertain, or otherwise qualified.
-
-Without a declaration of these components, readers may use a neighbouring declaration for a question it does not answer. `A.19` gets stretched from space typing into source-set governance. `C.18` descriptor maps start masquerading as the whole search space. `G.5` and `G.10` publication fields start reading like ontology. Interpretive views or atlas views drift into default meaning instead of staying optional derived help.
+A search, comparison or synthesis may depend on several source sets and spaces. For example, a search can modify a testing procedure and compare its running times on two workloads. A list of times can support that comparison even when it leaves the procedures and the permitted edits unknown.
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:2 - Problem
 
-How should one declare a source-set and search/outcome-space line so that:
-
-1. the declared source set remains explicit and recoverable;
-2. `SearchSpaceRef` and `OutcomeSpaceRef` stay refs to declared `A.19` `CharacteristicSpace`, not new free-floating space kinds;
-3. the text states whether those refs point to one declared space or to two distinct declared spaces;
-4. the source-to-outcome relation is explicit enough for the reader to know which source-to-outcome relation mode is being claimed: mapped, projected, translated, scored, or otherwise connected;
-5. distortion, uncertainty, and error are stated rather than hidden in prose;
-6. `SourceSetComposition` and `DerivedViewKind` remain conditional fields rather than fabricated mandatory baggage;
-7. qualifier refs such as `OutcomeMapRef`, `SpaceMetricRef`, `TransitionRelationRef`, and `BridgeDistortionNote` remain available but substrate-side only;
-8. and neighboring declarations such as `A.19`, `C.18`, `G.5`, `G.10`, and `A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW` can dock to the substrate without redefining it?
+Which members does the search cover, how do they give rise to the outcomes being compared and where could the connection fail? When do the two uses require distinct spaces?
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:3 - Forces
 
@@ -129,22 +95,7 @@ Declare the source set, both space uses and the source-to-outcome relation with 
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.1 - Substrate declaration and related work
 
-Use this pattern to declare:
-
-- the source set, or composition of source sets, used by the search or comparison;
-- the recoverable source-set identity when the family name alone would be ambiguous;
-- the search-side reference to one declared `A.19` `CharacteristicSpace`;
-- the outcome-side reference to one declared `A.19` `CharacteristicSpace`;
-- the `SpaceRefRelationKind` over those two ref positions;
-- the source-to-outcome relation;
-- and the distortion, uncertainty, or error posture for that relation.
-
-Do not use this pattern to declare:
-
-- `A.19` space typing itself;
-- selector outcome publication, shortlist identity, or shipping closure;
-- live pool policy or enactment planning;
-- or optional interpretive-view families that interpret or reorganize an already-declared substrate.
+Recover the source, spaces and relation under §4.2. Use §0 to distinguish this work from declaring a space, interpreting the relation, choosing what to keep or publishing the selection.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.2 - Minimal declaration
 
@@ -330,7 +281,7 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. A gap in this archive establishes a gap in what it covers. To conclude that no attainable candidate could fill it, the reader needs a constraint on the candidates that could occur or adequate coverage of that broader domain.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Which changes could produce one (§4.8)? If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Start with a candidate that could undergo the change. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
@@ -427,16 +378,7 @@ Apply these declaration checks to the claims and qualifiers used:
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:10 - Rationale
 
-Beyond the space structure defined by `A.19`, this declaration identifies:
-
-- which declared source set is active;
-- which declared space is named in the search-side position;
-- which declared space is named in the outcome-side position;
-- what `SpaceRefRelationKind` says about those two refs;
-- how source members are connected to outcome values;
-- and the transparency, distortion, uncertainty or error claimed for that connection.
-
-That is why this pattern stops before interpretive views and before publication metadata. If it tried to say less, the load would collapse back into vague `space` or `projection` talk. If it tried to say more, it would start absorbing views, fronts, archives, shortlists, or shipping semantics that belong elsewhere.
+Two archives can use the same space and contain different candidates. Even for the same candidates a different outcome model can change the ranking. Retaining both the source basis and the relation lets a reader locate the difference before relying on a comparison.
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:11 - SoTA-Echoing
 

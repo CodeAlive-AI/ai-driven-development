@@ -1,6 +1,6 @@
 ## C.3.4 - KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind
 
-> **Summary.** Use a `KindUseAdaptationDeclaration` when a procedure needs a narrower or differently named use of an existing kind without defining another kind. The declaration pins the base `KindSignature` edition, local candidate constraints or vocabulary bindings, intended guard use, and applicability. Check admissibility before returning `true`, `false`, or `unknown`. A locality change first triggers kind-identity comparison: the same kind needs no `KindBridge`; distinct kinds need one only when its exact correspondence predicate obtains.
+> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. If the team later drops a requirement, which earlier refusals can it reconsider (§5)?
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.4**.
 
@@ -11,7 +11,7 @@
 
 Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. Typical cases include accepting `Vehicle` candidates only when they have ABS, using local spelling `X-Auth` for `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
-First identify the base kind, exact `KindSignature` edition, receiving use, and meanings of local names or predicates. Write one declaration for candidate constraints or vocabulary bindings and route claim-scope conditions separately. When the receiving use applies the declaration to a candidate, check candidate and slice admissibility, then evaluate that candidate. Stop when the declaration and any required candidate result are sufficient for the receiving use. If the distinction becomes a stable kind, identify it separately and establish any obtaining `U.SubkindOf` fact under C.3.1.
+Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
 Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim scope, or avoid deciding whether another kind is needed. A vocabulary-only change adds no candidate predicate. `not-applicable`, `unknown`, and a guard refusal are different results.
 
@@ -27,11 +27,11 @@ Do not use C.3.4 merely to rename a kind, represent a catalog row, narrow claim 
 
 ### C.3.4:1 - Purpose
 
-Teams often need a local projection of a widely used kind: `Vehicle` with ABS for one procedure, or local spelling `X-Auth` for `AuthHeader`. Cloning a kind for every use fragments catalogs and creates false bridge pressure. A local-use declaration keeps the base-kind identity, makes constraints and bindings explicit, and gives a guard one versioned episteme to designate.
+A guard can refer to one versioned declaration instead of requiring a new kind for every procedure. This keeps the constraint inspectable and avoids spurious bridges.
 
 ### C.3.4:2 - Context
 
-C.3.1 governs kind identity and subkind relations; C.3.2 governs candidate admissibility and classification judgment. A.2.6 governs a claim's declared scope. A procedure may tailor use for a compliance procedure, product line, or cohort without changing the kind.
+A procedure may tailor use for a product line, a compliance check or a cohort.
 
 Three objects remain distinct:
 
@@ -72,7 +72,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-For a candidate-bearing use, first evaluate adaptation admissibility. A candidate rejected by the base signature's ValueKind, an adaptation-specific candidate requirement needed merely to form the question, or the declared slice applicability is `not-applicable`; no adaptation judgment is formed. For an admissible request, use:
+First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. Otherwise use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -80,13 +80,24 @@ The judgment concerns the conjunction of the base C.3.2 criterion and every adde
 
 An optional pinned-edition representation may list admissible candidates judged `true`. It is not `U.EntitySet`, A.14 membership, another kind, or a direct classification relation. Scope conditions stay under A.2.6 rather than becoming kind identity.
 
-When a use moves to another practice, source, or team, compare the base-kind membership distinctions first:
+**Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-- if the same kind continues, select the declaration and signature edition for the receiving use. For a candidate, establish its classification under that declaration using the grounds that apply. The locality change alone creates no `KindBridge`.
-- if the kinds are distinct and the use relies on a directional correspondence, establish the C.3.3 `KindBridge`. For a candidate, apply the receiving signature and adaptation declaration. An earlier conclusion suffices where it entails the receiving result for that case.
-- if two adaptation declarations differ in constraints or bindings, a separate `KindUseAdaptationCorrespondenceDeclaration` may name source declaration as EntityOfConcern and state target, direction, deterministic rule, definedness, loss, and effective scheme. It creates no bridge or target truth.
+For one proposed revision, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](63-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po424---which-requirements-do-i-still-have-to-check) gives a direct test for implications and forbidden combinations.
 
-A recurring local test can distinguish members of a narrower kind. Identify that kind by its criterion, then use C.3.1 to establish its relation to the base kind. A declaration or catalogue row can record the result.
+**What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
+
+1. Take the **union** of the failure sets. If larger than `k`, just say so. The result is `true` exactly when the waivers cover the union. If it exceeds the limit, no allowed revision gives `true`.
+2. From the original rows keep only failure sets of size at most `k` that contain no smaller failure set from the table. Dropping everything in **any one** of these sets lets that row pass. If the waivers cover none, return `false`. A possible pass short of certainty gives `unknown`.
+
+Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
+
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](59-c-29-1---mathematical-result-transfer.md#c291442---how-far-should-i-count-if-results-can-be-withdrawn)). Do not expand a short rule into a table that may double with each new condition. For example, if exactly five of ten signatures are missing and any five could be missing, fewer than five waivers give `false`, five through nine give `unknown` and ten give `true`. With five through nine, all omissions could be waived or one could still matter.
+
+If the earlier procedure stopped at the first failure, recover a skipped check only where it can still change the answer and can still be performed. If the supplier never sent the candidate, change the selection upstream (C.3.3 §7.2). A new signature today cannot establish who signed yesterday.
+
+**When the use moves**, compare base kinds first (KUA-09). Even for the same kind, constraints or bindings can differ. A separate `KindUseAdaptationCorrespondenceDeclaration` may record what carries over (§6.3). Establish the receiving classification on its own grounds. Only distinct kinds can call for a `KindBridge`.
+
+A recurring test may distinguish a narrower kind. Identify it by its criterion and use C.3.1 to establish inclusion.
 
 ### C.3.4:6 - Norms and Invariants
 
@@ -120,15 +131,15 @@ A recurring local test can distinguish members of a narrower kind. Identify that
 
 ### C.3.4:7 - Invariants and Non-goals
 
-- **No Scope leakage.** A constraint adaptation adds a test of candidate features. A vocabulary-only adaptation binds a local name and preserves the base judgement. Each declaration identifies the slices in which its constraint or vocabulary binding applies. A separate claim has its own scope G under A.2.6. To use the declarations as models and claim strict refinement, compare them for the same inquiry under B.5.MR. An additional condition already implied by the base criterion can leave every answer unchanged.
-- **Identity preservation.** The base kind remains `k`; the declaration does not change its `EntityOfConcern`.
-- **Aggregation unaffected.** Adaptation and correspondence declarations do not change the applicable F rule under C.2.3 or the justified support-composition model or non-aggregate synthesis under C.2.2; guards route candidate-feature predicates to the adaptation judgment and context predicates to Scope.
+- A constraint tests the candidate. A vocabulary binding names something locally. Both have declared applicability. A separate claim has its own scope G (A.2.6).
+- The base kind remains `k`. For strict model refinement compare the declarations on the same inquiry (B.5.MR). A condition already implied by the base criterion can leave every answer unchanged.
+- Neither declaration changes the formality rule (C.2.3) or the justified support composition or non-aggregate synthesis (C.2.2).
 
 ### C.3.4:8 - Interactions
 
 #### C.3.4:8.1 - With Kinds and Subkinds
 
-Use an adaptation declaration for procedural tailoring. If the receiving uses need a stable conceptual distinction as a kind, identify it under C.3.1 and establish any claimed `U.SubkindOf` relation. Repeated declaration use or a catalog link does not establish that relation.
+A catalogue link or a history of reuse can prompt the KUA-07 review. Neither establishes inclusion.
 
 #### C.3.4:8.2 - With Judgment and Declarations
 
@@ -139,11 +150,11 @@ Use an adaptation declaration for procedural tailoring. If the receiving uses ne
 
 #### C.3.4:8.3 - With KindBridge
 
-A locality change first prompts kind-identity comparison. When the same base kind continues, select the receiving signature and adaptation declaration without a `KindBridge`; establish any candidate judgment under the receiving declaration using KUA-09. When two independently identified kinds are distinct and an exact directional correspondence is relied on, establish the C.3.3 `KindBridge`, its assertion, the receiving declaration, and any needed adaptation-correspondence declaration. Only justified bridge penalties affect R; F, G, admissibility, and classification truth remain unchanged.
+For the same base kind use KUA-09 directly. For distinct kinds establish the relied-on C.3.3 relation, its assertion, receiving declaration and any needed correspondence between adaptations. Only justified penalties affect R. F, G, admissibility and classification truth stay unchanged.
 
 #### C.3.4:8.4 - With Guards
 
-`Guard_KindUseAdaptation` designates exact adaptation and base-signature editions, checks admissibility, evaluates an admissible candidate, checks Scope separately, and keeps `not-applicable`, `unknown`, and refusal distinct. For distinct-kind cross-local use, it composes with the C.3.3 guard only after the bridge and receiving declarations are recoverable. For same-kind reuse, establish the receiving candidate's status under KUA-09. A prior evaluation can settle it when its grounds still apply. Perform a new receiving evaluation when the commission or the receiving conditions require one.
+`Guard_KindUseAdaptation` pins both editions, checks admissibility and Scope separately and evaluates the admissible candidate (KUA-06, KUA-10). Compose with the C.3.3 guard only after recovering the distinct-kind bridge and receiving declarations. Apply KUA-09 to earlier evidence and any independent work due.
 
 ### C.3.4:9 - Anti-patterns and Repairs
 
@@ -172,33 +183,21 @@ When another team uses the same request kind, establish the classification its d
 
 #### C.3.4:10.3 - `AdultPatient@Clinic` Composite Use
 
-`ClinicAdultPatientUse-2026` pins the base adult-patient signature. For this illustrative composite use, it binds local spelling `ClinicAdultPatient` to the base kind's `AdultPatient` designator and adds the candidate condition `ageAt(patient, slice) >= 21`, with age expressed in years; the chosen clinic and claim window remain separately governed scope/applicability values.
+`ClinicAdultPatientUse-2026` binds `ClinicAdultPatient` to the base kind's `AdultPatient` designator. It pins that signature and adds `ageAt(patient, slice) >= 21` in years. Keep clinic and claim window in the appropriate applicability and scope conditions.
 
-At an applicable slice, a person in the declared candidate domain is admissible. With a `true` base judgment, ask which ages the available evidence still permits on the date of classification. A verified lower bound of 22 years settles the added condition. If both 20 and 22 remain possible, that condition is `unknown`. A birth-date record is one way to settle it. A request specifically for that record has a different completion condition.
+For an admissible person with established base membership, apply the age test from C.3.3 §9.3. The same bounds work here without a second kind. Removing the extra threshold restores the base answer. A separate examination or record expressly required in Jurisdiction Y remains due.
 
-In Jurisdiction Y, first compare the exact patient-kind membership distinctions. If the same kind continues, use the Y declaration and establish whether the available classification covers the candidate under Y’s conditions. A separate examination required by Y remains due. If the threshold or interpretation makes a distinct target kind and a directional correspondence is relied on, establish the `KindBridge`. A separate adaptation-correspondence declaration may then state how the two exact use declarations differ. Neither object transfers source truth.
+For a change of jurisdiction compare the patient kinds first. If the same kind continues, apply Y's declaration. If the age distinction defines another kind, establish any needed `KindBridge`. Either case may call for a separate comparison of constraints and bindings (§5).
 
 ### C.3.4:11 - Authoring and Review Guidance
 
-A card can express an adaptation or correspondence declaration, or point to its exact edition and show the content needed for the receiving use. Keep the declaration's claim-bearing content distinct from the card's arrangement as publication form and from its carrier under C.2.P. A pointer-only card needs an accessible source for the declaration content required by the use. The declarations retain all applicable conditions in section 6; changing their presentation does not change the base kind.
-
-Rules of thumb:
-
-- Keep candidate conditions small and governed.
-- Check ValueKind and applicability before the three-valued judgment.
-- Put claim-scope conditions in Scope, not kind identity.
-- Treat locality as a comparison cue. Require a bridge only for distinct kinds with an obtaining correspondence.
-- If several teams reuse one stable conceptual constraint, review whether another kind is warranted; reuse alone establishes none.
+A card can express either declaration or point to its accessible content. Changing the presentation under C.2.P leaves KUA-01 through KUA-10 in force. Keep the candidate conditions as small as the use allows.
 
 Reviewer questions:
 
-1. Are the exact base kind and declaration editions recoverable?
-2. Is the type—constraint, vocabulary, or composite—correct?
-3. Are candidate conditions, applicability, and ClaimScope separated?
-4. Does evaluation distinguish `not-applicable`, `true`, `false`, `unknown`, and guard refusal?
-5. On locality change, was kind identity compared before any bridge was claimed?
-6. For distinct-kind use, do the bridge predicate, receiving declaration, any required candidate judgment, any adaptation correspondence, and only justified R consequence remain separate?
-7. Does a stable conceptual distinction warrant another kind, or is the declaration sufficient?
+1. Can a recipient recover both editions, tell a constraint from a vocabulary binding and distinguish their applicability from ClaimScope?
+2. Could an earlier refusal stand for a failed condition, insufficient information or an inapplicable request? After dropping one condition, which cases need another inquiry (§5)?
+3. Does the change warrant a new kind? If relying on a distinct-kind correspondence, can the recipient recover the bridge, any adaptation correspondence, the receiving classification and the justified R consequence separately?
 
 ### C.3.4:12 - Conformance Checklist
 

@@ -5,9 +5,9 @@
 
 ### A.3.1.DR:1 - Problem Frame
 
-**Use this when.** A methodology, standard, body of knowledge, maintained synthesis, reference model, or tool suite mixes reusable ways of doing with descriptions, Systems, capabilities, evidence, authority, and support. The receiving decision needs contributions from one package or several documentary sources, but their chapters and component lists do not establish Method structure.
+**Use this when.** You want to use or revise a way of working described in a document. What did the author prescribe, what did the author decide just for a worked case, and what will you have to work out yourself? You may face the same question about a whole package. For example, a standard or a tool suite may describe several Methods alongside the Systems, capabilities, evidence, authority and support they require.
 
-Begin with one receiving decision and the exact source edition or snapshot. For several sources, keep each source's role and recovery scope visible. Recover only contributions and dependency slices that can change the decision; completeness is relative to this boundary.
+Begin with one decision and the source edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
 
 The first useful result is a source-traceable Method-recovery dossier. Identified Methods and individually scoped candidate accounts can proceed to A.3.1.QM with their support and evidence limits. A proposed whole proceeds to B.1.5.CM when its identity and relations are the question. Tools, descriptions, capability, authority, and other useful contributions remain available under their kinds.
 
@@ -26,7 +26,7 @@ A document can contain both prescribed guidance and testimony about performance:
 | source meaning | What the selected source says or uses the contribution to do, before local adaptation or cross-source comparison. |
 | bounded use | The receiving decision, scope, conditions, and claim for which the contribution is recovered. |
 | decision-bearing relation | A direct relation whose truth changes whether or how the contribution can be used. |
-| provenance-preserving dependency slice | The smallest set of source claims, descriptions, inputs/results, support, evidence references, and relations needed to judge one Method or candidate account. |
+| provenance-preserving dependency slice | The part of the source you keep to judge one Method or candidate account, with a way back to the source. Remove material you can spare without losing that judgement or its grounds. The slice can include claims, descriptions, inputs and results, support conditions, references to evidence and relations among them. |
 | navigation section | An open reading aid, such as “Methods and accounts” or “Systems and support”; membership creates no type. |
 
 Heavyweight packages connect concerns through publication, pedagogy, institutional history, tools, or viewpoints. Their visible organization may differ from Method, Work, subject, description, capability/provider/support, allocation, or cultural structures.
@@ -53,17 +53,17 @@ A later qualification then appears precise but cannot be replayed from the sourc
 
 F.0.1 supplies source-local meaning recovery; A.3.1.MR instead reconstructs a candidate reusable way from Work evidence. The documentary operation below retains what an author proposes, including the source's complete constructive scope where that is the requested result. It does not convert a documentary assertion into an observation of practice.
 
-Build a source-traceable dossier around the receiving decision. Recover each documentary contribution in its own source meaning, preserve unlike kinds, and prepare only the downstream subjects needed for the receiving decision.
+Build the dossier around the decision you face. In the simplest case a sentence with a reference to the source suffices. Recover each contribution in the sense its author used it and keep its kind when passing it on.
 
 #### A.3.1.DR:4.1 - Pattern-Use Unfolding
 
 1. **Bound the receiving use and sources.** Name the decision, relevant viewpoint, scope, and exclusions. For each documentary source give its exact edition or snapshot, source-return locator, role in this use, selected recovery profile, and currentness or reopening condition. One package normally needs one compact source/use statement, not a separate register.
 2. **Choose how much to recover.** Use the profiles below. A maintained source's source-local recovery and comparison with current alternatives answer different questions; do not let the comparison erase a source contribution before it has been understood.
-3. **Read source meaning before placement.** For each selected contribution retain the source term and locator, difficulty or opportunity, any asserted reusable action or change, any first useful result or blocker, and receiving use. Keep its original status, limits, purpose, and explicit or implied relations. A source ambiguity remains an ambiguity.
+3. **Read source meaning before placement.** For each selected contribution retain the source term and locator, difficulty or opportunity, any asserted reusable action or change, any first useful result or blocker, and receiving use. Keep its original status, limits, purpose, and explicit or implied relations. Use §4.1.2 when an instruction seems to settle a choice. Leave unresolved readings open where the source gives no way to decide between them.
 4. **Preserve the subject and evidence role.** Distinguish identified Methods, individually scoped candidate accounts, MethodDescriptions or other epistemes, Systems and support/access, capabilities and assignments, inputs/results/premises, and direct relations. A source's report of evidence is recovered as that report, not as independently established Work or effectiveness. Send a new question about a reusable way in occurrence evidence to A.3.1.MR; specialist RMP.10 follows only under its entry condition.
 5. **Record intended use and possible loss.** Say what the receiving use proposes to keep, change, reject, or leave unresolved and what source meaning or context would be lost. These are source-local recovery dispositions. Do not yet assert cross-source sameness, perform semantic merging, allocate a remainder to a supplier, or design the resulting pattern language.
-6. **Recover direct relations and small dependency slices.** Retain supported production/use, schema correspondence, provider access, allocation, responsibility, authority, or other relevant relations. A line, container, chapter, lane, or local section supplies no relation. Attach only the source claims, conditions, and returns needed for the next judgement.
-7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with the smallest slice needed to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
+6. **Recover direct relations and small dependency slices.** Retain supported production/use, schema correspondence, provider access, allocation, responsibility, authority, or other relevant relations. A line, container, chapter, lane, or local section supplies no relation. Use §4.1.2 to decide which source claims, conditions and references to retain.
+7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with a dependency slice sufficient to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
 
    B.1.5.CM receives a proposed-whole account when whole identity and relations are the question; retain its proposed semantics, participant statuses, relation boundary, and source slices. Other kinds remain in the dossier or accompany those subjects without becoming Methods.
 8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. Stop when the subjects and source basis needed for the receiving decision are recoverable. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue unaffected recovery when it can still serve the receiving decision; do not claim completeness beyond the recovered boundary.
@@ -80,6 +80,22 @@ For an ordinary package, the default is **decision-bounded recovery**: inspect o
 | Mixed | The bounded corpus contains sources with different roles or recovery needs. | Apply the appropriate profile separately to each documentary source. Route occurrence evidence separately and retain the limits of any returned candidate account, specialist dossier, or lower result. |
 
 “Full” is not an instruction to extract all possible knowledge from a source. The receiving decision sets the completeness boundary. A change from source-local recovery to cross-source reconciliation is a new question, not the final step of A.3.1.DR.
+
+##### A.3.1.DR:4.1.2 - What has the author already chosen?
+
+Stop where an instruction first names a particular item. **Could you have picked it out from what you had so far?** Look for the rule that selects it, the input somebody agreed to supply or the assumption that introduced it in a worked case. Try a different case within the stated scope. If the named item disappears, try to select its replacement from what the author gave you. You may recover a rule, discover that the method starts with a choice already made, or have to devise the rule yourself.
+
+Follow a choice through the description. Where must the same selection serve several purposes? Where can you choose afresh? Try a case where each purpose has a suitable option but none serves them all (A.6.3.RT.OE:4.1). Check the author's rule and what the intended use requires separately. Identify the part you supplied, even when you are revisiting your own notes. To establish who did what in an earlier job, look for records of the work (A.15.1). To infer a reusable way of choosing from the work, check who could still choose at each step (A.3.1.MR:4.2.1).
+
+**How much of the source will you need?** Work back from what you must be able to produce. A justified claim that an option exists can settle feasibility. To recommend one you may have to name it and show why it qualifies. To change the selection rule itself, ask which source distinctions could change the revised method (A.3.1:4.5.1).
+
+If you will have to choose again under changed conditions, try to defeat the proposed summary. **Could every option you retained lose its grounds while an omitted one still qualifies?** Follow shared premises as well as separate ones (B.5.RR:4.3.1). Recover a surviving option with its grounds wherever the answer is yes.
+
+Suppose you have finitely many options and situations. You will know the situation before choosing. Your task is to justify any one suitable option whenever one exists. Include the unchanged situation if it can recur. For each situation find which options the source warrants. Keep enough to justify one where possible. Where you can rule them all out, keep the grounds for doing so. Where the source leaves eligibility open, preserve that uncertainty.
+
+Now try dropping an option and the material used only for it. Can you still give each required answer with its grounds? If so, drop it. Repeat with what remains until no further removal works. Different starting selections or orders of removal can leave different numbers of options. If you need the fewest options, try the subsets of the full list in order of increasing size until one suffices, or prove that a smaller one cannot work.
+
+If you must commit before you can tell which change occurred, look for one choice you can justify for all the situations still possible (C.39:4.3.4). When the job requires every alternative, retain them all or a way to recover them in time.
 
 #### A.3.1.DR:4.2 - Record the Result
 
@@ -102,7 +118,7 @@ Practitioners can reuse a Method, retain a candidate account, cite a description
 
 ### A.3.1.DR:5 - Archetypal Grounding — EC-417 Release Assurance Package
 
-For this constructed case, take the listed EC-417 package contents as one fixed documentary snapshot. Use it as Method guidance for the changed release decision, recover the decision-bearing slice, and return when the package, receiving use, or a relied-on condition changes. This supplies the source/use boundary for the one-source case.
+This constructed example shows how to separate a Method from its description and the support it needs. Take the listed EC-417 package contents as one fixed documentary snapshot. Return to the source if the package, the release decision or a condition you rely on changes.
 
 The EC-417 team receives a “release assurance methodology” containing a stage table, release checklist, supplier procedure, AI prompt, PLM and CI instructions, test-rig guidance, role descriptions, and stored evidence bundles. The receiving decision is whether its Method contributions and candidate reconciliation accounts can support a changed release arrangement.
 
@@ -120,9 +136,9 @@ The dossier uses open sections but preserves unlike kinds:
 Two example dependency slices show why the full package is neither copied nor discarded:
 
 - `M-HW-Verify` travels with its change input, verification-result meaning, rig condition, hardware capability, procedure provenance, and evidence window.
-- `C-Evidence-Reconcile-Supplier` travels with the supplier procedure, signed-evidence condition, supplier-configuration responsibility, closure authority, four observed source cases, and the unresolved `A.3.1` identification question.
+- `C-Evidence-Reconcile-Supplier` travels with the supplier procedure, signed-evidence condition, supplier-configuration responsibility, closure authority, four cases reported in the procedure, and the unresolved `A.3.1` identification question.
 
-The supplier procedure's four reported cases remain a documentary source claim and evidence return in this recovery. Inspecting the underlying occurrence records to reconstruct a reusable way is a separate A.3.1.MR question.
+We can cite what the supplier procedure reports about the four cases. To find out what happened, seek evidence of the work (A.15.1). To reconstruct a reusable way of reconciling evidence from those occurrences, use A.3.1.MR.
 
 The four identified Methods and the three individually scoped candidate accounts are potential A.3.1.QM subjects for this use. PLM, rig, competence, authority, schema, evidence, and descriptions remain in their slices under their own kinds. `C-EC-Release-v2` remains a proposed-whole candidate account and may later be resolved by B.1.5.CM; its presence in the package creates neither a fifth Method nor `methodPartOf` facts.
 
@@ -140,6 +156,20 @@ The first result is the two-source documentary dossier plus the occurrence-evide
 
 If C's full argument becomes unavailable but a page-located excerpt remains, retain the excerpt and reopen only entries whose receiving use depends on the missing context. H's independent source-local result remains usable. Do not turn unavailable support into proof that C was false, or continue a gap-only recovery without its baseline.
 
+#### A.3.1.DR:5.2 - Example of recovering a choice from instructions
+
+Suppose a release checklist says “Attach both approvals for revision A.” The team's new task is to name any revision it may release. A revision qualifies exactly when the design and test groups have both approved it. How much of the selection procedure can the team recover from the checklist?
+
+Look up how A entered the checklist. Suppose the author used a worked example in which A was the only revision. Now try two revisions. The design group approves only A and the test group only B. Both groups have given approval. Neither revision qualifies. To choose, take the revisions the design group approved and check each against the test group's approvals until you find a match or exhaust the list. Establish that the lists cover the relevant approvals before ruling out every revision.
+
+The new rule tells us to match the approvals by revision. We devised the comparison with two lists. If the authority had already specified A for this release, the clerk could simply look up A twice. A completed checklist alone leaves open who selected A.
+
+**Which approvals should you keep?** Suppose now that A, B and C all qualify. The recipient will have to present both approvals for one eligible revision without further access to the files. At most one revision can be withdrawn. The recipient will learn which one, if any, before choosing. Send the approvals for A and B. At least one will remain eligible. Either alone might be withdrawn while another revision still qualifies.
+
+Change the example. Now eligibility also requires a valid supplier certificate. A and B share one, and C depends on another. The only possible change is withdrawal of one of the two certificates. Sending the records for A and B would leave the recipient unable to justify a choice if their certificate were withdrawn. Send the approvals for A and C with their respective certificates. This works for either withdrawal or none. If the recipient had to commit to a revision before hearing about withdrawals, even the full file would yield no guaranteed choice.
+
+**Back to source recovery.** To decide which alternatives to keep, trace which ones a single change could rule out together. Will the recipient know which alternatives remain in time to choose?
+
 ### A.3.1.DR:6 - Bias-Annotation
 
 | Bias | Likely drift | Repair |
@@ -147,7 +177,7 @@ If C's full argument becomes unavailable but a page-located excerpt remains, ret
 | source-taxonomy bias | Goal, procedure, rationale, framing, mindset, representation, role, or tool becomes a universal Method component kind. | Use those terms as source questions and place each returned claim with its subject. |
 | diagram-containment bias | A box or lane is read as composition or parthood. | Require the direct relation and its evidence independently. |
 | package-authority bias | Institutional or standards status becomes Method identity, fit, or effectiveness. | Separate source authority from the receiving claim and evidence. |
-| procedure-only bias | A reusable action is extracted without rationale, applicability, input/result, support, or authority. | Carry the smallest dependency slice that can change qualification. |
+| procedure-only bias | A reusable action is extracted without rationale, applicability, input/result, support, or authority. | Recover the grounds the recipient needs to judge the Method under the intended conditions. |
 
 ### A.3.1.DR:7 - Conformance Checklist
 
@@ -159,7 +189,7 @@ If C's full argument becomes unavailable but a page-located excerpt remains, ret
 - [ ] Navigation sections can be added, split, or omitted; membership in one does not establish a type.
 - [ ] Every direct relation has a source or evidence basis independent of layout.
 - [ ] Identified Methods and candidate accounts are distinguishable from descriptions, Systems, capabilities, assignments, evidence, and relations.
-- [ ] Every A.3.1.QM subject carries the smallest provenance-preserving dependency slice needed for judgement.
+- [ ] For each subject passed to A.3.1.QM the recipient can trace the grounds for the intended judgement and tell which choices the source settled. The dependency slice omits material the recipient can spare.
 - [ ] Missing source access, kind, relation, or evidence remains visible.
 - [ ] No package, chapter, list, view, or section creates Method candidacy, family membership, composition, or `methodPartOf`.
 

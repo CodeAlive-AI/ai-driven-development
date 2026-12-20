@@ -28,11 +28,7 @@ Keep grounding, viewpoint, view, publication, source use, representation, eviden
 
 ### B.2.3:1 - Problem Frame
 
-A collection does not become a theory merely because its items are stored together. Distinguish the claim-bearing whole from its publication form and carrier.
-
-A group of papers, models, datasets, design notes, forecasts, standards, or local doctrines may remain a collection. Use B.2.3 when B.2's candidate new whole is to be tested under A.1 and the C.2.1 constitution criterion for one interpretable claim-bearing episteme.
-
-B.2.3 tests B.2's candidate under A.1 and C.2.1, then retains B.2's one `resultHolonRef` and `resultHolonKindRef` for the established result. Each neighboring relation keeps its subject pattern.
+A group of papers, models, datasets, design notes, forecasts, standards, or local doctrines may remain a collection. Test B.2's candidate new whole under A.1 and the C.2.1 constitution criterion for one interpretable claim-bearing episteme. Distinguish it from its publication form and carrier.
 
 ### B.2.3:2 - Problem
 
@@ -62,6 +58,8 @@ Use B.2.3 as the `U.Episteme` specialization of B.2. Reuse its existing whole, c
 #### B.2.3:4.1 - Reuse The B.2 Candidate And Complete Episteme Recognition
 
 Start with B.2's candidate designated as a `U.Entity`, proposed for the already admitted `U.Episteme` kind. If the candidate is given, assess it directly. When the practitioner is to construct the account, start with the conclusion the recipient needs about its subject. Trace that conclusion back to the claims that could warrant it, including any relation needed to use them together. Ask whether the relevant terms designate the same objects, populations and occasions across those claims. Two local models may give the same totals while assigning them to different individuals. A total can settle a threshold for the whole. A conclusion about which individual qualified requires the distinguishing information or another ground that settles it. If an existing account already yields the required answer, give that inference. An order to construct a new unified account calls for its own result. To build it, choose its constituent claims, the inference joining them and a scheme that preserves their intended interpretation. A source consulted in this work may supply a premise without becoming a constituent of the resulting episteme.
+
+If the account must support later revisions, vary a premise the recipient may have to reconsider. Can two models agree on every conclusion you kept and now give different answers? Keep the distinction the revised inference needs (:5.2).
 
 For recognition, execute the A.1 criterion over that candidate, including the larger-assembly applicability and compatibility condition. Apply C.2.1 to that individual:
 
@@ -98,7 +96,7 @@ When a receiving use has materialized B.2's optional `MHTTriggerProfile`, interp
 | Objective or evaluation change | The result episteme contains an answer or evaluation claim for a question that the collection did not answer as one claim-bearing whole. | `C.2.1`, `C.16`, `E.21` or relevant evaluation pattern |
 | Supervision or coordination change | Recover a supervision or coordination relation under its defining pattern. Principles, axioms, invariants, reference schemes, and claim-graph constraints instead organize claim interpretation; inspect that change as a constitution or claim-composition claim rather than filling a relation-occurrence field with it. | `C.2.1`, `A.6.0`, `A.6.1`, `C.29` when formal lens is current |
 | Capability or closure claim | The candidate episteme supports a new explanatory, predictive, specification, or coordination use; evidence for that claim remains separate. | `C.2.1`, `C.16`, the pattern for that use; `A.10` for a needed replayable source-to-use account |
-| Agency threshold | The episteme remains non-agentive. For an agency-characteristic claim, recover the System and characteristic predicate, with any scope and window required by the receiving use, and test the characteristic independently; that characteristic claim does not require an assignment. A precise agency claim requires the separate A.13 core. If dated Work is also claimed, recover each performer through A.13 and let A.15.1 independently admit the Work. Add F.6 only when the receiving claim consumes precise assignment-bound attribution; missing or failed F.6 alone leaves independently admitted Work intact. If the same finding also invalidates a premise consumed by the A.13 or A.15.1 admission, recheck that premise and its dependent conclusions. | `A.12`, `A.2.1`, `A.13`, `A.19`, `C.16`, `A.15.1`, `F.6` |
+| Agency threshold | The episteme remains non-agentive. For an agency-characteristic claim, recover the System and characteristic predicate, with any scope and window required by the receiving use, and test the characteristic independently; that characteristic claim does not require an assignment. A precise agency claim requires the separate A.13 core. For Work and attribution apply `CC-B2.3-5`. | `A.12`, `A.2.1`, `A.13`, `A.19`, `C.16`, `A.15.1`, `F.6` |
 | Temporal consolidation | A chronology or source-currentness change prompts inspection of the knowledge body. Test any changed ClaimGraph, EntityOfConcern or effective ReferenceScheme under C.2.1; currentness alone changes none of those identity values. | `C.2.1`, `C.27`, `G.11`, `E.17`, and source-use patterns |
 | Context reframe | New terms, reference schemes, or EntityOfConcern mapping reframe the knowledge body. | `C.2.1`, `A.6.3`, `A.6.4`, `F.18` |
 
@@ -168,7 +166,13 @@ Systems use and cite the doctrine, use it in training, and let its claims guide 
 
 #### B.2.3:5.2 - Model Family Becomes Theory
 
-A model family can remain a toolbox. It becomes an episteme-result MHT only if B.2's candidate passes A.1 and one ClaimGraph, EntityOfConcern, and effective ReferenceScheme stand in an obtaining C.2.1 constitution relation. Empirical grounding and explanatory or predictive use are checked through neighboring relations when the receiving use needs them; they are not extra identity constituents.
+A family of models can remain a toolbox. To propose one theory, identify the claims they support together, what they concern and how to interpret them across the models. Apply :4.1. Assess empirical grounding and explanatory or predictive uses separately.
+
+For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
+
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other its filter sees one common input, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
+
+To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 
 If the change is only a new model publication or benchmark score, use the publication, source-use or characteristic pattern for that claim. Use `A.10` when its source-to-use account must be replayable and `C.29` for an unresolved representation-choice, transfer or reliance question.
 
@@ -176,9 +180,7 @@ If the change is only a new model publication or benchmark score, use the public
 
 A set of clauses, examples, and annexes can become a standard episteme only when the candidate passes A.1 and its ClaimGraph, EntityOfConcern, and effective ReferenceScheme satisfy C.2.1 constitution. Recover its terms, references, scope, and conformance claims under that constitution; identify publication forms separately.
 
-The standard is not the committee, the PDF, or the Work of enforcement. The committee may be an acting System. If committee or enforcement Work is claimed, recover each performer through A.13 and admit the Work independently under A.15.1. Add F.6 only if the account consumes precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work intact. If the same finding invalidates an admission premise, apply `CC-B2.3-5`.
-
-The PDF file carries an expression of the standard. A selected publication form supplies the reusable rules that this expression follows.
+The committee may be an acting System. For drafting and enforcement apply `CC-B2.3-5`. The PDF file carries an expression of the standard. A selected publication form supplies the reusable rules that this expression follows.
 
 ### B.2.3:5.4 - Bias-Annotation
 
@@ -186,7 +188,7 @@ The PDF file carries an expression of the standard. A selected publication form 
 | --- | --- | --- |
 | Library as MHT | A repository, dashboard, or reading list is taken as sufficient for an episteme-result MHT. | Recover the candidate's claims and constitution under A.1/C.2.1, then test the B.2 whole-reidentification claim. Ordinary episteme constitution alone does not establish that claim. |
 | Publication as episteme | A publication form or carrier is treated as the claim-bearing episteme. | Keep the episteme, publication form and carrier distinct under C.2.1 and E.24.PUB. |
-| Episteme agency | A theory, standard, or doctrine is described as performing Work or enforcement. | Recover every acting System through A.13 and let A.15.1 independently admit the Work. Add F.6 only when the receiving account consumes precise assignment-bound attribution; a missing or failed attribution alone leaves independently admitted Work intact. For an admission premise invalidated by the same finding, apply `CC-B2.3-5`. |
+| Episteme agency | A theory, standard, or doctrine is described as performing Work or enforcement. | Identify the System doing the work. Apply `CC-B2.3-5` to distinguish performance and attribution. |
 | Morphing as MHT | View, translation, coarsening, or retargeting is taken as sufficient for B.2 whole reidentification. | Use the A.6 operation; C.2.1 decides whether its source and target are different epistemes. Use B.2 when the whole-reidentification question remains. |
 | Source trust transfer | Trust in constituent sources becomes assurance for the result episteme. | Assess the support and source-use relations against that result claim; reuse a matching current applicability judgment and retain only support that applies. |
 
@@ -208,41 +210,25 @@ The PDF file carries an expression of the standard. A selected publication form 
 | --- | --- | --- |
 | Collection as MHT | Aggregation is taken as sufficient for an episteme-result MHT. | Recover the candidate and test A.1 plus C.2.1 constitution and the B.2 comparison; if recognition fails, withhold episteme-result recognition. Keep any independently established collection or ordinary episteme claim without inferring that it is sufficient for the use; report `unknown` when a required test cannot be evaluated. |
 | PDF as episteme | A PDF carrier or its publication form is used as the theory itself. | Use publication patterns for the PDF and keep B.2's `resultHolonRef` for the independently constituted episteme. |
-| Doctrine receives agency | "The standard enforces..." or "the theory decides..." | For a literal claim of dated enforcement or decision Work, recover its performer through A.13 and admit the Work independently under A.15.1; add F.6 only when the use consumes precise assignment-bound attribution. Otherwise use F.19 to retain ordinary guidance wording when its capable user and action are recoverable. |
+| Doctrine receives agency | "The standard enforces..." or "the theory decides..." | For a literal claim of dated enforcement or decision Work, apply `CC-B2.3-5` to its performer. Otherwise use F.19 to retain ordinary guidance wording when its capable user and action are recoverable. |
 | Morphism as MHT | A view, translation, coarsening, or retargeting is taken as sufficient for B.2 whole reidentification. | Use A.6.2, A.6.3, A.6.4 or A.6.3.CSC for that operation and C.2.1 for episteme identity; use B.2 for a remaining whole-reidentification question. |
 | Synthesis as high trust | A new theory inherits trust because its sources were reliable. | When this assurance claim is needed, assess it under B.3 and retain the source-use relations. Use A.10 for a needed replayable source-to-use account, B.3.5 only when its profile is elected, and C.2.1 for a live constitution question. Reuse adequate existing support rather than inheriting assurance from the sources. |
 
 ### B.2.3:8 - Consequences
 
-Positive consequences:
-
-- The practitioner can distinguish a new claim-bearing whole from a collection or changed publication.
-- C.2.1 remains the episteme identity pattern.
-- Publications, source use, synthesis work, evidence, assurance, and acting systems remain separate.
-
-Costs:
-
-- A claimed synthesis must identify and test the C.2.1 constitution, not only cite a portfolio.
-- Result-episteme assurance needs warranted applicability to the result claim and receiving use. A matching current applicability judgment may be reused; reassess when the claim, basis or relevant conditions change.
-- Some "new theory" claims return to publication, source-use, morphism, benchmark, or evidence-use patterns.
+The constitution test distinguishes a new knowledge whole from a collection, a new publication or an improved score. The cost lies in connecting the claims under one interpretation. For assurance, reuse an applicability judgment covering the result claim and receiving use. Reassess it when the claim, basis or conditions change.
 
 ### B.2.3:9 - Rationale
 
-A knowledge synthesis may yield a new claim-bearing whole. Establish that conclusion through the whole's construction and identity, then assess its other uses separately.
-
-B.2 is the pattern for whole reidentification; C.2.1 is the pattern for the ClaimGraph/EntityOfConcern/ReferenceScheme constitution relation and episteme identity; publication and source-use patterns contain the defining content for their relations; A.6 episteme-morphism patterns contain the defining content for morphing and retargeting; use A.15.1 for synthesis Work and A.12 for the acting-side split.
+B.2 governs whole reidentification and C.2.1 governs episteme identity. A change in what one can infer under new conditions (:5.2) leaves the old conditional claim intact. Use A.6 for morphing or retargeting and A.12 and A.15.1 for the Systems doing the work.
 
 ### B.2.3:10 - SoTA-Echoing
 
-The distinction between episteme constitution and neighboring relations is an FPF construction. B.2.3 requires C.2.1 constitution. State the synthesis claim within the scope needed for its interpretation and use. Recover evidence relations, currentness qualifications, and maintenance conditions only where the receiving use or a binding rule requires them. Assurance and source use remain neighboring relations.
+FPF distinguishes the ClaimGraph in C.2.1 constitution from its representation, evidence and sources (:4.2). A named consolidation of theories invites the test in :4.1. State the scope of the synthesis and recover currentness, evidence and maintenance conditions as the use or a binding rule requires.
 
-A knowledge body can be represented as related claims, evidence, and sources. The ClaimGraph is a C.2.1 constitution participant. Keep its graph representation, evidence, and sources in the neighboring relations described in B.2.3:4.2; C.2.1 governs episteme identity and B.2 governs whole reidentification.
+For example, the finite base construction in C.40:4.2.3 preserves all attainable selections under given permissions. To infer what remains after a change of permissions in :5.2, we need the distinctions available to the performer at each step. To check the model against an operating platform see B.2.2:4.5–5.2.
 
-Fields and theories can consolidate into named bodies with new scope and organizing principles. B.2.3 treats a named consolidation as a cue to inspect; use C.2.1 for the candidate's constitution and B.2 only for a whole-reidentification question.
-
-A standard, report, model, or dashboard use may concern claim content, a representation, a publication form, or its carrier; its name alone does not decide which. Publication availability, form and carrier distinctions follow E.24.PUB; use E.17 when a reader needs a face of an accepted account.
-
-Source-use claims retain their relations; use A.10 when bounded reliance needs a source-to-use account. Those relations remain separate from the episteme's constitution. The constructed case in B.2.3:5.1 applies these distinctions to a stronger claim about a deployment.
+For publication and reader views use `CC-B2.3-4`. For bounded reliance requiring a source-to-use account use A.10 (:5.1).
 
 ### B.2.3:11 - Relations
 

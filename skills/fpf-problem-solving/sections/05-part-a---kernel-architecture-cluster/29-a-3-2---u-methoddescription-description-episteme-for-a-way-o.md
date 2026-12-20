@@ -87,6 +87,7 @@ Name the receiving use before asking whether this method-description edition is 
 | preparing planned work | A.15.2 is the pattern for the `U.WorkPlan`; a gate, authority, or evaluation claim stays with its own pattern | does this edition state the applicability, preconditions, parameters, bounds, and stops that the plan cites? |
 | enacting or recording dated work | A.15.1 is the pattern for the Work occurrence; its assertion may cite `methodDescriptionRef` when the edition matters | does this edition state the method claims used by that enactment or record? Actual participants and results need their own relations. |
 | comparing, revising, or auditing claim content | C.2.1 identifies each episteme and any persisted comparison or audit result; the concrete evaluation, evidence, or assurance claim stays with its subject pattern | which method claims are preserved, absent, stale, or incompatible for this comparison or audit? |
+| revising the method | A.3.1 §4.5.1 tests what can be derived from the present method. A.3.2.DE §4.1.1 shows how to describe the choices involved. | Can the developer recover which alternatives the method permits and how the author chose among them? Would the proposed change affect the selection? |
 | publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | does this edition preserve the method distinctions needed by this audience or teaching use? |
 
 Name the concrete receiving object and the pattern that defines or tests the current claim about it.
@@ -155,11 +156,13 @@ Across these cases, identifying the claim and described Method allows different 
 
 #### A.3.2:4.7 - Declarative representation boundary
 
-Some method descriptions use declarative representations: constraint sets, graph patterns, state predicates, SQL-like queries, policy rules, e-graphs, monoidal diagrams, or process constraints. Do not translate such representations into an imperative route unless the method claim states an ordered action structure.
+A method description can express a rule declaratively, for example through a set of constraints, a graph pattern, a state predicate, a query or a policy. It may also use an e-graph or a monoidal diagram. Which order of actions, if any, does the rule require? The author of an instruction may choose an order for applying the rule. To claim that the method requires that order, show where the requirement follows from the method description.
 
 Even a representation that runs or is internally consistent may have more than one sound interpretation. If a comparison depends on variables and their bindings, surrounding context, or an e-graph kept across compiler stages, say what counts as equal. Agreement under one such rule does not by itself show whether the Method is the same, whether the claims are equivalent, or whether one episteme edition continued into another.
 
 Use `C.2.P.DR` when a graph path, evidence path, query plan, predicate, checklist, publication face, or neighboring-pattern relation is treated as an action route by its form or layout alone. Recover the direct object or relation and any separate representation use, then check whether the source asserts the proposed order. State an ordered Method or WorkPlan as its own subject assertion with the ordering and conditions its claim defines.
+
+To turn a rule into instructions, identify the choices the rule leaves open and check what the proposed procedure still lets the performer obtain (A.3.2.DE §4.1.1). If the procedure adds a requirement, use A.3.1 §4.7 to decide which method it describes.
 
 #### A.3.2:4.8 - Composite methods and independent method structures
 
@@ -220,7 +223,7 @@ Patient-specific dated enactment is a Work individual admitted under `U.Work`. I
 
 An episteme whose claims state one reusable method may qualify as `U.MethodDescription`; a BPMN or object-centric process model may represent those claims. A diagram can also represent a work plan, event-log model, or independently selected structure, so its notation does not settle the `EntityOfConcern`.
 
-If readers treat the diagram as a route that tokens or workers must follow, compare that reading with the source claim. Keep an ordered sequence only when the method claim states one. When order comes only from layout, use `C.2.P.DR` and stop at the represented graph, constraints, objects, or events.
+If readers treat the diagram as a route that tokens or workers must follow, compare that reading with the source claim. If the sequence comes from the layout alone, use `C.2.P.DR` and stop at the represented graph, constraints, objects or events. To propose a sequence for carrying out the method, apply §4.7.
 
 ### A.3.2:6 - Bias-Annotation
 
@@ -245,7 +248,7 @@ First identify the claim-bearing episteme, the claim it makes, and the Method it
 
 **CC-A3.2-4 (Description not work).** Executable-looking material is not a Work occurrence. For a program run, proof-checking session, solver run, lab run, or clinical application, first recover every performing System's A.13 core, including its obtaining assignment of a separately declared species. Admit Work only after A.15.1 independently identifies the world-side occurrence, enacted Method, temporal extent, and containing System.
 
-Apply F.6 through that same assignment afterward only when precise assignment-bound attribution is claimed; a missing or failed F.6 attribution leaves independently admitted Work intact. Any participant, resource-use, or work-to-referent claim needs its own admitted relation; if none exists, return the corresponding missing-governor result.
+After admitting the Work, apply F.6 through that same assignment only when precise assignment-bound attribution is claimed. A missing or failed F.6 attribution alone leaves independently admitted Work intact. If the finding also undermines a condition for admitting the Work, recheck it under A.15.1 and revisit the claims that rely on it. Any participant, resource-use or work-to-referent claim needs its own admitted relation. If none exists, return the corresponding missing-governor result.
 
 **CC-A3.2-5 (Membership and additional claims).** Method-description membership does not establish WorkPlan membership, a gate decision, permission, approval, external-rule authorization, or an evidence relation. Test each additional claim under its subject pattern. The same episteme may also be a `U.WorkPlan` when it meets A.15.2.
 

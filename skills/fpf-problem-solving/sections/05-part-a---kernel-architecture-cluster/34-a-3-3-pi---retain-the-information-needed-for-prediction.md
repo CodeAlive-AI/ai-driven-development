@@ -8,7 +8,7 @@
 
 Use this pattern when a description of the present leaves a future result unresolved, or when you want to simplify a predictive account without losing an answer that matters. A total can hide components that change at different rates. A current readout can merge situations whose next outcomes have different probabilities. A summary adequate for the next output can lose information needed two steps later.
 
-**First useful move.** Fix the future question, the inputs and the horizon. Try to derive the requested result or a sufficient bound from the retained information. To exhibit a loss, find two admitted situations with the same description and compare their futures under the supplied change rule. If one kilogram of substance A becomes half a kilogram after treatment, while one kilogram of substance B becomes a quarter, the description “one kilogram remains” cannot determine the next total. It can still supply the range from a quarter to half a kilogram.
+**First useful move.** Fix the future question, the horizon and how the inputs are supplied. If an action depends on a later report, use the rule for responding to that report (§4.2.1). Try to derive the requested result or a sufficient bound from the retained information. To exhibit a loss, find two admitted situations with the same description and compare their futures under the supplied change rule. For example, suppose a treatment leaves half the mass of A and a quarter of B. Of one kilogram to be treated, any fraction from zero to one can be A and the rest is B. The total alone lets us predict a range from a quarter to half a kilogram after treatment.
 
 The Method constructs information sufficient for a stated prediction: additional state values, a usable history, a distribution over possible states or a bound that settles the question. Its result can also identify which missing distinction would change the answer. It connects the state, transition and observation contributions recognized by A.3.3.
 
@@ -45,7 +45,7 @@ Name the quantity, event or choice being predicted, the horizon and the inputs o
 
 Recover the rule of change, observation meanings, sampling times and available initial information. Separate uncertainty about the state from uncertainty about the rule or future input. A longer observation history cannot replace an unspecified intervention.
 
-State what the proposed description retains: present readings, model coordinates, past inputs and outputs, derived features or weights over possible states. Where future actions are chosen by a controller, retain the action assumptions needed by the comparison.
+State what the proposed description retains: present readings, model coordinates, past inputs and outputs, derived features or weights over possible states. When a controller will choose an action, identify the rule or family of rules the prediction must cover. Which reports can reach the controller by the time it commits? Include a missing report if that can happen.
 
 #### A.3.3.PI:4.2 - Compare situations merged by the description
 
@@ -58,6 +58,32 @@ A prediction of one selected output at a fixed horizon may need less information
 For a probabilistic model, compare the distributions of the relevant future result under the merged states or histories. The current readout can conceal different next-event probabilities even when the full model is Markov, as :5.2 shows.
 
 One divergent pair refutes sufficiency for a claim covering both cases. Matching a few pairs supports only those comparisons. A general sufficiency claim needs an argument or subject Method covering its stated class; a local counterexample or conditional forecast may already be enough for the present work.
+
+##### A.3.3.PI:4.2.1 - Will the forecast survive a change in how we respond?
+
+Suppose you know how often each action would succeed if chosen in advance. You also know how often each signal arrives. Could two models agree on all these figures yet give different forecasts for a controller that acts on the signal? Start with a response you might change. In which cases would the controller act differently? What would it gain or lose in those cases?
+
+**Predict the result for one rule.** Group the possible histories by what the controller can distinguish when it has to choose. If one state can produce different readings, keep each possible combination with the state (A.3.3.CC §4.3.1). If the subject can change between readings, use A.3.3.TR §4.3.2. In each group, apply the prescribed action to the situations still possible there. Derive the consequences under the model (A.3.3.TR §4). If there is a later choice, form the next groups using the observations that can follow those actions.
+
+For a finite expected result with finitely many groups, take each group of positive probability, multiply its conditional mean by that probability and add the products. Include cases with no signal. Groups of probability zero contribute nothing to this mean. For a guarantee, include every possible case. Ask whether the action works for the entire group and leaves a way to finish in time (C.43 §§4.2–4.3).
+
+**How much must we keep to predict the effects of other rules?** Consider one decision with finitely many possible reports and actions. The controller chooses an action on the basis of a single report. Treat silence by the deadline as a possible report when it can occur. The developer wants to forecast the mean outcome for any new assignment of actions to those reports.
+
+1. Choose a reference rule. Calculate its expected result over all cases.
+2. Change the response to just one report. Calculate the gain or loss in the overall expectation. If you start from the difference in means within the group, multiply by the probability of the report. Keep this change, with its sign, for each alternative at each report.
+3. To evaluate another rule, start with the reference result. For each response that differs, add its signed change.
+
+Why can we add the changes? Each case contributes through just one report. Changing the rule must leave the distribution of circumstances and reports up to the decision unchanged. Given the circumstances, report and selected action, the outcome distribution must be the same whatever actions the rule specifies for other reports. Under these conditions, one reference calculation and three single changes suffice for all eight rules with three reports and two actions each (§5.4).
+
+**How far could two forecasts differ?** Use the same reference rule, reports, available responses, outcome measure and horizon in both models. Subtract the first model’s reference result from the second’s. For each alternative response to a report, take the difference between the two signed changes in the same order. Include zero for keeping the reference response. Add the largest difference at each report to the reference difference. If responses can be chosen separately, these choices define a rule that maximizes the second forecast minus the first. Choosing the smallest differences gives the other extreme. Each report contributes its own term. If both extremes lie within the allowed discrepancy, so does the forecast difference for every rule in this family. For exact agreement both extremes must be zero.
+
+If only some combinations are allowed, these extremes still bound the difference whenever the individual effects are defined and add as above. Check that a rule attaining an extreme is allowed before claiming it can occur. When several responses must share a resource, their combination can change the effects themselves. In that case evaluate the combined arrangement.
+
+**What if the controller can no longer tell some reports apart?** Suppose a new display merges reports and changes nothing else. A controller using only that display must respond alike throughout each merged group. Start with a reference rule it can still use. For each available alternative, add its signed changes over the old reports in the group before comparing alternatives. Taking the best response for each old report separately can give a rule the controller can no longer use.
+
+**When should we return to the observations?** A new rule may change which observations the controller requests, when it commits or which cases reach it. Rebuild the affected histories. Even at the same frequency, a signal can now arrive in different circumstances. Reconsider what you can predict when a new action becomes available. The old calculation covers only the responses whose effects it includes.
+
+Use consequences justified by the model or a suitable comparison. A recorded success rate can reflect which cases were selected for an action (C.28.CM §§4.5–4.6). If a needed effect is unknown, bound it or identify the comparison that could establish it. To check what happened, start from all occasions when a choice fell due. A log triggered by incoming signals can omit every occasion when the controller had to act on silence. Trace what reached the controller in time, what it chose and who, if anyone, changed that choice before execution (A.3.3 §5.1).
 
 #### A.3.3.PI:4.3 - Choose a useful repair by its contribution and cost
 
@@ -171,6 +197,26 @@ After emitting that bit, the next outputs are respectively 1 and 0. The retained
 
 The difference is between knowing one output and carrying information that can be updated for further prediction. A description can be economical and sufficient for a short task. Increasing the horizon changes the information it must supply.
 
+#### A.3.3.PI:5.4 - Example of a rule that uses arrival time
+
+A dispatcher gets one chance to collect a parcel. Two trains arrive at the same time, one at the east station and one at the west station. The van can reach either station in time. It succeeds if it meets the train carrying the parcel. A receiver can report an early pulse, a late pulse or no pulse by dispatch time. Even the late pulse arrives in time for the choice. The dispatcher has only this report to go on. In each of two models the three reports are equally likely. The dispatch rule affects neither the train carrying the parcel nor the signal.
+
+| What the dispatcher knows at dispatch | Station where the parcel arrives in model A | Station where the parcel arrives in model B |
+| --- | --- | --- |
+| Early pulse | West | East |
+| Late pulse | East | West |
+| No pulse by dispatch | East | East |
+
+**Would the old tests expose the difference?** In both models, always sending the van east succeeds on 2/3 of trips and always sending it west succeeds on 1/3. The old rule sends it west on either pulse and east otherwise. It succeeds on 2/3 in both. Each model even permits a perfect rule if you know which model applies.
+
+**Try one change at a time.** Take “always east” as the reference. Switching to west on an early pulse alone adds 1/3 in A and loses 1/3 in B. Switching on a late pulse alone reverses those gains and losses. Switching on silence loses 1/3 in either. We can now see why the old rule concealed the difference. The two changes the old rule makes cancel in both models.
+
+**Which rule shows the largest difference?** Subtract the forecast in A from the forecast in B. The reference difference is zero. Switching to west on the early pulse contributes −2/3, on the late pulse +2/3 and on silence zero. Send the van west on a late pulse and east otherwise. The rule succeeds on every trip in B and on 1/3 of trips in A. Switching on the early pulse alone gives the opposite extreme.
+
+**What could settle the comparison?** Before replacing the receiver, check whether its records link the pulse time to the parcel’s destination on the same trip. A verified early pulse with the parcel arriving at the east station rules out A under the stated assumptions. The count of early pulses alone leaves both models possible.
+
+**Back to choosing what to retain.** Suppose a replacement receiver gives just one reading at dispatch time, “pulse” or “no pulse”, with no other timing clues. The dispatcher must give both pulses the same response. Add the two changes for sending the van west on a pulse. They sum to zero in each model. The forecasts now agree for all four rules the dispatcher can still use. A developer considering a return to timed dispatch will need the separate changes again.
+
 ### A.3.3.PI:6 - Bias-Annotation
 
 The elementary cases use known change rules and small descriptions. A learned or partially known model can require a separate account of law uncertainty, data coverage and approximation error. A small hidden-state example makes probability updating easy to inspect; larger state spaces can require approximate filtering or bounds.
@@ -181,7 +227,7 @@ Observability and useful predictability can also diverge. Identifying every hidd
 
 - **CC-A3.3.PI-1 - Future question.** The output, event or decision, horizon and consequential input assumptions are recoverable.
 - **CC-A3.3.PI-2 - Retained information.** The description identifies the state values, observations, history, features or weights used in the prediction.
-- **CC-A3.3.PI-3 - Lost distinction.** The comparison keeps the rule and inputs fixed and identifies whether merged situations can change the requested result.
+- **CC-A3.3.PI-3 - Lost distinction.** Compare merged situations under the same change law and input conditions. For a response rule, keep the rule fixed and derive its actions from each history. When claiming that the description supports a family of rules, cover the changes the family allows.
 - **CC-A3.3.PI-4 - Usable construction.** The additional state, recurrence, uncertainty propagation or weaker answer supplies the claimed prediction or identifies what remains unresolved.
 - **CC-A3.3.PI-5 - Probabilistic account.** A probability claim supplies the initial, transition and observation assumptions it uses.
 - **CC-A3.3.PI-6 - Scope and error.** A sufficiency or performance claim is supported over its stated cases and horizon, with consequential observation and approximation error accounted for.
@@ -226,6 +272,8 @@ Compare the alternatives for the same law, observations, inputs, horizon and dec
 **Finite-chain forecasts and averages.** [Cambridge's Markov Chains notes, §§9-10](https://www.statslab.cam.ac.uk/~rrw1/markov/M.pdf) distinguish distribution convergence and ergodic averages. Sections :4.5 and :5.2 preserve their different questions. The three-state matrix, histories and threshold comparison are authored. Stationary initial weights are used only where stated; the positive finite chain supports the illustrated long-run average.
 
 **Prediction at the intended horizon.** De Jong, Breschi, Schoukens and Lazar's [Koopman Data-Driven Predictive Control with Robust Stability and Recursive Feasibility Guarantees](https://arxiv.org/html/2405.01292v1) constructs multi-step predictors from past inputs and outputs and addresses errors from iterated approximate one-step dynamics. Sections :4.4-:4.5 compare the predictor at its intended horizon and input policy. The paper's controller guarantees require its specialized construction; the present Method adopts the comparison question.
+
+**Which changes of policy matter?** In [*The Value Equivalence Principle for Model-Based Reinforcement Learning*, Definition 1 and Proposition 1](https://arxiv.org/pdf/2011.03506#page=3), Grimm and colleagues compare models by their updates at each state for specified policies and value functions. In [*Proper Value Equivalence*, Definition 1](https://arxiv.org/pdf/2106.10316#page=3), they compare the values of policies at each state. Agreement on an average over trips for each fixed action in §5.4 is weaker. It can conceal the differences between reports that guide the choice. In [*Policy Learning with Observational Data*, equation (5)](https://arxiv.org/pdf/1702.02896#page=6), Athey and Wager compare a binary assignment policy with a fixed alternative using expected differences in outcomes. Section 4.2.1 uses that comparison to find both extreme differences between two forecasts for a single decision with given effects. It leaves estimation from past work to a separate causal and statistical analysis.
 
 Reconsider the construction when another description or estimator answers the same question under the same available observations, reader preparation and acceptable error at lower cost, or when a changed law, input policy or consequential prediction failure exposes a distinction it lost. Delay reconstruction, observability, filtering, system identification and model reduction then supply alternative constructions.
 

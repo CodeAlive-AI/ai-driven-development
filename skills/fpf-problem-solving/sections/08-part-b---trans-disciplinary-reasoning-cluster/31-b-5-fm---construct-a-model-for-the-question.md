@@ -40,11 +40,9 @@ State what alternatives the answer should distinguish: whether an intervention c
 
 Start from the rule, observations or arrangement that bear on the question. Inspect a small instance when it can expose a consequential difference. Describe the supplied facts and the account you propose. If the construction reveals a better question, ask what its answer would contribute to the investigation already in hand.
 
-If the participant cannot express what differs or matters, B.5.EA helps articulate that contribution before model construction. Return here when the resulting distinction permits a question or contrast; do not require this preliminary work when the contrast is usable.
+Use B.5.EA to articulate a contrast you cannot yet express. If the account is clear but you cannot see what to ask, try :4.2.1.
 
-When the account is clear but leaves you unsure which question matters, the scheme comparison in :4.2.1 can expose a useful distinction. A discovered question may have an adequate answer; use it without requiring a larger model.
-
-Determine what the recipient needs from you. An existing answer may settle a decision. A request for a model they can use under changed conditions also needs the participants, relations and limits that let them derive the new consequence. Where the question is fixed, retain any newly discovered question for the work it can inform and return to the one commissioned. C.11.DUA helps when obtaining more information or refining a model competes with acting on a sufficient answer.
+An existing answer may settle the decision. To derive another answer under changed conditions the recipient may need the participants, relations and limits of the model. If the question is fixed, keep a newly discovered question for later and return to the one commissioned. C.11.DUA helps decide whether to develop the model further.
 
 #### B.5.FM:4.2 - Choose the participants and distinctions
 
@@ -52,9 +50,11 @@ Follow what can be transformed, exchanged, combined, constrained or observed. Pr
 
 When the choice of scale is yours, start with what the recipient has to judge. Hold a part fixed and vary how the whole uses it, or hold a reported total fixed and vary the arrangement that produces it. Follow the constituents whose variation could change the answer or its explanation. Determine what counts as a constituent for each kind involved. A proposed Method has operations, a particular job has performances, and the evidence for what happened may come from a record of that job. Connect them where the question requires it. C.39.SA:4 develops this choice.
 
-Try treating some of the remaining situations alike. If they require different answers, different grounds the recipient must explain, or actions that cannot be chosen on the available information, recover the lost distinction. If the order asks for one workable choice, a choice shown to work in every situation left open can suffice even when other choices differ. An object can need several quantities, and several objects can sometimes be represented together.
+Try treating situations alike. Recover a distinction if they require different answers or grounds, or if you can no longer choose how to act. If one workable choice will do, establish that it works throughout the group. C.16 helps relate the quantity of interest to an observation.
 
-For a question about permitted continuations, A.3.3 helps construct a sufficient state description. For an observation, C.16 helps connect the quantity of interest to what the observation reports.
+**When building a method one operation at a time**, what must you remember to offer exactly the legal continuations? For deterministic steps on a finite set of configurations, group configurations by the operations allowed next. Include the option to stop if its legality matters. Split a group whenever the same operation leads to different groups. Repeat until no further split occurs. Each split increases the number of groups. At the end the current group determines the permitted operations and the next group for each choice. By induction this holds at every later step. A.3.3:4.4.1 treats the broader question of sufficient state.
+
+If the configurations are given implicitly, even writing that table may be prohibitive. Try a proposed summary instead. Can two reachable configurations with that summary permit different next operations, or can a common operation give different next summaries? One such difference calls for a split or a different update. A proof excluding both kinds of difference establishes sufficiency by the same induction. You may already know a workable summary without knowing the smallest one.
 
 ##### B.5.FM:4.2.1 - Let a conceptual scheme expose a useful question
 
@@ -76,7 +76,7 @@ An empty position in a diagram establishes none of these outcomes by itself. If 
 
 Compare plausible answers when that cheaply reveals what is at stake. A difference that changes the continuation gives a reason to inquire. Use the decision criterion the work requires. For a guarantee, a rule or a bound may establish that one action works in every admissible situation. When the recipient can observe a condition before acting, assess the resulting choices together. For a decision based on risk or expected outcome, apply the agreed measure. If the choice is still open, formulate what would help in the participant's working language: a condition, construction, distinction or bound. The benefit can concern a later inquiry or a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
 
-Use the resulting answer or continue constructing the model it needs. A subject specialist or AI can supply a relation, correspondence or calculation; the required knowledge and access depend on that contribution.
+Use the answer or continue constructing the model it needs. A specialist or AI may supply the relation, the correspondence or just the calculation.
 
 #### B.5.FM:4.3 - Build relations that can produce a consequence
 
@@ -84,9 +84,7 @@ Use subject knowledge to propose how the selected participants interact or which
 
 When the question is causal and the proposed mechanisms need to be expressed as comparable models, use C.28.CM to construct and challenge those models. Keep the outcome and time horizon comparable across the accounts, together with any intervention being considered. Make the variables, mechanisms, assumptions and material alternative influences explicit. Return each model with its useful consequence or the premise needed to derive one; continue with inference and criticism in :4.4–4.5.
 
-An annotated sketch or ordinary explanation may suffice. Use a supplied or readily constructed model when it supports the needed inference.
-
-Starting material can come from more than one source. A known model may need to be altered before it becomes a useful analogy. Recover the corresponding participants and relations, then examine the changes needed in the situation. The construction can improve both the proposed model and the understanding of what it represents.
+Who supplied the model? Follow a consequential relation back through the calculation. Which participants did you select, which did the tool already group together, and whose rule linked them? Recover where the rule was chosen, built into the tool and actually used. Who can now change it? When adapting another model by analogy, check the correspondence again after changing the relation.
 
 Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. If two classes of formal objects permit different extensions, their counts must remain distinguishable until the extension is performed.
 
@@ -110,13 +108,9 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Use what the model supports: make a design choice, reject an option, construct an object, specify a calculation, select an observation or revise the question.
+Try the proposed use. For example, sufficient average delivery can settle a capacity question. Continuous supply also depends on delivery times, consumption and available stock. Keep the supported answer and identify what else the action requires.
 
-Try the proposed use of that consequence. For example, sufficient average delivery can settle a capacity question; continuous supply also depends on delivery times, consumption and available stock. If the intended action needs such a further relation or condition, keep the supported answer and identify the missing contribution. Supply the assumptions another contributor needs to use the result.
-
-Name a missing contribution by the result it must provide. For example, ask which heat-transfer path a proposed change affects, which state distinguishes two continuations, or which operation produces the needed formal object. A.15.9 helps obtain that contribution from another practice.
-
-Keep an explanatory trace when later use or collaboration requires it. A new model-building move can also become material for C.39's method development and C.36.RP's shared-method renewal when that further work is needed.
+Ask for the missing contribution by its effect on the inference. Which heat path would change? Which state distinguishes two continuations? A.15.9 helps obtain that contribution from another practice. For later development, keep the assumptions and the reasoning behind the model choice (C.39, C.36.RP).
 
 ### B.5.FM:5 - Archetypal Grounding
 
@@ -156,11 +150,9 @@ Allowing ambient air to reach the gas space changes the model: gas pressure can 
 
 #### B.5.FM:5.3 - Construct classes that permit a counting inference
 
-We need counts of binary strings at several lengths under a rule that forbids consecutive 1s. Use length four as a small case. The question supplies symbols and a restriction, but no recurrence.
+How many binary strings of each length avoid consecutive 1s? We have a restriction but no recurrence.
 
-Start with short valid prefixes and examine their allowed next symbols. A prefix ending in 1 may receive only 0. A prefix ending in 0 may receive either symbol; the empty prefix has the same two permissions. Group prefixes by those extension permissions.
-
-Let r_n count valid length-n prefixes that are empty or end in 0; let b_n count those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1:
+Let r_n count valid length-n prefixes that are empty or end in 0 and b_n those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1. The appended symbol determines the new group. Deleting it recovers a unique predecessor, so each extension counts once.
 
 ```text
 r_0 = 1, b_0 = 0
@@ -170,9 +162,11 @@ b_(n+1) = r_n
 
 The pairs for lengths 1 through 4 are (1,1), (2,1), (3,2), (5,3). There are eight valid strings of length four.
 
-The inference works because each extension produces a distinct string, deleting its final symbol recovers its unique predecessor, and the two resulting classes exhaust the permitted cases. The total alone does not tell how many prefixes permit appending 1; keeping the two classes makes that operation possible.
+Suppose a service supplied just the totals. Even the totals at **all** lengths would fit a ban on consecutive 0s, by interchanging 0 and 1. Yet after the prefix `1` the two rules offer different choices. To build a generator, recover the rule or its labelled transitions. If you computed the totals from a supplied table, look at how its author selected the classes.
 
-If the restriction changes to “no three consecutive 1s”, the same grouping loses a needed distinction. Separate prefixes with zero, one or two trailing 1s and reconstruct the permitted transitions. This change identifies what the state must retain; the subsequent recurrence or program is a further computational contribution.
+Now allow runs of up to two 1s. The empty prefix and `1` now both permit either symbol. Append 1 to each. Only the first result permits another 1. The split in :4.2 reaches back one step. We must also open the old generator to the prefix `11`. Reclassifying its old outputs cannot supply it.
+
+For any positive integer run limit m, keep the trailing run length j. A 0 resets j to zero. Offer 1 only for j < m and increase j by one. This generates exactly the allowed strings. For i < j, appending `m − j + 1` ones is legal after a run of length i and forbidden after j. Thus m + 1 states suffice and are necessary for a deterministic generator that offers every legal choice from its state alone.
 
 #### B.5.FM:5.4 - Find the limiting relation in a workshop plan
 

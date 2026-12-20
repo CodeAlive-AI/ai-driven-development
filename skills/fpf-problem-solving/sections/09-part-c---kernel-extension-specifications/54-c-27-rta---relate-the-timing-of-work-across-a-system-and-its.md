@@ -81,6 +81,8 @@ For your own earlier reasoning, first ask which question you are answering. To e
 
 **What must I distinguish by then?** For a guarantee, start with the evidence the participant can still use at a choice (§4.3). Can the participant make one choice in time that works for **all the cases still indistinguishable to them** and leaves a way to finish? After that choice, repeat the inquiry for every possible next observation, including no report where that is possible. Keep the effects of earlier choices on what can be observed. Check that the participant can find and apply the rule in time (C.43:4.2). Planning separately for each completed history can give them advance knowledge of the outcome.
 
+**How far must I look ahead?** For a bounded job, work back from acceptable finishes. Keep a choice if every observation it can leave permits a continuation already secured. Reuse the result for an earlier history only where the same choices, resources, local observations and future possibilities apply. If information is lost, check a common continuation for the cases now indistinguishable. For a continuing service, establish an initial condition and show how one service cycle preserves it under the admitted arrivals. Can an individual job still wait forever? To promise completion, also bound its wait or show how a remaining count must decrease (C.43:4.2).
+
 **If you cannot find a way, check feasibility and access separately.** Suppose you knew in advance which case would occur. Keep the actual means, authority and durations. If even then the action would come too late, change the means, timing or intended effect. A plan for each known case establishes only that much. Restore the limits on what each participant can know.
 
 - **One participant chooses.** Look for cases that still look alike at the choice but admit no common action with suitable continuations. Even if every pair shares an action, the whole group may share none. Which observation would divide the group so that each resulting group permits a common choice?
@@ -91,6 +93,34 @@ If a distinction is missing, who can obtain, recognize and use it soon enough? I
 If the task allows risk, compare the consequences of the alternatives under uncertainty (C.11). Include the cost of a mistaken forecast. To decide how much evidence to obtain before advising someone, use C.11.DUA.
 
 **Look forward again.** Start before the distinguishing observation. Can someone actually arrange it then, with the capability available at that point? Follow the result through each recipient to the effect in use. A capability due to be developed later cannot justify the first step that would create it. If a missing capability is the difficulty, work on the creator or the method (C.39).
+
+**When a method changes during use,** follow one item through the affected operations. When does each participant settle which rule applies to it? For example, an author starts checking references as the editor stops. Who checks a manuscript that the author cleared yesterday and will submit tomorrow? Count from the decision that put it under the old rule. C.40:4.2.1 derives how long to keep a check that someone else takes over.
+
+##### C.27.RTA:4.4.1 - How long can we still wait for a report?
+
+**Start with the action you can still take without the next report.** What must hold until it takes effect? How late can you start? A report may let you wait longer. Count it from the first time this participant can actually use it, including any work of interpretation. If it never comes, what will bring the earlier decision back to attention?
+
+For example, suppose an error must remain at or below `B` and can change at most `L` units per unit of time, with `L > 0` ([C.27 §3.5](52-c-27---temporal-claim-adequacy-state-readings-temporal-trend.md#c2735---did-the-limit-hold-between-readings)). A reading at `s` with upper end `u ≤ B` supports the limit up to `D = s + (B − u)/L`. Suppose the report first becomes usable at `r ≥ s`. A stop takes `a` time units from commitment to effect. The same bound on change holds until the stop takes effect. When can this report alone establish that the limit will hold from commitment through stopping?
+
+`r ≤ time of commitment ≤ D − a.`
+
+The whole interval can disappear in transit. Count equality only where the evidence can be used and the effect achieved at the respective boundaries. Check available command times, resources and authority. To claim continuous compliance since an earlier start, check the elapsed part separately.
+
+**Which report matters?** From the finite set of reports usable at the choice, take the latest `D` among those with their own `u ≤ B`. If there are none, these reports give no such guarantee. A precise older reading may reach further than a newer one. With compatible readings, the rate bound and no other information about the curve, this is exact. Beyond that time every available upper bound exceeds the limit and the upper curve in C.27 §3.5 attains their minimum. If silence itself reveals something, include it first (§4.3). If stopping changes the possible rates, derive the bound for that operation.
+
+**How many reports must you keep?** To show from the record that the operator could always justify the time needed to stop, mark the intervals above. For a claim about the process alone, mark both sides of each measurement as in C.27 §3.5. Keep only the period or slots at issue.
+
+For either question, start at the left end of the period. Among intervals covering it keep one reaching furthest right. From the end you reached, repeat until you finish or cannot extend. For separate decision slots, restart at the first uncovered slot. This takes the fewest reports when each costs the same and each contributes one fixed closed interval. At each step an interval in an optimal completion must extend the covered stretch. Replace it with the one chosen here. Earlier decisions are already covered and the replacement reaches at least as far.
+
+To withstand any `k` individual report losses require `k + 1` covers per position ([C.29.1 §4.4.2](59-c-29-1---mathematical-result-transfer.md#c291442---how-far-should-i-count-if-results-can-be-withdrawn)). Drop empty intervals. If no interval can cover the next position, the record is insufficient. This counts records for the specified inference. Count each report only for what it can establish on its own. If the bound used other reports, would it still be available in time? Check that the survivors keep their meaning and their times of use. A shared failure can remove more than one. Review the design separately before dropping actual observations.
+
+**Return to the printer in C.27 §3.5.** At second zero the operator knows the reading of 6. It covers through second 4. A stop takes one second, so the operator must commit by second 3 unless something extends the cover. The reading of 8 at second 6 on a run that continued can establish afterwards that the whole six seconds met the limit. It cannot justify waiting at second 3.
+
+Now suppose the team developing the inspection method adds a reading at second 2. If it gives 4, it covers through second 8. Usable at second 3, it lets the operator postpone the stop until second 7. Usable just after second 3, it misses that choice. The team can move the measurement earlier, shorten the transfer or put the decision where the reading is available. Recalculate the reach of any changed reading.
+
+**Make the choice executable.** For instance, the operator can arm a timer at the start to issue the stop at second 3. Postpone it only if a consistent report extends the cover and the timer can accept the change in time. If the two operations coincide, which takes precedence? A missing report leaves the stop in place. A contradiction calls the bound itself into question. Verify the timer, the actual braking and the protection achieved.
+
+**What can a successor reuse?** Start from the choices, including those with no message. Which reading applied when? Who could use it, on what grounds and when? Which decision actually followed? Try changing the delay. Which choices would the same reports still support? If the limit changes, a pass mark can hide the difference between two readings. Even the exact peak for the run can settle a revised verdict while leaving the earlier choice open. Who can change what the instrument sends before the originals disappear? Check the handover on a run already in progress (§4.4). Who chose the rule, who computed the bound and which report influenced the command ([C.26.2 §4.3.1](50-c-26-2---enacted-distributed-state-evidence.md#c262431---did-the-next-participant-use-the-result))? A revised rule may stop the press before the next measurement. At that first difference derive the new observations and later choices under the revised work. The old record may lack an entire trial. To test the new rule, arrange a way of observing that branch or give a model for it.
 
 #### C.27.RTA:4.5 - Decide what to prepare and what to remember
 
@@ -140,7 +170,7 @@ Knowing the outcome can make an earlier clue appear decisive. Where possible, re
 ### C.27.RTA:7 - Conformance Checklist
 
 1. Which work and which participant does each time concern? Where does the point of reference change?
-2. What had happened, what was accessible, what was understood and what was learned later?
+2. What had happened, what was accessible, what was understood and what was learned later? If a reading supported waiting, how far did it reach after allowing for the time to act?
 3. For each relevant opportunity, what choice was feasible on the evidence then available? What supports its reach across the possible cases? If the participants decide separately, can their rules work together in every case?
 4. What will bring the participant back in time, what should be recovered and what would end or revise that intention?
 5. If a prediction matters, how could you distinguish its contribution from a fixed response to the command? What changes in preparation or in the response to the same feedback? What changes after a surprise?

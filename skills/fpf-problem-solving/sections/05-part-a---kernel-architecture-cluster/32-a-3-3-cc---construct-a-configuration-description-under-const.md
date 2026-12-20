@@ -12,7 +12,7 @@ Use this pattern when you need to describe how participants can be arranged, but
 
 The Method constructs an interpretable description of configurations: the retained arrangement or combination of participant values, expressed through variables and constraints. It can return an equation, a parametrization, a finite set or another usable representation. The arrangement being modeled and its description remain distinct. The examples assume elementary algebra and, for the linkage, the ordinary meaning of sine and cosine; the Solution explains the representation choices.
 
-The practical gain is a basis for finding, comparing or rejecting configurations and for constructing a later model of change. If an available description already supplies the combinations and distinctions the question needs, use it directly. A prediction additionally needs the state information and law addressed by A.3.3.
+The practical gain is a basis for finding, comparing or rejecting configurations and for constructing a later model of change. If an available description already supplies the combinations and distinctions the question needs, use it directly. If the question is which readings will let an operator choose an action, test the possible combinations of configuration and readings (§4.3.1). A prediction additionally needs the state information and law addressed by A.3.3.
 
 ### A.3.3.CC:2 - Problem
 
@@ -74,6 +74,26 @@ For a parametrization, establish the coverage its use needs. If the task claims 
 Keep redundant coordinates when they preserve useful structure or avoid a difficult elimination. If the task instead uses a local count of freely variable coordinates, establish independence and regularity of the active equality constraints before subtracting their number. A count alone supplies neither a parametrization nor its global coverage.
 
 When replacing one representation with another, reconstruct the participant values and compare the receiving result. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. Group configurations as equivalent only when every member gives the same required answer and the required operations preserve that grouping. This mathematical construction is called a quotient. For an operation on the groups, check that choosing another member of the same group gives an equivalent result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
+
+##### A.3.3.CC:4.3.1 - Which readings would let us act without knowing the whole configuration?
+
+A designer can describe a configuration more precisely than the operator can observe it. Before choosing what to measure, ask what the operator must be able to decide. To find an action that will work, the operator may need only part of what you used to describe the configuration.
+
+**What could the operator actually see?** Start with one configuration. Which combinations of readings could reach the operator together by the time of the choice? For a small explicit table, make one row for each possible combination with that configuration. Each row describes one case. Include a missing reading where a device can fall silent. Before combining separate lists of readings, establish which combinations can actually occur. For example, can two devices fall silent together? Repeat for the other configurations. Record what else the operator will know in each case.
+
+**Test the proposed observations.** Group the rows by the readings you propose to supply and what else the operator will know at the choice. For each case, find which actions would achieve the required result in time. In each group look for an action common to every case. If each group has one, choose one such action per group (C.43 §4.2). This test assumes one choice, freedom to assign a response separately to each group and enough time to carry it out.
+
+**What if the readings vary continuously?** Start with a proposed response rule that the operator can carry out. Could a reachable reading lead it to choose an action that fails in some compatible configuration? A bound on the effect throughout a range of readings can settle that range at once (B.5.MPC:5.1). An actual counterexample defeats this rule. To exclude any response at one reading, rule out every available action there. For the full guarantee, check how the rule covers boundaries and missing signals.
+
+**Why keep several cases for one configuration?** Different readings can put it in different groups. The operator can respond differently to each reading. Joining groups just because they share a possible configuration can hide a working rule. Conversely, treating all the readings possible in one configuration as if they arrived together can credit the operator with information that no single observation supplies.
+
+**Choose what to measure.** Suppose there are finitely many cases, measurements and actions. You must select the measurements in advance. Check that dropping a measurement only hides its result. The other readings, the possible configurations, and the actions and their effects must remain the same. If even one case on its own has no workable action, change the means of acting or revisit the requirement first.
+
+1. Try a selection. If each group has a common action, you have a working rule. Otherwise take a group with no common action. For each action in turn, keep one case in that group where it would fail. A single case may rule out several. Even on this smaller set, no single action works.
+2. Which measurements give different readings somewhere among the cases you kept? Every successful selection must include at least one of those measurements. If none differs, even all the measurements together would leave the conflict.
+3. Try a selection that meets every such requirement found so far. Regroup the cases and test again. C.39 §4.3.4.2 shows how to use those requirements to find a least-cost selection when the costs are known.
+
+**Why this works.** Each case specifies one result for every proposed measurement. If the selected readings were identical throughout the cases you kept, the operator would have to give one response where none works. The designer can reason with the whole row. The operator has to succeed with the selected readings and whatever else is already known. If the choice of measurements changes the situation, or readings describe different times, construct the changes under A.3.3.TR §4.3.2.
 
 #### A.3.3.CC:4.4 - Obtain the configuration result the question needs
 
@@ -141,6 +161,16 @@ so `sin(theta) xdot - cos(theta) ydot = 0`. At theta = 0 the rear reference poin
 
 This equation constrains a velocity at a configuration. It does not impose a fixed y coordinate: a stationary car at another y satisfies the same velocity condition with v = 0. Whether a car can reach a selected parking position from its current one also depends on steering, obstacles and an allowed sequence of motions. Preserve those as a planning question instead of deleting the position from the configuration description.
 
+#### A.3.3.CC:5.5 - Example of choosing which indicators to consult
+
+A dispatcher must send one job to a station that can accept it. Exactly one of three stations A, B and C is busy. Either free station can accept the job. Each indicator reports whether its own station is busy or free. At most one of the three indicators can be silent. Any of them can be silent regardless of which station is busy. All readings refer to the dispatch instant, and the dispatcher has no other information.
+
+**Would one indicator suffice?** Suppose the dispatcher consults only the indicator at station A. If it is silent, any of the three stations could be busy. Keep the three cases, one ruling out each destination. Any two cases leave a common destination. All three together leave none.
+
+**Which other reading can help?** In these three cases B and C must both report. Either reading varies among the cases. Try A and B. Check the whole selection again, including cases where B is silent. At least one reply arrives. Take the first available reply in station order. If that station is free, send the job there. If it is busy, either other station can accept the job. The same argument against A alone applies to any single indicator. Two suffice and one cannot guarantee acceptance.
+
+**Back to the configuration constraints.** Combining the two lists of possible readings without their shared restriction would allow both indicators to be silent together. In a plant where that can happen with any station busy, two indicators would indeed be insufficient. Before using the rule, establish what prevents that joint loss and whether the readings describe the stations at the required time (A.3.3.TR §5.5).
+
 ### A.3.3.CC:6 - Bias-Annotation
 
 A familiar coordinate system can make its convenient operations look like properties of the subject. The centre-only containment test in :5.3 demonstrates the loss: the representation retained a point while the fitting question concerned an extended body. Recover the modeled participants and required distinctions before transferring the result.
@@ -158,6 +188,7 @@ Make the interpretation recoverable to the next participant, including when a co
 - Can the receiving operation obtain its required tuple, set, range or conditional impossibility from the description? Is an unfinished search reported as unfinished?
 - Are restrictions on configurations distinguished from any rate or transition conditions used?
 - When the question changes, are newly relevant quantities, identities or order retained?
+- For a guaranteed choice, could the operator take one workable action in every case that still fits the readings and other information available at the time?
 - Is support for physical reliance supplied to the extent that the decision needs, with further inquiry chosen by its possible effect on that decision?
 
 ### A.3.3.CC:8 - Common Anti-Patterns and How to Avoid Them
@@ -194,6 +225,8 @@ Lynch and Park's [Modern Robotics, section 2.3.2](https://modernrobotics.northwe
 **How does physical extent enter a computational configuration?** LaValle's [Planning Algorithms, chapter 4, introduction and sections 4.2-4.3](https://lavalle.pl/planning/ch4.pdf), constructs robot configurations, transformations and collision sets. Compared with checking a reference point alone, testing the transformed body's intersection with obstacles preserves the extent that the fitting question needs. Sections :4.1-:4.2 and :5.3 adopt that connection and the need to state contact conditions. The one-dimensional containment calculation is an authored reduced case. Path planning and collision algorithms retain their own assumptions and costs.
 
 **When should a finite constraint set be solved by enumeration?** Poole and Mackworth's [Artificial Intelligence: Foundations of Computational Agents, third edition, section 4.1](https://artint.info/3e/html/ArtInt3e.Ch4.S1.html) makes variables, value domains, assignments and constraints explicit. Their [section 4.2](https://artint.info/3e/html/ArtInt3e.Ch4.S2.html) compares complete-assignment testing with search that rejects a partial assignment once a relevant constraint fails. Sections :4.2-:4.4 adopt those operational forms. For the two-buffer case, nine combinations make full enumeration inexpensive; a large product calls for a solving Method that exploits its constraints. Early rejection saves search without changing the satisfying set; the remaining search can still be costly.
+
+**Which readings are needed for one choice?** Azad, Chikalov, Moshkov and Zielosko, [*Tests for Decision Tables with Many-Valued Decisions—Comparative Study*, pp. 272–273](https://annals-csis.org/proceedings/2012/pliks/140.pdf#page=2), allow several acceptable decisions per row. For an exact test, the selected columns must split every minimal collection of rows without a common decision. Section 4.3.1 first constructs the rows from the possible combinations of configuration and readings. For this test a conflict can supply a requirement even before it is minimal. The procedure in C.39 §4.3.4.2 can use conflicts as they arise, as in the [implicit hitting set method of Chandrasekaran and colleagues, §2.1](https://arxiv.org/pdf/1102.1472#page=5). The fewest readings, the least costly selection and the quickest sequence of requests can be different design questions.
 
 Together these sources supply complementary ways to construct a configuration description. Reconsider the representation when the needed operation, configuration coverage, contact condition, participant distinctions or computational budget changes. A faster solver cannot recover a physical distinction omitted from its input.
 

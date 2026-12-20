@@ -265,7 +265,7 @@ The note records only the local function-flow-module alignment and boundary. Its
 
 #### A.6.F:4.7 - Composability and compositionality
 
-Composability and quality compositionality are separate claims. If the text says parts can be assembled, keep that as a structure or use claim. If it says a quality of the whole follows from parts, assign the quality-composition claim to `C.25` and the direct characteristic, measurement, or quality pattern governing that claim:
+**Can we assemble the parts?** Establish the structure or use claim. **What follows for the whole’s performance?** Identify the whole, what you will measure and how its parts interact. Use the applicable claim forms. For example, the two readings below require different grounds.
 
 ```text
 Composability:
@@ -277,16 +277,16 @@ Composability:
   reusableDeclarationUse?: one compatible RelationSignature and its declaration-local SlotSpecs, only when the receiving typed use needs them
   subjectPatternApplicationRefs: A.6.M for `ModuleInterfaceClaim`; C.2.1 for its claim-bearing episteme; A.6.RCD when a reusable direct relation is needed but absent; A.6.REL only after the direct relation is admitted and the receiving use needs explicit occurrence identity; A.6.0 and A.6.5 only for the reusable declaration
 Quality compositionality:
-  exactGovernedObjectOrClaim: the affected Q-Bundle and the structural-characteristic, causal-hypothesis, or evidence-relation claim that this use relies on
+  exactGovernedObjectOrClaim: the quality claim about one Characteristic or a Q-Bundle (C.25 §4.1) and the structural-characteristic, causal-hypothesis or evidence-relation claim it relies on
   directRelationPredicateUse?: the predicate supplied by the applicable subject pattern and its actual participants, only when that relation is current
   relationalAssertionUse?: the C.2.1 episteme and its affirmative, negative, or modal quality or evidence claim when that assertion is current
   subjectPatternApplicationRefs: C.25; A.17 and A.18 for Characteristic and Scale questions; C.16 for measurement; C.16.Q for unresolved quality wording; A.10 when the source-to-use account is implicit or must remain replayable
 Non-admissible:
   successful assembly is not quality propagation
 ```
-Compositional formalisms may express composition structures and view or model relations. They do not make safety, latency, reliability, or another quality propagate automatically.
+For example, two tests fit on the same stand. Does preparing it once serve both? Establish what the second test needs and what the first leaves in place. If the tests run back to back and interact only through shared setup, subtract the setup time saved from the sum of their separate times (B.1.5.RS §4.3).
 
-A.6.F defines no separate quality-composition record. Use the claim form supplied by the applicable subject pattern. A composite family uses the C.25 Q-Bundle with its bearer and declared measures. Include scope, a qualification window, mechanisms, status, or evidence when that value changes the quality claim or receiving action. A single Characteristic and its Scale follow A.17 and A.18; use C.16 for a measurement question and C.16.Q when quality wording still needs repair. Keep a causal inference with its causal pattern. Use A.10 when the source-to-use account is implicit or must remain replayable. If a required value cannot be established, keep the dependent quality-composition claim unresolved rather than filling an A.6.F-only schema.
+A composition model needs a rule for deriving a quality such as latency, reliability or safety. Use the subject pattern’s claim form. Give the bearer and declared measures, adding scope, qualification window, mechanisms, status or evidence where they affect the claim or its use. Keep causal inference with its causal pattern. A missing premise leaves the dependent conclusion open.
 
 #### A.6.F:4.8 - Worked slices
 

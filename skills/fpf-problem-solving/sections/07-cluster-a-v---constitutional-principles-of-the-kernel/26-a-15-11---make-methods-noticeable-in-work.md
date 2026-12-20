@@ -6,17 +6,17 @@
 
 ### A.15.11:1 - Problem frame
 
-Use this pattern when a useful way of working repeatedly goes unused because the intended practitioner does not recognize an occasion for it. The practitioner may be a person or another capable System. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
+Use this pattern when a practitioner keeps missing an occasion for a useful method. A person or another capable System can also benefit from considering a new method while the current one still works.
 
 A colleague can know how to compare alternatives yet estimate a proposed addition without asking whether it is worth making. An assistant can retrieve an applicable method when asked while never offering it at the moment it would help. A learner can recognize a difficulty after a teacher points it out but overlook it during the whole task.
 
-The subject is the arrangement that brings a potentially useful method into consideration during work. It connects an occasion, a recognizable relation to the work, and access to the needed operation. A cue is something encountered that makes that relation available: a question in a working document, a contrasting case, a colleague's agreed intervention or an event in a tool.
+Arrange for the practitioner to encounter a cue that shows why a method could help. Make the operation reachable then. A question in a working document, a contrasting case, a colleague’s agreed intervention or an event in a tool can serve as a cue.
 
-The first useful result is a method considered at the point where it could help, followed by use, a named unresolved condition or dismissal. Someone arranging the opportunity needs a method that may help, or a question about a missed opportunity. The recipient need not already have diagnosed the omission.
+Start with a promising method or a question about a missed opportunity. The recipient may be unaware of the omission. Aim for timely consideration followed by use, identification of an unresolved condition or dismissal.
 
-When no useful method or meaningful question has yet been identified, B.5.PI helps bring ongoing work into inquiry. Arranging a reminder for a known method does not supply that preceding contribution. The cue arranged here can make that inquiry method available at an ordinary handover or demonstration, without anticipating the difficulty it may reveal. If the performer already intended to act on a particular occasion, use A.15.8:4.2.1 to check whether remembering needs support. Recognizing the relevance of a method can also be a discovery on the spot.
+If you have neither method nor question, use B.5.PI to open an inquiry. You can arrange an encounter with that method at a handover or demonstration before anyone knows what difficulty it might reveal. If the performer already intended to act on this occasion, check for a need to support remembering (A.15.8:4.2.1). They might also discover a use on the spot.
 
-If the useful method is already being considered, continue with selection or application. If its description cannot be obtained, repair access. If the performer recognizes the need but cannot perform the operation, obtain that contribution or develop the capability. More reminders alone do not supply it.
+Already considering the method? Proceed to selection or application. If its description is out of reach, repair access. If the performer sees the need but cannot act, obtain the missing contribution or develop the capability.
 
 ### A.15.11:2 - Problem
 
@@ -39,23 +39,23 @@ Prompting creates its own problem. Frequent recommendations interrupt work, cons
 
 ### A.15.11:4 - Solution
 
-Connect a possible contribution with an occasion already present in the work. Make the relation understandable and the operation reachable; then see whether that arrangement helps enough to keep it.
+Choose an occasion in the work, show how the method could help and make the operation accessible. What would justify keeping this arrangement?
 
-Use what is already known before spending effort on the arrangement. Stop when the available information already settles that it would not be worthwhile. Construct a countercase or run a trial only when its result could change whether or how to use the arrangement.
+Stop if what you know rules out a worthwhile gain. Construct a countercase or run a trial only if the result could change your choice.
 
 #### A.15.11:4.1 - Choose the work and the possible contribution
 
 Start with the work. Could the performer make a better choice, improve the result, handle a wider range of situations or save effort? Identify who can arrange the opportunity and who would encounter it. The same agent can prepare a cue and use it later.
 
-Identify how the selected action contributes to the encompassing work. When the proposed improvement depends on cooperating methods, recover the larger method and the constituent methods that make the action possible; they may be performed together in the same action. Use B.1.5.EW when that connection is unclear. Judge the improvement under the conditions of the encompassing work, including any missing capabilities or resources on which it depends.
+How does the action serve the whole task? If the gain depends on combining several methods, recover the larger method and its constituents. The performer may apply several in one action (B.1.5.EW). Allow for the resources and capabilities the task requires, including any still missing.
 
-When no question has yet been raised, B.5.PI uses an ordinary work occasion to compare a result with its use and develop a question or retain an early cue. Arrange that opportunity without presupposing a particular error.
+Before a question arises, arrange a chance to compare a result with its use. Develop a question or keep an early cue (B.5.PI). Leave open what the difficulty might be.
 
-When the useful contribution is uncertain, examine a small, permitted sample of the work with a relevant practitioner or source. Ask what an available alternative could make possible. C.40 and C.40.CD supply constructive inquiry where the question or method itself needs development. Do not install a standing prompt merely because a topic sounds relevant.
+If the benefit is unclear, examine a small, permitted sample with a practitioner or consult a relevant source. What could another way make possible? Use C.40 or C.40.CD to develop the question or method. Check what the method could contribute before installing a standing prompt.
 
-**What can I leave until the cue appears?** Ask this when preparing a cue for your own work. Imagine that you notice it in time and follow it. What will you need to find out then? If the original evidence will still be available in time, a pointer may suffice. If that evidence might disappear, try the method on two cases that would then look alike. Where they call for different conclusions, find the last opportunity to tell them apart. You could make the comparison then, preserve evidence for later use or arrange to get it elsewhere.
+**What can I leave until the cue appears?** Suppose I follow my own cue in time. If I can still get and use the original evidence in time, a pointer may suffice. If access might lapse, could two cases then look alike but call for different conclusions? If so, when could I last tell them apart? I could compare them then, save the evidence or arrange another source.
 
-If several questions could come up, try answering each from what you propose to keep and what you will learn by then. If two cases still look alike but require different answers to one of the questions, change what you preserve or find out which question will matter before you lose the distinction. If neither is possible, identify which answers you cannot promise. [C.39:4.3.4](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c39434---devise-and-revise-families-of-methods-of-thought-and-action) shows how to build a rule when several responses could work. Place the cue where you can still use the result (§4.3).
+Try each prospective question with what you plan to keep and what you will learn by then. If two cases will still look alike but call for different answers, save what distinguishes them or establish which question matters while you can still answer it. Failing both, say which answers you cannot promise. For several acceptable responses use [C.39:4.3.4](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c39434---devise-and-revise-families-of-methods-of-thought-and-action).
 
 #### A.15.11:4.2 - Explain the relevance relation
 
@@ -67,15 +67,15 @@ A useful cue can take this form:
 
 Use the language of the work. For example: “Before estimating the extra report, compare what decision it would improve with the report we already have.” Naming a pattern can provide access after this relation has become clear.
 
-When a plausible false match could change the suggestion, use a nearby case in which the method should not be suggested. Matching existing observations can supply this comparison. If the same cue recommends the method there, refine the relation or leave the recommendation tentative.
+Check a plausible false match that would change your advice. An existing observation may suffice. If the cue recommends the method there too, refine the condition or make the suggestion tentative.
 
-Shared terminology is a lead for investigation; applicability depends on what the operation would do under the conditions.
+A shared word can suggest a method. What would it do here?
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
 Choose an existing occasion: preparing a plan, receiving a result, changing a tool, estimating an addition or revisiting a commitment. Put the cue in material used at that occasion, or arrange an intervention by a participant who already attends to it.
 
-Select the means according to the performer. A visible comparison can help a human notice a relation. An organization's existing review meeting can bring a specialist into the choice. A tool can provide relevant instructions to an AI agent when an existing software event occurs. These arrangements share a functional purpose without requiring the same internal mechanism.
+A visual comparison can help a person notice a relation. A team might bring a specialist into its regular review. A software event can bring instructions to an AI agent. The means can differ even when they serve the same purpose.
 
 A short execution checklist is one possible cue. Give it an occasion and user, express each check as something that user can inspect, and say what to do when a condition is unmet or cannot be determined. Distinguish checking a known condition from discovering whether the chosen method and its result fit the work.
 
@@ -85,15 +85,19 @@ For example, before using a calculated amount in a quotation, a check can ask wh
 
 Keep a way to raise a consequential concern that none of the listed checks expresses; use B.5.PI to develop the question and B.5.EA when a participant cannot yet put the difference into words. Passing the listed checks establishes only what those checks support.
 
-Choose timing that preserves the work. An explanation during a difficult movement can disrupt the action it is intended to help; an agreed pause may be the useful occasion. A quiet pointer may suffice where interruption would cost more. Use only observation and access already authorized for this purpose.
+An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
+
+**Could the occasion itself give away the answer?** Name the choice the performer should make. To leave a yes-or-no question open, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
+
+Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](../09-part-c---kernel-extension-specifications/134-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
 
 #### A.15.11:4.4 - Make the next operation attainable
 
 Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
 
-When the recipient cannot discern the relation, establish what their work requires. An adequate answer, a clearer cue or help from another participant may meet the immediate commission. When the recipient needs to recognize the relation themselves, establish whether they can do so with the information and aids permitted in their work. If the distinguishing feature is missing from their view, make it accessible. If the ability needs developing, choose a way suited to its bearer. For a person, an explanation can supply a missing distinction and a demonstration can show what to look for. Arrange practice when needed or commissioned. For a deployed agent, compare what information reaches the running system in each case and whether its selection policy can use the distinguishing feature. A change to instructions or routing needs evidence on the intended work before attributing a capability gain. Where recognition is established but execution is unavailable, identify the missing capability, resource or supporting contribution. E.23.CDI frames capability development for that work.
+Must recipients recognize the relation themselves? Check what they can see with the aids allowed. Give access to a missing fact. For a person, explain the distinction or demonstrate what to notice. Arrange practice if needed or commissioned. For a deployed agent, compare what reaches the running system in each case and whether its selection policy can use the difference. Check performance on the intended work before attributing a capability gain to new instructions or routing.
 
-Keep the action proportionate to the present need. Sometimes a colleague's answer is enough. Sometimes the recipient needs a reusable method or practice across changed conditions. Introducing a method does not by itself choose between those purposes.
+What does the task require? A clearer cue or a colleague’s answer may suffice. For repeated use, the performer may need a method or practice under changed conditions. If they recognize the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
 
 #### A.15.11:4.5 - Try the intended arrangement
 
@@ -101,11 +105,11 @@ When a trial can change the arrangement decision and its result is not already a
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
-Keep the intended aids available. If a coach adds an explanation during the trial, that explanation becomes part of what enabled the result. If an AI assistant receives additional context, its success applies to that context. To claim use without those aids, examine that different configuration separately.
+Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that different arrangement.
 
-**Did the performer devise the cue?** A service can display a question the recipient worked out earlier. If the origin matters, follow the question back to the work that prompted it. What did the performer notice then? Which questions did they consider and who selected this one? Who chose when it would appear? An earlier choice can be independent even when the later response relies on help. To assess the ability to devise such help, start while the choice of what to preserve is still open. To assess use of an existing aid, start with the aid available.
+**Who devised the cue?** A service may display a question its recipient invented. Return to the work before that choice. What did the performer notice? Which questions did they consider? Who selected the question? Who chose when to show it? An independent choice then can support an assisted response now. To assess invention, start before the choice of what to preserve. To assess use, start with the aid available.
 
-Use E.23.CAE when distinguishing recognition, access, adaptation and capability change would alter the remedy. A bounded practical repair can proceed without a complete causal diagnosis. If the arrangement fails, locate the failure: no encounter, unclear relation, unavailable instruction, missing capability, inappropriate method or excessive burden.
+A local fix may suffice. Locate any failure. Did the performer miss the cue, miss the connection, lack instructions or ability, face an unsuitable method or find it too costly? Use E.23.CAE when distinguishing recognition, access, adaptation and capability change would affect the repair.
 
 #### A.15.11:4.6 - Compare with continuing without the suggestion
 
@@ -123,7 +127,7 @@ Where an accountability requirement applies, use its existing record rather than
 
 Repeated false matches can reveal a poor occasion, an overbroad relevance relation or a different recipient need. Repeated recognition followed by inability calls for a capability or support change. Advice that has become familiar and adds no value can be shortened or removed.
 
-Retain aids that remain useful in the intended configuration. For a claim of independent performance, use grounds that match the information and aids allowed in the intended work. Arrange a transition, practice or new assessment when needed or commissioned. Removing every aid is not a universal measure of mastery.
+Retain useful aids. Assess independence with the information and aids allowed in the intended work. Arrange a transition, practice or a fresh assessment when needed or commissioned.
 
 ### A.15.11:5 - Archetypal Grounding
 
@@ -161,7 +165,13 @@ I could keep each sample's original mark or compute both pair counts now and lab
 
 Beside the export command I put the question “Which answers could I still give from the exported file alone?” When the pair counts suffice, I save them with the batch identifier and have the review tool open the counts for that batch. I check the link on a batch where a different pair would give a different answer.
 
-**Back to arranging the encounter.** Find where a useful question would first become unanswerable. Make the method available before that loss to whoever can still prevent it. A later cue can direct the recipient to the evidence saved then. Check that they can tell which question it answers.
+**Could the prompt let the assistant skip a report?** Before export, ask how many of reports A and B say “below 5”. All four pairs of marks are possible. A service sees both marks and uses a fixed rule known to the assistant. Before opening either report, the assistant knows whether the service sent a prompt or chose silence. The assistant has no other clue to the marks.
+
+How can we keep both reports necessary in every case? With A fixed, changing B changes the count. If it also changes the signal, the assistant can infer B from A and the signal. So keep the signal the same when only B changes. For the same reason keep it the same when only A changes. Changing one mark at a time connects all four pairs. To keep the count open after either first report, prompt the same way on all four or on none.
+
+Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
+
+**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it.
 
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 
@@ -198,7 +208,7 @@ For a consequential use, inspect the arrangement and the resulting work:
 - Can the recipient recover the applicability relation and a condition that would defeat it?
 - Is the cue encountered through the intended means, with the needed access and authority?
 - Does the next operation have its necessary capabilities and supports, or does the result identify what is missing?
-- Were any extra explanations or aids retained in the claim about what worked?
+- What did the timing, presence or absence of help already tell the performer? Does the claim about success include any extra aids or explanations provided?
 - If the performer prepared the cue, what did they work out then and what did they still have to discover when they used it?
 - Does the comparison include the cue's burden and its effect on the encompassing task?
 - Can a useful dismissal, revision or removal count as success?
@@ -232,7 +242,9 @@ The general contribution is the construction of an encounter and a usable releva
 
 ### A.15.11:11 - SoTA-Echoing
 
-The practice question is how to make a useful method available before a recipient asks for it, without imposing more burden than the contribution warrants. The selected answer is a methodological synthesis: arrange an encounter, expose the relation, preserve access and prerequisites, and compare use with non-intervention. No single cited experiment validates this complete method across domains.
+The method combines arranging an encounter, showing relevance, enabling use and comparing the cost and result with leaving the work alone. No study below establishes the whole method across domains.
+
+**Consider what the helper selected.** In [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004), §6, learners’ judgements depended on how they believed examples had been selected. Section 4.3 asks what selecting the occasion can disclose. Its deduction concerns possible answers under a known rule. It does not predict what a recipient will infer.
 
 **Adapt relational comparison; reject a hint as proof of spontaneous use.** Gick and Holyoak's [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983) remains a historical experimental anchor for this distinction. Their comparison of example structures informs §4.2; their prompted and unprompted conditions inform §4.5. A principle or diagram added to one story did not reliably produce the same benefit as their richer comparisons.
 

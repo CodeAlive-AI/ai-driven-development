@@ -28,13 +28,9 @@ Use `B.2` for the comparison with the prior whole, including a proposed change. 
 
 ### B.2.2:1 - Problem Frame
 
-`B.2` is holon-general. `B.2.2` is its `U.System` specialization.
-
 B.2.2 tests whether B.2's proposed new whole satisfies A.1, is physically embodied, and has an organization through which it is eligible to act causally in work or transformation while preserving its identity—the `U.System` criterion.
 
-If it does, recover the separately governed claims about the resulting system needed by the case, such as delimitation, objective, coordination, capability, functioning, architecture, transformation, work, assurance, or time. The old constituent systems may remain parts, participants, resources, or interacting neighbors, but their claims do not automatically become claims about that recognized result system.
-
-A collection of systems is not thereby a system MHT. B.2.2 carries B.2's existing-whole/new-whole comparison through A.1 recognition and the `U.System` criterion.
+The old constituent systems may remain parts, participants, resources, or interacting neighbors, but their claims do not automatically become claims about that recognized result system.
 
 ### B.2.2:2 - Problem
 
@@ -92,9 +88,7 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
 - temporal claims under their patterns, with `C.27` for a dynamics question and `A.19` for a characteristic-space claim.
 
-Do not reuse old component evidence as if it automatically covered the proposed new whole after recognition under `U.System`. Carry an unchanged component claim only through its continuing relation; establish each changed result-system fact under its subject pattern.
-
-Where evidence is relied on, recover its relation to the result claim. Apply B.3 for a named assurance use or binding requirement as in B.2:4.3; reuse existing support when it is adequate for that claim and use.
+For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
 
 #### B.2.2:4.3 - System Trigger Interpretation
 
@@ -125,16 +119,9 @@ A lathe making a workpiece, a controller steering a plant, or a teacher changing
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
-When a receiving use or binding requirement needs assurance about the recognized `U.System`, test whether existing support applies to that system and claim. Reuse an applicability assessment when its claim, use and conditions match.
+When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-Ask:
-
-- Which component evidence applies unchanged?
-- Which evidence applies only through explicit correspondence or source-use relation?
-- Which assurance claims must be rewritten for the result system?
-- Which architecture, capability, functioning, work, temporal, or evidence claims now have different subject patterns?
-
-A claim about the recognized result system may reuse component evidence where its evidence or source-use relation supports that claim and applicability is established for the receiving use. Reuse a matching judgment; reassess when the claim, basis or relevant conditions change. That system does not inherit safety, reliability, responsibility, or performance claims by label.
+**When a service changes, who can still do what?** Recover the input and conditions of a component test. Can the new assembly supply that input in operation? Trace the result to whoever must act on it. If continued adaptation matters, vary what that party may change while the provider keeps its rules fixed. A service can still pass its test after the assembly loses the ability to use it.
 
 ### B.2.2:5 - Archetypal Grounding (Worked Cases)
 
@@ -151,11 +138,14 @@ Choose the assurance claim about the swarm. If it requires every current member 
 
 #### B.2.2:5.2 - Cloud Platform
 
-Consider independent services proposed as one platform with a shared control plane, service objective for the platform as a whole, deployment and rollback coordination, platform-level evidence, and external commitments. Establish those case facts under their patterns and test the proposed whole under :4.1.
+Consider independent services proposed as one platform with a shared control plane, service objective for the platform as a whole, deployment and rollback coordination, platform-level evidence, and external commitments. Establish those case facts under their patterns and test the proposed whole under :4.1. If the prior whole accommodates a better dashboard or another service under its identity rule, use the relevant description, publication, measurement or component pattern.
 
-If a better dashboard or an additional service is sufficiently explained as a change of the existing whole under its identity rule, use the relevant architecture-description, publication, measurement, or component pattern.
+For example, a platform generates questions and checks whether the answers distinguish the required cases. A new contract permits three answers per question. The team wants a particular three-way question that distinguishes the cases. Before choosing a replacement service, find out which restriction stands in the way.
 
-Use B.2.2 when B.2 identifies the operating platform as the candidate new whole to be tested under A.1 and the `U.System` criterion. Claim a system result only after those tests pass; retain a failed or unresolved evaluation under :4.1.
+* If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
+* If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
+
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, the team must first extend or replace it (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 
@@ -200,35 +190,19 @@ A fixture being manufactured as a workpiece is not part of the machine merely be
 
 ### B.2.2:8 - Consequences
 
-Positive consequences:
-
-- Meta-system transition remains usable for engineering and organizational systems without making B.2 system-only.
-- A.1 and the `U.System` criterion apply to the candidate; each additional system claim retains its grounds.
-- Assurance, responsibility, architecture, work, and evidence claims are kept with their subject patterns.
-
-Costs:
-
-- A system-result MHT cannot be declared by name, diagram, dashboard, or metric jump alone.
-- Teams must separate old component evidence from result-system evidence.
-- Some emergence claims return to ordinary system aggregation, capability, measurement, or architecture repair.
+B.2 remains applicable to other kinds of whole. For a System, :4.1 and :4.5 let a team reuse a component result while locating what still needs proof about the assembly. The cost is tracing those dependencies. A metric jump alone may call only for a capability, measurement or architecture review.
 
 ### B.2.2:9 - Rationale
 
-Valentin Turchin's meta-system transition remains a useful intuition for the system case: components can become a new operating whole when coordination and control create a new object of management and assurance. FPF generalizes that intuition in B.2, then uses B.2.2 to keep the classical system case precise.
-
-Recognizing the candidate requires construction and acting eligibility under A.1 and the `U.System` criterion. A description or coordination claim supplies only its contribution; every additional claim about the recognized system needs its subject-specific grounds.
+Valentin Turchin's meta-system transition remains a useful intuition for the system case: components can become a new operating whole when coordination and control create a new object of management and assurance. FPF generalizes that intuition in B.2, then uses B.2.2 to keep the classical system case precise. Coordination can change without changing the identity of the operating whole. Use B.2 for that comparison and :4.1 to establish construction and acting eligibility.
 
 ### B.2.2:10 - SoTA-Echoing
-
-A new coordinated whole can become the relevant operating object. Within B.2's whole-reidentification comparison, B.2.2 applies A.1 and `U.System` recognition to the proposed candidate (B.2.2:4.1). B.2.2 keeps the facts with their subject patterns when the claim concerns changed operational closure, coordination, external commitments, or assurance at the level of the new whole proposed for and then recognized under `U.System`. Component support contributes to assurance for that recognized system only where it applies to the result claim.
 
 A historical comparison clarifies the coordination question. [Maier (1998), *Architecting Principles for Systems-of-Systems*, §§1 and 2.6–2.7](https://asymmetricleadership.com/wp-content/uploads/2020/04/architectingprinciplesofsystemofsystemsMAIER.pdf) distinguishes systems-of-systems whose components retain operational and managerial independence. In his collaborative category, central management lacks coercive power to run the system; treating it as a directed system can lead to unwarranted assumptions about component cooperation.
 
 FPF adapts this distinction in B.2.2:4.3 by recovering the controller or distributed-coordination facts and naming any protocol or governance claim separately. Maier's taxonomy does not supply the A.1 or `U.System` recognition tests.
 
-Acting on an object and being part of it are different relations. A.12, A.3.4, A.15.1, A.14, and C.13 remain separate subject patterns.
-
-Descriptions can track a system without being that system. Use episteme, description, representation, and publication patterns for the descriptive item; recover the operating system independently as EoC.
+In :5.2, access to a provider's check and authority to change it can come apart. Verify each commitment and its effect on the assembly before relying on either.
 
 ### B.2.2:11 - Relations
 

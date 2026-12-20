@@ -2,31 +2,31 @@
 > **Status:** Stable
 > **Type:** Definitional pattern
 
-**One-line summary.** Use EntityOfConcern retargeting to classify an arrow between epistemes about different entities. A claimed receiving use needs a separate bounded-use assertion; a current-case judgement compares that assertion with the relevant facts.
+**One-line summary.** A result about one entity can guide a decision about another. Which property must carry over, what may be lost and what do the facts establish here?
 
-**Retargeting in plain terms.** The two epistemes concern different things. One named receiving use is admitted only when facts establish the stated invariant and show that the visible loss remains acceptable under named conditions.
+**Retargeting in plain terms.** For example, a cabinet’s test results agree with a routing specification on two inputs. Can I use the specification to prepare those checks? Can I certify every route? Each question needs its own grounds (§5).
 
-**Use this when.** Use this pattern only after C.2.1 identifies the two epistemes and shows that their EntitiesOfConcern differ. A changed model kind, ontology frame, predicate set, coordinate system, or notation is a cue to repeat that identity test, not proof of retargeting.
+**Use this when** C.2.1 identifies two epistemes about different entities. A change of model kind, ontology frame, predicates, coordinates or notation gives a reason to check which entity each concerns.
 
-**What goes wrong if missed.** A changed EntityOfConcern is treated as “the same thing in another form”, so claims, evidence, gate results, work authority, or currentness are carried forward without their own direct predicates or current results. The opposite error is to demand a semantic Bridge or reversible mapping when the case needs neither.
+**What goes wrong if missed.** Calling the second account “another view” can silently carry over claims, evidence, approvals, authority or currency. Conversely, demanding a reversible mapping or semantic Bridge can block a sound one-way use.
 
-**First useful move.** Identify r by its endpoint epistemes, arrow rule or designator, and the selected formal substrate's equivalence criterion. Name both EntitiesOfConcern. For a claimed receiving use, state the invariant, visible loss, named use and conditions in a separate bounded-use assertion q. When judging a current case, compare its facts with q.
+**First useful move.** Name the two entities and identify the arrow `r` between the epistemes (§4.1). For a proposed use, state the claim `q`. Could the answer change while everything you kept stayed the same? For a decision now, find the rule or fact that settles it.
 
-**What this buys.** The reader can decide one receiving use from the bounded-use assertion q and current facts; source-claim survival, performed Work, and EntityOfConcern identity retain their separate bases.
+**What this buys.** You can retain a sound use, stop an unsupported one and say what would let you reconsider it.
 
-**Not this pattern when.** If the EntityOfConcern is preserved, use the pattern for the change that occurred: A.6.3.CR for faithful restatement, including translation, A.6.3.RT when a change of representation language or reasoning medium enables the intended operation, A.6.3.CSC for controlled coarsening, or E.17.EFP for explanation mode. A normal time-to-frequency description of the same signal is an A.6.3.RT case. Use C.29 when a separate mathematical representation or transfer question remains; bring its correspondence and limits back to that representation change. Use F.9 only for a separately claimed Bridge between two local senses. Keep every other independently current claim under its direct pattern; the Relations section names the main neighboring owners once.
+**When the EntityOfConcern stays the same**, use A.6.3.CR for faithful restatement including translation, A.6.3.RT for an operation enabled by a change of representation language or reasoning medium, A.6.3.CSC for controlled coarsening or E.17.EFP for a change of explanation. When the question concerns a mathematical correspondence, use C.29 as described in §4.4 below.
 
 ### A.6.4:1 - Problem frame
 
-Several familiar moves can hide a change of EntityOfConcern, but none proves that change merely by its name or notation:
+**What does the receiving claim concern?** Check the subject of each claim.
 
-* **Physical cabinet and selected functional structure.** An episteme about cabinet `Cab-7` and one about selected functional `U.Structure` `Route-A` concern different entities when C.2.1 identifies them independently. A behavior-test result can supply facts for a bounded retargeting judgement. The expression `Realises(Cab-7, Route-A)` contributes only if its own relation and obtaining conditions are established; §5 shows a case whose judgement needs no such relation.
-* **Signal and spectrum.** The ordinary Fourier case often concerns one signal in two representations. Use A.6.3.RT when the EntityOfConcern is preserved. Add C.29 only when the needed mathematical correspondence or its limits remain unsettled. A.6.4 opens only if the receiving episteme concerns a separately identified spectrum object and the use explains why that object, rather than the original signal under another representation, is current.
-* **Observations and fitted model.** A dataset and a learned model can be different entities. An affirmative q may state a predictive invariant and name a prediction use; the fit and held-out test outcomes then supply current-case facts for the separate judgement. Individual observations and unmodelled distinctions remain visible losses. Model fitting is a separate activity.
+* **Cabinet and routing structure.** Tests of a physical cabinet can support a claim about using a particular functional structure without establishing that the cabinet realizes it (§5). To rely on `Realises(Cab-7, Route-A)`, establish that relation under its own conditions.
+* **Signal and spectrum.** A technician may examine one signal in two representations or compare two spectra as objects in their own right. The same Fourier calculation can serve either purpose (§5).
+* **Observations and fitted model.** A dataset and a learned model can be different entities. Fit and held-out tests can support prediction for some uses even though individual observations and unmodelled distinctions are lost. Fitting the model is a separate activity.
 
-For a case used positively, the local arrow r relates two epistemes with different EntitiesOfConcern, q affirmatively states the bounded-use proposition, and the case facts satisfy it. Any claimed operation application or Work is identified separately under its own conditions.
+In each case identify the entities independently (C.2.1). Then ask what the transfer would entitle you to do.
 
-A domain relation, mathematical transform, or F.9 Bridge contributes only the claim established by its own governor. C.2.1 independently identifies the two EntitiesOfConcern.
+A domain relation, mathematical transform or F.9 Bridge supplies only what its own conditions establish.
 
 ### A.6.4:2 - Problem
 
@@ -42,11 +42,11 @@ Without this discipline:
 
 ### A.6.4:3 - Forces
 
-* **Different subject versus unsupported claim.** The endpoint EntityOfConcern may change while every receiving assertion remains subject to A.6.2 P2. A separate q states which invariant and loss support one receiving use.
-* **Useful loss versus hidden loss.** Retargeting may discard information, but the loss boundary and the use that tolerates it must be visible.
-* **Direct case versus universal apparatus.** Use a domain relation, mathematical map, semantic Bridge, or diagram as current-case basis only when its own governor establishes the needed claim. Identify r from its endpoints, arrow rule or designator, and formal equivalence; judge q separately from current facts.
-* **Composition versus accidental equivalence.** Compatible retargetings may compose. Equality of two evaluation routes, reversibility, idempotency, or semantic correspondence requires its own stated conditions; it does not follow from the word *retargeting*.
-* **Modularity.** The retargeting arrow relates two epistemes, q states one bounded-use proposition, and a separate current-case judgement says whether the facts satisfy it, fail it, or leave it undecidable. Grounding, publication, Work, evidence, assurance, gate, flow structure, and cross-local-sense correspondence remain separate.
+* **Changing the subject while retaining support.** Every receiving assertion needs A.6.2 P2 support, even one outside the invariant used here.
+* **Useful loss versus hidden loss.** An omitted distinction may be harmless for one use and decisive for another.
+* **Direct case versus universal apparatus.** A direct fact can settle a case. A diagram or correspondence still needs grounds for the inference drawn from it.
+* **Composition versus equivalence.** Composition alone establishes neither agreement of routes nor reversibility, idempotency or semantic correspondence.
+* **Modularity.** A use can change while the arrow stays fixed. With both fixed, new facts can change the judgement.
 
 ### A.6.4:4 - Solution — separate the arrow, use claim, current-case judgement, and any application
 
@@ -58,25 +58,25 @@ Without this discipline:
 
 Keep four things distinct:
 
-1. **The arrow `r`.** Within the selected formal substrate, its domain X, codomain Y, arrow rule or designator, and declared formal equivalence identify it. The two endpoint epistemes and their different EntitiesOfConcern are recoverable. A changed use claim does not create another arrow.
-2. **The bounded-use assertion `q`.** This is a C.2.1 episteme about arrow r. Its ClaimGraph states the invariant, visible loss, named receiving use, conditions, and affirmative or negative polarity. Its complete claim content, EntityOfConcern, and effective ReferenceScheme identify q. A citation inside q can point to case facts; it does not decide whether those facts satisfy the proposition.
-3. **The current-case judgement.** Compare the current facts with q's conditions and proposition, and report `satisfies`, `fails`, or `cannot decide`. That result is not q's polarity and does not reidentify q or r. Use A.20 only when the case raises an internal-constraint check, A.10 only for a current evidence-use claim, and B.3 only for a current assurance claim or its material-reliance threshold. Otherwise the named rule and direct case facts are enough.
-4. **Any application occurrence.** If a system computes, authors, or otherwise produces or changes an episteme by using the declared operation, identify that A.6.1 application, its argument and result bindings, the performing system, and any Work separately. The mathematical statement `r : X -> Y` alone names no occurrence.
+1. **Arrow `r`.** Identify the two endpoint epistemes X and Y, their different EntitiesOfConcern, the arrow rule or designator and the equivalence criterion of the chosen formal substrate.
+2. **Bounded-use assertion `q`.** This C.2.1 episteme concerns r. Its ClaimGraph states the invariant, visible loss, named receiving use, conditions and affirmative or negative polarity. Its complete claim content, EntityOfConcern and effective ReferenceScheme identify q.
+3. **Current-case judgement.** Do the current facts support the proposition as stated? Report `satisfies`, `fails` or `cannot decide`. A reference in q can locate the facts. The judgement neither changes q’s polarity nor reidentifies q or r.
+4. **Application.** If a system actually uses a declared operation, identify the A.6.1 application, argument and result bindings, performing system and any Work separately (ER-6). The arrow alone names no occurrence.
 
-For a current-case judgement of a receiving-use assertion, ask:
+**Which decision will the transfer change?** Start with what would make the receiving use go wrong. Work back to the difference you would need to notice.
 
-| Question | What it recovers |
+| If you propose to… | Try to find… |
 | --- | --- |
-| Which arrow relates the source and receiving epistemes? | r's endpoints X and Y, arrow rule or designator, and selected formal substrate's equivalence criterion |
-| Which different entities do they concern? | the independently identified EntityOfConcern pair |
-| What does q affirm or deny? | invariant, visible loss, named receiving use, conditions, and polarity |
-| Which current facts bear on that proposition? | the direct case basis |
-| What do those facts show? | `satisfies`, `fails`, or `cannot decide` |
-| If the case cannot be decided, what is missing? | the missing fact and reopen condition |
+| admit any option the old check passes | one it passes that the receiving rules exclude |
+| discard everything the old check rejects | one it rejects that the receiving rules permit |
+| reuse both verdicts | either kind of disagreement |
+| rely on a particular result | a case compatible with that result in which the proposed use would fail |
+| extend a result to further cases | a missing case or a new condition that breaks the argument |
+| claim that someone made the choice | the same output with the choice supplied by someone else |
 
-These answers may be one short paragraph; they require no new record form or assurance package. Add a separately governed commitment change, neighboring claim, or durable result only when it changes q, the judgement, or the receiving action; ER-1 and CC-A.6.4-5 name the values to inspect. Add an F.9 Bridge only when the same case separately claims a semantic relation between two F.17 local senses.
+A counterexample can settle a claim about a whole range. If you find none, what rules one out throughout that range? One proof may cover them all (§5). For attribution, a second way to get the same output defeats the inference from the output alone. Check what happened (ER-6). One paragraph may suffice for an ordinary case (§12). Add other commitments only where they affect the claim, judgement or action (ER-1, CC-A.6.4-5).
 
-When the judgement of an affirmative q is `fails`, retain q as the stated proposition but do not admit that case. When a current-case judgement is `cannot decide`, keep the source material, name the missing fact and what would reopen the question, and stop. Failure of an affirmative q does not by itself establish a negative q; a negative assertion needs its own claim content and case basis.
+A failed affirmative q rules out relying on it here. A negative q needs its own grounds. For `cannot decide`, withhold any use that depends on the missing fact. Keep the sources and ask who could settle the question in time. If the same action is justified in every remaining case, you can take it on those grounds while leaving the judgement open.
 
 #### A.6.4:4.2 - Formal declaration and object boundaries
 
@@ -89,11 +89,11 @@ ResultKind      = omitted; r is the declared subject, not an operation result
 Applicability   = selected formal substrate and endpoint and arrow-family conditions
 ```
 
-`X` and `Y` are C.2.1 epistemes. `r : X -> Y` is one local mathematical arrow in the selected formal substrate. Its identity uses the endpoints, arrow rule or designator, and the selected substrate's equivalence criterion; the endpoints alone do not identify it. The declaration states which parts of X and Y's claim content, EntityOfConcern, and effective ReferenceScheme remain the same or differ. If r's rule reads a representation or another separately obtaining relation, it names the occurrence and compares endpoint facts without changing that occurrence.
+`X` and `Y` are C.2.1 epistemes. Identify the local mathematical arrow `r : X -> Y` as in §4.1. Apply ER-1 to describe the endpoint differences and any relation the rule reads.
 
-A.6.4 reuses the one A.6.2 formal model: category `Ep`, endpoint-only thin category `EoCBase`, `dom`, `cod`, identities, `compose`, and the declared mapping `α`. For retargeting arrow r, `α(r)=u_{α(X),α(Y)}` is the unique formal endpoint arrow between the independently different EntitiesOfConcern. It records only that endpoint difference and forgets r's arrow rule; it is not an independently declared domain or world-side relation. The local classification function `entityOfConcernChangeMode` returns `retarget` for r and records the same endpoint difference. It classifies only the endpoint-change mode; it adds no domain-function evaluation or second retargeting calculus.
+In A.6.2’s category `Ep` use its `dom`, `cod`, identities, `compose` and mapping `α` to the endpoint-only thin category `EoCBase`. For retargeting, `α(r)=u_{α(X),α(Y)}` is the unique formal arrow between the two different EntitiesOfConcern. It forgets r’s rule and establishes no domain relation. The local function `entityOfConcernChangeMode` returns `retarget` for this endpoint change. It performs no evaluation of a domain function.
 
-The bounded-use assertion q, current-case judgement, and any application occurrence remain separate. Add A.6.5 SlotSpecs only inside a reusable direct-relation declaration; they are not fields of r, X, Y, or q.
+A.6.5 SlotSpecs belong only inside a reusable direct-relation declaration. They add no fields to r, X, Y or q.
 
 #### A.6.4:4.3 - Laws (ER-0...ER-6)
 
@@ -112,9 +112,9 @@ An arrow `r : X -> Y` is in the local retargeting subtype only when X and Y are 
 
 **ER-2 - Separate use proposition and current-case judgement.**
 
-For each named receiving use, one separate C.2.1 assertion q states an affirmative or negative proposition about whether the source claims preserve the declared invariant in the receiving episteme and whether the visible loss is acceptable under the named conditions. The same r may have different q assertions for different uses without changing arrow identity.
+For each claimed receiving use, state a separate C.2.1 proposition q (§4.1). It affirms or denies that the invariant is preserved and the loss acceptable under the given conditions. One r can support several such inquiries.
 
-A separate current-case judgement applies q to the current facts and returns `satisfies`, `fails`, or `cannot decide`. A direct fact, proof, test, or obtaining relation can enter the ordinary case basis through its own governor. Open A.20 only for an internal-constraint claim, A.10 only for evidence use, and B.3 only for assurance or its material-reliance threshold. Each retains its own identity; q's polarity stays as written, and `cannot decide` is reopened when its named missing fact becomes available.
+For a current decision, judge q from the case facts. A fact, proof, test or relation enters on its own grounds. Use A.20 for an internal constraint, A.10 for evidence use and B.3 for assurance or a material-reliance threshold when those claims arise. Reopen `cannot decide` when the missing fact becomes available.
 
 **ER-3 - Composition and separately claimed final use.**
 
@@ -130,52 +130,56 @@ Functionality, reversibility or equivalence of routes requires the selected form
 
 **ER-5 - Applicability and optional semantic-Bridge branch.**
 
-The formal declaration states admissible endpoint families and material mathematical conditions. Each q separately states the invariant, loss boundary, receiving use, case conditions, and affirmative or negative polarity; the current-case judgement states whether the facts satisfy it. F.9 is triggered only for a separately claimed relation between two local senses. Optional `CL` summarizes evidence about that Bridge; it is neither a retargeting threshold nor a participant in r or q.
+Declare the admissible endpoint families and relevant mathematical conditions. Use ER-2 for each proposed use. Reserve F.9 for a separate relation between two local senses. Optional `CL` summarizes evidence about that Bridge. It supplies no threshold or participant for retargeting.
 
 A named mapping or relation without a governing definition supplies no additional claim. If the receiving use needs that claim, identify its direct governor or leave the missing-governor question unresolved.
 
 **ER-6 - Separate application, Work, and resulting episteme.**
 
-An arrow that preserves the EntityOfConcern remains in A.6.2 preserve mode. A.6.3 additionally requires its viewing construction and laws. Describe measuring, fitting, translating or authoring in ordinary practitioner terms. Identify an A.6.1 application and its bindings when a declared operation is current. A dated Work claim follows A.13 and independent A.15.1 admission, with F.6 only for precise assignment-bound attribution. Identify any resulting episteme under C.2.1; the mathematical arrow relates endpoints without performing that activity.
+For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? Recover the request and inputs available at each choice. Follow the result to its use (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
 
 #### A.6.4:4.4 - Boundary with representation, explanation, transformation-flow structure, and neighboring claims
 
-A.6.4 is triggered only by an independently established change of EntityOfConcern. A changed kind, ontology frame, predicate set, mathematical domain, or notation is a recognition cue that reopens the C.2.1 identity test; none decides the branch by itself.
+Identify both epistemes under C.2.1. For an A.6.2 arrow preserving the EntityOfConcern to qualify for A.6.3, establish the viewing construction and check its laws.
 
-Boundary rules:
-- If the EntityOfConcern stays the same, use `A.6.3.RT` when the intended operation depends on changing the representation language or reasoning medium.
-- if the EntityOfConcern is preserved and the main change is explanation mode, explanatory stance, or explanation-facing publication, use `E.17.EFP`;
-- if the same case also asserts a semantic relation between two local senses from different semantic contexts, test `F.9` separately and cite a Bridge only when its predicate obtains; use `F.9.1` only for an optional stance note about that already constituted use claim. A domain correspondence, mathematical rule, or direct case fact enters the current-case basis only through the claim established by its governor; that claim alone does not open F.9;
-- if the receiving use requires a mapping, correspondence or route-equivalence claim whose direct governor is missing, resolve that missing basis before relying on the claim;
-- if the EntityOfConcern is preserved and the receiving item is useful only under narrower declared use with visible loss and source-bearing reopen, use `A.6.3.CSC`;
-- if a `StructuralReinterpretation`, `PathSliceId`, `CrossingRef`, or `DecisionLogRef` is present, use `E.18`, `A.20`, or `A.21` for graph, path, constraint, and gate relations. Those references do not prove semantic continuity or retargeting admissibility by themselves;
-- for decoded or latent output, use C.2.6 for source and use claims; use C.2.7 when representation-factor readings matter. For the named use, establish the source or model-state relations, decode or probe relations, and recoverability evidence it requires. Retain supported claims and uses; resolve a missing premise before relying on a use that depends on it. State any source-return action that use requires under its direct governor;
-- B.5.2 governs changes within its abductive loop, including its prompt, candidate and rival sets, selected prime hypothesis, plausibility filtering, and reopen. Apply A.6.4 additionally only for an independently established EntityOfConcern change. State q when a receiving use is claimed, and judge a current case when that result is needed;
-- keep any other independently current claim under the pattern that defines or tests it; the Relations section names the main neighboring owners.
+**Which additional question matters here?**
+- **Same entity.** Use A.6.3.CR for faithful restatement, including translation. For a change of representation language or reasoning medium, identify the operation it enables (A.6.3.RT). Use C.29 for mathematical correspondence and bring its limits back to the operation.
+- **Different explanation.** Use E.17.EFP for explanation mode, stance or explanation-facing publication.
+- **Two local senses.** Only a separate claim relating F.17 local senses across semantic contexts calls for F.9. Establish its predicate before citing a Bridge. F.9.1 provides an optional stance note on an existing use claim.
+- **An unspecified mapping.** Before relying on a correspondence or equivalence of routes, establish the rule that would justify it.
+- **A narrower use.** For the same entity with controlled loss, a narrower declared use and a return to source, use A.6.3.CSC.
+- **Place in a transformation flow.** Use E.18, A.20 or A.21 to examine a `StructuralReinterpretation`, `PathSliceId`, `CrossingRef` or `DecisionLogRef` for the graph, path, constraint or gate claim concerned.
+- **Latent representation or decoded output.** Use C.2.6 for source and use claims and C.2.7 for representation factors. Establish the source or model-state relations, decoding or probe relations and evidence of recoverability the use needs. Keep supported claims. Identify where to recover a missing premise before relying on it.
+- **Abduction.** B.5.2 handles changes to the prompt, candidates, rivals, plausibility filtering, selected prime hypothesis and reopening. Apply A.6.4 as well when the EntityOfConcern changes.
+- **Other claims.** Use the rules for the relation in question (§13).
 
-A.6.4 defines arrow r, bounded-use assertion q, and the separate current-case judgement that E.18 may place at a `StructuralReinterpretation` locus. That placement identifies none of them and does not make the judgement `satisfies`.
+E.18 may place r, q and the current-case judgement at a `StructuralReinterpretation` locus. Placement establishes neither their identity nor the result.
 
 ### A.6.4:5 - Archetypal Grounding (Tell-Show-Show)
 
-Retargeting relates epistemes about different EntitiesOfConcern. For a claimed receiving use, state the invariant, visible loss and conditions; judge a current case from its facts when that judgement is needed.
+**Can we reuse the order check from another project?** One team plans to run an early check on proposed sequences before paying for a detailed review. The source account X concerns the first project and the receiving account Y concerns the second. Their only ordering constraints here are mandatory precedences. Each milestone must occur once.
 
-**Which routing claims carry over from the cabinet to the proposed structure?** Take `Cab-7` and functional `U.Structure` `Route-A` as independently identified entities. Under an explicit finite-routing scheme, source episteme X states two observations of `Cab-7` in configuration K: input L routed to output 1, and input R routed to output 2. X also identifies cabinet layout `Layout-7` and manufacturer `Maker-7`. A separate definition episteme Z specifies `Route-A` with those pairs and a third pair M→3. Receiving episteme Y concerns `Route-A` and selects only its declared L→1 and R→2 pairs. C.2.1 distinguishes X, Y and Z by their complete claims, concerns and effective schemes.
+In the first project, analysis A must precede a staff briefing B, which must precede release C. In the second, A must precede a deposit D in the archive, which must precede C. The briefing can come anywhere. The transfer rule r matches A, B and C by their agreed functions and compares their forced precedences. On these endpoints two such arrows are equivalent if they use the same matching and comparison. Each agreement supplies its own requirements.
 
-In the selected finite-table substrate, r relates X to Y by the rule `TestedRowProjection`: match the named input rows and use Z's definition for the receiving structure assertions. Arrow equivalence uses the same endpoints and rowwise equality of that rule. This does not infer Route-A's definition from cabinet behavior alone.
+**Can we keep all the old reasons for rejection?** The team proposes (affirmative q) that every sequence allowed in the second project passes the first project’s check on the shared milestones. So the team could reject a proposal that fails it, leaving deposit to the local review. But the second project permits B, A, D, C. The old check sees B, A, C and rejects it. The judgement is `fails`.
 
-Affirmative q states: `Under K, Cab-7's observed outputs for {L,R} match Route-A's declared outputs. Dropping cabinet layout, manufacturer details and Route-A's M branch is acceptable for preparing a fault-isolation check list restricted to the observed inputs L and R.` The current case compares L→1 with L→1 and R→2 with R→2; both match. The resulting check list is “for L, inspect output 1; for R, inspect output 2”; that use needs neither the omitted cabinet details nor the M branch. The judgement is therefore `satisfies` for this bounded use. A changed configuration or another input requires new case facts. Missing output observations yield `cannot decide`; an observed mismatch yields `fails` without changing q's polarity.
+**What part can we keep?** Both projects require A before C, through different intermediate steps. That is the only shared precedence. Reject any sequence placing C before A. For this narrower use the judgement is `satisfies`. The old sequence A, B, C still has a completion, A, B, D, C. But A, B, C, D would pass the same early check and violate the new agreement. Check the actual placement of D before approval. Removing the two written rules that failed to transfer would have removed the useful A-before-C test as well. C.29.PO §4.2.2 shows how to find all such tests without listing every sequence.
 
-The comparison establishes the match on the two tested inputs. To claim that the cabinet realizes the entire routing structure would require a criterion for realization and grounds covering the other routing conditions, including input M. Placing the relation and its use claim in an E.18 account supplies neither.
+**Which routing claims carry over from the cabinet to the proposed structure?** X reports tests of cabinet `Cab-7` under configuration K, with L→1 and R→2, layout `Layout-7` and manufacturer `Maker-7`. A distinct definition Z specifies the functional `U.Structure` `Route-A` by L→1, R→2 and M→3. Y concerns `Route-A` and selects its declared L and R pairs. Identify X, Y and Z independently under C.2.1.
 
-**Does a Fourier transform change the object under discussion?** In the ordinary case, X and Y both concern sampled signal run `Signal-17`; X uses a time-domain representation and Y a frequency-domain representation. Use A.6.3.RT for this representation change. Under its declared conditions, Parseval's relation gives the energy-preservation equality; the spectrum notation still represents the same EntityOfConcern. If that mathematical correspondence or its conditions are unsettled for the receiving use, use C.29 to establish their adequacy before relying on the equality.
+In a finite table, `TestedRowProjection : X -> Y` matches named inputs and takes their declared outputs from Z. Use the same endpoints and rowwise equality of the rule for equivalence. A fault checklist needs only the output number to inspect for L and R under K. For this use q affirms that the outputs agree and the checklist can omit layout, maker and M. They agree on both inputs, so the judgement is `satisfies`. Inspect 1 for L and 2 for R. Any mismatch gives `fails`. Otherwise a missing observation needed for the comparison gives `cannot decide`. Recheck after a change of configuration or inputs.
 
-A positive A.6.4 branch opens only if C.2.1 separately identifies, for example, signal run `Signal-17` and spectral-distribution object `Spectrum-17` as the two EntitiesOfConcern. The receiving use must concern `Spectrum-17`—for example, comparing its peak distribution with another spectrum—rather than merely read another representation of `Signal-17`. Then r relates the two epistemes; affirmative q states the spectral-comparison proposition and may cite the Fourier relation and Parseval test. The current-case judgement is `satisfies` only when the named facts meet q's conditions and criterion while lost time localization remains visible.
+**Who selected L and R?** An engineer may have requested just those inputs. A test service may instead have tried all three and returned only the matches. The same table can hide a failure on M. To claim coverage, compare the requested inputs with the full test history. If the service chose which inputs to try, did it apply a supplied rule or devise one? To claim use, see which results shaped the checklist. A claim that the cabinet realizes the whole structure also needs a realization criterion and grounds covering M.
 
-**When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
+**Does a Fourier transform change the object under discussion?** A time series and its transform can both concern sampled signal `Signal-17` (A.6.3.RT). Parseval’s equality under the applicable normalization supports an energy comparison. Use C.29 if the correspondence or its limits are in doubt.
+
+Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`. How was the distribution obtained? How does r relate claims about `Signal-17` to those about `Spectrum-17`? Which peak comparison would q allow despite lost time localization? Equal total energy leaves peak location open. Two spectra can concentrate it in different bins. Check the bins and their frequency scales before judging q.
+
+**When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records held-out readings of 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
 
 ### A.6.4:6 - Bias-Annotation
 
-A.6.4 foregrounds the source and receiving entities when the EntityOfConcern changes. Recover that pair. For a claimed receiving use, state q's invariant, visible loss, use and conditions. When judging a current case, recover the facts needed for that judgement. Open a neighboring branch only when a separately current claim needs its direct pattern.
+A familiar label can hide a change of entity. A familiar verdict can hide a change of use. Try to use the same comparison in reverse. Which condition would you now need (§4.1)?
 
 ### A.6.4:7 - Conformance Checklist (normative)
 
@@ -191,13 +195,13 @@ A.6.4 foregrounds the source and receiving entities when the EntityOfConcern cha
 
 **CC-A.6.4-6 - Separate semantic correspondence.** Test an F.9 Bridge only when the case also claims a relation between two local senses. The Bridge, its bounded-use claim, optional `CL`, evidence, and reliance remain separate from r and q.
 
-**CC-A.6.4-7 - Separate application and Work.** For measurement, computation, actuation, model fitting, authoring, and other effects, identify the operation application and its argument and result bindings when an A.6.1 operation declaration is current; identify any performed Work separately. The arrow statement `r : X -> Y` neither identifies an application or Work occurrence nor proves a production relation.
+**CC-A.6.4-7 - Separate application and Work.** For an actual use of a declared A.6.1 operation, identify its application and its actual argument and result bindings. Establish performed Work separately. For attribution, distinguish supplying the correspondence, applying it and acting on the result. The arrow alone establishes none of these.
 
-**CC-A.6.4-8 - Fourier boundary.** A same-signal time/frequency change uses A.6.3.RT; C.29 is added when a separate mathematical representation or transfer question remains. A.6.4 is used only after the receiving spectrum or other mathematical object is independently identified as a different EntityOfConcern.
+**CC-A.6.4-8 - Fourier boundary.** A time/frequency change for one signal uses A.6.3.RT, with C.29 for a separate mathematical question. To use A.6.4 identify a different entity independently.
 
 **CC-A.6.4-9 - StructuralReinterpretation boundary.** E.18 governs structure position, path, crossing, and gate relations. A.20 tests q's proposition only when an internal constraint is current, and A.21 governs any gate decision. None identifies r or supplies a `satisfies` judgement merely by reference or placement.
 
-**CC-A.6.4-10 - Stop and ordinary use.** A missing deciding fact yields `cannot decide` and names the fact and reopen condition; contrary facts yield `fails`. Otherwise one short paragraph answering the six practical questions is enough. No separate evidence, assurance, publication, currentness, or reusable declaration is required unless its own use condition is current.
+**CC-A.6.4-10 - Stop and ordinary use.** For `cannot decide`, withhold reliance on the unresolved claim. Name the deciding fact and when to reopen. Contrary facts give `fails`. One paragraph can suffice (§4.1). Add evidence, assurance, publication, currentness or a reusable formal declaration only when needed.
 
 ### A.6.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -235,19 +239,19 @@ The A.6.4 split among r, q, and any application occurrence is a bounded FPF synt
 
 ### A.6.4:12 - Mini-checklist (for use)
 
-Start with questions 1–2 to classify the arrow. Questions 3–4 concern a claimed receiving use; question 5 concerns its evaluation in a current case. Questions 6–7 apply when those additional claims are current.
+Use 1–2 to classify the arrow. Add 3–4 for a claimed use and 5 for a judgement in a particular case. Use 6–7 where relevant.
 
 1. **Does the EntityOfConcern change?** If no, use A.6.3 or another preserving pattern.
 2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Name them before naming a mapping technology.
 3. **Which invariant does q state?** Name its proposition and case assumptions.
 4. **What is lost, and which receiving use tolerates that loss?** A broad "same meaning" answer is insufficient.
-5. **What witnesses the invariant and loss judgement?** If the witness is missing or contradicted, stop or reopen.
+5. **What do current facts establish?** Which would defeat q? For `cannot decide`, what fact would reopen the case?
 6. **Is a relation between two local senses also claimed?** Only then test F.9 separately; no Bridge follows merely from retargeting.
-7. **Was computation or another activity performed?** When an A.6.1 operation declaration is current, identify the application and its argument and result bindings. Identify any performed Work separately from r and q.
+7. **Who did what?** For claims of actual choice or use, distinguish choosing a rule, applying it and using the result. Trace any Work and operation applications involved (§4.1 and ER-6).
 
 ### A.6.4:13 - Relations
 
-* **Builds on.** A.6.0 for a reusable FormalSubstrate declaration; A.6.2 for the local arrow discipline; A.6.3 for the preserved-EntityOfConcern neighboring branch; C.2.1 for episteme, EntityOfConcern, and use-assertion identity; C.29 for mathematical-lens use; A.6.3.RT for preserved-EntityOfConcern representation transitions; A.6.5 for SlotSpecs inside a reusable direct-relation declaration; A.7 and E.10.D2 for Description and specification-use boundaries; C.2 and C.3 or the relevant domain pattern for the invariant; and F.9 only for a separately claimed relation between local senses.
+* **Builds on.** A.6.0 for a reusable FormalSubstrate declaration; A.6.2 for the local arrow discipline; A.6.3 for the preserved-EntityOfConcern neighboring branch; C.2.1 for episteme, EntityOfConcern, and use-assertion identity; C.29 for mathematical-lens use and C.29.PO for precedence in §5; A.6.3.RT for preserved-EntityOfConcern representation transitions; A.6.5 for SlotSpecs inside a reusable direct-relation declaration; A.7 and E.10.D2 for Description and specification-use boundaries; C.2 and C.3 or the relevant domain pattern for the invariant; and F.9 only for a separately claimed relation between local senses.
 * **Consumed by.** E.18 may place r and q at a `StructuralReinterpretation` locus; A.20 may test the proposition carried by q; E.17 may publish an episteme that describes the case; KD-CAL and LOG-CAL may reason over a stated invariant. None redefines r or q.
 * **Neighbor boundaries.** `A.6.1` and `A.15` govern an application and Work; `A.10` governs evidence; `B.3` governs assurance and reliance; `A.21` governs gate decisions; `C.27` governs temporal adequacy; `A.3.3` governs dynamics; the applicable direct control pattern governs control; and `E.24.PUB` governs publication. C.2.6 recovers source and use claims, and C.2.7 governs representation factors; B.5.2 governs its abductive-loop state.
 

@@ -8,9 +8,9 @@
 
 Use this pattern when a theory offers a promising way to answer a question, but you cannot connect its objects and reasoning to an answer you can use. You may recognize the notation or reproduce a calculation while being unable to say what to supply, which operation matters, or what the result would let you do.
 
-The work here is to construct one application of the theory. Begin with the question and the available account; obtain and interpret the contribution that question needs. The result can be a construction, prediction, explanation, bound or identified missing operation. A mathematical question about what can be constructed is a possible receiving use, as is an engineering decision.
+Construct one application. The result can be a construction, prediction, explanation, bound or identified missing operation.
 
-**First useful move.** Begin with the question you are to answer. If choosing an application is part of the work, select a question the theory might settle. Find a source case or rule that could supply the needed contribution. Say what plays each required part in your case, work the decisive operation, and explain what its result changes. If you cannot make that connection, locate the first missing premise, interpretation or operation.
+**First useful move.** Begin with the question you are to answer. If choosing an application is part of the work, select a question the theory might settle. Find a source case or rule, say what plays each required part in your case, work the decisive operation and explain what its result changes. If you cannot make the connection, locate the first missing premise, interpretation or operation.
 
 For example, a theory of composition lets you combine two operations. Does it let both consume one input, or does the combination require two separately supplied inputs? Recovering that distinction can change the proposed implementation before any code is written.
 
@@ -56,11 +56,13 @@ Make an unfamiliar expression operative at the point of difficulty. Determine th
 
 Connect each consequential object and condition to the selected case. Some are supplied by observation or design; some are assumptions of the model; others belong to the theory's mathematical construction. Keep their roles clear where they affect the conclusion.
 
-Take the givens and the required output from the question. Where you must choose a representation, work back from what the recipient must be able to do. For example, a planner choosing an attainable combination of jobs needs to know which jobs fit together and which must be performed whole. For a question about excluding a target value, a bound over a larger set of plans can suffice if it covers every permitted plan, as in :5.3. For a theoretical question the construction can stay within the theory. For a physical use, identify which system, quantity or interaction the theoretical object represents. C.29 supplies the mathematical correspondence and the comparison of what it preserves, omits or introduces.
+Work back from what the recipient must do. A planner choosing a combination of jobs needs to know which fit together and which must be performed whole. To exclude a target, a bound over a larger set covering every permitted plan can suffice (:5.3). For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish that correspondence.
 
-Compose the required operations. Check the connection between successive contributions: an operation's output must supply the next operation's required input. An integration procedure, for example, needs a function of its integration variable; a formula with unfilled path or parameter arguments does not supply that function.
+Compose the operations. Does each output supply the next input? An integrator needs a function of its integration variable. A formula that still needs a path or parameter value leaves that input open.
 
-If a source case cannot be adapted by the available rules, identify the missing contribution. Another formulation, a specialist result or a developed operation may supply it. A.15.9 supports obtaining and using bounded help; C.39 supports developing a way when none is known.
+**What can I now build?** What is missing? Can you supply it or do the rules prevent the construction? If an operation is forbidden, is it essential to the result or only to this way of getting it? Try the same operation on an object for which the theory allows it. For example, if you cannot copy the input, could you copy an intermediate result? Work back from both later uses to determine what that result must distinguish (:5.1). Check that the new sequence supplies everything the question requires.
+
+A.15.9 helps obtain a missing contribution. C.39 helps develop a way when none is known.
 
 #### B.5.TU:4.4 - Obtain and inspect a consequence
 
@@ -80,11 +82,9 @@ For a new physical reliance, address the model assumptions whose failure could c
 
 #### B.5.TU:4.6 - Return the result and choose the continuation
 
-Return the interpreted answer and the conditions its receiver needs. An ordinary explanation, calculation or demonstration can carry it. Preserve a separate account when another participant or later use needs to reconstruct the application.
+Return the interpreted answer with its conditions. Preserve the reasoning if someone will need to reconstruct or change the application. Stop when the contribution suffices. B.5.RR follows a changed premise and B.5 coordinates a changed inquiry.
 
-Stop when the contribution suffices. Otherwise identify what remains: a source explanation, missing operation, changed model, competing theoretical account or newly worthwhile question. B.5.RR follows the effect of a changed premise; B.5 coordinates a changed inquiry.
-
-Use this result to choose the next learning or work contribution. When the work requires one participant to apply or alter the method independently, that capability needs its performed use under the relevant conditions. A supplied answer can serve work that does not require that independence.
+To credit someone with an adaptation, find where the new operation entered the construction. What did the tool already supply? Who selected the change and who used it? Judge independent capability from what that participant did under the relevant conditions.
 
 ### B.5.TU:5 - Archetypal Grounding
 
@@ -96,7 +96,13 @@ In a cartesian account, a copying operation `Delta_X: X -> X x X` supplies the p
 
 Compare a resource-sensitive account generated only by `f`, `g`, identities, serial composition, tensoring and exchange of factors. Tensoring `f` with `g` takes `X tensor X` to `Y tensor Z`: it requires two inputs. Each given generator preserves the number of atomic factors, and serial composition, tensoring and exchange preserve that property. These rules therefore cannot construct `X -> Y tensor Z`. Supplying another input or adding an admissible copying operation changes what can be built. This is a result about the stated generated account.
 
-Now apply the distinction. For a reusable data value interpreted through pure functions, both uses can receive that value. For a physical specimen consumed by an assay, obtain a physical way to supply what each assay needs. Dividing a specimen may supply those inputs if the assays admit the resulting portions. The word “copy” would leave that physical contribution unexplained.
+**Keep the one input and change what we copy.** Now we are allowed to change the operations, provided we obtain both answers for each input x. We may consume x once to obtain a reusable reading r(x). The two later operations receive only that reading. What must the reading tell us?
+
+For a finite set of inputs with known answers, group the inputs by reading. Within each group both f and g must be constant. Otherwise identical readings require different outputs. If we can implement lookup tables, the test also gives the construction. For each reading enter the group’s common f value in one table and its g value in the other. Copy the reading and look up both answers. In symbols, find u and v with `f = u ∘ r` and `g = v ∘ r`.
+
+If free to design the reading, assign one mark to each distinct pair of answers. This attains the minimum because different pairs must have different marks. For example, asking both “at least 10?” and “above 10?” for an integer requires three marks when values below, at and above 10 all occur. A tool reporting only the first verdict merges 10 and 11. Duplicating that verdict cannot recover the second.
+
+Before committing the only specimen to a destructive assay, establish whether the assay can deliver the required distinctions. If the order requires both assays themselves, the tables cannot replace them. Dividing the specimen may supply both inputs if the assays admit the resulting portions.
 
 The common method discovers the needed theory operation and returns its consequence to use. The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
 
@@ -160,19 +166,15 @@ Familiar terminology can make a supplied interpretation look independently recov
 
 ### B.5.TU:9 - Consequences
 
-The practitioner can move from a promising theory to a worked use, or state the contribution that prevents it. The result also makes division of work easier: one participant can supply a model, another a construction or calculation, and another the receiving interpretation.
-
-The cost is recovering enough of the account to assemble and use the application. Reuse supplied explanations and operations where adequate. Detailed derivations, broader source comparison or empirical inquiry are worthwhile when their answers affect the intended work.
+One participant can supply a model, another a construction or calculation, and another the receiving interpretation. The cost is recovering enough of the theory to connect those contributions. Reuse a supplied application where adequate. Further study pays when it changes what the practitioner can do.
 
 ### B.5.TU:10 - Architectural Rationale
 
 The method joins two directions of reasoning. Working backward from the question reveals the needed contribution. Working forward through the theory tests whether the available objects and operations supply it. Returning the consequence to use exposes conditions a correct internal calculation can leave unresolved.
 
-B.5.RC and B.5.RA recover constructions and arguments. Here they contribute to assembling an application whose meaning and needed output may be unsettled. C.29 constructs and tests mathematical correspondence; it can start before a mathematical object has been selected. This method adds recovery of how the unfamiliar theoretical account becomes usable at that point. A theory can also be used within its mathematical setting, as in the composition case.
+B.5.RC and B.5.RA recover constructions and arguments. C.29 constructs and tests mathematical correspondence. Here the meaning of the application and the required output may themselves be unsettled. A theory can also be used within its mathematical setting, as in :5.1.
 
-A complete explanation of the theory can be the appropriate learning project. For one urgent use, however, an adequate supplied application or bounded specialist result may settle the question sooner. The choice depends on the work the receiver must perform, including any need to criticize or change the method later.
-
-A small successful application provides something to use and a basis for further inquiry. Broader generalization requires its argument. If the application exposes a limitation in the theory, the resulting construction or counterexample can become material for developing its objects, rules or questions.
+Learning the full theory can be a separate aim. A small successful application supplies a result. A broader claim needs its own argument. A limitation can lead to new objects, rules or questions for the theory itself.
 
 ### B.5.TU:11 - SoTA-Echoing
 

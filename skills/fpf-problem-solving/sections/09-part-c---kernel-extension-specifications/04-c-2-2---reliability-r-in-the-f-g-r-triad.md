@@ -1,14 +1,13 @@
 ## C.2.2 - Reliability R in the F–G–R triad
 
-> Reliability (R) concerns the warrant for one typed claim under an explicit claim scope (G). Keep the support useful and its limitations visible. A numerical R needs a receiving model for its meaning, scale, inputs, and dependencies; no universal fold is supplied. On reuse, name the actual relation and apply only its warranted loss to **R**, not to F or G.
+> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). For example, two reports each give a 90% pass rate on the same lot. How many units passed both tests? Section 4.3 shows what the separate reports settle and which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
 
 > **Type:** Architectural (A)
 > **Status:** Stable
 
 ### C.2.2:1 - Problem frame
 
-KD‑CAL asks: *“What does the available support warrant for this claim and use?”*
-FPF separates expression, applicability and warrant in the F–G–R assessment. Relations traversed by a justification path are named separately:
+For one claim and use, distinguish three assessments and the relations on which they rely.
 
 * **F** (Formality) describes *how the claim is expressed* and how strongly it supports verification workflows (C.2.3).
 * **G** (Claim scope) describes *where the claim is asserted to apply* as a set-like object (A.2.6).
@@ -16,23 +15,11 @@ FPF separates expression, applicability and warrant in the F–G–R assessment.
 * **CL / CL^k / CL^plane** (Congruence Levels) describe fit or loss for the relation families that define them—for example, a semantic relation, kind relation, or reference-plane relation (B.3, C.3, F.9).
   A CL value belongs to the declared relation or traversal used by the path, not to the claim as a fourth coordinate. Shared wording about a "context" creates no relation and no loss value.
 
-In practice, the triad is frequently used before it is made explicit:
-
-* Authors implicitly “average” disparate evidence and report a single confidence.
-* Teams treat higher formality (F) as if it automatically implies higher warrant (R).
-* The claim's scope grows implicitly through phrasing instead of explicit scope operators (A.2.6).
-* A claim or its evidence is reused after a change of scope, kind, plane, notation, source-local meaning, model-use basis, or evidence basis without naming the actual relation and routing its declared loss into R.
-
-This pattern makes **R** explicit in KD‑CAL and fixes the **triad discipline** required by Kind‑CAL (C.3) and the Trust & Assurance calculus (B.3).
+A proof can settle a formal claim while the application to a plant remains open. Widening the claim in prose can hide a gap in coverage. Averaging judgements from different practices can hide an indispensable weak premise. Use the same distinctions in KD‑CAL, Kind‑CAL (C.3) and assurance (B.3).
 
 ### C.2.2:2 - Problem
 
-FPF needs a reliability coordinate that is:
-
-1. **Auditable.** A reader can recover the grounds for the supported conclusion, the argument connecting them to this claim and use, and the effect of actual reuse limitations.
-2. **Composable.** Support can be combined under its warranted meanings and dependencies without illegal scale arithmetic; where no numerical aggregate is justified, the separate contributions remain usable.
-3. **Orthogonal.** R is not conflated with F (expression) or G (scope).
-4. **Relation-aware.** Any loss declared by an actual scope-translation, kind, plane, notation, source-local, model-use, or evidence-reuse relation is explicit and affects **R only**.
+A recipient needs to recover the argument, combine the contributions it warrants and revise the conclusion when a premise changes. Which change affects expression, which changes applicability and which changes support? Which relation justifies carrying a result into this use?
 
 ### C.2.2:3 - Forces
 
@@ -58,23 +45,15 @@ where:
 
 * `F(c)` is the assessment of the expression properties needed for this use under C.2.3. It may use a declared profile or a justified local ordered summary; it is not a universal ordinal value.
 * `G(c)` is Claim scope (A.2.6), treated as a **set-like scope object**.
-* `R_eff(c)` names the effective warrant for this claim and use. Its meaning and scale come from the B.3 receiving model, not from the letter R. A probability-like or ratio-scale value in `[0,1]` needs that model; an ordinal proxy keeps its declared ordinal meaning.
-  If no common quantitative model is justified, report R as unquantified with the separate support and bounded conclusion, rather than substitute zero or invent a score. When a guard consumes a path-specific value, identify the actual PathId and its model (§4.8.A / G.6); a declared policy name alone does not warrant collapsing paths into one scalar.
+* `R_eff(c)` is effective warrant for this claim and use. Its scale and meaning, including any probability or ratio in [0,1], come from the B.3 receiving model. An ordinal proxy retains its ordinal meaning. With no common quantitative model give unquantified R, the separate grounds and a bounded conclusion. Zero would be a quantitative judgement. For each path a guard uses, identify the PathId and model (§4.8.A, G.6).
 
-A location always concerns one exact claim. `G` carries its `U.ClaimScope`; any stance, reference plane, effective scheme, model-use basis, working situation, evidence basis, or validity window is stated separately when it changes interpretation or use:
-* No generic `K` or Context value is part of epistemic-location identity; the exact subject-specific values above remain independently governed.
-* `S ∈ {design, run}` is the claim’s stance value; keep design-time and run-time assurance separate.
-* `ReferencePlane` is declared where applicable; plane crossings apply `CL^plane` and penalize **R only**.
-* When a Working-Model publication elects B.3.5, or another applicable assurance requirement calls for it, declare the required `validationMode` and grounding under that profile (E.14).
+For this exact claim state each condition affecting interpretation or use separately. No generic `K` or Context value enters the tuple. Distinguish assurance at design and run time (`S ∈ {design, run}`). Give the applicable `ReferencePlane`, effective scheme, model use, working situation, evidence basis and validity window. Plane crossings apply `CL^plane` to **R only**.
 
-**Mode and assurance contribution.** A declared `validationMode` states the justification posture under its selected profile. B.3.5 defines the allowed modes and grounds for its covered claims. Use B.3.3 to judge what the actual support establishes for this claim and receiving use; the mode alone does not select a fixed mix of assurance contributions.
-In all modes, **R remains warrant**, not ontological truth; “proof ⇒ R=1 in the world” is a category error.
+**Mode and assurance contribution.** When a Working-Model publication elects B.3.5 or another requirement calls for it, declare the profile's `validationMode` and grounding (E.14). B.3.5 governs its modes. Judge the actual contributions needed under B.3.3 (§4.6).
 
-**Formal-input rule.** Empirical R may be N/A for a strictly axiomatic claim. Preserve the proof and its conclusion under the stated axioms; **do not set `R_proxy := F` for an R fold**. The tag `line=formal`, a postulative mode, or rescaling F into [0,1] supplies no conversion model. A declared F-derived ordinal proxy is valid only for its own ordinal meaning.
+**Formal-input rule.** Keep the proof and its conclusion under the stated axioms. Empirical R may be N/A. Never substitute `R_proxy := F` in a warrant calculation. Converting F to another quantity requires a justified meaning, scale, conversion and assumptions for this use. Neither `line=formal`, a postulative mode nor rescaling F to [0,1] turns checkability into a probability about a real system.
 
-Any F-derived value used as another quantity needs a receiving model establishing its meaning, scale, conversion, assumptions, and warranted application; in particular, checkability alone does not establish a probability about a real system.
-
-`⟨F,G,R⟩` is an **assurance tuple**, not a `U.CharacteristicSpace`; `G` remains a `U.ClaimScope`. Successive assessments may be compared through their actual expression properties, scope changes and warrant grounds. A separate characteristic-space chart requires its own Characteristics and Scales under A.19; the tuple alone supplies no metric or dynamics.
+Compare successive **assurance tuples** by expression properties, `U.ClaimScope` and warrant grounds. They imply no metric or dynamics. A `U.CharacteristicSpace` chart needs its own Characteristics and Scales (A.19).
 
 #### C.2.2:4.2 - What Reliability R means in KD‑CAL
 
@@ -90,17 +69,43 @@ Any F-derived value used as another quantity needs a receiving model establishin
 #### C.2.2:4.3 - Dependence-sensitive support composition
 
 **Definition DEF‑C2.2‑3 (Support composition).**
-For claim `c`, identify the support needed by its receiving use. Distinguish indispensable premises, alternative sufficient arguments, complementary evidence for the same question, support for different scope slices, and counterevidence. A source's presence in the graph does not make it an indispensable premise. B.1.3 supplies the synthesis Method and its guidance and controller examples.
+For claim `c`, distinguish required premises, sufficient alternatives, complementary evidence, support for different scopes and counterevidence (B.1.3). For each argument `P`, `SpineClaims(P)` are its necessary premises and lemmas. `SpineRelations(P)` are the scope, kind, plane, notation, source-local, model-use and evidence-reuse relations traversed. An incidental citation belongs to neither. Keep sources, assumptions and limits visible.
 
-Let `SpineClaims(P)` name premises and lemmas required by argument `P`; `SpineRelations(P)` names the scope, kind, plane, notation, source-local, model-use, and evidence-reuse relations it traverses. Satellite citations are not required premises. Retain each contribution's source, assumptions, scope, and limitations, including shared datasets, duplicated evidence, and common bias.
+**What difference could dependence make?** If the conclusion needs a quantity, express it in terms of the contributions. Use compatible scales and a justified model (B.3). Trace repeated observations, data and common causes of error back to their sources. Keep each shared unknown the same wherever it enters the calculation. Can it cancel? If it remains, find how far it can change the result and which comparison could settle the question.
 
-**Choose the operation from the model.** B.3 requires the target quantity, compatible scales, dependency assumptions, and warranted operation before an aggregate is calculated. An indispensable weak premise can limit an inference, but `min` is not a universal probability or warrant fold. Two necessary independent conditions with probabilities 0.9 each give 0.81 for their conjunction; minimum 0.9 overstates it. With only those marginal probabilities, the joint probability lies between 0.8 and 0.9. This settles a required lower bound of 0.8. A requirement of 0.85 needs more information about dependence. Monotonicity and boundedness of a proposed rule are insufficient.
+For example, two conditions each hold with probability 0.9. Both hold with probability `0.8 + q`, where `q` is the probability that both fail. Subtracting both failure probabilities counts simultaneous failures twice. Independence gives 0.81. The marginals alone give [0.8, 0.9]. A target of at least 0.85 for the conjunction thus requires `q ≥ 0.05`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice (B.1.3 §4.3).
 
-**Alternative and complementary support.** A sufficient argument may be usable without the others. A maximum can select the best attested argument value under a model whose result has that meaning; it does not measure combined corroboration. Complementary evidence may strengthen or qualify a conclusion by addressing different rival explanations or limitations, even when neither source is sufficient alone. Count neither publications nor method names as independent confirmation. A shared bias may leave apparent agreement uninformative. There is no universal “never exceed the best source” cap and no entangled-source fallback to minimum.
+**What can you still find out about a particular lot?** Now take two tests A and B, each applied once to the same *n* units. Given *a* passes on A and *b* on B, what is the number *x* of units that passed both? At most the smaller count. Even if all *n − a* units failing A passed B, at least *b − (n − a)* B passes would still have to be among the A passes. Hence
 
-**Scope and conflict.** Retain different `G_path` slices under A.2.6; do not use maximum to hide unsupported regions. For overlapping-scope `p` and `¬p`, preserve credible contrary evidence. Separate claims only by distinctions established by the sources; otherwise narrow, qualify, or withhold the affected conclusion. An uninformative study, a lack of decisive support, and evidence against the claim are not interchangeable.
+`max(0, a + b − n) ≤ x ≤ min(a, b)`.
 
-**Useful synthesis without a common numerical R.** If there is no warranted common model, retain separate support and limitations and give a bounded reasoned synthesis. This may finish the receiving question without a score, penalty table or extra study. The feasibility and worth of further inquiry are separate C.11/C.19.2 questions; their cost does not alter what the current evidence supports.
+If any pairing is possible, every integer in this interval works. Put *x* of the B passes among the A passes and the rest among the A failures. For batches partitioning the lot, use each batch's counts. Add the lower bounds and the upper bounds separately. Other restrictions can exclude pairings. For shared measurement errors, see C.16.IR §4.3.
+
+For example, in a lot of 100, suppose 90 units passed A and 90 passed B. Between 80 and 90 passed both. The number failing both is `100 − 90 − 90 + x = x − 80`. To decide whether at least 85 passed both, ask whether **at least five of the ten A failures also failed B**. With a list of A failures and access to individual B results, look up just those ten by unit identity. If instead you have only the totals and must open one unit's pair of results at a time, you may need **99** such reads (C.29.1 §4.4.1). If all failures are already known to lie within one batch of 15, the other 85 passed both and no lookup is needed. These conclusions concern this lot. A probability for future production needs its own grounds.
+
+**Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
+
+**Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
+
+Without a common numerical model, keep the separate support and limitations. A reasoned conclusion within those limits may suffice. Whether further inquiry is feasible and worthwhile is a separate question (C.11, C.19.2).
+
+##### C.2.2:4.3.1 - Who passed enough tests?
+
+You know the number of passes on each test. How many units qualified? Can you name one? For instance, a team might qualify by reproducing at least two of three findings. If there are three teams and each reproduces just one finding, a different one for each team, every finding has a replication and no team qualifies.
+
+For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. Qualification requires at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
+
+**Could at least `t` units qualify?** For `1 ≤ t ≤ n`, add the passes, counting at most `t` from each test. The answer is yes exactly when
+
+`Σᵢ min(t, sᵢ) ≥ k × t`.
+
+The proposed units need that many passes between them. To see why this suffices, line up the `t` units in a circle. Give out the counted passes one test at a time, one per unit in turn. Resume each time at the next unit. No test visits a unit twice. Every complete turn gives each unit one pass, and there are at least `k` turns. Place any excess for each test on distinct units outside the circle.
+
+**Must at least `t` qualify?** Try to disprove it. Could `n − t + 1` units each have at least `m − k + 1` failures? Apply the same calculation to the failure totals `n − sᵢ`. If that many units could fail, the answer to **must** is no. Each question takes one pass over the totals. To find the least and greatest possible counts, find the largest `t` with a yes to **must** and the largest with a yes to **could**, respectively. Start with zero assured and `n + 1` impossible. Test the integer halfway between, rounding down. Move the yes or no limit to that value until the limits are adjacent. Further constraints can rule out the arrangements that attain these limits. The bounds still hold.
+
+**Which one?** Return to totals alone. If the least count is zero, even complete records might reveal no qualifying unit. For a positive minimum `L`, suppose you know all the names and each lookup opens one named unit’s complete results. You may nominate a unit by deduction. Allow `d = n − L` lookups to name one qualifying unit. Stop at the first one. After `d` misses any remaining name works. Why might even a reader who chooses as they go need all `d`? Take an arrangement with just `L` qualifying units. Reveal a different failing record for each new name requested, up to the last failure. Every assignment of these records to the names preserves the totals. Until the last miss, any unexamined name you propose could still get a failing row.
+
+**Before losing access**, agree on `d + 1` names. Someone who can see all the results can tell you which one to use by sending its position on this list. Agree on a reliable message. With no further lookups or clues, fewer than `d + 1` possible messages could direct you to at most `d` names. All of them could fail together. If you must also show the results, arrange to keep the evidence.
 
 #### C.2.2:4.4 - Relation-specific congruence penalties route to R only
 
@@ -112,9 +117,9 @@ A reused claim may traverse more than one independently governed relation. Befor
 - `G_out = translate(r, G_in)` only when `r` is an applicable A.2.6 scope translation; otherwise `G_out = G_in`.
 - `R_out ≤ R_in` on the named ordered warrant scale for a loss-only transformation, with any numerical penalty justified by that relation's receiving model.
 
-A scope translation may narrow or re-express `G`; it never widens the claim silently. Assess changes in expression under C.2.3. C.2.1 determines whether a changed expression still expresses the same episteme. A correction to a previous F assessment can leave both the expression and the episteme unchanged. A semantic Bridge changes neither kind nor scope by itself. A kind or plane relation supplies no semantic correspondence unless that separate relation also obtains. Evidence reuse changes warrant only through its own evidence-use or reliance claim.
+Translate scope explicitly (A.2.6). Any widening needs grounds of its own. A semantic Bridge alone changes neither kind nor scope. A kind or plane relation alone supplies no semantic correspondence. Assess a changed expression under C.2.3 and episteme identity under C.2.1. Correcting an assessment of F can leave both unchanged. For evidence reuse establish the evidence-use or reliance claim.
 
-There is no implicit crossing. If a reuse depends on a changed value and its required relation or operation is absent, unresolved, or outside its applicability, the reuse is non-conformant. Each path records the relations it traverses and routes their declared losses to `R`, while every other coordinate changes only under its own rule.
+Record the relations on each path. Stop the affected reuse if a required relation or operation is missing, unresolved or inapplicable.
 
 #### C.2.2:4.4.A - Worked micro-example: scope revision and evidence reuse
 
@@ -122,14 +127,12 @@ A materials-lab claim says:
 
 > `c_lab:` "Adhesive X on Al6061 retains at least 85% of its initial tensile strength throughout exposure at 120–150 °C for up to two hours."
 
-The claim covers Al6061, actual adhesive temperatures from 120 to 150 °C and exposures of up to two hours. Call this scope `G_lab`. The supporting tests used rig `Calib-v3`. The lab accepts results from this rig for one year after testing. A plant engineer can restrict the operating conditions covered by the claim and then judge whether the lab tests support the restricted claim at Plant B.
+The lab accepts tests from rig `Calib-v3` for one year after testing. How can an engineer use the claim at Plant B?
 
-1. **State the plant claim and its scope.** At Plant B, assume calibration establishes `|T_actual − T_reported| ≤ 2 °C` throughout the intended operation (C.16). Restrict the claim to Plant B operating on Al6061 for up to two hours with readings in `[122,148]°C`. Every such exposure satisfies the original temperature condition under the stated bound. A reported 149 °C could correspond to an actual 151 °C, so this plant rule excludes that reading. A.2.6 governs this restriction.
-2. **Judge reuse of the lab evidence.** Identify the tests run on `Calib-v3`, establish whether their results are still current for the intended use, and check whether the material, loading and measurement conditions support the claim for the plant exposures. The temperature bound establishes which exposures the rule covers. It supplies no tensile-strength measurement. A declared fit `CL=2` records the relation's fit, not a probability decrement. State the actual reuse limitation. Calculate a numerical `R_eff` only if a receiving model establishes the R quantity and this loss; otherwise keep the separate support and qualified plant conclusion. This judgement does not perform the scope edit.
+1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, readings confined to [122,148] °C keep actual temperatures in range. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To include 149 °C on this ground, establish that the instrument underreads by at most 1 °C there (C.16.IR §4.3). A further safety restriction to [125,145] °C would be a separate ΔG− decision.
+2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
 
-If lab and plant use distinct local meanings for a material term, F.9 separately tests a Bridge between their exact F.17 cells. Its semantic loss is not the calibration correction or the evidence-reuse result. A further safety narrowing of that reported-temperature interval to `[125,145]°C` is another explicit A.2.6 ΔG− decision.
-
-The example therefore preserves one simple rule: name each changed value and relation once, change `G` only through the scope rule, and reduce `R` only through the loss rule that actually applies.
+Distinct local senses of a material term also require an F.9 Bridge between the exact F.17 cells. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
 
 #### C.2.2:4.5 - Effective reliability under reuse: a justified loss model
 
@@ -140,7 +143,7 @@ A quantitative loss model names the receiving quantity and scale, input meanings
 
 For a loss-only interpretation on an ordered scale, worsening fit cannot by itself count as an improvement in warrant. The model must justify any pathwise CL minimum, repeated-loss treatment, or neutral term for an absent relation. Preserve separately justified ordinal chain-congruence operations in C.3.3; they do not provide a numerical R penalty.
 
-**Quantitative illustration: a lower bound for two required events.** Suppose a receiving claim requires events A and B. An applicable model and evidence establish `P(A) ≥ 0.82` and `P(¬B) ≤ 0.15` for the same use. The probability bound `P(A ∩ B) ≥ max(0, 0.82 − 0.15) = 0.67` follows without an independence assumption. Here 0.67 is a lower bound, not a point estimate or a generic confidence score. The 0.15 term comes from the stated bound on failure of B, not a CL rank. If those event meanings or bounds are unavailable, the calculation is unavailable.
+**Example of a probability bound.** For the same use, suppose `P(A) ≥ 0.82` and `P(¬B) ≤ 0.15`. Since `A ∩ ¬B` lies within `¬B`, `P(A ∩ ¬B) ≤ 0.15`. Thus `P(A ∩ B) ≥ max(0, 0.82 − 0.15) = 0.67` even without independence. This bounds the conjunction. The deduction depends on the event meanings and bounds. The 0.15 comes from evidence about failure of B. A CL rank cannot supply it.
 
 **Reuse conditions.** Apply a relation's justified admissibility or protection condition to the named use before relying on it; neither this pattern nor a bare CL rung creates a universal waiver obligation. If the condition is unsupported, limit or stop that reliance while retaining any independently supported source conclusion.
 
@@ -158,8 +161,7 @@ Use B.3.3 to select the assurance contributions needed by the claim and receivin
 * **VA** (Verification assurance): logical/algorithmic checking, proof, model checking, static guarantees.
 * **LA** (Validation assurance): empirical adequacy under declared conditions, tests, benchmarks, telemetry.
 
-Lane reporting distinguishes logical soundness, empirical adequacy and typing or semantic alignment.
-Keep the applicable contributions separately interpretable. SCR, notes or lane tags may express them when the receiving use needs that form. Any combined numerical warrant still requires the model in §4.3.
+Keep each contribution interpretable in the form the use needs, such as SCR, notes or lane tags. Combining them numerically requires the model in §4.3.
 
 #### C.2.2:4.7 - Scope operations are kind-safe (and use the ClaimScope algebra)
 
@@ -171,32 +173,27 @@ Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K
 * `K1 = K2`; or
 * an exact C.3/C.3.3 kind relation or cast makes the operation well typed for these participants and this direction.
 
-An A.2.6 scope translation changes `G` only under its own rule. A kind relation does not translate scope. If distinct source-local meanings also matter, an actual F.9 Bridge and its bounded-use claim are separate; neither repairs an ill-typed scope operation.
-This constraint prevents “type-by-scope” anti-patterns where scope manipulation is used to hide type mismatch.
+A scope translation (A.2.6) cannot repair a type mismatch. Establish any required semantic correspondence separately under F.9, with its bounded use.
 
 #### C.2.2:4.8 - Minimal authoring recipe
 
-A minimal, conforming KD‑CAL authoring flow for reliability is:
-
-1. **Fix the typed claim.** State the claim, its EntityOfConcern and the type distinctions needed to interpret it (C.3).
-2. **Declare claim scope.** Identify the exact `G` and state the conditions that determine membership under A.2.6. Use the applicable scope operator when combining, translating or revising scopes.
-3. **Declare interpretation conditions.** State design or run stance, `ReferencePlane`, effective scheme, model-use basis and working situation where each changes the claim or its use. Declare `validationMode` when an elected B.3.5 profile or another applicable assurance requirement calls for it. `G` already carries claim scope; do not add a generic Context identifier.
-4. **Connect the supporting grounds.** Make the relied-on grounds and their bearing on the claim inspectable under B.3.3. Use evidence references, stubs or lane tags when the receiving account requires them. Retain validity windows and currentness rules where they affect the use (B.3.4).
-5. **Identify support roles and dependence.** Distinguish required premises, sufficient alternatives, complementary support, scope slices, and counterevidence. Identify duplicated data, shared assumptions, and plausible common biases.
-6. **Choose a justified calculation or a synthesis without a common numerical R.** Name the receiving quantity, compatible scales, assumptions, and model before any numerical fold. Otherwise retain separate support and a reasoned bounded conclusion; do not substitute a universal min or max.
-7. **Name actual relations on reuse.** Use A.2.6 for an applicable scope translation, C.3/C.3.3 for a kind relation, F.9 for a semantic relation between exact local-sense cells, and the pattern governing notation, plane, model-use, or evidence reuse. Record the fit or loss declared by each traversed relation. If a required relation is absent or unresolved, stop that reuse; a generic cross-context Bridge cannot substitute for it.
-8. **Return the usable result.** State F, G, and the supported conclusion with its warrant and limitations. State R numerically only under the justified receiving model, with the actual calculation and relied-on loss definitions. A formal conclusion does not require an empirical score. Inquiry or action choice, if needed, remains separate.
+1. State the claim, EntityOfConcern, relevant kinds (C.3) and exact membership conditions for `G` (A.2.6).
+2. Give the conditions affecting interpretation or use and any required `validationMode` (§4.1).
+3. Show how the grounds support this claim (B.3.3). Include references, stubs or lane tags as required and any applicable validity windows or currentness rules (B.3.4).
+4. Identify the roles and dependencies of the evidence. What still follows if a shared premise changes (§4.3)?
+5. For each reuse, establish the relation and its fit or loss under §4.4. Stop that reuse if a required relation is missing.
+6. Return F, G, the supported conclusion and its limits. Give numerical R only with the model, calculation and applicable loss definitions (§4.5). Otherwise give the separate support and reasoning. Keep the choice of inquiry or action separate.
 
 
 #### C.2.2:4.8.A - Authoring template: claim-local support summary
 
-When publishing a path-specific R for a guard or decision, include enough of the support summary to identify its quantity, model, inputs, and use. G.6 PathId references can carry this information; no new Core type or mandatory table is introduced.
+For a guard or decision using path-specific R, identify the quantity, model, inputs and use. G.6 PathId references can suffice. The table is optional.
 
 | PathId | Receiving claim and support | Quantity and model | R result | Fit and limitations | Lane tags | Validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | P-1 | A ∩ B; the two bounds in §4.5 | Probability lower bound; union-bound argument for the stated events | ≥0.67, not a point estimate | No numerical penalty follows from a CL rank; both input bounds must apply to this same use | Applicable TA/VA/LA references | Intersection of the input-bound validity conditions |
 
-Retain actual CL summaries where their relation uses them; any chain minimum needs that relation's ordinal meaning. Empirical time limits and the fixed theory version of a proof remain different conditions. If several paths are consumed, retain their distinct scopes and models and cite their PathId(s). A synthesis without a common numerical R may instead give its separate contributions and limitations in ordinary prose.
+Keep each path's PathId, scope, model and applicable CL summaries. A chain minimum needs the relation's ordinal meaning. Distinguish the theory version of a proof from the currency of observations. For unquantified R, prose can give the separate contributions and limits.
 
 ### C.2.2:5 - Archetypal Grounding
 
@@ -225,9 +222,21 @@ If track telemetry is used as evidence for the road claim, establish the grounds
 * `c2:` “A terminates for all inputs in domain D.” (axiomatic / proof-carrying)
 * `c3:` “A achieves ≥ 0.92 F1 on dataset family F under deployment preprocessing P.” (empirical)
 
-`c2` can achieve high VA through its proof under the stated axioms and domain; an empirical LA contribution may be N/A. If the conclusion is also used for an implementation, establish the correspondence between “domain D,” the proved algorithm and that implementation’s input and execution model.
+`c2` can have strong VA under its axioms with empirical LA inapplicable. To use the proof for an implementation, connect D and the proved algorithm to its actual inputs and execution model. Termination permits a run too long for the intended use.
 
-`c3` needs empirical support for its stated dataset and preprocessing conditions. For production use, establish the dataset/preprocessing applicability and the grounds for reusing that evidence, then apply the warranted loss of that reuse to `R_eff`; change `G` separately if the production claim has another scope. Use B.3.4 when changed conditions or an applicable review rule can alter that support; retain any required validity window or shift condition. An unchanged bounded use with still-applicable support needs no new freshness policy.
+**Can the recipient recheck `c3`?** Recover which datasets, preprocessing and scoring rule the claim requires and which the evaluator used. Suppose the rule is binary F1 pooled across a fixed set after P. Use §4.3 again. Of *n* items, *a* have a positive reference label, *b* a positive prediction and *x* both. For `a + b > 0`, `F1 = 2x/(a+b)`, so F1 is at least 0.92 exactly when `50x ≥ 23(a+b)`. Try the overlap bounds first. With *a = b = 90* the required count is at least 83. A pooled score can conceal a failure on one dataset. If each must meet the target, apply the comparison to each.
+
+**What if preprocessing changes?** Keep the items and reference labels fixed, with *a > 0*. Find the predictions you can still justify. A change to a shared normalization can affect even unedited items. Of the predictions you can keep, let *b₀* be positive and *x₀* true positives. Let *u* and *v* count the items still in question with positive and negative reference labels respectively.
+
+For a required F1 of at least *t* in [0,1], test whether `2x − t(a+b) ≥ 0`. Start with `s = 2x₀ − t(a+b₀)`. Each further positive prediction adds *2 − t* on a positive item or subtracts *t* on a negative one. Hence
+
+`s − tv ≤ 2x − t(a+b) ≤ s + (2 − t)u`.
+
+A nonnegative lower bound settles a pass. A negative upper bound settles a failure. Otherwise tighten the bounds using shared constraints or request predictions under the new preprocessing and update the counts. Either extreme may be unattainable. If you cannot obtain the missing grounds, leave the verdict open.
+
+Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
+
+For production, check dataset and preprocessing applicability, assess loss on reuse for R and revise G separately if the claim changes. Apply B.3.4 to material shifts and required review or validity windows. An unchanged use with current support needs no new freshness rule.
 
 ### C.2.2:6 - Bias-Annotation
 
@@ -282,15 +291,9 @@ Informative; non-binding.
 
 ### C.2.2:10 - Rationale
 
-The triad separates expression, applicability and warrant so that improving one is not mistaken for improving the others.
+When two reports agree, the grounds can still matter more than the agreement. Two uses of one calibration can share an error. A difference can cancel it while an absolute limit still depends on it (C.16.IR §4.3). Recovering the common term lets the recipient decide which inference to reopen.
 
-* **G states applicability.** It states where the claim is asserted to apply. If G is implicit, teams argue about “what was meant” instead of updating scope.
-* **F describes expression properties.** It identifies what the claim's terms, semantics and inferential relations make available for interpretation, scrutiny and reuse. If these properties are conflated with R, formalisation becomes a rhetorical substitute for support.
-* **R carries warrant.** It describes support for this exact claim and use under a stated meaning and any scale used. Its inputs must not erase the distinction between a necessary premise, complementary evidence, and a credible contrary result.
-
-Each changed value has its own rule. Route a traversed relation's declared congruence loss into **R**; change the claim's expression or scope only through the applicable expression or scope operation. Re-establish warrant for the receiving use instead of carrying it forward without a basis.
-
-No universal fold is conservative for every support model. Minimum can overstate a conjunctive probability and can also suppress useful complementary evidence. The small common rule is to establish input meanings and dependencies, calculate only what they warrant, and otherwise preserve a useful bounded synthesis.
+Likewise, a minimum can overstate the probability of a conjunction or obscure complementary evidence. Checkability (F) helps inspect the argument. Scope (G) lets a reader find the cases it must cover. Neither supplies the missing premise. Apply any warranted loss to R under the relation that introduced it.
 
 ### C.2.2:11 - SoTA-Echoing
 
@@ -306,6 +309,8 @@ Normative.
 | Empirical results should be accompanied by structured provenance and usage conditions to enable reuse and critique. | “Datasheets for Datasets” (Gebru et al., 2018) and “Model Cards” (Mitchell et al., 2019). | Scope discipline and lane reporting make empirical warrant reusable only when the exact evidence, claim, use, conditions, and any evidence-reuse or dataset relation are explicit; that relation's declared loss routes to `R_eff` only. | **Adopt**, with relation-specific congruence penalties as the reuse control mechanism. |
 | Artifact availability, artifact functionality and independent reproduction of computational results are distinct findings. | [ACM SIGSIM PADS 2022 artifact evaluation](https://sigsim.acm.org/conf/pads/2022/blog/artifact-evaluation/); [The Turing Way, Definitions](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/). | Keep the artifacts, methods and conditions needed for the claimed inspection recoverable. Reconsider warrant when changed access, repeatability or currentness can alter the receiving use; numerical decay needs its applicable model. | **Adapt** independent checking and reuse conditions while keeping availability, repeatability and currentness distinct. |
 | Strong inference needs evidence that discriminates against live rival explanations. | Mayo (2018) on severity in statistical inference (historical anchor). | Keep the limitation or rival explanation that a test addresses visible. | **Adapt** the methodological concern, not an asserted derivation of minimum or any universal R formula. |
+| What survives loss of pairing? | [Dobra et al., Eq. 2.1](https://www.stat.cmu.edu/~arinaldo/papers/IMA_final.pdf#page=8), [Tabri (2026), §1](https://arxiv.org/pdf/2611.03075v2#page=1). | §4.3 gives the range for a lot. Check for restrictions in partial records before claiming sharpness. | **Adopt** the fixed-margin bounds. §5.2 applies them to [binary F1](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html). |
+| How many units met a threshold across several tests? | [Rüger’s bound in Ramachandra (2021), Theorem 9](https://www.arjunramachandra.com/_files/ugd/fca0b4_83f077f73bcb4773a187b76459bc4cac.pdf#page=82). | The bound concerns event probabilities given their marginals. | **Adapt** to integer counts. §4.3.1 constructs the arrangements and separately derives the cost of naming a qualifying unit. |
 
 The current methodological comparison is [Gutierrez, Glymour and Davey Smith, *Evidence triangulation in health research* (2025)](https://link.springer.com/article/10.1007/s10654-024-01194-6): compare target questions, design assumptions and possible shared biases; use qualitative synthesis where quantitative combination is unwarranted. **Adapt** those distinctions for heterogeneous support. The paper supplies neither a universal R scale nor a requirement to commission another study for every useful conclusion.
 

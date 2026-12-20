@@ -6,27 +6,27 @@
 
 ### C.3.2:0 - Use This When
 
-Use this pattern when repeated typed reasoning needs one explicit kind criterion, when one entity or non-entity value must first be checked as applicable and then judged against that criterion in one context slice, or when a named use needs a representation of the candidates currently judged `true`.
+Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or recover a list or count after the rule changes.
 
 **What goes wrong if missed.** A kind is confused with its declaration, a practice label splits one kind, a measurement or schema label creates membership, an out-of-domain request becomes `unknown`, missing information becomes `false`, a set becomes ontology, or a guard decision rewrites the classification.
 
-**What this buys.** A practitioner can state an ordinary result, pin the declaration and slice when reliance requires it, distinguish `not-applicable` from `true`, `false`, and `unknown`, and materialize an extension only for a receiving query or review. A manager can separately change declaration formality, assurance for a relied-on assertion, or claim scope without treating them as one maturity ladder.
+**What this buys.** You can tell whom to examine and when a total suffices. You can change declaration formality, assurance for an assertion or claim scope independently.
 
 **Primary EntityOfConcern.** One classification use: candidate, kind, `KindSignature` edition, context slice, pre-judgment admissibility, and—only when admissible—the judgment value.
 
-**First useful move.** Write the readable result first: For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. The circuit connections and the interval’s flow reading establish that Pump #14 did so. Before evaluating, confirm that a pump candidate and this slice are within the declaration's candidate domain and applicability. Cite support only when the receiving use relies on it; create a reusable signature or extension only for repeated or set-consuming use.
+**First useful move.** In the plant report of C.3 §0, the circuit connections and flow reading establish that Pump #14 circulated coolant during the reporting interval. Check that the pump and slice are admissible too. Add a reusable signature for repeated use or an extension for a query that needs one.
 
-**Not this pattern when.** Use the direct subject pattern to establish the candidate and the quality, relation, episteme, status, publication occurrence, or other condition named by the criterion; A.14 for membership in a collection; C.3.3 for a claimed correspondence between distinct kinds; C.29 for a separate mathematical representation or transfer question; and `E.24.UK` for admission of another durable public kind.
+**Other questions.** Establish the candidate and criterion-bearing condition under their direct patterns. See §18 for collection membership, distinct-kind correspondence, mathematical transfer and public admission.
 
 ### C.3.2:1 - Problem Frame
 
-A kind can support useful typed reasoning without acquiring its own public `U.*` label. Its intent may need a reusable declaration, one candidate may need a current judgment, and a query may need a set representation. These are different objects. Before a judgment exists, the candidate must satisfy the declared candidate `ValueKind` and the slice must lie within declared applicability. For an admissible candidate, return `true` when the available facts establish the criterion and `false` when they establish its failure. Return `unknown` when they leave the criterion undecided.
+One kind can have a reusable declaration, individual judgements and a list of confirmed members without a public `U.*` name. A revised judgement can change who belongs on the list. Reformatting the list need not change any judgement (§§7–8).
 
-The rule about evidence is conditional, not lexical. An observation used merely to support a claim does not create an independently governed quality or relation. But a criterion may directly concern an episteme, an obtaining registration or certification relation, a publication occurrence, legal status, or another governed fact. In that case, determine whether that very condition obtains under its direct pattern; calling the same object evidence in another use does not erase its criterion role. This concept-level rule requires no particular ontology language, schema technology, rule engine, or programming type system.
+What does membership require? A flow reading can establish circulation without causing it. Registration can itself qualify a supplier (§9.7). The same certificate may only be evidence in another use. Recover the condition under its own rules, regardless of ontology language, schema, rule engine or programming type system.
 
 ### C.3.2:2 - Problem
 
-The shorthand `MemberOf(e,k,slice)` is unsafe because readers can take it as an A.14 collection relation, an ontic occurrence, a classification result, a database lookup, or a guard. It also hides whether the request was applicable. C.3.2 restores a declaration, an admissibility result, a three-valued judgment only for admissible candidates, and an optional representation while leaving candidate identity and the criterion's governed conditions with their direct patterns.
+Does `MemberOf(e,k,slice)` assert membership in a collection (A.14), record a classification, name an occurrence, report a lookup or express a guard decision? Could the criterion even apply? Each reading calls for different grounds.
 
 ### C.3.2:3 - Forces
 
@@ -44,14 +44,14 @@ The shorthand `MemberOf(e,k,slice)` is unsafe because readers can take it as an 
 
 | Object | Meaning | Identity and governor |
 | --- | --- | --- |
-| `U.Kind` individual and order | The intensional kind and any obtaining `U.SubkindOf` facts used by typed reasoning. | C.3 and C.3.1; not this declaration, a practice/source label, or a new public-kind admission. |
-| `KindSignature` | A `U.Signature` declaration episteme whose exact `EntityOfConcern` is the kind. | A.6.0 and C.2.1 govern the episteme and its editions. |
-| classification judgment | One evaluation for an admissible candidate, kind, signature edition, and slice, returning `true`, `false`, or `unknown`. | C.3.2; it is not a direct relation occurrence or guard result by default. |
-| `KindExtension(k, slice)` | An optional set-valued representation of admissible candidates judged `true` for the pinned signature edition and slice. | C.3.2 for the local set calculation; C.29 when a separate mathematical representation or transfer issue needs resolution. |
+| `U.Kind` and its order | Membership distinction and obtaining `U.SubkindOf` facts | C.3 and C.3.1 |
+| `KindSignature` | A `U.Signature` declaration episteme about the kind | A.6.0 and C.2.1 |
+| Judgment | Evaluation of one admissible candidate under one edition and slice | §6, separate from a relation occurrence and guard result |
+| `KindExtension(k, slice)` | Optional set of confirmed members | §7, with C.29 for a separate transfer problem |
 
-`ClassificationAdmissibility(candidate, kind, signatureEdition, slice)` returns `admissible` or `not-applicable`. It is a precondition result, not another kind or membership value. `not-applicable` means the candidate fails the declared candidate `ValueKind`/interpretation or the slice falls outside signature applicability; no classification judgment is formed.
+First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`.
 
-Scope is not attached to the kind. A `KindSignature` episteme may have its own `U.ClaimScope`; a separate classification assertion has the scope of that assertion; and `U.ContextSlice` remains an evaluation input.
+Claim scopes belong to declaration and assertion epistemes. The slice is an evaluation input.
 
 ### C.3.2:5 - KindSignature Declaration
 
@@ -80,14 +80,14 @@ and, only when `A = admissible`:
 
 `J(candidate, kind, signatureEdition, slice) ∈ {true, false, unknown}`
 
-These are local result notations, not newly admitted kinds, A.14 membership occurrences, direct classification relations, or evidence relations. For a fixed candidate, kind, signature edition, and slice, unchanged governed conditions and the same available support and declared dependencies yield the same result; the slice resolves every selector in its declared schema, including any declared version or temporal selector, rather than implicit `latest` or `current`.
+These symbols denote results. Unchanged governed conditions, available support and declared dependencies for the same four inputs yield the same answer. The slice resolves every declared selector, including time and version. For a relation occurrence see the end of this section.
 
 1. **Recover the candidate first.** An entity is already individuated under its direct pattern. A non-entity value keeps the identity, unit, scale, and interpretation supplied by its governor.
 2. **Pin the inputs.** Name candidate, kind, exact signature edition, and exact slice; avoid implicit `latest` or `current`.
 3. **Check admissibility.** If the candidate does not satisfy the declared candidate `ValueKind` or interpretation, or the slice is outside declared applicability, return `not-applicable` and stop. Do not form `J`.
 4. **Evaluate the governed condition.** For an admissible candidate, a satisfied criterion gives `true`; a known failed criterion gives `false`.
 5. **Keep non-settlement visible.** Use the evaluation rule for the criterion. If it requires two conditions and one is known to fail, the conjunction is `false` even when the other is unmeasured. Return `unknown` when the available facts leave the criterion unsettled.
-6. **Distinguish condition from evidentiary use.** A measurement result, source episteme, certification, registration, publication occurrence, legal-status relation, or record may itself be a criterion condition only when the signature says so and that condition obtains under its direct pattern. Its mere use as evidence for some other condition creates neither that condition nor membership.
+6. **Distinguish condition from evidence.** Does the signature require the measurement, source episteme, certification, registration, publication occurrence, status or record itself? If so establish it directly. Its evidentiary use alone creates neither the condition supported nor membership.
 7. **Separate guard disposition.** A guard checks admissibility, scope coverage, and any judgment as separate predicates. It may decline use on `not-applicable` or `unknown` without converting either to `false`.
 
 When a separate claim-bearing classification assertion is current, it is a C.2.1 episteme. Its content designates the candidate, kind, signature edition, slice, admissibility, any judgment, and relied-on support. Its `EntityOfConcern` is the governed entity about which classification matters; a value classification may stay in another claim's content rather than fabricating a value-shaped entity. The assertion creates neither candidate nor kind.
@@ -100,11 +100,23 @@ Materialize `KindExtension(k, slice)` only when a named query, quantification, c
 
 - Pin the signature edition even though the compact name shows only `k` and `slice`.
 - State the candidate domain without inventing `U.EntitySet`.
-- Include each admissible candidate whose judgement is `true`. Their number answers how many candidates have been individually confirmed. To answer a question about the population total, establish what bounds the number of members. In a complete inventory, confirmed members give one lower bound. Adding every other candidate whose membership remains possible gives one upper bound. These bounds can be loose. If exactly one of two identified units qualifies and the evidence leaves open which one, together they contribute exactly one. An established cap on the entire population can give an upper bound even when its inventory is incomplete. Use a sufficient bound for a threshold, and establish identities and coverage for a complete list. An `unknown` judgement records an inconclusive evaluation. An unevaluated candidate has no judgement yet. An inadmissible request returns `not-applicable` without a judgement.
+- Include every admissible candidate judged `true`. This counts confirmations. Keep an inconclusive evaluation (`unknown`) distinct from an unevaluated case. An inadmissible request gives `not-applicable` without a judgement.
 - Treat braces, rows, indexes, or database results as representations. They create neither a collection holon, A.14 membership occurrence, direct classification relation, nor criterion condition.
 - Use C.29 when interpretation, preservation or transfer of the represented set leaves a separate mathematical question. Otherwise finish the local calculation under the kind and query rules.
 
 Candidate state or a later slice can change an extension without changing the signature or kind. An extension row cannot repair an inconsistent declaration or subkind fact.
+
+**Do you need the population total?** In a complete inventory, count the confirmed members for a lower bound. Add all others who might qualify for an upper bound. A population cap may bound even an incomplete inventory. Joint conditions can do better. If exactly one of two units qualifies, together they contribute one even if neither can be named. Stop when the bounds settle a requested threshold. For a complete list establish both coverage and identities.
+
+**Who is missing after the rule changes?** Ask who supplied the candidates and what made each appear. A complete list of old confirmations can omit an unexamined case or an `unknown`. Neither means the case failed. On the common domain, if the new condition implies the old one, a known old failure still fails. If the old implies the new, an established old member still qualifies. Reuse only facts that still hold. Check new admissions separately (§8).
+
+For example, a maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey found every pump that circulated coolant then, check seals on the pumps it identified. But suppose the supplier checked only the day shift. A pump might circulate coolant only at night. Ask who can recover its night use. A fresh run might settle what it can do now without settling what it did last night.
+
+**Can totals identify the members?** Suppose we know the identity of each pump, its circuit and its model. The supplier gives exact counts of pumps that circulated coolant, once by circuit and once by model, for those 24 hours. We already know which pumps have replaceable seals. Which of those circulated coolant?
+
+* If a circuit has one pump, its count settles that pump. Subtract its contribution from the model count. Now a model may have just one pump left. Continue from either side.
+* With two circuits, each containing one pump of each of two models, suppose all four counts are one. Make a table with circuits as rows and models as columns. Suppose the plant permits either pair of pumps on a diagonal to do the work. If only the two pumps on one diagonal have replaceable seals, either both ran or neither did. Recover one pump’s result for that interval to tell. Repeating a circuit count adds nothing.
+* If only the pumps in the first circuit have replaceable seals, we know one ran but may not know which. [C.29.1 §4.4.1.1](59-c-29-1---mathematical-result-transfer.md#c2914411---which-individual-results-must-i-keep-alongside-two-sets-of-totals) shows which individual readings to secure before losing access. If the reports count **confirmations**, the same calculation recovers confirmations. What would establish coverage of actual operation?
 
 ### C.3.2:8 - Subkind Comparison and Change
 
@@ -184,7 +196,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration.
 5. For an admissible request, return `true`, `false`, or `unknown` without folding in the guard decision.
-6. Create an extension only for a named set-consuming use.
+6. Create an extension only for a named set-consuming use. Does it cover what the recipient must find (§7)?
 7. If a separate assertion is required, give its C.2.1 episteme the EntityOfConcern, content, scope, support use, and edition.
 
 ### C.3.2:13 - Conformance Checklist
@@ -210,7 +222,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 | --- | --- |
 | Treating a kind and its `KindSignature` as one object | Identify the kind and declaration episteme separately. |
 | Returning `unknown` for a candidate outside ValueKind or applicability | Return `not-applicable` and form no judgment. |
-| Returning `false` for missing support | Preserve `unknown`; let the receiving guard decide whether to decline use. |
+| Returning `false` for missing support | Use what still settles the criterion. If neither answer follows for an admissible case, retain `unknown`. |
 | Treating any evidence item or record as membership | Ask whether the criterion directly concerns that governed episteme, relation, status, or publication occurrence. If not, keep it only as support. |
 | Reusing a world-side belongs-to predicate or minting a relation by notation | Keep the result as a classification judgment unless a direct relation pattern is justified. |
 | Treating an extension or braces as ontology | Keep the candidate domain and extension as representations. Resolve a separate mathematical representation or transfer issue through C.29; an adequate local calculation needs no additional lens account. |
@@ -226,11 +238,11 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 
 ### C.3.2:16 - Rationale
 
-The kind, its declaration, pre-judgment applicability, one admissible candidate judgment, and a representation of current true candidates answer different questions. Their separation prevents evidence, locality, time, scope, and notation from rewriting ontology while still allowing a criterion to concern a directly governed episteme, status, or relation when that is the classification condition.
+An old classification can remain sound even when it no longer answers the question. The new use might need a different property, an earlier observation or an item nobody thought to examine.
 
 ### C.3.2:17 - SoTA-Echoing
 
-A refusal can suffice when the receiver needs only the guard decision. If the receiver needs classification or a further action, `C.3.2:6` preserves the relevant differences: an unsuitable request yields `not-applicable` and no judgment; an admissible request yields `unknown` when the available facts leave the criterion undecided; an admissible candidate's known criterion failure yields `false`. Collapsing them into `false` would assert non-membership for a mismatch or missing grounds. Correct the request or seek missing grounds only when a further answer is needed; an adequate negative or unresolved answer can finish the work.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
 
 ### C.3.2:18 - Relations
 

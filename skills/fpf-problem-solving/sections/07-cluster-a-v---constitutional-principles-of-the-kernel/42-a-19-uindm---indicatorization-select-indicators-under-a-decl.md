@@ -18,12 +18,7 @@
 
 ### A.19.UINDM:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats indicatorization as a **mechanism boundary** (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite conditions (`A.19.CHR:4.3`).
-
-Within the canonical suite‑closed protocol, UINDM appears as the `indicatorize` stage (after `normalize`, before `score/compare/select`; optional stages remain optional per `suite_protocols`).
-
-UINDM is governed by CN-Spec and, for an evidence-gated policy, CG-Spec: it selects an **indicator subset** over an existing `DeclaredCharacteristicSpace` under `CN‑Spec.indicator_policy`, using the suite-wide SlotKind lexicon to prevent SlotKind drift across the CHR mechanism chain and across SoTA wiring modules.
+In the CHR suite (A.19.CHR §§4.2–4.5), membership fixes no order. Its canonical protocol selects indicator positions after normalization and before scoring. Use the shared SlotKind lexicon across mechanisms and SoTA wiring. CN-Spec supplies the indicator policy for the existing `DeclaredCharacteristicSpace`. An evidence-gated policy also needs CG-Spec.
 A “subspace view” (if needed) is treated as a **derived support view** over the chosen set (see `A.19.UINDM:4.2`), not as an extra mandatory output of the kernel signature.
 
 ### A.19.UINDM:2 - Problem
@@ -151,22 +146,16 @@ For example, select Celsius temperature twice from CS7 under the same policy in 
 
 * **Subspace views are derived, not mandatory.** If a project needs a subspace view, treat it as a derived support view `CS|_S`, with `S = IndicatorSetSlot` over the base `CS = CharacteristicSpaceSlot`. Restrict its ordered basis and any state `x|_S` to S without reordering the retained positions. Do not add a new mandatory output to the kernel signature; declare a separate support-view result only when needed, and justify any extension claim under §7 item 9.
 
-* **Justification is optional and externalized.** The CHR SlotKind lexicon includes `JustificationSlot`, but the canonical UINDM intension does not require it.
-  If a project needs a separately declared justification output, specify the additional result and test the claimed extension under §7 item 9,
-  and model the justification as a justification `U.Episteme` (e.g., `JustificationSlot : ⟨ValueKind = U.Episteme, refMode = U.EpistemeRef⟩`).
-
-* **Evidence-gated indicatorization is explicit.** Evidence gating is activated only by the chosen `IndicatorChoicePolicy`. In that case `CGSpecSlot` is required and the effective MinimalEvidence is explicit: use `MinimalEvidenceSlot` when supplied, otherwise `CGSpecSlot.MinimalEvidence`. The override remains optional.
+* **Justification** is optional. To return one separately, declare a justification `U.Episteme` (e.g., `JustificationSlot : ⟨ValueKind = U.Episteme, refMode = U.EpistemeRef⟩`) and test the extension under §7 item 9.
+* The chosen policy alone activates evidence gating. See §4.1 for the CG-Spec minimum and optional override.
 
 ### A.19.UINDM:5 - Archetypal Grounding (informative)
 
 #### A.19.UINDM:5.1 - Tell
 
-Use UINDM to select the basis positions for a policy-bound projection:
+Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-* Input: “the declared characteristic basis for this bearer, claim scope and selected slices, qualification window, evidence basis, and intended use, plus an explicit indicator choice policy”
-* Output: “the selected positions of this basis, each retaining its Characteristic, Scale and meaning for downstream use”
-
-UINDM selects basis positions. A projection to those positions retains their coordinate values and Scale meanings.
+Who chose the policy, and who applied it? Before passing on just the projection, try changing an omitted value. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 

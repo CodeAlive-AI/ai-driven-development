@@ -61,11 +61,11 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Recover the purpose from the assignment or working agreement.
+Ask what stays fixed when someone else takes over. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
 
-For example, “move the crate one metre to my left” can identify a direction from the speaker's orientation. A second performer preserving that displacement may need to move to their own right. “Repeat the movement to your own left” instead applies the relative rule to the second performer and can produce a different displacement.
+A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 
-Knowing both orientations does not choose between those tasks. If the transfer purpose is missing, state that missing condition before deriving an unconditional instruction.
+Read the assignment or working agreement for the purpose. Knowing the team or both orientations still leaves the choice open.
 
 #### A.6.P.RI:4.4 - Express the relation for the receiving use
 
@@ -85,11 +85,11 @@ Before acting, retain the receiving work's requirements for authority, capabilit
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 
-When a wrong reference could change the action, vary the relevant condition in a small safe case: another receiver, a changed orientation, a later time or a different organization. Derive the result from the recovered relation and compare it with the selected receiving purpose.
+Vary one relevant condition, such as orientation or organization. To separate receiver and time effects, change the receiver on the same date, then change the date for the original receiver. Finally check the actual receiver at the time of use. Would the action still serve its purpose? Use a small safe case if needed.
 
-If the words stay the same but the result changes incorrectly, return to the source conditions or transfer purpose. If the instruction is correctly understood but cannot be performed, obtain the missing capability or support instead of continuing to repair its wording.
+If unchanged wording now directs the recipient to the wrong action, check the reference and purpose. If the recipient understands the action but cannot perform it, look for missing capability or support.
 
-Stop when the account is sufficient for the intended use, or when a named unresolved condition prevents it. Retain a written reference or conversion rule only when later use needs it; an ordinary clarification can finish in the conversation.
+Stop once the recipient can proceed or knows which condition blocks the work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
 
 ### A.6.P.RI:5 - Archetypal Grounding
 
@@ -109,13 +109,13 @@ A mobile robot receiving the same external displacement needs a usable relation 
 
 #### A.6.P.RI:5.2 - Preserve the speaker when relaying a request
 
-Dana writes to an assistant: “Put the comparison in my project folder.” The assistant sends the request to another worker. Replacing “my” with the new worker's own project folder would change the destination.
+Dana writes to an assistant, “Put the comparison in my project folder.” Relaying those words to another worker could send the file to that worker’s folder.
 
-The receiving purpose preserves Dana's destination. The assistant identifies Dana's project folder through the available project information and relays: “Put the comparison in Dana's project folder,” with a usable reference to it. The worker uses its own authorized means of access; Dana's request does not grant access that the worker lacks.
+Keep Dana’s destination. Identify the folder and give the worker a usable reference with “Put the comparison in Dana’s project folder.” The worker needs its own authority to write there.
 
-If the next assignment is instead “each worker puts a copy in its own project folder”, the rule is applied relative to each worker. That is a changed distribution task, not another wording of the original destination.
+For “each worker puts a copy in its own project folder”, apply the rule afresh to each worker. This changes who gets a copy.
 
-Where the workspace contains several Dana projects and the intended one cannot be recovered, the useful result is a question selecting the project. Producing another fluent paraphrase leaves the same action unresolved.
+If Dana has several projects and the record leaves the destination open, ask which project.
 
 #### A.6.P.RI:5.3 - Relate a dancer's report to an observer's account
 

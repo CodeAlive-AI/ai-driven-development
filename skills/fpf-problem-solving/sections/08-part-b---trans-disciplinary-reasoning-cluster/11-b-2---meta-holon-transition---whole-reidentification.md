@@ -134,15 +134,17 @@ The profile's complete interpreted claim content and effective reference scheme,
 
 #### B.2:4.2 - Existing-whole comparison and optional result
 
-First perform an ordinary comparison: compare the observed change with explanations that preserve the existing whole. Consider better parts, corrected relations, improved measurement, method or Work repair, richer phase coverage, capability change, and architecture-view repair only when their patterns make those explanations current. For a feasibility question, a supported way of meeting the use while preserving the existing whole can suffice. For a question about what actually happened, establish the identity conclusion for the history that occurred. If both continuity and replacement are compatible with the evidence, state what can be decided under both and leave their historical identity open. Use the subject pattern for any remaining question.
+**Did the same whole continue? Could that whole still do the job?** A team can retain its identity and lose the ability to fulfil an order. Showing how it could have continued leaves open what actually happened.
 
-For each material explanation, test three things together: whether it covers the change needed by the receiving use, whether the old identity rule permits it, and whether it is compatible with the established facts. When continuity across observations is uncertain, use A.1.RI to construct the possible connections and test them against the subject constraints. A changed part may preserve one whole's identity and defeat another's; the applicable identity rule decides.
+Compare the change with explanations that preserve the existing whole. Consider better parts, corrected relations, improved measurement, method or Work repair, richer phase coverage, capability change, and architecture-view repair only when their patterns make those explanations current.
+
+For each explanation check the governing facts and identity rule. For continued use also check what the arrangement must supply. The same replacement can preserve one whole and end another. Where observations admit several histories, use A.1.RI to connect them under the subject constraints. Act on what holds across the remaining alternatives.
 
 | Comparison result | Grounds and next move |
 | --- | --- |
-| `sufficient` | For a possible continuation, an admissible identity-preserving arrangement meets the use. For actual continuity, the known history or every history still compatible with the evidence preserves identity. Retain the whole for the conclusion established. |
-| `insufficient` | An established condition necessary for the receiving use cannot be met while preserving the prior identity; or the governing facts and rules justify a closed set of applicable alternatives and every alternative fails. Proceed to the candidate's A.1 and kind-specific tests. |
-| `unknown` | A deciding fact or rule is unavailable, or material alternatives remain that would change whether a new whole is needed. Obtain that missing basis or retain the unresolved comparison. |
+| `sufficient` | For actual continuity, the known history or every history still compatible with the evidence preserves identity. For a proposed use, an admissible arrangement meets the need while preserving identity. Retain the whole for the conclusion established. |
+| `insufficient` | The actual change rules out continuity, or a necessary condition for the proposed use cannot be met while preserving identity. A closed comparison excluding every applicable alternative also suffices. Test any proposed successor under A.1 and its kind. |
+| `unknown` | A missing fact or rule could change the answer. Obtain that basis or leave this comparison open. |
 
 An unsuccessful search for an explanation does not establish `insufficient`. A closed comparison needs a reason why its alternatives cover the named question, not an inventory of every imaginable explanation. If all remaining identity alternatives permit the same needed continuation, A.1.RI allows that continuation without settling the unused identity distinction; this does not establish an MHT claim.
 
@@ -156,7 +158,7 @@ When another use must inspect or cite the outcome, identify an optional `Existin
 | `existingWholeSufficiencyVerdict` | `sufficient`, `insufficient`, or `unknown` for the named receiving use. |
 | `remainingWholeReidentificationQuestionRef?` | The residual question when the result is `insufficient` or `unknown`. |
 
-The practitioner performs the comparison; the optional episteme records its outcome. Identity and relation claims depend on the facts and rules used in that comparison.
+Keep each verdict with the question it answers. The practitioner makes the comparison. The record reports it.
 
 #### B.2:4.3 - HolonReidentificationRecord
 `HolonReidentificationRecord` is an optional `U.Episteme` whose EntityOfConcern is the established new holon. Use it only when a person or system performing later work needs a durable account of why the receiving use requires that new holon rather than the prior whole. Candidate classification remains a separately governed judgment.
@@ -185,15 +187,11 @@ Use B.3 when the receiving question asks whether support is adequate for a named
 
 #### B.2:4.4 - Candidate New Whole Reference And Kind
 
-Before recognition, designate the candidate as a `U.Entity` and name the admitted kind under which it is being tested. A known failure of a necessary A.1 or kind-specific condition yields `false`; unavailable deciding grounds yield `unknown`. Neither result proves that the prior whole is sufficient for the receiving use.
+Test the candidate as a `U.Entity` under :4 step 4. A known failure of a necessary condition gives `false`. If deciding facts are missing, return `unknown`. Neither establishes that the prior whole suffices.
 
-For the established result, use one `resultHolonRef : U.HolonRef` and one `resultHolonKindRef : U.KindRef` for its kind. `E.24.UK` must already have admitted that public kind, and the candidate new whole must satisfy the A.1 constructive criterion plus any kind-specific membership condition. Neither the references nor the record establish those facts.
+For a preliminary, failed or unresolved judgement that someone must inspect, use the optional A.1 and C.2.1 classification assertion or result episteme with the candidate as EntityOfConcern. Keep its evidence, warrant and G.11 currentness separate from the facts of construction.
 
-When a person or system performing downstream work must inspect or cite a preliminary, failed, or unresolved evaluation, use the optional classification assertion or result episteme governed by A.1 and C.2.1. Its EntityOfConcern is the candidate being evaluated. After establishing the new holon, a needed `HolonReidentificationRecord` may cite the classification judgment through `resultHolonClassificationAssertionRef`.
-
-That C.2.1 assertion may report a governed evaluation of `true`, `false`, or `unknown`; its evidence, warrant, and G.11 currentness stay separate from world-side criterion satisfaction. A false or unresolved assertion does not become a positive result by being cited in a record.
-
-A historical record can be preserved when support later becomes unavailable; present reliance must reflect that loss, which alone does not change the object's historical identity. B.2 asks a different question: whether the existing whole can continue to carry the subject claim or a new whole must be identified.
+For a holon established under A.1 and its kind, use `resultHolonRef : U.HolonRef` and `resultHolonKindRef : U.KindRef`, one each. E.24.UK must already have admitted the kind. The record in :4.3 can cite the classification through `resultHolonClassificationAssertionRef`. A citation cannot establish membership. For later loss of support see :4.8 and :5.5.
 
 #### B.2:4.5 - Agency Threshold
 
@@ -205,9 +203,7 @@ Recover the admitted System and its agency-relevant characteristic or threshold 
 
 #### B.2:4.6 - Acting-System Participation
 
-When a source describes a system changing another holon, recover acting-system participation and transformation separately.
-
-Use `A.12` for acting-side externalization, `A.3.4` for bounded transformation, and `A.15.1` for work occurrence. Changing another holon does not establish a part-whole relation between that holon and the acting System.
+When a system changes another holon, recover its participation (A.12), the transformation (A.3.4) and the work (A.15.1) separately. What belongs to the system? What can it control? What else must the explanation cover? A participant can direct an outside service. Even a service beyond its control can affect the result. Establish parthood independently.
 
 #### B.2:4.7 - Mathematical-Lens Separation
 
@@ -276,9 +272,11 @@ B.2.3:5.1 shows a complete constructed comparison: an existing episteme supports
 
 #### B.2:5.3 - Capability Envelope Appears
 
-Several systems, methods, and work occurrences align and a new capability envelope appears. Establish the capability claim and the contributing facts under their patterns.
+A team gains a capability with outside help. What can the same team do after that help changes?
 
-Use `B.2.4` when capability or functioning changes raise a whole-reidentification question. Evidence supports the claim about those changes; the B.2 identity comparison determines whether the existing whole still suffices.
+For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Withhold the supplier’s selections. Can the team still get the facts on which to choose (A.2.2 §2.1)? Which choices can each participant make in time? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
+
+With the facts alone, who can devise or revise the rule for combining parts? Try a newly permitted combination. Follow it through generation and checking. Which rule still blocks it and who can change that rule (C.40 §4.2.1)? Recover actual contributions under B.1.5.EW §4.3. Apply :4.2 to the team’s continuity under its own rule. Use B.2.4 when the capability or functioning change calls into question which whole can carry that claim.
 
 #### B.2:5.4 - Lathe And Workpiece
 
@@ -292,11 +290,9 @@ A.1 recognition additionally requires the cell's boundary, interfaces, relevant 
 
 Replacing Pump #37's seal is an ordinary constituent change when the pump's reidentification rule admits that maintenance phase. The same pump remains the EntityOfConcern; use the maintenance, part-relation, work, transformation, and characteristic patterns and stop B.2.
 
-In the closed-loop case in :5.1, the claim concerns a regulated system with a stated objective. To identify an actual new system, establish why the prior configuration no longer carries that claim and how the organized sensor, controller, actuator and plant together satisfy A.1 and the `U.System` criterion. Ground the objective, the supervision and the capability required by this case under their own predicates.
+For the regulated system in :5.1, recover why the prior configuration cannot carry the claim and apply the construction, larger-assembly and System tests there. Establish the objective, supervision and capability on their own grounds.
 
-Its boundary, interfaces, relevant characteristics, and identity-preservation conditions must also satisfy at least one applicable governed larger-assembly construction method or rule under which the regulated system can remain a constituent. If that condition fails, the candidate fails A.1; if the needed evidence or dependency is unavailable, evaluation returns `unknown`.
-
-If the support for the reidentification assertion is present and its edition is current, a person or system performing receiving work may rely on it. If the same evidence is unavailable, evaluation can return `unknown`; use G.11 to test whether the edition is current for this use; and the actor may decline, defer, or reopen. None of those branches changes whether the regulated-system whole exists or whether the prior configuration remains the same whole.
+Now suppose the evidence becomes unavailable. Reassessment may now give `unknown`. Check the assertion’s currentness under G.11 and whether reliance is still justified (:4.8). Rely where support still suffices, defer, decline or reopen the question. Losing support changes neither the construction nor its history.
 
 #### B.2:5.6 - Selected Structure And Transformation Stops
 
@@ -363,18 +359,9 @@ If only output logs are available and the construction and maintenance grounds c
 
 ### B.2:9 - Consequences
 
-Positive consequences:
+Use the same comparison across system, episteme, method, work and discipline changes. A trigger or calculation can direct the inquiry. The identity rule and construction facts decide it. Often the practical repair concerns a characteristic, method, performance, measurement or architecture.
 
-- MHT becomes a whole-reidentification move rather than a synonym for improvement.
-- Cases involving a candidate new system, episteme, method, work occurrence, or discipline use the same B.2 whole-reidentification solution while retaining their subject patterns.
-- Trigger language helps locate the changed facts that need examination.
-- Mathematical and benchmark evidence can be used without replacing the holon claim.
-
-Costs:
-
-- Users must try existing-whole explanations before declaring MHT.
-- MHT records require a reference to the candidate new whole, a reference to its already admitted public kind, A.1 recognition, and the evidence needed by any classification assertion used downstream.
-- Some attractive emergence claims will return to ordinary characteristic, method, work, architecture, or measurement repair.
+Trying explanations that retain the old whole takes work. A new-whole record also requires the established candidate and kind, plus support for any judgement the recipient will use.
 
 ### B.2:10 - Rationale
 

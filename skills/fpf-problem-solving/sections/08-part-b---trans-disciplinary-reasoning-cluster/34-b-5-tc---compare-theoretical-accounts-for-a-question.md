@@ -8,13 +8,11 @@
 
 **Use this when** two theoretical accounts appear to give different answers, explanations or instructions for the work you are doing, and you need to decide how to use them. They may employ different objects, preserve different information or obtain a result by different operations. Comparing their vocabulary or final numbers has left the practical difference unclear.
 
-The work here is to compare uses of those accounts. A theory supplies objects, relations and ways of reasoning; an application adds a question, an interpretation and the premises needed to obtain an answer. Compare those applications while keeping the underlying accounts understandable on their own terms.
+A theory supplies objects, relations and ways of reasoning. An application adds a question, an interpretation and premises. Compare the applications while keeping the accounts understandable on their own terms.
 
-**First useful move.** Begin with the question the recipient needs answered. Where the accounts offer answers to the same part, compare their reasoning under corresponding conditions. Where they supply different premises, establish how those premises contribute to the required answer. A route description that says where travel is possible and one that gives minimum travel cost can both be useful. The question determines which information and operations you need.
+**First useful move.** Begin with the question the recipient needs answered. Compare rival answers under corresponding conditions. Connect complementary premises where both are needed. An account of where travel is possible and one of minimum travel cost can both be useful. Which information and operations does the question require?
 
-The result explains what each account contributes, the conditions of agreement or difference, and which use or inquiry should follow. You may select one sufficient account, combine complementary contributions, or retain an unresolved difference together with what remains usable.
-
-Use a familiar comparison when its question and conditions fit. If only one application is unclear, B.5.TU helps construct it. If the disputed object is a numerical implementation of an understood model, begin with C.29.2. This pattern becomes useful when it is necessary to compare the accounts or locate the source of their apparent disagreement.
+You may select one sufficient account, combine complementary contributions, or retain an unresolved difference together with what remains usable. Reuse a comparison that fits. For one unclear application see B.5.TU. For a disputed numerical implementation of an understood model start with C.29.2.
 
 ### B.5.TC:2 - Problem
 
@@ -42,9 +40,9 @@ The sequence is revisable. Reuse an established application or correspondence. R
 
 Say what you want to explain, predict, construct or decide, and what would count as an answer. Specify the conditions that can alter that answer: for example, the initial state and time of a prediction, the allowed routes and quantity to minimize, or which intervention is contemplated.
 
-Keep the account and its proposed use separately visible. Comparing a theory's possible reach with a rival's implemented calculation is a comparison of unequal contributions. Either construct the relevant application of both or state which contribution is unavailable. An unavailable application can be a reason to use another account while retaining the first for development.
+Compare applications, including what each can actually deliver. A rival theory may promise more than the calculation you have. Construct its application or identify the missing contribution.
 
-If the accounts answer different questions, identify any shared question and ask what its answer supplies for the work in hand. They may agree about what was observed while supporting different decisions about a proposed change. Compare the remaining contributions for those uses. In open research a new question can be worth pursuing for what it makes possible. If an earlier question is still assigned, state what the comparison establishes for it and which part remains open. B.5:4.4 connects this result to problem development.
+If the accounts address different questions, find a shared question. Agreement about what was observed can still leave a proposed intervention in dispute. What new question does this open? What did we establish for the original one? B.5:4.4 connects this result to problem development.
 
 #### B.5.TC:4.2 - Recover an application of each account
 
@@ -54,7 +52,7 @@ Preserve the source's distinctions during this work. If two accounts use *state*
 
 An account may need information the work lacks. Separate a supplied premise, a proposed premise and a derived result in the explanation. Continue conditionally when that is useful: “Under this independence assumption the minimum is 3; if continuations depend on the incoming route, we must retain that dependency.”
 
-A collaborator or tool can supply a calculation or proof. Recover the interpretation and conditions needed to compare its contribution. Learn or request the missing operation when you cannot follow the decisive step; a broad study of both theories is unnecessary when a smaller contribution settles the use.
+If you use a collaborator’s proof or a tool’s calculation, recover the interpretation and conditions needed here. Learn or request the decisive operation if it remains unclear.
 
 #### B.5.TC:4.3 - Relate the contributions to the same question
 
@@ -78,15 +76,15 @@ Follow each answer back to the first step where the applications cease to agree.
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
 | The proposed physical or causal account | Derive the consequence on which they disagree; use the available domain knowledge and evidence for that consequence. |
 
-Several differences can interact. Aligning one premise can remove an apparent conflict; it can also expose a remaining one. Keep the remaining question named. If the answer depends on a missing correspondence or inaccessible operation, return that missing contribution rather than ranking the theories from their summaries.
+Aligning one premise may expose another difference. If a correspondence or operation is missing, give the conditional answers or a useful weaker result. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
 
-Additional evidence is useful when it can change the needed conclusion. First use an available derivation, counterexample, observation or established result. If the difference remains consequential, compare the possible gain from a discriminating inquiry with its cost and feasibility under C.11.DUA. A difference that cannot change the use can remain unresolved. When it does change the use and cannot be settled, retain the conditional answers or obtain a sufficient weaker result.
+**What exactly did we rule out?** If both theories require a property that the proposed method loses, try to derive the missing operation from that property. Which relation would make the loss vanish? Can we use it to construct the next step? Check the remaining requirements separately.
+
+To rule out a whole family of methods, find a property shared by the starting materials and preserved by every allowed construction. Show why no result with that property can meet the demand. Now look for an operation that escapes the restriction (:5.2). Follow it through preparation as well as use. Who chose it, who supplied its result and who can change it?
 
 #### B.5.TC:4.5 - Choose the use and preserve the reason
 
-Return the comparison in the form the work can use. A short explanation can state the question, the decisive construction, what agrees or differs and the resulting continuation.
-
-Common outcomes are:
+Return the decisive reasoning with the use it supports.
 
 - **One sufficient account.** Use the account that answers the question under acceptable conditions and effort. State the limitation that would make another account necessary.
 - **Agreement for a stated range.** Reuse either account for that result, choosing by effort, available tools or the further construction it makes easier. Preserve the relation that supports the agreement.
@@ -101,9 +99,9 @@ Reopen when the question, premises, interpretation, available operation or relev
 
 Recognize the need from an unresolved disagreement or a choice between accounts. One worked comparison can reveal an omitted premise or a useful complementary answer.
 
-Qualify the result for its intended use. A mathematical equivalence needs a derivation over its claimed domain. A physical prediction needs the corresponding model and observation basis. An implemented approximation needs an error account adequate for the question. Use the relevant subject Methods for these claims. Use B.3 when a named assurance claim about this result and use needs its assurance argument and qualification. Broader reliance is a reason to establish the broader claim, while an ordinary local use can stop with its sufficient local result.
+A mathematical equivalence needs a derivation over its domain, a physical prediction its model and observation basis, and an implemented approximation an adequate error account. Use the relevant subject Methods and B.3 for a named assurance claim. Stop at the scope the use needs.
 
-If the comparison turns on whether one model refines another, check for the same inquiry that the receiving model admits a completion and that every such completion preserves the earlier commitments. For strict refinement, also identify a previously admissible possibility it excludes (B.5.MR). Keep the other grounds for preferring a theoretical account visible when that comparison leaves the models incomparable.
+For refinement, check that the proposed model admits a completion and every completion preserves the earlier commitments for the same inquiry. For strict refinement, identify an earlier answer it excludes (B.5.MR). Other grounds can still favor one of two incomparable models.
 
 ### B.5.TC:5 - Archetypal Grounding
 
@@ -127,7 +125,21 @@ The force account gives m q'' = -k q. The variational account uses L(q,v) = m v�
 
 Suppose a computation appears to disagree. Take m = k = a = 1 and use the forward Euler updates q_next = q + h v and v_next = v - h q. From q = 1, v = 0 and h = 0.1, it returns q_next = 1, v_next = -0.1. The energy (q² + v²)/2 rises from 0.5 to 0.505. In fact these updates multiply energy by 1 + h² at each step, whereas the differential equation conserves it.
 
-The discrepancy is produced by the approximation used in the computation. Compare an adequate step size or another numerical method under C.29.2 for the requested horizon and error. If the real oscillator loses energy, examine friction and other physical interactions; that changes the model question. The equality of the two ideal derivations remains available within its premises.
+**Can we preserve the energy exactly and still advance the motion?** Work in exact arithmetic in these units. As h tends to zero, the step must at least reproduce the initial rates of change. Write Q,V for the next position and velocity. Twice the energy change is
+
+`(Q − q)(Q + q) + (V − v)(V + v)`
+
+Make the terms cancel. Use the average of the two velocities instead of just the initial velocity, and likewise for position. Set `Q − q = h(V + v)/2` and `V − v = −h(Q + q)/2`. With `s = h/2`, solving gives
+
+`Q = ((1 − s²)q + 2sv)/(1 + s²)`
+
+`V = ((1 − s²)v − 2sq)/(1 + s²)`
+
+**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
+
+If a supplier gives us the reciprocal of `1 + s²` for each chosen h, those same operations now suffice. To vary h independently we need a way to obtain the new factor. The theories agreed all along. The restriction concerned the construction.
+
+The new step rotates clockwise by `2 arctan(s)`, as the double-angle identities show. For h > 0 this is less than h, since the derivative of arctan is less than one there. After n equal steps the accumulated phase lag is `n(h − 2 arctan(s))`. Check whether that error and the effects of rounding fit the required use (C.29.2). If the real oscillator loses energy, examine friction and other physical interactions. The equality of the two ideal derivations remains available within its premises.
 
 #### B.5.TC:5.3 - Agreement in observation, disagreement under intervention
 
@@ -166,17 +178,13 @@ The cases use small formal constructions so their decisive steps can be inspecte
 
 ### B.5.TC:9 - Consequences
 
-The practitioner gains a reasoned division of use between accounts, or a located disagreement that can guide the next inquiry. That result also supports collaboration: contributors can work on the missing mathematical operation, physical premise or computational approximation instead of repeating the whole dispute.
-
-Reconstruction costs effort. Reuse an applicable comparison and stop at the explanation needed for the work. A comparison remains dependent on its question and premises; a changed use can make previously irrelevant distinctions decisive.
+Contributors can now work on the missing mathematical operation, physical premise or computational approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
 
 ### B.5.TC:10 - Architectural Rationale
 
 The unit of comparison is an application because a theory's objects alone leave its useful inference undetermined. Reconstructing that inference makes differences in representation, premises and operations comparable without first imposing a common ontology on every source concept.
 
-Working a shared case provides a place to connect the accounts. Following the dependency that causes a difference then supports a broader argument or a discriminating example. These operations complement one another: a derivation establishes scope, while an example can reveal that the chosen scope misses the work's question.
-
-Separating agreement, complementary use and unresolved difference keeps the result productive. An account may remain preferable for a cheap prediction and insufficient for an intervention. Another may be harder to use now yet expose a construction worth developing. This preserves the connection between obtaining knowledge, applying it and improving the available ways of inquiry.
+A shared case can expose a missing premise. Following the dependency back through the arguments shows where to intervene. A derivation shows where the result holds. An account sufficient for cheap prediction may fail for intervention. Another, more costly to use, can expose a construction worth developing.
 
 ### B.5.TC:11 - SoTA-Echoing
 

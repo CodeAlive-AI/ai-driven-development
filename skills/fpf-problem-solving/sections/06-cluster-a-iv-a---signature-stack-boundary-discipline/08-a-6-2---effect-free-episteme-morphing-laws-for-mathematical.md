@@ -200,6 +200,10 @@ Let `content_X = content(X)` and `content_Y = content(Y)`, with their effective 
 
 An EFEM arrow may omit claims or conservatively reorganize and re-express them. It may not introduce an unsupported atomic commitment, silently widen claim scope, or cross a ReferencePlane without the relation required for that move.
 
+**When does a rewrite preserve a decision?** Suppose X and Y describe the same check and each gives a definite pass or fail for every case under discussion. Try to construct a case that passes under Y and fails under X. Then look for a case that passes under X and fails under Y. The two rules agree on a range exactly when that range excludes both kinds of disagreement. For the narrower promise that every case passing under Y would pass under X, only the first kind defeats the promise.
+
+Does the description in X rule out those cases, or do you rely on a restriction elsewhere? Establish what enforces the restriction for the intended use. Even if the descriptions stay the same, a different generator may send a case that the original generator excluded (§5.1). For execution, ask separately what the checker can observe. If the checker will receive less information, look for cases that now look alike to the checker but require opposite decisions (C.29.1 §4.4).
+
 A separately obtaining edition, provenance, evidence, or status relation remains outside episteme identity. If the arrow family compares such a relation across X and Y, name the predicate and participants on each side. The arrow records that comparison; it does not create or update the relation. If Y asserts the relation, that assertion is identity-bearing `content_Y` and must pass the same source-to-result trace as every other assertion.
 
 Where `entityOfConcernChangeMode(f) = retarget`, the arrow declaration states its formal cross-entity correspondence; it does not itself establish conservativity for a receiving use. For a claimed receiving use, a separate A.6.4 bounded-use assertion `q` states the invariant, visible loss, receiving use, conditions, and polarity. When judging a current case, test its facts against `q`.
@@ -293,9 +297,18 @@ The suffixes D and S distinguish these endpoint values. They declare no constitu
 * P2 — conservative: every assertion in Y, including behavioral claims, constraints, and test obligations, traces to claims in X, an additional named source episteme, or an independently current fact under its named relation and effective scheme.
 * P3-P5 — category structure and scope: the declared arrows compose only when their endpoints and P3 mappings agree. P5 includes the named engineering scope, operating conditions, effective scheme, or selected viewpoint in the formal domain only insofar as the arrow law depends on them. Keep separately any such condition or viewpoint that changes the named validation or receiving-use claim.
 
-If an author chooses a new threshold, acceptance condition, harness obligation, or other commitment not supported by that basis, Y has been strengthened and the proposed arrow fails P2. Identify the new assertion in Y's changed ClaimGraph. When an application or Work accounts for that strengthening, identify that occurrence and the direct production relation separately. The new assertion remains outside the conservative arrow; the application, Work, and production relation account for its origin.
+If an author introduces a threshold, acceptance condition, test harness obligation or other commitment without support in the admitted sources and facts, the proposed arrow fails P2. Identify the unsupported assertion in Y. To establish where it came from, identify the application or Work that introduced it and the production relation when these are known. To decide whether the new test is stricter, compare the cases that pass. A stricter test rejects some cases that passed before and admits no new ones. A replacement can also change decisions in both directions.
 
-Keeping episteme identity, describing use, and production separate matches A.7 and E.10.D2. Under C.2.1, each Description episteme is identified by its complete claim content, its own EntityOfConcern reference, and its effective ReferenceScheme; any describing use or production relation is separately identified.
+**Example of a restriction supplied by another part of the method.** Consider the design check in C.40 §4.2.1. Under X a drawing for a light load passes with standard or high-rated fittings. For a heavy load it passes with high-rated fittings and fails with standard ones. Suppose the generator offers the same drawing for light loads alone. Two authors specify the check on these offers differently. Their rules are “Pass every drawing” and “Pass exactly the drawings for light loads.” Both give the required decisions on this input range. To justify either rule from X on these offers, include the restriction on the generator among the premises. Which new cases would require a change if the next developer applied the same wording to a wider range?
+
+* “Pass every drawing” would admit a heavy load with standard fittings. Excluding just that combination suffices.
+* “Pass exactly the drawings for light loads” would exclude a heavy load with high-rated fittings. To support that new use, change the second rule.
+
+Now allow all four combinations. If the checker can see only the rating on the same drawing, try the two loads with standard fittings. It must pass one and refuse the other. No change to the rule on ratings alone can do that. C.40 §4.2.1 shows how to change what reaches the checker.
+
+**Back to the specification.** State where the rules agree and what keeps the inputs within that range. Check other obligations separately, including any required way of performing the test (A.3.1 §4.7). To locate the restriction, inspect the rules installed in the generator and the checker. To explain a particular run, trace what each received and did (§4.3.2). When only light loads reach the check, the accepted drawings alone cannot tell you which rule the checker used.
+
+Keeping episteme identity, describing use, and production separate matches A.7 and E.10.D2. Under C.2.1, each Description episteme is identified by its complete claim content, its EntityOfConcern, and its effective ReferenceScheme. Identify each describing use or production relation separately.
 
 `Specify_DescEp_SpecDesc` is an optional EFEM species under the conditions above. E.10.D2 governs the receiving specification use; the declared arrow relates the two independently identified epistemes. If the endpoints serve as models, B.5.MR separately tests a refinement or abstraction claim.
 
@@ -303,11 +316,11 @@ Keeping episteme identity, describing use, and production separate matches A.7 a
 
 *Context.* In MVPK you compute an engineering view `V` of a system description; you then normalise the view (sort, factor, put equations into normal form) without changing what it says.
 
-Let `X = V_raw`, `Y = V_norm`. For this example, assume each episteme independently satisfies E.17.0's `U.View` membership condition. The two views have the same:
+Let `X = V_raw`, `Y = V_norm`. For this example, assume each episteme independently satisfies E.17.0's `U.View` membership condition. Compare the views as follows.
 
-* `entityOfConcernRef(X) = entityOfConcernRef(Y)` (same system);
-* when grounding is current, the same grounding occurrence and grounding holon are found on both sides; this is an endpoint comparison, not a change made by `NormalizeView`;
-* any viewpoint selected by the named normalization use is the same P for X and Y; this selection is outside episteme identity;
+* In this example the same reference designates the system in both views. Resolve `entityOfConcernRef(X)` and `entityOfConcernRef(Y)` under their respective schemes. The resolved system must be the same even when the references differ.
+* When grounding matters here, both views have the same grounding occurrence and grounding holon. This comparison describes the endpoints. It attributes no change in grounding to `NormalizeView`.
+* If the normalization use selects a viewpoint, it selects the same P for both views. The selection is outside episteme identity.
 * The source and receiving expressions selected for this comparison use the same representation language. Establish this by resolving each language reference under its applicable binding. One episteme may supply both endpoints and still be expressed in two different languages. Equal reference spellings alone do not establish equality of the two languages.
 
 The EFEM `NormalizeView : X→Y`:

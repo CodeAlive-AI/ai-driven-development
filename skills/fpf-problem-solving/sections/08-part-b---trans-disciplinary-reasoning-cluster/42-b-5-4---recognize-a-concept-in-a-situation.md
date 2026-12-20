@@ -36,9 +36,7 @@ The missing contribution is the passage from the encountered situation to a usab
 5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
 6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
 
-The result can be an interpreted sketch and a next action. Record the reasoning when another participant or later use needs to recover it.
-
-To judge what a reader can do, recover which choice the work left to them. A reader given a concept can still identify the participants, establish the correspondence and derive a consequence. For a claim about choosing the concept, look for work in which the reader made that choice with the assistance allowed in practice. An earlier attempt can supply it. If transfer to different conditions is claimed, use evidence that covers the relevant change.
+An interpreted sketch and a next action can suffice. Record the reasoning when someone will need it. If a later change is in scope, ask which different grounds could produce the same sketch. Keep those whose difference can change the next answer (§5.2). Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
 
 ### B.5.4:5 - Archetypal Grounding
 
@@ -56,9 +54,13 @@ A laboratory must place three tests in two simultaneous-run slots. Its operating
 
 Represent tests by vertices and a pairwise inability to share a slot by an edge. The operating conditions imply edges AB and BC. The construction in [B.5:5.1][fpf-b5-5-1-ref] produces slots {A,C} and \{B\}; reading the result back means that neither exclusive resource is double-booked.
 
-Now change the conditions: A and C also require the same observer throughout a run. As the shared resource able to observe only one of A and C at a time, the observer rules out putting those two tests in one slot. The graph therefore gains edge AC. The triangle needs three slots under these conditions; two-colouring no longer supplies an arrangement.
+If A and C also need the same observer throughout and the observer can attend only one test at a time, add AC. The triangle needs three slots.
 
-Consider instead three tests with independent fixtures whose shared resource is a 5 A supply. Each draws 2 A. Any pair can run together, but all three exceed the supply's capacity. A graph with no pairwise conflict edges loses that group constraint. Retain the currents and the slot-wise capacity inequality when constructing the arrangement.
+**Would a second fixture let A and B run together?** Return to the original graph. Yes, if the fixture was their only conflict and both tests can use the new arrangement. Suppose instead an observer has to supervise A and B one at a time. C needs no observer. We would have drawn exactly the same graph. Now the second fixture leaves AB in place.
+
+What must we learn while we can still inspect the laboratory? Each cause is a failed condition for sharing a slot. If any one cause can go, mark the edge with its sole cause or “several”. For up to `k` removals in any combination with no other effects, apply [C.29.1 §4.4.2](../09-part-c---kernel-extension-specifications/59-c-29-1---mathematical-result-transfer.md#c291442---how-far-should-i-count-if-results-can-be-withdrawn). At `k + 1` distinct causes mark “survives”. With fewer, keep the complete set. The edge disappears exactly when all its causes go. To distinguish two such sets remove the smaller, or either in a tie.
+
+**Where does the graph fail?** Now let the only constraint be one 5 A supply. Each test draws 2 A. Every pair fits. The empty graph misses the overload when all three run. Keep the currents and the capacity constraint for each slot.
 
 ### B.5.4:6 - Bias-Annotation
 
@@ -85,29 +87,19 @@ When a teacher, colleague or AI supplies the decisive interpretation, retain tha
 
 ### B.5.4:9 - Consequences
 
-The practitioner obtains an interpretation they can use and revise. A mismatch becomes a question about an object, relation, condition or domain account. A later calculation receives identified quantities; a model receives interpretable elements; further inquiry receives a next question or observation to pursue.
-
-The cost is constructing and examining the correspondence. This work can be small when the relations are clear.
+The practitioner obtains an interpretation they can use and revise. A calculation receives identified quantities, a model receives interpretable elements and further inquiry receives a next question. The cost is constructing and examining the correspondence.
 
 ### B.5.4:10 - Rationale
 
-Concepts become useful through their relations to a situation. Recovering these relations and following a consequence connects interpretation to action. Reversing that passage after a failed consequence makes the interpretation correctable. A sketch and an equation can serve this work differently; their usefulness depends on the distinctions they expose.
+Following a consequence connects interpretation to action. Reversing that passage after a failed consequence makes the interpretation correctable. A sketch and an equation can expose different constraints.
 
 ### B.5.4:11 - SoTA-Echoing
 
-The working question is how to interpret a situation when a usable concept account is available but its participants in that situation are missing. For this entry, use the concept-led correspondence in steps 3–4 as a specialization of the broader first-model route in [B.5:4.1.1][fpf-b5-4-1-1-ref]. The broader route remains useful when the relevant relation has to be proposed.
+In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
 
-Compare the two routes on :5.2 using the same operating conditions, an explanation of graph colouring, and a sketch plus the resource checks. B.5 first asks which tests and resources must remain distinguishable, then asks the engineer to propose their connection. An exclusive-resource conflict supplies AB and BC; a cheap consequence supplies {A,C}/\{B\}; challenging an omitted interaction can expose the shared-current constraint. That route can solve the case.
+Here the reader gets stuck at “propose their connection” but understands a candidate concept. Steps 3–4 work back from its relation. Which tests cannot share a slot? Fill the two places with A and B and find what prevents sharing. Repeat for B and C and check A with C. This recovers the reason for each edge before colouring. With the 5 A supply, check what the empty graph permits. Each pair fits. Can we run all three? They draw 6 A.
 
-Here the reader's stated difficulty lies inside that “propose their connection” move. Steps 3–4 work back from the understood relation: an edge joins two participants that cannot share a slot. Fill the two participants with A and B, and identify the fixture whose exclusive use makes the relation hold; repeat for B and C and check A with C. This supplies both the graph and the reason for each edge before colouring.
-
-In the 5 A variant, the same correspondence question asks what the empty graph represents: permission for each pair. Comparing it with the required permission for the whole group exposes the missing sum, 2 + 2 + 2 > 5.
-
-Both routes yield the same correct schedule; this specialization supplies the relation and its operating-condition check inside the broader instruction.
-
-The trade-off is participant-by-participant work where the broader instruction leaves that work to the reader. It uses the same domain account and case data; retain it only while constructing the correspondence is the difficulty. When the reader has that correspondence, :1 returns to the calculation. When no usable relation has been selected, B.5's first-model route retains the wider search.
-
-These case comparisons establish the additional instruction and its consequence; comparative learning speed and transfer remain empirical questions.
+This takes extra work for each participant in the relation, using the same data. With the correspondence in hand, return to the calculation. When no usable relation has been selected, B.5 retains the wider search. Comparative learning speed and transfer remain empirical questions.
 
 [Sirnoorkar, Bergeron and Laverty (2023), §III](https://journals.aps.org/prper/pdf/10.1103/PhysRevPhysEducRes.19.010118) supplies the target-to-representation, internal-reasoning and interpretation-back account used in steps 4–6. Its discussion of problem assessment, model construction and interpretation makes the broader modeling route an alternative. The adaptation here unfolds the target-to-representation work from the relations in an understood concept.
 
@@ -115,7 +107,7 @@ The cited account's empirical basis is two physics problem-solving cases; the sc
 
 [Kashyap and Singh (2026), §II and case B](https://journals.aps.org/prper/abstract/10.1103/j6lc-c5q8) shows redrawing alongside spatial reinterpretation and continuing grounding errors in electrostatics problem solving. Adapt that contribution in step 2 and :5.1: change a viewpoint when it can reveal a needed relation, then check the relation's physical conditions.
 
-Reconsider this choice if an intended reader cannot fill a decisive relation from the available concept account, or if the broader modeling instruction supplies the same recoverable correspondence with less effort. Obtain the missing explanation, or use the broader modeling route when it supplies the needed correspondence. The optics law remains supplied by the linked Feynman account, and the laboratory consequences follow from their stipulated operating conditions.
+If a reader still cannot fill a decisive relation, obtain the missing explanation. Prefer the broader route when it supplies the correspondence with less effort. The optics law comes from Feynman. The laboratory consequences follow from the stated operating conditions.
 
 ### B.5.4:12 - Relations
 

@@ -30,6 +30,7 @@
 - If the Method is already identified and the question is whether an episteme is its MethodDescription, use `A.3.2`.
 - If wording hides the object or relation being asserted, use `F.19`; follow an `E.10` route only for a remaining FPF word, kind, or relation question.
 - If the question concerns one dated Work occurrence only, use `A.15.1`.
+- If the way of working is already clear and only the allocation of the actual contributions is in doubt, use `A.15:4`. For evidence about who devised a revision, see `A.3.1:4.5.1`.
 - If the project needs prospective practice-architecture synthesis, use `C.32.MWA`.
 - If the domain needs a complete reconstruction programme, use `RMP.10`.
 
@@ -37,7 +38,7 @@
 
 Evidence about Work is not the reusable way itself. Videos, logs, interviews, artifacts, and process models are selected and interpreted under Methods. They may omit perception, conversation, manual adjustment, authority, intent, failure, or local workarounds. Several observations may support more than one reusable explanation, and a coherent explanation can still be wrong.
 
-The practical gap lies between two existing results. `A.15.1` can identify what Work occurred and which Method it enacted when that claim is independently grounded. `A.3.1` can identify a reusable `U.Method` once its meaning, scope, and limits are supportable. Neither supplies the several-occurrence recovery Method needed before Method admission. Without that intermediate result, projects either jump from record to Method or import a full specialist reconstruction programme into every case.
+The practical gap lies between two existing results. `A.15.1` can identify what Work occurred and which Method it enacted when that claim is independently grounded. `A.3.1` can identify a reusable `U.Method` once its meaning, scope, and limits are supportable. Before Method admission, the analyst may still have to recover competing explanations from one performance or several. Without that intermediate result, projects either jump from record to Method or import a full specialist reconstruction programme into every case.
 
 ### A.3.1.MR:3 - Forces
 
@@ -57,7 +58,7 @@ For every materially different reusable way that still fits the evidence, write 
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
-Each positive candidate account is one `U.Episteme`. Before Method admission, distinguish the possible reusable way as one provisionally identified candidate entity: give it a working designation and enough source-supported participant meanings, applicability hypothesis, intended result or preserved condition, variation, and limits to tell it from rivals. That candidate entity is the account's `EntityOfConcern`.
+Each positive candidate account is one `U.Episteme`. Before Method admission, give each possible reusable way a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
 
 The account's effective reference scheme states only the designation and interpretation rules needed to read source terms such as performer, activity, cue, event, result, and stop. Add measurement or comparison rules only when the account uses them. This provisional entity identification admits neither a `U.Method` nor a `U.MethodDescription`.
 
@@ -80,7 +81,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 5. **Distinguish each candidate subject.** For every materially different possible reusable way, state the provisional identity and scheme from §4.1. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
 6. **Write one account per candidate.** Ask the `A.3.1` questions without granting Method membership: applicability, participant meanings, preconditions, intended result or preserved condition, reusable actions, supported parts or interfaces, allowed variation, and stops. Mark every unsupported position unknown rather than filling a familiar template.
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
-8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
+8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
 
    Separately select investigation only when its attainable contribution warrants its whole design, acquisition, interpretation and displaced-Work burden.
 9. **Return the result warranted for the receiving use.** Return one or more candidate accounts ready for `A.3.1` identification or specialist work, with a separate comparison only when needed; or lower to a Work-related record, local regularity, performer-specific habit, observed sequence, or unresolved cue. Prepare MethodDescription-authoring input separately. The same account can qualify as `U.MethodDescription` only after its `EntityOfConcern` is admitted as one `U.Method` and its claims pass `A.3.2`.
@@ -88,6 +89,16 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 **When the source is a live demonstration.** Identify what the observer can see and what is already known about the proposed method. A performance of a known method can show a visible feature directly. If a signal arrives just as a fixed waiting time expires in the recorded or observed episode, acting on the signal and acting after a fixed delay can both explain the timing. For example, suppose the signal can arrive after the fixed delay. If each rule calls for immediate action at its own cue, look for a record that places the action relative to the end of the delay and the arrival of the signal, with enough precision to resolve the gap. A single completion date could be the same for both rules. If either rule allows deferral, check whether both would permit the observed time. Retain the evidence at its actual scope when the methods remain indistinguishable. Admission of the observed episode as `U.Work` uses independently established enactment grounds from step 2.
 
 The performed occurrence can itself serve as a model of the selected feature. A gesture or utterance can additionally express claim content under a recoverable interpretation. A judgement about the observer's capability needs evidence about that observer under A.2.2. Evidence of a gain also calls for a comparable prior basis. Attributing the change to this demonstration calls for grounds connecting the two.
+
+##### A.3.1.MR:4.2.1 - Where did a choice enter the work?
+
+Suppose a performer’s actions fit a rule for choosing what to do. Could someone preparing the work have applied that rule already? The performer might simply follow a supplied instruction or handle every case presented. Check what each participant could tell and do in time. Include earlier work by the same agent.
+
+**Work back from a recorded action.** Which alternatives could the performer still choose? Trace how the work reached them. Who filtered or ordered the cases? Was an answer suggested, or an attempt corrected automatically? Look for a case where following the supplied order or suggestion would lead to a different action from applying the rule to the original evidence. Establish what actually reached the performer and what they tried before a correction. An offer of help, receipt of it and acting on it can leave different evidence (A.15:4, C.44:4.6).
+
+**Work forward from an occasion.** If an earlier selection could have hidden omissions, use the condition that called for action to find occasions independently of the selection. Could such an occasion pass without appearing in the records you used? Compare the occasions you find with those recorded. Follow a missing case as far as the evidence permits. Did the occasion arise? Did the performer have a way to notice it? If the only record starts when the service sends a notice, you may be able to explain responses to notices while leaving responses without notice unresolved.
+
+Compare the candidates for the part of the work you need to explain. At the scale of the whole, both arrangements may still implement one method if it leaves that allocation open. If only the identity of the actual performer differs, keep that question with the Work. A separate candidate account is for a different reusable way.
 
 #### A.3.1.MR:4.3 - Select the result branch
 
@@ -128,6 +139,10 @@ A fifth occurrence is held out. A reversal when the vibration cue is present sti
 
 If that held-out occurrence and the remaining evidence support the cue-responsive account while the fixed-order rival no longer fits, recovery can return one candidate account ready for the `A.3.1` identity test.
 
+**In this example, who chose the order?** Suppose a dispatch service receives the vibration reading and sends an ordered list of checks. A technician who always takes the first remaining check could produce the same reversals as one who chooses from the reading. Look for a visit where the list and the reading called for different orders. Recover the displayed list, the reading and what the technician did first. Could the technician see the reading by then? If a display sorted the list again, the order sent by the service may tell you too little. Where the service also selects which pumps to inspect, start from the pumps due for inspection. A pump omitted from every list may never appear in the visit records.
+
+For a replacement, ask whether the new service must supply the order or only make the readings available. If the records leave this unresolved, retain what is established about the inspection as a whole. Keep both explanations of the technician’s contribution where that difference matters.
+
 #### A.3.1.MR:5.2 - Process-mining case
 
 Which records belong to one inspection? Start with the occurrence whose order you want to reconstruct. If a pump was inspected twice, grouping by pump alone can splice the end of one visit to the beginning of the next. The team therefore names its event-data preparation Method: select inspection start and completion events from the source files, name activities under the plant vocabulary, correlate records by pump and maintenance visit, and collapse duplicate sensor bursts under a stated rule. It cites the selected configuration because that configuration affects the result. Dated preparation Work on the named files produces an event-log episteme about the selected event-data collection.
@@ -160,7 +175,7 @@ Select an investigation only if a suitable performer, source access, permission 
 - **CC-A3.1.MR-1 — Receiving use and grain.** Is the later use clear enough to choose the useful reconstruction grain?
 - **CC-A3.1.MR-2 — Grounded evidence.** Are claimed Work occurrences and other sources identified under their own patterns and relations?
 - **CC-A3.1.MR-3 — Source-to-claim trace.** Can the reader see which source supports each account claim?
-- **CC-A3.1.MR-4 — Evidence construction.** Are selection, naming, correlation, abstraction, configuration, window, and likely missing contributions explicit when they matter?
+- **CC-A3.1.MR-4 — Evidence construction.** Are selection, naming, correlation, abstraction, configuration, window, and likely missing contributions explicit when they matter? Could an earlier choice account for both the actions recorded and the absence of other cases?
 - **CC-A3.1.MR-5 — One candidate per account.** Does every candidate-account episteme have one candidate reusable-way EntityOfConcern and effective scheme?
 - **CC-A3.1.MR-6 — Rival retained.** Are real competing accounts or unresolved ambiguity visible without inventing a rival to complete the form?
 - **CC-A3.1.MR-7 — Useful distinguishing question.** Where discrimination changes recovery or downstream use, is the question clear and any held-out evidence kept out of account construction? Does the account remain usable when no answerable investigation is needed or available, with stronger dependent claims withheld?
@@ -172,7 +187,7 @@ Select an investigation only if a suitable performer, source access, permission 
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The common sequence is the Method.” | Recover applicability, participant meanings, intended result, variation, limits, rivals, and missing contributions first. |
+| “The common sequence is the Method.” | Recover the rule for acting, applicability, participant meanings, intended result, variation, limits, rivals, and missing contributions first. |
 | “The mined model is the MethodDescription.” | Keep the model as an episteme with its subject and claims. Apply `A.3.2` only when that same episteme concerns an admitted Method and makes a substantive claim about it as a way of doing. |
 | “Several candidates form one concern.” | Return one account per candidate; create a separate comparison subject only for a named use. |
 | Treating the order seen in one expert performance as a rule for every job | Establish which choice the evidence distinguishes in this job. To recover wider applicability, use the governing instruction, a supported invariant or other performances where the conditions that matter differ. Keep any remaining ambiguity. |

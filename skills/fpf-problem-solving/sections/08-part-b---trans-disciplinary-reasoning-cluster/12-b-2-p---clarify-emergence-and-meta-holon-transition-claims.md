@@ -94,20 +94,15 @@ Retain the source phrase beside the recovered claim and replacement only when th
 
 #### B.2.P:4.3 - Whole-Reidentification Recovery
 
-When claim-kind recovery leaves a question about actual whole reidentification, first establish whether there is a prior holon. For a first constitution or recognition without one, use B.2:4 to return to A.1 and the applicable subject pattern. If the wording concerns a proposed arrangement, retain its design conditions and use the design branch of B.2:4 when needed. If the wording alone is in question, an adequately qualified restatement can finish the work. For a comparison with an established prior whole:
+If the wording alone is in question, an adequately qualified restatement can finish the work. For a first constitution or recognition without a prior holon, use A.1 and the applicable subject pattern. For a proposal retain the design conditions (B.2:4).
 
-1. name the receiving claim or use, the existing whole, admitted kind, and identity or reidentification rule;
-2. name each changed delimitation, constituent, constructive relation, assembly, supervision, objective, capability, characteristic, or temporal fact and its subject pattern;
-3. perform B.2:4.2's comparison: distinguish a possible continuation from the history that actually occurred and retain the whole for the conclusion the evidence supports; establish insufficiency from a violated necessary condition or an independently closed comparison; otherwise leave the deciding question unresolved;
-4. when the comparison establishes that the prior whole is insufficient, require B.2 and execute the A.1 criterion: designate the candidate as a `U.Entity`; recover its constituents, obtaining constructive relations, assembly, reidentification rule, and composition-grounded whole characteristic.
+For an established prior whole, identify the use, kind and identity rule. Which changes to its delimitation, constituents, relations, assembly, supervision, objective, capability, characteristics or timing matter? Establish those facts under their subject patterns.
 
-   Show that its boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent; then name its already admitted kind and satisfy the kind-specific criterion;
-5. return the supported result: the existing whole suffices, its insufficiency is established, or a deciding question remains unresolved. In the new-whole branch, report the candidate recognition result separately; a failed or unresolved candidate test does not establish that the old whole suffices;
-6. only when a downstream task must inspect or cite the decision, identify any separate assertion or record, supporting evidence and warrant, G.11 currentness result, and rely, decline, defer, or reopen decision.
+Apply B.2:4.2 separately to actual continuity and to possible continued use where both matter. Keep a sufficient explanation. To establish insufficiency show which necessary condition fails or why every applicable explanation fails. Otherwise name the gap.
 
-   Follow B.2:4.3–4.4 for conditional assurance and for typed references to an established result; a preliminary, failed, or unresolved evaluation can be retained in the optional assertion without declaring a positive holon result.
+When a different whole is needed, test the candidate as a `U.Entity` under B.2:4 step 4. Recover its constituents, constructive relations, assembly, reidentification rule and composition-grounded characteristic. Apply A.1 including compatibility as a constituent of a larger assembly, then the admitted kind’s criterion. Preserve a failed or unresolved result. It leaves the earlier insufficiency in force.
 
-Evidence availability, an evaluation value, a record field, and receiving reliance neither construct the candidate nor decide whether the existing whole continues or a new whole must be identified. If the candidate, a required constructive fact, or the larger-assembly compatibility condition lacks a defining rule or needed grounds, stop and name that gap.
+Use B.2:4.3–4.4 for a needed record, classification assertion or assurance. For currentness and reliance see B.2:4.8. If a deciding ground is missing, name it and stop that claim.
 
 #### B.2.P:4.4 - Collection Boundary
 
@@ -118,7 +113,7 @@ If the claim is plain collection admission:
 - use `A.14` for membership and part-whole relation vocabulary;
 - use `C.13` for collection-as-whole constructional grounding;
 - use `B.3.5` for working-model assurance grounding when that profile is elected by publication choice or a named requirement;
-- use `A.1` for an acting collective admitted as `U.System`; use `A.15` for a separate alignment question and A.2 patterns for the system-role-kind or assignment claim when either is current;
+- use A.1 for a collective as a System, A.13 for agency, A.2 patterns for role kind and assignment, A.15.1 for actual work and A.15 for alignment, as needed.
 - use `C.16` for a characteristic of the whole.
 
 Use each pattern for its corresponding claim. A C.13 collection construction does not by itself establish an integrated assembly, acting system, or A.1 holon.
@@ -162,13 +157,13 @@ When a physical specimen or observed performance is used as a model, distinguish
 
 #### B.2.P:5.3 - "A Meta-Functional Transition Happened"
 
-Recover:
+What changed in the function, the functional view, the method or its performance? What capability does the evidence support, for whom and under what conditions?
 
-- Is there capability or functioning evidence?
-- Do separately governed capability or functioning facts make a whole-reidentification question live, with evidence only supporting the claim about those facts?
-- Is the concern function-like wording, a functional-structure view, a method-and-work relation, or a candidate new holon?
+For example, two teams report “Together we generated a method neither team could produce alone.” Who supplied parts? Who chose the combination? Compare what each could construct with the same starting material, permissions, time and outside help. For each team find a way to produce the method or a necessary contribution beyond its reach. One failure can leave this open.
 
-Use B.2.4 only for the B.2-facing whole-reidentification case. Otherwise use `A.6.F`, `A.2.2`, `C.16`, `A.3.4`, `C.30.TFS-REL`, `A.15`, or architecture patterns.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To learn whether they can devise a rule, preserve their first attempt before showing one.
+
+Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 
 #### B.2.P:5.4 - "The Selected Context Became A Meta-System"
 
@@ -229,17 +224,9 @@ If the use requires a composite transformation and no governor supplies constitu
 
 ### B.2.P:8 - Consequences
 
-Positive consequences:
+Recovering the claim takes an extra step. A broad claim may turn out to hold only under specific conditions. Use old labels only as cues or quotations until the thing or claim and its pattern are identified.
 
-- Readers can distinguish emergence-family claims without inferring a new kind from the wording.
-- B.2, B.2.2, B.2.3, and B.2.4 stay centered on their subject claims instead of carrying repeated first-stage precision restoration.
-- Collections, capabilities, functions, characteristics, architecture residuals, mathematical expressions, and publications keep their subject patterns.
-
-Costs:
-
-- Ambiguous emergence-family phrases take one recovery step before use.
-- Some attractive umbrella claims become narrower subject-pattern claims.
-- Old mnemonic labels may survive only as quoted source wording or reduced-use cues unless the thing or claim and its pattern are identified.
+The benefit is a single place to clarify the wording. B.2 and its specializations address whole identity. Claims about collections, capabilities, functioning, characteristics, architecture, mathematical results, evidence and publications remain with their subject patterns.
 
 ### B.2.P:9 - Rationale
 

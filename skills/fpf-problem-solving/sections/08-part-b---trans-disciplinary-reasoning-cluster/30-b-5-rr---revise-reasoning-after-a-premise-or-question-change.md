@@ -39,13 +39,9 @@ Start with the receiving question, follow the affected reasoning and derive the 
 
 #### B.5.RR:4.1 - Say what changed and what is needed
 
-Compare the earlier question with the present one. State the result needed and the changed condition in terms that can be used in the reasoning. For a calculation, that may be a new range or an input that is now an unknown. For an empirical conclusion, it may be an observation, a changed population or an operating condition.
+Put the earlier question beside the present one. What changed in the range, unknown, observation, population or operating conditions? Distinguish a physical change from a correction to your account. Yesterday’s measurement may remain sound for yesterday. If a term now denotes another quantity, translate before substituting. A spelling change alone needs no new derivation.
 
-Use the current commission to establish which question governs the work. A recipient or investigator can suggest a new question. To replace the agreed result, establish who may adopt the change and whether the governing terms or a decision give it effect. Within a direction entrusted to you, you can pursue a new question on its merits. You can also try a different working question while the original result is still due. Could two situations give the same answer to yours and different answers to the one assigned? If so, recover what distinguishes them.
-
-Distinguish a change in the situation from a correction to your account of it. A measurement taken yesterday can remain a sound report of yesterday while being insufficient for today's operation. A proposed condition can be explored without replacing the account of what has happened.
-
-Keep the meanings of the quantities and claims visible. If the same term denotes a different quantity, translate the question before substituting its value. If only the spelling or presentation changed and the established application fits, no reasoning revision is needed.
+Which question governs? You can explore a proposed change or pursue an inquiry entrusted to you. To replace an agreed result, establish who may adopt the change and whether the terms or a decision put it into effect. If you use a different working question while the original result is still due, could two situations answer yours alike and the commissioned one differently? Recover what distinguishes them.
 
 #### B.5.RR:4.2 - Recover the dependence that matters
 
@@ -53,11 +49,9 @@ Begin at the changed premise and at the desired conclusion. Find which intermedi
 
 Keep a sufficient alternative separately. For example, recovering a file may require either a readable local copy or an available remote copy. If both are encrypted with one unavailable key, the two storage locations leave the same prerequisite unresolved.
 
-Use an established lemma at the level its receiving use needs. Inspect its statement and application conditions first; open its proof when the revision requires changing or checking the reasoning that establishes it. Do the same for an established measurement or computation: inspect the part whose application the change calls into question.
+Inspect a lemma's statement and conditions first. Open its proof if the revision calls those grounds into question. Likewise inspect the affected part of a measurement or computation.
 
-A sketch or a few statements can hold these dependencies. Use B.1.1 when a dependency representation needs its relation clarified. A reasoning dependency says which premise or operation supports a conclusion; physical causation and temporal order require their own relations.
-
-If the needed dependence is missing from the account, recover it through B.5.RA or ask for that contribution. Treat a supposedly unaffected part as reusable only when its independence from the change is adequately understood for this use.
+Sketch the dependencies if useful. A reasoning dependency tells you which premise or operation supports a conclusion. Physical causation and time order require their own relations (B.1.1). If support is unclear, recover the argument (B.5.RA) or ask for it before reusing that part.
 
 #### B.5.RR:4.3 - Derive what follows after the change
 
@@ -67,13 +61,17 @@ Withdrawing a premise removes that premise as a basis for asserting the conclusi
 
 Follow the change through each needed use of a shared prerequisite. Keep the premises of an alternative argument together: pieces from two incompatible situations do not form a supported argument for either situation. If conclusions refer back to one another, recover the grounding of that reasoning, such as an initial case and induction step. Mutual repetition alone cannot replace the starting support.
 
-A changed requested result can require working backward as well. Identify what the new conclusion would need, reuse the earlier contributions that supply it, and produce the remaining contribution. Release a former fixed value when the question asks you to determine it.
+Work backward from a changed result too. A quantity held fixed in the old derivation may be the new unknown. A fresh calculation can be cheaper than maintaining all the dependencies.
 
-Compare the work of recovering and repairing the affected reasoning with the work of obtaining a fresh sufficient answer. A short new calculation can be cheaper and clearer. A maintained dependency account is useful when repeated revisions repay its cost; it is optional for an ordinary one-off question.
+**A check disappeared because the old method made failure impossible.** Does the requirement still apply? Which operation used to secure it? If you relax that operation, try constructing an output the revised method could produce that violates this requirement but passes every check still in force. Allow other unchecked requirements to fail too. If you find such an output, restore checks or change the generator to exclude the failure throughout its range. Otherwise seek a proof that the remaining conditions imply the requirement. An unsuccessful search leaves that question open.
+
+Which checks must be made separately, and what must the next developer learn from them? To show that a particular observation is indispensable, start with a passing case. Construct a case that must fail but leaves all other evidence unchanged, including the answer to every other permitted query. If you can do this for several observations from the **same** passing case, even a procedure choosing what to inspect as it goes must obtain all of them on that case to guarantee the verdict. Reconsider this bound when the instrument can combine observations (§5.1).
 
 ##### B.5.RR:4.3.1 - Which losses would remove every ground for a conclusion?
 
-If you often have to reconsider the same conclusion, find the **minimal sets of premises that suffice**. This also works when you return to your own reasoning. One proof tells you what you can safely keep if its premises survive. To find out when you must reopen the question, you may need alternatives that proof never used.
+**Which grounds do I need now?** For a decision on today's premises, derive the conclusion from the facts that still hold. Keep one supporting argument. On withdrawal of a premise, reuse independent results and derive the affected part afresh, including alternative rules. A cycle among affected conclusions needs surviving grounds. For a finite set of positive rules on a fixed finite stock of facts, mark each newly supported fact once and update the counts of missing premises (C.39.SMS:4.4).
+
+If the recipient actually needs **all minimal sets of sufficient premises**, check the output size first. With one independent choice between two sources at each of `n` required steps there are `2ⁿ` minimal sets. Keeping the rules can let the recipient reconsider a case without receiving all these lists. Which changes must they handle after losing access to you?
 
 Fix the question, the rules and the facts that will hold throughout the comparison. List the premises that could vary, including ones you might acquire later. Work with a finite collection of claims and rules. Each rule gives a sufficient inference when all its premises hold together. Adding a premise must leave earlier inferences valid. Where a rule may cease to apply, include its applicability as a premise if you can establish that separately in each case.
 
@@ -93,13 +91,9 @@ Listing sets can cost more than repeating the inference. For example, if each of
 
 #### B.5.RR:4.4 - Choose the result the present reasoning supports
 
-Relate the revised conclusion to the result requested in §4.1. It may supply the requested answer, a conditional answer, a bound or an obstruction. Say what the receiver can do with that result.
+Give the answer, condition, bound or obstruction in the terms of §4.1. Carry the mathematical domain and assumptions into the conclusion. For empirical use, establish how the revised model applies to the physical situation.
 
-For a mathematical argument, carry the domain and assumptions into its conclusion. For an empirical application, examine the changed observation or applicability premise using the relevant subject method. Recomputing a model can establish its new consequence while leaving its correspondence with the physical situation unresolved.
-
-If the question asks whether a result is attainable under fixed conditions, a proof of impossibility answers it. If the recipient still needs a usable object or arrangement, explain what the obstruction rules out. You can propose a change to the obstructing condition. Give the recipient the answer under the original terms. If the proposal needs a decision, direct it through the agreed channel to whoever can change the condition.
-
-Obtain further evidence or checking when its possible outcomes can change this use. C.11.DUA helps compare that contribution with its cost. The method can finish with a conditional result when conditional use is sufficient.
+Impossibility can settle feasibility. If an object is still needed, say what the obstruction excludes under the original terms. Direct a proposed change to whoever can authorize it through the agreed channel. Obtain further evidence when its possible outcomes could change the decision enough to warrant the cost (C.11.DUA).
 
 #### B.5.RR:4.5 - Apply the result and carry the change to its users
 
@@ -113,17 +107,19 @@ Stop when the receiving question is answered at the required level, or when the 
 
 #### B.5.RR:5.1 - Changing the range of a sum
 
-A reader has established S(n)=n² for the sum of the first n positive odd integers, with S(0)=0 and n a nonnegative integer. The argument uses the shared initial value and increment: S(n+1)−S(n)=2n+1, also the increment from n² to (n+1)².
+B.5.RA §5.1 derives S(n)=n² for the first n positive odd numbers, starting at S(0)=0 and adding 2n+1 to go from n terms to n+1. For n terms beginning at 3, remove the initial 1 from a longer sum. Then T(n)=S(n+1)−1=n²+2n. For n=4 we get 24 where the old substitution gave 16.
 
-The new question asks for n terms beginning at 3: 3+5+...+(2n+1). The change is the range of summation. Reuse the established result on the first n+1 terms and remove the initial 1:
+For n terms beginning at a with step 2, add a−1 to every original term. The total is n²+n(a−1). Now require four terms totalling 28. Solving 16+4(a−1)=28 gives a=4, and 4+6+8+10=28. Requiring odd terms makes this impossible since the only start is even. With zero terms no start yields a positive sum. Changing the step would require another derivation.
 
-T(n)=S(n+1)−1=(n+1)²−1=n²+2n.
+**Change the generator in the ordering problem from B.5.RA §5.1.** The old one emitted the first n positive odd numbers in increasing order. We now let the generator permute those terms, still using each once. We still require the running total after k terms to equal k² at certain positions. Set aside the positions where this is already established for the very run in question. Suppose every order meeting those guarantees remains possible.
 
-For n=4, the new sum is 3+5+7+9=24. The old formula applied unchanged would return 16. The proof of S survives; the application of that proof changes.
+**What must we inspect?** Suppose we can only ask for the actual running total at one position per query. For each required interior position k still open, swap terms k and k+1 in the increasing order. Only the total at k changes, by 2. The swap respects all retained guarantees. A procedure skipping k on the increasing order would receive the same replies and accept this failure too. With m required positions still open, m queries are necessary in the worst case. Asking once at each suffices. The final sum follows from using each term once.
 
-This repair also exposes a reusable construction. For n terms starting at a and increasing by 2, term j, counted from j=0, is (2j+1)+(a−1). Summing the established odd-number terms and the n equal additions gives n²+n(a−1). Changing the increment would require another derivation. The worked extension makes the next question precise.
+**Can one report suffice?** Yes, for a fixed choice of positions. For each, subtract k² from the actual total. Every difference is nonnegative by the minimum argument in B.5.RA. Their sum is zero exactly when all pass. A supplier observing the run can send that one bit. The shorter message alone saves no observations. Computing k² again without observing the emitted order would miss every violation.
 
-Suppose a recipient keeps four terms and the increment 2, allows any integer starting value, and requires a sum of 28. The starting value is now the unknown. Solving 16+4(a−1)=28 gives a=4, and 4+6+8+10=28 checks the result. If the terms must still be odd, this same calculation proves impossibility since the only possible starting value is even. For zero terms, the empty sum is zero for every a, so a positive required sum is impossible. Either impossibility answers a feasibility question. Changing the term count, permitted values or total would be a new design choice.
+**What if the recipient chooses later?** Suppose any of the m checks can be requested separately and the report will be the only evidence. Mark zero, n, every guaranteed position and just the checks you want to pass. Reverse the increasing sequence within each block between marks. At each mark the same smallest terms have appeared. Every interior position of that block includes a larger term in place of a smaller one and fails. All `2^m` pass patterns are possible. A fixed-length report needs at least m bits. One per check suffices. If the generator imposes further restrictions, return to the orders it actually permits before sizing the report.
+
+For example, suppose the generator can emit only (1,3,5) or (5,3,1). We require totals of 1, 4 and 9. Checking the final total alone misses the reversal. Both earlier totals fail together, so either one suffices to detect it.
 
 #### B.5.RR:5.2 - Losing one way to recover a report
 
@@ -156,7 +152,7 @@ The method can also overvalue salvage. When the earlier reasoning is poorly reco
 - The present question and the consequential change are stated.
 - The reasoning used by the receiving conclusion is recoverable at the needed depth.
 - Joint prerequisites, shared premises and sufficient alternatives are preserved.
-- Affected transitions are reworked under their applicable inference or construction rules.
+- The revision covers the affected inferences and constructions, including checks previously left to a restriction on what could be generated.
 - The revised conclusion retains its domain, conditions and any unresolved premise.
 - The receiver can identify the next action, useful stop or contribution required.
 
