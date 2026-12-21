@@ -6,7 +6,7 @@ for a role that nothing fills yet.
 | Role | Common choice | Notes |
 |---|---|---|
 | Runner and case tables | pytest, `pytest.mark.parametrize` | Parametrize with lists, not sets: parallel workers need the same collection order |
-| Property-based | Hypothesis | Prefer constrained strategies to `.filter` and `assume`; pin a found failure with `@example`; `RuleBasedStateMachine` for histories of operations |
+| Property-based | Hypothesis | Build related values with composite strategies. Try `RuleBasedStateMachine` for histories, `@precondition` for applicable actions and `@invariant` for checks between steps. |
 | HTTP stubbing | `respx` for httpx, `responses` for requests, or a local stub server | Make unmatched requests fail |
 | Real database and services | Testcontainers, or services the repository already provides | Apply the real migrations; a schema or database per worker |
 | Time | An injected clock; `time-machine` or `freezegun` when injection is not possible | Pin a non-UTC zone when the zone matters |
@@ -25,9 +25,10 @@ for a role that nothing fills yet.
   `os.environ` in production code is not. Wrap it with `mock.patch.dict(os.environ)`.
 - **Parallelism hides leaks.** Workers isolate modules from each other, so a leak may appear only
   in a serial run. Run suspects with `-p no:xdist` and in random order.
-- **Hypothesis settings:** in CI, set `derandomize=True` and drop the deadline for slow machines.
-  Do not suppress health checks wholesale. A slow-data warning usually means the strategy filters
-  too much.
+- **Hypothesis replay.** The local example database can lose entries across changes. Use
+  `@example` for a lasting input regression or a direct test for a particular history.
+  Choose repeatable or varied exploration to suit the run. Investigate slow generation and
+  excessive filtering before relaxing a deadline or suppressing a health check.
 - **Property that restates the code:** ask whether a function returning `[]` or `None` would pass.
 - **Validation path:** validate test payloads the way production does. Parsing JSON text directly
   into a model and validating an already parsed dict can differ in strictness.

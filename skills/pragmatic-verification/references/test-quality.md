@@ -26,8 +26,8 @@ contradicts the task, or when a runner, fixture, skip or snapshot is being chang
 7. Will it survive a change of implementation that keeps the behaviour?
 8. Will the cause of a failure be clear from the name, the setup and the assertions?
 
-If answers are missing, refine the test or drop it. "Few tests were written" is not a defect. "A
-material requirement has no check" is a reason to continue.
+Use the questions that help judge the test. A material requirement with no credible check
+deserves attention whatever the test count.
 
 ## Where expected comes from
 
@@ -102,6 +102,8 @@ before and after, so that a green run is not the result of tests that no longer 
 | The fixture uses an identity value: factor 1, empty list, one currency | Varying inputs so that different operators and branches give different results |
 | An optional input is never absent | Supplying the missing value and asserting the safe outcome |
 | The invariant and the implementation share one mistake | Asserting the predicate directly against the specification |
+| The property accepts any exception, even on valid input | Requiring the promised success on valid inputs and checking specific refusals separately |
+| The generated commands include a retry but no retry actually runs | Inspecting executed transitions after guards and constructing the lost-reply case directly |
 | Required fields are removed never, or all at once | Removing one required field at a time |
 | "Nothing happened" is asserted before the state is reached | Waiting for the observable next state, then asserting the absence |
 | A rejected promise or a thrown handler is hidden by polling or a retry | Awaiting settlement, capturing unhandled errors and asserting there are none |
@@ -115,6 +117,10 @@ before and after, so that a green run is not the result of tests that no longer 
   hollow test for it.
 
 ## Show that the test can fail
+
+If a generated check misses a plausible defect, supply a revealing input directly. Does the
+assertion accept the wrong answer, or did the generator miss that input? See
+[property-based testing](property-based-testing.md).
 
 - **Bug fix:** see the regression test fail on the old defect, for the reason of the defect. An
   import error or an unavailable database demonstrates nothing about the assertion.
@@ -135,7 +141,7 @@ For a significant change, look at three kinds of diff:
 | Artefact | What to check when it changes |
 |---|---|
 | Accepted expectations | The reason an expected value, scenario, significant snapshot or invariant changed |
-| Test code and data | Whether an important case disappeared, or a result was bent to fit the current implementation |
+| Test code and data | Whether an important case disappeared, a generator or guard excluded a class, or a result was bent to fit the current implementation |
 | The checking mechanism | Discovery, filters, skips, matchers, normalization, fixtures, real dependencies, the run command, the final exit status |
 
 Expected values can stay the same while the test stops running or stops noticing the error. A

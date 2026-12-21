@@ -2,8 +2,8 @@
 
 Read when the task is to audit the tests, gates and QA practice of an existing project, or of one
 part of it, with no particular change at hand. The audit replaces the route in `SKILL.md` and ends
-in a report with ranked, concrete fixes. Each fix is then done through the normal route. Pruning
-the tests around one change is step 3 of the route, not an audit.
+in a report with ranked, concrete fixes. Use the normal route for each fix and for pruning
+tests around a single change.
 
 Read `suite-audit-worker.md` as well: it defines the signals and the records used below.
 

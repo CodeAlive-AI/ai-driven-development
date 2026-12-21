@@ -8,7 +8,7 @@ repository's existing tools win. These are defaults for a role that nothing fill
 | Runner and case tables | Vitest or Jest, `test.each` | Use the one already configured |
 | Component tests | Testing Library | `getByRole` first; `userEvent`, not `fireEvent`, for typing |
 | Network stubbing | MSW | Set `onUnhandledRequest: 'error'`; model multi-stage lifecycles |
-| Property-based | fast-check | Constrain arbitraries rather than filter; `fc.commands` for histories of operations; `fc.scheduler` orders promise resolution only, the wrapped call starts at once |
+| Property-based | fast-check | Build related values together. Use `fc.commands` for histories and `fc.scheduler` for controlled asynchronous work. |
 | Browser and e2e | Playwright | Role locators and auto-retrying assertions; see `ui-automation.md` |
 | Real database and services | Testcontainers for Node, or services the repository provides | Real migrations, isolated data |
 | Time | Fake timers of the runner, an injected clock | Set `TZ` before the process starts: Node caches the zone |
@@ -21,6 +21,11 @@ repository's existing tools win. These are defaults for a role that nothing fill
 
 ## Traps
 
+- **Generated versus executed.** `fc.statistics` on an arbitrary helps inspect inputs. For a
+  stateful test, also inspect the commands that passed their guards and ran. For replay, keep
+  `seed` and `path` for `fc.assert` plus the reported `replayPath` for `fc.commands`.
+- **Order of effects.** The scheduler's `scheduleFunction` starts the wrapped call immediately
+  and controls when its promise resolves. To vary when a write starts, control the call itself.
 - **Vacuous assertions:** `[].every(…)` is `true`, and `items.forEach(i => expect(…))` asserts
   nothing on an empty array. Assert the length first.
 - **Floating promises:** an unawaited `expect(promise).resolves…` passes before it runs. Await it,

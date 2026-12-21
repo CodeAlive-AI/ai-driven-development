@@ -52,6 +52,9 @@ skill are a synthesis: not every instruction belongs to a single author.
 - Microsoft, [Choosing a testing strategy (EF Core)](https://learn.microsoft.com/en-us/ef/core/testing/choosing-a-testing-strategy). Limits of fake databases and differences between engines.
 - Pact, [Contract Tests vs Functional Tests](https://docs.pact.io/consumer/contract_tests_not_functional_tests). Message compatibility does not confirm side effects.
 - Hypothesis, [Introduction](https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html). Properties, generators, shrunk counterexamples.
+- Hypothesis, [Stateful testing](https://hypothesis.readthedocs.io/en/latest/stateful.html) and [Replaying failures](https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html). Preconditions, invariants and lasting examples.
+- fast-check, [Model-based testing](https://fast-check.dev/docs/guides/model-based-testing/), [Race conditions](https://fast-check.dev/docs/guides/race-conditions/) and [Runners](https://fast-check.dev/docs/reference/runners/). Command replay, scheduling and generator statistics.
+- Go, [Fuzzing](https://go.dev/doc/security/fuzz/). Exploring new inputs and replaying a seed corpus.
 - Koen Claessen and John Hughes, [QuickCheck](https://www.cs.tufts.edu/comp/150FP/archive/john-hughes/quick.pdf), ICFP 2000. Properties and the limits of input distribution.
 - Petrović, Fraser, Ivanković and Just, [Practical Mutation Testing at Scale](https://research.google/pubs/practical-mutation-testing-at-scale-a-view-from-google/), 2021. Mutating changed code and filtering unhelpful mutants.
 - OWASP, [Testing for Bypassing Authorization Schema](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema/). Horizontal and vertical access checks.

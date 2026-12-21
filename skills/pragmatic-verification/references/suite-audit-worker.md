@@ -48,10 +48,13 @@ Apply the families the brief lists. A line starting with "Not:" names what is no
   empty, with no earlier assertion that it is not empty.
 - **A3** An assertion that may never take effect: not awaited, inside a callback or thread that
   nobody joins, after an early return, inside a handler that swallows the failure, or asserting
-  absence before the effect could appear.
+  absence before the effect could appear. A property may accept any exception even when valid
+  inputs must succeed.
 - **A4** Inputs that cannot tell right from wrong: an identity value (factor 1, an empty list,
   one currency), a boundary stepped over (0 and 5 around `> 0`), only the happy branch of a
-  guard, an optional input that is never absent.
+  guard, an optional input that is never absent. Check what seeds, filters and command guards
+  let through. Show why the risky case cannot occur or cite which runs missed it. One sample
+  alone cannot establish impossibility.
 
 **M. Doubles and reality**
 
@@ -95,9 +98,11 @@ Apply the families the brief lists. A line starting with "Not:" names what is no
   Not: the pause inside a polling loop that has a bound, or a delay by which a fixture or a
   child process simulates work.
 - **F2** Real time, time zone, locale, randomness or generated identifiers with no controlled
-  source.
+  source. Fresh draws with reproducible counterexamples are fine. A seed may leave external
+  timing uncontrolled.
 - **F3** State shared between tests: global or static state, a shared row or account, files,
-  fixed ports, environment variables, dependence on run order.
+  fixed ports, environment variables, dependence on run order. Look for state leaking between
+  generated trials or shrink attempts too.
 - **F4** A live network call or a real provider inside the regular suite.
 - **F5** Retry until green, a forced click, or a timeout raised with no stated budget.
 

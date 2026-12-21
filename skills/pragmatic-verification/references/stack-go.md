@@ -11,7 +11,7 @@ role that nothing fills yet.
 | Real database and services | testcontainers-go, or services the repository provides | Real migrations, isolated data |
 | Files and environment | `t.TempDir()`, `t.Setenv` | `t.Setenv` cannot be combined with `t.Parallel` |
 | Concurrency | The race detector, `testing/synctest`, channel or `sync.WaitGroup` barriers | Instead of `time.Sleep` |
-| Fuzzing and properties | Native fuzzing with `go test -fuzz`, `rapid` | Keep the found inputs in the corpus |
+| Fuzzing and properties | Native fuzzing, `rapid` | `go test` runs the seed corpus. Use `go test -fuzz` to search for new inputs. Keep useful minimised failures in `testdata/fuzz` for regression coverage. |
 | Golden files | A small file with an `-update` flag | Review every update of the file |
 | Sensitivity probe | A mutation tool scoped to the changed packages, or a manual break | Read survivors |
 | Coverage per test, for a Thanos pass | Compile once per package: `go test -c -cover -coverpkg=./... -o pkg.test ./pkg`. Then, from the package directory, per test or subtest: `pkg.test -test.run '^TestX$/^row$' -test.coverprofile=TestX/row.out` | Then `suite_overlap.py import go-cover-dir`: the path under the directory is the test id. Take the names from a `go test -json` run, with regex characters escaped. A subtest name does not always survive as a path. One that holds `//` or `..` lands at another path and comes back as `not-in-cover` plus a `not-in-run` record; one longer than a file name may be writes no profile and is `not-in-cover`. Both are unknown. A test behind a build tag does not run here: off on this platform, not dead |

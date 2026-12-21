@@ -26,6 +26,8 @@ other files of the skill unless the brief names one.
   adds, which condition a row's value meets, whether an input can reach the code.
 - **Every case gets a verdict.** A table row is a case. Use the ids of the brief's case list.
   Without a list, identify a case by file, suite path, title and occurrence.
+  Count a property once and preserve any separately listed regression cases. Random draws
+  within a run do not each need a verdict.
 - **No location, no verdict.** Every record carries one line copied exactly from the test.
   Never quote from memory. Never copy a secret or personal data into a quote.
 - **Judge the case, not the file and not the suite.** No grade, no share to reach, no opinion on
@@ -48,6 +50,11 @@ Take them from the test and the code it exercises, not from the test's name:
 A case with all three stays. A cut carries the class that says which answer is missing. Before
 you name a witness, ask the opposite question: which change in the code would make this case fail
 while the witness passes? If you can name one, it is not a witness.
+
+A property that happened to draw a boundary or failing history once may miss it next time.
+For a fixed regression, look for reliable detection in the surviving suite, for instance an
+explicit example run with the property. Conversely, a fixed example can miss the family of
+defects the property searches for.
 
 ## The card
 

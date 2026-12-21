@@ -1,16 +1,10 @@
 # Pragmatic Verification
 
-**Gives a coding agent the right way of thinking about tests.**
+**What could still be wrong if every test passed?**
 
-In agent-driven development tests are a necessity and a trap at the same time. The agent needs
-them to know its work is done. But badly chosen tests do more than miss what matters: they
-become technical debt, slow every later change, make the project harder for the next agent to
-work on and, in the end, make results worse. Typical LLM output is a pile of redundant cases,
-tests that confirm the code with itself, mocks that only test mocks, brittle UI tests and
-flaky waits.
-
-This skill is about deliberate testing and verification: the right checks, at the right level,
-in the right amount. Language-agnostic; stack tooling lives in separate references.
+This skill helps a coding agent choose the cheapest check that can expose a real defect.
+The agent can adapt the examples or pursue a better idea. The standard for evidence stays
+the same across languages and tools.
 
 ## What it gives the agent
 
@@ -19,12 +13,11 @@ in the right amount. Language-agnostic; stack tooling lives in separate referenc
    component, browser, e2e or device. It decides what to mock and what must be real, which
    cases deserve a test at all, and which QA scenarios to walk through browser, computer or
    phone use.
-2. **A catalogue of testing techniques** the agent can bring into a project when they fit:
-   boundary and state models, property-based and metamorphic tests, contract tests, real-engine
-   database tests, controlled clocks and failure injection, exploratory passes. The goal is a
-   balance of test kinds that suits the project, not more tests. For a rule that depends on
-   combinations of retries, failures and recovery it hands a bounded question to
-   [pragmatic-quint](../pragmatic-quint/).
+2. **Ways to find cases worth running.** A boundary may need one table row. A rule over many
+   inputs, actions or timings may benefit from [property-based testing](references/property-based-testing.md).
+   The agent can challenge a proposed rule, see which cases actually ran and turn a discovery
+   into a small, repeatable regression. Other options include controlled clocks, fault injection,
+   exploratory sessions and bounded modelling with [pragmatic-quint](../pragmatic-quint/).
 3. **An audit of a project's whole verification system:** tests, gates, CI, flaky and slow
    suites. Parallel workers on a cheaper model scan, the auditor verifies their claims and ranks
    concrete improvements. On an existing project this is a good place to start.
@@ -64,9 +57,10 @@ fail for the right reason, and a run of the real product when users touch the ch
 
 ```text
 pragmatic-verification/
-├── SKILL.md                     the route, the decision map, prohibitions, what to read when
+├── SKILL.md                     the route, the decision map, traps, what to read when
 ├── references/
     ├── case-design.md           requirement → cases: boundaries, states, time, combinations
+    ├── property-based-testing.md properties, generators, histories, shrinking and replay
     ├── levels-and-doubles.md    level choice, mocks vs real, databases, concurrency, migrations
     ├── test-quality.md          oracles, self-confirming and weak tests, TDD in its place
     ├── ui-automation.md         permanent component, browser and e2e tests
@@ -87,7 +81,7 @@ pragmatic-verification/
 └── tests/                       tests of the two scripts
 ```
 
-The agent reads `SKILL.md` and opens a reference only when its trigger applies.
+The agent reads `SKILL.md` and opens references as needed.
 
 ## Install
 

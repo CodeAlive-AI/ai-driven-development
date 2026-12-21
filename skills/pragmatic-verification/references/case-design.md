@@ -25,9 +25,8 @@ Read when turning a requirement into concrete cases, or when a case matrix keeps
 3. **Failure mechanisms.** Replace "check errors" with a sentence: "the permission check exists in
    the interface and is missing in the server handler". The mechanism selects both the case and
    the level.
-4. **Model and cases.** For each rule decide what matters: classes of data, boundaries,
-   combinations of conditions, transitions, order of events, concurrent actions. Derive the cases
-   from that model with the table below.
+4. **Model and cases.** Decide which data, boundaries, transitions or interactions matter to
+   the rule. The table offers a few ways to derive cases. Follow other leads as they emerge.
 5. **Oracle and observation.** Decide what counts as correct and which observation establishes it.
    A "Saved" message, an API response and a fresh read of stored data confirm three different
    claims.
@@ -44,9 +43,10 @@ Read when turning a requirement into concrete cases, or when a case matrix keeps
 | Several conditions decide the outcome | Decision table | Each feasible combination with its outcome; infeasible ones marked with the reason | Grows fast; collapse conditions that do not matter in a row |
 | Outcome depends on earlier actions | State transition model | Each allowed transition, each forbidden transition rejected, the important sequences | Visiting every state does not cover every transition |
 | Many independent configuration factors | Combinatorial selection, pairwise or higher | A set with a stated coverage strength | Pairwise misses defects that need three factors |
-| Many orders of operations on one stateful component | Stateful generated commands against a simple reference | Sequences nobody wrote by hand, shrunk to a short failing one | One process and one thread unless a scheduler is wired in |
+| A rule spans many inputs or related transformations | Property-based testing | A concrete counterexample if the search finds one | A weak rule or narrow generator can miss the defect |
+| Many possible histories | Generated commands against a simple reference | Sequences nobody wrote by hand, shrunk to a short failing one | Sequential commands alone miss overlapping operations |
 | The result depends on which operation completes first | Controlled schedule: a barrier, a deterministic scheduler, a controlled clock | The chosen interleavings, reproducibly | Controls only what is wired to it |
-| A rule over combinations of states, retries, failures and recovery | A separate model | Every order of the modelled events within bounds, and the shortest one that breaks the rule | Says nothing about the code until replayed on it |
+| A rule over combinations of states, retries, failures and recovery | A separate model | Counterexamples or coverage of the modelled orders within the explored bounds | Claims about all orders need an exhaustive check within those bounds. Replay findings against the code |
 | Behaviour not yet understood | Exploratory session | Observations, new hypotheses, a corrected model | Not a regression asset by itself |
 
 Naming a technique in a plan adds nothing. The reason it fits the behaviour does.
@@ -70,7 +70,7 @@ when there are three or more independent factors whose interactions matter.
 
 ## Risk menu
 
-Pick what applies to the contract or the architecture. It is a menu, not a checklist.
+Start with what the contract and architecture put at risk. These examples may suggest others.
 
 - Empty result, partial success, absent optional input.
 - The first value that crosses a boundary.
@@ -128,22 +128,12 @@ roles and data are not repeated in every browser without a specific reason.
 
 ## Properties and metamorphic relations
 
-Use a property-based test when inputs are many and a property is clear. The property states the
-meaning of the task: sorting keeps the same multiset of elements and orders them.
+Look for the rule behind a cluster of examples. Sorting must order the result **and** preserve
+the multiset, including duplicates. A rule can also relate two runs. Would permuting cart items
+preserve the total? Only if the pricing terms allow it.
 
-- **Weak property:** ask whether a function returning a constant or an empty value would pass.
-  "The fee is 0 or 500" is satisfied by a function that always returns 0.
-- **Restated code:** a property that re-implements the algorithm is the same self-confirming test
-  in another form.
-- **Generator:** it must reach the important parts of the domain. Many random trivial inputs prove
-  little. Prefer constrained generators to filtering.
-- **Round trip:** encode then decode is useful, and a symmetric mistake in both passes it. When
-  the format is itself a contract, add independent examples of the format.
-- **No basis, no property:** permuting cart items may legitimately change the result when a
-  discount depends on order.
-
-A cluster of example tests around one predicate is often one property. One rule may have
-examples, a property and an integration scenario when each targets a different failure mechanism.
+For ways to discover a property, challenge its assumptions and check that the search reaches
+the risk, see [property-based testing](property-based-testing.md).
 
 ## When examples are not enough
 
@@ -153,13 +143,13 @@ that the examples leave?*
 | Uncertainty that remains | Next technique |
 |---|---|
 | Too many inputs to pick representatives | Generated inputs with a property |
-| Too many orders of operations on one component | Stateful generated commands |
+| Too many histories to pick representatives | Stateful generated commands |
 | The result depends on which of two operations completes first | A controlled schedule |
 | Several actors, retries, failures and recovery, and nobody can list the schedules | A separate model |
 
-This is a choice of the next check, not a ladder: go straight to the one that fits, and stop
-when no named uncertainty is left. None of them replaces a real dependency, see
-`levels-and-doubles.md`.
+Go straight to whatever fits, including approaches outside this table. Stop when the remaining
+uncertainty is acceptable for the risk. Preserve any dependency that can cause the defect.
+See `levels-and-doubles.md`.
 
 **Before a model, read.** Write down the actors, the points where another actor can run in
 between (an `await`, the end of a transaction, an external call, a process death) and the
@@ -184,13 +174,8 @@ verifies the model. The implementation is verified by the counterexample replaye
 
 ## Justify inclusion and omission
 
-Be able to finish both sentences for every material decision:
-
-> This case is included because it checks the rule, boundary, transition or failure mechanism ___.
-
-> These three values belong to one class, and no separate mechanism of difference was found.
-
-"To increase coverage" does not finish the first sentence.
+When two cases look alike, ask what plausible defect one would expose that the other would
+miss. If the answer depends on a chance draw, a fixed example may still earn its place.
 
 ## Worked example: a shipping threshold
 

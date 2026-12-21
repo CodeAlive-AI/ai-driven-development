@@ -28,8 +28,8 @@ location checks work as in `suite-audit.md`. This file states what differs.
 The audit hunts false confidence. Thanos hunts cost that buys no protection: run time, flaky
 failures, and the upkeep and reading every later change pays for tests that protect nothing.
 
-- **Explicit only.** The mode starts on the user's word. Pruning around one change is step 3 of
-  the route. An audit that finds bloat recommends this pass and does not start it.
+- **Explicit only.** The mode starts on the user's word. Use the normal route for pruning
+  around one change. An audit that finds bloat recommends this pass and does not start it.
 - **A proposal first.** Nothing in the repository is deleted, moved or rewritten before the
   owner's yes. Notes, matrices and worker output live in a scratch directory outside it.
 - **Tools measure, models judge.** A measurement aims the reading, vetoes a cut or proves that a
@@ -249,6 +249,9 @@ In an isolated copy, never in the user's working tree, and only with the owner's
   - Only the cut case goes red: the cut is refuted. Both go red: it stands. Neither: the probe
     missed, or the case checks nothing.
   - Run the same tests on the untouched copy first. A test that fails there says nothing.
+  - For generated checks, replay the same inputs and schedules across the comparison. Before
+    cutting a fixed regression, confirm the regular run will still exercise its failure case.
+    A lucky draw during the probe gives no such guarantee.
 - **Survival diff, for the batch.** Seed faults only in the code the cut tests exercise. Run the
   suite as it was and the suite without the cut. A fault caught before and not after is a lost
   guard: restore the test that caught it, or strengthen a survivor through the route. A kill
@@ -340,8 +343,8 @@ Only on the owner's yes, class by class as approved.
   cut once before and more than doubled again within weeks. Look for instructions to agents and
   contributors that ask for a test per function or per change, a coverage or test-count gate,
   templates, a review habit of asking where the tests are.
-- **Fix at the cause.** Put step 3 of the route and "Whether another test is needed"
-  (`evidence-and-closeout.md`) into the instructions. Give the classes that search finds
+- **Fix at the cause.** Ask agents to check what exists before adding a test. See
+  "Whether another test is needed" in `evidence-and-closeout.md`. Give the classes that search finds
   reliably to a linter. Add to the instructions the classes this pass cut most, one example
   each. Report added and removed cases per change as information, never as a gate.
 

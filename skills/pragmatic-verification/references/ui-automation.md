@@ -25,6 +25,10 @@ UI and e2e are not synonyms. A browser test of a component with a stubbed API is
 test. Keep the e2e set to the routes where wiring is the risk, and never push the combinations of
 a domain rule through it.
 
+When the uncertainty is how actions interact, consider
+[generating short histories](property-based-testing.md#when-the-input-is-a-history) from a
+known state. Choose a boundary that exposes the disputed effect and can reset between trials.
+
 ## Act like the user
 
 - Drive the interface through input, selection, clicks and navigation, and observe the result.
