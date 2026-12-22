@@ -7,11 +7,11 @@
 
 Use this pattern when the conditions of a class of matters call for a different way of preparing, deciding, overseeing or accounting for a corporate matter. A board may receive every required paper yet repeatedly discover decisive assumptions only after commitment. A procedure borrowed from a widely held company may overlook a controlling shareholder's interest in the transaction. Changed law or ownership may defeat a previously useful way of working.
 
-Begin with the contribution that fails and the conditions under which it must be obtained. Recover the existing operations, compare a useful alternative, and decide what to retain or change.
+Start from what the organ needs and where the present method fails or could improve. Recover the existing operations, compare alternatives and decide what to retain or change.
 
 The result is a usable choice of method, with its operations, applicable corporate conditions, supporting observations and unresolved limitations. When later reuse is needed, maintain those distinctions in the available repertoire. A proposal can finish before implementation; an assignment to introduce the method continues through the authorized change and its use.
 
-Use an adequate existing method directly. Repairing an inaccessible board paper or a misleading description may leave the method unchanged. Changing a governing instrument requires CGOV.14; choosing how to work under it is the question here.
+An adequate existing method can settle a question of sufficiency. Repairing an inaccessible board paper or a misleading description may leave the method unchanged. Changing a governing instrument requires CGOV.14; choosing how to work under it is the question here.
 
 ### CGOV.15:2 - Problem
 
@@ -56,7 +56,7 @@ Use A.3.1.MV, Construct and Maintain a Method Variant, for distinguishing reusab
 
 #### CGOV.15:4.3 - Construct and compare the relevant alternatives
 
-Keep the adequate parts of the existing method. Locate the missing operation and identify ways to supply it. Current corporate practice, another company's method or a newly constructed combination can provide an alternative; establish why its operations answer this difficulty.
+Work back from when the organ needs the contribution. For a proposal, start with the last chance to challenge or revise it. Try changing when a material premise arrives, who can question it or how the answer returns. Keep adequate operations. For a missing one, examine current practice, another company’s method or a new combination. Establish why it could supply the needed contribution here.
 
 Compare the alternatives in the receiving situation. Ask what information reaches deliberation, which participants can contribute, what conditions are preserved, what result becomes obtainable, and what effort or delay follows. Use CGOV.4–CGOV.10 for the particular contribution, oversight, conflict, information, control or assurance work that an alternative needs.
 
@@ -68,7 +68,7 @@ Where several alternatives make different worthwhile trade-offs, retain more tha
 
 Use existing cases, observations and source explanations that bear on the proposed operations. Distinguish a recommendation, an observed use, a comparison and a causal claim about consequences.
 
-An inspection of past papers may establish that an assumption was unavailable to directors. A rehearsal may show whether a revised preparation step brings it into discussion. Neither alone proves improved investment returns. Preserve the narrower useful finding.
+An assumption missing from the papers may have reached directors another way. Check what they knew before the vote. A rehearsal can show how a revised preparation step brings the assumption into discussion. Improved investment returns would require separate evidence.
 
 Obtain another inquiry or trial when its attainable answer can change the choice enough to justify the whole burden, or when an applicable duty requires it. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
 

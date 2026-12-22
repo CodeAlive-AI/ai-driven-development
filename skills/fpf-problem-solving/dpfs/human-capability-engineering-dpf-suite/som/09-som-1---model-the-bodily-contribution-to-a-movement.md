@@ -25,7 +25,7 @@ Use the bodily detail the question requires. A change meant to guide the perform
 
 #### SOM.1:4.1 - Choose the action interval
 
-Begin with the required result. For a question about one adjustment, choose the interval in which it could affect that result. If the result depends on how actions fit together across a phrase or a longer performance, follow those actions far enough to establish their relation. Matching finishes can conceal a different cue or a late handover earlier in the phrase. Identify the conditions whose variation could change the answer or its grounds, such as support, contact or timing. Identify what was happening at the same time that mattered to the movement, including what must continue during any proposed correction.
+Begin with the required result. For a question about one adjustment, choose the interval in which it could affect that result. If the result depends on how actions fit together across a phrase or a longer performance, follow those actions far enough to establish their relation. Matching finishes can conceal a different cue or a late handover earlier in the phrase. Identify the conditions whose variation could change the answer or its grounds, such as support, contact or timing. To locate a breakdown, find where the required coordination first fails. What changed just before it? What must continue during a correction?
 
 For a dancer, the interval may include transferring support during a turn while steps and partner interaction continue. For a writer, it may be the part of a stroke where forearm support changes. Use the technique and criteria of that practice. If the learner is to choose what to model, give them the movement and the purpose of the account before naming a bodily region or prescribing a test. Have the learner work back from the correction or explanation the recipient needs. If two ways of making the same visible stroke would call for different corrections, let the learner choose what could distinguish them and explain why the available evidence suffices or what it leaves open. A teacher who supplies the region and the contrast can still leave the learner to interpret what occurred.
 
@@ -65,9 +65,9 @@ If the local correction fails in the whole action, reconsider the proposed conne
 
 ### SOM.1:5 - Archetypal Grounding
 
-Suppose a writer can distinguish a lighter pen hold but the line still breaks on some strokes. The writer and observer compare the following observations from a short attempt.
+During a short series of pen strokes a writer can distinguish a lighter hold, yet the line still breaks on some strokes. The writer and observer compare what they noticed.
 
-| Question for this attempt | What the writer or observer reports |
+| Question for this series | What the writer or observer reports |
 | --- | --- |
 | What was tried, and under what conditions? | A familiar short stroke with the forearm supported, using the same pen and paper. The aim was a continuous mark. |
 | What could the writer distinguish? | “The squeeze around the pen feels lighter.” |

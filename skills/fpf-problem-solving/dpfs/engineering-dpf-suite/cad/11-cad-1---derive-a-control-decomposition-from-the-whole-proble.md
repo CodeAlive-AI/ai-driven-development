@@ -9,7 +9,7 @@
 
 Start from the behavior the recipient needs the whole loop to deliver, the operating conditions and the duration of the duty. For a design with several requirements, identify which must hold together and across which changes of mode. Determine which decisions could be separated and which interactions each proposed separation would have to preserve.
 
-If one qualified controller meets the task and implementation constraints, retain it. Layering needs an identified benefit; it is not a requirement for accuracy or sophistication.
+Retain a qualified controller that meets the task and implementation constraints unless a different arrangement earns its added cost and risk.
 
 ### CAD.1:2 - Problem
 
@@ -42,9 +42,9 @@ When a qualified existing loop has adequate tracking and disturbance rejection b
 
 For each consequential decision, ask what it changes, which information it needs, how long its effect persists, how quickly a wrong choice becomes harmful, and what resources its computation consumes. Group decisions when their information, effects and timing support one useful calculation or law. For each proposed group, distinguish the control function, the operations that implement it and the equipment that executes them. Several functions may share a processor, and one function can depend on operations performed by several devices. Check the control or execution relation that matters to the original problem before drawing a part–whole conclusion from the layer diagram.
 
-A slow planning decision might choose a route, reference segment or allocation. A faster decision might reject local disturbance or track that reference. This does not imply that the faster model is less detailed: a tracking model may retain actuator dynamics omitted by a planning model.
+**Would faster decisions help?** A planner might choose a route or reference, a tracker correct disturbances. [Work back from the last effective correction](../../../sections/09-part-c---kernel-extension-specifications/133-c-43---connect-observation-choice-and-action-in-control.md#c4347---recover-specialized-theories-without-flattening-their-differences). A tracking model can need actuator dynamics the planning model omits.
 
-If the engineer is to choose how to organize control, consider keeping a single loop and derive any proposed separations from the problem. A communication boundary can matter more than a time-scale boundary, and a faster processor can remove the reason for a split. If the assignment is to assess an inherited hierarchy, trace which decisions it separates and which interactions its guarantees must cover. A demonstrated incompatibility can complete that assessment. Proposing a replacement is a further design decision.
+When choosing an architecture, consider a single loop. Allow for communication as well as computation. Do the delays justify [separating the decisions](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)? Could faster computation bring a joint decision back within time? On an inherited hierarchy, trace the interactions its guarantees must cover. An incompatibility can finish an assessment. For a redesign derive [which commands the tracker can accept](12-cad-2---construct-the-planning-and-feedback-interface.md#cad243---add-the-clock-held-values-and-reset-events).
 
 #### CAD.1:4.3 - Expose what the split removes
 
@@ -60,7 +60,7 @@ The first candidate is complete enough to continue when every removed interactio
 
 Do not optimize the slow part as if the faster part were free. Eliminate or approximate the fast response inside the slow objective when the model permits it.
 
-For example, suppose a linear design starts at x = 0 and keeps x at zero by choosing a fast action f after observing w, while a slow action s remains fixed for a block. If the fast input matrix is invertible, the required correction is
+For example, suppose a linear design starts at x = 0 and keeps x at zero by choosing a fast action f after observing w, while a slow action s remains fixed for a block. Holding zero requires $0=B_s s+B_f f+w$ at each step. If the fast input matrix is invertible, the required correction is
 
 $$
 f=-B_f^{-1}(B_s s+w).
@@ -72,7 +72,7 @@ $$
 k\lVert s\rVert_s+\sum_{i=1}^{k}\lVert B_f^{-1}(B_s s+\widehat w_i)\rVert_f.
 $$
 
-The derivation uses the linear model above. Saturation or delay can prevent the assumed fast correction. When fast actions are limited, retain their feasibility condition as well as their cost. When an exact elimination is unavailable, use a qualified response model, a bound or joint optimization; label the remaining approximation and compare the actual combined result.
+The derivation uses the linear model above. Saturation or delay can prevent the assumed fast correction. When fast actions are limited, check feasibility over the admitted deviations from the forecast as well as cost. When an exact elimination is unavailable, use a qualified response model, a bound or joint optimization; label the remaining approximation and compare the actual combined result.
 
 #### CAD.1:4.5 - Preserve the whole question through the next design move
 
@@ -82,7 +82,7 @@ Keep candidates comparable under the same task, disturbance class and resource l
 
 ### CAD.1:5 - Archetypal Grounding
 
-A constructed actuator model is $x_{k+1}=x_k+u_k$, with $|x|\leq1$ and $|u|\leq0.06$. An existing fast law follows a reference. A planning calculation takes two fast sampling periods on a dedicated resource, so it cannot produce a new result every fast tick. Planning remains useful because it chooses future reference segments; the fast law supplies inexpensive execution.
+A constructed actuator model is $x_{k+1}=x_k+u_k$, with $|x|\leq1$ and $|u|\leq0.06$. An existing fast law follows a reference. A planning calculation takes two fast sampling periods on a dedicated resource that finishes one plan before starting the next, so it cannot produce a new result every fast tick. Planning remains useful because it chooses future reference segments; the fast law supplies inexpensive execution.
 
 One candidate sends a new held value every four ticks. Another sends a timed segment whose intermediate values the fast task can generate. They differ in the interaction removed by planning: the first assumes a jump can be tracked within the input limit; the second assumes a known continuous segment and a reliable clock. CAD.2 derives those consequences. Neither candidate has yet earned a safety claim.
 

@@ -90,25 +90,25 @@ For a delegated decision or action, specify its limits and completion condition.
 
 For continued reliance, audit or dispute, use ordinary `C.2.1` epistemes. Give each its EntityOfConcern and effective reference scheme. Preserve the request, Work, result, relation, evidence, disposition or grounds for reconsideration that later users need. Distinguish the supplier's Work, the subject of a conclusion and the file carrying it. Use A.10 for reliance on evidence and the subject practice for identity and validity.
 
-**How short a list will still let the customer choose?** Choose any subset of a finite catalogue. Only listed offers can be used. The customer may drop any set R of up to k requirements. The other verdicts stand. Whenever an original offer qualifies, the customer must be able to name one from the list in time. Assume the recipient can identify and present any qualifying listed offer in time once R is known.
+**Which results can stand in for others?** Another practice assesses a finite set of candidates against a finite set of tests. Later we must identify one that passes all the tests still required whenever any original candidate does. Only retained candidates will be available. What can we omit before we know which tests will matter?
 
-To calculate the minimum from known results, list the requirements each offer x fails. It qualifies exactly when `B(x) ⊆ R`, where B(x) is its failure set. Ignore sets larger than k. **Keep one offer for each distinct failure set that has no proper subset among the original failure sets.** Every R admitting an offer contains such a minimal set. Dropping exactly that set forces the use of one of its representatives, proving the minimum. One offer with no failures suffices if any exists.
+Let B(x) be the set of tests candidate x fails. We may drop any set R of at most k tests. All other verdicts stand. After learning R we can identify and present any qualifying retained candidate when needed. A candidate qualifies exactly when `B(x) ⊆ R`. With verdicts known, ignore failure sets larger than k.
 
-**Check omissions against the original catalogue.** Verify the retained failure sets. Stop testing an omitted x once it fails k + 1 distinct requirements or fails every requirement failed by a retained offer. That substitute qualifies whenever x does. If neither holds after full testing, drop exactly B(x) to show the supplier the gap while x can still be restored. Replacing a substitute by another with a subset of its failures preserves earlier substitutions.
+**Try the least relaxation that admits x.** Drop exactly B(x). To omit x we must keep a *substitute* y with `B(y) ⊆ B(x)`. This suffices too. Every R admitting x admits y. Among the remaining sets keep one representative per distinct minimal set under inclusion. Each failure set of size at most k contains a minimal one, and dropping just that minimal set forces its representation. Thus one per minimal set suffices and is necessary. One passing every test settles the choice even before R is known. For a contrast between answers, repeat within each value that must remain available (C.40 §4.2).
 
-**Can a partly tested offer replace another?** Let U include every requirement the new offer might fail, including known failures, and L list the old offer's known failures. If `U ⊆ L`, the supplier can replace the old offer since `B(new) ⊆ U ⊆ L ⊆ B(old)`. Can the recipient finish the tests needed to certify the new one in time?
+**Check omissions before losing access.** Verify retained failure sets. Stop testing an omitted x once it fails k + 1 distinct tests or fails every test failed by a retained candidate. Otherwise finish testing and show any gap by dropping just B(x). Replacing a substitute by another with a subset of its failures preserves earlier substitutions.
 
-**What if offers can disappear too?** Suppose any set of up to f original offers can be withdrawn independently of which requirements go. The surviving offers keep their verdicts. After learning the losses and R, name one qualifying survivor whenever the original catalogue still has one. Assume timely access to each listed survivor. One substitute no longer justifies stopping the tests if it could disappear. For each omitted x with at most k failures, retain **f + 1 distinct substitutes** with failure sets contained in B(x). At least one survives. With fewer, drop exactly B(x) and withdraw those substitutes. Then x survives and the list fails.
+**Can a partly tested y replace x?** Let U include all possible failures of y and L list known failures of x. If `U ⊆ L`, then `B(y) ⊆ U ⊆ L ⊆ B(x)`. Can the recipient finish the tests needed to certify y in time?
 
-For a shortest list, group the originals by failure set B of size at most k. Let n count that group and d count all original offers with failure sets strictly contained in B. Keep this many from the group:
+**Losing candidates differs from dropping tests.** Allow any loss of up to f original candidates independently of R. After learning both changes, identify one qualifying survivor whenever one survives in the full set. Assume unchanged verdicts and access to the retained survivors. Each omitted x with at most k failures now needs **f + 1 distinct retained substitutes**. At least one survives. With fewer, drop exactly the tests in B(x) and remove all its retained substitutes. Then x survives and the selection fails.
+
+For each failure set B of size at most k, let n count candidates with that set and d count all original candidates with failure sets strictly contained in B. Keep this many of the n:
 
 `min(n, max(0, f + 1 − d))`.
 
-Keeping fewer would leave an omitted member with too few substitutes even if all d were kept. To see why these counts suffice, process groups by increasing set size. If all d were kept, they and the new selection cover any omission here. Otherwise one of those d was omitted earlier and already has f + 1 retained substitutes. They work here too.
+Keeping fewer leaves an omission short of substitutes even if we keep all d. Process groups by increasing set size. If all d were kept, the count suffices. Otherwise a previous omission among them already has f + 1 substitutes. All work here too.
 
-For example, the supplier offers five designs. One fails only requirement 1. Four others each fail exactly 1 and 2. With k = 2 and at most one withdrawal, keep the first design and any one of the four. If both requirements go and the first offer is withdrawn, the second matters.
-
-Recheck the minimum if some requirements can only be dropped together. If one event can remove a supplier's entire stock, check which substitutes can disappear together (C.18 §4.4.1). Choosing the best, preserving all eligible options and constructing new designs can require more (C.18 §4.4.3).
+For example, a group leaving a joint submission drops a test on dates (§5.1). A date becoming unavailable removes a candidate. In an inquiry one run must contradict every selected hypothesis (A.16 §5.2). In both practices establish which changes can occur together. If dropping B(x) is impossible, the necessity argument can fail. For joint losses ask which substitutes can disappear together (C.18 §4.4.1). Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 
 #### A.15.9:4.4 - Separate recognition from assurance
 
@@ -119,7 +119,7 @@ Recheck the minimum if some requirements can only be dropped together. If one ev
 
 #### A.15.9:5.1 - Which payroll scheduling question can the existing result answer?
 
-An administrator asks whether moving one contractor submission from Thursday to Friday will miss the current pay run. The existing Thursday submission is already admissible under the contractor arrangement; only the proposed later date is unresolved. Before requesting new payroll Work, the administrator finds a dated payroll result covering the same payroll entity, cutoff, and calendar edition. The source is current for employee payments but explicitly excludes the contractor batch.
+An administrator asks whether moving one contractor submission from Thursday to Friday will miss the current pay run. The payroll office has confirmed Thursday for this contractor in this run. Only the proposed later date is unresolved. Before requesting new payroll Work, the administrator finds a dated payroll result covering the same payroll entity, cutoff, and calendar edition. The source is current for employee payments but explicitly excludes the contractor batch.
 
 The answer about Friday is still open. The employee calendar would read the same whether the contractor cutoff was Thursday or Friday. If that answer is needed to decide on the move, obtain the rule for this contractor and this pay run while the choice is still available. For a recipient who only needs one date already known to make the current run, Thursday answers the question. An agreement to retain Thursday can close the scheduling decision.
 
@@ -127,7 +127,9 @@ The answer about Friday is still open. The employee calendar would read the same
 
 **Who devised the check?** A worksheet counting eligible groups by date already offers a method. A count of two identifies a common day. The specialist could verify the counts independently against the calendars. To observe which check the specialist devises, give the scheduling requirement and access to the calendars before offering the sheet.
 
-**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. By §4.3, retaining Tuesday alone suffices to name one day even if either group withdraws. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
+**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. Each calendar supplies a test. Tuesday passes both. Keeping Tuesday suffices even if either group withdraws (§4.3). If Tuesday itself disappears and the second group withdraws, we need Monday. The symmetric case requires Wednesday. Keep all three dates. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
+
+Now let Tuesday be the only date for the second group and let the first also offer four other dates. Allow the loss of one date and the withdrawal of one group. Keep Tuesday and any one extra date. If Tuesday goes, the only remaining way to qualify is for the second group to withdraw. Each extra date has exactly one strictly better substitute, Tuesday.
 
 #### A.15.9:5.2 - A heat-pump choice needs one acoustic result
 
@@ -135,7 +137,7 @@ An engineering team is choosing a compressor operating region. It already has a 
 
 Suppose the existing qualified operating region remains available, but the proposed region could meet an important capacity need before the controller choice. The acoustics team can answer the configuration-specific question in that window using an available test setup; the expected gain over keeping the existing region warrants the preparation, test, interpretation, and delay together. This case premise selects acquisition; a general rating or merely cheap test would not do so.
 
-The team requests: “For the controller decision, return the observed tonal-noise and vibration limits for this compressor, mounting, room, and speed range, with the tested conditions and unsupported region. A supported limit, objection, or missing-test blocker is useful; the acoustics result does not choose the controller.”
+The team asks for the observed tonal-noise limits for this compressor, mounting, room and speed range, with the tested conditions and unsupported region. For vibration limits, check for a separate requirement. If optional, add them only if the expected further gain warrants the extra cost and time while the choice is still open. A supported limit, objection or missing-test finding can inform the controller decision.
 
 The acoustics practice keeps its Method and evidence rules; the engineering team keeps the architecture decision.
 
@@ -178,7 +180,7 @@ A use conforms only when the checks needed by its claimed result pass:
 7. A performer, capability, assignment, authority, or Work claim appears only when its basis is current. Performer recovery follows `A.13`, independent Work admission follows `A.15.1`, and `F.6` applies after that admission when the receiving claim requires assignment-bound attribution.
 8. `A.10` governs evidence, provenance, currentness, and bounded reliance rather than being copied here.
 9. A supported result, bounded objection, and blocker are all usable returns; an approval-looking label cannot erase a blocker.
-10. Identify the smallest change or combination of changes that could require reconsideration. Check omissions against the original range. Which substitutes could disappear together?
+10. What changes, alone or together, would reopen the decision? Check omissions against the original range. Which substitutes could disappear together?
 
 **Recognition check.** Give a reader a request that mentions only a department, document, approval or tool. Can the reader establish what the result will be used for or identify what is still missing? Let the reader consult the relevant records. Keep the available answer, likely benefit and cost the same across two cases. In one the agreement requires a new examination. In the other a further inquiry is optional. Can the reader tell who may decide, what remains due and whether the optional inquiry is worthwhile? To observe independent recognition, leave the reader to discover the difference from the records before you point it out.
 
@@ -213,7 +215,7 @@ SYSE.9 illustrates this division of judgement and authority in engineering. For 
 
 [Quigley-McBride et al. (2022)](https://www.sciencedirect.com/science/article/pii/S2589871X22000018) examine how to order information in forensic assessment. Apply the distinction between what must be available for a judgement and what can be introduced later. The grounds for attributing a Method choice depend on the actual assignment and attempt.
 
-[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For an infeasible request over a fixed catalogue, §4.3 uses that distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one offer, §4.3 can also use another with the same failures.
+[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For jointly infeasible tests on fixed candidates, §4.3 uses this distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one witness, §4.3 also allows substitutes with the same failures.
 
 ### A.15.9:11 - Relations
 

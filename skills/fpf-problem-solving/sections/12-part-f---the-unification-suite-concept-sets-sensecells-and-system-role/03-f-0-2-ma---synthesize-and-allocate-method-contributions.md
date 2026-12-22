@@ -32,7 +32,7 @@ A vocabulary crosswalk or chapter-to-pattern table does not decide these differe
 
 ### F.0.2.MA:4 - Solution
 
-F.0.2 returns a source-grounded synthesis, contrast or unresolved inquiry. To allocate Method content, decide which existing operation answers the question, what constructive condition remains, and which body or direct source must carry it. Use the synthesis directly if it already supplies that allocation.
+F.0.2 returns a source-grounded synthesis, contrast or unresolved inquiry. To construct one explanation that yields the methods of several schools, use C.39.SMS. To allocate Method content, decide which existing operation answers the question, what constructive condition remains, and which body or direct source must carry it. Use the synthesis directly if it already supplies that allocation.
 
 Reconcile meanings before assigning destinations. Preserve every difference that changes the receiving Method use, and show how to return to the sources behind the allocation.
 
@@ -41,8 +41,8 @@ Reconcile meanings before assigning destinations. Preserve every difference that
 1. **Name the receiving use and contribution.** Identify the description, Method question or pattern-language use being changed. Take the recovered source claim together with its difficulty or opportunity, proposed action, result, conditions and source location.
 2. **Keep the input roles distinct.** A documentary claim remains what that source asserts. A returned MR account keeps its candidate, rival and evidence limits. A current FPF/DPF result keeps its declared scope. For a claim about an occurrence, ask what the reporter observed and where their information came from. An eyewitness account can supply evidence of the action witnessed. Two documents repeating one participant’s account give one underlying basis for that action. A second observer’s own observation can add a distinct basis for the part they witnessed.
 3. **Resolve only the meaning difference that matters.** Use F.0.1 when a source expression is ambiguous, F.1 when the source cut is insufficient, and F.0.2 when cross-source synthesis is needed. Use F.0.2’s provisional synthesis, contrast or unresolved-inquiry result, with its source edition, grounds and any disposition already made. Preserve a locator when later citation needs it; a similarity score does not replace the comparison.
-4. **Subtract the current answer by value.** Open the current FPF or DPF supplier that appears to cover the contribution. Compare the practitioner question, action, first result, applicability and stop. Use the supplier directly if it answers those positions. When a source adds a warranted Method-specific condition or move, retain that remainder and explain its receiving use.
-5. **Decide whether the contributions can share an account.** Compare reusable action, participant meanings, preconditions, result, variation and stop. Merge supported common content while retaining different conditions. Split incompatible actions or statuses. Keep an unresolved alternative when the evidence cannot distinguish them. If the reader must use several contributions together, explain where the outcome of each is used and which conditions must hold jointly. Independently produced contributions may have to refer to the same item or fit the same version. An account of the encompassing work can carry that explanation while each source retains its own method. Use A.3.1.QM and B.1.5.CM for an actual claim of Method identity or composition.
+4. **Subtract the current answer by value.** Open the current FPF or DPF supplier that appears to cover the contribution. Compare the practitioner question, action, first result, applicability and stop. Use the supplier directly where it answers those questions and the practitioner can reach it in time. When a source adds a warranted Method-specific condition or move, retain that remainder and explain its receiving use.
+5. **Decide whether the contributions can share an account.** Compare reusable action, participant meanings, preconditions, result, variation and stop. When the schools appear to share a method, try deriving their different operations from one relation. Which conditions of each school yield its way of working? Share that explanation where it succeeds, retaining those conditions. A single passage can also describe the work the sources already agree on. Split incompatible actions or statuses. Keep an unresolved alternative when the evidence cannot distinguish them. If the reader must use several contributions together, explain where the outcome of each is used and which conditions must hold jointly. Independently produced contributions may have to refer to the same item or fit the same version. An account of the encompassing work can carry that explanation while each source retains its own method. Use A.3.1.QM and B.1.5.CM for an actual claim of Method identity or composition.
 6. **Assign the contribution and its remainder.** Identify the existing result to reuse, the addition or change to a Method description or pattern, the material to keep at its source and any unresolved question. Allocate the shared construction by its premises. A Method, corpus or publication can be the subject of a transdisciplinary operation. Retain a domain contribution where its action depends on that discipline's substantive knowledge; do not infer either Core placement or exclusion from the subject's name.
 7. **Make the decision usable and revisable.** Give the reader the contribution, reason, destination, retained difference, source return and next action. If a later user will cite the allocation, keep a stable local locator with its edition. Name the source or supplier change that reopens it.
 
@@ -50,7 +50,7 @@ One justified placement can finish an allocation. If the reader must choose or c
 
 #### F.0.2.MA:4.2 - Preserve what the destination cannot carry
 
-A pattern may present the reusable action and still leave a worked derivation, local convention, dataset or detailed instruction at its source. State what remains there and how to recover it. A promised self-contained use cannot depend on an undisclosed omission.
+Include what readers need for a promised self-contained use. A worked derivation, local convention, dataset or detailed instruction may otherwise stay at its source. Say how to obtain any part still needed and check that readers can use it in time.
 
 When contributions merge, retain the reason that their common action is usable under the resulting conditions. When they split, preserve the action-changing difference and the relation between the resulting accounts. Shared terminology, publication order and apparent granularity are not sufficient reasons for either decision.
 
@@ -66,7 +66,7 @@ For a reusable allocation, this amount of information is normally enough:
 | Source contribution and role | What is being carried from which passage, edition or returned account? |
 | Current supply | Which existing result answers the reusable part, under what limits? |
 | Reconciliation | What is shared, different, merged, split or still unresolved, and why? If the reader needs several contributions together, where can they recover the relation that makes them usable together? |
-| Destination and remainder | What changes in the receiving description or pattern, and what remains elsewhere? |
+| Destination and remainder | Which actions and grounds must be available here? Which can readers recover elsewhere in time, and how? |
 | Return | Which changed premise reopens the allocation, and where should the reader return? |
 
 Use ordinary prose instead of a table when it is clearer. A retained allocation is a claim-bearing account about the named allocation question; its claim content, subject and effective reference scheme determine its C.2.1 identity. Its locator is a recovery aid, not a Method identity or an acceptance decision.
@@ -88,11 +88,11 @@ The engineer's allocation is:
 | Contribution | Allocation and practical reason |
 | --- | --- |
 | Recheck a relied-on claim against its prior basis | Reuse A.3.1.CC. The sources do not require another general coherence Method. |
-| Reuse the earlier review for a display-only change | Carry it as a conditional use of that result: the relied-on claims, question and qualification window must still match. H's shorthand does not erase L's limit. |
+| Reuse the earlier review after a change of display | Match the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
 | Shortening the warning | Retain W's rival accounts and the missing comparison. Do not create an admitted “shortcut Method” from one reported occurrence. |
 | Layout instructions for the handbook's publishing tool | Keep them in H. They do not belong in the reusable Method claim. |
 
-The first useful result is the conditional reuse answer. A description author can state the condition and the return to A.3.1.CC.
+A description author can now decide which findings carry over and what to recheck with A.3.1.CC. If the warning omits a necessary condition, check what the reader can still conclude and whether the warning now asserts more.
 
 #### F.0.2.MA:5.2 - A changed source does not erase a former result
 
@@ -110,7 +110,7 @@ The worked case illustrates allocation decisions. It does not establish the effe
 
 - The receiving use and the contribution being allocated are recognizable.
 - Source assertions, recovered candidate accounts, current supply and occurrence evidence retain their different roles.
-- Current supply was compared at the action, result, condition and stop that matter.
+- Current supply was compared at the action, result, condition, accessibility and stop that matter.
 - Every merge or split preserves its semantic reason; unresolved differences remain visible.
 - The destination states the useful change and the direct-source or instructional remainder.
 - Method identity and composition claims have their own basis.
@@ -128,13 +128,13 @@ The worked case illustrates allocation decisions. It does not establish the effe
 
 ### F.0.2.MA:9 - Consequences
 
-A later author can trace a disputed method contribution to the source and conditions that warranted including it. When those grounds change, the author can revise the affected part of the language or description. Reuse becomes more selective. The new body omits material that a current supplier already provides and preserves differences that matter to the receiving use.
+A later author can trace a disputed method contribution to the source and conditions that warranted including it. When those grounds change, the author can revise the affected part of the language or description. Reuse becomes more selective. The new body can rely on an accessible supplier where the promised use allows it and preserves differences that matter to the receiving use.
 
 The cost is retaining the few source and dependency facts needed for later reconsideration. For a one-off question that F.0.2 or a direct source already closes, another allocation account adds no value.
 
 ### F.0.2.MA:10 - Architectural Rationale
 
-Source recovery answers what the material says. Conceptual synthesis answers what a cross-source comparison warrants. F.0.2.MA uses those results to settle a Method-specific distribution: what reusable action and condition belong in which description or pattern, and what must stay outside.
+Source recovery establishes what the material says. A conceptual synthesis derives the schools’ distinctions from a shared account. F.0.2.MA settles which reusable action and conditions to explain together, where to put them and what to leave at source.
 
 Keeping this result separate from A.3.1.DR lets documentary recovery remain faithful even when a later allocation rejects a source proposal. Keeping it separate from Method admission prevents a placement decision from creating a Method. Retaining one small allocation before a corpus-wide map keeps the first useful result affordable.
 

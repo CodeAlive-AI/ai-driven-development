@@ -77,9 +77,9 @@ This constructed case concerns Mara reading collection R on 2 October for experi
 | --- | --- | --- |
 | Research appointment | Mara's appointment is effective from 1 October and covers experiment E. | The appointment satisfies this case's stated appointment condition on 2 October. |
 | Read grant | The custodian's valid grant permits Mara to read collection R during October. It excludes downloading. | The permitted action is reading within that scope and interval. |
-| Configuration responsibility and permission | Lee is assigned and permitted to configure the granted access. | Lee can perform that configuration; a different access decision remains with the custodian. |
+| Configuration responsibility and permission | Lee is assigned and permitted to configure the granted access. | Lee is authorized to configure that access. A different access decision remains with the custodian. |
 
-The handler can now ask Lee to repair Mara's failed login under the read grant. The result of this pattern is the participant and relation account that makes that request legitimate and precise. Whether Mara can actually read the collection still depends on successful provision.
+The handler can now ask Lee to check and correct the configuration covered by Mara’s grant. The result of this pattern is the participant and relation account that makes that request legitimate and precise. Whether Mara can actually read the collection still depends on successful provision.
 
 A download request is a different action. The handler can state that it falls outside the supplied grant and return it through the archive's applicable decision route. The read grant is not widened by the technical availability of a download button.
 

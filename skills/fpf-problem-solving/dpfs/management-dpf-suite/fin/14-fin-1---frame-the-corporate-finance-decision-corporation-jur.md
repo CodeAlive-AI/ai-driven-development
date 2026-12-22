@@ -55,7 +55,7 @@ When several claimant perspectives matter, show how they differ. An action that 
 #### FIN.1:4.3 - Set a comparison basis that the next Method can use
 
 
-Fix the baseline, valuation date and information date. The baseline is the attainable continuation against which incremental effects are measured. The valuation date is the date to which values are brought. The information date says which facts and estimates were available. A later successful outcome does not make an earlier risky decision risk-free, and an updated forecast must not silently replace the earlier basis when explaining that decision.
+Fix the baseline, valuation date and information date. A baseline can measure a difference even if it cannot be chosen. Compare attainable continuations when choosing. The valuation date is the date to which values are brought. The information date says which facts and estimates were available. A later successful outcome does not make an earlier risky decision risk-free, and an updated forecast must not silently replace the earlier basis when explaining that decision.
 
 Choose a horizon long enough to capture consequences that can change the choice. Separate the action deadline, operating life, financing maturities and comparison endpoint. An eighteen-month project may create a six-month covenant problem. A five-year forecast may leave a valuable continuing business, assets needing disposal or commitments beyond year five. FIN.6 supplies finite-ending cash; FIN.7 supplies a supported continuing value; FIN.9 makes unequal-lived alternatives comparable. Truncating the table does not end the activity.
 

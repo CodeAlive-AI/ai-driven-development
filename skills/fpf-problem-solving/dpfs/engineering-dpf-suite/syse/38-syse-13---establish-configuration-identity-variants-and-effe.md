@@ -319,9 +319,9 @@ sufficient.
 
 The controller case in :5 compares a checked manual correspondence with a maintained mapping for the same
 ten units and release question. It chooses the former for the one-off use, accepting checking effort to avoid
-an unsupported continuing maintenance commitment. Repeated queries can reverse that choice. Preserving two
-useful item structures also accepts a directional loss: the checked engineering-to-manufacturing relation
-cannot answer a reverse routing question. A common model is competitive when its wider supported reuse
+an unsupported continuing maintenance commitment. Repeated queries can reverse that choice. One board can match several
+harnesses. Even knowing both items leaves cable routing open because neither bill records it.
+A common model is competitive when its wider supported reuse
 justifies construction and upkeep. These are conditional choices, not measured claims of universal savings.
 
 | Source answer considered | Disposition in this Method | Scope of the comparison |

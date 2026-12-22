@@ -101,7 +101,7 @@ Use `C.11` only where several real admissible dispositions need comparison. Use 
 
 Return the decision the recipient needs, the period it covers and the grounds on which it can be used. Where coordination work follows, identify the relevant action, parties and conditions for review. Provide required notifications under the applicable arrangement. To report that a notice was received, establish the receipt the terms call for.
 
-Choose the review time early enough that a discovered adverse condition can still receive a useful response. When supported durations are additive, subtract their total from the latest useful action time, then allow for uncertainty; when they overlap or vary, use the applicable response model instead. If no useful interval remains, act or return the blocker now rather than schedule a review after the consequence.
+Work back from when the remedy must take effect. Find its latest start, then allow for detection, notification and any prior decision. Add successive durations, account for overlap and uncertainty, and distinguish estimates from guaranteed bounds. If no useful interval remains, act or report the obstacle now.
 
 #### OPS.7:4.7 - Return wider policy and specialist questions
 
@@ -113,7 +113,7 @@ Return a shared queue, constraint, capacity or service-design question to `OPS.8
 
 Continue the constructed matter in OPS.5:5.1 and OPS.6:5.1. At 09:30, I73 is one hour old from its 08:30 opening, while R42 has awaited its final evidence for 36 hours. I73's age is lower, but the field representative is available from 10:00 to 11:00 and has confirmed the required permission for observational live verification; losing that contact would prevent the planned verification today. R42's current promise is an authorized evidenced-release package to the service recipient by 17:00, conditional on the stated safety and field checks. Lab validation alone cannot fulfil it.
 
-The representative needs the decided response before contact closes at 11:00. For this incident, the supplied response estimate is 20 minutes for live verification, 10 for the authorized decision and 10 for communicating its result: 40 minutes in sequence. The latest review that leaves that response possible is 10:20. The incident lead chooses 10:00 to retain 20 minutes of margin for the stated uncertainty. The priority authority gives the incident contact action precedence over the older provider-preparation package; the resource owner retains the active-work limit. This priority leaves R42-T9's independently permitted 09:40 laboratory start unchanged.
+The representative needs the decided response by 11:00, inclusive. For this incident, the supplied response estimate is 20 minutes for live verification, 10 for the authorized decision and 10 for communicating its result: 40 minutes in sequence. That estimate gives a 10:20 start if the review itself adds no time. The incident lead chooses 10:00 to retain 20 minutes of margin for the stated uncertainty. The priority authority gives the incident contact action precedence over the older provider-preparation package; the resource owner retains the active-work limit. This priority leaves R42-T9's independently permitted 09:40 laboratory start unchanged.
 
 At 09:50 the field representative reports loss of access, with the earliest supported replacement contact at 09:00 next day. The lead acts immediately instead of waiting for 10:00: live verification is blocked, the customer liaison sends a truthful partial-result notice by 10:00, and the service owner checks the consequence for R42. The 10:10 laboratory result still counts for its test, and the captured incident discrepancy remains established.
 
@@ -173,7 +173,7 @@ The authorized System may revise the issue's coordination priority or trigger an
 
 ### OPS.7:9 - Consequences
 
-Practitioners can identify the last useful response time. If that time has passed, they can report which response is no longer possible and consider any alternative. They can explain the grounds for retaining or changing priority, what happened to any affected commitment, who held each authority, which parties are affected and when to review the result.
+Practitioners can identify the last useful response time. Exclude a response on timing only when even its earliest attainable effect would be late. If even one admissible delay defeats a timing guarantee, seek a response that covers it or revise the commitment. A forecast of delay can still warrant seeking an alternative. They can explain the grounds for retaining or changing priority, what happened to any affected commitment, who held each authority, which parties are affected and when to review the result.
 
 The cost is obtaining the consequence and authority information that one convenient age score omits. Some cases must return to another decision owner before their priority or promise can change; actual fulfilment is observed later.
 

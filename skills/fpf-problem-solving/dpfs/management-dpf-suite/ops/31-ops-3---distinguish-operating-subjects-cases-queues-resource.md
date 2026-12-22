@@ -32,7 +32,7 @@ Use an existing subject pattern or an adequate subject account when it answers t
 | record or trace | A claim-bearing episteme about subjects, Work, events, relations, or decisions, recorded on an identified carrier. Its claims have stated sources and scope limits. |
 | state claim | A qualified claim about one subject at a stated time or horizon with provenance, uncertainty and conditions; include authority where the claimed state or receiving action depends on it. A status label is one possible representation. |
 | control participant meaning | Observer, controller, plant or supervisor as the participant meaning in an actual control relation. Qualify a selected control structure when that claim is needed. The label does not establish that the relation obtains. |
-| operating-subject account | The smallest relation-specific set of identities, direct relations, records, state claims, and any limits the decision maker needs to know. |
+| operating-subject account | A decision-specific set of identities, direct relations, records, state claims, and any limits the decision maker needs to know. |
 
 ### OPS.3:1 - Problem Frame
 
@@ -72,7 +72,7 @@ Use or develop a small operating-subject account that preserves the identities, 
 7. **Recover commitments and direct relations.** Use `A.6.REL` or the direct governor for each relied-on relation. Keep promise, obligation, fulfilment, responsibility, authority, assignment, and evidence distinct.
 8. **Distinguish proposed supervision from supervision in use.** If the choice depends on supervision, identify the participants, what the supervisor can learn from the work and how its decision can influence that work (`B.2.5`). In an account of actual work, establish the observation or report and the returned influence or constraint for the same arrangement. Establish which observation informed the returned choice. A standing constraint can govern several decisions. To establish its use, trace its effect on the permitted or chosen action. A question confined to who received the report can be settled from sufficient evidence of receipt.
 9. **Reconcile records by subject and claim, not by row.** When a relation or timestamp is disputed, identify the source that can settle that particular meaning and who or what is authorized to correct the account. Preserve the original observation and explain the correction. Recompute only the state, elapsed time, queue membership or other decision that used the defective relation. Keep an unresolved association unusable for that inference; do not guess a replacement. Retain independently supported claims and ongoing work. A correction to a record does not itself change permission or undo performed Work.
-10. **Stop at the smallest sufficient account.** Return the subjects, relations, state claims and support needed by the decision, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
+10. **Stop when the account suffices.** Return the subjects, relations, state claims and support needed by the decision, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
 
 #### OPS.3:4.2 - Carry the Result
 
@@ -139,7 +139,7 @@ When participants need a shared or maintained account, use these subjects, recor
 - [ ] A relied-on record preserves its source, subject, claim scope, time and uncertainty, and any inference limit material to the receiving use.
 - [ ] Direct relations use current governors; a representation or co-occurrence creates none.
 - [ ] The decision distinguishes designed and operating relations. A claim of actual supervision identifies what the supervisor observed, the influence it returned and how they were coupled.
-- [ ] The result is the smallest account sufficient for the decision, with any unresolved condition and the revision conditions needed for reuse.
+- [ ] The result identifies what supports the decision, with any unresolved condition and the revision conditions needed for reuse.
 
 ### OPS.3:8 - Common Anti-Patterns and How to Avoid Them
 

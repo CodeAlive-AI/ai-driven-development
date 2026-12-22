@@ -100,7 +100,7 @@ Architecture synthesis needs criteria. A multi-criteria or multilevel optimizati
 
 Architecture characteristics are not the same as user functions. Functional demand says what the holon must do. An architecture characteristic says whether the selected structures make that demand maintainable, controllable, replaceable, observable, evolvable, scalable, affordable, safe enough, or otherwise acceptable.
 
-Source catalogues and textbooks can offer hundreds of possible quality or architecture terms. A project may inspect dozens. The optimization loop should normally use only a few indicatorized rows, often three to five. Other important rows remain monitored guardrails or context-only rows so that optimizing one visible measure does not damage functional adequacy, safety, evidence, maintainability, or another protected architecture concern.
+A catalogue supplies possible characteristics. Which differences could change the design? Separate indicators used to guide changes, conditions to protect and information needed to interpret the results. A short list that omits a decisive preference can recommend the wrong design.
 
 C.32.ACS supplies the project criteria set and scale rows. It does not create the holon-family starter pack, define a Q-Bundle, validate a measurement method, run an eval, compare candidates, choose an architecture, or decide the project architecture.
 
@@ -135,7 +135,7 @@ Work in this order:
 2. Use C.32.HCS when a family starting point is needed. Directly recoverable project pressure or adequate existing criteria can supply the starting point. Source catalogues supply possible heads whose project bindings need examination.
 3. Build draft project criteria rows. There may be dozens of draft rows when broad scanning is needed, but each row must have a possible bearer, use reason, and pattern for the next question.
 4. For each source or starter head, decide whether it is one architecture characteristic, one C.25 Q-Bundle, one Q-Bundle slot, or only source vocabulary.
-5. Narrow the optimization-indicator core. Three to five rows is an attention heuristic. More rows require a use reason, such as a regulated trade-off study or a multi-team decision. Preserve every applicable non-compensable constraint and necessary guardrail; the small core does not limit their number.
+5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. Three to five indicators can be a starting point for discussion.
 6. Classify remaining admitted rows as `monitoredGuardrail` or `contextOnly`. A guardrail protects a binding condition or guards against a loss caused by optimizing another row; a context-only row helps interpretation but does not drive optimization now.
 7. Bind each admitted row to its bearer or selected structure, scale form, applicable polarity, current reading or no-reading reason and receiving use. Examine material proxy risk and protect the characteristics or constraints it could compromise. Add a source-return condition when returning to omitted source detail can change that use.
 8. Reference `C.32.ACE` only after the row exists and an eval program is needed for current characterization, candidate comparison, monitoring, or preparing inputs for `A.19.SelectorMechanism`.
@@ -143,7 +143,7 @@ Work in this order:
 
 #### C.32.ACS:4.3 - Row use classes
 
-Use `optimizationIndicator` only when the row can responsibly guide architecture changes now. A project normally carries only three to five such rows.
+Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4, step 5).
 
 Use `monitoredGuardrail` when the row protects a binding condition or guards against a loss caused by optimizing another row. Guardrails can have readings and eval results, but they do not define the cycle's optimization direction.
 
@@ -153,7 +153,7 @@ Use `contextOnly` when the row helps interpretation but should not drive improve
 
 **Stop condition.** Stop C.32.ACS when the criteria needed for the receiving question have their use class, bearer or selected structure, scale form, relevant scope and conditions, material proxy risk and protected losses, plus any ACE, Q-Bundle or source-return contribution that the use needs. A precise unresolved draft can finish a question about what remains missing; it cannot stand in for a usable criterion.
 
-**Lowering condition.** Remove optimization use when a row no longer guides the next change or its material proxy risk is uncontrolled. Classify it as a guardrail or context only when it can support that use; otherwise retain the unresolved question and stop reliance on it. A missing scale or other binding can remain in a draft for repair. Keep a term as source vocabulary only when its project concern or use cannot be recovered. Use C.32.HCS for a missing family starting point and C.25 for a composite quality; measurement, evaluation, comparison and decision uses retain their own conditions.
+**Lowering condition.** Remove optimization use when the quantity neither guides a change nor distinguishes eligible alternatives under the current preference. Also stop relying on it for optimization if a material proxy risk remains uncontrolled. Classify it as a guardrail or context only when it can support that use; otherwise retain the unresolved question and stop reliance on it. A missing scale or other binding can remain in a draft for repair. Keep a term as source vocabulary only when its project concern or use cannot be recovered. Use C.32.HCS for a missing family starting point and C.25 for a composite quality; measurement, evaluation, comparison and decision uses retain their own conditions.
 
 #### C.32.ACS:4.4 - Improvement-cycle use
 
@@ -173,9 +173,9 @@ ArchitectureCharacteristicImprovementRow@Project:
   useClass:
   currentArchitectureReadingRefOrQualitativeState:
   evalResultRefs?:
-  intendedArchitectureChangeDirection:
+  intendedArchitectureChangeDirection?: where this row guides a change
   candidateSelectedStructureChangeRefs?:
-  expectedGain:
+  expectedGain?: for a proposed improvement
   protectedLosses:
   observedReadingAfterChange?:
   nextSynthesisTrigger?:
@@ -188,11 +188,11 @@ The row prepares improvement work. It does not carry a claim outside its declare
 
 **Manufacturing cell.** If the operator must keep the cell available during setup changes and wants to reduce work per change, evaluate continuity under the permitted change and compare setup work among the designs that qualify. A further criterion belongs in the set when its outcome could change the commissioned finding or choice. C.32 can use the resulting criteria to develop fixture candidates.
 
-**Method-family architecture.** A review lead needs a method that detects affected dependent claims without repeating unrelated reading. HCS supplies evidence reuse, change reach and exception growth as possible heads. ACS prepares criteria for comparing a fixed local search with a method that follows the changed claim into its direct uses. The bearer is the Method; the relevant structure is the connection between source recovery and dependent-use comparison. Candidate rows concern missed dependent claims under the declared task family and effort to obtain a useful review, with preservation of correct content as a guardrail. Known defective and difficult admissible cases can support a bounded comparison; a claim about actual release effort requires observations from performed Work. Teachability remains a C.25 question when learner preparation and support matter.
+**Method-family architecture.** A review lead needs a method that detects affected dependent claims without repeating unrelated reading. HCS supplies evidence reuse, change reach and exception growth as possible heads. ACS prepares criteria for comparing a fixed local search with a method that follows the changed claim into its direct uses. Compare what each finds with an independently established set of affected claims, including indirect consequences. Otherwise both methods can miss the same dependency and still appear complete. The bearer is the Method; the relevant structure is the connection between source recovery and dependent-use comparison. Candidate rows concern missed dependent claims under the declared task family and effort to obtain a useful review, with preservation of correct content as a guardrail. Known defective and difficult admissible cases can support a bounded comparison; a claim about actual release effort requires observations from performed Work. Teachability remains a C.25 question when learner preparation and support matter.
 
 **AI-agent architecture.** Suppose a service helps archivists answer from the applicable edition of a rule before their decision deadline. Freshness and timely retrieval can then affect the same answer. If the commissioner also wants local policy owners to correct an obsolete routing rule, evaluate that ability in the configurations proposed for use. Keep observability or rollback as design options until a required use or constraint gives them a role in comparison. For a reading from a single benchmark run, state what was evaluated, the scale, the workload and what the reading can establish. A comparison across designs also depends on the operating conditions that must correspond for that comparison.
 
-**Team and assignment architecture.** Suppose a hospital commissions a comparison of arrangements for escalation. It wants timely decisions, a clear account of who is responsible and traceable custody of the supporting evidence, subject to its safety and coverage requirements. Would allowing a different role kind affect coverage, or would replacing a particular holder affect continuity of an existing assignment? Those questions concern different objects and can have different answers. ACS creates separate criteria because A.2.7 can compare or relate local kinds but does not substitute holders. The kind-substitutability row binds the exact local kind-relation structure and predicate; the assignment-continuity row binds the exact assignment occurrences, holder Systems, and continuity predicate. If the remit calls for improving decision time, accountability clarity and evidence custody while preserving patient safety and the required assignment continuity, use the first three as comparison or improvement criteria and the latter two as guardrails. Apply the resulting criteria to staffing alternatives when that choice is commissioned.
+**Team and assignment architecture.** Suppose a hospital commissions a comparison of arrangements for escalation. It wants timely decisions, a clear account of who is responsible and traceable custody of the supporting evidence, subject to its safety and coverage requirements. Would allowing a different role kind affect coverage, or would replacing a particular holder affect continuity of an existing assignment? Those questions concern different objects and can have different answers. ACS creates separate criteria because A.2.7 can compare or relate local kinds but does not substitute holders. The kind-substitutability row binds the exact local kind-relation structure and predicate; the assignment-continuity row binds the exact assignment occurrences, holder Systems, and continuity predicate. Keep safety and the required coverage as guardrails while improving decision time, accountability clarity and evidence custody. Check coverage across required shifts. A holder can keep the same assignment and still leave a night shift uncovered. Protect assignment continuity too if the hospital requires it. Apply the resulting criteria to staffing alternatives when that choice is commissioned.
 
 ### C.32.ACS:6 - Kind and Receiving-Claim Boundary
 
@@ -214,7 +214,7 @@ C.32.ACS governs project criteria-set construction for architecture improvement.
 |---|---|
 | `CC-ACS-1` | The criteria set names the described holon, architecture use, and receiving use; every admitted row names its exact `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership, effective reference scheme, applicable plane and any qualification or evaluation window required by the use. |
 | `CC-ACS-2` | Source catalogue, HCS starter pack, draft project criteria rows, optimization indicators, monitored guardrails, and context-only rows remain distinct. |
-| `CC-ACS-3` | The optimization core is small enough to guide the current work. Three to five rows is a heuristic, not a minimum; a larger core needs a use reason, and all binding constraints remain. |
+| `CC-ACS-3` | The indicators guide the current work without losing a binding condition or a preference that could change the choice. Check the effects of any reduction (step 5). |
 | `CC-ACS-4` | Each admitted row names a bearer or selected structure. A draft with an unresolved bearer remains a question and cannot guide the dependent architecture choice. |
 | `CC-ACS-5` | User function, architecture characteristic, Q-Bundle, scale row, reading, eval program, and eval result remain separate. |
 | `CC-ACS-6` | Any composite quality family belongs to `C.25`; ACS may reference the Q-Bundle or one declared slot. |
@@ -233,7 +233,7 @@ C.32.ACS governs project criteria-set construction for architecture improvement.
 | `CatalogueCopyAsCriteriaSet` | A project imports a long list of ilities and treats the list as architecture guidance. | Use HCS for starter heads, then build ACS rows, mark optimization indicators, and keep guardrails and context-only rows separate. |
 | `TooManyOptimizationIndicators` | Dozens of rows drive optimization at once. | Choose the rows that need active optimization for the next step. Classify the others by their use; preserve every binding constraint and necessary guardrail, regardless of the core size. |
 | `FunctionGoalAsArchitectureCriterion` | A user-visible function is used as the architecture optimization criterion. | Recover the function claim through `A.6.F`; then name the architecture characteristic that makes the function sustainable. |
-| `QBundleDuplicatedAsScaleSet` | Maintainability, availability, security, teachability, or trustworthiness is treated as one ACS row when the truth depends on several typed slots. | Open `C.25`, construct or reference the Q-Bundle, then select only the relevant slot for ACS use. Keep any report-only proxy outside the criteria row unless its bearer, scale, proxy risk, and receiving use are declared. |
+| `QBundleDuplicatedAsScaleSet` | Maintainability, availability, security, teachability, or trustworthiness is treated as one ACS row when the truth depends on several typed slots. | Open `C.25`, construct or reference the Q-Bundle, then select the relevant slots for ACS and preserve any requirement on them jointly. Keep any report-only proxy outside the criteria row unless its bearer, scale, proxy risk, and receiving use are declared. |
 | `EvalProgramAsCriterion` | A test, monitor, source-side fitness function, benchmark, dashboard, or eval result is named as the criterion. | Name the characteristic row first; eval-program construction belongs to `C.32.ACE` and measurement claims belong to `C.16`. |
 | `BearerCarryoverWithoutRebinding` | An engineered-system row is copied to architecture around a Method, local system-role kind, separate System-classification judgment, assignment, or cultural-evolution case without changing the exact bearer, predicate, scale, or admissible use. | Return to HCS only if the described holon family changed. Otherwise stay in ACS and rebind the row to the bearer and selected structure; an admitted Method remains its own holon, while a local kind or assignment retains its separate kind. |
 | `LocalGainHidesCounterLoss` | A candidate improves one row while worsening evidence burden, control burden, source-return cost, or functional adequacy. | Add monitored guardrail rows and open `E.13` when proxy-to-value drift appears before comparison or next synthesis. |
@@ -254,7 +254,7 @@ C.32.ACS governs project criteria-set construction for architecture improvement.
 
 Architecture optimization is meaningful only after the criteria are named. ACS supplies a project criteria set that can guide synthesis, residual reduction and repeated improvement.
 
-The pattern stays holonic by allowing starter heads to recur across holon families while requiring bearer and scale rebinding. It stays action-facing by limiting optimization indicators and keeping non-optimized criteria rows as guardrails.
+The pattern stays holonic by allowing starter heads to recur across holon families while requiring bearer and scale rebinding. Select indicators for the choices at hand. Retain guardrails and the information needed for interpretation.
 
 ### C.32.ACS:11 - SoTA-Echoing
 

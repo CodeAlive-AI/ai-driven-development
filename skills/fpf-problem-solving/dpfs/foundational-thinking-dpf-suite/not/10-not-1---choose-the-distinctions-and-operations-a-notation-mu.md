@@ -26,7 +26,7 @@ A list of concepts leaves the work underdetermined. The same concepts can enter 
 
 | Force | What must be reconciled |
 | --- | --- |
-| Discrimination and economy | Showing more distinctions increases expression and reading work; omitting one can prevent the required conclusion. |
+| Discrimination and economy | An explicit distinction may cost more to write and less to read. Omitting it can prevent the required conclusion. |
 | Reading and changing | A compact finished description can be expensive to revise. |
 | Shared conventions and reader preparation | Familiar conventions save explanation for one group while imposing learning or translation on another. |
 | Expression and environment | A distinction may be carried by marks, layout, an interaction or available context. Changing the medium can remove that support. |
@@ -70,7 +70,7 @@ Test the whole expression and its usable context. A symbol may be ambiguous in i
 
 Propose a change capable of supporting the selected operation. It could mark operand groups, refer to a shared component, expose event duration or distinguish an unresolved alternative. Establish how a reader can recover the needed distinction under the proposed convention and the context available to them. A decoding rule can settle that question throughout its domain. When a difference could still be lost, construct the contrasting expressions and follow the operation through each.
 
-Where modification matters, change an input, component or relation and follow the resulting edits. A contrasting case can expose a failing rule. For a reusable design, explain which construction or subject condition preserves the required operation throughout the intended expressions and changes. The demonstration of one successful edit gives a reader a place to start.
+Where modification matters, change an input, component or relation and follow the resulting edits. A contrasting case can expose a failing rule. For a reusable design, explain which construction or subject condition preserves the required operation throughout the intended expressions and changes. Trace an edit to show the reader what changes and what stays fixed.
 
 Separate the notation's contribution from supplied subject knowledge. In a diagram for composing functions, arrows can expose the order of application; the functions and the ability to apply them supply the numerical result. If the result cannot be obtained because an algorithm or physical law is missing, return that question to the corresponding practice.
 
@@ -88,15 +88,15 @@ Trying a candidate can reveal that the original question was incomplete. Revise 
 
 #### NOT.1:4.6 - Retain the decision at the scale needed for the next construction
 
-State the operation to support, the distinction it needs, how a candidate carries it and the burden or unresolved choice that remains. A short explanation beside the candidate can suffice. Keep the contrasting cases when they will help construct, teach or revise the rule.
+State the operation to support, the distinction it needs, how a candidate carries it and the burden or unresolved choice that remains. A short explanation beside the candidate can suffice. Keep a contrasting pair when it exposes a lost distinction or helps a reader learn how to check for one.
 
-Stop when the next notation construction or choice is clear enough to undertake. Detailed expression formation, interpretation and transformation can then be developed where needed. If a new example changes a supported operation or its conditions, revisit the affected choice.
+Stop when the next notation construction or choice is clear enough to undertake. Detailed expression formation, interpretation and transformation can then be developed where needed. Revisit the design when a new use requires another distinction.
 
 ### NOT.1:5 - Archetypal Grounding
 
 #### NOT.1:5.1 - Same components, different composition
 
-A team is designing a diagram notation for constructing pipelines of functions. Its first sketch shows the input, output and an unordered collection of function names. The current operation is to determine the result and then exchange two functions without losing their connections.
+A team is designing a diagram notation for constructing pipelines of functions. Its first sketch shows the input value, a place for the unknown output and an unordered collection of function names. The current operation is to determine the result and then swap two functions while keeping the resulting connections clear.
 
 Use the supplied functions `f(z) = z + 1` and `g(z) = 2z`, with input `3`. Applying `f` then `g` gives `g(f(3)) = 8`. Applying `g` then `f` gives `f(g(3)) = 7`. Both cases have the same named components. The unordered sketch therefore loses a difference that the operation needs.
 
@@ -158,7 +158,7 @@ Establishing a notation requirement can take analysis of an existing rule, const
 
 A notation provides ways to form and use expressions. What to support depends on what the user needs to obtain or change. Starting with that operation connects the subject matter, reader preparation and representation.
 
-Contrasting cases can make an omitted distinction consequential. If the same available representation is compatible with different required answers, a reader relying on it cannot be guaranteed the right answer in both cases. Recover the difference, obtain additional information or qualify the use. A decoding or cost argument can establish what the representation permits under its assumptions. For a claim about what intended readers actually did and what it cost them, use evidence of their work under the relevant conditions.
+To see whether an omitted distinction matters, try to construct a contrast. If the same available representation is compatible with different required answers, a reader relying on it cannot be guaranteed the right answer in both cases. Recover the difference, obtain additional information or qualify the use. A decoding or cost argument can establish what the representation permits under its assumptions. For a claim about what intended readers actually did and what it cost them, use evidence of their work under the relevant conditions.
 
 The method derives a notation requirement from the work the expression must support. A general argument, a decisive contrast or observations of use supply different grounds for choosing a scheme. NOT.2-.4 develop formation, interpretation and transformation rules. A.6.3.RT.OE addresses a different starting condition: the scheme is available and an operative expression must be built under it. C.2.8 characterizes what a prepared observer can extract; the present method uses that question to construct or choose a scheme.
 

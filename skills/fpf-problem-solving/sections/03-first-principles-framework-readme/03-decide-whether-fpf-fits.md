@@ -26,7 +26,7 @@ Examples of use include:
 3. AI-assisted: attach or index the specification, ask for plain-language project help first, and use pattern names only when they make the answer easier to check.
 4. Suppose a catalogue owner commissions a provider to check entries. Who may accept them? Did the owner allow the provider to delegate acceptance? If so, did the provider actually authorize this service to accept these entries under the agreed rule? Check separately what evidence the service may use and can access. Establish who may resolve exceptions. Compare the service’s records of checks and acceptances with the owner’s record of what appeared in the catalogue.
 
-An AI assistant can generate options quickly. What did it leave out? For example, a service that shows only offers whose names match the request can hide the very offer that would expose a flaw in this rule. See `F.18:4.3.2` for choosing which substitutions to examine. To find out who first proposed a test, compare the first proposal with the instructions and the options already shown to its author.
+An AI assistant can generate options quickly. What did it leave out? For example, a service that shows only offers whose names match the request can hide the very offer that would expose a flaw in this rule. See `F.18:4.3.2` for choosing which substitutions to examine. Who first proposed a test? Trace its earliest appearance in instructions, suggestions and dated drafts. Check what reached the author before they proposed it.
 
 For any proposal, establish what you are comparing, what evidence still supports the answer, what remains uncertain, who may rely on it and who may act.
 

@@ -27,7 +27,7 @@ Work out what the programme would have to achieve for the recipient. Counting fa
 
 Recover the event and exposure basis under [MNT.3](14-mnt-3---establish-degradation-and-failure-evidence-for-maint.md) and MNT.12. Distinguish failures, inspections, preventive removals and incomplete observation. Compare units at compatible configuration, operating conditions and consequence where those differences can change the answer. Retain a stratified account when aggregation would conceal the difference.
 
-Relate the observations to possible programme causes and actions. Repeated waiting for an applicable spare can justify a support decision without proving that the preventive policy is ineffective. A changed reporting rule can increase counted failures without worsening the machine. Use the failure and operating evidence to distinguish these interpretations.
+Relate the observations to possible programme causes and actions. Repeated waiting for an applicable spare can justify a support decision without proving that the preventive policy is ineffective. A changed reporting rule can increase counted failures without worsening the machine. Before attributing a difference to policy, check how units entered each group and why their observation ended. Compare operating conditions, failures and reporting on a common basis.
 
 Compare credible programme alternatives. Retain a sound existing arrangement, change one policy family, improve support, alter coordination or return a design question as appropriate. Include the total obtaining and continuing burden of the change, its effect on service and any protected trade-offs. A local cost reduction that increases shared downtime is not an unqualified programme gain.
 
@@ -39,7 +39,7 @@ Return the decision with the population and evidence limits that affect its use.
 
 ### MNT.13:5 - Archetypal Grounding
 
-APP-MNT-02 is a constructed comparison of 48 pumps. Twenty units have four relevant failures over 20,000 operating hours; 28 units have six over 56,000 hours. The rates are 0.20 and approximately 0.107 events per 1,000 hours. Raw counts favour the first group, while exposure-adjusted rates favour the second.
+In APP-MNT-02 twenty pumps have four failures, fewer than the other group’s six. Once we allow for exposure the rate is higher. [MNT.3 §5](14-mnt-3---establish-degradation-and-failure-evidence-for-maint.md#mnt35---archetypal-grounding) derives that reversal and checks whether disputed events could change it.
 
 If the decision instead concerns the number of machines affected, ask which events belong to the same unit. Suppose the records cover the operating exposure of all twenty units and count one failure of one unit as one event. Then the four events involved at most four machines. At least sixteen therefore had none during their observed exposure. That bound settles a minimum of sixteen failure-free units while leaving the exact number open. To judge continuity of the service supplied by those pumps, use the demand, delivery or redundancy evidence appropriate to that service.
 

@@ -100,7 +100,7 @@ GCoreLinkageManifest := ⟨
   CorePinsRequired := {
     RSCRTriggerKindId,
     RSCRTriggerAliasId?,
-    scope: PathSliceId[] | PatternScopeId,
+    scope: PathSliceId[] | PatternScopeId, // per trigger; carry both forms on separate triggers where needed
     payloadPins{…},
 
     RefreshPlanId?,
@@ -125,7 +125,7 @@ Expand the profiles, sets and pin sets in the manifest under the `G.Core` expans
 Use the following artifacts for refresh planning and reporting. `RefreshPlanId` is required on a plan and `RefreshReportId` on a report. The linkage manifest applies to the triggers and actions that occur; retaining applicable support creates no trigger, plan or report merely to fill their pins.
 
 1. **`RefreshQueue` (conceptual queue).**
-   A queue of refresh candidates keyed by affected scope (`PathSliceId` refs preferred where graph-expressed; `PatternScopeId` permitted). One candidate may cover several dependent slices.
+   Key candidates by the actual dependencies (§4.3.2). One can cover several paths, uses outside the graph, or both.
    Ordering, prioritization and batching use declared policies; every queue item carries canonical trigger kind ids.
 
 2. **`RefreshPlan@Context` (one `U.WorkPlan`).**
@@ -133,7 +133,7 @@ Use the following artifacts for refresh planning and reporting. `RefreshPlanId` 
 
    * `RefreshPlanId` (UTS-published id; editioned)
    * `EntityOfConcernRef` and `ReferencePlane` pins (by ref; no implicit widening)
-   * `TargetScope := PathSliceId[] | PatternScopeId[]`
+   * `TargetScope := (PathSliceId | PatternScopeId)[]`
    * `PlannedTriggers := RSCRTrigger[]` (canonical trigger kind ids, scope, and payload pins)
    * `PlannedActions := RefreshAction[]` (each action delegates to a subject pattern)
    * `RequiredPins`: exact affected source and result editions, policy pins and scope for replayability; UTS pins for public identities used; graph Path pins when the selected scope is graph-expressed or an independently applicable receiving contract requires them.
@@ -196,7 +196,7 @@ Consume RSCR triggers from:
 * freshness and decay events (`B.3.4`),
 * evidence, bridge, policy, edition, relied-on base-definition, named-substrate-edition, or derivation-applicability edits (from the respective subject patterns' publication faces, forms, or units).
 
-Normalize each ingested signal into an `RSCRTrigger` with its canonical id, scope and payload pins; retain an alias label when used.
+Identify the changes behind each signal. Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
 
 **4.3.2 Scope closure over the actual dependencies.**
 Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
@@ -211,9 +211,9 @@ Repeated citations to one basis do not make it independent support. G.6 provides
 
 Graph reachability alone establishes no dependence. Keep an unresolved branch explicit and continue independently resolved branches.
 
-For a nongraph result, name the exact source, receiving result/use and dependency under `PatternScopeId`. Use `PathSliceId` when the scope is graph-expressed or independently required by the receiving contract.
+For a nongraph use, identify the source, receiving use and dependency under `PatternScopeId`. Supply `PathSliceId` where graph-expressed or independently required. When a result combines both, keep both contributions in scope.
 
-This closure states which conclusions need reconsideration; it neither performs their subject judgement nor commits every affected use to a rerun.
+Reconsider the dependent conclusions. Some may still hold. If a required check can run only on a larger unit, justify that execution scope separately and evaluate any new evidence before reusing the conclusions it affects.
 
 Apply the subject rules with available evidence. An affected branch may retain the same supported conclusion, acquire a narrower use, need refresh or require suspension; an independent result remains reusable on its own qualified basis.
 
@@ -278,7 +278,7 @@ Discipline-specific refresh strategies and generator-specific wiring use `GPatte
 
 * `RSCRTriggerKindId[]` (canonical ids recorded on triggers)
 * `RSCRTriggerAliasId?` (e.g., `G.11:T0…T7` as labels only)
-* `scope: PathSliceId[] | PatternScopeId`
+* `scope: PathSliceId[] | PatternScopeId` per trigger. Combine them in `TargetScope` where both apply.
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent, RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.EvidenceSurfaceEdit}`
 
@@ -300,7 +300,7 @@ Discipline-specific refresh strategies and generator-specific wiring use `GPatte
 
 * The receiving claim/use and the changed premise or applicable review condition, with source references where published.
 * `FreshnessWindowDeclRef?`, `DecayPolicyIdRef?` or `EpistemicDebtBudgetRef?` only when the adopted window, deterioration model or planning measure is used. Their source supplies the meaning; no default expiry or debt budget is required.
-* The affected dependent claims and uses, expressed as `PatternScopeId` for nongraph scope or `PathSliceId[]` for graph scope. Retain graph pins when an independently applicable profile requires them; carrier age alone does not select every use of that carrier.
+* Scope under §4.3.2, retaining every required path and any nongraph dependencies. Carrier age alone leaves the affected uses open.
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.FreshnessOrDecayEvent, RSCRTriggerKindId.EvidenceSurfaceEdit, RSCRTriggerKindId.BaselineBindingEdit}`
 
@@ -367,7 +367,7 @@ Use an applicable ordinary queue-order rule when it already settles the scheduli
 ### G.11:5 - Archetypal Grounding — System and Episteme (informative)
 
 **`U.System` illustration — Safety-critical maintenance loop (pump and calibration).**
-A centrifugal pump is serviced under a documented procedure (method description). The sensors report vibration drift and a new edition of the calibration standard becomes available. Which inspections relied on conditions that actually changed? In this example a revised calibration condition affects the acceptance thresholds used for certain inspections. The team plans work on those uses under `G.11` and reports the actions performed, citing the new edition and the evidence or source relations. The pattern governing acceptance identifies the obsolete thresholds and issues deprecation notices while preserving identifier continuity. The date of the edition alone would leave open whether a threshold had changed.
+Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Compare the old and new acceptance clauses under G.4. Where do the changes apply? Plan the reviews and report what was done. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
 
 **`U.Episteme` illustration — Living review and benchmark pack (claims and parity).**
 A claim sheet behind a shipped SoTA pack changes (new evidence, retraction, or revised measurement definition). Calibration evidence changes, potentially affecting a bounded-use claim or a justified loss consequence. The maintainers identify which receiving uses depend on the changed row, retain matching results that remain supported, and use the canonical triggers to plan any needed targeted parity rerun. Re-shipping follows only when the publication needs the resulting change; a CL revision alone grants or withdraws no use.
@@ -407,16 +407,16 @@ In this case, an available independent measurement covers the required condition
 | ID | Conformance criterion | Purpose and Notes |
 | ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **CC‑G11‑CoreRef**                                    | A conforming `G.11` artefact **MUST** satisfy the **effective** core conformance set implied by the `GCoreLinkageManifest` in `G.11:4.1` (profile expansion plus explicit deltas; delegated to `G.Core`).                                                                                                                                       | `G.11` is conformant only if the relevant `G.Core` invariants and trigger discipline are satisfied. |
-| **CC‑G11.1 (Slice-scoped planning).** | A conforming `RefreshPlan@Context` **SHALL** name its complete affected scope as `PathSliceId[]` (preferred where graph-expressed) or `PatternScopeId[]` and record canonical `RSCRTriggerKindId` for each planned cause. Its closure rationale **SHALL** account for all dependent uses that can change within the declared coverage, including shared-premise branches and combining uses. Pack-wide reruns **MAY** occur only if that closure spans all slices. | Prevents both unrelated reruns and omission of another dependent use. |
+| **CC‑G11.1 (Slice-scoped planning).** | A `RefreshPlan@Context` **SHALL** give the canonical `RSCRTriggerKindId` for each cause. Include all affected `PathSliceId` and `PatternScopeId` references under §4.3.2. Account for shared premises and combining uses. Justify any larger execution unit separately. | Check both omitted uses and unnecessary work. |
 | **CC‑G11.2 (Edition discipline; QD and OEE wiring).**     | When QD, OEE, or both are active, a conforming `RefreshPlan@Context` and `RefreshReport@Context` **SHALL** satisfy the required pin, edition, and policy wiring of the applicable extension blocks: `G.11:Ext.QDRefreshWiring`, `G.11:Ext.OEERefreshWiring`, or both. **`.edition` SHALL apply only on `…Ref`.** Missing required pins **SHALL** block publication. | Keeps replayability strict while keeping method-specific pin lists inside the applicable extension blocks.                  |
 | **CC‑G11.3 (Telemetry-metric admissibility).** | A refresh **SHALL** retain the metrics and pins required by the applicable subject method and receiving contract. Any Q, D, QD-score, coverage or regret it publishes **SHALL** be published as telemetry metrics, and any published IlluminationSummary as a telemetry summary. These values **SHALL** be excluded from dominance unless a CAL policy explicitly promotes them, and the promoting policy id **SHALL** be recorded in SCR-visible evidence bindings through the cited subject patterns. | Preserves required telemetry and prevents covert scalarisation. |
 | **CC‑G11.4 (Bridge penalties).** | Any refresh reacting to a sense or kind correspondence change or to a change in an independently governed plane relation **SHALL** satisfy `CC‑GCORE‑PEN‑1`. It **SHALL** preserve the obtaining relation under its direct governor, cited calibration basis and losses, and the separate receiving-use and reliance claims consumed by the refreshed result. It **SHALL** publish the `CL`, `CL^k`, `CL^plane` values and policy/model pins required by the actual calibration or receiving use, including any required `Φ`, `Ψ` and `Φ_plane` policy ids. Any numerical assurance penalty **SHALL** satisfy the model applicability and declared-result conditions of `CC‑GCORE‑PEN‑1`. | Keeps the actual relation, calibration and assurance grounds recoverable during refresh. |
-| **CC‑G11.5 (Selector invariants).**                   | Any orchestrated re‑selection or selected-set or archive update **SHALL** (i) satisfy `CC‑GCORE‑SET‑1` (delegation), and (ii) cite the selector governing definition (`G.5`) with the comparator admitted for that use at its applicable edition, and preserve the actual declared outcome: the relevant selected-set kind, narrowed handoff, abstention, or escalation. A changed comparator basis must be explicit under its own governor; G.11 introduces no scalarisation or replacement result semantics.                                                                                                                       | Prevents refresh from changing order semantics.                                                                            |
+| **CC‑G11.5 (Selector invariants).** | Re‑selection or a set or archive update **SHALL** satisfy `CC‑GCORE‑SET‑1` and cite its governing definition. For G.5 preserve the declared outcome, including the set kind, handoff, abstention or escalation. If the operation uses a comparator, cite the admitted edition and disclose any change in comparison basis. | Keeps the meaning of the outcome and any ordering. |
 | **CC‑G11.6 (Crossing visibility).** | Refresh actions that touch cross-context reuse **SHALL** satisfy `CC‑GCORE‑CROSS‑1` under the obtaining relation's direct governor, retaining its relation reference and the separate receiving-use and reliance grounds required by that governor. An independently governed E.18 flow crossing or A.21 gate that consumes the refreshed content **SHALL** retain its required harness, pins, lexical constraints and lane checks. Missing required grounds or pins **SHALL** block the affected publication. | Makes reuse and actual flow crossings or gates checkable under their own requirements. |
 | **CC‑G11.7 (Use-qualified currentness).** | A freshness or decay trigger SHALL be interpreted under B.3.4 for the claim, use and affected dependencies. Retain adequate support. The trigger alone imposes no refresh, deprecation, waiver, WorkPlan or omission certificate. Identify what still calls for review or performance under the applicable terms. Verify the authority, scope and effect of an exception before relying on it. A later recipient SHALL receive the minimum action-changing limitation or reason with the result or publication. Publish `DeprecationNotice@Context` only for actual deprecation. | Keeps warnings useful and distinguishes a supported conclusion from fulfilment of a review undertaking. |
 | **CC‑G11.8 (No default smuggling).**                  | A conforming `G.11` refresh artefact **SHALL NOT** introduce new defaults for `PortfolioMode`, dominance, Γ-fold, or guard behavior. If orchestrated steps rely on defaults, the artefact **SHALL** cite each default's governing definition through `G.Core.DefaultGoverningDefinitionIndex` and the applicable subject patterns rather than restating defaults inside `G.11`.                                                                                                                                            | Protects default definition-citation discipline under orchestration pressure.                                                     |
 | **CC‑G11.9 (Targeted RSCR before republication).** | Before changed refresh content is republished downstream, run or cite the required targeted RSCR or regression check for its affected scope. Keep the reference in the existing result/publication or corresponding `RefreshReport@Context`. Reuse a current matching result for unchanged content; no new execution report is required solely to repeat that reference. A missing required check retains the applicable `degrade` or `abstain` outcome under its governing policy. | Keeps actual republication checks while separating their evidence from unnecessary repeated work. |
-| **CC-G11.10 (Causal-use refresh sentinels).**          | When a refreshed publication or output consumes `C.28`, a conforming `RefreshPlan@Context` **SHALL** include causal-use sentinel payload distinctions when counterfactual realizability, counterfactual-data identification and bounding, target-trial reporting, causal fairness, causal representation validation, off-policy and causal-RL evaluation, or simulation validation can change supported use, unsupported use, support verdict, assurance, parity, or downstream selection. | Keeps moving causal SoTA from silently invalidating shipped causal-use results while preserving `G.Core` trigger governance. |
+| **CC-G11.10 (Causal-use refresh sentinels).**          | When a refreshed publication or output consumes `C.28`, a conforming `RefreshPlan@Context` **SHALL** include causal-use sentinel payload distinctions when sampling, changes in the data, transport endpoints, counterfactual realizability, counterfactual-data identification and bounding, target-trial reporting, causal fairness, causal representation validation, off-policy and causal-RL evaluation, or simulation validation can change supported use, unsupported use, support verdict, assurance, parity, or downstream selection. | Keeps moving causal SoTA from silently invalidating shipped causal-use results while preserving `G.Core` trigger governance. |
 | **CC-G11.11 (Relation-derivation dependency refresh).** | When a reused `A.6.RCD` predicate definition or admitted derived relation kind depends on base definitions, a named substrate edition, an authorized derivation operation, or an applicability scope, the refresh plan **SHALL** pin those dependencies and reopen the affected derivation and dependent uses when one changes. The plan uses existing canonical trigger kinds; it does not mint a relation-specific trigger kind. | Prevents a once-valid derivation from surviving a changed semantic or substrate basis. |
 
 ### G.11:8 - Common Anti-Patterns and How to Avoid Them (informative)

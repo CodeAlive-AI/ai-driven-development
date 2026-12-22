@@ -17,7 +17,7 @@ Use the relevant practice to establish a clinical diagnosis or a human limitatio
 
 | Name in this pattern | What it denotes |
 | --- | --- |
-| development target | The smallest supported change in the person's contribution that the proposed development should address under the named conditions. Identify what the person needs to do differently even when a score, activity or topic first raised the question. |
+| development target | The specific supported change in the person's contribution that the proposed development should address under the named conditions. Identify what the person needs to do differently even when a score, activity or topic first raised the question. |
 | starting attempt | A condition-qualified observation of the person's relevant action before the selected development. Identify the task, help received, work product, result and any material errors. |
 | conditional design hypothesis | A proposed Method choice for a future learner whose entry evidence would meet stated conditions. It identifies the required evidence for applying the design to a particular learner. |
 | capability-development Method | A repeatable way of arranging human action, task, information, feedback, support, and correction to pursue a named development target. Use its description to guide action. Claims of enactment or effect need evidence of the work or its consequences. |
@@ -142,13 +142,13 @@ For each serious candidate, record:
 | provider and access need | Competence, time, data, tools, AI, environment, supervision, permission, privacy, and peak-load conditions required for the Method. |
 | burden and risk | Learner and provider effort, displaced Work, error exposure, overload, autonomy, fatigue, clinical or safety risk, and the cost of another attempt or probe. |
 | evidence plan | Use existing observations when sufficient. Select further observation only for a question that can change the choice or qualify a needed claim; retain the relevant help, conditions and inference limits. A design hypothesis can guide an attainable next action without a separate causal study. |
-| alternatives and stop | Any surviving alternatives or rejected candidates with reasons, conditions for stopping or returning, and the smallest change that would justify reconsidering the selection. |
+| alternatives and stop | Any surviving alternatives or rejected candidates with reasons, conditions for stopping or returning, and a change that would justify reconsidering the selection. |
 
-Compare the intended contribution and full enactment effort on the same basis for each candidate. A richly specified Method does not defeat an unnamed alternative; make only the smallest alternative description needed to expose a decision-bearing difference. Preserve source limits instead of transporting one average effect, hours threshold, cue, sequence, or professional arrangement to a different task and population.
+Compare the intended contribution and full enactment effort on the same basis for each candidate. A richly specified Method does not defeat an unnamed alternative; describe each alternative far enough to expose a difference that matters to the choice. Preserve source limits instead of transporting one average effect, hours threshold, cue, sequence, or professional arrangement to a different task and population.
 
 #### HCD.5:4.4 - Select a Coherent Method Set
 
-Select one Method or the smallest combination that covers the required contributions at a justified total burden. For a combination, address the following questions.
+Select one Method or a combination that supplies the required contributions together at a justified total burden. Try leaving out work that seems redundant and recheck what remains as a whole. For a combination, address the following questions.
 
 1. which target or task difference each member addresses;
 2. whether it prepares a prerequisite, enables the first attempt, supplies feedback, supports correction, or tests changed performance;
@@ -168,7 +168,7 @@ If one candidate proposes the same contribution as another at higher burden, ret
 | comparison | Task and learner fit, evidence, burden, risk, and reasons for selection or rejection; any serious alternatives assessed on the same basis, including differences in effort. |
 | evidence plan | Existing basis and any worthwhile next observation; help and changed conditions that affect interpretation; stronger later-Work evidence only for a needed stronger claim; limits that change use. |
 | disposition | `selected Method set`, `conditional design hypothesis for stated entry evidence`, `non-training return`, or `Method description or provider result blocked`. |
-| continuation | The practice-task design, provider/access result, first enacted attempt, missing professional description, outside-owner question, or smallest condition that reopens selection. |
+| continuation | The practice-task design, provider/access result, first enacted attempt, missing professional description, outside-owner question, or a condition that reopens selection. |
 
 For a future audience, return only a conditional design hypothesis tied to the stated entry evidence and planned diagnostic branches. When a competent professional Method or provider result is required and unavailable, name that result rather than writing a generic local substitute.
 
@@ -188,13 +188,13 @@ Ask which action needs to change, which Method could change it under the stated 
 
 In a constructed pump case, flow remains 100 m³/h while measured power rises from 20 to 22.4 kW, so the calculated energy per unit volume rises by 12%. The person computes the ratio correctly but concludes that the controller change caused the increase. Current facts leave at least resistance, regulation efficiency, and measurement error as live explanations.
 
-The initial calculation is correct. The target is proposing competing explanations, stating a discriminating observation, and keeping the conclusion conditional. A selected Method set uses one worked explanation that makes the rival predictions visible, a coached discrimination attempt, and a later changed case that leaves the commissioned choices to the person. Give the observations and available resources. Let the learner propose rival accounts, decide which evidence could distinguish them and explain what follows before showing the worked answer. A case that already supplies the rivals can instead teach how to choose an observation given those rivals. Focused unit practice remains a surviving candidate only if a separate starting observation shows a unit error. Generic repetition of the original calculation is rejected because it does not address the target.
+The initial calculation is correct. The target is proposing competing explanations, stating a discriminating observation, and keeping the conclusion conditional. If the learner cannot relate an explanation to a prediction, work through that link. If they know the link but miss the contrast, coach a discrimination attempt. For a later judgement of independent selection, use a changed case. Give the observations and available resources. Let the learner propose rival accounts, decide which evidence could distinguish them and explain what follows before showing the worked answer. A case that already supplies the rivals can instead teach how to choose an observation given those rivals. Focused unit practice remains a surviving candidate only if a separate starting observation shows a unit error. Generic repetition of the original calculation is rejected because it does not address the target.
 
 The selection account records the proposed reasoning mechanism, teacher feedback needed, safe stipulated data, and what the learner’s changed-case response would show about their choice of the next observation. Establishing capability in professional work or attributing an effect to the Method requires evidence suited to those claims.
 
 #### HCD.5:5.2 - Execution with a Cue, Failure to Select
 
-A person can apply a finite comparison correctly whenever `C.11.CRC` is named, yet chooses a local score when a new situation requires comparing complete configurations. More worked examples with the PatternID printed beside the task would rehearse execution while preserving the selection failure.
+A person can apply a finite comparison correctly whenever `C.11.CRC` is named, yet chooses a local score when a new situation requires comparing complete configurations. Tasks labelled with the PatternID can rehearse execution while leaving independent selection untested.
 
 HCD.5 selects discrimination practice across cases in which a finite comparison, a sensitivity result, or a source check is appropriate. Early feedback names the decision-bearing cue; later tasks remove the answer-bearing Method label and change the configuration or horizon. The intended observation is correct recognition and selection before execution on the changed case. It can support this performance claim without yet establishing whether the practice caused the change. HCD.6 supplies the actual representative task set; HCD.9 records what happened in each attempt.
 
@@ -232,7 +232,7 @@ A learning-product author expects entrants to differ in unit work, causal discri
 - [ ] For a selected combination, the account explains why each member’s contribution is needed and distinguishes the required order from a convenient one.
 - [ ] Intended help, permitted help, actual availability, received help, and independent action remain distinct.
 - [ ] Observed target change is distinguished from attendance, satisfaction and the intervention's effect. Assistance conditions limit the performance claim; later capability, transfer and retention need their own grounds.
-- [ ] The result records any surviving alternatives and rejected candidates with their reasons, along with stop conditions and the smallest change that reopens selection.
+- [ ] The result records any surviving alternatives and rejected candidates with their reasons, along with stop conditions and a change that reopens selection.
 - [ ] A future-audience result is conditional on stated entry evidence and does not prescribe for an unobserved person.
 - [ ] The selection identifies the Method and the conditions of use. Provider assignment, task construction, programme choice, launch and any clinical or employment decision use the relevant professional work or authority. A claim of effectiveness requires evidence of effect.
 
@@ -248,7 +248,7 @@ A learning-product author expects entrants to differ in unit work, causal discri
 | “Feedback works” | A score, praise, or generic comment may not identify the next action. | Specify what the feedback tells the learner to retain or correct, their opportunity to use it, and any retest their response or task requires. |
 | “Write an if–then plan for any gap” | A plan cannot create capability, access, authority, or an unendorsed goal. | Use planning only for a supported enactment target with detectable cue and feasible response. |
 | “The missing project proves low motivation” | Unavailable data or permission can account for the failure to act. Establishing motivation requires separate evidence. | Return the access condition and retry predicate to its owner. |
-| “Select every plausible technique” | The list hides contribution, sequence, burden, and stop conditions. | Keep the smallest coherent Method set and any serious alternatives that remain. |
+| “Select every plausible technique” | The list hides contribution, sequence, burden, and stop conditions. | Keep a coherent Method set with a justified total burden and any serious alternatives that remain. |
 
 ### HCD.5:9 - Consequences
 

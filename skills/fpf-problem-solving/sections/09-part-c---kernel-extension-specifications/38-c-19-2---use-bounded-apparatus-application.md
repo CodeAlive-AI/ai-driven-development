@@ -76,7 +76,7 @@ Apply `C.11` to the current comparison. If the evidence or the holder’s priori
 
 - `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
 - `reject current set` returns to a named candidate-generation pattern or closes with no current application;
-- `probe again` retains one probe and its epistemic budget because it can still change the choice;
+- `probe again` identifies a feasible probe, its budget and the expected improvement that warrants its cost, risk and delay (C.11 §4.2.2),
 - `reroute` names the neighboring question and its subject pattern.
 
 These four dispositions cover the current `C.11` results. “Configure the rich basis”, “adapt again” and “use a lighter method” describe options or plans. When several ways remain, establish which one to use before relying on a particular application.
@@ -111,7 +111,7 @@ For this planning example, both eligible Methods satisfy the same guarantee and 
 
 The extra 38 setup hours cost 2,280 minutes. At 8 minutes saved per handoff, both Methods take the same total effort at 285 handoffs. For 400 handoffs the team selects the ontology-backed Method (`choose now` under C.11), saving an estimated 15 hours 20 minutes. For 100 handoffs it would select the lighter Method.
 
-**What can the team reuse from this calculation?** Suppose the planner revises the annual forecast to between 320 and 360 handoffs before either setup starts. If the same guarantees and effort estimates hold, even 320 handoffs repay the setup. The earlier calculation still settles which Method saves effort. For staffing, recompute the workload. The ontology-backed Method would take 72 to 76 hours including setup, down from 80. Now consider a forecast that spans counts both below and above 285. Each Method saves effort for part of that range. Find out whether a better forecast could change the choice enough to justify obtaining it (C.11.DUA). When the same team later considers switching after setup, compare the effort still ahead (C.42 §5.1).
+**What can the team reuse?** A forecast of 320–360 handoffs still favours the ontology-backed Method, at 72–76 hours for staffing. What if the range crosses 285? Under the same linear estimates, expected minutes are setup minutes plus minutes per handoff times the expected count. Compare that count with 285. The range alone may leave the choice open. Seek a better forecast only where its expected benefit warrants the cost (C.11.DUA). After setup compare the effort still ahead (C.42 §5.1).
 
 **What work does the cost estimate cover?** In this example a maintenance-information System performs the configuration and application Work. A maintenance-decision System separately performs the decision Work using the selected Method. For each claim about dated Work, assume the performing System has been identified under A.13 and the Work independently admitted under A.15.1. Include the staff time for both kinds of work in each estimate, counting any shared work once. The cost comparison needs no assignment details. For a later question about who acted in a particular assignment, use F.6 with that A.13 assignment.
 

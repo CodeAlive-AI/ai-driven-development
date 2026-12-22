@@ -27,7 +27,7 @@ Preserving several possibilities can protect future choice but incurs carrying c
 
 ### STR.7:4 - Solution
 
-Compare the attainable inquiry with feasible alternatives before designing a trial. For a worthwhile experiment, identify what the possible observations could establish, how much the work would cost and the conditions needed to protect those involved. Return the bounded design, an adequate existing answer or the precise obstacle.
+If a trial remains in contention, sketch it far enough to compare what it could establish and the effort it would take with available alternatives. For a worthwhile experiment, identify what the possible observations could establish, how much the work would cost and the conditions needed to protect those involved. Return the bounded design, an adequate existing answer or the precise obstacle.
 
 #### STR.7:4.1 - Identify the question an experiment could answer
 
@@ -55,9 +55,9 @@ Keep retention separate from testing. Preserving a short account of an unchosen 
 
 If the question requires an explicit policy for a still-live collection of exploration lines, use C.19 to decide which remain worth exploring, which warrant retention without new tests and which no longer warrant a place in that collection. State the chosen policy, its intended contribution and comparison basis, and the change that would justify reconsideration. This answers the continuing search-policy question; sections 4.1–4.2 compare the worth of one proposed experiment.
 
-#### STR.7:4.4 - Design the smallest experiment that can supply the useful answer
+#### STR.7:4.4 - Design a sufficient experiment at justified effort
 
-Start from the needed observation and work backwards to what must actually be offered, used or performed. Choose a form that preserves those conditions with the least full burden. A minimum viable test is the smallest sufficient way to obtain that answer, not necessarily a smaller version of the final product. The following examples show how different questions can call for different tests.
+Start from the needed observation and work backwards to what must actually be offered, used or performed. Compare designs that keep those conditions. Count the whole burden, including setup and closure. A test may use different means from the final product. The following examples show how different questions can call for different tests.
 
 | Question the result must answer | A possible test construction | What its result can support |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ When the decision specifically needs the effect of changing an offer or feature,
 
 1. State the change and comparator, the people or systems to which the answer must apply, the outcome and any material harms. Choose a meaningful difference and observation period from the receiving decision. Keep the other conditions compatible with the intended comparison.
 2. Define the units to be assigned, then allocate eligible units to the variants by a random procedure under stated probabilities before exposure. Keep a unit's assignment consistent unless the design explicitly handles switching. Repeated visits by one person are not automatically independent units; interaction between participants or competition for shared resources can require a different design. Sending each offer to half the recipients does not establish random assignment.
-3. Specify the sample size needed for decision-relevant precision, whether it is attainable, the outcome calculation, missing-observation treatment and analysis or stopping rule before inspecting the effects. Retain assignment, actual exposure and outcome evidence for both variants, including departures from the plan. Check whether observed group sizes and missingness are compatible with the allocation and collection design; resolve a material unexplained discrepancy before relying on the effect. Judge the resulting difference with its uncertainty and supported population, configuration and period.
+3. Specify the sample size needed for decision-relevant precision, whether it is attainable, the outcome calculation, missing-observation treatment and analysis or stopping rule before inspecting the effects. To estimate the effect of assignment, compare as assigned. An effect of use requires its own grounds. Retain assignment, actual exposure and outcome evidence for both variants, including departures from the plan. Check whether observed group sizes and missingness are compatible with the allocation and collection design; resolve a material unexplained discrepancy before relying on the effect. Judge the resulting difference with its uncertainty and supported population, configuration and period.
 
 This design supports a controlled comparison. Apply C.28’s conditions if the inference attributes the observed difference to the intervention. Use another qualified design or an adequate existing result when it answers the question better, and return an unattainable inference rather than exposing participants to an uninformative test.
 
@@ -117,7 +117,7 @@ Consider a separate constructed professional-practice case. A practitioner alrea
 
 The live decision is whether to offer the same bounded format for the following four weeks. The practitioner proposes at most four hours this week: two hours per client including preparation, the session, recording the result and agreed follow-up. The plan allows seven days to complete both offered sessions. Each two-hour allowance reserves its last fifteen minutes for returning the result or an explicit limitation and closing the agreed activity. Stop exploratory work while that closure time remains. No additional spending, continuing support or consequential change to either client's operations is promised in this test.
 
-Before starting, state the bounded claim: each participating client will choose to pay for this format at the stated offered price, and the practitioner can deliver the agreed diagnostic result within the two-hour allowance. Observe acceptance or refusal, actual work time and whether the promised result was delivered. Include a refusal in the result for the original two prospective clients.
+Before starting, state the bounded claim: both prospective clients will choose to pay for this format at the stated offered price, and the practitioner can deliver the agreed diagnostic result within the two-hour allowance. Observe acceptance or refusal, actual work time and whether the promised result was delivered. A refusal defeats the claim about both taking the offer and leaves delivery to that client untested.
 
 If both clients choose to pay on the stated terms and both deliveries meet the intended conditions, the result supports considering the same limited offer next month. If delivery exceeds the allowance, revise the format or decline continuation; willingness to pay does not fix capacity. If inputs prevent delivery, return that limitation rather than reporting a successful test. Two sessions support only these bounded claims, not a population conversion rate.
 
@@ -127,9 +127,9 @@ The rival is using those four hours to improve diagnostic guidance for existing 
 
 In this constructed case, a small research service is considering a daily briefing of public reports. The immediate decision is whether to offer the same manually supported format for one further week, not whether to finance automation. Two clients have agreed to consider the pilot under stated prices and terms. Permitted inputs, competent staff and authority for the bounded offer are supplied premises.
 
-A video can show the proposed format and invite a response, but the decision needs evidence of actual delivery and a later order on the stated paid terms. The team therefore proposes five daily briefings for each client, produced manually, followed by a real opportunity to order the same format for the next week. If the pilot is carried out, observe delivery against the agreed content, staff effort and acceptance or refusal of that next offer. If no next offer was made, the repeat-order question remains unanswered.
+A video can show the proposed format and invite a response, but the decision needs evidence of actual delivery and a later order on the stated paid terms. The team therefore proposes five daily briefings for each client, produced manually, followed by a real opportunity to order the same format for the next week. Confirm authority and capacity for the following week before inviting a binding order. If the pilot is carried out, observe delivery against the agreed content, staff effort and acceptance or refusal of that next offer. If no next offer was made, the repeat-order question remains unanswered.
 
-The proposal allows ten staff hours over seven days: two for preparation, five for delivery, one for interpretation and two for participant follow-up and closure. Stop taking on further activity while the remaining allowance still covers closure. The rival is ten hours of improving existing clients' guidance; proceed only if the attainable answer warrants that sacrifice. Neither unused time nor permission alone establishes that worth.
+The proposal allows ten staff hours over seven days: two for preparation, five for delivery, one for interpretation and two for participant follow-up and closure. Protect time for promised deliveries and closure before adding work. The rival is ten hours of improving existing clients' guidance; proceed only if the attainable answer warrants that sacrifice. Neither unused time nor permission alone establishes that worth.
 
 If both clients receive the agreed briefings within the allowance and order again on the stated terms, the result supports considering this small manual offer with its measured burden. It does not establish population demand or automated delivery. If the actual decision instead requires briefings produced without staff research, a manual service cannot answer it. Use a qualified result about the mechanism or design a bounded technical test if the evidence is missing and the test is worthwhile.
 

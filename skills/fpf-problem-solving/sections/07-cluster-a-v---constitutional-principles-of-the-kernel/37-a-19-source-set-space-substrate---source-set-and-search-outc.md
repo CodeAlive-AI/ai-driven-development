@@ -168,7 +168,7 @@ Use one of these ordinary profiles:
 - **Cross-space profile.**
   `SearchSpaceRef` and `OutcomeSpaceRef` resolve to two distinct declared `CharacteristicSpace` values, and `SpaceRefRelationKind = distinctDeclaredSpaceFrom`.
 - **Derived-source supplement.**
-  If the visible source set is derived, make the derivation recoverable. Use `DerivedViewKind` and `BasePaletteRef` when the receiving use needs that derivation or would otherwise lose the base palette, as §4.7 specifies.
+  When the use depends on how the set was derived, show how to obtain its members, including any comparisons that decide retention. Use `DerivedViewKind` and `BasePaletteRef` when the receiving use needs that derivation or would otherwise lose the base palette, as §4.7 specifies.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.5 - Operational declaration sequence (fail-closed)
 
@@ -285,7 +285,7 @@ The archive identifies the candidate members, and both space references resolve 
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
-One synthesis line presents one derived tradition front and then starts speaking as if the visible front were the default meaning of the whole palette.
+In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
 
 
 ```text
@@ -303,7 +303,7 @@ DistortionPosture      = metric/model-dependent; the estimate is conditional on 
                          team and workload facts and omits unmodelled adoption effects
 ```
 
-The visible front stays a derived view over the recoverable palette. `AdoptionEstimate@ed=1` supplies the stated conditional source-to-outcome mapping. A later interpretive or atlas view may reorganize the presentation while preserving that mapping and its model limitations.
+Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. An atlas may rearrange the presentation while preserving the mapping and its limits.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.3 - Boundary anti-case
 

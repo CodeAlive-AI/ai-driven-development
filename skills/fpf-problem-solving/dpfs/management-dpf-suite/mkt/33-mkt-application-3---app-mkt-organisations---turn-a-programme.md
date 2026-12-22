@@ -6,7 +6,7 @@
 
 Use MKT.14's case of Sever, Vector and Luch. There are three organisations and four opportunities: two can use a limited batch-file trial; two need continuous integration that is presently unavailable. The intended result for the two-week period is two supported trials plus two reasoned decisions about the missing integration. Comparing four meetings with that result would change the question.
 
-MKT.12 asks what the programme owner must establish to decide about each opportunity. MKT.1 recovers users, decision holders, permissions and workflow. In the two integration cases, the same missing present capability has different consequences. Sever needs it during this period and receives a reasoned refusal. Luch can use a later qualified configuration and receives that recommendation and the authorisation still needed. The nine hours for qualification in MKT.14 include preparing these decisions from the engineering grounds. A question sent to engineering would leave those decisions outstanding.
+MKT.12 asks what the programme owner must establish to decide about each opportunity. MKT.1 recovers users, decision holders, permissions and workflow. In the two integration cases, the same missing present capability has different consequences. Sever’s second department needs it during this period and receives a reasoned refusal. Luch can use a later qualified configuration and receives that recommendation and learns which local approval is still needed. The nine hours for qualification in MKT.14 include preparing these decisions from the engineering grounds. A question sent to engineering would leave those decisions outstanding.
 
 MKT.6 helps the trial participants state the useful result and what they must contribute to obtain it. MKT.2 then constructs an offer and positioning against the customer’s alternatives. The common demonstration can explain a shared contribution. State explicitly that continuous integration is unavailable when explaining that demonstration.
 
@@ -18,7 +18,7 @@ MKT.14 compares separately prepared programmes with justified common preparation
 
 The programme owner uses that result with MKT.11 to secure the contributions and the work that will receive them. Sales receives the next action for each opportunity. Trial providers receive the accepted input, support and timing conditions. The programme owner receives the comparison, resource commitments and facts that reopen it.
 
-MKT.3 can now invite an appropriate response. For a qualified batch trial, that may be confirmation of an agreed sample and time. For Luch, it may be the local decision about the later connector. Contact with Sever can close the current opportunity on the stated time constraint. Sending the same purchase invitation to both would conceal the reason their actions differ.
+MKT.3 can now invite an appropriate response. For a qualified batch trial, that may be confirmation of an agreed sample and time. For Luch, it may be the local decision about the later connector. Explain to Sever’s second department why integration cannot be offered this period. Keep the first department’s trial open. Sending the same purchase invitation to both would conceal the reason their actions differ.
 
 
 
@@ -28,7 +28,7 @@ MKT.4 makes each trial choice understandable and executable. It retains local co
 
 Suppose Vector still wants the limited trial but requires different customer-local preparation. The team obtains feasible preparation conditions and rebuilds the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. In a separate variation of the original 40-hour programme, a compulsory exception adds eight hours, so the programme needs 48. The owner must obtain support, agree a reduced result or agree a change in timing before making the additional promise. If automation reduces preparation, recalculate the whole programme, including its setup, checking and coordination costs. If continuous integration becomes available for Luch, qualify and compare the revised programme before adding a third trial.
 
-MKT.13 asks whether the ordinary team can repeat this work at the proposed later scale. It uses observed preparation, exceptions and support, not merely the founder's successful intervention. STR.8 and MA.8 retain the actual business contribution and dated financial alternatives. A planned positive contribution does not pay an earlier supplier bill.
+MKT.13 asks whether the ordinary team can repeat this work at the proposed later scale. Observe who prepares the work, handles exceptions and supplies support. STR.8 and MA.8 retain the actual business contribution and dated financial alternatives. A planned positive contribution does not pay an earlier supplier bill.
 
 MKT.10 is needed if a decision or a claim you need to support depends on the incremental effect of the common programme. Two completed trials alone describe what happened; they do not identify what the alternative would have produced. Retain the outcome, unit, comparison conditions and uncertainty appropriate to that question. A bounded programme can finish usefully without making that stronger claim.
 

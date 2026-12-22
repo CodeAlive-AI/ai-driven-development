@@ -84,7 +84,7 @@ Distinguish approval of the position from approval of commitments. The community
 
 Prepare the spokesperson to use the mandate. They need the reasons, evidence limits, different positions, likely questions and a way to return an unexpected proposal. LDR.1 supplies the working brief and explanation. Where the task needs more than one kind of knowledge, obtain a supporting contributor.
 
-When a collective mandate cannot be obtained within the decision window, choose a truthful narrower contribution. Named willing contributors may offer their own joint view under their own authority. State whom it represents; a community name or large mailing list does not enlarge that scope.
+When a collective mandate cannot be obtained within the decision window, find out whether the recipient can use a narrower contribution. Named willing contributors may offer their own joint view under their own authority. State whom it represents; a community name or large mailing list does not enlarge that scope.
 
 #### CB.16:4.5 - Engage the recipient and handle a changed proposal
 
@@ -144,7 +144,7 @@ A provider proposes moving a network's support sessions to a new time. Most part
 
 Its authorised position supports the new slot only if a usable alternative remains for the affected group. The spokesperson is permitted to compare equivalent alternatives but must return any proposal that removes access. The provider offers a recorded presentation.
 
-The smaller group explains that it needs live questions about its cases, so a recording does not supply the missing contribution. The spokesperson returns that answer within the mandate. The provider agrees to test a second live session if an appropriate host can be assigned. The network reports the conditional result and the unfilled host requirement; access is not described as secured until that condition is met.
+The smaller group explains that it needs live questions about its cases, so a recording does not supply the missing contribution. The spokesperson returns that answer within the mandate. The provider agrees to test a second live session if an appropriate host can be assigned. The network reports the conditional result and the unfilled host requirement; assigning the host would allow a trial. Confirm access under the promised conditions separately.
 
 #### CB.16:5.3 - Named contributors speak without claiming the whole field
 
@@ -209,7 +209,7 @@ The practice question is how a community can make its expertise and shared inter
 | --- | --- | --- |
 | Etienne Wenger-Trayner, Beverly Wenger-Trayner, Phil Reid and Claude Bruderlein, *Communities of practice within and across organizations*, second edition (2023), pp.112–115 and 179. | **Adapt** stewardship of a domain and a joint response in CB.16:4.1–CB.16:4.3. Preserve disagreement while articulating the professional contribution a decision could use. | Reputation and a learning opportunity do not establish representation authority. Recovering positions and obtaining a mandate add effort to the source's joint-response form. |
 | STR.5:4 and LDR.1:4.4. | **Adopt** contribution, recipient, support and alternatives, then use a prepared working conversation to make the request actionable and handle a changed proposal. | A strategic proposal remains conditional where provision is missing; conversation does not make the recipient's decision. |
-| CB.13:4, compared with an informal spokesperson arrangement. | **Adopt** a mandate from the represented group, bounded discretion and reconsideration in CB.16:4.4 and CB.16:4.6. **Reject** inferring community authority from expertise, visibility or an invitation. | The scope must fit the constituency that authorised the position. A smaller attributed contribution is available when the broader mandate cannot be obtained. |
+| CB.13:4, compared with an informal spokesperson arrangement. | **Adopt** a mandate from the represented group, bounded discretion and reconsideration in CB.16:4.4 and CB.16:4.6. **Reject** inferring community authority from expertise, visibility or an invitation. | The scope must fit the constituency that authorised the position. A smaller attributed contribution may still be useful if the recipient can accept it. |
 
 This pattern adapts work by the four Guidebook authors listed above under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see the [source text](https://www.wenger-trayner.com/wp-content/uploads/2024/03/24-02-21-CoP-guidebook-second-edition-final-2.pdf). The constructed cases and mandate connections are developed here.
 

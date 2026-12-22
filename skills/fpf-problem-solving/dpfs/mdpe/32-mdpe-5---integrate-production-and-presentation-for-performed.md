@@ -112,7 +112,7 @@ already be answerable from a drawing, operating limit or observation. Examples i
 - Does recording or streaming preserve the relation needed by its later use, or only a visually or audibly
   convenient fragment?
 
-Describe any conflict in terms of the music or dance it affects. When a choice is needed, compare feasible
+Follow the movement, cue or variant through the proposed arrangement. Where would it be blocked, hidden or late? For a design commission, revise that part and check what the change displaces. Compare feasible
 alternatives and identify the relevant artistic authority, safety requirement, permission and participant rights.
 
 For an ending or invitation to voluntary partnered performance, [MDPE.27](30-mdpe-27---end-voluntary-partnered-performance.md) helps identify how the dance ended and [MDPE.28](31-mdpe-28---receive-a-declined-invitation-and-find-an-availabl.md) how a declined invitation was received. A record of the exchange may show that the partners disengaged, yet the exit remained blocked. Examine the floor, a place to pause or available support when the practical question concerns event provision.
@@ -199,8 +199,7 @@ several dancers shorten movement enough to break the intended elastic response. 
 planned configuration and realizes a specific alternative. A two-metre-wide passage along the ten-metre side
 leaves a six-by-ten-metre dance area. Six pairs use two rows of three slots oriented along its long dimension;
 the other four pairs wait off the floor. The speakers are re-aimed toward the far side while the planned track
-and event volume remain. In the second three-minute trial, a pair at the far side and the pairs in the other occupied positions report hearing the pulse throughout. The organizer sees the pair being followed complete the track with
-readable timing and elastic partner response, and observers report no slot crossings between pairs or into the passage.
+and volume remain. In the second three-minute trial pairs at all occupied positions report hearing the pulse throughout. The observed pair completes the track. Both identify the changes of contact they followed. Observers report no slot crossings between pairs or into the passage.
 Hearing the pulse was checked at each occupied position, interactions with the slots across the floor, and the movement response within the observed pair. The organizer also confirmed that all partners may decline a figure and that occupied slots leave each pair a usable exit. Under those conditions the organizer can open a six-pair trial, check the other pairs’ response during the event and adjust the arrangement if needed. To isolate the
 effect of changing speaker direction or pair density, a comparison that distinguishes their contributions would be needed.
 
@@ -211,7 +210,7 @@ The result covers the conditions observed. Claims about artistic value, recognit
 across the scene, long-term safety or cultural continuation call for evidence about those outcomes.
 
 For that trial at the next party the organizer retains the tested six-pair limit, passage, slot orientation,
-speaker direction and volume. Fewer people dance at once, so waiting pairs need access
+speaker direction and volume. Check that waiting pairs can get onto the floor and leave exits clear, including during changeovers
 between tracks. Reconsider the choice if the room, music, sound, attendance arrangement or
 incident reports change the grounds for expecting the timing and safe slot use to hold.
 

@@ -17,7 +17,7 @@ Even a well-performing predictor can be a poor maintenance arrangement if nobody
 
 ### MNT.4:3 - Forces
 
-Sensitive alarms reveal earlier changes but can increase false positives and disruptive investigations. Averaging reduces noise while obscuring short events. More sampling can improve discrimination but burden storage, interpretation and access. The choice depends on the failure mechanism, time available for action and consequences of both missed and unnecessary responses.
+Sensitive alarms reveal earlier changes but can increase false positives and disruptive investigations. Averaging can reduce random variation and obscure short events. A shared drift can persist. More sampling can improve discrimination but burden storage, interpretation and access. The choice depends on the failure mechanism, time available for action and consequences of both missed and unnecessary responses.
 
 ### MNT.4:4 - Solution
 
@@ -63,7 +63,7 @@ Visible channels draw attention away from unmeasured mechanisms and missing inte
 
 Is the condition question clear? Are measurand, operating context and comparison basis adequate for the inference? Are observations, inferred condition and forecasts distinguishable? Are missing data, uncertainty and future-duty assumptions retained where they change use? Does the observation or a supported relation cover the location, time and use the recipient is judging? If a new reading was commissioned, can its performance be established? When the order is only for an answer, a sufficient existing observation can finish it.
 
-Further monitoring is warranted only when what it could add to the decision justifies its full burden.
+For discretionary monitoring, weigh what the observations can resolve against the full burden. Provide separately required coverage.
 
 ### MNT.4:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -91,7 +91,7 @@ For an example of an increment that can go ahead, consider adding a disabled new
 
 #### SYSE.31:4.6 - Keep the complete feedback path usable as changes accumulate
 
-Arrange checks by what they need and which decision they can change. A source-level invariant may run before packaging. A binary compatibility check consumes the produced package. An interaction with a real database needs a qualified running environment. A user-interface task can need browser behavior and human interpretation that a backend check cannot supply. Put the cheaper informative failure first where these dependencies permit; preserve the later question even when the early stage is green.
+Arrange checks by what they need and which decision they can change. A source-level invariant may run before packaging. A binary compatibility check consumes the produced package. An interaction with a real database needs a qualified running environment. A user-interface task can need browser behavior and human interpretation that a backend check cannot supply. Among independent checks consider when each can reveal a consequential fault and how soon someone can use the diagnosis. At equal benefit prefer the cheaper check. An early pass leaves later questions open.
 
 Use a small representative change to build this path before multiplying its variants. Give each stage a way to identify the candidate, obtain its actual inputs and return an actionable failure. When the first stage passes and a later stage is waiting, the current result is partly qualified. Do not let a single green label erase the pending contribution. Nor should every slow stage unnecessarily block unrelated editing or an independently qualified artifact.
 

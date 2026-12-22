@@ -58,7 +58,7 @@ Match the available comparison to the question.
 | Comparison | What it can answer |
 | --- | --- |
 | Earlier and delayed attempts with relevant reference support | What remains demonstrable after the interval under that support and recorded history. |
-| Matched current attempts with a support difference material to the contribution | What the observed performance depends on in that contrast. |
+| Matched current attempts with a support difference material to the contribution | How performance varied. To attribute the difference to support, consider order, rehearsal and earlier learning. |
 | Only a delayed attempt with support also withdrawn | What happened in that combined condition; delay and withdrawal are not separately identified. |
 
 Account for order, cueing, rehearsal and fatigue to the extent they affect the inference. In a planned comparison, control material effects where feasible. Use fresh comparable material or separate occasions when an earlier task could supply the answer. For a completed sequence, report material order effects and any remaining uncertainty. A reduced-support result covers the contributions tested under those conditions.

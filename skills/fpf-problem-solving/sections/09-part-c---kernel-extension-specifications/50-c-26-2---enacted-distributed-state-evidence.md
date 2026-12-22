@@ -23,7 +23,7 @@ Plain glosses:
 - `coordinated work or behavior`: role-work, service behavior, market participant traces, routine, commitment, artifact use, or coordinated action.
 - `distributed-state reading`: a minimal evidence-bound interpretation of coordinated work or behavior.
 - `carrier`: a log, trace record, dashboard, report, API response or other artifact that makes relevant work inspectable. A commitment, routine or change in work is distinguished from the record or observation used as evidence of it.
-- `faithful-enough export`: a representation good enough for the current decision; when it is not faithful enough, state what was lost and why.
+- `faithful-enough export`: a representation good enough for the current decision; when it is not faithful enough, state what was lost and any cause established.
 
 ### C.26.2:2 - Problem
 
@@ -62,7 +62,7 @@ This separates two questions: what the collective was doing, and why it did so. 
 
 *What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → What could the recipient infer or do if the report lost that connection?*
 
-Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and practical alternative to the attempted export (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
+Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
 #### C.26.2:4.1 - Minimal claim principle
 
@@ -76,7 +76,7 @@ Avoid wording that asserts a heavier claim, such as "the organization decided", 
 
 #### C.26.2:4.2 - Finish conditions
 
-Finish with one of these results:
+Keep established actions even if coordination remains unresolved. A supported reading may require a further step.
 
 | Result | Meaning |
 | --- | --- |
@@ -106,7 +106,7 @@ The two stations may have a common schedule and also check admission. Which deci
 
 For example, one team tests compatibility and another measures performance. A shared morning list and independent checks could yield the same afternoon list of joint successes as screening by the first team. Pick a proposal that failed compatibility. If performance testing started before the compatibility result existed, that result could not have admitted the proposal. It could still have affected a later choice. A later start alone leaves both accounts open.
 
-A trace of the scheduler reading the result and applying the admission rule establishes use by the scheduler. The second team may receive only the filtered queue. Recover who chose the rule, who configured it and who can change it. To assess a replacement, first keep the rule and change the performer, then keep the performer and vary the rule. Follow the result to its use each time (E.18.NET §4.7, B.1.5.EW §4.3).
+A trace of the scheduler reading the result and applying the admission rule establishes use by the scheduler. The second team may receive only the filtered queue. Recover who chose the rule, who configured it and who can change it. To isolate a contribution, change the performer or the rule alone where possible. To replace both, assess the proposed pairing through to use. The new performer may need information the new rule omits (E.18.NET §4.7, B.1.5.EW §4.3).
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
@@ -114,13 +114,13 @@ For transfer, give the next developer the relation needed for the change. A coun
 
 #### C.26.2:4.4 - Export-loss discipline
 
-The phrase "not faithfully exportable under current probe and bridge conditions" is supported only when the text says:
+To establish a loss in export, identify
 
 - what export was attempted;
 - what would have counted as faithful enough for the current decision;
-- what state, coordination, evidence path, timing, role alignment, option structure, survivor relation, or use limit was lost;
-- whether the loss comes from bridge, measurement, representation, audience, timing, state change, or another cause;
-- whether a more discriminating probe, bridge, representation, or time window could produce a higher-fidelity export.
+- what state, coordination, evidence path, timing, role alignment, option structure, survivor relation, or use limit was lost.
+
+Two admissible histories indistinguishable to the recipient given the report and other available information and requiring incompatible decisions establish its insufficiency for this use. A cause or remedy requires further grounds. Where could timing, role, measurement, translation or a change in state account for the loss? Could a different report, observation or window preserve the missing distinction?
 
 #### C.26.2:4.5 - Compound-state decomposition card
 
@@ -166,11 +166,11 @@ These enacted patterns can support bounded state claims. The carrier remains dis
 
 Return the supported distributed-state reading and its necessary qualifications, or the gap that prevents it. A useful result may preserve only observations or a narrower trace-population claim when collective-system identity or coordinated organization remains unestablished.
 
-For an adequately supported positive case:
+For this incident define rollback readiness as a hold, support rerouting and a rollback prepared for the held version, all in force together.
 
-> During incident window W, the incident-response organization acted consistently with rollback-readiness posture P, evidenced by deployment queue changes, escalation messages, rollback artifacts, and support-routing changes; this reading is not faithfully exported by survey S because S loses timing, role-work, and trace linkage.
+> At time t in W the logs confirm that the hold and rerouting were active and the rollback for the held version was ready. The execution records link all three to the same incident instruction. The survey asks only whether each happened during W. The same answers would fit preparation after the hold ended.
 
-That sentence is narrower than "the organization decided". It supports adjusting incident communication and release-triage posture during window W; it does not support a durable culture claim or release-readiness assurance claim.
+The records support coordination and readiness at that moment. The survey alone leaves coincidence open. To advise on later triage, establish which of those conditions will still hold.
 
 #### C.26.2:4.8 - Well-formed EDSE record
 
@@ -278,7 +278,7 @@ It also biases authors to keep primary grounding in distributed cognition, team 
 | CC-C26.2.7 | Serious alternative readings are considered when they change the claim or its use; no rival is invented merely to fill a field. |
 | CC-C26.2.8 | A load-bearing collective reading states the local observations and relations supporting the pattern. Its causal explanation is separately qualified and need not leave an unexplained residue. |
 | CC-C26.2.9 | Any survey, dashboard, report, API response, or policy sentence is typed as representation, carrier, or export, not as the distributed state itself. |
-| CC-C26.2.10 | Probe / measurement approximation, attempted export, faithful-enough criterion, loss cause, and higher-fidelity export possibility are stated when export or measurement carries the claim. |
+| CC-C26.2.10 | For a measurement or export state the fidelity needed, what is preserved and any consequential loss. Establish a cause or remedy where the decision needs one, or state what remains open. |
 | CC-C26.2.11 | Export loss is stated when the claim depends on export that is not faithful enough for the declared use. |
 | CC-C26.2.12 | The evidence and uncertainty qualifications needed by the receiving claim remain recoverable. |
 | CC-C26.2.13 | Formal measurement uses `C.16`; a needed replayable source-to-use account uses `A.10`; a named assurance claim uses `B.3`. `QLP-3` retains the B.3 result for that target claim and use. A cross-context sense Bridge uses `F.9`. |
@@ -288,7 +288,7 @@ It also biases authors to keep primary grounding in distributed cognition, team 
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| Group mind claim | The text says the team, market, service, or organization knows or wants something without evidence for that claim. | Rewrite as an evidence-bound state reading over a collective bearer during a window. |
+| Group mind claim | The text says the team, market, service, or organization knows or wants something without evidence for that claim. | Recover observable activities and when they occurred. Assert a collective state only as far as the evidence connects them. |
 | Survey-as-state | A survey answer is treated as the distributed state. | Treat the answer as a probe result or other emitted output that can serve as an evidence carrier, and ask what the probe changed or the output lost. |
 | Tacit skill overreach | A tacit skill or team vibe is called distributed state. | Recover the coordinated work, its evidence and window, and any serious alternative that changes the proposed claim. |
 | Routine overread | Enactment of a playbook is used to infer unspoken agreement or durable culture. | Keep the supported current-state and routine claims; the stronger interpretation needs its own grounds. |

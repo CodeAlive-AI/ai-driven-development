@@ -70,7 +70,7 @@ For every item under consideration, state the demand subject, claimant or source
 
 #### OPS.5:4.3 - State criteria, non-negotiable conditions, and the explicit-start limit
 
-Record the conditions on which admission depends. Identify the item and what the proposed start must supply. Check its readiness, evidence, permissions, performer and access against that use. Apply the specialist conditions, commitments, capacity, resource access and concurrency or start limits relevant here.
+Record the conditions on which admission depends. Identify the item and what the proposed start must supply. Check its readiness, evidence, permissions, performer and access against that use. Apply the specialist conditions, commitments, capacity, resource access and concurrency or start limits to the work already active and all proposed starts together. Secure the capacity against competing starts and recheck the limits when a start takes effect.
 
 Judge readiness for the proposed consuming operation, not for every eventual use. `OPS.8:4.2` supplies receiver-ready work; `OPS.13:4.2` connects preparation to a promised result. Recover the applicable prerequisites and the evidence or authorized source that can confirm them. Name the start bound's unit, interval and counting rule, including how safe stops and suspended work count. A supplied justified bound can be applied here; deriving its value is a capacity or policy question.
 

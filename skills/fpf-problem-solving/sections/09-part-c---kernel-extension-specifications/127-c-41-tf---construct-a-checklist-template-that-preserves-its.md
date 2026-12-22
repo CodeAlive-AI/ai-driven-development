@@ -48,7 +48,7 @@ If a form opens with an answer already entered, make its source recoverable wher
 
 #### C.41.TF:4.2 - Give answers enough expressive range
 
-Use answer forms that preserve consequential distinctions. In the examples here, **Yes** asserts the question's condition on the stated basis; **No** denies it on such a basis; **unknown** says the available grounds do not settle it; **not checked** says no check was performed for this occasion. These are local answer meanings, not a universal state taxonomy. An old adequate result may be reused even when no fresh check occurred.
+Use answer forms that preserve consequential distinctions. In the examples here, **Yes** asserts the question's condition on the stated basis; **No** denies it on such a basis; **unknown** says the available grounds do not settle it; **not checked** says no check was performed for this occasion. These are local answer meanings, not a universal state taxonomy. If both the condition and the fact of a fresh inspection matter, report them separately. With adequate prior evidence the condition can merit **Yes** and the inspection status **not checked** on this occasion.
 
 Use **not applicable** only with a reason why the question does not concern this subject or use. Missing access is a reason for an unresolved answer, not for inapplicability. Some questions call for a quantity, identified alternative or short account rather than Yes/No. Choose that form when it carries the distinction more faithfully.
 
@@ -86,13 +86,13 @@ A constructed instance supplies the references and grounds:
 
 | Set and comparison description | All described cards present and readable? | Wording matches the described edition? | Set assembled for delivery? |
 | --- | --- | --- | --- |
-| S; twenty cards, wording v2 | Yes: twenty present and readable, observed 10:00 | Yes: all cards compared with v2, observed 10:05 | Yes: assembled, observed 10:10 |
+| S; twenty cards, wording v2 | Yes: all twenty entries matched one to one to readable cards, observed 10:00 | Yes: all cards compared with v2, observed 10:05 | Yes: assembled, observed 10:10 |
 
 Suppose the wide table on a small screen separates the answer from its S/v2 reference. Transpose the same information so the recipient can recover both together:
 
 | Question for S against the description of twenty cards with wording v2 | Answer and basis |
 | --- | --- |
-| All described cards present and readable? | Yes: twenty present and readable, observed 10:00 |
+| All described cards present and readable? | Yes: all twenty entries matched one to one to readable cards, observed 10:00 |
 | Wording matches v2? | Yes: all cards compared with v2, observed 10:05 |
 | Set assembled for delivery? | Yes: assembled, observed 10:10 |
 

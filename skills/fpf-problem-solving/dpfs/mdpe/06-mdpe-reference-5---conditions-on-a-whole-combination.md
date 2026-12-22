@@ -17,7 +17,7 @@ floor or interval. Give the local estimates and determine which activities can o
 the relevant operations method if queues, recurring load or cash flow affects the answer.
 
 Suppose the group has 120 minutes for a shared rehearsal. Setup and warm-up require 30 minutes, each candidate
-trial 20, transfer to an unfamiliar partner 20 and review of observations 20. Running three candidates
+trial 20, one transfer trial with an unfamiliar partner for the selected version 20 and review of observations 20. Running three candidates
 needs `30 + 3 × 20 + 20 + 20 = 130` minutes, assuming these activities use the shared interval in sequence.
 Individual activities and pairs of them fit. Testing the two candidates whose comparison matters takes 110
 minutes and retains the required transfer observation. These are estimates for this rehearsal. An additional

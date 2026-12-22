@@ -40,23 +40,16 @@ Separate a genuine work or price change from a changed measurement or account bo
 
 #### MA.7:4.2 - Construct the intermediate accounts
 
-Choose the adequate resource and monetary relationship that produces both totals. For materials this may be output by product, material requirement per product and material price. For margin, use the corresponding recognized revenue less the included costs on the same account basis. MA.1 supplies a missing consumption relationship; MA.3–MA.4 resolve an assignment or recognition difference.
+Choose the relationship producing both totals. For materials use output, resource requirement and price by product. For margin use recognised revenue less included costs on the same basis (MA.1, MA.3–MA.4). From plan to actual, [change one factor at a time](../../../sections/09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question) in a stated order and take adjacent differences.
 
-Start with the reference account and change the factors in a stated order until the model reaches the actual account. At each transition, change the selected factor while holding the other stated values fixed. Calculate the new total, then subtract the preceding total. These adjacent differences add to the overall change because each intermediate total enters once positively and once negatively.
+**Which intermediate accounts can we reconstruct?** For product mix, start from planned quantities, requirements and prices.
 
-For an activity and product-mix explanation, construct the following comparisons:
+1. **Volume.** Apply planned proportions to actual total output. Keep planned requirements and prices. Use a common activity unit or separate incompatible products.
+2. **Mix.** Substitute actual output by product. Before merging product lines, [could a different mix at this volume change a subtotal you need?](../../../library/reference/02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference119---did-the-work-change-or-did-different-work-come-to-count) Equal planned cost per unit permits pooling for that linear cost subtotal. A particular material can still require separate quantities. Check the batch boundaries across the possible mixes even when shifting one order makes no difference. Retain the quantities needed to price the batches.
+3. **Usage.** Insert actual consumption at planned prices. Compare it with requirements for the actual mix.
+4. **Price.** Insert actual prices. Reconcile to actual cost and explain any residual, including changes of recognition or measurement.
 
-1. **Reference activity and composition.** Recover the original output quantities, resource requirements and prices.
-2. **Actual total activity at reference composition.** Apply the original product proportions to actual total output, retaining reference consumption and prices. This isolates volume under that convention. Use a meaningful common activity unit; incompatible products may need separate families or another supported activity measure.
-3. **Actual composition at reference requirements.** Insert actual output by product, using the reference resource requirement for each product and reference prices. The difference from the preceding account is the mix component.
-4. **Actual consumption at reference prices.** Insert the quantities of material or other resources consumed. Compare them with the requirements of the actual product mix. This leaves a within-product usage question instead of attributing every change in the aggregate average to waste.
-5. **Actual consumption and actual prices.** Insert the actual prices to reach the actual monetary total. Any remaining recognition or measurement difference must be explained on its own account basis.
-
-The model determines which comparisons are useful. A paid block, reserve or commitment can remain unchanged over several activity levels, then change at a threshold. Recalculate that supply relationship at each stage instead of multiplying every payment by a volume ratio. If changing one factor while retaining another would describe an incoherent or unsupported combination, use an adequately supported combined component or leave that separation unresolved.
-
-Reconcile the components to the total. Keep a residual visible if the model or observations cannot explain it. When more detail explains a component, replace that parent component with its subdivisions in the total; do not count both. A smaller decomposition is sufficient when further separation cannot change the response.
-
-Preserve the original plan or forecast when that is the comparison being explained. A reference account recalculated at actual volume helps locate a difference; it does not retroactively change what was originally expected. A later revised forecast is a separate comparison with its own information basis.
+Recalculate paid blocks, reserves and commitments at each step. A change of mix alone can cross a threshold even at fixed volume and equal planned unit costs. Keep unsupported separations open or combine stages. Replace a component by its detail only where needed, counting each amount once. Keep the original forecast. An account adjusted for actual volume and a later forecast answer separate questions.
 
 #### MA.7:4.3 - Test the explanation behind the arithmetic
 
@@ -145,7 +138,7 @@ A routine variance report is sufficient when its definitions and explanations re
 
 ### MA.7:11 - SoTA-Echoing
 
-The selected line combines resource-based accounting with explicit numerical decomposition and causal inquiry. Caspari and Caspari's opening fixture case supplies a historical reason to question local performance readings: a changed activity time can have a different consequence at the system constraint. MA.1 supplies the quantitative model; the applicable inquiry method supplies further evidence when a causal question remains.
+The selected line combines resource-based accounting with explicit numerical decomposition and causal inquiry. Caspari and Caspari's opening fixture case supplies a historical reason to question local performance readings: a changed activity time can have a different consequence at the system constraint. MA.1 supplies the quantitative model. Use the inquiry method to identify records or observations that could distinguish rival explanations.
 
 ACCA's [flexible-budget treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html) develops the reference account at actual activity while retaining fixed and stepped behavior. Its [materials mix and yield treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/mat-yield.html) develops intermediate accounts and the relation of a variance to its subdivisions. That treatment concerns the mix of input materials; §5.2 applies the accounting construction to the mix of output products. The objects and reference requirements must remain explicit.
 

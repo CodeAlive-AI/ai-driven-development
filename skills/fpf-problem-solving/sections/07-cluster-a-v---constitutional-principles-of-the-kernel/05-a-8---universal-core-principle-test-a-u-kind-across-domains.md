@@ -129,8 +129,8 @@ A.8 resists kernel growth based on familiar names because downstream patterns ma
 | --- | --- |
 | `CC-A8-1` | The test uses the applicable accepted E.24.UK result for an already admitted kind, or the independent shared-decision candidate inputs for a new proposal. `UKindAdmissionResultRef` identifies only an accepted result. A new proposal completes the other applicable admission conditions before admission. |
 | `CC-A8-2` | The A.8 claim is kernel-level universal-core admission, not C.3 typed reasoning. |
-| `CC-A8-3` | At least three domain-family projections are recorded. |
-| `CC-A8-4` | Each valid projection tests the same abstract contribution and contributes distinct evidence; repair a misidentified object or invalid projection before judging the candidate. Successful cases support the test rather than proving all future applications. |
+| `CC-A8-3` | Record projections from at least three foundationally different domain families. |
+| `CC-A8-4` | Each valid projection tests the same abstract contribution and shows what the other tests could miss. Repair a misidentified object or invalid projection before judging the candidate. Successful cases support the test rather than proving all future applications. |
 | `CC-A8-5` | Differences and losses are explicit; same-word evidence alone is insufficient. |
 | `CC-A8-6` | A failed A.8 test does not support the proposed universal-core claim. Reconsider local use, a dependent value, a Concept-Set row, C.3 `U.Kind`, or a subject-pattern expression under E.24.UK, A.11 and the defining subject rule; select an alternative only when its own conditions hold. Rejection or an unresolved proposal remains possible. |
 
@@ -138,8 +138,8 @@ A.8 resists kernel growth based on familiar names because downstream patterns ma
 
 | Anti-pattern | Why it fails | Correct action |
 |---|---|---|
-| Same-word admission | A term is admitted because many domains use the same word. | Require three domain-family projection records that show the same abstract contribution. |
-| Prestige admission | A famous source or standard is treated as universal-core evidence by itself. | Record how the candidate is used in multiple domain families and state difference and loss. |
+| Same-word admission | A term is admitted because many domains use the same word. | Require distinct tests of the same contribution across at least three foundationally different families. |
+| Prestige admission | A famous source or standard is treated as universal-core evidence by itself. | Apply CC-A8-3–5. State the local grounds for each use and what is lost on transfer. |
 | Local success as kernel status | A local pattern works well and is therefore promoted to universal primitive. | Try dependent value, Concept-Set row, C.3 `U.Kind`, or direct subject-pattern value first. |
 | False demotion by vocabulary mismatch | A universal candidate is rejected because domains use different names. | Compare abstract contribution, not spelling. After the ontic test, use F.18 for naming and F.9 only for a remaining cross-local semantic-correspondence claim. |
 

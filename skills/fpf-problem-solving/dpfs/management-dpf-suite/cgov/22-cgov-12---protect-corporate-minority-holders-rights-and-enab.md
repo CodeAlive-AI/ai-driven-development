@@ -37,7 +37,7 @@ Where the basis is uncertain, state the bounded question that changes the next a
 
 #### CGOV.12:4.2 - Preserve the choice before it expires
 
-Recover notice, information, participation and exercise deadlines for this right. Determine which actions remain available. The company may need to provide corrected information or reopen a choice under the applicable rule; the holder may need to submit an exercise notice or seek a competent interim response.
+Recover notice, information, participation and exercise deadlines for this right. Work back from the event the rule requires. Allow time for delivery and any necessary consent to determine which actions remain available. The company may need to provide corrected information or reopen a choice under the applicable rule; the holder may need to submit an exercise notice or seek a competent interim response.
 
 Do not assume that a complaint pauses the transaction or extends a deadline. Determine the effect of the selected action under the procedure that governs it. Preserve the relevant existing communications and facts where they will be needed.
 
@@ -65,7 +65,7 @@ Determine what has occurred: the information was provided, the choice reopened, 
 
 Return any operative restrictions to the corporate decision or implementation they affect. Follow a remaining deadline or condition when it is needed to complete the chosen action. Reconsider the route if a new fact changes its availability, burden or usefulness.
 
-Recognizing a plausible rights concern is enough to identify a useful protective next move. Claiming an enforceable entitlement, valid waiver, effective suspension or completed exit requires the basis appropriate to that stronger conclusion.
+Recognizing a plausible rights concern warrants looking for protection. Check that the proposed response remains available to this holder. Claiming an enforceable entitlement, valid waiver, effective suspension or completed exit requires the basis appropriate to that stronger conclusion.
 
 ### CGOV.12:5 - Archetypal Grounding
 

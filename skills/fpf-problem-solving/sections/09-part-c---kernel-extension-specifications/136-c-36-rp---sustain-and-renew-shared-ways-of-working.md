@@ -71,41 +71,56 @@ Return the missing contribution in terms a provider can act on: “relate this i
 
 #### C.36.RP:4.3 - Choose how the method will remain obtainable
 
-Decide which contributions the receiving participants will perform themselves, which they will obtain from other providers and which tools will support the work. Keep the capability where the later use needs it. A person who must recognize a faulty physical interpretation needs that understanding; an available specialist or AI may supply the algebra.
+**Who needs to do what?** Keep the capability where later use needs it. An engineer who must spot a faulty interpretation needs that understanding. A specialist or AI can supply the algebra.
 
-Compare retaining the existing arrangement, adding a contributor, teaching or training, providing a tool, changing the method, and retiring a superseded way only where those alternatives answer the found difficulty. C.11 supplies a consequential choice among formed options. C.40 supplies construction of alternatives when the way is still to be found.
+What can we keep? Do we need a contributor, practice, training, a tool or a change of method? Can we retire a superseded way? Compare applicable alternatives (C.11). If we need to invent one, use C.40.
 
-Retain the material that makes the selected arrangement usable. Depending on the gap, this can be a readable construction, its inputs and conditions, an explanation of a decisive step, an executable model or an example that shows how to change the method. Keep access to the needed performer or executor as part of the arrangement. If several contributions are promised, trace the allowed uses through the performers, tools and handovers they need. Establish whether the provisions can meet their respective commitments together. One handover can be assessed on its own delivery conditions. Select a form that the receivers can use.
+Retain the means of use. These may include a readable construction with its inputs and conditions, an explanation of a decisive step, an executable model, an example of adaptation or access to a performer. For several promises follow each through people, tools and handovers. Can we meet them together? One handover can also be judged on its own terms.
 
-When the method changes, make the changed operations and conditions recoverable so participants can obtain the version their work needs. Keep the earlier variant when continued use, comparison or recovery needs it. An access repair can leave the method itself unchanged.
+When the method changes, make the new operations and conditions recoverable. Keep older variants needed for use, comparison or recovery. Restoring access can leave the method unchanged.
 
 #### C.36.RP:4.4 - Arrange the selected acquisition or transfer
 
-Use a form of learning or provision suited to the participant and operation. A demonstration may expose a visible procedure; explanation may supply the missing relation; practice with feedback may develop performance; a configured tool or obtainable specialist may supply the contribution directly.
+**What must the receiver recover?** To run a procedure, recognise when to start and how to interpret the result. To adapt it, reconstruct the dependency (B.5.RC/RA). To develop it, try changing an assumption or inventing an operation.
 
-Choose what the receiver needs to recover from the method. Carrying out a stable procedure may require recognizing its entry conditions and interpreting its result. Adapting it can require reconstructing a dependency or derivation. Developing it can require changing an assumption or inventing another operation. Use B.5.RC/RA for the corresponding reasoning and the relevant subject development method for acquisition.
+A demonstration can expose a procedure, an explanation the grounds for choosing it (C.2.8). A person can observe, try with feedback and use the operation under the receiving conditions. If they must devise the comparison themselves, [which choice does the demonstration leave open](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning)? For an AI agent distinguish training, configuration and help during use. Use the subject’s methods of explanation, acquisition and provision.
 
-For a human learning a demonstrated method, one useful arrangement is to observe its application, attempt the work with available help, and then use the operation in the receiving situation. Choose examples and assistance from the required transfer. An AI learner or a supplied tool can need a different training, configuration or interaction method.
-
-An explanation can use C.2.8 to recover what its reader needs to extract, and a subject explanation method to construct it. Introducing a method into an organization can require coordination of its work and resources. Use the corresponding practice's methods for those contributions; the result here is an obtainable way to perform the previously missing work.
-
-If an action requires another participant's agreement or access to a controlled resource, obtain it through the arrangement that governs that action. Keep the independently usable contributions available while the missing part is being arranged.
+A tool or specialist may already supply the contribution. Arrange coordination, resources, consent and access with those who can provide them. Keep independently usable contributions available meanwhile.
 
 #### C.36.RP:4.5 - Apply the method and use the resulting difference
 
-Perform the receiving work when implementation is part of the assignment. Have the receiver interpret and use the contribution under the conditions that matter there. A changed device, requested result or available resource can reveal whether the method supports the intended adaptation.
+Have the receiver interpret and use the contribution when implementation is part of the assignment. Change a device, goal or available resource to check the intended adaptation. Can the activity continue? Repair what failed in the operation, interpretation, access or capability. Reuse what still works.
 
-Compare the result with the question that led to this work. If the result is usable, continue the activity it enables. If it fails, locate the missing operation, interpretation, access or capability and repair that part. Reuse contributions whose conditions hold.
-
-State what the handoff was to deliver. Receipt of the agreed procedure and working access can complete a handoff of access before the recipient's first shift. To establish transmission through use, identify what the recipient obtained through the arrangement and where they used it. If a specialist supplied a calculation and the receiver interpreted it correctly, the result can establish that they completed that assignment together. To rely on the receiver to reconstruct the calculation after the specialist leaves, examine their work under that changed condition. Use C.36 for claims about spread or persistence across a population.
+Delivery of a procedure and working access can complete a handover before the first shift. For transmission through use, trace what the receiver obtained and used. A specialist’s calculation and the receiver’s interpretation can settle a joint question. Before relying on the receiver to reconstruct it after the specialist leaves, examine their work under those conditions. For spread and persistence across a population use C.36.
 
 #### C.36.RP:4.6 - Keep the means of renewal available
 
-Retain a way for later participants to obtain the method and its useful explanation. This can be through colleagues, teaching, a maintained tool, accessible source material or a combination. The choice follows the continuity problem.
+**What lets us begin? What keeps us going?** Keep the method and its explanation available through people, teaching, tools or texts.
 
-When development is wanted, use a consequential variation to open the next question. Change a premise, recipient, constraint or operation; examine the result through C.40. Preserve useful material and the means of further variation. C.18 supports an exploration archive; C.19 helps choose which directions in an active search pool to continue, retain or stop.
+*What do we want to learn to do together? → What can we each supply now? → What must someone else supply first? → Where else could we get it? → What could we invent together? → When help ends, what can we renew for one another? → After a loss, how could we begin again?*
 
-Reconsider the arrangement when a relevant participant leaves, a tool or interface changes, an explanation ceases to support use, or a new question needs an unavailable operation. End the current work when its receiving use is supplied. Later renewal can begin from a later need.
+Two groups can sustain each other yet each need the other to start. Suppose more partners only help. In a group still using the old practice, could anyone switch first even if everyone outside joined? If nobody could, no individual start is possible even with universal adoption outside. Change what makes joining possible or worthwhile, or arrange a joint start.
+
+**Whom should we teach first?** Draw the possible transfers in a finite network. Suppose each learner can then teach along any outgoing arrow, retains the skill and can make the transfers in turn. Group participants who can reach one another, including singletons. Check that a demonstration really enables the learner to teach. Each group without an incoming arrow needs a teacher or learner already able to start it. One start per such group suffices. Follow incoming arrows backwards between groups. A cycle would already form one group, so we reach a starting group. To teach in time, work forwards from those starts. Can each new teacher learn before the next teaching opportunity closes? Can they reach all the learners they must teach? If those opportunities conflict, more starts or a different arrangement may be needed.
+
+**What if several contributions must meet?** For a finite repertoire of compatible contributions, use closure (C.39.SMS §4.4) to find what can start. Suppose adding one never disables another and individually available contributions can all be obtained together. With $X$ in hand let $B(X)$ give all possible additions with initial help, including joint starts, and $R(X)$ all we can renew under ordinary conditions.
+
+* Retain gains. Repeat $X ↦ X ∪ B(X)$ until stable. A first step beyond this set would already have been available.
+* Keep what participants learnt, withdraw temporary help and repeat $X ↦ X ∩ R(X)$ from those reached. Every set they can renew together survives each removal since extra contributions cannot hurt. At stability the survivors meet one another’s needs, giving the largest renewable set among those introduced.
+
+Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, test joint access for both initial learning and renewal (C.30.ILC §4) before relying on either calculation.
+
+**When today's learners must also teach.** A skill can outlive the means to teach or revise it. A teacher who compared rivals may pass on only the winner. [What can successors learn from the teacher’s own successes](../11-part-e---the-fpf-constitution-and-authoring-guides/65-e-23-cdi---developing-capability-for-a-named-work-family.md#e23cdi422---did-practice-help-the-holder-learn-from-the-next-source)? A recording can preserve the contrast for newcomers after the last teacher leaves.
+
+Suppose we need to keep the practice going through successive handovers. Can we keep the ability to pass it on as well as to use it? For a finite account, distinguish the situations that change how participants can work or pass on the practice. Include the available variants, people, records, time and means to replenish them. Where several people must contribute, follow the whole arrangement.
+
+1. Start with all situations in which the practice works. Consider each feasible way of passing it on. From what is actually shown and retained, which situations can follow **after the handover**, with only the support then available? Count a failure to hand over as such. Retrying with the old teacher cannot stand for renewal.
+2. Cross out a situation if **no** available way has at least one possible outcome and leaves **every** outcome among the situations still in play. A rule still good for use can now lead to a situation we have crossed out. Judge the choice **with what the lesson leaves available**. The same rule with and without the only usable recording can give different prospects. Use the exclusions for rules alone (E.23.CDI §4.2.2) only if suitability stays the same across lessons for each rule. Otherwise ask which items will secure the needed support.
+3. Repeat to stability. Each removal rules out at least one situation. Revisit the transfers into it. What survives gives a way to continue. At each handover choose a way that keeps every outcome inside. Why is this the largest such set? Imagine the first removal of a member of any set that can sustain itself. Its way to continue inside would still qualify, contradicting removal.
+
+This assumes the participants choosing a transfer know which situation holds and that the stated possibilities hold on every return. If they cannot tell, find a common way for the possibilities still open (C.39 §4.3.4.1). Repeat that check for the next teacher using only what survived the handover. For a limited number of handovers work back from the last use, which may require no further teaching. A repeatable arrangement can settle the question without listing all possibilities. Losing a guarantee leaves open how often a practice will actually spread.
+
+Stop when the receiving use is supplied. Reopen the affected choice when participants, tools, explanations or needs change. For development vary a premise, recipient or operation (C.40). Keep the means to vary again (C.18, C.19).
 
 ### C.36.RP:5 - Archetypal Grounding
 
@@ -183,7 +198,7 @@ Descriptions and examples help because they can make operations recoverable. The
 
 The question is how to keep applying and adapting a useful method when its original contributor or tool changes. **Adapt:** locate the understanding or operation that the receiving work needs, then obtain it through a capable contributor, a tool or acquisition. This changes the allocation in §4.3 and the transfer in §§4.4–4.5.
 
-A serious alternative is to keep access to a capable provider and retain its usable results with their conditions. At the same application deadline and with the same available help, this can cost less than teaching the method to its receivers. Choose it when the provider can supply the expected variations and the receivers can interpret and use them. Where the receiver must recognize a changed physical interpretation, the answer alone leaves that operation unavailable. In §5.1 the group therefore keeps physical interpretation with the receiving engineer and obtains algebra through AI.
+A serious alternative is to keep access to a capable provider and retain its usable results with their conditions. At the same application deadline and with the same available help, this can cost less than teaching the method to its receivers. Check that the provider can supply the expected variations in time and the receivers can use them. Compare the cost and reliability of continued access with learning. Keep with the receivers any decisions they must make independently. Where the receiver must recognize a changed physical interpretation, the answer alone leaves that operation unavailable. In §5.1 the group therefore keeps physical interpretation with the receiving engineer and obtains algebra through AI.
 
 [Klowden and Tao (2026), §4](https://arxiv.org/html/2603.26524v1), supplies the contemporary distinction between checking a mathematical result and understanding that supports further work. **Adopt** that distinction; **adapt** the allocation to other practices through the operation they need. The mathematical argument does not establish which human or AI allocation is best in every field. The demonstrated acquisition in §5.3 also separates receiving use from later persistence.
 
@@ -196,6 +211,8 @@ The accepted trade-off is the time and support needed to make a missing operatio
 Stanley and Lehman's [2015 stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) supplies this challenge to selecting solely by a known destination. [Enhanced POET (2020), §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf), supplies a computational construction in which difficulty relative to available agents, novelty and transfer work together. Its experimental environments support that combination under their conditions; they do not determine how a laboratory or ensemble should teach and retain its methods.
 
 With a fixed retention and practice budget, preserving the possibility of variation consumes resources that could support present work. Accept that trade-off where an attainable continuation is worth trying; §4.6 uses C.40 to develop it and C.18/C.19 for the relevant archive and live-pool choices. Retain an earlier variant when continued use, comparison or recovery needs it (§4.3). Reconsider retention when the variation becomes unattainable, its means become too costly, or another arrangement supports the useful continuation with less burden.
+
+[Morris, *Contagion*, §5](https://snap.stanford.edu/class/cs224w-readings/morris98contagion.pdf#page=13) explains how ties can sustain a choice. Section 4.6 asks who could move first and uses [Acharya et al., Theorem 14](https://arxiv.org/pdf/1001.4213#page=5) on reachability. A contact only counts if it supports the required transfer. DTM.4 §5.3 shows what an adoption claim would require beyond a reason to change.
 
 ### C.36.RP:12 - Relations
 

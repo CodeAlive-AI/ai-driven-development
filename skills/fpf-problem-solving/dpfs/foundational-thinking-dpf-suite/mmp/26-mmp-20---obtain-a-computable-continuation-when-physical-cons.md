@@ -59,9 +59,9 @@ A cold initializer chooses values satisfying the initial specification and these
 
 #### MMP.20:4.2 - Preserve the preceding state while constructing the event
 
-Locate the first enabled event with its specified direction of crossing. At that instant, retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
+Establish that there is a first enabled event and locate it with its specified direction of crossing. At that instant, retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
 
-Determine which stored quantities can remain continuous from the governing laws. With finite current a capacitor voltage is continuous; an impulsive current can change it. With finite force a velocity is continuous; a force impulse can change it. Thus continuity is a consequence to justify for the transition, not a universal property of every variable labelled a state.
+Derive continuity from the balances. With bounded current, charge is continuous. With fixed positive capacitance, so is the voltage. An impulse of current can change both. Similarly bounded net force preserves continuity of momentum and, for fixed positive mass, of velocity. A force impulse can change them.
 
 If the inherited values satisfy the new consistency conditions, solve for the new algebraic variables and derivatives and check the new mode's inequalities. This can produce a continuous restart even when some algebraic readouts jump. If inherited values conflict with a newly imposed constraint, preserve the common physical balances and construct the effect needed at the event. A numerical projection onto the new constraint set is suitable only when that projection follows from the specified physical transition.
 
@@ -77,7 +77,7 @@ Find the orders of the potentially impulsive quantities. If z grows as epsilon\^
 
 A usable result needs finite offsets, finite restart variables, and enough array values to express the scaled quantities without introducing an unavailable later value. A nonlinear function of an impulsive variable can defeat this construction. Failure of that test is a limitation of the proposed restart construction; further physical specification or another mathematical treatment may be needed.
 
-After scaling, set epsilon to zero. Solve the remaining restart equations using the preceding values as inputs. Check existence, local uniqueness and conditioning for the given data, the new consistency constraints, conserved quantities and the physical inequalities. Reconstruct the new mode's algebraic values and leading derivatives. Resolve further immediate events before advancing time. If a mode requires a negative rope tension or a negative conducting diode current, it is not the admissible continuation.
+After scaling, set epsilon to zero. Solve the remaining restart equations using the preceding values as inputs. Check existence, local uniqueness and conditioning for the given data, the new consistency constraints, conserved quantities and the physical inequalities. Local uniqueness does not exclude other branches. For a single restart exclude them or apply an established physical selection law. Otherwise keep the alternatives or use a conclusion common to them. Reconstruct the new mode's algebraic values and leading derivatives. Resolve further immediate events before advancing time. If a mode requires a negative rope tension or a negative conducting diode current, it is not the admissible continuation.
 
 For automatic processing of a larger array, the cited paper supplies the construction in §5, the rescaling problem and goodness conditions in §6, and the bounded-height and offset results in §7. The derivation below makes the limit construction explicit for one small model. It assumes an outward crossing and a specified following interval. Grazing contact, simultaneous impacts and an accumulating sequence of events require further event semantics and analysis.
 
@@ -93,7 +93,7 @@ Use the checks that bear on the requested continuation: equation and constraint 
 
 ### MMP.20:5 - Archetypal Grounding
 
-The circuit first shows a change of algebraic readouts with continuous stored energy. The rope then shows why a changed velocity needs a derived impulse and a stated impact law. The executable realization in :5.4 supplies the event and the following short trajectory for both cases.
+Use the circuit to follow why stored energy can remain continuous across a change of readouts. Use the rope to see which impact law fixes the velocity jump. The executable realization in §5.4 gives the event and the following short trajectory for both cases.
 
 #### MMP.20:5.1 - A mode change that needs no storage-state jump: RLDC2
 
@@ -114,7 +114,7 @@ V_ddot + 10*V_dot + (50/3)*V = 0,
 V(0)=0.5, V_dot(0)=5.
 ~~~
 
-The two characteristic roots r,s solve r\^2+10\*r+50/3=0. Write V=A\*exp(r\*t)+B\*exp(s\*t), with A=(5-0.5\*s)/(r-s) and B=0.5-A. This derivative stays positive through t=0.1 s, so the bracket [0,0.1] contains the first crossing of V=0.7. To recover the individual currents, set J=-C1\*V_dot and D=L1\*j1-L2\*j2. The component equations give D_dot=-10\*D, hence D=0.25\*exp(-10\*t), j1=(D+L2\*J)/(L1+L2), and j2=(L1\*J-D)/(L1+L2).
+The two characteristic roots r,s solve r\^2+10\*r+50/3=0. Write V=A\*exp(r\*t)+B\*exp(s\*t), with A=(5-0.5\*s)/(r-s) and B=0.5-A. In this initial mode V rises from 0.5 V at zero to about 0.77723 V at 0.1 s if the mode continues. Its derivative is positive at both ends (5 and about 1.11 V/s) and stays positive between them by the two-exponential argument below. Thus [0,0.1] brackets the first crossing of 0.7 V. To recover the individual currents, set J=-C1\*V_dot and D=L1\*j1-L2\*j2. The component equations give D_dot=-10\*D, hence D=0.25\*exp(-10\*t), j1=(D+L2\*J)/(L1+L2), and j2=(L1\*J-D)/(L1+L2).
 
 The second diode reaches u2=0 while u2 is increasing at t≈0.055317579971 s. At the event, V=v1=v2=0.7 V, j1≈-0.088645906588 A and j2≈-0.154950677682 A. The capacitor voltages and inductor currents are a consistent start for the mode with both diodes conducting. Set
 
@@ -145,7 +145,7 @@ v(t) = (2, -0.019-g*t)
 
 first reaches the circle at t=0.1 s, with q_minus=(0.6,-0.8) and v_minus=(2,-1). The radial component is outward: q_minus·v_minus=2. The new taut mode requires q_plus·v_plus=0, which continuity of the old velocity would violate.
 
-Specify an inelastic capture into a taut interval. Keep q continuous. To display the event limit, use the inherited limiting position and velocity as the earlier array values and set q_epsilon=q_minus+epsilon\*v_minus. Using the source's past-determined Euler values instead changes these data by O(epsilon) and gives the same limit here. The circle residual at q_epsilon is O(epsilon), owing to the boundary event, and tends to zero. Use the common force equations and the velocity Euler identity, imposing tangency at that next position:
+Specify an inelastic capture into a taut interval. Keep q continuous. To display the event limit, use the inherited limiting position and velocity as the earlier array values and set q_epsilon=q_minus+epsilon\*v_minus. Using the source's past-determined Euler values instead changes these data by O(epsilon) and gives the same limit here. Here `q_epsilon·q_epsilon=1+4*epsilon+5*epsilon^2` in the stated units. Thus the position constraint holds only in the limit. Use the common force equations and the velocity Euler identity, imposing tangency at that next position:
 
 ~~~
 a + lambda*q_minus + (0,g) = 0,
@@ -153,7 +153,7 @@ v_epsilon-v_minus = epsilon*a,
 q_epsilon·v_epsilon = 0.
 ~~~
 
-These are five scalar equations for a_x,a_y,lambda,v_epsilon_x,v_epsilon_y. This reduced subsystem follows the construction in the source's Figures 2–3: the earlier tangency condition and its acceleration-level consequence are postponed, while the final-instant constraints remain active. The new mode's equations for leading derivatives at the final instant can be solved once this velocity is known; the calculation below reconstructs them through lambda_plus.
+These are five scalar equations for a_x,a_y,lambda,v_epsilon_x,v_epsilon_y. This reduced calculation gives the limiting impulse. For the full array in §4.3 (source Figures 2–3), retain the final constraints at the array endpoint. The calculation below reconstructs the leading derivatives at restart through lambda_plus.
 
 Acceleration and lambda can be O(1/epsilon), while both velocities remain finite. Set a_bar=epsilon\*a and alpha=epsilon\*lambda, multiply the force equations by epsilon, and take the limit q_epsilon→q_minus, v_epsilon→v_plus:
 

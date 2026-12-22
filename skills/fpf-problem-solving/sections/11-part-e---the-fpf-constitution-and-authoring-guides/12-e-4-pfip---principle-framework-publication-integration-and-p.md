@@ -96,7 +96,7 @@ Place a Method by its subject, generality and required contributions under E.4 a
 
 Retiring a separate carrier supplies neither placement decision. If the receiver is not justified, return that architecture question before treating a content match as an accepted allocation.
 
-For each accepted source contribution in the comparison, record the candidate publication-form expression and the passage, field, relation, cue, or selected structure intended to incorporate it.
+For each accepted source contribution in the comparison, record each required candidate publication-form expression and the passage, field, relation, cue, or selected structure intended to incorporate it.
 
 A source contribution with no corresponding predecessor content is an accepted addition. Changing or retiring predecessor content needs an accepted content decision; changing or retiring a publication form is not such a decision.
 
@@ -104,11 +104,11 @@ Use `E.24.PUB` to keep the framework edition, individually identified expression
 
 #### E.4.PFIP:4.2 - Compare accepted sources with candidate expressions
 
-After assembly, inspect every accepted source contribution in the named part of its candidate publication-form expression.
+After assembly, inspect each contribution in every required expression and at the point of use. A change can reach the book and miss its Readme.
 
 For each contribution, ask whether the candidate preserves the selected claim, action, result, boundary, relation, structure, or other content that made the contribution acceptable. Classification by filename, heading, or copied wording is insufficient when the receiving use changed.
 
-Classify each accepted source contribution with one of these outcomes:
+For each such use classify incorporation separately before combining the findings.
 
 - incorporated as accepted;
 - incorporated with an accepted content change;

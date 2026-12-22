@@ -99,7 +99,7 @@ Read the repaired passage with the joins it affects. Use F.19 for meaning and re
 
 #### NSTD.4:4.6 - Keep viewpoint, agency and attribution grounded
 
-Compare what the viewpoint reveals with what the reader needs to know. Two participants may see the same departure as escape and abandonment. Use NSTD.9 to examine the support for either reading. A historian may piece together what happened from two witnesses who each saw a different part. Tell that conclusion in the historian’s voice. To put it into an earlier participant’s thoughts, establish what that person could have learned by then. When a spokesperson announces an organization’s decision under its mandate, the announcement may settle the organization’s position while leaving individual members’ opinions open. A single viewpoint is sufficient when it gives the reader the account commissioned.
+Compare what the viewpoint reveals with what the reader needs to know. Two participants may see the same departure as escape and abandonment. Use NSTD.9 to examine the support for either reading. A historian may piece together what happened from two witnesses who each saw a different part. Tell that conclusion in the historian’s voice. To attribute that conclusion to a participant, establish what they learned and what supports that reading of their judgement at the time. When a spokesperson announces an organization’s decision under its mandate, the announcement may settle the organization’s position while leaving individual members’ opinions open. A single viewpoint is sufficient when it gives the reader the account commissioned.
 
 If a fictional viewpoint requires a discovery still missing from the story, use NSTD.10 to build that event or select a viewpoint with different access. Add a second view or a short clarification when it supplies information the reader needs. Use a note like the one below if collaborators or a later comparison will need the grounds.
 
@@ -306,7 +306,7 @@ In this constructed case the editor judges that the draft preserves the chosen p
 
 Now Mira needs a formal recommendation to a purchasing committee. The intended voice still treats the reader as capable and makes the decisive limitation inspectable, but the committee needs the recommendation immediately. The editor retains that relationship, moves the decision first and drops the reflective joke:
 
-> Defer selection until adequate evidence establishes that the sensor meets the 1 °C error limit in the cold store’s operating range. The three reported tests met the limit at 20 °C. This report supplies no results below 5 °C.
+> Defer approval of this sensor until adequate evidence establishes that it meets the 1 °C error limit in the cold store’s operating range. The three reported tests met the limit at 20 °C. This report supplies no results below 5 °C.
 
 This changed occasion alters order, rhythm and address while retaining the evidence-to-judgement relation. Blindly retaining the joke or first-person recollection would have mistaken a local realization for the whole voice. If Mira instead required a deliberately personal public statement, that different choice would reopen the treatment, not the supplied temperature facts.
 

@@ -8,7 +8,7 @@ The framework is a repertoire of related Methods, including a large immediately 
 | A useful local result might become common | CUST.3 constructs the family, its invariants, variation and exclusions. It can receive CUST.5 field evidence without treating a successful case as admission. |
 | The family exists but selection or delivery timing is unclear | CUST.4 makes the customer's choice meaningful and places common and customer-dependent work. The result constrains actual operating capacity and support. |
 | A particular delivery needs explaining, or a choice depends on an unknown condition | CUST.5 establishes what the available field evidence supports for the customer and the family owner. An explanation can complete the inquiry. Where a promise or family boundary is at issue, use the finding to decide its scope. |
-| Repetition depends on its author | CUST.6 constructs a usable method, preparation and support, then performs the receiving connection. It can reveal a false family assumption rather than a documentation defect. |
+| Repetition depends on its author | CUST.6 establishes the method, preparation and support for another performer. For completed transfer check what that performer actually did. Failure may reveal a false family assumption. |
 | Growth appears attractive but its burden is unclear | CUST.7 compares complete provision over a stated population and period. The result can change the family, assistance, differentiation point or growth decision. |
 | A common change affects current users | CUST.8 constructs compatible customer continuations and an attainable transition. Its result changes the family and its support burden. |
 

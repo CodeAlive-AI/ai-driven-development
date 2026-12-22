@@ -101,14 +101,14 @@ An FPF pattern is an action-guiding episteme. In a named cultural case it can al
 
 #### E.10.LRN:4.4 - Lightweight local result
 
-Suppose a training record identifies a minimax optimization run, its resulting generator G-17, and sample evaluations T1–T3. The record supports this clarification.
+Suppose a training record records optimization of both networks and links that minimax run to its resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. This supports the following clarification.
 
 ```text
 source wording: the GAN learned the target distribution
 supported clarification:
   - the recorded run optimized generator and discriminator parameters under its minimax objective
   - generator G-17 produced the samples evaluated in T1–T3
-  - these observations support the reported evaluation results; exact distributional recovery remains a separate mathematical claim
+  - use the actual T1–T3 measurements to report performance. Exact distributional recovery needs its own grounds
 continuation: use the statistical-model-fitting Method for any remaining fitting question; examine deployment capability only if the receiving use needs it
 ```
 
@@ -126,7 +126,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A print studio retrains its image generator and discriminator on its poster set. That run is optimization Work on the two sets of parameters under the training objective. The studio identifies the saved generator edition by its architecture, weights and preprocessing and notes which edition produced the prints. The reviewer can judge those prints. To report that the new edition gives better small lettering than the previous one, compare prints from the two editions on the same held-out lettering task and print settings. Record that benchmark result with its settings. The training loss tells the studio how the optimization run fared on its objective. For a live order, use the print comparison if the service reproduces its conditions. If the renderer has changed, a proof from the current setup lets the studio judge the lettering the customer will receive.
+A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. Compare the fraction of letters read correctly under the same viewing protocol. Record which edition produced each print. This settles the comparison on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
 
 #### E.10.LRN:5.3 - Variational inference
 

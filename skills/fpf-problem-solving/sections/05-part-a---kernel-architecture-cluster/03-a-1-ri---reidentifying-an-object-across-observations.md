@@ -20,7 +20,7 @@ This Method assumes that the object-continuation criterion and the relevant subj
 
 Observations describe what was found at particular occasions and under particular conditions. They can differ while concerning one object, or resemble one another while concerning different objects. A repeated name, location or appearance therefore has the identifying force supplied by the subject rules and observation conditions.
 
-Pairwise plausible connections can also conflict. Under a model in which each object is detected once, assigning the same later detection to two earlier objects fails the joint account. Conversely, several complete associations may all satisfy the available constraints.
+Pairwise plausible connections can also conflict. With one distinct detection per object and no extras, assigning the same later detection to two earlier objects fails the joint account. Conversely, several complete associations may all satisfy the available constraints.
 
 The practitioner needs to determine what the observations resolve and carry that result into the next calculation or action.
 
@@ -53,7 +53,7 @@ State the receiving use. Estimating one object's displacement needs its associat
 
 Recover the observations already available, their occasions and the limitations that matter to this question. Distinguish the observed indication from a position, identity or event inferred through it. C.16.MR and C.16.IR help when the measurement interpretation itself remains unresolved.
 
-Recover the subject rules used to connect those observations: allowed changes, motion bounds, lifecycle events or other continuity conditions. Include the observation conditions needed by the connection. “Each object was observed once” and “the set of objects stayed fixed” are substantive premises when they make the association one-to-one.
+Recover the subject rules used to connect those observations: allowed changes, motion bounds, lifecycle events or other continuity conditions. Include the observation conditions needed by the connection. Before matching both lists in full as the same population, check that the objects persisted and that each observation round yielded one distinct detection per object with no omissions or extras.
 
 Keep an assumed rule available as an assumption. A conclusion derived under it can be useful while a later question requires a different or better-supported account. Use the assurance and information work appropriate to that receiving question.
 
@@ -102,7 +102,7 @@ The observations retain their own occasions and claims after their subject is id
 
 #### A.1.RI:5.1 - Associate two moving objects and retain an unresolved alternative
 
-Consider two persistent point objects with independent motion on one axis; their paths may cross. Each object is observed once at each end of a one-second interval. Positions are assumed known in one common frame. Initially A is at 0 cm and B at 10 cm. Later R is at 1 cm and S at 9 cm.
+Consider two persistent point objects with independent motion on one axis; their paths may cross. At each end of a one-second interval assume one distinct detection per object and no extras. Positions are assumed known in one common frame. Initially A is at 0 cm and B at 10 cm. Later R is at 1 cm and S at 9 cm.
 
 The motion account limits speed to 2 cm/s. Construct the complete associations:
 
@@ -115,7 +115,7 @@ Under these premises, R observes the continuing A and S the continuing B. A's di
 
 Now allow speed up to 10 cm/s. Both associations have admissible straight paths. The observations leave A's displacement as either +1 or +9 cm; choosing the shorter path adds a preference absent from the speed-bound premise.
 
-Suppose the next question is instead the mean position of these two objects. It was 5 cm and is still 5 cm under both associations. That calculation can proceed without another observation. If a following action must address A individually, look for a discriminator that matters to that action or use an explicitly permitted provisional association.
+Suppose the next question is instead the mean position of these two objects. It was 5 cm and is still 5 cm under both associations. That calculation can proceed without another observation. If a later action must address A, could an available service reach A under either association? Where the choice depends on identity, obtain a discriminator in time or use a provisional association only where the task permits the risk.
 
 If the motion premise changes again to a bound below 1 cm/s, neither complete association fits. Reconsider the bound or the observation account before asserting an identification.
 
@@ -127,7 +127,7 @@ The admissible pairs are A-R, B-R and B-S. B's nearest detection is R. Assigning
 
 Now increase the displacement limit to 3 cm. This admits A-S. Changing the proposed match for A from R to S frees R for B, so B-R can now occur in a complete association. Nothing about the distance from B to R has changed. If you had saved every former complete association, you would still have to recover whether B-R was individually possible.
 
-**Back to the Method.** When two lists each cover the same objects exactly once and all further restrictions concern individual pairs, you can use the reassignment argument in C.32.MWA.PP §4.7.1. Treat each earlier observation as a job and each later one as a slot. A successful reassignment shows that another identification fits. To establish what happened, you still need grounds to exclude the competing accounts. If objects interact or detections can be missed or repeated, include those conditions when reconstructing the alternatives.
+**Back to the Method.** When each list has one distinct detection per object in the same population and no extras and all further restrictions concern individual pairs, you can use the reassignment argument in C.32.MWA.PP §4.7.1. Treat each earlier observation as a job and each later one as a slot. A successful reassignment shows that another identification fits. To establish what happened, you still need grounds to exclude the competing accounts. If objects interact or detections can be missed or repeated, include those conditions when reconstructing the alternatives.
 
 #### A.1.RI:5.3 - Separate a process run from a reused number
 

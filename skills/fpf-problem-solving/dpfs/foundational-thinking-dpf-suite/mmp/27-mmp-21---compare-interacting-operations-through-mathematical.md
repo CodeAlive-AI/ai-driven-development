@@ -65,7 +65,7 @@ When alternatives use different representations, interpret both through the sele
 
 For sequential functions, form $g\circ f$, meaning first $f$, then $g$. Check that every relevant output of $f$ is an allowed input of $g$, including its meaning and conditions. With partial functions, determine the inputs on which the composite is defined. MATH.17 supplies the operation collections and closure argument.
 
-Associativity permits regrouping a fixed sequence. Reordering needs a different property: the two orders must agree in the observations the receiver uses. If the operations return information as well as changing state, retain both in that comparison.
+Associativity permits regrouping a fixed sequence. To reorder while preserving specified observations, derive their agreement in both orders. Other results may improve or degrade. Check them against the requirements. If the operations return information as well as changing state, retain both in that comparison.
 
 For overlapping work, represent the shared state or resource once. Connecting two models that each contain a private copy of the same bench or performer doubles the modeled capacity. Describe when each operation can begin, what it reads, what it changes or occupies, and when it releases a resource.
 
@@ -141,7 +141,7 @@ Both components follow from adding the sums and counts. Pair addition is associa
 
 With lists $(0,4)$ and $(10)$, the summaries are $(4,2)$ and $(10,1)$. Their combination is $(14,3)$, giving $14/3$, the same mean as central calculation. Averaging the two local means instead gives $(2+10)/2=6$, answering a different weighting question.
 
-The mathematical comparison supports using sum-and-count summaries when this mean is the receiving result. Application requires consistent inclusion and weighting rules, with every included record assigned to one team and counted once. The algebra uses exact addition; a rounded implementation needs the relevant numerical error comparison. Whether the two teams use those rules needs grounds from their work.
+The mathematical comparison supports using sum-and-count summaries when this mean is the receiving result. Application requires consistent inclusion and weighting rules, counting each measurement once. Before summing assign each shared measurement to one reporting team. The two pairs alone cannot locate duplicates. The algebra uses exact addition; a rounded implementation needs the relevant numerical error comparison. Whether the two teams use those rules needs grounds from their work.
 
 Now the recipient asks how many measurements exceed $3$. Replacing $(0,4)$ by $(2,2)$ leaves the local sum-and-count pair unchanged, and leaves the combined pair $(14,3)$ unchanged, but changes the requested count from two to one. No rule using only that pair can distinguish the cases. The earlier mean-equivalence remains valid; the new question needs another retained quantity or a return to the measurements.
 
@@ -192,21 +192,19 @@ The comparison supplies a condition for the release arrangement, not evidence th
 - **Start with:** C.39.RQ for the criterion set by the intended use, [MMP.21](27-mmp-21---compare-interacting-operations-through-mathematical.md) for the comparison, and [MMP.22](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) to turn the mathematical construction into a changed procedure.
 - **Stop or return:** Retain the current procedure when the new one has no worthwhile benefit. A changed required answer returns to the summary and recovery construction; if a team's capability or support changes, reconsider the affected allocation or support before relying on the procedure.
 
-**1. Choose the answer to preserve.** The recipient needs the mean of all included measurements, each with equal weight. The records have the same units and meaning. C.39.RQ retains those conditions when a team proposes sending local means instead of individual measurements.
+**1. Choose the answer to preserve.** The recipient needs the mean of all included measurements, each with equal weight. The records have the same units and meaning. Retain those conditions (C.39.RQ) when a team proposes sending local means instead of individual measurements.
 
-**2. Compare the mathematical constructions.** MMP.21 exposes the weighting difference. For local lists (0,4,0,4) and (10,10), the local means are 2 and 10. Averaging those means gives 6; the mean of all six measurements is 28/6, or 14/3.
+**2. Compare the mathematical constructions.** Let each of two teams have two distinct batches with the values in §5.1, giving (0,4,0,4) and (10,10). Their means are still 2 and 10. The unweighted average of these means is 6. The six measurements average 14/3. Use the sum-and-count rule proved in §5.1 (MATH.17, MATH.18).
 
-MATH.17 supplies an operation on summaries: represent a list by its sum and count, and combine two pairs by adding their respective components. This operation is associative. MATH.18 supplies the interpretation question: does summarizing a concatenated list give the same result as combining its summaries? Here both routes give the total sum and count. Division recovers the required mean when the total count is positive. The construction preserves this answer for any partition under the stated inclusion and weighting rules.
+**3. Construct the changed way of working.** Agree which team reports each shared measurement. Ask each team to calculate and send its sum and count. Add the pairs component by component and divide once (MMP.22). Check that each included measurement is counted exactly once and the total count is positive. Can each team obtain its records and deliver its pair in time?
 
-**3. Construct the changed way of working.** MMP.22 now uses that mathematical result to propose local sum-and-count calculation followed by pair addition and division. This procedure gives the intended mean when the teams cover all the included records exactly once and the total count is positive. Can each team obtain its share of the records and deliver its pair in time? Check the actual arrangements for access and transfer.
+For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar values instead of N, apart from any identifiers and communication overhead. It can reduce that transfer when N exceeds 2k, while adding local calculation and coordination. In the small example, four scalar values replace six. Compare that saving with the total burden (C.32.MWA.PP, C.11.MV). Rounded computation needs its numerical error allowance.
 
-For k nonempty teams and N scalar measurements, the proposal transmits 2k scalar values instead of N, apart from any identifiers and communication overhead. It can reduce that transfer when N exceeds 2k, while adding local calculation and coordination. In the small example, four scalar values replace six. C.32.MWA.PP and C.11.MV compare that contribution with the total burden; equality of the mean alone does not establish practical improvement. Rounded computation needs its numerical error allowance.
-
-**4. Describe and introduce only the supported change.** A.3.2.DE makes the selected procedure and its conditions available to its users. B.1.5.CM addresses a claim that the participating Methods constitute a Method whole when that claim matters. A.3.1.MI addresses introduction into practice; A.3.1.WT supplies a trial only when the result it could obtain is worth the work. Existing adequate grounds can suffice for the decision being made.
+**4. Describe and introduce only the supported change.** Describe the procedure and its conditions for the teams (A.3.2.DE). Establish any claim of Method composition separately (B.1.5.CM). Arrange introduction into practice (A.3.1.MI). Run a trial if the result could justify its cost (A.3.1.WT).
 
 **5. Reopen the construction when the required result changes.** The recipient now also needs the number of measurements greater than 3. Replacing the first list by (2,2,2,2) preserves its sum and count, hence the overall mean, but changes the total above 3 from four to two. The old pair cannot supply the new answer.
 
-MMP.21 returns this separating case to MMP.22. Add a local count above 3 to the summary and combine those counts by addition, or retain access to the original records. The former mean calculation remains valid. Here three values per team would again transmit six scalars, so the original reduction in their number disappears. A later change of threshold can require a different retained contribution again. C.39.RQ helps identify the additional answer the recipient needs, while A.3.2.DE describes the revised instruction.
+Have each team send its count above 3 as well. Add those counts, or retain access to the records. The mean calculation remains valid. Here three values per team would transmit six scalars, losing the saving. If the threshold can change, establish which further answers to preserve (C.39.RQ) and revise the instruction accordingly (A.3.2.DE).
 
 ### MMP.21:6 - Bias-Annotation
 

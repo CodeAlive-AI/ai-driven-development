@@ -67,15 +67,15 @@ Try to make two readings disagree. What could be true on one and false on the ot
 
 ##### A.6.3.RT.OE:4.1.1 - Let a partial expression help obtain the question
 
-Sometimes the available material reveals a difficulty before it supplies a definite question. Start with an attainable operation on that material: place two reports together, arrange events by their stated times, separate an observation from its interpretation, or compare a proposed outcome with what is available. State what this attempt could distinguish. A provisional operation can be selected while the final inquiry remains open.
+With no definite question yet, what could you try? Put two reports side by side, order events by their stated times, separate observation from interpretation or compare an aim with the available means. What might the arrangement let you distinguish?
 
-Try the operation and inspect what its expression lets you see. An unanswered position can expose a missing observation. Two incompatible interpretations can reveal a conflated question. A row that cannot accommodate a second attempt can reveal that the chosen unit was too coarse. Change the arrangement when the available material warrants that change; obtain a missing contribution when rearrangement cannot supply it.
+**Try an exchange.** In two accounts find expressions that seem to play the same part. Exchange just those. Is the new statement meaningful? Could it be true? Mark it as a conjecture or question. In [the investigator’s notes](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning) two such exchanges give two experiments. A table with the relevant columns already named would hide how the investigator found the question.
 
-Give the discovered distinction a meaning in the subject work. If "duration" covers receipt-to-result time in one report and equipment occupation in another, separate their endpoints before calculating a difference. The new labels become useful through those definitions and the observed events. A visually convincing pattern alone does not supply a causal explanation.
+A gap can reveal a missing observation. Two incompatible readings can expose two questions. If a row has nowhere for a second attempt, try a row per attempt. Preserve the link to what was tried. Change the arrangement when the material warrants it. Seek a missing premise when rearrangement cannot supply it.
 
-Use the result to continue, revise the question or stop at the missing basis. B.5.QD and C.40.CD develop the next question when the expression's result changes what must be obtained. Preserve the earlier material that still has a supported interpretation. Replacing the first question does not require rewriting observations to fit the new one.
+Give the distinction its subject meaning. If “duration” means receipt to result in one report and occupation of equipment in another, identify endpoints in the events before subtracting. A visible pattern still needs grounds for any causal explanation.
 
-The construction can stop with a useful distinction or an explicit question. Before a later operation consumes its unresolved part as a fact, supply the missing premise or withhold that dependent result.
+Preserve the earlier material that still has a supported interpretation. Stop with the useful distinction or question, or develop the new inquiry (B.5.QD, C.40.CD). Supply missing grounds before treating a conjecture as a fact.
 
 #### A.6.3.RT.OE:4.2 - Give recurring parts a stable interpretation
 
@@ -129,7 +129,7 @@ At a change of branch, try carrying forward an assumption peculiar to the previo
 
 **Choose what the expression will do at that place.** Show which participant, value or earlier choice stays the same. Show what now varies, who can vary it and how long that freedom lasts. If the operation changes, make its starting point and direction recoverable. If the grounds change, supply the new grounds or leave the question open. An extra marker helps when the needed relation is already available but the change is easy to miss. Omit it when the expression and the conventions already show the turn in time.
 
-**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Which participant has to choose? Set aside what they could consult or interpret only later. At the time of the choice, which situations would still look alike? To guarantee completion, try an action they can take in all of them. At the next choice, identify who decides then. Group the possible situations by what that participant can tell, including earlier observations they can still use. For each group, find one action that works for the whole group. The actions can differ between groups. Repeat the comparison at each choice, including any branches that become indistinguishable again. If a later choice fails, try changing an earlier action. You can postpone a distinction if you still have a way to finish and can recover the distinction by the time you need it.
+**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Which participant has to choose? Set aside what they could consult or interpret only later. At the time of the choice, which situations would still look alike? To guarantee completion, try an action they can take in all of them. At the next choice, identify who decides then. Group the possible situations by what that participant can tell, including earlier observations they can still use. For each group, find one action that works for the whole group. The actions can differ between groups. Follow choices all the way to the required result in time. Check branches that become indistinguishable again and loops that can go on offering moves without finishing. If a later choice fails, try changing an earlier action. You can postpone a distinction if you still have a way to finish and can recover the distinction by the time you need it.
 
 **Who sees the whole picture?** If several participants decide separately, try reading the account once for each of them. On each reading, keep only what that participant can use in time, including what they can recall or infer. Could two situations now look alike yet call for different actions under your proposed rules? Look for rules each can follow with their own information. Check that the resulting actions work **together** in every situation ([C.27.RTA:4.4](../09-part-c---kernel-extension-specifications/54-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta44---work-back-from-the-effect-then-forward-with-the-evidence)). Giving the reader a joint view can hide the need for a message between participants.
 
@@ -225,7 +225,7 @@ I give my verdict later using only the evidence available then. I can always tel
 
 **When will I know what I have to decide?** Suppose the report will be available again at the verdict, but I have to choose a test before I learn which question about the table I will face. I want to be able to answer any such question. There are four possible tables, two choices for A times two for C. If the signal names the method already tried, I ask about the other one and recover the table. If it tells me only whether the report mentions Y, it groups AY with CY. Asking about A after AY repeats a known result and leaves C open. Asking about C after CY leaves A open. Skipping the test helps neither. Even with the report back, I could fail to answer a question about the untested method.
 
-**Back to choosing a form.** For the coverage question, I can put the task first. I need only distinguish Y from the other two tasks, even if the report never returns. If I learn the question later and the report will return, I put the method first. Can I act on the first field, or does the parser wait for the whole record? If both fields are available in time, I can also tell when to skip a test.
+**Back to choosing a form.** For the coverage question, I can put the task first. I need only distinguish Y from the other two tasks, even if the report never returns. If I learn the question later and the report will return, I put the method first. Can I act on the first field, or does the parser wait for the whole record? With both fields in time I can skip a test on AZ or CY for coverage. To answer any later question about the table, I still need the other method’s result.
 
 Try the same comparison on a chart with a mark at the intersection of a method column and a task row. Which coordinate can I read from my position? Which part of the chart will I be able to consult when the reply comes?
 
@@ -279,7 +279,7 @@ Under the same convention, it permits A followed by B or C on its own. The lette
 
 Retain the first grouping when A is a common prerequisite. For example, if A establishes the coordinate reference used by either subsequent construction, the second grouping permits a construction without that reference. The repair changes grouping; it requires no new vocabulary or new domain Method.
 
-If the original work instead permits C independently, the second expression is appropriate. The source work determines that choice.
+Use the second grouping when A followed by B and C alone are the complete alternatives. If A followed by C must also remain possible, include that path too.
 
 #### A.6.3.RT.OE:5.3 - Coordinate a phrase with a recurring hand cycle
 

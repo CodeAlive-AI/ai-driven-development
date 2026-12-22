@@ -138,7 +138,7 @@ If a change is wanted, select the relation by its expected contribution and the 
 
 #### MDPE.22:3.3 - Compare existing arrangements or develop alternatives
 
-For a choice, compare feasible ways to meet the need, including existing provision. Develop another alternative if it could improve the choice. For a dance practised only in class, options could include the following.
+For a choice, compare feasible ways to meet the need, including existing provision. Follow a participant through the proposed change. What else could still prevent the performance? Combine changes when neither works alone. For a dance practised only in class, options could include the following.
 
 - add a recurring social practice with suitable music and varied partners;
 - change the teaching Method so class Work includes partner response and uncued use;
@@ -232,17 +232,17 @@ The host and DJ carry out the authorized event change. The advertised block runs
 
 The organizers can report that the event provided the intended opportunity and that the learner pairs observed in the uncued restart did not meet the
 performance criterion. If the learners had danced only with experienced partners, their work together as learner pairs would still be untested. The teacher and experienced partners supplied extra help. The project did not test the causal
-contribution of the event. Here the project can reserve the teacher and partners for one more protected trial. It chooses that trial because successful uncued partner response with the revised teaching and rotation would support keeping that combination. It adds uncued partner recovery to the
-teaching method and introduces a guided partner rotation. If learner pairs still cannot perform representative work, the
-project will stop treating event availability as a sufficient remedy. It may investigate the capability or teaching method if the remaining question warrants that work.
+contribution of the event. Providing the opportunity alone did not suffice for those pairs. The project can reserve the teacher and partners for one more protected trial. It chooses that trial because successful uncued partner response with the revised teaching and rotation would support keeping that combination. It adds uncued partner recovery to the
+teaching method and introduces guided rotation. Allow time for an uncued restart before anyone helps. If that combination still fails, the
+project can investigate the missing capability or revise the teaching method.
 
 Consider the same failed result with no teacher and partner time left for a trial that could change the immediate choice. The project can stop treating provision of another event as a sufficient remedy. The documented opportunity, receiving failure and extra help already justify that conclusion. If a later question depends on distinguishing a skill gap from a problem in the teaching method and a useful comparison becomes feasible, the project may then choose it.
 
 #### MDPE.22:4.2 - Algorave needs more than live-coding software
 
-A local group installs live-coding tools and publishes an open invitation. Few musicians perform. The organizers identify four possible barriers to staging live-coded sets. The venue offers no suitable sound check, newcomers have trouble finding out how to perform, curators favour polished prerecorded sets, and audiences have difficulty seeing how a code change affects the sound. If the choice of remedy depends on which barrier affected participation, compare the experience of musicians who performed with that of prospective performers who declined. The guidance gives the group changes it can try.
+A local group installs live-coding tools and publishes an open invitation. Few musicians perform. The organizers identify four possible barriers to staging live-coded sets. The venue offers no suitable sound check, newcomers have trouble finding out how to perform, curators favour polished prerecorded sets, and audiences have difficulty seeing how a code change affects the sound. If the choice of remedy depends on which barrier affected participation, compare musicians who played, declined, could find no way in or sought a place but were never booked. Which change could have enabled them to play?
 
-The group uses the maintained Algorave guidance and local event-production Methods to compare changes in onboarding, technical rehearsal, projection, curation, and recurring scheduling. It selects a bounded arrangement: a technical rehearsal, visible code, short first sets, a curator able to return performance-relevant feedback, and a second event date announced before the first.
+The group uses the maintained Algorave guidance and local event-production Methods to compare changes in onboarding, technical rehearsal, projection, curation, and recurring scheduling. Trace a newcomer’s application to the curator’s decision and make entry and feedback accessible. The group selects a technical rehearsal, visible code, short first sets, a curator able to return performance-relevant feedback, and a second event date announced before the first.
 
 Establish which rehearsal, curation, visible-code, event and repeat opportunities were provided. Check separately what new performers did and whether audience members could distinguish live generation from playback. For a causal claim about the arrangement, compare the evidence for other explanations. For a claim of cultural continuation, look for evidence of recurring practice in the specified population and period. For a claim that the practice spread to new participants, establish their uptake.
 
@@ -258,7 +258,7 @@ If social use and platform visibility move in opposite directions, use `MDPE.14`
 
 A human–robot Balboa performance has succeeded once. Repetition depends on a maintained robot configuration, floor conditions, calibration, a safety operator, two capable human dancers, suitable music, rehearsal time, and festival permission.
 
-Engineering and maintenance work establish the robot configuration and the conditions for keeping it usable. The dancers’ and operator’s capabilities, their permitted assistance, event arrangements and safety provisions have their own grounds. In this case the missing relation is recurring rehearsal access. Identify which recurring rehearsal access could be secured, on what terms and by whom. Use the relevant observations and commitments to assess feasibility and report the remaining constraint if access is insufficient. To establish that rehearsal access was provided, examine the relevant booking or service record. To establish that the configured performers rehearsed, examine evidence of their work. Arrange development or another trial if the identified need warrants it.
+Engineering and maintenance work establish the robot configuration and the conditions for keeping it usable. The dancers’ and operator’s capabilities, their permitted assistance, event arrangements and safety provisions have their own grounds. In this case the missing relation is recurring rehearsal access. Identify which recurring rehearsal access could be secured, on what terms and by whom. Use the relevant observations and commitments to assess feasibility and report the remaining constraint if access is insufficient. Check whether the room and equipment were actually available to these performers at the booked time. To establish that the configured performers rehearsed, examine evidence of their work. Arrange development or another trial if the identified need warrants it.
 
 #### MDPE.22:4.5 - Archive support: recover a teaching decision, not only a moving figure
 

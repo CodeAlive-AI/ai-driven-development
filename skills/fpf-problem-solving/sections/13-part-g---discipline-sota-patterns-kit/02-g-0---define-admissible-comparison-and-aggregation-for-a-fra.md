@@ -43,7 +43,7 @@ Without a single, frame-level legality standard:
 
 * the **ComparatorSet** (explicit, finite, typed) permitted in this frame,
 * the **ScaleComplianceProfile** (SCP) that constrains lawful operations per characteristic,
-* **MinimalEvidence** requirements per characteristic (lanes, carriers, any applicable freshness windows or crossing conditions, and failure behavior),
+* **MinimalEvidence** requirements per characteristic and across the inputs to a comparator (lanes, carriers, any applicable freshness windows or crossing conditions, and failure behavior),
 * the frame’s **penalty and trust folding wiring** (by explicit policy ids and edition pins),
 * **AcceptanceStubs** as design-time templates (thresholds remain governed by CAL, not by CG‑Spec),
 * optional method-family hooks (e.g., illumination/QD or explore↔exploit guards) *as wiring only*, with semantics governed by the corresponding patterns.
@@ -78,6 +78,8 @@ Profiles/sets + explicit deltas; `Nil‑elision` applies.
 * `RSCRTriggerSetIds := {GCoreTriggerSetId.CGSpecGate}`
 * `RSCRTriggerKindIds :=` *(delta over TriggerSets)*
   * `RSCRTriggerKindId.EvidenceSurfaceEdit`
+  * `RSCRTriggerKindId.PenaltyPolicyEdit`
+  * `RSCRTriggerKindId.TelemetryDelta`
   * `RSCRTriggerKindId.TokenizationOrNameChange`
   * `RSCRTriggerKindId.DefaultGoverningDefinitionChange`
 * `TriggerAliasMapRef := ∅`
@@ -89,7 +91,7 @@ Profiles/sets + explicit deltas; `Nil‑elision` applies.
 * be **published to UTS** as a notation-independent object,
 * reference CHR characteristics by id (measurement semantics remain governed by CHR packs),
 * constrain what comparisons and aggregations are lawful in this frame via explicit comparator specs and SCP bindings,
-* declare minimal evidence gates per characteristic, including explicit failure behavior wiring,
+* declare minimal evidence gates per characteristic and joint requirements in the comparator, including explicit failure behavior wiring,
 * cite `CN‑Spec` for normalization/comparability policies (no duplication and no shadow specs),
 * publish edition pins and policy ids so downstream selection, parity, shipping, and refresh can be reproducible and RSCR-aware.
 
@@ -154,7 +156,7 @@ CG‑Spec :=
 
 **Local typing notes (normative, non-exhaustive).**
 
-* `ComparatorSpec` MUST be typed against SCP/CHR constraints. The frame author records the comparators permitted by the governing arrangement. If it leaves a choice open, the party entrusted with that choice can select a comparator. An author commissioned to propose one can return a recommendation for adoption. Examples include dominance where lawful, lexicographic comparison over typed traits, a medoid or median for ordinal data where lawful, and explicit weighted sums only when legality is proven and units are aligned.
+* `ComparatorSpec` MUST be typed against SCP/CHR constraints. The frame author records the comparators permitted by the governing arrangement. If it leaves a choice open, the party entrusted with that choice can select a comparator. An author commissioned to propose one can return a recommendation for adoption. Examples include dominance where lawful, lexicographic comparison over typed traits, an admissible median for ordinal data, a medoid given justified dissimilarities and a rule for combining them, and explicit weighted sums only when legality is proven and units are aligned.
 * `MinimalEvidenceEntry` MUST declare: lane requirements, evidence carriers, freshness window (if any), and explicit failure behavior wiring. The semantics of `{pass|degrade|abstain}` and `degrade(mode=…)` are delegated to `G.Core`.
 
 #### G.0:4.4 - Interfaces (normative)
@@ -194,19 +196,19 @@ Begin with the receiving question and the available material: the task or decisi
 3. **Choose the comparisons the question needs.** For each proposed comparison, state what relation between results would change the receiving decision. Match that relation to the characteristics’ lawful operations: equality of categories, an order where justified, or a numerical operation whose scale, units and assumptions permit it. Retain separate coordinates when trade-offs have not been resolved. A weighted total requires a justified aggregation and the receiving preference basis. G.0 then enumerates this finite set of comparators and its legality conditions.
 
    Choose what will count once for that decision. A comparison of two procedures on the same jobs and a comparison of the total workloads those procedures would generate answer different questions if either procedure changes which jobs arise. For results from several sources, establish which observations concern the same unit, population and period. Count shared cases as the chosen unit requires. Where matching is incomplete, a bound on the overlap may already settle a threshold. Preserve separate results when the requested comparison still depends on the unknown matches.
-4. **Obtain the evidence minima from the claim.** Follow each required characteristic and comparator back to what would establish its inputs and applicability: for example, a traceable observation under the relevant operating conditions, an exact proof for a formal claim, or a justified transfer from a different population. Reuse the applicable domain qualification, measurement or acceptance method. Specify the carriers, conditions and checks it requires, and the consequence when they are missing or fail. G.2 can recover missing source support; G.4 carries the acceptance policy. A currentness window is needed when the claim’s use depends on it; a numerical support fold needs its actual model under B.3/C.2.2.
+4. **Obtain the evidence minima from the claim.** Follow each required characteristic and comparator back to what would establish its inputs and applicability: for example, a traceable observation under the relevant operating conditions, an exact proof for a formal claim, or a justified transfer from a different population. Reuse the applicable domain qualification, measurement or acceptance method. If observations must come from one run or cover the same population, bind that joint condition to the comparator. Specify the carriers, conditions and checks it requires, and the consequence when they are missing or fail. G.2 can recover missing source support; G.4 carries the acceptance policy. A currentness window is needed when the claim’s use depends on it; a numerical support fold needs its actual model under B.3/C.2.2.
 5. **Return the supported frame and its limit.** The available material may establish all required criteria, disqualify an operation, or leave a particular criterion, authority, measurement procedure or transfer premise unresolved. Keep those outcomes separate. Identify the source, responsible authority, observation or method construction that could settle an unresolved premise, and which comparison must wait for it. A descriptive comparison can remain useful when a required acceptance judgement is unavailable; it must retain that receiving-use limit.
 
 **Worked construction.** A team must compare compression methods for a specified archive batch on one host. The available request says “choose a method that fits the backup operation”; the maintenance allocation gives a 15-minute window and a 2 GiB memory allowance, while the archive requirement demands lossless recovery. The batch inventory and host configuration establish the scope. Working backward exposes three required properties: recovery identity, elapsed time and peak memory. Recovery identity is tested by comparing the recovered contents with the original batch; time and memory use the stated measurement procedures and units. The requirements supply the pass limits. Among passing alternatives, an additional request to reduce storage permits comparison by compressed size; without a preference for trading time against size, the frame retains those coordinates separately.
 
 A report that tested recovery on the same batch supplies that observation; a report giving a 12-minute mean on a different host needs a justified transfer or a measurement on the receiving host. That mean does not establish a guarantee of fitting the allocated window. If the receiving requirement is a guaranteed upper bound, the chosen qualification method must supply that bound; otherwise fit remains unestablished. If the allocation is absent, the team can compare observed times and memory but must obtain the applicable allocation before claiming acceptance. If the receiving question changes to archival space efficiency with no execution-window requirement, the performance observations remain usable while the 15-minute gate no longer governs that comparison.
 
-If the same backup requires two nine-minute jobs to finish in fifteen minutes, they must overlap for at least three minutes. Each job peaks at 1.2 GiB. Their peak sum of 2.4 GiB alone leaves fit under the 2 GiB limit open. If each needs 1.2 GiB throughout its run, the necessary overlap cannot fit. If both can use 0.6 GiB during the same three-minute overlap and each fits alone for its remaining six minutes, that schedule fits. This establishes a feasible schedule. A guarantee under other permitted schedules needs grounds covering them.
+If the same backup requires two nine-minute jobs to finish in fifteen minutes, they must overlap for at least three minutes. Each job peaks at 1.2 GiB of private memory. The demands add. Their peak sum of 2.4 GiB alone leaves fit under the 2 GiB limit open. If each needs 1.2 GiB throughout its run, the necessary overlap cannot fit. Try starts at minutes 0 and 6. If both can use 0.6 GiB during minutes 6 to 9, run alone otherwise and still finish in nine minutes each, this schedule fits. A guarantee under other permitted schedules needs grounds covering them.
 
 ##### G.0:4.5.2 - Bind and publish the established basis
 
 1. **Charter the frame.** Declare `Context`, `Scope`, `entityOfConcern`, boundary examples/non-examples and `ReferenceMap` from the receiving question and established conditions. For an earlier kit use G.Core:4.2.3 to recover the subject. A test stand can supply data about a component on it or the method used to inspect that component.
-2. **Bind ComparatorSet, SCP and characteristics.** Enumerate the permitted comparator forms obtained above. Bind each to the CHR characteristics it uses and their scale, unit, polarity and other legality conditions. Identify each guard bound to a comparator by its reference or pin. Cite existing characteristic ids or publish new ones under UTS discipline.
+2. **Bind ComparatorSet, SCP and characteristics.** Enumerate the permitted comparator forms obtained above. Bind each to the CHR characteristics it uses and their scale, unit, polarity and other legality conditions. Include required links between observations. Identify each guard bound to a comparator by its reference or pin. Cite existing characteristic ids or publish new ones under UTS discipline.
 3. **Declare MinimalEvidence.** For each characteristic, bind the required lanes/carriers, any applicable freshness window or crossing allowance, and explicit failure behavior (tri-state semantics delegated to `G.Core`). Keep unresolved prerequisites visible with the operations they prevent.
 4. **Pin the support-composition basis.** Cite `DefaultId.GammaFoldForR_eff` for the model-qualified rule. When using a numerical fold or loss, pin its receiving model, compatible inputs, dependency assumptions and references that justify it; monotonicity and boundedness alone are insufficient. When no common aggregate is justified, the referenced rule retains separate support and a bounded synthesis. Publish any actually used Φ/CL policy ids; keep acceptance thresholds in G.4.
 5. **Publish and register regression tests.** Publish `CG‑Spec@UTS` with edition-pinned segments; register RSCR tests for the frame’s legality surfaces and evidence minima. Preserve public-id continuity and deprecation notes. State the refresh triggers and any cadence justified by the frame’s use; emit canonical trigger ids when their conditions obtain.
@@ -241,7 +243,7 @@ All blocks below are `GPatternExtension` modules (PatternScopeId; not new Patter
 
   * `BridgeCardId/BridgeId` (when the use relies on the corresponding semantic bridge)
   * `CL` / `CL^k` and `Φ`/`Φ_plane` policy ids (when the corresponding calibration or loss model is used)
-* **RSCRTriggerKindIds:** `{RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.ReferencePlaneEdit}`
+* **RSCRTriggerKindIds:** `{RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.ReferencePlaneEdit}`
 * **Notes (wiring-only):** Crossing semantics and penalty routing are delegated to `G.Core`; this module only lists the required pins used by `CG‑Spec` entries.
 
 **GPatternExtension: SoTAPaletteInputs**
@@ -270,7 +272,7 @@ All blocks below are `GPatternExtension` modules (PatternScopeId; not new Patter
 
   * `DescriptorMapRef.edition?`, `DistanceDefRef.edition?`, `InsertionPolicyRef?`
   * `FailureBehaviorPolicyId` / SoS‑LOG branch policy id when `degrade(mode=…)` is used
-* **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
+* **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
 * **Notes (wiring-only):** `CG‑Spec` may declare QD/exploration hooks. The referenced method patterns define their semantics.
 
 ### G.0:5 - Archetypal Grounding — Tell–Show–Show; System / Episteme
@@ -281,7 +283,7 @@ Two laboratories each test a candidate electric drive on the same specified duty
 
 The team averages an ordinal safety rating, mixes units (“kWh” vs “MJ”), and silently treats missing lanes as zeros. Cross-lab reuse also leaves any differences in measurement meaning and their effects unexplained.
 
-Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
+Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. Pair work with input from the same drive and cycle or justify the substitution. With uncertain pairing use bounds covering all supported pairings. Leave a ranking open if it depends on the pairing. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
 
 A conformant `CG‑Spec`:
 
@@ -322,7 +324,7 @@ A conformant `CG‑Spec`:
 | CC‑G0‑02 | `CNSpecRef.edition` is present and identifies the edition of the external governance card cited by `CNSpecRef` (no local redefinition of CN semantics). *(Delegation target: `CC‑GCORE‑CN‑CG‑1`.)* |
 | CC‑G0‑03 | `ComparatorSet` is explicit and finite; each comparator is typed and bound to `SCP` and referenced CHR characteristics; **anything not enumerated MUST be treated as illegal/abstain by default** (no implicit comparator defaults). |
 | CC‑G0‑04 | `SCP` declares, per characteristic, the lawful operation regime needed for each referenced comparator (scale/unit/polarity constraints and any required proofs/refs). |
-| CC‑G0‑05 | `MinimalEvidence` is declared per characteristic and includes explicit lane/carrier requirements, freshness window references (if any), and explicit failure behavior wiring (tri-state semantics delegated). If freshness windows are used, a stable reference making the applicable window recoverable (e.g., a `PathSliceId` with its declared time window) MUST be pinned for audit. |
+| CC‑G0‑05 | `MinimalEvidence` is declared per characteristic and includes explicit lane/carrier requirements, freshness window references (if any), and explicit failure behavior wiring (tri-state semantics delegated). The comparator specifies and tests any joint requirements. If freshness windows are used, a stable reference making the applicable window recoverable (e.g., a `PathSliceId` with its declared time window) MUST be pinned for audit. |
 | CC‑G0‑06 | The edition-addressable Γ-fold segment **MUST** cite `DefaultId.GammaFoldForR_eff` at `G.5 CC‑G5.4`. Pin any numerical model/policy actually used, with its receiving quantity, input meanings and scales, dependencies, operation and proof/justification refs as required by that governing rule and B.3/C.2.2. With no justified numerical fold, retain the separate support permitted by the governing rule; the segment is not a demand for a score. |
 | CC‑G0‑07 | If crossing penalties are used, all policy ids used by the selected model are explicit and auditable (exposed as pins/refs, including applicable `CL‑Routing` and `Φ` entries) **and are required pins for downstream SCR publication on penalised claims** (see `G.6`). |
 | CC‑G0‑08 | `AcceptanceStubs` in `CG‑Spec` are templates only; any context-local thresholds/acceptance policies are governed by CAL acceptance artefacts (G.4) and are cited, not duplicated. |

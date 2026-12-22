@@ -94,7 +94,7 @@ A practitioner wants to use two available operations, `f: X -> Y` and `g: X -> Z
 
 In a cartesian account, a copying operation `Delta_X: X -> X x X` supplies the pair of inputs. First copy, then apply the two operations: `(f x g) after Delta_X` sends `x` to `(f(x), g(x))`. The input of the parallel operation is supplied.
 
-Compare a resource-sensitive account generated only by `f`, `g`, identities, serial composition, tensoring and exchange of factors. Tensoring `f` with `g` takes `X tensor X` to `Y tensor Z`: it requires two inputs. Each given generator preserves the number of atomic factors, and serial composition, tensoring and exchange preserve that property. These rules therefore cannot construct `X -> Y tensor Z`. Supplying another input or adding an admissible copying operation changes what can be built. This is a result about the stated generated account.
+Compare a resource-sensitive account generated only by `f`, `g`, identities, serial composition, tensoring and exchange of factors. Tensoring `f` with `g` takes `X tensor X` to `Y tensor Z`: it requires two inputs. Each given generator preserves the number of atomic factors, and serial composition, tensoring and exchange preserve that property. These rules therefore cannot construct `X -> Y tensor Z`. Supplying another input changes the starting problem. Adding a permitted copying operation would suffice on the original input. This is a result about the stated generated account.
 
 **Keep the one input and change what we copy.** Now we are allowed to change the operations, provided we obtain both answers for each input x. We may consume x once to obtain a reusable reading r(x). The two later operations receive only that reading. What must the reading tell us?
 
@@ -158,7 +158,7 @@ Familiar terminology can make a supplied interpretation look independently recov
 
 | Observed difficulty in the method's cases | Repair |
 | --- | --- |
-| Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in :5.1, copying is the decisive additional operation. |
+| Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in the cartesian case in §5.1, copying X supplies both inputs. |
 | Evaluate a familiar-looking expression before filling its arguments. | Construct the path, derivative and substitution required by the operation, as in :5.2. |
 | Improve a computation whose formulation omits the receiving condition. | Recover that condition. The undriven model rules out the requested trip from rest to rest. A design for making the trip must account for how the motion changes. |
 | Discard an infeasible optimizer together with its valid bound. | Interpret each result separately; :5.3 retains the exclusion of value 7. |
@@ -188,7 +188,7 @@ The selected contribution is operation recovery. Its source's requirement of aut
 
 **What does a theory's formal structure contribute to an application?** Adopt [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3)'s constructive comparison of cartesian and monoidal operations. A familiar “parallel composition” description can leave input duplication unresolved. Section :5.1 obtains the required operation or the obstruction under stated rules, then asks whether the receiving practice can supply it. This pays the cost of recovering only the consequential structure. The broader cross-disciplinary correspondences in that paper do not establish the physical copying operation in our case.
 
-The common method is a synthesis of these contributions. Reconsider how to construct the application when a better approach requires less reconstruction, when a recurring failure requires another connecting operation, or when changed tools alter the contribution the receiver must understand.
+Recover what the theory permits or rules out. Establish which operations the receiving practice can supply and what follows there. Reconsider how to construct the application when a better approach requires less reconstruction, when a recurring failure requires another connecting operation, or when changed tools alter the contribution the receiver must understand.
 
 ### B.5.TU:12 - Relations
 

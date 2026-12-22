@@ -122,7 +122,7 @@ Three separate budget approvals would not make ninety fit within eighty. Removin
 
 The smaller configuration preserves current service and the reserve. Its eight-day trial envelope must include a complete bounded preparation and, only when separately permitted, initial use and interpretation. The platform subset and targeted learning must be sufficient for that actual service scope. If they are not, seventy-eight is merely the cost of an inadequate fragment.
 
-Two of the six platform days preserve device-compatible interfaces and maintenance instructions. Only four remain for the service-specific subset. Retaining the device fallback therefore postpones a two-day service-diagnostic enhancement. These two fallback days are already inside the seventy-eight; they are not the two unallocated days. The fallback remains available through the first staged decision under the case's supplied conditions. Keeping it longer requires its own assessment.
+Only six days of qualified platform work are available in the window. Two preserve device-compatible interfaces and maintenance instructions. Only four remain for the service-specific subset. Retaining the device fallback therefore postpones a two-day service-diagnostic enhancement. These two fallback days are already inside the seventy-eight; they are not the two unallocated days. The fallback remains available through the first staged decision under the case's supplied conditions. Keeping it longer requires its own assessment.
 
 The two unallocated days remain outside the incident reserve. To establish whether a dependent allocation fits, also check demand for the relevant skills on its critical days. If a collision remains, the capacity owner must address it before making that allocation.
 

@@ -216,8 +216,8 @@ Qualifiers of the source-to-outcome relation are declared with the substrate and
 Use them when the current interpretive view genuinely needs them:
 
 - `OutcomeMapRef` when the current reading must show how one declared source or set result bears on one outcome-side declared space/ref;
-- `SpaceMetricRef` when neighborhood, spread, reachability, or crowding claims are load-bearing in the current reading;
-- `TransitionRelationRef` when the current reading depends on explicit transition or cross-scale state-change qualifier;
+- `SpaceMetricRef` for neighbourhood, spread, crowding or transition claims that depend on a metric,
+- `TransitionRelationRef` for reachability through permitted transitions or an explicit cross-scale state-change qualifier,
 - `BridgeDistortionNote` when the reader must keep one declared loss or distortion visible near the current reading.
 
 When a different mapping is useful, qualify the alternative substrate and its intended use. When evidence changes the applicability of the current mapping, reassess the conclusions that depend on it. Apply A.19.SOURCE-SET-SPACE-SUBSTRATE:4.8 for changes to the shared declaration. A loss introduced only by the displayed view can be stated there.
@@ -268,7 +268,7 @@ One QD archive has a declared substrate. A reader asks which members of this arc
 
 In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable.
 
-This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). Try a permitted edit on p and follow its result into the candidate set. To exclude a target, find a condition the available edits preserve that the target violates. Absence from a sample of edits leaves the question open.
+This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). A permitted edit producing the target establishes one-step reachability. To exclude it in one step, bound or characterise all direct successors. To exclude a target even after several steps, find a condition that holds at p, survives every permitted edit and fails at the target. Absence from a sample of edits leaves the question open.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.2 - Episteme
 

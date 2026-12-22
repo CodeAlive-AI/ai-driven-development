@@ -33,7 +33,7 @@ A System exercising delegated autonomy must stay within declared safety, risk, r
 
 * **Gov.** Bias toward enforceable oversight (hard gates, SoD, canonical override SpeechActs). Autonomous exploration is allowed only within a stated budget and time window.
 * **Arch.** Bias toward gate‑and‑ledger structure (Green‑Gate + Work‑anchored `AutonomyLedger`). Mitigation: `telemetrySpecRef` can scope what is emitted when full deltas are unnecessary.
-* **Onto/Epist.** Bias toward typed, testable constraints (MM‑CHR tokens, explicit admissibility checks). Mitigation: the budget fields marked `?` are optional, so low‑risk contexts can start with a minimal budget and tighten its limits over time.
+* **Onto/Epist.** A low-risk use may omit optional fields. Keep enforceable limits on the autonomy actually granted.
 * **Prag.** Bias toward measurable quotas may under‑express “soft” autonomy goals. Mitigation: pair `decision_tokens` with `risk_bands` to capture non‑counting limits.
 * **Did.** Bias toward explicit mechanics increases authoring surface area. Mitigation: provide a default `AutonomyBudgetDecl` template and minimal harness cases in **F.15**.
 
@@ -111,13 +111,13 @@ A Method step requiring autonomy **MUST** name the required local kind and `requ
 * the authority for entry and the independent authority for each applicable override. A standing rule can permit a qualifying entry. Where a new assent is required, establish it from the authorized holder or combination of holders. Resolve the distinct assignments and every relevant prospective incompatibility under the governing terms;
 * applicable ClaimScope, qualification/accounting windows, remaining budget and every required guard.
 
-For an action drawing on a shared limit, establish what is still available to commit in that accounting window. Include consumption already recorded and outstanding permissions or other commitments that could draw on the same allowance together. Apply the policy's units and overlap rule. Enforceably exclusive alternatives may share a reservation. One performance that genuinely fulfils two obligations incurs its actual charge once.
+For a shared limit, count consumption and outstanding commitments that can draw on the allowance together, using the policy’s window, units and overlap rule. Enforceably exclusive alternatives may share a reservation. Count the actual consumption of each resource once, even when one performance meets two obligations. Secure the action’s share against competing uses as part of granting unconditional permission. Otherwise require an enforceable final check that secures it before use.
 
 A known prohibited allocation blocks the action before performance. Keep every required check present with its source outcome, including missing information, `unknown` or `notRun`, then apply the mapping in the applicable A.21 profile. A required missing or unrun result may map only to `degrade` or `block` under an explicit rule; an unknown result retains its uncertainty and the policy-qualified consequence. Any accepted uncertainty must name its subject, tolerance, permitted bounded action, consequence and recheck/expiry condition.
 
-Reserve `abstain` for a gate that makes no decision and states the remaining decision route. Aggregate only after these mappings are known; a pass permits only the bounded action under the checked conditions.
+Reserve `abstain` for a gate that makes no decision and identify any remaining route. A mapped `block` from a participating check settles the aggregate value. Keep the other required checks, their status and restrictions. A pass covers only the checked conditions.
 
-When one token remains and two distinct proposed actions would each consume it, the gate may grant one unconditional permission and reserve that token. It can also serialize commitments or make each permission explicitly conditional on an enforceable final check that secures the token before use. A later check can settle which conditional action may start. Two unconditional promises already made still have to be honoured or renegotiated. Where the policy permits a quantified risk, compare its supported probability or bound with the stated tolerance. A hard cap still governs every permitted joint use.
+With one token left and two actions each needing it, two separate checks can both see a free token. Serialize commitments or grant conditional permissions under the rule above. A later check cannot discharge conflicting promises. Keep the hard cap and seek another authorized way to meet them or renegotiate. For a risk allowance establish that the risk meets the policy ceiling. An upper bound within it suffices.
 
 Resubmitting the same action changes no action identity. Rescheduling reopens window-sensitive permission even when the action-continuation rule preserves a continuing action. Work is admitted separately from actual performance history under A.15.1.
 
@@ -155,11 +155,11 @@ Every budget **MUST** reference an `overrideProtocolRef` that defines the availa
 
 Narrowing this authorization can change who may do part of a service while the commission for the service still stands. For a request about the budget, the new limit can complete the answer. If a recipient also needs the service, establish which authorized performer or arrangement can supply the rest, or take the unresolved commitment to the holder or joint body empowered to revise it.
 
-The declaration names the A.2.7 incompatibility species and its predicate. Before a proposed pause, resume, narrowing or escalation, identify that bounded override action, its independent authority and every holder and assignment required to exercise it. The target navigation Work may already exist; the proposed override is not yet override Work.
+The declaration names the A.2.7 incompatibility species and its predicate. Before a proposed pause, resume, narrowing or escalation, identify that bounded override action, its independent authority and every holder and assignment required to exercise it. The target Work may already exist; the proposed override is not yet override Work.
 
 Apply the actual-Work species when its condition concerns the existing target Work, or the separately declared prospective species when the policy concerns allocation to the proposed override action. Resolve the actual assignments, holders, subject identity, windows and applicability for every pair the rule covers. Reject a prohibited allocation. Different labels or assignment IDs alone do not establish separation.
 
-Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. The proposal and its pass result remain distinct from that performed SpeechAct Work.
+Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. Establish when the override takes effect and which permissions and ongoing steps it covers. Check the effect by the required time. Did the affected steps stop on Pause, did Resume enable only permitted steps, did Narrow enforce the new limit or did Escalate transfer the decision? The order alone leaves its effect open.
 
 **E.16-S5 (Depletion behavior).**
 When a budget depletes — no tokens remain, an envelope is exceeded, or a cap is breached:
@@ -186,7 +186,7 @@ A UTS row that carries an autonomy claim about Work described through a local sy
 
 **E.16‑S7 (Scale & selection — optional lens).**
 When autonomy interacts with open‑ended search (C.18 and C.19), **budget consumption** and **guard violations** are **selection lenses** in Part G (G.5/G.9). Applying a **Scale‑Lens / Bitter‑Lesson** preference is **OPTIONAL**. Authors **MAY** declare a **ScaleLensPolicy** for the autonomy claim; when declared, it **MUST** state:
-* **Trigger criteria** — evidence that expected utility‑of‑scale is monotonic/non‑saturating on held‑out tasks, and a threshold at which scaling beats structured heuristics.
+* **Trigger criteria** — evidence of continued expected gain over a stated range on held-out tasks under comparable conditions and cost limits. Identify where scaling beats the structured alternatives within that range.
 * **Budget fit** — compute/latency/cost targets **within** the declared `AutonomyBudgetDecl` (Γ_time, resource_caps).
 * **Safety invariants** — scaling must not weaken guards or SoD. No policy may bypass E.16 gates.
 * **Fallback** — a degrade‑gracefully plan if scaling fails to clear the trigger criteria within budget.
@@ -215,7 +215,7 @@ The illustrative `ReleaseEntryProfile-E1` requires allocation, authority, budget
 | Two distinct assignment IDs have the same System holder for this action and overlapping windows | The prospective predicate finds the prohibited allocation; the profile maps it to `block` before any release performance. Passing authority or budget cannot override it. |
 | The overlap result is `unknown`, while authority and budget pass | `ReleaseEntryProfile-E1` maps unknown allocation to `block`; the aggregate of block, pass and pass is block. Hold promotion and establish the missing overlap facts. |
 | The required allocation check has no result or was not run | Keep the missing/`notRun` check in the required set. This profile maps it to `block`; run or recover the check before reevaluating. |
-| Different permitted holders, current independent authority, budget and all other required guards pass | A.21 permits the bounded promotion. No release Work is yet claimed. |
+| Different permitted holders, current independent authority, budget and all other required guards pass | The applicable rule authorizes bounded promotion on this A.21 outcome with the other conditions met. No release Work is yet claimed. |
 | The rejected release is resubmitted under a new request ID | The same-action rule preserves the subject, so the allocation check is not bypassed. |
 | The window changes to 15:00–15:15 | The explicit continuation rule may retain the continuing release action when artifact, target and operation are unchanged and rescheduling is linked. Permission for 14:00–14:15 does not extend; evaluate the new window and allocation. |
 | The permitted promotion is performed | A.15.1 identifies actual Work from its performance grounds. The ledger records that Work and policy-defined budget delta; a separate match under the action identity rule connects it to the applicable prior permission. |
@@ -227,16 +227,16 @@ The declaration's `decision_tokens=3/day` and `error-budget burn <= 2%/day` rema
 | ID            | Requirement |
 | ------------- | ----------- |
 | **E.16-CC-1** | Each autonomy claim cites a named/versioned budget with claim, consumer kind, situation, policy, scope/window, limits, override rule and exact A.2.7 species. Prospective budgets may omit actions/assignments; action-bound permission establishes who can admit the action and who can exercise each independent override under the governing terms. It resolves every required holder and allocation; enactment-bound adds independently admitted Work. |
-| **E.16-CC-2** | Green-Gate resolves the prospective action and its continuation, actual holders, assignments, required state, entry and override authority, scope, window, all applicable separation checks and guards. For a shared limit, check the proposed commitment together with outstanding commitments that can draw on it under the policy. Recheck permission-relevant window changes. A new request identifier can still name the same action. |
+| **E.16-CC-2** | Green-Gate resolves the prospective action and its continuation, actual holders, assignments, required state, entry and override authority, scope, window, all applicable separation checks and guards. For a shared limit, secure the action’s share against competing commitments at grant or make permission conditional on an enforceable final check under S2. Recheck permission-relevant window changes. A new request identifier can still name the same action. |
 | **E.16-CC-3** | Work admitted under autonomy **MUST** have an `AutonomyLedgerEntry` identifying the Work, the actual performer and assignment or required contributions to joint Work, budget edition, actual deltas and guard check-application results. Reconcile any reservation with the charge for that Work so the same consumption is counted once. |
-| **E.16-CC-4** | A proposed override must meet its own authority rule, including any required joint exercise, and pass all applicable A.2.7 separation checks before performance. An existing target Work is distinct from that proposal. Only a performed, A.15.1-admitted override is recorded as overrideWork with the applicable delta and policy-supported match to prior permission. |
+| **E.16-CC-4** | A proposed override must meet its own authority rule, including any required joint exercise, and pass all applicable A.2.7 separation checks before performance. An existing target Work is distinct from that proposal. Only a performed, A.15.1-admitted override is recorded as overrideWork with the applicable delta and policy-supported match to prior permission. Check its effect on outstanding permissions and affected steps. |
 | **E.16-CC-5** | Depletion **MUST** block ordinary autonomy-gated continuation until `ResumeAutonomy` passes the actual-assignment separation-of-duties check, independent authority check, and ordinary guards. A policy-permitted exception requires its exact bounded-action condition, current authority and remaining guards under S2; it does not resume other actions. |
-| **E.16-CC-6** | A UTS autonomy row carries the budget edition/state, guard policy, override protocol, scope/window, action/allocation refs when action-bound and actual Work refs when enactment-bound. |
+| **E.16-CC-6** | Include the UTS references required by S6 for the binding state, including the applicable edition pins. |
 | **E.16-CC-7** | When bounded specialization scouting is in scope, scout budget, probe budget, and commit checkpoint **MUST** stay explicit, and a successful probe **SHALL NOT** count as automatic committed rollout. |
 
 ### E.16:7 - Consequences
 
-* **Testability.** Budget use is checkable against declared tokens and envelopes. Work-anchored ledger entries support audit. **PauseAutonomy** stops autonomy-gated steps.
+* **Testability.** Budget use is checkable against declared tokens and envelopes. Work-anchored ledger entries support audit. Check that **PauseAutonomy** actually stops the steps it governs.
 * **Comparability.** UTS publishes the autonomy metadata used for fair selection and parity.
 * **Safety.** Required guards remain binding; depletion stops ordinary continuation, with only independently permitted, action-specific exceptions.
 
@@ -280,11 +280,11 @@ Use the steps for the result commissioned. A prospective declaration can be comp
 
 1. **Declare or recover the boundary:** name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
 2. **Identify the proposed action:** keep an unscheduled budget prospective; use action-bound for a scheduled action, its work-entry claim, real assignments/holders and independent authority. Apply the declared action identity and continuation rule.
-3. **Gate permission to start.** Check the bounded action against the prospective allocation, guards and budget still available after overlapping commitments. Recheck permission-relevant changes and state any condition that must still hold before use.
+3. **Gate permission.** Check the proposed allocation for incompatible roles, authority for the action, guards and available budget. Secure its share against competing claims at grant or make permission conditional on securing it before use. Recheck material changes.
 4. **Record actual Work:** after independent A.15.1 admission, emit the Work-anchored ledger entry, attribution and actual delta; relate it to prior permission through the policy-supported action match.
-5. **Check override separately:** distinguish the existing target Work from the proposed override; apply the selected actual-Work or prospective-action species to the real assignments and applicable window, and independently test authority before performance.
-6. **Publish what users need:** expose the budget edition, binding state, policy, override protocol, scope, and window in the UTS row.
+5. **Check overrides.** Establish authority and separation under the applicable species before acting. Check what changes for outstanding permissions and ongoing steps.
+6. **Publish for the binding state.** Include the required S6 references, scope and window in the UTS row.
 
-Telemetry and selection lenses are optional.
+Telemetry is optional. S3 accounting still applies. In S7 selection use consumption and guard violations. The Scale-Lens preference is optional.
 
 ### E.16:End

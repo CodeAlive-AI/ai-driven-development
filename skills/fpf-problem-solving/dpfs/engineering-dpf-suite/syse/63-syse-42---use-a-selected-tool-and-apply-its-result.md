@@ -27,7 +27,7 @@ A tool can give the same correct answer in two situations that call for differen
 
 #### SYSE.42:4.1 - Bind the selected means to the supported action
 
-Start with the question that led you to this tool. Which answers are still possible? If two of them would lead you to act differently, ask what the tool would return in each case. If the same reading fits both, look for an observation that separates them. When only the action matters and the same action works in either case, you can proceed on those grounds. For a calculation with known inputs, it may suffice to check how the expression gives the quantity you want.
+Start with the question that led you to this tool. Which answers are still possible? If two of them would lead you to act differently, ask what the tool would return in each case. If the same reading fits both, look for an observation that separates them. When only the action matters, look for one action that works for all the answers still possible on that reading. For a calculation with known inputs, it may suffice to check how the expression gives the quantity you want.
 
 Identify the intended input or target, the permitted action and who will perform it. Check the features on which this use depends, such as units, identifiers, range, current state and the means of recovering an interrupted operation. For example, with arithmetic on paper check that the layout is legible and that the person can perform the digit operations. Select the check to match the work each participant or aid will actually do.
 
@@ -37,7 +37,7 @@ Compare the proposed use with the available means. For example, inspect the expr
 
 #### SYSE.42:4.2 - Execute within the interface's effect boundary
 
-For an invocation, check the expression or layout against the required operation. For a structured call, validate the syntax and check the request's meaning in the current state. Establish any current-state precondition that could change its effect. Perform the supported operation when its execution is due or it supplies a result still needed.
+For an invocation, check the expression or layout against the required operation. For a structured call, validate the syntax and check the request's meaning in the current state. Ensure that any precondition that can change the effect still holds when the operation takes effect. Where the state can change in between, protect the check and effect together (`SYSE.28`). Perform the supported operation when its execution is due or it supplies a result still needed.
 
 For a state-changing call, preserve any identity the interface needs for recovery. Distinguish rejection before effect, accepted work in progress, a confirmed result and an unresolved effect. Under SYSE.26, use the original attempt’s result if the contract can recover it. A permitted repeat can serve the task when its contract covers every still-possible outcome, including partial or external effects and intervening changes. If those states require different actions, resolve the difference or return the limit. Attribute a historical effect to an attempt only on evidence for that attempt.
 
@@ -77,7 +77,7 @@ This example shows how the intended claim determines which observation to reques
 
 The model proposes `seconds=10000`, having reused a millisecond value. The engineer checks the unit and enters 10 seconds. The executor obtains revision 81 from meter-2. Before sending the request the executor saves its identifier A17. Another operator could set the same interval. Reading back ten seconds would then leave open which attempt changed it.
 
-The request with attempt A17 is accepted, but its reply is lost. The executor queries A17 under the supplied contract. The service confirms that A17 applied the change to meter-2 at revision 82 with interval 10 seconds. The engineer can now report what A17 did. For a claim that the interval still holds later, check the current setting or establish continuity.
+The service compares `expected_revision=81` and applies the update atomically, refusing on mismatch. A17 succeeds but its reply is lost. The executor queries A17 under the supplied contract. The service confirms that A17 applied the change to meter-2 at revision 82 with interval 10 seconds. The engineer can now report what A17 did. For a claim that the interval still holds later, check the current setting or establish continuity.
 
 If A17's outcome is unknown, a current reading of ten seconds can answer “What is the setting now?” To report the change made by A17, recover evidence of that attempt. Before making another change, check whether A17 can still take effect and whether the proposed action is permitted and safe in the states still possible. If the revision changes before a call, the expected revision no longer matches. Reconsider the action against the new state.
 

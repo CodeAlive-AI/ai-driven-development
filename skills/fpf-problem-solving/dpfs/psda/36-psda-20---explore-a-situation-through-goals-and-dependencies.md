@@ -95,9 +95,9 @@ Return the conditional comparison in the terms of the car-park inquiry.
 | --- | --- | --- |
 | Can it provide useful counts? | Supported only while the stated inspection, freshness, staffing and publication conditions hold. | Supported conditionally on the proposed installation and sensing performance. |
 | What happens to work and cost? | Inspection remains a recurring demand. | Some inspection may be displaced, but acquisition, transition and operating costs remain to be established. |
-| Does it meet the concerns behind reputation? | Better count information addresses one concern; protection of cars needs its own grounds. | The same limit applies; a better sensor is not evidence of protection. |
+| Does it meet the concerns behind reputation? | If fewer indications mislead drivers than under the current arrangement, one concern is addressed. Protection needs its own grounds. | The same limit applies; compare errors with current counts at the time drivers use them. |
 
-The comparison identifies a possible service improvement under its assumptions. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work.
+The comparison identifies conditions for useful counts. To claim an improvement, establish the corresponding baseline and compare under like demand. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work.
 
 #### PSDA.20:4.5 - Use surprising results to discover a different problem
 
@@ -140,7 +140,7 @@ If the analysis is difficult to interpret, try a small question whose expected a
 
 A community archive proposes automatic transcription for a public website so that visitors can search thirty oral-history stories in either of two languages before an exhibition opens. The access rules, source states and capacities below are stipulated for this constructed example.
 
-The curator needs visitors to find the relevant approved story. Speakers have agreed to public use of approved excerpts; the raw recordings remain restricted. The proposed service requires an approved excerpt in both languages for each of the thirty stories. The permitted use protects the speakers’ conditions for sharing. Coverage in both languages for all thirty stories defines the proposed service. Faster search cannot authorize release. Would transcribing and publishing the recordings supply what the curator needs?
+The curator wants visitors to find the right story. Only approved excerpts may be made public, whether as text or as recordings. Speakers have withheld permission for the rest. The proposed service requires approved excerpts in both languages for all thirty stories. Could the archive meet that need simply by transcribing the recordings and publishing the transcripts?
 
 Recover the provision before choosing software. The curator needs approved bilingual excerpts from an editorial contributor. That contributor needs permitted access to source material, a usable translation and the approval required for that use. The archive custodian can supply permitted material, while the speakers supply approval under the stipulated arrangement. A transcription tool can propose text; it does not supply permission, translation competence or the speakers' approval.
 

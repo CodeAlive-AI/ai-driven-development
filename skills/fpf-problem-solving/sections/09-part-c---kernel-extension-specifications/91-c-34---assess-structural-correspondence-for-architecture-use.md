@@ -116,9 +116,9 @@ A planner now needs the crew responsible for each station. One crew could have A
 
 Source model and generated graph case. A code-agent dependency graph matches module names in the model used as the source, but marks several edges inferred and several regions unexplored. C.34 records the observation class and directionality, the supported dependency correspondence, and the dynamic wiring whose preservation is still unestablished.
 
-The graph may help inspect candidate dependencies; safe-change or release reliance needs the missing structure and the assurance grounds for that use.
+For a proposed change, could the unresolved wiring affect a dependency the change relies on? Resolve that uncertainty, justify the change for all arrangements still possible or limit the conclusion. Check any separate assurance requirements for release.
 
-Candidate and realized structure case. A candidate architecture promises that a service split preserves interface substitutability, but the realized structure adds shared storage and a hidden orchestration dependency. C.34 records preserved interface signatures, lost runtime independence, changed coupling, and a preservation-loss condition that reopens the dependent decision premise before its reuse.
+**Which service can we change independently?** A service split preserves interface signatures. The two services share storage. Under the actual migration procedure a schema change for one service requires stopping the other. That defeats a promise to migrate independently under that procedure even though the signatures still match. Review the procedure and coupling before relying on that promise. Check substitutability against the rest of the interface contract as well.
 
 Use `A.6.M` for substitutability, `A.6.F` for a function or bearer question, `C.31` for changed coupling, `C.30` for the changed structure and `C.32.PAD` for the affected decision as each question requires.
 
@@ -140,7 +140,7 @@ The narrative order is not exact equivalence and does not license implementation
 
 | Bias | How C.34 counters it |
 | --- | --- |
-| Shape-equivalence bias | Require relation-type semantics, preserved structure, and lost structure. Same nodes or edges are not enough. |
+| Shape-equivalence bias | Which properties are determined by the nodes and links alone? Check direction and meaning where they affect the answer. |
 | Formal vocabulary mistaken for adequacy | Keep graph isomorphism, morphism, functor, entropy, or simulation wording as lens or mapping support until the architecture use, preserved structure, and loss are declared. |
 | Symmetric-equivalence overclaim | Require directionality and scope. A projection, abstraction, simulation relation, or coarsening often licenses one direction only. |
 | Semantic-loss hiding | Make lost control authority, allocation, bearer semantics, placement, timing, confidence, or source-tradition meaning explicit before the mapping is reused. |

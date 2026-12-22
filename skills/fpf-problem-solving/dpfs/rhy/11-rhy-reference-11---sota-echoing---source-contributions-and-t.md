@@ -1,6 +1,6 @@
 ## RHY.Reference:11 - SoTA-Echoing - Source contributions and their limits
 
-Each Method identifies which source informs an operation and which limits matter to its use. The following examples explain the distinctions used across the book.
+Which distinctions come from the practice of performance? Which claims require observations of performers or listeners?
 
 Toussaint describes geometric structures and transformations of rhythms. Gjerdingen’s work on smooth rhythms gives the historical reason to examine the continuous course as well as sharply marked events. Retain the discrete relation, the continuous course or both when the performance question needs them.
 

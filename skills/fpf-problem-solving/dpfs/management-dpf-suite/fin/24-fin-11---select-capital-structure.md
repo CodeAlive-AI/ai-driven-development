@@ -23,7 +23,7 @@ Balance financing cost, tax benefits, control, distress exposure and flexibility
 ### FIN.11:4 - Solution
 
 1. State the financing need, existing claims, operating cash generation and required liquidity. Separate the current mix, proposed transaction and longer-term analytical target.
-2. Form materially different feasible mixes. Recover instrument terms through FIN.10 only where missing. Include continuation if it remains available.
+2. Use §§4.1–4.2 to bound the debt service the business can support. Compare attainable combinations of debt, equity and other financing for the need identified above (FIN.10). Include continuation where available.
 3. Project each mix's cash service and residual claims over the relevant horizon and adverse states. Examine maturities, refinancing concentrations, currency mismatches and contingent obligations.
 4. Assess the usable tax benefits and the costs or constraints of distress, issuance, information, control and future access. Use facts that apply to the institutions involved. Check the grounds for transferring tax or insolvency assumptions between jurisdictions.
 5. Estimate value or required-return implications with matching FIN.5 grounds where they can change the decision. Avoid holding equity and debt costs fixed while making a material leverage change unless that approximation is justified.
@@ -69,7 +69,7 @@ Keep economic loss distinct from redistribution. A shortfall in a lender's recov
 
 Two valuation arrangements are useful when their conditions fit. A weighted-cost approach values matching operating cash under each supported financing policy, with the changed costs of debt and equity and appropriate market-value weights. A separate-effects approach begins with an operating value without the selected financing effects, then adds or subtracts their qualified present values. FIN.5 supplies both constructions and their policy limits. Do not add a tax shield separately to a value already discounted with the same tax advantage embedded in its rate.
 
-The lowest calculated WACC maximizes value only within conditions that make that inference valid. If operating cash changes with the policy, calculate the changed cash as well. Where risk treatment, tax utilization or future access is unresolved, use a conditional comparison or a range; a finely optimized ratio can be less informative than the exposure that overturns it. Peer ratios and historical financing habits can suggest alternatives, but do not prove that the peers share this company's cash variability, assets, tax position or opportunities.
+For the same positive future cash flows, a lower applicable constant WACC gives a higher present value. If operating cash changes with the policy, calculate the changed cash as well. Where risk treatment, tax utilization or future access is unresolved, use a conditional comparison or a range; a finely optimized ratio can be less informative than the exposure that overturns it. Peer ratios and historical financing habits can suggest alternatives, but do not prove that the peers share this company's cash variability, assets, tax position or opportunities.
 
 
 

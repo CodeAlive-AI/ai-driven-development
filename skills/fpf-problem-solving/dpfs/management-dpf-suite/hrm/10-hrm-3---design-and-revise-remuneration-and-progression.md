@@ -100,7 +100,7 @@ Suppose the complete local scheme has a total range of 0–1,000 points. Its dec
 
 For the evaluated advisory job, the employer constructs an illustrative annual band of 60–72 units and a progression rule based on specified advisory capability. A market comparison supports considering a separate 4-unit supplement for a scarce specialty. The employer must still establish that the resulting terms and differences meet its applicable obligations and budget; the job points do not calculate these monetary amounts.
 
-An experienced adviser receives 68 base units and mentors new colleagues. A proposed bonus based solely on billable hours would penalize those agreed mentoring hours. The owner reduces the billable-hours target to what the adviser can deliver in the time remaining after the allocated mentoring hours, and specifies how billable work and mentoring are evidenced. Paying a larger bonus on an impossible target would not solve the incompatibility.
+An adviser mentors colleagues during non-billable hours. The proposed bonus requires more billable hours than remain. The owner reduces the target to what the adviser can deliver after mentoring and specifies how to establish both contributions. A larger bonus would leave the original target out of reach.
 
 One employee challenges the omission of substantial coordination demands from another job's description. HRM.4 obtains a competent examination; the valuation is reconsidered from the corrected work information. If, instead, the description and rule are sound but payroll omitted an effective supplement, ADM corrects the payment.
 

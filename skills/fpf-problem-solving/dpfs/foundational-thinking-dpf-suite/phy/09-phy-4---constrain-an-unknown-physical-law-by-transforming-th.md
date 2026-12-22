@@ -68,7 +68,7 @@ Specify how inputs and responses transform. If x changes by T and y by U, a prop
 
 For a reversible symmetry of a relation R, the corresponding condition is `R(x,y) iff R(T(x),U(y))`. This permits constraining an account before choosing a direction in which to solve it.
 
-Derive the restriction. One useful move is to hold the input fixed under some allowed transformations. The output must then remain fixed under its corresponding transformations. Another is to compare inputs related by a transformation: a value chosen at one constrains the value at the other. MATH.13 develops these mathematical consequences once the physical action has been supplied.
+Derive the restriction. One useful move is to hold the input fixed under some allowed transformations. A unique response must then stay fixed. For several responses the allowed set may stay fixed while its members move. For a random response test the law, which can be invariant even when a realisation changes. Another is to compare inputs related by a transformation: a value chosen at one constrains the value at the other. MATH.13 develops these mathematical consequences once the physical action has been supplied.
 
 For example, in three-dimensional space, rotations about a nonzero vector w leave w fixed. A vector response determined only by w and unchanged physical conditions must therefore lie along w: any perpendicular component would turn. Rotations between equal-length velocities then make the scalar coefficient depend only on their length. The physical work is establishing that no additional direction or state must also be supplied; :5.1 makes those assumptions explicit.
 
@@ -102,7 +102,7 @@ These constructed accounts illustrate how physical premises constrain an unknown
 
 #### PHY.4:5.1 - Restrict an unknown resistive force
 
-Seek the instantaneous mean resistive force on a body moving through a homogeneous isotropic medium at a fixed material state, in a classical three-dimensional regime. Assume the body and preparation introduce no preferred direction, relevant memory is negligible, and relative velocity w is the only varying input. These assumptions define the proposed comparison; their adequacy in a particular experiment remains a physical question.
+Seek the instantaneous mean resistive force on a body moving through a homogeneous isotropic medium at a fixed material state, in a classical three-dimensional regime. Assume the body and preparation introduce no preferred direction, relevant memory is negligible, and relative velocity w is the only varying input. For the distance travelled while slowing from 1 to 0.5 m/s (PHY.Reference §4), also neglect fluctuations about this mean and take the medium at rest in the clearance frame. Check those assumptions for the intended run.
 
 Rotating the entire relevant situation rotates w and the force together. Because there is no further directional input, `F(Qw)=QF(w)` for every spatial rotation Q. For nonzero w, rotations about w rule out a perpendicular force component. Equal-length velocities are related by rotation, so write:
 
@@ -114,7 +114,7 @@ At w=0, rotational symmetry gives `F(0)=0`. The coefficient a is an unknown scal
 
 so `a(s)>=0` for s>0.
 
-The result determines a direction and sign while leaving the speed dependence unresolved. Both `a(s)=a0` and `a(s)=b0*sqrt(s)` with suitable nonnegative dimensional constants satisfy these restrictions. They predict different force magnitudes when speed changes.
+The force is zero or directed against w. Its speed dependence remains open. Both `a(s)=a0` and `a(s)=b0*sqrt(s)` with positive dimensional constants satisfy these restrictions. Match the magnitudes at one positive speed. The linear and quadratic laws then differ at every other positive speed.
 
 For a direction-only question, use the result directly. To predict stopping time, supply further information about a over the speeds involved, or obtain a sufficient bound over the admissible family. MMP.11 keeps that unresolved relation visible instead of inserting a familiar drag coefficient.
 
@@ -148,7 +148,7 @@ At equal concentrations `J(a,a)=0`. Particles can continue crossing both ways at
 
 Both `J(a,b)=k1*(a-b)` and `J(a,b)=k3*(a-b)^3` satisfy the interchange condition when their constants have the corresponding units. Symmetry has not chosen between them or determined their coefficients. Directional thermodynamic claims would additionally use the physical driving potentials and the applicable dissipation law.
 
-If the passage stores no particles, the chamber particle numbers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
+If the passage stores no particles, the mean particle numbers in the chambers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. For fluctuating concentrations use the average of `J(a,b)`. Evaluating a nonlinear flux law at the two mean concentrations can give a different result. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
 
 Exchange and particle balance, like rotation in the preceding cases, identify a family of admissible laws and the physical conditions under which it must be revised.
 

@@ -58,7 +58,7 @@ Identify who will use the result and which finding or action it must support. If
 
 Reuse an adequate qualified procedure or specialist result within its conditions. [SYSE.9][SYSE] supplies the acquisition question when a missing expert contribution is needed to design or assess the control. Specify the answer needed, its use and the work capable of producing it.
 
-Use [SYSE.28][SYSE] when the test's placement or enforcement needs design. Determine where the checked property can change, where another subject can be substituted, and where the result can still prevent the prohibited reliance. An earlier successful check may remain sufficient through controlled steps that cannot defeat it.
+Use [SYSE.28][SYSE] when the test's placement or enforcement needs design. Determine where the checked property can change, where another subject can be substituted, and where the result can still prevent the prohibited reliance. Reserve the needed share against concurrent approvals when committing and check that reservation under the terms effective at use. An earlier successful check may remain sufficient through controlled steps that cannot defeat it.
 
 Keep test qualification, implementation and authority distinct. A software provider can implement a supplied rule without being competent to define its legal or security criterion. A specialist result can qualify a test without appointing the participant authorized to waive the requirement.
 
@@ -96,7 +96,7 @@ A claimant uploads a new photograph of an expense whose reimbursement is already
 
 The service owner recovers P and the adequate existing expense-correspondence procedure. For this expense, the handler uses the qualified source and effect evidence to establish the earlier reimbursement and applies P's response. That bounded result can be used immediately; it does not depend on completing a new platform design.
 
-For the reusable repair, the assigned provider implements the supplied correspondence and effect check where the payment decision uses it. The design retains the actual expense identity and evidence needed by the qualified procedure. Two distinct expenses can have the same amount.
+For the reusable repair, the assigned provider implements the supplied correspondence and effect check where the payment decision uses it. The design retains the actual expense identity and evidence needed by the qualified procedure. Before a new payment, account for outstanding instructions and keep simultaneous approvals from paying twice.
 
 The exercise includes the same expense with a different photograph, two distinct expenses with equal amounts, and an unavailable prior-payment source. The first must retain the earlier reimbursement result; the second must preserve the distinct expenses; for the third, use an independent adequate reconciliation if one exists. If the earlier payment remains unknown and the decision depends on it, return the outstanding question. Use these expected outcomes to judge what the trial actually demonstrates.
 
@@ -144,7 +144,7 @@ The May and June laboratories supply the purpose, competent-owner and opaque-ref
 
 Use an adequate existing rule and qualified check directly. Adding another approval or a more elaborate technical block fails when the actual defect is wrong claim correspondence or missing remedy. Locate the defect in the requirement, check, decision, implementation or remedy before choosing a repair.
 
-Reopen the affected arrangement when the protected condition, rule, capable source, test applicability, implementation or observed consequences change. The cases illustrate how to distinguish expenses. Estimating a false-acceptance rate requires observations for the applicable control and population.
+Reopen the affected arrangement when the protected condition, rule, capable source, test applicability, implementation or observed consequences change. A new photograph defeats the image-only check. The qualified procedure supplies expense identity. Estimating a false-acceptance rate requires observations for the applicable control and population.
 
 ### ADM.14:12 - Relations
 

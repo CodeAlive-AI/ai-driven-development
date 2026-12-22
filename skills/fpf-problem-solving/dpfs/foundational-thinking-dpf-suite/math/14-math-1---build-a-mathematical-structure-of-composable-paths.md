@@ -104,7 +104,7 @@ Take one object `X` and one generating loop `a:X→X`. The paths are the empty w
 
 Concatenating `a^m` and `a^n` gives `a^(m+n)`. Thus lengths supply an arithmetic account of this structure: the identity corresponds to 0 and composition corresponds to addition. Every path is determined by its length in this one-generator case.
 
-Adding a second loop `b` changes the situation. The paths `a;b` and `b;a` both have length 2 but are different lists. Counting generators now loses their order. It still answers a length question; a question about which generator acts first requires the path.
+Adding a second loop `b` changes the situation. The paths `a;b` and `b;a` both have length 2 but are different lists. The counts settle length but leave the first generator open. Retain the first generator for that question or the path for the whole order.
 
 #### MATH.1:5.3 - Order matters under interpretation
 
@@ -122,7 +122,7 @@ Treating each update as one indivisible arrow would lose the second path. If the
 
 ### MATH.1:6 - Bias-Annotation
 
-A familiar drawing can make location seem like the whole state. The permission case exposes the omitted condition through a failed continuation, then repairs the mathematical object.
+A familiar drawing can make location seem like the whole state. Compare routes to the same place. If only one permits the next move, retain the permission too.
 
 The construction also favors retaining history. This is useful while the role of the generators is unsettled, but it can be unnecessarily expensive when only a value or an equivalence class is needed. When using a quotient or evaluation, state the operation or question it preserves.
 
@@ -142,7 +142,7 @@ The construction also favors retaining history. This is useful while the role of
 
 **Use a path value as a substitute for a path.** The same length can describe `a;b` and `b;a`. Return the list when order matters; return the value when the question only consumes that value.
 
-**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged, as the `f;g` example shows.
+**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. To exchange generators, establish that they commute where used.
 
 ### MATH.1:9 - Consequences
 
@@ -158,7 +158,7 @@ Generating first and identifying later separates two mathematical decisions: whi
 
 The empty path and endpoint conditions make composition uniform. An already completed segment can be treated like an elementary arrow in a larger composition. This is why the same construction supports words, typed transformations and possible routes through a process.
 
-A concrete transformation structure can be more economical when only its resulting transformations matter. Paths earn their additional detail when the sequence, its formation conditions or its later reinterpretation affects the answer. The examples expose both uses: with one object and one generating loop, length determines the path; adding a second loop permits paths of equal length with different orders.
+A concrete transformation structure can be more economical when only its resulting transformations matter. Paths earn their additional detail when the sequence, its formation conditions or its later reinterpretation affects the answer. With one object and one generating loop, length determines the path. A second loop permits equal lengths with different orders.
 
 This method constructs paths from elementary connections. FPF B.5.RC helps recover a construction already described, and C.29 helps relate a mathematical structure to another subject. Their results can be used before or after this construction.
 

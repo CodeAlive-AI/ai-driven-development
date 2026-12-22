@@ -22,7 +22,7 @@
 
 **Use this pattern when** an engineering quality such as availability, resilience, security or maintainability may depend on several contributors that a reader must distinguish.
 
-**First useful move.** What could make this claim false? If one measure on one declared Scale settles it, state the Characteristic and stop. If the answer depends on several measures, or on a measure together with a scope, window or mechanism to be checked, keep those contributors together in one Q-Bundle.
+**First useful move.** For which decision about which system or other subject? Hold a proposed measure fixed. What could still change the answer? If one measure on one declared Scale settles it, state the Characteristic and stop. If the answer depends on several measures, or on a measure together with a scope, window or mechanism to be checked, keep those contributors together in one Q-Bundle.
 
 **First result.** Write one readable quality claim about one exact bearer and include only the contributors on which its truth or the next receiving action depends. Ordinary prose can express that structure; no separate template is required. Omit an optional slot unless changing it could change the current claim or receiving action.
 
@@ -83,7 +83,7 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 
 Read the rule that combines the conditions. For a conjunction, check coverage of the target, the measures on their own scales and each required prerequisite. For alternatives, trade-offs or partial orders, apply the governing decision rule.
 
-**Where must the conditions coincide?** A supplier may promise a prompt reply. A recipient may need a reply that is both prompt and current for the same request. A late fresh reply and a quick stale reply can each meet one limit. For a particular request, check the reply the recipient could use. For a service target over many requests, try the bounds in §19.3 before asking for paired records.
+**Where must the conditions coincide?** A supplier may promise a prompt reply. A recipient may need a reply that is both prompt and current for the same request. A late fresh reply and a quick stale reply can each meet one limit. Does the promise concern a designated reply, or would any one usable reply do? In either reading check that the same reply meets both limits. For a service target over many requests, try the bounds in §19.3 before asking for paired records.
 
 Two separate targets for speed and freshness may each be settled by a separate count. To establish that both properties held together, tests at different times can suffice if you can show the properties persisted to the relevant moment. Simultaneous readings of different versions can still leave the question open. Before gathering more evidence, check which observations would foreclose others (C.24:4.1).
 
@@ -187,7 +187,7 @@ Enter directly when the quality and its contributors are clear (§2). If you use
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-Try changing the proposed use while holding the reported value fixed.
+For the intended use, hold the proposed reading fixed and vary an admissible condition. Could it change the decision? A different use may require different contributors.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 
@@ -290,7 +290,7 @@ Translate *resilience must be high* into the acceptance conditions of this decis
 
 Keep a familiar label such as *security requirement* when its content already makes the intended claim clear. If the label hides what is required, recover the endpoint:
 
-- choose the endpoint shape first,
+- fix the decision and subject, then choose the endpoint by what can still change the answer (§13),
 - state whether the value is a proposed target, a prediction, a condition of acceptance or the subject of a commitment. Identify the basis that gives it that status for this use.
 
 `C.16.Q` may still be the entry repair for overloaded quality wording, and `C.16.P` may repair characteristic, scale, score, metric, or proxy wording inside the same statement; `C.25` is the resting place only after the engineering quality family has been made explicit.
@@ -348,7 +348,7 @@ When a gate uses a quality family, take its acceptance conditions from the recei
 #### C.25:19.3 - Roll-up caution
 A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
 
-**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. If one reply must meet all conditions, judge all conditions on the designated reply for that request. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
+**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. For a designated reply, apply every test to that reply. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
 
 Count each affected request once in the union. Its size lies between the largest count and the sum capped at `N`. In either reading the corresponding number of successes satisfies
 
@@ -358,7 +358,9 @@ With only these totals both ends are attainable. Nest the smaller sets inside th
 
 A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
 
-For example, two stages each missed one of 100 opportunities. Together they meet a target of 98. For 99, find out whether they missed the same request. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+**Can any one reply qualify?** Check for one usable reply meeting all conditions. A count of requests with a quick reply and a count with a fresh reply bound how often both kinds arrived. Even if both counts equal `N`, quick stale replies and late fresh replies could account for every request. Establish coincidence on the same reply or show why the protocol guarantees it. Count each request with at least one qualifying reply once.
+
+**Return to a designated reply.** Two stages test the same designated reply for each of 100 requests. Each stage fails one reply. At least 98 pass both. For 99, check whether they failed the same reply. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 

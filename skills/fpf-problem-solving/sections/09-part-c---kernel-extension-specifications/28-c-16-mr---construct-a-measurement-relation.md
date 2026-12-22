@@ -63,7 +63,7 @@ Describe a consequential effect where it enters the relation. An offset at an in
 
 Retain an unknown influential value as unknown. Available bounds or a justified probability model can support a useful conditional answer. Do not assign zero solely because the influence has not been measured.
 
-Compare omission with inclusion for the conclusion the user needs. An ideal limit can check the relation. To omit an influence under the actual operating conditions, show why including it leaves the required conclusion intact. For a value estimate, a bound on the change over the operating range can show that the change fits the accuracy needed. Retain the conditions and any tolerance used.
+What would including the influence change for this use? An ideal limit may check the relation. For actual operating conditions, establish or bound the combined effect of the proposed omissions, including interactions. Would the estimate still meet the accuracy requirement with the remaining uncertainties? Could a decision change? Retain the conditions and tolerance.
 
 #### C.16.MR:4.4 - Compose the relation and obtain a first result
 
@@ -71,7 +71,7 @@ Combine relations only after their shared quantities, units, stages and conditio
 
 A direct formula for the sought value is convenient but not required. Keep an implicit relation when solving it needs additional information or when several sought values remain compatible. A computational procedure can express the relation when its steps and interpretation are available.
 
-Work one small case. Supply the known values, retain unknowns, derive a sought value or compatible set, and substitute back where that tests the construction. Inspect an informative limit: a meter with negligible loading, identical assessment response rates, or an interval too long for a wrapping counter.
+Derive the sought value, compatible set or remaining limitation from the known inputs and the relation. Use substitution or an informative limit where it tests the construction. In §5.2, for instance, does the expected positive fraction still distinguish the populations when the two response rates coincide?
 
 Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretation requirements; the mathematical propagation Method depends on the relation. Algebraic solvability alone does not determine whether a near-threshold decision is resolved.
 
@@ -136,9 +136,9 @@ The counter operation gives
     r1 = (r0+N) mod 16
     N = d + 16*k
 
-Here d is the least nonnegative remainder of r1-r0 modulo 16, and k is a nonnegative integer. With r0=14 and r1=3, d=5: the compatible counts are 5,21,37 and so on.
+Here d is the least nonnegative remainder of r1−r0 modulo 16. The nonnegative integer k counts **additional blocks of 16 events**. From 14 to 3, d = 5. Even the shortest run crosses zero once. Counts 5, 21, 37 and so on all fit.
 
-If the interval is known to contain fewer than 16 events, N=5. Without that bound, subtracting the displayed numbers or returning the modular difference loses possible complete wraps. A wider counter, a recorded wrap count or shorter observation intervals can supply the missing information for a later measurement.
+With fewer than 16 events, N = 5. With w observed transitions from 15 to 0, N = 16w + r1 − r0, since each wrap takes 16 off the running count. Without such information the displayed difference and even d may mislead. For later measurements choose a wider counter or shorter intervals against a bound on events, or record the wraps.
 
 To infer elapsed time, another relation is needed: the counter must count timing ticks with an applicable tick-duration account. A counter of arbitrary work events alone measures no duration. This identifies a missing relation.
 
@@ -154,7 +154,7 @@ The construction can be shared across human, organizational and machine measurem
 - **CC-C16.MR-2 - Indication production.** The procedure's consequential interactions and transformations have relations with recoverable meanings.
 - **CC-C16.MR-3 - Shared values.** Composed relations agree on units, stages and shared quantities.
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
-- **CC-C16.MR-5 - First result.** A case supplies a sought value, compatible set, conditional result or missing contribution.
+- **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
 - **CC-C16.MR-6 - Interpretation.** A statistical expectation, sample estimate and obtained measurement retain the qualifications needed by the use.
 - **CC-C16.MR-7 - Useful return.** Further work addresses a distinction that can change the receiving result.
 - **CC-C16.MR-8 - Changed conditions.** The construction identifies which relation must be reconsidered when the procedure, range or target changes.
@@ -194,7 +194,7 @@ Use a direct calibration when it already connects the indication to the requeste
 
 For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification and the distinction between [performance and learning in knowledge tracing](https://www.educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.2/index.html). Here a population balance allows losses too. It supplies no training rates.
 
-Reopen this synthesis when an available calibration saves work or another interaction changes the inference. Use the relevant specialist methods for calibration, uncertainty propagation and model identification.
+Track what the procedure changes in the subject and then how the instrument responds. In a circuit this separates loading from indication. In assessment it separates learning during a task from evidence about earlier ability. Use an adequate calibration directly. Reopen the relation when another interaction matters. Use specialist methods for calibration, uncertainty propagation and model identification.
 
 ### C.16.MR:12 - Relations
 

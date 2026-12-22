@@ -40,11 +40,11 @@ Design the interface from receiving actions and semantic branches, not from the 
 1. **Name the receiver interaction.** State who or what asks, the query/message/report action, timing, input parameters, and the next Work or decision that consumes the answer. For several recipients, specify what each may receive and act on, and when. Check a shared delivery against all its required users. A joint decision may also need them to exchange results or authorize a common action.
 2. **Select the interface form.** Choose query, view, API, message, schema, report, file, or mixed human/machine form based on the receiving Work. Do not inherit the internal realization shape automatically.
 3. **Define semantic inputs.** State the identifiers a request accepts, how the interface validates their form and how it resolves them. Supply any required issuer, assignment context, configuration or effectivity, time window, units, locale or code context, and permissions.
-4. **Define result claims and interpretation.** For each output, state meaning, grain, scope, interval/effectivity, units/codes, source identifier behavior, accepted loss, and permitted use. For an interface used in a decision, consider the proposed response together with the rules, records and other context each recipient is entitled and able to use before choosing. Hold that whole body of information fixed and vary the admissible source state (SIE.3:4.1). Establish that the premises used for a positive conclusion admit a possible situation. The information may determine the requested answer, justify a particular choice under the agreed criterion, or support a guaranteed action throughout the remaining possibilities. Preserve any grounds the recipient is asked to give. Where a necessary distinction remains unavailable, establish how it could reach the decision in time. A qualified result computed at the source or an authorized lookup may suffice. Distinguish conflicting claims from missing or inaccessible evidence. Return the branch the contract provides, together with any answer that has sufficient independent grounds. A single response can serve different questions when it supplies what each needs.
-5. **Expose qualified branches.** Represent matched/qualified, unmatched, incompatible, unresolved identity, source-qualified conflict, non-comparability, stale, inaccessible, timeout/source error, and partial result where applicable.
+4. **Define result claims and interpretation.** For each output, state meaning, grain, scope, interval/effectivity, units/codes, source identifier behavior, accepted loss, and permitted use. For an interface used in a decision, consider the proposed response together with the rules, records and other context each recipient is entitled and able to use before choosing. Hold that whole body of information fixed and vary the admissible source state (SIE.3:4.1). Establish that the premises used for a positive or negative conclusion admit a possible situation. The information may determine the requested answer, justify a particular choice under the agreed criterion, or support a guaranteed action throughout the remaining possibilities. Preserve any grounds the recipient is asked to give. Where a necessary distinction remains unavailable, establish how it could reach the decision in time. A qualified result computed at the source or an authorized lookup may suffice. Distinguish conflicting claims from missing or inaccessible evidence. Return the branch the contract provides, together with any answer that has sufficient independent grounds. A single response can serve different questions when it supplies what each needs.
+5. **Expose qualified branches.** Represent matched/qualified, unmatched, incompatible, unresolved identity, source-qualified conflict, non-comparability, stale, inaccessible, timeout/source error, and partial result where applicable. Can the receiver recover the reasons for withholding a result when several apply at once? Use independent indications where one code would hide a required distinction. Respect disclosure limits.
 6. **Expose provenance and currentness.** Provide source/edition or a stable reference, observation/retrieval time, mapping/composition rule version, derivation/trace reference, and freshness status needed by the receiver.
 7. **State access, protection, and authority assumptions.** Explain what the interface verifies, what the caller supplies, what may be disclosed, and which actions remain unauthorized by the semantic result.
-8. **Provide challenge and return paths.** A receiver must be able to identify which source, correspondence, identity disposition, composition, mapping or operational result needs examination and where to return the issue.
+8. **Provide challenge and return paths.** Give the receiver a way to identify the disputed response and reach someone who can trace it, including when the receiver cannot tell which source, rule or operation failed.
 9. **Bind service behavior without claiming it.** State latency, availability, pagination/volume, ordering, idempotence or snapshot expectations only where semantic use depends on them; obtain implementation/operation evidence separately.
 10. **Define conformance and reopen.** Give representative requests, responses, error branches, compatibility conditions, deprecation/change behavior, and observations that reopen the interface.
 
@@ -64,7 +64,7 @@ Design the interface from receiving actions and semantic branches, not from the 
 
 #### SIE.9:4.3 - What Changes in Practice
 
-The receiver no longer has to infer semantic meaning from field names or call the integration team to understand a missing row. Qualified, incompatible, conflicting, stale, and source-error states become part of the normal interface contract, and every challenge can be returned to a specific premise or owner.
+The receiver can distinguish a missing observation from a withheld result and challenge the response without first diagnosing the fault.
 
 ### SIE.9:5 - Archetypal Grounding - AP242/QIF Review Interface
 
@@ -73,15 +73,15 @@ The quality engineer uses a view or API with request parameters `productDefiniti
 | Response position | Constructed behavior |
 | --- | --- |
 | `feature` | AP242 source identifier, issuer/profile, configuration/effectivity, source edition, and receiver-friendly label |
-| `inspectionCharacteristic` | QIF source identifier, plan and characteristic meanings, source edition, and the accepted correspondence-row reference |
+| `inspectionCharacteristic` | QIF source identifier, plan and characteristic meanings, source edition, and correspondence disposition and reference if available |
 | `inspectionResult` | source-qualified QIF claim, observation time/status, unit and original value, provenance, and any conversion rule |
 | `identityDisposition` | referenced `SIE.5` result and its grain/interval, not a copied boolean |
 | `claimStatus` | qualified, conflict, non-comparable, or unresolved with the `SIE.6` composition reference |
 | `freshness` | released AP242 configuration/effectivity used, QIF observation window, retrieval time, and stale status |
-| `rowDisposition` | matched, unmatched-feature, unmatched-characteristic, unresolved-assignment, no-assignment, incompatible, unresolved-identity, stale, source-error, or prohibited |
-| `returnPath` | source record and mapping/correspondence/identity/composition rule references plus the direct engineering or quality owner for the decision |
+| `rowDisposition` | matched only when qualified. Otherwise report applicable findings together — unmatched-feature, unmatched-characteristic, unresolved-assignment, no-assignment, incompatible, unresolved-identity, unknown-unit, unresolved-extension, missing-provenance, stale, source-error or prohibited. Mark dependent checks still open. |
+| `returnPath` | response reference and review contact, with the source, rules and responsible owner where known and disclosable |
 
-A known match returns a qualified row. A feature absent at effectivity `E` returns unmatched rather than the nearest label. An unresolved identity returns that branch without claiming no inspection exists. Two identified objects can still have an unresolved assignment when only an excerpt of the plan is available. Return no-assignment when the complete applicable plan settles the question. A source timeout returns partial/incomplete only if the contract permits it. The responsible participants decide whether to accept the result or release the configuration.
+A known match returns a qualified row. A feature absent at effectivity `E` returns unmatched rather than the nearest label. An unresolved identity returns that branch without claiming no inspection exists. Two identified objects can still have an unresolved assignment when only an excerpt of the plan is available. Return no-assignment when the complete applicable plan rules out the assignment. A source timeout returns partial/incomplete only if the contract permits it. The responsible participants decide whether to accept the result or release the configuration.
 
 ### SIE.9:6 - Bias-Annotation
 
@@ -102,7 +102,7 @@ A known match returns a qualified row. A feature absent at effectivity `E` retur
 - [ ] Qualified, unmatched, incompatible, unresolved identity, conflict, non-comparability, stale, inaccessible, source-error, and partial branches remain distinguishable where applicable.
 - [ ] Source/edition, observation/retrieval time, rule versions, derivation/trace, and freshness are recoverable.
 - [ ] Protection, disclosure, and authority assumptions are explicit; the interface grants no unstated authorization.
-- [ ] The receiver can return a defect or gap to a specific source, semantic premise, mapping, implementation, or decision owner.
+- [ ] The receiver can challenge an answer even before the source of the error is known.
 - [ ] Action-sensitive latency, availability, snapshot, and volume behavior are stated without claiming unobserved performance.
 - [ ] Representative requests, responses, errors, compatibility/deprecation behavior, and reopen conditions are present.
 

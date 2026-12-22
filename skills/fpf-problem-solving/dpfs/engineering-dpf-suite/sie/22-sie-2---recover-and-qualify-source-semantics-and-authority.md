@@ -45,7 +45,7 @@ Recover source semantics at the smallest grain that can change the receiving ans
 6. **Separate claims, data, and provenance.** Record which claim a data item represents, its scope and time, how it was derived, who or what supplied it, and which uncertainty or status accompanies it. Provenance does not make the claim true.
 7. **Recover authority and access.** Identify who sets the source conventions, who can issue or reassign an identifier, who decides authoritative values and who may approve extensions, grant access or authorize receiving use. Mark unsupported assumptions.
 8. **Assess currentness and use adequacy.** Compare the source premise with the contract. State whether it is adequate, adequate only under conditions, unresolved, obsolete for this use, inaccessible, or missing.
-9. **Request a model that supplies the missing distinction.** If the required distinction cannot be expressed in the available source or supplied semantic model, request `UseFitSemanticModel@Use`; do not hide the gap in a mapping rule.
+9. **Locate the gap.** If the model cannot express a required distinction, request `UseFitSemanticModel@Use`. If the model allows the distinction but the source leaves the fact unknown, identify the observation or record that would settle it and who can obtain it.
 10. **Record dependencies and next results.** Identify the exact definitions, editions, authority facts, and gaps consumed by `SIE.4`–`SIE.10`, plus observations that reopen this inventory.
 
 #### SIE.2:4.2 - Record the Result
@@ -76,7 +76,7 @@ For the AP242/QIF query in `SIE.1`, the team inventories only source premises th
 | QIF source | Record the applicable ISO 23952:2020 carrier/profile, plan, characteristic, and result meanings, identifiers, measurement context, status, and local quality authority. A QIF result identifier does not establish AP242 feature identity. |
 | local source records | Record export or API occurrence, timestamps, derivation, access, issuer, local configuration or inspection status, and gaps. A reachable file is not automatically current or authorized for review. |
 
-The inventory marks an unresolved local AP242 extension used by one feature class. Because its meaning can change the correspondence, the package stops that row and returns to the extension owner. Other rows can continue. If neither AP242 nor QIF can express a required tolerance-state distinction, the inventory requests a qualified `UseFitSemanticModel@Use`; it does not invent the distinction in the transform.
+The inventory marks an unresolved local AP242 extension used by one feature class. Because its meaning can change the correspondence, the package stops that row and returns to the extension owner. Other rows can continue. If neither AP242 nor QIF can express a required tolerance-state distinction, the inventory requests a qualified `UseFitSemanticModel@Use`; establishing the actual tolerance state also requires evidence about the feature.
 
 ### SIE.2:6 - Bias-Annotation
 
@@ -108,7 +108,7 @@ The inventory marks an unresolved local AP242 extension used by one feature clas
 | Standards title as implementation evidence | Inspect the local profile, export, extension, occurrence, and conformance evidence. |
 | “Same ID format means same object.” | Recover each entry’s resolution rule and context or assignment and issuer, and state the supported entity, grain and interval. Use `SIE.5` for cross-source identity. |
 | Provenance equals truth | Keep derivation and source authority separate from domain truth and receiving acceptance. |
-| Read every source | Start from the contract and add only action-changing premises. |
+| Read every source | Start from the contract and add premises needed for the agreed result or its use. |
 | Patch a model gap in code | Return the missing semantic-model result before relying on the rule. |
 
 ### SIE.2:9 - Consequences

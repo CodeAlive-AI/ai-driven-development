@@ -88,7 +88,7 @@ Make the required expression conditions recoverable in normative content. Ordina
 **Can the next developer change the method?** Start with a change the developer may have to make. Which old decision could become wrong? Before showing how to fix it, see what alerts the developer and what they try (FPF.Reference §16.8.4).
 
 * Hold the description fixed. Do two interpretations leave no change that serves both? Find who can settle which applies. Supply the distinguishing condition (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
-* If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available (§16.4)? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, change the way proposals are generated. Follow the variant through the revised test (C.40 §4.2).
+* If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available (§16.4)? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, can the same procedure produce it under other allowed inputs? Change the generator where its own rules exclude the variant. Follow the variant through the revised test (C.40 §4.2).
 * Keep the same access and permission. If a service supplies the change, ask who will notice a change after handover. Watch what that developer can do on a fresh change with the help that will remain. Would a different expression let the developer construct it with familiar operations? If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.2). Attribute the revision to whoever made it.
 
 ### C.2.3:5 - Archetypal Grounding
@@ -226,7 +226,7 @@ A useful assessment explains which of these contributions cooperate. A controlle
 
 #### C.2.3:14.2 - Short assessment
 
-A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” The next useful change is the missing retry argument, not the acquisition of a more elaborate specification language.
+A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” Check the retry. If it can violate the postcondition, revise the procedure or reconsider the requirement with its owner before trying to prove preservation.
 
 For repeated comparisons, use the same property meanings and conditions for every candidate. A compact profile can record them. Add a local rank only when its declared mapping preserves the distinctions used by the comparison.
 

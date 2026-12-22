@@ -45,7 +45,7 @@ Build the language around the questions it must answer and which results each an
 3. **Identify what each body describes or governs.** Use A.3.2.DE to describe how an admitted Method is performed or to improve an account of a proposed way while retaining its unresolved identification conditions.
 
    Keep neighboring selection, evidence, permission, architecture, representation and source-return questions under their own subjects. A body can cite those results without absorbing them.
-4. **Compare the direct alternative.** Try a direct description or existing pattern entry for the same use. Retain a new body or language relation only when it adds a warranted action, result, boundary or saved source reconstruction at acceptable burden.
+4. **Compare the direct alternative.** Try a direct description or existing pattern entry for the same use. Retain a new body or language relation only when it changes a required judgement, its grounds, who chooses, an action, a result or a boundary, or saves material reconstruction at acceptable burden.
 5. **Assign the contributions to bodies.** Give each body its own recognizable problem, useful move, grounding under E.7 and stop. Explain the shared conditions and the reasons for the selected combination in the profile's account of the whole. For each inherited answer, point readers to where the contributing body gives that answer.
 6. **Name the material relations.** State in ordinary language which result another use consumes, what condition enables that use, what is an alternative, what conflicts and where a failed or missing result returns. Apply the defining FPF relation when a stronger relation claim is needed.
 7. **Provide direct reader entries.** A reader should reach the relevant full body from a problem question without reading the complete production account. The explanation of the whole remains available to readers choosing, combining or adapting the language.
@@ -89,9 +89,9 @@ A changed fact can change a continuation judgement under the same frame. A chang
 
 The user or capable system assesses the new situation. During ongoing Work, A.15.7 supplies the next-action decision.
 
-When the promised use includes performing or learning a Method, show its relevant constituent–whole connections as well as result dependencies. At a selected moment, which constituent action enacts which encompassing work? What changes in that action when a condition of the whole changes? B.1.5.EW supplies this recovery.
+When the promised use includes performing or learning a Method, show its relevant constituent–whole connections as well as result dependencies. At a selected moment, which constituent action enacts which encompassing work? What changes in that action when a condition of the whole changes? Use B.1.5.EW to trace the action to the work it serves.
 
-Show the capability, support and combined resource conditions that the language relies on another contribution to supply. When a missing intermediate performance can affect continuation, show how the larger work depends on it. A direct argument or a worked case can establish that dependence. Trace it as far as the receiving use requires.
+Which capabilities, support and resources must be available together? Suppose an intermediate action is omitted. What can no longer be done, and why? Could another action supply what the next practitioner needs? Trace the dependence as far as the receiving use requires. A worked application can help readers follow this argument.
 
 B.1.5.RS supplies the distinct comparison when a constituent is replaced across encompassing uses.
 
@@ -167,7 +167,7 @@ The worked arrangement demonstrates language and identity distinctions. It is no
 
 The language supports problem-first reuse and makes its connections inspectable. Users can select a small contribution, follow only a necessary dependency and revisit affected claims after change.
 
-The cost is maintaining the cross-pattern explanation and relations. A direct description is preferable when that extra structure does not change recurring action or save meaningful reconstruction.
+The cost is maintaining the cross-pattern explanation and relations. A direct description is preferable when it serves every required use at acceptable effort, including uses that have the same action but different grounds or decision makers.
 
 ### E.8.ML:10 - Architectural Rationale
 
@@ -183,7 +183,7 @@ The selected structure can be useful without an admitted composite Method or a f
 
 Current E.8 and E.11.PFP supply the form of an individual body and of the account of the whole. A.3.1, A.3.2, B.1.5, A.22.CGUS and C.39.MC supply the separate identities and use results. This pattern adds the Method-specific language arrangement after source allocation.
 
-Against the cheaper direct description in the worked case, the language adds independently reachable allocation and reconstruction questions. It earns that cost only when those questions recur or change action.
+Against the cheaper direct description in the worked case, the language adds independently reachable allocation and reconstruction questions. What would the reader lose with the direct account? Consider reuse, a different action or the ability to establish who chose it and on what grounds.
 
 No general advantage over prose, a method base or a fixed suitable route follows from the architecture. Reopen when a direct entry becomes sufficient, a relation loses its basis, or changed use makes the grouping burdensome.
 

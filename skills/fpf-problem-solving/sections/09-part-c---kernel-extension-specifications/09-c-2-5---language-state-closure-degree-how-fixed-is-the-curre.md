@@ -36,7 +36,7 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Which choice matters? Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
+Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
@@ -77,7 +77,7 @@ An ordinary PatternID in `governingPatternRef` locates the FPF rule relevant to 
 ### C.2.5:5 - Archetypal Grounding
 Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
+An incident procedure can authorize rollback on a particular alarm while the cause is still open. Authorization can leave the choice open. Now suppose the incident note records the team's choice to roll back under that rule, open to routine reconsideration (`CD3`). Execution still requires access and the previous configuration. The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
 A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 
@@ -102,7 +102,7 @@ The benefit is admissible handling of stabilization, commitment, and reopening. 
 Closure describes how fixed the candidate space is; articulation describes how explicit its meaning is. `A.16.0` and its related patterns can use both when each affects the move condition.
 
 ### C.2.5:11 - SoTA-Echoing
-The comparison in :13.1 distinguishes making a diagnostic question explicit from excluding an alternative with a reference-gauge reading. Only the latter narrows that candidate space. In :13.2 a policy instead fixes the route for a horizon; reopening then depends on that policy as well as changed observations. These cases support identifying the source of narrowing and retaining separate `AE` and `CD` judgements when both are used.
+Identify the source of narrowing (§4.5). Expressing a diagnostic question fully can leave every rival live. A new observation can exclude a rival (§13.1). A policy can close a choice without settling the cause (§13.2).
 
 ### C.2.5:12 - Relations
 - Builds on: `A.18`, `C.2.2a`, `C.2.LS`.
@@ -111,17 +111,17 @@ The comparison in :13.1 distinguishes making a diagnostic question explicit from
 ### C.2.5:13 - Worked Examples and Retreat Cases
 
 #### C.2.5:13.1 - Explicit but still open
-The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and the contrasting implications of three alternatives explicit. It has `AE4` for that question and `CD1` because all three alternatives remain live. When an accepted reference-gauge reading excludes one alternative, the candidate field narrows to `CD2`. That reading leaves low supply and an open bypass as possible explanations. The question remains fully articulated at `AE4`.
+In [the pressure alert](07-c-2-ls---language-state-facet-profile-publish-readings-and-u.md#c2ls131---operator-facing-early-alert) the original question is fully articulated (`AE4`) with three live alternatives (`CD1`). In the revised diagnosis note the reference reading excludes sensor bias. The same question is explicit (`AE4`), the field narrower (`CD2`).
 
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-Tonight’s duty order names Mira as the recipient of timeout alerts. The shift supervisor alone may amend the order on evidence of a roster change. This fixes the recipient under a guard (CD4). The choice of investigation can remain Mira’s. To establish delivery check the channel and what the dispatcher actually did (A.15 §4).
+Tonight’s duty order names Mira as the recipient of timeout alerts. The shift supervisor alone may amend the order on evidence of a roster change. This fixes the recipient under a guard (CD4). The choice of investigation can remain Mira’s. For delivery trace the alert from dispatch to evidence of receipt at the required destination (A.15.1 §4.6).
 
 #### C.2.5:13.3 - Reopen case
 A corrected roster shows Mira off duty. Only the North and West crews cover the site. Does that change the order? Here the correction gives the shift supervisor grounds to amend it. Only that supervisor can do so. Until then the assignment can stand even if Mira cannot be reached. Who will see the correction and reach the supervisor while the alert can still be acted on?
 
-Suppose the supervisor withdraws Mira’s assignment and leaves the choice open between those two eligible crews. Revise the published assignment under A.16.2. The newly restricted field supports CD2. The guard on changing the order still applies. If a different order assigned alerts automatically by roster, recover that rule and the inputs the dispatcher used.
+Suppose the supervisor withdraws Mira’s assignment and leaves the choice open between those two eligible crews. Revise the published assignment under A.16.2. Suppose the site restriction ruled out other crews on the roster. This narrowing supports `CD2`. The guard on changing the order still applies. If a different order assigned alerts automatically by roster, recover that rule and the inputs the dispatcher used.
 
 ### C.2.5:14 - Authoring and Review Guidance
 

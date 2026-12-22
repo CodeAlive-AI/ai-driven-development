@@ -39,7 +39,7 @@ Keep the current goal, relevant decisions, accepted results and material remaind
 
 Choose the continuation arrangement from the actual system. A persistent execution can continue within its budget. A new session may need explicit recovery of the task and saved work. Scheduled later work requires an effective scheduling mechanism. A written promise to return later does not establish that mechanism. Before relying on it, verify the relevant supported behavior and identify what happens at interruption or exhaustion.
 
-On resumption, recover what is complete, what remains and any newer instruction that changes the task. Continue from actual evidence. If an external dependency is missing, return its exact effect and preserve independent useful work; avoid repeating the same unavailable action without a changed condition.
+On resumption, recover completed work, newer instructions and what remains. Before repeating a consequential action, establish whether it took effect or could still do so. If uncertain, hold dependent work, report what remains open and continue independent work. Retry a blocked action when the blocking condition changes.
 
 #### GOALS.7:4.4 - Judge completion against the receiving use
 
@@ -88,7 +88,7 @@ Capabilities vary by model, configuration, tools and task. Evaluate the required
 
 ### GOALS.7:9 - Consequences
 
-The agent can do substantial work with fewer avoidable handoffs while returning meaningful exceptions and results. The arrangement also makes interruption and failure recoverable. It requires current knowledge of the system that will do the work; no general prompt can guarantee arbitrary competence or persistence.
+The agent can do substantial work with fewer avoidable handoffs. Recovery extends to results and conditions the system can actually restore or re-establish. Check its limits before relying on continuation.
 
 ### GOALS.7:10 - Architectural Rationale
 

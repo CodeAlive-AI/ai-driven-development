@@ -74,13 +74,13 @@ Identify the unresolved premises that can change the comparison or feasibility: 
 
 Test the range in which an alternative remains supportable. Workload, price and resource use may change together; do not combine individually favorable assumptions when there is no supported joint case. MA.5 constructs a missing outlook and distinguishes evidence from desired results. Reuse sufficient bounds when they already settle the requirement; refine only consequential uncertainty.
 
-An unresolved premise can leave a conditional alternative, a justified next experiment or a reason to stop. State the result at that level. A successful constructed example shows how the reasoning works under its premises; an actual adoption requires suitable evidence and the responsible decision.
+An unresolved premise can leave a conditional alternative, a justified next experiment or a reason to stop. State the result at that level. Adoption requires suitable evidence and a decision by whoever has the authority.
 
 #### MA.10:4.6 - Use the result and revise the economic knowledge
 
 Give the supported comparison to the recipient of the accounting assignment. If the assignment includes a choice or new commitment within your authority, make it under the applicable terms. Where another party holds the decision, identify who can decide and what would give that choice effect. Submit the alternatives to that party when the assignment or an applicable duty calls for it. Carry out any implementation entrusted to you. Make clear which commitments the chosen arrangement needs and which conclusions would change if they are not obtained. MA.9 arranges the use of the account when participants otherwise lack a workable way to act on it.
 
-If the commission is to assess feasibility, identify which arrangements the parties are allowed to change. A bound common to all of them can settle the question, as can a comparison that covers the whole permitted set. If only one design has been ruled out, return the finding about that design and identify the alternatives that could still change the decision. A commission to compare specified designs can finish when their comparison is complete.
+Establish which arrangements the parties may change. One workable design establishes feasibility. To rule it out, cover all permitted arrangements, possibly by one bound they share. Failure of a particular design leaves open any alternatives that could change the answer. A comparison confined to named designs can end with their relative merits.
 
 After a trial or implementation, compare the observed activity and consequences with the relationships used in the design. MA.7 can locate a cost or margin difference; further evidence establishes its cause. Revise a resource dependency, demand assumption, contractual interpretation or information use where warranted. Retain knowledge whose conditions still hold. If the intended result or economic requirement changes, reconsider the affected design rather than merely issuing a new cost target.
 
@@ -102,11 +102,11 @@ For these stipulated relationships, meeting the margin requires 30,000 + 48Q <= 
 
 A public service must complete 300 qualified assistance cases within a five-day access condition. Its funding limit for the period is 60,000. There is no sales price or profit target. Under the initial arrangement, staffed provision costs 50,000 and travel costs 18,000. Case work needs 600 hours and travel 300, but only 750 qualified hours are available. The design fails both the funding and capacity conditions.
 
-The team investigates grouped visits at local sites. Under the proposed arrangement, travel would require 150 hours and cost 6,000, while local coordination would cost 4,000. The same 600 case hours plus travel fit 750, and total expenditure fits 60,000. The proposal changes service locations, schedules and coordination.
+Travel consumes both qualified hours and money. Can the team reduce it while preserving five-day access? Suppose grouped visits at local sites cut travel to 150 hours and 6,000. Local helpers can do the coordination for 4,000 without using the qualified staff. The 600 case hours plus travel now fit 750. Spending is 50,000 + 6,000 + 4,000 = 60,000.
 
 Judge the proposal against the access condition and the work required of its participants. If the schedule serves every recipient within five days and the agreed local help is available, grouped visits can settle a request for one workable design. Include the local helpers' work when evaluating total resource use. A recipient who must wait longer defeats this design's promise. The team can then change the arrangement, seek other resources or ask the responsible party to revise the terms. When individual waits are unknown, use any evidence that settles the five-day requirement. If the average and other known conditions still permit both a late recipient and timely access for everyone, that average leaves the answer open.
 
-The commercial case searches for an offer and design that meet a conditional margin. This case searches for a provision arrangement under funding, qualified capacity and protected access. They share the economic construction of alternatives while differing in objective, participants, evidence and feasible changes.
+Work back from the allowance to the design choices that commit later costs. In a commercial offer protect the required margin. For this service meet funding, qualified capacity and access conditions together.
 
 ### MA.10:6 - Bias-Annotation
 
@@ -132,7 +132,7 @@ A stated target can anchor attention on cost reduction and obscure a better resu
 
 ### MA.10:9 - Consequences
 
-Participants can direct design effort toward the relationships that determine economic viability and recognize a supported conflict earlier. This can require additional engineering, market or coordination work; use the smallest inquiry or design effort capable of resolving the consequential question.
+Focusing on what determines viability can reveal conflicts early. Weigh any further design, market inquiry or coordination against what its answer could change.
 
 ### MA.10:10 - Rationale
 
@@ -140,7 +140,7 @@ A forward account answers what follows from an arrangement. The inverse question
 
 ### MA.10:11 - SoTA-Echoing
 
-[ACCA's target and life-cycle costing explanation][TARGET] uses teaching examples to connect an economic allowance with design and later costs. That connection supports working back from a requirement to an alternative design. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
+[ACCA’s target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Which costs this design commits, and how one costing method compares with another, need evidence for the case. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
 
 ### MA.10:12 - Relations
 

@@ -64,7 +64,7 @@ For a finite supplied input law and record likelihood k(e given u), form
 w(u given e) = k(e given u) p(u) / sum_v k(e given v) p(v).
 ```
 
-The denominator must be positive. An exact deterministic record has a likelihood of one for compatible inputs and zero for incompatible ones. A noisy or selected record needs the likelihood for that recording procedure. An individually observed continuous value uses the appropriate conditional distribution or density, not division by the probability of a zero-probability point.
+The denominator must be positive. An exact deterministic record has a likelihood of one for compatible inputs and zero for incompatible ones. A noisy or selected record needs the likelihood for that recording procedure. For a continuous measurement, condition on the recorded range. At a point of probability zero, justify which conditional law to use there, for instance by continuity.
 
 This operation uses the factual mechanisms. Conditioning after replacing them can select a different set of cases. If the supplied account cannot produce the record, return the conflict; changing an assumed mechanism or observation model is a separate justified repair.
 
@@ -91,7 +91,7 @@ A fully supplied model gives a consequence conditional on that model. Identifica
 
 Two compatible models with different target values prove non-identification under their shared assumptions and available laws. More samples from those same laws cannot distinguish them. A narrower quantity can nevertheless be identified.
 
-For a finite response-type construction, assign a nonnegative mass to each admitted type, with total mass one. Express the known marginal, joint and regime laws as constraints on those masses. Add a structural restriction only when the causal account supports it. Minimize and maximize the target over the compatible masses; for a conditional probability retain its conditioning denominator. MMP.10 helps formulate the constraints and an appropriate computational method can solve them.
+For a finite response-type construction, assign a nonnegative mass to each admitted type, with total mass one. Constrain the masses by the known marginal, joint and regime laws, retaining dependencies across responses. Add a structural restriction only when the causal account supports it. Bound the target over compatible masses. For conditional probabilities preserve the conditioning mass. If it varies, bound the ratio with numerator and positive denominator from the same model. A model with zero denominator leaves that conditional undefined. MMP.10 helps formulate the constraints and an appropriate computational method can solve them.
 
 Call the resulting bounds tight only when the construction establishes that no smaller range follows and that its extremes are attainable, or specifies unattained limiting extremes. A numerical search that finds two values supplies witnesses, not necessarily the full range. Uncertainty from estimating an input law with finite data is another layer, handled by MMP.13; it is not the same as ambiguity remaining even when that law is known.
 
@@ -99,7 +99,7 @@ Call the resulting bounds tight only when the construction establishes that no s
 
 Return the target's meaning, the supported value or range, and the assumptions that determine its use. The calculation can already carry these facts; a separate record is needed only by a receiving use.
 
-If every compatible answer supports the same sufficient action or explanation, use that result. If the distinction matters, identify what would change it: a defensible restriction on mechanisms, informative existing records, a feasible different observation, or a different question. MMP.16 and C.11.DUA compare the value and burden of obtaining that contribution. Unavailable evidence can leave a bounded answer and a choice under uncertainty.
+First establish that a compatible model exists for which the target is defined. If every compatible answer supports the same sufficient action or explanation, use that result. If the distinction matters, identify what would change it: a defensible restriction on mechanisms, informative existing records, a feasible different observation, or a different question. MMP.16 and C.11.DUA compare the value and burden of obtaining that contribution. Unavailable evidence can leave a bounded answer and a choice under uncertainty.
 
 A revised recording rule changes the factual conditioning. A revised intervention changes the response functions. A changed criterion can make joint dependence irrelevant. Recalculate the affected contribution while retaining the rest.
 

@@ -47,11 +47,11 @@ Recover the initial unfinished work and its remaining service requirements. Pres
 
 For each necessary resource, identify capability, access, calendar, location, configuration and skill conditions. Deduct known unusable intervals only where they actually remove the needed service. Keep uncertainty about outages or absence separate from known deductions.
 
-Translate each demand class into resource-time requirements under the supplied Method. Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. State which effects are already included in a service-time estimate so they are not counted again as lost capacity.
+Translate each demand class into resource-time requirements under the supplied Method. Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. Use unavoidable load to rule out a fit, scenario load for a particular history and expected load for a mean. State which effects are already included in a service-time estimate so they are not counted again as lost capacity.
 
 Use compatible units. Two hours of a specialist and two hours of a general resource are not four hours of interchangeable service. A test attempt and an accepted release are not two interchangeable outputs.
 
-The first calculation is a necessary bound: for the work to fit, the load it requires from each resource must fit that resource’s usable time in the window. Passing that bound is not enough when precedence, arrival timing, simultaneous resources or non-interchangeable classes can prevent a schedule.
+For a given workload to fit, the time it requires from each resource must fit that resource’s usable time in the window. Passing that bound is not enough when precedence, arrival timing, simultaneous resources or non-interchangeable classes can prevent a schedule.
 
 #### OPS.10:4.3 - Choose the smallest adequate service analysis
 
@@ -60,7 +60,7 @@ The first calculation is a necessary bound: for the work to fit, the load it req
 | Can these known jobs fit the actual windows? | A finite schedule using arrival, readiness, service, calendar and precedence data, or a necessary time/resource bound. | A feasible assignment; impossibility only when a necessary bound or complete valid search excludes the deadline. |
 | What is a useful mean steady-state screen? | A queueing approximation whose population, service, routing, stability and dependence assumptions fit. | A qualified mean estimate, not a tail guarantee. |
 | What happens under a specified disruption or burst? | A trace replay or explicit stress schedule, with actual policy and resources. | A conditional scenario result, not its probability of occurrence. |
-| Does a changing or coupled operation meet a probabilistic service target? | A stochastic model or simulation of the relevant inputs and policy, retaining parameter and model uncertainty. | A conditional service probability; reliance on actual service additionally needs the corresponding input and model basis. |
+| Does a changing or coupled operation meet a probabilistic service target? | A probability bound, stochastic model or qualified simulation of the relevant inputs and policy, retaining parameter and model uncertainty. | A conditional probability or bound. For actual service establish the input and model basis. |
 
 For a single continuously available compatible server operating first-come, first-served, a finite calculation can be very small. For each job in arrival order, start is the later of its arrival and the previous finish; finish is start plus service time; wait is start minus arrival. This assumes no other setup, interruption, precedence or resource requirement. Add those conditions to the schedule when they apply.
 
@@ -96,7 +96,7 @@ Reopen when mix, arrivals, access, capability, absence, failure/rework, resource
 
 #### OPS.10:5.1 - PumpWorks: fit, reserve and a deferred package
 
-In this constructed extension, four eligible test packages each require two consecutive rig-hours, including their normal setup, under the current estimate. In the next eight-hour horizon, this operation has access during hours 0–6; hours 6–8 are currently reserved for another use. This gives six continuous usable rig-hours. Permission and required configuration for the tests are current; release authority and SafetyQuestion-S19 remain separate.
+In this constructed extension, four eligible test packages each require two consecutive rig-hours, including their normal setup, as a fixed requirement. In the next eight-hour horizon, this operation has access during hours 0–6; hours 6–8 are currently reserved for another use. This gives six continuous usable rig-hours. Permission and required configuration for the tests are current; release authority and SafetyQuestion-S19 remain separate.
 
 The initial load is eight rig-hours, so all four packages cannot fit the six usable hours even before uncertain recovery. More ready packages or a larger buffer cannot remove that deficit.
 
@@ -111,7 +111,7 @@ For comparison, assume one adverse scenario: one of the planned packages needs a
 
 In the comparison of rig time, both eight-hour options have room for at least three accepted test packages in either stated scenario. Planning three and reserving two hours completes every admitted package in both. Planning four can deliver four without a repeat and leaves one unfinished if a repeat is needed. With six hours, planning two leaves the two-hour repeat available even for the last package. Planning three uses all six hours before any repeat and can leave one of those three unfinished. Compare the cost of extra access, the displaced commitment and the consequences of admitting work that may return unfinished.
 
-If every admitted package must finish in either scenario, three packages and a repeat fit into eight rig-hours. Admitting three also requires qualified relief, incident coverage, recovery, funding and authority for the extension. With those conditions established, admit three and refer the fourth package to OPS.5. In the current case qualified relief is unavailable. Retain two starts and the two-hour reserve, even if extra rig time is offered. Send affected commitments to OPS.7. Any three admitted packages could need eight hours under the stated repeat condition. Return the remaining demand and any existing commitments for authorized disposition.
+If every admitted package must finish in either scenario, three packages and a repeat fit into eight rig-hours. Admitting three also requires qualified relief, incident coverage, recovery, funding and authority for the extension. If justified and authorized, admit three after securing those conditions and refer the fourth package to OPS.5. In the current case qualified relief is unavailable. Retain two starts and the two-hour reserve, even if extra rig time is offered. Send affected commitments to OPS.7. Any three admitted packages could need eight hours under the stated repeat condition. Return the remaining demand and any existing commitments for authorized disposition.
 
 More than one repeat, a longer repeat, changed configuration or another loss reopens the comparison. A passed test package still does not settle the release decision for R42.
 

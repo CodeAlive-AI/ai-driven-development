@@ -106,7 +106,7 @@ After the first episode, inspect the receiving result and the organiser's work. 
 
 For a local group or chapter, agree which shared commitments it carries and which choices it can make locally. Common commitments might concern a promised service, use of a shared name, access to a shared resource or a rule for reporting incidents. Local choice might concern timing, examples or a meeting format. Select these boundaries from the work the participants share.
 
-Give each retained central decision a reachable decision-maker and a response time compatible with local work. Give local decisions the means to take effect. An organiser who may choose a meeting time but cannot obtain the venue does not yet have a usable arrangement.
+Give each retained central decision a reachable decision-maker and a response time compatible with local work. Give local decisions the means to take effect. Can the chapters exercise their freedoms together? If both can choose the same time for a venue only one can use, reserve separate slots or arrange a joint choice before promising it (C.32.LCA §4.4).
 
 Work through an ordinary variation and a consequential exception. Can the host change a format when attendance is small? Who handles an event that would exceed the agreed budget or exclude a group previously promised access? What happens if two chapters want the same resource? Return unresolved decision rights to CB.13 and resource conditions to their owner or ECO.7.
 
@@ -195,7 +195,7 @@ For an ordinary next contribution, ask:
 - What useful result will participants receive, and which organising work is missing?
 - Why is the proposed organiser suitable and willing, and what preparation, if any, is needed?
 - Are their authority, access, time and help sufficient for the next occasion?
-- Which choices are local, and where does an unresolved exception go?
+- Can the local choices work together? Where does an unresolved exception go?
 - What establishes that the designated organizers can carry the agreed responsibilities with the available support? For a claim about a performed episode, what organising work did they actually do?
 - If a temporary participant group is used, can it confer, act within its scope and return a useful response before its assignment ends?
 - Can those responsible for the work meet the continuing commitment, including after a required handover? If it changed, what gave that change effect?

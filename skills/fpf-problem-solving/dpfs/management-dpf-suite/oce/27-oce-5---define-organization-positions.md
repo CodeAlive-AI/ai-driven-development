@@ -63,7 +63,7 @@ When the organization is free to choose, compare ways to sustain the same contri
 
 #### OCE.5:4.0 - One first position description
 
-Suppose a standards association's effective bylaw 8 already establishes an editorial-chair position, its expected contribution and its eligible local role kind. An organizer preparing an appointment can begin with one short description:
+Suppose a standards association's effective bylaw 8 already establishes an editorial-chair position, its expected contribution and its eligible local role kind. The appointment register shows a vacancy. An organizer preparing an appointment can begin with one short description:
 
 > The association's EditorialChair position is established by bylaw 8 and is currently vacant. It remains the same position while that basis and its identity-bearing criteria remain in force. It expects amendment-packet preparation and the return of unsupported evidence to contributors. The association's defined MemberEditorSystemRole kind is eligible for assignment. Return publication access as an enabling need for the separate appointment decision. Holder selection, authority, and effective access remain to be established.
 
@@ -133,7 +133,7 @@ The result supplied to `OCE.6` contains the position, eligible kinds, expected c
 | Setting | Reusable move | Required return or changed content |
 | --- | --- | --- |
 | public-hospital emergency flow | Define a clinical coordination or acceptance position from the hospital's applicable statutory and governance basis and its contribution | Clinical authority, licensure, labor agreement, shift assignment, privacy, and patient-safety conditions remain separate and can block assignment |
-| distributed standards association | Establish which organizational position the design needs for payments. Suppose the bylaws already establish an elected treasurer with a one-year term. The design can refer to that continuing position through a change of incumbent. If the bylaws instead empower the members to create such a position, look for their establishing decision. If it has yet to be made, the proposed position is still to be established. | Filling an established position, granting payment authority and providing account access are further acts. To authorize this payment, consult the treasurer's actual mandate and amount limit. |
+| distributed standards association | Establish which organizational position the design needs for payments. Suppose the bylaws already establish a continuing office of treasurer filled by election each year. The design can refer to that continuing position through a change of incumbent. If the bylaws instead empower the members to create such a position, look for their establishing decision. If it has yet to be made, the proposed position is still to be established. | Filling an established position, granting payment authority and providing account access are further acts. To authorize this payment, consult the treasurer's actual mandate and amount limit. |
 
 ### OCE.5:6 - Bias-Annotation
 

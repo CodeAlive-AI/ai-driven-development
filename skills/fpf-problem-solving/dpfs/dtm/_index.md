@@ -78,7 +78,7 @@ These examples retain longer inquiries across several methods. The repeated word
 - **First useful result or blocker:** An account of the restriction and the work it protects. For a commission to design a change, a way to retain that work while enabling the proposed contribution, or the unresolved condition that prevents such a design.
 - **Mantra:** Name whose work changes; recover uptake and its conditions; separate protection from its costs; test the resulting continuation and return to evidence.
 - **Start with:** DTM.1 for the work and consequences. Use DTM.2 or DTM.3 when use or a capability to use the practice matters, DTM.6 for interaction, DTM.8 or DTM.9 for protection and DTM.4 for persistence. Follow the dependency that still affects the commission.
-- **Stop or return:** An absent capability is not resistance. Return to the subject learning or engineering method; stop the harmful-variant branch when harm is not established.
+- **Stop or return:** An absent capability is not resistance. Return to the subject learning or engineering method; stop the harmful-variant branch if the alleged harm is ruled out. For uncertain consequences compare conditional accounts (DTM.1 §4.4).
 
 #### DIVERSION — A spreading procedure undermines the work
 

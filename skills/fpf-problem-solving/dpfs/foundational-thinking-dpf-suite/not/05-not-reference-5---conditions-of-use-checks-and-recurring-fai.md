@@ -2,7 +2,7 @@
 
 When a combined use needs checking, ask whether its participants can recover the same subject references, whether each operation has the inputs and interpretation it consumes, and whether a change reaches every dependent expression that matters. Keep independent observations, intended constraints and derived values distinguishable. An unchanged source can retain its previous interpretation; a new receiving question can make a formerly harmless loss important.
 
-Three failures illustrated above need different repairs. More explicit syntax repairs ambiguous grouping or binding. A restored interpretation repairs an unknown operation. A translation supplement repairs a discarded distinction. Use the method that changes the difficulty observed.
+Three failures need different repairs. More explicit syntax repairs ambiguous grouping or binding. A restored interpretation repairs an unknown operation. A translation supplement repairs a discarded distinction. Use the method that changes the difficulty observed.
 
 Prepared readers can fill gaps from experience. To assess a reading, ask for the consequence the recipient needs using the conventions and support actually available. For a design commission, give the designer the receiving work and leave open the choices they must make about referents, grouping, reading and change. An independently issued task should carry that same commission and the context its recipient can use. A completed legend handed to the learner supplies its design choices. Their subsequent reading can show how they use it. Earlier work may already show their own design decisions. EXD supplies methods for explanation. HCD supplies learning methods when a human reader needs to develop the capability.
 

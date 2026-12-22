@@ -71,7 +71,7 @@ Until the contribution and organization are bounded, the team lacks a basis for 
 
 ### OCE.1:4 - Solution
 
-Select the smallest organization-and-contribution focus that can orient the current change decision without dropping an obligation that could change it. Establish the product uses and contributions needed, then locate the organization and capability to create or change. Use `A.1.SCR` when an actual System claim needs recovery and `A.1.CSD` for affected-System discovery. Return the Work and capability questions, authority, participation questions and local result needed by downstream patterns.
+Select an organization and contribution sufficient to orient the current change decision without dropping an obligation that could change it. Establish the product uses and contributions needed, then locate the organization and capability to create or change. Use `A.1.SCR` when an actual System claim needs recovery and `A.1.CSD` for affected-System discovery. Return the Work and capability questions, authority, participation questions and local result needed by downstream patterns.
 
 Use an adequate existing strategy or organization-change brief as input. If it already establishes the contribution, organization, authority and consequence boundary needed here, reuse that content. If the direction remains disputed, seek the strategy decision or keep the focus conditional. Use its result wherever it settles or changes the organization question.
 
@@ -130,7 +130,7 @@ PumpWorks wants weekly evidenced AI-inspection releases while field service and 
 | Candidate | Current disposition |
 | --- | --- |
 | `PumpWorks` legal and operating company | Too broad for this organization-design decision; corporate and legal questions remain specialist returns. |
-| `PumpWorks-EngineeringOrg` | Selected actual organization System because the named Work and decision concern its cross-functional engineering contribution. |
+| `PumpWorks-EngineeringOrg` | Selected actual organization System given its responsibility for the engineering contribution and authority to assign the cross-functional work. |
 | “AI release team” | Not an actual organization System; retain as a possible future concept label. |
 | AI provider plus PumpWorks Engineering | A possible cross-boundary configuration, not an obtaining organization whole. Provider relations must be recovered directly. |
 
@@ -170,7 +170,7 @@ The engineering director’s sponsorship is not universal authority. The product
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The whole company is transforming.” | Name the decision and compare organization candidates at the smallest decision-changing grain. |
+| “The whole company is transforming.” | Name the decision and compare organization candidates where their responsibilities or capabilities change the choice. |
 | “Our goal is to implement Team Topologies.” | Treat the topology as a possible concept; recover the contribution first. |
 | “Employees are the stakeholders.” | Discover consequence-bearing Systems and keep interest, representation, protection, benefit, and harm separate. |
 | “The executive asked for it, so authority is covered.” | Recover the authority relation for each relied-on decision scope. |
@@ -188,7 +188,7 @@ An organization-change decision concerns which relations may need to change or b
 
 ### OCE.1:11 - SoTA-Echoing
 
-**Practice question.** What is the smallest defensible focus for an organization-change decision before a target configuration is chosen? The selected answer combines an intended outside contribution with a supported organization boundary, decision authority and consequential outside relations. Its gain is a usable focus even when an executive label, provider boundary or affected population is misleading; it does not supply the strategy itself.
+**Practice question.** How can practitioners bound the inquiry for an organization-change decision before a target configuration is chosen? The selected answer combines an intended outside contribution with a supported organization boundary, decision authority and consequential outside relations. Its gain is a usable focus even when an executive label, provider boundary or affected population is misleading; it does not supply the strategy itself.
 
 A serious alternative is the strategy-led framing in Galbraith's [Star Model](https://jaygalbraith.com/wp-content/uploads/2024/03/StarModel.pdf), especially its Strategy and Implications sections. It starts from direction and criteria for design trade-offs, then coordinates structure, processes, rewards and people. This remains a substantive practitioner alternative although the text is historical; its current hosting date does not make it new research. **Adopt** deriving organization-design criteria from the contribution and direction. **Adapt** that framing in OCE.1:4.1, steps 1–4 and 7, by separately establishing the organization and authority to which the change applies. **Reject** treating a sponsor's remit as sufficient evidence for every needed decision.
 

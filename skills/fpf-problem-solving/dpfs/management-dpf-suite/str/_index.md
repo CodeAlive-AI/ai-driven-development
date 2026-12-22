@@ -34,7 +34,7 @@ Search the Keywords & Search Queries column for a working difficulty or result. 
 | [STR.Reference:13](13-str-reference-13---relations---obtain-the-professional-resul.md) | Relations - Obtain the professional results the decision needs |
 | [STR.Reference:14](14-str-reference-14---strategic-method-synthesis.md) | Strategic-method synthesis |
 | [STR.Reference:15](15-str-reference-15---framework-guidance-and-professional-resul.md) | Framework guidance and professional results |
-| [STR.Reference:16](16-str-reference-16---refresh-the-smallest-affected-use.md) | Refresh the smallest affected use |
+| [STR.Reference:16](16-str-reference-16---refresh-the-smallest-affected-use.md) | Refresh the affected uses |
 | [STR.Sources:1](40-str-sources-1---source-use-and-currentness.md) | Source use and currentness |
 | [STR.Sources:2](41-str-sources-2---citation-and-reuse.md) | Citation and reuse |
 | [STR.Application - Cross-pattern applications](_index.md#cross-pattern-applications) | Follow SensorCo and two unlike cases through consequential choices, limits and sufficient stops. |
@@ -104,11 +104,11 @@ STR.4 compares futures that could change that choice. A full-horizon purchasing 
 
 STR.7 compares using existing records and cost estimates, including travel and support, with additional inquiry. If the cost evidence rules out every relevant service configuration at the customers' acceptable price, the inquiry can finish. The device-only course remains available without a trial. If the missing information could still change the choice, four internal preparation days can improve the cost and trial-design answer, at the accepted sacrifice of a four-day device improvement. A later trial needs its own worthwhile question, participant conditions and authorization; local use by two customers would not establish general demand.
 
-The proposed service also needs people, platform work and learning support. STR.8 identifies those contributions; STR.14 compares their shared demand with current service. The first-month proposal needs 52 service days + 8 reserve + 16 preparation/use + 8 platform + 6 learning/support = 90 engineer-days against 80 available. A narrower proposal totals 78: 52 + 8 + 8 preparation/use + 6 platform + 4 learning/support. Two of the six platform days preserve the device fallback, postponing a service-diagnostic enhancement. The two fallback days are included in the six platform days, leaving two days unallocated. Skills, critical-day collisions and delivery conditions still need to be established.
+The proposed service also needs people, platform work and learning support. STR.8 identifies those contributions; STR.14 compares their shared demand with current service. The first-month proposal needs 52 service days + 8 reserve + 16 preparation/use + 8 platform + 6 learning/support = 90 engineer-days against 80 available. A narrower proposal totals 78: 52 + 8 + 8 preparation/use + 6 platform + 4 learning/support. Only six days can cover platform work in that window. Two preserve the device fallback, postponing a service-diagnostic enhancement. The two unallocated days cannot cover that work. Skills, critical-day collisions and delivery conditions still need to be established.
 
 STR.9 compares the options and the cost of preserving later choice; STR.10 carries the commitments, affected interests and displaced work into that comparison. STR.11 uses their result to bound the present decision. In the case, the team recommends and the Board separately authorizes four internal preparation days from the eight-day envelope. The eighteen-day development proposal, trial execution and twelve-month service direction remain undecided.
 
-STR.12 connects later observations to the affected decision in time. An overload identified during preparation returns an infeasible allocation; there is no trial yet to suspend. After a trial is separately authorized, an applicable suspension rule can support stopping it within that authority. Sufficient adverse costing can end the inquiry. An unknown cost matters if values still possible for it would change the recommendation. Independent device commitments continue where their basis remains adequate.
+STR.12 connects later observations to the affected decision in time. During preparation a forecast overrun prompts review of the proposal. No trial has yet been authorized. After a trial is separately authorized, an applicable suspension rule can support stopping it within that authority. Sufficient adverse costing can end the inquiry. An unknown cost matters if values still possible for it would change the recommendation. Keep independent commitments. Where their basis fails, seek recovery or an authorized change.
 
 Different purposes change the comparison. In the [personal-practice case](37-str-application-2---app-str-02---a-professional-considering.md), six study hours plus six client-development hours exceed the person's eight available hours. A smaller exploration, substitution or deferral must be compared under that person's livelihood and other purposes. In the [public-service case](38-str-application-3---app-str-03---a-public-service-under-deep.md), a protected access condition excludes an otherwise attractive pilot. Among two eligible options, minimizing worst waiting time favours A while minimizing maximum regret favours B. STR.9 can return both conditional rankings. Choosing between them requires the responsible body's criterion. The protected-access obligation applies under either rule.
 
@@ -138,7 +138,7 @@ A changed target can require another return. When comparable diagnostic cases mu
 
 STR.17's constructed document case separates louder publicity with no detected gain on the relevant task from a quiet extraction improvement, unavailable connector evidence and a previously hidden evidence-storage dependence. These observations support different continuations. The extraction result can support developing a preparation-service direction, while the other gaps still prevent assuming the service is feasible. Revising the map reveals an older dependence; it does not establish a newly emerging technology.
 
-The machining case changes the map and observation pace. A better insert improves tool use under one material condition, yet unresolved material provision and an unchanged inspection bottleneck leave the current outsourced arrangement preferable for the imminent choice. A technical gain can remain a useful conditional possibility without compelling commitment or another experiment.
+The machining case changes the map and observation pace. A better insert improves tool use under one material condition, yet unresolved material provision and an unchanged inspection bottleneck leave outsourcing as the baseline. Check renewal terms and feasible rivals before recommending it. A technical gain can remain a useful conditional possibility without compelling commitment or another experiment.
 
 ## How to use the language
 
@@ -172,7 +172,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [STR.Reference:13 - Relations - Obtain the professional results the decision needs](13-str-reference-13---relations---obtain-the-professional-resul.md) (23 lines)
 - [STR.Reference:14 - Strategic-method synthesis](14-str-reference-14---strategic-method-synthesis.md) (12 lines)
 - [STR.Reference:15 - Framework guidance and professional results](15-str-reference-15---framework-guidance-and-professional-resul.md) (20 lines)
-- [STR.Reference:16 - Refresh the smallest affected use](16-str-reference-16---refresh-the-smallest-affected-use.md) (10 lines)
+- [STR.Reference:16 - Refresh the smallest affected use](16-str-reference-16---refresh-the-smallest-affected-use.md) (12 lines)
 - [STR.Reference:End](17-str-reference-end.md) (2 lines)
 
 ### Part I - Locate the Strategic Concern and Uncertainty

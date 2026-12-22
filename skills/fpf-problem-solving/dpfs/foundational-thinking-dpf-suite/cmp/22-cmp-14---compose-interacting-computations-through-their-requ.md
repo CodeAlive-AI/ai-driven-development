@@ -70,9 +70,9 @@ Construct a repair from the failed premise. Common choices have different costs:
 
 | Exposed difficulty | Constructive choice | Cost or condition to retain |
 | --- | --- | --- |
-| An intervening write invalidates a read | Use an atomic update, or validate the observed version and retry. | The primitive must cover the relevant state; retries have a progress cost. |
+| An intervening write invalidates a read | Use a single indivisible operation if available, or validate and update atomically. On mismatch reread and recompute. | The primitive must cover the relevant state; retries have a progress cost. |
 | Intermediate state is observed inconsistently | Serialize the affected operation, protect its critical region or publish an immutable result. | Waiting, ownership or retained copies replace the former interference. |
-| A repeated message repeats an effect | Identify the logical request and combine effect application with remembering its result. | Identifier lifetime and failure recovery must preserve the relation. |
+| A repeated message repeats an effect | Identify the logical request and combine effect application with remembering its result. | Keep the identifier and result while any attempt or duplicate can still arrive. Rely on repeatability alone only if intervening work cannot make the retry change the required effect or reply. |
 | Components wait in a resource cycle | Impose a shared acquisition order or another cycle-breaking protocol. | All participating acquisitions must follow the rule; starvation remains a separate question. |
 | The cost of the proposed coordination threatens the intended use | Determine whether a cheaper implementation can still supply the promised observation. If the observation itself must change, establish what the existing commission already permits. For a change outside those terms, obtain the decision of whoever holds that right, including a joint decision when required. | Establish what the receiving algorithm can conclude under the agreed result specification. |
 
@@ -92,7 +92,7 @@ Test the relevant lost-progress case: an unavailable participant, an indefinitel
 
 Relate the detailed execution to the promised higher-level operation. Some implementation steps may leave the chosen observation unchanged. That permits a coarser description, but hiding indefinitely many such steps can conceal lost progress; qualify the correspondence accordingly.
 
-For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
+For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Also check that any required outcomes remain available. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
 
 Return the constructed coordination procedure, the result it supports and the assumptions the next user must retain. If a supplier changes its operation, memory rule, failure behavior or response promise, reopen the dependent composition. Use the common result-cost comparison and C.11.DUA when deciding whether another experiment, formal argument or alternative implementation would change the next move.
 
@@ -132,7 +132,7 @@ If A and B both read 0, A can succeed first; B's stale attempt fails. B then rea
 
 A sender requests that a receiver add 5 to a stored counter. Initially the counter is 0. Messages may be lost or duplicated; the receiver continues running and retains its state. The receiver performs the addition, but the reply is lost. Blindly repeating the addition can leave 10 even though the sender requested one increment.
 
-Give the logical request an identifier `k` that is not reused while an old request or reply with that identifier can still arrive. The sender retries the same pair `(k, add 5)`. At the receiver, process the following as one atomic state transition:
+Assign a fresh identifier `k` before the first transmission of each logical request. Retry the original pair `(k, add 5)`. At the receiver, process the following as one atomic state transition:
 
 ```text
 if k is already in completed:
@@ -144,11 +144,11 @@ else:
 send reply(k, result)
 ```
 
-Only the state-changing conditional must be atomic; sending the reply can occur afterward. The first request changes the counter to 5 and stores `completed[k]=5`. Every duplicate returns 5 without another addition. The invariant relates a remembered identifier to its one committed effect. It depends on the same identifier denoting the same request payload.
+Only the state-changing conditional must be atomic; sending the reply can occur afterward. The first request changes the counter to 5 and stores `completed[k]=5`. Every duplicate returns 5 without another addition. The invariant relates a remembered identifier to its one committed effect. Two separate requests to add 5 need different identifiers even though the payloads coincide.
 
 At-most-once effect needs no promise that a message is eventually delivered. To promise a returned answer as well, suppose the sender keeps retrying, delivered requests are eventually processed, and each direction is a fair-loss channel: a message sent infinitely often is delivered infinitely often. The receiver answers each delivered request. These conditions ensure a reply eventually arrives. The result is a delivery-and-processing argument, not a deadline.
 
-**Changed condition:** after applying the effect, the receiver can restart with the counter retained but `completed` lost. A later retry can again produce 10. Preserve the effect and its identifying result together across the admitted failure, for example through a durable atomic state update, or use an operation whose repetition is acceptable. An effect performed by another service needs that service's corresponding guarantee; persisting only the local identifier leaves the effect/record crash gap unresolved.
+**Changed condition:** after applying the effect, the receiver can restart with the counter retained but `completed` lost. A later retry can again produce 10. Preserve the effect and its identifying result together across the admitted failure, for example through a durable atomic state update, or establish the retry condition in §4.4. Setting a value to 1 twice in succession leaves 1. A retry after another writer set 2 undoes that writer’s change. If another service performs the effect, it too must provide the guarantee. A local record alone leaves a gap at a crash.
 
 #### CMP.14:5.3 - An acquisition order removes a waiting cycle
 
@@ -202,7 +202,7 @@ Coordination can add waiting, retries, retained state or stronger primitives. So
 
 Mathematical composition supplies an operation for combining descriptions. Computational composition must also establish how the resulting process runs and what other processes can observe. Interference makes a component's admissible context part of its meaning.
 
-The counter, retry and resource-order cases construct three different repairs: conditional atomic change, identity across repeated communication, and removal of cyclic acquisition. Their shared method is to expose the missing interaction, construct the coordinating steps and retain separate arguments for allowed histories and progress. Modeling a working Method with these operations can sharpen a methodological comparison, but the modeled operations still need a justified correspondence to the actual work.
+Which interaction can defeat the result? For an interleaved update, make the conditional change atomic. For retried messages, preserve the identity of the request. For cyclic acquisition, impose a common order. Justify allowed histories and progress separately. To use this reasoning in a comparison of working methods, establish where the corresponding interactions occur.
 
 ### CMP.14:11 - SoTA-Echoing
 
@@ -212,7 +212,7 @@ When reasoning about a concurrent implementation by using an abstract atomic spe
 
 Which interference may a component assume? **Adopt** the memory-model parameterization demonstrated by [Lahav and colleagues' rely/guarantee treatment of causally consistent shared memory](https://arxiv.org/abs/2305.08486) as a boundary on :4.2–4.3. Sequential interleaving is a convenient comparator, while weaker visibility needs a compatible semantics and reasoning rules. Retaining the simpler model is justified when the implementation supplies its conditions. Otherwise synchronization, the algorithm or the claimed observation must change.
 
-When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol accepts persistence and recovery costs; accepting an uncertain result or an idempotent effect may be a cheaper suitable rival. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
+When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol incurs persistence and recovery costs. It can be cheaper to allow an uncertain result or justify safe repetition under §4.4. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
 
 ### CMP.14:12 - Relations
 

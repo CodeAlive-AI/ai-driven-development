@@ -78,13 +78,13 @@ Explain why the proposal fits the stated situation, what it requires and which c
 
 Make the next action feasible through [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md) and the operation that will receive it. A promise of assisted use needs available assistance; a modified timetable needs a real place in that timetable. When help is selected during use, give the recipient a way to obtain it and what can happen while waiting.
 
-If software supports the selection, specify the operation it is meant to perform and the same result conditions. Check representative cases, an action-changing missing or wrong input, and an incompatible combination. The software may rank suitable variants, explain them or execute an authorized action; these are different functions with different failure consequences. A generated description should refer only to supported contributions. Obtain a competent decision when the system cannot resolve a necessary condition within its assigned authority.
+If software supports the selection, specify the operation it is meant to perform and the same result conditions. Decide when to withhold an unsupported offer. Check coverage of the promised uses, including consequential input errors, omissions and incompatible combinations. The software may rank suitable variants, explain them or execute an authorized action; these are different functions with different failure consequences. A generated description should refer only to supported contributions. Obtain a competent decision when the system cannot resolve a necessary condition within its assigned authority.
 
 #### MKT.9:4.6 - Learn whether the match worked and revise the affected part
 
 Obtain evidence that answers the question that justified the personalization. A relevant reply can establish understanding or a preference; completed access can establish a feasible transition; successful use and later benefit require their own evidence. Distinguish the quality of the selected variant from the accuracy of the information and the actual performance of the service.
 
-When a match fails, repair the affected connection. Correct mistaken data, change the selection rule, obtain missing support, alter the variant or reopen the useful result. Do not infer that a customer segment is wrong from one failed supply case. Use MKT.12 for a consequential unknown and MKT.10 for a claimed causal gain from personalization.
+When a match fails, repair the affected connection. Correct mistaken data, change the selection rule, obtain missing support, alter the variant or reopen the useful result. A supplier’s failure can leave the grouping intact. One customer within the stated group who lacks a supposedly universal need refutes that assumption. Use MKT.12 for a consequential unknown and MKT.10 for a claimed causal gain from personalization.
 
 Return the selected contribution or unresolved need, the grounds and limits of the choice, and the actual next result. Reuse a sufficient shared variant; create another only when a consequential difference warrants the extra construction and maintenance.
 
@@ -94,7 +94,7 @@ Return the selected contribution or unresolved need, the grounds and limits of t
 
 In a constructed event-service case, a customer requests ordinary room preparation and then adds a short-notice move to another room. The needed result is a usable room at the agreed time. The provider has descriptions of both services, and a recommendation system proposes the combined package from the customer's request.
 
-The receiving team checks the actual conditions. Only one available worker can perform the required equipment check, and that check cannot be interrupted safely under the supplied operating rule. The same worker cannot simultaneously prepare the replacement room. A customer profile or more persuasive confirmation would not remove the conflict.
+The receiving team checks the actual conditions. Only one available worker can perform the required equipment check, and that check cannot be interrupted safely under the supplied operating rule. Of those available, only that worker can prepare the replacement room in time. The two tasks require their presence in different rooms at the same time. A customer profile or more persuasive confirmation would not remove the conflict.
 
 The team compares three candidate directions: retain the original room and complete the check; move later after the current work is finished; or obtain another appropriately prepared worker and the required access. The third remains conditional until that contribution is confirmed. The customer prefers a later move if it preserves a ready room; MKT.4 establishes the changed agreement and Operations schedules the supported work.
 

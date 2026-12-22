@@ -247,7 +247,7 @@ Reopen the affected account when source content, endpoint identity, recovery ass
 | Cross-context equivalence, substitution, or Bridge use | Keep RT for the representation delta. Use F.9 to test a Bridge between two F.17 `SchemeSenseCell` values from different semantic contexts; cite the Bridge only if it obtains, and keep any C.2.1 bounded-use claim separate. |
 | Bounded comparison over already available source epistemes | Use E.17.ID.CR; keep RT only for a remaining material representation change. |
 | Problem formulation or abductive prompt, candidate, or selection | Use B.5.2.0 for the prompt and B.5.2 for the abductive loop. |
-| Performed Work, a work plan, or authority to act | Use the applicable A.15 pattern for performed Work or a work plan. For an authority-looking claim, select the matching A.6 `A6-AW-*` row and its direct subject pattern. An RT note or construction supplies neither the Work nor the plan and grants no authority to act. |
+| Performed Work, a work plan, or authority to act | Use the applicable A.15 pattern for performed Work or a work plan. For an authority-looking claim, select the matching `A6-AW-*` row in A.6.B §4.5 and its direct subject pattern. An RT note or construction supplies neither the Work nor the plan and grants no authority to act. |
 | Evidence or assurance force | Keep RT for preservation/loss and use A.10 or B.3 for that claim. |
 | Temporal or dynamics claim | Use C.27 or A.3.3 for the claim made. |
 | Transformation-flow graph/path, step-validity, or gate-decision claim | Use E.18, A.20, or A.21 respectively. |
@@ -285,7 +285,7 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 Two authors can independently report the same connections. To establish a transition, find Work that used this table to produce this diagram and relate their interpretation rules. Take the following identities, bindings and Work as givens. Without the table, diagram and omitted qualifiers we cannot replay the preservation check.
 
-Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
+Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. Assume each row names an outlet and the connected inlet. Under the diagram’s outlet-to-inlet convention, draw that arrow and carry over any condition on the connection. `Y` need not be a `U.View`.
 
 The epistemes `TabularPlantInterpretationRulesDescription-5` and `DirectedDiagramPlantInterpretationRulesDescription-3` identify the rules for reading the table and diagram respectively. Each describes the effective interpretation at one endpoint. Independently selected `CoolingLoopReviewModelUseStructure` satisfies A.1.1 because its model-use organization changes this review.
 
@@ -347,7 +347,7 @@ A representation is changed mainly to teach or explain an existing face. Use E.1
 
 #### A.6.3.RT:5.4.a - Boundary to bridge-bearing comparison
 
-A local reliability note about Pump P-2 becomes a comparison claiming operational equivalence with Unit U-7 in another plant. That is not merely representation change. Keep any local representation delta in RT. Under F.9, first resolve the two F.17 `SchemeSenseCell` values and test that a Bridge obtains; then state the separate C.2.1 bounded-use claim for this equivalence or substitution use.
+A claim of operational equivalence between Pump P-2 and Unit U-7 at another plant needs grounds about both units under the required conditions and criteria. If comparison relies on correspondence across semantic contexts, resolve the F.17 `SchemeSenseCell` values, test the F.9 Bridge and justify its use under C.2.1. Use A.6.4 to test a proposed transfer of a finding between units. Keep any local representation change in RT.
 
 #### A.6.3.RT:5.4.b - Boundary to carrier work
 
@@ -393,7 +393,7 @@ Probe run P-8 is tied to model-state log M-12 and evaluation bundle EV-4. If the
 3. **CC-RT-3 — Delta and source comparison.** Preserved and foregrounded content, rearrangement, loss, recoverability, and apparent links not licensed by the source are visible.
 4. **CC-RT-4 — Use and return.** The supported use is clear. Any excluded use or source-return requirement follows §4.1's grounded plausible-reader and consequence test.
 5. **CC-RT-5 — Progressive burden.** Detailed factors, semiotic mode, decode evidence, exact identities, Work, publication, evidence, and assurance appear only when each changes use or blocks a likely error.
-6. **CC-RT-6 — Exact endpoints when triggered.** `X` and `Y` are independently identified C.2.1 epistemes with the same EntityOfConcern and effective schemes. Their model, display, output or carrier labels alone do not establish those identities.
+6. **CC-RT-6 — Exact endpoints when triggered.** `X` and `Y` are independently identified C.2.1 epistemes with the same EntityOfConcern, each with its own identified effective scheme. Their model, display, output or carrier labels alone do not establish those identities.
 7. **CC-RT-7 — Exact construction.** `v : X -> Y` states claim construction, endpoint-scheme relation, same EntityOfConcern, preservation, loss/recovery, prohibited strengthening, applicability, use, and return.
 8. **CC-RT-8 — Exact dependencies and neighbors.** Correspondence dependencies obtain independently; C.29 representation, E.17.0 View membership, grounding, publication, evidence, assurance, bridge, gate, and receiving Work remain separate.
 9. **CC-RT-9 — Later-specific occurrence only at its trigger.** A positive `RepresentationTransitionRelation@Context` has the A.1.1 model-use structure, preserved concern, `X`, `Y`, one episteme describing the effective interpretation rules of `X` and one describing those of `Y`, and Work satisfying §4.1.b.

@@ -5,7 +5,7 @@
 **Tag.** Architectural pattern
 **Stage.** design‑time (calibration + publication) + run‑time (sentinel‑driven telemetry emission; orchestration governed by **G.11**)
 **Start here.** Name the correspondence to be calibrated and the question of the receiving use, if one is already known. Recover its exact endpoints and governing relation, then state the evidence, preserved distinctions and losses. The first useful result is a bounded calibration statement; its suitability for a receiving use requires that use’s own rule, loss tolerance and reliance. Add the kit fields below when calibrated values or published, refreshable calibration records are needed. For a bounded reuse needing neither, follow the correspondence’s direct rule instead (F.9 for senses, C.3.3 for kinds, or the named plane rule).
-**Primary output.** A calibration kit with a `BridgeCalibrationTable (BCT)`, `CalibrationLedger`, `RegressionSet` and `SentinelSet`. Each row cites the actual sense, kind or plane correspondence being calibrated. F.9 rows carry BridgeCards; public naming and real flow/gate crossings add their required UTS or bundle anchors. Sentinel triggers carry the affected references and live scope.
+**Primary output.** A calibration kit with a `BridgeCalibrationTable (BCT)`, `CalibrationLedger`, `RegressionSet` and `SentinelSet`. Each row cites the exact sense, kind or plane comparison and its status. F.9 rows carry BridgeCards; public naming and real flow/gate crossings add their required UTS or bundle anchors. Sentinel triggers carry the affected references and live scope.
 
 **Working model.** Start with the distinction the receiving question needs. Determine how each tradition expresses it and what a change of terms or measurement might lose. An illustrative calibration row can show the reasoning. For a claim about an actual correspondence, use the evidence and tests its intended use requires. A commissioning agreement may also require a particular test (E.8).
 
@@ -134,7 +134,7 @@ For a stated F.9 correspondence, optional CL shorthand means: `0` contradicted, 
 
 **Summary meaning.** Use `RowCL_min` only when a non-empty set of cells shares the declared ordinal scale and calibration question and the receiving report needs its weakest calibrated level. Cite that cell set and keep each loss recoverable. Apply the same condition independently to kind or plane summaries. An empty, mixed or unresolved basis has no such minimum; publish the separate results or the precise gap. A minimum is a calibration summary, not an admissibility result, and ordinal values are not averaged.
 
-**Counterexamples and search evidence.** Preserve actual counterexamples and losses. Level 2 needs its cited bounded-support counterexample; level 0 identifies the contradiction. When evidence is weak or incomplete, disclose that limitation instead of reporting it as a discovered counterexample. At level 3, when none is cited, supply a citable search/absence account stating what was examined and that none was found or is currently known. This reports the search basis, not universal absence. A loss-noted row cannot be presented as free substitution.
+**Counterexamples and search evidence.** Preserve actual counterexamples and losses. If a counterexample defeats a condition defining the correspondence, record that failure. Do not rely on the failed correspondence. If it defeats only the proposed use, preserve the correspondence and reject that use. Level 2 needs a cited counterexample to extending the supported comparison; level 0 identifies the contradiction. When evidence is weak or incomplete, disclose that limitation instead of reporting it as a discovered counterexample. At level 3, when none is cited, supply a citable search/absence account stating what was examined and that none was found or is currently known. This reports the search basis, not universal absence. A loss-noted row cannot be presented as free substitution.
 
 **Receiving use.** For an F.9 use, state the separate claim with its use, direction, correspondence rule, loss tolerance and polarity. Recover the A.10 evidence-provenance path and direct-relation basis for that same bounded use. Apply the ordinary `RelianceDisposition` or, for an actual named assurance claim, the matching B.3 `AssuranceResult` under F.9:4.2, retaining the supported use, narrowing or stop that the applicable result warrants. A C.3.3 use separately checks receiving admissibility and target classification. Missing classification evidence remains unknown. Authorization, when required, follows its own rule. No CL level supplies these results.
 
@@ -163,9 +163,9 @@ When a practitioner must choose what to calibrate for a particular comparison, s
 
 For each selected correspondence, grouped by Tradition pair and comparable construct:
 
-1. **Recover the correspondence being calibrated.** For an F.9 row, resolve the exact F.17 sense cells and profile, then produce or reuse its BridgeCard. A kind-channel row cites the C.3.3 kind endpoints and assertion; a plane row cites its own relation and rule. A coarser source label must be resolved to those actual endpoints before calibration.
+1. **Recover the correspondence being calibrated.** For an F.9 row, resolve the exact F.17 sense cells and profile. Use the BridgeCard mode matching the finding (`actual`, `candidate` or `negative`). Only `actual` cites an obtaining Bridge. A kind-channel row cites the C.3.3 kind endpoints and assertion; a plane row cites its own relation and rule. A coarser source label must be resolved to those actual endpoints before calibration.
 2. **Record row scope and losses.** Assign a `RowScopeId` and give each loss a citable reference, such as a `LossNoteRef`.
-   Record the calibration basis and any meaningful channel summary under §4.2.1. If a receiving use is named, cite its separate suitability/classification and reliance results. Cite a waiver only for its exact authorized policy exception; it does not repair missing evidence.
+   Record the calibration basis and any meaningful channel summary under §4.2.1. For a proposed or rejected correspondence, state any intended use conditionally. Assess actual reuse only after establishing the relation. For that use cite its separate suitability or classification and reliance results. Cite a waiver only for its exact authorized policy exception; it does not repair missing evidence.
 3. **Resolve any plane claim.** If the row or receiving use consumes a plane relation, record its exact reference, source and target planes, governing rule and any plane policy applied. A kind-only or sense-only row creates no plane claim.
 4. **Identify the policies used.** Record policy and model references for a named threshold, exception, numerical loss or assurance calculation. Calibration without such a receiving use needs no invented Φ/Ψ/Φ_plane policy. Apply the loss and model-qualified assurance conditions of `CC‑GCORE‑PEN‑1` to the actual use.
 5. **Summarize only a common calibration basis.** Use the minimum only under §4.2.1's conditions for a non-empty cell set, shared scale, shared calibration question and a report that needs the weakest level. If those conditions do not hold, report the separate cell results or the unresolved basis. In either case retain each loss and counterexample.
@@ -183,33 +183,29 @@ A conformant G.7 publication:
 
 #### G.7:4.5 - Worked mini-examples (row scopes and loss notes)
 
-> These worked rows use illustrative calibration values and source scopes. Actual calibration needs its stated evidence. Each receiving use has a separate rule and loss tolerance.
+> The first four comparisons identify what to calibrate and where comparison stops. No calibration minimum is inferred. Each receiving use has a separate rule and loss tolerance.
 
 1. **Preference‑learning objective (Method; RowScope = “training‑objective‑intent”).**
-   *Cells:* `RLHF@Context‑A` ↔ `DPO@Context‑B` ↔ `IPO@Context‑C`
-   *RowCL_min:* 2 (calibrated bounded support in this worked case)
+   *Compare* the training objective of `RLHF@Context‑A` separately with those of `DPO@Context‑B` and `IPO@Context‑C`.
    *Loss notes:* different inductive biases (reward model vs direct preference likelihood; sensitivity to preference noise model; implicit regularisation forms).
    *Proposed use:* a didactic comparison of objective intent. Its separate claim must limit the comparison to that intent and retain the listed differences; method eligibility and acceptance require their own rule.
 
 2. **Robustness evaluation (Measurement; RowScope = “metric‑family‑intent”).**
    *Cells:* `Accuracy@IID` ↔ `Robustness@ShiftBench` (for example, a declared distribution-shift benchmark)
-   *RowCL_min:* 2
    *Loss notes:* shift taxonomy differs; comparability depends on pinned protocol editions and window selection; “robustness” is not a scalar substitute for accuracy.
    *Receiving question:* an archive recognizer scored 96 correct pages out of 100 clear pages. The curator asks about faded pages. The curator can cite 96/100 for these clear pages. To estimate faded-page performance, use observations on comparably faded pages or a supported estimate of how fading changes recognition under the same scoring rule.
 
 3. **Quality‑Diversity archive comparability (Measurement; RowScope = “DescriptorMap‑only”).**
-   *Cells:* `MAP‑Elites grid indices` ↔ `CVT‑MAP‑Elites centroids` ↔ `CMA‑ME archive`
-   *RowCL_min:* 2
-   *Loss notes:* discretisation vs centroidal tessellation; archive pressure differs; drift occurs if `DistanceDef` or insertion policy changes.
+   *Compare* how the same descriptor is assigned to a cell in the `MAP‑Elites` grid, the `CVT‑MAP‑Elites` tessellation and the specified `CMA‑ME` archive. Establish the grid-to-tessellation and grid-to-archive mappings separately.
+   *Loss notes:* discretisation vs centroidal tessellation. Recheck cell assignment after a distance change and retention after an insertion policy change.
    *Proposed use:* cross-reporting only the named descriptor-map relation under explicit edition pins and an affirmative bounded-use claim with passing reliance. Edition pins alone do not make the telemetry comparable.
 
 4. **Open‑ended transfer semantics (Method; RowScope = “transfer‑rule intent”).**
    *Cells:* `POET-class transfer rule` ↔ `Enhanced-POET-class transfer rule`
-   *RowCL_min:* 2
    *Loss notes:* environment validity region differs; transfer timing and selection pressures differ; pinning transfer rule editions is mandatory for audit.
-   *Receiving question:* one benchmark transfers a solver to a new puzzle with its parameters frozen. Another lets it practise on that puzzle first. If the second benchmark records both attempts, use the first unassisted attempt for immediate transfer and the post-practice result for performance after its stated allowance. If only the latter was recorded, that result still answers the post-practice question.
+   *Receiving question:* one benchmark tests immediate transfer to a new puzzle. Another permits practice first. For immediate unassisted transfer use the first unassisted attempt with the solver frozen before practice on that puzzle. For assisted transfer match the help to the intended use (C.22.1). A post-practice result alone answers only the question about performance after that allowance.
 
-**Paired receiving case — Vehicle to TransportUnit.** Use C.3.3 §9.1's exact source and target kind declarations, pinned scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record the obtaining KindBridge, preserved PassengerCar/Vehicle subkind order and collapsed EV distinction, with the reported `CL^k=2` and battery-health loss. This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
+**Paired receiving case — Vehicle to TransportUnit.** Use C.3.3 §9.1's exact source and target kind declarations, pinned scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record both obtaining KindBridges, the PassengerCar/Vehicle subkind order they preserve and the EV distinction lost, with the reported `CL^k=2` and battery-health loss. This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
 
 For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion uses only the preserved transport/passenger order and explicitly ignores propulsion. The row can support that narrow applicability comparison once the receiving use is admissible, the stated eligibility of the vehicles is established under the target classification rule, and the evidence supports reliance for this use. An existing classification can supply this ground when it covers those vehicles and this use. The Methods' other eligibility criteria remain applicable.
 
@@ -217,14 +213,14 @@ For a battery-health review whose Method-selection rule needs EV/battery informa
 
 Use these two questions as a paired RegressionSet probe when this row is reused: recover the transport-order premise for the first and expose the missing battery premise for the second. Recheck the affected use after its criterion or the row's preservation/loss basis changes.
 
-In C.3.3 §9.3's AdultPatient/AdultPerson_Y case, the age-boundary loss and `CL^k=1` remain evidence about the kind correspondence. An authorized policy exception does not supply an unresolved date of birth; the receiving classification stays unknown.
+In C.3.3 §9.3 the AdultPatient/AdultPerson_Y row records age-boundary loss and `CL^k=1`. If both 20 and 22 are possible at the target date, a waiver leaves the age test for 21 unresolved. An admitted lower bound of 22 settles it. Check any other target conditions separately.
 
 **Choose pins for the actual use.** These cases apply the same conditions to a compact result and to the fuller kit:
 
 | Use | What the result must retain |
 | --- | --- |
-| VehicleTransportOrder kind-only calibration | its C.3.3 kind endpoints, assertion, CL^k calibration basis, battery-health loss, row/freshness and kit references; a live sentinel can use PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
-| F.9 sense-only calibration | exact F.17 sense endpoints, obtaining Bridge, BridgeCard and any reported CL basis; add neither a kind correspondence nor a plane claim without its own basis. |
+| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, preserved order, CL^k calibration basis, battery-health loss, row/freshness and kit references; a live sentinel can use PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
+| F.9 sense-only calibration | exact F.17 sense endpoints, BridgeCard with its claim mode, obtaining Bridge for actual reuse and any reported CL basis; add neither a kind correspondence nor a plane claim without its own basis. |
 | Plane-only calibration | the independently governed plane relation, planes and calibration rule/basis; add a numerical loss policy only if that receiving model is used. Plane change alone supplies no F.9 Bridge. |
 | A G.2 harvest with no crossing, or a suite contract reused on another entity of the same kind | ordinary source/edition and applicability information; no crossing pin set is instantiated merely from the harvest, entity change or a new declaration edition. |
 | A use relying on both a sense and kind correspondence | both independently established relations and their receiving conditions; neither channel replaces the other. |
@@ -296,10 +292,10 @@ In C.3.3 §9.3's AdultPatient/AdultPerson_Y case, the age-boundary loss and `CL^
 * **RequiredPins/EditionPins/PolicyPins (minimum; conditional on use):**
   * `SoSLogRuleId[]` *(or governing definition‑equivalent ids)*
   * `FailureBehaviorPolicyId?` *(policy id, when degrade behavior is bound)*
-  * `PathId/PathSliceId` citations for explainability (via `G.6`)
-  * `BridgeCardId[]` (bridges whose reuse is being justified)
+  * `PathId/PathSliceId` for a cited or required G.6 path
+  * `BridgeCardId[]` for F.9 reuse, the relevant assertion or relation refs for kind and plane uses
 * **RSCRTriggerKindIds:** `{RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.EvidenceSurfaceEdit, RSCRTriggerKindId.CrossingBundleEdit}`
-* **Notes (wiring‑only):** To justify a cross‑Tradition reuse decision, cite the applicable SoS‑LOG clauses and evidence paths. C.23 defines the clauses.
+* **Notes (wiring‑only):** For a cross‑Tradition reuse decision cite the applicable C.23 SoS‑LOG clauses and their sources, including any cited or required G.6 paths.
 
 **GPatternExtension: AcceptanceHooks**
 
@@ -312,7 +308,7 @@ In C.3.3 §9.3's AdultPatient/AdultPerson_Y case, the age-boundary loss and `CL^
 * **RequiredPins/EditionPins/PolicyPins (minimum; conditional on use):**
   * `AcceptanceClauseId[]` *(or governing definition‑equivalent ids)*
   * `AcceptancePolicyId?` *(policy id when acceptance behavior is pinned)*
-  * `BridgeCardId[]` (bridges whose calibrated status is being used as a gate input)
+  * `BridgeCardId[]` for an F.9 input, the applicable kind or plane references for other calibration inputs
 * **RSCRTriggerKindIds:** `{RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.BaselineBindingEdit, RSCRTriggerKindId.LegalitySurfaceEdit}`
 * **Notes (wiring‑only):** When bridges are used as selector gates, thresholds and unknown-handling remain governed by Acceptance; this module only pins the linkage and refresh relevance.
 
@@ -334,7 +330,7 @@ A team must compare a safety assurance claim across two regulatory Traditions (e
 Consider two local test rules for the same station and time window. Rule A asks whether pump P17 ran. Rule B requires P17 to run and the station to deliver the stipulated outlet flow. For the pump question, the reviewer can use a supported pass under B as evidence that A's condition held because B requires that very pump to run in that window. A pass under A leaves the station flow open. If a later B edition permits the standby pump to supply the flow while P17 is idle, its pass no longer settles the P17 question. Whether the receiving authority accepts this evidence remains governed by its own rule.
 
 **Episteme case:** *Benchmark protocol pluralism.*
-An archive researcher wants to compare transcription results from two evaluation Traditions. Both score each complete line as correct or incorrect and test the same 50 printed lines. The second protocol also tests 50 handwritten lines and reports only its combined total of 90 correct lines. Can the researcher use 90% as the result **on the printed lines**? The second result is consistent with 50 printed lines and 40 handwritten lines correct, or with 40 printed lines and all 50 handwritten lines correct. The printed-line score therefore lies between 80% and 100%. That settles an 80% acceptance threshold. To rank the protocols, first compare that range with the first protocol's printed-line score under a common scoring rule. If the range leaves the ranking open, the second protocol's printed-line count would resolve it. For the mixed collection its published score is 90%. G.7 records the scope of each supported correspondence, the distinctions lost and the protocol editions used. Cite the BridgeCard for each F.9 relation. If a scoring rule changes, G.11 reopens its dependent uses.
+An archive researcher wants to compare transcription results from two evaluation Traditions. Both score each complete line as correct or incorrect and test the same 50 printed lines. The second protocol also tests 50 handwritten lines and reports only its combined total of 90 correct lines. Can the researcher use 90% as the result **on the printed lines**? The second result is consistent with 50 printed lines and 40 handwritten lines correct, or with 40 printed lines and all 50 handwritten lines correct. The printed-line score therefore lies between 80% and 100%. That meets a requirement of at least 80% correct on those printed lines. To compare the results on the printed lines, use a common scoring rule. If the range overlaps the first score, the second protocol’s printed-line count resolves the comparison. For the mixed collection its published score is 90%. G.7 records the scope of each supported correspondence, the distinctions lost and the protocol editions used. Cite the BridgeCard for each F.9 relation. If a scoring rule changes, G.11 reopens its dependent uses.
 
 ### G.7:6 - Bias‑Annotation
 
@@ -351,7 +347,7 @@ A favourable calibration summary can hide a missing distinction required by the 
 | **CC‑G7‑RowScope‑1**      | Every BCT row **MUST** declare its `RowScopeId` (which correspondence or difference is being calibrated), and any loss notes **MUST** be recorded as citable artefacts (refs/ids), not only narrative text.                                                                                                 | Show which correspondence a later use relies on and what it can lose.                                         |
 | **CC‑G7‑CLRegime‑1** | Every reported CL summary satisfies §4.2.1's calibration meaning and aggregation conditions. Actual losses, counterexamples and required search/absence disclosures remain citable. The receiving use has its own rule, tolerance and reliance; a threshold or waiver cites its policy use, justification, authority and additional premises. | Calibration evidence supplies no automatic permission or receiving classification. |
 | **CC‑G7‑SCRLinkage‑1** | A calibration cited in SCR/Evidence surfaces MUST identify its exact sense, kind or plane correspondence, row locator and `{BCT.id, RegressionSetId}`. Add BridgeCard/UTS anchors for the actual F.9/public-name use and policy/model pins for the actual reliance, numerical loss or assurance calculation. | Preserve the evidence consumed by the claim without fabricating another channel. |
-| **CC‑G7‑SoSLOG‑Pins‑1**   | When `G.7:Ext.SoSLogClauses` is in use, G.7 outputs **MUST** expose the cited SoS‑LOG rule ids and the relevant `PathId/PathSliceId` evidence citations; any change in those pins **MUST** be RSCR‑relevant per `CC‑GCORE‑TRIG‑1…TRIG‑4`.                                               | Keep cross‑Tradition reuse explainable without embedding C.23 semantics.        |
+| **CC‑G7‑SoSLOG‑Pins‑1**   | When `G.7:Ext.SoSLogClauses` is in use, G.7 outputs **MUST** expose the cited SoS‑LOG rule ids and the evidence used, with `PathId/PathSliceId` for cited or required graph paths; any change in those pins **MUST** be RSCR‑relevant per `CC‑GCORE‑TRIG‑1…TRIG‑4`.                                               | Keep cross‑Tradition reuse explainable without embedding C.23 semantics.        |
 | **CC‑G7‑Acceptance‑1**    | When `G.7:Ext.AcceptanceHooks` is in use, G.7 outputs **MUST** expose the Acceptance clause ids/policy ids used as gates; thresholds/unknown handling remain governed by Acceptance; any change **MUST** be RSCR‑relevant per `CC‑GCORE‑TRIG‑1…TRIG‑4`.                                           | Keep thresholds and unknowns out of bridges while preserving auditability.     |
 | **CC‑G7‑RowBottleneck‑1** | Use a minimum only when the report needs the weakest level of a non-empty cell set sharing the declared ordinal scale and calibration question. If the conditions for the minimum do not hold, report separate results or the gap. Keep the constituent evidence and losses in either case. | Avoid averaging ordinal evidence or treating its minimum as a use decision. |
 | **CC‑G7‑PolicyPins‑1**    | G.7 outputs **MUST** publish the *policy id pins* required to audit penalty routing and plane effects (ids only), as required by `CC‑GCORE‑LINK‑1/2` and `CC‑GCORE‑PEN‑1`. G.7 MUST NOT duplicate policy tables or redefine penalty semantics.                                           | Keep penalty routing auditable while preserving single‑governing-pattern policy semantics. |
@@ -397,7 +393,7 @@ The [OAEI 2025 Conference evaluation](https://oaei.ontologymatching.org/2025/res
 
 **Adapt** the mapping-and-justification line in §4.2.1 and procedure steps 2/6: retain direction, scope and losses, and use a small regression pair whose required distinction changes. In §4.5, VehicleTransportOrder can retain passenger/transport order while losing battery information. The same calibrated relation can therefore support the stated transport comparison and fail the battery-health question. Keeping that distinction prevents a concrete erroneous use that a single favourable summary cannot detect.
 
-At comparable effort, both alternatives start with the same relation row and existing calibration evidence. The selected line adds one named use condition and the smallest counterexample or regression pair that can change the answer. That is extra effort accepted for reuse across task boundaries; ordinary one-off correspondence handling remains with its direct sense, kind or plane rule when a calibration kit adds no value. SSSOM and OAEI provide the compared technical approaches, not empirical validation of this kit. Reopen when a new receiver needs a distinction outside the row's stated preservation/loss basis, or when a cheaper rule can distinguish those same allowed and failed uses with equivalent support.
+At comparable effort, both alternatives start with the same relation row and existing calibration evidence. The selected line adds one named use condition and a small counterexample or regression pair that can change the answer. That is extra effort accepted for reuse across task boundaries; ordinary one-off correspondence handling remains with its direct sense, kind or plane rule when a calibration kit adds no value. SSSOM and OAEI provide the compared technical approaches, not empirical validation of this kit. Reopen when a new receiver needs a distinction outside the row's stated preservation/loss basis, or when a cheaper rule can distinguish those same allowed and failed uses with equivalent support.
 
 ### G.7:12 - Relations
 

@@ -119,7 +119,7 @@ This constructed case concerns twenty independent repairers who sometimes encoun
 
 The organiser first examines three stipulated accounts. One repairer spends time locating an already documented procedure. Another needs a second interpretation of an unusual observation. A third understands the procedure but lacks permitted access to the needed data. Faster repair may serve all three. The accounts distinguish what has to change to achieve that result, which lets the organiser compare a combined offer with separate routes. The frequency of each difficulty remains unknown.
 
-The organiser develops four alternatives. A maintained index to approved procedures could help the first person. A paid specialist could provide an accountable response to the second. A voluntary case exchange could also help that person when timing is flexible and suitable peers choose to participate. Neither discussion nor training supplies the third person's missing access.
+The organiser develops four alternatives. A maintained index to approved procedures could help the first person. A paid specialist could provide an accountable response to the second. A voluntary case exchange could also help that person when timing is flexible and suitable peers choose to participate. For the third, ask the permission holder for access.
 
 The first proposal therefore combines a reference route with a small, brand-neutral case exchange. Its initial case must be shareable and within the participants' competence. The organiser explains the sponsor's involvement, permits relevant discussion of other brands and obtains agreement on what material can be retained. If the sponsor requires promotional control inconsistent with that promise, the organiser changes the sponsorship arrangement or narrows the offer honestly.
 
@@ -131,7 +131,7 @@ CB.2 receives that proposal. An urgent customer case requiring a dependable spec
 
 The same association wants more repairers to recognise one well-understood fault condition. In this constructed variant, the diagnostic method, correctness criteria and authorised training examples already exist.
 
-The organiser makes the use and prerequisites understandable, obtains a demonstration and a practice task through the relevant HCD methods, and ensures that repairers have access to the required information in their own workshops. A changed example tests whether they can select and use the diagnostic procedure under the stated help conditions. The training provider collects fault reports and distributes corrections to the material.
+The organiser explains when to use the method, checks prerequisites and arranges a demonstration and practice through HCD. Arrange access to diagnostic information in their workshops. With the help available there, give them unfamiliar faults without saying which procedure applies. Include a fault the method cannot diagnose. Observe what they select, how they perform the check and when they stop. The training provider collects fault reports and distributes corrections.
 
 This arrangement can produce the intended cultural contribution even if the repairers never talk to one another. If their remaining difficulty is interpreting new cases, the organiser can later compare peer exchange and expert consultation. If the method is unsettled, more enrolments would not settle it; that question returns to method development.
 

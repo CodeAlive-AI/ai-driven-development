@@ -8,7 +8,7 @@
 
 Use this pattern when a description of the present leaves a future result unresolved, or when you want to simplify a predictive account without losing an answer that matters. A total can hide components that change at different rates. A current readout can merge situations whose next outcomes have different probabilities. A summary adequate for the next output can lose information needed two steps later.
 
-**First useful move.** Fix the future question, the horizon and how the inputs are supplied. If an action depends on a later report, use the rule for responding to that report (§4.2.1). Try to derive the requested result or a sufficient bound from the retained information. To exhibit a loss, find two admitted situations with the same description and compare their futures under the supplied change rule. For example, suppose a treatment leaves half the mass of A and a quarter of B. Of one kilogram to be treated, any fraction from zero to one can be A and the rest is B. The total alone lets us predict a range from a quarter to half a kilogram after treatment.
+**First useful move.** Fix the future question, the horizon and how the inputs are supplied. If an action depends on a later report, use the rule for responding to that report (§4.2.1). Try to derive the requested result or a sufficient bound from the retained information. To challenge an exact prediction, look for admissible situations with the same description but different answers. For an estimate, ask whether one answer can meet the tolerance throughout. For example, suppose a treatment leaves half the mass of A and a quarter of B. Of one kilogram to be treated, any fraction from zero to one can be A and the rest is B. The total alone lets us predict a range from a quarter to half a kilogram after treatment.
 
 The Method constructs information sufficient for a stated prediction: additional state values, a usable history, a distribution over possible states or a bound that settles the question. Its result can also identify which missing distinction would change the answer. It connects the state, transition and observation contributions recognized by A.3.3.
 
@@ -49,15 +49,15 @@ State what the proposed description retains: present readings, model coordinates
 
 #### A.3.3.PI:4.2 - Compare situations merged by the description
 
-When investigating a possible loss, look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. A difference in the requested result identifies information lost by that description.
+When investigating a possible loss, look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. Different answers defeat exact recovery. With absolute error at most ε, intersect the intervals from each possible answer minus ε to that answer plus ε. Any admissible estimate in the intersection works throughout. For a real quantity take the supremum of the lower endpoints and the infimum of the upper ones, or use bounds that settle the choice.
 
-For a deterministic discrete model, let x be its state, u its input, F(x,u) the next state and z = r(x) the retained description. An update z' = G(z,u) is well-defined when r(F(x,u)) has the same value for every admitted x having the same z, for each input covered by the claim. This condition says how to construct G: choose any compatible x, apply F and retain r of the result. All compatible choices must give the same answer. C.29.1 supplies the general comparison of operations under a representation change.
+For a deterministic discrete model, let x be its state, u its input, F(x,u) the next state and z = r(x) the retained description. An update z' = G(z,u) is well-defined when r(F(x,u)) has the same value for every admitted x having the same z, for each input covered by the claim. To compute G, recover any compatible x, apply F and retain r of the result, or derive the update directly in z and u. Check whether the available inputs and resources permit that calculation. C.29.1 supplies the general comparison of operations under a representation change.
 
 A prediction of one selected output at a fixed horizon may need less information than an update of the entire retained state. Compare the output that the question asks for. If the result will be used repeatedly, also determine how to update the information from which the next prediction is made.
 
 For a probabilistic model, compare the distributions of the relevant future result under the merged states or histories. The current readout can conceal different next-event probabilities even when the full model is Markov, as :5.2 shows.
 
-One divergent pair refutes sufficiency for a claim covering both cases. Matching a few pairs supports only those comparisons. A general sufficiency claim needs an argument or subject Method covering its stated class; a local counterexample or conditional forecast may already be enough for the present work.
+For a guarantee, one retained description with incompatible answers suffices to refute it. To establish sufficiency, cover the stated range of situations.
 
 ##### A.3.3.PI:4.2.1 - Will the forecast survive a change in how we respond?
 
@@ -104,11 +104,11 @@ For an algebraic reconstruction, solve the observation and change equations for 
 
 For a set of possible states, apply the change rule to that set under the admitted inputs, then use the observation relation to obtain possible outputs. A simpler enclosing interval can be enough for a threshold question. Keep the direction of the bound that makes the decision valid.
 
-For a finite hidden-state probability model, let Pij be the probability of transition from state i to state j, and let pi be the current probability of state i given the observations and actions already used. First predict the next-state weights:
+For a finite hidden state, suppose the present state and action determine the transition probabilities `Pij` independently of earlier history. Given the new state and relevant action, let the observation likelihood also be independent of the previous state and history. If observing the action itself reveals state information, include that evidence in the current weights `pi` along with the previous observations and actions. Predict
 
     predicted_pj = sum_i(pi * Pij)
 
-When a new observation y arrives, multiply each predicted weight by the observation likelihood Lj(y), then divide by the sum of those products. For a discrete readout, Lj(y) is the probability of y in state j. For a continuous readout with a modeled density, use that density at y. Under the Markov and observation assumptions, the normalized weights summarize the history for the next prediction. Use the transition probabilities for the action taken when actions affect the model.
+For the action taken, multiply each predicted weight by `Lj(y)`, the probability of the new report y in state j (or its density for a continuous observation). Divide by the sum of the products. For a specified next action the updated weights suffice to predict the next state distribution. For a response rule retain also the history it uses to choose that action.
 
 Supply the initial weights and observation likelihoods from the selected model. If the normalizing sum is zero, this update cannot supply posterior weights. Check the observation account, initial possibilities and numerical calculation before proceeding. The weights describe the current uncertainty about the modeled state.
 
@@ -243,7 +243,7 @@ Observability and useful predictability can also diverge. Identifying every hidd
 | Turn a recovered value into a measurement without carrying its assumptions | Algebraic reconstruction can amplify errors and depends on the supplied law. | Propagate the reading uncertainty and inspect the admitted domain. |
 | Repeat a one-step predictor beyond its supported use | Prediction error can accumulate, or the retained output may lack its own update. | Construct an adequate state update or a predictor for the required horizon. |
 | Keep a longer history without the intervening inputs | Similar observations can follow different actions and call for different forecasts. | Retain the actions that enter the transition account. |
-| Obtain a full hidden-state estimate after a bound has settled the question | The extra work adds cost without changing the present choice. | Use the bound and reopen the distinction when another question needs it. |
+| Seek a full state estimate when a bound settles the choice | Extra work now may have no further use. | Use the bound. Before discarding state evidence check whether later predictions will need it and whether it can be recovered then. |
 
 ### A.3.3.PI:9 - Consequences
 

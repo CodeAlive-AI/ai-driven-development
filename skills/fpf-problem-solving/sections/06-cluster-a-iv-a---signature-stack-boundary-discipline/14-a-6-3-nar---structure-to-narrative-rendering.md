@@ -197,7 +197,7 @@ Common ordering rationales:
 
 | Ordering rationale | Use when |
 | --- | --- |
-| Event order | The selected source structure is a sequence of happenings or state changes. |
+| Event order | The selected source structure is a sequence of happenings or state changes. For planning, distinguish required order, possible overlap and open choices (§4.3.1). |
 | Causal order | The selected source claims describe causal links whose order matters to understanding a mechanism, dependency, intervention, or consequence. |
 | Discovery order | The narrative teaches how a claim, design, or explanation was found. |
 | Didactic order | The source material is reordered so a learner can build prerequisites and reconstruct the selected source structures later. |
@@ -233,7 +233,7 @@ When one operation needs a result from another, locate the dependency within eac
 
 Name the points you are comparing (C.29.PO:4.1–4.2). For example, take “A before B” to mean that A has to finish before B starts. A feasible schedule where B starts while A is still under way rules that out. The same schedule also rules out having to finish B before starting A. It leaves open whether either operation could run entirely before the other.
 
-Show how to finish under the arrangements you offer. One argument can cover many schedules. For example, bound simultaneous demand on each resource and show that each required result is available by its first use. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
+Show how to finish under the arrangements you offer. One argument can cover many schedules. For example, bound simultaneous demand on each resource and show that each required result reaches its user in time and remains available and valid at every dependent step. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
 **Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
 
@@ -253,7 +253,7 @@ Suppose instead that the custodian can already check the terms of the survey agr
 
 Now change the data for one estimate. Which calculations used the changed values? Which approvals cover the corrected release? The first question concerns dependence, the second the scope of an approval. Trace each calculation to the version of its inputs and each approval to the combination of report and data it covers. If each reviewer knows only their own decision, how can the publisher get both in time and match them to that combination?
 
-**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and where each activity first needs it. Check what the activities need simultaneously. When a choice uses several results, show how the participant can tell they apply together. Place each restriction where it affects the choice.
+**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and whether it is available and valid each time an activity needs it. Check what the activities need simultaneously. When a choice uses several results, show how the participant can tell they apply together. Place each restriction where it affects the choice.
 
 **Can the reader revise the order?** If a restriction can change separately, keep its grounds even when it follows from the others. Listing all the old possibilities can still hide a reason.
 
@@ -378,7 +378,7 @@ If the result may inform architecturing, use C.35 to establish which use it supp
 | --- | --- |
 | `CC-NAR-1` | An ordinary user can produce a readable narrative before supplying exact endpoint identities or assurance fields. |
 | `CC-NAR-2` | Reader/listener use, source material, selected structures, and the reason for selecting them are clear. |
-| `CC-NAR-3` | Readers can distinguish source relations from narrative links. The reader can tell whether either order is allowed and what would permit overlap. A reader asked to revise an ordering can recover the restrictions that still apply. For a shared premise, readers can tell which decisions to reconsider and what remains open. |
+| `CC-NAR-3` | Readers can distinguish source relations from narrative links. For planning, the reader can tell what orders or overlaps are possible and what remains open. A reader asked to revise an ordering can recover the restrictions that still apply. For a shared premise, readers can tell which decisions to reconsider and what remains open. |
 | `CC-NAR-4` | The narrative has been compared with its source for preservation, foregrounding, omission, weakening, rearrangement, and unsupported strengthening. |
 | `CC-NAR-5` | The supported use is clear; source return is specified when omitted structure or a changed question requires it. Any excluded use passes F.19:4's full guard test. |
 | `CC-NAR-6` | Temporal posture, mediation, event-model support, viewpoint, engagement and worker history appear where they affect use or prevent likely error. Who chose the rule, applied it and used its result? Which choice did the order of presentation already make for the reader? |

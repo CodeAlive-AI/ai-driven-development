@@ -48,7 +48,7 @@ For each resource on which the release decision depends, establish the unfinishe
 
 For work that may return, identify the event that reveals the need, when the resource could be needed and the possible amount and kind of work. A supported bound, a small set of scenarios or a joint probability model can be enough, depending on the receiving question. Preserve shared causes: the same defect may return several jobs together.
 
-Separate work already known to remain from allowance for work that is still contingent. If a return becomes known, replace its contingent allowance with the known remaining work; do not add both for the same visit. When acceptance or another suitable event excludes that return within the selected horizon, release the corresponding allowance. An acceptance event does not remove separately retained warranty or other later service obligations.
+Count known remaining work once. When several returns share an allowance, update which combinations remain possible after feedback. Recalculate the remaining need before releasing capacity. Ruling out one of two equally demanding alternatives can leave the entire allowance necessary. Acceptance may still leave warranty work due.
 
 When the possible return cannot yet be quantified, keep the supported comparison and identify which promised service remains unsupported. Seek further observations when their attainable result could improve the release decision or the grounds for relying on it enough to justify the cost. Release despite that uncertainty is a separate decision for a participant with the relevant authority, under commitments and protected conditions that permit the choice. It does not establish that the earlier service is protected.
 
@@ -74,7 +74,7 @@ Compare the existing rule with a material alternative on the same arrivals, reso
 
 | Candidate rule | What permits new work | What to resolve about returns |
 | --- | --- | --- |
-| Completion at a selected constrained activity triggers replenishment | That activity consumes the next ready supply and calls for its replacement. | Which later work can revisit this resource or occupy another resource needed for delivery? What ready supply and remaining capacity protect those visits? |
+| Completion at a selected constrained activity triggers replenishment | Completion of one job triggers a request for replacement work. | Which later work can revisit this resource or occupy another resource needed for delivery? What ready supply and remaining capacity protect those visits? |
 | A job's departure frees a place in a limited loop | The controlled population falls below its limit. | Is a return inside that loop, or admitted through another rule after departure? Retain its load wherever it will be served. |
 | Remaining workload fits the selected norms | The candidate's contributions fit the resource-specific load rule. | Include repeated visits under that rule, distinguish known work from uncertain returns, and define what happens when feedback changes the load. |
 | Acceptance permits the next start | The selected receiving event closes the exposure being protected. | Does waiting for this event preserve useful capacity, or unnecessarily hold a place while acceptance uses another resource? |
@@ -87,7 +87,7 @@ Compare the delay imposed on new work with the protected earlier result. If hold
 
 Choose the next eligible work and the condition under which it can start. Make the condition usable in the operation's existing account: for example a freed loop place together with a reserved correction window, or a remaining-load calculation updated at inspection.
 
-When the need for a return becomes known, replace its contingent allowance with the required work and identify when its inputs, access and resources will be available. Apply the priority and placement rule under those conditions. Keep the original customer clock. A repeated service visit may restart a station's own interval without restarting the customer's wait.
+When the need for a return becomes known, update the allowance for all remaining returns, include the confirmed work once and identify when its inputs, access and resources will be available. Apply the priority and placement rule under those conditions. Keep the original customer clock. A repeated service visit may restart a station's own interval without restarting the customer's wait.
 
 When a suitable event rules out the return, remove only the allowance that the event actually resolves, then reconsider held work. At late or ambiguous feedback, update the possible demand and the time left; absence of a message alone does not establish acceptance.
 
@@ -146,7 +146,7 @@ Expected load can make correlated returns appear manageable. Use the return patt
 - Known remaining operations and possible returns retain their resource use, readiness and customer waiting origin.
 - Any claimed protection states its scenario, bounded family or probability interpretation; an unresolved risk remains visible in the release choice.
 - A total-load screen is followed by placement when calendars, precedence or uninterrupted work can change feasibility.
-- Feedback replaces or releases the relevant allowance; it does not count the same return twice.
+- After feedback, the allowance covers remaining combinations and counts confirmed work once.
 - The selected rule states what happens to both returning work and the next candidate, including conflicts that need a changed priority or commitment.
 - A changed feedback time or return route can reopen the decision.
 

@@ -42,11 +42,11 @@ The [Engineering Architectural Reference](suite-reference/_index.md) helps when 
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 2.261 |
-| [Maintenance Engineering and Management (MNT)](mnt/_index.md) · [Markdown](mnt/_index.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.290 |
-| [Knowledge-Corpus Access Engineering (KCAE)](kcae/_index.md) · [Markdown](kcae/_index.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.267 |
-| [Semantic Integration Engineering (SIE)](sie/_index.md) · [Markdown](sie/_index.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.353 |
-| [Control Architecture Design (CAD)](cad/_index.md) · [Markdown](cad/_index.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.160 |
+| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 2.255 |
+| [Maintenance Engineering and Management (MNT)](mnt/_index.md) · [Markdown](mnt/_index.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.289 |
+| [Knowledge-Corpus Access Engineering (KCAE)](kcae/_index.md) · [Markdown](kcae/_index.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.268 |
+| [Semantic Integration Engineering (SIE)](sie/_index.md) · [Markdown](sie/_index.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.354 |
+| [Control Architecture Design (CAD)](cad/_index.md) · [Markdown](cad/_index.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.162 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals.
 
@@ -56,7 +56,7 @@ The Suite currently contains these five frameworks. Platform Engineering is deve
 
 Start with the result the recipient must use and the choice still to be made. When work from several disciplines is involved, identify who will use each result and which conditions must hold when those results are used together. Two locally acceptable proposals can require different engineering decisions if the receiving operation uses them differently. Model the connection that changes the decision. If an existing argument already covers the permitted uses, keep it. [Choosing the subjects, scales and model distinctions for a combined answer](syse/11-syse-reference-10---check-the-combined-engineering-answer.md)
 
-For example, the following measurement service illustrates why different disciplines can constrain a single use. A laboratory is introducing an automated measurement service. Systems Engineering connects the instrument, software, operator and receiving experiment. If controlled motion or temperature is needed, Control Architecture Design connects observations, permitted commands and execution limits for that loop. Semantic Integration establishes which sample each result concerns, how its units can be interpreted and which differences the receiving experiment must retain. Knowledge-Corpus Access makes the applicable procedures and evidence retrievable. Maintenance establishes how the measurement capability will remain available.
+**Where can one discipline change another’s design?** A laboratory is automating measurement. Systems Engineering connects the instrument, software, operator and receiving experiment. If controlled motion or temperature is needed, Control Architecture Design connects observations, permitted commands and execution limits for that loop. Semantic Integration establishes which sample each result concerns, how its units can be interpreted and which differences the receiving experiment must retain. Suppose the instrument restarts its sample numbering after maintenance. When sample numbers are unique within a run, pair each with the run ID to distinguish sample designations. To follow one sample across runs, link its designations to that sample. Knowledge-Corpus Access makes the applicable procedures and evidence retrievable. Maintenance establishes how the measurement capability will remain available.
 
 The project may also need Organization Change Engineering to establish who accepts a sample or releases a result, and Human Capability Development to develop the operator's missing ability. Those methods come from their specialized Suites. Somatic Movement Modeling matters only if bodily coordination limits the work. This is one possible combination.
 
@@ -72,7 +72,7 @@ For music and dance, engineered performing configurations and environments are p
 
 ## Reading, use and reuse
 
-Read [Using FPF Library](../../library/USING-FPF.md) before applying the methods, with or without an AI assistant. Start from the contribution your work needs; the order of files is not a project sequence. Read a selected pattern's conditions, explanation and worked cases.
+Read [Using FPF Library](../../library/USING-FPF.md) before applying the methods, with or without an AI assistant. Start from the contribution your work needs. Apply a familiar method where its conditions hold. For an open choice, read its reasoning and conditions, including any case that supplies them.
 
 Anatoly Levenchuk, with AI-assisted development and review. These publications continue to evolve; check the edition when relying on a particular result. Original content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), subject to the [licensing terms](../../library/LICENSING.md). For a method, cite its framework, edition and complete PatternID.
 

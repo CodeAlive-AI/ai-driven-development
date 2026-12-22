@@ -11,7 +11,7 @@ Use [PSDA.14](30-psda-14---prepare-and-return-a-decision-support-recommendati.md
 | Blocker | A missing, stale, inapplicable or unauthorized premise prevents the requested responsible recommendation. | What is missing, which stronger conclusion is blocked and which independent content remains usable. |
 | Abstention | The requested recommendation premise fails or the service cannot responsibly supply that kind of advice. | The failed premise and appropriate receiving account or referral, without an invented adverse factual judgment about the holder. |
 
-A mixed return may retain two directions and leave their complete ranking open. Add a request about a third direction only when the expected contribution warrants obtaining it. Name the subset and the conclusion each part supports.
+You can retain two directions while leaving the ranking open. Name the options and what the comparison establishes. Obtain a comparison already owed. For an optional inquiry into a third direction, weigh what an answer could change against its full cost and delay.
 
 Include the information the recipient needs to understand and use the particular recommendation or limit.
 

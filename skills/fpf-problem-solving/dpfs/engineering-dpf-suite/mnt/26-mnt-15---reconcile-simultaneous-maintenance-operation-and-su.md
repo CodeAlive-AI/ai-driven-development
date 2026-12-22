@@ -83,7 +83,7 @@ The combined arrangement can be judged on actual capacity, service and protectio
 
 [MNT.7](18-mnt-7---coordinate-maintenance-intervention-and-continuing-o.md) coordinates an intervention with continuing operation; this Method tests the shared conditions that govern whether several commitments can be met together. It reuses general cross-structure synthesis when explaining the conflict requires more than the shared timing or resource bound.
 
-The two jobs need eight specialist hours and the window provides six. A more elaborate optimizer is justified by an unresolved decision, not by the existence of several jobs.
+In the initial arrangement the two jobs need eight specialist hours and the window provides six. A more elaborate optimizer is justified by an unresolved decision, not by the existence of several jobs.
 
 ### MNT.15:11 - SoTA-Echoing
 

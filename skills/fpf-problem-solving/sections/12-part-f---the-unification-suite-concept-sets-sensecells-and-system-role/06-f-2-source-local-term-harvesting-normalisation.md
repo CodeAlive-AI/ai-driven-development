@@ -71,13 +71,13 @@ Choose the LNF with minimal editing and explain the LocalSenseClaim. When the re
 
 Ask: **“What has this source use not established?”**
 
-A local reading establishes what the expression denotes in its source. Take a proposed relation between source meanings to F.9. When the question is whether particular work followed a process, recover the method and the performed actions through F.11. Matching words across two records cannot establish performance.
+A local reading establishes what the expression denotes in its source. For a proposed correspondence compare the pairs `⟨ReferenceScheme, LocalSenseClaim⟩`. Use F.9 for different pairs, including within one source. Wording alone can change while the pair stays the same. When the question is whether particular work followed a process, recover the method and the performed actions through F.11. Matching words across two records cannot establish performance.
 
 ### F.2:7 - Normative guard-rails
 
 1. **Basis visible.** Every harvested expression **MUST** name the exact source and edition and the effective reference scheme needed to recover its meaning.
 2. **Idiomatic normalisation.** LNF **MUST** preserve meaningful source spelling, hyphenation, casing, and modifiers with minimal edits.
-3. **Registers when used.** A Tech designation remains source-faithful. A Plain designation is added for a stated didactic use and must explain the same meaning without broadening it.
+3. **Registers when used.** A Tech designation remains source-faithful. A Plain designation is added for a stated didactic use and must explain the same meaning with the same scope and conditions, including time where relevant.
 4. **Minimal generality.** The LocalSenseClaim **MUST** say no more than the source use and receiving question require.
 5. **Category hygiene.** A lexical note **MUST NOT** stand in for behaviour, obligation, measurement, kind, assignment, Work, or evidence.
 6. **No cross-source claim.** F.2 **MUST NOT** assert equivalence, subsumption, similarity, permission, or transfer between local meanings.
@@ -89,7 +89,7 @@ A local reading establishes what the expression denotes in its source. Take a pr
 > One worked note below supplies the exact source basis. The other items are recognition cues for candidate expressions; complete their source, edition, passage, effective scheme and attested use before relying on them as lexical notes. Their proximity asserts no relation.
 
 * **BPMN 2.0 (2011), effective BPMN scheme** — expression and LNF `process`; Tech **process**; Plain **workflow graph**; claim: “A graph of flow nodes and sequence flows specifying orchestration among participants.”
-* **Worked note — [W3C PROV-O Recommendation, 30 April 2013, §3.1, Starting Point Terms](https://www.w3.org/TR/2013/REC-prov-o-20130430/#description-starting-point-terms).** Receiving question: what does `prov:Activity` mean in this source? Effective scheme: the PROV-O vocabulary of that edition, with `prov` denoting `http://www.w3.org/ns/prov#`. Expression and LNF `prov:Activity`; Tech **activity (PROV-O)**; Plain **occurrence that acts on or with entities**; LocalSenseClaim: “Something that happens over a time interval and involves acting on or with entities.” Attested cue: “occurs over a period of time”. The note answers this local question; no durable cell or cross-source relation is needed.
+* **Worked note — [W3C PROV-O Recommendation, 30 April 2013, §3.1, Starting Point Terms](https://www.w3.org/TR/2013/REC-prov-o-20130430/#description-starting-point-terms).** Receiving question: what does `prov:Activity` mean in this source? Effective scheme: the PROV-O vocabulary of that edition, with `prov` denoting `http://www.w3.org/ns/prov#`. Expression and LNF `prov:Activity`; Tech **activity (PROV-O)**; Plain **occurrence over time that acts on or with entities**; LocalSenseClaim: “Something that happens over a time interval and involves acting on or with entities.” Attested cue: “occurs over a period of time”. The note answers this local question; no durable cell or cross-source relation is needed.
 * **ITIL 4 (2020), selected service-management use** — expression and LNF `service-level objective`; Tech **SLO**; Plain **service target**; claim: “A target value or range for a service characteristic.”
 * **NIST RBAC (2004), RBAC scheme** — expression and LNF `role`; Tech **access role**; Plain **permission grouping**; claim: “A named grouping of permissions used in access-control assignment.”
 * **SOSA/SSN (2017), SOSA scheme** — expression and LNF `observation`; Tech **observation**; Plain **act of observing**; claim: “An act applying a procedure to a feature of interest to obtain a result.”
@@ -124,7 +124,7 @@ A local reading establishes what the expression denotes in its source. Take a pr
 
 ### F.2:11 - Further recognition cues
 
-The entries in this section are possible readings to inspect, not completed lexical notes. Recover each exact source basis before relying on the proposed gloss.
+These cues suggest readings to investigate. First recover the source passage and its interpretation. Use a completed note where available.
 
 #### F.2:11.1 - Enactment and sensing
 
@@ -132,8 +132,8 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 
 #### F.2:11.2 - Control and services
 
-* **State-space control source, cited passage and scheme** — `actuation`; Plain **signal applied to the plant**; claim: “A signal applied to influence plant state or output.”
-* **IEC 61131-3, cited runtime passage and scheme** — `task`; Plain **unit that calls programs on a cycle or in response to an event**; claim as above.
+* **State-space control.** Does `actuation` mean a signal applied to influence plant state or output? Locate the source’s distinction between command and response.
+* **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
 For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, use the schedule or another record that establishes it. For a contractual question about the response clock, apply its agreed start condition.
@@ -141,9 +141,9 @@ For the reported fault, establish whether the service suffered the interruption 
 #### F.2:11.3 - Kind, method, and knowledge sources
 
 * **OWL 2 profile source** — `subClassOf`; Plain **class inclusion**; claim: “Every instance of the first class is an instance of the second.”
-* **FCA source** — `formal concept`; Plain **extent–intent pair**; claim: “A maximal object–attribute pair under the stated Galois connection.”
-* **SPEM 2.0 and ISO 24744 sources** — `method`; Plain **way of doing**; claim recovered from the cited method passage.
-* **SOSA/SSN (2017)** — `procedure`; Plain **observation recipe**; claim: “A description of how an observation may be carried out.”
+* **Formal concept analysis.** Under the incidence relation, a `formal concept` pairs a set of objects with all their shared attributes and includes all objects with those attributes.
+* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Would ‘way of doing’ preserve both claims?
+* [SOSA/SSN (2017), §4.8.2.1](https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/#SOSAProcedure). The label “observation recipe” narrows `sosa:Procedure`. The reusable instructions can also specify how to take a sample or operate an actuator.
 
 Classifying an FCA concept as a root kind or identifying a Method from a procedure description requires a separate claim under the relevant pattern. Once recovered, the source meanings can inform those judgements.
 
@@ -153,8 +153,8 @@ Classifying an FCA concept as a root kind or identifying a Method from a procedu
 2. **Recover.** Identify the edition, passage, effective scheme, and source-local claim.
 3. **Normalise minimally.** Choose an LNF that preserves the source’s idiom.
 4. **Label when needed.** Keep the source-faithful designation; add a Plain label when the receiving reader needs it.
-5. **Check scope.** Tighten any sentence that says more than the passage supports.
-6. **Signal homonymy.** Note repeated spelling without claiming a relation.
+5. **Check scope.** Recover missing conditions or covered uses and remove any extensions the passage does not support.
+6. **Signal homonymy.** Flag the same spelling with distinct local meanings. Leave any proposed relation for F.9.
 7. **Stop.** When the local note is clear enough for the receiving question, stop without adding a cell or comparison for the sake of completeness.
 8. **Address only when needed.** Use F.17’s three-part cell when later reuse requires stable addressability.
 
@@ -190,7 +190,7 @@ Classifying an FCA concept as a root kind or identifying a Method from a procedu
 
 * **SCR-F2-S01 (basis).** Every note names the exact source and edition and the effective scheme required to recover the claim.
 * **SCR-F2-S02 (idiomatic LNF).** Each LNF preserves meaningful spelling, hyphenation, casing, and modifiers.
-* **SCR-F2-S03 (registers when used).** Tech is faithful; an added Plain designation is explanatory without added scope.
+* **SCR-F2-S03 (registers when used).** Tech reflects the source. A Plain explanation preserves the same conditions and scope.
 * **SCR-F2-S04 (lexical boundary).** No note substitutes for behaviour, obligation, measurement, kind, assignment, Work, or evidence.
 * **SCR-F2-S05 (no cross-source claim).** F.2 asserts no equivalence, hierarchy, transfer, or permission between local meanings.
 * **SCR-F2-S06 (minimal generality).** Each LocalSenseClaim is no broader than its source use and receiving question.

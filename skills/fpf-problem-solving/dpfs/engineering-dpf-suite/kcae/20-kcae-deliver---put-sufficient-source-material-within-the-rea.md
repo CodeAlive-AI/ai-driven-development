@@ -59,7 +59,7 @@ Reserve room and time for the selected source, necessary connections, answer and
 
 Use a runtime observation of remaining capacity where available. When it is unavailable, label the estimate and leave a margin for interface overhead and output. Cumulative billed tokens across calls do not reveal the active window's remaining space; cached, repeated and external-reader input can be counted differently.
 
-For example, if the active window has room for 12,000 further tokens, and source closure plus explanation is estimated at 7,000, a 9,000-token candidate dump is infeasible even if the model has consumed only a small fraction of its account quota. Either shrink discovery output, use a genuine external reader, obtain more capacity or return a narrower justified result. These invented numbers illustrate reservation, not a recommended product limit.
+For instance, reserving 7,000 of the remaining 12,000 tokens for reading sources and explaining the result leaves at most 5,000 for discovery before overhead. To fit 9,000 tokens of candidates, revise the estimate with grounds or obtain more capacity. Otherwise narrow the discovery output, use another reader or return a narrower justified result.
 
 Check data boundaries on every transfer. Public retrieval can use a sanitized question; local case facts can remain with a local assessor. A remote provider's retention and logging behavior is part of the chosen interface, not implied by calling the input “context.” Redact with attention to meaning: if removing the decisive condition makes assessment impossible, obtain an approved local route or a permission decision rather than guessing.
 
@@ -71,7 +71,7 @@ Confirm receipt at the point named in the commission. A service’s acknowledgem
 
 ### KCAE.DELIVER:5 - Archetypal Grounding
 
-A search excerpt says that CedarBench supports automatic resend. The needed manual unit also contains a protocol condition and links to a compatibility-table footnote. The assistant opens the pinned manual section and table, obtains the missing protocol from the authorized local configuration service, and gives the analyst a conditional result. For v1 it explains the manual reconciliation route and the absent automated prerequisite. The excerpt alone would have supported a wrong instruction.
+A search excerpt says that CedarBench supports automatic resend. The needed manual unit also contains a protocol condition and links to a compatibility-table footnote. The assistant opens the pinned manual section and table, obtains the missing protocol from the authorized local configuration service, and gives the analyst a conditional result. For v1 it explains the manual reconciliation route and the absent automated prerequisite. The excerpt alone could have prompted a wrong instruction.
 
 Suppose the analyst only needs to schedule reconciliation. The authorized finding about v1 can settle that decision. Now keep the configuration and the answer fixed, and commission the analyst to check the advice independently. Supply the governing section with its table note and an authorized basis for establishing the installed protocol. The analyst can then test whether the service applied the rule correctly. If a personal inspection of the configuration record is required and the analyst cannot open it, the service’s finding remains available for scheduling and the personal check is outstanding. A service engineer building the integration additionally needs the receipt-ID mapping and the access-generation contract.
 

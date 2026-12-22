@@ -101,7 +101,7 @@ For a request on 2 October, the appointment condition can be adequate. A separat
 
 #### ADM.3:5.2 - A late record and a constitutive registration are different cases
 
-Suppose the same appointment rule applies, but the directory is not updated until 3 October. The authorized decision and its 1 October effective date are adequately evidenced. The handler can establish the appointment condition for 2 October and correct the directory's account. The delay in recording does not move the appointment's effective date under this rule.
+Suppose the same appointment rule applies, but the directory is not updated until 3 October. The authorized decision and its 1 October effective date are adequately evidenced. The handler can establish the appointment condition for 2 October and refer the directory correction to its authorized maintainer. The delay in recording does not move the appointment's effective date under this rule.
 
 Now consider a different, explicitly supplied rule for a resource reservation: the reservation becomes effective only when the authorized allocation is entered into the designated registry. The case supplies an approved allocation at 12:00 and the required registration at 13:00, with all other conditions met. Before 13:00 the rule's constitutive condition is incomplete; afterward it is complete. Here registration matters because the rule assigns it that role.
 
@@ -119,7 +119,7 @@ A handler might instead compare 25 September with the directory's 22 September e
 
 The reservation case in §5.2 changes the connection: its supplied rule makes registration at 13:00 decisive. Copying the appointment case's treatment of registration would now produce the wrong condition. Being able to compare times does not supply the ability to identify their institutional meaning.
 
-The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. If access is granted on an applicable basis, the provider can configure it. Evidence of the researcher’s subsequent use would establish whether they read the document.
+The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. After a valid grant, arrange configuration. If Mara opens the document, that establishes access. Whether she read it remains a separate question.
 
 ### ADM.3:6 - Bias-Annotation
 
@@ -160,7 +160,7 @@ The cost is recovering the rule and enough history for the question being answer
 
 The relation and requested time come first because they select which events and records matter. A full chronology would otherwise collect detail irrelevant to the question about the relation. Separate time questions become useful only when their answers differ consequentially.
 
-Using the latest status alone is adequate when it reliably states the condition for the relevant interval and no live contrary fact remains. It is inadequate for future changes, delayed reporting or contested episodes. Use a timeline when those differences are material and the available account leaves them unclear.
+Using the latest status alone is adequate when it reliably states the condition for the relevant interval and no live contrary fact remains. Use a timeline when those differences are material and the available account leaves them unclear.
 
 ### ADM.3:11 - SoTA-Echoing
 

@@ -56,7 +56,7 @@ A constructive starting point is to apply the original operation conceptually to
 
 #### CMP.13:4.3 - Compute a result closed under the admitted transitions
 
-For a finite graph of program points, associate an abstract state with each point. Initialize it from the admitted inputs. Recompute a successor when a predecessor summary changes and join its new contribution with the old one. CMP.3 supplies dependency scheduling and reuse. With finitely many points, monotone updates and an abstract order with no infinite increasing chain, a fair worklist reaches a stable result; the number and cost of updates still determine feasibility.
+For a finite graph of program points, associate an abstract state with each point. Initialize it from the admitted inputs. Recompute a successor when a predecessor summary changes and join its new contribution with the old one. CMP.3 supplies dependency scheduling and reuse. Each change moves up the abstract order. If it has no infinite strictly increasing chain, each point can change only finitely often. A fair worklist with finite updates therefore stabilizes. Their number and cost still determine feasibility.
 
 An infinite or very long increasing chain may need extrapolation. A **widening** combines successive approximations into a covering value and is chosen so the widening iteration stabilizes. For intervals, a bound that keeps moving outward can be replaced by an infinite bound. Apply such extrapolation where cyclic dependencies need it. Call context, retained relations and placement of widening can change precision, so a larger summary language alone does not guarantee a better computed answer.
 
@@ -72,7 +72,7 @@ If the closure is too broad, use restrictions from guards, a more discriminating
 
 Apply the requested observation to the closed result. If its represented states all satisfy the property, use that conclusion with its original input and transition assumptions. If the result overlaps an unwanted outcome, determine whether the overlap changes the next action. It may already be sufficient to retain the unresolved alternative.
 
-When an actual path matters, reconstruct consecutive original states, starting from an admitted initial state. For abstract path `a0, a1, ..., ak`, propagate:
+When an actual path matters, reconstruct consecutive original states, starting from an admitted initial state. For abstract path `a0, a1, ..., ak`, propagate the original steps. For labelled paths restrict `post` at each step to transitions bearing that label.
 
 `X0 = I ∩ gamma(a0)`;
 
@@ -88,7 +88,7 @@ Locate where the reported execution or answer became impossible. Restore the dis
 
 Recompute affected dependencies and reuse results whose inputs and interpretation remain valid. An outer approximation must still cover the required original behaviors. To establish that it refines the previous approximation, also check that each behavior it now permits, read in the earlier terms, was permitted before. If the change rules out the reported path but admits a new one elsewhere, the new approximation can still settle the property in question. A separate exclusion proved with the earlier sound approximation can still be used within its scope. For an inner approximation, check that the witnesses used for the claim have compatible realizations in the original process.
 
-Choose further refinement by what it can change in the receiving work. A coarse result can settle the question. A real counterexample changes the original construction or its allowed use; improving the analyzer cannot make that execution disappear. When refinement remains too costly or inconclusive, return the unresolved property and the condition under which another calculation or direct execution would help. C.11.DUA governs the worth of that additional work.
+Choose further refinement by what it can change in the receiving work. A coarse result can settle the question. If a permitted execution violates the property, report it. To enforce the property, revise the computation or restrict its use. Refining the analysis cannot exclude a real violation. When refinement remains too costly or inconclusive, return the unresolved property and the condition under which another calculation or direct execution would help. C.11.DUA governs the worth of that additional work.
 
 ### CMP.13:5 - Archetypal Grounding
 
@@ -163,7 +163,7 @@ The result depends on the original semantics and on the abstract operations, eva
 
 The construction combines two methods of thinking: choose a mathematical account of possible states, then build an effective algorithm on that account. MATH.2's quotient preserves specified operations independently of representative. Here a summary may deliberately combine different successors, so its justification is inclusion of possibilities rather than equality of returned classes. MATH.18 supplies the direction-sensitive comparison between accounts.
 
-The examples expose three distinct causes of lost information: incompatible representatives in a path, extrapolation across iteration, and discarded correlation. Their repairs act on the abstraction and its algorithm. The physical or organizational interpretation of the original state system remains a separate subject correspondence.
+Find the first step where a needed distinction disappears. Did we join incompatible representatives along a path, widen a set across iterations or discard a correlation? Repair the abstraction or the algorithm there. Establish the physical or organizational interpretation separately.
 
 ### CMP.13:11 - SoTA-Echoing
 

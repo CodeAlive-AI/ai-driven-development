@@ -41,11 +41,11 @@ Compare the alternatives under the disturbance and service criterion they must m
 
 Divide the disturbance into intervals at which demand, usable contribution or restoration changes. Use times to usable service, including the necessary access, work, testing and return conditions. A repair-completion estimate alone may omit the time before the contribution can be used.
 
-For each interval, compare required service with supported available contribution. Where an additive bound applies, the deficit is the amount by which required service exceeds available contribution. Multiply a constant deficit by the interval length to obtain the reserve volume or resource needed during it. Carry the remaining usable reserve forward; test both its deliverable rate and its remaining amount. Account for other users' simultaneous demands on it.
+For continuous service, cover each interval’s shortfall. Where flows add, a constant shortfall times its duration gives the reserve volume needed. Check the delivery rate and amount available after simultaneous uses. Carry the remaining reserve forward.
 
 Credit replenishment only when its route, rate, timing and operating conditions are supported. If flows or demand vary materially within an interval, refine the intervals or obtain an appropriate time-dependent result. A total-volume comparison alone cannot establish pressure, quality or other delivery conditions.
 
-Apply the service rule to the results for the periods and recipients it covers. A minimum required continuously must hold throughout the relevant intervals. For a permitted interruption, determine whether the limit concerns one continuous loss or the accumulated loss over a stated period, and whose interruptions count together. Adjacent calculation intervals can belong to one uninterrupted outage. Separate interruptions can both count towards one recipient's allowance. Carry those relations through restoration and identify the crossing of any binding limit. A proposed recovery time needs support before it can establish service.
+**When can we afford a break in service?** Establish whose interruptions count together and whether the limit applies to a single outage or to total lost time. Join adjacent intervals of continuous loss. Where an interruption is allowed, choose when and for whom to use the reserve. For each allocation carry forward time already lost in the covered period and the duration of any continuing outage. Work back from later needs with the remaining allowance. How much must remain to bridge the time to supported recovery? Can the available supply reach those recipients then? Reserve this amount and check whether the balance can cover earlier needs within their limits. When calls are still uncertain, choose an allocation that leaves service possible for every call that could follow (§4.2). Before ruling out the asset arrangement, show that no permitted allocation can meet the service undertaking.
 
 #### EAM.6:4.4 - Compare remedies and return the conditions
 
@@ -81,7 +81,7 @@ Now consider a qualified additional 250 m³/h supply that can operate independen
 
 Before the first feeder-dependent unit returns, required reserve is 150 + 25 = 175 m³. The initial 300 therefore covers the stated intervals, leaving 125 m³; no replenishment is assumed. From one hour, the available contributions meet the 400 requirement. The added supply is a feasible response to this constructed scenario, to be compared with other supported remedies and their burden.
 
-If the added supply depends on the failed feeder, remove its contribution and the first conclusion returns: service fails after one hour. If it is independent but becomes usable only after 1.5 hours, the first hour exhausts storage and the next half-hour has a 50 m³/h deficit. Independence alone therefore does not establish timely service. Earlier availability, a further usable 25 m³ of reserve, a different restoration arrangement or another supported alternative could change that latter result.
+If the same feeder loss disables the added supply, establish when it can return. Return alongside the first unit at one hour preserves service. A later return leaves a gap once storage runs out. If it is independent but becomes usable only after 1.5 hours, the first hour exhausts storage and the next half-hour has a 50 m³/h deficit. Independence alone therefore does not establish timely service. Earlier availability, a further usable 25 m³ of reserve, a different restoration arrangement or another supported alternative could change that latter result.
 
 Before relying on this calculation, establish the dependencies and the time to usable service for the system in question. The case establishes neither the probability of feeder loss nor the hydraulic feasibility of an unexamined network. [EAM.7](16-eam-7---generate-ways-to-supply-an-asset-dependent-service.md) and EAM.8 compare the supported remedy; [EAM.11](20-eam-11---time-asset-interventions-and-manage-dependencies.md) must retain its half-hour availability and restoration conditions in the time arrangement.
 
@@ -91,7 +91,7 @@ Average service can hide a severe local loss. Inspect the protected population o
 
 ### EAM.6:7 - Conformance Checklist
 
-Are demand and usable capability compared under the same conditions? Have the lost contributions and the reserve’s rate, amount and competing uses been accounted for while the disturbance lasts? Does the service conclusion combine these intervals for the recipients and period named in the undertaking? Is the assumed time to usable service supported well enough for that decision? If the undertaking covers different calls, can those who allocate reserve act in time in every covered situation?
+Are demand and usable capability compared under the same conditions? Have the lost contributions and the reserve’s rate, amount and competing uses been accounted for while the disturbance lasts? Does the service conclusion combine these intervals for the recipients and period named in the undertaking? Is the assumed time to usable service supported well enough for that decision? Can the dispatcher choose in time? If one allocation fails, could another use the permitted interruption differently?
 
 ### EAM.6:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -103,7 +103,7 @@ Using final restored capacity to cover an earlier deficit hides interrupted serv
 
 ### EAM.6:9 - Consequences
 
-The practitioner can reject an infeasible combination or identify a proportionate recovery change before committing resources. The account shows which dependency or restoration premise changes the result, so the affected alternative or timing can be reconsidered. It remains conditional on the modeled service, dependencies and evidence.
+A failed allocation can call for a different use of the reserve. An unavoidable shortfall calls for a change to the provision or the undertaking. The account shows which dependency or restoration premise changes the result, so the affected alternative or timing can be reconsidered. It remains conditional on the modeled service, dependencies and evidence.
 
 ### EAM.6:10 - Architectural Rationale
 

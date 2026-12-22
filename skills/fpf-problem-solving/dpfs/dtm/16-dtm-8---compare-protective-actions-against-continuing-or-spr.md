@@ -59,7 +59,7 @@ One action can affect several targets. Record those actual connections rather th
 
 For each feasible action, specify which relation in DTM.2/.3 or the subject model changes. Keep the comparison at the same recipient, horizon and relevant initial conditions.
 
-For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare the restored function with the continuing rate of new impairment.
+For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare rates of new impairment and recovery in like units. From the starting backlog derive what will remain at the date of use and which functions should then be available.
 
 When a numerical model is warranted, vary the corresponding parameters or operations rather than replacing every protective action with a common reduction factor. MMP supplies the model change and analysis. DTM.4 examines persistence or return; DTM.9 includes response formation and indirect effects.
 
@@ -83,13 +83,13 @@ For example, an organizer must ensure that no valid booking can require the disc
 
 #### DTM.8:5.1 - Fewer contacts and fewer errors are different changes
 
-Consider a hypothetical network in which 20 teams already use procedure B. Each performs 10 runs per week. Under the stated conditions, a run has probability 0.25 of producing an erroneous result. The expected number of new erroneous results is therefore 50 per week.
+Consider a hypothetical network in which 20 teams already use procedure B. Each performs 10 runs per week. Each run supplies one result, delivered once that week unless withheld by review. Under the stated conditions, a run has probability 0.25 of producing an erroneous result. The expected number of new erroneous results is therefore 50 per week.
 
 The following actions address different targets:
 
 - Reducing recommendations may reduce new adopting teams. It does not by itself change the 200 weekly runs already performed.
 - Stopping half of the established runs, with all other assumptions unchanged, reduces expected generated errors to 25 per week. The needed work those runs served must still be considered.
-- An available independent review that catches 80% of generated errors before delivery reduces expected erroneous deliveries to 10 per week. It leaves 50 generated errors, consumes review effort and does not by itself change transmission of the procedure.
+- An available independent review that catches 80% of generated errors and keeps those results from delivery until corrected reduces expected erroneous deliveries to 10 per week. It leaves 50 generated errors, consumes review effort and does not by itself change transmission of the procedure.
 - Correcting earlier erroneous results reduces the unresolved stock. It does not by itself change the current rate of new errors.
 
 Combining the halving of established runs with review of every remaining result leaves 100 runs, 25 expected generated errors and 5 expected erroneous deliveries per week. This requires capacity to review all 100 results at the stated performance without displacing other needed work. If capacity permits only 50 uniformly selected reviews, expected detections are 50×0.25×0.8=10, leaving 15 erroneous deliveries rather than 5. Use OPS to resolve that capacity question.
@@ -98,7 +98,7 @@ The error probability and review performance are assumptions for illustration, n
 
 #### DTM.8:5.2 - The same unresolved stock can hide a different source
 
-Let L be the expected number of unresolved erroneous results, e the expected arrival rate and r the resolution rate per unresolved result. Under the illustrative approximation L'=e−rL, the stationary stock is e/r.
+Let L be the expected number of unresolved erroneous results, e the expected arrival rate and r the resolution rate per unresolved result. Under the illustrative approximation L'=e−rL with constant e and constant positive r, the stationary stock is e/r.
 
 At e=50 per week and r=1 per week, the stock is 50. Halving e or doubling r gives a stationary stock of 25, but through different actions. In the latter case 50 new erroneous results still arrive each week.
 

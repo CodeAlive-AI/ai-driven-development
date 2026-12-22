@@ -29,7 +29,7 @@ Several contributions may be worth using together but compete for shared resourc
 
 Use the comparison and the applicable authority to recommend a course, make a bounded choice or establish what a previous choice authorized. State its scope. Distinguish alternatives kept for later use from members selected to work together, and identify premises on which the conclusion relies.
 
-Use STR.16 when the proposed combination still lacks a joint account of independent ends and support arrangements. Its construction returns a feasible candidate or exact impasse, with resource, payment and authority distinctions intact. A commitment takes effect through the decision of a holder authorized to bind the specified resources or conduct.
+Use STR.16 when the proposed combination still lacks a joint account of independent ends and support arrangements. Its construction returns a feasible candidate or exact impasse, with resource, payment and authority distinctions intact. For a binding commitment establish the authorized decision or triggering event under standing terms, including any required assent.
 
 #### STR.11:4.1 - Recover the chooser and the result the choice must produce
 
@@ -97,7 +97,7 @@ The comparison retains devices, integrated service, licensing and segment exit a
 
 The team recommends the following use of the four days.
 
-> Use four funded internal days to complete service costing and specify the smallest worthwhile trial against the prospective customers' terms. Postpone the four-day device-diagnostic improvement. Protect current service and reserve, retain viable device continuation and leave the twelve-month service direction open.
+> Use four funded internal days to complete service costing and, if still worthwhile, specify the cost and scope of a sufficient trial on the prospective customers' terms. Postpone the four-day device-diagnostic improvement. Protect current service and reserve, retain viable device continuation and leave the twelve-month service direction open.
 
 The stated reason is comparative: an attainable cost-and-trial answer can open or reject a relevant repeat paid contribution less exposed to generic price competition, at the sacrifice the Board is willing to make. Device continuation remains viable under the stated terms.
 
@@ -107,11 +107,11 @@ The team also has a possible first-month development configuration: 8 days for p
 
 The three development contributions are candidates for joint use in that configuration, not three independently funded projects. Establish their supporting conditions and decide on any later inclusion at the relevant scope. The four strategic directions remain alternatives; retaining them does not schedule them together.
 
-The reconsideration conditions also remain explicit. A sufficient costing result that rules out every relevant permitted service configuration supports device continuation without a trial. A full-horizon purchasing freeze removes the preparation's stated opportunity. A missing required right blocks its dependent use. For later permitted trial use, a shared-work forecast received before the next allocation and exceeding the 80-day ceiling while preserving reserve causes the service owner to suspend the dependent trial activity within its agreed authority; the Board reconsiders scope.
+The reconsideration conditions also remain explicit. A sufficient costing result that rules out every relevant permitted service configuration supports device continuation without a trial. A full-horizon purchasing freeze rules out the paid trial. If the estimate could inform only that trial, ask the Board whether to redirect any unspent preparation days to device diagnostics. A missing required right blocks its dependent use. For later permitted trial use, a shared-work forecast received before the next allocation and exceeding the 80-day ceiling while preserving reserve causes the service owner to suspend the dependent trial activity within its agreed authority; the Board reconsiders scope.
 
 #### STR.11:5.2 - A filter admits a proposal, not its expenditure
 
-This filter selects changes to start this quarter. Each must reduce total customer rework on orders handled by the affected process in the first two weeks after the change starts, relative to continuing that process. The reduction must be checkable by the end of those weeks. Each change must avoid irreversible migration for now. Eligibility leaves resource commitment to its decision holder.
+This filter selects changes to start this quarter. Each must reduce total customer rework on orders handled by the affected process in the first two weeks after the change starts, relative to continuing that process. The reduction must be checkable by the end of those weeks. Each change must avoid irreversible migration for now. Diversion can improve this measure without saving customers any work overall. Eligibility leaves resource commitment to its decision holder.
 
 A reversible correction to error-handling information is proposed for this quarter, has support for reducing rework and can be checked within two weeks. It fits the filter. A branding proposal with no evidence about rework remains unresolved on that condition. A change requiring irreversible migration fails the current filter.
 

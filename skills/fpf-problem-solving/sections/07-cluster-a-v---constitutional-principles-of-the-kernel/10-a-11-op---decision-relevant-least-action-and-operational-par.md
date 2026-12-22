@@ -18,7 +18,7 @@ The `EntityOfConcern` is the proposal to make the step mandatory in a particular
 **First useful result.** Say where the step contributes and what that contribution warrants.
 
 - Propose a rule for the cases in which leaving the choice open would put a needed contribution at risk and the proposed step is feasible and worth its cost. Identify who can adopt the rule.
-- Elsewhere, leave the step optional or omit it within the discretion available. If another use relies on it, preserve that contribution before dropping the step.
+- Where leaving it optional is safe, allow omission within the discretion available. Preserve what other uses need. Before relaxing several rules, check what would happen if performers exercised those freedoms together (§4.2).
 
 Apply a rule already in force on its own terms, including any exceptions (§4.4).
 
@@ -83,7 +83,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
 2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
-3. Ask what the participants could still do if they left the step out. Include results that are already available. A record of completion matters here only if a further use relies on what it certifies.
+3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
 
@@ -99,11 +99,11 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 
 For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
 
-Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? A common way may itself matter when others rely on repeating the operation or comparing its results. C.42 §4.1 develops the change across all affected uses.
+Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? Before making several steps optional, check the omissions that would then be allowed together. Two steps may each replace the other. If the result requires one of them, require a sufficient alternative and check who can provide it. Keep a common means where repetition or comparison itself requires one. C.42 §4.1 develops the change across all affected uses.
 
 When a proposed inquiry could matter but its worth remains open, apply `C.11.DUA` to the demand and receiving question. Identify the attainable observation, what it could change, and its whole cost within the receiving horizon. Compare available continuations through `C.11` when a local choice is needed. A useful possible result can still arrive too late, require unavailable means, or cost more than its contribution. Keep the presently supported answer or select a feasible alternative under its limits. Do not invent an OptionSet or an inquiry merely to certify that none is needed.
 
-If the step makes no contribution in the cases under consideration, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
+If the step makes no contribution even with the other omissions allowed, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
 
 #### A.11.OP:4.3 - Judge material plausibility through the subject claim
 
@@ -155,7 +155,7 @@ FPF supplies the test for making a step mandatory. A Method Engineering DPF can 
 
 Would the findings change next week’s choice? Compare the team’s best decision now with the decision it could make after each finding.
 
-Suppose all three courses are available under the operating rules. The team wants to minimize expected hours of rework or deferral over the same period. In this illustration it assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
+Suppose the team can choose any of the three courses. Without this investigation it will learn nothing more about the fault before deciding. Compare investigation, rework and deferral in interchangeable hours of effort over the same period. Minimise their expected total. The team assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
 
 | Decision | Fault best addressed by A | Fault best addressed by B | Repair remains uncertain |
 | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 | --- | --- |
 | `CC-A11.OP-1` Proposed step | Which action or use of apparatus is under consideration, on what occasions and up to which decision, result, assurance or recovery? |
 | `CC-A11.OP-2` Substantive receiver | Identify the receiving use and what it depends on beyond recording that the step was completed. |
-| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
+| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step and with any other omissions allowed at the same time. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
 | `CC-A11.OP-4` Material plausibility | Each claimed difference has the basis appropriate to its subject, evidence, risk, causal, decision, or assurance claim; bare logical possibility and information volume are insufficient. |
 | `CC-A11.OP-5` Deterministic realization | Keep the step when it produces a needed result that would otherwise be missing. Check separately whether anyone undertook to perform it again. |
 | `CC-A11.OP-6` Delayed decision value | For an inquiry proposed for a later decision or reliance, at least one materially plausible result reaches that named use inside the horizon. This contribution is not sufficient to require acquisition; a live inquiry decision also establishes obtainability and worthwhile contribution under its direct owner. |
@@ -250,7 +250,7 @@ A designer can now explain why an operation belongs in the method, when a previo
 
 ### A.11.OP:10 - Rationale
 
-A shorter method can cost the team a later choice, the very result it set out to produce or the ability to recover. A longer one can repeat work that already serves every affected use. Comparing the actual consequences of omitting one step gives the designer grounds for a rule without imposing a single measure of cost on all those uses.
+A shorter method can cost the team a later choice, the very result it set out to produce or the ability to recover. A longer one can repeat work that already serves every affected use. Comparing the consequences of the allowed omissions gives the designer grounds for a rule without imposing a single measure of cost on all those uses.
 
 The three branches distinguish contributions that a step-count screen would confuse. Decision-changing result recognizes exploration and discrimination. Selected realization recognizes deterministic work. Assurance or recoverability preservation recognizes a named relied-on condition. None alone establishes obtainability, net value or an obligation. Existing selection or reliance can settle the need; otherwise the direct choice or demand method completes it. This preserves useful work while allowing a probe that could matter to lose against an available continuation.
 

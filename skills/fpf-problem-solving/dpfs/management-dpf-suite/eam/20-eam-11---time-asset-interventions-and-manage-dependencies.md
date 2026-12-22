@@ -7,7 +7,7 @@
 
 Use this pattern when the timing of an asset intervention can change whether the service or portfolio plan is feasible. A job estimate fits the window, but its preparation, shutdown, testing, return or shared resources do not.
 
-Begin with the complete intervention and its service conditions. Return a feasible schedule or identify the condition that prevents one. A value recommendation can be delivered before a work window has been authorized.
+Begin with the complete intervention and its service conditions. Give a feasible schedule, establish what rules out every permitted schedule or identify what remains unknown. A value recommendation can be delivered before a work window has been authorized.
 
 ### EAM.11:2 - Problem
 
@@ -15,7 +15,7 @@ Task hours are often substituted for elapsed outage time. Local plans can share 
 
 ### EAM.11:3 - Forces
 
-A larger window and more contingency improve recoverability while consuming service and resources. Combining work can reduce repeated access but increase interference. Deferral can preserve an opportunity only when the continued-use policy remains supported.
+A wider window can offer more ways to recover. Reserving a team can cost money even when it stands idle. A longer shutdown can cost service. Combining work can reduce repeated access but increase interference. Deferral can preserve an opportunity only when the continued-use policy remains supported.
 
 ### EAM.11:4 - Solution
 
@@ -25,11 +25,11 @@ Separate preparation possible during operation from work requiring the outage. I
 
 Represent the dependencies that determine timing. Some activities must precede others; some can overlap only with independent providers and compatible service conditions. A shared standby unit, isolation or recovery resource can prevent overlap even when labor is available.
 
-Place the complete demands in actual windows. A necessary resource bound is total exclusive demand no greater than available time. Passing it is not sufficient when release dates, simultaneous resources or service dependencies prevent a schedule. Use a finite schedule for a small known set.
+For a small set, try the permitted orders. Place each job after its prerequisites in an available window. Meet the service conditions throughout. Reserve each crew and item of equipment for the periods it is needed, including recovery. If a later job cannot fit, reconsider earlier placements as well as the order. For an exclusive resource, even the least unavoidable demand may exceed the time available. This rules out every schedule that needs that much. A plan within that total can still fail when two resources must be available together.
 
-If the arrangement fails, return that finding to the decision maker. If the commission includes choosing another arrangement, compare a different window, supported option, qualified provider, service-preserving fallback or justified deferral, including the burden moved to other work.
+A failed schedule rules out that placement. To exclude the programme, find a limit that rules out every permitted schedule or establish why each fails. When asked to find another arrangement, compare another window, qualified provider, supported option, service-preserving fallback or justified deferral. Include burdens moved to other work.
 
-State what happens if an important condition changes during the window. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Use the applicable deadline and decision arrangement for a supported hold or return. If either needs to be set or changed, obtain that decision from the authorized holders. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
+**Will we know which way to proceed?** If conditions can change, establish when the planner will know. Until then choose a common course of work that leaves time for completion or for the response the commitment requires in each eventuality. Before committing, work through the later choices on what the planner will know then. Use [MNT.15](../../engineering-dpf-suite/mnt/26-mnt-15---reconcile-simultaneous-maintenance-operation-and-su.md) when the same crew or support must be available to several parties. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Use the applicable deadline and decision arrangement for a supported hold or return. If either needs to be set or changed, obtain that decision from the authorized holders. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
 
 Return the timing arrangement to those responsible for controlling the work and operation. Stop when the requested planning question is answered. Actual protected work and resumption require their own applicable permissions and evidence.
 
@@ -47,7 +47,7 @@ Optimistic duration estimates can favor a preferred option. Treat estimate uncer
 
 ### EAM.11:7 - Conformance Checklist
 
-Does the schedule include the outage through return to usable service? Can the whole schedule meet the prerequisites and exclusive claims on resources? Apply the service condition to each entitled recipient over the period the undertaking covers, including accumulated interruptions where relevant. Is there a supported response to an overrun when the commitment requires one?
+Does the schedule include the outage through return to usable service? Can the whole schedule meet the prerequisites and exclusive claims on resources? Apply the service condition to each entitled recipient over the period the undertaking covers, including accumulated interruptions where relevant. Can the planner choose a supported response in time, including for an overrun covered by the commitment? Does the stated limit rule out one placement or the whole programme?
 
 ### EAM.11:8 - Common Anti-Patterns and How to Avoid Them
 

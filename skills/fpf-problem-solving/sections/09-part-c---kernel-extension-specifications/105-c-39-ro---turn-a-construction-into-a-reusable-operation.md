@@ -89,13 +89,17 @@ A worked changed case can expose a defect in the proposed operation. The scope o
 
 ##### C.39.RO:4.5.1 - How often must we change a setting?
 
-Suppose one setting fails for a whole sequence. Can we reuse the operation on consecutive parts? For each position find the settings that work there. Plan from a known finite sequence. Each gap permits any change, the initial setting is free and a change affects neither later requirements nor the ability to switch again.
+For each position in a known finite sequence find the settings that work there and that you can actually use. Suppose the initial choice is free. At specified gaps you can switch freely, with no effect on later requirements or means of switching.
 
-Keep extending a group while some setting works throughout. When the next position would leave none, choose a common setting for the group and start again at that position. Finish the last group the same way. An empty set at a single position defeats even separate settings.
+**Where must the setting stay fixed?** Join positions across every forbidden gap. For each resulting block, keep the settings that work throughout it. An empty intersection rules out the plan. Any choice from the intersection works at every position in the block. Thus replacing blocks by single positions preserves both feasibility and the number of switches.
 
-**Why the fewest changes?** From the first position of each group to the first position that would not fit, at least one change is necessary. The next such stretch starts at that position or later. The stretches share no gaps. Each division therefore meets a separate requirement. Other placements may work.
+For example, the allowed settings are {a}, {a, b}, {b}. Only the first gap permits a change. Keeping a as long as possible would leave no way to reach b. Joining the last two positions first gives a, b, b.
 
-For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. All three together require one change. Use B twice, then A. For timing offsets (§5.1), intersect the intervals of acceptable shifts. For search weights (C.40 §4.8.3), check that the intersection of the winning intervals contains an allowed weight.
+**Back to the sequence.** Keep extending a group by whole blocks while some setting works throughout. When the next block would leave none, choose a common setting for the group and start again at that block. Finish the last group the same way.
+
+**Why the fewest changes?** From the first block of a group through the first block that would not fit, at least one switch is necessary. Successive stretches share no available gap. Each switch therefore meets a separate requirement. Other placements may work.
+
+For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. With the second gap available, use B, B, A. With only the first, use A, C, C. With neither, no setting works throughout. For timing offsets (§5.1) or search weights (C.40 §4.8.3), keep the tightest bounds and check for an available value between them, respecting any excluded endpoint.
 
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 
@@ -117,7 +121,7 @@ For example, a test developer can switch each of several independent parts of a 
 * If any two of `k ≥ 2` parts might be named, write the numbers 0 through `k − 1` in binary, padding on the left with zeros to the width of the longest row. Read each column as a procedure. Exactly `⌈log₂ k⌉` extra procedures suffice and fewer cannot work. With `b` columns there are only `2ᵇ` distinct rows. The original separates no pair.
 * For a restricted list, join two parts by an edge if they might be named together. Assign a colour to each part so neighbours have different colours (C.29.1:4.4). Encode the colours instead. The fewest colours `χ` give the exact minimum `⌈log₂ χ⌉` because the distinct rows of any successful table also serve as colours. A colouring you can find cheaply already gives a construction. To claim the minimum, rule out all shorter codes.
 
-**What if only certain columns can be approved?** The lower bound still holds. Mark which requested pairs each permitted column separates. Can you cover every pair with that many columns? For four parts the two columns below still suffice. If each procedure can switch only one part and any pair may be requested, you need three. Two parts left untouched could never be separated. Switching each of three in its own procedure suffices.
+**What if only certain columns can be approved?** The lower bound still holds. Mark which requested pairs each permitted column separates. Can you cover every pair with that many columns? For four parts the two columns in §4.6 suffice if both can be approved together. If each procedure can switch only one part and any pair may be requested, you need three. Two parts left untouched could never be separated. Switching each of three in its own procedure suffices.
 
 For an explicit catalogue, start with pairs still unseparated. Use a permitted column separating as many of these as possible and remove those pairs. Repeat while the approval conditions allow those columns together. If independent approvals let you use the whole catalogue, a remaining pair with no column is impossible to separate. Otherwise a failed choice may call for a different earlier column. A completed selection gives a usable upper bound. Stop if that settles the request.
 
@@ -138,19 +142,17 @@ Every marker offset lies between m and M, so subtracting c leaves each residual 
 
 The reusable operation takes the marker offsets and returns c and r.
 
-For a stipulated tolerance T, r at most T supplies a feasible constant correction at the markers; r greater than T shows that no constant correction can meet that marker tolerance. One marker gives r = 0. An empty set supplies no extremes for this construction.
+For tolerance T ≥ 0 all constant corrections from M − T through m + T work, and only those. If r exceeds T, none do. Otherwise check that the editor can actually apply a value in this interval. At T = 2.5 ms the three markers require exactly 42.5 ms. With whole milliseconds the best available shifts of 42 and 43 leave 3 ms. One marker gives r = 0, attainable if its shift is available. An empty set supplies no extremes.
 
 Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r = 4. For a tolerance of 3 milliseconds, every constant correction fails. The two extreme offsets differ by 8 milliseconds, while two residuals each within 3 could differ by at most 6.
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** With offsets known in time order, nonnegative tolerance T and a free choice at each gap, use §4.5.1. For offset x the allowed corrections form the interval from x − T to x + T. The group admits one correction exactly when its extreme offsets differ by at most 2T.
+**Derive the fewest changes at the markers.** For offset x the allowable interval runs from x − T to x + T. Use §4.5.1 with the gaps where the editor can switch. Track the extreme offsets as you add blocks. With any real shift available, the group works exactly while their difference stays within 2T. Use its midpoint. With restricted settings, keep a shift you can apply inside the intersection.
 
-Track the smallest and largest offsets. Close the group just before their difference would exceed 2T and use its midpoint correction. The two conflicting markers require a change between them. Continue from the marker that would not fit.
+For 40, 42, 45 and 48 ms in order with T = 3 ms and free switching at every gap, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Use 48 ms for the last marker. One switch suffices.
 
-For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
-
-**What can the next developer recover from a refusal?** Suppose the editing system allows at most one change of correction. To use that change, the developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
+**What can the next developer recover from a refusal?** Now allow any shift and at most one switch in total, at a gap of your choice. The developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
 
 | Offsets in time order (ms) | What the developer can establish |
 | --- | --- |
@@ -160,7 +162,7 @@ For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 m
 
 The editing system can execute either of the first two plans. No single gap works for both recordings. Recovering the order before the deadline enables the choice. In the third job even perfect information leaves the developer two changes short. It lets the developer justify a request for a different operation. In all three jobs the earlier refusal remains sound.
 
-This calculation settles the marker question. To use it throughout a recording, establish the offset bounds between markers, where the edit can take effect and what it does to timing across each join. C.39:5.3 follows those responsibilities into preparation and use. If the permitted changes have different costs or some gaps cannot be used, revisit the choice of divisions.
+This settles the marker question. For the whole recording establish the bounds between markers, where the edit can take effect and how each join affects timing (C.39:5.3). A join that changes later feasibility or a goal of minimizing unequal switching costs requires a fresh argument.
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 
@@ -170,7 +172,7 @@ For example, conflicts AB, BC and CD admit {A,C} and {B,D}. Add AC and the trian
 
 Now suppose the original conflicts were just AB and CD. The same allocation works initially. AC can now be met by exchanging the sessions for C and D together. In general each connected component can switch independently. A new conflict between components needs a switch on exactly one of them if the activities originally shared a session. If they were already apart, use the original. Within a component the original path settles the question.
 
-Suppose we expect one new conflict. We have yet to learn which, and the recipient may only select finished allocations. Use §4.6 with one row per component. Join two rows if a possible conflict could force the components to switch differently. For each column, exchange sessions throughout every component marked 1.
+Suppose we expect one new conflict. We have yet to learn which, and the recipient may only select finished allocations. First rule out any possible conflict within a component that would close an odd cycle. If one can arise, no stock of two-session allocations covers it. For conflicts between components use §4.6 with one row per component. Join two rows if a possible conflict could force the components to switch differently. For each column, exchange sessions throughout every component marked 1.
 
 **What if a conflict can disappear?** With AB, BC and CD, dropping BC frees us to separate A and C. Had AD also been required, A and C would still have to sit opposite D. Both originals admit the same allocation with one connected component. Keep the underlying conflicts or a way to recover the new components if such revisions matter.
 
@@ -217,7 +219,7 @@ People and computational agents can contribute different parts of this work: rec
 
 ### C.39.RO:9 - Consequences
 
-A useful case becomes an operation that further work can instantiate and combine. Its exposed conditions also make local revision possible. A failure result can save work by excluding an unattainable request under the operation.
+The practitioner can now apply the operation to other inputs and combine it with other operations under the retained conditions. When a condition changes, revisit the dependent step. A proof that no allowed input can meet a request lets the practitioner rule it out.
 
 The added effort is recovering the construction, choosing the intended variation and establishing its scope. It is justified when another use needs the operation. A broader library, a new publication or a fully automated implementation may remain unnecessary for that use.
 
@@ -229,7 +231,7 @@ Case recovery and reusable-operation construction have different results. Recove
 
 Meaningful inputs and conditions hold the proposed scope together. Parameterization exposes variation, composition connects available contributions, and replacement repairs a constituent that no longer serves the use. Their subject arguments explain why the resulting operation works.
 
-The timing case derives a family of conditional results. The allocation case composes a representation change with an existing algorithm. The dispensing case shows where a mathematical rule depends on a physical account. Together they connect mathematical construction, computational performance and physical application while retaining the different work each requires.
+From the extreme offsets a developer can derive a bound for any recording’s markers. The workshop organiser can group compatible activities freely. The recording editor needs consecutive groups of markers. The dispenser operator needs grounds for assuming a steady flow. Each transfer depends on what the mathematical construction preserves for the receiving operation.
 
 An operation can be described in different forms. Its use depends on recoverable meaning and available performance, while formal Method and description classifications are governed by their own patterns.
 
@@ -241,7 +243,7 @@ For the timing case, compare carrying the earlier 42.5-millisecond correction wi
 
 Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
 
-For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each stretch with no common setting specifies an interval of gaps. For offsets, each incompatible pair already does so. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
+For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). After joining positions that must stay together, each incompatible stretch of blocks requires a switch in the interval of gaps it spans. Choose the last allowed gap of the first interval to end. With unrestricted shifts the two extreme offsets detect a conflict without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
 
 Section 4.6 applies the bipartite cover theorem of Harary, Hsu and Miller, [*The biparticity of a graph*](https://doi.org/10.1002/jgt.3190010208) (1977). Each extra procedure separates the pairs across one cut. The colours distinguish what must be kept apart as in C.29.1:4.4. Here reading a bit position down the table prescribes a construction. With a restricted catalogue, check whether the permitted columns can attain the bound (§4.6).
 

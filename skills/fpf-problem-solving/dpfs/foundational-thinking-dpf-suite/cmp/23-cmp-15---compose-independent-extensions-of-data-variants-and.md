@@ -41,7 +41,7 @@ Name the data variants and the operations separately. For an expression language
 
 Choose the receiving application before requiring every conceivable combination. An evaluator may accept `Let` while an exporter intentionally accepts only arithmetic expressions. That restriction can be adequate if inputs are checked before export and the unsupported case is reported. If the exporter promises the full language, the missing `Let` case is an unfulfilled obligation.
 
-For finite sets of variants `V` and operations `O`, let `R` be the required pairs drawn from `O × V`. Obtain `R` from admitted inputs and reachable calls, not just the constructors seen at the roots of sample expressions. An old `Add` can contain a new `Let`. An operation can invoke another operation, so its dependencies may enlarge the required set. For mutually recursive operations, continue following these dependencies until no new required pair appears.
+For finite sets of variants `V` and operations `O`, let `R` be the required pairs drawn from `O × V`. Obtain `R` from admitted inputs and reachable calls, not just the constructors seen at the roots of sample expressions. An old `Add` can contain a new `Let`. An operation can invoke another operation, so its dependencies may enlarge the required set. For mutually recursive operations, continue following these dependencies until no new required pair appears. This establishes which implementations you need. To obtain a result, show why the calls terminate or solve their joint recurrence (CMP.3). Mutual calls on the same input can loop even with both implementations present.
 
 A conservative complete set is often cheaper than proving that a difficult pair is unreachable. When reachability depends on arbitrary program behavior, a small collection of successful runs does not settle it. Restrict the admitted input language, require an explicit capability before the call, or retain a checked failure before consequential effects. State which choice bounds the use.
 
@@ -171,7 +171,7 @@ Changing the question to evaluation alone makes the seven-body composition suffi
 
 #### CMP.15:5.2 - Assemble and run the contributions with exact keys
 
-The following Python 3 example is a complete small realization for finite, well-formed expression trees. Tuple tags stand for already parsed constructors. It has no parser, effects, method replacement or static type checking. Environments are maps from names to integers; missing names raise `UnboundName`. Set-valued results are compared by membership.
+The following Python 3 implementation handles finite, well-formed expression trees within the available recursion and memory limits. Tuple tags stand for already parsed constructors. It has no parser, effects, method replacement or static type checking. Environments are maps from names to integers; missing names raise `UnboundName`. Set-valued results are compared by membership.
 
 Each contribution is a sequence of explicit bodies. The assembler copies them into a private table, rejects repeated keys and checks any declared required pairs before invoking a handler.
 
@@ -341,7 +341,7 @@ withLet<R>(base: Base<R>, part: LetPart<R>):
      add = base.add, let_ = part.let_}
 ```
 
-For evaluation, choose `R = Environment -> Integer`. The result of constructing each subexpression is a function awaiting its environment. This delays lookup until the expression's binding context is known. Let `extend(env,n,k)` return a new environment that maps `n` to `k` and otherwise agrees with `env`.
+For evaluation with all free names bound to integers, choose `R = Environment -> Integer`. The result of constructing each subexpression is a function awaiting its environment. This delays lookup until the expression's binding context is known. Let `extend(env,n,k)` return a new environment that maps `n` to `k` and otherwise agrees with `env`.
 
 ```text
 evalBase: Base<Environment -> Integer> = {
@@ -397,7 +397,7 @@ The method also makes integration work visible. Contributors who each test only 
 - For each required new intersection, the application can obtain a body with grounds covering the variant and the operation, or its available uses explicitly exclude that combination.
 - Generic derivation is justified by the operation's meaning, with binding, control or identity distinctions retained where material.
 - The composition defines selection, reports missing support and rejects or resolves conflicts without accidental loading-order semantics.
-- Recursive and dependent calls reach the implementation selected for the composition.
+- Recursive and dependent calls reach the implementation selected for the composition. A required answer comes from terminating calls or a justified solution of their cycle.
 - Unchanged sources, separate checking and compilation, early coverage and behavior preservation have distinct stated grounds.
 - A semantic counterexample can distinguish a present, uniquely selected but wrong body from a correct one.
 - Old-use preservation covers the promised observations and assumptions. Where the new combinations admit nesting, its meaning and reachable calls are accounted for.
@@ -430,7 +430,7 @@ The receiving composition bounds the promise. Requiring every possible pair woul
 
 Exact-key dispatch is the simplest realization in the executable example because it makes absence, conflict and preservation easy to inspect. Subtyping and algebraic interfaces can remove other burdens but require their own resolution or typing conditions. The method therefore selects guarantees independently of binding time.
 
-The semantic rule remains necessary under every realization. The wrong free-variable body passes ordinary type, presence and uniqueness checks in both examples. The explicit derivation and binding variations supply what those checks omit. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
+The semantic rule remains necessary under every realization. The Python assembly accepts the wrong body, which returns a set. In the typed version even the wrong union has the required type. Trace which names the binder covers to decide which variables remain free. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
 
 ### CMP.15:11 - SoTA-Echoing
 

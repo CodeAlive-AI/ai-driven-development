@@ -14,13 +14,13 @@
 
 A composite or component `U.Work` under A.15.6 may be referenced by a claim or receiving use; it neither constitutes the card nor identifies the Problem.
 
-**Claim-family, actuality, and solvability boundary.** A card may carry several claims only while their ClaimGraph has that one joint EntityOfConcern. An actual-problem assertion states affirmative or negative polarity for the exact `ProblematicForRelation` obtaining predicate. An affirmative assertion may designate an independently established occurrence only when both participants and its adverse episode are established under C.22.PFR; negative polarity creates, ends, erases, or reidentifies no occurrence.
+**Claim-family, actuality, and solvability boundary.** A card may carry several claims only while their ClaimGraph has that one joint EntityOfConcern. An actual-problem assertion states affirmative or negative polarity for the exact `ProblematicForRelation` obtaining predicate. Establish whether the relation obtained at the stated time (C.22.PFR §4.3). To identify the episode, establish the two participants and the continuity needed to distinguish the occurrence. Its end can still be open. Denial changes no occurrence.
 
 Judge support under the assertion's direct subject rule. A.2.4 governs a question about an episteme's evidence-use or status-use relation, A.10 supplies a replayable evidence, provenance or bounded-reliance account when needed, and B.3 applies only when a named assurance claim is made. G.11 separately governs assertion-edition currentness.
 
 Forecast, scenario, counterfactual, and anticipated-condition claims retain their assumptions, horizon, and direct governor and do not assert a current PFR.
 
-A method-availability or solvability claim concerns the admitted method set, evidence, constraints, and intended use; selecting a method changes that claim, not an independently obtaining PFR. Only non-adversity or cessation of the actual-condition or criterion-applicability participant can end its maximal continuous adverse episode; missing, stale, refuted, or absent evidence cannot.
+A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If the requirement is readiness to act, check whether obtaining the method itself restores readiness (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
 
 ### C.22.2:1 - Problem Frame
 
@@ -80,7 +80,7 @@ Distinguish detection, actual adversity, an anticipated condition, an improvemen
 
 **The order was filled. Who still has a problem?** Work back from what had to be possible. Find the first choice the performer could not make with the information and means available then. Who actually chose, including during preparation? Who can change that step in time and with what authority? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
 
-For example, in [C.22.1:9](42-c-22-1---task-family-adaptation-signature.md#c2219---worked-moment) the supplier knew the order and fitted the test fixtures. The technician supplied good material. Now the workshop must guarantee a good member of any requested pair. Exactly one material in stock is bad. The fixtures must be in place **before** anyone in the workshop learns anything about the order. An early message depends only on which pair the customer wants. Before the customer reveals the pair, the technician can test just one material. It must belong to the pair, or a good test result could leave either member bad. Each material needs its own fixture. No material belongs to all three pairs AB, AC and BC, so they need at least two fixtures. DE requires a third. Training cannot make two fixed fixtures suffice. Could the manager extend the bench, or the customer allow a change of fixture after the message?
+In [C.22.1:9](42-c-22-1---task-family-adaptation-signature.md#c2219---worked-moment) the choice of test depends on the request. Suppose a supplier knew the request and fitted the test fixtures. The technician supplied good material. Now fix the fixtures **before** any message and keep them through the test. Any one material could be the sole bad one. The technician receives only a message determined by the pair, then tests one sample reliably. The customer then names the pair. To guarantee a good member, supply a tested good member or, after a bad test, the other. Testing outside the pair could leave either member bad. With one fixture per material, AB, AC and BC need at least two fixtures because no material occurs in all three. DE needs another. Fitting A, B and D suffices if the customer can name one fitted member before testing. Three such messages are necessary too, since each selects just one test. Can the manager extend the bench, or the customer allow a fixture change after the message?
 
 To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](42-c-22-1---task-family-adaptation-signature.md#c22171---can-one-preparation-cover-all-the-changes)).
 
@@ -117,7 +117,7 @@ Use these readable labels only when current for the case:
 
 - problem signal and exact signal reference;
 - one ClaimGraph, joint EntityOfConcern, effective ReferenceScheme, and ClaimScope;
-- actual-PFR assertion with polarity and PFR reference only when C.22.PFR independently establishes the occurrence;
+- actual-PFR assertion with its polarity. Refer to an occurrence only when independently established under C.22.PFR.
 - anticipated-condition, forecast, scenario, or counterfactual claim with assumptions and horizon;
 - method-availability or solvability claim with admitted method set, evidence qualification, constraints, and intended use;
 - primary viewpoint or an explicitly recovered system-role-kind, assignment, relation-participation, responsibility, or other direct concern as claim qualification, never as card or PFR identity;
@@ -172,7 +172,7 @@ The checklist protects a completed or reviewed card from overread; the writing o
 |---|---|
 | C.2.1 identity | The card has one ClaimGraph, one independently identified joint EntityOfConcern, and one effective ReferenceScheme. Unrelated PFRs or other concerns force ClaimGraph/card split. |
 | Claim-family separation | Actual-PFR assertion polarity, reliance result, anticipated-condition claim, and method-availability or solvability claim remain distinct. |
-| PFR boundary | Any affirmative actual-PFR assertion names an occurrence independently established by C.22.PFR. A card, signal, label, viewpoint, evidence item, method, or negative assertion creates or ends none. |
+| PFR boundary | Establish whether the relation obtained at the stated time. For episode identity apply C.22.PFR. Recording or denying a problem or proposing a repair does not by itself change the condition. |
 | Core usability | The card states signal, ClaimScope, claim family, not-wish reason, improvement check or acceptance probe when needed, and next use. |
 | `P2W-ready` reason | `P2W-ready` appears only with an improvement check or acceptance probe and one named downstream use; it is problem-side readiness only. |
 | Field budget | Conditional content appears only when current; absence and admitted `unknown` remain distinct. |
@@ -193,9 +193,9 @@ The checklist protects a completed or reviewed card from overread; the writing o
 |---|---|---|
 | Symptom, anomaly, deviation, risk signal, or stakeholder signal | Problem signal or exact signal reference | May trigger a card but is not an actual Problem or complete problem-side claim by itself. |
 | Problematic situation | Plain cue for an exact condition, entity, Work, transformation, or relation under its direct pattern | The phrase introduces no `U.Situation`; an actual Problem still requires one obtaining C.22.PFR relation. |
-| Actual Problem | One obtaining `ProblematicForRelation` with exact condition and applicability participants | C.22.PFR governs actuality and identity; the card can assert or designate it only after that settlement. |
+| Actual Problem | One obtaining `ProblematicForRelation` with exact condition and applicability participants | C.22.PFR governs actuality and identity; distinguish present adversity from identification of the episode (§2.7). |
 | Forecast, scenario, counterfactual, or anticipated condition | Non-actual claim with assumptions, horizon, and direct governor | Preserve the claim family; do not turn affirmative wording into current PFR obtaining. |
-| Method availability or solvability | Claim over admitted methods, evidence, constraints, and one intended use | Selecting a method revises this claim but does not end an actual PFR. |
+| Method availability or solvability | Claim over admitted methods, evidence, constraints, and one intended use | Check separately whether actual readiness or a further result is required. |
 | Framed problem-side representation | ClaimGraph about one joint EntityOfConcern under one effective ReferenceScheme and ClaimScope | Center of ProblemCard; representation change uses its direct transition, retargeting, Bridge, or wording-use governor. |
 | Candidate from archive or retained pool | Member of an exact source set under a retention relation | Preserve `sourceSetRef`, set kind, criterion, budget/window, and declared next use; set semantics remain outside the card. |
 | Selected problem from a set-return treatment | Exact selected member under a direct selection relation | The card may carry the member, but selection, parity, archive, and set-return claims remain with G.5, C.18, C.19, G.9, G.11, A.6.P:7a, or C.16.Q as applicable. |
@@ -275,10 +275,10 @@ Archive, portfolio, pool, front, shortlist, selected-set, and set-return materia
 | Palette | `C.18`, `C.19`, `G.5` | Preserve candidate-family or option-set interpretation without turning it into evidence or approval. |
 | Front | `C.18`, `A.19`, `C.25`, `G.5` | Preserve declared characteristics and non-dominated set interpretation. |
 | Shortlist | `G.5`, with `G.9` when comparison pins matter | Preserve selected-set criterion and downstream use. |
-| Ranked shortlist | `G.5` only when an order is declared | Preserve ranking criterion or narrow to selected set with tie notes. |
+| Ranked shortlist | `G.5` only when an order is declared | Retain the order, its criterion and any ties. If the ranking lacks grounds, preserve the supported set and comparisons and leave the ranking open. |
 | Selected set | `G.5` | Preserve selected-set output, selection pins, and unknown handling. |
 | `LivePool` | `C.19` | Preserve pool policy, current treatment, and change trigger. |
-| Set-return | `G.5`, `C.18`, `C.16.Q`, declared comparison records | Preserve set-valued result when no total order is declared. |
+| Set-return | `G.5`, `C.18`, `C.16.Q`, declared comparison records | Preserve the set and any established order, including partial order. |
 
 A singleton problem card is the degenerate case. If it came from a portfolio, front, archive, or pool, the selected problem remains traceable through `sourceSetRef`: the lightweight reference to the source-set kind, source reference, selection or retention criterion, budget or window, review cadence, and direct pattern when current. `sourceSetRef` is a reference field, not a new kind and not a downstream claim carrier.
 
@@ -391,7 +391,7 @@ When freshness, expiry, or unknown handling fails, choose one of these current d
 - retire or deprecate the problem-side record under the relevant archive, pool, selected-set, or refresh pattern;
 - continue only as explicitly governed bounded-risk use under the subject pattern for the claim being made, relation, or boundary.
 
-Unknown-handling fields state whether they permit use, require degraded use, abstention, or sandbox treatment, or make the current problem formulation blocked. No P2W, no change, or abstain-for-now may be a successful next use when the signal is stale, duplicate, already solved, already absorbed, unnecessary, or not currently worth downstream work. Before using the `ProblemCard` as input to `TaskSignature` preparation or assignment under C.22, check whether the problem signal is still present and whether prior work has already solved or removed the problem.
+Unknown-handling fields state whether they permit use, require degraded use, abstention, or sandbox treatment, or make the current problem formulation blocked. No P2W, no change, or abstain-for-now may be a successful next use when the signal is stale, duplicate, already solved, already absorbed, unnecessary, or not currently worth downstream work. Before using the `ProblemCard` as input to `TaskSignature` preparation or assignment under C.22, check whether the problem persists. Loss of the signal can also result from a change in reporting (§2.2).
 
 ### C.22.2:13 - Representation and Wording-Use Relation Continuity
 
@@ -524,7 +524,7 @@ The first-line entry uses "complete" when a case is sent. The specialist entry u
 | Qualification window (current here) | Use the policy edition in force at the time in question. The two-week incident window concerns the report about reopened cases. |
 | Problem-formulation follow-up reason (current here) | Resolve which event the policy means by completion. Examine System, assignment, Method, Work or policy-boundary relations only if that clarification exposes a question that depends on them. |
 | Validation boundary (current here) | The answer about the rule depends on its authority, wording, effective period and interface. An answer about actual operation also depends on the coverage and meaning of the incident records. |
-| Readiness disposition | `P2W-ready` for resolving the queue rule. The receiver can interpret the rule for a sent case still awaiting acceptance. To check a past case, establish what the staff or software actually did. |
+| Readiness disposition | `P2W-ready` for resolving the queue rule. The recipient can now ask which event authorizes removal and apply the answer to a sent case awaiting acceptance. To check a past case, establish what the staff or software actually did. |
 | Subject-pattern cues (current here) | Use the applicable A.6 declaration or interface rule if completion semantics remains unresolved. Retain the direct grounds for a relied-on claim; use A.10 when its evidence or provenance needs a replayable account and G.11 when its currentness is at issue. Add A.2/A.2.1/A.13/A.15 for an actual classification, assignment or dated Work claim; F.6 only for precise assignment attribution, and A.21 only for a gate claim. |
 
 A claim that the service improved would need different evidence. To compare reopening rates, identify all eligible hand-offs in comparable periods, or use a sample that supports an estimate for them. For each period, determine which hand-offs reopened within the same follow-up time and compare their proportions, accounting for changes in the case mix that affect the comparison. Check the unresolved safety, compliance and customer-impact exceptions. Looking only at reopened cases can reveal how a hand-off went wrong. It leaves the reopening rate unknown.
@@ -537,7 +537,7 @@ Every PFR reference below designates a world-side occurrence established under C
 
 For the unrelated branch, `InspectionReleaseAssignment` is a declared `U.SystemRoleAssignment` species. Occurrence `InspectionAssignment-27` has admitted System `Robot-8` as holder and local kind `InspectorSystemRole` as assigned-kind value. It obtains without interruption on `[2026-07-13T10:00, 2026-07-13T10:30]`; `MaintenanceRoles-2026`, `Maintenance-Scheme-A`, and the interval description interpret or describe the assertion but are not extra assignment participants.
 
-`Robot8ReleaseCriterionApplicability-4` uses predicate `NoInspectorSystemRoleBeforeValidation-v2`, maps the occurrence's assigned-kind participant to the adverse nominal coordinate and its holder to `Robot-8`, and names `Robot-8`, its release ClaimScope, and `[2026-07-13T09:30, 2026-07-13T12:00]` as the other applicability participants. Those facts establish `PFR-InspectionAssignment-27` on `[2026-07-13T10:00, 2026-07-13T10:30]` under C.22.PFR.
+`Robot8ReleaseCriterionApplicability-4` uses predicate `NoInspectorSystemRoleBeforeValidation-v2`, maps the occurrence's assigned-kind participant to the adverse nominal coordinate and its holder to `Robot-8`, and names `Robot-8`, its release ClaimScope, and `[2026-07-13T09:30, 2026-07-13T12:00]` as the other applicability participants. The prohibition includes this kind for Robot-8. It applies throughout the assignment and Robot-8 remains unvalidated. This establishes `PFR-InspectionAssignment-27` on `[2026-07-13T10:00, 2026-07-13T10:30]` under C.22.PFR.
 
 | Branch | Exact card-side objects | Result |
 |---|---|---|

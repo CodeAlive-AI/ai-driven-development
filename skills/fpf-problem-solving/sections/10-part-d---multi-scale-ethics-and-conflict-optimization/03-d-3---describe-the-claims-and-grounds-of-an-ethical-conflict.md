@@ -43,7 +43,7 @@ Identify the sides needed to explain the conflict. At least two claims are invol
 
 1. the ethical claim that states the concern in ordinary language;
 2. the affected entity;
-3. how the proposed action reaches that entity. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
+3. how the proposed action reaches that entity. Where one capability can produce both benefit and harm, ask what would preserve the benefit without that exposure. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
 4. the value premise under which the consequence matters, with a frame-edition reference when the reasoning uses one;
 5. the expected benefit, harm, or constraint and its consequence horizon; and
 6. the evidence use or uncertainty only when the side relies on it.
@@ -98,7 +98,7 @@ When a restriction on the whole description matters, `descriptionClaimScopeRef` 
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
-The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. In an ordinary case, it remains claim content in the description. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
+The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. Give positive grounds for parity if you claim it. An unsettled preference can leave the ordering unknown. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
 
 #### D.3:2.3 - Add detail only when it changes the conflict or its next use
 
@@ -143,13 +143,13 @@ For a claim involving an episteme, trace how its claims, its use of sources, its
 ```text
 Case: whether to accept the named consulting plan
 Scope: the proposed consulting work and the intended deployment it would enable
-Side A: the client receives more effective engineering advice; affected entity: client project;
+Side A: the design could help the client project locate more of the intended population
         value frame: client delivery edition 3;
-        consequence and horizon: near-term performance benefit during design.
-Side B: the proposed capability increases foreseeable harm to monitored people;
+        consequence and horizon: greater reach during operation under the proposed design.
+Side B: the same capability risks disclosing the whereabouts of people who need protection
         affected entity: the named affected population; value frame: project ethics edition 2;
-        consequence and horizon: rights and safety harm over service life.
-Tension: performing the plan would advance Side A by enabling the harm named in Side B.
+        consequence and horizon: risk to rights and safety over the service life.
+Tension: wider coverage helps the client find people and can expose them to others. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 

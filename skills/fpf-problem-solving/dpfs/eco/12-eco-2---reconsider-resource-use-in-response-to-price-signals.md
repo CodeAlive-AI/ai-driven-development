@@ -51,7 +51,7 @@ If 50 packages remain before a contracted cheaper delivery, the €75 gross savi
 
 #### ECO.2:5.2 - A price has a different scope
 
-Suppose the electricity contract fixes the price for today’s shift. A spike in tomorrow’s spot price leaves today’s contracted payment unchanged. It can change the opportunity to sell stored energy or the terms of future production. Establish the relevant exchange before recommending a schedule change.
+Suppose the electricity contract fixes the unit price for today’s shift. A spike in tomorrow’s spot price leaves today’s contracted payment unchanged at the same quantity and terms. It can change the opportunity to sell stored energy or the terms of future production. Establish the relevant exchange before recommending a schedule change.
 
 ### ECO.2:6 - Bias-Annotation
 

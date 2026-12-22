@@ -4,7 +4,7 @@ The required preparation follows the selected operation. A finite path or set co
 
 When dividing the work, state the contribution needed: a physical premise, a mathematical construction, an obtaining procedure, an interpretation or a changed working arrangement. Make each result and its consequential conditions available to the work that uses it. If the question concerns who first distinguished two requirements, constructed the method, checked it or adopted it, follow those actions through the available evidence. A sound existing argument may settle the mathematical question directly.
 
-For example, a cart investigation can divide observation and physical-account work, construction of a state model, calculation, and a controller change. A discrepancy can return to any of them.
+In a cart investigation, a measurement specialist may supply observations, a physicist a force law and a modeller equations for the controller designer. If the cart misses its target, compare the predicted motion with observations before attributing the discrepancy to the design.
 
 You may ask an assistant: “Use the relevant patterns, but explain the result in the language of my work. State any mathematical preparation I need, and explain unfamiliar terms where they affect the next step.” An explanation should let its reader recover the required structure and use it. FPF C.2.8 and Explanation Design address that question; a technically precise sentence can still leave the needed operation unexplained.
 

@@ -10,7 +10,7 @@
 - **License:** © 2026 Anatoly Levenchuk. Original framework text: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Cited sources retain their own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 
-Begin with the physical question in your work. Use the Table of Contents to find a relevant method, then open its Problem frame, Solution, worked cases and checklist. The Readme follows worked connections between methods; the Architectural Reference explains how the methods connect, which knowledge they require and how to revise a physical account.
+Find your physical question in the Table of Contents. Check the Problem frame for fit and use the Solution to construct or examine the physical account. Consult a worked case for a difficult inference or the checklist to test your result. The Readme shows methods in use together. The Architectural Reference explains their connections, prerequisites and grounds for revision.
 
 The reference code **PHY** names this DPF. Its numbers are stable pattern addresses; § shows position within a Part. The methods can be used separately or in longer routes with mathematical and computational contributions.
 
@@ -79,15 +79,15 @@ You can ask an assisting agent, “Explain this and give me your comments in the
 
 #### From an unknown resistance to a useful comparison
 
-**1. Carry the remaining freedom into candidate laws.** The work needs the distance a body travels while slowing from 1 m/s to 0.5 m/s through a medium. Stipulate an effective inertia of 1 kg, no other force along the motion, and an instantaneous resistance at fixed material conditions. PHY.4 uses an isotropic comparison and a passive response to constrain the resistance's direction. Those conditions leave its speed dependence unresolved. Among the laws compatible with a force magnitude of 1 N at 1 m/s are `D=b*v`, with b=1 N·s/m, and `D=c*v²`, with c=1 N·s²/m².
+**Which law would change your decision?** A body coasting in a medium must slow from 1 to 0.5 m/s before it reaches an obstacle. One force measurement allows several resistance laws. Use their predictions for the available clearance to decide which laws you need to distinguish.
 
-**2. Consume each law in the requested prediction.** PHY.6 combines resistance with `m*dv/dt=-D(v)` and `dx/dt=v`. MMP.10 formulates those relations with the preparation; C.29.2 obtains the requested consequence. Eliminating time gives `dx/dv=-m*v/D(v)`. Over the stated speed interval, the linear law gives a distance of 0.5 m, while the quadratic law gives `ln(2)` m, about 0.693 m. With only 0.6 m available, the two accounts give different answers. At a clearance of 0.8 m, both predicted distances fit. This answers a clearance question restricted to those two laws. Under the initial evidence, a cubic law with `D=k*v³`, calibrated to the same 1 N at 1 m/s, is also admissible. Integrating the same equation gives 1 m for that law. The 1 m prediction refutes a guarantee of 0.8 m for every law admitted by the initial conditions. The actual distance remains open. A positive guarantee in a narrower class would need grounds for the additional restriction and a bound valid throughout that class.
+A distance bound may settle the question. With 0.8 m available both the linear and quadratic accounts below predict success. An equally admissible cubic law needs 1 m. Agreement between the first two cannot establish clearance over the wider family.
 
-**3. Make a consequential difference observable.** To distinguish the two named laws, PHY.10 can compare their predictions at a maintained speed of 0.5 m/s. The linear law predicts 0.5 N and the quadratic law 0.25 N. With a calibrated force indication whose error is bounded by 0.02 N, their ranges are [0.48,0.52] N and [0.23,0.27] N. An indication of 0.25 N would distinguish these two under those conditions. If this force readout is needed and unavailable, [PHY.9](16-phy-9---construct-a-measuring-interaction-for-a-physical-dis.md) helps construct it. For the wider clearance question, other response laws can give the same measured forces and different travel distances. An adequately accurate distance measurement can settle clearance for the measured run. To promise clearance for other runs, establish a bound on the distance integral or justify transfer of the observations to their conditions.
+A second force reading can separate two candidate laws. Use [PHY.9](16-phy-9---construct-a-measuring-interaction-for-a-physical-dis.md) to design the measurement. For clearance on one run, measuring the distance directly may suffice. To extend that conclusion, establish what carries over between runs.
 
-**4. Check the physical transfer, then reopen only what changed.** The maintained-speed comparison informs coasting only if the instantaneous-response and material premises cover both preparations. [PHY.5](10-phy-5---choose-an-effective-physical-description-by-scales-a.md) examines a consequential wake or relaxation time if that transfer is doubtful; memory can require another state in the evolution rather than a changed coefficient. If the medium's material condition changes between force comparisons, recover its effect before treating the later indication as a test of the original candidates. Their conditional integrals remain correct; their applicability to the changed run has reopened. Neither result establishes behavior at zero speed or in a new physical regime.
+Before applying a steady force reading to a decelerating body, check the material state and whether the force depends on the recent motion ([PHY.5](10-phy-5---choose-an-effective-physical-description-by-scales-a.md)).
 
-[PHY.Reference:4](04-phy-reference-4---worked-connection---from-an-unknown-resist.md) gives the connected account and division of physical, mathematical and computational work. The same dependence can arise in an unfamiliar transient, a collective response or a physical analogue. The physical laws and observable change with the situation; the contributions still have to support one interpreted answer.
+Follow [PHY.Reference:4](04-phy-reference-4---worked-connection---from-an-unknown-resist.md) for the physical assumptions, distance calculation and design of the comparison.
 
 ### PH-COLLECTIVE - Choose a collective description for the time that matters
 
@@ -119,7 +119,7 @@ while diffusion gives `2*D*t`. At 20 s these are about 78 and 80 cm². The relat
 
 **4. Return through the consequence that changed.** Ask instead for the spread at 0.1 s. The full result is about 0.03746 cm²; diffusion gives 0.4 cm². Restore the current response for this early question. A finer computation of the same diffusion equation cannot recover what its reduction removed. A question about arrival at a boundary would need the corresponding boundary conditions and its own comparison; agreement on mean-square displacement does not supply that answer.
 
-A simulation used to obtain these timed predictions must implement the stated reversals and their physical time. An artificial sampler that reproduces a position distribution supplies a different result. The conditional prediction can finish the work. If uncertainty about the mechanism or preparation could change the answer, examine that physical premise.
+For a trajectory, simulate the Poisson reversals and motion between them. For a single time, sampling its derived position law can suffice. Check the physical mechanism or preparation if either could change the prediction.
 
 ### PH-LIMIT - Use a physical bound before designing a mechanism
 

@@ -2,7 +2,7 @@
 
 An analyst asks why the report rejected 5.5, the equal-weighted average of two branch means. The branches contain the eight observations above. The report initially requires the mean across individuals. That requirement determines the weighting rule. Use EXD.1 if the intended question still needs clarification.
 
-The analyst can add and divide but asks why branch counts matter. Use EXD.2 to show how each branch count multiplied by its mean gives its sum. Add those sums and divide by the total count. The answer is `54/8 = 6.75`. If a table helps the analyst locate the values, use EXD.3 to place count, mean and sum together. A usable prose calculation can also explain the relation.
+The analyst can add and divide but asks why branch counts matter. From the definition of the arithmetic mean, recover each branch sum by multiplying the mean by the count. Help the analyst see what equal weighting would change (EXD.2). Add those sums and divide by the total count. The answer is `54/8 = 6.75`. If a table helps the analyst locate the values, use EXD.3 to place count, mean and sum together. A usable prose calculation can also explain the relation.
 
 The analyst now says, “I want each branch to have equal influence regardless of its size.” Use EXD.4 to recognize the additional question and EXD.1 to distinguish its answer from the requirement for the official report. Equal branch weights give 5.5. Individual weights still give 6.75. The explanation can close with both answers and their weighting rules. If the question is which policy governs the report, the initial requirement still governs until its holder changes it.
 

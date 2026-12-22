@@ -52,7 +52,7 @@ Keep differences due to reconstruction, recruitment and observation visible. For
 
 #### DTM.5:4.3 - Decompose the aggregate change
 
-For a scalar property, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Weights π_g sum to one; the mean contribution w̄ is positive. The source-attributed contributions must cover that part without omission or double counting.
+For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Weights π_g sum to one; the mean contribution w̄ is positive. The source-attributed contributions must cover that part without omission or double counting.
 
 For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
 
@@ -64,7 +64,7 @@ z_cov − z_old
   = Cov_π(w,z) / w̄ + Σ_{g: w_g > 0} π_g w_g Δz_g / w̄.
 ~~~
 
-The first term expresses the effect of different contribution weights associated with the earlier property. The second expresses changes along those contributions. If those contributions cover the whole receiving population, z_new = z_cov.
+In a shared continuation, reallocating credit between sources with different earlier means can change both terms while leaving the total fixed. Recalculate for the admissible allocations if that split matters. The first term expresses the effect of different contribution weights associated with the earlier property. The second expresses changes along those contributions. If those contributions cover the whole receiving population, z_new = z_cov.
 
 Otherwise let c be the covered fraction of the receiving population and z_ext the mean property in the rest, using the same counted unit and weighting convention. Include that contribution:
 
@@ -115,15 +115,15 @@ If the two groups instead supply equal counts, the new B share becomes 0.6. This
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Suppose every teaching group sends one equally weighted procedure, but recipients reconstruct it with a different timing convention. A change in the receiving mean belongs to the within-contribution term. There is no differential contribution in this stipulated case.
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term.
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
 #### DTM.5:5.3 - Counting successor collectives answers another question
 
-A project network may form successor teams with different arrangements. If the question is which arrangement becomes common among successor teams, count those teams and recover their formation relations. If the question is which procedure most workers later use, count the corresponding use and contribution relations.
+A project network may form successor teams with different arrangements. If the question is which arrangement becomes common among successor teams, count those teams and recover their formation relations. To find which procedure most workers later use, count workers using each procedure over the stated period. Frequent use by one worker can dominate a count of executions.
 
-One prolific source team can dominate the latter count without dominating the former. The choice of unit is part of the question, not a defect to remove by finding one universal fitness number.
+Most workers could use one source team’s procedure in just a few large successor teams. Choose the unit for the question you want to answer.
 
 #### DTM.5:5.4 - External arrival changes the receiving mean
 

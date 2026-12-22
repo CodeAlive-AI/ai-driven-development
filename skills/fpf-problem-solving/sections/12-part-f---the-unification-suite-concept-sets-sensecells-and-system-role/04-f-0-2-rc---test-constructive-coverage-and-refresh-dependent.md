@@ -52,7 +52,7 @@ One direction may settle the question. Use both when the language claims source 
 
 For a promise about performing a composite Method, also recover a constituent action within its ongoing whole and the conditions that make that combination possible. Change an encompassing requirement and ask what must change in the action. A reader who can repeat the steps but cannot recover that dependence has not yet recovered this promised use.
 
-Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must expose that gap or give a usable return to the contribution that closes it. Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
+Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must explain the coordination or give a usable return to it. If a gap remains, limit the promise (§4.3). Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
 
 If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, can the reader choose the parts and retain the distinctions their joint use requires? Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
 
@@ -65,7 +65,7 @@ Use the smallest accurate disposition:
 | The contribution is recovered within the named scope. | Retain that bounded coverage claim and its source conditions. |
 | A warranted specialization preserves the source contribution under narrower conditions. | State the narrower use and what broader use is not supplied. |
 | Instructional or source-local detail is deliberately omitted but recoverable. | Give the source return; do not promise a self-contained use that depends on the omitted detail. |
-| An action, condition, relation, source qualification or return is missing. | Name the failed promise and the smallest content or relation repair. |
+| An action, condition, relation, source qualification or return is missing or unavailable when needed. | Name the failed promise and the smallest repair to content, relations or access. |
 | The language contradicts the supported source or merges incompatible claims. | Return the contradicted claim or allocation to A.3.1.CC or F.0.2.MA. |
 | The basis is unavailable or too weak for the required reconstruction. | Keep the question unresolved, retain the usable remainder and name the missing source action. |
 
@@ -97,9 +97,9 @@ This constructed case starts with handbook H, edition 3, §4: “Reuse an earlie
 
 A candidate language has a “Reuse review” entry and cites H and L, but its body says only “reuse the prior review for display changes”. The destination map marks H §4 and L §2 as covered.
 
-The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
+The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question, grounds and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
 
-After repair, the body states the matching-claim/question/window condition and the local source stop. Repeat the same use: the reader can now distinguish permitted reuse from a recheck lacking its basis. This is a constructed content check, not a measurement of review effectiveness.
+Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck any judgement whose basis changed.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
 
 #### F.0.2.RC:5.2 - Change one source without rewriting the repertoire
 

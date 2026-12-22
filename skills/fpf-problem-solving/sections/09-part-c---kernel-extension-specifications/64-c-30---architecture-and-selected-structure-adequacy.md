@@ -19,9 +19,9 @@ ArchitectureQuestionCard@Project:
   projectWorkOccurrenceRef?: U.EntityRef constrained to U.Work
   architectureQuestionProjectUseRelationRef?: U.RelationRef, only when a named pattern defines this project-use relation and the occurrence obtains
   architectureClaimRef?: ArchitectureClaimRef
-  describedHolonRef:
-  architectureRelationDisposition:
-    actualRelationNamed | actualRelationStillToRecover |
+  describedHolonRef?:
+  architectureRelationDisposition?:
+    actualRelationNamed | actualRelationStillToRecover | doesNotObtain | unresolved |
     candidateOrExpectedOnly | nonArchitectureQuestion
   architectureRelationRefs?: FinSet(U.RelationRef)
   claimScope?:
@@ -34,19 +34,19 @@ ArchitectureQuestionCard@Project:
     concernCueOnly | problemCardReady | architectureClaimReady | nonArchitectureClaimReady
   selectedStructureRefs?: FinSet(SelectedStructureReference)
   candidateOrExpectedStructureClaimRefs?: FinSet(U.EpistemeRef)
-  selectedStructureKindRefs or candidateStructureKindRefs:
+  selectedStructureKindRefs? or candidateStructureKindRefs?:
   inspectedMaterialUse, if current: claim content | description | view | representation | publication form | source | decision | mathematical lens | other use
   inspectedMaterialUseRelationRefs?: references to obtaining relations that establish the inspected-material use
-  firstArchitectureMove:
+  firstArchitectureMove?:
   architectureDescriptionBridge, if durable description use is current:
   claimPatternRefs?: FinSet(PatternRef), if another claim is being made:
   non-admissible overread?:
 ```
 
-The card can stop before a durable claim. An `actualRelationNamed` result requires obtaining `ArchitectureRelation` occurrences and their A.22 structure participants. Candidate, planned, required, desired, expected, modeled, or diagrammed organization remains claim content. When that content is carried by a separate identified episteme, `candidateOrExpectedStructureClaimRefs` refers to it. Use `selectedStructureRefs` only for independently identified A.22 structures; neither designation makes an architecture relation obtain.
+If triage stops at a cue, leave unrecovered fields open. Distinguish a relation still to examine from a negative result (`doesNotObtain`) and an inconclusive examination (`unresolved`). An `actualRelationNamed` result requires obtaining `ArchitectureRelation` occurrences and their A.22 structure participants. Candidate, planned, required, desired, expected, modeled, or diagrammed organization remains claim content. When that content is carried by a separate identified episteme, `candidateOrExpectedStructureClaimRefs` refers to it. Use `selectedStructureRefs` only for independently identified A.22 structures; neither designation makes an architecture relation obtain.
 `architectureConcernCue` briefly describes the concern and helps identify the structures on which the question depends. When a controlled cue is useful, use `changeLocalization`, `substitutionOrReplacement`, `flowBottleneck`, `controlOrRateMismatch`, `dataCustodyOrStateResidence`, `physicalSeparationOrPlacement`, `evidenceReuseOrAssuranceReuse`, `scaleWindowOrCoarseningLoss`, `runtimeFailureMode`, `crossScopeResidual`, `descriptionViewLoss`, or `otherDeclared`. Local phrases such as change localization failure, hidden crossing, source return, generated-view loss, or state-residence uncertainty may remain in `sourcePhrase?` or Plain prose. If the described holon, distinction between actual and candidate structure, architecture concern, and first move cannot yet be named, set `questionDisposition` to `concernCueOnly` or `problemCardReady`.
 
-`ArchitectureQuestionCard@Project` is a triage aid for choosing one architecture move. `questionDisposition` records whether to keep a concern cue, prepare a separate `ProblemCard`, constitute an `ArchitectureClaim`, or name the pattern for a non-architecture claim. `architectureRelationDisposition` separately records whether an actual relation has been recovered or the content is candidate or expected only. `claimPatternRefs` contains PatternIDs whose content defines, constrains, or tests any separate claim; it does not identify a pattern-application occurrence. The card is not an evidence record, gate or decision. Include `non-admissible overread?` or a `nonAdmissibleUse?` field only for a supported limitation that changes the receiving use; an unused field needs no invented exclusion.
+`ArchitectureQuestionCard@Project` is a triage aid for choosing one architecture move. `questionDisposition` records whether to keep a concern cue, prepare a separate `ProblemCard`, constitute an `ArchitectureClaim`, or name the pattern for a non-architecture claim. `architectureRelationDisposition` gives the result for the relation itself when applicable. `claimPatternRefs` contains PatternIDs whose content defines, constrains, or tests any separate claim; it does not identify a pattern-application occurrence. The card is not an evidence record, gate or decision. Include `non-admissible overread?` or a `nonAdmissibleUse?` field only for a supported limitation that changes the receiving use; an unused field needs no invented exclusion.
 
 Across C.30, `@Project` in a record name is a compatibility and retrieval cue only. It identifies neither a project entity nor a composite project `U.Work`, and it establishes no context, authority, viewpoint, or parthood. When the card is local to one actual project, `projectWorkOccurrenceRef` identifies the composite `U.Work` recovered under A.15.6. Include `architectureQuestionProjectUseRelationRef` only when a named pattern defines the relation by which this card use concerns that Work and an occurrence of that relation obtains. A Work reference alone does not establish project locality. If that locality matters but the relation is not yet defined, record `missing-governor`; if locality does not matter, omit both project-local fields. Description publication and other project-local uses follow the same rule.
 
@@ -96,7 +96,7 @@ The useful result preserves the distinctions needed by the architecture question
 
 ### C.30:4 - Solution
 
-Start with the architecture question and its subject. Establish the obtaining relation under :4.1 for a claim about actual organization. A candidate or expected arrangement can support a conditional explanation or a design. When the open question is what a description represents, use :4.2 or C.30.AD. For a question about what happened, use what is established about the operation and its actual configuration. If every remaining placement puts two active services on the same host, their co-location follows even if several hosts remain possible. Naming the host needs grounds that distinguish those placements. A description of the permitted placements can settle the corresponding design question. Applying it to a run also requires grounds that the run conformed to those constraints. For an explanation, follow the relations that account for the required property. When the recipient needs a design, carry the grounded requirements to C.32.P2S and develop the organization still missing. The account can end when it supplies the finding, explanation, design contribution or next action that the recipient asked for.
+Start with the architecture question and its subject. For a claim about actual organization use §4.1 to determine what is known about whether the relation obtains. A candidate or expected arrangement can support a conditional explanation or a design. When the open question is what a description represents, use :4.2 or C.30.AD. For a question about what happened, use what is established about the operation and its actual configuration. If a nonempty set of possible placements covers the actual run and every placement puts two active services on the same host, co-location follows even if several hosts remain possible. Naming the host needs grounds that distinguish those placements. A description of the permitted placements can settle the corresponding design question. Applying it to a run also requires grounds that the run conformed to those constraints. For an explanation, follow the relations that account for the required property. When the recipient needs a design, carry the grounded requirements to C.32.P2S and develop the organization still missing. The account can end when it supplies the finding, explanation, design contribution or next action that the recipient asked for.
 
 In C.30, the EntityOfConcern is one identified subject of the current claim: the described holon, an `ArchitectureRelation` occurrence, a selected structure, or another subject object. A claim episteme, description, diagram, or publication is not a proxy EntityOfConcern for a world-side relation or structure. Description hygiene supports this boundary but is not the center of C.30.
 
@@ -113,7 +113,7 @@ C.30 keeps one subject-side relation and one claim-bearing episteme distinct.
 1. `architectureBearingHolonRef` — the `U.Holon` whose realized organization is at issue; and
 2. `selectedArchitectureStructureRef` — one `U.Structure` selected under A.22 from declared constituents, obtaining subject-relation occurrences, applied constraints and invariants, and an admissible-use frame.
 
-The relation is applicable only when the structure's constituents and selected subject-relation occurrences are recoverable for that holon or its admitted constituents and the structure is being used as architecture-relevant organization of that holon. Its obtaining predicate is satisfied only when the selected structure is constituted under A.22, every selected subject relation required by that structure passes the obtaining test defined for it, and those constituents and relations organize that holon in the declared way. A design, requirement or diagram can identify the structure to examine. An affirmative claim about the holon needs grounds that this structure actually organizes it.
+The relation is applicable only when the structure's constituents and selected subject-relation occurrences are recoverable for that holon or its admitted constituents and the structure is being used as architecture-relevant organization of that holon. Within that scope the relation obtains exactly when the selected structure is constituted under A.22, every selected subject relation required by that structure passes the obtaining test defined for it, and those constituents and relations organize that holon in the declared way. A design, requirement or diagram can identify the structure to examine. An affirmative claim about the holon needs grounds that this structure actually organizes it.
 
 Occurrence identity is the participant pair over one maximal continuous interval during which that predicate remains satisfied. A different holon, a differently identified A.22 structure, or cessation followed by later renewed obtaining yields another occurrence. A changed concern, claim scope, effective reference scheme, description, viewpoint, view, representation, publication, or carrier does not by itself reidentify or create the relation. Ordinary prose may state the readable relation and stop; use A.6.REL only when a later receiver must distinguish this occurrence from another one.
 
@@ -238,7 +238,7 @@ ArchitectureDescriptionPublication@Project ::= {
   effectiveReferenceScheme?,
   modelUseStructureRef?,
   mvpkFaceRef,
-  publicationFormRef,
+  publicationFormRef?,
   sourcePinSetRef,
   audience,
   admissiblePublicationUse,
@@ -272,20 +272,20 @@ For an architecture use of the card or harness, recover the structure kind at is
 
 #### C.30:4.4 - Architecture name formation
 
-The word `architecture` is shorthand only after the described holon, selected structures, structure kind, architecture concern and admissible-use frame, and use of inspected material as source, description, view, representation, or publication form are recoverable. Without those qualifiers, it is a recovery trigger, not a stable FPF term.
+The word `architecture` is shorthand only after the described holon, selected structures or the structure content under examination, structure kind, architecture concern and admissible-use frame, and use of inspected material as source, description, view, representation, or publication form are recoverable. Without those qualifiers, it is a recovery trigger, not a stable FPF term.
 
 ```text
 ArchitectureNameFormationRule:
 
 If a text says "<X> architecture", the phrase is precise only when the following are recoverable:
   describedHolonRef,
-  actual subject relation occurrences or an explicit candidate or expected stop,
+  actual subject relations or the basis for a negative, unresolved, candidate or expected claim,
   architectureRelationRefs only when those relations obtain,
   claimScope? when claim coverage changes use,
   effectiveReferenceScheme for any claim episteme,
   modelUseStructureRef? only when that structure changes interpretation or selection,
   structureKindRef = <X>StructureKind or a declared local classifier,
-  actual selectedStructureRefs or separately recoverable candidate/expected claim content,
+  selectedStructureRefs for an actual affirmative claim or the supported content for the stated alternative,
   architectureStructuralViewRefs only when a conforming view episteme is being used,
   admissibleUse,
   nonAdmissibleUse?.
@@ -559,7 +559,7 @@ Epiplexity-like use remains a C.29 bounded-observer structural-information lens.
 | Architecture record as evidence, assurance, gate, work, or release | Assign evidence, assurance, gate, work, or release claims to A.10, G.6, B.3, A.20, A.21, A.15, or the release locus named by value when a release claim is being made. |
 | Architecture as agent, worker, controller, gate, or proof | Split the claim. If a performed Work occurrence is meant, establish who performed it at the scale the architecture account claims. Use A.13 for each System credited with performance and A.15.1 for admission of the dated Work, including the Method actually followed. The A.13 basis includes an assignment of a declared species. If the architecture account or its user needs precise attribution, identify that occurrence and apply F.6. F.6 establishes neither the assignment nor the performer. Failure to establish attribution alone leaves the Work intact while its independent A.13 and A.15.1 grounds hold. Recover mechanism or control relations, permission, authority, responsibility, gate results, evidence, assurance, proof, and guarantees only through their own predicates or results. Keep any neighboring local system-role-kind or assignment fact distinct from those claims. |
 
-**Currentness and smallest reopen.** When a decisive input changes, reopen only the C.30 object and use conclusion that depend on it. A changed holon or obtaining subject relation reopens the affected selected structure and, if asserted, the direct `ArchitectureRelation` predicate; a changed selected structure or predicate result reopens that relation occurrence and any affirmative `ArchitectureClaim` reference; a changed claim scheme or `ClaimScope` reopens only that claim; and a changed description, view, source edition, admissible-use boundary, or definition of a directly used relation reopens its reference and dependent `ArchitectureQuestionCard@Project` disposition. Admissible results are to update the affected reference or claim mode, narrow use, re-run the direct predicate, or reopen the card when its next architecture move is no longer supported; unrelated structures, descriptions, and claims stay closed.
+**Currentness and smallest reopen.** When a decisive input changes, reopen only the C.30 object and use conclusion that depend on it. A changed holon or obtaining subject relation reopens the affected selected structure and, if asserted, the direct `ArchitectureRelation` predicate; a changed selected structure or predicate result reopens the affected claim and each use of the previous finding, including a negative or unresolved result; a changed claim scheme or `ClaimScope` reopens the claim and any conclusions that rely on the changed scope or meaning; and a changed description, view, source edition, admissible-use boundary, or definition of a directly used relation reopens its reference and dependent `ArchitectureQuestionCard@Project` disposition. Admissible results are to update the affected reference or claim mode, narrow use, re-run the direct predicate, or reopen the card when its next architecture move is no longer supported; unrelated structures, descriptions, and claims stay closed.
 
 #### C.30:4.10 - Worked slices
 
@@ -588,27 +588,10 @@ A code optimization inside Scorer1 can reduce its response time while leaving th
 
 A proposal to replace Scorer1 by a distinct Scorer2 has different candidate constituents. Describe that candidate structure and work out the intended invocation and compatibility with K. A test service can check compatibility while the design team chooses the replacement. If the operator controls placement, the team can deliver its design and the test result to the operator. To establish a commitment to install, recover the undertaking that took effect under the applicable terms. To judge whether it can be met, establish who can perform the installation with the required authority, access, equipment and time when the work is due. An operator can already be bound even if the installation team cannot meet the deadline. An account of a completed change needs grounds that Scorer2 actually took the specified place. A successful isolated Scorer2 benchmark supplies neither an actual invocation relation nor end-to-end latency. After a replacement, an affirmative architecture claim requires the resulting structure's A.22 identity, actual subject relations and architecture predicate; until those are established, retain the supported candidate or unresolved claim.
 
-**"Low coupling gives maintainability."** State the proposed connection and its basis. The thin claim line can organize that explanation:
-
-```text
-ArchitectureStructuralCharacteristicQBundleClaimLine:
-  architectureClaimRef: ArchitectureClaimRef
-  entityOfConcernRef: selected module-interface structure or its structural-characteristic referent
-  effectiveReferenceScheme: module-interface and maintainability terms used by this claim
-  structuralCharacteristicCueOrRef: coupling under module claim, admitted direct module relation, or interface relation as grounded
-  affectedQBundleSlotRef: maintainability Q-Bundle slot
-  relationClaimKind: structuralCharacteristicRelevantToQBundleSlot
-  relationGroundingKind: sourceLineageOnly | SoTAActionLineage | modelBased, as grounded
-  directRelationDisposition: noDirectRelationClaimed | admittedRelationAndOccurrence | missingGovernor
-  admittedRelationKindOrDeclarationRef?: required only for admittedRelationAndOccurrence
-  obtainingRelationOccurrenceRefs?: required only for admittedRelationAndOccurrence
-  missingRelationParticipantRefs?, proposedPredicate?, affectedUse?, futureDefinitionNeed?: required only for missingGovernor
-  evidenceOrCausalPatternLocator?: one PatternID locator as the evidence-sufficiency, causal-use, assurance, or safety-case claim requires: C.28 for causal use, B.3 for assurance, A.10 for source recovery and bounded reliance, or G.6 for a citable evidence-provenance path
-  nonAdmissibleUse: causal proof, assurance, or direct relation by slogan
-```
+**“Low coupling gives maintainability.”** For Scorer2, take the changes the maintainer expects to make. Which cross the interface? If the scoring algorithm changes within K, check what clients actually rely on, including response time. If K covers all client dependencies and still holds, the clients need no adaptation on those grounds. Check whether the change policy permits an independent update (A.6.M). An added mandatory input could force a change to Orchestrator1. Compare the work, including retesting and joint releases, with what the same changes require under the alternative arrangement (§4.5).
 Use `ArchitectureCharacteristicQBundleClaim` only when publication, comparison, causal use, evidence reliance, assurance, gate, decision, or reusable cross-case claim reliance needs the fuller bounded claim. If repeated use needs an independently admitted direct characteristic, evidence, or causal relation, apply the relation's defining pattern to identify its participants, obtaining predicate, applicability, and occurrence identity and to verify that the occurrence obtains. Do not accept the slogan as architecture truth.
 
-**"The backup-pump architecture is safe because the loop is redundant."** C.30 starts with the plant holon, operating claim scope, effective reference scheme when local terms need it, and selected structures: control loop, material-flow structure, placement structure, module-interface relation, and maintenance-work relation. The redundancy phrase may motivate an architecture move, but use the applicable patterns for safety proof, causal proof, evidence sufficiency, gate passage, and work authorization. The C.30 output is the selected structure and next architecture move, not a safety case by slogan.
+**“The backup-pump architecture is safe because the loop is redundant.”** For the plant and operating conditions in question, follow the required supply through each outage. Trace the control, flow, placement, interface and maintenance dependencies. Which sources of power are shared? Could the reserve cover the switch? Use the findings in the safety assessment. Causal attribution, sufficiency of evidence, permission to work and gate passage each need their own grounds when claimed.
 
 **"We replaced the neural-network block, so the architecture improved."** Recover what `block` names through C.30.STRAT when unclear. Then identify the changed structure or relation and the characteristic for which improvement is claimed. C.30.ASV's neural-network replacement case shows the conditional recovery of flow, module-interface, preserved or lost structure, source use and decision grounds. A modification need not assert all those claims; the claimed improvement needs its comparison basis.
 
@@ -616,9 +599,9 @@ Use `ArchitectureCharacteristicQBundleClaim` only when publication, comparison, 
 
 | Tell-Show-Show row | Grounding |
 | --- | --- |
-| Tell | A project team says "architecture" while looking at a diagram, model, generated relation graph, ADR, or module list. C.30 asks which subject relations obtain, which A.22 structure is selected, whether the architecture relation obtains or the content is candidate or expected only, how the inspected material is being used, and what architecture move remains admissible. |
-| Show: `U.System` | A payment system, plant, vehicle, product platform, AI-agent system, or neural-network model has actual subject relations from which functional, flow, control, module-interface, information, placement, scale, work, evidence, or declared logical structures can be selected. When the C.30 predicate is satisfied, the selected structure stands in an `ArchitectureRelation` to that holon; a claim or publication about it is not the relation. A maintenance lead can use the station’s module layout to locate the pump to be changed. To decide whether production can continue during that change, the lead establishes how the required supply can be maintained for the duration of the change. A functioning bypass or standby unit might carry the duty. With enough usable stock for a bounded outage, production can also continue while the pump is isolated. |
-| Show: `U.Episteme` | An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. |
+| Tell | A project team says "architecture" while looking at a diagram, model, generated relation graph, ADR, or module list. C.30 asks which subject relations obtain, which A.22 structure is selected, what is established and what is still a proposal or an open question, how the inspected material is being used, and what architecture move remains admissible. |
+| Show: `U.System` | In §4.10 the payment system’s actual invocation under K establishes the dependency. The proposed replacement still needs its own examination. A maintenance lead can use the station’s module layout to locate the pump to be changed. To decide whether production can continue during that change, the lead establishes how the required supply can be maintained for the duration of the change. A functioning bypass or standby unit might carry the duty. With enough usable stock for a bounded outage, production can also continue while the pump is isolated. |
+| Show: `U.Episteme` | An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not by itself create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. Check for an act that takes effect under a rule (§4.1). |
 
 ### C.30:6 - Bias-Annotation
 
@@ -653,7 +636,7 @@ Use the following checklist for the architecture claim or action being considere
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| **Architecture-as-document** | A document, diagram, table, generated relation graph, or dashboard is treated as the architecture or as what makes `ArchitectureRelation` obtain. | Recover the representation and publication objects, claim episteme, selected structure, and actual direct relation separately; a carrier creates none of their subject-side facts. |
+| **Architecture-as-document** | A document, diagram, table, generated relation graph, or dashboard is treated as the architecture or as what makes `ArchitectureRelation` obtain. | Recover the representation and publication objects, claim episteme, selected structure, and actual direct relation separately; a carrier by itself establishes none of their subject-side facts. Check any constitutive act (§4.1). |
 | **Publication-unit architecture drift** | One publication unit mixes architecture description, evidence claim, gate decision state, decision note, and work authorization under one architecture heading. | Name the `ArchitectureRelation` or modal `ArchitectureClaim` content, keep description, view, and publication objects separate, and use the applicable patterns for evidence, gate, decision, and work claims. |
 | **Module-diagram takeover** | Architecture is reduced to module structure or interface relation. | Recover the structure kind, use `C.30.ASV`, and use the module-and-interface repair pattern when the full module claim is current. |
 | **Tool-model lock-in** | A notation or tool model becomes the source of architecture truth. | Recover FPF architecture claim, structures, views, correspondence, and source-return condition. |

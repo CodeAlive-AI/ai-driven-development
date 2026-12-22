@@ -161,7 +161,7 @@ Here `T : ContextSliceSet` is a finite target set, `F : Set[U.Scope]` is a finit
 | argument `interpretationBasis` | exact separately identified episteme containing the scope expression, available selector resolutions, and any translation input used by this application | `U.Episteme` | `ByGovernedReference` | the reference resolves to the exact basis used; citation or availability alone is insufficient | exactly 1 |
 | result `membershipJudgment` | what the application could determine about the bivalent predicate | `MembershipEvaluationValue` | `ByValue` | this application returns this value | exactly 1 |
 
-`ApplicationPredicate`: with those bindings, evaluate `member(targetSlice, scope)` under the bound interpretation basis; return `true` or `false` when the basis determines the predicate and `unknown` when a required selector resolution or translation input is unavailable. The application leaves the target slice and scope unchanged.
+`ApplicationPredicate`: with those bindings, evaluate `member(targetSlice, scope)` under the bound interpretation basis; return `true` or `false` when the basis determines the predicate and `unknown` when a missing interpretation input leaves membership undecided. The application leaves the target slice and scope unchanged.
 
 `ApplicationIdentityRule`: one application is one independently bounded evaluation invocation selected by the current calculation or evaluation-work locus. Repeating the evaluation with the same arguments is another application when another invocation occurs; argument equality alone does not merge them.
 
@@ -169,7 +169,7 @@ Here `T : ContextSliceSet` is a finite target set, `F : Set[U.Scope]` is a finit
 
 **`ScopeMembershipEvaluationMechanism` LawSet.** With the same exact argument bindings, interpretation basis, and effective reference scheme, evaluation is deterministic. `true` reports that the basis determines `member(targetSlice, scope)`; `false` reports that it determines non-membership; `unknown` reports only that it cannot determine either result.
 
-**`ScopeMembershipEvaluationMechanism` AdmissibilityConditions.** Admit an application only after the exact slice, exact scope, and exact interpretation basis are bound. `unknown` is admitted when that basis records an unavailable required selector resolution or translation input. A missing exact scope, slice, or basis blocks the application.
+**`ScopeMembershipEvaluationMechanism` AdmissibilityConditions.** Admit an application only after the exact slice, exact scope, and exact interpretation basis are bound. `unknown` is admitted when that basis lacks a selector or designation resolution or translation input still needed to decide membership. A missing exact scope, slice, or basis blocks the application.
 
 **`ScopeMembershipEvaluationMechanism` Applicability.** Use this declaration only for evaluating exact `U.ContextSlice` and `U.Scope` values under its effective reference scheme. The receiving use names its exact `U.ClaimScope`, selected evaluation time when current, selected `CHR:ReferencePlane` only when the use is plane-dependent, and any mechanism-specific condition.
 
@@ -324,13 +324,13 @@ These guard conditions accompany the scope membership test. B.3 applies when an 
 **Meaning.** The set of `U.ContextSlice` where a **publication** (a view, card, or lane about some object or morphism) is **admissible for use** within its underlying Claim scope or Work scope.
 
 **Relation to other scopes (normative).**
-* If the publication's admissible use **relies on claim `c` in episteme `E`**:
+* For use of **a view relying throughout on claim `c` in episteme `E`**:
   `PublicationScope(view_E) ⊆ ClaimScope(c)`.
-* If the publication presents **a qualified holder-ability claim `C`** for work admission:
+* For use of **a view relying throughout on a qualified holder-ability claim `C`** for work admission:
   `PublicationScope(view_C) ⊆ WorkScope(C)`, where `WorkScope(C)` is the work-condition basis designated by that claim. Any relied-on episteme ClaimScope remains a separate constraint; stating the ability in an episteme does not turn its WorkScope into ClaimScope.
-* When publication use requires **all contributing claims or capabilities to apply together on the same slice**, its scope is a subset of their intersection. For a chain, express each later requirement on the outcomes reachable from the original input (§7.2). A case argument can support the union of the cases under their common premises (§7.3). For **independent support lines for the same claim or capability**, establish the supported SpanUnion under §7.3 and bound publication use by that resulting scope. When exact local senses require translation, use section 7.5 for each affected source scope: obtaining F.9 Bridge, separate affirmative C.2.1 use claim, and current A.10 or B.3 reliance before the returned scopes are combined under the applicable rule.
+* For a view with different grounds for different uses, check each use against the premises it needs. Apply the E.17 §5.2 bounds to the scope of each such use. When publication use requires **all contributing claims or capabilities to apply together on the same slice**, its scope is a subset of their intersection. For a chain, express each later requirement on the outcomes reachable from the original input (§7.2). A case argument can support the union of the cases under their common premises (§7.3). For **independent support lines for the same claim or capability**, establish the supported SpanUnion under §7.3 and bound publication use by that resulting scope. When exact local senses require translation, use section 7.5 for each affected source scope: obtaining F.9 Bridge, separate affirmative C.2.1 use claim, and current A.10 or B.3 reliance before the returned scopes are combined under the applicable rule.
 
-**Expression.** Declare `U.PublicationScope` as an exact predicate over only the `U.ContextSlice` selectors that restrict publication use: for example versioned standards, environment, audience, interface availability, exact local senses, or `gammaTime` when time changes membership. It may be narrower than the underlying scope but must not be wider.
+**Expression.** Declare `U.PublicationScope` as an exact predicate over only the `U.ContextSlice` selectors that restrict publication use: for example versioned standards, environment, audience, interface availability, exact local senses, or `gammaTime` when time changes membership. It may be narrower than the resulting supported scope but must not be wider.
 
 **Algebra and Delta-moves.** Publication scope uses the USM algebra. A widened publication scope is admissible only when the resulting set remains a subset of the applicable underlying Claim scope or Work scope, using §7's composition rule when several scopes contribute, and the publication conditions support each added slice; the underlying scope need not change when it was already broader.
 
@@ -517,7 +517,7 @@ Name the claim-bearing episteme, `U.ClaimScope`, and target slice. The episteme,
 
 **EG-2 - Formality or evidence, only when current.** A receiving state may separately require a C.2.3 condition on expression properties, possibly abbreviated by a justified local threshold, or an A.10 freshness judgment.
 
-**EG-3 - Unknown evaluation.** Bind the exact slice, scope and interpretation basis before invoking the declared operation (§6.0). Where a required selector resolution, designation resolution or translation input remains unavailable, return `unknown` as the result binding of the exact `evaluateMembership` application, or as the result of the directly governed evaluation when no reusable application is current. Abstain or follow the exact receiving reliance policy; do not assert `member = false`. Add a C.2.1 result episteme only when a named receiving use needs the conclusion to persist. Use A.15.PROD only when the current claim is that dated work first constituted that episteme.
+**EG-3 - Unknown evaluation.** Bind the exact slice, scope and interpretation basis before invoking the declared operation (§6.0). Where a missing selector resolution, designation resolution or translation input leaves membership undecided, return `unknown` as the result binding of the exact `evaluateMembership` application, or as the result of the directly governed evaluation when no reusable application is current. Abstain or follow the exact receiving reliance policy; do not assert `member = false`. Add a C.2.1 result episteme only when a named receiving use needs the conclusion to persist. Use A.15.PROD only when the current claim is that dated work first constituted that episteme.
 
 **EG-4 - Translation.** When exact local senses differ, require the obtaining F.9 Bridge and the separate affirmative C.2.1 claim naming this scope translation's direction, rule, and tolerance. After the exact A.10 or B.3 branch supports reliance for that use, derive the scope with `deriveTranslatedScope(SourceScope, ExactBridgeOccurrence, ExactUseClaim, TargetReferenceScheme)`, then use that returned scope in `evaluateMembership`. Scheme difference alone does not select this branch.
 
@@ -566,7 +566,7 @@ translatedScope := deriveTranslatedScope(SourceScope, ExactBridgeOccurrence, Exa
 membershipResult := evaluateMembership(TargetSlice, translatedScope, InterpretationBasis)
 ```
 
-The source claim-bearing episteme designates `SourceScope`. The Bridge relates exact local senses under F.9. The C.2.1 claim supplies this translation's rule and tolerance, and A.10 or B.3 supplies the separate reliance basis. An unmapped slice yields `unknown` for the attempted evaluation unless the returned scope explicitly excludes it; it is not silently dropped and reported as false.
+The source claim-bearing episteme designates `SourceScope`. The Bridge relates exact local senses under F.9. The C.2.1 claim supplies this translation's rule and tolerance, and A.10 or B.3 supplies the separate reliance basis. If no exact translated scope was obtained, stop before evaluating membership (§6.0). With a bound scope return `false` if already excluded and `unknown` only if a missing resolution still leaves membership open.
 
 #### A.2.6:10.5 - Time selector
 
@@ -596,7 +596,7 @@ Separate C.2.1 claim `C-adhesive-scope-translation` has that Bridge as EntityOfC
 
 Use that translation only while A.10 relation `EP-adhesive-scope-translation` connects the claim and that bounded use to evidence record `CalibrationComparisonRecord.Calib-v3-to-AssemblyCalibration-v5.2026-07-25`. Provenance edge `CalibrationComparisonRecord.Calib-v3-to-AssemblyCalibration-v5.2026-07-25 --carriedBy--> CalibrationComparisonRegister.Calib-v3-to-AssemblyCalibration-v5.2026-07-25.csv` names its carrier. The window runs from `2026-07-25` through `2026-10-23` and closes earlier if either calibration edition, the mapping rule, or the 2 °C tolerance changes.
 
-The path supports neither reverse translation, a mapping outside the named rule or tolerance, nor a claim that the A.6.1 application or membership evaluation occurred. If the record, carrier, or provenance edge is missing or stale, or the window closes, stop before translation and set `RelianceDisposition=reopen`; otherwise `RelianceDisposition=pass` applies only to this bounded use. No assurance claim is made.
+Check that the comparison actually supports the correspondence and the 2 °C tolerance for this use. In this case the record does so. If the record, carrier or provenance edge is missing or stale or the window closes, stop and reopen the check. Use the translation only with A.10 `RelianceDisposition=pass` for this bounded use. This path supports neither reverse use, wider mapping, assurance nor a claim that either operation occurred.
 
 For this worked case, let the named calibration rule associate each assembly reading `t` with possible laboratory temperatures in `[t−2,t+2]°C`, throughout the range being considered. Let the acceptance rule require this whole interval to lie within the supported laboratory range `[120,150]°C`. Then `t−2 ≥ 120` and `t+2 ≤ 150`, so the accepted assembly readings are `[122,148]°C`.
 
@@ -611,7 +611,7 @@ A decision to rely on a capability can turn on two different questions. Do the c
 * **Context:** `RobotCell‑Weld@2026`.
 * **Holder and ability claim:** `WeldRobot_3`; `WeldAbilityClaim` states that this System can weld seam W at bead width 2.5 ± 0.3 mm and cycle ≤ 12 s under the conditions below.
 * **Work scope:** `{humidity<60 %, current∈[35,45]A, wire=ER70S‑6, controller=FW‑2.1}`.
-* **Job slice:** `{humidity=55 %, current=40A, wire=ER70S‑6, controller=FW‑2.1}`.
+* **Job slice:** `{humidity=55 %, current=40A, wire=ER70S‑6, controller=FW‑2.1}`. The job requires seam W with bead width 2.5 ± 0.4 mm and cycle time at most 13 s.
 * **Qualification policy:** in this example, `Recertification90d` considers reliance on `WeldAbilityClaim` qualified for 90 days from the certification date recorded in the controller certificate.
 * **Qualification evaluation time:** `2026-07-25`, outside the Work-scope tuple.
 * **Guards (WG‑1..3):** coverage **true**; measures satisfied; `qualificationWindowHolds(WeldAbilityClaim, Recertification90d, 2026-07-25)` is **true** because certification occurred on `2026-05-26`.
@@ -623,8 +623,8 @@ Controller certificate age does not change Work-scope membership in this case. W
 
 * **Claim A (API Standard):** `v2.3` request schema with constraint “idempotent under retry”.
 * **Claim B (Dataset cohort):** “metrics valid for cohort K with schema `ds‑14`”.
-* **Same-slice question.** Suppose the decision is whether the API and metric claims both apply to one installation. Specify its API version, cohort and dataset edition. The slice `{api=v2.3, cohort=K, schema=ds‑14}` meets the two stated conditions. Changing only the schema to `ds‑15` takes it outside the dataset scope.
-* **Successive stages.** Suppose the service must compute a valid metric for each accepted request by noon. Idempotence permits a repeatable `ds‑15` output. A converter that preserves cohort membership and the required measurements and produces `ds‑14` can make that output usable. For the noon promise, establish also that the service can get the compatible dataset to the metric stage and finish the calculation by noon in every allowed history. A bound on the full time, including permitted retries, queueing and conversion, can suffice if the needed resources and choices are available. If retries may continue past noon, compatibility remains warranted. One reachable completed calculation can establish feasibility on its slice. Return the conclusion that answers the commission.
+* **Same-slice question.** Suppose the decision is whether the API and metric claims both apply to one installation. Specify its API version, cohort and dataset edition. Assume the installation conforms to the specified retry rule. The slice `{api=v2.3, cohort=K, schema=ds‑14}` meets the two stated conditions. Changing only the schema to `ds‑15` takes it outside the dataset scope.
+* **Successive stages.** Suppose the service must compute a valid metric for each accepted request by noon. For requests from cohort K, suppose the service produces `ds‑15` with the required measurements and permitted retries preserve the intended effect. Idempotence alone leaves the output schema open. A converter that preserves cohort membership and the required measurements and produces `ds‑14` can make that output usable. For the noon promise, establish also that the service can get the compatible dataset to the metric stage and finish the calculation by noon in every allowed history. A bound on the full time, including permitted retries, queueing and conversion, can suffice if the needed resources and choices are available. If retries may continue past noon, compatibility remains warranted. One reachable completed calculation can establish feasibility on its slice. Return the conclusion that answers the commission.
 
 #### A.2.6:11.5 - Parallel support (SpanUnion) in a safety case
 
@@ -647,10 +647,10 @@ Can an evaluation made in one setting support a decision in another? Identify wh
 * **Target slice:** product `On-Device@v7`, pipeline `P-prime`, feature sense `Device.F-prime`.
 * **Translation trigger:** ordinary designation resolution fails because `Training.F` and `Device.F-prime` have different declared semantics, not merely different labels. F.9 Bridge `B-training-device-feature` obtains between those cells under a lossy-subset correspondence profile; the profile carries no device-use rule or tolerance.
 * **Bounded translation claim:** current C.2.1 claim `C-device-feature-scope-translation` has that Bridge as EntityOfConcern and affirmative polarity. It names use `translate the training claim scope for the On-Device@v7 membership check`, direction training-to-device, the subset-mapping rule, and tolerance `no feature-kind substitution and no target slice outside the tested mapped subset`.
-* **Evidence and reliance:** Before translating, verify that A.10 relation `EP-device-feature-scope-translation` connects claim `C-device-feature-scope-translation` and this bounded use to both records below.
+* **Evidence and reliance:** Before translating, verify that A.10 relation `EP-device-feature-scope-translation` connects claim `C-device-feature-scope-translation` and this bounded use to both records below. Check that the findings support the training claim and the proposed correspondence within the specified loss tolerance.
   * **Mapping evidence:** `MappingTestRecord.TrainingF-to-DeviceFprime.OnDevice-v7.2026-07-25`, with carrier edge `MappingTestRecord.TrainingF-to-DeviceFprime.OnDevice-v7.2026-07-25 --carriedBy--> MappingTestReport.TrainingF-to-DeviceFprime.OnDevice-v7.2026-07-25.json`.
   * **Training evidence:** `TrainingEvaluationEvidence.K-P-TrainingF.2026-07-25`, with carrier edge `TrainingEvaluationEvidence.K-P-TrainingF.2026-07-25 --carriedBy--> TrainingEvaluationReport.K-P-TrainingF.2026-07-25.json`.
-  * **Window and stop:** the 180-day window runs from `2026-07-25` through `2027-01-21` and closes earlier if pipeline `P` or `P-prime`, either feature-sense edition, or the tested mapped subset changes. If a record, carrier, or edge is missing or stale, the window closes, or a named dependency changes, stop before translation and set `RelianceDisposition=reopen`; otherwise `RelianceDisposition=pass` applies only to this bounded use.
+  * **Window and stop:** the 180-day window runs from `2026-07-25` up to but excluding `2027-01-21` and closes earlier if pipeline `P` or `P-prime`, either feature-sense edition, or the tested mapped subset changes. If a record, carrier, or edge is missing or stale, the window closes, or a named dependency changes, stop before translation and reopen the check. Proceed only with A.10 `RelianceDisposition=pass` for this bounded use.
   * **Boundary:** the path supports neither feature-kind substitution, a target outside the tested subset, material release or assurance, nor a claim that deployment occurred. No assurance claim is made; a material release use stays with its direct release rule, and an actual assurance claim uses B.3.
 * **Guard:** bind `translatedScope := deriveTranslatedScope(G, B-training-device-feature, C-device-feature-scope-translation, ProductReferenceScheme)`, then evaluate `evaluateMembership(TargetSlice, translatedScope, InterpretationBasis)`; separately require the chosen formality predicate. The translated scope covers only the tested mapped subset.
 * **Outcome:** admit only a target slice in the returned subset after checking every relevant selector, including the pipeline. A justified mapping from `Training.F` to `Device.F-prime` establishes only the feature part. If the claim requires pipeline P and P-prime falls outside that condition, the target is outside the translated scope. If the question is whether P-prime also attains the performance bound, look for grounds that it preserves the relevant scoring behavior on the specified cohort or for an evaluation of P-prime. Until those grounds are available, the training result leaves that performance question open.
@@ -725,7 +725,6 @@ claimScope:
   effectiveReferenceScheme: MaterialsLabScheme@2026
   Standards:
     - rig: Calib-v3
-    - api: v2.3
   env:
     substrate: Al6061
     temp: [120, 150] # °C
@@ -859,14 +858,16 @@ The specification does not mandate a concrete serialization.
 
 ```python
 def evaluate_membership(scope, target_slice, interpretation_basis):
-    required = scope.required_inputs(target_slice)
-    if not interpretation_basis.resolves_all(required):
+    known = interpretation_basis.resolved_values_for(scope, target_slice)
+    remaining = scope.predicate.simplify(target_slice, known)
+    if remaining.is_constant():
+        return TRUE if remaining.value else FALSE
+    if remaining.needs_missing_resolution():
         return UNKNOWN
-    resolved_inputs = interpretation_basis.resolve(required)
-    return TRUE if scope.predicate(target_slice, resolved_inputs) else FALSE
+    raise IncompleteEvaluation
 ```
 
-`required_inputs` identifies the selector resolutions and any translation inputs needed by this scope predicate under the bound `interpretationBasis`. `resolves_all` requires resolved values, not merely available keys or selector tokens; a present but unresolved rig token therefore yields `UNKNOWN`. The full slice remains bound as `targetSlice`; only the needed resolutions are supplied to predicate evaluation. `UNKNOWN` belongs to the evaluation result because a required input is unavailable. The underlying membership predicate remains bivalent for an exact, fully interpreted scope and slice.
+Bind all three arguments first (§6.0). Resolve selector designations and translation inputs under that basis. Simplify with the predicate’s decision rules for this scope and the values obtained. A constant result here means the rules settle the truth value. For a conjunction, one failed requirement returns `FALSE` and joint satisfaction returns `TRUE`. Use any established dependencies too. Use this sketch where the rules can decide the residual conditions or identify which missing resolutions still prevent a decision. Failure to complete a calculation is no membership result. In §11.1 the unresolved rig token matters at 140 °C. At 160 °C temperature alone excludes the slice. The evaluation does not alter the slice or the bivalent membership predicate.
 
 ### A.2.6:20 - Rationale
 

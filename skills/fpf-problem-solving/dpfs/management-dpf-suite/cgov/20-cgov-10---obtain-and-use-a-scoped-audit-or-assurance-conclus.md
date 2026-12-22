@@ -55,7 +55,7 @@ When several providers contribute, identify their different coverage and any jus
 
 #### CGOV.10:4.4 - Read what was concluded
 
-Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If an issued opinion satisfies a renewal condition, the signed opinion can establish issuance. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
+Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If renewal requires issue of an opinion, a signature suffices where signing constitutes issue. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
 
 Carry assumptions and limitations into the board paper or other receiving communication. Settle a material ambiguity from the engagement terms, report or competent explanation where those grounds suffice. Seek the provider’s clarification or amended opinion when the question or an applicable duty calls for that provider’s own act. Carry any unresolved limit into the receiving decision. Neither a short summary nor a confidence label should enlarge the report's scope.
 
@@ -100,7 +100,7 @@ Does the engagement answer the corporation's stated question? Are provider compe
 - **One favourable audit is used for every corporate claim.** Match each reliance to the report's subject and scope.
 - **A design review is called evidence of sustained operation.** Obtain the relevant operating basis or retain the narrower conclusion.
 - **Several reports are counted as independent evidence.** Trace the sources of each report and check for shared evidence or reliance on another report.
-- **The board edits out the qualification.** Preserve it through the receiving decision and seek clarification from its author.
+- **The board edits out the qualification.** Preserve it through the receiving decision and seek clarification from its author where needed.
 
 ### CGOV.10:9 - Consequences
 

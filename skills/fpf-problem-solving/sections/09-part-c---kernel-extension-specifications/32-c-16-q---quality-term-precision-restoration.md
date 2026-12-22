@@ -80,7 +80,7 @@ Inspect quality wording when its sense, bearer, comparison or consequence is unc
 3. **Distinguish the plausible interpretations.** Use the stated purpose and interpretation scheme, together with any relevant evaluation conditions or comparison, to resolve plausible alternatives. If an existing endpoint already conveys the intended claim, use it and stop this repair. Keep a short Candidate-Set Note only when unresolved alternatives need to remain inspectable for the receiving decision or publication; use an existing explanation when it already does that job.
 4. **Follow the recovered question.** For action-oriented wording, a relation, evidence, a gate or another non-quality question, apply its subject rule. Use A.6.A, A.6.P, C.16.P or another recovery pattern only while the corresponding meaning is still unclear. An adequately expressed question can finish without a `QualitySense`.
 5. **Choose a sense when a transitional ascription is needed.** Select the applicable `QualitySense` and retain consequential rival interpretations while they remain unresolved. Explain a rejected alternative only when that distinction helps recover the intended claim.
-6. **State the supported interpretation.** Use the known endpoint's form, or the transitional form under §4.1 with its required bearer, scheme, probe/model and comparison conditions, evaluator/viewpoint, scope and normal form. Add result, evidence, grounding or cross-local references only for independently established relations used by this claim.
+6. **State the supported interpretation.** Use ordinary language when it suffices. For a known endpoint use its form. To keep rival readings inspectable in the transitional form use one ascription per represented reading (§4.1). Add result, evidence, grounding or cross-local references only for independently established relations used by that reading.
 7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish that further use under its own rule; the word “quality” and completion of the repair do not establish it.
 
 #### C.16.Q:4.1 - Transitional repair frame: quality-sense interpretation anchored by `qualityTermAscription(...)`
@@ -162,8 +162,8 @@ When the endpoint pattern or explicit endpoint source relation is already known,
 
 Typical direct endpoints are:
 
-* engineering `-ility` heads published as one `Characteristic` or one `Q-Bundle`,
-* selector-context uses published as an `Objective` headed by `QS.UseValue` unless overridden explicitly,
+* engineering `-ility` heads expressed by a `Characteristic` or `Bundle` under §4.5,
+* the selector’s evaluative Q head expressed as an `Objective` under `QS.UseValue` unless explicitly overridden,
 * architecture-description uses published under the description-side evaluative head already selected by the viewpoint bundle,
 * explanatory-merit uses published under the explicit merit bundle when that bundle head is already known.
 
@@ -223,7 +223,7 @@ A declared local use under one effective ReferenceScheme MAY operationalize one 
 **Normative interpretation rules.** Choose the family from the claim; a domain label alone does not determine its sense.
 
 * In NQD, QD or selector use, the evaluative Q head defaults to `QS.UseValue` unless another sense is explicitly declared.
-* An engineering quality claim resolves to one explicit `U.Characteristic` with its CSLC Scale, or an explicit Bundle, preferably a C.25 Q-Bundle when its conditions apply.
+* Resolve an engineering quality claim to an explicit `U.Characteristic` with its CSLC Scale or a `Bundle` (§4.5).
 * Description of experienced phenomenal character uses `QS.PhenomenalCharacter`; preconceptual fit or felt rightness uses `QS.PreconceptualFit`.
 * A claim about distributed fit in a learned representation uses `QS.LatentFit`; a claim about closed-loop adequacy uses `QS.ControlAdequacy`. A model can also receive a different evaluation under its corresponding sense; the phrase “model quality” alone selects none of them.
 * Evaluation of an explanation's epistemic merit uses `QS.ExplanatoryMerit`. A different claim, such as readability of its presentation, retains its own subject and criteria.
@@ -302,7 +302,7 @@ A conforming bundle contains:
 * prohibition on hidden scalarisation.
 
 **Engineering note.**
-For engineering `-ility` families, the preferred bundle endpoint is **`Q-Bundle`** (C.25), because it keeps **Measures[CHR]** distinct from **ClaimScope and WorkScope** and from **Mechanisms and Status**.
+For a composite engineering claim, which contributors must hold together for the same occurrence, configuration or interval? Keep **Measures[CHR]**, **ClaimScope and WorkScope**, **Mechanisms and Status** distinct. Where the claim depends on several such contributions, state their required connection in a **`Q-Bundle`** (C.25 §4.1). Ordinary prose can do this.
 `Q-Bundle` is a **C.25-governed bundle endpoint** rather than a fifth normal form beside `SignalPack | Characteristic | Bundle | Objective`.
 Do not use a free-floating bundle with hidden metric semantics.
 
@@ -325,7 +325,7 @@ C.16.Q SHALL prevent the collapse of **function or capability** claims into **qu
 * Choose the sense of **how well** by the bearer and the evaluation. Maintaining the controlled quantity under a stated class of disturbances over a given horizon uses `QS.ControlAdequacy`. Evaluating a system's maintainability under stated service conditions uses `QS.EngineeringQualityFamily`.
 * “Quality characteristic” and “functional characteristic” SHALL NOT be used as interchangeable labels.
 * In engineering contexts, `-ility` names are **quality-family labels**, not automatically Characteristics.
-  They become admissible only as one explicit `U.Characteristic` or one explicit `Bundle` (preferably expressed through `Q-Bundle` when composite).
+  Resolve them to one explicit `U.Characteristic` or `Bundle` (§4.5).
 * Cross-references are allowed; category collapse is not.
 
 #### C.16.Q:4.7 - Local repair stances and cross-local Bridge discipline
@@ -407,7 +407,7 @@ In **Tech and normative prose**:
 * **quality characteristic** MAY appear only as:
 
   * a source-local term whose cited standard or tradition supplies its meaning, with F.9 used only for a needed semantic correspondence, or
-  * a family label immediately rewritten into one explicit `U.Characteristic` or `Q-Bundle`;
+  * a family label immediately resolved to one explicit `U.Characteristic` or `Bundle` under §4.5.
 * a claim using **quality requirement or quality requirements** SHALL make the required head and its requirement or acceptance relation recoverable. Use the applicable rule for that claim; a named Characteristic, Q-Bundle head or objective can supply the evaluated content. The phrase itself establishes no requirement or acceptance result;
 * **architecture quality or architectural quality** MUST NOT appear without an explicit bearer lane (`EntityOfConcern being described`, `description` or another `episteme`, publication face, or carrier when the carrier itself is described or evaluated) and, when omission changes meaning, an explicit `referencePlane`;
 * when **quality** denotes a QD or NQD selector's Q head, use **`QS.UseValue`** by default. For wording about the reliability of a recorded input, recover what the recording procedure established;
@@ -437,11 +437,12 @@ A transitional ascription can be elaborated as its interpretation becomes cleare
 When a draft says that *quality* improved, what improved for whom, and what comparison would establish it? Identify the subject and the property at issue before choosing the FPF terms for the claim.
 
 **A completed ordinary repair.** An architecture team is deciding which edition of a description supplies the dependency information it needs. Its report says “architecture quality improved.” Both describe the same system and serve the same three decision questions. AD1 supplies the required dependency information for two questions; AD2 supplies it for all three. The same coverage rule is applied to both descriptions. The supported statement is: “AD2 supplies the dependency information for all three declared decision questions; AD1 supplied it for two.” This can finish the wording repair. If the commission instead concerns the system's availability or security, report this finding about the description and identify the evidence still needed for the system claim. If the decision questions change, compare both descriptions against the new question set before repeating the improvement claim.
-A conforming rewrite publishes either the form for one known endpoint or one explicit `qualityTermAscription(...)` transitional record with bearer, one `QualitySense`, effective ReferenceScheme, its probe/model frame and its A.19.CPM frame or `none`, the assessing system when attributed, a separate `U.ViewpointRef`, ClaimScope, admissible normal form, `endpointPatternLocator` or endpoint source relation, and explicit boundaries among result claim, witnesses, evidence use, empirical grounding, Bridge, bounded-use claim, optional Card, and optional stance note.
+
+**When several readings still matter**, keep their differences visible. Under §4.1 use one transitional ascription per reading. Once the question is settled, use the ordinary explanation or the applicable endpoint directly.
 
 #### C.16.Q:5.2 - Show (Latent fit and control adequacy)
 
-The following pairs make alternative interpretations of each draft inspectable. Use these transitional ascriptions only while selecting the intended reading; once it is known, publish its endpoint form directly.
+The pairs below show which differences to preserve while selecting a reading.
 
 The examples stipulate their named objects and source relations. Each non-`none` `comparisonFrameRef` identifies an A.19.CPM comparison of two admitted profiles under an applicable comparator. Each non-`none` `viewpointRef` resolves one E.17.0 viewpoint episteme.
 
@@ -506,7 +507,7 @@ qualityTermAscription(
 
 **Draft:** “Quality matters before definition.”
 
-First recover what remains undefined and how quality is said to affect the work. For one constructed reading, suppose EpisodeNotes_3 states that participants noticed a felt mismatch, used it to revise the problem framing, and only then articulated the criterion for that mismatch. The ordinary repair is: “During PF3, the participants used a felt mismatch to revise the problem framing before they stated the criterion for that mismatch.” Once this is the intended account, the sentence can finish the repair without a transitional record. The records below show partial sense resolutions while the intended claim remains open.
+First recover what remains undefined and how quality is said to affect the work. For one constructed reading, suppose EpisodeNotes_3 states that participants noticed a felt mismatch, used it to revise the problem framing, and only then articulated the criterion for that mismatch. The ordinary repair is: “According to EpisodeNotes_3, during PF3 the participants used a felt mismatch to revise the problem framing before they stated the criterion for that mismatch.” Once this is the intended account, the sentence can finish the repair without a transitional record. The records below show partial sense resolutions while the intended claim remains open.
 
 **Partial interpretation A — preconceptual fit**
 ```text
@@ -616,9 +617,9 @@ The shared evaluator does not collapse the two repairs: their bearers, schemes, 
 
 **Draft:** “Quality in our QD loop.”
 
-Suppose the selector's operator asks how Candidate_7 was valued under its objective. That selects the candidate as the bearer in the example. If the operator instead asks whether the archive covers the required behaviours or the search produced better candidates, identify the archive or search and the coverage or comparison that would answer that question (C.18). One candidate's objective value can contribute to such a conclusion when the relation is established.
+Suppose an operator asks for Candidate_7’s reported value. Read it in `UseValueResultClaim_9` for `SelectionWindow_SW` under `SelectorPolicy_P4`. Use the objective definition in `CG_Frame_9` to interpret it. To attribute the assessment to a particular selector, establish who actually performed it. To retrace the calculation, recover the inputs and rule applied.
 
-**Repair**
+**If the draft still admits several readings**, one may concern the value of a candidate. Others may concern whether the archive covers the required behaviours or the search produced better candidates. For these identify the archive or search and the comparison it needs (C.18). The following ascription retains just the first reading.
 ```text
 qualityTermAscription(
   bearerTuple = {Candidate_7},
@@ -640,7 +641,7 @@ qualityTermAscription(
 )
 ```
 
-`ObjectiveDefinitionSource_CG9` cites the objective definition in `CG_Frame_9`. That frame identifies `SelectorPolicy_P4` as the rule for the supplied value. The record can be interpreted while the identity of the system that calculated it remains open. C.17 can characterize the candidate’s value under the stated objective.
+`ObjectiveDefinitionSource_CG9` cites the objective in `CG_Frame_9`. Apply C.17 for the candidate’s value under that objective. Using it to draw a conclusion about the archive or search needs grounds connecting the candidate to that result.
 
 ### C.16.Q:6 - Bias-Annotation
 
@@ -649,12 +650,12 @@ The following biases apply to overloaded evaluative uses of *quality* in FPF-gov
 * **Gov bias:** this pattern favors explicit evaluative publication and explicit L/A/D/E hooks, which improves auditability but adds drafting overhead.
 * **Arch bias:** a transitional record can make unresolved alternatives reusable, but its fields can burden a question already settled by ordinary prose or a known endpoint. Use the lighter sufficient result first.
 * **Onto-Epist bias:** this pattern distinguishes preconceptual, latent, explanatory, engineering, and selector senses; doing so requires extra lexical work.
-* **Prag bias:** this pattern defaults QD and NQD uses toward `UseValue`, which improves selector clarity but can feel narrower than colloquial “quality”.
+* **Prag bias:** the default `QS.UseValue` for the selector’s Q head can mislead when a QD practitioner asks about the quality of the search, archive or inputs.
 * **Did bias:** this pattern uses repeated rewrites for teaching; the risk is over-formalizing early exploratory language.
 
 ### C.16.Q:7 - Conformance Checklist (CC-C16Q)
 
-Apply the following conditions to the branch used. A known endpoint follows its own form. Requirements for ascription fields and records apply when the transitional form is used; the semantic distinctions remain relevant wherever they change the claim.
+Apply the conditions to the branch used. An ordinary explanation can finish the repair. A known endpoint follows its own form. Ascription fields apply only to the transitional form.
 
 1. **CC-C16Q-1 - Explicit endpoint classification and explicit sense.**
    Every repaired claim makes its subject, intended sense and governing conditions recoverable. Use a known endpoint directly. A transitional `qualityTermAscription(...)` has an explicit `QualitySense` and endpoint classification; an adequate ordinary explanation needs no additional record.
@@ -677,7 +678,7 @@ Apply the following conditions to the branch used. A known endpoint follows its 
 10. **CC-C16Q-10 - QD default.**
     When *quality* denotes the selector's Q head, use `QS.UseValue` unless an explicit interpretation applies. Identify the bearer of a claim about the quality of an input, a search procedure or its record.
 11. **CC-C16Q-11 - Engineering family discipline.**
-    Engineering `-ility` uses resolve to one explicit `U.Characteristic` or one explicit `Bundle`, preferably a `Q-Bundle` when composite; they do not remain free-floating adjectives.
+    Resolve engineering `-ility` terms to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
 12. **CC-C16Q-12 - Functional separation.**
     Function or capability claims remain distinct from quality-family claims.
 13. **CC-C16Q-13 - Bridge accountability.**
@@ -701,10 +702,10 @@ Apply the following conditions to the branch used. A known endpoint follows its 
 | --- | --- | --- | --- |
 | **Magic scalar quality** | one number silently stands for several evaluative families | conflates senses and bearers and ignores scoring legality | publish the known endpoint or an explicit transitional `QualitySense` with an admissible normal form |
 | **Preconceptual-as-metric** | felt fit is presented as if it were already a measured characteristic | erases articulation stage and overstates evidence | report the felt mismatch when that answers the question. If a measured indicator is needed, formulate its criterion, justify the proxy and obtain the observation |
-| **Engineering adjective drift** | *reliable, maintainable, or high-quality* appear with no explicit Characteristic or Q-Bundle | hides measurement shape and scope | rewrite to one `U.Characteristic` or one `Q-Bundle` |
-| **Selector ambiguity** | *quality in QD and NQD* is left undefined | breaks comparability and selection semantics | default to `QS.UseValue` unless another objective head is declared explicitly |
+| **Engineering adjective drift** | *reliable, maintainable, or high-quality* without an explicit Characteristic or Bundle | hides measurement shape and scope | state the `U.Characteristic` or `Bundle` under §4.5 |
+| **Selector ambiguity** | *quality in QD and NQD* is left undefined | confuses candidate value with claims about the search | default to `QS.UseValue` only for the evaluative Q head unless a different sense is declared |
 | **Model-quality collapse** | latent fit, explanatory merit, and control adequacy are merged under one phrase | destroys bearer and frame distinctions | state the distinct claims under their endpoints; use separate transitional ascriptions only while the meanings remain unresolved |
-| **Architecture-vs-description collapse** | *architecture quality* is used with no explicit bearer lane | collapses the system-side bearer into its description, carrier, or publication face | publish the bearer lane explicitly and select `QS.EngineeringQualityFamily` or `QS.ArchitecturalDescriptionFitness` |
+| **Architecture-vs-description collapse** | *architecture quality* leaves its bearer unclear | conflates a system with its description, carrier or publication | identify the bearer and apply its own criterion (§4.9). Use §5.3a for system and description readings |
 | **Action-invitation-as-quality** | action invitations are narrated as if they were evaluations | the rewrite hides action semantics instead of clarifying them | stop the Q-rewrite and use the subject rule for the recovered claim or question; use `A.6.A` only while the action meaning remains unclear; state the claim or question and the participants and conditions its use needs; retain the cited source meaning of `affordance` when that source-local term is used |
 | **Generic-frame collapse** | one `evaluationFrame` or context label is expected to supply probe, model, comparison, scope, and scheme semantics | hides independently governed choices and makes a changed comparison look like the same claim | name the effective ReferenceScheme, probe/model frame, A.19.CPM frame if used, and ClaimScope separately |
 | **Embedded viewpoint** | the record stores a viewpoint-looking value as evaluator or generic context | collapses reference, viewpoint episteme, evaluator, and result | store one governed `U.ViewpointRef` or `none`; resolve it under E.17.0 and keep evaluator separate |

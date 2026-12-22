@@ -8,7 +8,7 @@
 
 **Use this when** an account makes needed outcomes appear incompatible and you need to find what could change without losing the purpose of the work. Two requirements may concern different operating conditions, yet the model gives them one setting. A familiar means of obtaining one result may obstruct another result, although that means has never been shown necessary.
 
-**First useful move.** Identify which demands must hold together for the wanted result, and what makes you think they conflict. A shared condition may rule out the whole combination while every pair is compatible. For example, requiring one fixed setting to be at least 6 during work and at most 2 during quiet operation excludes every fixed value. Whether the device may change settings between conditions is a question about its design and use.
+**First useful move.** Identify which demands must hold together for the wanted result, and what makes you think they conflict. A shared condition may rule out the whole combination while every pair is compatible. For example, a setting must reach at least 6 during work and stay at most 2 during quiet operation. A third demand, using the same setting for both, makes the three incompatible. Whether the device may change settings between conditions is a question about its design and use.
 
 State the requirements in ordinary language. Obtain help with an unfamiliar inference. Give the retained requirements, the premise you changed and any remaining obstacle. Sometimes the useful result is an impossibility under the retained conditions, followed by a decision about which requirement can change. Use an adequate existing solution. If all that remains is to choose an accepted trade-off, compare the options.
 
@@ -66,7 +66,7 @@ These are common entries. State what would answer the selected question: an alte
 
 A tentative assumption change lets you explore that question. Keep the conclusion conditional until the replacement premise or operation has the support its use needs. Reconsider a requirement explicitly when that is the selected change; a convenient answer to the changed requirement leaves the original one open.
 
-**Which decisions must we allow to differ?** Suppose every required result must stand. List the decisions and mark where the current design requires the same answer for two of them. Call that requirement a tie. Keep the compulsory ties with the other fixed requirements. Which optional ties could you release? Releasing a tie permits different answers. Choosing the same answer remains possible.
+**Which decisions must we allow to differ?** Suppose every required result must stand. List the decisions and mark where the current design requires the same answer for two of them. Call that requirement a tie. Keep the compulsory ties with the other fixed requirements. Which optional ties could you release? Removing this tie alone neither requires different answers nor guarantees that equal ones meet the remaining demands.
 
 * Find a group of ties that would make the requirements impossible even if you released all other optional ties. Every successful design must use different answers across at least one tie in that group. Keep the argument that shows why. Failure of one proposed design alone gives no such group.
 * Select ties to release so that your selection includes at least one from each group found so far. One release can serve several groups. Try constructing a design under all the requirements and all remaining ties.
@@ -136,7 +136,7 @@ Ask instead: **What information and operation reproduce the earlier calculation 
 
 The scope matters. This construction suffices for the supplied arithmetic question. If the earlier result used a rounding rule, exchange rate or other input, that contribution must also remain recoverable. A claim about who approved the transaction asks another question and is not established by recomputing 30.
 
-Now change the retained requirements: every copy of the earlier price must be destroyed, and no equivalent information may remain, but the system must later recover that price uniquely. The retained-input proposal violates the deletion requirement. The conflict has not been repaired under these new conditions. The next case isolates why this stronger combination can be impossible.
+Now change the retained requirements: every copy of the earlier price must be destroyed, and no equivalent information may remain, but the system must later recover that price uniquely. The retained-input proposal violates the deletion requirement. The conflict has not been repaired under these new conditions. If two original prices can leave exactly the same information available at recovery, they require different answers from that identical state (§5.3).
 
 #### B.5.QD.CF:5.3 - Return an impossibility instead of hiding retained information
 

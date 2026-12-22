@@ -113,7 +113,7 @@ This is a finite stationarity result, not a global-optimum or distance-error gua
 
 If b conditionally independent estimates at the same current candidate each have the stated conditional mean and error second moment at most sigma^2, their average has `v<=sigma^2/b`. Compare a smaller step and more iterations with a larger batch and its extra work; count all Tb gradient observations, not only updates. A batch chosen adaptively using its own observed errors needs an argument preserving the assumed mean and second-moment bound. Known L, D and v give the displayed budget; if they are unavailable, this formula does not invent them. Use a qualified estimate for an exploratory run, a supported bound, or the comparison route above according to the receiving claim.
 
-A constraint-preserving parameterization can make this construction applicable to its unconstrained parameters, with J and L expressed there. Arbitrary clipping or projection does not preserve the displayed derivation; use the corresponding constrained progress result. If feedback has a conditional bias, retain its extra inner-product term in the first inequality or repair the estimator. More samples of the same biased signal do not restore the omitted zero-mean condition.
+A constraint-preserving parameterization can make this construction applicable to its unconstrained parameters, with J and L expressed there. Arbitrary clipping or projection does not preserve the displayed derivation; use the corresponding constrained progress result. If feedback has a conditional bias, retain its extra inner-product term and rederive the second-moment bound or repair the estimator. More samples of the same biased signal do not restore the omitted zero-mean condition.
 
 #### CMP.6:4.4 - Establish what repeated updates imply
 
@@ -123,7 +123,7 @@ Select a progress argument appropriate to the state space and update:
 | --- | --- | --- |
 | A finite candidate set and strict improvement at every accepted change | Accepted changes cannot revisit a candidate, so only finitely many can occur. | A terminating way to find or rule out the next improving change, and a useful bound on the search cost. |
 | A decreasing nonnegative integer potential | At most its initial value many decreases of at least one. | The potential's encoded magnitude can be large, and one iteration may be expensive. |
-| A contraction or another quantitative convergence relation | A finite error bound after a chosen number of updates. | A way to compute the required update and connect that error to the requested result. |
+| A contraction or another quantitative convergence relation | A finite error bound after a chosen number of updates. | An initial error bound where the estimate depends on it, a way to compute the required update and connect that error to the requested result. |
 | A descent estimate with a bounded-below objective | Bounds on accumulated improvement and, under appropriate assumptions, stationarity measures. | Convergence to one point or global optimality requires its own additional conditions. |
 | A conditional mean and second-moment bound for a noisy direction, with the smooth upper model | The finite expected stationarity bound in :4.3.2. | A warranted feedback law, admissible updates, step and sampling cost, and the stated output selection. |
 
@@ -149,7 +149,7 @@ Compare alternatives by the quality and cost relevant to the receiving use, usin
 
 #### CMP.6:5.1 - Construct a discrete local-improvement algorithm
 
-Partition the vertices of an undirected graph into two groups to maximize the total nonnegative weight of edges crossing between groups. Start with any partition. At a vertex v, let `I(v)` be the weight of its edges to vertices in the same group and `C(v)` the weight to vertices in the other group. Flipping v changes the cut value by `I(v)-C(v)`.
+Divide the vertices of a finite undirected graph without loops into two groups, allowing an empty group, to maximize the total nonnegative weight of edges crossing between groups. Start with any partition. At a vertex v, let `I(v)` be the weight of its edges to vertices in the same group and `C(v)` the weight to vertices in the other group. Flipping v changes the cut value by `I(v)-C(v)`.
 
 Compute these differences and flip a vertex whenever its difference is positive. Each flip is an admissible partition change and strictly increases the criterion. Because there are finitely many partitions, the algorithm eventually reaches one with `I(v)≤C(v)` at every vertex.
 
@@ -205,9 +205,9 @@ Visible improvement can also be mistaken for sufficient progress. Retain the rel
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Turn an improving direction into an arbitrary finite step | The quadratic example can oscillate or diverge. Derive step extent or supply an adaptive rule with stated conditions. |
+| Turn an improving direction into an arbitrary finite step | The iterates can oscillate or diverge. Derive step extent or supply an adaptive rule with stated conditions. |
 | Stop solely because successive values barely change | A tiny step can hide a large unresolved error. Connect the stopping quantity to the result by a bound. |
-| Demand zero full gradient at a constrained optimum | The interval example is optimal with a nonzero derivative. Use feasible variations or the appropriate projected condition. |
+| Demand zero full gradient at a constrained optimum | On the stated interval the minimum at `x = 1` has derivative `−4`. Use feasible variations or the appropriate projected condition. |
 | Infer global optimality from a local stop | The neighborhood may miss a better distant candidate. Derive a global comparison or retain the local conclusion. |
 | Treat finite termination as a useful runtime bound | The finite state space or potential may be enormous. Account for encoded magnitude and work per step. |
 
@@ -233,7 +233,7 @@ For the smooth branch, compare a preset step with the upper-model or trial-contr
 
 For noisy feedback, :4.3.1 composes CMP.9's intervals with a finite-change decision and an error budget across adaptive proposals. It is the appropriate alternative when the receiving work needs a warranted decision about each accepted change. Its sampling can be expensive or leave equality unresolved. In :4.3.2, **adapt** the conditional expected-decrease argument and finite stationarity bound of [Bottou, Curtis and Nocedal, sections 4.1 and 4.3](https://arxiv.org/pdf/1606.04838) to obtain an executable noisy-direction procedure and its budget. This established mathematical line trades per-step improvement for an expected finite-output result. Exact information remains the simpler choice when it is affordable. Larger batches, better estimators or variance-reduction methods deserve comparison when they improve the same requested result per total work. A changed conditional mean, variance bound, feasible region or output selection reopens the affected argument.
 
-For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. The cut example derives both update and guarantee from those discrete gains. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
+For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. For the cut in §5.1 flip a vertex with positive gain. To bound the final cut, sum the stopping inequalities over the vertices. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
 
 ### CMP.6:12 - Relations
 

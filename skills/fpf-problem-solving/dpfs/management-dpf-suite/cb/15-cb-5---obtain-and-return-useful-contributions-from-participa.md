@@ -87,7 +87,7 @@ Choose a construction that fits the question, available experience and time. The
 
 For a complex case, the work may require substantial clarification and more time than a short round permits. Divide the question or obtain separate preparation when needed. With a large group, CB.4 can provide a speaking circle or smaller groups with a return. A facilitator protects the question and turn-taking; domain contributors supply technical judgement. If advice conflicts, recover the differing conditions or the missing evidence rather than choosing the most popular answer.
 
-**Design clinic: widen the possible next moves.** Use this when time is short or participants' contexts are too different for a deep case judgement. Give the owner a short opportunity to state the challenge. Follow with concise clarification, relevant experiences, suggestions and the owner's account of what changed their thinking. Keep a record of possibilities useful to the owner. The result is a broader set of options, which completes an order for options. Choosing or testing one calls for further work. Do not present the speed of the exchange as evidence that a solution has been selected or tested.
+**Design clinic: widen the possible next moves.** Use this when time is short or participants' contexts are too different for a deep case judgement. Give the owner a short opportunity to state the challenge. Follow with concise clarification, relevant experiences, suggestions and the owner's account of what changed their thinking. Keep a record of possibilities useful to the owner. Compare with the options available before the clinic. If no new usable option emerged, a promise to widen the choice remains open. Selection and testing each require their own grounds.
 
 **Story of practice: make experience available.** Ask the teller to recover what happened, the conditions, actions, difficulty and outcome. Let listeners ask for details that change their interpretation and explain what may be relevant to their own situation. An interviewer can help expose a choice or failure that the teller treats as obvious. Keep a story's context available when drawing a lesson. For a general rule, identify the relation in the account and establish why it holds across the intended conditions. That reasoning may already be available within the story. Seek further evidence where its grounds run out.
 
@@ -145,7 +145,7 @@ If nobody can supply the needed technical judgement, the group can still clarify
 
 A voluntary community wants to make its shared reference easier to use, but participants work in different settings and cannot inspect the whole resource together. They agree to a twenty-minute design clinic: two minutes for the owner's challenge, four for clarification, five for relevant experiences, six for possible changes and three for the owner's selected takeaways.
 
-Participants expose two different difficulties: finding a known answer and recognising whether it applies. The owner retains a clearer index and an applicability example as possibilities for a later trial. The owner now has alternatives to take forward. A use test and the resource owner’s decision belong to the later choice of what to change.
+At first the owner could only propose rewriting the entries. Participants expose two different difficulties: finding a known answer and recognising whether it applies. The owner retains a clearer index and an applicability example as possibilities for a later trial. A use test and the resource owner’s decision belong to the later choice of what to change.
 
 A full case judgement would require more material and examination than this interval permits. The shorter form is useful because it promises a different result.
 
@@ -195,7 +195,7 @@ A plausible match is enough to begin a bounded invitation. Reliance on correctne
 | Ask for “engagement” or “content” without a receiving use | Name the question, recipient and usable result. |
 | Treat every volunteer as available production capacity | Agree the bounded work and obtain missing resources or another provider. |
 | A popular answer becomes the accepted technical result | Inspect its basis and applicability through the domain criteria. |
-| A short design clinic is presented as a completed decision | Preserve its alternatives and obtain the remaining comparison or acceptance. |
+| A short design clinic is presented as a completed decision | Establish what the clinic added, if anything, and obtain the remaining comparison or acceptance. |
 | A guest delivers a standard lecture unrelated to participants' questions | Prepare the guest around the receiving problem and connect interaction to later use. |
 | Suggestions disappear into a receiving team's inbox | Establish inspection and a reasoned response before soliciting more work. |
 | A one-case answer becomes a timeless general instruction | Preserve its conditions and obtain a maintained, qualified reusable explanation. |

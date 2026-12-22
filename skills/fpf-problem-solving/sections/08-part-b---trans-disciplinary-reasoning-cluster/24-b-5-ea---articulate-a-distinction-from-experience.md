@@ -50,7 +50,7 @@ First give the participant room to develop their own expression. A listener can 
 
 Record a phrase when it prevents losing the developing point or supports another participant's use; no separate form is required for an ordinary conversation.
 
-Test a proposed interpretation or remedy on the originating episode. If following it would leave the participant's concern untouched, reopen the interpretation. Use the dialogue, document or work available before asking the participant to supply more material. Ask for a missing fact when it could change the next move; do not make the participant prove a diagnosis that neither party has developed.
+Test a proposed interpretation or remedy on the originating episode. If the remedy would leave the concern untouched, check both your reading of the concern and how the remedy is supposed to help. Either can fail. Use the dialogue, document or work available before asking the participant to supply more material. Ask for a missing fact when it could change the next move; do not make the participant prove a diagnosis that neither party has developed.
 
 Their correction can identify the limit of the listener's account without establishing a rival explanation. B.5.PI keeps that opening connected with inquiry into the work.
 
@@ -112,7 +112,7 @@ The colleague asks which change in the work occurs at that point and can inspect
 
 #### B.5.EA:5.4 - A clearer help form misses the concern
 
-A reader objects to guidance that begins “when you notice a difficulty, ask for help”. The listener offers a more visible help form. The reader rejects this but cannot name a better method. The available exchange permits one test: would the proposed form change the situation of a worker who regards the result as ordinary and never seeks help? It would not.
+A reader objects to guidance that begins “when you notice a difficulty, ask for help”. The listener offers a more visible help form. The reader rejects this but cannot name a better method. Suppose the form makes help easier to reach without changing recognition. Would the proposed form change the situation of a worker who regards the result as ordinary and never seeks help? It would not. A form that prompts recognition needs a different appraisal.
 
 The listener preserves that difference and examines how the work could first become a question, using B.5.PI. If the reader can only point to the passage and cannot continue, the passage and unresolved concern can remain as an early cue in the existing conversation. A polished paraphrase does not close the concern, and a new explanation is not yet established merely because the first one failed.
 

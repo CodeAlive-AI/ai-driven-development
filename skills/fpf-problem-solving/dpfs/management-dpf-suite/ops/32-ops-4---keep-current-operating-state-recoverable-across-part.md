@@ -114,7 +114,7 @@ Reopen only the affected claim when new telemetry arrives, `T9` completes, safet
 
 #### OPS.4:5.1 - Recover after a late observation
 
-At 10:10 a participant receives a field report observed at 09:00. Its stated currentness window ended at 10:00. It cannot replace a 10:05 observation merely because it arrived later. The incident lead keeps the report as evidence about 09:00, marks the present field condition unknown where no current observation exists, and asks the field owner for a refresh. T1–T8's laboratory evidence remains valid for its separate tested configuration and claim.
+At 10:10 a participant receives a field report observed at 09:00. Its stated currentness window ended at 10:00. It cannot displace a 10:05 observation by arriving later. Suppose that observation covers the installation but omits the required operating mode. The incident lead keeps the report as evidence about 09:00, marks the present field condition unknown where no current observation exists, and asks the field owner for a refresh. T1–T8's laboratory evidence remains valid for its separate tested configuration and claim.
 
 The next coordinator cannot open the raw field source. The handoff therefore includes the qualified claim, observation and receipt times, the source owner's reachable confirmation route and the unverified present condition. The receiver acknowledges that the live-field decision is blocked; read access to the shared document does not resolve it. If the maintained incident document already carries these facts and this handoff, it is the OPS.4 account—no parallel register is required.
 

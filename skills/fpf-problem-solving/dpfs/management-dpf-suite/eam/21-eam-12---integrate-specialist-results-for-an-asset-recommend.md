@@ -41,7 +41,7 @@ In the constructed CityWater case, the funding board allocates €8 million capi
 
 The EAM team recommends refurbishing A and B, modifying C and continuing D under its supported policy. The combination uses €7 million capital, €0.50 million initially for operation, €1.85 million annually and eight available work days. The finance practitioner checks those amounts against the allocations. The operating and engineering results qualify service and technical feasibility for the proposed work.
 
-Sending that recommendation answers the committee's request for advice. If the committee then selects it within its authority, the team can report the authorized asset programme. Isolating D and resuming service require the permissions that apply to this intervention. If finance's cost model instead concerns a replacement of D, the team reconciles that mismatch before relying on its favorable affordability conclusion.
+Sending that recommendation answers the committee's request for advice. If the committee then selects it within its authority, the team can report the authorized asset programme. Isolating D and resuming service require the permissions that apply to this intervention. If finance assessed leasing service for C and replacing D instead, check the figures for modifying C and keeping D before relying on that assessment.
 
 ### EAM.12:6 - Bias-Annotation
 

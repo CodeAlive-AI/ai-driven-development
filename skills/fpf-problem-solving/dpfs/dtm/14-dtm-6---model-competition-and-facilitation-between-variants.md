@@ -71,7 +71,7 @@ For establishment of a rare variant, evaluate its continuation in the environmen
 
 Use MMP.16 to identify an observation or permissible comparison that differs between the coupled account and its serious alternative. If removing one variant also changes resources, staffing and audience, the result alone does not isolate the proposed mechanism.
 
-Return the conditional dependence, comparison and unresolved alternatives. DTM.3 links the effect to transmission between participants; DTM.4 investigates persistence. Use DTM.7 only if a shared mechanism is actually diverted from its intended result. Ordinary resource competition does not establish diversion or intent.
+Return the conditional dependence, comparison and unresolved alternatives. DTM.3 links the effect to transmission between participants; DTM.4 investigates persistence. Use DTM.7 to investigate a suspected diversion of a shared mechanism from its intended result. Ordinary resource competition does not establish diversion or intent.
 
 ### DTM.6:5 - Archetypal Grounding
 
@@ -104,13 +104,13 @@ An independent estimate that omits partner conversion gives 2−0.5=1.5. The cou
 
 An available adapter costing 0.4 over the same horizon and reducing the conversion coefficient to 0.2 changes the gain to 2−0.5−0.4−0.2(1−f), or 0.94 at f=0.2. The participants, cost allocation and horizon are unchanged. If costs instead shift to old-method partners, both parties' consequences must be recomputed.
 
-A comparison that records conversion work and partner composition can distinguish this account from an unrelated reluctance to adopt. Adoption still requires opportunity, capability and authority; a positive gain is not a transmission event. DTM.2/.4 supply those further questions.
+To test whether conversion work explains refusal, look for a change in that work with comparable partners, benefits, authority and opportunity. A calculated change in gain alone leaves the reason for refusal open. Adoption still requires opportunity, capability and authority; a positive gain is not a transmission event. DTM.2/.4 supply those further questions.
 
 #### DTM.6:5.3 - A notation practice can facilitate another method's transmission
 
 A group encounters a useful construction but cannot reconstruct its diagrammatic operations. A notation-learning practice may change that capability. The proposed connection is therefore capability → reconstruction of the transmitted method, not contact → uptake alone.
 
-Compare subsequent reconstruction on suitable tasks, while retaining differences in prior knowledge and exposure. If only familiarity with the example increases, the evidence does not establish general facilitation. Human learning and AI training use their respective subject methods; this pattern does not prescribe one learning algorithm.
+Compare reconstruction on unfamiliar tasks with and without notation practice, accounting for prior knowledge and exposure. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
 
 ### DTM.6:6 - Bias-Annotation
 

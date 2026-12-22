@@ -95,7 +95,7 @@ S = attributedPerformerSystem(W, RA) = RA.HolderSystemSlot
 
 `S` is the admitted System already recovered as an actual performer through A.13 and used by A.15.1 to admit `W`; F.6 does not discover it. `RA` is the assignment under which that Work is attributed. The projection exposes the holder already carried by `RA` only to test equality with `S`; it creates neither performerhood, Work, attribution, classification, nor a generic assignment occurrence and discards none of RA's additional participants.
 
-`performedBy` remains only a deprecated source relation name. Read it through the direct Work-assignment relation only after A.13 and A.15.1 have independently established the actual performer and admitted Work, and after holder equality is checked. New practitioner-facing claims say that the already recovered performer System performed the Work under the assignment, or name `performedUnderAssignment` when the relation name is needed; they never make the assignment the performer or use F.6 to discover one.
+A legacy `performedBy` claim can simply identify a performer. Recover that System through A.13 and the dated Work through A.15.1. To attribute performance to a particular assignment, also establish the link under §4.2. Say that the holder performed this Work under this assignment (`performedUnderAssignment`).
 
 No evidence, log, status, MethodDescription, result, publication, context record, or assignment-state assertion is a generic attribution participant.
 
@@ -131,7 +131,7 @@ PerformedUnderAssignmentOccurrenceKey =
 
 This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. Extending an open Work interval or later recording its end does not create another attribution occurrence while both participants and the direct relation remain the same. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
 
-An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. Missing evidence leaves reliance unresolved; missing pair grounding leaves the positive attribution unasserted. A demonstrated different performer, non-covering assignment, or false direct pair can support a stronger negative claim.
+An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. Missing evidence leaves reliance unresolved; missing pair grounding leaves the positive attribution unasserted. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
 
 #### F.6:4.3 - Preserve the Exact Assignment Species
 
@@ -154,10 +154,10 @@ Do not replace the species with one `Context` value. Recover what the source tok
 
 1. Start from the exact `U.Work` occurrence already admitted by A.15.1 without an F.6 premise.
 2. Recover the assignment occurrence, including its declared species, identity-bearing participants, rule, applicability, and time span.
-3. Recover the link from the assigned contribution and actual initiation, execution or return of result as in section 4.2. Identify the fact that distinguishes this Work–assignment pair from any live competing pair; matching holder and interval alone is insufficient.
-4. Confirm that the assignment holder is the actual performer.
+3. Recover the link from the assigned contribution and actual initiation, execution or return of result as in section 4.2. Test every proposed pairing on its own grounds. More than one may hold.
+4. Confirm the A.13 basis for this performer, contribution, exact agential kind and classification, and this very assignment, including holder equality and the applicable conditions (§4.2).
 5. Confirm that the assignment predicate obtains throughout the attributed Work interval.
-6. When all five checks pass, state the F.6 relation or say that the holder System performed the Work under that assignment. If the facts show that a required condition fails, rule out this pair. If the facts needed to decide the link or a condition are missing, leave the pair unresolved. Retain Work whose independent admission grounds still hold, and apply section 4.2's premise-recheck rule when the finding also affects those grounds; do not select another covering assignment.
+6. When all five checks pass, state the F.6 relation or say that the holder System performed the Work under that assignment. If the facts show that a required condition fails, rule out this pair. If the facts needed to decide the link or a condition are missing, leave the pair unresolved. Retain Work whose independent admission grounds still hold, and apply section 4.2's premise-recheck rule when the finding also affects those grounds; test any alternative separately.
 7. Keep assertions and evidence separate: they can support reliance on the attribution claim but do not make the relation obtain.
 8. Send classification, assignment state, capability, Method, evidence, source use, result, acceptance, publication, bridge, responsibility, and authority questions to their subject patterns.
 
@@ -219,7 +219,7 @@ The combined basis is not an A.15.1 membership test. A missing F.6 relation alon
 7. Every positive precise assignment-bound performer attribution starts from an already admitted Work whose actual performer has the A.13 core for the exact action and any scope, working situation and window needed by the attribution use, then adds its own F.6 link through the same covering assignment occurrence. A characteristic profile remains conditional on its receiving use. A lead, team, member, coordination, allocation, or responsibility claim substitutes for none of these.
 8. A passive assigned System is not thereby a performer. Any claimed passive participation needs a rule that defines it; otherwise A.6.RCD returns `missing-governor`.
 9. Assignment does not prove performance, and attribution proves neither classification, capability, state, Method validity, result quality, responsibility, authority, nor acceptance.
-10. `RoleEnactment` wording is repaired to Work plus `performedUnderAssignment`; no duplicate object remains.
+10. For `RoleEnactment` recover the action or Work, the performer and any precise assignment attribution actually claimed.
 11. Assertions, logs, rosters, evidence, identifiers, and publications can support or designate an attribution but do not constitute it.
 12. Missing evidence leaves reliance unresolved; a missing case fact linking Work and assignment leaves the positive attribution unasserted.
 13. An episteme does not fill `HolderSystemSlot` because it describes or supports Work.
@@ -229,7 +229,7 @@ The combined basis is not an A.15.1 membership test. A missing F.6 relation alon
 
 ### F.6:6 - Reasoning Rules
 
-- Accept the attribution only when the case establishes that `W` was performed under `RA`, `W` is a dated Work occurrence, `RA` is a named assignment occurrence with its participants and rule recovered, the assignment holder performed the Work, and the assignment rule covers the Work interval. A short account may then say that the holder System performed `W` under `RA`.
+- Accept the attribution only when the case establishes that `W` was performed under `RA`, `W` is a dated Work occurrence, `RA` is a named assignment occurrence with its participants and rule recovered, the holder has the A.13 basis for this action through this very assignment, and the assignment rule covers the Work interval. A short account may then say that the holder System performed `W` under `RA`.
 - If `W` and `RA` exist, the holder performed the Work, and the assignment covers the interval, do not infer the Work–assignment link. Check the case fact that establishes the link or leave it unresolved.
 - If current support for an attribution statement is inadequate, reliance on that statement is unresolved. Do not infer that the Work was not performed under the assignment, and do not treat the statement or evidence as what makes the link true.
 - If a source episteme merely names a performer or *role*, do not claim attribution until the Work and assignment are identified, the case establishes their link, the holder matches the performer, and coverage is checked.
@@ -261,7 +261,7 @@ Separately, the inspection Work enacts `TurbineInspection@Maintenance-2026` as i
 
 Commission A’s request asks Alice to compare two pump alternatives; Commission B's request asks her to review a budget. The available correspondence identifies Alice's undertaking of A's request, and the execution and return facts show her comparison of those alternatives answering that same request. Following the required contribution through those facts establishes the link from `ReviewWork-A` to assignment A. The budget review has its own history and pairing; the shared holder and interval establish neither crossed pairing.
 
-If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. The same is true if both requests ask the same question and the history does not distinguish which appointment the action fulfilled. The readable projection “Alice is reviewer” selects neither assignment.
+If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. This also holds when both requests ask the same question and the history does not distinguish which appointment or appointments the action fulfilled. Both links may hold if the work meets both commissions under the respective assignments. The readable projection “Alice is reviewer” selects neither assignment.
 
 #### F.6:7.3 - Reviewer and Review Report
 
@@ -279,11 +279,11 @@ A safety engineer or tool System can separately hold a covering safety-analysis 
 
 An access directory says Alice has `DB-Admin`. That entry describes an access or policy relation under its own scheme; the entry alone does not establish an `ApproverSystemRole` assignment.
 
-`ApprovalCommissionAssignment` is a declared species. It declares three participant positions: holder, local approver kind, and `ApprovalScopeSlot`. Its rule applies to admitted release scopes and says that the fixed holder is commissioned to supply approval within the identified scope; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ApprovalAssignment-481` is its occurrence for Alice and the current release scope. If it covers `ApprovalWork-481` and the case identifies it as the assignment under which Alice performed that Work, the attribution is grounded. The directory entry may support a separate authorization claim but cannot substitute for the assignment or its link to the Work.
+`ApprovalCommissionAssignment` is a declared species. It declares three participant positions: holder, local approver kind, and `ApprovalScopeSlot`. Its rule applies to admitted release scopes and says that the fixed holder is commissioned to supply approval within the identified scope; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ApprovalAssignment-481` is its occurrence for Alice and the current release scope. If A.15.1 admits `ApprovalWork-481`, Alice meets the A.13 conditions for this action through `ApprovalAssignment-481`, the assignment covers the Work and the case identifies it as the assignment under which Alice performed that Work, the attribution is grounded. The directory entry may support a separate authorization claim but cannot substitute for the assignment or its link to the Work.
 
 #### F.6:7.6 - Distributed Performers and Child Work
 
-A.13 first recovers `ReviewTeam-9` and `Alice` as the two exact actual performers through `TeamReviewAssignment-9` and `MemberReviewAssignment-A9`, and A.15.1 independently admits `JointReviewWork-9`. Because this example expressly represents assignment-bound attribution for each performer, F.6 afterward establishes one relation for each Work-assignment pair through those same assignments. Neither assignment identifies or stands for the other performer.
+For `JointReviewWork-9`, A.13 establishes the actual contributions of `ReviewTeam-9` and `Alice` through `TeamReviewAssignment-9` and `MemberReviewAssignment-A9` respectively. A.15.1 independently admits the joint Work. Both assignments here cover the entire joint review. The team undertook to form the joint judgement. Alice undertook to check findings in that review. The team's comparison uses her submitted check to reach its judgement. These facts link both contributions to the joint Work under their respective assignments. If her assignment covers only her check, test that child attribution separately. The team’s use of her result does not extend her appointment.
 
 If `AliceFindingCheckWork-9` is separately admitted as child Work after its own A.13/A.15.1 basis passes, the child attribution uses its own covering assignment and F.6 link. To explain how the joint review reached its judgement, follow the finding into the team’s comparison and decision. If Alice instead sent the same finding to a different commission, the attribution to her assignment could still be sound. Evidence of what the team used distinguishes those histories. A request only for the name of the reviewer on the finding can finish with Alice.
 
@@ -298,7 +298,7 @@ If `AliceFindingCheckWork-9` is separately admitted as child Work after its own 
 | Record-first bias | A log or roster identifier is treated as a world-side relation. | Recover Work and assignment occurrences; keep the record as assertion or publication. |
 | Generic-duplicate bias | F.6 demands a weaker assignment beside a stronger appointment. | Accept the family ValueKind and project the holder from the assignment occurrence through its declared species. |
 | Universal-context bias | One context field replaces kind, species, extent, scope, locus, and model-use selection. | Recover each object and direct relation; add no optional generic participant. |
-| Enactment reification | `RoleEnactmentFact` duplicates Work and attribution. | Use `performedUnderAssignment`. |
+| Enactment reification | `RoleEnactmentFact` duplicates Work and attribution. | Recover the Work. Use `performedUnderAssignment` for a precise assignment claim. |
 | Support-as-constitution | Evidence becomes an attribution participant. | Keep it in the relation supporting the assertion. |
 | Assignment-as-performance | Staffing is treated as completed Work. | Name dated `U.Work` before attribution. |
 | Bridge overreach | A corresponding kind or assignment licenses local attribution. | Recover the local assignment and preserve Work's exact attribution. |
@@ -330,13 +330,13 @@ If `AliceFindingCheckWork-9` is separately admitted as child Work after its own 
 | --- | --- | --- |
 | Assignment proves Work | Holding is confused with dated performance. | Name the Work and assignment, then establish from the case that the Work was performed under that assignment. |
 | Holder plus interval constructs attribution | Any covering assignment held by the performer is treated as the assignment under which W occurred. | Treat the matching holder and interval coverage as necessary checks; establish from the case which assignment the Work was performed under. |
-| Overlap attributes to every commission | Two assignments with a common holder and interval both receive the same Work. | Recover all participants; establish only the Work–assignment link supported by the case, or leave it unresolved. |
+| Overlap attributes to every commission | Attribute the Work to both assignments solely because their holder and interval coincide. | Recover all participants; test each link against the work undertaken and performed. |
 | Lead or team assignment covers everyone | A single assignment is treated as evidence about every contributor. | If the commission asks who carried out the review as a whole, establish the reviewing System under A.13 at that scale and the actual review under A.15.1. To credit a member, identify that member's own contribution. For each contribution the receiving question attributes to a particular assignment, test the F.6 link from the admitted Work to that performer’s covering A.13 assignment. Missing assignment-bound attribution leaves independently admitted Work intact unless it also invalidates an admission premise under section 4.2. |
 | Passive article becomes performer | A test-subject assignment and overlap are read as Work attribution or passive participation. | Attribute Work only to actual performers; use the rule that defines passive participation or return the A.6.RCD `missing-governor` result. |
 | Work attributed by a system-role label | The holder and assignment occurrence are unavailable. | Recover the declared assignment occurrence, all its participants, and its holder. |
 | F.6 creates a generic assignment | A stronger appointment is flattened or duplicated. | Keep RA's declared species and let `SystemRoleAssignmentSlot` consume the family. |
 | Non-covering assignment | Work lies outside RA’s predicate-true episode. | Rule out this pairing. Attribute the Work to another assignment only if the case establishes coverage, a direct link to that assignment and the other required conditions. |
-| `RoleEnactmentFact` retained | A duplicate object competes with Work and attribution. | Replace it with the F.6 relation between the Work and assignment. |
+| `RoleEnactmentFact` retained | A duplicate object competes with Work and attribution. | Use F.6 where exact assignment attribution is claimed. |
 | Assertion or evidence creates the pair | A report or support path is treated as what makes the Work–assignment fact true. | Keep the assertion and evidence in their own relations; use them only to support reliance on the attribution claim. |
 | Report as performer | A result or evidence episteme fills holder position. | Keep the report in its result, evidence, source, or publication relation. |
 | Context shorthand becomes ontology | `Context` is inserted as a universal participant. | Recover the denoted object and the applicable relation. |

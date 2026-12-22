@@ -86,7 +86,7 @@ When the question is causal and the proposed mechanisms need to be expressed as 
 
 Who supplied the model? Follow a consequential relation back through the calculation. Which participants did you select, which did the tool already group together, and whose rule linked them? Recover where the rule was chosen, built into the tool and actually used. Who can now change it? When adapting another model by analogy, check the correspondence again after changing the relation.
 
-Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. If two classes of formal objects permit different extensions, their counts must remain distinguishable until the extension is performed.
+Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. Keep extension classes separate when pooling them would change the requested count, the next update or the choices to offer.
 
 Use an expression that lets you carry out the next inference: an annotated sketch, a table of permitted operations, equations or a computational construction. When a physical surrogate is used as the model, establish which results of observing or testing its material behavior can inform the original situation. C.29 helps construct and use a mathematical representation, including when no mathematical object has been selected. A.6.3.RT helps when the expression prevents the operation.
 
@@ -200,7 +200,7 @@ Source studies of human scientific work motivate some construction moves. Their 
 | --- | --- |
 | Fit a model whose variables cannot express the proposed intervention. | Recover the participants and relations through which the intervention could change the result. |
 | Copy a familiar analogy while its operation has a different meaning in the case. | Construct the needed correspondence and test the transferred consequence. |
-| Aggregate cases before performing an operation whose permissions differ between them. | Keep the permission-changing distinction until that operation is complete. |
+| Pool classes that contribute differently to the required update. | Preserve the distinctions needed for that update and its later uses (§4). |
 | Increase simulation detail while an omitted interaction determines the answer. | Obtain a limiting or contrasting case that exposes that interaction. |
 | Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and ask for the contribution that would change the next decision. |
 

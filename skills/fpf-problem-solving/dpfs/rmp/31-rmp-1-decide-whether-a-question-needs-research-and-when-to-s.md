@@ -255,7 +255,7 @@ A product team asks to research whether instruction M still permits configuratio
 
 Searching the old instruction for "permitted configurations" returns X for V1. The new contents instead use "installation combinations"; its table lists X with V2. The adjacent note limits that row to dry service. The correction notice changes a different combination. Reading the table and its note changes the answer from "only V1" to "the 2025 instruction includes X with V2 for dry service." The answer identifies the edition, table and note. No experiment is needed to establish what that instruction says.
 
-The team clarifies that the intended service is wet. Retain the established answer for dry service. An applicable instruction or qualified engineering judgment could supply the wet-service answer. If the team asks whether the instruction’s claim holds in a materially new setting, qualify the empirical question under the four conditions before choosing a study.
+The team clarifies that the intended service is wet. Retain the established answer for dry service. To establish permission, find an applicable provision for wet service. A qualified engineering judgement can address whether the configuration will work there. If the team asks whether the instruction’s claim holds in a materially new setting, qualify the empirical question under the four conditions before choosing a study.
 
 #### RMP.1:5.6 - Compare the Answers that Existing Reports Can Supply
 

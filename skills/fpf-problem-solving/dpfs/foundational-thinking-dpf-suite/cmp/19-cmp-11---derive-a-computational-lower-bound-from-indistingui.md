@@ -81,7 +81,7 @@ When the fractions for the old counts already sum to one, **saving a question on
 
 **Can the performer make those observations?** With a restricted choice of tests, work out what each test would leave to do. Each reply has half the strings available when you ask a question. Add the fractions for the inputs giving that reply. If either sum exceeds one half, try a different test.
 
-For a test that fits, reduce each remaining limit by one. Repeat the check separately for each possible reply, using the tests available after that reply. Stop when only one input remains. If a limit reaches zero with two or more inputs still possible, or no test works, go back and try another choice. To rule out all procedures, account for every allowed choice. To devise a new test, find where the available choices fail. Which groups would fit on each side there? Check how you could finish in each group (§5.4).
+For a test that fits, reduce each remaining limit by one. Repeat the check separately for each possible reply, using the tests available after that reply. Stop when only one input remains. If a limit reaches zero with two or more inputs still possible, or no test works, go back and try another choice. Estimate the work across the tree and peak storage. Even finite branching and depth can make construction prohibitive. To rule out all procedures cover every allowed choice, by a general bound where possible. To devise a new test, find where the available choices fail. Which groups would fit on each side there? Check how you could finish in each group (§5.4).
 
 #### CMP.11:4.4 - Handle randomization and average cost with their own argument
 
@@ -145,13 +145,13 @@ Suppose instead that the initial report already tells you which pair contains th
 
 ### CMP.11:6 - Bias-Annotation
 
-The word “impossible” can obscure the condition that makes a lower bound true. Each example states an access model and then changes a premise to construct a different result. These are algorithmic limits; interpreting a computed object as a subject property and realizing operations physically remain separate questions.
+**Which restriction did the proof use?** Change it and try constructing a procedure with the new access. To transfer an algorithmic limit, establish how the computed objects and permitted operations correspond to the subject and the physical means.
 
 ### CMP.11:7 - Conformance Checklist
 
 - Inputs, promises, observations, preprocessing and required outputs are specified.
 - Specify the cost and error guarantees, including what is bounded on every run and what is averaged over a stated distribution. Distinguish a common observation limit from a separate limit for each input.
-- For an information lower bound, identify a reachable set of replies where the procedure must answer and the compatible inputs have no common acceptable output. A cost bound for computing or writing a known answer needs its own argument. A lower bound for every allowed procedure covers the choices it can make before it must answer. An ambiguous intermediate reply alone leaves it free to ask another permitted question.
+- For a deterministic query lower bound, cover **every** allowed strategy. At a reachable stop or when the query budget is exhausted, exhibit compatible inputs with no common valid answer. A counting argument can also show that too few complete transcripts are possible to separate the required answers. For randomised claims bound the probability of error under the stated resources. Computing or writing a known answer can have a separate cost.
 - The adversary, counting or collision argument covers adaptive behavior allowed by the model.
 - Randomized claims use an argument valid for randomization and the stated cost convention.
 - The conclusion names both its restriction and a useful continuation or unresolved gap.
@@ -160,7 +160,7 @@ The word “impossible” can obscure the condition that makes a lower bound tru
 
 | Tempting move | Failure | Useful repair |
 | --- | --- | --- |
-| Generalize from a slow implementation | Another algorithm may avoid its work. | Prove a requirement for every admitted transcript or procedure. |
+| Generalize from a slow implementation | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
 | Count distinct inputs or check only pairs with a common choice | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
 | Supply an inconsistent adversary | No admitted input could produce its replies. | Retain a nonempty compatible input family. |
 | Fix randomness, then choose a different hard input for each seed | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |

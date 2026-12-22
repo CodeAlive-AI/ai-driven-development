@@ -72,7 +72,7 @@ The coordinate entries cite the constituted results used. For an addition score,
 **Step 2 — Generate candidates.**
 **Before generation.** Establish the Method’s applicable input/seed conditions. For actual generation Work, satisfy its independently applicable authority, assignment, scope, window, budget and permission conditions, including USM coverage and an enactable RSG state when the governing use requires them. A theoretical candidate comparison does not acquire a fictional performer or permission gate. A generated candidate’s ConstraintFit is assessed after construction and controls its admission to the specified comparison.
 
-For a generation task, use NQD-Generate or a declared equivalent. A service can run the generator and a different team can assess the resulting candidates. To assess an existing package, recover the population, measurements and provenance needed for that comparison. A fresh run remains due when separately commissioned. Attribute generation and assessment to the contributors whose work supports each claim. Report diversity within the declared reading. An assurance claim needs its own grounds.
+For a generation task, use NQD-Generate or justify an equivalent. Can the proposed generator construct the required explanations and preserve their relevant differences, measurements and further variations within the available budget? Equal scores can hide a loss of the ability to vary a mechanism (§10). A service can run the generator and a different team can assess the resulting candidates. To assess an existing package, recover the population, measurements and provenance needed for that comparison. A fresh run remains due when separately commissioned. Attribute generation and assessment to the contributors whose work supports each claim. Report diversity within the declared reading. An assurance claim needs its own grounds.
 
 **Step 3 — Plausibility filters.** Compare the candidates whose predictions or mechanisms could answer the explanatory question. A candidate dominated on the chosen coordinates can predict an observation the front leaves unexplained. Restrict this comparison to the front when the exclusions preserve the answers needed here. Apply B.5.2’s plausibility criteria:
 
@@ -104,7 +104,7 @@ Identify the population used for the front, the coordinates in the `DominanceSet
 
 **CC‑B.5.2.1‑1 (CHR discipline).** If this pattern is applied in a Context, that Context **SHALL** declare the Creativity‑CHR **Characteristics** used by the generation and comparison with **A.18**‑style templates (type, unit/range, polarity).
 
-**CC‑B.5.2.1‑2 (Instrumented generation).** When Step 2 calls for new generation, the performer **SHALL** invoke *NQD‑Generate* or use a Context-specific generator justified as equivalent for the required measurable Characteristics. A matching existing package may supply a commission to assess the returned candidates. A commission to perform a new run requires that execution.
+**CC‑B.5.2.1‑2 (Instrumented generation).** When Step 2 calls for new generation, the performer **SHALL** invoke *NQD‑Generate* or use a Context-specific generator justified as equivalent for the required hypotheses, distinctions, measurable Characteristics and any further variations required within budget (§5). A matching existing package may supply a commission to assess the returned candidates. A commission to perform a new run requires that execution.
 
 **CC-B.5.2.1-3 (Diversity coupling).** An addition score `D` SHALL identify the candidate and retained baseline to which its `ΔDiversity_P` applies, with the common measurement basis required by C.17:5.1. For the score used in a past decision, recover the baseline used then. For a claim about the net change from several admissions or a replacement, account for the resulting membership on both sides of that comparison.
 
@@ -112,7 +112,7 @@ Identify the population used for the front, the coordinates in the `DominanceSet
 
 **CC‑B.5.2.1‑4 (Non‑dominated candidate front).** The *CandidateSet* **MUST** include the front for the identified eligible comparison population under the declared `DominanceSet`. A claim of completeness for a wider domain SHALL account for that domain at the requested distinction between candidate identities and objective values (C.18:4.4). If the Context consumes the ordinary default, cite that consumed `DefaultId.DominanceRegime` rather than restating one local default doctrine. Every exclusion SHALL retain its reason.
 
-For a dominance exclusion, identify the eligible rival and decisive coordinates when known. An argument showing that every jointly admissible account contains a dominating rival also suffices, even if the rival changes between accounts. Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
+For a dominance exclusion, identify the eligible rival and decisive coordinates when known. Under uncertainty establish that at least one joint account fits. It suffices that whenever the candidate is eligible, some eligible rival dominates it in that joint account. The rival can change. Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
 
 `N`, `D=ΔDiversity_P`, `Surprise`, `IlluminationSummary`, and similar signals enter dominance only under an explicit recorded promotion policy; otherwise they remain archive, tie-break, or telemetry signals.
 
@@ -146,7 +146,7 @@ This pattern structures candidate hypothesis exploration within B.5.2. A receivi
 
 ### B.5.2.1:9 - Context‑Level KPIs (optional, informative)
 
-Practitioners may monitor these indicators to improve practice; they do not serve as admission conditions:
+Use a measure only where it informs the work. For cycle rates below count cycles with one selection. Report multiple selections and no selection separately or state a rule for those cycles before combining them. For a share with no eligible observations report the absence of a denominator. These indicators do not govern admission.
 
 1. **Profile-specific assurance progression (optional).** When a receiving domain uses an assurance-level profile, report the fraction of cycles whose candidate meets a named level under that profile within the policy window. Name the claim, use and satisfying evidence; omit this KPI when no such profile is used.
 2. **Frontier‑Hit Rate (FHR).** % of cycles where the chosen candidate lies on the **Pareto front** of the eligible population compared at selection time under the declared `DominanceSet`; track novelty/diversity contribution separately as archive, tie-break, or policy-promoted evidence.
@@ -158,7 +158,7 @@ Practitioners may monitor these indicators to improve practice; they do not serv
 
 **Question and case facts.** In a constructed service case, O1 is a latency rise above eight concurrent requests, O2 an increase in blocked threads, O3 a higher cache-miss rate, and O4 normal latency in a serial replay. The question is what explains this contrast. These are stipulated teaching inputs, not empirical results about a real service.
 
-**Construction.** Declare hypothesis grammar v1 with three mechanism flags: lock contention, cache churn and scheduler stalls. The seeds are A, a lock-contention explanation, and B, a cache-churn explanation. NQD-Generate enumerates two declared variations: combine A with B to construct C, an interacting lock/cache explanation; replace A’s mechanism with scheduler stalls to construct D. The finite budget is four hypotheses including the seeds. Provenance records each seed, constructor and resulting claim. The comparison’s must-constraints are that a candidate addresses these service observations using the declared mechanism grammar and makes a discriminating prediction. All four pass after construction.
+**Construction.** Declare hypothesis grammar v1 with three mechanism flags: lock contention, cache churn and scheduler stalls. The seeds are A, a lock-contention explanation, and B, a cache-churn explanation. NQD-Generate enumerates two declared variations: combine A with B to construct C, an interacting lock/cache explanation; replace A’s mechanism with scheduler stalls to construct D. The finite budget is four hypotheses including the seeds. Provenance records each seed, constructor and resulting claim. The comparison’s must-constraints are that a candidate addresses these service observations using the declared mechanism grammar and predicts at least one of O1–O4. A rival’s silence on an observation leaves its prediction open. All four pass after construction.
 
 **Coordinates and comparison.** Q has two ordered count Scales: predicted observations among O1–O4, maximized, and auxiliary assumptions not established by the case facts, minimized. Prediction coverage is calculated under each candidate’s stated auxiliary assumptions; it is not independent confirmation.
 
@@ -183,7 +183,7 @@ A, B and C form the complete front. Each trades prediction coverage against auxi
 
 A leaves O3 open. Return to the full contrast. C predicts all four on two unverified assumptions. The limit for O2 does not exclude C here. Check the assumptions or find another ground for preference. Generation and counts supply no assurance level or empirical corroboration.
 
-**Next-use choice.** The existing lock traces take the available hour to read. Choose them to check A’s assumption about O2. C’s combined intervention takes three. This C.11 choice leaves C on the front and D in the archive. Permission to act is a separate question.
+**Next-use choice.** The immediate question is whether to pursue A for O2. The existing traces distinguish waits on this lock from other waits for the affected threads. Spend the available hour reading them if the choice warrants it. A record of blocked time alone would not identify the lock. C’s combined intervention takes three. This C.11 choice leaves C on the front and D in the archive. Permission to act is a separate question.
 
 **Reopening the choice in this example.** Suppose a new facility brings the combined intervention within the hour. This removes the time objection. An improvement after changing both the lock and the cache could still have two independent causes. What would single out coupling?
 

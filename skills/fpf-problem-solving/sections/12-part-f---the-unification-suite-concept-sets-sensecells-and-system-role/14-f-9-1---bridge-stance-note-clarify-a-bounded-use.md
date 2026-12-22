@@ -12,7 +12,7 @@
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 
-**First useful move.** Point to the exact bounded-use claim and write one ordinary sentence: “For this named use, read the relation as `___`.” Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
+**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and write “For this named use, read the relation as `___`.” Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
 
 **What goes wrong if missed.** An interpretive gloss is treated as proof of equivalence, permission to substitute, or evidence that a use happened. Authors can also build a second bridge taxonomy where one warranted use needs a gloss.
 
@@ -114,11 +114,11 @@ See the `localRename` row in [F.9.1:4.3](14-f-9-1---bridge-stance-note-clarify-a
 
 #### F.9.1:5.2 - Operational reading of a control cue
 
-An F.9 `Partial-overlap` Bridge obtains between one exact operator-alarm sense and one broader control-cue sense. A separate affirmative bounded-use claim says that this Bridge is suitable for using the alarm term in one training explanation, in the alarm-to-control direction, under a rule that preserves the response trigger but not the complete control model, with zero tolerance for treating the term as implementation authority.
+In the training exercise consider signals received by one operator. One alarm triggers a response, another is only logged. A manual cue triggers a response without an alarm. Under the definitions in use these establish `Partial-overlap` between alarms and response cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A stance note may now say: “For this training explanation, read the alarm term as operationalizing the response-trigger part of the control cue; do not read it as the complete control model or as permission to change the controller.” The stance is `operationalizes`.
+A trainer who has seen learners treat every alarm as a command could add, “This alarm calls for the response. The logged alarm does not.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 
@@ -182,7 +182,7 @@ One primary stance per claim is a readability default, not a new cardinality law
 
 **Favored reading.** Prefer disciplined, claim-local comparative reading to sweeping synonym claims.
 
-Do not turn harmless comparison into a Bridge, bounded-use claim, reliance judgment, and stance note when that machinery changes no action. Apply the four checks in 4.1; when item 4 has no reader benefit, stop.
+If the comparison is already clear, stop. Use §4.1 when an interpretive note would change what the reader understands or does.
 
 ### F.9.1:11 - SoTA-Echoing
 

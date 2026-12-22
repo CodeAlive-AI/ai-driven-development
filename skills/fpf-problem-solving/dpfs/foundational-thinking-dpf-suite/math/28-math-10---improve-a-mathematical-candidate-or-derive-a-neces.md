@@ -76,7 +76,7 @@ when that expansion is justified. The coefficient a is the first variation along
 
 A derivative tells how sufficiently small changes behave under its limit assumptions. To select a step, check the finite difference or a bound that covers that step. For a discrete family, compare its admissible members directly; differentiability is not an entry requirement.
 
-If the calculation uses a numerical approximation, relate its error to the sign or comparison being used. C.29.2 develops that computational task. A difference interval entirely below zero can establish improvement for minimization; an interval spanning zero leaves that comparison unresolved.
+If the calculation uses a numerical approximation, relate its error to the sign or comparison being used. C.29.2 develops that computational task. For a closed enclosure `[L,U]` of new minus old in minimization, `U < 0` proves improvement. `L ≥ 0` rules out strict improvement. Otherwise the interval alone leaves that question open.
 
 #### MATH.10:4.4 - Derive a condition with the allowed directions
 
@@ -150,7 +150,7 @@ The first integral is `eta(T)-eta(0)=0`. The remaining term is nonnegative, and 
 
 
 
-Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: integration uses `integral eta^2 dt=pi` and `integral eta_dot^2 dt=n^2*pi/4` for these directions with n=1 and n=3. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
+Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 

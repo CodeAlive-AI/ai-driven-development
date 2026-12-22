@@ -120,7 +120,7 @@ For ordinary finite use, obtain only the error or settled distinction the receiv
 
 #### MMP.12:4.6 - Return the useful target and the choice it depends on
 
-Return T(x_lambda) with the forward relation, consequential error assumptions and added restriction needed to interpret it. State what remains unresolved and how much the target changes under the relevant data and regularization variations. Preserve a compatible range when it is needed alongside a nominal reconstruction. A penalty-selected point alone supplies neither a confidence interval nor a posterior distribution.
+Return T(x_lambda) with the forward relation, consequential error assumptions and added restriction needed to interpret it. State what remains unresolved and how much the target changes under the relevant data and regularization variations. Before calling the reconstruction compatible, check its forward residual against the observation error and all other restrictions. Preserve a compatible range when it is needed alongside a nominal reconstruction. A penalty-selected point alone supplies neither a confidence interval nor a posterior distribution.
 
 Regularization changes the grounds for selecting an answer; it creates no new observation from the old records. When a different premise, observation relation or target would remove the difficulty, name that contribution. Further computation helps only if the remaining problem is computational.
 
@@ -148,7 +148,7 @@ Its unconstrained minimizer, whenever it lies in that interval, is
 
 `d_lambda=0.01*z/(0.0001+lambda).`
 
-The data-error contribution is bounded by `0.01*0.02/(0.0001+lambda)`. Making it at most 1 requires lambda>=0.0001. The exact-data shrinkage fraction is `lambda/(0.0001+lambda)`; making it at most one-half requires lambda<=0.0001. These two declared requirements select lambda=0.0001.
+The data-error contribution is bounded by `0.01*0.02/(0.0001+lambda)`. The bound is attained at d=1 and e=0.02 for any nonnegative strength, since both estimates with and without error lie in the admitted interval. Limiting this contribution to 1 therefore requires lambda>=0.0001. The exact-data shrinkage fraction is `lambda/(0.0001+lambda)`; making it at most one-half requires lambda<=0.0001. These two declared requirements select lambda=0.0001.
 
 The nominal result is d_lambda=1.5, hence (x1,x2)=(2.25,0.75). Its predicted contrast record is 0.015, leaving residual 0.015 within the supplied error bound. For this fixed strength, the interior reconstruction gain is 50, compared with 100 for direct inversion. Projection onto the admitted interval cannot increase that gain.
 
@@ -186,7 +186,7 @@ If the use needs only the total over this interval, both curves give 4\*pi. Reco
 
 The quadratic case makes sensitivity and shrinkage calculable. A smoothness preference can remove discontinuities; a sparsity preference depends on the representation; a learned preference can lose features absent from its construction cases.
 
-The method treats the subject grounds of additional structure as a separate contribution. Its mathematical examples establish consequences of stated premises, not the suitability of those premises for a particular physical or organizational situation. More consequential use can require stronger subject evidence or a validated target bound; ordinary use can stop at a sufficient comparison.
+The derivations in §5 establish consequences of stated premises. For a claim about a physical or organizational situation, establish those premises in the field. A consequential use may require stronger evidence or a validated bound on the target.
 
 ### MMP.12:7 - Conformance Checklist
 
@@ -204,7 +204,7 @@ The method treats the subject grounds of additional structure as a separate cont
 | A unique penalized minimizer is reported as an identified subject value. | Show which data-indistinguishable alternatives the penalty selected among; retain the selection premise. |
 | A smaller residual is treated as a better reconstruction. | Compare propagated error and regularization bias for the required target, as in :5.1. |
 | An old penalty is retained after the noise or forward relation changes. | Recalculate its discrepancy, sensitivity and lost target detail under the changed condition. |
-| A smooth or learned reconstruction is used for a feature its construction suppresses. | Change the restriction or return the feature as unresolved; the rate surge in :5.3 shows the relevant loss. |
+| A smooth or learned reconstruction is used for a feature its construction suppresses. | Change the restriction or return the feature as unresolved. Section 5.3 proves instability and explains why smoothing could hide a surge. |
 | A solver's convergence is offered as stability of recovery. | State the fixed computational problem solved and separately establish sensitivity or the noise-dependent limit. |
 
 ### MMP.12:9 - Consequences

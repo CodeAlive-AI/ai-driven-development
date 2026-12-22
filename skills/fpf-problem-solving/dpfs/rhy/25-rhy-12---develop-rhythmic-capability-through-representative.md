@@ -64,7 +64,7 @@ Use a short attempt or an adequate observation of one to examine the course and 
 
 If the support changes at the accent, examine which movement or effort could have displaced it. Try a smaller or differently allocated articulation that still meets the target. If the support is steady but the accent waits for a familiar phase, start its preparation earlier or change its path while preserving the required arrival. Demonstrate the revised overlap or use a suitable example, then retry the combination. A component exercise can restore a missing means. Return to the combined passage to see whether interference changed.
 
-Once the combination is manageable, vary the position and then the sequence when the intended use calls for it. For a prescribed offbeat, announce the target in time to prepare. For improvisation, specify the phrase, continuing support and the entry another player must be able to make. Leave the accent position with the player and observe how their choice works in the passage. Vary intensity, limb role, tempo or partner where later performance needs that change. A late command introduces a reaction task. After a repeated loss, return to the affected relation for correction.
+Once the combination is manageable, vary the position and then the sequence when the intended use calls for it. For a prescribed offbeat, announce the target in time to prepare. For improvisation, specify the phrase, continuing support and the entry another player must be able to make. Leave the accent position with the player and observe how their choice works in the passage. Vary intensity, limb role, tempo or partner where later performance needs that change. Before training a response to a late command, check that the player can tell what to do in time to prepare and recover (RHY.11). After a repeated loss, return to the affected relation for correction.
 
 If the performer cues others from an available pulse, retain that pulse and examine the cue they supply. To establish that the learner can maintain or choose the reference without the extra count, use a performance under those conditions. Reducing the count during practice can help them learn that contribution. Keep the instrument, music, partner contact and other support that belongs in the target performance. For claims about a new accent sequence, another reference or later retention, use evidence under those conditions. A memorized figure and a flexible choice can look alike in one coached performance. Choose physical cues, practice time and progression for the actual learner.
 
@@ -106,7 +106,7 @@ The following teaching cases stipulate observations to illustrate practice choic
 
 #### RHY.12:5.1 - Phrase and gesture keep different groupings
 
-In Nelson’s solkattu exercise in RHY.11:5.2, the learner resets a three-syllable phrase at each beat gesture. The last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
+Suppose a learner practising Nelson’s solkattu exercise (RHY.11:5.2) resets a three-syllable phrase at each beat gesture. In the intended grouping, the last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
 
 #### RHY.12:5.2 - The missing information was duration
 
@@ -116,11 +116,11 @@ The teacher supplies the sustained sound and release in a timed demonstration an
 
 The attempt meets the duration requirement with the demonstrated and represented duration available. The earlier loss does not establish a general timing deficit. Cha’s critique of Takadimi helps identify the missing duration in this onset-only prompt. A previously taught continuation/rest convention could supply it, while the beat gesture locates reference positions.
 
-#### RHY.12:5.3 - A constituent works only with assistance
+#### RHY.12:5.3 - A smaller supported turn succeeds while the original turn remains difficult
 
-A dancer remembers a figure and has sufficient strength for its movements, but loses balance during its rotation and misses the following weight transfer. More counting does not address the observed loss during the turn.
+A dancer remembers a figure and has sufficient strength for its movements, but loses balance during its rotation and misses the following weight transfer. If the count already locates the transfer accurately, more counting does not address the observed loss during the turn.
 
-A qualified dance teacher selects a familiar supported rotation with the relevant preparation and continuing transfer, and gives technique-specific feedback. In the stipulated attempt the dancer completes the smaller rotation and continuation. The original unsupported turn still fails. To develop that performance, work on the affected coordination and then return it to the figure. The smaller attempt provides evidence at its own level of support.
+A qualified dance teacher selects a familiar supported rotation with the relevant preparation and continuing transfer, and gives technique-specific feedback. In the stipulated attempt the dancer completes the smaller rotation and continuation. The original unsupported turn still fails. To develop that performance, work on the affected coordination and then return it to the figure. The dancer changed both the size of the turn and the support. The smaller unsupported turn remains untried.
 
 Use the rhythmic method to identify the contribution and its place in the figure, and the teacher’s professional technique for the movement itself. In the figure, balance control and rhythmic weight transfer must occur together. Their practice can occur at different times.
 
@@ -142,7 +142,7 @@ Fluent counting can coexist with difficulty controlling duration or movement. A 
 
 | Failure | Useful correction |
 | --- | --- |
-| Repeating syllables while the required duration is absent from the prompt | Supply the missing duration before prescribing further practice. |
+| Repeating syllables when the prompt omits duration | Supply the duration for a prescribed ending. Leave it open for the player’s choice. For recall identify the earlier phrase without giving away its ending. |
 | Add more counting when balance is lost during rotation | Identify the balance contribution and use appropriate movement instruction when needed. Check its use in the rhythmic figure. |
 | Infer that fluent separate parts can be performed together | Use evidence of their overlap and continuation. When joint performance needs development, practise that relation. |
 | Increasing variation after every success | Choose the next change from the intended use and current limiting contribution. |

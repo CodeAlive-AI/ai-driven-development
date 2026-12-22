@@ -59,7 +59,7 @@ If a credible change indicates a possible protection breach, follow the existing
 
 #### C.40.RQ:4.2 - Establish the affected use, not just a connection
 
-For one known opportunity, inspect how the changed premise supports its contribution, direction, comparison, reachability, retention, or advising boundary. Ask which action or conclusion would change if that premise no longer held. A source listed in the same bibliography may do no work in this claim; an uncited assumption may do substantial work.
+For one opportunity, ask which contributions, comparisons or commitments rely on the changed premise. Take concurrent changes together. Two sources could each replace the other and both lose coverage at once. Would the conclusion survive? What about the reason handed to a successor? An uncited assumption can matter more than a listed source.
 
 Use [A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes](../07-cluster-a-v---constitutional-principles-of-the-kernel/08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md) when a changed source claim may affect several receiving uses or some of the uses must still be found. It supplies the bounded search frame, complementary source- and receiver-oriented discovery, coverage limits, direct-reliance test, and a way to establish which receiving conclusions or actions could change. Do not substitute a link scan for that result.
 
@@ -216,7 +216,7 @@ Keeping the earlier return, current qualification, and later authorized action s
 
 **Best-known line for this use.** Qualify the claim-sized change, establish reliance, and return the affected question to its owner. This pattern **adopts** A.10.1's bounded source-to-use discovery only for that source-change question in `:4.2`, and **adapts** the professional follow-up distinction among observation, interpretation, advice, decision, and implementation in `:4.5`–`:4.6`. C.40.PC, C.40.DC, C.40.JF, C.40.OP and the applicable professional engagement Method supply the opportunity-specific result being reconsidered; G.11 retains currentness and refresh work.
 
-**Serious alternatives and trade-off.** Rechecking everything can be justified when the affected basis cannot be separated. It is unnecessary for the independently permitted manual route in `:5.1`. Updating only a source pointer is cheaper but misses the corrected support claim in `:5.2`. At comparable inspection effort, recovering the receiving premise distinguishes the two cases and identifies the smallest needed result. Bounded discovery costs more than a citation scan and may end with unresolved coverage; that is preferable to unsupported complete-preservation claims. No measured efficiency advantage is asserted.
+**What needs rechecking?** Recheck the whole when the affected grounds cannot be separated. The manual route in §5.1 has independent permission. In §5.2 updating the citation alone would miss the change to the claim it supported. Trace the affected premise into use. Where the search has limits, report what remains open.
 
 **AI-specific source return.** The current [NIST AI RMF Playbook, MAP 1.1](https://airc.nist.gov/airmf-resources/playbook/map/) emphasizes receiving context, assumptions, operational requirements, and downstream effects of system changes. This pattern **adapts** that line in `:4.1`, `:4.3`, and `:5.1`: a changed configuration or use requires qualification of the receiving contribution, not merely a fresh product label. The source does not supply the client's evaluation, permission, or causal result.
 

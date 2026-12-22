@@ -120,7 +120,7 @@ The team compares complete alternatives for the same result. Forty additional pe
 | Coordination, handover and updates through the window | 7 hours | 9 hours |
 | Total | 44 hours | 40 hours |
 
-Sharing saves six hours of preparation while adding two hours of coordination, a net saving of four. The individual alternative needs four more hours or a revised window. The shared alternative reaches the available ceiling without reserve. It can be chosen only after the relevant people confirm compatible timing, adequate capability, effective permissions and actual allocation. The hours comparison establishes neither profitability nor customer benefit; MA.8 and the trials answer their respective questions.
+Sharing saves six hours of preparation while adding two hours of coordination, a net saving of four. The individual alternative needs four more hours or a revised window. The shared alternative reaches the available ceiling without reserve. It can be chosen only after the relevant people confirm compatible timing, adequate capability, effective permissions and actual allocation. Use MA.8 to compare returns. Follow each trial into the customer’s work to establish benefit.
 
 Suppose an additional mandatory exception would require eight hours. The shared alternative now needs 48 hours. The team reduces scope by agreement, reschedules or obtains another qualified contribution before making the affected promise. Automatically generating cheaper emails does not remove the eight hours needed to handle the exception.
 

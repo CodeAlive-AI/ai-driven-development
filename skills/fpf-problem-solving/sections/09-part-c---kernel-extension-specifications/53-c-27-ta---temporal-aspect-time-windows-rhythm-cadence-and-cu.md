@@ -92,7 +92,7 @@ Add the remaining fields only when their values change the claim or receiving ac
 
 A rhythm or cadence claim needs its bearer, recurrence or ordering property and timing reference. An empirical assertion such as a weekly cadence observed during R14 also needs that observation window. A planned rule such as "run a review every Friday while this plan applies" can state its recurrence and applicability directly. Add phase, synchronization, entrainment or other cross-bearer relations when the claim depends on them.
 
-Choose the timing rule by what the recipient needs. An average number of occurrences per week, at least one occurrence in each calendar week, and a maximum seven-day gap answer different questions. For weekly coverage, place dated events in their reporting weeks. For a gap limit, compare elapsed times between successive events over the period the agreement covers. When a missing record is meant to establish a missed occurrence, check which events the recording procedure covers. A plan supplies the intended timing and can be used to schedule work.
+Choose the timing rule by what the recipient needs. An average number of occurrences per week, at least one occurrence in each calendar week, and a maximum seven-day gap answer different questions. For weekly coverage, place dated events in their reporting weeks. For a gap limit, check successive events, including gaps across either end of the period if the agreement covers them. When a missing record is meant to establish a missed occurrence, check which events the recording procedure covers. A plan supplies the intended timing and can be used to schedule work.
 
 Optional reference-bearing form:
 
@@ -143,20 +143,20 @@ Identify what each report needs to be current about for the comparison, the rele
 
 #### C.27.TA:5.3 - Architecture Recovery Timing
 
-For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce the hours of lost capacity by the end of the next two release cycles.
+For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce hours below required capacity during overlapping outages in R15 compared with the last full cycle under the old rule.
 
-Identify the arrangement in the station independently of its description (A.22, C.30). Apply §4.2 to the timing of the expected reduction. A.3.4 concerns the change itself. The following example keeps the questions separate.
+Identify the arrangement in the station independently of its description (A.22, C.30). Compare cycles of equal duration and comparable demand and maintenance load. When could the new rule first change an outage decision? Outages committed earlier can still affect the total. Apply §4.2. A.3.4 concerns the change itself. The following example keeps the questions separate.
 
 ```text
 TemporalAspectStatementClaimContent:
   entityOfConcernRef: the arrangement for authorizing pump outages in the station operations service.
   entityRulePatternCitation: A.22 plus the applicable C.30 architecture-structure pattern.
   sourceOrUseBoundaryRef?: the C.30 architecture claim supplying this expected recovery-timing assertion.
-  claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations-service architecture concern during release train R14-R15.
-  aspectPredicate: recoveryTiming.
+  claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations service in the two comparison cycles.
+  aspectPredicate: recoveryTiming. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
   temporalReference: release train cycle.
-  windowOrInterval: two release cycles after the accepted architecture move starts.
-  measuredReadingRef?: hours below required capacity due to overlapping outages in each cycle, if measured under C.16.
+  windowOrInterval: all of R15 and the last full cycle under the old rule. Record separately when the new rule first applied to outage decisions.
+  measuredReadingRef?: hours below required capacity during overlapping outages in each cycle, including the last full cycle under the old rule, if measured under C.16.
   directRelationDeclarationRef?: A.3.4 transformation declaration, if that relation is current.
   obtainingRelationOccurrenceRef?: omitted here; the expected reduction is not an obtaining transformation occurrence.
   receivingUseRulePatternCitation: A.3.4 for bounded transformation, C.30 for selected architecture structure, and the evidence/result pattern for an observed effect.

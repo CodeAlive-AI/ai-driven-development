@@ -234,9 +234,9 @@ For a reader reporting whether Service S exceeded the evening threshold, the rew
 For reporting the threshold exceedance, this short slice may inherit the published pins and omit the proposed causes because this audience only needs to know whether the threshold was crossed. A causal decision would need the hypotheses and their qualifications from N-14. The source remains reachable to the reader.
 
 #### A.6.3.CR:5.1.b - Benign omission that stays ordinary
-**Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. The note also lists two low-confidence hypotheses for separate investigation.`
+**Source note N-8.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. The note also lists two low-confidence hypotheses for separate investigation.`
 
-**Published stand-up slice.** `Evening-batch latency for Service S exceeded the threshold. Source pins: T-44, D-17. Low-confidence hypotheses are omitted from this stand-up note and remain in the pinned source.`
+**Published stand-up slice.** `Evening-batch latency for Service S exceeded the threshold (T-44, D-17). Two tentative explanations remain in note N-8.`
 
 This stays ordinary `ConservativeRetextualization` because the omission is declared, the same EntityOfConcern remains visible, and no separate narrower admissible use, non-admissible downstream use, or source-bearing return is needed to justify the omission. Ordinary omission alone is not controlled semantic coarsening.
 
@@ -278,11 +278,11 @@ If the generated summary is source-pointer-only, merely plausible, claim-widened
 
 **Source safety slice.** `For configuration K at standard operating demand, HC-7 requires the temperature at monitoring point H to stay in safety band S-3.`
 
-**Correspondence used.** CM-12 identifies H as the return sensor for configuration K and gives D-7 and S-3 the same limits, units and averaging interval for standard demand.
+**Correspondence used.** CM-12 identifies H as the return sensor for K. At standard demand both bands use the same readings, units and averaging windows. Every value D-7 permits, including permitted endpoints, lies within S-3.
 
-**Published joint-review slice.** `For configuration K at standard demand, the design claims to maintain the temperature required by HC-7 at the return sensor. CM-12 identifies the monitoring point and the temperature band used by the two accounts.`
+**Published joint-review slice.** `For configuration K at standard demand, the design claims to maintain the temperature required by HC-7 at the return sensor. CM-12 identifies the common monitoring point and shows that the design band lies within the safety band.`
 
-The correspondence supports the stated overlap between a design claim and a safety requirement. An observation of actual operation would need its own basis. If CM-12 identifies only the sensor, report separately the band required by HC-7 and the band the design claims to maintain. Their relation remains to be established if the reader needs a conclusion about compliance.
+By inclusion, maintaining the design band would meet this safety requirement under the stated conditions. An observation of actual operation would need its own basis. If CM-12 identifies only the sensor, report separately the band required by HC-7 and the band the design claims to maintain. Their relation remains to be established if the reader needs a conclusion about compliance.
 
 #### A.6.3.CR:5.2.b - Cross-language re-expression without hidden bridge work
 **Source slice.** `The backup controller stays in passive watch mode until the primary loop fails two consecutive heartbeat checks.`

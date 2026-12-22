@@ -46,11 +46,11 @@ Determine the quantity delivered to the next model. Examples include demonstrati
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
-First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n independent comparable opportunities before such uptake, its probability is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. Compose those conditional chances along that history; if histories vary, also account for their probabilities. Alternatively, update the eligible recipient set as events occur.
+First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n periods with the same probability p of first uptake conditional on no earlier success, including those who miss a contact or leave, the probability of uptake is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. Compose those conditional chances along that history; if histories vary, also account for their probabilities. Alternatively, update the eligible recipient set as events occur.
 
 Aggregate first-uptake probabilities over distinct eligible recipients, not encounters. For a continuous-time model, sum their hazards to obtain the population flow as in DTM.2. This preserves the quantity passed to DTM.4.
 
-Use DTM.2's conditional factors and resulting-variant rule where needed. Do not multiply a capability score by a contact count without explaining how that score changes the selected event probability or rate.
+Use DTM.2's conditional factors and resulting-variant rule where needed. Give the readiness scale on which a response law holds. Recoding readiness can change the shape of that law. Do not multiply a capability score by a contact count without explaining how that score changes the selected event probability or rate.
 
 Then name the observation that could establish or challenge the proposed state-to-event relation. If two mechanisms predict different outcomes for the same state, retain both until the receiving decision warrants discrimination by MMP.16.
 
@@ -70,7 +70,7 @@ Choose among individual states, a few relevant classes, a distribution over stat
 
 Choose the population result from the question. For a mean event contribution q(x), average the contributions over the relevant events with their appropriate weights. A total requires their sum. For a practice that two groups must carry out together, establish whether their conditions hold together. Separate averages can describe the groups while leaving their ability to act together open. Weights come from the modeled events: an individual making many demonstrations can contribute more exposure than an individual making none. Population shares alone need not be the weights.
 
-A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
+To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
 
@@ -86,13 +86,13 @@ The result states what is passed across the boundary, the conditions under which
 
 #### DTM.3:5.1 - Equal average readiness can imply different spread
 
-Consider an illustrative readiness x between 0 and 1. Suppose a relevant demonstration occurs once per period and produces the receiving event with probability q(x)=x². This law is a declared hypothesis for the example, not a general law of learning.
+With at least one user, each team yet to adopt sees one demonstration per period by a uniformly chosen current user. Suppose the probability of first use is q(x) = x², where x is that user’s readiness on a scale from 0 to 1.
 
-In population A every source has readiness 0.5, giving q=0.25. In population B half have readiness 0.1 and half 0.9. Both have mean readiness 0.5, but population B has mean contribution (0.01+0.81)/2=0.41.
+Average the probabilities across demonstrators. Mean(x²) = mean(x)² + variance(x), with population weights. If everyone has readiness 0.5, the probability is 0.25. With half at 0.1 and half at 0.9, the same mean hides a variance of 0.16. First use now has probability 0.41.
 
-A model using only mean readiness would treat both populations identically. If the comparison is about transmitted successful practice, that reduction loses the effect. Preserve the readiness distribution or sufficient classes. If the actual event law were linear and contact opportunities equal, the same particular loss would disappear.
+Here the mean and variance suffice for the next prediction, as does the mean of q. Record readiness instead as z = x² and the same law reads q = z. The information needed depends on what the reported mean averages.
 
-This case also separates evidence obligations. Measurements of readiness do not establish q(x)=x²; that link requires observations of the chosen receiving event.
+Readiness measurements alone cannot establish the law. To test it, follow demonstrations into first use.
 
 #### DTM.3:5.2 - Growth can reduce the support available to each learner
 
@@ -103,11 +103,11 @@ x' = α(f)(1−x) − δx
 α(f) = α₀/(1+kf).
 ~~~
 
-Here f is the fraction adopting, α is the effective support rate per learner, δ a loss rate, and k specifies how adoption loads the support arrangement. The signs and functional form express the assumed sharing mechanism; they would have to change if adoption added support faster than demand.
+Here f is the share of teams already using the method. Support per user α falls as that share grows, with k describing the load. Readiness decays at rate δ. Revise the law if new users contribute more support than they consume.
 
-For α₀=1, δ=0.25 and k=3 in the chosen time unit, the stationary readiness is α/(α+δ). It is about 0.714 at f=0.2 and 0.541 at f=0.8. If q=x² remains the receiving-event law, the corresponding contributions are about 0.510 and 0.292.
+Hold f fixed. Setting x′ to zero gives x = α/(α+δ). With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
 
-The loop is now visible: adoption changes support per participant, readiness changes the receiving-event rate, and that rate changes adoption. These stationary substitutions are useful only when readiness adjusts fast enough. Immediately after a large influx of beginners, replacing their states with these equilibria can be wrong.
+With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values only if readiness adjusts much faster than adoption. After an influx of beginners use their actual distribution.
 
 A trial to increase adoption might therefore need additional teaching support. The equation does not prove that such support exists or how to teach the missing operation; those are provider questions.
 
@@ -121,7 +121,7 @@ Use ECO.8 to retain the coordination and cost-bearing relations. Use the enginee
 
 #### DTM.3:5.4 - Repeated opportunities do not create repeated first uptake
 
-For one initially eligible recipient, suppose two independent comparable opportunities each succeed with probability 0.8. The probability of first uptake during those opportunities is 1−0.2²=0.96. It can also be obtained as 0.8+0.2×0.8: the second term includes only the recipients still eligible after the first opportunity.
+For one initially eligible recipient, suppose two assured, independent and comparable opportunities each succeed with probability 0.8. The probability of first uptake during those opportunities is 1−0.2²=0.96. It can also be obtained as 0.8+0.2×0.8: the second term includes only the recipients still eligible after the first opportunity.
 
 The product 2×0.8=1.6 instead gives the expected number of successes when both attempts are actually performed and success is repeatable. It is not a first-uptake probability. Either quantity can be useful, but they feed different receiving models. The participant-state coupling must preserve that distinction even when the same internal readiness supplies both probabilities.
 

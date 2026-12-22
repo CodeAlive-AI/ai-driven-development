@@ -52,7 +52,7 @@ The practitioner gains a small starting set for C.32.ACS to bind to project use.
 
 The result is a short starter set with first project questions. Likely bearers and scales remain proposals until their project binding is established.
 
-Not this pattern when the project already has admitted architecture-characteristic rows with bearers, scales, and use classes. Also not this pattern when the current work is composite-quality modeling, measurement, eval design, candidate synthesis, comparison, selected-set result declaration, actual publication, local choice, or project architecture decision.
+Reuse criteria already covering the question. Return here if another concern calls for a characteristic the current set lacks. Use the subject method for composite-quality modeling, measurement, eval design, candidate synthesis, comparison, selected-set result declaration, actual publication, local choice, or project architecture decision.
 
 Common exits by claim kind:
 
@@ -90,9 +90,9 @@ Build or use a starter pack in this order:
 
 1. Name the admitted holon family or recovered architecture-bearing family. If the source label is method, role, practice, culture, tradition, style, or evidence practice, recover the bearer before choosing heads. A Method admitted by A.3.1 is itself a non-agentive holon; its description, a Work occurrence under A.15.1, and the performing System remain separate. When the label is only a description-side family, name the source-bearing episteme or publication context. Record only the recovery patterns used.
 2. For a single project, propose characteristics from the work the recipient needs and the relation that could change it. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
-3. For each head, name likely bearers or selected structures, not only a quality word.
+3. For each head, name the likely bearer or selected structure.
 4. Record likely C.25 Q-Bundle boundaries when a head is usually composite.
-5. State a first project question that helps the practitioner decide whether the head belongs as a draft row in the project criteria set.
+5. State the first project question. Which design choice could the answer change? Use that to decide whether to carry the head to `C.32.ACS`.
 6. Hand the resulting starter heads to `C.32.ACS`; do not optimize or measure inside HCS.
 
 Choose with four distinct considerations: the common characterization method, the bearer kind, the domain or practice, and the concrete use and interests. These considerations intersect. A software-development Method and an instructional Method share a bearer kind but serve different work; a biological system and Work performed in the same project share a domain but have different bearers. Neither domain membership nor a shared quality name supplies the missing structure, value meaning or observation.
@@ -109,7 +109,7 @@ Choose with four distinct considerations: the common characterization method, th
 | AI-agent setup, model-supported workflow, or information system | model boundary, tool boundary, retrieval service, supervisor relation, evidence refresh relation, deployment placement, action interface | function-bearer fit, observability, evidence refresh, policy controllability, latency, resource load, interface grammar burden, rollback, benchmark transfer risk | safety, trustworthiness, robustness, usefulness |
 | Evidence-bearing assurance or certification work arrangement after A.10/A.15 recovery | evidence packages, claim scopes, audit trails, inspection work, certification mechanisms, evidence-provenance entries, source-currentness relation records, method descriptions, system-role assignments, responsibility relations | evidence reuse, traceability, source-return cost, inspection latency, certification burden, scope stability, mechanism visibility, change reach | assurance-case quality, certification-work quality, compliance-work quality |
 
-In HCS, `source-return cost` is a starter head for a holon family when recovering the source could impose decision-relevant effort, delay or exposure, once or repeatedly. The return is from a derivative, coarsened, extracted, rendered, or reused publication or evidence carrier back to the named source expression, selected source `U.Episteme`, `EpistemePublicationRelation` occurrence when availability matters, source-bearing relation, evidence-provenance entry, evidence relation, transform record, or defining ClaimGraph needed for stronger reliance. It is not a generic source-quality name. If the project is only asking whether a catalogue term is useful, keep the wording as source catalogue wording; if recoverability itself is the concern, carry `source-return cost` to `C.32.ACS` and bind its bearer, scale, and use.
+In HCS, `source-return cost` is a starter head for a holon family when recovering the source could impose decision-relevant effort, delay or exposure, once or repeatedly. The return is from a derivative, coarsened, extracted, rendered, or reused publication or evidence carrier back to the named source expression, selected source `U.Episteme`, `EpistemePublicationRelation` occurrence when availability matters, source-bearing relation, evidence-provenance entry, evidence relation, transform record, or defining ClaimGraph needed for stronger reliance. It is not a generic source-quality name. Can the recipient reach the source in time? If access fails or remains uncertain, raise recoverability itself in `C.32.ACS`. A request to interpret a catalogue term can stop with its source meaning.
 
 A commissioning team may need a single archived reading before releasing an installation. If recovering it would stop work for two days, its cost already matters. Frequency matters when the project decision depends on cumulative burden.
 
@@ -159,7 +159,7 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 | Check | Required result |
 |---|---|
 | `CC-HCS-1` | The architecture-bearing family is named; when it is not itself an admitted holon family, the described holon or the source-bearing episteme or publication context for a description-side family is named, together with any recovery-pattern refs used. |
-| `CC-HCS-2` | Starter heads are paired with likely bearers or selected structures. |
+| `CC-HCS-2` | Starter heads are paired with likely bearers or selected structures and the first project question for each. |
 | `CC-HCS-3` | Q-Bundle boundaries are marked when the head is composite. |
 | `CC-HCS-4` | Cross-family reuse identifies the target bearer and the source meaning that survives. An unresolved scale remains a project question; a stronger claim of applicability needs its conditions established. |
 | `CC-HCS-5` | Before relying on a starter head for optimization, measurement, comparison or selection, establish its project meaning and required binding through ACS or reuse an adequate existing binding. An unresolved head can remain a question, but cannot support that stronger use. |
@@ -170,7 +170,7 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 | Failure | Symptom | Repair |
 |---|---|---|
 | `CatalogueAsStarterPack` | Hundreds of terms are copied into the project. | Choose the architecture-bearing family and keep only first heads that can change the next narrowing into project criteria rows. |
-| `SoftwarePackOverfit` | Code-module terms are used for a method, role, practice, culture, or tradition without resolving the source label and rebinding bearer and scale. | Recover the described holon or the source-bearing episteme or publication context for a description-side family; name any recovery pattern used, then rebind bearer and scale or demote the head to source catalogue wording. |
+| `SoftwarePackOverfit` | Code-module terms are used for a method, role, practice, culture, or tradition without resolving the source label and rebinding bearer and scale. | Recover the described holon or the source-bearing episteme or publication context for a description-side family; name any recovery pattern used, then recover the likely bearer and first project question. Carry an unresolved scale to ACS. Retain only source wording where no such use is identified. |
 | `FunctionalHeadAsArchitectureHead` | A domain function is used as the starter architecture characteristic. | Keep the function as functional demand; name the architecture characteristic that makes it sustainable. |
 | `QBundleHeadAsScalar` | Maintainability, trustworthiness, or teachability is treated as one scalar without a composition rule. | If one specified measure answers the question, state its meaning and conditions. For a wider quality, use C.25 to recover its components and the grounds for any combination. Pass an unresolved boundary to ACS. |
 | `CatalogueCueAsStarterHead` | Catalogue maturity, benchmark performance, or dashboard cleanliness is used to admit a starter head without a recoverable architecture concern, likely bearer or first ACS question. | Recover the architecture concern and likely bearer. Carry a plausible head with its first ACS question, including an unresolved scale or composite boundary; keep decorative vocabulary as source wording. |

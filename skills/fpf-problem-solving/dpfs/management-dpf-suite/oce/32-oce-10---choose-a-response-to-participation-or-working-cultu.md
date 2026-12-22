@@ -78,7 +78,7 @@ For a burden, incentive, access or authority conflict, use the applicable condit
 
 #### OCE.10:4.4 - Perform the intervention and observe both use and cost
 
-When authorized to perform the intervention, run the smallest attempt that can supply the intended contribution under the agreed conditions. Make the new action and receiving response available at the point where the contribution occurs. Observe use, refusal, non-use, workarounds, burden and the receiving result.
+When authorized to perform the intervention, limit the attempt to work that can supply the intended contribution under the agreed conditions. Make the new action and receiving response available at the point where the contribution occurs. Observe use, refusal, non-use, workarounds, burden and the receiving result.
 
 Keep changes to the target arrangement separate from changes in how it is introduced. A repaired access path, protected discussion and new practice exercise can all contribute; their joint outcome does not identify each component's causal effect.
 

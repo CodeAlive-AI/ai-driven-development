@@ -94,7 +94,7 @@ MDPE.9 can supply the demands of candidate material and MDPE.3 the performing co
 
 #### MDPE.10:2.3 - Find the limiting contribution and protected trade-offs
 
-Identify the contributions on which the receiving work depends. If performance falls short of the target, identify the limitation the evidence supports.
+Which demand of this passage exceeds what the performer can do with the intended support? Compare where the performance holds with where it breaks, retaining any interaction the passage requires. For work on cue, find when the performer could tell what to do. If that leaves too little time, change the cue or preparation (RHY.11). Otherwise see whether the response fails in its own right or only as part of the phrase.
 For a past performance, a finding about what happened may be sufficient even when its cause is unknown. The relevant condition or contribution may concern one of the following.
 
 - perception, attention, anticipation, pulse, rhythm, timing, or recovery;
@@ -166,7 +166,7 @@ Evidence that the proposed practice was carried out establishes what work took p
 configuration, measures, operating range and relevant time periods and establish which before-and-after results are comparable. A claim that a particular exercise,
 provider or device caused the change needs grounds that distinguish that contribution from other changes.
 
-Use existing observations if they cover the target work, holder, permitted assistance and protected conditions. They may establish a representative success, an observed limit or a narrower capability. If an important question remains, weigh an attainable transfer test against its full burden. Vary the material, tempo, partner, venue, equipment, cue, fatigue, interruption or reassessment delay when that difference matters to the claim. If the necessary evidence is unavailable, state what was observed and what remains undetermined.
+Use existing observations if they cover the target work, holder, permitted assistance and protected conditions. They may establish a representative success, an observed limit or a narrower capability. If an important question remains, weigh an attainable transfer test against its full burden. Vary the material, tempo, partner, venue, equipment, cue, fatigue, interruption or reassessment delay when that difference matters to the claim. For a first encounter, reserve unfamiliar pairings. Judge repeats under their actual conditions. If the necessary evidence is unavailable, state what was observed and what remains undetermined.
 
 The scope of evidence adequate for a reversible artistic experiment
 may be too narrow for a safety-relevant public performance.
@@ -223,10 +223,8 @@ changing its legato carrier. The teacher gives feedback after a phrase instead o
 the target phrase and an already familiar walking phrase, returning to the simpler transfer when readability is lost. In the first uncounted
 attempt the brush still misleads Owen; they reduce that free-leg accent and repeat the actual partnered task.
 
-On the next day, the pair performs two three-minute takes, one with each selected recording, without the teacher's
-spoken count. Across the twelve selected phrase entries, Owen's reported arrival and the observed response agree;
-continuous movement and comfortable contact remain, and the pair stops and redirects at the agreed musical break.
-These observations support using this pair and phrase in the next studio rehearsal under
+Next day the pair performs two three-minute takes, one per recording, without the teacher’s count. A synchronized record of loading under Lina’s feet locates weight arrival independently of Owen’s report. Across twelve entries Owen signals arrival at the recorded transfer, even when the brush comes earlier. Both report comfortable contact. They keep their balance and continuous movement until they stop and redirect at the agreed musical break.
+For stronger evidence of reading by contact, hold sound and count fixed. When arrival shifts, does Owen’s response shift with it, after he could feel the change? The observations support using this pair and phrase in rehearsal under
 the stated conditions. Claims about long-run success, an entire public evening, a new
 partner, other recordings or a wider tempo range need evidence for those additional demands.
 
@@ -321,7 +319,7 @@ In this constructed teaching example, first establish which comfortable supporti
 | Change one controllable action and rejoin | Shorten an excessive accent stroke or begin its preparation earlier while the sweep continues. | Reduce a free-foot excursion that pulls the body into loading, or prepare its return earlier; keep the accent recognizable and the transfer on time. |
 | Vary the required accent places | Move the accent to another subdivision, then play a new short accent sequence without restarting the sweep. | Change the free-foot accent places within the feasible support interval; then include the taught support exchange and later accents by the newly free leg. |
 
-In one example, request the midpoint accent, then a later subdivision while keeping the supporting period. A midpoint accent on the second request misses the requested place. A correct later accent followed by a longer pulse misses the timing condition. If teaching is commissioned, demonstrate a revised preparation and try the joint passage. Give advance notice suited to the preparation time. A finding about the existing attempt can stand on its own.
+In one example, request the midpoint accent, then a later subdivision while keeping the supporting period. A midpoint accent on the second request misses the requested place. A correct later accent followed by a longer pulse misses the timing condition. If teaching is commissioned, demonstrate a revised preparation and try the joint passage. Work back from the last moment the performer can still vary the stroke (RHY.11) to find when to give the cue. A finding about the existing attempt can stand on its own.
 
 Select further practice from the intended work. The relevant variation may concern a sequence, intensity, tempo, phrase, allocation or partner. Start under conditions suitable for detecting a change, then vary the demand that matters. [RHY.12:4.2.1](../rhy/25-rhy-12---develop-rhythmic-capability-through-representative.md#rhy12421---derive-practice-from-the-pulse-and-accent-construction) develops the shared pulse-and-accent exercise and its feedback.
 
@@ -351,7 +349,7 @@ When capability development is the task, connect the learning or technical inter
 | Source or maintained result | Contribution used here | Boundary |
 | --- | --- | --- |
 | FPF `E.23.CDI` and `A.2.2` | General holder–Work–limitation–intervention–transfer Method and holder-dependent capability identity. | They do not supply Music-or-Dance material, body, rhythm, instrument, partner, ensemble, context, or performance filling. |
-| Timing examples in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Layered timing, contact, weight, partner feedback, and variation for Dance capability design. | Method-design input only; no named-holder capability or mandatory lesson order. |
+| Timing in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Keep the transfer fixed and vary the ornament. Can the partner still tell when weight arrives? | Method-design input only; no named-holder capability or mandatory lesson order. |
 | Heald, Lengyel, and Wolpert, [COIN sensorimotor model](https://doi.org/10.1038/s41586-021-04129-3) | Separation of motor-memory creation or updating from context-dependent expression; graded mixtures under inferred context. | Tested in human sensorimotor adaptation; other performance and learning uses remain hypotheses requiring discriminating probes. |
 | Heald, Lengyel, and Wolpert, [Contextual inference in learning and memory](https://doi.org/10.1016/j.tics.2022.10.004) | Context dependence across conditioning, episodic memory, economic decision-making, and motor learning motivates cross-domain tests. | It does not establish one COIN computation for every memory, reasoning task, or learner. |
 | Ogasa et al., [decision uncertainty as a context for motor memory](https://doi.org/10.1038/s41562-024-01911-x) | Internal decision conditions can contribute to context-dependent expression. | One motor-adaptation factor does not reveal a learner's unrestricted context categories. |

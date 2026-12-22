@@ -101,7 +101,7 @@ The team's comparison distinguishes the immediate four-day service preparation f
 
 The four preparation days are part of the smaller configuration's eight-day preparation/use envelope, not an additional four to add to 78. The current Board decision authorizes only those four internal days. The other conditions must still support the larger eighteen-day development commitment before it can be made.
 
-Within the six platform days, two retain device-compatible interfaces and maintenance instructions. This postpones a two-day service-diagnostic enhancement and preserves a device return through the first staged decision. Those two days are already included in the 78. The other two days below the 80-day ceiling remain unallocated.
+Only six qualified platform days are available at the required time. Of these, two retain device-compatible interfaces and maintenance instructions. This postpones a two-day service-diagnostic enhancement and preserves a device return through the first staged decision. Those two days are already included in the 78. The other two days below the 80-day ceiling remain unallocated.
 
 The consequence comparison also asks who bears trial participation time, travel, incident coverage and any transition burden. Establish those costs separately from the team-day balance. A proposal to license customer data needs the separately established right; apparent low operating cost does not make the missing right available.
 

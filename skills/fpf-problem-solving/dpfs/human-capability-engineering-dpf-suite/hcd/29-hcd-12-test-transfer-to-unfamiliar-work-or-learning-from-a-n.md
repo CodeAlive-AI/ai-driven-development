@@ -43,15 +43,13 @@ Preserve the target requirement or state how it has changed. If the new task req
 
 #### HCD.12:4.2 - Design a discriminating unfamiliar task
 
-Choose a task the person has not rehearsed in the aspect being tested, or use evidence from a suitable unfamiliar task already performed. Identify the changed condition, which response it should alter or preserve, the criterion and the permitted means. Check whether copying the old answer, refusing indiscriminately or guessing could satisfy the criterion.
+Use work unfamiliar to this person in the respect at issue, including a suitable earlier attempt. What must change or stay the same, by what criterion and with which means? Could copying, refusing everything, guessing or [following a different rule](../../exd/13-exd-5---guide-a-recipient-s-own-explanation.md#exd55---archetypal-grounding) give the same answers? If the difference matters, change something on which the rules disagree (§5.3).
 
-When testing the ability to bring a transdisciplinary distinction into unfamiliar work, record who chose the object and its type. “Treat the instrument as a measuring system” supplies a classification the learner can then use well. To observe whether they choose a useful classification themselves, give them a genuine unresolved question and the information normally accessible on the project. Look at what they identify, where they seek grounds, and which practical answer follows. An alternative defensible classification can support the same decision. If the brief itself specifies the distinction, credit its application and keep independent choice open.
+**Who chose the kind of thing to reason about?** “Treat the instrument as a measuring system” supplies a classification the person may use well. To see who brings a transdisciplinary distinction to the project, start with a genuine unresolved question and ordinary access. What do they identify, where do they seek grounds and what answer follows? Credit another defensible classification when it works. If the brief supplies the distinction, credit its use.
 
-Where the work requires both action and restraint, include sufficient-evidence and insufficient-evidence cases. A useful small comparison may be one condition that supports action and another that changes its limit. For a broader claim, establish coverage of the material variation it includes.
+Where the work requires both action and restraint, include cases with and without enough evidence. For a broader claim justify coverage. Keep incidental difficulty stable where feasible. If tool and problem both change, is that the intended question? If not, separate the changes or qualify the inference.
 
-Keep irrelevant difficulty stable where feasible and identify any residual difference that affects the inference. If both the tool and the work problem change, either explain why that combined condition is the intended question or separate the changes enough to interpret failure.
-
-For a planned test, establish the applicable domain criteria and expected consequences before observing the answer. For an existing attempt, identify any criterion selected after the answer was known. Report a consequential disagreement and leave a claim that depends on resolving it open.
+Set domain criteria and expected consequences before observing a planned attempt. For existing work identify any criterion chosen after seeing the answer. Report consequential disagreements and leave claims that depend on them open.
 
 #### HCD.12:4.3 - Observe the first attempt under its declared conditions
 
@@ -85,11 +83,11 @@ Reopen only the contribution affected by a new variation, changed source or tool
 
 #### HCD.12:4.5 - Separate learning from a new source when that is the intention
 
-For a new-source learning question, identify the method, prior preparation and what is known about familiarity. Identify what the source newly supplies, the source itself and the person's opportunity to use it. For a planned test, state these conditions before it begins. For an earlier attempt, recover them from suitable evidence. Finding a source and learning with it after equal access are different contributions.
+What did the source supply? Establish the method, preparation, familiarity and opportunity to use that source. Specify these before a planned attempt or recover them from earlier evidence. Finding a source and learning from it with equal access are different contributions.
 
-Establish the conditions and observations that bear on the question. They may include prior familiarity, initial recognition, first application after access, adaptation, help, time, material errors, correction or unfinished work. Identify the operation described by the source and observe whether the person performs it. Correct arithmetic alone can leave open which operation the person used.
+Look for recognition, first application, adaptation, requests for help, errors, correction and unfinished work where relevant. Did the person perform the operation? A correct number may leave that open.
 
-An observed first application after reading can establish what the person did under those learning conditions. To claim that the person acquired or improved the ability to use the method here, compare relevant performance before and after access to the source under the stated conditions. To establish the contribution of earlier preparation or a programme, use a comparison that distinguishes its effect. Retention needs evidence after the relevant delay. For faster learning at unchanged correctness, compare time and correctness under suitable conditions.
+First use after reading can establish performance under those conditions. For acquisition compare relevant performance before and after access. To credit earlier preparation, distinguish its effect from that of the learning opportunity ([E.23.CDI:4.2.2](../../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/65-e-23-cdi---developing-capability-for-a-named-work-family.md#e23cdi422---did-practice-help-the-holder-learn-from-the-next-source)). For retention return after the stated delay. For faster learning at equal correctness compare both time and correctness under comparable conditions.
 
 ### HCD.12:5 - Archetypal Grounding
 
@@ -97,7 +95,7 @@ An observed first application after reading can establish what the person did un
 
 Fictional learner L17 illustrates how to compare familiar and unfamiliar work.
 
-In two earlier fresh cases, L17 checked configuration evidence and proposed a supported continuation without anyone cueing the mismatch. L17 rejected an FW7 report when HW3/FW8 was required, performed the calculation and explained C's 23-hour limit. Those observations supply the baseline for this case. They leave adaptation to changed capacity open.
+In two earlier fresh cases, L17 checked configuration evidence and proposed a supported continuation without anyone cueing the mismatch. L17 rejected an FW7 report when HW3/FW8 was required, performed the calculation and explained why ten changes under C need 23 of the 24 hours. Those observations supply the baseline for this case. They leave adaptation to changed capacity open.
 
 The new case has a report that supports HW3/FW8/SCHED2 and confirms the required checks. Preparation takes one hour per homogeneous batch of up to four; required checks take two hours per change. The twelve weekly arrivals share the required batch conditions and can be grouped in fours. In this case acceptance after the checks is the only way out of the queue. At 24 available hours, ten changes require 23 hours, while twelve require 27. The release manager may authorize a bounded ten-change use and retains responsibility for the growing queue and release decision.
 
@@ -123,17 +121,21 @@ If the work routinely supplies the method, application with that support may ans
 
 Fictional learner S32 can read price and delivery tables and compare individual numbers. The preparation record contains no instruction on finding non-dominated alternatives, and no comparable performance was observed before source access. The question concerns what S32 can do after access to the handout. Successful earlier use of its two-measure method is not a prerequisite.
 
-A one-page handout, *Compare Offers on Price and Delivery*, supplies the Method: with lower price and earlier delivery preferred, an offer dominates another only when it is no worse on either measure and better on at least one. Compare the offers pairwise and retain those that no other offer dominates. The handout includes a worked two-offer example. The result is a set of remaining choices; selecting one of them still needs the buyer's priorities and constraints.
+A one-page handout, *Compare Offers on Price and Delivery*, supplies the Method: with lower price and earlier delivery preferred, an offer dominates another exactly when it is no worse on either measure and better on at least one. Compare the offers pairwise and retain those that no other offer dominates. The handout includes a worked two-offer example. The result is a set of remaining choices; selecting one of them still needs the buyer's priorities and constraints.
 
 After six minutes with the handout, S32 receives a different three-offer task: A costs 120 and arrives in four days; B costs 135 and arrives in three days; C costs 140 and arrives in five days. The criterion requires the retained set and grounds for each elimination or remaining trade-off. The sheet stays open; a calculator is permitted but unused. The teacher and AI supply no further explanation or answer. In seven minutes S32 retains A and B, eliminates C because A is both cheaper and earlier, and explains why neither A nor B dominates the other.
 
 The assessor then changes C's price to 100, keeping its five-day delivery. With the sheet still available and no feedback on the first answer, S32 now retains all three and explains each price–delivery trade-off. Repeating the previous elimination would fail this task; comparing isolated numbers without the two-measure rule would also be insufficient.
 
+**Which part of the rule made a difference?** In both tasks all prices differ and all delivery times differ. “Remove exactly those offers that another offer beats on **both** measures” would also account for the reported comparisons here. The handout also covers ties. If that matters, leave A and B unchanged and price C at 120 for delivery in five days. A now matches the price and arrives sooner. The handout excludes C. The stricter rule keeps it. This is a proposed task. We have no response from S32 on it. The new question leaves the earlier credit intact.
+
+If the learner is to develop tests, ask what the two attempts leave open before suggesting a tie. Choosing a revealing change and explaining its effect are separate achievements ([Library.Reference §9.3.2.2](../../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning)).
+
 The same observations support different conclusions for three questions.
 
 | Question | Supported answer |
 | --- | --- |
-| What was performed after reading? | S32 applied the supplied Method and adapted its result in these two tasks with the handout available. The observation does not cover finding the source independently or later use without it. |
+| What was performed after reading? | S32 made and justified the required comparisons and changed the answer on fresh data with the handout available. These performances leave open treatment of ties, finding the source independently and later use without it. |
 | Did S32's capability change? | A relevant comparison is missing. The first observed successful application cannot establish what S32 could do before source access or what will remain available later. |
 | Did the earlier preparation help S32 learn? | This case does not isolate that contribution. Such a comparison would need relevant differences in preparation, the same learning opportunity and help conditions, and separate application tasks using new data. It remains open. |
 

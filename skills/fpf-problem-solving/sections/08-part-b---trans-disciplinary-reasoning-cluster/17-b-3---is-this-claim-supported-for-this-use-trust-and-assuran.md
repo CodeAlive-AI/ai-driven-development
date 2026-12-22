@@ -183,7 +183,7 @@ When Method composition, fallback, selection or family organization matters to t
 
 **Which descendants does a failure rule out?** Find a requirement each must meet and an input on which the parent violates it. Check the actual input and conditions, the observed answer and the source of the required answer. Who chose the test, who produced each answer, who compared them and who used the finding? For instance, a service that copies the running program’s answer into the test can make the comparison pass even at a wrong boundary. A reviewer with that input, the raw answer and the requirement can still detect the error. A list of discrepancies can hide it.
 
-For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, start with a set of parts whose retention from one parent proves failure. Can you change one of those parts without reintroducing an established failure? Add further grounds as you encounter them. With pairwise restrictions, C.40 §4.11.2 shows how to escape all these proofs with the available edits or establish that we cannot. The child still needs grounds for acceptance.
+For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, which combinations of retained parts establish a failure? Find an allowed combination that avoids them all. Can permitted edits reach it under the rules for intermediate results? Several parts may need changing together. Include any further grounds as they emerge. For failures inherited from either parent, C.40 §4.11.2 tests escape under its pair restrictions and edit limits, allowing failed intermediates. The child still needs grounds for acceptance.
 
 Use A.22 only when a separately selected organization changes the assurance question; then recover its selection basis and all four identity discriminators. MethodRelationStructure is a local designator for that selected structure, not a universal kind or a required record for every composition claim.
 
@@ -219,7 +219,7 @@ A replayable result adds only the Work and performance facts needed by the recei
 
 Target claim: “The protection function succeeds on a demand.” Assurance use: a bounded reliability argument for a named design decision.
 
-The domain model says that both independently tested conditions must succeed: sensor detection and actuator response. Each has estimated probability `0.9` under the same stated demand class and qualification window. Under the declared independence assumption, the joint probability is:
+The domain model requires both sensor detection and actuator response. Separate tests alone cannot establish independence on a shared demand. Each has estimated probability `0.9` under the same stated demand class and qualification window. Under the declared independence assumption, the joint probability is:
 
 ```text
 0.9 × 0.9 = 0.81

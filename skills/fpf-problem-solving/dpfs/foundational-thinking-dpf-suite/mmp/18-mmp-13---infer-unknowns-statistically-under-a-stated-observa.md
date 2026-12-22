@@ -125,7 +125,7 @@ A frequentist prediction interval also needs the joint law of the original and f
 
 For a posterior of a real parameter vector theta with covariance V, the linear target q=a\^T\*theta has posterior variance a\^T\*V\*a. A frequentist covariance calculation instead uses the sampling covariance of the joint estimator, retaining its repeated-use interpretation. For a nonlinear target, propagate the joint posterior or derive uncertainty from the estimator's sampling law; an approximation needs its own conditions. A confidence set for theta can be mapped through g to obtain a confidence set for q; projecting a large joint set can be conservative. A marginal interval for each coordinate does not automatically give simultaneous coverage for a function of them.
 
-Then obtain the numerical answer with the needed accuracy. CMP.8 supplies controlled approximate computation; CMP.9 supplies a sampler or randomized computational estimator. The posterior distribution, a confidence procedure and the algorithm approximating their consequences are different results. More posterior draws can reduce Monte Carlo error in a computed mean while leaving the posterior uncertainty about q unchanged.
+Then obtain the numerical answer with the needed accuracy. To preserve a one-sided coverage guarantee, use the exact endpoint or round outward. CMP.8 supplies controlled approximate computation; CMP.9 supplies a sampler or randomized computational estimator. The posterior distribution, a confidence procedure and the algorithm approximating their consequences are different results. More posterior draws can reduce Monte Carlo error in a computed mean while leaving the posterior uncertainty about q unchanged.
 
 #### MMP.13:4.6 - Test the claimed consequence and revise the assumption that matters
 
@@ -165,19 +165,19 @@ For a one-sided 95% binomial upper confidence procedure, invert the lower-tail p
 
 and set U(4)=1. Binomial test inversion gives coverage at least 95%, allowing conservatism from discreteness. At k=0,
 
-`(1-U)^4=0.05; U=1-0.05^(1/4)=0.5271.`
+`(1-U)^4=0.05, U=1-0.05^(1/4) < 0.5272.`
 
 Since q increases with p, its upper confidence limit is
 
-`1-(1-U)^2=1-sqrt(0.05)=0.7764.`
+`1-(1-U)^2=1-sqrt(0.05) < 0.7764.`
 
-This is the result of a covering procedure, not a statement that q has a 95% probability of being below 0.7764 after these records.
+Both decimal bounds round upward. The 95% concerns coverage under repeated sampling. A posterior probability needs a prior.
 
 **Bayesian construction.** Choose a uniform prior for p on [0,1]. Multiplying and normalizing gives posterior density
 
 `pi(p|K=0)=5*(1-p)^4; 0<=p<=1.`
 
-Thus E[p|K=0]=1/6, and the posterior 95% upper quantile of p is `1-0.05^(1/5)=0.4507`. Transforming that quantile gives a posterior 95% upper quantile of q of `1-0.05^(2/5)=0.6983`. Its smaller value does not make it a uniformly better confidence limit; it expresses a different conditional claim with a prior.
+Thus E[p|K=0]=1/6, and the posterior 95% upper quantile of p is `1-0.05^(1/5) ≈ 0.4507`. Transforming that quantile gives a posterior 95% upper quantile of q of `1-0.05^(2/5) ≈ 0.6983`. Its smaller value does not make it a uniformly better confidence limit; it expresses a different conditional claim with a prior.
 
 To obtain the probability of a failure in the next pair, average q itself:
 
@@ -185,7 +185,7 @@ To obtain the probability of a failure in the next pair, average q itself:
 
 Using the posterior mean of p first would give `1-(5/6)^2=11/36`, a different value. The posterior predictive probability is 2/7; the event of a failure in that pair remains a binary future outcome.
 
-**Changed assumption.** Hold the four records fixed but replace the uniform prior with density `9*(1-p)^8`, favoring lower failure probabilities. The posterior becomes `13*(1-p)^12`. The posterior probability of p<0.2 changes from `1-0.8^5=0.67232` to `1-0.8^13=0.94502`; the predictive probability for a failure in the next pair becomes 2/15.
+**Changed assumption.** Hold the four records fixed but replace the uniform prior with density `9*(1-p)^8`, favoring lower failure probabilities. The posterior becomes `13*(1-p)^12`. The posterior probability of p<0.2 changes from `1-0.8^5=0.67232` to `1-0.8^13 ≈ 0.94502`; the predictive probability for a failure in the next pair becomes 2/15.
 
 These changes come entirely from the prior. The same four observations support both conditional calculations. The relevance of the new prior needs its own grounds. If its relevance is unresolved, return the conditional results and their difference. The frequentist bound remains available without that prior under the original fixed-sample observation model.
 

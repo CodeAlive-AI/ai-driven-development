@@ -14,7 +14,7 @@ Use this pattern to declare a reusable kind criterion, judge one entity or value
 
 **Primary EntityOfConcern.** One classification use: candidate, kind, `KindSignature` edition, context slice, pre-judgment admissibility, and—only when admissible—the judgment value.
 
-**First useful move.** In the plant report of C.3 §0, the circuit connections and flow reading establish that Pump #14 circulated coolant during the reporting interval. Check that the pump and slice are admissible too. Add a reusable signature for repeated use or an extension for a query that needs one.
+**First useful move.** In C.3 §0 only the running pump could have supplied the verified flow. Is that pump an admissible candidate in this interval? Use §6 to establish a judgement. For a reusable criterion or a judgement someone must retrace, recover the declaration (§5). A query can also require the extension (§7).
 
 **Other questions.** Establish the candidate and criterion-bearing condition under their direct patterns. See §18 for collection membership, distinct-kind correspondence, mathematical transfer and public admission.
 
@@ -32,7 +32,7 @@ Does `MemberOf(e,k,slice)` assert membership in a collection (A.14), record a cl
 
 | Force | Tension |
 | --- | --- |
-| Readable use vs reusable declaration | One case should stay ordinary, while repeated classification needs a stable criterion and assumptions. |
+| Readable use vs reusable declaration | One classification can be stated in ordinary terms. Repeated use or reliance may require a stable criterion and recoverable assumptions. |
 | Admissibility vs uncertainty | A candidate or slice outside the declaration receives no judgment. An admissible candidate receives `unknown` when the available facts leave its membership undecided. |
 | Criterion condition vs evidentiary use | The direct condition named by the criterion can be physical, relational, epistemic, institutional, or publication-dependent; use as evidence alone creates none of them. |
 | False vs unknown | Known criterion failure differs from unavailable support or dependency. |
@@ -49,13 +49,13 @@ Does `MemberOf(e,k,slice)` assert membership in a collection (A.14), record a cl
 | Judgment | Evaluation of one admissible candidate under one edition and slice | §6, separate from a relation occurrence and guard result |
 | `KindExtension(k, slice)` | Optional set of confirmed members | §7, with C.29 for a separate transfer problem |
 
-First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`.
+First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`. If admissibility cannot yet be established or ruled out, leave this examination open. Neither a classification judgement nor exclusion follows.
 
 Claim scopes belong to declaration and assertion epistemes. The slice is an evaluation input.
 
 ### C.3.2:5 - KindSignature Declaration
 
-Author a reusable `KindSignature` only when a named receiving use needs the criterion and assumptions to persist across more than one classification. Its claim content declares:
+Author a reusable `KindSignature` when needed for reuse or reliance and no suitable declaration is available. Its claim content declares:
 
 - the exact kind that is its `EntityOfConcern`;
 - the candidate `ValueKind` or exact value interpretation admitted as input;
@@ -84,7 +84,7 @@ These symbols denote results. Unchanged governed conditions, available support a
 
 1. **Recover the candidate first.** An entity is already individuated under its direct pattern. A non-entity value keeps the identity, unit, scale, and interpretation supplied by its governor.
 2. **Pin the inputs.** Name candidate, kind, exact signature edition, and exact slice; avoid implicit `latest` or `current`.
-3. **Check admissibility.** If the candidate does not satisfy the declared candidate `ValueKind` or interpretation, or the slice is outside declared applicability, return `not-applicable` and stop. Do not form `J`.
+3. **Check admissibility.** If the candidate does not satisfy the declared candidate `ValueKind` or interpretation, or the slice is outside declared applicability, return `not-applicable` and stop. Do not form `J`. When even applicability remains uncertain, recover the missing condition before assigning either value of `A`.
 4. **Evaluate the governed condition.** For an admissible candidate, a satisfied criterion gives `true`; a known failed criterion gives `false`.
 5. **Keep non-settlement visible.** Use the evaluation rule for the criterion. If it requires two conditions and one is known to fail, the conjunction is `false` even when the other is unmeasured. Return `unknown` when the available facts leave the criterion unsettled.
 6. **Distinguish condition from evidence.** Does the signature require the measurement, source episteme, certification, registration, publication occurrence, status or record itself? If so establish it directly. Its evidentiary use alone creates neither the condition supported nor membership.
@@ -137,7 +137,7 @@ Keep these changes distinct:
 | criterion, candidate domain, applicability, `EntityOfConcern`, or scheme changes | another declaration episteme; `KindSignature` qualification and any edition relation are checked separately as in section 5; C.3.1 decides kind continuity | another kind merely by edition |
 | candidate fails ValueKind or slice applicability | `not-applicable`; no judgment | `unknown` or `false` |
 | candidate state changes | reevaluate in the relevant slice when admissible | a new signature or kind |
-| support or a dependency becomes unavailable | retain an independently settled judgement or return `unknown` if the criterion is unsettled | `not-applicable` or automatic non-membership |
+| support or a dependency becomes unavailable | recheck admissibility if affected (§6). For an admissible request retain any independently settled judgement or return `unknown` if the criterion remains open | automatic non-membership or an automatic judgement before admissibility is established |
 | publication form changes | another form or carrier may express the same episteme | another signature, kind, or classification |
 
 ### C.3.2:9 - Required Worked Cases
@@ -194,7 +194,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 1. Start with one readable classification sentence and its practical use.
 2. Recover the candidate and the governed criterion conditions before discussing support.
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
-4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration.
+4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration. Resolve uncertainty about applicability before judging.
 5. For an admissible request, return `true`, `false`, or `unknown` without folding in the guard decision.
 6. Create an extension only for a named set-consuming use. Does it cover what the recipient must find (§7)?
 7. If a separate assertion is required, give its C.2.1 episteme the EntityOfConcern, content, scope, support use, and edition.
@@ -205,7 +205,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 | --- | --- |
 | `CC-C32-1` | Kind, `KindSignature`, pre-judgment admissibility, admissible three-valued judgment, and optional extension remain separately recoverable. |
 | `CC-C32-2` | The signature's EntityOfConcern is the kind, and its content names candidate ValueKind/domain, criterion, applicability, scheme, assumptions, dependencies, formality, and any extent rule. |
-| `CC-C32-3` | Candidate mismatch or slice outside applicability yields `not-applicable` and no judgment; only admissible requests return `true`, `false`, or `unknown`. |
+| `CC-C32-3` | Candidate mismatch or slice outside applicability yields `not-applicable` and no judgment; unsettled applicability leaves the check open. Only admissible requests return `true`, `false`, or `unknown`. |
 | `CC-C32-4` | The directly governed condition named by the criterion decides satisfaction. Evidentiary use alone does not constitute an independently governed condition; an episteme, relation, status, or publication occurrence may be the condition when its direct pattern says so. |
 | `CC-C32-5` | An admissible evaluation yields `unknown` when missing support or an unavailable dependency leaves the criterion unsettled. Preserve a conclusion established by the remaining facts. |
 | `CC-C32-6` | No world-side collection-belonging claim, `U.EntitySet`, collection holon, or direct classification occurrence is inferred from judgment or extension. |

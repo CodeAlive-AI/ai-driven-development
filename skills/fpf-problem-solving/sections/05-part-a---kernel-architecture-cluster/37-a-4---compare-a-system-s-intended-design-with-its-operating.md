@@ -31,7 +31,7 @@ The first useful result is a fit, a discrepancy or the missing/incomparable basi
 ### A.4:4 - Solution - One Bounded Comparison
 
 1. **Select the subject, account and use.** Identify the System, the design account edition and the decision this comparison must inform. Keep the System's identity under its own rule and the account's identity under C.2.1. Choose the relevant account claim rather than treating the entire design as one test.
-2. **Recover the operative criterion.** State the target or expected behavior, relevant conditions, any units and tolerances required by the comparison, and the rule for comparing the account claim with actual facts. Identify what force the account claim has:
+2. **Recover the operative criterion.** State the target or expected behavior, relevant conditions, any units and tolerances required by the comparison, and the rule for comparing the account claim with actual facts. Where you must choose an acceptance rule, check how well it limits false acceptance and what false rejections it would cost (§9). Establish the force of the account claim.
 
    | Account claim | What the comparison can establish |
    |---|---|
@@ -101,7 +101,7 @@ Selecting D2 changes the comparison basis; it does not physically change Pump37.
 
 | Working situation | Correct exit |
 |---|---|
-| A pump circulates coolant while its CAD account is edited. | Compare the observed circulation of the continuing pump with the selected design claim. The CAD edit changes the account. If the question attributes the circulation to dated Work, establish that occurrence and its performer. |
+| A pump circulates coolant while its CAD account is edited. | Compare the observed circulation of the continuing pump with the selected design claim. Check whether the edit changes that claim, its expression or both. If the question attributes the circulation to dated Work, establish that occurrence, its performer and its relation to the circulation. |
 | An author cites an unchanged theorem. | Use the direct episteme-use rule for the citation; the cited theorem remains unchanged. |
 | An unused pump weathers. | A.3.4 can qualify the actual material change without invented Work. If later design conformance matters, compare the resulting condition with the selected criterion. |
 | A sensor measurement produces a new observation record. | Use the observation as warranted input to the comparison. Measurement and result do not by themselves establish target change. |
@@ -131,7 +131,7 @@ Now suppose the pump can also deliver 100 L/min and all nine pairs are possible.
 
 ### A.4:7 - Consequences
 
-The practitioner can distinguish a changed System, changed knowledge of its operation and a changed design criterion. A discrepancy becomes actionable because it names the unmet condition or missing comparison basis. Reusing adequate facts and stopping at a sufficient answer keeps a simple comparison small.
+The practitioner can distinguish a changed System, changed knowledge of its operation and a changed design criterion. A discrepancy becomes actionable because it names an unmet condition. A missing comparison basis instead identifies what to recover. Reusing adequate facts and stopping at a sufficient answer keeps a simple comparison small.
 
 The comparison costs the recovery of its account, criterion and relevant actual facts. It cannot supply missing domain law, resolve every uncertainty or decide who may alter a target. When repeated adaptation is warranted, B.4 consumes the result with the independently selected response and continuity rules.
 
@@ -151,7 +151,7 @@ First identify what the comparison is meant to establish, then apply an explicit
 
 For a quantitative requirement near a measurement limit, the competing answers are simple acceptance and guarded acceptance. [JCGM 106:2012, §§8.2–8.3](https://www.bipm.org/en/doi/10.59161/jcgm106-2012) supplies both: simple acceptance compares the measured value directly with the tolerance; guarded acceptance narrows the acceptance region to reduce false acceptance. The former is a suitable choice when the parties accept its risk and the measurement uncertainty is adequate for their purpose. The latter can cost more false rejections. Neither changes the specified tolerance itself.
 
-Apply that comparison in §4 steps 2–4: retain the applicable rule and its uncertainty basis instead of silently treating every point estimate as decisive. Where the receiving use requires protection against false acceptance, guarded acceptance is the better answer at comparable effort when the uncertainty estimate is already available. Where that extra protection is unnecessary, reuse a sufficient simple comparison. Avoid automatically tightening the rule or weakening the requirement merely because the result is inconvenient.
+Apply §4 steps 2–4. Follow the governing decision rule and recover its uncertainty basis. If the parties can choose, compare the protection each rule affords with the required protection and cost of false rejections. The availability of an uncertainty estimate alone does not settle the choice.
 
 The exact-value pump comparison in §5.1 needs no extra uncertainty calculation. In a separate constructed variant, the available estimate is `105 L/min`, its justified coverage interval is `97–113 L/min`, and the minimum requirement remains `100 L/min`. Simple acceptance accepts the point value. A selected rule requiring the entire interval to satisfy the minimum withholds acceptance because `97 < 100`. Both use the same observation; the second result does not establish that the pump delivers less than 100. This is why step 4 distinguishes an evidential limit from an established discrepancy, and step 5 leaves any response to its own authority.
 

@@ -113,7 +113,7 @@ Suppose this tempo is new for the learner in this phrase. In the first attempt a
 
 A learner has performed a sound lasting two beats followed by two silent beats from a duration-bearing prompt. A proposed “test without the score” supplies only attack syllables at the beginning of each four-beat cycle.
 
-For a memory question, specify the earlier duration the learner must retrieve and examine performance without the duration-bearing prompt. For an interpretation question, check what the new string determines. An immediate release and a two-beat sustain fit the same attacks.
+For a memory question, identify the earlier phrase without telling the learner when to release. Compare the performance with that earlier ending. For an interpretation question, check what the new string determines. An immediate release and a two-beat sustain fit the same attacks.
 
 For the interpretation task, the teacher supplies a familiar duration convention and lets the learner read the phrase before demonstrating it. Suppose two previously unshown phrases have the same attacks and indicate different releases. The learner identifies which sign sets the release in each and plays both accordingly. This supports reading and performing those durations with the convention available. A suitable earlier reading could supply the same evidence. Alternatively, a timed demonstration can give the moment of release directly. Playing the demonstrated phrase establishes reproduction with that information available. The onset-only prompt and either later success leave recall and forgetting open. Cha's critique supplies the distinction between the onset and the missing duration.
 

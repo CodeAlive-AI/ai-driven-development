@@ -57,7 +57,7 @@ If the customer does not want this form of collaboration, offer a suitable narro
 
 #### MKT.6:4.4 - Join access, capability, actual work and help
 
-Construct the route from the acquired contribution to the receiving result. Work through a representative use: what must be available, what the customer does, what the supplier does, what a partner provides, and where a decision or exception can stop progress. Give each consequential gap a concrete request and an appropriate receiving practice.
+Construct the route from the acquired contribution to the receiving result. Establish fit across the promised range. Use representative work to expose gaps. Check what must be available, what the customer does, what the supplier does, what a partner provides, and where a decision or exception can stop progress. Give each consequential gap a concrete request and an appropriate receiving practice.
 
 | Gap | Needed contribution |
 | --- | --- |
@@ -96,7 +96,7 @@ The participants compare three directions: retain the current tool and improve t
 
 They agree on a limited result for the next cycle: the operator prepares that report from approved inputs without re-entering the same mapped fields. The purchaser's spending limit remains a constraint. The director accepts that the trial does not yet promise dependable reporting for every subsequent meeting. The operator supplies one approved sample and participates in the mapping session; the provider supplies the supported mapping and assistance. Data validity and the authority to use the sample remain separate necessary conditions.
 
-Before the trial, the operator can explain which inputs are permitted and what the session should produce. During use, the team observes the mapping, the operator's report preparation and the remaining manual work. Successful login is not their result. If the operator must select the current input, support that choice and establish what the operator can distinguish. If an authorized provider supplies the single approved input, the operator may prepare the report independently from it. That report establishes preparation under those conditions.
+Before the trial, the operator can explain which inputs are permitted and what the session should produce. During use, the team observes the mapping, the operator's report preparation and the remaining manual work. Successful login is not their result. If the operator must select the current input, support that choice and establish what the operator can distinguish. If an authorized provider supplies the single approved input, the operator may prepare the report independently from it. The observed preparation supports that claim under those conditions.
 
 Suppose the customer later changes the required report and no longer needs the original mapping. The team first establishes the new receiving result and whether the existing contribution can support it. More reminders to use the old mapping would not restore usefulness. If the changed request requires unavailable integration, the provider can offer another bounded contribution or help end the trial with its completed work and limits clear.
 
@@ -104,7 +104,7 @@ Suppose the customer later changes the required report and no longer needs the o
 
 A person approaches a course provider with “I want a different profession.” The provider helps distinguish possible receiving results: explore the work before committing, acquire a particular capability, or obtain help with a job search. Instruction, the learner's own practice, employment opportunities and recruitment are different contributions. Their comparison may lead to a small exploratory activity before an expensive programme.
 
-If they agree on developing a capability, HCD supplies the learning method and evidence of performance. The provider arranges access, practice and suitable help; the learner supplies the agreed effort. Completion of the course does not establish employment or the whole life change. If the person seeks only a known lesson, the provider can supply it without requiring disclosure or reconstruction of broader personal goals.
+If they agree on developing a capability, the provider uses HCD to arrange access, practice and suitable help and to assess the learner’s performance. The learner supplies the agreed effort. Completion of the course does not establish employment or the whole life change. If the person seeks only a known lesson, the provider can supply it without requiring disclosure or reconstruction of broader personal goals.
 
 ### MKT.6:6 - Bias-Annotation
 

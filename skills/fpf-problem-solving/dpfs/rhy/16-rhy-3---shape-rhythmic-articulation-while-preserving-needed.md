@@ -46,7 +46,7 @@ Keep the shape of the articulation, including preparation, its most salient chan
 
 Choose a manageable passage containing both contributions. Examine a suitable existing performance or, if a trial is needed, add the articulation to the continuing activity. Check whether the required property persists, whether the articulation can be distinguished, and what the combination permits.
 
-If continuity fails, locate the interruption. Contact may have been lost, the sustaining action transferred to another performer, or the accent may use the movement needed to continue. When a correction is called for, change the smallest aspect that could restore the combination. If the articulation disappears, the correction may vary its contrast or means while preserving the carrier.
+Where continuity fails, locate the interruption. Did the gesture take away a movement needed to sustain the sound, brush or weight transfer? Has another performer taken over? If the two actions compete, try reducing the articulation. If it loses its character before continuity returns, change how it is produced or who supplies it. In a dance, a partner might supply the accent while the dancer completes the transfer.
 
 When the combined attempt leaves the failure hard to interpret and the distinction matters, use the simpler version for comparison. An existing contrast can supply the result.
 

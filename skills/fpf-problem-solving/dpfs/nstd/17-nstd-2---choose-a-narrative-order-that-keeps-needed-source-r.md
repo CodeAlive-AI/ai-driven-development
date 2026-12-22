@@ -31,7 +31,7 @@ To present a tree, graph, mechanism, set of alternatives or architecture view in
 
 ### NSTD.2:4 - Solution
 
-Choose an order for the reader’s task or examine the existing one. At a consequential point, identify what the text has stated, which clues it has supplied and what can be inferred with the reader’s relevant prior knowledge. Compare the sequence with the source. If it obscures a needed relation, a short revision or usable source return may suffice. Use the note below when another worker or a later comparison needs the choices.
+Choose an order for the reader’s task or examine the existing one. At a consequential point, identify what the text has stated, which clues it has supplied and what can be inferred with the reader’s relevant prior knowledge. Supply needed grounds by the point of use. If independent discovery matters, when could a clue give away the choice? Compare the sequence with the source. If it obscures a needed relation, a short revision or usable source return may suffice. Use the note below when another worker or a later comparison needs the choices.
 
 ```text
 NarrativeOrderingRule@Context:
@@ -48,7 +48,7 @@ NarrativeOrderingRule@Context:
   additionalClaimReferences?:
 ```
 
-A sequence can follow chronology, causal or logical dependency, discovery, teaching prerequisites, tension, viewpoint or the grounds for a decision. Choose the relation the account needs to foreground. Explain a departure when an otherwise plausible reading would confuse that order with another.
+A sequence can follow chronology, causal or logical dependency, discovery, teaching prerequisites, tension, viewpoint or the grounds for a decision. Choose the relation the account needs to foreground. If learners should try a choice unaided and practitioners need an immediate answer, separate the task from the explanation (NSTD.3). To compare orders alone keep the content fixed (§5). Explain a departure when an otherwise plausible reading would confuse that order with another.
 
 If the choice is unclear, compare the passage using the questions below.
 
@@ -211,7 +211,7 @@ A chronological, dramatic or slide order that feels natural to its author can hi
 | Check | Passing condition |
 | --- | --- |
 | `CC-NSTD2-1` | The chosen sequence serves the reader's task; an explanation of its rule is available where the choice matters. |
-| `CC-NSTD2-2` | The relations needed for the reader’s task are recoverable by the time they must be used. A later disclosure can complete a retrospective interpretation. |
+| `CC-NSTD2-2` | The relations needed for the reader’s task are recoverable by the time they must be used. For a promised independent attempt, the order also leaves the choice open. A later disclosure can complete a retrospective interpretation. |
 | `CC-NSTD2-3` | Narrative order is not treated as physical time, proof order, work order, or decision authority without source support. |
 | `CC-NSTD2-4` | If reliance calls for a return to the source, the reader can recognize the occasion and reach the pertinent material in time. |
 | `CC-NSTD2-5` | Use `C.34` for architecture-specific preservation claims and `A.6.3.CSC` for a claimed coarsening. Use `C.2.8` through `NSTD.6` for reader-relative structural amount, and `C.33` for architecture-description adequacy. Ordinary source comparison needs no such additional claim. |

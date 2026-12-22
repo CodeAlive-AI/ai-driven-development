@@ -69,7 +69,7 @@ Obtain the observable's distribution by combining the admissible alternatives wi
 
 The symbol 1 is one when its bracketed condition holds and zero otherwise. Use a weighted sum for a discrete state set. A non-ideal recording procedure adds its conditional response through MMP.7.
 
-For a quantum state rho and an ideal measurement of observable A, outcome probabilities follow from the corresponding measurement projectors. When the second moment is finite, the mean is `Tr(rho A)` and the variance is `Tr(rho A²) - Tr(rho A)²`. Here Tr denotes the trace, and A represents the physical observable under the selected measurement. When the required moments are not finite, use the outcome distribution or a relevant bounded event instead of these finite-moment summaries. Other measurement arrangements require their own operators and response.
+For a quantum state rho and an ideal measurement of observable A, outcome probabilities follow from the corresponding measurement projectors. When the second moment is finite, the mean is `Tr(rho A)` and the variance is `Tr(rho A²) - Tr(rho A)²`. Tr denotes the trace. For unbounded A understand these moments as integrals against the outcome law given by its spectral measure. When the required moments are not finite, use the outcome distribution or a relevant bounded event instead of these finite-moment summaries. Other measurement arrangements require their own operators and response.
 
 Retain correlations while forming collective quantities. For a finite collection of jointly defined classical outcomes X_i with finite second moments,
 
@@ -89,7 +89,7 @@ Compare the predicted spread with the tolerance or decision in the work. For any
 
 This can settle a sufficient bound without reconstructing the whole distribution. If the bound is too loose to decide, a sharper calculation may help. Compare what it could settle with the work it would take.
 
-For an average over N constituents, the variance is bounded by a constant times 1/N when the sum of relevant covariances is bounded above by a constant times N. A common fluctuating influence can instead make the total variance grow as N². Inspect the physical dependence that determines this scaling. Increasing the number of constituents then has different effects on reliability.
+For an average over N constituents, the variance is bounded by a constant times 1/N when the sum over all ordered pairs including the diagonal terms `Cov(X_i,X_i)=Var(X_i)` is bounded above by a constant times N. A common fluctuating influence can instead make the total variance grow as N². Inspect the physical dependence that determines this scaling. Increasing the number of constituents then has different effects on reliability.
 
 Keep a probability claim relative to its measure. A set containing most of the probability need not contain most of the unweighted alternatives. Conversely, a large count of states says little about the prepared distribution until its weights are supplied.
 
@@ -105,7 +105,7 @@ For a stationary scalar process A(t) with covariance C(tau)=Cov(A(t),A(t+tau)), 
 
 `Var(A_bar_T) = (2/T²) integral from 0 to T of (T-tau) C(tau) d tau`.
 
-This relation assumes finite second moments and a well-defined time integral. Use it, or a suitable finite-sample counterpart, when the accuracy of time averaging matters. Long correlations reduce the gain from repeated measurements; drawing more points from the same slow fluctuation does not make them independent.
+This relation assumes finite second moments and a well-defined time integral. Use it, or a suitable finite-sample counterpart, when the accuracy of time averaging matters. Use the signs and weights in the integral. Persistent positive correlation can limit the gain. Oscillating contributions may cancel.
 
 If an eliminated variable leaves memory in the retained evolution, keep that memory or restore a sufficient state through PHY.5 and MMP.9. Decide which description serves the time-dependent question. A stationary histogram alone does not establish the transition law, response time or heat dissipation.
 
@@ -185,7 +185,7 @@ The current retains the directional persistence. Eliminating it gives
 
 For times long compared with `1/(2 alpha)` and spatial variation slow enough for the current to relax, use `j approximately -D partial_x n`, with `D=v²/(2 alpha)`. The resulting diffusion equation is an approximation with physical grounds, not a consequence of fitting a bell-shaped histogram.
 
-The mean position stays zero. For the stated initial preparation, the mean-square displacement is
+The mean position stays zero. For the stated initial preparation, use the moment equation in PHY.2 §5.2 with `u = v` and `lambda = alpha`. It gives
 
 `E[x(t)²] = (v²/alpha) [t - (1-exp(-2 alpha t))/(2 alpha)]`.
 
@@ -193,7 +193,7 @@ With v=2 cm/s and alpha=1/s, it is about 0.03746 cm² at t=0.1 s. A diffusion ca
 
 Changing the requested time therefore changes the needed description. Retain the density-current equations for the early response; use the diffusion reduction when its error meets the tolerance for the requested observable. Boundary arrival probabilities would need their own comparison, since this mean-square agreement does not validate every feature of the distribution.
 
-A simulation that flips velocity with the specified rate implements physical time. A different Markov chain designed to sample a position distribution has no such interpretation merely because its histogram agrees.
+To simulate a path, move at the stated speed between successive Poisson reversals. A mean reversal rate alone does not fix that law. For position at a single time one may sample the distribution at that time without recovering a trajectory.
 
 ### PHY.8:6 - Bias-Annotation
 

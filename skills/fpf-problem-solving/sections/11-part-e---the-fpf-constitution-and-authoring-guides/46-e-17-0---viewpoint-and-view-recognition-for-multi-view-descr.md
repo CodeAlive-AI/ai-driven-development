@@ -11,7 +11,7 @@
 
 **First action.** For selection, identify what the reader must be able to distinguish for the question, explanation or decision at hand, then use §4.8 to choose the distinctions the description must preserve. Use §4.6 if a needed convention must be authored or revised. For recognition, recover candidate E through C.2.1, resolve the existing `U.ViewpointRef` to P, and read the rules fixed by P. The first result of that test is the conformance judgment below.
 
-**Result for the commission.** For selection, identify the existing viewpoint whose distinctions serve the describing use. If the question can be answered directly from an adequate description, that answer may suffice. For construction, supply the viewpoint and its reference with a fixed test a later author can apply to a description. For recognition, state the judgment: either `episteme E conforms to viewpoint edition P`, in which case the same E is a `U.View`, or `E does not conform to P`, naming the failed fixed rule without inventing a negative relation occurrence. Keep the identities of E and P recoverable. If missing identity or interpretation prevents the fixed predicate from being evaluated, report the unresolved condition rather than manufacturing a negative result.
+**Result for the commission.** Select an existing viewpoint whose distinctions serve the use. An answer from an adequate description may suffice. When constructing a viewpoint, give its reference and fix the test a later author can apply. For recognition, identify episteme E and viewpoint edition P. If all P’s required conditions hold, E conforms to P and that same E is a `U.View`. Name any failed requirement that rules out this P. Preserve established conformance to other viewpoints. If the pair is unclear or the available interpretation settles neither result, report what remains unresolved.
 
 **Ordinary stop.** If the next work needs only view recognition, stop after that judgment. Add an occurrence designator, explicit result ValueKind, evaluation package, source-viewing relation, correspondence model, collection or structure, publication occurrence, form, or carrier only when a named receiving use depends on it.
 
@@ -40,7 +40,7 @@ Those uses involve different objects and relations:
 8. exact correspondence relations and epistemes that assert or describe them;
 9. publication occurrences, forms, carriers, and representations.
 
-Use the list to choose the distinctions your task needs. Ordinary positive recognition needs items 1 through 5; a negative test stops without an obtaining conformance occurrence or `U.View` membership. Construction, selection, correspondence, and publication stay outside unless the receiving use calls for them.
+Use the list to choose the distinctions your task needs. Ordinary positive recognition needs items 1 through 5; failure under this P settles nothing about another P. Construction, selection, correspondence, and publication stay outside unless the receiving use calls for them.
 
 ### E.17.0:2 - Problem
 
@@ -87,7 +87,7 @@ Recover a diagram element or graph node under the chosen representation and its 
 
 P has one C.2.1 EntityOfConcern. In the ordinary self-contained branch it is the exact independently admitted durable or local target kind whose membership criterion P uses. For a local kind, recover which candidates it can classify, what intended members must satisfy, what separates relevant non-members, and when a changed declaration still describes the same kind. A practice or source boundary helps find and compare that membership rule; it does not decide kind identity.
 
-Only when separately versioned convention components and their organization change a named reuse, comparison, or maintenance action is P instead about the selected `S_viewpoint : U.Structure`. Neither branch introduces a new public kind or organization record.
+In a new viewpoint use the selected `S_viewpoint : U.Structure` as subject only under §4.6.2. Neither branch introduces a new public kind or organization record.
 
 **Existing-P route.** Resolve one current `U.ViewpointRef` to P and inspect P's fixed target criterion, admitted kinds, concern coverage, semantic-form, completeness, consistency, and omission rules. Do not reconstruct P's constituent collection or authoring history merely to use the already admitted edition.
 
@@ -96,7 +96,7 @@ Only when separately versioned convention components and their organization chan
 1. Identify the candidate episteme E under C.2.1.
 2. Resolve the existing viewpoint edition P and its fixed rules.
 3. Apply the five-condition test in §4.4 to fixed `<E,P>`.
-4. State exactly one readable result: positive, negative with the failed fixed rule, or unresolved with the missing identity or interpretation.
+4. If either identity is missing, say which. For an identified pair, report conformance, the failed rule or what still prevents a verdict.
 5. Stop unless a named receiving use triggers exact occurrence designation, warrant, new-viewpoint authoring, evaluation, selection, construction history, multi-view organization, or publication detail.
 
 #### E.17.0:4.4 - Test the direct conformance relation and state the result
@@ -120,11 +120,11 @@ T is recovered from E, not guessed from a use qualifier, topic, P, label, refere
 
 Changing P's target criterion, admitted target kind or cited membership rule, any exact `KindSignature` edition or `U.ContextSlice` named as a separate test input, admitted-kind claims, or conformance rules changes P.
 
-State the result immediately after the five tests:
+First establish the identities of E and P. Report one result:
 
 - **positive:** all five conditions hold, so the pair-determined positive relation occurrence obtains and the same E is a `U.View` relative to P;
-- **negative:** at least one evaluable fixed condition fails; name that condition, do not mint a negative relation occurrence, and do not claim `U.View` membership through P;
-- **unresolved:** missing or ambiguous E identity, P identity, kind criterion, local sense, or interpretation prevents evaluation; name that missing condition and claim neither positive nor negative conformance.
+- **negative:** for that pair one established failure suffices even if another test remains open; name that condition, do not mint a negative relation occurrence, and do not claim `U.View` membership through P;
+- **unresolved:** the pair is unclear, or no failure is established and a required test cannot be settled. Identify the missing identity, kind criterion, local sense, interpretation or evidence.
 
 **Ordinary stopping rule.** Stop with that readable result when the next work needs neither an exact occurrence designator nor warrant. Add an occurrence designator, assertion episteme, evaluation episteme or local result value, evidence path, work record, or decision-use episteme only for the named receiving need. A readable assertion is distinct from occurrence identity.
 
@@ -186,7 +186,7 @@ If E's claim content, EntityOfConcern, or effective scheme changes, C.2.1 identi
 
 #### E.17.0:4.6 - Author or revise a reusable viewpoint only when existing P cannot serve
 
-New-viewpoint authoring has two branches. Use one self-contained viewpoint episteme P by default. Open the convention-structure branch only when separately versioned convention components and their organization change reuse, comparison, maintenance, or another named action independently of P's fixed conformance claims.
+When authoring, use one self-contained viewpoint episteme P by default. Use the test in §4.6.2 for a convention structure. Continue to use an adequate existing P without reissuing it.
 
 **Two viewpoint-authoring tasks.**
 
@@ -243,7 +243,7 @@ For this branch:
 
 In this branch, changed P claim content, S, or effective scheme identifies another P edition. S is not `U.Viewpoint`; P is the claim-bearing individual. No viewpoint record, wrapper, organization object, context entity, bundle position, package ID, publication grouping, or parent `U.Signature` grants membership.
 
-When the action-changing trigger disappears, use or author self-contained P rather than preserving C/Q/S as ceremonial structure.
+Reuse an adequate admitted P even after the need to manage C/Q/S separately ends. If authoring anew, use the self-contained form unless that need arises again.
 
 ##### E.17.0:4.6.3 - Keep explicit evaluation values optional
 
@@ -254,7 +254,7 @@ The fixed `E17ViewpointSemanticsSlice@FPFEdition` selects the exact FPF and E.17
 | `KS.ViewpointConformanceValue.E17`, carrying `KindSignature(ViewpointConformanceValue@E17)` | the two values designated `conforms` and `doesNotConform` | an actual conformance evaluation, on its own or within other Work, supplies this value and a named A.21 gate or C.11 comparison/selection decision consumes it |
 | `KS.ViewpointOrganizationSatisfactionValue.E17`, carrying `KindSignature(ViewpointOrganizationSatisfactionValue@E17)` | the two values designated `satisfiesOrganization` and `doesNotSatisfyOrganization` | an actual candidate-structure evaluation, on its own or within other Work, supplies this value and a named C.11 comparison or selection decision consumes it |
 
-The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. The kinds have no `SubkindOf`, and definedness fails closed. Incomplete evidence or interpretation leaves the optional evaluation unsupported or undefined; it supplies neither a negative result nor a third `unknown` member.
+The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. The kinds have no `SubkindOf`, and definedness fails closed. When the available evidence settles neither result, leave the optional evaluation unsupported or undefined. There is no third `unknown` member.
 
 Omit both local values from P, direct relation obtaining, and—when the structured branch is active—Q_org and structure identity unless the named consumer needs one. Without such a consumer, state the direct conformance judgment or the structured branch's Q_org constraint judgment.
 
@@ -366,7 +366,7 @@ Designation, citation, graph location, co-membership, scheme compatibility, vers
 
 ##### E.17.0:4.7.3 - Keep empirical and formal evaluation local
 
-For an empirical conclusion, establish which observations, test conditions and interpretation support the dependency claim. An applicable earlier result may answer the question. A request for a fresh replay still calls for that performance. When reporting a test as performed, identify its actual Work and enacted Method. A service may perform the whole test, or several Systems may contribute to one test under a joint arrangement. If different tests support the conclusion, identify what each established and why their results together warrant it. The following is the single-performer case:
+For an empirical conclusion, establish which observations, test conditions and interpretation support the dependency claim. An applicable earlier result may answer the question. A request for a fresh replay still calls for that performance. When reporting a test as performed, identify its actual Work and enacted Method. The System providing a service may perform the whole test, or several Systems may contribute to one test under a joint arrangement. If different tests support the conclusion, identify what each established and why their results together warrant it. The following is the single-performer case:
 
 - `H_dependencyEvaluator : U.System` under A.1 as performer;
 - `RA_dependencyEvaluator : DependencyEvaluationWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with `H_dependencyEvaluator` in `HolderSystemSlot`, declaration-local assigned-kind domain `DependencyEvaluatorSystemRoleKindDomain`, and `DependencyEvaluatorSystemRole` as RA's assigned-kind value admitted by that domain; the value, assignment, holder System, and Work remain distinct, and neither the value nor assignment acts;
@@ -479,9 +479,9 @@ In this pattern’s Plain wording, `published view` means an already recognized 
 
 #### E.17.0:5.1 - Directly authored architecture view
 
-Architecture episteme E concerns system T. Maintainability viewpoint episteme P concerns its selected viewpoint-convention structure and states the target-kind, concern, admitted-kind, coverage, and semantic-form rules. E satisfies those fixed rules, so `EpistemeViewpointConformanceRelation(E,P)` obtains and the same E is a `U.View`. No source episteme or A.6.3 viewing is required.
+A maintenance team must find which valve isolates pump P17 on skid S2. A list of valve names leaves the connections open. For skid systems the team adopts viewpoint P, which admits equipment descriptions and requires a keyed table linking every service isolator to the equipment it isolates.
 
-For example, a maintenance team defines P for equipment on skid S2. P requires a keyed table linking every service isolator to the equipment it isolates. The team can use table M as a maintenance view of S2 because M uses the required isolator keys, covers every isolator in the specified scope and links each key to the equipment it isolates. A query that returns every valve name but omits the equipment links cannot answer which valve isolates pump P17. Conformance to P settles what the account shows. To rely on a particular connection on the delivered skid, use evidence for the installed configuration.
+The directly authored equipment description M (episteme E) concerns S2, a skid system. Its table uses the required keys and gives the equipment links for every service isolator in scope. Under these rules `EpistemeViewpointConformanceRelation(E,P)` obtains. M itself is a maintenance `U.View`, without a source episteme or A.6.3 viewing. Look up P17 in the equipment links. Report V4 alone if that complete table lists P17 under V4 and no other service isolator. To rely on the connection on the delivered skid, check evidence for the installed configuration.
 
 #### E.17.0:5.2 - Query output that is not yet a view
 
@@ -515,7 +515,7 @@ In a second case, an engineer writes an episteme M about the admitted restart Me
 |---|---|
 | Directly authored and derived views share one stable membership rule. | A contested view claim requires inspection of one exact viewpoint edition and its fixed rules. |
 | One episteme can serve several viewpoints without duplicated view individuals. | Current-use selection must be kept separate from conformance. |
-| Viewpoint catalogues package references without redefining viewpoint identity. | A self-contained new P must state its complete fixed test; the C/Q/S branch is justified only when separately versioned convention organization changes a named reuse, comparison, or maintenance action. |
+| Viewpoint catalogues package references without redefining viewpoint identity. | A self-contained new P must state its complete fixed test; use §4.6.2 for the C/Q/S decision. |
 | Multi-view structures and correspondences become inspectable. | A package or graph cannot substitute for collection, structure, or direct-relation recovery. |
 | Publication and rendering can evolve independently of view identity. | Publication users must name the exact occurrence, form, and carrier when those distinctions affect work. |
 
@@ -528,7 +528,7 @@ ISO 42010 supplies vocabulary lineage. The remaining rows explain FPF design cho
 | Source or practice line | Adopted move | Rejected overread | Practical effect |
 |---|---|---|---|
 | Architecture-description viewpoint practice, including `ISO/IEC/IEEE 42010:2022`, used as established practice lineage rather than current architecting SoTA | Separate concern-bearing viewpoint, view, described entity, correspondence, and publication. | A standards vocabulary does not supply FPF identity, obtaining, or work methods. | Readers can recover familiar distinctions while using FPF direct relations and dependent-kind criteria. |
-| **FPF design rationale:** `C.2.1` identifies source and receiving epistemes; use `A.6.3` for any source-to-receiving construction, `A.15.1` for performed query or projection work, A.6.3.RT/A.6.3.RT.OE for expression construction and correspondence, and `C.29` for a mathematical lens. | Treat a query or projection as one possible construction route between separately identified epistemes. | Query execution, a query definition, or a projected form does not grant `U.View` membership or prove claim preservation. | Directly authored and query-produced candidates use the same independent E/P conformance test; construction history is opened only when consumed. |
+| **FPF design rationale:** `C.2.1` identifies source and receiving epistemes; use `A.6.3` for viewing under its construction law, `A.6.4` for retargeting to another subject, `A.15.1` for performed query or projection work, A.6.3.RT/A.6.3.RT.OE for expression construction and correspondence, and `C.29` for a mathematical lens. | Treat a query or projection as one possible construction route between separately identified epistemes. | Query execution, a query definition, or a projected form does not grant `U.View` membership or prove claim preservation. | Directly authored and query-produced candidates use the same independent E/P conformance test; construction history is opened only when consumed. |
 | **FPF design rationale:** direct-relation patterns define and test correspondence predicates; A.6.3.RT/A.6.3.RT.OE govern expression construction and correspondence, `C.29` adds mathematical-lens conditions, `F.9` defines an exact Bridge between distinct F.17 cells when its predicate obtains, evaluation patterns test consistency, and `A.15.1` identifies repair work. | Keep correspondence, consistency evaluation, and performed repair distinct. | A trace link, graph edge, correspondence episteme, or repair result does not make the subject relation obtain. | Inconsistency and repair can be stated and acted on without collapsing world-side relation, epistemic judgment, representation, and work. |
 | **FPF design rationale:** FPF constructive-relation and episteme architecture | Identify E and P independently; identify selected S and convention-dependency occurrences only in the action-changing structured branch; derive `U.View` membership from obtaining E/P conformance. | Do not materialize a universal family record, mandatory convention structure, context slot bundle, or correspondence-model kind. | Ordinary authoring can stop at self-contained P, while work on shared conventions can be replayed when that maintenance is undertaken. |
 
@@ -538,7 +538,7 @@ ISO 42010 supplies vocabulary lineage. The remaining rows explain FPF design cho
 - Use **C.13** to construct `C_viewpoint` only in the action-changing structured-viewpoint branch, and any separately needed collection of selected viewpoints or views.
 - **A.6.6** defines the reusable `viewpointConventionDependsOn` vocabulary entry; **A.6.5** declares the four SlotSpecs inside the two RelationSignature declarations. E.17.0 defines direct dependency and conformance obtaining tests and positive occurrence identity.
 - **C.3.2** admits the two optional local explicit-result ValueKinds and any exact local target or stakeholder KindSignature; their values do not determine direct judgments.
-- Use **A.22** to select `S_viewpoint` only when separately versioned convention organization changes a named action, and to select any separately current multi-view structure. E.17.0 supplies Q and candidate relation occurrences for that branch.
+- Use **A.22** to select `S_viewpoint` for a new P under §4.6.2, and to select any separately current multi-view structure. E.17.0 supplies Q and candidate relation occurrences for that branch.
 - **A.6.3** defines optional source-to-receiving viewing construction, including identity viewing; it does not define view membership.
 - **E.10.D2** defines description epistemes and specification use. A describing use is always named; it selects a viewpoint only when that choice changes reading, checking, or a permitted conclusion. Selection does not establish conformance.
 - **F.18** governs the two relation-kind designations. **F.9** applies when a separately needed semantic relation between distinct F.17 `SchemeSenseCell` values is at issue.
@@ -552,7 +552,7 @@ ISO 42010 supplies vocabulary lineage. The remaining rows explain FPF design cho
 
 1. For a claim that a particular E is a view, E has recoverable C.2.1 claim content, EntityOfConcern, and effective reference scheme.
 2. When a viewpoint is selected, constructed for reference or used for a conformance judgment, its `U.ViewpointRef` resolves to one viewpoint episteme P; designator, reference, P, P's exact target-kind or structured EntityOfConcern, and any catalogue position remain distinct.
-3. Self-contained P has the exact admitted target kind or exact local-kind subject as EntityOfConcern and carries the complete fixed conformance test in its ClaimGraph. Only the action-changing structured branch uses an A.22-selected `S_viewpoint` over least-powerful exact constituent editions and obtaining relations, with Q carrying the eight organization constraints.
+3. Self-contained P has the exact admitted target kind or exact local-kind subject as EntityOfConcern and carries the complete fixed conformance test in its ClaimGraph. Only the structured branch (§4.6.2) uses an A.22-selected `S_viewpoint` over least-powerful exact constituent editions and obtaining relations, with Q carrying the eight organization constraints.
 4. Every dependency occurrence has only the identified dependent and base epistemes as participants; assertion, description, D, J, evaluation, work, scope, time, scheme, representation, publication, and use remain conditional neighbors.
 5. `EpistemeViewpointConformanceRelation` has exactly E and P as participants, the fixed five-condition semantic predicate, and pair-determined positive-occurrence identity.
 6. `U.View` membership follows only from an obtaining conformance relation, never from authoring, identity viewing, query, selection, packaging, form, carrier, rendering, or publication.

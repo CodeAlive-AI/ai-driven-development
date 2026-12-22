@@ -8,32 +8,14 @@
 
 Use this pattern when a practitioner compares architecture alternatives under a declared scale variable or scale window and needs to avoid treating a modularity label, platform label, product-line label, reusable-structure share, or coarse-graining metaphor as an automatic scale-preference claim.
 
-First identify the alternatives, the scale variable and its window, and the grounds and limits of the proposed preference. An adequate ordinary account can finish; `ScaleClaimTriage` can retain it:
+**What would make you change your preference as scale changes?** Identify the outcome that matters and compare the alternatives over the required range (§4.3). Buying a platform, producing it and using it can give three different cost questions. State what supports a preference or what could reverse it. An ordinary answer can suffice. To keep a `ScaleClaimTriage` use §4.2.
 
-```text
-ScaleClaimTriage:
-  architectureAlternativeSetRef:
-  describedHolonRef:
-  claimScopeRef:
-  selectedContextSliceRefs:
-  modelUseStructureRef?:
-  scaleVariableRef:
-  scaleWindowRef:
-  claimedPreferenceUnderScale:
-  slopeEvidenceRef, scaleProbeEvidenceRef, comparisonBasisRef, or noProbeReason:
-  expectedStableOrImprovingStructure?:
-  exceptionGrowthRisk?:
-  sourceReturnCondition?:
-  relatedClaimGovernanceIfClaimed:
-  stopCondition:
-```
-
-Ordinary use starts by naming:
+Start by identifying
 
 - the alternatives and described holon;
 - the `U.ClaimScope` and relevant A.2.6 `U.ContextSlice` membership;
 - the scale variable and scale window;
-- the claimed preference under scale and whose price, effort or other outcome the commission asks you to compare;
+- the comparison to make or preference to examine and whose price, effort or other outcome matters,
 - the observations or derivation supporting the proposed scale behavior, or what remains open in their absence;
 - the structural feature or exception behavior on which that preference depends, when it calls for either.
 
@@ -87,7 +69,7 @@ C.31.ASAP connects a declared scale variable and window to a preference claim, i
 
 ### C.31.ASAP:4 - Solution
 
-C.31.ASAP specializes scale-amenability preference for architecture alternatives. It applies when an architecture alternative set, scale variable with its window, and claimed preference under scale are named.
+Identify the architecture alternatives, scale variable and range, then determine how the comparison changes over that range. Leave the preference open where the grounds do not settle it.
 
 #### C.31.ASAP:4.1 - Applicability fields
 
@@ -95,7 +77,7 @@ C.31.ASAP applies only when all of the following are present:
 
 1. a declared architecture alternative set, described holon, `U.ClaimScope`, and relevant A.2.6 `U.ContextSlice` membership;
 2. a declared scale variable and its window;
-3. a claimed preference under scale;
+3. a comparison to make or a preference under examination,
 4. the observed scale behavior, a derivation from applicable conditions, evidence from a scale probe, or a reason why the claim remains hypothetical;
 5. the grounds relating the architecture alternatives to that comparison. These may include an applicable quotation for the required service, or differences in structure and local exceptions where those affect the claimed advantage.
 
@@ -115,7 +97,7 @@ ScaleClaimTriage:
   architectureClaimRef?:
   scaleVariableRef:
   scaleWindowRef:
-  claimedPreferenceUnderScale:
+  claimedPreferenceUnderScale: comparison to make or preference to examine
   slopeEvidenceRef?:
   scaleProbeEvidenceRef?:
   comparisonBasisRef?:
@@ -135,7 +117,7 @@ Include `nonAdmissibleUse?` only for an independently grounded alternative that 
 
 Retaining or publishing the bounded answer preserves its limits. A stronger comparison, assurance, selected-set or decision claim needs its own grounds.
 
-`claimScopeRef` designates one `U.ClaimScope`; `selectedContextSliceRefs` records the A.2.6 membership relevant to this use. A scale window is the range of the scale variable for which the preference is claimed, not a substitute for either scope object.
+`claimScopeRef` designates one `U.ClaimScope`; `selectedContextSliceRefs` records the A.2.6 membership relevant to this use. A scale window is the range of the scale variable under comparison. Keep both scope objects.
 
 `modelUseStructureRef` is optional and is filled only when an independently selected A.1.1 `BoundedModelUseStructure` changes the interpretation of this preference use.
 
@@ -220,10 +202,10 @@ An audit local to one project names both the composite `U.Work` in `projectWorkO
 | --- | --- |
 | `ArchitectureSlopeVector` | Slopes for the selected characteristics, such as reusable structure, interface variation, flow or control stability, work repeatability, residue, exception growth or learning transfer. Keep missing estimates, uncertainty and incomparable dimensions visible. |
 | `IsoScaleParityNote` | Comparison under equalized scale budgets where possible; if parity is not possible, the loss is named. |
-| `ASAPWaiverReason` | Declared reason for not choosing the scale-amenable alternative. |
-| `ArchitectureHeuristicDebt` | Report-only note for knowingly accepting a locally hand-engineered solution with less scale-amenable slope profile under the declared scale window. |
+| `ASAPWaiverReason` | Grounds for departing from a preference that still applies. |
+| `ArchitectureHeuristicDebt` | Report-only note for knowingly accepting a locally hand-engineered solution with less scale-amenable slope profile under the declared scale window. Exclude justified bounded exceptions. |
 | `BespokeResidueRegister@Project` | Pattern-local exception inventory with expiry or refactor triggers. |
-| `ScaleWindow` | Declared range where the preference claim holds. |
+| `ScaleWindow` | Declared range of the comparison. Identify any subrange where the preference holds. |
 | `SourceReturnCondition` | Condition for returning from a compressed, coarse, extracted, indexed, or accounting representation to source-side structural evidence, source records, or a related source or evidence record with higher declared validation boundary. |
 
 `ArchitectureScaleAuditRecord@Project` records the triage of an architecture scale-preference claim. An assurance proof, gate record, selected-set result declaration, publication occurrence, local decision, or work plan remains a separate result under its own pattern; use A.15.2 for the work plan.
@@ -234,12 +216,12 @@ An audit local to one project names both the composite `U.Work` in `projectWorkO
 ASAPWaiverReason:
   deontic constraint
   safety or law-domain boundary
-  scale-probe overturn
+  mission constraint
   assurance infeasibility
   context-specific bounded exception
 ```
 
-A deontic constraint, safety boundary, law-domain boundary, mission constraint, assurance infeasibility or scale-probe result can justify departing from the scale preference. If the baseline is a recommendation, a different choice may already be within the decision maker’s authority. For a binding condition, establish whether the operative rule permits a departure in this case and scope. Where it reserves a decision, identify who may grant it and whether the required decision took effect. An analyst can establish the case for requesting that decision. A binding constraint that admits no waiver continues to apply.
+If a probe overturns the grounds for a preference, revise it. A waiver concerns a rule that still applies. Explain which requirement or bounded exception justifies a different choice. If the baseline is a recommendation, a different choice may already be within the decision maker’s authority. For a binding condition, establish whether the operative rule permits a departure in this case and scope. Where it reserves a decision, identify who may grant it and whether the required decision took effect. An analyst can establish the case for requesting that decision. A binding constraint that admits no waiver continues to apply.
 
 `ArchitectureHeuristicDebt` remains report-only unless tied to a decision, risk, work, evidence, assurance, or selected-set record through its governing pattern.
 
@@ -282,7 +264,7 @@ ScaleClaimTriage:
   modelUseStructureRef?: absent; no independently selected bounded-model-use structure changes this use
   scaleVariableRef: N_sites
   scaleWindowRef: 5 to 40 regulated deployment sites inside the current qualification window
-  claimedPreferenceUnderScale: platform alternative is preferred if interface variants and approval exceptions grow slower than bespoke variants
+  claimedPreferenceUnderScale: compare growth in interface variants and in approval exceptions. Under the proposed rule prefer the platform if both counts have smaller average increases per added site from 5 to 40 sites than their bespoke counterparts.
   scaleProbeEvidenceRef: six platform deployments using the ordinary interface within one qualification regime. The records identify the interface, local exceptions and work completed at those sites.
   expectedStableOrImprovingStructure: interface grammar, reusable test package, deployment work template
   exceptionGrowthRisk: jurisdiction-specific clauses and side-channel integrations may grow faster than sites
@@ -291,7 +273,7 @@ ScaleClaimTriage:
   stopCondition: retain the supported local guidance and the untested-window hypothesis; establish comparison, evidence-validity or decision grounds for that further use
 ```
 
-The six platform deliveries show which interfaces and exceptions occurred there. Predicting a lower growth rate than the bespoke alternative calls for comparable grounds for that alternative and for the future mix of sites. Identify the change in configuration or jurisdiction that could reverse the preference.
+The six deliveries establish the observed counts there. For this rule, compare the average increase per added site over that interval in **each** count with the increase in that same count under bespoke delivery, for the same starting and ending mix of sites. A claim at every expansion needs the increments at each step. Recover comparable observations or defensible forecasts for both alternatives. Check which variations in configuration or jurisdiction could change the verdict. A price comparison answers another question.
 
 Suppose both suppliers offer the same required service for five to forty sites during the quotation period. The shared platform costs 18 units to prepare the common interface and 2 per ordinary site. The bespoke offer costs 5 per site. At five ordinary sites the quoted totals are 28 and 25. At six they tie. From seven through forty ordinary sites the platform costs less. This follows from the two binding offers for that range. The six installations alone would not establish those prices.
 
@@ -306,7 +288,7 @@ Lowering replay:
 - Identify the feature of the proposed platform on which the preference depends. For a preference based on exception-handling effort, recover which variants require an exception and how much work it adds.
 - The team's reported 82 percent gives a starting point for checking the claim. Recover the counting unit, population and records to establish the share. Even an established share can correspond to 41 of 50 or 82 of 100. It supplies an absolute count only with an adequate denominator and precision. For a scale preference, establish how the counted reuse affects the characteristic compared over the proposed deployments.
 - An RG-like phrase alone supplies no mathematical correspondence or scale-preference evidence. Recover the model and its relevant preservation and loss; use C.29 if representation choice, transfer or reliance remains unresolved.
-- The "bespoke debt" label is lowered to waiver review when safety, law-domain, mission, assurance, or scale-probe overturn reasons may justify the local variant.
+- If a scale probe defeats the expected advantage, revise the comparison. If the preference holds, check whether a requirement or authorized exception justifies the local variant (§4.6). Leave justified exceptions out of the debt note.
 
 Report the 82 percent as the team's statement until its basis is established. Preserve a verified accounting result within that basis. If compatible rollout plans favor different alternatives, identify the conditions for each preference and what the present decision requires.
 
@@ -316,7 +298,7 @@ Report the 82 percent as the team's statement until its basis is established. Pr
 | --- | --- |
 | **Platform label bias** | Identify what would give the platform its claimed advantage. Recover the interface variations, exception costs or coverage limits on which that advantage depends. |
 | **Modularity-means-scalability bias** | A count or reusable share alone does not establish scale preference. Use C.31 or C.31.RSA when the characteristic or accounting meaning remains unresolved; proceed directly to C.31.ASAP when the alternatives, variable, window and relevant grounds are recoverable. |
-| **Debt inflation bias** | A locally hand-engineered solution is called debt without checking deontic, safety, law-domain, mission, assurance, or scale-probe waiver reasons. |
+| **Debt inflation bias** | Revise a defeated preference. Exclude justified bounded exceptions from the debt note (§4.6). |
 | **RG proof bias** | RG, coarse-graining, fixed-point, or universality wording is treated as scale-preference proof. Establish the mathematical inference and the distinct scale preference; use C.29 when its representation or reliance question is unresolved. |
 | **Selection laundering** | The scale-preference claim is used as if it selected the architecture. Use `G.5` for selected-set declaration and `C.11` for local choice; use `G.9` when parity is current. |
 
@@ -324,7 +306,7 @@ Report the 82 percent as the team's statement until its basis is established. Pr
 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
-| `CC-C31.ASAP-1` | A C.31.ASAP use being made names the architecture alternative set, described holon, `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership, scale variable and its window, and claimed preference under scale. | Prevents generic "scales better" and generic-context wording. |
+| `CC-C31.ASAP-1` | A C.31.ASAP use being made names the architecture alternative set, described holon, `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership, scale variable and its window, and comparison or proposed preference. | Prevents generic "scales better" and generic-context wording. |
 | `CC-C31.ASAP-2` | Identify what the observations or applicable derivation establish for the stated alternatives and scale window. State an unsupported extension as a hypothesis. | A price schedule can settle a quoted cost over the whole window. A reason for skipping a test supplies no measured slope. |
 | `CC-C31.ASAP-3` | Identify the structure expected to remain stable or change, and the relevant exceptions, when the preference depends on that behavior. | Applicable price bounds can order two offers while leaving their internal engineering effort unknown. |
 | `CC-C31.ASAP-4` | Source-return condition is present when a compressed, coarse, extracted, indexed or accounting representation drops distinctions on which the receiving action depends. | Prevents unsafe coarse descriptions. |
@@ -367,7 +349,7 @@ The pattern adapts BLP-style scale-amenability to architecture: when continued r
 | Source family | Source-use relation | C.31.ASAP contribution | Practitioner use |
 | --- | --- | --- | --- |
 | Software product-line and variability-management practice (`https://www.sei.cmu.edu/library/variability-in-software-product-lines/`; `https://arxiv.org/abs/2605.21353`) | Variability lineage and SPLE-review cues. | Adopt variability slots, product-line reuse, exception inventory, and refactor triggers as architecture scale-preference fields. | Treat a product-line label, shared code base, feature model, or platform name as a cue. Recover the variation and exception behavior that matters to the proposed preference in its scale window. A comparative quotation can settle acquisition price while leaving future integration effort open. |
-| Product-platform and modular product-architecture practice (`https://link.springer.com/article/10.1007/s00163-023-00427-1`; `https://arxiv.org/abs/2510.11089`) | Engineering-design source line for modular product architecture, assembly orientation, product-family reuse, and manufacturing-aware modularity. | Product-family commonality and variety can change assembly and qualification work as deployment grows. | If the preference depends on assembly or qualification, identify the variations, interfaces and operating constraints that affect it. A covered price comparison can settle the purchaser's cost without settling who does the engineering work. |
+| Product-platform and modular product-architecture practice (`https://link.springer.com/article/10.1007/s00163-023-00427-1`; `https://arxiv.org/abs/2510.11089`) | Engineering-design source line for modular product architecture, assembly orientation, product-family reuse, and manufacturing-aware modularity. | Product-family commonality and variety can change assembly and qualification work as deployment grows. | If the preference depends on assembly or qualification, identify the variations, interfaces and operating constraints that affect it. A binding price comparison can settle the quoted price for the covered service without settling who does the engineering work. |
 | Platform-engineering maturity practice (`https://tag-app-delivery.cncf.io/fr/whitepapers/platform-eng-maturity-model/`) | Platform-practice source for platform service set, extension-rule, substitution-policy, and maturity-pressure claims. | Adapt platform practice into extension-rule, substitution-policy, conformance-expectation, and exception-growth checks. | Treat platform maturity as a source cue until the architecture scale variable and exception behavior are declared. Establish any architecture selection or reusable-structure claim through its own pattern. |
 | C.19.1 BLP in FPF | FPF-local preference discipline for general scale-amenable methods. | Specialize the preference idea to architecture alternatives, selected structures, scale variables, and architecture slope vector. | Use C.19.1 for method-family policy and C.31.ASAP for architecture scale preference; selector policy and decision records remain with their governing patterns. |
 | C.29 RG and coarse-graining lens use in FPF | FPF-local mathematical-lens discipline. | Establish the scale window, coarse-graining rule and relevant preservation or loss for the inference; retain source return when needed. | Use C.29 when representation choice, transfer or reliance is unresolved; its local account can use `MLU.Description@RGArchitecture` or `MLU.Description@MultilevelLearningFrustration` when that form serves the receiving use. Establish any physical-RG, scale-proof, causal-proof, assurance, or selected-architecture claim through its own source basis and governing pattern. |

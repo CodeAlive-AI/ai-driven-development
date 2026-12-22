@@ -36,7 +36,7 @@
 
 `MultiViewDescribing` lets engineers recognize several epistemes about one entity as views under viewpoint editions and recover cross-view relations only when those relations obtain. Many viewpoint families recur across projects and schools. Engineering teams reuse functional, procedural, structural and interface viewpoints. Governance teams reuse risk, control, compliance and operations viewpoints. Research teams reuse theory, experiment, inference and limitation viewpoints.
 
-E.17.1 provides a pattern for packaging reusable viewpoint families. With it, authors can import them, name them stably, review them once, and keep viewpoint-family identity separate from document labels, publication faces, and publication forms.
+E.17.1 provides a pattern for packaging reusable viewpoint families. With it, authors can import them, name them stably, reuse a review while its grounds hold, and keep viewpoint-family identity separate from document labels, publication faces, and publication forms.
 
 ### E.17.1:2 - Problem
 
@@ -45,7 +45,7 @@ When recurring viewpoint families lack a stable catalogue:
 1. **Each domain invents local viewpoint families.**
    Similar families reappear under slightly different labels, but no stable catalogue `U.Episteme` records whether the underlying viewpoints are the same.
 2. **Viewpoint identity drifts.**
-   A family called `functional`, `capability`, or `operational` may differ only in name or may differ in meaning. Without a stable catalogue, users have no systematic way to tell.
+   A family called `functional`, `capability`, or `operational` may differ only in name or may differ in meaning. A catalogue saves later users from tracing the conventions afresh.
 3. **No catalogue entry to import.**
    Each describing use that needs the family must restate it locally instead of importing an existing bundle.
 4. **No reusable local declaration.**
@@ -98,7 +98,7 @@ An eligible replacement for `R_L` must also resolve the catalogue’s designator
 - the `U.ViewpointRef` members and target-kind compatibility claim for each declaration; and
 - only maintenance claims currently needed, using the branch that matches the present claim:
   - for a current maintenance-System claim, cite the admitted maintenance `U.System`; cite a local system-role kind and its independently evaluated classification only when that classification is current;
-  - for a claim about actual maintenance Work, use A.15.1 for the dated Work. Apply A.13 to the service that performed it or to the Systems whose respective contributions you attribute. For separate jobs, identify what each accomplished. Add F.6 when attributing a particular contribution to its performer under that performer's obtaining assignment. A comparison of catalogue editions can establish that an entry was corrected even when the editor is unknown;
+  - for a claim about actual maintenance Work, use A.15.1 for the dated Work. Apply A.13 to the System or Systems that carried out the work at the scale claimed. For separate jobs, identify what each accomplished. Add F.6 when attributing a particular contribution to its performer under that performer's obtaining assignment. A comparison of catalogue editions can establish that an entry was corrected even when the editor is unknown;
   - for current maintenance responsibility, identify the duty, its holder and the applicable grounds. An obtaining assignment and a rule that attaches the duty to its holder can settle the question. Where grounds are missing, state which duty or holder is still unresolved;
   - for prospective maintenance guidance, retain only the change-control note, intended maintenance condition or `U.WorkPlan`, and scope tag; this content asserts no performed Work, current assignment, or responsibility.
 
@@ -146,7 +146,7 @@ When you name a family designator for a describing use, resolve catalogue editio
 
 A local subset identifies its source catalogue edition L, family designator, members used and omissions. When the project also asks you to choose a subset for a practical question, use §14.1.
 
-A multi-library use preserves each `<editionDesignator(L), familyDesignator>` source and member provenance rather than flattening everything into one unnamed family. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
+When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
 
 Construction, identity viewing, transformation, declaration membership, selection, naming, rendering, or publication grants neither `U.Viewpoint` nor `U.View` membership.
 
@@ -228,7 +228,7 @@ After a recurring family-level use is established, the pattern favours reusing t
 
 `MultiViewDescribing` supports viewpoint plurality. `E.17.1` supplies packaging and provenance discipline for that plurality, including cases where viewpoints are used to re-express positions in a language-state chart declared under C.2.2a or language-state history accounts through the `LanguageStateMoveTrajectory` form under `A.16.0`. It makes member provenance explicit across repeated uses.
 
-Semantic correspondence is a separate result: same-scheme comparison states its predicate and participants, while cross-context comparison uses F.9 and a bounded-use reliance path.
+To establish semantic correspondence, identify what you compare and the relation at issue. Use F.9 and the bounded reliance path where the comparison links local senses across contexts.
 
 ### E.17.1:11 - Source status, local rationale, and reopen condition
 
@@ -236,7 +236,7 @@ ISO 42010 is retained only as historical vocabulary lineage for the words *view*
 
 This design has a local FPF rationale. The problem is repeated use of the same E.17.0 viewpoint episteme editions. Users need to resolve references, preserve source catalogue and omission provenance, and avoid reidentifying P or turning a family label into membership.
 
-One C.2.1 catalogue ClaimGraph with local declaration claim blocks is the least additional object that answers those actions while reusing C.2.1 identity, E.17.0 membership, C.13 collection, F.9 comparison, and E.24.PUB publication boundaries.
+One C.2.1 catalogue ClaimGraph with local declaration claim blocks can serve those uses while reusing C.2.1 identity, E.17.0 membership, C.13 collection, F.9 comparison, and E.24.PUB publication boundaries.
 
 Reopen the local architecture if a current source or exercised project catalogue demonstrates a simpler way to preserve reference resolution, P identity, subsets, omissions, provenance, and cross-context comparison without losing any of those practitioner actions, or if project replay shows that one catalogue ClaimGraph with local declarations adds apparatus without changing a practitioner action. Until then, describe this as provisional local design, not source-established SoTA.
 
@@ -259,13 +259,15 @@ A viewpoint-bundle library becomes thin and reusable only when the bundle stays 
 
 #### E.17.1:13.1 - What a viewpoint member should make explicit
 
-Each `U.ViewpointRef` member inside a reusable bundle resolves to one viewpoint episteme edition whose claim content makes explicit at least:
+Resolve each `U.ViewpointRef` under the originating catalogue edition and scheme. Recover from the viewpoint episteme edition P:
 
 - the **concern family** it brings into focus,
 - **stakeholder or audience referents** only when they change the concerns,
-- the **target-kind criterion** it carries and the compatibility condition under which this family can reuse it,
-- the **independently admitted episteme kinds** whose membership rules allow candidates under that viewpoint,
-- any **bundle-specific conformance notes** later users must retain, plus a reference that resolves to the comparison claim or F.9 Bridge when either has independently been established; a note or reference creates no correspondence.
+- its **target-kind criterion**,
+- the **independently admitted episteme kinds** allowed under that viewpoint, and
+- its fixed conformance rules.
+
+Read this family’s compatibility conditions and reuse notes in its declaration. The same P can belong to families with different conditions. Cite any established comparison or F.9 Bridge separately.
 
 `E.17.1` does not redefine the internals of `U.Viewpoint`. It states what must remain visible if a viewpoint is to be reused as part of a bundle rather than as an undocumented local label.
 
@@ -322,7 +324,7 @@ Many description families need more than one bundle, for example:
 - one safety or assurance family,
 - and one governance or publication-oriented family.
 
-Preserve the provenance of every imported `U.ViewpointRef` and resolved P as `<editionDesignator(L), familyDesignator, member reference>`. That tuple identifies where each member came from. It establishes no semantic sameness, difference, correspondence, translation, substitution, or admissible comparison by itself.
+Preserve the provenance of every imported `U.ViewpointRef` and resolved P by identifying the catalogue edition L, family and member reference. Use L’s scheme even if another library uses the same labels. Provenance establishes no semantic sameness, difference, correspondence, translation, substitution, or admissible comparison by itself.
 
 Identify the P editions or claim subgraphs being compared, the comparison predicate, polarity, scope and participants. Recover how each source interprets the values used by that predicate, then apply its subject method. Different schemes may require a representation or quantity conversion without requiring a semantic Bridge. If the material supports only a lexical or structural contrast (such as members, omissions, order, target criteria or claim-shape differences), state that limited result.
 
@@ -340,7 +342,7 @@ Some contexts need both engineering viewpoints and publication viewpoints. A sha
 
 #### E.17.1:15.1 - Hypothetical TEVB project binding
 
-E.17.2 supplies an authoring template, not a repository-shipped family. One project may constitute catalogue L and bind four local variables:
+E.17.2 supplies an authoring template, not a repository-shipped family. To declare this family in catalogue L, bind all four variables and establish each referenced P. A later import may select just the positions needed.
 
 - `r_functional -> P_functional`,
 - `r_procedural -> P_procedural`,
@@ -362,13 +364,13 @@ This is an example of a possible declaration shape, not a current family. Each l
 
 #### E.17.1:15.3 - Hypothetical research-method shape
 
-A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. A local inquiry note can import a subset only after the project has constituted L, bound each retained variable to a reference and P, and made omitted members visible in one declaration claim block.
+A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. A local inquiry note can import a subset only after the project has constituted L, declared the family with all positions bound, resolved each retained variable to a reference and P, and made omitted members visible in one declaration claim block.
 
 #### E.17.1:15.4 - Cross-family description relation positions
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
 
-Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. To find the specified order, follow the design view to its local catalogue and declaration. To find the rule cited for rescheduling, follow the governance view to its own catalogue. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 
 ### E.17.1:16 - Authoring and Review Guidance
 
@@ -394,7 +396,7 @@ They should also check whether a local project has silently forked the bundle wh
 
 #### E.17.1:16.3 - For integrators and librarians
 
-Integrators should keep libraries small, curated, and editioned. Publish only the smallest declaration set the current reuse needs:
+Integrators should keep libraries small, curated, and editioned. Select declarations for the intended reuse:
 
 - one stable core declaration when a recurring family is established,
 - one explicit local extension only when local membership or meaning changes,
@@ -406,15 +408,15 @@ Do not create all three by default.
 
 #### E.17.1:17.1 - Rename vs semantic change
 
-A lexical rename that leaves viewpoint meaning and membership unchanged may be treated as a naming-layer migration. A change in membership, concern, admissibility, or member semantics requires another catalogue edition carrying the revised or new family declaration.
+Renaming an external alias can leave L unchanged. Changing a family designator in `G_L`, the effective scheme or the collection changes L. Issue the revised declaration under the applicable edition rule when membership, concerns, admissibility or member meanings change.
 
 #### E.17.1:17.2 - Migration from local `Sigma` lists
 
-Legacy `MultiViewDescribing` uses often publish only one local list of viewpoints. Migration should proceed by:
+For a legacy `MultiViewDescribing` list, migrate the groupings worth reusing:
 
-1. identifying recurring families across several such local lists,
-2. publishing those families as explicit bundles,
-3. then rewriting the local families to import the new ordinary family designator and declare any subset selection.
+1. Identify the recurring viewpoints and recover their selection grounds and exceptions.
+2. To constitute a family, establish every member’s admitted viewpoint edition, their collection and the catalogue declaration.
+3. On import resolve the referenced editions you need. Name any omitted positions in a partial import. Keep earlier references resolvable and preserve exceptions and selection grounds.
 
 This sequence preserves provenance and avoids pretending that the reusable family had always existed.
 
@@ -431,7 +433,7 @@ Annex references are useful, but a declaration should not become a thin shell hi
 An ordinary family designator does not mean that all member viewpoints are interchangeable labels for one concern. One declaration states that this reviewed family of viewpoints is intended to recur together. Authors should keep the family designator distinct from each member.
 
 #### E.17.1:18.2 - Import collision rule
-When two imported bundles contribute viewpoints with overlapping lexical names, preserve the originating viewpoint designators and catalogue provenance rather than silently merging the members. Inspectable collisions make provenance adequate; they do not show that the local senses correspond or that either member may substitute for the other.
+When two imported bundles contribute viewpoints with overlapping lexical names, preserve the originating viewpoint designators and catalogue provenance rather than silently merging the members. That lets readers trace each member, provided its source edition resolves. It does not show that the local senses correspond or that either member may substitute for the other.
 
 #### E.17.1:18.3 - Alias boundary
 Local teaching aliases may be added for readability, but the alias must identify the member viewpoints it denotes and must not erase bundle provenance. If the alias alone is used to select the bundle, the selection is unsupported. The project should replace the alias in that use with explicit member references.

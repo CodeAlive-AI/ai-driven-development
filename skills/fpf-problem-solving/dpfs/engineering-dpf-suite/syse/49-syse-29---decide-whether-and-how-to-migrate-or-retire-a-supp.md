@@ -37,7 +37,7 @@ For each use, find what the consumer still needs to do and what the provider has
 
 Who can authorize a change, who can provide the replacement and whose agreement does the change need? Use SYSE.18 where an independent provider controls availability, notice or withdrawal. When a provider can withdraw an operation while users still have a claim on the result, identify who has to arrange another way to supply it or agree a remedy.
 
-**Find which users can move independently.** Suppose one moves and another stays. Could work through one version change data, occupy a fixture or consume support time the other needs? Try the reverse order. Check access, interchange of results and recovery for both users in each arrangement. A common dependency can allow both uses if the resource can serve them together. Where a proposed order would prevent one use, consider changing the order, protecting that use during the transition or moving the dependent users together.
+**Find which users can move independently.** Suppose one moves and another stays. Could work through one version change data, occupy a fixture or consume support time the other needs? Try the reverse order. Check access, interchange of results and recovery for both users in each arrangement. For more users, check combined demand, including those who must stay on the old version. A common dependency can allow both uses if the resource can serve them together. Where a proposed order would prevent one use, consider changing the order, protecting that use during the transition or moving the dependent users together.
 
 Establish what users must still do after the last ordinary request. Use the evidence that can reveal each consequential dependency, including interface contracts, records of use or the account of a user who knows an infrequent task. Recovery, interpretation of retained results and reproduction of an earlier configuration can create a future need even when no new production work is planned. When information about a consumer remains unavailable, state what observations were possible and which consequential reliance is still uncertain.
 
@@ -57,7 +57,7 @@ Choose how long to keep both services by identifying the work each consumer and 
 
 #### SYSE.29:4.3 - Construct one executable next increment
 
-Start with a use that can move under the actual permissions, together with any uses that have to move with it. If you propose widening the change later, include a case that tests what the next group shares with the first. Identify the old and new configurations and state, what to transfer or convert, the dependencies and help needed, how the consumer can check the result and when return would cease to work.
+Start with a use that can move under the actual permissions, together with any uses that have to move with it. Work back from withdrawal of old support. Will this move still leave time and means for the other required moves? If you propose widening the change later, include a case that tests what the next group shares with the first. Identify the old and new configurations and state, what to transfer or convert, the dependencies and help needed, how the consumer can check the result and when return would cease to work.
 
 Specify what will stop expansion: an unusable result, an unqualified variant, unknown partial effects, a lost support commitment or a violated constraint. Retain the previous path only where its continuing risk and obligations allow it. If no safe return exists, make the forward-repair or outage condition explicit before the change.
 
@@ -75,7 +75,7 @@ After an interrupted step, identify what could have changed and which effects ma
 
 Compare later use with the promised result and observe transferred user/provider burden. When a new condition changes compatibility or recovery, stop only the dependent move and repair or return that condition.
 
-Use each trial result only for matching receiving conditions. A shared qualified conversion can cover several identical input classes, while an unexercised data format or different permission model remains separate. Expansion should either stay within the qualified class or obtain the missing evidence for the new class. Sampled success does not establish that every consumer moved; establish actual transition from the states and uses that changed.
+Use each trial result only for matching receiving conditions. A shared qualified conversion can cover several identical input classes, while an unexercised data format or different permission model remains separate. Expansion should either stay within the qualified class or obtain the missing evidence for the new class. Recheck joint provision when expanding, even within the same class. Sampled success does not establish that every consumer moved; establish actual transition from the states and uses that changed.
 
 After a move, observe the next consequential use, including delayed tasks where feasible. Retain only the former provision needed by the selected recovery or residual obligation. When a new defect appears, reopen the affected conversion, access or receiving operation rather than rerunning unrelated successful migrations.
 

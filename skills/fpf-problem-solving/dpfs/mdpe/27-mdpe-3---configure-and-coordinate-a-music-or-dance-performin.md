@@ -44,7 +44,7 @@ Some descriptions and claims can obscure whether the performing arrangement work
 - a component test is treated as evidence that the whole can perform;
 - a proposed configuration is written as though its Systems and relations already obtain.
 
-Select the smallest performing whole whose construction and coordination support the claim. Establish constituents from the
+Work back from the joint action to who and what must contribute together. Establish constituents from the
 relations that actually compose the whole, or specify the required composition for a design. Identify venues, services, archives,
 audiences, platforms and other participants separately where they supply an external condition or receive the performance.
 
@@ -70,7 +70,7 @@ MDPE.9 can supply candidate material and MDPE.10 a capability finding. To identi
 
 #### MDPE.3:2.2 - Choose the performing boundary
 
-For the work in question, select the minimum performing configuration sufficient for the claim. For an existing whole, establish its actual construction, coordination and identity. For a design, specify the required relations and any conditions for realizing them. Identify the following as applicable.
+Minimise the performing configuration only for a stated purpose. For an existing whole, establish its actual construction, coordination and identity. For a design, specify the required relations and any conditions for realizing them. Identify the following as applicable.
 
 - the proposed, available or past performing whole relevant to the work,
 - its constituents and the part relations required in a design or actually obtaining for an existing whole,
@@ -142,7 +142,7 @@ audibility or sightlines, and a robot test can reveal noise or control delay. Wh
 uncertainty cannot be resolved on acceptable terms, state what the design or earlier evidence establishes and where the answer stops.
 
 Where recovery matters, state who or what can detect the deviation, the corrective action and the
-condition for stopping safely. To report an actual correction or stop, establish that it occurred.
+condition for stopping safely. From the joint entry allow each player time to detect a cue or its absence and prepare. Could one miss a sign that commits another? Agree what they can still do together. To report an actual correction or stop, establish that it occurred.
 
 ### MDPE.3:3 - First Useful Result
 
@@ -251,7 +251,7 @@ mute controls:
 | Participant and relation | Agreed cue, action or correction |
 | --- | --- |
 | Singer to electronics performer | The agreed breath/hand cue at the start of the call initiates generation; the performer watches that cue and monitors the response buffer. |
-| Electronics performer to clarinettist and cellist | Before the final beat of the call, the performer gives the agreed visible ready sign only if the response is queued. Everyone can see that sign from the selected positions. |
+| Electronics performer to clarinettist and cellist | Before the final beat of the call, the performer gives the agreed visible ready sign only if the response is queued. Check sight lines and that one beat suffices to detect a missing sign and prepare the acoustic answer. |
 | Downbeat response | A response signalled ready by the cutoff is released on the answer downbeat. Without the ready sign by the cutoff, the clarinettist starts the prepared acoustic answer and the cellist supports it. |
 | Late-generation recovery | If the cutoff is missed, the electronics performer keeps the generated answer muted for the whole exchange, even if it becomes ready meanwhile. Discard or retain it for another use, then rearm generation for the next call. |
 | Lost common cue | If the performers cannot agree which exchange is current or cannot hear one another, they stop at the agreed break and reset together; guessing does not count as successful recovery. |
@@ -265,7 +265,7 @@ The ensemble retains the cue, cutoff, mute, acoustic answer and placement for th
 rehearsal of this passage. The six observed exchanges also answer the historical
 question of how recovery worked under that setup. For a concert, audibility for the
 audience, the longer set and a new venue remain untested by these six exchanges. Use an existing assessment or obtain the needed evidence through MDPE.5. If
-changed placement hides the sign, reassess its visibility and the affected joint entry, retaining the usable score and acoustic answer. If the clarinettist lacks the
+a player can miss the sign, establish reliable delivery before relying on it or agree in advance that everyone will use the acoustic version with electronics muted. If the clarinettist lacks the
 required technique despite an adequate cue, use MDPE.10 for the capability question.
 
 ### MDPE.3:5 - Checks and Common Repairs
@@ -288,7 +288,7 @@ required technique despite an adequate cue, use MDPE.10 for the capability quest
 | --- | --- | --- |
 | FPF `A.1`, `A.22`, `A.6.F`, `A.6.M`, `A.6.RSIR`, `A.2`, `A.2.1`, `A.2.2`, `A.15.1`, and `F.6` | Holon and System recognition, selected structures, function, module and interface-claim recovery, assignment, capability, Work, and attribution. | They do not supply Music-or-Dance material, performer, carrier, articulation, partner, ensemble, or performance use. |
 | [Develop an Engineered System's Functional Organization and Bearer Alternatives (SYSE.5)](../engineering-dpf-suite/syse/26-syse-5---develop-an-engineered-system-s-functional-organizat.md) | General engineered-System functional organization, bearer, allocation, interface, feasibility, and conflict alternatives. | A possible architecture is distinct from the configuration that exists; MDPE specifies the performance relations. |
-| Timing examples in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Continuing carrier, discrete articulation, several event locations, pair boundary, partner feedback, and layered coordination. | Method-design input, not one historical definition, universal teaching Method, or capability result. |
+| Timing in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Distinguish continuous travel, discrete accent and weight arrival. Which event does the partner feel and follow? | Method-design input, not one historical definition, universal teaching Method, or capability result. |
 | Georgia Tech [Shimon project](https://gtcmt.gatech.edu/shimon), [2017 account](https://news.gatech.edu/news/2017/06/13/robot-uses-deep-learning-and-big-data-write-and-play-its-own-music), [actuator study](https://arxiv.org/abs/2007.14850), and [gesture study](https://doi.org/10.3389/frobt.2024.1461615) | Robotic generation, performance, actuation, gesture, timing, interaction, and performer/developer separation. | The sources do not establish one timeless configuration, robot-held development authority, or cultural retention. |
 | Georgia Tech [Barnes prosthesis account](https://news.gatech.edu/news/2014/03/06/robotic-prosthesis-turns-drummer-three-armed-cyborg), [finger-control account](https://news.gatech.edu/news/2017/12/11/force-strong-amputee-controls-individual-prosthetic-fingers), and [Drumming Arm study](https://doi.org/10.1109/ICRA48506.2021.9561943) | Equipped performer, shared control, device-to-instrument interaction, representative performance, and changing configurations. | One performer/device lineage does not define every equipped performance. |
 | Yamamura et al., [JIZAI ARMS](https://doi.org/10.1145/3544548.3581169) | Collaborative body-system design, prototype configuration, embodied role-play, and open interaction questions. | Prototype reachability does not establish Dance performance or capability. |

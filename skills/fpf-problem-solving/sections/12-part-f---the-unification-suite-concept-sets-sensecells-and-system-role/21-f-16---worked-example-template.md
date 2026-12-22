@@ -5,14 +5,14 @@
 
 > **Status:** Stable
 
-**Builds on:** E.10.D1 **Recovering What “Context” Means in Use**; F.1 for the source cut; F.0.1, F.2, F.3, and F.17 for exact source-local meaning when needed; F.7 for an optional comparison surface; F.9 only for actual semantic relations and bounded-use claims; F.10 for windows; F.15 for checks.
-**Coordinates with.** F.12 when a case evaluates promise acceptance; A.10 for evidence use; B.3 only for an actual named assurance claim; C.16.P and A.6.RCD when indicator or proxy wording hides a missing relation; E.13 only for optimized or decision-driving proxies; the direct Part C pattern for every illustrated subject; and the A.3, A.15, A.6.1, and B.1.5 method-and-work stack.
+**Builds on:** E.10.D1 **Recovering What “Context” Means in Use**; F.1 for the source cut; F.0.1, F.2, F.3, and F.17 for exact source-local meaning when needed; F.7 for an optional comparison surface; F.9 only for actual semantic relations and bounded-use claims; F.10 for status windows; F.15 for checks.
+**Coordinates with.** F.12 when a case evaluates promise acceptance; A.10 for evidence use; B.3 only for an actual named assurance claim; C.16.P and A.6.RCD when indicator or proxy wording hides a missing relation; E.13 only for optimized or decision-driving proxies; applicable subject patterns; and the A.3, A.15, A.6.1, and B.1.5 method-and-work stack.
 
 ### F.16:1 - Intent & applicability
 
 **Intent.** Choose and develop a worked example that teaches a particular inference or way of working. The reader can see what the practitioner knew at the start, how the practitioner found what mattered and which part of the reasoning can be used again. For a decision about one case, make the grounds of that decision accessible.
 
-Optional lexical cells and comparison tables help navigation only when they reduce reader effort.
+An optional table can make comparison easier. A test of semantic correspondence under F.9 needs exact local meanings on both sides even without a table.
 
 **Use this when.** A pattern needs a compact example that crosses disciplines, source schemes, design-time and run-time boundaries, or several relation families and prose alone would hide the hand-offs.
 
@@ -33,7 +33,7 @@ Cross-domain examples fail when:
 
 ### F.16:3 - Core idea (didactic)
 
-**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. A detail earns its place when it helps the reader make that judgement, test it or understand its limits.
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. [Whose understanding needs the example](../11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)? Keep details that help that reader see how to make the judgement, test it or understand its limits.
 
 For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
 
@@ -42,11 +42,11 @@ A compact worked example can make these nine contributions visible:
 * **Question and gain** — the difficulty the reader will learn to resolve and how the chosen field brings it out.
 * **Claim** — what follows in this case and how a reader can reach a conclusion in another case when transfer is the point.
 * **Actual subjects** — identify the particular objects by their kinds as you use them to make the inference.
-* **Direct patterns** — the patterns that define, constrain, or test each substantive value or relation.
+* **Direct grounds** — the rule or observation that establishes a relation. Cite a governing pattern where it supplies the rule.
 * **Source basis** — exact sources and editions and the passages or interpretation schemes that matter.
 * **Obtaining relations** — each named directly, with participants, direction, and limits.
 * **Evidence, result, and reliance** — what supports the claim, what the evaluation returned, if one occurred, and what remains uncertain.
-* **Optional aids** — F.17 cells when a local meaning needs a stable address and an F.7 table when comparison needs a display; their presence establishes no fact.
+* **Presentation** — use F.17 cells for precise local meanings, F.7 tables to help comparison.
 * **Boundary and checks** — where the example stops and the few checks a reader can replay.
 
 
@@ -61,7 +61,7 @@ A compact worked example can make these nine contributions visible:
 * **Receiving use** — the concrete decision, explanation, comparison, or action for which the result is used.
 * **SchemeSenseCell** — the exact F.17 coordinate `<ReferenceScheme by value, LocalExpression, LocalSenseClaim>`. A separate address resolves that coordinate when the receiving use needs it.
 * **Comparison table** — an optional F.7 display of exact entries and already obtaining relations.
-* **Window and separation of duties** — F.10 or F.14 constraints included only when time, population, phase, or separation of duties changes the case.
+* **Window and separation of duties** — time, population, phase or performer restrictions that can change the answer. Take each from the rule imposing it.
 
 ### F.16:5 - The one-page Worked-Example Canvas
 
@@ -73,13 +73,13 @@ A compact worked example can make these nine contributions visible:
 
 3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 
-4. **Direct pattern route.** Beside each substantive claim, cite the pattern that defines, constrains, or tests the value or relation used by the claim. This prevents one vague word or generic Bridge from taking over several relation families.
+4. **Direct grounds.** At a disputed step show how to find and apply the rule that settles it. Cite the relevant pattern where one governs. Mark assumptions you supply and give evidence for claims about actual events.
 
-5. **Exact source basis.** Cite the source and edition and, where local wording matters, the expression, claim, and effective scheme. Add an F.17 cell only if the exact local meaning needs a stable address for this use.
+5. **Exact source basis.** Cite the source and edition. Resolve wording that affects the answer under its effective scheme. For an F.9 test identify both F.17 cells by value or by a reference resolving to that value.
 
 6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the receiving action. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
 
-   Use the defining or testing pattern for MethodDescription membership, enactment, performed Work, measurement, evidence, fulfilment, kind, assignment, publication, transformation, and any load-bearing indicator relation. Use C.16.P to recover the proposed indicator relation. If no rule defines or tests it, return A.6.RCD `missing-governor`. When a rule exists, state what the case evidence supports under it.
+   Use the applicable patterns for membership, enactment, Work, measurement, evidence, fulfilment, kind, assignment, publication and transformation. Test direct measurement before treating a reading as an indicator. Use C.16.P for a distinct indicator. If its rule is missing, return A.6.RCD `missing-governor` for the dependent inference. Preserve direct measurements and established bounds.
 
 7. **Evidence, result, and limits.** Show the independently established direct relations by which observations or sources support the claim. A.10 describes that path and classifies reliance on it for the bounded use; check that the cited evidence supports this claim under the rule used to judge it.
 
@@ -95,10 +95,10 @@ A compact worked example can make these nine contributions visible:
 
 ### F.16:6 - Invariants
 
-1. **Claim first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
+1. **Question first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
 2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
-3. **Direct relations.** Every substantive relation cites the pattern that defines or tests it; F.9 is conditional on a real local-meaning relation, and the word *proxy* never supplies an indicator relation.
-4. **Optional aids.** F.17 cells and F.7 tables appear only when they reduce reader effort; their presence or layout does not supply evidence.
+3. **Direct relations.** Identify grounds for each decisive relation. Test a proposed correspondence under F.9. Calling something a *proxy* leaves its relation to the target to establish.
+4. **Reading aids.** Distinguish resolving a necessary meaning from displaying it. No layout supplies evidence.
 5. **Source precision.** Source and edition and the effective scheme are explicit where wording or interpretation changes the claim.
 6. **Time and object distinctions.** MethodDescription, Work, observation, and output remain distinct; windows are stated when they change the result.
 7. **Agency precision.** Every asserted dated Work uses the performer's recovered A.13 core and independent A.15.1 admission. The core includes its obtaining assignment; add F.6 only when the worked claim needs precise assignment-bound attribution. Recover a separately needed local-kind or description claim under its own rule.
@@ -138,11 +138,11 @@ If a separately recovered F.10 rule maps `Met` to `ClauseStatus=Satisfied` for t
 
 **Variation for teaching how to handle missing observations.** The monthly rule allows 43.2 minutes of downtime. Start with 40 confirmed unavailable minutes. If two more minutes are unclassified and all others are known to be available, at most 42 minutes were lost. The threshold was met. With 44 confirmed unavailable minutes, the result is already `NotMet`.
 
-Now suppose there are 40 confirmed unavailable minutes and four minutes with no observations. All remaining minutes were available. If service was available for at least one full minute of the gap, downtime was at most 43 minutes. If service was unavailable throughout the gap, it was 44. Suppose both outcomes fit the evidence. The evaluator can now ask whether other evidence establishes even one full minute of availability in the gap. That would suffice to establish that the threshold was met.
+With 40 confirmed minutes lost and four unobserved, the rest available, both verdicts may fit. What evidence could settle it? At most 3.2 more minutes can be lost. Establishing 0.8 minutes of availability in the gap would suffice for `Met`, one minute if measured in whole minutes.
 
 **Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
 
-For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. To see what the monthly total leaves open, construct two new histories with the same thirty minutes of downtime in June. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Each 1,440-minute day permits 1.44 minutes of downtime. Only the second history meets 99.9% every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
+**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations use the full allowance per day. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
@@ -160,9 +160,9 @@ To recognize the runbook as a MethodDescription under A.3.2, identify its one ad
 
 **Relations and limits.** State which observations concern which Work. First ask whether the observation and its measurement model directly concern the promised availability characteristic. If they do, use C.16 and A.10 and add no proxy.
 
-If alarm-state intervals instead indicate a distinct unavailable-service characteristic, name both participants and the pattern that defines or tests that relation, with covered modes and blind spots. Use C.16.P to recover the relation and stop at A.6.RCD `missing-governor` when no such rule exists.
+If alarms indicate a distinct characteristic, recover the rule relating the two, its covered modes and blind spots (C.16.P). With no rule, report A.6.RCD `missing-governor` for that inference. What can the direct observations still settle?
 
-If the case uses an indicator, apply E.13 only when that indicator is optimized or drives a target, incentive, gate, release argument, reputation signal, repair, or decision. F.9 is needed only if the exact local meanings of *alarm state* and *unavailable service* are themselves related.
+If the case uses an indicator, apply E.13 only when that indicator is optimized or drives a target, incentive, gate, release argument, reputation signal, repair, or decision. Use F.9 when the claim depends on whether the local meanings of *alarm state* and *unavailable service* correspond.
 
 **Result.** A System performs evaluation Work, enacts the evaluation Method, and applies the declared availability rule to June's in-scope observations. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
 
@@ -170,24 +170,24 @@ Map the result to `ClauseStatus=Satisfied` or `ClauseStatus=Violated` only throu
 
 Create a verdict episteme only if another use needs it. State whether the promise was met, was not met, or cannot yet be judged from the evidence. The approved runbook establishes none of these results or statuses.
 
-**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
+**Checks.** Actual subjects; grounds for each decisive relation, including any governing pattern; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
 
 ### F.16:9 - Relations
 
 **Builds on:**
 
 - Use **F.1** for the exact source cut and **F.0.1** and **F.17** for each local claim or durable address needed by the case.
-- Use **F.7** only for a readable comparison surface and **F.9** only for relations that obtain between exact local meanings, together with the separate bounded-use claim.
+- Use **F.7** to aid comparison and **F.9** to test the proposed correspondence. Explain separately what use the result warrants.
 - Use **E.10.D1** to replace vague *context* wording with the source, scheme, scope, model use, working situation, comparison basis, or other value that changes the case.
 - Use **F.10** for status claims and their windows. Use each direct subject rule for the worked checks; add **F.15** only for the example's finite naming slice.
 
-**Coordinates with:** A.2 with C.3 for a local system-role kind, A.2.1 for an assignment, F.4 only for a separately needed kind description, and F.6 only for precise performed-Work attribution; A.10 for evidence use; B.3 only when an actual named assurance claim is current; and the direct Part C pattern for every illustrated subject and relation.
+**Coordinates with:** A.2 with C.3 for a local system-role kind, A.2.1 for an assignment, F.4 only for a separately needed kind description, and F.6 only for precise performed-Work attribution; A.10 for evidence use; B.3 only when an actual named assurance claim is current; and the applicable subject patterns.
 
-**Constrains:** A cross-domain example may use this canvas or a faithful reduction. It names claim and gain first, actual values and relations next, and optional aids last. It never treats a lexical cell, table row, page layout, or generic Bridge as proof.
+**Constrains:** Preserve the question, grounds, actual subjects and gain in a shorter account. When an independent choice matters, keep it open for the reader’s attempt.
 
 ### F.16:10 - Didactic distillation
 
-> “Name the difficulty the case will help resolve. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
+> “Name the step the reader needs help understanding. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
 
 ### F.16:11 - Anti-patterns & remedies
 
@@ -202,7 +202,7 @@ Create a verdict episteme only if another use needs it. State whether the promis
 | **AP-7** | Design-time and run-time blur | A design description is narrated as Work. | Plan and occurrence collapse. | Use F.11, A.3, and A.15 and state the actual relation. |
 | **AP-8** | Edition haze | Source name lacks the edition that controls meaning. | The example cannot be replayed. | Name the source, edition, and relevant passage. |
 | **AP-9** | Evidence silence | The result appears without observations, source claims, or reliance basis. | Confidence cannot be assessed. | Show evidence use and consequential limits; add a non-use boundary only when F.19 requires the grounded correction. |
-| **AP-10** | Ontologist’s shorthand | Predicate notation replaces an ordinary explanation. | Precision becomes inaccessible to the cold reader. | Lead with plain language; retain compact notation when it clarifies a needed relation or calculation without replacing the explanation. |
+| **AP-10** | Unfamiliar notation | The reader must reconstruct a proof to tell what to do. | The example presupposes a method it should teach. | Start from a choice the practitioner recognizes. A familiar formula can lead. Show what its terms mean and how to act on the result. |
 | **AP-11** | The author has already chosen | The reader first meets the very evidence or model they were meant to learn to select. | Repeating the rest of the work bypasses the choice. | Start before that choice. Use the question to derive what information matters and show how the practitioner finds it. |
 
 ### F.16:12 - Cross-domain application sketches
@@ -213,7 +213,7 @@ These sketches select claims and routes for a later worked case. They become rep
 
 **Situation and claim.** To teach how to decide whether one classification can serve in place of another, start with what the recipient needs to retrieve. In a product catalogue, can a search using an FCA formal concept stand in for a query using an OWL class named *Pump*?
 
-Identify the products returned by each query under its own rules and match the product identifiers. If substitution permits extra results but no omissions, every product returned by the original query must appear in the replacement result. For exact replacement, check the reverse inclusion too. A match on this catalogue settles the comparison for these data. To extend it to future additions, explain how the OWL class definition and the attributes defining the FCA extent constrain newly added products. Keep OWL subclass semantics and FCA lattice order distinct.
+Identify the products returned by each query under its own rules and match the product identifiers. If substitution permits extra results but no omissions, every product returned by the original query must appear in the replacement result. For exact replacement, check the reverse inclusion too. A match on this catalogue settles the comparison for these data. To extend it to future additions, explain how the OWL class definition and the attributes defining the FCA extent constrain membership for new products and any existing products whose classification could change. Keep OWL subclass semantics and FCA lattice order distinct.
 
 #### F.16:12.2 - System role and RBAC role
 
@@ -234,10 +234,10 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 ### F.16:13 - Safe reasoning moves
 
 1. **Recognize.** State the working situation, failure, and practical gain.
-2. **Bound.** State the receiving question and the claim the example will establish. If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
+2. **Bound.** State the reader’s question, the claim and its grounds. Which step will the example help this reader understand? If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
 3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, what makes an incident eligible, and how would the evaluator find an eligible incident that nobody handled?
-4. **Route relations.** Name the defining or testing pattern for each relation. For an alleged proxy, first test direct measurement; if a distinct indicator relation is needed and no rule supplies it, return A.6.RCD `missing-governor`.
-5. **Recover local wording.** Cite the source, edition, and scheme; add an F.17 cell only when the receiving use needs a stable local-meaning address.
+4. **Establish relations.** Show why they hold. Check direct measurement first. Missing a distinct indicator rule blocks the dependent inference (A.6.RCD `missing-governor`).
+5. **Recover local wording.** Cite its source, edition and scheme. Resolve both F.17 cells for F.9.
 6. **Show evidence and evaluation.** Recover the direct evidence-use relations, their descriptive A.10 account and its bounded-reliance disposition.
 
    When evaluation occurs, show its inputs, rule and supported result with any declared scale. Recover Work, Method and exact application/result bindings when claimed or required by the governing rule; add F.10 status or a durable verdict episteme only for their selected uses. Use B.3 only for an actual named assurance claim.
@@ -251,10 +251,10 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 
 * **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
 * **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
-* **SCR-F16-S03 (direct relations).** Every substantive relation names its exact participants and cites the pattern that defines or tests it; use A.6.RCD `missing-governor` for a proposed indicator when no rule defines or tests its relation.
+* **SCR-F16-S03 (direct relations).** Does each decisive relation have the right participants and grounds? With an indicator rule missing, which conclusions still follow directly?
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.
 * **SCR-F16-S05 (source and evidence).** Exact sources and editions and the A.10 evidence-use basis are visible where they affect the claim; B.3 appears only for an actual named assurance claim.
-* **SCR-F16-S06 (optional aids).** Cells and tables are omitted when they do not reduce reader effort; their presence or layout is not treated as evidence.
+* **SCR-F16-S06 (presentation).** Are both ends of an F.9 test resolved? Does the reader need the display?
 * **SCR-F16-S07 (time and agency).** Windows, Work, System, assignment, and attribution are explicit when material.
 * **SCR-F16-S08 (one-page parsimony).** Each item helps the reader establish the worked claim or use the promised operation. A split case preserves access to its joint premises and conclusion.
 * **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, ClauseStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.
@@ -272,7 +272,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 
 1. **Refactor source tours.** Recover the receiving use and its worked claim. Keep the sources needed for that answer or the method the reader is meant to reuse.
 2. **Replace mandatory rows.** Retain a table only if it improves comparison; move substantive relations and conclusions back to their direct statements.
-3. **Replace cell subjects.** Name actual kinds, Systems, Work, claims, observations, values, and evidence; leave cells as optional wording addresses.
+3. **Replace cell subjects.** Name actual kinds, Systems, Work, claims, observations, values and evidence. Retain cells needed to identify meanings.
 4. **Split generic Bridges.** Restore MethodDescription membership, description use, enactment, performed-Work, measurement, evidence, reliance, fulfilment, kind, assignment, publication, or transformation claims as applicable. Add an indicator relation only when a defining or testing pattern supplies it; otherwise retain the blocker.
 5. **Repair trigger words.** Recover what *role*, *function*, *process*, *service*, or *context* denotes in each sentence before rewriting it.
 6. **Keep the gain.** Reread the repaired passage for the intended practitioner. Simplify wording that became harder without adding precision. When the conclusion depends on what an unbriefed reader recognizes, use an applicable reading by someone who did not receive the intended answer, or obtain one under those conditions.
@@ -291,15 +291,15 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 * One bounded worked claim and receiving use?
 * If the reader must find the relevant objects in an unfamiliar field, what in the original question directs their first search? Which inputs and choices can change between applications, and why does the operation still work where transfer is claimed? If several parts or pages supply the answer, what holds their results together across the stated range?
 * Which words in the worked inference identify each decisive object by the kind or relation that matters? What would a different assignment change?
-* Defining or testing pattern named for every substantive relation, with direct measurement checked before any proxy?
+* Grounds for the decisive relations and direct measurement checked before any proxy?
 * Exact sources and editions and evidence where material?
-* F.17 cell or F.7 table only if it lowers reading cost?
+* Exact cells resolved where required? Does the table help?
 * If the example tests a relation between local meanings with different interpretation bases, does it distinguish the F.9 test result from any asserted Bridge?
 * Evaluation Work, application result, declared scale, status family, optional verdict episteme, window, population, agency, loss, and uncertainty visible where they change the answer?
 * Plain language retained after ontological repair?
 
 ### F.16:18 - Closing distillation
 
-> A useful worked example lets the reader follow an argument chosen for their question. Show what makes the case informative, how its premises warrant the result and what the reader must choose again when using the method elsewhere. Cells and tables are optional reading aids. They never replace the values, relations, evidence, or judgement that make the example true.
+> A useful worked example lets the reader follow an argument chosen for their question. Show what makes the case informative, how its premises warrant the result and what the reader must choose again when using the method elsewhere. Let readers return directly to the decisive inference when conditions change.
 
 ### F.16:End

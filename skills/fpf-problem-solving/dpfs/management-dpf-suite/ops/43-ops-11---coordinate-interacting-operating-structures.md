@@ -21,7 +21,7 @@ Coordinate the change across the selected operating structures. Use their descri
 
 A local plan can omit a necessary coupling. Product is made but goods cannot be issued without documents. Tests complete but the evidence does not apply to the release configuration. Capacity exists but access is not granted in the required window. A resource-saving change transfers cost, risk or burden to another participant.
 
-Start with the smallest set of actual couplings that can affect the proposed action or the grounds for relying on it. An extensive network description can add work without improving either answer.
+Trace the actual couplings that can affect the proposed action or the grounds for relying on it. An extensive network description can add work without improving either answer.
 
 ### OPS.11:3 - Forces
 
@@ -104,7 +104,7 @@ The question is whether a changed readiness and rig-access plan can support the 
 | release-supervision relations | ReleaseSupervisorTeam-S2 uses the required evidence and safety result to issue its authorized release, hold or other decision | obtain that decision separately from completing the test |
 | existing service commitments | the evidenced-release horizon has parties, conditions and authority for revision | return changed feasibility to OPS.7 and the commitment holder |
 
-Suppose lab-test permission is current and S19 concerns field release. Under that permission and once the needed provider access is in force, the responsible operator may run T9. Field release remains held pending S19 and the release decision. Request provider access if it is missing. If S19 also governs the lab test, that test lacks a sufficient permission basis and remains held too.
+Suppose lab-test permission is current and S19 concerns field release. Under that permission and with the rig, specialist, inputs and provider access ready together, the responsible operator may run T9. Field release remains held pending S19 and the release decision. Request provider access if it is missing. If S19 also governs the lab test, that test lacks a sufficient permission basis and remains held too.
 
 OPS.8 maintains the ready queue and keeps incomplete matters visible. OPS.9 distinguishes readiness loss from an unsupported rig-bottleneck claim. OPS.10 compares the usable windows with eligible load and recovery scenarios. Use OPS.11 to return the compatible decisions and identify any missing safety or provider result for the responsible holder.
 
@@ -144,7 +144,7 @@ The practitioner follows only the relevant couplings: which configuration a test
 6. Does the result distinguish agreed change, proposed change, missing return and implementation evidence?
 7. Is it clear when a decision or its qualification needs reconsideration?
 
-Recognition means a practitioner can produce this bounded coordination result. Assurance requires the obtaining relations, qualified consequences and authority on which the chosen action relies; a complete map supplies none of them by itself.
+Recognition means spotting a coupling that can change the next action. Assurance requires the obtaining relations, qualified consequences and authority on which the chosen action relies; a complete map supplies none of them by itself.
 
 ### OPS.11:8 - Common Anti-Patterns and How to Avoid Them
 

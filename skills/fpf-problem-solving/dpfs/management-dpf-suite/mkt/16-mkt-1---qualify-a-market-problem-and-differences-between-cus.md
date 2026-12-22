@@ -43,7 +43,7 @@ Identify who does the work, chooses, pays, gives permission or maintains the off
 
 For each consequential role, ask what useful result or protection matters, what effort or exposure it would accept, what it can decide, and what it would do without this proposal. Verify an attributed authority when the next action relies on it. A friendly contact may supply insight while having no ability to commit a budget or permit access.
 
-Compare feasible alternatives, including continuing the present way, using internal assistance, another supplier, a smaller change or deferring the task. This exposes the relevant competition for the proposed contribution. An internally impressive capability is commercially irrelevant if the customer can obtain the needed result on better terms or under more suitable conditions elsewhere.
+Compare feasible alternatives, including continuing the present way, using internal assistance, another supplier, a smaller change or deferring the task. Across the terms that matter to this customer, what would the proposed contribution add? Even a second suitable supplier may matter if supply can fail.
 
 Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) for the missing answer. Its result-investigation route can establish differences in desired execution outcomes; its choice-history route can explain a particular transition. Keep each result's activity coverage, uncertainty and population limits. When an unresolved omitted outcome could change the proposed grouping or contribution, obtain that answer or narrow the target hypothesis before relying on the comparison.
 

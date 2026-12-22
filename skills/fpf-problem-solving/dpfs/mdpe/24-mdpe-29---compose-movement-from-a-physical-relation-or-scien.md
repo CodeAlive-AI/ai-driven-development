@@ -33,7 +33,7 @@ Recover the relation the source contributes. Use an adequate existing phrase or 
 
 Decide how the source bears on the work. A mechanical relation can rule out a realization under specified conditions. A scientific image can instead suggest a choreographic operation, such as contracting a path in one direction.
 
-Choose a short movement phrase whose start, changes, intervening movement and ending can be recovered. Identify a relation worth retaining, such as an arrival, a partner response, a continuing path or a visible contrast. To create a variant, change a feature that matters to the work. When alternatives are due, compare complete variants, including their endings and any transition the next action needs.
+Choose a short movement phrase whose start, changes, intervening movement and ending can be recovered. Identify a relation worth retaining, such as an arrival, a partner response, a continuing path or a visible contrast. To create a variant, choose what will carry the feature the performer, partner or viewer needs. Could a hand trace the rise while the body stays supported? When alternatives are due, compare complete variants, including their endings and any transition the next action needs.
 
 Use MDPE.9 to compare variants when that comparison is needed. For a recommendation or selection, identify which to retain, revise, develop separately or reject and why. Use MDPE.11 when the distinction between prepared material and live interpretation matters. A beginning can establish the chosen relation, a development can transform it and an ending may resolve or suspend it. Bring in movement technique or learning for a specific missing contribution.
 

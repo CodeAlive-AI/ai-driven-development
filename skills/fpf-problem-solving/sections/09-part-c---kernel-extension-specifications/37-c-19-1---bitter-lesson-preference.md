@@ -11,7 +11,7 @@ State the empirical Bitter Lesson: in search, learning, planning, and related co
 ### C.19.1:0 - Use This When
 Use `C.19.1` when a current choice or policy makes a scale claim or invokes a declared generality preference: a narrower special-purpose approach is preferred over a general alternative, or a general approach is preferred because its measured performance is expected to improve across a declared scale window. For search, learning, planning, and agent substrates, the empirical Bitter Lesson can supply the motivating line. For a module relation, platform, organization design, evidence-bearing episteme or work arrangement, or selected structure, state that the move is a local analogy or policy rather than an empirical Bitter-Lesson result.
 
-The pattern governs only that scale-based comparison, preference, or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. If the project is using a bounded specialization and makes no scale advantage or durable generality claim, keep the use local under the bearer's direct pattern and stop here.
+The pattern governs only that scale-based comparison, preference, or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. For a bounded specialization, stop here under the direct pattern only when use requires neither a scale conclusion nor departure from an applicable generality preference.
 
 When comparing a general adaptive loop with a specialized cycle or direct repair for an `E.23` use, use `C.19.1` only if the decision relies on scale advantage or a declared generality policy. The `E.23` loop still names the object under improvement, evaluation, cost and risk account, protected trade-offs, and stop or switch condition.
 
@@ -21,7 +21,7 @@ A team treats "more agentic", "more automated", "more specialized", or "works on
 
 #### C.19.1:0.2 - What This Buys
 
-The practitioner gets a cheap first probe before an expensive audit. It distinguishes a supported scale comparison, a declared local analogy or policy, a bounded use with no scale claim yet, and a high-stakes claim that justifies a fuller `Scale-Audit`. When comparison proceeds, task family, scale window, parity, uncertainty, cost, safety, and waiver remain explicit.
+Before an expensive audit identify what scaling is supposed to improve, what an existing comparison establishes and whether a local policy governs the choice. These questions can arise together.
 
 #### C.19.1:0.3 - Not This Pattern When
 
@@ -29,11 +29,11 @@ Apply the pattern that defines and tests the current question: `C.30` or `C.32` 
 
 #### C.19.1:0.4 - First Output
 
-First examine the scale claim and its available basis before selecting a `Scale-Audit`. This cheap scale-claim probe may use an existing adequate account; it does not by itself require a new experiment or note. Identify the two candidates and their direct patterns, task family or receiving use, proposed scale predicate, objective vector, comparison basis, feasible evidence, safety boundary and stakes. Return one of four results:
+What scale claim could affect which use? Start with available grounds. For a comparison recover the candidates, direct patterns, task family, scale predicate, objectives, comparison basis, feasible evidence, safety boundary and stakes. Name any missing condition. Distinguish conclusions that apply together. What is supported, what policy applies and how much investigation is warranted?
 
 - `no scale claim yet`: no supported scale claim is available. State whether no such claim is needed or which claimed basis remains unresolved. A bounded use may proceed under its direct pattern only if it needs no missing scale conclusion or override of a declared preference; this result supplies neither preference nor waiver;
 - `local analogy or policy`: for an analogy, identify the bearer family, the proposed transfer and its grounds. For a local selection policy, identify the actual candidates, the policy edition and the condition under which it decides their use. This can include a policy governing two computational methods.
-- `bounded scale comparison`: state the smallest parity and uncertainty method adequate for this use;
+- `bounded scale comparison`: give the parity and uncertainty treatment sufficient for this use and the extent already established.
 - `full Scale-Audit selected`: state why the claim, stakes, feasible evidence, and receiving use justify the added work.
 
 A `BLP-waiver` is needed only when a declared generality preference would otherwise decide the use.
@@ -95,8 +95,8 @@ When a durable `Scale-Audit` is performed, its artifacts **SHALL** be exported t
 
 ### C.19.1:3 - Conformance Checklist (CC-BLP)
 
-1. The cheap scale-claim probe names the bearer kind and direct pattern, task family or receiving use, scale predicate, objective vector, comparison basis, feasible evidence, safety boundary, and stakes.
-2. The result says `no scale claim yet`, `local analogy or policy`, `bounded scale comparison`, or `full Scale-Audit selected`; it does not hide the choice of audit depth.
+1. Recover the available basis for comparison (§0.4) and what is missing.
+2. Distinguish an unsupported scale claim from a local policy or analogy, and any bounded comparison from the decision to undertake a full `Scale-Audit`. Explain the selected depth.
 3. A performed comparison uses parity, current editions, explicit uncertainty, material resource and safety accounts, and lawful Pareto or declared policy operations. A comparison on fixed proposals supports a claim about selection from those proposals. Check what can change with the budget before using that result for a whole search.
 4. The evidence method fits the bearer. Compute/data sweeps, seeds, bootstraps, and factorial or Latin-hypercube designs appear only when they answer the claim.
 5. A comparison that establishes equivalence or a trade-off, and a comparison whose evidence cannot yet settle dominance, each records its own conclusion. A subsequent choice by local policy names the condition that the policy covers.
@@ -147,7 +147,7 @@ Why does the second limit hold? A deterministic rule must give the same recommen
 
 **Would an extra observation help?** Keep the proposals and earlier information fixed. Suppose each case produces one definite report. Split the group according to that report. With fully known scores, the second limit increases there exactly when **no one proposal is among the best in every part**. A single proposal tied for best or winning outright in every part already gives that total. Otherwise every fixed answer falls short in at least one part. The test concerns the limit. A report that leaves it unchanged might still make the choice easier to compute.
 
-If a case can produce several reports, counting it once under each would give it extra weight. For an expected count, distribute its one point among the reports according to their probabilities for that case. For each report, sum the weights of the cases each proposal passes and take the largest sum. Add the results across reports. For a guarantee, a choice has to work in every case that can produce the report (C.39 §4.3.4).
+If a case can produce several reports with known probabilities, split its one point among those reports in proportion to their probabilities. For each combination of earlier information and report, sum the weights of cases each proposal passes. Add the maxima for an upper bound on expected score. For error-free selection one response must pass every case still possible at each choice (C.39 §4.3.4). To guarantee at least a specified number of successes, use **one implementable rule** and bound its total from below over jointly possible reports. The best expected count need not be guaranteed.
 
 **Example of two changes that need each other.** Return to the laboratory in C.40.OP §5.4. Tests A and B need service X and cost 2 and 3 respectively. C needs Y and costs 4. D needs neither and costs 5. Score a recommendation as correct if it names a cheapest available test among all four. This is a calculation before any orders are placed. Take one case for each combination of service states. A wins both cases with X working. When X is down, C wins if Y works and D wins otherwise. B never wins. Start with the old shortlist A and C. The chooser knows the fixed list and whether X works, with no other clues.
 

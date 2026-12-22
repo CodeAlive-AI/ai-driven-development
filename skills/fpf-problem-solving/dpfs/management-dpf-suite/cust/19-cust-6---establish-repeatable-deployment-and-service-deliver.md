@@ -39,7 +39,7 @@ Name the support intended to remain available. An assisted service can be repeat
 
 For a reconstruction of the first delivery, trace its performance from preparation to the use in question. Recover inputs, decisions, corrections, acceptance and exceptions from the participants, records or other evidence that can establish them. For a commission to construct the next delivery method, start with the result and the choices of means left open. The first delivery can reveal hidden work. Another qualified method can also meet the order when the earlier performance is unknown.
 
-Trace the difficult joins. A technically installed tool may still need interpreted inputs, a trained operator, an agreed acceptance example or a recovery route. Include receiving work: the customer may need to produce a monthly file, retain a local administrator or change a workflow.
+Trace the difficult joins. A technically installed tool may still need interpreted inputs, a trained operator, an agreed acceptance task with its expected outcome or a recovery route. Include receiving work: the customer may need to produce a monthly file, retain a local administrator or change a workflow.
 
 Separate the recurring operation from incidental facts. Keep a local fact as an input when the method can explain how to use it. Keep a distinct branch when it changes the operation. Exclude the case when neither treatment preserves the result.
 
@@ -49,7 +49,7 @@ Separate the recurring operation from incidental facts. Keep a local fact as an 
 
 For each contribution, compare explaining it, preparing the performer through practice, automating it, providing a specialist, obtaining a partner result and narrowing the offering. Choose by the actual difficulty and repeated demand.
 
-A rule that is explicit but unfamiliar may need examples and rehearsal. A perceptual or interpersonal skill cannot always be replaced by a written step. A computation may be automated after its input meaning and conditions are settled. Rare, consequential exceptions may be better served by an expert than by a much larger general tool.
+Help performers recognise when an unfamiliar rule applies, then let them practise its use. A perceptual or interpersonal skill cannot always be replaced by a written step. A computation may be automated after its input meaning and conditions are settled. Rare, consequential exceptions may be better served by an expert than by a much larger general tool.
 
 Construct the joining operation where an output is not yet usable. If a mapping service returns a qualified correspondence, explain how the deployment performer applies it to the actual input and checks that its conditions still hold.
 
@@ -63,11 +63,11 @@ Supply the means required by that account: accessible tools, permitted templates
 
 | Missing contribution | Constructive response |
 | --- | --- |
-| The performer cannot recognize a valid input | Explain the relevant meaning, show a valid and an invalid example, and provide the decision or escalation needed for ambiguity. |
+| The performer cannot recognize a valid input | Compare a valid input with one that fails the deciding condition. Supply a decision or escalation for ambiguity. Check recognition on another input. |
 | A local choice has no rule | State the purpose and consequence of the alternatives, the conditions selecting them and when to obtain a qualified decision. |
 | The procedure assumes unavailable access | Change the delivery method or arrange actual permission and access before promising execution. |
 | An exception requires author rescue | Explain the repair, prepare a qualified helper or exclude the condition from ordinary use. |
-| A result cannot be accepted | Supply an appropriate acceptance basis and the means to obtain its evidence. |
+| A result cannot be accepted | Obtain any missing grounds or evidence. If the result fails the agreed test, repair it or report the unmet condition. |
 
 When material comes from a customer case, receive the permitted common contribution through MKT.14:4.3 within [MKT.14 — Develop and Change a Programme for Selected Customer Organisations](../mkt/29-mkt-14---develop-and-change-a-programme-for-selected-custome.md). Check the next recipient and purpose. Replace restricted material through a permitted route and requalify the affected properties. Renaming data or removing obvious identifiers does not by itself establish the right to reuse it.
 
@@ -77,7 +77,7 @@ Establish who can supply the next service, which decisions the performer makes a
 
 Record how the result was obtained, which method the performer used and what help they received. They may use the intended method, use a different permitted method, obtain additional help or leave the work unfinished. Success with a different method can settle an order for the service while leaving competence in the intended method open. An order to perform that particular method still requires its use. Honor promised support. When the arrangement is open, compare the benefit of continuing help with the work, access and time required of both recipient and provider. Establish that they can carry it out on the applicable terms. To conclude that the service depends on that help, establish what the performers can deliver without it.
 
-To promise adaptation, identify a variation that could change the receiving action and what enables the performer to handle it. Use a sufficient prior comparison, a justified property of the method or a trial of the operation whose transfer remains open. A separately ordered fresh trial belongs to the delivery. If several teams will depend on the same specialist, check that assistance can reach each under their service terms.
+To promise adaptation, establish how the performer can handle the promised variations, including combinations that change the response or compete for help. Use a sufficient prior comparison, a justified property of the method or a trial of the operation whose transfer remains open. A separately ordered fresh trial belongs to the delivery. If several teams will depend on the same specialist, check that assistance can reach each under their service terms.
 
 [IS.5 — Sustain, Transfer, Extend or End Implementation Support](../../is/16-is-5---sustain-transfer-extend-or-end-implementation-support.md) supplies the full transfer and continuation method. Its result includes what the receiving practice can obtain and what support must remain. Use that result to decide whether the delivery method is ready for the proposed ordinary use, still assisted, restricted or unavailable. Do not claim universal transfer from a single constructed or rehearsed case.
 
@@ -93,13 +93,13 @@ When repetition exposes a family assumption rather than a delivery gap, return i
 
 The first private analytical deployment was successful, but its author performed four hidden actions: interpreted an ambiguous status code, requested temporary network access, corrected a data export and explained the acceptance result to the customer's operator.
 
-A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Status interpretation becomes a qualified input decision with valid and invalid examples. Network access becomes a customer preparation condition. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning.
+A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Specify what determines a valid status. Show how to recognise the difference between two easily confused inputs. Network access becomes a customer preparation condition. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning.
 
-A second qualified team receives the method, tooling, permitted examples and a scheduled specialist. It completes the ordinary path but encounters an undocumented export error. The team stops at the stated return rather than silently changing the meaning of records. The specialist's contribution is measured and retained as assisted provision. A wider promise of unattended deployment is not made.
+A second qualified team interprets the statuses and obtains network access but stops at an undocumented export error. The scheduled specialist repairs the export, and the team completes the handover. Retain the specialist’s measured contribution when offering assisted delivery. Independent delivery remains open.
 
-Now suppose the second team cannot distinguish a semantic error from a formatting error. When an authoritative and accessible code list determines the meaning, a qualified script can make that distinction during delivery. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered.
+Now suppose the second team cannot distinguish a semantic error from a formatting error. A script can flag an unknown code against an authoritative list. Detecting a valid code assigned to the wrong record also needs independent information about that record. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered.
 
-In a public literacy programme, ask what the second branch must be able to deliver. Suppose each participant is to read an unfamiliar notice aloud and receive individual feedback from a facilitator. Both branches have permission to use the same set of notices. Sending the slides supplies the reading material at both sites. Who will hear each participant and respond? One qualified facilitator can cover both groups if they meet at different times, the facilitator can hear them from both sites, and the sessions leave enough time for everyone. The same staffing cannot serve two simultaneous groups that each need the facilitator’s undivided attention for the whole session. Change the schedule or arrange another qualified facilitator before promising both sessions.
+In a public literacy programme, ask what the second branch must be able to deliver. Suppose each participant is to read an unfamiliar notice aloud and receive individual feedback from a facilitator. Both branches have permission to use the same set of notices. Sending the slides supplies the reading material at both sites. Who will hear each participant and respond? One qualified facilitator can cover both groups if they meet at different times, the facilitator can hear them from both sites, and the sessions leave enough time for everyone. The same staffing cannot serve two simultaneous groups that each need the facilitator’s undivided attention for the whole session. Change the schedule or arrange another qualified facilitator before promising both sessions. Check that each participant actually reads a notice new to them and receives individual feedback.
 
 ### CUST.6:6 - Bias-Annotation
 

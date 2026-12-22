@@ -69,7 +69,7 @@ Identify the practice value and the particular relation being claimed. Specify t
 
 Use an existing direct predicate when it fits. Otherwise use FPF A.6.RCD to determine whether a bounded relation-bearing claim can be derived from the available predicates and permitted constructors. Identify the basis still needed when it cannot. A convenient cultural label does not create a relation kind or occurrence.
 
-Give separate results for generation, publication, transmission, receiving use, recognition, selection, memory, retention and loss when more than one is claimed. Their evidence and scope can differ.
+Give separate results for generation, publication, transmission, receiving use, recognition, selection, memory, retention and loss when more than one is claimed. To infer loss, identify a later opportunity to use what was learned and examine access and support at that time.
 
 #### HCD.17:4.4 - Identify the actual carriers, Work, and participating subjects
 
@@ -156,7 +156,7 @@ Return a bounded `branch` proposal: preserve the present arrangement, test the r
 | Burden rises, protected source tracing or specialist return deteriorates, or practice becomes unsafe | Reassess a higher burden against the protected limit and the value of the branch. Stop work that is unsafe or breaches a protection. Use an authorized, feasible restoration or redesign where appropriate, even if more trainers follow the sequence. |
 | No authorized later observation is available | Withhold the branch's later receiving-use claim. Retain the independently supported current arrangement and state the missing observation for the finding or decision that needs it. |
 
-A proposal to omit initial coaching for a future group remains unresolved. Success by these experienced trainers with no immediate help does not remove their earlier coaching from the conditions or establish initial acquisition from the card. A question about new trainers needs compatible evidence for their preparation and receiving use. Select a new probe only if that question warrants it and the new participants, learners, cases, observation, analysis and restoration support are available for that group. The current probe provides resources for the experienced trainers.
+If trainers differ in their need for a reminder or coaching, retain the support each needs. A proposal to omit initial coaching for a future group remains unresolved. Success by these experienced trainers with no immediate help does not remove their earlier coaching from the conditions or establish initial acquisition from the card. A question about new trainers needs compatible evidence for their preparation and receiving use. Select a new probe only if that question warrants it and the new participants, learners, cases, observation, analysis and restoration support are available for that group. The current probe provides resources for the experienced trainers.
 
 A claim about the receiving trainers' longer-term capability, learners' transfer or retention, or the intervention's causal contribution needs its own compatible basis. The cultural result concerns the stated practice, participants, sessions and conditions.
 

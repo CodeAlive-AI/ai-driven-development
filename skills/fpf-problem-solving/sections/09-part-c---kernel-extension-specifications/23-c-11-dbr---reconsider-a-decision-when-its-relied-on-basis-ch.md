@@ -9,7 +9,7 @@ Use this pattern when an earlier choice, commitment or recommendation is known, 
 
 **First useful move.** Name the earlier result and the use now in question, then recover the premise that supported that use. Compare the later result with that premise under comparable conditions. A finding that nothing material changed can finish the work. For a material difference, apply the governing terms to find what follows. Where they leave a choice open, return the finding to whoever is authorized to decide it.
 
-The reader needs access to the earlier basis, the later result and the subject knowledge needed to interpret them. Ask the responsible contributor for an unavailable premise or interpretation; a decision log alone does not supply it. Ordinary prose in the existing discussion can carry the answer. Retain the account only when a recipient needs it or a later action relies on it.
+Use the earlier basis, the later result and the subject knowledge needed to interpret them. A decision log may establish the stated reason. Ask the responsible contributor where a material premise is missing. Retain the account only when someone needs it.
 
 **Use the direct way when it already suffices.** A subject Method that already compares the earlier basis, later outcome, affected uses and current alternatives needs no additional C.11.DBR pass. Use C.11 directly when the current chooser, options and comparison basis are ready. Use A.15.7 for a next action during ongoing Work when no earlier-basis reconstruction is needed. Begin with A.10.1 when a source changed and its actual receiving uses are still unknown.
 
@@ -39,7 +39,7 @@ Recover the reliance, compare the later result, separate affected from preserved
 
 Start with one earlier result, its issuer or chooser and the receiving use now in question. Find the assumption, expected consequence, evidence-use claim, comparison value, constraint or condition on which that use depended. Recover the subject, configuration, horizon and any condition for reconsideration from the decision, calculation, instruction or responsible contributor.
 
-Test the proposed reliance by explaining its role: did it make an option admissible, support its preference, promise an outcome, or limit where the result could be applied? A nearby document or a plausible retrospective explanation is only a candidate basis. Use the actual rationale, derivation or established subject relation to settle it. If it cannot be recovered, return that uncertainty; do not infer what was intended from the eventual outcome.
+Which premise made an option admissible, supported its preference, promised an outcome or limited its use? Follow the derivation through intermediate judgements. Distinguish the stated reason, what the chooser actually relied on and what would justify the choice today. Use evidence of the original reasoning to establish past reliance. Keep any gap open.
 
 Keep separate grounds separate. A choice of operating arrangement may rely on an expected time saving while a distinct service obligation remains binding. A failure of the saving premise does not establish failure of that obligation. Conversely, if both uses relied on one failed contribution, both belong in the reconsideration.
 
@@ -49,7 +49,7 @@ Establish what was observed, where, when and under which conditions, and what in
 
 Compare the later result with the recovered basis at the same relevant subject, configuration, population, measure and horizon. For each difference in conditions, ask whether a justified transformation makes comparison possible, whether the earlier claim simply concerns another use, or whether the comparison remains unresolved. A weekly total and a per-case rate, for example, answer different questions until volume and scope are aligned.
 
-Apply the condition that matters to this decision. It may be a threshold, a change in preference, lost feasibility, a violated assumption or an agreed condition for return. It need not be numerical. If the original basis contains no applicable criterion, recover what the current use requires; do not silently invent a retrospective threshold and attribute it to the old chooser.
+Apply the condition that matters to this decision. It may be a threshold, a change in preference, lost feasibility, a violated assumption or an agreed condition for return. One occurrence can defeat a guarantee over the whole population. For a forecast establish how the observation bears on future occurrences. If the original basis contains no applicable criterion, recover what the current use requires; do not silently invent a retrospective threshold and attribute it to the old chooser.
 
 The comparison has three useful outcomes:
 
@@ -63,7 +63,7 @@ These are findings about the named use. A large numerical difference can leave a
 
 #### C.11.DBR:4.3 - Bound what changes and preserve the rest
 
-Begin with the known use. Add another receiving decision only when its direct reliance on the changed premise can be established and its disposition matters to the present question. Follow that dependence until no further receiving conclusion can change. A graph, citation or organizational adjacency can suggest where to look but cannot establish the dependency.
+From the changed premise follow each established dependency that matters to the present question, through intermediate conclusions to the decisions that used them. Stop where no further conclusion could change. A link or citation suggests where to look.
 
 State the inspected boundary. Retain decisions and claims whose independent grounds and conditions remain satisfied. Leave an uninspected branch uninspected rather than declaring it unaffected. This reconsideration is bounded by the receiving question; A.10.1 owns unknown-receiver discovery after source change.
 
@@ -96,13 +96,13 @@ A team chose arrangement A for one recurring report. Its recorded comparison exp
 
 Recovering the basis separates the expected saving from the Friday obligation and from the completed rollout. Inspecting the dashboard then reveals that it combines two reports; the earlier comparison concerned one. Six is not yet a comparable observation. The useful answer is the scope mismatch, with the delivery obligation and rollout history preserved. No causal or reversal conclusion follows.
 
-**Change the evidence.** A corrected, qualified observation now establishes five hours for the same content and volume. The current decision rule requires at least two hours of total effort saving relative to B, including A's support burden; all other relevant conditions are stipulated unchanged. A now requires six hours in total and supplies no saving, so it fails that condition. This challenges continued reliance on the expected saving, but does not establish why the shortfall occurred.
+**Change the evidence.** The corrected observation establishes five hours for one report. For this comparison assume the same demands and stable preparation times for subsequent reports of that content and volume. The current decision rule requires at least two hours of total effort saving relative to B, including A's support burden; all other relevant conditions are stipulated unchanged. A now requires six hours in total and supplies no saving, so it fails that condition. This challenges continued reliance on the expected saving, but does not establish why the shortfall occurred.
 
 The responsible manager receives the comparison, with Friday delivery and rollout history preserved. A supported adjustment C takes three preparation hours plus one support hour and meets the unchanged delivery and quality constraints. C takes four hours in total against six each for A and B. On the stipulated preference for lower total effort, the analyst can recommend C. The manager can choose it on those grounds without another study of A's cause.
 
 The manager's actual choice, any necessary plan revision and the later performance of C are separate results. If the manager has not decided, the analyst returns the comparison and recommendation, not an implemented change.
 
-**Change the observation instead.** Had the qualified observation been three preparation hours for A with its other conditions unchanged, its four total hours would provide the required two-hour saving. Preserve the earlier choice for this use; the fact that three differs from the original estimate of two does not require a new choice.
+**Change the observation instead.** Under the same stability assumption, had the observation been three preparation hours for A with its other conditions unchanged, its four total hours would provide the required two-hour saving. Preserve the earlier choice for this use; the fact that three differs from the original estimate of two does not require a new choice.
 
 If C was already an available improvement, comparing it would be a separate live opportunity, not proof that the original basis had failed.
 
@@ -149,7 +149,7 @@ The shared preparation stops before these domain consequences and decisions. It 
 | Anti-pattern | Correction |
 | --- | --- |
 | File the observation and continue as before | Locate the decision use that relied on the challenged premise. |
-| Reopen everything connected to the decision | Follow direct reliance and retain independently supported uses. |
+| Reopen everything connected to the decision | Follow the actual dependencies through to their uses. Retain independently supported conclusions. |
 | Treat every prediction error as grounds for reversal | Check comparability and the decision's material condition first. |
 | Demand a causal study before any useful answer | Distinguish the causal claim from the current choice; use C.11.DUA on attainable inquiry. |
 | Complete a formal feedback record before deciding | Supply the reconsideration the recipient needs. Use an existing binding condition or an independently established decision when it settles what happens next. |

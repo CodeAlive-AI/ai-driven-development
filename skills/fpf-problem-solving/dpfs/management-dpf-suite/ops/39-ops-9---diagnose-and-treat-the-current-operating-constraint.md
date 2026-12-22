@@ -49,7 +49,7 @@ Use the event sequence and the resource calendar together. A snapshot identifies
 
 If the result is delayed by many small waits, inspect cadence, handoff and decision timing across the path and identify the waits that can accumulate.
 
-Choose the time question before choosing the bottleneck measure. Sustained accepted output, the first accepted result by a deadline and the elapsed wait of a particular case can have different useful treatments. For accumulated delay, sum the actual waits along the consequential path and identify which can be removed together without merely moving work into another queue. A nonlimiting resource can still govern a first-result deadline; a faster sustained pace need not produce that first result sooner.
+Choose the time question before choosing the bottleneck measure. Sustained accepted output, the first accepted result by a deadline and the elapsed wait of a particular case can have different useful treatments. For accumulated delay, sum the actual waits along the consequential path and identify which can be removed together without merely moving work into another queue. Recompute each join. Another branch can now determine delivery. A nonlimiting resource can still govern a first-result deadline; a faster sustained pace need not produce that first result sooner.
 
 #### OPS.9:4.3 - State the mechanism and resolve live alternatives
 
@@ -129,7 +129,7 @@ Two possible causes are insufficient acceptance capacity and repeated gaps in th
 
 #### OPS.9:5.4 - The first result and sustained output choose different changes
 
-Three independent serial resources A, B and C take 3, 5 and 2 hours per job. Inputs are ready at 0; transfers are immediate; buffers and downstream acceptance do not restrict this constructed deterministic case. A job is accepted only after C. The first completion is at 10; subsequent completions are five hours apart, so the fifth is at 30.
+Three independent serial resources A, B and C take 3, 5 and 2 hours per job. Inputs are ready at 0; transfers are immediate; buffers and downstream acceptance do not restrict this constructed deterministic case. A job is accepted only after C. Starting as soon as possible, the first job takes the sum, 10. Thereafter B stays busy, A can feed it and C can keep up. Each further job takes the line another 5 hours. The fifth finishes at 30.
 
 Two qualified arrangements are available before the window. An upstream fixture reduces A to 2 hours, leaving 5 and 2 elsewhere. Alternatively, moving qualified assistance from C to B produces durations 3, 4 and 4. Each has supplied permission and preserves the same accepted result; the move's slower C is part of its actual cost, not an omitted side effect.
 

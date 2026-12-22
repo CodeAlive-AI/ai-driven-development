@@ -101,7 +101,7 @@ Common failures:
 
 Start with the question the reader must answer or the decision this work must support. Which relation would settle it, and what does this view record about that relation? A confirmed entry can establish that one connection exists within the stated scope. To infer from an empty result that there is no such connection, establish that the source covered the relevant entities, relation and period and that its selection and display would have exposed a match. A filtered view can be complete for that particular inquiry.
 
-Compare the result the recipient needs across the arrangements still consistent with the record. If one action is justified in every case, a request to choose that action can finish. To describe the actual arrangement, list all permitted alternatives or explain why an outcome occurs, preserve the distinctions that change that answer or its grounds. Look for the assignment, rule or observation that can resolve a consequential difference. It may already be in the record.
+First establish that the entries you rely on can hold together. Resolve a conflict affecting the choice or justify the action on independent grounds. Compare the result the recipient needs across the arrangements still consistent with the record. If one action is justified in every case, a request to choose that action can finish. To describe the actual arrangement, list all permitted alternatives or explain why an outcome occurs, preserve the distinctions that change that answer or its grounds. Look for the assignment, rule or observation that can resolve a consequential difference. It may already be in the record.
 
 Work in this order:
 
@@ -134,7 +134,7 @@ Episteme case. A relation graph records observed dependencies and inferred modul
 
 The graph can inform `C.34` preservation checks or be assessed under `C.35` for its next architecture use; it does not by itself prove an internal-belief claim, qualify as release evidence, or establish full architecture adequacy.
 
-Neural architecture case. A neural-network architecture review says a model changed attention, SSM block, router, cache placement, pruning mask, and distillation path. C.33 recovers the selected structures and changes being described: dataflow relation, path-selection relation, memory placement, cache placement, and block substitution.
+Neural architecture case. A neural-network architecture review says a model changed attention, SSM block, router, cache placement, pruning mask, and distillation path. C.33 recovers the selected structures and changes being described: dataflow relation, path-selection relation, memory placement, cache placement, and block substitution. A change of router weights can leave the available paths intact. Establish which paths the routing rule, mask and execution conditions permit. Compare the paths selected on the same inputs, including any random inputs. Matching runs can leave different paths available.
 
 C.33 separately names affected characteristics such as latency, compute, memory, and robustness. Retain clear source-local meanings. Use `C.30.STRAT`, `C.30.TFS-REL`, `C.31`, `C.32`, `C.16` or `C.32.ACE` when a structure, relation or characteristic needed for the current claim remains unresolved.
 
@@ -149,7 +149,7 @@ The account is sufficient when it establishes what the carrier supports for the 
 | Bias | How C.33 counters it |
 | --- | --- |
 | Carrier completeness bias | Explain captured structure and the use it supports. State lost, hidden or uncaptured structure and excluded uses where they affect reliance. |
-| Metric bias | Treat entropy, epiplexity estimate, benchmark score, dashboard value, dependency F1, and invariant F1 as readings only when `C.16` or `C.32.ACE` has opened that claim. |
+| Metric bias | For a computed value keep the model, calculation and correspondence. Apply `C.16` to a measurement and `C.32.ACE` to architecture evaluation (§8). |
 | Source-label ontology bias | Keep source labels such as layer, router, cache, expert, pruning, distillation, block, DSM cluster, and architecture-search result as source wording. When a label carries an unresolved FPF structure or relation claim, use `C.30.STRAT`, `C.30.TFS-REL`, `A.6.M`, `C.31`, `C.32`, or another subject pattern to recover the object and predicate for that claim. |
 | Observer-belief bias | State observation class, confidence, active-passive gap, budget boundary and unexplored regions where they qualify the use of an agent-produced or probe-produced carrier. A map alone does not establish internal belief, safe change or assurance. |
 | Decision-memory bias | Treat ADR-like records as decision descriptions and method expectations. Use `C.32.PAD` or `C.32.ADR` for decision and projection claims, and use C.33 only for what structural content the record carries or loses. |

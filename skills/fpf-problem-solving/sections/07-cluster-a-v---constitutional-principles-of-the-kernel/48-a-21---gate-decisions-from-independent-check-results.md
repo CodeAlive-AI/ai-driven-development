@@ -12,7 +12,7 @@
 
 Use A.21 to decide whether a bounded action or transition may proceed under a named gate profile.
 
-**First useful move.** Identify the action and the rule that applies. For each check it requires, establish the subject and criterion. Apply the rule to each result or its absence. The worst mapped value wins. One `block` settles the value even while another check is outstanding. To start work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
+**First useful move.** Identify the action and profile. Establish the subject and criterion of each check the profile uses. Apply it to each result or absence. With consistent inputs one `block` settles the worst value even with a check outstanding (§4.5). Before starting, check what the rule authorizes and which other entry conditions apply.
 
 **Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Both checks are performed and satisfied. Both results map to `pass`, so the gate returns `pass` (§5.1). If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
 
@@ -150,13 +150,13 @@ If a profile deliberately accepts known uncertainty, its mapping rule names the 
 
 #### A.21:4.5 - Aggregate and action meaning
 
-**The worst mapped value wins.** Map each required result or its absence under the profile. A value is settled when every completion consistent with the facts and profile gives that same worst value. One established `block` suffices. Leave the value open if it can still vary. Keep outstanding checks and duties to complete or report them. Combine values in this order.
+**The worst mapped value wins.** Map required results and absences. Include optional checks where the profile gives them effect. Establish at least one completion consistent with the facts and rules. Resolve contradictions before inferring a value. A common worst value is settled, for example by one established `block`. Leave it open if it can still vary. Keep outstanding checks and reporting duties. Combine values in this order.
 
 `abstain <= pass <= degrade <= block`.
 
 The join is associative, commutative, and idempotent. `abstain` is neutral and `block` absorbs other values, but those algebraic properties do not change the source results.
 
-**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. Retain all restrictions unless an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
+**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. One value can leave different restrictions open. Proceed only with an action allowed in all remaining cases, or obtain the deciding facts first. Retain established restrictions until an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
 
 | Decision | Meaning for the bounded action |
 | --- | --- |
@@ -244,7 +244,7 @@ If inspection was not performed after the block was already known, record that c
 3. **Checks.** For each check, identify the subject, criterion and edition, case, requirement, mapping rule and any available source result. State the evaluation status on its grounds. Use performer, authority and independence grounds where the profile requires them.
 4. **Required set.** Keep each required check visible, including a missing result, a known `notRun`, `unknown`, error or failure.
 5. **Worst result wins.** Use §4.5 to decide whether the established mappings already settle the value. A required check with a missing result or a known `notRun` cannot support `pass`. Keep any outstanding work and any separate conditions on action visible.
-6. **Next action.** State what `pass`, `degrade`, `block`, or `abstain` means for this action, retain every applicable restriction under §4.5, and state when to decide again. If the conclusion authorizes a wider operation, give the rule and conditions that carry the gate result to it.
+6. **Next action.** State what `pass`, `degrade`, `block`, or `abstain` means for this action, check the proposed action against all remaining restrictions (§4.5), and state when to decide again. If the conclusion authorizes a wider operation, give the rule and conditions that carry the gate result to it.
 7. **Boundary.** Do not turn the decision into work-entry readiness or performed Work, and add no crossing, Bridge, publication, or assurance claim that is absent.
 
 #### A.21:7.1 - Triggered additions

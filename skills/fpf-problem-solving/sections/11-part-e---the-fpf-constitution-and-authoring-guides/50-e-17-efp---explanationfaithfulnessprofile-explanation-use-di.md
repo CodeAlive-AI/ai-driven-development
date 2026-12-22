@@ -25,17 +25,17 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 **What this buys.** First identify the episteme, then classify the bounded explanation use. The reader can tell which episteme is being published, how a changed target was obtained, and which stronger use remains blocked.
 
-**Not this pattern when.** For an ordinary note, if a source locator plus one natural-language bounded/blocked-use sentence already preserves meaning and prevents the credible overread, use that simpler publication note and stop. To establish rewrite, representation change, coarsening, comparison, retargeting, hypothesis production, evidence, work, assurance, or gate claims, first apply the pattern for each claim. EFP does not establish those claims.
+**Use a simpler note when it suffices.** A locator with a warning may let a reader find the source. To explain, make the needed connection and its grounds accessible. Establish separate claims about rewriting, representation, coarsening, comparison, retargeting, hypotheses, evidence, work, assurance or gate passage under the applicable patterns.
 
 **First output.** One compact explanation-use note naming the exact source or related target episteme, explanation class, source reference, bounded explanation-reader use, blocked downstream use, and reopen or boundary condition.
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** First try a source locator plus one sentence naming the allowed reader help and blocked stronger use. If that resolves an ordinary case, do not instantiate EFP. When class ambiguity still changes the next action, use the compact EFP result without a fuller field block.
+**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop. If a class distinction still changes what to do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
-**Stop condition.** Stop before EFP when the simpler source-linked boundary sentence performs the task. After EFP is triggered, stop when the class, bounded/blocked use, and reopen condition settle the next action. Add no field or check that does not change it.
+**Stop condition.** Finish when the expression and its accessible sources serve the promised use and readers can tell when to return to them. For a partial answer identify the remaining question.
 
 **Bounded explanation-use examples.**
 
@@ -63,7 +63,7 @@ If a generated explanation says "reliable" but no operative claim maps to a sour
 
 **Derivative text and adaptation source-link rule.** A fork, adaptation, abridged guide, translation, generated explanation, tutorial or access-format conversion first undergoes the same identity-and-bounded-sufficiency test. A sufficient partial expression may remain a source expression. Insufficient expression returns the exact missing source content or condition. A changed claim-bearing target requires its own identity and an obtaining direct relation. EFP then qualifies explanation use only if needed.
 
-If the result will guide work or reliance, map each operative claim to its source basis. Use `A.10` when the evidence/provenance account must remain replayable for that reliance. A missing claim-to-source map permits only reader help, a source-gap note, or prospective evidence work.
+If the result will guide work or reliance, map each operative claim to its source basis. Use `A.10` when the evidence/provenance account must remain replayable for that reliance. Withhold reliance on unmapped claims. Keep independently supported uses.
 
 **Published-expression and episteme identity over revision and regeneration.** Reidentify the source or target through ClaimGraph, exact EntityOfConcern and effective ReferenceScheme, then retest expression sufficiency for the declared use. A different selection of source content may remain another sufficient expression of the same edition. Equal words about another concern or under another effective scheme do not establish the same episteme. A changed target requires its direct source-to-target relation. Face, prompt, template, carrier or title alone settles none of these questions.
 
@@ -132,7 +132,7 @@ The following terms apply to this review.
 - **Source episteme and publication occurrence** = the exact source `U.Episteme` edition and, when material, the exact E.24.PUB `EpistemePublicationRelation` occurrence through which it is available. Neither is an expression, MVPK face, reusable form, carrier, or arbitrary physical item.
 - **Current claim-bearing episteme** = the exact source or target edition identified by ClaimGraph, EntityOfConcern and effective ReferenceScheme. The published expression may express a sufficient part of that edition for the declared use. A target's claimed source-to-target relation must obtain under its direct pattern.
 - **Published explanation expression** = one independently identified sign construction that expresses enough of the current claim-bearing episteme for the bounded explanation use. Identify its expression domain and equality rule under E.24.PUB when comparing what was supplied. It follows the reusable rules of the selected MVPK face. Those rules are not the filled text and do not acquire its explanation-use class.
-- **Class assignment** = the explanation-use class assigned to that published expression on that face.
+- **Class assignment** = the explanation-use class assigned to that published expression on that face for the use under review.
 - **Bundle-local class difference** = a case where two expressions in one bundle carry different bounded explanation uses.
 
 These are review aids, not new kinds or relation types. EFP neither creates the current episteme nor substitutes for C.2.1, E.24.PUB, A.6.3, B.5.2, or another direct source-to-target pattern.
@@ -143,7 +143,7 @@ Perform the ontic first screen once without copying its result into a metadata r
 
 | Core field | Question |
 | --- | --- |
-| `explanationClass` | Which local profile value is assigned to this one rendering? |
+| `explanationClass` | Which local profile value is assigned for this use of the rendering? |
 | source reference | Which exact source or related target edition, identified by claims, concern and effective scheme, does the text express sufficiently for this use? Which locator reopens that decision and any material omissions? Which E.24.PUB occurrence matters only when availability is load-bearing? |
 | bounded explanation-reader use | What can the explanation reader do with this explanation now: understand, navigate, inspect, teach, or prepare review? |
 | blocked downstream use | What wider claim or effect is not carried by the explanation? |
@@ -258,7 +258,7 @@ Class assignment follows, and never replaces, the ontic first screen.
 
 These values are not `U.Kind` values, MVPK faces, semantic merit grades, source-to-target relations, or episteme identities. They state how the published expression may be used after those objects and relations have been recovered.
 
-Assign the class to each published expression on its face. A multi-face bundle can therefore contain expressions of different classes. If a `PlainView` expression stays source-pinned while a `TechCard` expression expresses a separately related target episteme, the bundle names both exact epistemes and the class difference.
+Assign the class for the use under review. A teaching passage can quote the source or reconstruct a connection between its claims. Keep the quotation or derivation available when the reader needs to check it. If different expressions in a bundle convey different epistemes, identify each episteme and the use of its expression.
 
 #### E.17.EFP:4.3.a - Ordinary class-selection guidance
 
@@ -293,9 +293,9 @@ When that basis is material but not visible in the prose, a compact `addedLinkPo
 
 The policy is an index to the basis, not evidence that the basis exists. `boundednessReason`, a forbidden-link note, or author intent may help delimit use, but none substitutes for `derivationOrRelationRef`.
 
-If neither a derivation from the exact source claims nor an exact source-reported relation occurrence that independently obtains can be recovered, the connective is another claim.
+If neither a derivation nor the required source-reported relation can be recovered, the claimed connection remains unresolved. Withhold it pending support.
 
-Constitute its exact target episteme under C.2.1 and apply the direct relation, bridge, comparison, or B.5.2 hypothesis pattern that fits the new claim. If that result is unavailable, remove the connective or leave EFP. A downgrade label cannot make it source-linked.
+When a new claim is established as such, constitute its exact target episteme under C.2.1 and apply the direct relation, bridge, comparison, or B.5.2 hypothesis pattern that fits the new claim. If that result is unavailable, remove the connective or leave EFP. A downgrade label cannot make it source-linked.
 
 #### E.17.EFP:4.4 - Working bounded-use matrix
 
@@ -316,7 +316,7 @@ Source-pinned explanation on `AssuranceLane`-facing publication is exceptional. 
 
 When such analogy or scaffolding sits beside technical content, box or otherwise visibly separate it so readers do not merge it into the technical source. That cue limits likely use but does not establish episteme identity or a source relation.
 
-The compact ordinary result needs only a source locator sufficient to reopen the exact source or target decision. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
+To return to a source or decision, a locator resolving that exact source or decision suffices. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
 
 When a reader-fit difference changes the bounded or blocked use, state only the relevant audience, interaction, question, use, or overread distinction. Do not publish or inherit all five reader-model fields for ordinary reader help.
 
@@ -348,7 +348,7 @@ If a coarsened explanation-like rendering needs a narrower bounded claim or effe
 
 ##### E.17.EFP:4.5.d. - Composition and reopen rule
 
-Repeated `SourcePinnedExplanation` over expressions of the same exact source edition can be idempotent for the same bounded use. A changed selection of content reopens sufficiency for that use. Changed assertions, concern or effective scheme reopen C.2.1 identity and any source-to-target relation.
+Repeated `SourcePinnedExplanation` over expressions of the same exact source edition can be idempotent for the same bounded use. Recheck sufficiency if the selection changes. Check also whether a new order or grouping hides a step or changes an inference. Changed assertions, concern or effective scheme reopen C.2.1 identity and any source-to-target relation.
 
 Didactic target expressions reopen when their target edition, relation or use changes. Speculative expressions reopen when their B.5.2 hypothesis edition, prompt relation or exploratory use changes.
 
@@ -378,7 +378,7 @@ This stays within `SourcePinnedExplanation` because the rendering changes readab
 
 #### E.17.EFP:5.2 - Entailed connective
 
-**Source claims under thermal scheme `RS_plantThermal`.**
+**Separate account with its own claim designators under thermal scheme `RS_plantThermal`.**
 
 - `D-14: During standard load, CL-2 outlet temperature is at most 65 °C.`
 - `D-18: During standard load, inspection criterion IC-7 is satisfied when that same outlet temperature is at most 70 °C.`
@@ -399,9 +399,9 @@ To retain the sentence, constitute exact target episteme `E_robustnessClaim` and
 
 #### E.17.EFP:5.2.b - Selected-method explanation with an explicit source relation
 
-**Source slice.** `The method-selection note chooses method M-2 because the material stays below threshold T and resource window W is available. It also says that work plan WP-17 and result measurement RM-4 remain required before and after execution.`
+**Source slice.** `The method-selection note chooses method M-2 because the material stays below threshold T and resource window W is available. It also says that work plan WP-17 is required before execution and result measurement RM-4 afterwards.`
 
-**Published explanation.** `M-2 is selected here because the material stays below threshold T and resource window W is available. Work plan WP-17 and result measurement RM-4 remain required before and after execution.`
+**Published explanation.** `M-2 is selected here because the material stays below threshold T and resource window W is available. WP-17 is required before the work, RM-4 after it.`
 
 The selection relation and both limits are explicit in the source, so this is ordinary same-ClaimGraph re-expression. It needs no `addedLinkPolicy`. It is not evidence that work occurred, a gate decision, or engineering justification.
 
@@ -433,9 +433,9 @@ This insufficiency creates no target episteme. A separate assertion of unconditi
 
 **Source episteme claim.** `The pressure-control condition is satisfied whenever the reserve valve opens within 80 ms.`
 
-**Didactic publication expression.** `For onboarding: opening the reserve valve within 80 ms is enough to satisfy the pressure-control condition. The exact condition and threshold remain in the pinned source edition.`
+**Didactic publication expression.** `For onboarding: opening the reserve valve within 80 ms is enough to satisfy the pressure-control condition. The rule alone need not settle what happens if the valve opens later.`
 
-This expression conveys the same source ClaimGraph. `DidacticRetelling` qualifies only its teaching use. If the text instead says that the whole system is safe, that different safety claim requires its own target episteme, an obtaining source-to-target relation, and the applicable safety relation before publication. A didactic label cannot supply them.
+The timing contrast explains the direction of the source implication. `DidacticRetelling` qualifies only its teaching use. If the text instead says that the whole system is safe, that different safety claim requires its own target episteme, an obtaining source-to-target relation, and the applicable safety relation before publication. A didactic label cannot supply them.
 
 #### E.17.EFP:5.4 - Speculative retelling
 
@@ -449,7 +449,7 @@ That observation may frame an abductive prompt. If `B.5.2` produces hypothesis e
 
 #### E.17.EFP:5.4.a - Anti-example: explanation that quietly becomes a new claim
 
-Report the reserve path’s availability for the observed overload interval. E.17.EFP:5.2.a works through the further grounds an editor would need to publish a claim about the design across overloads.
+Report availability for the observed overload interval (§5.2.a). Check whether a conclusion about the design would need further grounds.
 
 #### E.17.EFP:5.4.b - Anti-example: reader help that quietly becomes policy-bearing use
 **Source slice.** `The onboarding note explains, in simplified prose, that the reserve valve usually opens quickly enough to keep the local pressure condition inside the tolerated window.`
@@ -459,11 +459,11 @@ Report the reserve path’s availability for the observed overload interval. E.1
 This assurance sentence has a different ClaimGraph. It requires an exact target episteme under C.2.1 and the applicable A.10/B.3 relations. Until those obtain it is unsupported and receives no EFP class. The earlier onboarding expression may retain its bounded didactic use, but that class neither carries nor weakens the assurance claim.
 
 #### E.17.EFP:5.4.c - Boundary to lighter explanatory note with source-bearing return
-**Source slice.** `The technical incident note says the reserve path remained available during the measured load band, but it also keeps one unresolved ambiguity about recovery latency.`
+**Source slice.** `The technical incident note says the reserve path remained available during overload recovery within the measured load band, but it also keeps one unresolved ambiguity about recovery latency.`
 
-**Lighter explanatory rendering.** `In plain terms: the reserve path stayed available during overload recovery.`
+**Proposed shortening.** `In plain terms: the reserve path stayed available during overload recovery.`
 
-For a use that needs the measured load band or the unresolved latency qualification, this lighter text is insufficient. Return those source conditions. Omission alone does not constitute another episteme. If the text is instead intended to assert availability throughout overload recovery beyond the measured band, it makes a changed claim. Identify that target under C.2.1 and establish its `A.6.3.CSC` or other applicable source-to-target relation before EFP classifies a later target expression.
+Restore ‘within the measured load band’ and retain the latency uncertainty where it affects the reader’s conclusion. Omission alone need not create another episteme. An assertion about the whole recovery beyond that band changes the claim. Identify the target under C.2.1 and obtain the additional grounds. A.6.3.CSC permits a narrower use and cannot warrant this extension.
 
 #### E.17.EFP:5.5 - Class-specific reopen cues in the worked slices
 - **`SourcePinnedExplanation`** reopens when the pinned source claim set, source pins, or face-use assumptions change so that the rendering can no longer remain claim-preserving and visibly source-bound.
@@ -482,7 +482,7 @@ Compare the forms against their sources and the grounds available to this audien
 | Task and simpler alternative | What the reader can find | Meaning preserved | Comparison the author must make | Use the text supports | Editorial decision |
 |---|---|---|---|---|---|
 | **Human-authored shift note.** An engineer writes two sentences repeating inspection note N-14. The alternative is a source-linked orientation note. | The two sentences name the inspection and direct the reader to N-14. | Check the repeated claims and the conditions attached to them in N-14. | Compare the two sentences with their source. | The shift note serves as orientation and identifies N-14. The inspection record retains the uses supported by its own contents and conditions. A request to find the operating procedure needs a usable return to that procedure. A shift decision requiring two connected conditions must make both recoverable in time. | Where the simple note provides the commissioned orientation, recommend it with the source return and the use limit. An authorized editor can issue it when publication is due. |
-| **Generated incident explanation.** A report of one recovery adds `therefore the design is robust`. The alternative labels it `AI summary` and links the report. | Both versions display the new conclusion. | The source supports the recorded recovery. Design-wide robustness needs its own target claim and grounds. | Compare the scope of the added assertion with that of the source. | The editor can catch the unsupported inference even when the source link resolves. | Apply the EFP identity screen. Classify the explanation only after identifying its target and keep its use within the supported scope. |
+| **Generated incident explanation.** A report of one recovery adds `therefore the design is robust`. The alternative labels it `AI summary` and links the report. | Both versions display the new conclusion. | The source supports the recorded recovery. Design-wide robustness needs its own target claim and grounds. | Compare the scope of the added assertion with that of the source. | The editor can catch the unsupported inference even when the source link resolves. | Remove the unsupported inference. If a wider claim is still wanted, identify and justify it separately before relying on it. |
 
 The first case establishes the simpler-note boundary through unchanged claims, source recovery and a sufficient use limit. The same boundary applies when a generator produces that adequate note. In the second case, the added robustness claim calls for the identity and support check; a human author could make the same addition. The external literature supplies grounds for the generated, model-facing and interactive populations it studies.
 
@@ -502,11 +502,11 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 0. **CC-EF-0 — Exact episteme and sufficient expression are recoverable.**
    Identify the source through ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Compare the declared use with the reader’s original question. For a promised explanation, the expression and its accessible source supply the relation and grounds the reader needs, or identify the part the expression supports and the question still open. Preserve answer-changing qualifications, source return and use-relevant omissions. Whole-source coverage is not required. Insufficiency returns the exact gap, not an invented target. A changed target needs its own identity and an independently obtaining source-to-target relation. A speculative causal or counterfactual claim belongs to a separate B.5.2 hypothesis episteme.
 1. **CC-EF-1 — Explanation class follows identity.**
-   The class is named for the publication expression after CC-EF-0. It is not used as episteme identity or source-to-target evidence.
+   The class is named for this use of the publication expression after CC-EF-0. It is not used as episteme identity or source-to-target evidence.
 2. **CC-EF-3 — Source reference and blocked downstream use are explicit.**
-   The compact note states source reference, bounded explanation-reader use, blocked downstream use, and reopen or boundary condition.
+   The compact note states the source and intended reading. Include limits and conditions for reconsideration that affect that use.
 4. **CC-EF-5 — No new A.6.B boundary claims on explanation faces.**
-   The no-new-boundary-claims rule is explicit on explanation faces. The blocked claims are law claims tested under A.6.B, use-boundary claims, deontic or commitment claims, and effect or evidence claims.
+   Report established rules with their sources and limits. Introduce no new A.6.B law, use boundary, duty, commitment, effect or evidence claim on this face.
 5. **CC-EF-7 — No second face family.**
    A publication-side reviewer can tell why the case remains explanation-facing rather than becoming a second semantic rule track.
 
@@ -525,9 +525,9 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 6. **CC-EF-10 — Reopen triggers match the class.**
    The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change.
 7. **CC-EF-11 — Every non-obvious source-linked connective has a basis in the source.**
-   The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Without the basis, the added claim becomes an exact target episteme under its direct pattern or exits EFP.
+   The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Withhold an unsupported connection. When the expression asserts new content, identify and justify the target separately.
 8. **CC-EF-12 — Derivative renderings keep source links operative.**
-   A fork, adaptation, translation, generated explanation, tutorial, access-format conversion, or other derivative rendering that will guide work or reliance maps each operative claim to the exact source passage, carrier path, or project record that evidences it and names that record's FPF kind when material. If these requirements are not met, restrict the rendering to reader help or apply `A.6.3.CSC` as appropriate.
+   A fork, adaptation, translation, generated explanation, tutorial, access-format conversion, or other derivative rendering that will guide work or reliance maps each operative claim to the exact source passage, carrier path, or project record that evidences it and names that record's FPF kind when material. If a required mapping is missing, withhold reliance on the claims that need it. Keep independently supported uses. Apply `A.6.3.CSC` where coarsening matters.
 9. **CC-EF-13 — Generated explanation reliance boundary is explicit.**
    For any relied-on explanation, establish the operative claim and the grounds required by the receiving use. A correctly transcribed archival entry can supply the requested date whether a person or a generator extracted it. Identify the generation, editing or verification work when the conclusion depends on that contribution. To credit an author with an entrusted judgement, establish what was supplied and what the author chose or justified. Evidence, assurance, approval, gate passage, release reliance and Work authority retain their direct grounds.
 
@@ -538,7 +538,7 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 | Treating every explanatory prose block as equally faithful | rendering, reconstruction, didactic work, and speculation have different review loads | first try the simpler source-linked note. When class ambiguity changes the next action, name only the applicable class, bounded/blocked use, and reopen condition |
 | Letting reader-fit stay implicit when explanation is tailored | a didactic or contrastive rendering can be overinterpreted as general or policy-bearing guidance | state only the audience, interaction, question, use, or overread distinction that changes the present class or boundary. Do not publish a five-field block by default |
 | Using an EFP class as a second claim or relation track | changed claims hide behind reader-friendly prose | apply the full identity-and-bounded-sufficiency screen. If there is a separate target, identify it and the direct source-to-target relation that obtains before classifying its expression |
-| Calling a connective source-linked because `addedLinkPolicy` names it | a policy declaration is mistaken for derivation or an obtaining relation | require exact source premises and effective scheme plus a derivation, or an exact relation claim already in the source plus an independently obtaining occurrence. Otherwise constitute a target claim or leave EFP |
+| Calling a connective source-linked because `addedLinkPolicy` names it | a policy declaration is mistaken for derivation or an obtaining relation | require exact source premises and effective scheme plus a derivation, or an exact relation claim already in the source plus an independently obtaining occurrence. Otherwise withhold the connection. Establish any new target separately |
 | Treating speculative prose as a source rendering | a new causal or counterfactual claim is hidden inside an expression label | constitute the separate B.5.2 hypothesis episteme, then restrict only its publication expression's use |
 | Collapsing MVPK face and `publication face/form` or `interop publication form` discipline | explanation appears to create a new publication family | stay on existing MVPK faces and keep named `publication face/form` or `interop publication form` and carrier policy explicit |
 | Derivative text as source replacement | a changed ClaimGraph is treated as the original source because the text is easier to read | identify same-source expression versus exact target episteme and establish that its A.6.3 or other direct relation obtains before EFP classification |

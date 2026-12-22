@@ -29,7 +29,7 @@ Match the condition and performance observations to the actual unit, duty and me
 
 Resolve conflicting records at their sources. A later timestamp alone does not make a record more applicable. An inspection, installation record or responsible specialist's reconciliation may settle the conflict. Preserve a known mismatch rather than averaging incompatible values.
 
-Consider the admissible configurations of the asset. Uncertainties that make little difference separately can change price or eligibility in combination, for instance when replacing two components together requires a different interface. Do the grounds for each remaining configuration give the same answer to the commissioned question? Distinct prices can all meet the specified budget. Return that supported decision. Only a question whose answer still depends on the configuration requires another distinction or a conditional answer.
+Consider the admissible configurations of the asset. Uncertainties that make little difference separately can change price or eligibility in combination, for instance when replacing two components together requires a different interface. Do the grounds for each remaining configuration give the same answer to the commissioned question? Distinct prices can all meet the specified budget. Return that supported decision. To commit before identifying the configuration, find an option that will work across the possibilities left at commitment, with only the changes still available later. Different affordable quotations can require incompatible early choices. Only a question whose answer still depends on the configuration requires another distinction or a conditional answer.
 
 Return the information needed for the choice in a form its recipient can inspect. A small table can suffice. Identify the configuration, duty or source change that would reopen it. An enterprise data-model redesign belongs in [EAM.14](23-eam-14---decide-whether-and-how-to-change-the-asset-manageme.md) only when that arrangement is the recurring problem being addressed.
 
@@ -59,7 +59,7 @@ Use the same reasoning on one of your own records, stating what the available so
 
 In a constructed C modification case, the station register names C, the installation record identifies serial unit C-07 with drive configuration V2, and a vendor estimate prices modification of V1. The estimate cannot yet supply C-07's modification cost or feasibility.
 
-The practitioner asks the supplier whether the proposed modification and price cover C-07/V2, giving the installed configuration and required service. A returned applicable estimate closes that gap; a statement that V2 needs another interface changes the option's cost or timing. The water-demand account can remain usable throughout this repair.
+The practitioner asks the supplier whether the proposed modification and price cover C-07/V2, giving the installed configuration and required service. An applicable estimate closes that gap. If V2 needs another interface, confirm that the quoted price and timing still apply or obtain the changes. The water-demand account can remain usable throughout this repair.
 
 If the discrepancy concerns only an old descriptive label and the source records establish that both labels denote the same installed state, record that correspondence and reuse the estimate. No new asset or design variant is created by the label difference.
 

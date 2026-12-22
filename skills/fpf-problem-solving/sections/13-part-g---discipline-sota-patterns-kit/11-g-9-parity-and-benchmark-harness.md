@@ -101,7 +101,7 @@ Effective obligations/pins/triggers are computed as **union(expand(sets), explic
   `BaselineSet`, `BaselineBindingRef`,
   `ParityPinSet`,
   `PlannedFillingRows[]?`,
-  `EvidenceGraphId`,
+  `EvidenceGraphId` *(report, and plan when existing graph evidence is used)*,
   `Budgeting?`,
   `EpsilonDominance?`,
   `UNM_id?`, `NormalizationMethodId[]?`, `NormalizationMethodInstanceId[]?`,
@@ -143,14 +143,15 @@ ParityPlan := ⟨
   MinimalEvidenceRef.edition?,             // optional (when CG-Spec exposes minima profiles by ref)
   Budgeting?,
   ParityPinSet,
-  EvidenceGraphId, PathId[], PathSliceId?,
+  EvidenceGraphId?, PathId[]?, PathSliceId?, // existing grounds where cited, plus the collection plan below
+  EvidenceRequirements,                    // what the comparison must collect and retain
   PlannedFillingRows[]?                    // declaration-local A.15.3 content inside this WorkPlan; no independent row refs
 ⟩
 ```
 
 `ParityPlanRef := <ParityPlanId, planEdition>` designates one immutable plan edition. Changing its subject, baseline binding, comparator edition, or another active value that can change the run or its interpretation creates a new `planEdition`.
 
-When a G.5 selector consumes this comparison, pin its `TaskSignatureRef` in the plan. If that selector uses G.4 CAL gates, also pin its `TaskMapRef` and require the map's task-signature reference to match. Omit these selector inputs from a parity run that needs no selector.
+For G.5 pin `TaskSignatureRef` and the effective `PortfolioMode`. When that selector uses G.4 CAL gates, pin its `TaskMapRef` and require the map’s task-signature reference to match. Omit selector references if no selector is used. Pin the effective dominance rule and portfolio mode wherever used.
 
 A later edition may retain the lineage ID only if it continues the same plan. Earlier `ParityPlanRef` values still resolve their original editions.
 
@@ -181,6 +182,7 @@ ParityReport := ⟨
   CNSpecRef.edition, CGSpecRef.edition, ComparatorSpecRef.edition,
   SCPRef.edition?, MinimalEvidenceRef.edition?,             // echoed iff used/pinned in the plan
   UNM_id?, NormalizationMethodId[]?, NormalizationMethodInstanceId[]?, // echoed iff used in the plan
+  ParityHarnessRef, PortfolioMode?, DominanceRegime?, // actual harness and applicable choices
   OutcomeRefs,                              // parity/comparison results; G.5 output refs only when selection is current
   EpsilonDominance?,                        // echoed when used
   AbstainReasons[]?,                        // ids/labels (policy-bound) for abstain/degrade; refusal paths included
@@ -188,8 +190,8 @@ ParityReport := ⟨
   GuardOutcomeTraceRef?,                    // pass/degrade/abstain trace + cited reasons (policy-bound)
   EvidenceTrace := ⟨EvidenceGraphId, PathId[], PathSliceId?⟩,
   CrossingPins?,                            // Bridge/CL/Φ/Ψ/Φ_plane pins, when crossings are invoked
-  EditionPinsDelta?,                        // explicit list of edition pins actually active during the run
-  PolicyPinsDelta?,                         // explicit list of policy-ids actually active during the run
+  EditionPinsDelta?,                        // list changes from the plan, preserving all effective editions
+  PolicyPinsDelta?,                         // likewise for effective policies including defaults
   RSCRRefs[]                                // parity RSCR test ids / trigger emissions
 ⟩
 ```
@@ -234,7 +236,7 @@ For one run under the pinned plan, follow these steps:
     For a bounded-specialization comparison, the report should include the active specialization profiles or equivalent pins so readers can recover the work-measure threshold target, prior exposure, budget-to-threshold, post-threshold efficiency when relevant, transfer, retention, downside field, and any corridor-entry baseline or evidence note from the report.
 
 3. **Record the comparability mapping when used.** If `UNM_id?`, `NormalizationMethodId[]?`, or `NormalizationMethodInstanceId[]?` was declared, echo it in `ParityReport` or its explicit pins delta. Record the ids and any scoped notes required by the cited specification in the audit pins and SCR; cite the applicable `PathId` values.
-4. **Publish trace.** Emit `ParityReport` with the `ParityPlanRef`, its `BaselineBindingRef`, conditional selector input refs, EvidenceGraph citations, and all active edition and policy-id pins, so the run can be checked and run again.
+4. **Publish trace.** Cite the `ParityPlanRef`, `BaselineBindingRef`, actual harness and applicable selector inputs. Link the results, refusals and restrictions to their evidence paths. Resolve all effective editions and policies from the report, including its references and changes from the plan. Record departures against the original plan. If a change can affect the run or its interpretation, use a new plan edition for the changed comparison and establish which observations still apply.
 
    Give the recipient the conclusion the report supports about the named methods, work or arrangements. When practice extends beyond the benchmark tasks, explain the relation that carries the conclusion to that practice, or delimit the result to the conditions compared. The distinction matters empirically: a systematic review of language-model benchmarks found widespread gaps in how their tasks and scores were related to the capabilities they claimed to measure. [Bean et al., 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1967e0fc3aa6cbbace562f5cb8e3954e-Abstract-Datasets_and_Benchmarks_Track.html)
 5. **Emit telemetry for refresh when produced.** Publish the telemetry pins or events used for refresh. Treat the values as report-only unless a CAL policy promotes them and its ID is recorded.
@@ -244,7 +246,7 @@ For one run under the pinned plan, follow these steps:
 **Ordinary case: compare two pump-triage method rows.** The team from the G.5 example wants a reproducible comparison of the two exact selector-row editions, not a claim that one Method is universally better. Both rows use the same scheme, units, and ReferencePlane, so no normalization or crossing branch is needed.
 
 ```text
-ParityPlanRef = <PumpTriageParity, E1>
+ParityPlanRef = <PumpTriageParity, E2>
 targetRefs = [<ThresholdTrendReview-local, R3>,
               <SpectralResidualReview-local, R2>]
 entityOfConcernRef = absent
@@ -264,24 +266,26 @@ TaskSignatureRef = PumpVibrationTriage-T1
 TaskMapRef = absent                         // this G.5 case uses no G.4 CAL gate
 ParityPinSet = [PumpCN-E2, PumpCG-E4, PumpTriageComparator-E3, PumpVibrationMeasureSpec-E2]
 EvidenceGraphId = PumpTriageEvidence-E5
-PathId[] = [PumpReadings-P7, ComparatorRun-P3]
+PathId[] = [PumpReadings-P7]
 PathSliceId = PumpParitySlice-S2
+EvidenceRequirements = readings, comparison inputs, outcomes and paths, including stops
+PortfolioMode = Archive (G.5 default)
 requested selector output = unordered Shortlist if selection is supported
 ```
 
 The plan explicitly says that `BaselineSet` and `targetRefs[]` contain the same two row refs. `EvaluationWindow` bounds the observations and results included in the comparison. `FreshnessWindows` asks a different question at run or reuse time: whether each required input and evidence path is still recent enough to rely on.
 
-For this example the team requests an unordered shortlist. The comparison report carries `parityPlanRef=<PumpTriageParity, E1>`, `BaselineBindingRef=PumpTriageBaselineBinding-E1` and the evidence path. Applying G.5 determines whether a shortlist is warranted and which rows qualify. Naming the requested form in the plan settles neither question. If the commission ends with comparing these rows, deliver the established comparison relation.
+For this example the team requests an unordered shortlist. The comparison report carries `parityPlanRef=<PumpTriageParity, E2>`, `BaselineBindingRef=PumpTriageBaselineBinding-E1` and the actual harness and policies, including `Archive`, and paths for the readings and comparison (`ComparatorRun-P3`). Applying G.5 determines whether a shortlist is warranted and which rows qualify. Naming the requested form in the plan settles neither question. If the commission ends with comparing these rows, deliver the established comparison relation.
 
 **Conditional specialization case.** Loop-engineering parity may add further pins after the ordinary comparison boundary above is complete. An evaluation program, benchmark script, or dashboard is part of the evaluation or comparison procedure; it is not the Characteristic being improved.
 
 - Two agentic search setups both claim bounded specialization on the same declared task family.
-- Their `ParityPlan` also pins the same threshold target, adaptation budget, prior-exposure declaration, and corridor-entry baseline. One setup reaches threshold sooner but shows low retention and no transfer. The other reaches threshold later, but carries reusable transfer and lower downside field.
-- Their CSLC-admissible `ParityReport` states what was held constant, which signals remained telemetry, and why the outcome stays a selected set or partial order rather than collapsing into a scalar winner. These specialization values extend the complete comparison boundary; they do not replace its subject, scope, windows, baseline binding, comparator editions, or evidence.
+- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately.
+- Their `ParityReport` names the controls, evidence and telemetry. With A and B the only eligible alternatives, a Pareto frontier on earlier observed success and better later performance retains both. The comparison still needs its subject, scope, windows, baseline binding and comparator editions.
 
 #### G.9:4.3b — Conditional causal method rung parity
 
-Use this extension only when a parity report compares causal methods or causal-use claims. Start with a cheap screen and stop at degraded parity or abstention when the methods answer different questions.
+Use this extension only for comparisons of causal methods or causal-use claims. Screen first. If the original questions differ in a way that defeats comparison, abstain on that comparison. Within an authorized branch report any narrower comparison the evidence supports with its conditions.
 
 ```text
 CausalRungParityScreen:
@@ -334,11 +338,11 @@ CausalMethodRungParityRecord:
   unsupportedParityUse
 ```
 
-The record names every changed transport endpoint that matters; population and semantic scheme do not substitute for domain, environment, or data-generating regime. Different rungs, estimands, windows, endpoints, or support components require a bridge/loss, degraded parity, or abstention. G.9 makes the parity conclusion; C.28 supplies the cited causal-support result and does not authorize the benchmark conclusion.
+The record names every changed transport endpoint that matters; population and semantic scheme do not substitute for domain, environment, or data-generating regime. Different rungs, estimands, windows, endpoints, or support components call for a justified correspondence with limits, a narrower supported comparison or abstention. For `degraded`, specify exactly which question survives, on what grounds and under what restrictions. G.9 makes the parity conclusion; C.28 supplies the cited causal-support result and does not authorize the benchmark conclusion.
 
 #### G.9:4.9 — Extensions (pattern‑scoped; non‑core)
 
-For an ordinary parity comparison that uses none of these modes, you can stop after the worked case in §4.3a. Use §4.3b when comparing causal methods or causal-use claims, and the extension blocks below when their mode is active.
+For ordinary parity finish after the applicable comparison and report in §4.3. Use §4.3b for causal comparisons. Use the extensions below for their active modes.
 
 The extensions specify only the pins, references, policy IDs, triggers and links needed for each mode. The referenced patterns define what these mean.
 
@@ -443,7 +447,7 @@ The extensions specify only the pins, references, policy IDs, triggers and links
 
 | Interface                          | Consumes                                                                                                                                         | Produces                                                                                        |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| **G.9‑1 `Plan_Parity`**            | exactly one subject branch—one `EntityOfConcernRef` or exact `targetRefs[]` under their existing kinds and editions—plus `GroundingHolonRef` when empirical grounding is used, `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, `BaselineSet`, `BaselineBindingRef`, `FreshnessWindows`, `Budgeting?`, `EpsilonDominance?`, `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`, mode-specific measurement or normalization editions when used, `SCPRef.edition?`, `MinimalEvidenceRef.edition?`, `UNM_id?`, `NormalizationMethodId[]?`, `NormalizationMethodInstanceId[]?`, `ParityPinSet`, `EvidenceGraphId`, `PathId[]`, `PathSliceId?`, `PlannedFillingRows[]?` | one immutable `ParityPlan` WorkPlan edition and its `ParityPlanRef` |
+| **G.9‑1 `Plan_Parity`**            | exactly one subject branch—one `EntityOfConcernRef` or exact `targetRefs[]` under their existing kinds and editions—plus `GroundingHolonRef` when empirical grounding is used, `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, `BaselineSet`, `BaselineBindingRef`, `FreshnessWindows`, `Budgeting?`, `EpsilonDominance?`, `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`, mode-specific measurement or normalization editions when used, `SCPRef.edition?`, `MinimalEvidenceRef.edition?`, `UNM_id?`, `NormalizationMethodId[]?`, `NormalizationMethodInstanceId[]?`, for G.5 `TaskSignatureRef` and with G.4 gates `TaskMapRef`, applicable portfolio and dominance settings, `ParityPinSet`, `EvidenceRequirements`, `EvidenceGraphId?`, `PathId[]?`, `PathSliceId?`, `PlannedFillingRows[]?` | one immutable `ParityPlan` WorkPlan edition and its `ParityPlanRef` |
 | **G.9‑2 `Run_Parity`**             | `ParityPlanRef` and comparison inputs; **G.5‑3 Select** only for a selector-facing result, using the plan's `TaskSignatureRef` and conditional matching `TaskMapRef` | parity/comparison result refs and, when selected, G.5 outcome refs; DRR and SCR pins with `PathId[]` and, when needed, `PathSliceId` |
 | **G.9‑3 `Publish_ParityReport`**   | `ParityPlanRef`, parity-run trace refs, and active pins                                                                                   | `ParityReport` carrying the same plan ref and baseline binding (UTS publication record; emits canonical RSCR ids) |
 | **G.9‑4 `Expose_ParityTelemetry`** | Telemetry deltas (archive changes, coverage/regret signals, etc.)                                                                                | Telemetry events carrying `PathSliceId?`, policy‑ids, and edition pins for refresh wiring       |
@@ -456,7 +460,7 @@ The extensions specify only the pins, references, policy IDs, triggers and links
 G.9 conforms only if it satisfies the **effective** set of `CC‑GCORE‑*` declared in **G.9:4.0 GCoreLinkageManifest** (including trigger typing, Default Governing Definition Index links, and P2W split).
 
 1. **CC‑G9.1 — Exact comparison boundary, common freshness rules, applicable budget and pinned spec editions (local).**
-   A `ParityPlanRef = <ParityPlanId, planEdition>` **SHALL** resolve one immutable plan edition. That ParityPlan **SHALL** choose exactly one subject branch: one `EntityOfConcernRef`, or `targetRefs[]` under their existing kinds and editions. It **SHALL** name `GroundingHolonRef` when empirical grounding is used. It **SHALL** also name `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, baseline set and binding, and evidence refs, and **SHALL** declare a single `FreshnessWindows` shared across baselines. `BaselineSet` supplies the target refs only when the plan explicitly identifies the same refs in both places; otherwise `BaselineBindingRef` relates the separate baseline to the named subject. When the commission specifies a common resource allowance, the plan **SHALL** pin it in `Budgeting` and apply it across the baselines. The plan **SHALL** preserve resources or support constitutive of each alternative when the arrangements themselves are compared. `ParityPinSet` **SHALL** include the editions required by the referenced specification, comparator, and any measurement or normalization method in use (at minimum `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`).
+   A `ParityPlanRef = <ParityPlanId, planEdition>` **SHALL** resolve one immutable plan edition. That ParityPlan **SHALL** choose exactly one subject branch: one `EntityOfConcernRef`, or `targetRefs[]` under their existing kinds and editions. It **SHALL** name `GroundingHolonRef` when empirical grounding is used. It **SHALL** also name `ReferencePlane`, `ClaimScope`, `EvaluationWindow`, baseline set and binding, evidence requirements and references to existing evidence used, and **SHALL** declare a single `FreshnessWindows` shared across baselines. `BaselineSet` supplies the target refs only when the plan explicitly identifies the same refs in both places; otherwise `BaselineBindingRef` relates the separate baseline to the named subject. When the commission specifies a common resource allowance, the plan **SHALL** pin it in `Budgeting` and apply it across the baselines. The plan **SHALL** preserve resources or support constitutive of each alternative when the arrangements themselves are compared. `ParityPinSet` **SHALL** include the editions required by the referenced specification, comparator, and any measurement or normalization method in use (at minimum `CNSpecRef.edition`, `CGSpecRef.edition`, `ComparatorSpecRef.edition`).
 
    When designing a plan, establish how the chosen tasks, baseline and comparison rule bear on the conclusion the recipient needs. Where a prescribed plan answers a narrower question, identify which conclusion can already be delivered and the grounds still needed for the intended use.
    If the parity run depends on planned slot fillings, its exact `ParityPlan` WorkPlan **SHALL** carry the relevant declaration-local A.15.3 rows in `PlannedFillingRows[]` (nil-elision when not applicable). Each row resolves only inside that WorkPlan and has no independent reference, kind, or edition.
@@ -508,7 +512,7 @@ G.9 conforms only if it satisfies the **effective** set of `CC‑GCORE‑*` decl
 13. **CC‑G9.13 — MOO disclosure for parity (local).**
     `Run_Parity` / `Publish_ParityReport` **SHALL** record the ParityHarness identity (UTS ids) and the active pins required to interpret the outcome (editions + policy‑ids), so the reader can recover the harness and pins from the parity record itself.
 
-14. **CC-G9-CLP-1 - Causal method rung parity.** For a report comparing causal methods, the comparison SHALL begin with `CausalRungParityScreen`. When full parity remains plausible, the report SHALL declare target causality-ladder rung, causal-use claim kind, `causalEstimandRef`, interventional-action basis, causal support-component refs, exact transport endpoints and transportability result when needed, estimate result when needed, bridge and loss where rungs differ, and `causalUseSupportResultRef` when relevant C.28 support is consumed. Where parity cannot be established, the report SHALL state degraded parity or abstention.
+14. **CC-G9-CLP-1 - Causal method rung parity.** For a report comparing causal methods, the comparison SHALL begin with `CausalRungParityScreen`. When full parity remains plausible, the report SHALL declare target causality-ladder rung, causal-use claim kind, `causalEstimandRef`, interventional-action basis, causal support-component refs, exact transport endpoints and transportability result when needed, estimate result when needed, bridge and loss where rungs differ, and `causalUseSupportResultRef` when relevant C.28 support is consumed. Where parity cannot be established, the report SHALL state the narrower supported comparison with its conditions or abstain.
 
 ### G.9:7 — Anti‑patterns and remedies
 
@@ -517,8 +521,8 @@ G.9 conforms only if it satisfies the **effective** set of `CC‑GCORE‑*` decl
 * **AP‑3 Comparator semantics are “whatever the code did”.** Remedy: `ComparatorSpecRef.edition` (and any normalization/comparability refs) must be cited and pinned.
 * **AP‑4 Cross-sense or reference-plane reuse without its obtaining relation and visible pins.** Remedy: recover the exact F.17 cells and cite the obtaining F.9 relation when local meanings differ; cite the exact reference-plane crossing basis and visibility records when planes differ (delegated to G.Core).
 * **AP‑5 Parity report becomes a hidden scoring sheet.** Remedy: preserve CSLC-admissible outcome shape and keep telemetry as telemetry unless explicitly policy‑promoted by the governing policy pattern.
-* **AP‑6 “Metric” as a primitive in Tech.** Remedy: name the exact `CharacteristicRef`, `ScaleRef`, `UnitRef` when applicable, `DHCMethodRef`, `MethodRef`, and the C.16 reading content or its result episteme; add `DistanceDefRef` only when used. “Metric” may appear only in Plain with a pointer to those canonical objects.
-* **AP‑7 Hidden DHC replay drift.** Remedy: carry every active field of the C.21 replay basis and refuse parity reuse when a required field is unresolved or differs across the compared readings. Register refresh tests only for a named receiver that consumes those changes.
+* **AP‑6 “Metric” as a primitive in Tech.** Remedy: name the exact `CharacteristicRef`, `ScaleRef`, `UnitRef` when applicable, `DHCMethodRef` for DHC, `MethodRef`, and the C.16 reading content or its result episteme; add `DistanceDefRef` only when used. “Metric” may appear only in Plain with a pointer to those canonical objects.
+* **AP‑7 Hidden DHC replay drift.** Remedy: carry every active field of the C.21 replay basis and verify comparability. A changed observation may be just what the comparison asks about. An unresolved or incompatible meaning prevents the comparison that requires it. Register refresh tests only for a named receiver that consumes those changes.
 
 ### G.9:8 — Archetypal grounding
 
@@ -529,14 +533,14 @@ Decide whether two reported methods were compared on the same decision problem. 
 For a quality-diversity comparison, suppose a music group keeps generated phrases in two tempo bands. Both archives use the same band boundaries, listening panel, ten-point rating and rule of keeping the highest-rated phrase in each band. Archive A has a slow phrase rated 8 and a fast phrase rated 6. Archive B has a slow phrase rated 9 and no fast phrase. Which archive supplies a choice in both bands? A does. Which supplies the higher-rated slow phrase? B does. If one archive merged the bands, use tempo tags on the retained phrases to determine which bands those phrases cover. The ParityPlan identifies the descriptors, distances and insertion rules used. The ParityReport names the archive states and reports those comparisons separately.
 
 **Show-C — Open-ended parity (POET `arXiv:1901.01753` as an environment–method co-evolution lineage).**
-In an open-ended puzzle search, distinguish finding a new puzzle from transferring a solver to it. Two solvers trained on the old maze are frozen before the new maze is generated. Both clear the old maze in the agreed move budget. On the newly generated maze, only the second solver clears it without further training under that same budget and success rule. For a demonstration on this layout under the agreed budget, choose the second solver. If a later evaluation allows twice as many moves and that allowance leaves the solver's choice of moves unchanged, read the first goal move from the trace to check the old budget. The ParityPlan identifies the environment, transfer test and exploration policy editions. The ParityReport connects the reported result to those test traces. A changed policy reopens its dependent comparisons under G.11.
+In an open-ended puzzle search, distinguish finding a new puzzle from transferring a solver to it. Two solvers trained on the old maze are frozen before the new maze is generated. Both clear the old maze in the agreed move budget. On the newly generated maze, only the second solver clears it without further training under that same budget and success rule. Use the second trace to show a recorded success. For a live demonstration check that the setup can reproduce it. To assess a double-budget trace under the old limit, first establish the same starting state, solver behavior and transitions through that limit. Check whether the prefix reaches the goal. The ParityPlan identifies the environment, transfer test and exploration policy editions. The ParityReport connects the reported result to those test traces. A changed policy reopens its dependent comparisons under G.11.
 
 **Show-D — Causal method rung parity.**
-A team compares an observational predictor, an intervention optimizer, and a counterfactual policy strategy under one "best causal method" headline. The team first applies `CausalRungParityScreen`. If differences in rungs, support components, estimands, endpoints or outcome windows make the proposed comparison untenable, it reports degraded parity or abstention without opening the full record.
+A team compares an observational predictor, an intervention optimizer, and a counterfactual policy strategy under one "best causal method" headline. The team first applies `CausalRungParityScreen`. If differences in rungs, support components, estimands, endpoints or outcome windows make the proposed comparison untenable, it stops at the screen. Report only an independently supported narrower comparison within the permitted branch or abstain.
 
 When full parity remains plausible, `G.9` requires `CausalMethodRungParityRecord`. For each method, the record states `targetCausalUseClaimKind`, target `CausalityLadderRung`, `causalEstimandRef`, interventional-action basis, the support components consumed, relevant C.28 support result, follow-up window, outcome measure, changed transport endpoints, and estimate-result basis.
 
-When fields differ, the report names the applicable `declaredCausalityLadderBridgeOrLossRef` and any available transportability or estimation references. It reports degraded parity or abstention where parity cannot be established. The admissible output may be a selected set by comparable rung, not one scalar winner.
+When fields differ, the report names the applicable `declaredCausalityLadderBridgeOrLossRef` and any available transportability or estimation references. For degraded parity state the common claim that remains, its conditions and grounds. Without one, abstain. The admissible output may be a selected set by comparable rung, not one scalar winner.
 
 ### G.9:9 — Cited Records (what this pattern publishes)
 
@@ -570,7 +574,7 @@ When fields differ, the report names the applicable `declaredCausalityLadderBrid
 
 ### G.9:11 — Working reading checks
 
-- If two baselines are being compared under different freshness windows, comparator editions, or silent normalization rules, this pattern has not yet been satisfied.
+- Do both baselines meet the shared freshness and comparison rules? Different observed values can be the object of the comparison. Resolve any incompatible measurement or normalization meanings before relying on the result.
 - Can a recipient tell what the report establishes about the compared subjects, which conditions were held constant, and on what grounds a conclusion would apply to the use in question?
 - If a scalar winner is being claimed where only a selected set or partial order is CSLC-admissible, parity is overclaiming and should publish the CSLC-admissible outcome shape instead.
 

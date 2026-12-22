@@ -6,25 +6,25 @@
 
 **Normativity.** Normative unless a passage is marked informative.
 
-> **One-sentence summary.** When a relied-on claim changes, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter what a receiver can conclude or do. Return each subject result with its limits.
+> **One-sentence summary.** When a claim or the conditions for relying on it change, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter what a receiver can conclude or do. Return each subject result with its limits.
 
 ### A.10.1:1 - Problem Frame
 
-Use this pattern when a claim-bearing source has been revised, replaced, refined, superseded, or challenged and the practical question is not merely whether the source is current, but which existing results or actions relied on the changed claim.
+Use this pattern when a source changes and you need to find or revalidate the uses that depended on it.
 
-The primary `EntityOfConcern` is the bounded source-to-use structure: the changed claim and the direct use relations through which receiving results, decisions, specifications, plans, or actions depended on it. The practitioner is not asked to know every receiving use in advance. The first move is to state the source comparison and the question that determines which receiving uses count.
+The `EntityOfConcern` is the bounded source-to-use structure. Which results, decisions, specifications, plans or actions used the claim or depended on the condition that changed? Start from the source comparison and the question that determines which uses count. The uses themselves may still be unknown.
 
-**First useful move.** Compare source episteme `S0` with later or replacement episteme `S1` for the present question `Q`. Identify what changed in the claim or its applicability for `Q`, or state what prevents that comparison.
+**First useful move.** Compare source episteme `S0` with later or replacement episteme `S1` for the present question `Q`. Identify what changed in the claim or the conditions for relying on it for `Q`, or state what prevents that comparison.
 
-When relevant meaning, applicability and access remain compatible, a repaired reference can be the completed result. It needs no multi-use search or additional subject-result record. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
+When meaning, applicability, access and other conditions of reliance such as carrier integrity and permitted use remain compatible, a repaired reference can be the completed result. It needs no multi-use search or additional subject-result record. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
 
 When a material change warrants revalidating several uses or finding additional ones, state:
 
-> The material claim change is `ΔC`. Uses count for question `Q` within search frame `F`; the first known coverage limits are `G`.
+> The material change to the claim or a condition of reliance is `ΔC`. Uses count for question `Q` within search frame `F`. Known coverage limits are `G`.
 
 **What goes wrong if missed.** One team replays every analysis because a version changed. Another preserves every result because the represented world did not change. A third follows citations or graph edges and calls every reachable item affected while missing an undeclared use of the premise. All three replace actual reliance with a proxy.
 
-**What this buys.** The practitioner can finish with a repaired reference, a qualified subject result, or a scoped limit. When a common receiving question needs an affected-use account, it remains local, replayable, and bounded by its coverage. Inspected unaffected uses remain usable for their stated conditions; unresolved reliance and inaccessible surfaces bound the conclusion. Apply the subject rule to uses classified as `depends`. Follow each branch through the last use whose conclusion, conditions, required checks or actions could change.
+**What this buys.** The practitioner can finish with a repaired reference, a qualified subject result, or a scoped limit. When a common receiving question needs an affected-use account, it remains local, replayable, and bounded by its coverage. Inspected unaffected uses remain usable for their stated conditions; unresolved reliance and inaccessible surfaces bound the conclusion. Apply the subject rule to uses classified as `depends`. Follow each branch through the last use whose conclusion, conditions, required grounds, checks or actions could change.
 
 **Not this pattern when.**
 
@@ -35,7 +35,7 @@ When a material change warrants revalidating several uses or finding additional 
 - Use the direct subject pattern for a world-side change with no source change; examples include a changed sensor, market, organization, configuration, or situation affecting a law's applicability.
 - Use the direct subject pattern for the judgment or action needed after discovering an affected use. Section 4.5 identifies the governing contributions for those questions.
 
-**What changes in practice.** The team compares the claims and identifies any missing evidence. If it needs to find affected uses, it states which uses count, searches for them, and checks reliance in the receiving content. It then applies the relevant subject guidance where the changed claim could alter a conclusion or action. A sufficient direct result closes its receiving question.
+**What changes in practice.** The team compares the claims and identifies any missing evidence. If it needs to find affected uses, it states which uses count, searches for them, and checks reliance in the receiving content. It then applies the relevant subject guidance where the change could alter a conclusion or action. A sufficient direct result closes its receiving question.
 
 ### A.10.1:2 - Problem
 
@@ -46,7 +46,7 @@ The cheapest apparent boundaries are therefore unreliable:
 1. a file or edition label says too little about changed meaning;
 2. a citation, mention, link, carrier, adjacency, or graph path says too little about actual reliance;
 3. a repository search says too little about surfaces it could not inspect;
-4. stopping at the last changed action can miss a conclusion that needs revision, while following every link can reach results that never used the changed claim, and
+4. stopping at the last changed action can miss a conclusion that needs revision, while following every link can reach results that never depended on what changed, and
 5. a local revalidation summary says too little about the subject result that justified it.
 
 Without a bounded search frame, “no affected use found” can silently mean “we searched one convenient repository.” Without application of direct subject guidance and an independently obtained subject result, “preserved” or “reopened” becomes an ungoverned universal status. The method must make both errors visible without turning every source change into a corpus-wide programme.
@@ -70,12 +70,12 @@ Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its c
 #### A.10.1:4.1 - Perform the Nine-Step Move
 
 1. **Start from the changed source, not a presumed receiver.** Name the predecessor and later or replacement source epistemes, the claim set whose change may matter, and the present question that bounds the search. Leave source identity, edition continuity, access, or applicability unresolved when the required fact is missing.
-2. **Compare claims rather than files.** Separate changes in proposition, subject, scope, applicability, assumptions, limits, evidence status, and effective conditions from wording, layout, publication, carrier, and revision-label changes. If comparison establishes compatible meaning, applicability and access, finish with any needed reference repair. If comparison cannot establish them, return the material gap; neither branch requires a multi-use search merely to record its stop.
+2. **Compare what receivers can rely on (§4.2).** Where meaning, applicability and all conditions of reliance remain compatible, finish with any needed reference repair. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
 3. **Bound the receiving uses.** State which uses count for the question. If the question concerns named uses, identify them. If you rely on a list to cover a wider frame, establish what makes it complete for that frame. Use the search-frame fields in 4.3 when some uses must still be found.
 4. **State discovery coverage where you search.** Name the source identifiers, aliases and claim addresses used, the included surfaces, the source-outward and receiver-oriented routes, and any material gap in coverage.
 5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
-6. **Classify and bound reach.** Distinguish actual dependence, irrelevant mentions and unresolved uses within the searched frame. Group equivalent irrelevant mentions when one inspected reason covers them. Retain the direct-use basis and gaps that can change the receiving conclusion, without a separate exclusion record for each mention. Follow direct uses while the changes, taken together under the applicable conditions, could alter a conclusion, the conditions under which it holds, a required check or an action. Supply the discovery-and-reach content needed by each subject judgment.
-7. **Apply the direct subject pattern's guidance.** Use the discovery-and-reach statement to apply that guidance to the changed claim, direct use, current conditions, affected reach, coverage limits, and material subject facts. Applying that guidance may show that the proposed dependence must be narrowed or rejected or that stronger evidence is required.
+6. **Classify and bound reach.** Distinguish actual dependence, irrelevant mentions and unresolved uses within the searched frame. Group equivalent irrelevant mentions when one inspected reason covers them. Retain the direct-use basis and gaps that can change the receiving conclusion, without a separate exclusion record for each mention. Follow direct uses while the changes, taken together under the applicable conditions, could alter a conclusion, the conditions under which it holds, required grounds, a check or an action. Supply the discovery-and-reach content needed by each subject judgment.
+7. **Apply the direct subject pattern's guidance.** Use the discovery-and-reach statement to apply that guidance to the change, direct use, current conditions, affected reach, coverage limits, and material subject facts. Applying that guidance may show that the proposed dependence must be narrowed or rejected or that stronger evidence is required.
 
    Use adequate existing evidence and return the supported subject result or its scoped blocker directly to its existing consumers. Further inquiry is selected for the receiving question; a discovery gap alone does not commission Work.
 8. **Supply a common account when a receiver needs it.** A sufficient direct subject result can finish the use. If another receiving question needs an overview, cite the independently governed results and summarize only the consequences it needs. That summary neither replaces those results nor changes `A.10 RelianceDisposition`.
@@ -87,7 +87,7 @@ The numbered outline presents the information dependencies of the Method. Discov
 
 Recover each source as a C.2.1 claim-bearing episteme, separately from its file or display. Name the predecessor and later or replacement episteme, relevant claim content, subjects, interpretation bases and effective conditions. Use claim addresses when needed and uniquely resolved; include an edition relation only when established.
 
-Treat a difference as material here only when it can alter a receiving action or result. Useful comparison dimensions are:
+Treat a difference as material here only when it can alter a receiving action, result or required ground. Useful comparison dimensions are:
 
 | Comparison dimension | Question |
 | --- | --- |
@@ -99,7 +99,7 @@ Treat a difference as material here only when it can alter a receiving action or
 
 Wording can change without meaning changing; one word can also reverse an obligation. A text diff is a locator, not the semantic verdict.
 
-If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Do not open the several-use search unless availability itself changes the bounded reliance question.
+If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Search across uses only if a reliance condition could change, including access, integrity or permission to use the carrier.
 
 #### A.10.1:4.3 - Bound the Search Frame and Make Coverage Reproducible
 
@@ -130,11 +130,11 @@ Search output supplies candidates. The receiving content supplies the reliance t
 
 | Discovery disposition | Use it when | What follows |
 | --- | --- | --- |
-| `depends` | The receiving action, interpretation, condition, result, check, specification, or public reference relies on the claim directly, and changing it, alone or together with other changes in the edition, could alter what the use can support or requires. | Include the use in affected reach and prepare a discovery-and-reach statement for application of its direct subject-pattern guidance. |
-| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but its current action or result does not use the changed claim. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
+| `depends` | The receiving action, interpretation, condition, result, check, specification or public reference directly relies on the changed claim or condition. | Apply the subject rule to the change together with other relevant changes. Even if the result stands, check its grounds. Stop the branch where the result, required grounds and downstream conditions are established to hold. |
+| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but its current action or result does not depend on what changed. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
 | `unresolved` | The premise, equivalent claim, applicability, direct relation, receiving content, or necessary access cannot yet be recovered or contested dependence remains. | Name the gap that prevents deciding dependence; add a responsible contact when the next action needs one. Continue independent resolved branches, but do not classify this candidate as unaffected. |
 
-These discovery dispositions answer whether a found candidate belongs in the affected branch. They are not `A.10 RelianceDisposition` values. Use `A.10` to judge whether one bounded evidence use passes, degrades, abstains, reopens, needs evidence or assurance, or is blocked for current use.
+These dispositions classify direct use. A result can rely on a changed premise and still hold. For the separate question of what the evidence supports in a particular use apply A.10 §4.5.
 
 A citation, a present or missing trace, storage, indexing, carrier co-location, succession, ownership, declared dependency, graph reachability, or a shared keyword does not establish `depends`. A missing trace may be a discovery or coverage gap; it is not impact and it does not prove no impact. Conversely, an undeclared use can `depend` when the receiving content uses an equivalent premise.
 
@@ -144,7 +144,7 @@ For a branch that needs subject judgment, supply the following discovery-and-rea
 
 | Position | Required content |
 | --- | --- |
-| Source change | Predecessor and later or replacement epistemes; material claim difference; unresolved identity, edition, or applicability facts. |
+| Source change | Predecessor and later or replacement epistemes; material change to a claim or condition of reliance; unresolved identity, edition, or applicability facts. |
 | Search and coverage | Present question, bounded frame, included surfaces, source-outward and receiver-oriented routes, explicit exclusions, and known gaps. |
 | Direct use | Named receiving result or action, premise or other direct use relation, current conditions, and the evidence for `depends`. |
 | Reach and stop | Further uses followed, the last affected use on each branch, what could change there, and why the branch stops. Include `mentions only` and `unresolved` candidates when they matter to this judgment. |
@@ -199,7 +199,7 @@ Close the branch that answers the present question:
 
 | Branch taken | Sufficient completion |
 | --- | --- |
-| Compatible meaning, applicability and access; only a reference or carrier changed | Complete the needed reference repair. No affected-use search, separate subject-result record or common account follows merely to certify that stop. |
+| Compatible meaning, applicability and all conditions of reliance (§4.2); only a reference or carrier changed | Complete the needed reference repair. No affected-use search, separate subject-result record or common account follows merely to certify that stop. |
 | A claim of no impact within a receiving-use frame | Supply a bounded frame, adequate discovery coverage and the actual-use basis supporting that claim. Equivalent irrelevant mentions may be grouped. Missing coverage limits the claim; absence of a search hit alone does not establish no impact. |
 | Affected uses need subject judgment | Return their independently governed supported results or scoped blockers with the direct dependence, affected reach and material coverage limits. Finish independent resolved branches. A common summary follows only when its receiver needs it. |
 | Comparison, dependence, access or subject qualification remains unresolved | Return the gap and its effect on current use. Preserve independently supported results. Name further Work only when it is needed and selected for the receiving question. |
@@ -221,8 +221,8 @@ The search frame is the named pump-controller project, `TS-2` configurations, cu
 The source-outward route follows exact E2 references and established traces. The receiver-oriented route scans the included stores for the old temperature range and equivalent cold-start premises. Inspection finds:
 
 - the thermal-model parameter bound `depends`;
-- the cold-start test condition `depends`;
-- the safety claim's use of evidence produced under that condition `depends`, and the service-release decision relies on that safety claim; and
+- the use of the measurement as evidence at cold start `depends`. The required test temperature remains `-15 °C`.
+- the safety claim `depends` on the evidence from that test. The release decision uses the safety claim.
 - the interface description's bibliography entry `mentions only`.
 
 The affected reach stops at the last service-release action that can change. The practitioner applies `SYSE.19` to the discovery-and-reach statement. The independently governed engineering revalidation result records tests using the new calibration Method at `-15 °C` for units `S006`–`S008`, supporting that release condition, and leaves `S009`–`S010` without the needed calibration evidence. That result goes directly to `SYSE.14`, where the authorized release decision remains.
@@ -251,9 +251,9 @@ The practitioner applies `STR.2` to the discovery-and-reach statement. That appl
 
 | Case | A.10.1 response | Direct continuation |
 | --- | --- | --- |
-| The same source episteme appears at a new URL with a new layout. | Compatible claims, applicability and access; repair the reference and finish without multi-use discovery or another result record. | `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` when availability affects one bounded use. |
+| The same source episteme appears at a new URL with a new layout. | Unchanged claim, applicability, access, integrity and permission to rely on the carrier; repair the reference and finish without multi-use discovery or another result record. | `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable to one bounded use. |
 | A bibliography or catalogue mentions the changed source but uses none of its claims. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
-| A revised service study widens its estimate of weekly demand from 40–60 hours to 35–65. A maintained report gives the estimate for current planning, and a planning brief uses that range. | Reassess the current range in both documents. The staffing rule adds capacity whenever even the lower estimate exceeds 30 hours. Both ranges meet it. | Update the report and brief for current planning. Preserve the earlier report edition with its original basis. Retain the staffing decision on its revised basis. |
+| A revised service study widens its estimate of weekly demand from 40–60 hours to 35–65. A maintained report gives the estimate for current planning, and a planning brief uses that range. | Reassess the current range in both documents. Both uses count as `depends`. The staffing rule adds capacity whenever even the lower estimate exceeds 30 hours. Both ranges meet it. | Update the report and brief for current planning. Preserve the earlier report edition with its original basis. Retain the staffing decision on its revised basis. |
 | Candidate content appears to use the claim, but the premise or applicability cannot be recovered. | `unresolved` with the missing fact. | Return the gap now. Complete any agreed inquiry or obtain an authorized change. Seek additional evidence when a needed stronger conclusion warrants the work. |
 | An included repository is inaccessible or its index is stale. | Record a discovery-coverage gap; finish independent resolved branches. | Do not call possible uses in that surface unaffected. |
 | The source is unchanged but the represented world changed. | Outside this pattern's selected branch. | Use the direct configuration, currentness, change, or decision pattern. |
@@ -269,13 +269,13 @@ The repair is asymmetric: tools may broaden candidate discovery, while inspectio
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | **CC-A10.1-1 (Source and claim).** | A conforming use **MUST** name predecessor and later or replacement source epistemes, exact claim addresses or recoverable content, and unresolved identity or edition facts. | Prevents carrier or version labels from becoming source meaning. |
-| **CC-A10.1-2 (Material difference).** | Material claim changes **MUST** be separated from wording, publication, carrier, layout, and revision-label changes; established compatible meaning, applicability and access **MUST** take the cheap stop. Missing comparison or access facts **MUST** remain a scoped limit rather than proof of no change. | Keeps harmless republishing cheap and one-word semantic changes visible. |
+| **CC-A10.1-2 (Material difference).** | A conforming use **MUST** separate changes to meaning or reliance from changes in presentation or carrier. Where meaning, applicability and all conditions of reliance (§4.2) remain compatible, finish with any needed reference repair. Report gaps that prevent comparison and their effect on use. | Keeps harmless republication cheap while detecting changed rights to use identical content. |
 | **CC-A10.1-3 (Bounded frame).** | The present question, organizational or product boundary, receiving families, conditions, discovery surfaces, and explicit exclusions **MUST** be stated before a clean no-impact conclusion. Owners or contacts **MUST** be named when they affect discovery, the conclusion, or a needed continuation. | Makes “where uses count” inspectable. |
 | **CC-A10.1-4 (Coverage and gaps).** | When a search supports the returned impact conclusion, coverage **MUST** name exact identifiers and aliases, source-outward and receiver-oriented routes or a justified index covering both, included surfaces, and each known unsearched, inaccessible, stale, unindexed or identity-ambiguous surface within the frame. | Prevents omitted coverage from becoming evidence of no use. |
-| **CC-A10.1-5 (Direct reliance).** | Every `depends` disposition **MUST** cite a receiving action or result and the direct premise, evidence-use, operation-argument, specification, decision-basis, or other relation by which it uses the changed claim. | Rejects mention, adjacency, and graph reachability as impact. |
+| **CC-A10.1-5 (Direct reliance).** | Every `depends` disposition **MUST** cite a receiving action or result and the direct premise, evidence-use, operation-argument, specification, decision-basis, or other relation by which it relies on the changed claim or condition. | Rejects mention, adjacency, and graph reachability as impact. |
 | **CC-A10.1-6 (Discovery dispositions).** | A searched frame **MUST** distinguish dependent, irrelevant and unresolved candidates at the detail needed for its conclusion. Equivalent irrelevant mentions **MAY** be grouped; a separate exclusion record per mention is not required. Discovery values **MUST NOT** replace `A.10 RelianceDisposition` or a subject result. | Keeps discovery membership distinct from use admissibility and subject judgment. |
-| **CC-A10.1-7 (Closure over affected uses).** | Reach **MUST** follow only direct use relations and **MUST** stop after the last receiving action, condition, result, or check that can change. | Prevents transitive fanout. |
-| **CC-A10.1-8 (Dispatchable statement).** | Every branch prepared for application of direct subject-pattern guidance **MUST** carry the changed claim, bounded frame, coverage and gaps, direct use, current conditions, affected reach, stop, and direct subject pattern. | Gives the applying practitioner a usable input without a universal impact record. |
+| **CC-A10.1-7 (Closure over affected uses).** | Reach **MUST** follow direct uses. Check each dependency and stop propagation when the changes together cannot affect further results, conditions, required grounds, checks or actions. | Prevents transitive fanout. |
+| **CC-A10.1-8 (Dispatchable statement).** | Every branch prepared for application of direct subject-pattern guidance **MUST** carry the changed claim or condition of reliance, bounded frame, coverage and gaps, direct use, current conditions, affected reach, stop, and direct subject pattern. | Gives the applying practitioner a usable input without a universal impact record. |
 | **CC-A10.1-9 (Subject governance).** | Truth, evidence, causality, choice, currentness, assurance, authority, permission, release, planning, Work, and other subject results **MUST** remain governed by their direct patterns and continue to their existing consumers. | Prevents common discovery from becoming domain authority. |
 | **CC-A10.1-10 (Acyclic completion).** | A common account summarizing a subject judgment **MUST** cite its independently governed result and **MUST NOT** be used as that result's own input. A sufficient reference repair or direct result needs no additional account. | Preserves the changed source → subject result → completed account direction. |
 | **CC-A10.1-11 (Local summaries and reuse).** | Local summaries of subject judgments **MUST** retain their subject basis. Inspected unaffected uses and earlier source/result values **MUST** remain recoverable for their stated conditions. A changed consumed premise requires the affected recheck; a still-justified result may be retained with its updated basis. A harmless reference repair requires no separate preservation judgment. | Preserves valid results without ignoring changed grounds or repeating unaffected work. |
@@ -311,7 +311,7 @@ The search frame solves the unknown-receiver problem without claiming a universa
 
 The subject-application/result sequence is acyclic. The common method can identify where subject judgment is needed, but applying it does not establish engineering release, finance reconciliation, strategic consequence, assurance, permission, or other domain meaning. When a receiver needs an overview, completing it afterward preserves that use without replacing the independently governed results that justify it. A sufficient direct answer needs no duplicate completion.
 
-No new kind or primitive relation is needed. Existing epistemes, direct relations, subject results, Work, plans, publications, and representations can carry every required claim. The method establishes how far to follow a changed claim through its actual uses.
+No new kind or primitive relation is needed. Existing epistemes, direct relations, subject results, Work, plans, publications, and representations can carry every required claim. The method establishes how far to follow a change through actual uses.
 
 ### A.10.1:11 - SoTA-Echoing
 
@@ -338,7 +338,7 @@ The practical SoTA contribution is the combination of claim-sized comparison, bo
 - `E.15` as the specialization for changes to one FPF pattern edition, retaining Delta-Class, predecessor-function continuity, proportionate pattern checks, and its candidate-plus-change-account result.
 - `B.3` and every direct evidence, truth, causal, choice, authority, permission, gate, release, planning, and Work pattern governing the corresponding results.
 
-**Supplies:** A practitioner using A.10.1 obtains a bounded discovery-and-reach statement for application of `SYSE.19`, `FIN.17`, `STR.2`, `PSDA.15`, or another direct subject pattern when its receiving content relied on the changed claim. The independently governed subject result continues directly to its existing consumers. A common A.10.1 account cites it only when a further receiving question needs that overview.
+**Supplies:** A practitioner using A.10.1 obtains a bounded discovery-and-reach statement for application of `SYSE.19`, `FIN.17`, `STR.2`, `PSDA.15`, or another direct subject pattern when its receiving content relied on the changed claim or condition. The independently governed subject result continues directly to its existing consumers. A common A.10.1 account cites it only when a further receiving question needs that overview.
 
 If an already localized earlier decision use still needs comparison of its relied-on basis with a later result, `C.11.DBR` prepares that separate current-choice question. Unknown receiving uses stay here, and an adequate subject decision goes directly to its existing consumers. Pass the localized premise and use, not a completed account that already contains the decision to be made.
 

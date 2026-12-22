@@ -29,10 +29,10 @@ Do not use OPS.6 to design one universal workflow or case lifecycle, reconstruct
 | deciding System | The System authorized to select or confirm the next permissible Work. It may differ from the responsible performer. |
 | responsible performer | The System assigned and capable for the selected Work under its conditions. Assignment, capability, permission, authority, and performance remain distinct. |
 | next permissible Work | The exact Work that may occur next under the applicable domain Method, permission, obligations, evidence, and stop conditions. A task description or tool call alone does not show that this Work was performed. |
-| action choice | A selected next Work, probe, fallback, stop, or return. Choice does not perform the Work or progress the case. |
+| action choice | A selected next action, probe, fallback, stop or return. An effective decision can settle the case. Establish any further work separately. |
 | Work occurrence | Dated performance under the relevant configuration. An execution record, a qualified observation or a known rule tied to an established event can supply evidence of that performance. Establish which action the evidence covers. |
 | evidence expected from performance | The observations, produced results, or records needed to judge what occurred. State the claim each supports, including any claim of a changed subject state or a failure. |
-| record update | A change to a ticket, case file, plan, model, trace, database, or dashboard. It may carry evidence but is not the case-state change by itself. |
+| record update | A change to a ticket, file, plan or dashboard. It may enact an authorized decision, report what occurred or leave the underlying state open. |
 | unmet condition | The exact missing, stale, contradicted, unauthorized, unsafe, unsupported, or unavailable condition that prevents a truthful next action or progressed state, together with its return or stop. |
 | progression result | A warranted next action, evidence of the work actually performed, the supported state at the relevant time, or a missing condition with its owner, fallback and return, as required. |
 
@@ -55,8 +55,8 @@ The opposite failure treats every exception as improvisation. Practitioners bypa
 | responsiveness versus currentness | Cases need timely continuation, but stale facts or permission can make the selected action inapplicable or harmful. |
 | domain Method versus local exception | The applicable Method constrains permissible Work, yet current facts may require recognition, adaptation, comparison, probe, or return. |
 | chooser versus performer | The System that decides may not perform; collapsing them hides assignment, capability, permission, and responsibility. |
-| action versus evidence | Selecting a good action is useful, but it does not show that Work occurred or the case changed. |
-| recordability versus subject truth | Files and transitions support coordination, but they represent rather than constitute the case subject and state. |
+| action versus evidence | What takes effect by the decision itself? Establish performance and consequences of further work separately. |
+| record and case state | Establish the effect of the entry under the governing rule before inferring what changed. |
 | automation speed versus authority | Automated episodes can run quickly, but tool access and output do not establish permission, software assurance, release, or accountable continuation. |
 | progress pressure versus honest blocker | A visible “next state” is attractive, while naming an unmet condition may be the only truthful result. |
 
@@ -105,7 +105,7 @@ Continue the constructed matter in OPS.5:5.1. At 09:05, incident I73 remains unr
 
 The applicable diagnostic procedure says: compare the captured sensor and controller timestamps; if the discrepancy persists in the captured interval, retain the discrepancy claim and request live verification; if identity fails or the data are corrupt, stop and return to the log owner. This direct rule is sufficient—no alternative-ranking exercise is needed. The incident lead chooses the bounded continuation; E18 performs it. The expected evidence is the identified input, execution trace, comparison result and its time interval.
 
-The supplied observations are: E18 performed the comparison from 09:05 to 09:25; the retained trace identifies the P4 capture and comparison; a timestamp mismatch occurs in that capture; no live verification or controller change was performed. The defensible update is **“discrepancy established in the captured interval; live cause and present field condition unresolved.”** It is progress in diagnosis, not restoration of the installation. E18 returns the trace and this limited claim to the incident lead, closes I73-D at a safe stop and requests observational live verification in the 10:00–11:00 contact window. At 09:30 the field owner confirms access and the required permission for that bounded observation, without authorizing a setting change.
+The supplied observations are: E18 performed the comparison from 09:05 to 09:25; the retained trace identifies the P4 capture and comparison; the timestamp mismatch persists throughout that capture; no live verification or controller change was performed. The defensible update is **“discrepancy established in the captured interval; live cause and present field condition unresolved.”** It is progress in diagnosis, not restoration of the installation. E18 returns the trace and this limited claim to the incident lead, closes I73-D at a safe stop and requests observational live verification in the 10:00–11:00 contact window. At 09:30 the field owner confirms access and the required permission for that bounded observation, without authorizing a setting change.
 
 At 09:50 the field contact withdraws availability. The lead cannot start live verification under the earlier access assumption. The result becomes a returned access-and-permission condition, with the field owner as recipient and confirmed contact plus matching permission as the retry condition. Offline analysis of the already authorized capture remains allowed. The separate R42-T9 lab procedure, fixture check and performer are unaffected and remain in use; its result at 10:10 can support only its laboratory criterion. The operation does not erase the captured discrepancy or assert a current safe field state from the lack of a new report.
 
@@ -164,13 +164,13 @@ The continuation contract may authorize one bounded diagnostic, test, or repair 
 
 The operation gains a defensible continuation move for exceptional and changing cases. Practitioners can tell what may happen next, who should perform it, what evidence will count, when to stop, and whether the case truly progressed or remains blocked.
 
-Checking performance and the subject’s state takes time and may require evidence from another participant. When that evidence is missing, the recipient can act on the specific limitation without mistaking a record change for progress.
+Checking performance and the subject’s state takes time and may require evidence from another participant. When that evidence is missing, the recipient can act on the specific limitation and credit a recorded decision with any effect it brings about.
 
 ### OPS.6:10 - Rationale
 
 Case continuation sits between permission and evidence. If it collapses into admission, selection appears to perform Work. If it collapses into priority or commitment management, elapsed time or consequence pressure can bypass the applicable domain Method. Keeping the continuation contract and the later state update separate makes exceptions usable without inventing a lifecycle.
 
-Identifying the authorized and capable performer can complete an assignment about the next action. Evidence about the subject can establish its state independently of whether that action has been performed. A missing condition with its owner, safe fallback and opportunity to retry can also complete a feasibility inquiry. It prevents administrative state changes from hiding missing permission, capability, evidence, or specialist conclusions.
+Identifying the authorized and capable performer can settle who may act. To recommend the action establish the conditions for taking it. Evidence about the subject can establish its state independently of whether that action has been performed. A missing condition with its owner, safe fallback and opportunity to retry can also complete a feasibility inquiry. It prevents administrative state changes from hiding missing permission, capability, evidence, or specialist conclusions.
 
 ### OPS.6:11 - SoTA-Echoing
 

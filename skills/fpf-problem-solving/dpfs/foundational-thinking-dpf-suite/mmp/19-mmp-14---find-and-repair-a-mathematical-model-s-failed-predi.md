@@ -60,14 +60,14 @@ The user needs the target, conditional distributions or bounds, and the comparis
 
 Compare quantities with the same meaning. Replicated physical states are not yet rounded, censored or selected records. Carry them through MMP.7's recording law.
 
-For a **posterior predictive comparison**, obtain joint parameter draws from MMP.13 and generate records conditionally:
+For a **posterior predictive comparison** with a replicate independent of the original data given the inputs and parameters, obtain joint parameter draws from MMP.13 and generate records conditionally:
 $$
  \theta^{(s)}\sim\pi_M(\theta\mid y,x),\qquad
  y^{\mathrm{rep},(s)}\sim p_M(y^{\mathrm{rep}}\mid x,\theta^{(s)}).
 $$
 Here $M$ names the model and $x$ the retained input and recording conditions. Compare $D(y)$ with $D(y^{\mathrm{rep},(s)})$. If the discrepancy depends on parameters, calculate $D(y,\theta^{(s)})$ and $D(y^{\mathrm{rep},(s)},\theta^{(s)})$ at the same draw.
 
-Decide what repeats. New observations for existing groups with their inferred effects differ from new groups with regenerated effects. Retain or regenerate effects according to the questioned prediction. Do not independently redraw an effect that should be common to an entire batch.
+Decide what repeats. When continuing a dependent series, condition the new observations on the relevant observed history as well. New observations for existing groups with their inferred effects differ from new groups with regenerated effects. Retain or regenerate effects according to the questioned prediction. Do not independently redraw an effect that should be common to an entire batch.
 
 A **non-Bayesian comparison** can use a specified parameter value, an exact conditional reference distribution that eliminates a nuisance parameter, or a fitted-model simulation. State which is used. When the reference concerns a statistic of a fitted procedure, reproduce the fitting step on each simulated dataset; a simulation that holds its fitted coefficients fixed generally answers a different question. A parametric bootstrap can give an approximate reference distribution.
 
@@ -99,7 +99,7 @@ Then formulate a small number of plausible revisions. Show the changed mathemati
 | --- | --- |
 | Residual means vary with an omitted input | Replace $m_0(x)$ by $m_0(x)+b\thinspace h(x)$, with a subject-admissible function $h$; estimate $b$ and recalculate the relevant conditional response. |
 | Dispersion varies by input while the mean remains adequate | Replace constant error scale by a positive function $s(x)$; compare conditional spread and the receiving tail probability. |
-| Residual sequences have dependence absent from the model | Replace independent errors by a specified covariance or a recurrence such as $e_t=\rho e_{t-1}+\eta_t$; derive the resulting block or horizon prediction. |
+| Residual sequences have dependence absent from the model | Model joint errors. A covariance can suffice for the variance of a sum. For tail risk, derive the block or horizon law, for instance from a recurrence $e_t=\rho e_{t-1}+\eta_t$ with specified initial and innovation laws. |
 | Available records exclude outcomes the prediction includes | Change the recording or selection component using the established inclusion rule; predict the retained records, keeping the latent law separately visible. |
 
 The same symptom can have several explanations. Do not delete observations or inflate noise until everything passes. Use subject knowledge and existing discriminating observations to choose, retain conditional alternatives, or return the missing distinction.
@@ -134,13 +134,12 @@ The following cases use constructed observations to demonstrate the calculations
 
 Two message routes, A and B, are used under ordinary load. The target is the chance of timely delivery for each known route. In this small example every message has a complete binary record, the deadline is unchanged, and outcomes are assumed independent with a stable probability within each route and load regime.
 
-The supplied records are partitioned before fitting. Only the fitting and diagnostic portions are opened during model construction; the assessment portion remains withheld until the revised forecasts are fixed.
+In this constructed comparison we use only fitting and diagnostic records to develop the model. In an actual assessment, partition before fitting and withhold the assessment records until both forecasts are fixed.
 
 | Portion | A: timely / total | B: timely / total |
 | --- | --- | --- |
 | Fitting | 8 / 10 | 2 / 10 |
 | Diagnostic | 9 / 10 | 1 / 10 |
-| Withheld assessment | 8 / 10 | 2 / 10 |
 
 The original model $M_0$ ignores route: $Y_i\sim\mathrm{Bernoulli}(p)$. Its maximum-likelihood estimate from the fitting portion is $\hat p=1/2$. Its expected diagnostic total equals the observed total: 10 timely deliveries out of 20. That agreement does not answer the route-specific question.
 
@@ -165,14 +164,14 @@ $$
 $$
 where $16=(0.8/0.2)/(0.2/0.8)$ is the fitted odds ratio. Summing $k=0,1,9,10$ gives $P(D\ge0.8)=0.37348$. The revised point model accommodates the diagnostic contrast. This calculation is conditional on its fitted probabilities; it neither calibrates a test of the estimated family nor independently confirms the repair.
 
-Fix these point-probability forecasts and open the assessment portion. The sum of log probabilities of its 20 individual outcomes, using natural logarithms, is
+Fix both point forecasts. The separate assessment records have 8 timely deliveries out of 10 on route A and 2 out of 10 on B. The sum of log probabilities of the 20 individual outcomes, using natural logarithms, is
 $$
  L_0=20\log(0.5)=-13.86294,\qquad
  L_1=16\log(0.8)+4\log(0.2)=-10.00805.
 $$
-Thus $M_1$'s fixed forecasts gain $3.85490$ on this portion. This is an observed paired comparison, not a guaranteed future gain or a parameter-uncertainty interval. The diagnostic portion was used to propose the repair; it was not counted as untouched assessment.
+Thus $M_1$ gains $3.85490$ on these constructed records. This paired difference for the fixed forecasts gives neither a future guarantee nor a parameter-uncertainty interval. We used the diagnostic records to propose the repair and excluded them from the assessment.
 
-For three future independent A messages under the same regime, the point forecast of at least one late delivery changes from $1-0.5^3=0.875$ to $1-0.8^3=0.488$. If uncertainty about the probabilities matters, MMP.13 must propagate it; the point calculation does not already do so.
+For three future independent A messages under the same regime, the point forecast of at least one late delivery changes from $1-0.5^3=0.875$ to $1-0.8^3=0.488$. If uncertainty about the probabilities matters, propagate it into that forecast (MMP.13).
 
 **Changed condition.** The supplied operating condition now specifies high load. Before any refitting, a supplied high-load batch has 5/10 timely outcomes on each route. The ordinary-load forecasts give
 $$
@@ -186,7 +185,7 @@ For the narrower question of expected timely deliveries with equal numbers of A 
 
 A candidate latency model assigns $X$ uniformly to the integer values 1 through 6. An export contains only values 1, 2 and 3. Comparing these records with unconditional replications of $X$ suggests too few large values.
 
-The documented export rule, supplied independently of that discrepancy, retains a record only when $X\le3$. The failed comparison omitted selection. Compose the candidate event law with the actual rule:
+The documented export rule, supplied independently of that discrepancy, retains exactly the records with $X\le3$. The failed comparison omitted selection. Compose the candidate event law with the actual rule:
 $$
  P(R=j\mid\mathrm{retained})
  =\frac{P(X=j)}{P(X\le3)}=\frac13,\quad j=1,2,3.
@@ -246,7 +245,7 @@ B.5.TC aligns competing accounts; B.5.RR carries a changed premise into its cons
 
 MMP.13 determines inference under a model. This method examines where that model fails a needed prediction and changes a component before inference is repeated. MMP.7 prevents a change in recording from being mistaken for a change in the subject. MMP.11 supplies admissible replacement relations, while the subject method determines what those relations purport to represent.
 
-The three cases locate the failure in a conditional relation, an omitted selection rule or a numerical computation.
+A discrepancy alone leaves its cause open. Compare the conditional predictions, reproduce the selection rule or bound the numerical error to locate the failure.
 
 ### MMP.14:11 - SoTA-Echoing
 
@@ -258,7 +257,7 @@ The three cases locate the failure in a conditional relation, an omitted selecti
 - [Stan User's Guide 2.39, “Posterior and Prior Predictive Checks”](https://mc-stan.org/docs/stan-users-guide/posterior-predictive-checks.html), posterior checks, discrepancy statistics and mixed hierarchical replication. Adopt the explicit replicated-data construction and the choice of what is regenerated in :4.2. Retain the limitation that a posterior predictive tail fraction is not generally a classically calibrated p-value. A statistic largely determined by fitting can miss the omitted structure. The Bayesian construction is one available comparison, not a requirement to replace an exact conditional or sufficient deterministic argument.
 - Aki Vehtari, [*Cross-validation FAQ*](https://avehtari.github.io/modelselection/CV-FAQ.html), online version consulted 16 September 2026, §§3, 5 and 7–11. Adopt its separation of the prediction task, partition and loss in :4.2/:4.5, and its treatment of selection-induced bias. The closest task-matching split is a useful starting point, not an unconditional optimum: alternative partitions can trade bias for variance. Held-out performance can compare predictions without identifying the component that needs revision.
 
-**Serious alternatives on the same question.** In :5.1, optimizing and checking the pooled fit costs less and answers the expected-total question. It fails to expose the conditional discrepancy relevant to forecasting an A message. A held-out log-score comparison of the two fixed forecasts supplies useful performance evidence on the supplied assessment portion, but the score alone does not explain what relation to change. The chosen construction adds the route contrast and a conditional reference, then compares the explicit repair on that same predictive question. It costs an additional fitted probability and leaves uncertainty and regime transfer unresolved; it is not superior for a target already supplied by the pooled expectation.
+**Serious alternatives on the same question.** In :5.1, optimizing and checking the pooled fit costs less and answers the expected-total question. It fails to expose the conditional discrepancy relevant to forecasting an A message. On the stipulated assessment records the paired log scores rank the fixed forecasts. That ranking alone leaves the relation to change open. The chosen construction adds the route contrast and a conditional reference, then compares the explicit repair on that same predictive question. It costs an additional fitted probability and leaves uncertainty and regime transfer unresolved; it is not superior for a target already supplied by the pooled expectation.
 
 Reopen the choice when the target becomes a new group, a different horizon, a tail or an intervention; when dependence or selection changes; or when the error requirement makes an approximate comparison insufficient.
 

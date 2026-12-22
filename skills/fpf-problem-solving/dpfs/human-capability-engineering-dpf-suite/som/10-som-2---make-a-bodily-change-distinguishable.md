@@ -23,7 +23,7 @@ Choose a contrast large enough for the performer to notice and suitable for the 
 
 For a new comparison, choose comfortable conditions that give the performer an opportunity to experience the relevant difference. The performer can make a familiar change themselves, or suitable support or an instructor can supply a change that the performer is being asked to recognize. Vary the support, intended direction or amount as needed to make that contrast accessible. Keep other conditions alike where possible and note any differences that could also explain the observation.
 
-A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order or ask for the performer's judgement before identifying the change when that distinction affects the answer. Keep any support that belongs in the task.
+A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Seek evidence of the movement actually made. Keep any support that belongs in the task.
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
@@ -41,7 +41,7 @@ Whether the performer notices an effort and whether it is voluntary are separate
 
 To establish whether the difference is available in the receiving movement, use the variants in a suitable part of that movement or examine an adequate existing comparison. Relate the performer’s experience to the external result. For a familiar pen stroke, check security, guidance and contact. If a lighter hold changes these together, account for their coordination.
 
-If the lighter hold leaves the pen insecure, use a hold that keeps it secure. The comparison still identifies a bodily distinction and a limit on using that variant for the stroke.
+If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
 
 Use SOM.3 if the performer recognizes a needed change but cannot yet regulate it. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 

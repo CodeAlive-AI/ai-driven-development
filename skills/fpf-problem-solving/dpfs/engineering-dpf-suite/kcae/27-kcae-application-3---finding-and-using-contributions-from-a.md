@@ -22,7 +22,7 @@ Finding NOT.5 yields a candidate. E.11.PUR asks whether its problem frame, force
 
 When several methods are co-used, establish the actual result-use connections and shared capacity. Reading order in a publication is not a mandatory work order, and co-use does not by itself identify one composite Method. A.3.1.DR, A.3.1.QM and C.32.MWA.PP supply recovery and qualification of method contributions and comparison of architecture alternatives. KCAE.COMPOSE supplies the access-side discovery of missing inputs and source-dependent relations, while leaving those general and method-engineering meanings intact.
 
-An assessor trained only to distinguish tool actions from prose explanations would reject useful explanatory methods in this library. Replace that screening criterion with the required contribution to the work. Test queries whose answer lies in Prefaces or examples, natural no-use cases, partially known situations and combinations with a shared resource constraint.
+A screen admitting only tool actions would discard useful explanatory methods in this library. Replace that screening criterion with the required contribution to the work. Test queries whose answer lies in Prefaces or examples, natural no-use cases, partially known situations and combinations with a shared resource constraint.
 
 ### KCAE.Application:3.4 - Ecosystem and local installation boundaries
 

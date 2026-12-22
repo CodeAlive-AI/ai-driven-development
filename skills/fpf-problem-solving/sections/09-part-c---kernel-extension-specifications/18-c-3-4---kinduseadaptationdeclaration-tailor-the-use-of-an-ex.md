@@ -72,7 +72,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. Otherwise use
+First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. If admissibility remains open, withhold judgement. Only for an admissible candidate and slice use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -82,7 +82,7 @@ An optional pinned-edition representation may list admissible candidates judged 
 
 **Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-For one proposed revision, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](63-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po424---which-requirements-do-i-still-have-to-check) gives a direct test for implications and forbidden combinations.
+For one proposed revision, first check that at least one combination fits the evidence. If so, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](63-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po424---which-requirements-do-i-still-have-to-check) gives a direct test for implications and forbidden combinations.
 
 **What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
 
@@ -107,7 +107,7 @@ A recurring test may distinguish a narrower kind. Identify it by its criterion a
 
 **KUA-02 (Not a new kind).** A declaration MUST NOT introduce a kind or subkind fact. Claiming a new subkind requires an independently identified kind and the C.3.1 test for inclusion.
 
-**KUA-03 (Admissibility before judgment).** Fixed candidate, kind, base-signature edition, adaptation-declaration edition, and slice first yield `admissible` or `not-applicable`. Only an admissible request yields `true`, `false`, or `unknown`; implicit `latest` and guard-result coercion are forbidden.
+**KUA-03 (Admissibility before judgment).** Fixed candidate, kind, base-signature edition, adaptation-declaration edition, and slice must support a finding of `admissible` or `not-applicable`. Leave unresolved applicability open. Only an admissible request yields `true`, `false`, or `unknown`; implicit `latest` and guard-result coercion are forbidden.
 
 **KUA-04 (Adaptation type).** A vocabulary declaration preserves the base judgment. For a constraint or composite declaration, evaluate the combined criterion for the admissible candidate. Return `true` when the grounds establish the conjunction, `false` when they exclude it and `unknown` when they leave it unsettled. Use known individual conditions and any established joint constraints.
 
@@ -145,7 +145,7 @@ A catalogue link or a history of reuse can prompt the KUA-07 review. Neither est
 
 - The base `KindSignature` episteme supplies the kind criterion and its own F.
 - The separate adaptation declaration supplies additional candidate-feature constraints or vocabulary bindings and may have its own F.
-- The `KindUseAdaptationJudgment` pins both editions and preserves `unknown`; neither formality assessment belongs to the kind, candidate, or truth value.
+- The `KindUseAdaptationJudgment` pins both editions and preserves `unknown` where the combined criterion is unsettled; neither formality assessment belongs to the kind, candidate, or truth value.
 - An optional extension-like result remains only a pinned-edition representation of true adaptation judgments.
 
 #### C.3.4:8.3 - With KindBridge
@@ -164,7 +164,7 @@ For the same base kind use KUA-09 directly. For distinct kinds establish the rel
 | Claim- or Work-scope condition hidden in an adaptation judgment | Conflates the candidate with where a claim or Work applies. | Move the scope condition to A.2.6; keep candidate constraints and declaration applicability explicit. |
 | Unversioned or applicability-free declaration used by a guard | Makes evaluation non-replayable. | Give the declaration a designator, pin its edition and dependencies, state applicability, and distinguish `not-applicable` from `unknown`. |
 | Locality change treated as automatic bridge | The same kind is split or a source classification used beyond its grounds. | Compare kind definitions. Use the receiving declaration for the same kind. Establish the C.3.3 correspondence when the use relies on one between distinct kinds. |
-| Many declarations with the same local meaning | Produces redundant declarations and inconsistent behavior. | Consolidate redundant declarations. If their receiving uses need one stable membership distinction as a kind, identify it separately and establish any claimed `U.SubkindOf` relation. |
+| Many declarations with the same local meaning | Produces redundant declarations and inconsistent behavior. | Before consolidating, check every affected use, including permitted waivers. Retain distinctions that affect any judgement or available revision. If their receiving uses need one stable membership distinction as a kind, identify it separately and establish any claimed `U.SubkindOf` relation. |
 | Declaration name treated as a kind synonym | Hides constraints and invites misuse. | Designate the exact declaration edition and base kind separately in prose and guards. |
 
 ### C.3.4:10 - Worked Examples

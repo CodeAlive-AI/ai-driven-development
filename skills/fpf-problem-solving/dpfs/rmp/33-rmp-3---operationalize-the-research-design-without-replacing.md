@@ -106,13 +106,13 @@ Choose the distinctions that fit the inquiry. Other study families or combinatio
 
 For a proposed arrangement, ask whether its operations together can expose the error or distinguish the rival that justified the design. Check consequential interactions among selection, access, measurement, timing, resources and records. Include jointly admissible unresolved values. For an existing protocol, use established evidence of these conditions directly.
 
-Apply the joint-input condition in RMP.2:4.3. Every admitted combination of PostSelectionNeed values must preserve the family, core contrast, criticism, feasibility and refusal conditions. A detail may safely wait when it passes this test in the combined specification.
+Use RMP.2 §4.3. Even if every available procedure could carry out the planned comparison, could a joint change in timing, access and cost defeat the reasons for choosing it? Defer only details that leave the choice justified throughout their admissible range.
 
 | What the specification reveals | Action and result |
 | --- | --- |
 | The choices and their joint effects stay within the selected scope. | Complete or assess the protocol with its reasons. State the supported work, remaining bounded needs and conditions for change. Carry out the work when that is the task and any required permission is in force. |
 | A result is still needed for an operation, but every admissible value preserves selection. | Identify the input, the action it blocks, any known source or holder and what would allow that action to proceed. Keep the justified design and usable parts of the specification. |
-| A new value could defeat the family, comparison, criticism, feasibility or refusal condition. | Identify which values preserve the design and which could defeat it. If a new choice is needed, return the unresolved value and its consequences to RMP.2. Preserve the earlier decision and any actual work in the trace. |
+| A new value could defeat the grounds for selecting this design. | Identify which values preserve the design and which could defeat it. If a new choice is needed, return the unresolved value and its consequences to RMP.2. Preserve the earlier decision and any actual work in the trace. |
 | The question, intended knowledge, population, context or useful stop changes. | Qualify the changed question through RMP.1 where needed. Use its established answer to revise the dependent design or specification when that work is required. |
 | Permission or resources are withheld independently of evidence sufficiency. | Identify the affected action and the actual limit on proceeding. If a decision is needed, use the applicable authority or state the missing authority. Preserve the research question and assess evidence sufficiency on its own grounds. |
 
@@ -180,7 +180,7 @@ Use the questions that apply to the operational specification. Use qualified dom
 - Identify relevant measurement, source, analysis and operational inputs with their conditions. Distinguish available results and permissions from proposals or unresolved needs.
 - Distinguish planned analysis from work already performed. Identify which records are needed while the relevant information can still be preserved, or which have survived for a historical use.
 - Commitment and amendment timing is recoverable relative to the information already available. Legitimate adaptation remains method-appropriate.
-- Check the jointly admissible values of unresolved operational choices. Identify a blocked action even if the selected design remains justified.
+- Check the jointly admissible values of unresolved operational choices against the reasons for selection. Identify a blocked action even if the selected design remains justified.
 - If the selection premise fails, identify its consequence for RMP.2. Qualify a changed question under RMP.1 when needed. For a decision about permission or resources, use the applicable authority or state the limit.
 - State what the protocol supports. Identify any action or inference that remains unsupported and what, if anything, could make it available.
 
@@ -206,7 +206,7 @@ Explaining a consequential choice takes work. It may reveal that a study needs a
 
 ### RMP.3:10 - Architectural Rationale
 
-Use RMP.2 to select an evidence strategy and RMP.3 to specify its operations. During specification, check that every jointly admissible remaining choice still preserves the selected evidence relation, criticism and feasibility. When it does not, report the consequence for selection.
+Use RMP.2 to select an evidence strategy and RMP.3 to specify its operations. During specification, check that every jointly admissible remaining choice still preserves the evidence relation, criticism, feasibility and justification for preferring this design. When it does not, report the consequence for selection.
 
 A protocol specifies intended work. A trace records what happened. Both may be kept in one notebook and may develop together. If what happened in an inherited study is unclear, use RMP.4 to examine its surviving trace. Available records may already answer the question even when its original protocol is lost.
 

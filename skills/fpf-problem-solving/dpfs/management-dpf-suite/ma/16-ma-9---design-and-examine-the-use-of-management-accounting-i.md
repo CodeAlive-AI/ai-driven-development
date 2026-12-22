@@ -42,7 +42,7 @@ For a new or substantially changed use, construct its relation to action in §4.
 
 Begin with the choice or coordination that needs to become possible. Identify the participants who can act, the actions they can take, the consequences they need to understand, and when a decision can still change those consequences. Distinguish information for a participant’s own decision from information another participant uses to allocate resources or judge the first participant’s performance.
 
-Work back to the smallest useful account. An order commitment may need remaining qualified capacity and its payment consequences before acceptance. A pricing choice may need expected demand, the relevant future costs and conditions of provision. A performance discussion may need the agreed aim, actual result, changed conditions and an explanation of contributions. Construct missing economic meanings through the relevant MA methods; obtain operating aims and performance judgement through OPS.21 and OPS.22 when those results are missing.
+Work back from the decision to the account it needs. An order commitment may need remaining qualified capacity and its payment consequences before acceptance. A pricing choice may need expected demand, the relevant future costs and conditions of provision. A performance discussion may need the agreed aim, actual result, changed conditions and an explanation of contributions. Construct missing economic meanings through the relevant MA methods; obtain operating aims and performance judgement through OPS.21 and OPS.22 when those results are missing.
 
 Choose the comparison for this use. A historical full-cost account can explain recovery while an incremental account informs a new action. A forecast can support capacity provision without becoming the employee's promised performance. Preserve the basis of an expectation when a later decision changes the activity it described. Participants can then interpret the original forecast in light of the conditions and actions that followed.
 
@@ -74,7 +74,7 @@ Retain uncertainty about cause. If the causal claim or contemplated change requi
 
 #### MA.9:4.4 - Change the account or its use where warranted
 
-For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. Choose the smallest change that addresses the established problem: clarify a denominator, separate meanings, change the performance interpretation or provide a missing consequence alongside the existing figure. Preserve information still needed for legitimate reporting and decisions.
+For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. Match the repair to the cause. Clarify a denominator, separate meanings, change the performance interpretation or supply a missing consequence. Preserve information still needed for legitimate reporting and decisions.
 
 When performance interpretation is the missing contribution, [OPS.22](../ops/56-ops-22---interpret-operating-performance-and-decide-the-resp.md) develops the judgement from the aim, result, changed conditions, participants' actions and joint consequences. If the aim or comparison itself is unsound, [OPS.21](../ops/55-ops-21---choose-operating-aims-targets-and-comparisons.md) reconstructs it. Use an adequate existing interpretation directly.
 
@@ -90,7 +90,7 @@ An internal production report divides total production cost by units produced. U
 
 The manager can produce 120 units with the same resource payment. The report then shows **(240 + 300) / 120 = 4.5 per unit**. The metric improves while material payments rise by **40**.
 
-Suppose the period's sales remain 60 units and no supplied evidence supports a need for the extra stock. Unsold quantity rises from **40 to 60**. The account has made additional production look attractive without displaying the changed cash use and inventory burden. MA.4 supplies any needed reconciliation with the actual reporting policy.
+Suppose the period's sales remain 60 units and no supplied evidence supports a need for the extra stock. Unsold quantity rises from **40 to 60**. The reported unit cost falls while materials payments and unsold stock increase. MA.4 supplies any needed reconciliation with the actual reporting policy.
 
 The analyst now inspects the action. Was production increased to improve the target, in anticipation of later demand, or for another operating reason? Adequate evidence of a warranted future requirement could justify the extra production despite this period's unchanged sales. The unit-cost calculation alone settles neither explanation.
 
@@ -108,7 +108,7 @@ Suppose instead that the two plans each include 30 hours to restore the same rec
 
 The participants also test how the arrangement treats new information. If the second unit now supports an expectation of 110 hours, it reports that change rather than preserving 100 to appear on target. With the original separate performances the weekly load is now 190, ten hours above ordinary provision. If the same 30-hour restoration still serves both and the additional ten hours are distinct, the load is 160 before any new order. Whether an obligation would be missed depends on the work due and the available response. The manager can act on it. A subsequent choice to defer work changes the conditions for the next expectation; the earlier forecast is not silently rewritten as if the deferral had already been known.
 
-The initial exercise establishes that the account exposes the shared condition and distinguishes expectation from commitment. Subsequent use must establish whether the information arrives in time, whether participants can report adverse changes, and whether decisions preserve the service conditions. If the common calendar hours conceal different specialist qualifications, the account's unit is inadequate and must be split. If reporting is accurate but no participant has authority to alter the joint commitment, information alone has not supplied the missing organizational decision.
+Before committing, separate shared performances from those each customer needs separately. Check the joint demand against availability. Subsequent use must establish whether the information arrives in time, whether participants can report adverse changes, and whether decisions preserve the service conditions. If the common calendar hours conceal different specialist qualifications, the account's unit is inadequate and must be split. If reporting is accurate but no participant has authority to alter the joint commitment, information alone has not supplied the missing organizational decision.
 
 ### MA.9:6 - Bias-Annotation
 
@@ -118,7 +118,7 @@ A critic of performance measures can overattribute behavior to the metric; its d
 
 For a new use, show how the account supports the intended decision with the participants, actions and information available by the time of choice. Check whether any difference the account leaves out could change the required action or its grounds, including joint consequences and responsibility. For an established arrangement, use the evidence of actual use relevant to the question. A comparison that supports adopting a design can precede evidence of its effects in operation.
 
-An arithmetic incentive example establishes a possible mechanism. To establish improvement, examine behavior under the changed arrangement.
+Compare the effects of each action on the reported figure and the result required. For an incentive, establish how the figure affects evaluation or reward. To assess its effect, examine choices and rival causes.
 
 ### MA.9:8 - Common Anti-Patterns and How to Avoid Them
 

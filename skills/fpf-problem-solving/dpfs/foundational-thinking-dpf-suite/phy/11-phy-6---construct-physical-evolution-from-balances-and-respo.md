@@ -82,7 +82,7 @@ Eliminate a variable only while retaining the relation or reconstruction needed 
 
 Supply the independent initial, boundary and driving conditions needed by the requested evolution. Substitute the proposed preparation into the connected relations. Solve for dependent initial values and reactions. Preserve the difference between a physical initial condition and a numerical starting guess.
 
-A motion constraint also constrains admissible initial velocity. An electrical connection can constrain initial potentials. A spatial description needs boundary conditions appropriate to its transport and response. Determine which conditions can be chosen freely and which follow from the others.
+For a twice differentiable motion, differentiate a continuing smooth position constraint along the motion to obtain necessary conditions on velocity and acceleration. Where differentiation loses restrictions, use a regular form of the constraint or check admissible motions directly. Solve these with the balances for the initial motion and reactions. An electrical connection can constrain initial potentials. A spatial description needs boundary conditions appropriate to its transport and response. Determine which conditions can be chosen freely and which follow from the others.
 
 An equation count can expose an omitted relation, but equal counts do not establish a consistent or uniquely determined problem. Examine the dependence of the relations and the existence conditions needed for the intended result. C.29.2 supplies the subsequent computational formulation; a solver diagnostic can help locate a problem without deciding whether the physical preparation should change.
 
@@ -203,7 +203,7 @@ Component descriptions can also make localized parts seem necessary. An account 
 | Misstep exposed by the construction | Consequence | Repair |
 | --- | --- | --- |
 | Expect conservation to determine every rate | The momentum balance still lacks the connecting force. | Supply and qualify the interaction's response law. |
-| Remove internal force from each body because it cancels in the total | The relative motion disappears from the description. | Combine balances for the total while retaining the force in the part equations. |
+| Remove internal force from each body because it cancels in the total | The interaction’s effect on relative motion is lost. | Combine balances for the total while retaining the force in the part equations. |
 | Treat mechanical damping as destruction of total energy | The energy account misses heating and possible feedback on the response. | Identify the receiving energy form and retain its dynamics when it affects the answer. |
 | Read a total as a spatial prediction | An integrated species amount is used to infer a local concentration peak. | Restore the distribution and the conditions its evolution needs. |
 | Impose an ideal connection on incompatible initial values | The capacitor transient is undefined within the chosen smooth account. | Resolve the preparation or represent the establishing interaction. |

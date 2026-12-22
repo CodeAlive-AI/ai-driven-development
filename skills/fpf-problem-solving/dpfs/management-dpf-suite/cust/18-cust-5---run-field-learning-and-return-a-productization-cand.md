@@ -47,7 +47,7 @@ Use [MKT.12 — Investigate a Customer or Market Question for a Decision](../mkt
 
 Preserve the conditions needed to interpret the result: relevant configuration, input meaning, performed actions, observed outcome, help supplied and significant deviations. Record enough to distinguish a product limitation from exceptional rescue. Do not accumulate personal or sensitive information merely because the setting makes it accessible.
 
-The connected example in [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../../engineering-dpf-suite/suite-reference/24-engineering-reference-22---how-can-a-team-organise-search-wh.md) explains developing a new customer integration beside current service. Use its complete treatment when that is the live engineering situation; receive the bounded technical and operating result, then perform the additional local/shared interpretation below.
+Use [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../../engineering-dpf-suite/suite-reference/24-engineering-reference-22---how-can-a-team-organise-search-wh.md) to allocate people, equipment and time between developing a new integration and maintaining current service. Decide below which results can be shared.
 
 #### CUST.5:4.3 - Arrange people, decisions and permitted information use
 
@@ -91,7 +91,7 @@ A permanent field function repeats this method across changing questions. It nee
 
 A private-hosting attempt initially appears to fail because installation is difficult. The field team recovers two explanations: the deployment tool is inadequate, or the customer's access policy prevents the ordinary setup path.
 
-A permitted simulation and one supervised setup show that the tool worked with the access supplied. The author corrected the input manually during the setup. Retain the access, correction and assistance in the account of that run. The private service can continue locally with those provisions. To decide whether another team could prepare and run it independently, examine how it could obtain valid inputs and resolve the errors itself. This run leaves the need for the same help elsewhere open.
+The tool worked in a permitted simulation and one supervised setup with access supplied. The author corrected the input by hand. Trace where the first attempt stopped. Compare its access and input with the assisted run. Leave the cause open while either change could account for success. Before promising recurring service, secure the access, correction and help in each required window. For independent delivery, how will the team obtain valid inputs or repair them itself?
 
 CUST.3 receives the access and input constraints; CUST.6 receives the observed input correction and the question of how ordinary delivery would handle it. For another private environment, the maintainer still needs grounds that its access, preparation and support conditions fit.
 

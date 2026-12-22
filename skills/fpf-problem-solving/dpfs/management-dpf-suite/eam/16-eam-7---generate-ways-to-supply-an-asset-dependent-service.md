@@ -21,7 +21,7 @@ Ownership can provide control while creating continuing support and exit burdens
 
 Recover the required outside contribution, recipients, conditions and horizon from [EAM.1](10-eam-1---frame-the-engineered-assets-and-required-outcomes.md) and EAM.2. Identify which feature of the incumbent arrangement is an assumption rather than a requirement.
 
-Form materially different ways to supply the contribution. Depending on the problem, these can include changing an existing asset, acquiring a new one, redistributing capability, sharing a provider, leasing a service or changing demand. A renamed supplier offering with the same relevant behavior is not a distinct architectural alternative.
+Vary that feature while preserving the required service. If ownership is optional, who else could supply the required flow at the connection? Compare modifying or buying an asset, redistributing capacity, sharing a provider, leasing the service or changing demand where permitted. What changes in the way the service is supplied? A change of supplier name alone leaves the architecture intact.
 
 Describe how each option could work. Identify the asset or provider, integration with the present arrangement, interfaces, access, support and changes to operation. Use an applicable [SYSE.5](../../engineering-dpf-suite/syse/26-syse-5---develop-an-engineered-system-s-functional-organizat.md) result when functional organization and bearer allocation determine the option. Obtain subject-specific engineering where physics or other specialist constraints decide feasibility.
 

@@ -94,7 +94,7 @@ When making a finite contribution comparison, use [C.11.CRC](../03-first-princip
 
 Keep four coordinate families visible: useful results; consumed resources; consequences for affected Systems and the distribution of gains and burdens; and protected conditions. Retain each characteristic's scale and polarity. Do not hide one family in another or average incompatible scales.
 
-For a Pareto-improvement claim, no coordinate in the declared complete set may worsen and at least one must improve under that same basis. Otherwise state only the supported relation, such as beneficial under a stated value judgement, harmful, dominated, non-dominated, or indeterminate. A direction with a possible gain and an unresolved protected condition is not thereby a Pareto improvement or a selected option.
+For a Pareto-improvement claim, establish that the change is at least as good on every required coordinate and better on at least one ([C.40.OC §4.4](116-c-40-oc---characterize-a-subject-for-a-possible-change.md#c40oc44---orient-the-complete-comparison-coordinate-set)). Otherwise state only the supported relation, such as beneficial under a stated value judgement, harmful, dominated, non-dominated, or indeterminate. A direction with a possible gain and an unresolved protected condition is not thereby a Pareto improvement or a selected option.
 
 If reachability or another necessary premise is missing, give the conditional configuration and comparison question to `C.40.JF`; do not manufacture a complete comparison. A numerical or analytical result from elsewhere remains limited to the configuration and use its supplying practice qualified.
 
@@ -162,7 +162,7 @@ This constructed example stipulates a service unit's manual qualification arrang
 
 The finite change is adding and maintaining the index, not merely subtracting twenty minutes. Discarding the index could reverse its future use but would not recover spent setup time. A later model-assisted retrieval candidate would start from whichever configuration is then assumed, including its index-maintenance burden; it cannot reuse today's `S0` silently.
 
-The return is a conditional configuration and two decisive questions: can the access owner qualify the proposed custody/use, and can the unit supply setup, verification, and maintenance without violating protected continuing Work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
+Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 
 #### C.40.DC:5.3 - The AI subject is the arrangement being changed
 
@@ -196,7 +196,7 @@ A conforming direction/support account:
 6. **MUST** preserve result, resource, affected-System/distributional, and protected coordinate families for finite comparison, with each coordinate's declared scale and polarity under a common comparison basis.
 7. **MUST** state transition burden, reversibility, and supported or conditional option effects; a later compared step must use its own starting configuration.
 8. **MUST** keep unknown support and ruled-out support different and return the missing owner-qualified result before asserting realizability or joint reachability.
-9. **MUST NOT** claim Pareto improvement when any coordinate in the complete set worsens or its necessary qualification is absent.
+9. **MUST** show that the change is at least as good on every required coordinate and better on at least one before claiming a Pareto improvement.
 10. **MUST** distinguish a direction or path from a recommendation, choice, programme, Guide, performed Work, or observed effect.
 11. **SHOULD** retain a baseline, smaller repair, or no-change alternative when it answers the inquiry, and stop when the next missing result belongs elsewhere.
 
@@ -232,7 +232,7 @@ Finite changes and stage-specific baselines make hidden burden visible. They let
 
 **Best-known line for this use.** Construct the contribution and support together, then apply finite configuration-relative comparison. The applicable organizational Methods supply whole-arrangement construction and comparison when one organization result premise is stable. C.11.CRC supplies actual `S0`, finite change, realizable `S1`, complete coordinates, transition basis, and option effects. This pattern **adapts** their contributions in `:4.3`–`:4.6` for development inquiries that may still retain different contribution premises. Human-capability and other holder practices retain the change mechanisms and evidence.
 
-**Alternative and comparison.** A course or product catalogue is cheaper when the missing contribution and all material supports are already known. When they are not, it omits the difference between developing capability and making an existing capability usable. At the bounded effort of the Mira case, two contribution/support descriptions expose different evidence and provider needs; ranking two course brands would not do so. A direct organizational Method supplying the complete same-result arrangement comparison is the stronger alternative once that comparison is the whole question. Use it directly; no additional opportunity-construction pass is needed.
+**When to use a catalogue.** A catalogue can help locate a known contribution once its required support is clear. In the Mira case two course brands would leave a prior question open. Does Mira need to develop the capability or obtain the means to use it? The answers call for different providers and evidence. When the contribution is settled, use the organisational method that compares complete arrangements for obtaining it.
 
 **Front-end boundary.** [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies normative guidance for opportunity/concept work before solution development and deployment. Here that boundary supports prospective configurations and gaps; it supplies no missing support, implementation, or effect evidence. A complete cited pattern contribution similarly supplies guidance, not holder capability.
 

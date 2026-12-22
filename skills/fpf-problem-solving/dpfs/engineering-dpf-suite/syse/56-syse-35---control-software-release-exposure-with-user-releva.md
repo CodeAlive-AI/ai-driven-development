@@ -6,7 +6,7 @@
 
 ### SYSE.35:1 - Problem frame
 
-Use this pattern to design or evaluate bounded exposure of a software change. Start with the user task, the effects the exposure must limit and the evidence needed for the next decision. For a proposed design, identify the candidate and the deployment conditions it will require. Before exposing users, establish the actual deployed configuration and applicable test result through SYSE.41 or an equivalent source.
+Use this pattern to design or evaluate bounded exposure of a software change. Start with the user task, the effects the exposure must limit and the evidence needed for the next decision. For a proposed design, identify the candidate and the deployment conditions it will require. Establish which deployment conditions and tests must hold before first use (SYSE.41), including live work taken up at startup.
 
 The first result is a design for limited exposure. Identify the affected task, comparison, users, observations, decision rules and recovery action. During exposure ask whether to stop now and what, if anything, the comparison establishes about widening use. A stop can be justified while the comparison is inconclusive. The release holder authorizes exposure and decides whether the evidence supports the proposed next step.
 
@@ -31,7 +31,7 @@ A comparison is misleading when candidate and control differ in workload, config
 
 #### SYSE.35:4.1 - Recover the candidate, task and permission
 
-For the exposure design, specify how to establish the deployed artifact, effective configuration, data state and dependencies needed for the intended use. Before actual exposure, establish those conditions and the interval the evidence covers. For a claim about a user task, use a deployment test or other evidence that covers the task itself.
+For the exposure design, specify how to establish the deployed artifact, effective configuration, data state and dependencies needed for the intended use. If the first run will already take live work, isolate it where prior testing on the running installation is required. Without that isolation, such a start is inadmissible. Where the terms allow, qualify and authorize a limited initial exposure on available grounds, with immediate verification and a protected stop. Establish the actual configuration and the interval the evidence covers. For a claim about a user task, use a deployment test or other evidence that covers the task itself.
 
 Name the service and users whose experience is at issue. Apply SYSE.36 to that subject and task population. A platform deployment-path objective and an application-use objective are separate even if the same dashboard displays both.
 
@@ -45,21 +45,21 @@ Account for task mix, resource conditions, data, time variation and other change
 
 Compare bounded exposure with alternatives such as a controlled representative exercise, independent feature activation through a qualified feature-flag or experiment configuration, or a planned cutover. Choose an arrangement that can both limit consequence and supply useful evidence. Increase exposure only when the additional information justifies the consequence within the authorized limit.
 
-#### SYSE.35:4.3 - Define observations and three outcomes
+#### SYSE.35:4.3 - Decide when to stop and whether to widen use
 
 Select observations that can reveal the consequential failures of the changed user task. Include correctness, delay and missing results as the task requires. Infrastructure indicators can help explain effects but do not automatically define user success.
 
 Set the interval, observation delay, comparison and standards of evidence before exposure. Decide which events call for immediate protection and whether losing observation itself makes continued exposure unacceptable. Check the time from the first possible harmful effect through detection and restriction to a verified stop. Include effects on work already in progress. If that delay would let the change exceed its permitted impact, limit the exposure further or arrange an isolated exercise. Use an appropriate statistical or domain Method for quantitative inference. A few successful attempts can still leave the probability of a rare failure open.
 
-Check the stop rule first. If it applies, act under the authorization in force. Record what remains unresolved about the comparison or cause. Otherwise check the evidence for the proposed next step.
+Check the stop rule first. If it applies, act under the current authorization and withhold expansion. Keep any warranted comparison, including a favourable one. State what remains open about performance or cause.
 
 | Outcome | Meaning and dependent action |
 | --- | --- |
 | Proceed basis | The evidence and comparison meet the agreed criteria for this population and interval, with no applicable stop. Submit the next step for a decision or carry it out if the release holder has already authorized it on these grounds. |
-| Stop basis | An agreed stop condition holds. Apply the authorized restriction or recovery, including any stop triggered by loss of observation. |
+| Criterion for widening failed | Withhold the proposed expansion. Apply the stop rule to current use. A limited trial may still serve another permitted purpose. |
 | Inconclusive | The comparison is still open. Keep wider use on hold. Continued observation is possible only within the permitted scope and duration and while protections hold. |
 
-When the comparison is inconclusive, ask what another interval could reveal. Extend observation within the grant if the missing tasks can occur and their results will arrive in time. Otherwise repair the measurement, select a representative exercise or abandon this exposure strategy. If permission runs out, stop exposure unless the holder has granted an extension.
+When the comparison is inconclusive, ask what another interval could reveal. Extend observation within the grant if the missing tasks can occur and their results will arrive in time. Otherwise repair the measurement, select a representative exercise or abandon this exposure strategy. If exposure must end by a fixed time, work back from it. Allow time to restrict use and verify the stop unless an extension is already in force.
 
 #### SYSE.35:4.4 - Qualify the stopping action
 
@@ -117,7 +117,7 @@ If the state had crossed SYSE.34's incompatible boundary, that routing return wo
 
 The [Argo Rollouts analysis model](https://argoproj.github.io/argo-rollouts/features/analysis/#inconclusive-runs) provides a concrete implementation comparison: an inconclusive analysis can pause progression for a decision. Its status does not choose the right metric or guarantee that missing observations were configured correctly.
 
-If the observation is inconclusive, stay within the permitted scope and interval. When that interval ends, stop exposure unless the holder authorizes an extension on adequate grounds.
+While the comparison stays open, keep wider use on hold. Allow for the time to stop within the grant (§4.3).
 
 ### SYSE.35:6 - Bias-Annotation
 
@@ -125,9 +125,9 @@ Release pressure can turn every neutral signal into permission to proceed. A con
 
 ### SYSE.35:7 - Conformance Checklist
 
-- A proposed exposure identifies its deployment prerequisites. An actual exposure has a qualified deployed subject and applicable permission.
+- Both the first effect on live work and any expansion have the required qualification and permission (§4.1).
 - Subject, users, task and acceptance meaning are distinct from platform-delivery success.
-- Evaluate any immediate stop on its own evidence. Check what the comparison establishes for the proposed next step and which missing observations or attributions leave it inconclusive.
+- Evaluate any immediate stop on its own evidence. Does the evidence support expansion, rule it out or leave it open? What is missing?
 - A stop takes effect even while a comparison is open. A favorable comparison supports only the next decision covered by its evidence. The exposure stays within its grant.
 - The stop/recovery action is authorized and compatible with actual retained state.
 - Wider exposure is not inferred from a quiet dashboard or a controller's success label.

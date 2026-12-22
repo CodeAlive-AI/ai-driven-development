@@ -6,19 +6,19 @@
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result, counterexample or available construction changes what you could usefully investigate, but the next question is unclear. A failed conjecture may reveal a missing condition. A successful calculation may supply an operation that makes a previously impractical question approachable. The work is to turn that change into a question you can begin to answer.
+**Use this when** a result changes what you could investigate but the next question is unclear. A failed conjecture can reveal a missing condition. A successful calculation may make another inquiry affordable. Even an unbroken run of successes can hide a choice (§4.2).
 
-**First useful move.** Recover the step at which the earlier reasoning failed, or the operation that has become available. Ask what it lets you distinguish, construct, explain or change. For example, a triangle refutes the claim that every connected graph can be divided into two groups with every edge crossing between groups. It also suggests asking for a construction that returns either the division or an obstruction.
+**First useful move.** Where did the argument fail, or what operation became available? What can you now distinguish, build, explain or change? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
 
-The result is a question with an understood answer form, an attainable way into it and a reason to pursue or retain it. If the assignment is to formulate the question, this can complete it. If an earlier answer is still owed, explain what the new question contributes to it. Some investigations are free to develop a concept or a reusable operation before any eventual application is known.
+Give the question an answer form, a way in and a reason to pursue or retain it. That may complete a request to formulate a question. If an earlier answer is still owed, explain the contribution to it. In open research you can develop a concept or an operation before knowing its eventual use.
 
-Use an adequate question. If the question is clear and the missing contribution is a way to answer it, C.39 supplies that search. This pattern is useful when the result sought or the question's conditions need to be developed.
+If the question already suffices and you need a way to answer it, use C.39.
 
 ### B.5.QD:2 - Problem
 
 “Find the next interesting problem” leaves the crucial work undone. Many variations merely change a number or a name. Others repeat a failed claim with a convenient exception, ask for information the available description cannot determine, or generate questions whose answers would add nothing to the inquiry.
 
-A useful next question grows from a consequential change: an exposed dependency, a new object or operation, a newly distinguished case, or a result that can be used elsewhere. The difficulty is to construct that question while preserving what the earlier work established and keeping a feasible point of entry.
+Which dependency, distinction or newly available operation makes a different question worth asking? Where could we start, keeping what the earlier work established?
 
 ### B.5.QD:3 - Forces
 
@@ -40,17 +40,24 @@ Enter with the result that changed the inquiry. Reuse a known formulation or der
 
 State the earlier question and what the work obtained. Identify the part that matters: a counterexample, an unresolved inference, a constructed object, a computational operation or a distinction the earlier description omitted.
 
-For a failure, locate its scope. A counterexample to a lemma can expose a defect in one argument while leaving the main conjecture undecided. A counterexample satisfying the main conjecture's premises refutes that conjecture. A program's failure on a case may instead concern its implementation. Recover the relevant reasoning under B.5.RA or B.5.RR when this difference is unclear.
+**On failure**, locate its scope. A counterexample to a lemma can leave the conjecture open. A case meeting the conjecture’s premises but violating its conclusion refutes the conjecture itself. A program can fail even with a sound algorithm. If the scope is unclear, recover the argument (B.5.RA) or trace a changed premise (B.5.RR).
 
-For a success, recover what can be done with the result. Explain its inputs, output and application conditions. A computation that produces cumulative totals, for example, may provide a way to answer many interval questions. Its reusable contribution is the relation between those totals and the intervals.
+**On success**, recover the inputs, operation and conditions of use. Even if you needed only a grand total, the running totals can answer other questions (§5.3).
 
-Keep independently supported results available. They can supply the construction, limiting case or partial answer for the next question.
+Keep independently supported results for the next construction or partial answer.
 
 #### B.5.QD:4.2 - Find the relation that can change the question
 
-Follow the earlier result back to a consequential dependency, or forward to an operation it enables.
+Follow the result back to a dependency or forward to something you can now do.
 
-If a description gives the same information for cases that need different answers, construct two such cases. Their difference identifies information a stronger question may need. If an inference depends on an unproved step, state the missing step as a possible question. If an operation succeeds, ask which other inputs, outputs or combinations preserve its useful relation.
+If an inference lacks a step, ask for it. If an operation succeeds, where else would the same relation hold? When two cases look alike but need different answers, their difference suggests what to seek.
+
+**What choice could have escaped every check?** Compare what practitioners can vary in their work with what the method lets them vary. Start where one practice can change a contribution the other takes as given. Who decided to hold it fixed?
+
+* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, where would the two accounts call for different action? Can you still make an observation there?
+* **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
+
+One construction can serve both purposes (§5.3). Work from the actual choices of what to vary and what to inspect. The answers alone can conceal both. If the proposed change is impossible in the subject or makes no useful difference, look elsewhere. Failure to find a compensation can leave the question open.
 
 Use variations that have a reason in the work. The following are common ways to construct them.
 
@@ -62,11 +69,11 @@ Use variations that have a reason in the work. The following are common ways to 
 | An argument needs an unavailable intermediate result. | Ask for a lemma, witness or construction that supplies that step; state how it would be used. |
 | A familiar operation becomes available in another setting. | Ask whether its required relations hold there and what receiving task it can serve. |
 
-Ask what the variation preserves for the earlier question. A counterexample on a tree can refute a claim about all graphs. A theorem for trees can settle a request about all graphs if a valid reduction carries its conclusion back to every graph at issue. Without such a connection, keep the broader claim open. When research direction is yours to choose, you can pursue the tree question for its own mathematical interest. When the broader answer was requested, identify what remains due or obtain agreement to a different result.
+What does the variation preserve? A counterexample on a tree can refute a claim about all graphs. A theorem for trees needs a valid route back to *every* graph at issue to settle that claim. Otherwise leave it open. Pursue trees for their own interest if free to choose. If the broader answer was requested, say what remains due or agree on a different result.
 
-These variations can be combined or repeated. Their purpose is to expose a useful answer.
+Combine or repeat variations that expose a useful answer.
 
-When requirements appear incompatible, B.5.QD.CF recovers the premises producing the conflict and asks what other construction could satisfy the retained need. It distinguishes changing an assumed means or representation from changing a requirement, and can return a useful impossibility when the conditions must remain.
+When requirements seem incompatible, use B.5.QD.CF to recover the conflicting premises. Could you change a means or representation and meet the same need? If the premises must stand, a proof of impossibility may suffice.
 
 **What did I decide by asking the question this way?** Which replacement would you accept or rule out without checking? Why? Can each method do the other’s job? Try both directions. If you would permit both exchanges or rule out both, could one method do both jobs and the other just one? If you always choose the higher rating, what useful ability could you lose? Look for a substitution on which two plausible rules give opposite answers. What would you do differently depending on the answer?
 
@@ -126,39 +133,39 @@ To see what two tests together could establish, allow time to check both P and Q
 
 Say what would answer the question: for example, a construction, an explanatory relation, a bound, a counterexample or a condition under which an operation works. State the objects, allowed changes and premises that can alter the answer.
 
-Connect that answer to its possible use. “Find a partition” and “return a partition or an odd-cycle witness” make different contributions: the second also explains failure. “Predict the position” and “bound the reachable positions” may serve the decision at different effort.
+What would the answer enable? An odd cycle explains why the requested division fails. Returning either the division or an obstruction can therefore settle feasibility. A bound on position may settle the same decision as an exact prediction at less cost.
 
-Separate a proposed answer from the question. “Does this procedure always terminate on finite inputs?” remains a useful question when the proposed positive answer is false. The failing case can open the question of a termination condition or another procedure.
+A false answer need not spoil the question. A failure to terminate on a finite input can lead from “Does it always terminate?” to “Under what conditions?” or “Which procedure will?”
 
-If a question combines several missing contributions, make the dependency visible. For a physical calculation, you may first need a model that determines a quantity, then a computation of that model, then an interpretation for action. B.5.MPC coordinates those contributions. Name the first unresolved connection so a person, AI agent or group can work on it using the available subject knowledge and tools.
+Which contribution is missing first? For example, a physical calculation may need a model, a computation and an interpretation for action. B.5.MPC connects them. Give the person, AI agent or group taking it up a way to begin there.
 
 #### B.5.QD:4.4 - Find an entry that reveals what the question requires
 
 Choose an entry that exposes what must be done. A small case is useful when changing one condition reveals an obstruction or a lost distinction. If the relevant dependence already follows from an argument or a construction over arbitrary admissible inputs, use that reasoning directly. To distinguish two possible explanations of an occurrence, seek grounds about that occurrence. A new hypothetical case can show how the explanations differ.
 
-Use the result to improve the question. A successful case can expose a reusable relation. A failed case can identify a missing premise, an incompatible demand or an operation to be developed. If two admissible cases give different answers from the same supplied information, ask for the missing distinction or a result valid for both.
+A success can reveal a reusable relation. A failure can expose a missing premise, a conflict or an operation to develop. If admissible cases sharing the description give different answers, what would distinguish them? What would still hold for both?
 
-A case establishes its result. A broader mathematical claim needs its derivation, and applying a physical model needs the relevant physical basis. The question can be useful before those answers are established: the first attempt should make the next contribution more identifiable.
+The premises and reasoning establish the particular result. A counterexample can settle a universal claim. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
 
-Begin with available reasoning and information. Obtain further evidence only when its possible answers can change the useful inquiry enough to justify the effort under C.11.DUA. An existing bound or conditional answer may settle the use.
+Begin with what you can already establish. A bound or conditional answer may suffice. Seek evidence only if the possible answers could change the inquiry enough to warrant the effort (C.11.DUA).
 
 #### B.5.QD:4.5 - Choose an attainable inquiry
 
-Compare the few questions that remain candidates. Ask what each answer would enable and where work could begin with the available capabilities, collaborators and resources. Include the cost of learning or obtaining a missing operation when it affects the choice.
+What would each answer enable? Where could you start with the available capabilities, collaborators and resources? Include the cost of learning or obtaining a missing operation when it affects the choice.
 
-A worthwhile first question may be narrower than the eventual aim: establish a limiting case, find one witness, recover a missing lemma or test a proposed connection. Explain how that result would contribute to the larger question. If the contribution is available, use it and select the next unresolved step.
+A limiting case, witness, lemma or connection may be within reach. How would it serve the larger question? Use any contribution already available and find the next unresolved step.
 
-E.10.INT helps distinguish useful interest from novelty, surprise or a local scoring heuristic. A question can be worth pursuing because it opens further constructions, changes what can be explained or makes another question approachable. Its eventual practical destination may remain unknown. When problems and ways of solving them must develop together, use C.40; retain a promising alternative when its prospective use justifies doing so.
+A question can open other inquiries, explanations or constructions before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. Use C.40 to develop problems and solutions together. Keep alternatives worth retaining for later use.
 
-Continue with the chosen question, the contribution that makes it attainable and the dependency it is meant to resolve. Stop when the requested result is in hand. In an open inquiry, a better use of the available effort can justify changing direction. For a fixed assignment, a reason to stop investigating identifies a limit on the answer unless the work already meets the assignment or its holder has changed it.
+Continue with the chosen question, its entry and the dependency at issue. Stop at the requested result. In open research, a better use of the effort may justify a change of direction. On a fixed assignment, stopping short leaves a limit on the answer unless the person responsible changes the assignment.
 
 #### B.5.QD:4.6 - Separate question recognition from answer assurance
 
-Recognize the opening from a changed possibility of inquiry. One worked counterexample or a useful new operation can be sufficient to begin developing the question.
+One counterexample or a useful new operation can reveal an opening.
 
-Judge the question by whether it has a recoverable meaning, a possible contribution and a workable point of entry. Judge its proposed answer by the claim it makes. A conjecture, a proven relation, a simulated result and an observed physical effect support different uses. Apply their subject Methods and B.3 when the receiving use needs that assurance.
+Judge the question by its meaning, promise and feasible start. Judge the answer on its own grounds. A conjecture, proof, simulation and observation support different claims. Where assurance matters, use the relevant subject methods and B.3.
 
-Reuse the question while its purpose and conditions remain applicable. Reopen it when a result changes its premises, available operations, attainable scope or intended use. A solved question can open another valuable one; an adequate answer can also end the present work.
+Reuse a question while its purpose and conditions hold. Revisit it when the result changes the premises, means or scope. A sufficient answer can end the work or suggest another question.
 
 ### B.5.QD:5 - Archetypal Grounding
 
@@ -190,15 +197,32 @@ The two questions support different uses. If an actuator must meet the point at 
 
 #### B.5.QD:5.3 - A successful cumulative computation opens an interval question
 
-A program can construct cumulative totals for an integer array a. It starts with S[0] = 0 and sets S[i+1] = S[i] + a[i]. For a = [2,-1,3,4], the result is S = [0,2,1,4,8].
+For an array of integers, start at `S[0] = 0` and accumulate `S[i+1] = S[i] + a[i]` without overflow. Each `S[i]` sums the entries before position i. For `[2,−1,3,4]` we obtain `[0,2,1,4,8]`.
 
-The original task needed the total 8. Recovering the operation reveals that each S[i] gives the sum before position i. This opens the question: **Can we answer many interval-sum queries from the cumulative totals?**
+We needed only the total 8. **What else can we find quickly?** Number the boundaries 0 through n. For `0 ≤ l ≤ r ≤ n`, interval `[l,r)` contains positions l through r−1. Splitting the first r entries at l gives the interval sum `S[r] − S[l]`. The last two entries give `S[4] − S[2] = 7`.
 
-Specify an interval by indices l and r, with 0 ≤ l ≤ r ≤ n; it includes l and ends just before r. Splitting the first r elements at l gives S[r] = S[l] + sum(a[l],...,a[r-1]). Hence the interval sum is S[r] - S[l]. For the last two elements, l = 2 and r = 4, so the answer is 8 - 1 = 7. For l = r the answer is 0.
+With all the prefixes stored, each answer costs two lookups and a subtraction. Changing entry i by d adds d to every S[j] for j > i. Check that the differences, updates and resulting values also fit the arithmetic. Frequent changes raise another question. Which arrangement of data suits this mix of updates and queries?
 
-This is a general derivation under integer arithmetic with enough capacity to avoid overflow. Each query uses two stored totals and one subtraction after the array has been prepared. Whether preparation is worthwhile depends on how many queries and changes the application requires.
+**Suppose we inherit only sums for certain intervals.** The totals for `[0,2)`, `[1,3)`, `[2,4)` and `[0,4)` cover every entry. Each entry belongs to a different combination of intervals. What could still escape us?
 
-If a[i] changes by d, every S[j] with j > i changes by d. Frequent changes therefore open a further question: which data organization supports the required mixture of updates and interval queries? That question can be developed when the workload makes it relevant. The successful cumulative operation answers the unchanged-array question.
+Add 1 to the first entry. To preserve the first sum, subtract 1 from the next entry. Continue restoring sums. We get `[3,−2,4,3]`. All four totals still agree. Which interval could expose the change?
+
+**Now try to generate a variant.** Suppose an editor can add or subtract 1 throughout any listed interval, as often as needed. Can we raise just the first entry by 1? Use the changes we just found as weights. Every edit preserves the alternating sum `a[0] − a[1] + a[2] − a[3]`. The proposed edit changes it.
+
+**How can we find the hidden choice in a long list?** Link the boundaries of each listed interval. Do this separately for measurements and edits. A single drawing and argument serve both when the lists coincide.
+
+* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes.
+* **No path.** Mark r and every boundary reachable from r with ones and all others with zeros. At each entry take the right mark minus the left. The differences sum to zero over every listed interval and to 1 from l to r. For measurements, add them to the entries. Every known sum stands but the requested sum changes. For edits, use them as weights. Every permitted edit preserves the weighted sum but the requested increase would change it by 1.
+
+Thus for unrestricted integers and these operations alone, a path is necessary and sufficient. Here odd and even boundaries are separate. Reading `[0,1)` distinguishes the arrays. Allowing that edit enables every interval edit. For example, follow 1 to 0 to 2. Subtract the first entry from the sum of both to find the second. To raise just the second, lower the first, then raise both.
+
+**Where else does this work?** In each drawing label the connected groups, including isolated boundaries. Visit each boundary and follow each link once each way. Keep the first links by which you reached new boundaries to recover paths.
+
+Can we edit every interval whose sum we can find? Check each measurement link. If its ends share an edit group, an edit path can replace that link. If any link fails, it gives a counterexample. Exchange drawings to test the converse. Both hold exactly when the groupings agree, even with different links.
+
+**Which new freedom matters?** Look where adjacent labels differ. To gain all intervals in either drawing, add available links joining still separate groups. From c groups we need c−1 successful joins. Each removes one separation. If more than one group remains after exhausting the allowed joins, no available link crosses between them.
+
+Check the operations. With increases alone a path requiring subtraction can fail as an edit. Could another sequence work? For arbitrary groups even the arithmetic matters. From all pair sums of three integers, halve the sum of the three totals and subtract the opposite pair to find each entry. Yet adding or subtracting 1 on a pair always changes the grand total by an even number.
 
 ### B.5.QD:6 - Bias-Annotation
 
@@ -231,19 +255,19 @@ Mathematical search often favors statements that can be proved. Question develop
 
 ### B.5.QD:9 - Consequences
 
-Question development turns both failure and success into possible further work. It can preserve a useful construction, make a missing premise investigable or reveal a result that serves another practice. Contributors can divide the work around those identified dependencies.
+A failed argument can expose a tractable premise. A successful construction can serve another practice. A dependency shows contributors where to divide the work.
 
-There is a cost to opening alternatives. A few consequential variations and a revealing attempt often suffice. Some questions remain worth keeping until a needed operation, collaborator or use becomes available; others can be set aside after their first attempt shows little prospective contribution.
+Opening alternatives costs effort. Try a few consequential changes. Retain a question awaiting an operation, collaborator or use if that prospect warrants it. Drop one with little promise.
 
 ### B.5.QD:10 - Architectural Rationale
 
-A new question needs an operation of construction. The instruction to find an interesting question becomes usable when it points to a dependency that failed or an operation that became available. This also connects developing a theory with applying it: an application can expose a new question, and a theoretical construction can create an application that could not previously be attempted.
+A failed dependency or a newly available operation gives us something to vary. This works both ways. An application can expose a theoretical question and a theoretical construction can make an application feasible.
 
-The answer form matters because it determines what work counts as progress. A witness of impossibility can be as useful as a successful construction for deciding an allocation. A bound can answer an operational question while a unique prediction remains unavailable. These alternatives are obtained by examining the earlier result and its use.
+The answer form determines what counts as progress. An obstruction can settle the feasibility of a division. A bound can settle a decision that an exact prediction would leave waiting.
 
-The small case and the broader question develop together. Working the case tests whether the question identifies a real difference; stating the broader question prevents the case from becoming the only thing learned. Retaining unaffected results makes this development cumulative.
+A small case can expose the difference. Returning to the broader question tells us what we can use elsewhere. Retain unaffected results so the next inquiry can build on them.
 
-Practical interest includes opening future inquiry. The method asks for the next intelligible contribution while leaving later uses open.
+An intelligible next contribution can justify inquiry even with later uses open.
 
 ### B.5.QD:11 - SoTA-Echoing
 
@@ -257,9 +281,9 @@ Section :4.3 instead evaluates the question's contribution separately from a pro
 
 For deriving an inquiry from competing substitution rules, **adapt** [Dyer and Richerby, *An Effective Dichotomy for the Counting Constraint Satisfaction Problem*, Lemma 1](https://algorithms.leeds.ac.uk/wp-content/uploads/sites/117/2017/09/DR-2013.pdf#page=6) and [Damásdi et al., *On Covering Numbers, Young Diagrams, and the Local Dimension of Posets*, §4](https://page.math.tu-berlin.de/~felsner/Paper/loc-bip.pdf#page=15). Apply the first result on rectangular relations to methods paired with tasks by equality of labels. The sets of tasks served by any two methods are identical or disjoint. The second source describes nested sets in difference graphs. Ranking by a single score with a threshold for each task gives just such sets. Section :4.2 uses these consequences to find a case worth investigating. How well a method serves a task calls for evidence from the work itself. Reconsider both rules when the answer depends on who performs the work or on which adaptations are allowed.
 
-For finding further uses of a successful operation, **adopt** Blelloch's constructive treatment of all-prefix-sums in *Prefix Sums and Their Applications* (1993), §1.1. It exposes an operation and its application conditions, improving on retaining only a program's final answer. Section :5.3 uses cumulative addition to develop an interval question; its range-sum derivation is worked here.
+For a successful computation **adopt** the all-prefix-sums operation in [Blelloch (1993), §1.1](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf). Keeping intermediate results opens other questions. Associativity alone does not supply subtraction. Reconsider §5.3 with different arithmetic, operators or workloads. The parallel implementations are separate methods.
 
-Prefix operations over other associative operators can serve other questions, but subtraction requires the additional algebraic structure used in this example. The source's parallel implementations are separate Methods. Reopen when the operations, numeric semantics or workload change. [Author's chapter](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf).
+**Extend** the [AtCoder range-sum argument](https://atcoder.jp/contests/abc238/editorial/3370?lang=en) from the grand total to finding an unanswerable question. Shift the prefix values on one component and subtract the new value at boundary 0 from all prefixes. This preserves [all observed differences](https://www.cs.columbia.edu/~djhsu/coms3251-f22/notes/connectivity.pdf#page=8). Section 5.3 turns that shift into both a rival account and an obstruction to editing. Compare [Sevi and Laulainen, p. 4](https://arxiv.org/pdf/2611.30070#page=4), a preprint on alternatives that agree throughout the observed combinations. For §4.2 ask what can still vary before choosing which uncertainty to reduce. Revisit the alternatives if the admissible changes or observations differ.
 
 For questions beyond a fixed objective, **adapt** Wang et al.'s *Enhanced POET* (2020), §§2–3, through C.40's coupled development of problems and ways. Relative difficulty and transfer can make a question worth retaining even when it is poorly served by the present best method. Against requiring a known route to a final objective, :4.5 keeps a useful nearer contribution and examines its cost.
 

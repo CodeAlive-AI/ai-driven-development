@@ -92,17 +92,17 @@ For component evidence, follow :4.5. Establish each changed result-system fact u
 
 #### B.2.2:4.3 - System Trigger Interpretation
 
-When a receiving use has materialized B.2's optional `MHTTriggerProfile`, read its cues for a system case as follows:
+B.2’s optional `MHTTriggerProfile` describes the existing whole. Use its cues to ask what holds for the proposed system. Establish the answers separately.
 
 | Cue recorded in `MHTTriggerProfile` | System-case reading | Subject pattern kept visible |
 | --- | --- | --- |
-| Delimitation change | The operating whole now has an external delimitation and crossing relations that differ from the old aggregate. | `A.1`, `B.1.2`, `A.14`, `C.13` |
+| Delimitation change | Which boundaries and crossings, if any, would differ from those of the existing whole? | `A.1`, `B.1.2`, `A.14`, `C.13` |
 | Objective or evaluation change | Recover the objective, mission or SLO of the proposed system used as an evaluation criterion; distinguish any safety case or viability claim from that criterion. | `C.16`, `E.13`, decision or assurance patterns; `A.10` for a needed replayable source-to-use account |
 | Supervision or coordination change | Recover how constituent behavior is regulated for the result whole, including controller or distributed-coordination facts; name any protocol or governance claim separately. | `B.2.5` only for supervisor-subholon feedback; `A.12`, `A.3.4`, `A.15.1` for their separately current claims |
 | Capability or closure claim | Recover the capability envelope and closure relations of the proposed new whole after recognition under `U.System`; keep supporting evidence separate. | `A.2.2`, `C.16`, `B.2.4` when whole reidentification is current; `A.10` for a needed replayable source-to-use account |
-| Agency threshold | The result whole crosses a concern-specific agency threshold in characteristic space. | `A.13`, `A.19`, `C.16` |
-| Temporal consolidation | A commissioning, phase, release, or operating-time consolidation changes the system identity claim. | `C.27`, `A.15.1`, temporal patterns |
-| Context reframe | A changed question or selected model-use structure changes which whole is under concern; it does not itself change that whole's identity. | `A.1.1`, `A.22`, `B.2`, and the whole's identity pattern |
+| Agency threshold | Determine whether the proposed system crosses the agency threshold for this concern. | `A.13`, `A.19`, `C.16` |
+| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27`, `A.15.1`, temporal patterns |
+| Context reframe | Does the new question or model use concern another whole? A change of focus alone leaves identity intact. | `A.1.1`, `A.22`, `B.2`, and the whole's identity pattern |
 
 Use the cues to locate the facts that decide the question. One such fact can refute recognition if it contradicts a necessary condition. A single adequate engineering account can also supply all the grounds for a positive recognition. In either case, return the consequence for the commission. Whether the prior whole is sufficient is decided by B.2's comparison.
 
@@ -131,7 +131,7 @@ In this constructed case, B.2 has compared an established drone-system whole wit
 
 - **Candidate new whole:** the search-and-rescue swarm named by B.2.
 - **A.1 basis:** drone constituents, obtaining formation and coverage-coordination relations, the governed swarm assembly, the swarm reidentification rule, and the area-search characteristic of the whole; its boundary, command and mission interfaces, operating characteristics, and identity-preservation conditions also fit the applicable larger rescue-system construction rule.
-- **System criterion:** the swarm has acting eligibility. This case also has its command-and-operating-area delimitation, mission objective, coordination relations, and external commitments.
+- **System criterion:** under the shared coverage rule the drones fly coordinated paths that together search the assigned area. The swarm acts through its physical constituents. Its identity rule permits the changes of formation during this search. Its operating area, command boundary, mission and external commitments are given separately.
 - **Assurance:** swarm-level tests support claims about the candidate; individual drone certificates remain component evidence. Their contribution to a swarm-level claim depends on that claim and the evidence's applicability.
 
 Choose the assurance claim about the swarm. If it requires every current member to hold a specified certificate, a complete membership list and a valid certificate for each member can settle it. If it requires the swarm to cover the search area, establish how the members’ paths together cover that area under the mission conditions. The same set of certified drones can fly overlapping paths that leave part of the area unsearched.
@@ -140,12 +140,12 @@ Choose the assurance claim about the swarm. If it requires every current member 
 
 Consider independent services proposed as one platform with a shared control plane, service objective for the platform as a whole, deployment and rollback coordination, platform-level evidence, and external commitments. Establish those case facts under their patterns and test the proposed whole under :4.1. If the prior whole accommodates a better dashboard or another service under its identity rule, use the relevant description, publication, measurement or component pattern.
 
-For example, a platform generates questions and checks whether the answers distinguish the required cases. A new contract permits three answers per question. The team wants a particular three-way question that distinguishes the cases. Before choosing a replacement service, find out which restriction stands in the way.
+For example, a platform generates questions and checks whether the answers distinguish the required cases. A new contract permits three answers per question. The team wants a particular three-way question that distinguishes the cases. Before choosing a replacement service, locate the restriction. For the comparison below, changing the check leaves the generator’s inputs, feedback and submission rule unchanged. Changing the generator preserves what the checker gets when it receives this question.
 
 * If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
 * If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
 
-Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, the team must first extend or replace it (C.40:4.11).
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 

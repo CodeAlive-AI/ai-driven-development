@@ -32,7 +32,7 @@ When the relevant financial grounds are adequate, the six steps in §4.1 can suf
 1. Identify the changed fact or source and the financial use that may depend on it. Recover the previously supported result and its relevant assumptions.
 2. Trace the consequence through affected cash dates, amounts, values, ratios, constraints and advice. Distinguish correction of a description, a new expectation, an amended agreement and an actual event.
 3. Revise the affected model or projection with the new grounds and recompute the dependent result. Retain unchanged accounts and current supported comparisons. When the changed assumption requires a different method, return that specific choice to FIN.18.
-4. Examine the condition most likely to change the action: funding at a due date, sign of value, covenant access, hedge amount or recommendation. Correct any inconsistency introduced by the update.
+4. Which changes, alone or together, could reverse the recommendation or alter funding, value, covenant access or the hedge amount? Check those dependencies. Correct any inconsistency introduced by the update.
 5. Return the updated model, projection or financial conclusion with its conditions for use. If the needed fact is missing, state the specific reliance limit and what remains usable.
 6. Arrange ongoing observation only for a continuing use, with a source and trigger that can change action. A one-time calculation does not by itself require continuous monitoring.
 
@@ -82,7 +82,7 @@ If evidence of an important event is late, use the best-supported present positi
 
 Apply the changed inputs through the owning calculation. Recalculate the dependent account, then reconcile the outputs to its financial identities: opening cash plus dated inflows less dated outflows; opening debt plus draw, accrual or amendment less repayment; or the applicable asset, claim and ownership bridge. Distinguish an inconsistent model from a model that correctly reports a shortage, negative value or breached constraint. Changing an input to make a warning disappear can destroy the information the update was meant to reveal.
 
-Explain the movement from the earlier answer in terms the receiver can use. Separate the effect of events that have occurred, a revised forecast and a changed valuation or policy premise when those differences matter. A rate-only recomputation can isolate one change under otherwise fixed assumptions. It cannot establish that the rate change caused an observed market outcome. When several nonlinear inputs change together, a sequential bridge depends on the order of the changes; state that basis or show the joint result directly.
+Explain the movement from the earlier answer in terms the receiver can use. Separate the effect of events that have occurred, a revised forecast and a changed valuation or policy premise when those differences matter. A rate-only recomputation can isolate one change under otherwise fixed assumptions. It cannot establish that the rate change caused an observed market outcome. If the effect of changing one input depends on another, reversing those steps can change the amount attributed to each. State the order or show the joint effect.
 
 Reconnect shared assumptions. A new sales expectation can change variable expense, inventory provision, customer collections and tax, while a fixed capacity payment may remain unchanged. Scaling every line by revenue imports a method change without examining its grounds. If the current construction cannot express the new business relation, return the particular choice to FIN.18 or the supplying operating method. A different coefficient within a still adequate relationship can remain a routine refresh.
 
@@ -125,7 +125,7 @@ The source's delay limits what monitoring can achieve. A daily report built from
 
 Avoid turning every numerical movement into a full refresh. A materiality rule can retain an adequate current result when a change is within a supported tolerance and does not cross an action boundary. Test the threshold near the boundary and under combined changes; two individually small movements can exhaust a narrow margin together. A new entity, business model or contractual structure can invalidate the rule itself.
 
-End monitoring when the reliance ends, the position is settled or another current process takes over the observation. Preserve the historical result needed for explanation or method evaluation. A completed one-time appraisal does not become an ongoing surveillance obligation solely because it used a model.
+End monitoring when no continuing decision depends on further observations or another process takes over. Check for remaining uses even after settlement. Preserve the historical result needed for explanation or method evaluation. A completed one-time appraisal does not become an ongoing surveillance obligation solely because it used a model.
 
 ### FIN.17:5 - Archetypal Grounding
 

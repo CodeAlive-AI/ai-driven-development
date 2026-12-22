@@ -123,7 +123,7 @@ An evaluator using an A.19.ECS specification needs the following information.
 | Decisions and continuation | Supported-use, repair-needed, insufficient-evidence, disputed-criterion, and fit-defect meanings as needed; stop, reopen, and next-evidence conditions; the starting result for E.23 if improvement is needed. |
 | Neighbouring claims and comparisons | Exact exits for human performance, transfer, retention, source fidelity, or production history. If selection among alternatives is live, the common comparison basis and E.22 use, including incomparable cases. |
 
-A specification can be ready for use before all evidence has been collected. State what the evaluator needs and identify any known missing observation and the conclusion it leaves open. A calibrated illustration supports a judgement within the conditions it tested.
+A specification can be ready for use before all evidence has been collected. State what the evaluator needs and identify any known missing observation and the conclusion it leaves open. Applying the specification to known contrasts can show which defects the evaluator distinguishes.
 
 An incompatible object normally stops before invocation. If an invocation is nevertheless required, return an explicit fit defect and the blocked conclusion. If a selected coordinate becomes unevaluable during an in-scope application, return its evidence or criterion defect in the complete result. Neither case authorizes silently dropping that coordinate.
 

@@ -52,7 +52,7 @@ Begin with the observations already available. If the receiving participant can 
 
 #### RHY.4:4.4 - Change the contribution that can improve the relation
 
-If correction is called for, choose a contribution you can change. Possibilities include starting preparation or triggering the action at a different time, changing sound or pressure shape, using another cue or reallocating coordination work.
+If correction is called for, choose a contribution you can change. Work back from the target by the time needed to respond. When can the player first know what to do? Options include starting preparation or triggering the action at a different time, changing sound or pressure shape, using another cue or reallocating coordination work.
 
 In a trial, keep other consequential conditions stable enough to interpret the result. A repeatable offset with the same cue can justify trying a fixed shift. When shape, tempo, receiver or context changes, establish whether the old offset still applies using existing evidence or a new comparison if needed.
 
@@ -88,7 +88,7 @@ If the receiving task is unclear or a proposed adjustment exceeds what participa
 
 #### RHY.4:5.3 - A command timestamp hides delivery delay
 
-Suppose an interactive instrument logs a command at the desired beat and produces acoustic output later. Relate the microphone and controller timestamps to a common reference. If the task is to correct an established physical delay, the developer can adjust scheduling or the output path and test the result in the passage.
+Suppose an interactive instrument logs a command at the desired beat and produces acoustic output later. Relate the microphone and controller timestamps to a common reference. If the task is to correct an established physical delay, the developer can schedule earlier if the command is knowable then, or shorten the output delay. Check the result in the passage.
 
 If the physical delay is removed but a soft sound still seems late, the perceptual question remains. An engineering latency correction and a perceptual alignment answer different parts of the relation.
 

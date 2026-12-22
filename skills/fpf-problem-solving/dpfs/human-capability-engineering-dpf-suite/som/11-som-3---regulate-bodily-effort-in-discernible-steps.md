@@ -35,7 +35,7 @@ If the performer needs to learn to adjust during the action, practise while the 
 
 #### SOM.3:4.3 - Compare experience and effect
 
-Observe the result the task requires, such as tool security, continuity of contact or position. An instrument can help when it measures a relevant quantity at a suitable resolution. Identify the quantity and what changes the reading can resolve.
+Observe the result the task requires, such as tool security, continuity of contact or position. An instrument can help when it measures a relevant quantity at a suitable resolution. Identify what changes the readings can resolve. For a limit throughout a movement, could an excursion go undetected between readings?
 
 Compare the performer’s report with the observed movement result. Establish what each shows about the intended regulation under the conditions examined. If force is measured, distinguish the force reading from the report of sensation. A stable reading alone leaves open which bodily action produced it.
 

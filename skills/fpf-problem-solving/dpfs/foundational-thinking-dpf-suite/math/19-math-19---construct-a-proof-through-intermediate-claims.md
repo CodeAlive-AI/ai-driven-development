@@ -30,7 +30,7 @@ The needed result is an argument with its assumptions and connections recoverabl
 | --- | --- |
 | A conclusion guides search | A sufficient intermediate claim can itself be harder than the original target. |
 | Available constructions guide inference | Many consequences of the premises do no work in the desired argument. |
-| Stronger lemmas support more uses | Extra hypotheses or conclusions can make the lemma unavailable or unnecessarily difficult. |
+| A stronger conclusion can support more uses | Extra hypotheses or conclusions can make the lemma unavailable or unnecessarily difficult. |
 | Local reasoning supports collaboration | A lemma can be assigned separately only when its inputs, premises and required consequence are clear. |
 | Automation can complete steps | The obtained proof still has to establish the mathematical statement the work requires. |
 
@@ -83,7 +83,7 @@ At a stalled step, inspect what it consumes. It may need the claim for a differe
 
 Strengthen or generalize the carried claim to supply that information, then recheck its starting cases and every affected step. MATH.4 develops the corresponding inductive constructor and property proof. A stronger hypothesis inside an induction argument must come from the chosen induction principle and its proved cases.
 
-Adding a new premise is a different repair. It narrows the theorem's applicability. Check whether the receiving problem supplies that premise; otherwise the revised theorem answers a changed question. The changed commutation condition in :5.2 demonstrates this boundary.
+Adding a new premise is a different repair. It can narrow the theorem's applicability. Check whether the receiving problem supplies that premise; otherwise the revised theorem answers a changed question. The changed commutation condition in :5.2 demonstrates this boundary.
 
 The argument may also need a different representation. MATH.17 supplies operations on operations, and MATH.18 compares interpretations when that change can make the missing mathematical relation available.
 
@@ -119,7 +119,7 @@ Substitute the two given identities to obtain a=b. The intermediate equality con
 
 Now replace the given identity by f(g(b))=b for every b in B. The same proof cannot simplify g(f(a)). What it does supply is surjectivity of f: for an arbitrary b, choose a=g(b), then f(a)=b.
 
-For a concrete separating case, take `A={0,1}`, `B={*}`, `f(0)=f(1)=*`, and `g(*)=0`. The changed identity holds, but f is not injective. The failure identifies which composite was required and produces the useful conclusion that remains. MATH.18 can use these two composites when comparing descriptions.
+For a concrete separating case, take `A={0,1}`, `B={*}`, `f(0)=f(1)=*`, and `g(*)=0`. The changed identity holds, but f is not injective. Thus a right inverse of f gives surjectivity, while injectivity can fail. MATH.18 can use these two composites when comparing descriptions.
 
 #### MATH.19:5.2 - Discover the lemma needed to repeat a composition
 
@@ -159,7 +159,7 @@ T(x::xs,a)=T(xs,x::a).
 
 The wanted result is T(xs,[])=R(xs). Induction on xs with only this statement stalls: the recursive call uses accumulator x::[], while the hypothesis concerns [].
 
-Generalize to every accumulator a:
+Each step prepends to the accumulator, leaving its old contents as a suffix. Generalize to every accumulator a.
 
 T(xs,a)=R(xs)++a.
 

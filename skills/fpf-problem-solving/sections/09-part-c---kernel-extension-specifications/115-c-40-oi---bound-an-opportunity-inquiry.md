@@ -120,7 +120,7 @@ Start at that selected contribution. Publication order does not require the earl
 
 #### C.40.OI:4.7 - Return the bounded inquiry or exact gap
 
-Use ordinary prose first. The following compact form can support a handoff when several parties must inspect the same boundary:
+Use wording or notation the participants can read. When several parties need to inspect the same boundary, this form may help.
 
 ```text
 BoundedOpportunityInquiry@Context:
@@ -141,7 +141,7 @@ BoundedOpportunityInquiry@Context:
 
 This is a local working form. An unsettled future receiver can remain unknown while the local question guides the inquiry. Keep the fields that change the next action or how another reader can use the result.
 
-A complete return can be modest: “By Friday, use three of the six available staff-hours to locate one evidenced incident-handoff difficulty and the next question it warrants, using permitted examples and two brief clarifications. Preserve service workload and confidential records. This is enough to choose what to investigate next for Mira's work over four months; it does not select a course.” Section 5.1 shows why that inquiry earns its budget.
+A complete return can be modest: “By Friday, use three of the six available staff-hours to locate one evidenced incident-handoff difficulty and the next question it warrants, using permitted incident records and two brief clarifications. Preserve service workload and confidential records. This is enough to choose what to investigate next for Mira's work over four months; it does not select a course.” Section 5.1 shows why that inquiry earns its budget.
 
 #### C.40.OI:4.8 - Stop, reuse, and reopen locally
 
@@ -159,15 +159,15 @@ Instead of starting with a course, tool, provider, maturity label, or long oppor
 
 Mira manages an engineering team and says, “I should develop in AI this quarter.” She names herself as the development subject, her incident-review and handoff work as the receiving use, and her team and service organization as its receivers. She wants to improve that contribution over four months. By Friday she needs a concrete question for the next improvement discussion. Current service work, confidential records and her ability to continue the role must stay protected. Six staff-hours, counting her time and colleagues' time, can be taken from optional reporting before Friday without shifting required work to others.
 
-An existing summary establishes delayed handoffs but does not locate where they stall. Three permitted incident examples and two colleagues' fifteen-minute clarification slots are available. Mira compares what each feasible inquiry would add:
+An existing summary establishes delayed handoffs but does not locate where they stall. She may examine a larger set of incident records, including three that trace the handoffs, and consult two colleagues for fifteen minutes each. Mira compares what each feasible inquiry would add:
 
 | Available continuation | Whole burden before Friday | Useful return and limit |
 | --- | --- | --- |
 | Use the existing summary | Half an hour to interpret it. | Enough to say that delayed handoffs deserve attention; insufficient to locate the next discriminating question. |
-| Examine the three examples and clarify the handoffs | Three staff-hours: half an hour of preparation, one hour on records, one hour of conversations counting both sides, and half an hour of interpretation. | Can locate an evidenced difficulty and distinguish a question about review practice from one about missing information or support. |
+| Examine the three records and clarify the handoffs | Three staff-hours: half an hour of preparation, one hour on records, one hour of conversations counting both sides, and half an hour of interpretation. | Can locate an evidenced difficulty and distinguish a question about review practice from one about missing information or support. |
 | Review a larger incident sample | Six staff-hours, including preparation and interpretation, displacing more optional reporting. | Could add evidence about recurrence, but that estimate is unnecessary for Friday's first improvement question. It would not establish the benefit of AI. |
 
-She selects the three-hour inquiry under `C.40.OC`. Its sufficient return is one evidenced handoff difficulty, the protected workload limit and the next question that could change the proposed contribution. A tool, a change in review support and personal development remain possible; none is selected from the word “AI.” If the examples cannot support that return, she brings the evidence gap on Friday instead of extending the study automatically.
+She selects the three-hour inquiry under `C.40.OC`. Its sufficient return is one evidenced handoff difficulty, the protected workload limit and the next question that could change the proposed contribution. A tool, a change in review support and personal development remain possible; none is selected from the word “AI.” If the records and clarifications cannot support that return, she brings the evidence gap on Friday instead of extending the study automatically.
 
 **Changed condition.** If the existing summary already locates that difficulty and supports the next question under the same conditions, the half-hour interpretation is enough. She reuses it and ends this inquiry. The unused budget creates no obligation to interview anyone. Neither result requires an adviser or a course choice.
 
@@ -175,7 +175,7 @@ She selects the three-hour inquiry under `C.40.OC`. Its sufficient return is one
 
 An engineering company announces that it should “become platform-led.” The inquiry identifies the organization and a product-development arrangement, the receiving use as faster and more reliable product-family delivery, a twelve-month horizon with two decision windows, and protected safety, customer continuity, regulatory obligations, and scarce specialist attention.
 
-The provider proposal is recorded as a suggested premise. Strategy owns any commitment, organization-change practice owns changed arrangements, systems and platform engineering own enabling-system realization, and operations owns continuing service. The first missing result is not a platform purchase decision; it is the change-relevant characterization that can distinguish materially different contributions.
+Take the provider’s proposal as a lead. Start by locating delays. Do teams repeat work a platform could share or wait for the same specialist they would still need? The answer guides the investigation of the offer and other ways to address the delay. Refer any commitment to strategy, changes to the organization to its designers, enabling systems to systems and platform engineering, and continuing service to operations.
 
 #### C.40.OI:5.3 - Advice can enter elsewhere
 
@@ -208,7 +208,7 @@ A conforming use or companion account:
 8. **MUST NOT** present the inquiry as a recommendation, choice, programme, Guide, performed Work, observed effect, or intervention authority.
 9. **MUST** preserve independent Construction and Advising entry; no PatternID order may be presented as a mandatory lifecycle.
 10. **MUST** state a stop or local reopen condition.
-11. **SHOULD** use ordinary prose before any compact form.
+11. **SHOULD** express the question and the intended return in terms those investigating it can use.
 12. **MUST** return a specific gap or non-use case when the subject or a condition needed for the proposed inquiry cannot be established.
 
 ### C.40.OI:8 - Common Anti-Patterns and How to Avoid Them

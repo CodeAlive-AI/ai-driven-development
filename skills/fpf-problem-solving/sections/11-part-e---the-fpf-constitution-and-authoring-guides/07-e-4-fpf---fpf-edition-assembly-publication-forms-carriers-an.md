@@ -20,7 +20,7 @@ Use it also when a skill-pack carrier or an MCP, retrieval, search, or assistant
 
 Use `E.4.DPF` when the framework is a domain or local framework grounded in FPF. Use `E.4` when the live question is only family placement and routing among framework members.
 
-If an edition needs new method content, use E.8:4.2.1.1 and :4.2.3 to write for the practitioner who must act. Use E.4.CM:4 when that practitioner needs a way to connect several contributions. An edition can faithfully reproduce a calculation whose author chose the model, while its intended reader still has to choose one for a new assignment. Follow that difference into the selected pattern before judging what its explanation supplies.
+For new method content, start with [the distinction that changes the practitioner’s work](21-e-8---fpf-authoring-conventions-style-guide.md#e84211---provide-enough-explanation-for-the-readers-use-without-requiring-a-complete-reading) and who makes the choice (E.8:4.2.3). Use E.4.CM:4 to connect contributions. An edition can preserve a calculation and lose the way to choose its model. If the reader must choose, follow that operation into the pattern as published ([E.11 §4.6.1](36-e-11---first-practical-entry-and-pattern-use-discoverability.md#e11461---compare-the-information-the-reader-actually-receives)).
 
 A reader can identify the FPF edition, the reader-facing units and forms that expose it, and the exact presentation carriers that bear them. The account also tells the reader how to reach the edition and where to evaluate whole-FPF adequacy. A DPF or local framework may depend on FPF Core while remaining its own framework edition.
 
@@ -153,9 +153,9 @@ FPFEditionRebuildabilityRecord:
   selectedFirstPrinciplesSolutionMoveRefs: <reusable solution moves, consequences, and repair routes rendered by the edition>
   selectedPublicationUnitRefs: <selected FPF content-unit refs, for example: public opening | standalone Readme | Architectural Reference | ToC | pattern-body collection | card set>
   selectedPublicationFormRefs: <exact reusable formation or arrangement rules selected for named uses>
-  selectedPublicationExpressionRefs: <independently identified expressions of the selected edition for those uses, with any selected-form conformance>
-  selectedPublicationCarrierRefs: <U.EntityRefs to independently identified carriers whose actual states or realizations yield the selected public expressions, for example: all-in-one Markdown file | PDF volume | website snapshot | split-file bundle>
-  selectedAccessCarrierRefs: <U.EntityRefs to independently identified carriers whose actual states or realizations yield access-facing expressions, for example: skill-pack bundle | retrieval-index file | response document>
+  selectedPublicationExpressionRefs: <intended expressions by use, actual refs and any selected-form conformance once verified>
+  selectedPublicationCarrierRefs: <planned publication outputs, then verified U.EntityRefs for the carriers that yield those expressions>
+  selectedAccessCarrierRefs: <planned access outputs, then verified U.EntityRefs for such carriers as an index file, returned document or skill-pack bundle>
   selectedAccessRouteRefs: <identified services or routes, for example: MCP service | retrieval route | search function | assistant integration>
   relationAndEditionRefs: <direct relation and edition assertions, including edition pins and dependency boundaries; E.4.PFR rows only for a named maintenance consumer>
   firstEntryAndProjectionRefs: <E.11.PFP, E.11, E.17, Readme, Architectural Reference, ToC, and other contribution or projection loci>
@@ -183,19 +183,19 @@ For assembly or republication, use the steps below to produce the edition and it
    Apply `E.11`'s use test before assigning card form, and use the current FPF declaration above for every selected key and form plus the English compactness measure and two limits. Add another public cue only when a named reader decision or action needs it.
 
    For the established all-in-one FPF carrier, add Readme through the same non-pattern table grammar already used for Architectural Reference, preserve the compact pre-ToC shape, and keep the exact line-position and native-ToC assertions in the builder regression. Keep FPF-specific source selection, body order, and assembly here; the carrier and form remain separate from the FPF edition.
-5. Readme, Architectural Reference, ToC, the public opening, cards, and the pattern collection are publication units. Reusable rules for arranging them supply the publication form. Identify the particular expression of the selected edition that follows those rules.
+5. Readme, Architectural Reference, ToC, the public opening, cards, and the pattern collection are publication units. Reusable rules for arranging them supply the publication form. Specify the intended expression for each use.
 
-   Name the physical or digital carrier—for example, a managed Markdown file, site snapshot, PDF volume, split-file bundle, skill-pack bundle, index file, or response document—under its own domain identity rule and establish that its actual state or realization yields that expression.
+   Identify the planned carrier, such as a managed Markdown file, site snapshot, PDF volume or split-file bundle. When inspecting an existing edition, identify the carrier under its own domain rule and establish which expression its actual state yields. For a new build do this in step 9.
 
    Record an MCP service, retrieval route, search function, or assistant integration as an access route. Name any returned carrier separately. Record these units, expressions, forms, carriers, and routes as distinct subjects and relations for the `FirstPrinciplesFrameworkEdition`.
 6. State relation, dependency, edition, deprecation, supersession, publication, and access claims directly. Open an `E.4.PFR` row only for a named maintenance consumer.
 7. DPFs and local practice frameworks may depend on FPF Core. Incorporate an accepted transdisciplinary contribution through a deliberate Core amendment before Core uses it. The amended Core supplies that contribution without depending on the DPF or local framework.
-8. Complete the `FPFEditionRebuildabilityRecord` with exact selected source, publication-unit, publication-expression, publication-form, presentation-carrier, access-route, relation, practical-entry declaration, currentness, and refresh references. Use that one declaration of keys and card assignments for Readme assembly and its checks. Do not add a competing manifest or duplicate the rebuildability account.
-9. Assemble the all-in-one edition candidate from the exact predecessor, the selected edition record, the matching `FPFEditionRebuildabilityRecord`, and every selected complete pattern source. Give each replacement or insertion an explicit boundary. Derive the logical index and pattern bodies from the same selection, verify one index row per selected PatternID, report which source supplied each assembled unit, and verify that every unselected predecessor span is unchanged.
+8. Start the `FPFEditionRebuildabilityRecord` with exact references for the required inputs and plans for the outputs. Leave references to actual results open until step 9. Use that one declaration of keys and card assignments for Readme assembly and its checks. Do not add a competing manifest or duplicate the rebuildability account.
+9. Assemble the all-in-one edition candidate from the exact predecessor, the selected edition record, the matching `FPFEditionRebuildabilityRecord`, and every selected source, including the complete pattern bodies and changed opening or Readme. Give each replacement or insertion an explicit boundary. Derive the logical index and pattern bodies from the same selection, verify one index row per selected PatternID, report which source supplied each assembled unit, and verify that every unselected predecessor span is unchanged.
 
-   A missing or duplicate record, unresolved ref, index/body mismatch, ambiguous boundary, source mismatch, or changed unselected span stops construction.
+   A missing or duplicate record, unresolved required input ref, index/body mismatch, ambiguous boundary, source mismatch, or changed unselected span stops construction.
 
-   The construction result reports the assembled candidate and source correspondence. Acceptance and publication require their separate decisions and relations. Keep repository paths, commands, helper options, template names, and insertion syntax in maintainer documentation or the selected tool's help.
+   Recover the actual expression from each carrier and compare it with the selected content. Complete the same record with the actual expressions and carriers. Report the assembled candidate and source correspondence. Acceptance and publication require their separate decisions and relations. Keep repository paths, commands, helper options, template names, and insertion syntax in maintainer documentation or the selected tool's help.
 10. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
 
     For whole-FPF adequacy, use `E.2.DA` over the scoped FPF object and declared use. Use `E.21` for individual pattern bodies, `E.9.DA` for a DRR, and `E.4.DPF.DA` only for DPF or local-framework packages.
@@ -236,24 +236,24 @@ A steward is preparing **Cedar 2**, a fictional FPF edition for engineers who st
 
 The accepted complete sources are **DUA-2** for `C.11.DUA`, **PUR-2** for `E.11.PUR`, and **Ways-1** for `C.39`. DUA-2 replaces DUA-1 and includes continuing without optional advice. PUR-2 replaces PUR-1 and distinguishes applicability from recommendation. Ways-1 adds the method-development contribution between the existing `C.38` and `C.40` bodies.
 
-**Readme R2** adds their practical entry. **Architectural Reference P1** remains unchanged.
+The selected front texts **O2** and **R2** replace the complete opening and Readme of Cedar 1. R2 introduces the three patterns and O2 directs readers to R2. **Architectural Reference P1** remains unchanged.
 
 The first useful result is rebuildability record **RC2**, which gives the assembler the following inputs and boundaries:
 
 | Record content | Filled value |
 |---|---|
 | Edition and scope | Cedar 2; transdisciplinary FPF Core for the same reader and use as Cedar 1 |
-| Predecessor | The complete Cedar 1 text, including Readme R1, Architectural Reference P1, index I1 and body collection K1 |
-| Selected complete sources | DUA-2 replaces the whole C.11.DUA body; PUR-2 replaces the whole E.11.PUR body; Ways-1 inserts the whole C.39 body after C.38 and before C.40 |
+| Predecessor | The complete Cedar 1 text, including opening O1, Readme R1, Architectural Reference P1, index I1 and body collection K1 |
+| Selected complete sources | O2 and R2 replace O1 and R1 respectively. DUA-2 replaces the whole C.11.DUA body; PUR-2 replaces the whole E.11.PUR body; Ways-1 inserts the whole C.39 body after C.38 and before C.40 |
 | Publication units | Opening O2, Readme R2, unchanged Architectural Reference P1, derived index I2 and body collection K2 |
 | Publication forms | A book arrangement: compact opening, contents and index, Readme, Architectural Reference, then bodies; a standalone Readme arrangement using R2 |
-| Particular expressions and carriers | Cedar-2-book-expression, the ordered Unicode text of the assembled Markdown, borne by managed file object Cedar-2-book-a; Cedar-2-readme-expression, the ordered Unicode text of the rendered HTML source, borne by managed file object Cedar-2-readme-a |
+| Planned expressions and carriers | Cedar-2-book-expression, the ordered Unicode text of the assembled Markdown, borne by managed file object Cedar-2-book-a; Cedar-2-readme-expression, the ordered Unicode text of the rendered HTML source, borne by managed file object Cedar-2-readme-a |
 | Access carrier and route | None selected for this assembly |
 | Reader-facing scope account | O2 names engineers and their working questions; R2 offers starting examples and returns to the bodies; P1 explains the wider reasoning practice |
 | Source and adequacy results | Q-DUA-2, Q-PUR-2 and Q-Ways-1 cover the three accepted source editions. Cedar 1's whole-edition assessment A1 does not assess Cedar 2 |
 | Reconsideration condition | A selected source, predecessor span, declared form or receiving use changes |
 
-Each carrier's actual state yields its named expression. Each expression follows the corresponding reusable arrangement rules and expresses the selected content. Neither file is the edition itself. The standalone HTML expresses R2 without becoming another independently authored Readme. No access service has been selected.
+Use these arrangements to build both carriers. Recover their actual contents before recording that they bear the intended expressions. The standalone HTML should express R2 without becoming another independently authored Readme.
 
 Assembly replaces the two bounded bodies, inserts Ways-1, and derives I2 from that same membership. I2 must contain one row each for C.11.DUA, E.11.PUR and C.39, with no duplicate C.39 row. C.39 is the only addition to the body inventory. All other membership and order stay as in Cedar 1.
 
@@ -261,7 +261,7 @@ A first candidate has exact copies of DUA-2, PUR-2 and Ways-1 and the expected i
 
 The complete predecessor comparison exposes that unselected deletion. Stop the assembly at this failed preservation condition. Correct the Readme boundary and restore both sentences from frozen P1. Do not rewrite the accepted pattern bodies. Rebuild and repeat source correspondence, the full inventory and the complete publication comparison.
 
-In the repaired candidate, DUA-2, PUR-2 and Ways-1 match their selected sources, I2 and K2 agree, R2 appears in both selected carriers, and P1 and every other unselected predecessor span are unchanged. The remaining differences are the two declared body replacements, one insertion and index row, R2 and its opening references. That is a completed construction with a stated preservation result under `E.4.PFIP`. Acceptance, publication and whole-FPF adequacy require their own conclusions.
+In the repaired candidate, DUA-2, PUR-2 and Ways-1 match their selected sources, I2 and K2 agree, the book opens with O2, R2 appears in both selected carriers, and P1 and every other unselected predecessor span are unchanged. The remaining differences are the two declared body replacements, one insertion and index row, R2 and its opening references. That is a completed construction with a stated preservation result under `E.4.PFIP`. Acceptance, publication and whole-FPF adequacy require their own conclusions.
 
 ### E.4.FPF:6 - Bias-Annotation
 
@@ -289,8 +289,8 @@ In the repaired candidate, DUA-2, PUR-2 and Ways-1 match their selected sources,
 | CC-FPF.8 Refresh relation visible | Source-front, edition, entry-use, currentness, and evaluation changes identify the affected assertion and exact subject pattern, such as `G.2`, `G.11`, `E.2.DA`, or `E.21`. |
 | CC-FPF.9 Unit, form, and carrier boundary visible | Each Readme, Architectural Reference, ToC, or equivalent FPF publication unit states the reader and use, the first-principles route it foregrounds, what it coarsens or leaves out, and where subject-pattern detail resumes. The selected publication form constrains how an expression arranges those units; an independently identified all-in-one Markdown file or other carrier bears that expression without exposing build metadata as reader front matter. |
 | CC-FPF.10 Common form reused | The selected public form satisfies `E.11.PFP` for the compact product-declared opening, distinct exact title and Readme H1, Readme and Architectural Reference entries in the established ToC grammar, one logical index, practical entries, and any choice-relevant cue. This pattern retains FPF-specific sources, units, body order, carrier and route selection, and builder regressions for the established compact-front line shape and native ToC grammar. |
-| CC-FPF.11 One rebuildability record sufficient | One `FPFEditionRebuildabilityRecord` carries the exact selected source, publication-unit, publication-form, presentation-carrier, access-route, relation, projection, and refresh references. Add another manifest, field, or record only after showing which FPF value is missing. |
-| CC-FPF.12 Deterministic source assembly | The all-in-one edition candidate uses the exact predecessor, selected edition record, matching `FPFEditionRebuildabilityRecord`, selected complete pattern sources, and explicit replacement or insertion boundaries. Use one selection for the index and bodies, report source correspondence, and preserve every unselected predecessor span. Any identity, source, index/body, boundary, or preservation mismatch stops construction before an acceptance or publication claim. Repository filenames, commands, helper options, and template syntax remain in maintainer documentation or tool help rather than this reusable rule. |
+| CC-FPF.11 One rebuildability record sufficient | On completion one `FPFEditionRebuildabilityRecord` carries the exact selected source, publication-unit, publication-form, presentation-carrier, access-route, relation, projection, and refresh references. Add another manifest, field, or record only after showing which FPF value is missing. |
+| CC-FPF.12 Deterministic source assembly | The all-in-one edition candidate uses the exact predecessor, selected edition record, matching `FPFEditionRebuildabilityRecord`, all selected changes including complete pattern sources, and explicit replacement or insertion boundaries. Use one selection for the index and bodies, report source correspondence, and preserve every unselected predecessor span. Any identity, source, index/body, boundary, or preservation mismatch stops construction before an acceptance or publication claim. Repository filenames, commands, helper options, and template syntax remain in maintainer documentation or tool help rather than this reusable rule. |
 | CC-FPF.13 One practical-entry declaration | One current FPF declaration covers all selectable Readme examples, assigns each exactly one ordinary-entry or card form, and supplies the same calibrated 80-token mantra and 220-token compact-card whitespace guard to authoring, assembly, and validation. The Readme introduces the ordinary entries and cross-pattern cards selected by the declaration in §4, applies E.11:4.1 and :4.4.1 to what the reader can obtain by following a plausible entry and gives a finding aid for the work still needed, and applies E.11.PFP:4.3 to any coverage correction. Every card passes `E.11`'s mnemonic-gain test, remains linked by key to its guidance and optional expansion, and returns to its direct patterns. Authoring, assembly, and validation consume this declaration as the sole source for key, card, and coverage assignments. |
 
 ### E.4.FPF:8 - Common Anti-Patterns and How to Avoid Them

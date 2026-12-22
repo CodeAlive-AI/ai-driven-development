@@ -52,7 +52,7 @@ Keep the assumptions true and negate the conclusion. Preserve the order and perm
 | For every `x`, some `y` satisfies `R(x,y)`. | One allowed `x` for which every allowed `y` fails. |
 | Some `y` satisfies `R(x,y)` for every `x`. | For each allowed `y`, an `x` that defeats it; this `x` may depend on `y`. |
 
-An equation between operations can often be defeated by one input tuple. Failure of transitivity requires three elements with the first two links present and the third absent. Start with those witnesses and use them to constrain the construction.
+An equation between operations can often be defeated by one input tuple. Failure of transitivity requires a triple (entries may coincide) with the first two links present and the third absent. Start with those witnesses and use them to constrain the construction.
 
 Where failure contains a universal requirement, give its argument or a complete finite case distinction. Finding one unsuccessful candidate for an existential conclusion leaves the other candidates open.
 
@@ -118,7 +118,7 @@ If the work needs the smallest equivalence relation containing this R, its trans
 
 Consider the claim: if `f:A→B` has `g:B→A` with `g(f(a))=a` for every `a`, then `f(g(b))=b` for every `b`.
 
-Choose `A={u}`, `B={0,1}`, `f(u)=0`, and `g(0)=g(1)=u`. Both maps are total. The premise holds at the only element of A, but `f(g(1))=0`. The claim fails because the left-inverse condition constrains recovery of source elements while B also contains an element outside the image of f.
+To defeat the proposed conclusion, leave one element of B outside the image of f. Choose `A={u}`, `B={0,1}`, `f(u)=0`, and `g(0)=g(1)=u`. Both maps are total. The premise holds at the only element of A, but `f(g(1))=0`. The claim fails because the left-inverse condition constrains recovery of source elements while B also contains an element outside the image of f.
 
 Now require A and B to be the same finite set. The premise makes f injective: equality `f(a)=f(a')` gives `a=a'` after applying g. An injective self-map of a finite set is surjective. Write any `b` as `f(a)`; then `f(g(b))=f(g(f(a)))=f(a)=b`. This supplies a proof for the changed domain.
 

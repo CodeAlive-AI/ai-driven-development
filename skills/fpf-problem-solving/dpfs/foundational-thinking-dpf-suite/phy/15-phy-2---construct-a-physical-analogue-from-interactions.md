@@ -58,7 +58,7 @@ For each connection that carries the target influence, identify what the connect
 
 Recover the state needed to continue the coupled behavior. The source may need a relative deformation, stored charge, field or direction of motion that neither isolated-component sketch retained. A.3.3.TR supplies the general state and joint-change construction. Here identify the physical means by which the additional state persists and affects the next change.
 
-Check the physical restrictions that can defeat the construction. For an energy-carrying interaction, account for the relevant storage, exchange, dissipation and driving. A source that uses only passive dissipative elements cannot supply sustained amplification; an active source needs an identified supply. For a transport or switching mechanism, include the travel time, waiting law or constraint that changes the intended result. The useful restriction depends on the source, so follow it to the target consequence.
+Check the physical restrictions that can defeat the construction. For an energy-carrying interaction, account for the relevant storage, exchange, dissipation and driving. A passive system cannot deliver more energy than it receives plus its initial available store. Force or voltage alone can increase. Identify the supply for any additional energy. For a transport or switching mechanism, include the travel time, waiting law or constraint that changes the intended result. The useful restriction depends on the source, so follow it to the target consequence.
 
 Use these restrictions to improve the construction. Add the missing coupling, replace an unsuitable element, change a boundary or keep a result limited to the regime the source can produce. If the target's required relation conflicts with the source's physical laws, choose another source or revise the hypothesis.
 
@@ -92,11 +92,11 @@ Keep a newly revealed question when pursuing it could open useful action. The ne
 
 ### PHY.2:5 - Archetypal Grounding
 
-These constructed examples use idealized sources to obtain consequences of a known physical account and develop a proposed physical mechanism.
+Follow how the circuit carries a known coupling and how the shuttles suggest a test of an unknown mechanism.
 
 #### PHY.2:5.1 - Build the missing coupling in a mechanical/electrical analogue
 
-Two bodies move along a line, joined by an ideal spring. Let their masses be m1 and m2, velocities v1 and v2, and the spring extension be d. External forces are f1 and f2; linear drag coefficients b1 and b2 are nonnegative. With spring stiffness k>0, the physical laws are:
+Two bodies move along a line, joined by an ideal spring. Let their masses be m1 and m2, velocities v1 and v2, and the spring extension be `d=x1-x2-rest_length`, with body 1 ahead of body 2. External forces are f1 and f2; linear drag coefficients b1 and b2 are nonnegative. With spring stiffness k>0, the physical laws are:
 
 ~~~text
 m1*dv1/dt = f1 - b1*v1 - k*d
@@ -148,7 +148,7 @@ M(0) = M'(0) = 0
 M(t) = (u^2/lambda)*[t - (1-exp(-2*lambda*t))/(2*lambda)].
 ~~~
 
-At short times M(t) is approximately `u^2*t^2`: particles mostly retain their direction. At long times its leading growth is `(u^2/lambda)*t`, corresponding to diffusion coefficient `D=u^2/(2*lambda)`. The source thus produces a long-time diffusion law while giving a different short-time consequence. If u and lambda both have numerical value 1 in the chosen units, M(1) is approximately 0.568 square length units, while the leading diffusion expression gives 1.
+At short times M(t) is approximately `u^2*t^2`: particles mostly retain their direction. At long times its leading growth is `(u^2/lambda)*t`, corresponding to diffusion coefficient `D=u^2/(2*lambda)`. The source recovers the leading long-time mean-square displacement of diffusion while giving a different short-time prediction. If u and lambda both have numerical value 1 in the chosen units, M(1) is approximately 0.568 square length units, while the leading diffusion expression gives 1.
 
 The first result is a conditional explanation and a candidate change of observation interval. Long-time diffusive behavior alone leaves the proposed persistence mechanism unresolved. A useful return is to compare direction correlation or early spreading when either could distinguish it from a competing mechanism. An existing measurement can suffice. If the derivation supplies the consequence the work needs, you can use it without building a shuttle apparatus.
 
@@ -206,7 +206,7 @@ The working question is how to construct a useful physical source when no ready 
 
 [Angelani (2016), section 2](https://arxiv.org/pdf/1601.04845), supplies a transport-and-switching construction for the second worked case. His tumble events choose a new direction, whereas lambda here counts reversals of direction. [Datta, Beta and Grossmann, version 3 of The random walk of intermittently self-propelled particles](https://arxiv.org/html/2406.15277v3), makes richer run/turn dynamics and waiting-time distributions available. Its section II supports the return when the simple switching assumption fails. The one-dimensional shuttle illustrates transport with instantaneous reversals. A material implementation or a more general active-matter model needs its own dynamics and preparation.
 
-The dimensional circuit construction and paired changed-condition uses are this publication's synthesis. Revisit a source choice when a new law, available mechanism or observed disagreement changes the correspondence or reveals a useful physical possibility.
+Build the source interaction that carries the target dependence. Derive the preparation and the correspondence. Then change an input to distinguish a transferable consequence from a proposed mechanism. Revisit a source choice when a new law, available mechanism or observed disagreement changes the correspondence or reveals a useful physical possibility.
 
 ### PHY.2:12 - Relations
 

@@ -184,9 +184,11 @@ For example, an admitted Pareto comparison takes supplier A with cost 10 and qua
 
 #### A.19.CPM:4.2 - Interpretation notes — informative
 
-With a declared total order the answer can be a singleton set. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
+With a declared total order the comparison can return a single relation. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
 
 **Did they tie?** For a preorder ask in both directions, “Is this one at least as good as the other?” If both hold, the options tie under that rule. If both are false, the options are incomparable. If exactly one holds, it establishes a strict preference. Missing evidence may leave the answer open. If neither strictly dominates, a preorder alone allows a tie or incomparability. Under a total preorder that same finding establishes a tie.
+
+**Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. Use shared constraints on the pair. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
 
 ### A.19.CPM:5 - Archetypal Grounding — informative
 
@@ -194,7 +196,7 @@ With a declared total order the answer can be a singleton set. Keep thresholds, 
 
 **What can the team conclude about two options?** Identify the characteristics that could decide the comparison, how they were measured and which rule relates the two profiles. Then check whether the evidence supports that comparison. Under Pareto dominance one option dominates another if it is at least as good on every characteristic under comparison and better on at least one. See A.19 §5.2.2.1.
 
-For example, two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. Each wins on one workload, so they are Pareto incomparable. If the customer instead minimizes mean time with the second workload twice as frequent, both take two minutes on average. This tie follows from a different comparator. It establishes neither equal times on each workload nor interchangeable methods.
+Two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. Each wins once, so they are Pareto incomparable. If the second workload occurs twice as often, mean times are `(2 + 2×2)/3` and `(4 + 2×1)/3` minutes. They tie at two minutes under the mean-time comparator. The workload trade-off remains.
 
 Return to the rule the recipient needs. If evidence is missing, ask whether the policy admits a narrower comparison (§5.2). A trade-off needs grounds of its own.
 
@@ -215,7 +217,7 @@ The `Compare` result is a set of relation tokens. It can express a tie, an order
 
 #### A.19.CPM:5.3 - Show (U.Episteme) — uncertainty‑aware comparison with set‑valued outcomes
 
-**Example of choosing which claim about performance to compare.** A research lead compares two proposed methods for a system component. Both methods have performance estimates with uncertainty bounds (e.g., distributions or prediction intervals). What aspect of performance should decide the comparison? To compare mean latency on a common workload, look for grounds that bound the difference between the two means. A prediction interval for one future run answers a different question. If the claim is that A takes less time than B for every allowed pair, an upper bound for A below a lower bound for B suffices. Overlapping bounds alone leave that ordering open. Select the uncertainty quantification method, such as a conformal prediction method for a suitable prediction task, for the quantity actually needed.
+**Which performance claim?** For mean latency on the same workload, bound the difference in means (§4.2). A prediction interval for a future run instead concerns that run. Preserve the population, conditions and stated coverage of that prediction. A pair of separate prediction intervals need not give that same joint coverage.
 
 * The team uses `USCM` to obtain interval-valued or otherwise uncertainty-annotated score profiles.
 * The chosen comparator is uncertainty‑aware and declared as a `ComparatorSpec` (edition‑pinned) in `CG‑Spec.ComparatorSet`.
@@ -260,7 +262,7 @@ Apply the declaration checks to a CPM publication and the application checks to 
 
 ### A.19.CPM:9 - Consequences
 
-A team can replay the comparison with the same rule and discover where another comparison is needed. A later selection must handle partial orders, uncertainty and abstention. For example, moving from Pareto comparison to a weighted sum requires an explicit change, admissible arithmetic and a fresh comparison.
+Changing from Pareto comparison to a weighted sum needs admissible arithmetic, declared weights and a fresh comparison. A complete set of pairwise results can still leave a requirement on the whole ranking untested.
 
 ### A.19.CPM:10 - Rationale
 
@@ -274,7 +276,7 @@ Concrete comparator-family SoTA packages are cited through their current Part G 
 
 | Research contribution | How it connects to CPM | Adoption status in FPF |
 | --- | --- | --- |
-| **Fair ranking and constrained ranking** (e.g., Zehlike et al., 2017; Biega et al., 2018) | Reinforces the “no hidden tie‑breaks and thresholds” stance: fairness constraints belong in explicit comparator and acceptance policies, not as silent kernel constants. | Integrate via `ComparatorSpec` editions in `CG‑Spec.ComparatorSet` + policy pins; CPM remains unchanged. |
+| **Fair ranking and constrained ranking** (e.g., Zehlike et al., 2017, Biega et al., 2018) | A requirement for group representation among the first positions concerns the ranking. | Keep pairwise rules in `ComparatorSpec`. Check the required counts in the resulting positions under the ranking policy. |
 | **Uncertainty-aware and set-valued inference** (e.g., Romano et al., 2019; Barber et al., 2021) | Prediction intervals or other uncertainty results retain their own semantics. A declared comparator determines which relation tokens follow; an interval is neither a CPM token set nor by itself a reason for abstention. | Model as comparator families (or supporting method families) packaged in `G.2`; wired into declared `ComparatorSpec`. |
 | **Differentiable sorting and learned comparators** (e.g., Grover et al., 2019; Blondel et al., 2020) | Replay and drift assessment use the learned `ComparatorSpec` edition and the comparison's policy, argument and result bindings. Add an A.10 evidence-provenance account when the bounded source-to-use grounds must remain replayable. | Use a sorting or learned-comparison component only under a ComparatorSpec that establishes the returned relation semantics and required conditions; an algorithm label is insufficient. |
 

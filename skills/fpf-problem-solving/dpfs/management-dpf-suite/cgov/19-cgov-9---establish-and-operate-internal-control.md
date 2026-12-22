@@ -37,9 +37,9 @@ Retain the conditions that matter: transaction population, authority, technology
 
 #### CGOV.9:4.2 - Choose a useful control and response
 
-For each important exposure, determine what action would prevent it, detect it soon enough or limit and correct its consequences. Name who performs the action, what information it uses and what happens when it identifies an exception.
+For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. Cover the permitted timing of releases, detection and response delays.
 
-Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Remove a discretionary duplicate that adds no useful protection or information.
+Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Before dropping discretionary controls, check the protection and information left after all proposed removals together.
 
 Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same agent controls both approvals. Trace who can exercise each permission, including when a service submits an approval on behalf of a unit. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
 
@@ -55,7 +55,7 @@ A design may be the first useful result when implementation has not been assigne
 
 #### CGOV.9:4.4 - Examine operation and interaction
 
-Determine whether the control works in the circumstances for which reliance is proposed. A walkthrough can reveal a missing step or access conflict. Observed executions can show whether the action was performed. Different claims require different support; one successful demonstration does not establish sustained effectiveness.
+Establish what warrants reliance in the intended circumstances. A walkthrough can reveal a missing step or access conflict. An observed action establishes performance on that occasion. Sustained effectiveness needs grounds covering continued use.
 
 Examine combinations as well as individual steps. Does the first operation give the next one usable information? Could one participant bypass both controls? Does the response arrive within the interval in which it can still help? Does the incentive arrangement encourage participants to hide the exception?
 

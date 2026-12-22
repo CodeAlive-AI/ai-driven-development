@@ -67,7 +67,7 @@ Suspect a computational fault? Derive what the calculation should return. Compar
 
 #### C.16.RM:4.3 - Compare changes by their predicted contribution
 
-For each available repair, change the corresponding part of the relation and determine what would become knowable. An added parameter can represent a missing effect while introducing an unknown that one reading cannot determine. A physical change can remove the effect or make its influence small enough to bound.
+Compare feasible changes on the **same target**. Revise the relation for each change. What would it let us determine and what evidence could it erase? A new parameter can represent a missing effect yet remain unknown. A physical change can remove that effect or reduce it enough to bound it.
 
 A difference measurement is useful when the target changes between two observations in a known way while the influences being cancelled remain sufficiently stable. A larger input resistance is useful when the loading relation shows how much it reduces the consequential error. Repeating an unchanged observation needs its own error or dynamics account to support a narrower conclusion.
 
@@ -77,7 +77,7 @@ The needed conclusion sets the reach of diagnosis. Replacing a defective assembl
 
 **What will be lost when we put things right?** Work back from the intended use. Could two different original states leave identical evidence after the change? Include surviving traces elsewhere. [What would even a perfect later observation fail to distinguish](56-c-28-cm---construct-and-challenge-a-causal-model.md#c28cm461---what-can-the-response-still-tell-us-about-the-past)? Look for an unchanged reference, an earlier reading or a comparison still possible with both arrangements. Check [which changes still permit an answer](29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir42---construct-the-jointly-compatible-cases). To explain why an indication changed, include effects on both subject and instrument.
 
-**What must we keep now?** Separate the contribution about to disappear from whatever we can still establish later. For each possible later finding, what does the recipient need to know about that contribution? Can the first observer tell, and can the recipient get the record in time?
+**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Group early readings requiring the same answer for every later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
 
 For example, did at least seven of ten parts arrive clean? Eight are about to be washed. The other two are sealed in another container until later. Suppose we can inspect the first eight now. Only our message about them will survive. The last two will stay as received. Every combination is possible. Send just [how many clean parts we still need](59-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer).
 
@@ -88,7 +88,7 @@ For example, did at least seven of ten parts arrive clean? Eight are about to be
 | 6 | Need at least one |
 | 7–8 | Already enough |
 
-Send one message. To see why we need four possibilities, take any two rows. The smaller number of clean parts still needed, possibly zero, gives opposite answers. Stop at seven clean or four dirty. Even after six clean and one dirty we need the eighth inspection. A shorter record can still take as much work to obtain.
+Four messages suffice. For two different rows the smaller achievable number of clean parts still needed gives opposite answers. Stop at seven clean or four dirty. After six clean and one dirty we still need the eighth inspection. A shorter record can take just as much work to obtain.
 
 If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
@@ -108,7 +108,7 @@ A planned change supports a conditional result. Once performed, use the resultin
 
 Choose a comparison capable of exposing the defect. For computation check the same mathematical input independently. For an omitted influence use a reference condition, intervention or existing contrast. Hold other influences fixed or account for them. For an arrangement change establish what actually happened to the subject and the instrument.
 
-Interpret the result with the revised relation and propagate consequential uncertainty (C.16.IR). A closer match can still leave competing answers. For a range claim include the critical boundary or change of behaviour. Which cases does this settle? If too little is resolved, revisit the remaining influence, narrow the claim, change the use by agreement or stop.
+Recalculate under the revised relation with its consequential uncertainty (C.16.IR). A closer match can still leave rival answers. For a range claim cover the intervals as well as any critical boundaries. A monotonicity argument may let endpoints settle an interval. Where the result remains open, revisit the influence, narrow the claim, change the use by agreement or stop.
 
 #### C.16.RM:4.6 - Return the usable result
 
@@ -148,7 +148,7 @@ If the transmission fraction is unknown, this new reading alone leaves the origi
 
 **What if we are about to fit the shield?** Suppose we have kept only the original 12 mV reading. We also need to explain how much of it came from ambient light and how much from the electronic offset. The shield blocks ambient light and transmits the beam unchanged. If the beam, gain and offset stay fixed, a shielded reading of 8 mV would attribute the missing 4 mV to ambient light. A capped reading afterwards could still give the original offset.
 
-Now suppose fitting the shield also resets the offset to zero. If the beam is still 3 mW, the new reading is 6 mV. The old 12 mV fits both 2 mW of ambient light with a 2 mV offset and 1 mW with a 4 mV offset. Capping the receiver afterwards gives zero in either case. A capped reading **before** the reset would have separated the two. With the shielded beam reading and the original total it would also have let us calculate the original ambient contribution. Whether we need to take that extra reading depends on which question we want to answer.
+Now suppose fitting the shield also resets the offset to zero. With the same gain and the beam still at 3 mW, the new reading is 6 mV. The old 12 mV fits both 2 mW of ambient light with a 2 mV offset and 1 mW with a 4 mV offset. Capping the receiver afterwards gives zero in either case. A capped reading **before** the reset would have separated the two. With the shielded beam reading and the original total it would also have let us calculate the original ambient contribution. Whether we need to take that extra reading depends on which question we want to answer.
 
 **Return to the original pair of readings with the receiver exposed.** We had 12 mV with the beam on and 6 mV with it off. Is I at most 3.2 mW? Suppose each reading has an arbitrary additive error between −0.1 and 0.1 mV. The gain g, ambient power A and offset b remain fixed between the two readings. The difference before measurement error is between 5.8 and 6.2 mV, giving 2.9 ≤ I ≤ 3.1 mW. This settles the question. Drift in A between on and off would add a further term. Alternating readings reduces that uncertainty only with a supplied account of the drift.
 
@@ -215,13 +215,13 @@ The result can be epistemic, such as a corrected interpretation, or include an a
 
 ### C.16.RM:11 - SoTA-Echoing
 
-**Practice question and selected answer.** How should one change a measurement whose current model, calculation or arrangement fails the receiving question? Select a contribution-specific repair, compare what it would resolve, and stop at an adequate result. The alternatives are a known applicable correction, a more detailed model, or more observations under the unchanged procedure. A known sufficient correction remains the cheaper route. The selected comparison is useful when repetition preserves the defect or extra model detail adds an undetermined influence. In :5.1 the already available on/off contrast resolves the beam contribution; in :5.2 changing loading yields a sufficient bound without identifying every parameter. Changing equipment can cost more than calculation, so its value depends on availability and the wanted conclusion.
+**Practice question and selected answer.** How should one change a measurement whose current model, calculation or arrangement fails the receiving question? Select a contribution-specific repair, compare what it would resolve, and stop at an adequate result. The alternatives are a known applicable correction, a more detailed model, or more observations under the unchanged procedure. An adequate known correction may save work. The selected comparison is useful when repetition preserves the defect or extra model detail adds an undetermined influence. In :5.1 the already available on/off contrast resolves the beam contribution; in :5.2 changing loading yields a sufficient bound without identifying every parameter. Changing equipment can cost more than calculation, so its value depends on availability and the wanted conclusion.
 
 **Model and apparatus alternatives.** [Dounas-Frazer and Lewandowski (2018), §2 and §§4.1–4.3](https://arxiv.org/pdf/1805.10334) explains iterative comparison and revision of physical-system and measurement-system models and apparatus. Its optics cases distinguish controlling unwanted light, avoiding saturation and revising response models. **Adapt** these alternatives into :4.2–4.4's choice of repair location and conditions. The paper's educational investigations support these modeling moves in experimental physics; they do not establish the effectiveness of the present cross-case Method.
 
 **Adequacy and computational comparison.** [JCGM GUM-6:2020, §12](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes comparisons with reference situations, computational tests using generated data, fit over the intended range and the adequacy of a simpler model. **Adapt** those distinctions in :4.2 and :4.5: select a comparison for the contribution and claim being repaired. Section :4.3 applies C.11.DUA to its attainable value and cost. The numerical cases are constructed demonstrations using the instrument laws and conditions stated in each case. This source supplies the comparison distinctions, not those instrument laws or performed observations.
 
-The integrated repair sequence, target continuity and return through a useful conclusion are methodological synthesis. Reopen the choice when a cheaper remedy settles the same question, a changed condition invalidates the correction, or a comparison reveals a consequential influence left outside the model.
+Trace the influence through both the arrangement and the calculation. A change of model can recover a contribution already present in the readings. A change to the instrument may reveal it or destroy the last comparison that could separate it (§4.3). Reconsider the repair if a cheaper one suffices, the conditions change or a missing influence matters.
 
 ### C.16.RM:12 - Relations
 

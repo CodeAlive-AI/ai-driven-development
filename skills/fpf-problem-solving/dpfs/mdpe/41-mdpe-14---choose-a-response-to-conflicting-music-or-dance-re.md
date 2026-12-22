@@ -247,7 +247,7 @@ cost or burden shifted to a teacher, organizer, maintainer, partner or source co
 
 #### MDPE.14:3.6 - Return one bounded response
 
-An account can identify the conflict or establish a past response. For a recommendation, state which response the evidence supports and any decision that remains and who may make it. When a decision is commissioned, the authorized holder has five possible kinds of response.
+For past work establish the conflict or response in question. Before recommending one, compare what the feasible changes offer and displace, including keeping the programme where allowed. The holder may decline an affordable event to keep a more valuable rehearsal. If no preference is settled, identify the trade-off and who can decide. Responses include the following.
 
 | Result | Meaning |
 | --- | --- |
@@ -274,7 +274,7 @@ basis — observation, design grounds or hypothesis, association, or causal cont
 remaining cross-scope conflict, and any existing or needed candidate comparison:
 music or dance relations, criteria, binding limits and options considered:
 comparison and any recommendation or choice:
-decision if requested — selected change | preserved tension | split use | next observation | reject current set:
+decision if requested — change | preserve tension | split use | observe | reject set | decline feasible use | unresolved:
 direct Method for selected change, when applicable:
 protected results, shifted burdens and possibilities or limits of reversal, where relevant:
 what would warrant reconsidering the conclusion:
@@ -323,9 +323,7 @@ cue or a changed floor condition can reopen the affected choice and make a targe
 
 #### MDPE.14:4.2 - Robotic Music uses simultaneous Work and performing-whole relations
 
-For the named Shimon trial, the robot had sufficient control of the music performance
-to count as its performing agent. The human research team chose and changed the
-configuration. Identify each contribution in the particular version and task.
+In the robot-only marimba performance described in MDPE.3, Shimon played the music. The human research team chose and changed the configuration. Identify each contribution in the particular version and task.
 
 A more visible head gesture may make the robot’s intended motion easier to read while timing, mechanical
 noise or musical plausibility reaches an unacceptable level near a tempo transition. Examine the
@@ -402,14 +400,14 @@ The schedule is a shared resource relation, while the contest's entry rule and c
 | Arrangement | Receiving result and accepted cost |
 | --- | --- |
 | Keep 90 minutes of class, 90 of contest and 60 of open floor | Preserves the familiar class and challenge. The main floor falls 90 minutes short of the agreed 150 open minutes. |
-| Keep the 90-minute class and cancel the contest, leaving 150 minutes open | Delivers the floor time with the available staff. To meet the whole promise, establish that the class or another staffed activity supplies the required challenge. Otherwise, dropping the challenge needs an authorized change to what participants were offered. |
-| Use 30 minutes for an optional clinic, 60 for an improvisational challenge and 150 for open participation. Teach a 90-minute advanced class in the side studio. | Meets the main-floor promise and preserves two kinds of challenge. The schedule requires two paid teachers together. Total paid teaching contact rises from 90 to 120 minutes, counting the 30-minute clinic and the 90-minute advanced class. Contest entrants cannot attend the full simultaneous advanced class. Ren must explain and administer the changed challenge, and both programmes need preparation. |
+| Keep the 90-minute class and cancel the contest, leaving 150 minutes open | Check that the available staff can deliver both the class and the promised floor time, including any changeover in the 240 minutes. To meet the whole promise, establish that the class or another staffed activity supplies the required challenge. Otherwise, dropping the challenge needs an authorized change to what participants were offered. |
+| Use 30 minutes for an optional clinic, 60 for an improvisational challenge and 150 for open participation. Include changeovers in the first 90 minutes. Teach a 90-minute advanced class in the side studio. | Meets the main-floor promise and preserves two kinds of challenge. The schedule requires two paid teachers together. Total paid teaching contact rises from 90 to 120 minutes, counting the 30-minute clinic and the 90-minute advanced class. Contest entrants cannot attend the full simultaneous advanced class. Ren must explain and administer the changed challenge, and both programmes need preparation. |
 
 The team chooses the third arrangement because the room, providers and paid preparation are available, and participants value preserving the challenge enough to accept the overlap. For this evening the improvisational challenge replaces the prepared-sequence contest. Past contest results retain their original scope. The new challenge uses both timely recovery after a partner’s pause and that partner’s report of comfortable continuation. A timely return with an uncomfortable continuation fails the two-part criterion, as does a late return that felt comfortable. A timely return with no partner report leaves the comfort condition open and the award unconfirmed. For an entry eligible under the rules in force, passing both supports that award. Overall mastery or permission to teach requires separate grounds.
 
-In the constructed continuation most experienced participants stay with familiar partners after class. Staying with familiar partners can support demanding practice and may leave some newcomers without the contact the event hoped to provide. Mara preserves choice of partners and the advanced class, and arranges two optional five-minute welcoming opportunities with willing hosts. The ten minutes of the hosts’ time and the interruptions have real costs. Experienced dancers have no general teaching duty. If a class performance fails with a changed partner, examine that receiving task before deciding whether different instruction is needed.
+In the constructed continuation most experienced participants stay with familiar partners after class. Staying with familiar partners can support demanding practice and may leave some newcomers without the contact the event hoped to provide. Mara preserves choice of partners and the advanced class, and arranges two optional five-minute welcoming opportunities with willing hosts, keeping the dance floor open throughout. The ten minutes of the hosts’ time and the interruptions have real costs. Experienced dancers have no general teaching duty. If a class performance fails with a changed partner, examine that receiving task before deciding whether different instruction is needed.
 
-An inherited entry rule also requires large visible variation. A small pause-and-response variant can meet the local recovery criterion and still fail that rule. Ren removes the large-change requirement for this use and brings observation close enough to inspect the response. A stage competition may still need a display criterion. The counterexample justifies changing this rule, while leaving earlier accomplishments and the separate merits of other new variants to their own grounds.
+An inherited entry rule also requires large visible variation. At the showing in MDPE.25 a nearby observer sees the pair resume on time and the partner reports comfortable continuation after a very small change. That variant meets the recovery criterion but fails the entry rule. Ren removes the large-change requirement for this use and brings observation close enough to inspect the response. A stage competition may still need a display criterion. This performance rules out the need for a large change for this recovery. Judge other variants on their own grounds.
 
 The decision depends on the named contributions. Loss of the side room reopens the timetable, not the already useful cue-teaching repair or the distinction between contest achievement and social capability. The complete case works through that changed condition. Reported Kizomba school/event histories and practitioner participation in shaping competitive formats motivate this comparison; they do not establish this constructed evening's efficacy or a general cultural trajectory.
 

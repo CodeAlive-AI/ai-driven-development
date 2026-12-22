@@ -14,7 +14,7 @@
 
 - If one bounded transformation is already identified and only its ordinary use continues, apply `A.3.4` directly.
 - If the current claim is already a selected transformation-flow structure, use `E.18`.
-- If the current claim is a mathematical description, use `E.18.2` and `C.29`.
+- Use `C.29` for mathematical representation and `E.18.2` when describing a selected transformation-flow structure or network of such structures mathematically.
 - If the current claim is only a semantic way of doing, method description, mechanism, work plan, dated work, evidence relation, publication relation, gate, decision, assurance, result, or temporal claim, use the subject pattern.
 - If the word is quoted source wording with no FPF-governed use, keep it quote-only.
 
@@ -94,10 +94,10 @@ If an episteme asserts possible, intended, planned, modelled, predicted, or actu
 | --- | --- | --- |
 | one actual bounded change under conditions | `A.3.4` | A source label identifies no transformation until the changed referent, temporal or formal boundary, boundary conditions, actual subject facts, and continuity or reidentification basis are recoverable. |
 | selected structure over transformation loci and adjacent governed values | `E.18` | `TransformationFlowStructure` positions, relates, or locates those loci and values. Selection or common structure membership establishes neither an actual transformation occurrence nor transformation composition, parthood, or partlessness. |
-| mathematical expression over a selected structure or formal object | `E.18.2`, `C.29`, `A.6.0`, or the direct formal pattern | Recover project-world work separately under `A.15.1` when the current use also claims it. |
+| mathematical expression over a selected structure or formal object | `C.29`, `E.18.2` for the flow structure or network of such structures, `A.6.0` or the direct formal pattern | Recover project-world work separately under `A.15.1` when the current use also claims it. |
 | semantic way of doing | `A.3.1` | Recover the semantic way of doing under `A.3.1`; identify dated work, mechanism, evidence, or transformation claims separately when current. |
 | episteme describing a way of doing | `A.3.2` | For example, code, a protocol, a solver model, a proof script, a process model, or a diagram may describe a method. |
-| law-governed operation algebra, laws, admissibility predicates, transport, audit, or mechanism-governing-definition assignment | `A.6.1` and `E.20` | Recover the mechanism's defining content under `A.6.1` and `E.20`. |
+| mechanism, its operation algebra, laws or admission conditions | `A.6.1` | Use `E.20` for introducing or revising the declaration or assigning its defining source. Transport and audit have separate rules. |
 | planned or dated work | `A.15.2` or `A.15.1` | Identify the plan or dated occurrence under its governing pattern; recover any Method, MethodDescription, transformation-flow structure, or evidence claim separately. |
 | pattern-use recommendation, work-entry readiness, language-state move, architecture candidate use, or call-planning next action | The applicable subject pattern; use `E.10.MOVE` when the move-like meaning remains unresolved | Move-like wording is not transformation wording unless the passage also concerns a bounded `U.Transformation` or a selected `TransformationFlowStructure`. |
 | function-like wording inside a change situation | `A.3.4.P` only to distinguish the actual transformation, selected `TransformationFlowStructure`, a System claimed to act under an actor-side relation, a differently typed influence source under its relation, boundary binding, or `FunctioningRef?`; use `A.6.F` for detailed function-kind discrimination | For an actual-transformation claim, recover its occurrence basis; for an actor claim, use the performed-Work or non-Work basis in 4.4. |
@@ -134,7 +134,7 @@ After recovering the claim, apply `A.6.F` if the function-like kind or relation 
 
 A sentence can credit a system with a change even when a different system supplied the command. **Could another source have supplied the same command?** What would still be true of the recommendation, the command that reached the equipment and the change itself? Write those claims separately wherever the evidence for them differs.
 
-Work back from the action. Which command did the equipment accept on that occasion? Follow it back through any override, retry or substitution. Then follow the recommendation forward. Which system received it in time? How did that system use it? Use evidence from that run to find out whether the request based on the recommendation reached the equipment and took effect (C.43 §§4.1.1 and 4.6). For an attribution based on a score, see FPF.Reference §16.10.
+Work back from the action. Which command did the equipment accept on that occasion? Follow it back through any override, retry or substitution. Then follow the recommendation forward. Which system received it in time? How did that system use it? Use evidence from that run to find out whether the request based on the recommendation reached the equipment and took effect (C.43 §§4.1.1 and 4.6). For a causal conclusion specify what would have operated in its absence and justify the comparison under C.28. For an attribution based on a score, see FPF.Reference §16.10.
 
 **Example of a command with two possible sources.** A report says “The forecast switched the sorting gate to B.” Suppose the earlier movement in A.3.4 §4.1.1 has been established. The controller’s trace shows it used a forecast to calculate a request for B. A separate timer also requested B. A selector passed just one request to the gate, which moved in response. The gate log shows only the destination.
 
@@ -158,7 +158,7 @@ For the design reader, identify the compressor, condenser, expansion and evapora
 
 Source wording says: "The attention block transforms activations in the model pipeline."
 
-Repair: the block may be an architecture locus or module allocation. For a claimed action, apply the dated-Work or non-Work test in 4.4 and establish any Work-to-activation relation required by the use. A design organization, Method, toolchain or communication System that influenced the block keeps its own kind and influence relation. Activation and tensor-shape claims use their participant, port, operation-application or signature relations. An episteme describing an admitted attention Method may be a MethodDescription under A.3.2; C.29 governs a mathematical-representation use when one is made. The pipeline may be a transformation-flow structure. Use the applicable evidence or evaluation pattern when relying on a benchmark or ablation result.
+For design, try “The diagram assigns the activation update to the attention block.” For an actual run use §4.4 and establish any claimed Work-to-activation connection. Tensor shapes and changes require the corresponding port, signature or operation relations. Keep the designer, toolchain and any claim about their influence distinct. An account of an admitted attention Method can qualify under A.3.2. Use C.29 for its mathematical representation, E.18 for a pipeline modelled as a flow structure and the applicable evaluation method for a benchmark or ablation.
 
 #### A.3.4.P:5.3 - CRISPR editing workflow
 
@@ -235,7 +235,7 @@ A change description can concern an actual occurrence, an acting System, an infl
 
 ### A.3.4.P:11 - SoTA-Echoing
 
-A.3.4 supplies the actual-change criterion and its comparison with theories of change. E.18 distinguishes selected transformation-flow structure from occurrence, and C.29 supplies representation correspondence. This pattern connects ambiguous change-situation wording to those different tests. E.10 supplies recognition cues; F.19 governs the connected reading and rewrite. The function, method, Work and publication patterns supply the remaining subject distinctions when those claims are made.
+A.3.4 supplies the actual-change criterion and its comparison with theories of change. E.18 distinguishes selected transformation-flow structure from occurrence, and C.29 supplies mathematical representation correspondence. This pattern connects ambiguous change-situation wording to those different tests. E.10 supplies recognition cues; F.19 governs the connected reading and rewrite. The function, method, Work and publication patterns supply the remaining subject distinctions when those claims are made.
 
 ### A.3.4.P:12 - Relations
 

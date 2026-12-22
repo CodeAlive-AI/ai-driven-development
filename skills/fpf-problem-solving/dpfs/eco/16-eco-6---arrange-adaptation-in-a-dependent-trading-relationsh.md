@@ -79,7 +79,7 @@ The parties can protect productive investment while preserving an affordable way
 
 ### ECO.6:10 - Architectural Rationale
 
-Dependence arises when commitment changes the value of the parties’ outside options. Assessing how they can adapt helps identify when technical design, contract terms or organization structure would address the economic problem.
+Assess dependence by what a party stands to lose on exit. A commitment can make the outside option worse or better. Assessing how they can adapt helps identify when technical design, contract terms or organization structure would address the economic problem.
 
 ### ECO.6:11 - SoTA-Echoing
 

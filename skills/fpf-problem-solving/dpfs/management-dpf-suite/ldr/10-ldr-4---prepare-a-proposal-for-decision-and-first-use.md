@@ -34,7 +34,7 @@ A first assisted success can justify bounded continuation while still depending 
 
 Recover the result someone will receive and use. Describe how the proposal produces it: the work products, operations, producer and receiver, tools, access, help and conditions needed. Select the extent of the comparison from the decision it must support. A decision about authority may turn on one mandate. To assess a change in joint work, follow the contributions that produce the receiver’s outcome, including any dependence on other deliveries.
 
-A new form, meeting or role is useful only through a contribution. Ask what becomes possible or improves for the receiver. If an existing arrangement supplies the same result at acceptable effort, retain it. If the proposal concerns continuing development, obtain its actual problem, worthwhile challenge and transition from the development methods; a proposal to adopt a familiar practice does not constitute that whole development process.
+What would a new form, meeting or role make possible for the receiver? For sufficiency, retain an adequate arrangement. For improvement compare the attainable gain with transition and continuing costs. For continuing development, return to the practice that selects the next worthwhile challenge (§4.8) and establish how to undertake it.
 
 Locate the first useful result and the authority needed to attempt it. A permitted trial, assisted handover or narrow use may be appropriate. An urgent production episode is not automatically a suitable learning trial. The direct domain method establishes the task's acceptance and risk conditions.
 
@@ -69,7 +69,7 @@ Different findings need different responses. A participant may have misunderstoo
 
 Explain why the proposed arrangement works under its conditions and what remains uncertain. The agents that will produce and use the result can often identify a missing operational dependency. Include an external provider or later receiver when their work is material.
 
-Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. A proposed first use may be impossible because the specialist belongs to another organization. That fact cannot wait until after everyone has approved the technical concept.
+Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. The specialist’s organization may be unable to release them for the first use. That fact cannot wait until after everyone has approved the technical concept.
 
 If the work competes with ongoing service, OCE.11 supplies the organization-specific reconciliation. If it changes a product and its producing organization together, OCE.7 coordinates those decisions. In other settings, obtain the corresponding resource and delivery contribution directly.
 
@@ -129,7 +129,7 @@ A first handover does not establish recurrent organizational provision; OCE.9 su
 
 After success, a subject pursuing continuing development needs a method for noticing and selecting the next worthwhile challenge. Return to the development practice that owns that result. Do not require another round of proposal preparation merely because this round has ended, and do not treat smooth current performance as proof that further development is unnecessary.
 
-Reopen the smallest affected question when support, scope, evidence, authority or receiving need changes. Earlier useful results remain at their scope. A lost twenty-minute slot invalidates the promised next occasion, not the already completed handover or the adviser’s reasoning.
+When support, scope, evidence, authority or need changes, revisit the conclusions that depend on it. Losing the only available slot reopens the next handover date. The earlier handover and the adviser’s reasoning still stand on their own grounds.
 
 #### LDR.4:4.9 - Reconsider the whole introduction when capable AI changes the cost
 
@@ -191,7 +191,7 @@ They instead use IS.3 to prepare a saved query over the existing issue tracker a
 
 Participants can now discuss the contribution they tried. If collecting the case is cheaper and the receiver can act on it, that supplies a concrete answer to part of the earlier concern. A recurring maintenance burden or another team's loss can still change the larger proposal. They take these findings to the people whose advice or commitment is needed and decide which further preparation matters.
 
-Change the task: the receiver needs to know what an R&D unit produces for use or sale, but participants list installed software systems without identifying what the unit delivers or who uses it. Faster entry leaves the receiving question unanswered. A qualified contributor works through one actual product and its use with them. Likewise, when a planning view depends on a hierarchy they cannot construct, jointly build the needed part of the model or obtain that contribution from a capable provider. Select learning practice separately when their independent capability is wanted. These different repairs follow the missing operation in the first use, rather than treating every delay as a need for more persuasion. For a request about the unit’s whole portfolio, use the traced product to identify what counts as a delivery and establish coverage from the portfolio or another adequate source. When the receiver has to learn to identify those products, leave that choice to the learner before offering the model.
+An R&D unit lists installed systems when the recipient needs to know what it supplies for use or sale. Faster data entry will leave that question unanswered. A qualified contributor can show how to trace one delivery to its user. For a portfolio claim establish coverage from the portfolio or another adequate source. For independent identification, let the learner choose before showing the model. To teach the distinction choose suitable help (LDR.1 §4.5). Likewise, when a planning view requires a hierarchy participants cannot construct, build the missing part together or obtain it from a capable provider.
 
 #### LDR.4:5.6 - An explanation reaches an adviser the organizer did not know
 

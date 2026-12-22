@@ -109,7 +109,7 @@ When the response creates a problem, repair its specific cause. Change the audie
 
 #### CB.6:4.6 - Keep recognition distinct from continuing participation
 
-A well-received acknowledgement closes the present recognition question. It need not establish a future obligation or a habit of returning.
+If the undertaking was to thank someone for a contribution, check both attribution and reception. Neither a future obligation nor a habit of returning follows.
 
 Use CB.12 when the person wants help making a useful action easier to repeat. Use CB.3 for a changed role or a reduced commitment, and CB.5 when the needed repair is an absent contribution or receiving response. Learning feedback and capability assessment use their own HCD criteria.
 
@@ -119,11 +119,11 @@ Keep only the account needed for attribution, the offered benefit or later use. 
 
 #### CB.6:5.1 - A useful correction receives a specific return
 
-In a constructed repairer association, one participant corrects a misleading applicability example in a shared reference. Another person confirms that the correction helped them distinguish two equipment configurations. The organiser asks permission to return that account.
+In a constructed repairer association, one participant spots a misleading illustration of when to apply a procedure. A maintainer corrects it. A reader reports that the correction helped them distinguish two equipment configurations. The organiser asks permission to share the report with both contributors.
 
-The contributor prefers a private message and agrees to a brief credit on the corrected page. The response names the distinction they clarified and the use that the recipient reported.
+The reader agrees. The participant prefers a private message and agrees to a brief credit on the corrected page. The message identifies the distinction the participant drew and how the reader used it.
 
-For a later public summary the organiser checks which uses the existing permissions cover and obtains any further decision from the appropriate holder. Here both contributors have agreed to be named for their respective work. The case owner permitted its use only within the association. The summary can credit the person who found the problem and the maintainer who incorporated the correction. To publish the original case outside the association, the organiser needs the case owner’s further permission under those terms. If a use report contradicts the correction, the subject review reopens. The acknowledgement still records who supplied the work.
+For a later public summary the organiser checks which uses the existing permissions cover and obtains any further decision from the appropriate holder. Both contributors now agree to be named for their respective work. The case owner permitted its use only within the association. The summary can credit the person who found the problem and the maintainer who incorporated the correction. To publish the original case outside the association, the organiser needs the case owner’s further permission under those terms. If a use report contradicts the correction, the subject review reopens. The acknowledgement still records who supplied the work.
 
 #### CB.6:5.2 - A leaderboard rewards the wrong work
 

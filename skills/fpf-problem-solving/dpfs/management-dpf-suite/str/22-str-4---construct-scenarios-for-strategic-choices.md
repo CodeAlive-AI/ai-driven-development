@@ -33,7 +33,7 @@ Construct plausible future conditions around the choice. Explain how they could 
 
 Recover the strategic subject, contribution sought, continuing obligations and decision window. Use STR.3's formulation and unresolved questions if they already exist. Identify which direction, option, scale, timing or protected limit depends on those conditions and what could support or change the choice.
 
-Keep the time of commitment distinct from the horizon of consequences. A four-day preparation choice can concern a twelve-month direction; a future event matters to that preparation only if it changes the attainable contribution of those four days.
+Keep the time of commitment distinct from the horizon of consequences. A four-day preparation choice can concern a twelve-month direction; a future event matters to that preparation if it affects the grounds, cost, protection or attainable contribution of those four days.
 
 Reuse an existing scenario set when its assumptions, horizon and consequences fit this use. For an industry report about a different population or time window, establish which parts apply before relying on it.
 
@@ -41,7 +41,7 @@ Reuse an existing scenario set when its assumptions, horizon and consequences fi
 
 Start from uncertain developments and dependencies that can change the comparison. Examples include customer willingness and ability to buy, a necessary permission, rival responses, supply access or a shared service bottleneck. Use source evidence to distinguish an observation, an extrapolation and a deliberately posed stress condition.
 
-Select the smallest productive set. A two-axis matrix can help when two meaningful uncertainties and their combinations account for the differences needed. Use another construction when those axes hide a third condition, create impossible combinations or force irrelevant quadrants.
+Select enough futures to cover the consequential differences. A two-axis matrix can help when two meaningful uncertainties and their combinations account for the differences needed. Use another construction when those axes hide a third condition, create impossible combinations or force irrelevant quadrants.
 
 Do not confine generation to a fixed list when a new beneficiary, problem or feasible means changes what should be compared. Return that discovery to STR.3 or STR.5. A newly feasible direction may need comparison alongside the original alternatives.
 
@@ -88,8 +88,8 @@ The team builds three conditions around what could change that preparation choic
 | Future situation and causal account | Assumptions that matter | Consequence for the present comparison |
 | --- | --- | --- |
 | Generic inspection continues to commoditize while some customers seek accountable inspection outcomes. Price competition weakens product differentiation; responsibility for delivery may remain valuable. | The two prospective conversations remain attainable; a permitted service arrangement might be economically plausible. | Four-day preparation can open or reject a relevant service possibility. Its possible contribution warrants comparison with device-diagnostic work. |
-| Customers freeze new purchasing for the entire twelve-month horizon. They maintain existing contracts but cannot enter a paid trial in time to inform this choice. | The freeze concerns the relevant customers and trial terms, not merely one late procurement meeting. | The proposed preparation loses that decision-useful opportunity. Device-only continuation becomes preferable under the stated horizon. |
-| Reuse of customer data is restricted. Existing permitted device uses continue, but cross-customer reuse is unavailable or unresolved. | A customer-local service may be possible only under an established permitted use. | Investigate the relevant permission before dependent use; compare a local service variant if one remains attainable. Licensing cannot substitute for missing rights. |
+| Customers freeze new purchasing for the entire twelve-month horizon. They maintain existing contracts but cannot enter a paid trial in time to inform this choice. | The freeze concerns the relevant customers and trial terms, not merely one late procurement meeting. | If preparation could inform only that trial, keep the four days for device diagnostics. Check whether another use for the cost estimate would change the choice. |
+| Reuse of customer data is restricted. Existing permitted device uses continue, but cross-customer reuse is unavailable or unresolved. | A customer-local service may be possible only under an established permitted use. | Check permission before dependent use. Could a purchasing freeze also apply? Compare a local variant where attainable and worthwhile. Licensing cannot substitute for missing rights. |
 
 The example gives no probabilities for the three conditions. The purchasing freeze leaves existing contracts in force. Under the data restriction, a permitted local service might still be feasible.
 

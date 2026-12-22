@@ -8,11 +8,11 @@
 
 **Plain name.** Selecting and using representations for one action.
 
-**Use this when.** One person, team, organization, or other consuming System must take one action or make one decision, and several diagrams, tables, models, records, plans, descriptions, views, notations, or other results may each support only part of that use.
+**Use this when.** A person, team, organization or other System must act and it is unclear what a diagram, table, model, record or other result can support in that decision. Do several accounts supply the needed grounds together? Does one already suffice?
 
 This is the one-use selection branch of representation work. Decide how the receiver may use independently governed candidate results for that action. C.37 does not decide what those results are, whether their subject-side claims obtain, whether an episteme is a view, whether a graph is mathematically admitted, whether evidence may be relied on, or whether the receiving action is authorized. Those answers remain with the patterns that govern those claims.
 
-**Primary working reader.** A practitioner who has more than one plausible way of seeing or carrying information into an action and needs a selection without building a universal representation taxonomy.
+**Primary working reader.** A practitioner deciding which claims to rely on and what they leave open for this action.
 
 **First useful move.** Name the receiver and what they must decide or do. Which fact permits the next action or rules an alternative out? Find a source for that fact. A second source may resolve a question the first leaves open or supply corroboration required by the governing rule.
 
@@ -24,7 +24,7 @@ If retained as a standalone claim-bearing object, it has ordinary C.2.1 identity
 
 **What this buys.** The practitioner can say which candidate is selected, declined, or unresolved for one use; which claim is being carried; what remains hidden or transformed; what result supports the use; and what change requires return or reconsideration.
 
-**Not this pattern when.** Use the pattern governing the candidate and stop when it already returns the complete one-result/one-use selection and limits. Use `E.17.0` for view conformance, `C.29` for a mathematical-lens use, `A.6.3.RT` for changing representation while preserving content, `A.22` for selected structure, `C.13` for a construction or collection question, `E.24.PUB` for publication, and `C.2.P.DR` for declarative-representation overread. Use C.37 only when the receiving action still needs the cross-kind selection account after those results are available.
+**Not this pattern when.** Use the pattern governing the candidate and stop when it already returns the complete one-result/one-use selection and limits. Use `E.17.0` for view conformance, `C.29` for a mathematical-lens use, `A.6.3.RT` for changing representation while preserving content, `A.22` for selected structure, `C.13` for a construction or collection question, `E.24.PUB` for publication, and `C.2.P.DR` for declarative-representation overread. Use C.37 for the remaining question about relying on the result in this action, even for one candidate or two reports of the same kind.
 
 ### C.37:2 - Problem
 
@@ -64,7 +64,7 @@ Use one action spine:
 
 **Local mantra.** *Who must decide or act? Which fact settles what they can do? Where does that fact come from? What remains open? Which change would make us decide again?*
 
-The mantra is a recall aid, not a decision rule. The receiving pattern still emits the choice, gate, permission, authorization, or domain result.
+Use the questions to recall what to check. The governing decision or authorization rule determines the receiving result.
 
 #### C.37:4.1 - Fix the receiving use before inspecting candidates
 
@@ -74,13 +74,13 @@ Write one sentence:
 <receiving System> must <take this action or make this decision>.
 ```
 
-Recover the judgement or construction the receiver owes. For a decision under a given rule, start with that rule. Where the commission is to develop the rule, identify the possible cases it must distinguish and why they matter to the receiver. State which alternatives it admits, rules out or leaves for comparison. Connect each fact you use to the part of the rule it satisfies. A source can reliably establish a fact that explains why someone proposed an option. The decision may still turn entirely on another fact. Apply the rule with the first fact unknown or changed, keeping other grounds fixed where possible and varying linked facts together where the conditions require it. If the answer could change, identify the check that would settle it. If the answer holds across the remaining possibilities, you can give it now.
+For a given rule, connect the available facts to what it admits, rules out or leaves for comparison. To develop a rule, find the cases it has to distinguish and why. If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
 
-A second source may independently support the same premise. Losing one source then leaves the other available. If the governing rule requires two independent observations or a particular authorization, that condition is itself a premise. Where it matters for action or review, say which sources supported the decision, which the rule required and which answer a different question.
+The fact explaining a proposal may play no part in choosing it. Could the answer change if that fact were unknown or different? Hold the rest fixed where possible and vary linked facts together where required. Seek the check that would settle a consequential difference. If the answer holds throughout, give it now.
 
-Every row in an account concerns the same receiver and action. A diagram used to select a proposed Method edition and the same diagram used later to tailor that Method have different use accounts. Reuse the supported facts that carry over and reconsider the ones on which the new action depends.
+A second independent source can replace the first for a shared premise. A requirement for two independent observations or specific authority is itself a premise. Where it matters, distinguish the sources actually used, the ones required and those answering another question.
 
-If one direct pattern already returns the complete representation–operation choice and limits for this use, take that direct exit. Do not add C.37 merely to rename its result.
+Keep each account to one receiver and action. Selecting a Method edition and later adapting it from the same diagram are different uses. Reuse facts that carry over. When a direct pattern already settles the choice and its limits, use it.
 
 #### C.37:4.2 - Recover each row through five separate layers
 
@@ -94,19 +94,17 @@ Open only the layers required by the attempted use.
 | Receiving conditions and result | The entry conditions imposed by the rule governing this contribution, including any required gate, permission or authorization. Obtain the choice, acceptance, task or domain result when that result is itself required by the receiving work. Qualified inputs may be used to construct it. | Candidate identity or evidence merely by mentioning the row. |
 | Auxiliary facts | Lens, publication, form, carrier, repair, provenance, source, or rendering facts needed to interpret or recover the row. | Any missing positive subject result, reliance, or receiving result. |
 
-If a condition required for the candidate's stated use is negative, missing or unresolved, decline that use or mark it unresolved and name the missing fact or direct result. Preserve independently supported premises.
+Decline the proposed use when a required condition fails. Apply the governing rule for uncertainty, which may require withholding the action. If a missing premise could still change the disposition, mark the use unresolved and identify what would settle it. Preserve independent grounds.
 
 Use ready qualified inputs in the receiving comparison or construction; an unfinished choice or task result does not by itself create a missing input-admission result. Any action that depends on that later result still waits for its grounds.
 
 #### C.37:4.3 - State exposure, loss, and the row disposition
 
-For each candidate, record what the receiver can establish with it. Keep the facts that affect the choice, its grounds or the permission to act.
+For each candidate record what affects the choice, its grounds or permission to act.
 
-- what it exposes, foregrounds, or preserves;
-- what it withholds, omits, loses, transforms, or leaves uncertain;
-- the claim for which it is selected or declined;
-- the direct result and reliance basis that bound that claim, including an A.10 disposition when that account is needed;
-- the condition that sends the reader back to the source or reopens selection.
+* What does the representation reveal, emphasise or preserve? What does it withhold, transform or leave uncertain? A [demonstration sorted by the editor](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
+* For which claim? Identify the direct result and grounds for reliance, including the A.10 disposition where needed.
+* What would send you back to the source or reopen the choice?
 
 Use exactly these ordinary row dispositions:
 
@@ -114,7 +112,7 @@ Use exactly these ordinary row dispositions:
 | --- | --- |
 | `select` | The required subject identity and relations are established, the reliance basis supports the bounded claim, and the conditions imposed on its use by the receiving rule hold. Use the claim in the receiving operation; obtain its eventual result there. An A.10 `degrade` disposition narrows the selected claim. |
 | `decline` | The fact has no part in this decision, the receiving rule excludes its use, or the candidate cannot support the claim attempted. State another use the fact supports when that matters to a recipient. |
-| `unresolved` | A required identity, relation, currentness fact, reliance path, disposition, or receiving result is missing or ambiguous. Name what would reopen the row. |
+| `unresolved` | A required identity, relation, currentness fact, reliance path, disposition, or receiving result is missing or ambiguous and could still change the disposition. Name what would reopen the row. |
 
 Selection is use-bounded. It does not make the candidate true, complete, current, published, conforming, relied on, assured, or authorized outside the claim and action stated in the row.
 
@@ -186,7 +184,7 @@ Use an already adequate source-to-use account. A new A.10 path or disposition is
 | Case | C.37 disposition |
 | --- | --- |
 | One direct domain Method already selects one representation–operation configuration for the same one use and returns its limits, as in rhythmic-representation choice. | Use that Method and result; do not invoke C.37 for a duplicate account. |
-| A candidate is called a view but `EpistemeViewpointConformanceRelation(E,P)` fails or cannot be evaluated. | Decline it for the view-dependent use or mark that row unresolved. C.37 cannot grant `U.View` membership. Another independently positive direct basis may support a different row and claim. |
+| A candidate is called a view but `EpistemeViewpointConformanceRelation(E,P)` fails or cannot be evaluated. | Decline the view-dependent use on failure. If the test cannot be completed, mark it unresolved. C.37 cannot grant `U.View` membership. Another independently positive direct basis may support a different row and claim. |
 | A candidate is a mathematical graph or other mathematical object. | Identify the object and the subject relations on which the claim depends. Use an adequate domain result; use `C.29` when a separate mathematical representation, transfer, or reliance question remains. C.37 neither admits the object nor makes the mapping obtain. |
 | A candidate is an ordinary non-graph diagram. | Identify its episteme and subject. Require the conformance, representation, correspondence or domain grounds needed for the selected claim. Preserve its evidence and reliance basis; use A.10 for a still-implicit or required replayable source-to-use account. Publication, carrier, provenance or C.2.P.DR repair supplies no missing subject or action ground. |
 | Several project, process or case viewpoints concern one Work. | Co-use their claims when each supplies or corroborates grounds for the same action about that Work. A view for another action has its own use account. |
@@ -206,7 +204,7 @@ Under C.11 the result `CR7` is `choose now`: retain the current edition for WP4.
 | Workflow diagram in `MethodDescription-MD5`, edition 5 | A.3.2 identifies the MethodDescription and its proposed order of work. Path `P-MD5` supports reading that order (`pass`). | `decline` as a premise for choosing on budget. The engineer can use the diagram to prepare an eligible trial. Revisit the estimate if a change of order changes the work it covers. |
 | `WorkRecord-W19` about the earlier `Work-W19` | A.13 and A.15.1 establish the earlier assignments and Work. The record identified under C.2.1 reports rework in those conditions. Path `P-W19` supports that observation within its comparability limit (`degrade`). | `decline` for the budget comparison. The record explains why the change was proposed. It supplies neither the new setup estimate nor evidence that MC7 prevents the old breakdown. |
 
-Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. If the engineer was asked only whether the trial fits, they can answer yes on the estimates. Choosing it over the current edition would require a reason to prefer it among the eligible options. To guarantee completion by the deadline, establish that every admissible duration meets it. To rule out timely completion, establish that every admissible duration exceeds it. A reliable upper bound at or below the deadline establishes the first claim. A lower bound strictly above it establishes the second. A five-hour upper bound against a three-hour limit leaves open the possibility of finishing sooner. An estimate alone settles neither claim.
+Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the budget rule. If the engineer was asked only whether the trial fits, they can answer yes on the estimates. Choosing it over the current edition would require a reason to prefer it among the eligible options. For a deadline, include start time, availability, ordering and waits. A permitted plan with an upper bound on finish time no later than the deadline can guarantee completion. A lower bound later than the deadline across all permitted arrangements rules it out. A five-hour upper bound against a three-hour limit leaves open the possibility of finishing sooner. An estimate alone settles neither claim.
 
 #### C.37:5.2 - Failed diagram use
 
@@ -220,7 +218,7 @@ If the direct release gate or permission pattern instead returns a negative resu
 
 The engineer can finish the current comparison by giving the planning rule, the estimates and the resulting choice. The source of the four-hour estimate matters even though the workflow diagram and the earlier work record have identifiable editions. Neither supplies that estimate.
 
-A later reviewer can use the estimates, their coverage, the budget rule then in force and the alternatives to reconstruct which proposals were eligible. To establish the decision that took effect, apply the operative rule if it settled the outcome, or recover the decision that its authorized holder made. To say the holder chose on the basis of these estimates, establish that they used them. They might have received an independent estimate with the same result. If the question concerns why MC7 was proposed, recover the earlier rework evidence used for that proposal and its comparability limit. One decision record can already contain the grounds needed for several of these questions.
+For the earlier **eligibility**, recover estimates and coverage, the rule then in force and the alternatives. For the **decision**, did the rule settle it? Otherwise recover the authorised choice. For its **grounds**, establish which estimates the holder used. An independent estimate could give the same answer. To explain the **proposal**, recover the earlier rework evidence and its comparability limit. One record can supply several of these answers.
 
 ### C.37:6 - Bias-Annotation  *(informative)*
 
@@ -294,6 +292,6 @@ C.37.MP relates several completed use-bounded selections when a cross-use Method
 - **Builds on:** `C.2.1` for any standalone account episteme and for the identity of claim-bearing candidate results.
 - **Coordinates with:** the pattern governing each candidate's subject result; `A.2.4` for optional first evidence-use or status-use classification; `A.10` for evidence-provenance and bounded reliance; and the choice, gate, permission, authorization, acceptance, or domain pattern for the receiving result.
 - **Coordinates with:** `E.17.0` for view conformance, `C.29` for mathematical-lens use, `E.24.PUB` for publication, `A.6.3.RT` for representation transitions, `A.22` for selected structure, `C.13` for construction and collection boundaries, and `C.2.P.DR` for declarative-representation overread repair.
-- **Used by:** domain patterns only when differently governed candidate results must support one receiving action and the direct one-result/one-use path is not already complete.
+- **Used by:** domain patterns where the direct result leaves a question about which claims the recipient can use for one action.
 
 ### C.37:End

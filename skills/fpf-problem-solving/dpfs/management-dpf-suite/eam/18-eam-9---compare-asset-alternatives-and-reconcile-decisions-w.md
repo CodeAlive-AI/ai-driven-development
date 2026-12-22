@@ -25,7 +25,7 @@ Identify what connects the conflicting arrangements. The same assets can partici
 
 Exclude unsupported alternatives from the eligible comparison or retain them explicitly as conditional proposals. An invalid qualification for D continuation cannot be offset by a low cost. If no option remains, report the unmet service or resource condition and the decision or specialist result that could change it.
 
-Compare eligible alternatives on compatible consequences. For equal required service and admitted nonfinancial conditions, present cost can be a useful criterion. With initial capital K, initial operating cash O, annual costs Ct, terminal value S, rate r and horizon n, use K + O + Σ Ct/(1+r)^t − S/(1+r)^n. Use a consistent price/rate basis and account for costs and residual value once.
+For equal required service and admitted nonfinancial conditions, present cost can decide a comparison. With capital K and operating outlay O both due now, costs Cₜ at the end of years t = 1, …, n, net residual value S at year n and a common effective annual discount rate r, use `K + O + Σ Cₜ/(1+r)ᵗ − S/(1+r)ⁿ`. Count each effect once. Match prices to rates and discount other timings at their actual dates (EAM.8, FIN.9 §4.2).
 
 When important consequences differ, preserve those differences. An alternative is dominated only when another is at least as good on every relevant criterion and better on at least one under the same conditions. Retain a non-dominated set when no justified priority resolves the trade-off; identify who can make that choice. Do not invent weights to force a ranking.
 

@@ -58,9 +58,9 @@ Use OPS.22 for interpretation of operating performance and GOALS.8 for any perso
 
 ### GOALS.4:5 - Archetypal Grounding
 
-A product team aims to reduce failed customer imports. Its early KR tracks successful test imports. Those tests all pass, yet some eligible customers still fail because their file variants were excluded. This establishes a gap in the test coverage. If the goal promised every eligible import would succeed, one confirmed failure defeats it. If the goal specified a reduction in the failure rate, apply the baseline and criterion to the full eligible population or use a bound sufficient for that comparison. The team can repair the parser and the tests while it determines what the earlier period achieved.
+A product team aims to reduce failed customer imports. Its early KR tracks successful test imports. Those tests all pass, yet some eligible imports fail on variants absent from those tests. This establishes a gap in the test coverage. If the goal promised every eligible import would succeed, one confirmed failure defeats it. If the goal specified a reduction in the failure rate, apply the baseline and criterion to the full eligible population or use a bound sufficient for that comparison. Extend coverage and trace the failures before choosing a parser change. The earlier result can be assessed in parallel.
 
-Now suppose the customer retires that integration and moves to a different service. Continuing to optimize the old importer would no longer supply the valued result. The owner can end the improvement, preserve any remaining support obligation and redirect the available work. The same technical progress has a different meaning under the changed recipient need.
+Now suppose the last customer relying on that integration retires it and moves to a different service. Continuing to optimize the old importer would no longer supply the valued result. The owner can end the improvement, preserve any remaining support obligation and redirect the available work. The same technical progress has a different meaning under the changed recipient need.
 
 A separate investigation has reached its agreed answer: the proposed method does not meet the required accuracy under usable conditions. The inquiry closes successfully, the deployment goal remains unmet, and the decision owner declines deployment.
 

@@ -97,7 +97,7 @@ A failed equation gives a concrete choice: change the generator assignment, chan
 
 Evaluate the needed expression or pass the reusable map to its consumer. The preservation argument permits calculation by parts and supports substitution of an equivalent source expression.
 
-Equal target values can still come from different source objects. If the receiver needs to recover a source object, obtain an inverse, a retained representative, or another construction that supplies it. A homomorphism by itself does not provide such recovery.
+For any preimage, a representative of the fibre suffices. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
 
 After a changed generator value, reuse the recursive definition and preservation proof for freely formed expressions. Recheck any imposed equation whose evaluated sides can change. After a changed target operation, revisit the clauses and laws that used it.
 
@@ -190,7 +190,7 @@ If the question is whether an assignment extends to a map, one required equation
 
 **Check one instance of a general equation.** Recover its substitution range. Establish the law there or return a failing instance.
 
-**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. Retain a suitable source representative or construct the additional inverse needed for the question.
+**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. A representative gives one possible source. Recovering the original requires uniqueness or further information.
 
 **Drop a composition precondition.** An unavailable word is not repaired by assigning it a numerical image. Use a source that represents permitted joins.
 
@@ -207,8 +207,6 @@ The method connects three mathematical contributions: recursive construction, pr
 The free-expression step makes evaluation and uniqueness accessible. The quotient step then exposes the obligations introduced by an identification. Keeping them separate lets a failed equation leave the valid free-expression map available.
 
 For one small expression, direct evaluation can be sufficient. The general construction earns its cost when many expressions, substitutions or a reusable representation are needed. A ready homomorphism can supply the same result without reconstructing its proof.
-
-The affine-pair case gives the same composition a second mathematical description. Its equation connects the descriptions.
 
 ### MATH.5:11 - SoTA-Echoing
 

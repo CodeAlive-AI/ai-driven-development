@@ -59,9 +59,9 @@ Compare what changes in the intended growth condition.
 | Longer support and more releases | Common updates and controlled compatibility. | Old branches require continuing separate work or expensive migration. |
 | More partners | Transfer of obtainable delivery work. | Central exceptions and partner coordination retain or worsen the bottleneck. |
 
-Distinguish capacity expansion, economies of scale, economies from shared variety and gains from learning. Hiring proportionally more performers may support more customers without reducing work per customer. That can still be a good decision if its costs and conditions fit the purpose.
+For scale, compare effort per comparable delivery at different volumes. For scope, compare joint and separate provision of the same mix. For learning, compare like work as experience grows, accounting for other changes. Hiring in proportion to demand may expand capacity without saving work per customer.
 
-Identify which unresolved question could change the decision. A small, permitted receiving trial may establish whether ordinary delivery still requires author intervention.
+A permitted trial can establish what help the team used. To decide whether delivery requires it, examine what the team can obtain without it (CUST.6:4).
 
 #### CUST.7:4.4 - Join economic attractiveness with operating feasibility
 
@@ -83,7 +83,7 @@ Identify who can commit the resources and who can change the promise. The case c
 
 State the relevant volume, mix, period, support conditions and uncertain assumptions. Keep the comparison recoverable in ordinary working material. Reopen it when demand mix, assistance, variant interactions, update frequency or provider availability changes materially.
 
-Use actual repetition to test the mechanism. If shared preparation saves setup but adds a larger support tail, revise the claim rather than reporting only the favorable measure. Return a false family assumption to CUST.3, a hidden delivery dependency to CUST.6 and an unaffordable migration to CUST.8.
+Use actual repetitions to check a gain attributed to the mechanism. Account for changes in volume, mix and experience together. If shared preparation saves setup but adds a larger support tail, revise the claim rather than reporting only the favorable measure. Return a false family assumption to CUST.3, a hidden delivery dependency to CUST.6 and an unaffordable migration to CUST.8.
 
 ### CUST.7:5 - Archetypal Grounding
 
@@ -91,7 +91,7 @@ Six comparable deployments each require six hours of one named qualified resourc
 
 Now include ten hours of transition work for existing customers in the same period. The proposed arrangement requires forty hours, not thirty. It may still be worthwhile over a different supported horizon, but the original six-case claim no longer justifies this release. These are supplied scenario values, not empirical estimates. If the new offer itself changes the volume under comparable external conditions, compare the resulting workloads. Eight deliveries under the new method would take 12 + 8 × 3 = 36 hours before transition, the same as the former six. Determine who receives the additional deliveries and what they obtain. They may extend coverage, supply further useful work for the same recipients or repeat earlier work.
 
-The provider then proposes partner delivery. Ordinary work moves to the partner, but every exception still needs the same central specialist. CUST.7 separates the useful increase in ordinary delivery capacity from the unresolved specialist constraint and includes coordination. A partner invoice does not show that total work fell.
+The provider then proposes partner delivery. Ordinary work moves to the partner, but every exception still needs the same central specialist. How much extra work can both now complete after allowing for coordination and competition for that specialist? A partner invoice does not show that total work fell.
 
 For a publicly funded literacy programme, compare preparation, facilitator work, translation, devices, ongoing help and participant burden. A shared lesson plan may save preparation while local facilitation remains proportional to attendance. The decision concerns attainable public value within funding and capacity.
 

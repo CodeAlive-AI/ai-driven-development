@@ -10,7 +10,7 @@
 - **License:** © 2026 Anatoly Levenchuk. Original framework text: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Cited sources retain their own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 
-Begin with the question your model must answer. Use the Table of Contents to find a relevant pattern, then open its Problem frame, Solution, worked cases and checklist. Readme shows how results connect the methods; Architectural Reference explains their rationale and limits.
+Find the question your model must answer in the Table of Contents. Check the Problem frame for fit and use the Solution. Consult a worked case for a difficult modeling choice or the checklist to test your result. The Readme connects methods through their results. The Architectural Reference explains their rationale and limits.
 
 The code **MMP** names this DPF. Its numbers are stable pattern addresses; § shows position in this edition. References beginning MATH name patterns in [Mathematical Thinking (MATH)](../math/_index.md). References such as C.29 name patterns in [FPF](../../../sections/03-first-principles-framework-readme/_index.md). Core also supplies the Method-development constructions cited by their PatternIDs, including C.39.RQ for criteria, C.32.MWA.PP for performance and provision, and B.1.5.CM for a Method whole. Open the cited publication when that contribution is needed. When using another version, revisit a conclusion if its cited operation or condition has changed.
 
@@ -91,7 +91,7 @@ The methods in this language work together through the results they produce. A f
 
 Enter where the difficulty occurs and reuse results you already have. If the question is not yet mathematical, FPF B.5.FM helps choose participants and propose relations; B.5.TU helps interpret an unfamiliar theory. C.29 connects the construction with what it represents. For example, a cart's total distance does not determine its final position. Signed displacements and a starting position answer that question on a straight path; a question about visits along the way needs further information. Once the needed objects are recognizable, MMP.10 expresses their constraints; MMP.11 constructs a family when a relation remains unknown.
 
-For an entry that resembles your situation, ask what result its method can deliver and what you were asked to supply. A worked connection can give that whole answer or a needed contribution to it. When constructing a model, use the commissioned work to judge whether an existing model, theorem or example already supplies what you need and which choices remain yours. What must the recipient be able to explain, produce or do? Use that work to choose the objects, relations and distinctions the model needs. Derive what the representation lets you obtain. An argument for the whole range can supply the answer directly. An admissible variation can help locate a missing distinction. For an exercise meant to reveal your own initial choices, make those choices before consulting the worked construction. Compare the reasoning where it would help you learn from the difference. The Table of Contents leads to other operations. FPF supplies shared reasoning methods and Mathematical Thinking supplies mathematical constructions.
+Use an adequate model, theorem or argument where its premises hold. Which choices remain yours? [Choose what to represent](03-mmp-reference-3---solution---connect-the-contributions-the-q.md#mmpreference31---form-the-first-account-and-recover-its-interpretation) by what the recipient must explain, produce or do. Derive what the model lets you obtain. Vary an admissible condition to look for a missing distinction if needed. To examine your own initial choices, try the exercise before consulting a worked construction.
 
 You can ask an assisting agent: “Explain the result and give feedback in the language of my work, without framework jargon.”
 
@@ -108,17 +108,9 @@ If a composed physical model cannot continue after a diode switches or a rope be
 
 #### Worked connection for MMP-OBSERVATION-TO-ACTION
 
-**A noisy report and a changed success requirement.** The observing and acting methods are examined together through [FPF B.1.5.CM](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/09-b-1-5-cm---construct-and-qualify-a-composite-method.md).
+**Who should get a scarce resource?** In [MMP.8 §5.2](14-mmp-8---formulate-information-dependent-choices-mathematical.md#mmp852---decide-which-participant-gets-a-scarce-resource) exactly one of two requests needs it. A report tells us which, with errors. The channel used is unknown. For each request in need, average the reporting probabilities across channels using the channel frequencies for that request (MMP.7). Compare the available instructions using only reports that arrive in time. For average success, use the request frequencies where they can change the comparison. A fixed allocation can win on average and fail one request every time.
 
-Start with what successful work means. In MMP.8:5.2, one of two requests needs a scarce resource, and allocation must follow a report. With perfect timely information, an instruction can follow the report. Without a distinguishing report, each fixed allocation fails in one admitted circumstance.
-
-For the noisy procedure, MMP.7 supplies a necessary intermediate result. Two channels may produce the report, but the record does not identify the channel. Sum over that unrecorded choice to obtain the reporting law conditional on each circumstance. MMP.8:5.2 performs this calculation: following the report succeeds with probabilities 0.8 and 0.7 in the two circumstances. Those conditional probabilities do not require a prior over the two circumstances.
-
-Now construct what can be done with that report. MMP.8 compares the four deterministic instructions on a two-valued report. A requirement of at least 0.65 success in each circumstance admits following it. A zero-failure requirement does not. Changing the requirement to average success, with one circumstance occurring with probability 0.95, makes always allocating to that request preferable among the four instructions. The preferred instruction changed because the question changed; the observing procedure stayed the same.
-
-Return this answer to the proposed work. The report must be produced before allocation, and the receiving participant must be able to follow the instruction. If obtaining a better report costs more than the improvement is worth, C.11.DUA can support a sufficient existing choice or acceptance of the remaining risk. If the observation itself changes the situation, first represent that intervention through C.28.MR and derive the reporting and outcome laws for the changed situation.
-
-B.1.5.CM:4.1 helps examine the proposed composition: what each method contributes, how the report reaches the acting participant, and which timing and support conditions the whole needs. Its result can be a supported composition or a proposal with unresolved conditions. Retain the resource demands and timing when revising the mathematical question. The useful result is a change the work can perform, a supported explanation of why the present method suffices, or the specific contribution still needed to choose.
+Use [FPF B.1.5.CM](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/09-b-1-5-cm---construct-and-qualify-a-composite-method.md) §4.1 to check how observation and action fit together. Who can receive the report and act in time? Here even a fixed allocation requires a prior report. Where permitted, compare acting directly. Weigh the improvement against the cost of obtaining the report (C.11.DUA). If observing changes the situation, derive the changed reporting and outcome laws first (C.28.MR).
 
 ### MMP-RECORDS-TO-ANSWER - Reach a usable conclusion from incomplete and noisy records
 
@@ -170,7 +162,7 @@ The same joins support other observing procedures. Their general contribution is
 
 **5. Reopen what changes the answer.** Suppose the next question is whether z(1)<0.2. The bounds straddle 0.2. The same formula reduces the decision to a<(0.2-exp(-2))/(exp(-1)-exp(-2)), approximately 0.278. An available bound on a may settle this. Obtaining more about a is useful when it can change the decision enough to justify its cost; C.11.DUA helps make that choice. Changed evolution laws instead return to step 2, since the old enclosure may fail.
 
-A different population or physical decay process can use this example when it supplies the stated laws and interpretation. The reusable connection is broader: reduction exposes a lost distinction, a mathematical comparison bounds its effects, and the receiving question decides whether those effects need further work.
+To apply the bound to another population or physical decay process, establish the same laws and interpretation. You can reuse the reasoning more widely. Find the distinction lost in reduction, bound its effects and compare the bound with what the recipient needs.
 
 ### MMP-INTERVENTION-AND-INFORMATION - Decide whether an observation will improve the next action
 
@@ -182,26 +174,13 @@ A different population or physical decay process can use this example when it su
 
 #### Worked connection for MMP-INTERVENTION-AND-INFORMATION
 
-**1. Establish what the actions would do.** A service must choose response A or B. Its current circumstance is H0 or H1, each with supplied probability 0.5. Earlier randomized work recorded the circumstance and supplies the following population mean losses:
+**1. Establish what the actions would do.** Estimate how long recovery would take under each procedure in each failure mode. To use the means in [MMP.16 §5.2](22-mmp-16---design-observations-to-separate-mathematical-model.md#mmp1652---a-useful-signal-is-still-too-costly), suppose earlier randomized work covers both procedures in each mode, with consistent versions, no interference and conditional means that transfer to this service (MMP.15). The example stipulates population means. Finite estimates need an uncertainty account (MMP.13).
 
-| Circumstance | Response A | Response B |
-| --- | ---: | ---: |
-| H0 | 0 | 4 |
-| H1 | 10 | 0 |
+**2. Construct the instruction.** For each possible report, multiply the current probability of each failure mode by the chance of that report in that mode (MMP.7). Divide each product by the sum of the products to [update the mode probabilities](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md#mmp1344---construct-a-posterior-when-conditional-probability-is-needed). Here the report arrives in time, leaves the mode and interventions unchanged and tells us nothing further about losses within a mode. With no later choices, select the lower conditional mean after each report. Before deciding to test, average these losses over the reports (MMP.8.SD). In MMP.16 §5.2, B after a positive report and A after a negative one save 0.6 hours on average over B alone. Test if it takes 0.2 hours. Skip it at 0.7. Check who can test and act in time (C.32.MWA.PP).
 
-MMP.15 makes the use of these records explicit. The case assumes consistent response versions, no interference, positive assignment probability for each response in each recorded circumstance, and transfer of the conditional intervention means to the current service. Under those assumptions, randomization identifies the means in the table. They are stipulated population quantities here; estimates from finite records would also need MMP.13's uncertainty.
+**3. Follow a change to the decisions it affects.** If both modes produce a positive report half the time, neither report changes the choice. Use B directly. If the report comes too late, use the information available when the response is due. If testing changes the failure mode or consequences, model that change first.
 
-Without another indication, A has expected loss 5 and B has expected loss 2. This supplies the comparison that any proposed observation must improve.
-
-**2. Construct the record the proposed observation would supply.** A diagnostic report is positive with probability 0.8 in H1 and 0.2 in H0. It does not change the circumstance or the subsequent action losses. Within each circumstance, the report supplies no further information about response loss. Its cost is 0.2 in the same loss units, and the report arrives before the response is chosen. MMP.7 retains this reporting law, rather than treating a positive report as certain knowledge of H1.
-
-**3. Compare information through its consequence.** MMP.16 obtains a posterior probability of H1 equal to 0.8 after a positive report and 0.2 after a negative one. Choose B after positive: its conditional expected loss is 0.8. Choose A after negative: its conditional expected loss is 2. Each report has probability 0.5, so expected action loss is 1.4. The information reduces that loss by 0.6; including its 0.2 cost gives 1.6 rather than 2.
-
-**4. Construct the continuing instruction.** MMP.8.SD represents the first choice, whether to obtain the report, and the later response choice. For the response choice after the report, the posterior belief is sufficient: the conditional mean losses depend only on H and there are no later choices. The resulting instruction is to obtain the report, then use the branch above. The subject practice supplies the capabilities needed to observe and act; C.32.MWA.PP connects those contributions to their performers and provision. If the report cannot arrive in time, formulate the response choice from the information available when that choice must be made.
-
-**5. Revise only what changed.** Suppose the available diagnostic now has the same positive probability, 0.5, in both circumstances. MMP.7's new law leaves the belief at 0.5 after either report. MMP.16 returns zero information benefit for the response decision; MMP.8.SD chooses B without the diagnostic and avoids its cost. If observing instead changes the circumstance, include that transition and the changed intervention consequences before reusing the former calculation.
-
-**6. Recover the comparison if the question changes.** A later inquiry may ask which cases would have benefited from the other response, rather than which response minimizes future expected loss. [MMP.19](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) constructs the relation between a case's alternative responses. For an observed case, MMP.7 and MMP.13 first recover what its factual record implies about the underlying conditions; C.28.MR then changes the mechanism while retaining that case information.
+**4. Recover the comparison if the question changes.** A later inquiry may ask which cases would have benefited from the other response, rather than which response minimizes future expected loss. [MMP.19](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) constructs the relation between a case's alternative responses. For an observed case, MMP.7 and MMP.13 first recover what its factual record implies about the underlying conditions; C.28.MR then changes the mechanism while retaining that case information.
 
 Check what the available laws determine. In MMP.19:5.2, two models have identical action-specific success probabilities and identical randomized records, but give different answers about the same observed case under the other action. MMP.19 returns that ambiguity; a feasible observation is considered through MMP.16 only if it could resolve a useful distinction. Returning to the future expected-outcome criterion can make the unresolved same-case relation irrelevant. The earlier choice is then usable without that extra inquiry.
 
@@ -216,7 +195,7 @@ The next action can be another query rather than the final subject action. Use t
 
 Recover what is observable before asking. In a pool, the unlabeled cases are already available; in a stream, rejecting a case may lose the opportunity to label it. A synthesized input may be uninterpretable or impossible to label with the available source. Specify the available answer, its reliability and delay, and the full cost of requesting it, including preparation and waiting. If asking changes the object, include that transition as in the diagnostic connection above.
 
-[CMP.7](../cmp/15-cmp-7---construct-a-learner-from-examples-and-feedback.md) supplies an effective procedure for obtaining and updating the rule from examples. MMP.16 then compares requests through what that procedure and the receiving use would obtain. For each affordable candidate query, enumerate or otherwise model its possible answers, update the rule under each answer, and calculate the resulting loss on the receiving cases. Average over the answers that have not yet been observed; do not use the future true label as if it were available when selecting the query. Include the query's cost in the same comparison as acting now.
+[CMP.7](../cmp/15-cmp-7---construct-a-learner-from-examples-and-feedback.md) supplies an effective procedure for obtaining and updating the rule from examples. MMP.16 then compares requests through what that procedure and the receiving use would obtain. Establish which labels will be learned from ordinary use before the next decision. For each affordable candidate query, enumerate or otherwise model its possible answers, update the rule under each answer, and calculate the resulting loss on the receiving cases. Average over the answers that have not yet been observed; do not use the future true label as if it were available when selecting the query. Include the query's cost in the same comparison as acting now.
 
 Choose the organization that is feasible:
 
@@ -234,7 +213,7 @@ The full comparison may itself be too costly. Uncertainty, disagreement among pl
 | h2 | 0 | 1 | 0.45 |
 | h3 | 1 | 1 | 0.10 |
 
-The case uses the following assumptions. Exactly one rule is assumed true, every document of a type has that type's label, and the available specialist answers without error. Requesting X costs two minutes; requesting Y costs three. These are full costs. At most these two requests are available, and an answer can arrive before the next request and before classification. Acquisition does not alter the labels or subsequent correction costs.
+The case uses the following assumptions. Exactly one rule is assumed true, every document of a type has that type's label, and the available specialist answers without error. Requesting X costs two minutes; requesting Y costs three. These are full costs. At most these two requests are available, and an answer can arrive before the next request and before classification. The service commits all classifications before it sees corrections. Acquisition does not alter the labels or subsequent correction costs.
 
 Construct the learner by retaining the rules consistent with each answer and renormalizing their probabilities. For a type, predict the label with smaller conditional expected correction loss; choose label 0 if the losses tie. Applying the returned rule to the documents is distinct from computing these updates. If an answer leaves no consistent rule, this construction has failed its premises and must return to the model or answer account.
 
@@ -305,7 +284,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MMP.Reference:1 - Problem frame - Make a mathematical question useful](01-mmp-reference-1---problem-frame---make-a-mathematical-questi.md) (14 lines)
 - [MMP.Reference:2 - Problem and forces - Choose what the model must retain](02-mmp-reference-2---problem-and-forces---choose-what-the-model.md) (20 lines)
 - [MMP.Reference:3 - Solution - Connect the contributions the question needs](03-mmp-reference-3---solution---connect-the-contributions-the-q.md) (86 lines)
-- [MMP.Reference:4 - Archetypal Grounding - A report, an instruction and a changed question](04-mmp-reference-4---archetypal-grounding---a-report-an-instruc.md) (24 lines)
+- [MMP.Reference:4 - Archetypal Grounding - A report, an instruction and a changed question](04-mmp-reference-4---archetypal-grounding---a-report-an-instruc.md) (22 lines)
 - [MMP.Reference:5 - Conformance Checklist - Can the result do its intended work?](05-mmp-reference-5---conformance-checklist---can-the-result-do.md) (13 lines)
 - [MMP.Reference:6 - Common Anti-Patterns and How to Avoid Them](06-mmp-reference-6---common-anti-patterns-and-how-to-avoid-them.md) (10 lines)
 - [MMP.Reference:7 - Consequences, biases and limits](07-mmp-reference-7---consequences-biases-and-limits.md) (10 lines)
@@ -326,7 +305,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) (195 lines)
 - [MMP.12 - Formulate an Inverse Problem and Choose Whether and How to Use Regularization](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) (239 lines)
 - [MMP.13 - Infer Unknowns Statistically under a Stated Observation Model](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) (290 lines)
-- [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) (276 lines)
+- [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) (275 lines)
 - [MMP.15 - Identify an Intervention Effect from Available Data](20-mmp-15---identify-an-intervention-effect-from-available-data.md) (359 lines)
 - [MMP.19 - Construct and Bound a Mathematical Counterfactual Comparison under a Causal Model](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) (218 lines)
 - [MMP.16 - Design Observations to Separate Mathematical Model Alternatives](22-mmp-16---design-observations-to-separate-mathematical-model.md) (251 lines)
@@ -340,5 +319,5 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### D. Compare and construct ways of working mathematically
 
-- [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) (284 lines)
+- [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) (282 lines)
 - [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) (225 lines)

@@ -137,7 +137,7 @@ When an available construction starts the inquiry, ask who could use it, in what
 outside effect. Follow one consequential behaviour path from the triggering change through the participating
 Systems to that effect. Try the condition most likely to defeat the proposal. Use the resulting success or
 failure to revise the functioning, bearer, interface or use claim that made the difference. Expand the path
-only when another condition could change the concept.
+when another condition could change the proposal, its grounds or the receiving decision.
 
 When one proposal is meant to deliver several results together, trace what providing each result would leave for the others. Could an action for one use rule out an action another use needs, even with time and capacity to spare? Could another use take up a resource between the availability check and the time of use? What would keep it available, or supply a substitute in time? For a service that depends on a response during operation, identify combinations of demands that could leave too little time or capacity to act. Test those that can actually occur together. Which responses would still work? Could the operator tell in time which to use? Where several situations would look the same, test whether one response would serve them all (`SYSE.17:4.1`).
 
@@ -182,14 +182,14 @@ integration capability, or change decision—can enter the linked proposal throu
 name alone does not decide whether this pattern, architecturing, realization, assurance, or a specialist practice
 is the next use.
 
-#### SYSE.2:4.5 - Expand only when another claim can change the candidate
+#### SYSE.2:4.5 - When to expand the account
 
 Start with the linked use and concept claims needed for the receiving decision and the uncertainties that matter to it. A single pair may suffice.
 Reuse an adequate scenario or use-case slice as the proposal: retain its compatible use and concept claims and
 add only the missing relation, consequence or uncertainty needed for this decision. The progressive-slice
 comparison in §11 helps choose when to continue toward implemented, tested behaviour.
 
-Expand when further content could change the candidate. Examples include
+Expand where further content could change the concept, architecture question, evidence use or commitment. Consider
 another use situation, load, failure, participant, affected System, harm,
 benefit or representation. Add the relevant:
 
@@ -240,7 +240,7 @@ main uncertainty: downstream conditions may make the proposed discharge harmful
 architecture question: which selected structures and possible bearers could support the claim
 ```
 
-Start at the area to be protected. Would removing water at the proposed rate keep it below the flood level of concern? Follow the discharge to the downstream reach. Compare the flow it can take during the same flood with the flow already arriving there plus the proposed discharge. A pump test can support the station flow estimate, while the receiving reach could already be full. In that case compare delaying part of the discharge in storage with changing its destination. Check each option for both upstream flooding and downstream exposure. If the protection sought is still out of reach, state what fails and take any proposed change of protection back to the responsible parties. Use `C.30` and `C.32` to develop the candidate structures. Reopen the project-system choice if the station referent no longer supports the project decision.
+Start at the area to be protected. Would removing water at the proposed rate keep it below the flood level of concern? Follow the discharge to the downstream reach. At each relevant time compare capacity there with total arrivals, allowing for travel time and storage. Add the proposed discharge only to the extent absent from the baseline. A pump test can support the station flow estimate, while the receiving reach could already be full. In that case compare delaying part of the discharge in storage with changing its destination. Check each option for both upstream flooding and downstream exposure. If the protection sought is still out of reach, state what fails and take any proposed change of protection back to the responsible parties. Use `C.30` and `C.32` to develop the candidate structures. Reopen the project-system choice if the station referent no longer supports the project decision.
 
 
 #### SYSE.2:5.2 - Manufacturer's ERP-enabled planning change
@@ -320,7 +320,7 @@ preferred concept always succeeds; keep the use claim open to revision and retur
 | `CC-SYSE2-4` | Function-like wording SHALL identify the functioning needed for the proposed use and proposed bearer through `A.6.F` before architecture use relies on it. |
 | `CC-SYSE2-5` | A conforming use SHALL distinguish intended changes, predictions, commitments and simulated results from actual transformations. If the proposal affects an existing commitment, show what would fulfil it, what else would be due and who could agree to any change. An actual transformation claim SHALL satisfy `A.3.4`. |
 | `CC-SYSE2-6` | A conforming use SHALL distinguish a ConOps, use case, scenario, requirements document, model, diagram or other representation from the claims it presents. |
-| `CC-SYSE2-7` | Conditional expansion SHALL add only information that can change the current concept, architecture question, evidence use, or return. |
+| `CC-SYSE2-7` | Conditional expansion SHALL add only information that can change the current concept, architecture question, evidence use, commitment or return. |
 | `CC-SYSE2-8` | The stop SHALL return what the use–concept connection supports for the receiving question, including any material unresolved premise. When architecture work is needed, it SHALL expose the grounded `C.30` or `C.32` question. |
 | `CC-SYSE2-9` | A challenge from architecture, realization, observation or specialist evidence SHALL be applied to the use, concept or project-focus claims it affects. State which prediction it tests and which claims remain open. |
 

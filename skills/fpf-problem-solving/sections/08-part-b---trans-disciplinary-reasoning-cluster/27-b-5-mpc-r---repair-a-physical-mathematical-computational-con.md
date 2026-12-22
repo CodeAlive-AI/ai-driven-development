@@ -66,7 +66,7 @@ The following questions distinguish common repair locations. Use the ones that c
 
 Explain an unresolved connection in the notation. Use B.5.RA to recover a needed argument and B.5.RC to recover a construction. C.29.1 compares mathematical transfers; C.29.2 constructs a computation; C.29.3 compares a computation with its realization. Their results answer the corresponding rows, while the physical question determines which row matters.
 
-Keep a common premise visible across different contributions. An analytical calculation and a simulation that both assume no slip leave the same question open when slipping is suspected. A different algorithm is a sufficient alternative only if its premises and output interpretation fit the receiving use.
+Keep shared premises visible. An analysis and a simulation both assuming no slip leave the same question open. A different algorithm helps only if its premises and output interpretation fit the receiving use. Try the reverse check too. If the calculation used one value twice, what kept it the same in the device? Restore the two occurrences in the expression (B.5.MPC §4.3). Derive the observation, correction or change of procedure that would recover the required consequence (§5.4).
 
 #### B.5.MPC.R:4.3 - Locate the incompatibility without guessing its cause
 
@@ -126,7 +126,7 @@ For actual operation check the applicable timing and displacement, including uni
 
 A spectrum calculation returns a 10 Hz component from uniform sampling at 100 samples/s. The earlier account admitted a single sinusoid below 50 Hz. After an apparatus change, frequencies from 0 to 120 Hz are possible. What does the same sampled sequence now establish?
 
-Consider an ideal unit cosine `cos(2πft)` with known time origin and phase. At `t = 1/100` s the reading requires `cos(2πf/100) = cos(2π·10/100)`, hence `f = 100k ± 10` Hz for integer k. Only 10, 90 and 110 Hz remain. Each gives the same samples at **every** integer multiple of 1/100 s by periodicity and evenness. More samples on that grid or a more precise spectrum calculation cannot separate them. All exceed 5 Hz. Do they exceed 50 Hz?
+Suppose the samples match a 10 Hz unit cosine and the signal has the form `cos(2πft)` with that same time origin and phase. At `t = 1/100` s the reading requires `cos(2πf/100) = cos(2π·10/100)`, hence `f = 100k ± 10` Hz for integer k. Only 10, 90 and 110 Hz remain. Each gives the same samples at **every** integer multiple of 1/100 s by periodicity and evenness. More samples on that grid or a more precise spectrum calculation cannot separate them. All exceed 5 Hz. Do they exceed 50 Hz?
 
 **Suppose the developer can request one extra sample from the same signal.** For any two remaining frequencies f and g the readings coincide exactly when `(f − g)t` or `(f + g)t` is an integer. This is the same cosine identity that exposed the ambiguity. Now use it to choose the sampling time.
 
@@ -157,19 +157,15 @@ In C.29.3's robot case, the effective wheel radius is 0.05 m, ten motor revoluti
 
 Now change the radius to 0.06 m and the interface to an absolute wheel-position target. It counts 1,000 units per wheel revolution, reads 3,000 and admits targets from 0 to 65,535. The requested forward displacement remains 2 m. Assume rolling without slip and completion at the commanded count.
 
-Recover the count's new meaning before reusing the calculation. If q is the target, the wheel travels (q−3,000)/1,000 revolutions, so the model gives:
+The target q and initial reading 3,000 count wheel position from one zero. With no reset or wrap, the displacement in metres is
 
-d=(q−3,000)/1,000 \* 2π \* 0.06 m.
+`d = (q − 3,000) × 2π × 0.06 / 1,000`.
 
-The new scale counts wheel revolutions; use that scale to obtain the needed increment:
+Invert for the increment. The required `2 × 1,000 / (2π × 0.06) ≈ 5,305.16477` counts round to 5,305. Add the initial reading. The target 8,305 fits and gives about 1.99993788 m. Compare this command’s shortfall of about 62.12 μm with the permitted error. The half-count bound of about 188.5 μm covers every rounding here and may be too loose to decide this command. Reusing 63,662 as the absolute target would pass the range check and give about 22.8690 m. Repair the radius, the relation of wheel motion to counts and the use of initial state together.
 
-Δq=2/(2π\*0.06) \* 1,000 ≈ 5,305.16477.
+**Could the zero change before execution?** Suppose the zero moves `s` counts forward and then stays fixed. By B.5.MPC §4.3 the same rounded endpoint requires `q = 8,305 − s`. Check the range again. How could the device supply `s`? Hold the wheel still across the reset. Its physical position cancels, so subtract the reading just after the reset from the one just before it. With unknown motion during the reset that subtraction confounds the motion with the shift.
 
-Round to 5,305 and add the initial count, giving target q=8,305. This target is admitted. Its modeled displacement is approximately 1.99993788 m. Nearest-integer rounding contributes at most half a count, corresponding to π\*0.06/1,000 m ≈ 0.00018850 m; compare that contribution with the receiving accuracy requirement.
-
-Reusing the former total 63,662 as the absolute target would pass the new range check but give approximately 22.8690 m under this model. The value has changed from a relative motor increment to an absolute wheel position. The repair therefore changes the physical parameter, the count-to-motion correspondence and the computational use of initial state together.
-
-The return is the new command with its displacement and rounding consequence. A changed starting count requires recomputing the target; a changed radius or count scale reopens their correspondence. A slip or incomplete motion requires the relevant physical or execution repair. C.29.3's preparation and completion comparison can then use this revised command.
+Instead the device could hold the reference fixed from reading through execution or accept an increment from the required starting position. With a new starting count recompute the target. With a new radius or scale reopen the conversion. Check preparation and completion (C.29.3). Slip or incomplete motion still requires a physical or execution repair.
 
 ### B.5.MPC.R:6 - Bias-Annotation
 

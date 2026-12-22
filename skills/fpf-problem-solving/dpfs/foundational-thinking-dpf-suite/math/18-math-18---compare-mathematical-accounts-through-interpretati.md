@@ -81,7 +81,7 @@ When whole systems of objects and maps are compared, pointwise isomorphisms need
 
 Both routes start in A and finish in `G(F(B))`. This equation means that applying f and then the recovery isomorphism at B agrees with first applying the recovery isomorphism at A and then G(F(f)). Require the corresponding compatibility on the target side as well. In categorical language, functors with these natural isomorphisms give an equivalence of categories.
 
-Use that equivalence for properties supported by the chosen structure and invariant under its isomorphisms. If a later question uses additional structure, include it in the comparison. The length question in :5.3 shows why this return matters.
+Apply this to properties invariant under the equivalence established. Equivalence of categories can, for instance, replace several isomorphic objects by one. It need not preserve the object count. If a later question uses additional structure, include it in the comparison. The length question in :5.3 shows why this return matters.
 
 If only one direction is constructed or needed, retain that useful interpretation at its established scope. If two-way recovery fails, name the unrecovered operation, assertion or distinction that matters to the work.
 
@@ -137,9 +137,9 @@ For a space V with basis `(b1,...,bn)`, let `c_V:V -> R^n` send a vector to its 
 
 The return takes n to `R^n` with its standard basis and a matrix to its linear map. The round trip on matrices is literal. The round trip on V returns its coordinate space, with recovery supplied by `c_V`. For each f, the equation `matrix(f)∘c_V=c_W∘f` establishes the required compatibility. This compares the entire selected system of linear maps, including their compositions, rather than only matching vector values.
 
-Now ask for lengths in Euclidean space. With basis `b1=(1,0)`, `b2=(0,2)`, coordinates `(0,1)` represent a vector of length 2; their ordinary coordinate length is 1. The linear comparison did not include the inner product. Carry it as a Gram matrix: here `G=diag(1,4)` and squared length is `c^T*G*c`. Retaining G lets us calculate the same vector's length after changing coordinates.
+Now ask for lengths in a real Euclidean space. Form the Gram matrix G from the inner products of the basis vectors, `G[i,j] = ⟨b_i,b_j⟩`. Expanding the inner product of the vector with itself gives squared length `c^T*G*c` in its coordinates c. With `b1=(1,0)`, `b2=(0,2)` we get `G=diag(1,4)`. The coordinates `(0,1)` represent a vector of length 2. Their ordinary coordinate length is 1.
 
-A different question asks which linear maps preserve lengths. For a map from V to W represented by matrix M, with Gram matrices `G_V` and `G_W`, require `M^T*G_W*M=G_V`. This follows by comparing the squared length `c^T*G_V*c` of every input with `(M*c)^T*G_W*(M*c)` of its output. Use that condition to select the length-preserving maps. The earlier interpretation of arbitrary linear maps remains available when length preservation is not required.
+A different question asks which linear maps preserve lengths. For a map from V to W represented by matrix M, with Gram matrices `G_V` and `G_W`, require `M^T*G_W*M=G_V`. This follows by comparing the squared length `c^T*G_V*c` of every input with `(M*c)^T*G_W*(M*c)` of its output. Why must the matrices agree? The two symmetric matrices have the same diagonal by testing the coordinate unit vectors. Testing each pairwise sum then gives equal off-diagonal entries. Use that condition to select the length-preserving maps. The earlier interpretation of arbitrary linear maps remains available when length preservation is not required.
 
 #### MATH.18:5.4 - Recover an operation using a chosen origin
 
@@ -184,7 +184,7 @@ The cost follows the scope. Recovering one primitive may settle a local use; com
 
 Organizing the method around a consequence keeps interpretation connected to mathematical work. Comparing objects, assertions and transformations prevents an object-level match from silently becoming a claim about every use.
 
-The operation-and-order case reconstructs different primitives on the same carrier. The natural-number case exposes domain-sensitive assertion transport. The matrix case compares families of objects through compatible isomorphisms.
+When comparing descriptions, reconstruct the primitives, check the domain of each assertion and verify that the chosen correspondences respect the operations. Different questions can require different parts of this comparison.
 
 MATH.5 and MATH.7 remain direct construction methods for generator extension and bijective transport. This pattern supplies the wider comparison in which those methods may solve one part. MATH.17 supplies operations on operations when the interpretation itself must be constructed or transformed that way.
 

@@ -95,11 +95,11 @@ C.2.1 separately constitutes the result claims and optional conformance-record e
 * **Static Conformance Rule (SCR)** - an F.15-local declared predicate over exact current inputs.
 * **Regression and Stability Conformance Rule (RSCR)** - an F.15-local declared predicate over exact earlier/later inputs plus the continuity or change claim and receiving use.
 * **Check application** - an actual A.6.1 operation application with exact rule and object bindings, when current.
-* **Dated assessment Work** - a specific `U.Work` occurrence relevant to a performance claim. A service can perform the assessment as a whole. For a claim about one examiner, identify that examiner's own work. Both use A.13 at the claimed scale and A.15.1 for the actual Work. F.6 supplies a further assignment-specific attribution when the use needs it.
-* **Result claim** - one C.2.1 episteme asserting `pass`, `fail`, or `undetermined` for one exact rule application, scope version, and use; not a general status value.
+* **Dated assessment Work** - a specific `U.Work` occurrence relevant to a performance claim. The team or system providing an assessment service can be the performer. For a claim about one examiner, identify that examiner's own work. Both use A.13 at the claimed scale and A.15.1 for the actual Work. F.6 supplies a further assignment-specific attribution when the use needs it.
+* **Result claim** - one C.2.1 episteme for one exact rule application, scope version and use. Report `pass` when conformance follows, `fail` for a demonstrated violation, otherwise `undetermined`. Proving a required record absent can settle a documentation failure while performance remains open.
 * **Witness** - an exact example, counterexample, invariant, trace, or edition note cited by the result claim; its presence is not the result or an evidence-use relation.
 * **Conformance record** - an optional C.2.1 episteme that packages refs to the scope, applications/work, result claims, witnesses/evidence paths, non-admitted uses, and reopen conditions; it performs no check.
-* **Changed member** - one exact prior/later pair whose governed identity, relation truth, description, designation, status use, or publication availability may affect the receiving use.
+* **Changed member** - a change compared across two exact states of the selected scope (RSCR-F15-E1). An addition, retirement, split or expired basis may change what the reader can use.
 
 ### F.15:6 - Objects under check
 
@@ -211,7 +211,7 @@ When an existing NameCard or row supports the same governed value and admitted u
 **SCR-F15-S12 (Actual Bridge before Bridge use).**
 A cited F.9 Bridge has two exact endpoint cells, one exact relation-semantic profile, a currently true kind-defined predicate, and all required dependencies. Its assertion/description episteme and optional Card remain separate.
 
-A separate C.2.1 claim affirms or rejects the proposed use of that Bridge in the stated direction, under the stated correspondence rule and loss tolerance. Use A.10 for ordinary reliance on the claim. Use B.3 when the receiving use needs a named assurance claim.
+For a claimed use of the Bridge identify the direction, correspondence rule and loss tolerance. A C.2.1 suitability claim can be affirmed or denied. Where neither is warranted leave the question open. Use A.10 for ordinary reliance and B.3 for a named assurance claim.
 
 For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the receiver’s decision. Two signed shifts of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
 
@@ -247,7 +247,7 @@ A high-risk Plain head receives a kind head or short recognition gloss at first 
 Reader-facing Plain wording does not silently replace the selected Tech designation in normative Core claims; both remain expressions, not the governed value.
 
 **SCR-F15-T5 (Projection-aware reuse).**
-Same-projection reuse is a designation/alias question. A named reuse between different `<ReferenceScheme, LocalSenseClaim>` projections cites an obtaining F.9 Bridge, a separate affirmative bounded-use claim, and current A.10 or B.3 reliance. A public row, copied label, Card, or earlier pass supplies none of those premises.
+Same-projection reuse is a designation/alias question. A direct semantic reuse between different `<ReferenceScheme, LocalSenseClaim>` projections cites an obtaining F.9 Bridge, a separate affirmative bounded-use claim, and current A.10 or B.3 reliance. For reuse through a chain check each link and their combined effect and establish current reliance on the composite claim (F.9:14.7).
 
 ### F.15:11 - Regression and stability rules
 
@@ -256,7 +256,7 @@ The RSCR family compares exact earlier and later refs for each changed member an
 #### F.15:11.1 - Schemes, versions, and known confusions
 
 **RSCR-F15-E1 (Exact before/after and no silent replacement).**
-For each changed member, resolve exact `@t0` and `@t1` refs and versions. A changed effective ReferenceScheme changes interpretation-bearing content; an unchanged label or shared designator does not prove continuity. State the exact identity, continuity, split, retirement, or replacement claim and cite the rule that defines or tests it.
+Resolve the exact states at `@t0` and `@t1`. For a split or merger cite all relevant members on each side. For additions and removals use the versioned scope that establishes absence on the missing side. An incomplete listing can leave that absence open. State the continuity or change claimed and the rule deciding it. A changed effective ReferenceScheme changes interpretation-bearing content even when the label stays.
 
 **RSCR-F15-E2 (Known confusion check).**
 For each prior confusion, blocked use, and nearest counterexample affected by the change, recheck it or explicitly retire it. A new edition does not erase an old trap.
@@ -306,7 +306,7 @@ Preserve, retire, or restate each exact incompatibility, monotonic kind order, r
 #### F.15:11.7 - Public naming, publication, and currentness
 
 **RSCR-F15-E13 (Public name continuity).**
-F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness are rechecked only when their exact refs or receiving use changed. A local rename, row edition, or upload does not prove public-name continuity or publication.
+F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
 
 ### F.15:12 - Reasoning primitives
 
@@ -322,7 +322,7 @@ changedMemberResult(priorRef, laterRef, rscrRef, continuityOrChangeClaim, losses
   = one exact C.2.1 result claim after the rule application and its evidence are recoverable.
 ```
 
-`changedSliceOK(...)` may summarize only exact current changed-member results that pass for the named receiving use; `fail` or `undetermined` leaves the affected use unadmitted.
+`changedSliceOK(...)` requires exact current passing results for every triggered RSCR on each affected member for the named use. A `fail` or `undetermined` leaves the dependent use unadmitted.
 
 Use applicable prior results for unchanged members after a direct contradiction check. Reopen a changed member and the findings that depend on it. If the commission also calls for a fresh run or an independent examination, carry it out on the specified scope and conditions. Identify which earlier inputs were supplied when attributing that examiner's work.
 
@@ -334,7 +334,7 @@ failedRule(ruleRef, subjectClaimRef)
 An F.15 result may report the failed check. Writing another record field neither repairs nor decides the subject claim.
 
 ```text
-bridgeSuitableForUse(bridgeOccurrenceRef, useClaimRef)
+canRelyOnAffirmativeBridgeUseClaim(bridgeOccurrenceRef, useClaimRef)
   only if the Bridge obtains, the separate C.2.1 claim is affirmative for exact <use,direction,rule,tolerance>,
   and current A.10 or B.3 reliance supports that claim for the same use.
 ```
@@ -350,7 +350,8 @@ A reporting team wants to describe selected task executions as activities and te
 F.15 result:
 
 * SCR-F15-S3 checks each exact triple; shared run-language does not merge them.
-* SCR-F15-S12 requires an obtaining F.9 occurrence before the comparison uses a semantic relation. Its Card is optional and its bounded-use claim is separate. When the claim concerns use of the whole chain, check the combined rule and tolerance. A commission confined to the local checks can finish there.
+* SCR-F15-S12 requires an obtaining F.9 occurrence before the comparison uses a semantic relation. Its Card is optional and its bounded-use claim is separate. When the claim concerns use of the whole chain, check the combined rule and tolerance and establish current reliance on the composite claim before using it. A commission confined to the local checks can finish there.
+* Retaining exact start and finish on one time basis preserves elapsed time. Runs released with different periods can yield identical times for this execution. Recover the release period separately if it matters.
 * Any F.17 row must pass its own gate. It may contain the exact cells needed by the row use; table shape does not create the row.
 * An `ExecutionSystemRoleKindDescription` remains an F.4 episteme about one exact local `ExecutionSystemRole` under one scheme; it does not describe both cells, assign a system, or prove work.
 * If a later `task` sense becomes cyclic while the `activity` sense remains non-periodic, RSCR-F15-E4 and E9 compare exact later cells and Bridge candidates; evidence may change the use claim or reliance without silently rewriting the prior Bridge.
@@ -430,7 +431,7 @@ F.15 counters unification bias by comparing definitions, local senses and contin
 | Code | Anti-pattern | Symptom | Why it breaks | Harness catch and repair |
 | --- | --- | --- | --- | --- |
 | H1 | Row by table shape | A local note or one-cell display is accepted or rejected solely by cell count | F.17 row truth depends on its episteme and gate, not shape; one-cell rows can be valid | SCR-F15-S9 checks the exact row and admitted use |
-| H2 | Bridge by label or Card | Same spelling or a filled Card is treated as relation truth | Imports meaning and hides occurrence/predicate boundaries | SCR-F15-S12/S13 require exact cells, profile, truth, dependencies, use claim, and reliance |
+| H2 | Bridge by label or Card | Same spelling or a filled Card is treated as relation truth | Imports meaning and hides occurrence/predicate boundaries | SCR-F15-S12/S13 require exact cells, profile, truth and dependencies. Check suitability and reliance where the receiving use requires them. |
 | H3 | Silent edition swap | An edition or stable id is cited as continuity | Retcons exact earlier claims | RSCR-F15-E1 names exact refs and the direct continuity/change claim |
 | H4 | Locality blur | A local-sense label hides scheme, expression, or claim | Globalizes meaning | SCR-F15-S2/S3 recover the exact basis and SchemeSenseCell triple |
 | H5 | Window as type | A time, scale, phase, or confidence variant becomes a new status family | Status inflation | Apply F.10 or the applicable status pattern when SCR-F15-S14 or RSCR-F15-E11 fails |
@@ -449,7 +450,7 @@ A finite slice is locally admissible for its named receiving use only when:
 
 1. every scope member and exact version resolves under its identity rule and PatternID locator;
 2. every triggered static rule has an exact current C.2.1 `pass` result for the named receiving use; a `fail` or `undetermined` result leaves the affected use unadmitted;
-3. every changed member has an exact prior/later pair and a current passing RSCR result supporting the stated continuity/change, admitted losses and receiving use; dependent results whose grounds changed have also been rechecked;
+3. every changed member has the two exact states of E1 and a current pass of every triggered RSCR supporting the stated continuity/change, admitted losses and receiving use; dependent results whose grounds changed have also been rechecked;
 4. every failed subject claim needed by the use is repaired and re-evaluated under its defining or testing rule, and the affected F.15 rule then passes before reuse;
 5. witness refs and any relied-on A.10/B.3 path are current for the exact result and use, without becoming the result;
 6. the optional record cites, but does not replace, applications/work, result claims, evidence, Bridge occurrences, descriptions, publication, or currentness;
@@ -480,7 +481,7 @@ Cross-local reuse depends on the exact local meanings and supported relation. Re
 | Semantic interoperability | Cross-local correspondence and suitability for one use are separate questions. | F.9 occurrence, bounded-use claim, and A.10/B.3 reliance remain separate from names and harness results. |
 | System-role and status naming | Source-looking labels can hide system-role-kind, assignment, status, evidence, or publication claims. | Failed claims require F.4, F.10, A.10, E.24.PUB, or the pattern for the exact claim. |
 
-Currentness rule: when the defining or testing rule for a value—or F.17/F.18, F.9, C.2.1, A.10/B.3, A.15.1/A.6.1, G.11, or E.24.PUB—changes an exact input, relation, result, evidence, or receiving-use boundary, reopen only affected SCR/RSCR results and their dependents. A label, carrier, record layout, or unrelated edition change does not reopen the whole slice.
+Check for expiry even with unchanged references. When the defining or testing rule for a value—or F.17/F.18, F.9, C.2.1, A.10/B.3, A.15.1/A.6.1, G.11, or E.24.PUB—changes an exact input, relation, result, evidence, or receiving-use boundary, reopen only affected SCR/RSCR results and their dependents. A label, carrier, record layout, or unrelated edition change does not reopen the whole slice.
 
 ### F.15:16 - Relations
 
@@ -500,6 +501,6 @@ Currentness rule: when the defining or testing rule for a value—or F.17/F.18, 
 
 Use F.15 as a small check over exact already-governed objects. First determine whether the recipient wants checks on named items or a judgement about using them together. Follow the latter use to its material dependencies before fixing the finite scope, versions and rules. Then check locality and naming: schemes and cells are exact, the F.18 result records the selected names, an F.17 result records any admitted row, and actual Bridges remain separate from Cards and use claims. Next check execution and result: an application or dated Work is not its C.2.1 result, witnesses are not evidence use, and a record does not perform or publish anything.
 
-For change, compare exact prior/later refs and state continuity, loss, and use. When a rule fails, re-evaluate that subject claim under its defining or testing rule; do not patch the label or record field.
+For change, compare the two exact states under E1 (§11.1), including evidence of absence for additions or removals, and state continuity, loss, and use. When a rule fails, re-evaluate that subject claim under its defining or testing rule; do not patch the label or record field.
 
 ### F.15:End

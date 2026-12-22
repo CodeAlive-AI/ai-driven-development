@@ -68,12 +68,13 @@ Locate what actually happened before choosing recovery.
 
 | Observed situation | Next provision question |
 | --- | --- |
-| No effect occurred and the cause is established | Can the provider correct that cause and retry under the existing authorization and recovery instruction? |
-| Part of the effect occurred | What remains needed, what must be preserved, and would another action duplicate or contradict the completed part? |
-| The effect may have occurred but cannot yet be established | How can the provider recover the earlier attempt's actual state before a potentially duplicate action? |
+| The attempt ended without effect and can no longer take effect | If the cause is known, can the provider correct it and retry under the existing authorization and recovery instruction? |
+| The instruction is still being executed | Which part can it still supply? Keep that part clear of competing instructions. |
+| Part of the effect occurred | What remains needed, what must be preserved, and would another action duplicate or contradict an effect already obtained or still possible? |
+| The effect may have occurred or still occur but cannot yet be established | How can the provider recover the earlier attempt's actual state before a potentially duplicate action? |
 | The promised condition is usable | Does the available evidence support the requested completion statement within its scope? |
 
-A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its effect, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule.
+A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule.
 
 For a payment, ADM.10 connects the recovered effect to the obligation and records. If data or software must be restored, use the appropriate engineering recovery procedure.
 
@@ -95,7 +96,7 @@ A researcher has an effective appointment, an accepted identity result and a val
 
 An administrator installs the expected access rule and marks the request complete. The researcher attempts to open D under their actual account and receives an access error. The installation is an observed provider action; the promised condition is still unavailable.
 
-The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its assigned authority. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
+The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its authority. Check whether it exposed D to another account and refer any resulting incident to the responsible party. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
 
 If the service promise instead covered a larger collection, this single opening would need the applicable additional evidence of that scope.
 
@@ -107,7 +108,7 @@ Treasury is authorized to transfer 400 units to a specified recipient. The payme
 
 The handler preserves the original attempt reference and requests its effect through the provider's authorized inquiry channel. The provider confirms credit to the intended account. Under the supplied payment terms, that evidence establishes the promised effect; no second payment is needed.
 
-If the provider instead confirms failure before any credit, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler returns that uncertainty and the effect-recovery task. ADM.10 determines what can then be said about the obligation and records.
+If the provider instead confirms that the attempt ended without credit and can no longer take effect, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler returns that uncertainty and the effect-recovery task. ADM.10 determines what can then be said about the obligation and records.
 
 ### ADM.9:6 - Bias-Annotation
 
@@ -117,7 +118,7 @@ Provider dashboards favor events inside the provider's control. Recipients may e
 
 **Recognition.** The result names the beneficiary's promised usable condition, what is known about provider action, and the evidence of its effect. For a partial or unknown result, identify what remains and who can act, or the capability still missing.
 
-**Assurance for reliance.** Compare the evidence with the actual recipient, resource and effective conditions. Where repetition could cause harm, use an applicable recovery result for the uncertain or partial effect. If its coverage is insufficient, exercise the unresolved case with a qualified recovery method. Establish that the alternative or retry stays within its permission and does not silently duplicate completed provision.
+**Assurance for reliance.** Compare the evidence with the actual recipient, resource and effective conditions. Where repetition could cause harm, use an applicable recovery result for the uncertain or partial effect. If its coverage is insufficient, exercise the unresolved case with a qualified recovery method. Establish that the alternative or retry stays within its permission and does not silently duplicate completed or pending provision.
 
 ### ADM.9:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -145,7 +146,7 @@ For a supported interaction, [SYSE.26][SYSE], §§4.1–4.5, gives the following
 
 One alternative is to rely on a provider completion response. It is sufficient when its actual semantics and evidence establish the promised effect; it is insufficient when it only acknowledges receipt of an instruction. In §§4.3–4.4, match the provider response to the effect it actually establishes for this promise.
 
-Reopen the affected provision or recovery instruction when the promised use, authorization, provider capability or effect evidence changes, or an actual failure reveals an unsupported transition. The constructed cases establish an intelligible application, not measured service reliability.
+Reopen the affected provision or recovery instruction when the promised use, authorization, provider capability or effect evidence changes, or an actual failure reveals an unsupported transition. For service reliability, examine actual provision under the conditions promised.
 
 ### ADM.9:12 - Relations
 

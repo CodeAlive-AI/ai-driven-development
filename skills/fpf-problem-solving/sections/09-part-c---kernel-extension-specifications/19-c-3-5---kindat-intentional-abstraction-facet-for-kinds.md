@@ -70,7 +70,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
+**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. If the recipient must continue a construction, does each permitted change have a permitted counterpart with the required result? Check both directions for interchangeable representatives. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
 
 ### C.3.5:4 - Manager heuristics (informative)
 

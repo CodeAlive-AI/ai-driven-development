@@ -38,7 +38,7 @@ Labels do not solve the problem. Calling an edit “lexical”, “minor”, “
 | Fast repair vs continuity | A local correction should stay cheap, while material predecessor functions and dependent uses must not disappear. |
 | Exact comparison vs semantic change | A textual diff locates changed words; it does not decide whether an idea, action, or result changed. |
 | Reuse vs reverification | Unaffected results should be reused, but only after the dependency that made them unaffected is understood. |
-| One good repair vs useful alternatives | Extra candidates help when there are plausible repairs to choose among. They add unnecessary work when one bounded non-dominated repair is already understood. |
+| One good repair vs useful alternatives | Compare plausible alternatives when a trade-off could change the choice. A single non-dominated repair can still face a serious rival. |
 | Precision vs working language | Ontological repair may need sharper distinctions, but the resulting whole pattern must remain readable and usable in a project. |
 | Stable history vs current use | Old editions remain exact historical sources, while current reliance must name the edition it uses. |
 
@@ -48,7 +48,7 @@ Labels do not solve the problem. Calling an edit “lexical”, “minor”, “
 
 1. **Name the change question and receiving use.** For design, identify the predecessor and the change the new edition must achieve. Work through material alternatives when their consequences differ. To determine an actual change or establish continuity, identify both exact editions or recoverable source values. Add a ClaimScope, ReferenceScheme, model-use structure, or other qualifier when the receiving use depends on it.
 2. **When a candidate exists, read the changed passage in both wholes.** Inspect enough of each pattern to understand what the passage does in each edition.
-3. **Describe what changes for the practitioner.** Ask separately whether the change alters recognition or entry, required inputs, the first or later action, applicability or stop conditions, returned result, normative claims, ontology, dependent uses, or assurance needed for reliance.
+3. **Describe what changes for the practitioner.** Ask separately whether the change alters recognition or entry, required inputs, the first or later action, applicability or stop conditions, returned result, grounds for the judgement, normative claims, ontology, dependent uses, or assurance needed for reliance.
 4. **Classify only after that comparison.** Choose the smallest Delta-Class in §4.3 that matches the observed effect. The planned label, commit subject, or amount of changed text is evidence to inspect, not the answer.
 
 Keep wording, examples, informative rationale, normative conditions, and public naming distinct; changing one does not silently change the others. Keep `ClaimScope` and `WorkScope` distinct when both are current.
@@ -61,11 +61,11 @@ Start with the changed claim or instruction and ask who uses it to read, act, ch
 
 For every plausible consumer, decide one of three things:
 
-* **depends:** its action, interpretation, condition, result, check, or public reference would change if the repaired claim changed;
-* **mentions only:** it cites or describes the pattern but its current action remains valid;
+* **depends:** the repair affects what a reader can recognise, explain, choose, do or verify, the grounds or limits of that use, or the public reference needed to recover it,
+* **mentions only:** the citation or description leaves all those uses intact,
 * **unresolved:** the dependency cannot yet be decided from recoverable content.
 
-For an impact assessment, identify the affected uses and what would have to change. A known repair may await its authorized maintainer even though its need is settled. When the commission includes implementation, make or arrange the authorized repairs and verify their effects. Reuse an earlier result only when its conclusion and conditions remain unchanged and the changed premise lies outside its actual dependency. Reopen the smallest affected premise, consumer, example, check, or result; do not rerun an unrelated whole programme merely because an edition number changed.
+A practitioner can still choose the same action after losing the reason for it or the ability to tell when to choose another. If the repair starts in an example, trace the disputed step to the rule it illustrates and to other uses of the same premise. For an impact assessment, identify which uses need what change. A known repair may await its authorized maintainer even though its need is settled. When the commission includes implementation, make or arrange the authorized repairs and verify their effects. Reuse an earlier result without rechecking it only when its conclusion and conditions remain unchanged and the changed premise lies outside its actual dependency. Reopen the smallest affected premise, consumer, example, check, or result; do not rerun an unrelated whole programme merely because an edition number changed.
 
 An undeclared consumer can depend on the changed premise, and a declared dependency can be unused in the current question. Check actual and declared reach when the distinction matters.
 
@@ -74,7 +74,7 @@ An undeclared consumer can depend on the changed premise, and a declared depende
 | Class | Actual effect | Ordinary response |
 | --- | --- | --- |
 | **Δ-0 — editorial repair** | Spelling, punctuation, formatting, or wording changes while recognition, meaning, actions, conditions, results, checks, and dependent uses remain the same. | For a candidate, verify the affected wording or structure and that the reader can still make the same inference or move. If correction is commissioned, make and check the direct repair. |
-| **Δ-1 — didactic re-expression** | Order, examples, or explanation changes while the same practitioner situation, action, normative conditions, result, and ontology remain recoverable. | Verify idea preservation and read the whole changed pattern for recognition, plain language, and action continuity. |
+| **Δ-1 — didactic re-expression** | Order, examples, or explanation changes while the same practitioner situation, action, grounds, normative conditions, result, and ontology remain recoverable. | Verify idea preservation and read the whole changed pattern for recognition, plain language, and action continuity. |
 | **Δ-2 — normative clarification or refinement** | A previously intended rule becomes more explicit, bounded, or checkable, and semantic continuity is claimed, but affected instructions, checks, or consumers may need repair. | State the continuity claim, inspect the affected reach, and supply the equivalence or preservation evidence that the claim needs. Use a DRR when the refinement selects a material content decision. |
 | **Δ-3 — semantic change** | Admissible inputs, actions, conditions, results, normative meaning, ontology, public identity, or dependency claims change. | Identify the semantic decision, affected dependencies and conclusions that rely on the changed premise. An impact assessment can return these consequences and the work they require. When implementing the change, repair that reach and recheck the dependent conclusions. |
 
@@ -84,9 +84,9 @@ Refine, rephrase, split, merge, generalize, constrain, rename, add, and retire r
 
 #### E.15:4.4 - Choose the least costly adequate route
 
-**Direct bounded repair.** Use this route when a correction is commissioned and the defect and one non-dominated repair are understood. Make the repair, inspect its actual consumers, perform the selected focused checks, and stop. Do not generate dummy alternatives or a search record.
+**Direct bounded repair.** Use the understood correction when no live trade-off could change the choice. Within the commission check its dependent uses. For a claim about actual users, establish what happened to them. An explicit commission to compare alternatives or supply a repeatable search still stands.
 
-**Alternative comparison.** Open this branch only when at least two materially plausible designs remain, a current SoTA choice can change the action, or a repeatable search is itself useful. State what the alternatives differ on and which intended use decides among non-dominated candidates. If the available designs leave a use unsupported, try changing the feature that prevents it and test the result (C.40 §4.1). Use C.17 to judge novelty or diversity against the relevant basis. Use C.18 if you need to establish which alternatives were produced or retained. Use C.19 if you still have to decide which lines of work to pursue. E.22 and E.21 frame and evaluate pattern qualities.
+**Alternative comparison.** Compare the serious alternatives when the choice is open, including a current SoTA contribution that could change it. State what the alternatives differ on and which intended use decides among non-dominated candidates. If the available designs leave a use unsupported, try changing the feature that prevents it and test the result (C.40 §4.1). Use C.17 to judge novelty or diversity against the relevant basis. Use C.18 if you need to establish which alternatives were produced or retained. Use C.19 if you still have to decide which lines of work to pursue. E.22 and E.21 frame and evaluate pattern qualities.
 
 Keep hard constraints separate from quality comparisons. A failed identity rule, broken reference, missing required result, or unreadable first action is a defect to repair, not a low score to trade away. Compare readability, precision, assurance cost, breadth, or other qualities on their applicable scales. If the commission delegates selection, choose on the stated intended use and protected trade-offs. A commission to compare can end by reporting the alternatives those grounds leave open and what turns on the choice. Keep heterogeneous values on their declared scales.
 
@@ -94,7 +94,7 @@ Keep hard constraints separate from quality comparisons. A failed identity rule,
 
 #### E.15:4.5 - Preserve the predecessor by independent probes
 
-For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried.
+For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried.
 
 Then test each probe against the candidate:
 
@@ -110,11 +110,11 @@ The independent inventory need not become a permanent row-by-row file when the r
 
 #### E.15:4.6 - Check the candidate proportionately
 
-Select checks from the actual change and intended conclusion. A small Δ-0 repair may need one focused check. A Δ-2 or Δ-3 change may require semantic, ontological, consumer, source, preservation, or independent quality checks. Reuse a current check result when candidate, question, conclusion, and conditions are unchanged.
+When advice or its premises change, recover the grounds at the practitioner’s point of choice. If they fall short, vary a condition the advice leaves open. Follow the effect on the recommendation and its uses. Select checks for the actual change and intended conclusion. A small Δ-0 repair may need one focused check. A Δ-2 or Δ-3 change may require semantic, ontological, consumer, source, preservation, or independent quality checks. Reuse a current check result when candidate, question, conclusion, and conditions are unchanged.
 
 After a material ontological or formal repair, read the **whole changed pattern** for what an intended practitioner can recover from the publication and its stated prerequisites. This author walkthrough supplies expert evidence. Obtain an actual reading under F.19 when its conditions require one.
 
-A local token scan cannot establish precise plain language. Check that the working situation, first action, examples, conditions, and result remain understandable without reconstructing the ontology from elsewhere. Simplify the expression, not the distinction. Keep a technical term when it names a needed object or relation; remove stacked qualifiers and formal notation when they do no action-changing work.
+Check whether readers can recover the situation, choice, grounds, limits and result from the publication and its stated prerequisites. Keep a term, formula or qualification when it helps them follow the reasoning or distinguish where it applies, even if they would take the same first step. Remove wording that adds nothing to that understanding or use.
 
 Author-side use of E.10, E.19, or E.21 questions is development evidence. It does not become the independent review, complete quality result, admission, or landing conclusion that a later use may require.
 
@@ -136,7 +136,7 @@ These answers may live in a DRR, review package, campaign result, source-use acc
 
 #### E.15:4.8 - Edition continuity and stop rule
 
-Keep accepted historical editions immutable and recoverable. A successor does not rewrite what an earlier edition meant. A source-edition change reopens only claims and actions that relied on the changed source value; unchanged exact inputs and unaffected premises remain reusable.
+Keep accepted historical editions immutable and recoverable. A successor does not rewrite what an earlier edition meant. A source-edition change reopens only claims and actions that relied on the changed source value; reassess those uses even if the conclusion can stand. Reuse unaffected premises.
 
 An impact assessment can finish with its conclusions about affected uses, required repairs, unresolved dependencies and material predecessor functions. When implementation is commissioned, finish when the candidate answers the change question, the repairs within scope have been made or their unresolved conditions reported, and the checks support the claimed Delta-Class and continuity. Identify any established change still awaiting the responsible maintainer. Publication, acceptance, registration and landing require their own grounds.
 
@@ -154,7 +154,7 @@ An identifier is spelled correctly everywhere except one explanatory sentence. T
 
 A relation passage is ontologically exact but has grown into two pages of qualifications that hide the first action. The candidate restores one readable explanation and keeps the exact relation test in the assurance section.
 
-Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
+Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, grounds, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
 
 #### E.15:5.3 - One-word semantic change with dependent consumers
 
@@ -162,7 +162,7 @@ A conformance rule changes `may` to `must`. The diff is one word, but admissible
 
 #### E.15:5.4 - A source edition changes one relied-on premise
 
-A current research edition revises a limitation used by one SoTA decision. The pattern's other sources and practitioner steps do not depend on that premise. The author reopens only that source-use decision and its receiving passage. If the selected action changes, the affected consumers follow; if it does not, the account states why the current result remains supported.
+A revised source for one SoTA choice narrows the range over which a measurement method is accurate. Checking the instrument in the worked case against the new range shows that it still qualifies. Users deciding which instrument to choose elsewhere need the revised range. Follow that premise into the selection rule, its short entry and any design that relied on the wider range. Retain the earlier result where its grounds still hold.
 
 #### E.15:5.5 - A choice among three architectures
 
@@ -178,8 +178,8 @@ The method biases toward continuity and inspectability (**Arch**, **Onto/Epist**
 | --- | --- | --- |
 | **CC-E15-1 (Exact change basis).** | A conforming use **MUST** identify the change question, receiving use and predecessor. A claim about the actual difference or continuity **MUST** identify the exact predecessor and candidate editions. A design in development identifies the change sought and which choices remain open. | Makes continuity replayable without a universal context record. |
 | **CC-E15-2 (Actual delta first).** | Delta-Class **MUST** follow comparison of actual effects on recognition, inputs, actions, conditions, results, norms, ontology, consumers, and assurance; a label, version number, edit operator, or line count **MUST NOT** decide it. | Prevents small semantic changes and large harmless rewrites from being misclassified. |
-| **CC-E15-3 (Proportional route).** | An understood direct repair **MUST NOT** be forced through multiple-candidate generation, aggregate scoring, a SoTA harvest, or a new trace record. Alternative comparison **MUST** be used only when materially plausible alternatives or a consequential current-source choice remain. | Keeps ordinary changes cheap without deleting the stronger branch. |
-| **CC-E15-4 (Actual affected reach).** | Identify each in-scope use whose action, interpretation, condition, result, check or public reference depends on the changed premise. For an impact assessment, distinguish a required change awaiting its maintainer from a dependency still unknown. For an implementation claim, establish which affected uses were repaired and verified and what remains unresolved. Mentions and declared links alone do not establish a dependency. | Keeps the claimed repair and the assessment of its reach verifiable. |
+| **CC-E15-3 (Proportional route).** | Use the direct repair when the choice is settled. Compare materially plausible alternatives when they could change the decision. Perform a commissioned comparison or repeatable search even if the repair is clear. | Keeps the cost proportionate to the work requested. |
+| **CC-E15-4 (Actual affected reach).** | Identify each in-scope use whose interpretation, grounds, limits, action, result, check or public reference depends on the changed premise. For an impact assessment, distinguish a required change awaiting its maintainer from a dependency still unknown. For an implementation claim, establish which affected uses were repaired and verified and what remains unresolved. Mentions and declared links alone do not establish a dependency. | Keeps the claimed repair and the assessment of its reach verifiable. |
 | **CC-E15-5 (Independent predecessor preservation).** | A material rewrite **MUST** be checked against an independently derived inventory of predecessor functions and uses. Every intentional change, move, or retirement **MUST** be named by its successor decision; the author’s preservation map alone **MUST NOT** be accepted as proof that the inventory is complete. | Prevents compression or restructuring from silently deleting ideas. |
 | **CC-E15-6 (Valid selection).** | Hard constraints **MUST** remain separate from multi-scale qualities. When a candidate is selected, it **MUST** be non-dominated for the stated use and protected trade-offs. A comparison can return several supported alternatives. An undeclared aggregate score **MUST NOT** choose among them. | Makes “better” a replayable use-relative claim. |
 | **CC-E15-7 (Record economy and object separation).** | The change account **MUST** reuse the receiving workflow's governed records by reference. A new episteme or publication **MUST NOT** be inferred solely from a form, file, self-log, or the fact that authoring occurred. | Avoids duplicate records and false work evidence. |
@@ -211,7 +211,7 @@ Reopen the method when the four Delta-Classes no longer distinguish action-relev
 
 ### E.15:10 - Rationale
 
-The two routes are asymmetric. The common case receives a short path because extra alternatives and records cannot improve an already understood bounded repair. The strong branch remains because architecture, ontology, and current-source decisions sometimes have several non-dominated answers.
+A settled correction can go directly to its uses. Several repairs can work while giving readers different benefits or imposing different burdens. Compare them when those differences still matter to the choice.
 
 Exact predecessor comparison and affected-reach analysis work together. The predecessor prevents history from being rewritten; actual dependency prevents an edition label from reopening everything. Independent preservation probes answer a different question from an author's change explanation: they test what the explanation may have omitted.
 
@@ -225,7 +225,7 @@ The selected method combines exact edition comparison with dependency-aware incr
 | --- | --- | --- | --- |
 | [Git diff documentation](https://git-scm.com/docs/git-diff), current official documentation | **Adopt:** compare exact endpoints and keep historical values recoverable. | A textual or blob diff locates change but does not prove semantic preservation or actual consumer impact. | Exact predecessor/candidate recovery is mandatory; semantic probes remain separate. |
 | [Semantic Versioning 2.0.0](https://semver.org/) | **Adapt as established release practice:** immutable released contents and explicit compatibility communication are useful. | SemVer depends on a declared public API and its labels do not decide FPF semantic continuity. It is not the current method for impact analysis. | Version syntax is optional and follows, rather than supplies, the Delta-Class decision. |
-| [Current Bazel action-graph and incremental-build practice](https://bazel.build/about/intro) and its [actual-versus-declared dependency distinction](https://bazel.build/concepts/dependencies) | **Adapt:** trace changed inputs through actual dependencies and reuse unaffected work. This advances the effort-to-reliability frontier over full reruns when change is local. | A build graph is not an ontology of pattern meaning, and declared references can miss or overstate semantic dependence. | Inspect actual and declared consumers; reopen only affected conclusions. |
+| [Current Bazel action-graph and incremental-build practice](https://bazel.build/about/intro) and its [actual-versus-declared dependency distinction](https://bazel.build/concepts/dependencies) | **Adapt:** trace changed inputs through actual dependencies and reuse unaffected work. For local changes compare the work of finding and checking dependencies with a full review. | A build graph is not an ontology of pattern meaning, and declared references can miss or overstate semantic dependence. | Inspect actual and declared consumers; reopen only affected conclusions. |
 | Li, Chen, Huang, and Ding, [“Change-aware model checking for evolving concurrent programs based on Program Dependence Net”](https://doi.org/10.1002/smr.2626), 2024 | **Adopt the current research move by analogy:** use prior verified results and property-relevant dependency slices rather than rechecking an entire changed system. | Software paths and LTL properties do not transfer as FPF kinds or sufficient evidence for prose semantics. | Reuse a result only when its conclusion is unchanged and its dependencies show why the changed premise cannot affect it. |
 | MAP-Elites and quality-diversity search, with current FPF C.18/C.19 machinery | **Retain as optional lineage and method family:** useful when several materially different candidates and diversity itself matter. | Candidate multiplicity and archive coverage do not improve an understood local repair and do not select a winner across heterogeneous qualities. | Alternative generation is conditional; E.21/E.22 and intended use decide among non-dominated candidates. |
 | Full rerun of every authoring, source, assurance, and review activity | **Reject as the default rival:** broad reruns can be appropriate after a broad Δ-3 change. | At comparable correctness, they spend more effort on unaffected premises and encourage ceremonial records. | Scope verification from actual change and dependencies, while preserving the explicit broad-change branch. |

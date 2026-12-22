@@ -39,7 +39,7 @@ The recovered meaning selects the next pattern:
 
 * where the repaired statement is primarily **evaluative**, use **C.16.Q**;
 * where it is primarily about **general capability**, capability wording, method wording, or method-description wording, use **A.6.F**, A.2.2 qualified holder capability, `U.Method`, or `MethodDescription` according to the claim being made;
-* where it is primarily **deontic**, apply **A.6.B**;
+* for duties apply **A.2.8**, for permissions **A.2.8.PER** and for admission the applicable entry rule. Use **A.6.B** to classify boundary claims, taking a generic prescription from its normative source.
 * where it concerns intended work, use A.15.2 for the WorkPlan; where it deliberately asserts a particular dated Work occurrence, use A.13 and independent A.15.1 admission. Keep the Method, its description, plan and Work distinct. Ordinary practitioner action does not require invented formal identities.
 
 ### A.6.A:1 - Problem frame
@@ -282,7 +282,7 @@ Use when several candidate actions coexist.
 
 A conforming `OptionSet` publishes:
 
-* explicit action members,
+* the actions, who can perform each and what conditions affect availability,
 * any local comparator, triage rule, or partial order,
 * admissible incomparability if no total order is admissible.
 
@@ -303,7 +303,7 @@ A.6.A SHALL prevent the collapse of action invitation language into neighbouring
 
 * A statement about **better, worse, fit, or merit** belongs to **C.16.Q**.
 * A statement about **what a system can do in general** belongs to capability wording, method wording, or method-description wording under **A.6.F** and the subject pattern for the asserted capability, method, or method-description claim.
-* For **what must or may be done**, distinguish a generic prescription, an individual duty, a grant and admission of a named action or application. A.6.B distinguishes their boundary claims; the normative source, A.2.8 commitment rule, A.2.8.PER permission rule or admission rule supplies the basis.
+* For **what must or may be done**, distinguish a generic prescription, an individual duty, a right and admission of a named action or application. A.6.B distinguishes their boundary claims; the normative source, A.2.8 commitment rule, A.2.8.PER permission rule or admission rule supplies the basis.
 * Ordinary statements of **what someone did** may remain ordinary. A deliberately asserted dated U.Work follows A.13 and independent A.15.1 admission with its enactsMethod relation; precise assignment-bound attribution additionally uses F.6.
 * A result that selects a Method identifies that Method without becoming a plan or occurrence; any `methodDescriptionRef` remains auxiliary. A proposed action can remain a proposal without inventing its Method. A Description episteme never acts and is never what Work enacts.
 * When a sentence carries both evaluative and action-oriented content, make the two claims and their respective grounds distinguishable. Use linked records only when the receiving use needs them.
@@ -372,7 +372,7 @@ When the recovered claim is boundary-bearing, use its A.6.B classification:
 
 * **L** — the rule that defines or constrains the recovered subject, including an actual relation predicate when that is the claim; applicable enactor/site discipline and the F.9/F.9.1 boundary retain their direct governors.
 * **A** — the admission predicate for a named action or application under the applicable rule. An actual satisfaction or admission-decision result is a separate E claim. A statement of allowable claim use or general scope does not qualify by itself.
-* **D** — a generic prescription under its normative source, an individual duty under A.2.8, or a grant under A.2.8.PER. Individual commitments and grants need their own participants and obtaining basis; a generic prescription does not establish them.
+* **D** — distinguish the generic prescription, an individual duty under A.2.8 and a permission under A.2.8.PER. Identify the parties and what establishes each individual claim. A rule and the facts that bring it into force can grant permission directly. Look for an additional act when the rule requires one.
 * **E** — an observation, effect or evaluation result and the conditions under which it is obtained. A particular Work, evidence relation or carrier-condition claim uses its own rule. Cite a sensory result, event, probe or log only when its content supplies grounds for the claim; a reference list alone is insufficient.
 
 Do not let bare action-first language carry L-, A-, D-, or E-classified claims, admissible-use consequences, or evidence consequences by itself.
@@ -415,7 +415,7 @@ Read an affordance-like sentence as a question about its intended meaning. The r
 
 Recover the proposed use: OpsTeam_Phoenix is considering RollbackMethod_R41 on Release_R41 in ProdCluster_EU_1 during RunWindow_RW. RollbackRunbook_R41 describes that Method. AlarmBundle_AB9 exposes the cue about ServiceState_S7; AnomalyPolicy_AP7 specifies the detection criteria. AlertTrace_91 and ErrorBudgetSeries_4 are candidate evidence for applying IncidentPolicy_IP2 over Horizon_H15m.
 
-The first useful statement is: “Check whether the current incident-policy guard and authority permit this team to use RollbackMethod_R41 on Release_R41 in this window; the alarm alone does not settle that question.” If the rule and facts establish a rollback duty or an admission result for this use, state that independently grounded result. Otherwise retain the proposed action or the missing condition. Nothing in these supplied names asserts a performed rollback.
+Can this team use `RollbackMethod_R41` on `Release_R41` in this window? Check the incident policy and authority. Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
 
 If the receiving operational review uses `VP.OperationsControl`, resolve its `U.ViewpointRef` under `OperationsControlScheme_2026`. `OperationsRollbackView_9` remains an independently identified C.2.1 episteme and a `U.View` only if its E.17.0 conformance obtains. These are optional, separately established references, not additional requirements to understand the alarm sentence.
 
@@ -441,7 +441,7 @@ With the same robot, grip, clearance, reach and door facts, changing PS4 can cha
 
 `ProblemFramingEpisode_PF3` is the framing account, `ResearchTeam_A` the intended inquirer and `Reviewer_A1` the detector of the problem. Keep `ExemplarPack_EP3`, `OpenIssueSet_O2`, `EpisodeNotes_3` and `CounterexampleCard_2` as its named source context.
 
-For this worked case, take EP3 to compare detected and missed handle opportunities with the robot, grip and clearance facts fixed. O2 asks whether a changed physical opportunity or a changed detector explains the discrepancy. CounterexampleCard_2 records the same physical configuration with a different detection result. The recovered question is: “With the physical conditions held fixed, does changing PS4's detection configuration change which pulling opportunities are detected?” The counterexample motivates that inquiry; it does not already establish its answer or a general detector effect.
+In EP3 compare PS4’s reports for the same physical configuration. Before counting a miss, obtain the physical rule and readings left open in §5.2 and establish that R2 could pull. `CounterexampleCard_2` records different reports with physical conditions held fixed. O2 asks, “With the opportunity fixed, does changing PS4’s configuration change detection?” To attribute a difference, check what else could have varied and justify the comparison.
 
 This question is the first useful result. If further question construction is needed, the team can select the already admitted `ContrastiveQuestioningMethod_Q2`; `ContrastiveQuestioning_Q2` is a separate MethodDescription with `ContrastiveQuestioningMethod_Q2` as its exact EntityOfConcern and substantive claims about how to perform that Method. An explanatory prompt follows B.5.2.0 when its conditions hold. Choosing the inquiry, scheduling it and actually performing it remain separate claims. No invitation occurrence or compulsory `OptionSet` precedes the question.
 
@@ -456,7 +456,7 @@ Return the question: “Which unresolved claims in H7 can V1 express under G1, a
 ### A.6.A:6 - Bias-Annotation
 
 * **Gov bias:** this pattern may tempt authors to smuggle decisions into invitation language.
-  *Mitigation:* explicit A.6.B claim classification and obligation barrier.
+  *Mitigation:* establish each prescription, duty, permission or entry condition under its own rule (§4).
 * **Arch bias:** an interpretation menu can be mistaken for one ontology of all action-oriented claims.
   *Mitigation:* recover each subject and its rule; make the menu and recovery record optional.
 * **Ontology and episteme bias:** this pattern insists on separating invitation from evaluation, capability, commitment, and work.
@@ -540,7 +540,7 @@ A text or pattern conforms to A.6.A iff:
 | Anti-pattern                   | Symptom                                                                                     | Why it fails                                           | How to avoid or repair                                           |
 | ------------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------- |
 | **Site-participant-property affordance** | "The site participant is actionable" with no enactor or coupling frame | collapses relationality into monadic property language | publish site, enactor, action, and coupling frame |
-| **Invitation-as-obligation**   | "This calls for rollback" is treated as if rollback is already required                     | hides A-classified or D-classified claim status and accountability | recover the claim and apply its duty or gate rule through A.6.B |
+| **Invitation-as-obligation**   | "This calls for rollback" is treated as if rollback is already required                     | hides A-classified or D-classified claim status and accountability | use A.2.8 for a duty, A.2.8.PER for a right and the entry rule for admission. Apply A.6.B to boundary claims |
 | **Invitation-as-work**         | “The system reacted” is used where only a cue or option exists                              | confuses offer with execution                          | keep invitation separate from A.15 and `U.Work`                   |
 | **MethodDescription as invited Method** | `Enact(methodDescriptionRef=Runbook)` treats the description as the Method to enact | makes a C.2.1 episteme the world-side way of doing | identify the `U.Method` intended for enactment; keep its description separate |
 | **Viewpoint or view by record inclusion** | a field name or bundle row is treated as proof of `U.Viewpoint` or `U.View` | bypasses reference resolution and E.17.0 dependent-kind rules | resolve `viewpointRef` under the effective scheme and establish any view's conformance independently |

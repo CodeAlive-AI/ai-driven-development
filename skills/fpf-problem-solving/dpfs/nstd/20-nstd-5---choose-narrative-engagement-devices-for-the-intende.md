@@ -115,7 +115,7 @@ After:
 #### NSTD.5:5.2 - Worked example: an engaging homotopy image with its limiting condition
 
 
-A homotopy lesson asks the learner to imagine a loop around a missing point. A loop that winds once around the missing point cannot shrink to a point by a continuous deformation that stays in the punctured plane. If the missing point is restored, the same loop can shrink in the plane. The contrast gives “slipping around a hole” its relevant boundary. Use a response to assess whether a particular learner recovered it.
+A homotopy lesson asks the learner to imagine a loop around a missing point. A loop that winds once around the missing point cannot shrink to a point by a continuous deformation that stays in the punctured plane. If the missing point is restored, the same loop can shrink in the plane. Use the winding number argument in NSTD.8 §5.3 to explain why the hole matters. Use a response to assess whether a particular learner recovered it.
 
 ```text
 NarrativeEngagementBoundary@HomotopyLoopImage:

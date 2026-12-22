@@ -32,7 +32,7 @@ For several posts, establish what the people must deliver between them. Which ac
 
 Translate this analysis into claims needed for the decision: for example, the ability to turn a client's ambiguous concern into a bounded advisory question using the provided agent, explain the resulting recommendation, and recognize when a required professional conclusion is unavailable. Distinguish this from the obsolete ability to type a report unaided. If adequate work analysis is missing, obtain it before selecting the instrument. OPM's job-analysis practice and qualified industrial/organizational assessment are useful suppliers; specify the personnel decision these findings will inform.
 
-For an internal talent or promotion opportunity, establish who can be considered, how nomination or application works, and which exclusions have an applicable basis. Exclusive, inclusive and blended arrangements make different participation promises. Consider whether a supported direct application or another access route is needed; do not treat a manager's nomination as evidence of capability. More places do not by themselves establish that people experience inclusion or that the selection is fair.
+For an internal talent or promotion opportunity, establish who can be considered, how nomination or application works, and which exclusions have an applicable basis. Exclusive, inclusive and blended arrangements make different participation promises. Check what a manager’s nomination establishes about the candidate’s work. Consider who needs a direct application or another way to be considered. More places do not by themselves establish that people experience inclusion or that the selection is fair.
 
 For recruitment, make the proposed role and terms sufficiently real to offer. Choose channels capable of reaching the relevant population, communicate material requirements and conditions accurately, and provide an accessible application route. HRM.1/HRM.3 may need to change an unobtainable offer. A small response to an unattractive offer is not evidence that no capable people exist.
 
@@ -67,7 +67,9 @@ Use the procedure for the person or group the decision concerns. When the select
 
 Distinguish minimum conditions from compensable preferences. A required professional permission cannot be compensated by a high interview score. Among candidates who meet binding conditions, use the explained comparison relevant to the work. Do not construct weights retrospectively to select a favored person. When candidates are not distinguishable on the evidence, use the applicable tie or further-evidence procedure and state what the evidence leaves unresolved.
 
-Return the assessment the receiving decision requires. A supported finding about one candidate’s contribution can answer that question. If selection for one post is commissioned, a supported choice of one person can finish the assessment. For a group, check that its members can supply the required coverage under the proposed terms. For example, several first appointments can depend on the same supervisor. Determine whether that supervisor can provide the help each needs at the permitted times. Report a supported partial recommendation when another post remains open. State the evidence, uncertainties and conditions that would change the choice.
+Return the assessment the decision requires. A finding on one contribution may suffice. For one post, a justified choice of one person can settle selection.
+
+**How do we staff several posts?** Match candidates to the contributions they can make on the proposed terms. Try assigning a person to a post few can fill. Check who remains for the others, allowing for joint work, existing assignments and simultaneous calls on a supervisor. If a post cannot be covered, reconsider earlier assignments. To rule out every group, establish a common shortfall or account for all remaining combinations. When a comparison is required, apply the agreed criteria to viable groups. Report any partial recommendation as such, with the evidence, open posts, uncertainties and conditions for reconsideration.
 
 Return the assessment to its agreed recipient. When a personnel decision has been made, the party charged with communicating it uses the applicable process, including the correction or challenge route in HRM.4. A manager authorized both to assess and to appoint can perform both acts at one meeting. Establish what made the appointment effective under ADM and what OCE still needs to provide for the work to take place.
 
@@ -81,7 +83,7 @@ A reporting service needs two advisers. Its old test ranks unaided spreadsheet s
 
 Candidate A produces a polished recommendation but misses that absence. Candidate B identifies it, obtains the permitted clarification and supplies a usable bounded answer. Under the established critical condition, fluency does not compensate for the unsupported recommendation. This result supports B on the missing-information requirement and rules out A under the stated critical condition. Suppose the assessor also has a comparable previous assignment showing B can frame the advisory question and negotiate a usable resolution with the permitted help. Taken together, the evidence covers the required operations and supports recommending B for one post, subject to the remaining eligibility and employment conditions. The second post still needs a supported candidate. To recommend the pair for the service, the assessor must also establish how their work and any shared assistance cover the clients they are to serve. The assessment concerns assisted advisory work. B’s unaided spreadsheet performance would need other evidence.
 
-Now the proposed service must continue during agent outages. The owner may obtain fallback provision or require an additional human operation. Only after that choice should the assessment change. A blanket ban on tools would have tested a different job; a blanket promise that tools remove all human requirements would have missed the changed dependency.
+Now the service must continue during agent outages. Which operations could the advisers perform unaided? That assessment can help the owner choose between providing backup and adding a human responsibility. Judge fitness for the resulting work. A blanket ban on tools would test a different job, while assuming continuous support would miss the new requirement.
 
 ### HRM.2:6 - Bias-Annotation
 
@@ -94,7 +96,7 @@ The incumbent population, historical ratings and recruitment channels can encode
 - Are administration, access and scoring sufficient for the intended comparison?
 - Are missing evidence, unmet requirements and preference differences distinguished?
 - Are recommendation, authorized act, actual provision and further challenge kept separate?
-- If the decision concerns a group, does the recommendation establish the coverage the work requires from its members together?
+- If the decision concerns a group, can the members cover the work together? If one assignment fails, what rules out or supports another?
 - Can a change reopen the affected inference without rewriting unrelated findings?
 
 Recognizing a plausible work sample does not assure its validity. That conclusion requires the evidence appropriate to the actual claim.

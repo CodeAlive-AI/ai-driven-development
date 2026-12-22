@@ -51,9 +51,9 @@ If the base fails, inspect the specification or its parameter conditions. Do not
 
 Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Give an operation that uses those outputs to build the required output for the whole input.
 
-Show why the construction preserves the property. Check each branch that changes the returned object. When the step needs information absent from the proposed output, strengthen the result or generalize a fixed parameter, then revisit the base cases and affected steps.
+Show why the construction preserves the property. Check each branch that changes the returned object. If an output does not fit, try transforming it while preserving the property. If the step still lacks information, strengthen the result or generalize a fixed parameter, then revisit the base cases and affected steps.
 
-For example, a tree-coloring step may need to choose either color for a subtree's root. A construction that promises only a root of color zero leaves that step unsupported. A construction parameterized by the required root color supplies what the step uses.
+For tree colouring, inverting both colours throughout a subtree changes its root colour and preserves every edge contrast. A root colour parameter can save this extra traversal.
 
 To obtain an executable construction, each case distinction must be decidable from the supplied data, and each operation used to build an output must itself return. A step that says only “choose a suitable object” identifies further mathematical work unless a way to make that choice is already supplied.
 
@@ -100,21 +100,7 @@ Suppose the result for `n` is `(q,r)`. To obtain the result for `n+1`:
 
 Because `r<d` and the values are integers, the second branch has `r+1=d`. In the first branch, `n+1=q*d+(r+1)`; in the second, `n+1=(q+1)*d+0`. Both branches preserve the required bound. This proves the recursive construction for all natural-number inputs.
 
-For `d=3`, successive witnesses include:
-
-| Input `n` | Witness `(q,r)` |
-| ---: | --- |
-| 0 | (0,0) |
-| 1 | (0,1) |
-| 2 | (0,2) |
-| 3 | (1,0) |
-| 4 | (1,1) |
-| 5 | (1,2) |
-| 6 | (2,0) |
-| 7 | (2,1) |
-| 8 | (2,2) |
-
-The output for 8 determines both two completed groups of three and a remainder of two. Keeping only the remainder would lose the number of completed groups. MATH.2 explains which questions such a reduced result can still answer.
+For `d=3` the step from 2 to 3 takes `(0,2)` to `(1,0)`. At 5 and 8 the witnesses are `(1,2)` and `(2,2)`. The remainder alone loses the number of completed groups. Use MATH.2 to decide which further questions that loss affects.
 
 The construction takes one successor step per unit of `n`. It exposes the witness and proof economically as mathematics, but a large encoded integer can call for a different division algorithm. If division with the same convention is already supplied, use that operation.
 
@@ -133,7 +119,7 @@ Generalize the construction: `Color(t,c)` takes a tree and a required root color
 
 The leaf has no edge to violate the property. At a branch, the induction hypotheses supply the property within each constituent tree. Their roots have color `1-c`, so both new edges also join different colors. The construction therefore satisfies the specification for both choices of `c`.
 
-For `Branch(Leaf,Branch(Leaf,Leaf))` with root color 0, the two children receive color 1 and the two grandchildren receive color 0. The strengthened parameter made the recursive step possible.
+For `Branch(Leaf,Branch(Leaf,Leaf))` with root color 0, the two children receive color 1 and the two grandchildren receive color 0. The parameter lets us attach both subtrees without recolouring.
 
 Now add edges beyond the tree construction. On a triangle, choosing colors 0 and 1 for two adjacent vertices forces the third to be 0 to differ from the second, but it then agrees with the first. The tree result therefore cannot provide the requested coloring for every graph. The new edge condition leads to a different construction or an obstruction, while the tree method retains its original use.
 
@@ -141,7 +127,7 @@ Now add edges beyond the tree construction. On a triangle, choosing colors 0 and
 
 A familiar induction proof can tempt the writer to leave the output operation implicit. Recover the witness produced in each case and the information the next case uses.
 
-A second temptation is to keep the initial statement fixed even after the recursive step exposes missing information. The tree case needs both root colors; strengthening that specification repairs the construction.
+Here a fixed root colour suffices if the construction inverts subtree colours where necessary. The parameter lets each call produce the required colour directly.
 
 Simple recursion can also look like a recommended implementation. The division case states its cost so that a mathematically useful construction can be replaced for a larger computational use.
 
@@ -164,7 +150,7 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Use an induction hypothesis too weak for the step.** The tree's fixed-root-color attempt fails at the new edges. Quantify the needed color parameter and establish the stronger base and step.
+**Reuse smaller solutions without checking the new edges.** Check the new edges. Invert subtree colours or construct the subtrees with the required root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 

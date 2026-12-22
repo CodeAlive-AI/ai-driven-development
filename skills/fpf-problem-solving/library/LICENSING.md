@@ -6,7 +6,7 @@ Copyright (c) Anatoly Levenchuk.
 
 The original content of First Principles Framework (FPF) and the DPF publications by Anatoly Levenchuk, including the Foundational Thinking, Engineering, Management and Human Capability Engineering DPF Suites, their predecessors, and Narrativization and Narrative Studies Principles Framework, is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-This grant covers the FPF specification, our DPF publications, the Library and Suite READMEs and Architectural References, and their maintained textual sources, including pattern bodies, prefaces, explanations and original worked examples. It also covers our later revisions of these publications when they carry the same license notice. The complete, unmodified license is in [LICENSE](https://github.com/ailev/FPF/blob/34933edef6ec781461081fe3aceb15d6bf20c9e5/LICENSE).
+This grant covers the FPF specification, our DPF publications, the Library and Suite READMEs and Architectural References, and their maintained textual sources, including pattern bodies, prefaces, explanations and original worked examples. It also covers our later revisions of these publications when they carry the same license notice. The complete, unmodified license is in [LICENSE](https://github.com/ailev/FPF/blob/8e40339cbe88178d220bdc428439b142b773a1ba/LICENSE).
 
 You may copy, redistribute, translate and adapt this material, including commercially. When sharing under this license, give appropriate credit, link to the license and indicate changes; retain supplied attribution and notices as required by the license. Where your use needs no copyright permission, including under an applicable exception, the license conditions do not apply. Attribution must not imply the author's endorsement. The legal code defines the complete terms.
 
@@ -14,7 +14,7 @@ For example:
 
 > Adapted from Anatoly Levenchuk, FPF Library, First Principles Framework (FPF Core), September 2026, https://github.com/ailev/FPF. Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: translated the explanation and replaced the worked example.
 
-For a precise citation, we recommend naming the actual framework or pattern, its stated date and a brief description of modifications. These details are citation recommendations; the license defines the required attribution and indication of changes.
+For a precise citation, we recommend naming the actual framework or pattern, the edition used, its stated date if present and a brief description of modifications. These details are citation recommendations; the license defines the required attribution and indication of changes.
 
 ## Your own DPF or LPF
 

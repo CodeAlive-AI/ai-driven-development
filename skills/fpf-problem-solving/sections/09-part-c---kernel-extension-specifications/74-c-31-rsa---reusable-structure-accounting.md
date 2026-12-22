@@ -38,7 +38,7 @@ ReusableStructureTriage:
   stopCondition:
 ```
 
-Use a fuller accounting description when the receiving question needs its structure references and accounting rule. Ordinary use stops when the practitioner knows where reusable structure lives, where bespoke residue grows, what can be refactored and what remains a bounded exception. Retaining or sharing that answer need not create another form.
+Use a fuller accounting description when the receiving question needs its structure references and accounting rule. Stop when the practitioner can answer the question asked. Locating a reusable part may suffice. For a proposed refactoring, identify the local work that would remain. Retaining or sharing that answer need not create another form.
 
 What goes wrong if C.31.RSA is missed:
 
@@ -91,7 +91,7 @@ For a claim about a whole family, explain why the common rule covers all the adm
 2. **Explain the differences that matter.** Identify the requirement, input, environment or local arrangement that accounts for each consequential difference. A contract can already settle whether the customer needs an on-site witness. When the reason is unclear, use a contrasting delivery, a work record, the provider's account or a bounded trial that can distinguish the plausible explanations. Preserve an established shared part while investigating a difference that could change its use.
 3. **State the reusable rule and its permitted variation.** Identify what can remain the same, which values or steps change, and under which conditions the resulting instance still supplies the required result. A necessary customer-specific approval or local adaptation may remain bespoke. A repeated workaround may instead expose a missing parameter, interface condition or Method step. Actual substitution, evidence validity and assurance claims retain their subject rules; resemblance between instances does not establish those claims.
 4. **Choose the next sufficient result.** The shared rule, its permitted changes and the remaining local work may finish the account. When considering a repair under :4.5, trace its consequences through an affected delivery, including who would take on the work moved elsewhere. C.32 can use the proposed change as a candidate. Record a relocation as accomplished when it has taken effect.
-5. **Count only when the question needs a share.** Select the population, unit and reuse test from that question, then apply :4.1–:4.4. A count of template uses, a claim of valid evidence reuse and a claim that whole deliveries can share a Method answer different questions. Preserve the conditions and uncertainty of the one counted.
+5. **Count when a count or share matters.** Select the population, unit and reuse test from the question (§§4.1–4.4). For a threshold, bound the result across the possible classifications. If both bounds settle the comparison in the same way, you can stop (§5.2). Otherwise tighten the bounds or resolve the cases that could change the decision. Counted uses, valid evidence reuse and the ability to share a Method across deliveries require different grounds.
 
 #### C.31.RSA:4.1 - Typed accounting description
 
@@ -150,7 +150,7 @@ HiddenOrResidualShare:
   report-only uncertainty or residue interpretation under accountingBasisRef
 ```
 
-Every numeric share needs its accounting rule, counted population and scale or unitless-value interpretation, with a unit when relevant.
+For a share, identify the counted population, the scale and unit or unitless interpretation, the counting rule and a positive total. Count each eligible unit once or state how weights and overlaps are treated. For a count share, divide the qualifying count by the eligible count. For nonnegative weights additive on that basis (§4.4), divide the qualifying weight by the total eligible weight on the same basis.
 
 A comparison or ranking additionally needs aligned bases, preference direction when relevant, and its applicable comparator, such as `CG-Spec`, `ComparatorSetRef` or a governing comparator reference. A gate or decision needs that comparator only if its rule relies on such a comparison; it retains its own other requirements.
 
@@ -167,7 +167,7 @@ total-described-structure under accountingBasisRef:
   hidden or residual uncertainty slots
 ```
 
-This is a decomposition of one declared accounting description, not an equation defining an architecture amount. If the slots do not share a declared accounting basis and comparability rule, they cannot be summed or ranked.
+These slots describe one account. Add contributions only when the accounting rule makes them additive on the chosen basis. Allocating each hour of work once can give a total duration of effort. Two views of the same hour cannot give two hours of effort. For ranking use the comparison rule in §4.3.
 
 #### C.31.RSA:4.5 - Structure-relocation actions
 
@@ -175,7 +175,7 @@ RSA is useful because it points to relocation and repair actions:
 
 | Situation | Repair direction |
 | --- | --- |
-| Repeated delivery work contains structure that is not explicit in the work or method description being used. | Move repeated structure into `MethodDescription`, work structure, or reusable work relation. |
+| Repeated delivery work contains structure that is not explicit in the work or method description being used. | Identify who could reuse the rule and the work saved. Compare that gain with the cost of making it explicit, maintaining it and handling variations before changing a `MethodDescription` or work arrangement. |
 | Repeated interface exceptions are handled one by one. | Identify the operating condition that requires the exception. Keep a local adapter when it accommodates that condition economically. Consider a shared interface change when it would serve the affected configurations and its migration and conformance costs are justified. A.6.M governs the module-interface relation. |
 | An undocumented dependency crosses module or view boundaries. | Expose the dependency, revise boundary, add correspondence, or add source-return condition. |
 | Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. For an uncovered condition, the same procedure may generate new evidence. |
@@ -292,7 +292,7 @@ stopCondition:
   report-only accounting; establish comparison, evidence-validity or assurance grounds when that further use is made
 ```
 
-Publish the account of shared and local work. The interface change is available for design and testing. Once it is implemented, use the affected deliveries to establish where the adapter work now occurs and what its cost is.
+The interface change is available for design and testing. Once it is implemented, use the affected deliveries to establish where the adapter work now occurs and what its cost is.
 
 #### C.31.RSA:5.2 - Anti-case: high share hides a bad architecture move
 
@@ -337,7 +337,7 @@ Admissible move: record which recovered structural locus was reused, what change
 | --- | --- |
 | Reuse-good bias | Do not treat more reusable structure as automatically better. Ask what repair, cost, or source-return condition follows. |
 | Share-proof bias | Do not let `ReusableStructureShare` prove modularity, quality, or any outside-RSA use named in the claim-use boundary. |
-| Hidden-unit bias | Do not sum templates, interface variants, work items, and evidence packages without a declared accounting basis. |
+| Hidden-unit bias | Do not sum templates, interface variants, work items, and evidence packages unless the stated rule makes the contributions additive. |
 | Residue-bad bias | Do not treat every bespoke exception as waste. Some residue is a bounded exception that preserves local fit or safety. |
 | Evidence-reuse bias | Distinguish a count of repeated package uses from a claim that its evidence is valid for a new use. The latter retains the required validity conditions and any material source return. |
 | Compression bias | Do not let accounting hide distinctions needed for action, assurance, causal use, law-domain review, regulatory review, or subsequent decision reopening. |
@@ -352,7 +352,7 @@ Admissible move: record which recovered structural locus was reused, what change
 | `CC-C31.RSA-4` | No text treats RSA as proof of modularity, quality, or any outside-RSA use named in the claim-use boundary. |
 | `CC-C31.RSA-5` | Heterogeneous slot labels are not summed unless a declared accounting basis and aggregation rule make the operation admissible. |
 | `CC-C31.RSA-6` | Each bespoke residue interpretation states a repair direction, bounded-exception condition, source-return condition, or governing-pattern application. |
-| `CC-C31.RSA-7` | For an evidence-validity claim, use `A.10` to recover its source-to-use basis and `G.6` when a citable provenance path is needed; use `B.3` for an assurance claim, including one about safety-case support. |
+| `CC-C31.RSA-7` | For an evidence-validity claim, recover the grounds for this use. Apply `A.10` for a needed replayable source-to-use account and `G.6` when a citable provenance path is needed. Use `B.3` for an assurance claim, including one about safety-case support. |
 | `CC-C31.RSA-8` | RSA does not duplicate the C.31 characteristic taxonomy; it uses C.31 only when a modularity characteristic under evaluation, such as bespoke residue, evidence reuse, or residual uncertainty, must govern the accounting interpretation. |
 | `CC-C31.RSA-9` | Source-return condition is present when accounting hides action-relevant source distinctions. |
 | `CC-C31.RSA-10` | Comparison or ranking uses aligned accounting bases and the applicable comparator. A gate or decision requires that comparator only when its own rule relies on the comparison; other missing grounds block only the dependent use. |
@@ -365,8 +365,8 @@ Admissible move: record which recovered structural locus was reused, what change
 | --- | --- | --- |
 | `ArchitectureAmount` | A reusable share is treated as an amount of architecture. | Restate as report-only share under one declared accounting basis. |
 | `ResidueIsWaste` | All bespoke residue is marked bad. | Split repairable residue from bounded exception. |
-| `HeterogeneousPseudoSum` | Templates, interface variants, work items, evidence packages, and exceptions are summed as if they shared one unit. | Declare accounting basis or keep the decomposition qualitative. |
-| `EvidenceReuseAsAssurance` | Evidence reuse share is treated as assurance. | Recover the evidence-validity claim's source-to-use basis through A.10; use G.6 for a citable provenance path when needed and B.3 for assurance reliance. |
+| `HeterogeneousPseudoSum` | Templates, interface variants, work items, evidence packages, and exceptions are summed as if they shared one unit. | Establish additivity, recover overlap or keep the contributions separate (§4.4). |
+| `EvidenceReuseAsAssurance` | Evidence reuse share is treated as assurance. | Establish what the reused evidence covers here. For replay, citation or assurance use the relevant rule in CC-C31.RSA-7. |
 | `RSAAsC31Duplicate` | RSA repeats every modularity characteristic. | Keep RSA to reusable loci, bespoke residue, residual uncertainty, report-only shares, and source-return conditions. |
 | `NoSourceReturn` | Accounting hides source distinctions used by downstream action. | Add `sourceReturnCondition` or narrow admissible use. |
 

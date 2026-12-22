@@ -7,7 +7,7 @@
 **Normativity.** Normative.
 **Builds on:** `A.2` for exact context-local system-role kinds; `A.2.1` for `U.SystemRoleAssignment`; `A.2.5` for assignment-state predicates and direct state relations; `A.2.7` for exact substitution, incompatibility, qualification, and bundle relations among system-role kinds; `A.15.1` for performed Work; `F.4` for system-role-kind descriptions; `F.5` for local naming discipline; `F.8` for one mint-or-reuse decision; `F.9` for actual relations between exact local senses; `F.10` for status families and windows; `F.18` for durable naming; and `A.6.5` for relation-slot discipline.
 
-**Coordinates with:** `A.2.2` for capability, `A.3.1` and `A.3.2` for Method and MethodDescription naming, `A.10` and `B.3` for evidence and assurance use, `E.10.D2` for description use, `E.24.PUB` for publication occurrence, expression form, and carrier, and `F.17` only when a public, Core-facing, durable, or cross-local term row is current.
+**Coordinates with:** `A.2.2` for capability, `A.3.1` and `A.3.2` for Method and MethodDescription naming, `A.10` and `B.3` for evidence and assurance use, `E.10.D2` for description use, `E.24.PUB` for publication occurrence, expression form, and carrier, and `F.17` for exact local meanings and, where needed, public rows.
 
 **Plain entry cues (informative).** Name explosion guard; system-role-name economy; status-name economy; stop before another card or row.
 
@@ -19,7 +19,7 @@
 
 If no such value or relation is independently recoverable, keep the expression local or keep it with the exact assertion that recovers its subject or value; do not pass a value-less expression to F.8 or manufacture an object so that the name has something to denote.
 
-F.8 receives only an unresolved naming disposition for an already recovered value-or-relation and proposed-use pair, with its exact kind and direct pattern.
+For a single expression, F.8 uses this judgement on the recovered subject and proposed use. Settle any outstanding choice there.
 
 **Intent.** Keep system-role-facing, role-like, and status-like vocabularies small without losing real distinctions. F.14 reviews candidate expressions and name families. It defines no system-role kind, status, assignment, sense, card, row, Bridge, or publication. Use it to decide whether a simpler naming choice suffices.
 
@@ -31,7 +31,7 @@ F.8 receives only an unresolved naming disposition for an already recovered valu
 
 **What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression whenever one suffices. Otherwise use the smallest justified durable naming object.
 
-**Not this pattern when.** Use F.8 to make the final naming disposition for one candidate expression only after its governed value or relation, exact kind, direct pattern, and proposed use have been recovered; F.14 supplies the preceding anti-explosion stop rather than a second decision record.
+**For one naming decision**, use F.8 with the recovered value or relation, kind, governing pattern and proposed use. Carry this sufficiency judgement into it. Revisit it if the need changes.
 
 Assignment claims go to A.2.1. For a claim about performed Work, identify its A.13 performer at the claimed scale and its dated occurrence under A.15.1. A specific contribution under an assignment requires an F.6 link for that contributor's Work and obtaining assignment. Status, evidence, authorization, publication, and other relation claims require exact predicates in their direct patterns.
 
@@ -69,8 +69,8 @@ Use this sequence before minting a durable name or any supporting naming object:
 
 1. **Identify what the reader would name.** Start with the reader’s task. Distinguish a name for each of several values from a name for their governed relation or an independently admitted whole. For the latter, recover what makes the constituents one whole for this use. Trace the intended value to its exact kind and defining or constraining pattern. Separate genuinely different naming decisions. Ordinary wording can stay local.
 2. **Set the naming scope.** State the proposed use and effective naming rules (`ReferenceScheme`). A request for a name already in use can be answered from its naming settlement. When the choice is yours, test whether cases the proposed expression groups together require the reader to distinguish values. An independently selected `BoundedModelUseStructure` matters here only if its organization changes the naming use.
-3. **Select the lightest sufficient treatment.** Use adequate ordinary wording, an existing designation, an alias, a local expression, a direct-pattern name or a current public row. Reuse an already justified choice; compare alternatives when they could reduce burden without losing a governed distinction.
-4. **Create only the next object that pays for itself.** A local `SchemeSenseCell` is useful only when the exact local sense needs a stable address. A NameCard is useful only when the naming settlement itself must endure. Create an F.17 row only for public, Core-facing, durable, or cross-local reuse. Use E.24.PUB only when the selected row edition must actually be made available. None implies the next.
+3. **Select the lightest sufficient treatment.** Use adequate ordinary wording, an existing designation, an alias, a local expression, a direct-pattern name or a current public row. Compare the effort of learning, resolving and maintaining adequate alternatives (F.8 §4). Will another author need the same designation across independent documents? Check whether existing names or aliases preserve that distinction there.
+4. **Create only the next object that pays for itself.** Resolve the `SchemeSenseCell` when the exact sense matters, including both ends of an F.9 test. Give it a separate address where needed. A NameCard is useful only when the naming settlement itself must endure. Create an F.17 row only for public, Core-facing, durable, or cross-local reuse. Use E.24.PUB only when the selected row edition must actually be made available. None implies the next.
 5. **Use exact relations instead of fused names.** Bundles and incompatibilities among system-role kinds remain A.2.7 relations; assignment claims remain A.2.1.
 
    A review panel may have performed the review even when the author of an individual observation is unknown. Use A.13 and A.15.1 for the performance being named. If a naming use attributes that observation to a particular member under an assignment, establish the member's contribution and the F.6 link.
@@ -138,7 +138,7 @@ A field is omitted when its object is not independently current; filling the rec
 | `RequestApproverSystemRole` | a system-role-kind bundle expression; a distinct kind only after independent admission | A.2.7 for the bundle; A.2 with C.3 for kind admission; F.8 for naming |
 | `AtRisk`, `Grace`, `PreValidated` | status value, window, confidence, or presentation label | F.10 or direct status pattern |
 | `EvidenceRole`, `RequirementRole`, `AccessRole` | first recover the exact claim: evidence reliance, an actual assurance claim, ambiguous description use, publication occurrence or form, or a request, clause, standard, source, access or policy use | A.10 for evidence reliance; B.3 only for an actual assurance claim; E.10.D2 only to recover description-use ambiguity; E.24.PUB for publication occurrence, form, or carrier; otherwise the pattern that directly defines, constrains, or tests the recovered claim, or `missing-governor` |
-| same spelling under two local-sense bases | two designations or an exact F.9 relation question | F.18, F.9; F.17 only at its public-row threshold |
+| same spelling under two local-sense bases | two designations or an exact F.9 relation question | F.18, F.9; F.17 cells for the test, a row only at its own threshold |
 
 #### F.14:7.2 - Reuse before minting
 
@@ -162,7 +162,7 @@ Time, location, object type, seniority, permission, Method, capability, evidence
 
 #### F.14:7.6 - Stop before a naming-object cascade
 
-A candidate can justify one object without justifying all later objects. A durable local expression needs no cell. A stable local sense may need a cell but no NameCard. A durable naming settlement may need a NameCard but no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
+A candidate can justify one object without justifying all later objects. Durability alone requires no cell. A stable local sense may need a cell but no NameCard. A durable naming settlement may need a NameCard but no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
 
 ### F.14:8 - Invariants
 
@@ -186,7 +186,7 @@ candidateExpression(e) and recoveredGovernedValue(e, v) and proposedUse(u)
 
 ```text
 existingDesignationOrLocalExpression(v, u) is sufficient
-  -> stop; do not mint NameCard, SenseCell, row, or name family.
+  -> mint no further name. Use F.8 if a choice among adequate names remains. Resolve exact cells for any separate semantic test.
 ```
 
 An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
@@ -314,7 +314,7 @@ Reopen only the affected naming use when candidate expressions grow faster than 
 * **A.2, A.2.1, A.2.5, and A.2.7** define or constrain system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds.
 
   For a dated performance, **A.13** identifies the performer at the scale claimed and **A.15.1** admits the actual occurrence. **F.6** supplies the link to an assignment when that attribution matters. A fused name establishes none of these facts.
-* Use **F.8** to make one candidate's smallest mint-or-reuse disposition after the F.14 stop test.
+* Supply the sufficiency judgement to **F.8** for one expression.
 * **F.9** defines only an actual relation between exact local senses. Shared spelling and cell presence establish none.
 * **F.17** defines the public term-row form and its entry threshold; **F.18** defines the durable naming-settlement NameCard form; neither defines the governed value.
 * Use **C.2.1** to identify every persisted NameCard, row, or control-record episteme and its `EpistemeEditionRelation`; use **E.24.PUB** to state row publication occurrence, particular expression, any selected reusable form and its conformance, and actual carrier bearing.

@@ -79,7 +79,7 @@ Locate the source of a material mismatch in the questions, assumptions, meanings
 
 Keep unlike outputs in their own measures. Scenario counts need a probability basis before they can support a probability estimate. When two models draw on one dataset, identify that shared dependence. The account can explain how the models inform one another while retaining their different subjects or assumptions.
 
-Establish how the model results bear on the same decision. When the conclusion depends on several conditions holding at once, establish that they can hold together in the proposed arrangement. A conclusion across mutually exclusive cases can instead follow from showing it for each case and establishing that the cases cover the promised range. For a succession of operations, establish how one output becomes a later input. To compare alternatives, use the circumstances the comparison calls for and preserve the features that differ between the alternatives. A service may cover either of two calls separately while needing the same crew for both. Apply a model of their joint use if both calls are permitted together. Taking the worst value for each component can give a safe bound without giving an attainable joint outcome. Carry what the bound establishes back to the decision.
+Establish how the model results bear on the same decision. When the conclusion depends on several conditions holding at once, establish that they can hold together in the proposed arrangement. A conclusion across mutually exclusive cases can instead follow from showing it for each case and establishing that the cases cover the promised range. For a succession of operations, establish how one output becomes a later input. To compare alternatives, use the circumstances the comparison calls for and preserve the features that differ between the alternatives. A service may cover either of two calls separately while needing the same crew for both. Apply a model of their joint use if both calls are permitted together. To use the worst component values as a bound, show that their combination bounds the result throughout the permitted range. One sufficient reason is that moving each component in its adverse direction can only worsen the result or leave it unchanged. Such a bound can be safe even if the extremes cannot occur together. Carry what the bound establishes back to the decision.
 
 #### PSDA.3:4.5 - Match assurance to the claim being used
 
@@ -111,7 +111,7 @@ Ask which claims need a model, what each selected model contributes and which di
 
 #### PSDA.3:5.1 - Flood-pump models that answer different questions
 
-In this illustrative continuation of the flood-pump inquiry, the board needs a pre-season decision-support return about permanent pumps, mobile capacity, maintenance, staffing, and access. The current formulations distinguish capacity shortage, deployment reliability, unequal service, and transferred downstream consequences. The scope includes the next flood season and preserves relocation rights and long-term watershed change as material exclusions.
+In this illustrative continuation of the flood-pump inquiry, the board needs a pre-season decision-support return about permanent pumps, mobile capacity, maintenance, staffing, and access. The current formulations distinguish capacity shortage, deployment reliability, unequal service, and transferred downstream consequences. Consider downstream effects and any rights affecting this season. Leave permanent relocation and watershed redesign open.
 
 The team builds the following account from the assumptions of the example.
 
@@ -131,7 +131,7 @@ Return the narrowed answer: another road could remove the access delay, while pu
 
 #### PSDA.3:5.2 - Development advice across two holders
 
-An adviser compares a training direction for two service teams. A skills map suggests similar learning needs, but each team's queue model uses its own demand and staffing evidence. The combined account keeps those holders separate: an improvement simulated for Team A supplies no performance claim for Team B.
+Two service teams appear to need the same training. To estimate the effect on queues, model each team’s own demand and staffing. Suppose the adviser has those data only for Team A.
 
 For Team B, retain the plausible training direction with its unknown demand and performance contribution; Team A's benefit estimate does not transfer. A trial is a further choice whose attainable contribution must warrant its burden. More detailed modeling of Team A would not repair the absent Team B evidence.
 

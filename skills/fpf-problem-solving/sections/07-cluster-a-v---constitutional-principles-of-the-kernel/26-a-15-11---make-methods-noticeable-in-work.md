@@ -41,7 +41,7 @@ Prompting creates its own problem. Frequent recommendations interrupt work, cons
 
 Choose an occasion in the work, show how the method could help and make the operation accessible. What would justify keeping this arrangement?
 
-Stop if what you know rules out a worthwhile gain. Construct a countercase or run a trial only if the result could change your choice.
+For optional inquiry, stop if what you know rules out a worthwhile gain. Seek a countercase or run a trial when it could change the choice and warrants the effort. Carry out any separately required trial.
 
 #### A.15.11:4.1 - Choose the work and the possible contribution
 
@@ -87,7 +87,7 @@ Keep a way to raise a consequential concern that none of the listed checks expre
 
 An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
 
-**Could the occasion itself give away the answer?** Name the choice the performer should make. To leave a yes-or-no question open, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
+**Could the occasion itself give away the answer?** Name the choice the performer should make. A cue can make one answer more likely without revealing it. To leave both answers to a yes-or-no question possible, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
 
 Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](../09-part-c---kernel-extension-specifications/134-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
 
@@ -101,7 +101,7 @@ What does the task require? A clearer cue or a colleague’s answer may suffice.
 
 #### A.15.11:4.5 - Try the intended arrangement
 
-When a trial can change the arrangement decision and its result is not already available, use a safe instance of the receiving work. Establish whether the cue is encountered, whether its relevance can be recovered, and what the participant then does.
+Run a required trial. For an optional one, check what it could still change in the choice of arrangement and whether finding out warrants the effort. For either, use a safe instance of the receiving work. Does the participant encounter the cue, recover its relevance and act on it?
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
@@ -139,9 +139,9 @@ A team estimates six hours to add a chart to a weekly report. The existing repor
 
 A planner adds one question beside the estimate: “Which decision becomes better with this addition, compared with the report we already use?” The linked instruction explains how to compare an attainable addition with the current arrangement. For this example, adding and using the question takes ten minutes.
 
-For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue leaves five hours and fifty minutes available for other work compared with adding the chart. A different benefit of the chart would reopen the comparison.
+For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue takes five hours and fifty minutes less effort than adding the chart. Who can use the time saved, and when? A different benefit of the chart would reopen the comparison.
 
-For a different, one-off cue whose only possible benefit is saving at most two minutes, while preparation and explanation would take twenty minutes, the planner stops before creating or testing it. The known benefit does not justify that work.
+For a one-off cue, suppose the only possible benefit is saving up to two minutes. Preparing and explaining it would take twenty minutes of equally valuable time. The planner can reject it before building or testing it.
 
 Now change the report case: the new report is needed for an already accepted contractual obligation. The same optional-improvement question no longer settles whether to provide it. The team retains the obligation and compares ways to satisfy it. This contrast narrows the cue to optional additions and prevents an attractive cost comparison from silently changing the commitment.
 
@@ -181,13 +181,13 @@ The cue makes a coordination question available. It does not establish the cause
 
 The teacher now needs a movement-practice method for examining the loss of balance and choosing a suitable exercise within the learner's limits. After practice, the relevant return is to the figure with its rhythm, balance and partner relations occurring together.
 
-Repeating “notice your balance” is unhelpful once the learner already recognizes the difficulty. The next contribution lies in acquisition or execution, not in making the question more prominent.
+Repeating “notice your balance” may remind the learner of the difficulty. If they recognise it but cannot make the adjustment, repetition of the cue alone does not teach the missing skill.
 
 For an artificial performer, the corresponding next contribution must be selected from its sensing, control and learning methods; a human first-person instruction is not automatically an executable robot instruction.
 
 #### A.15.11:5.4 - A checklist supports a handover without claiming completeness
 
-A laboratory's existing handover requires the recipient to know which sample each result concerns. A short execution check asks the producer to compare the identifiers on the result and the specimen record before transfer. The action for an unresolved match is to recover that correspondence before using the result; a tick without that comparison supplies no assurance.
+A laboratory's existing handover requires the recipient to know which sample each result concerns. A short execution check asks the producer to check that the identifiers on the result and specimen record uniquely identify the same sample before transfer. The action for an unresolved match is to recover that correspondence before using the result; a tick without that comparison supplies no assurance.
 
 The identifier check can pass while the recipient cannot use the result because its unit or measurement condition is unclear. The handover therefore leaves room to name a concern outside the listed checks and obtain the relevant explanation. B.5.PI helps develop the question if neither person can yet state it.
 

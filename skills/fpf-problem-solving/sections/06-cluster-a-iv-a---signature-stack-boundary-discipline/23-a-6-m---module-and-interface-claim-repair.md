@@ -136,7 +136,7 @@ ModuleInterfaceClaim:
   dependencyRelationOccurrenceRefs?: FinSet(U.RelationRef)
   substitutabilityPolicyRef?: U.EpistemeRef
   changePolicyRef?: U.EpistemeRef
-  variabilitySlotRefs?: FinSet(SlotSpecRef)
+  variabilitySlotRefs?: references to variation points in the platform grammar
   evidenceOrSourceRelianceRelationRefs?: FinSet(U.RelationRef)
   directModuleRelationDisposition:
     noDirectRelationClaimed | admittedPredicateClaim | admittedRelationAndOccurrence | missingGovernor
@@ -159,7 +159,7 @@ The interface-specification and direct-relation fields obey the same exclusive b
 
 A record, package path, file boundary, graph edge, list position, name or publication does not make a world-side module relation obtain. Its content may supply a claim or grounds; assess those under the applicable rule. A.6.M admits no general direct module relation kind. If the receiving use needs a predicate that no subject rule supplies, use A.6.RCD to settle participant meanings, obtaining conditions, applicability and any needed recurrence or identity rule. Use A.6.REL when explicit identity is needed to distinguish, reidentify or refer to an obtaining occurrence, or to use it as a participant. A separately constituted RelationSignature may declare reusable SlotSpecs; neither declaration nor claim creates the occurrence.
 
-For an already defined domain predicate `p(M, W, B)` over module M, whole W and boundary B, a practitioner may report that its truth is unknown because required protocol facts are missing. If established facts violate its rule, the practitioner may instead assert that `p(M, W, B)` does not hold. Both use `admittedPredicateClaim`, preserving the predicate, participants and grounds without positing an obtaining occurrence. A positive claim may also use that branch when explicit occurrence identity adds nothing. Use `admittedRelationAndOccurrence` only when the obtaining occurrence is independently established and its identity is needed.
+For the domain predicate `p(M, W, B)` over module M, whole W and boundary B, `admittedPredicateClaim` can state that protocol facts are missing or that established facts defeat the predicate. Neither posits an obtaining occurrence. A supported affirmative claim can omit explicit occurrence identity. Use `admittedRelationAndOccurrence` when the occurrence obtains and that identity matters.
 
 Well-formedness: the claim names both holons, one EntityOfConcern, an effective reference scheme, one boundary, and exactly one of an interface-specification reference and an explicit interface-specification gap. Its direct-relation disposition has exactly the fields required by the selected branch. Optional structure, relation, evidence, mechanism, policy, conformance, source, and reliance references are used only when those objects and claims are current under their direct rules.
 
@@ -185,7 +185,7 @@ InterfaceSpecification claim content:
 
 `interfaceSpecificationRef` is one `U.EpistemeRef` constrained to that specification form. Under the effective reference scheme it resolves one already identified `InterfaceSpecification`; it carries none of the specification content itself. Two spellings or serialized references may resolve the same unchanged specification. Retargeting the reference selects another already identified specification without changing the previous one. Changing identity-bearing specification content, its `EntityOfConcern`, or its effective reference scheme yields another episteme. When no complete specification is established, keep an explicit `interfaceSpecificationGap` rather than a partly filled reference.
 
-A signature declares vocabulary, laws, and applicability. A slot or endpoint record names positions and field structure. A protocol or schema constrains interaction. A mechanism reference can substantiate a realization relation. Evidence relations, source relations, reliance relations, and conformance expectations substantiate reliance only when the corresponding evidence, source-use, assurance, or conformance claim is being made. A referenced specification may contain all the conditions needed for a simple interface; its citation alone does not establish that a candidate satisfies them. Any explanatory `nonAdmissibleUse` or `unsupportedModuleInference` is optional: retain it only when an independently grounded, plausible misreading changes truth or use under F.19:4.
+A signature declares vocabulary, laws, and applicability. Use A.6.5 only for `SlotSpec` positions in a `RelationSignature`, A.6.1 for operation arguments and results, and the representation convention for field positions. Resolve variation points through their platform grammar. A protocol or schema constrains interaction. A mechanism reference can substantiate a realization relation. Evidence relations, source relations, reliance relations, and conformance expectations substantiate reliance only when the corresponding evidence, source-use, assurance, or conformance claim is being made. A referenced specification may contain all the conditions needed for a simple interface; its citation alone does not establish that a candidate satisfies them. Any explanatory `nonAdmissibleUse` or `unsupportedModuleInference` is optional: retain it only when an independently grounded, plausible misreading changes truth or use under F.19:4.
 
 #### A.6.M:4.3 - Repair applications for overloaded words
 
@@ -197,8 +197,8 @@ A signature declares vocabulary, laws, and applicability. A slot or endpoint rec
 | `work package`, `delivery unit`, or `team boundary` | Recover only the Work, Method, WorkPlan, system-role or responsibility claim made. For deliberately asserted dated Work use A.13, independent A.15.1 admission and F.6 only for precise assignment-bound attribution. An independent system-role kind or classification claim needs no assignment; responsibility needs its own rule and case facts. Relate these to module-interface structure only through the applicable correspondence, allocation or boundary relation. |
 | `deployment scope` or `placement` | Recover a deployment or placement structure under `C.30` or `C.30.ASV` when that deployment or placement structure is being claimed. Relate it to module-interface structure only through declared correspondence or boundary relation. |
 | `interface` | For the recovered module-interface claim, identify its InterfaceSpecification or the missing specification. If bare interface wording could mean another object, use A.6.RSIR first; a wire, port, API or flow need not be a module interface. |
-| `signature` | Keep as A.6.0 declaration. It is not an implemented interface, mechanism, gate, evidence row, or substitution policy. |
-| `port` or `endpoint` | Recover `SlotSpec`, endpoint field, or interface-specification field when the claim is being made. It is not a module, graph edge, transformation-flow crossing, or proof of integration. |
+| `signature` | Test signature membership under A.6.0. It is not an implemented interface, mechanism, gate, evidence row, or substitution policy. |
+| `port` or `endpoint` | Recover the endpoint, the interface field or the declared position (§4.2). Matching names do not establish integration. |
 | `functional link` | Keep it as claim content in a functional structural-view episteme; relate it to module claims only through a correspondence, allocation, or retargeting relation. |
 | `E.18 transformation-flow relation` or `path` | Keep under `E.18` and `C.30.TFS-REL`; it may inform an architecture-to-transformation-flow relation, but it is not an interface specification. |
 | `platform` | Recover `PlatformGrammarRef`: extension rules, variability slots, interface specifications, substitution policy, and conformance expectations when platform extension, variation, substitution, or conformance use is being claimed. |
@@ -217,7 +217,7 @@ A signature declares vocabulary, laws, and applicability. A slot or endpoint rec
 
 #### A.6.M:4.5 - Worked slices
 
-**What does matching the ports establish?** Use the brake controller to distinguish a physical fit from the interface behaviour required for substitution.
+**What do matching port names establish?** Separate the identity of the named endpoints from the physical fit and behaviour the interface requires.
 
 ```text
 Phrase:
@@ -234,11 +234,11 @@ ModuleRelationRepairNote:
   admissibilityConditions: not yet declared
   claimBoundary: compatibility question; replacement, separate change, evidence and gate use are not assessed here
   unsupportedModuleInference: port labels alone do not establish implemented interface compatibility
-  governedNonModuleClaimPatternRefs: A.6.5 for endpoint slots; A.6.B only if L, A, D, or E boundary-package statement classification is current; A.6.M only if a module-interface or substitution claim remains
-  stopCondition: endpoint slots and missing interface-spec fields are visible
+  governedNonModuleClaimPatternRefs: endpoint names under the interface convention, A.6.B only for L/A/D/E classification of boundary statements
+  stopCondition: endpoint names and missing interface conditions are clear
 ```
 
-**Open platform claim.** A team calls its platform open. Suppose the published ExtensionGuide-v3 specifies AdapterBoundary and AdapterSpec-v3, lists the AdapterSlot, permits an adapter to be replaced after ProtocolTest-P and SchemaTest-S pass, and requires a major interface version for a semantic change. These supplied facts support a bounded claim:
+**Open platform claim.** A team calls its platform open. Suppose the published ExtensionGuide-v3 specifies AdapterBoundary and AdapterSpec-v3, names the variation point AdapterSlot, permits an adapter to be replaced only after ProtocolTest-P and SchemaTest-S pass, and requires a major interface version for a semantic change. These supplied facts support a bounded claim:
 
 ```text
 Phrase:
@@ -290,7 +290,7 @@ If the repair proposes more modules, more open interfaces or more parallel trans
 
 Lower only the part of an A.6.M repair that depends on an unavailable required basis, keeping the supported claim or explicit question usable. A missing interface specification can block a compatibility claim; a missing substitution or change policy blocks the replacement or separate-change claim that requires it. A policy not needed by the selected claim is inapplicable, not a reason to lower that claim.
 
-Reopen the repair when any of these change: the whole holon, candidate module holon, boundary, interface specification, explicit interface gap, substitutability policy, change policy, platform grammar, conformance expectation, relied-on evidence relation, relied-on source relation, source-label recovery from `C.30.STRAT`, team-boundary correspondence, work correspondence, or the subject pattern for a related claim being made.
+Reopen the repair when any of these change: conditions of use or scope of assessment, the whole holon, candidate module holon, boundary, interface specification, explicit interface gap, substitutability policy, change policy, platform grammar, conformance expectation, relied-on evidence relation, relied-on source relation, source-label recovery from `C.30.STRAT`, team-boundary correspondence, work correspondence, or the subject pattern for a related claim being made.
 
 If the reopened material is no longer a module-interface relation, A.6.M keeps only the previous repair as source context and the claim being made is governed by the pattern named in `A.6.M:12`.
 
@@ -324,21 +324,21 @@ Framework and module-description epistemes, authoring Work, publication occurren
 | --- | --- |
 | `CC-A6M-1` | The repaired claim makes recoverable the whole holon, candidate module holon, effective reference scheme, claim coverage when it matters, and module-interface viewpoint episteme when used; already clear wording needs no further repair. No context suffix or optional model-use structure supplies those objects. |
 | `CC-A6M-2` | The repair states whether the phrase is a module relation, component relation, function allocation, procedural or work-package relation, system-role-assignment occurrence, direct responsibility relation, deployment or placement structure, interface specification, signature, port or endpoint, transformation-flow crossing, mechanism realization, platform grammar, control relation, autonomy-like operation claim, `C.30.STRAT` source-label case, or open-architecture claim. |
-| `CC-A6M-3` | No root kind is created for module, interface, platform, or open architecture, and `ModuleInterfaceClaim` is not treated as an independently admitted direct relation. The four direct-relation dispositions remain distinct; an admitted predicate may be affirmed, denied or left factually unresolved without an obtaining occurrence. A needed missing rule uses A.6.RCD; occurrence identity uses `A.6.REL` only after that relation is admitted and obtains. |
+| `CC-A6M-3` | No root kind is created for module, interface, platform, or open architecture, and `ModuleInterfaceClaim` is not treated as an independently admitted direct relation. The four direct-relation dispositions remain distinct; an affirmative claim can omit occurrence identity. Negative and unresolved claims posit no occurrence. Use A.6.RCD for a missing rule and A.6.REL for needed identity after the relation obtains. |
 | `CC-A6M-4` | The independently identified `InterfaceSpecification` episteme, its C.2.1 identity, and an `interfaceSpecificationRef` that resolves it are recoverable when interface compatibility, substitutability, or conformance is claimed. A missing specification remains an explicit gap. |
 | `CC-A6M-5` | Substitution or change policy is declared when replaceability, alternate supplier, upgrade, or platform extension is being claimed. Substitutability not established by the repair is marked as not established, not implied by wording. |
 | `CC-A6M-6` | Function, transformation-flow, control, work, evidence, assurance, gate, decision, causal, and mechanism claims use their subject patterns. |
 | `CC-A6M-7` | A failed check gives a repair action or subject-pattern application, not only a rejection. |
 | `CC-A6M-9` | Normative wording makes clear who must do what, or which condition an object must satisfy. A module may be required to meet an interface constraint without being treated as an agent with a duty. |
-| `CC-A6M-10` | Reopen only uses affected by a change in their whole, module, boundary, specification, policy, platform grammar, conformance expectation, relied-on basis or correspondence. Retain unaffected claims; lower only a dependent claim whose required basis is unavailable. |
+| `CC-A6M-10` | Reopen only uses affected by a change in their conditions of use or assessment scope, whole, module, boundary, specification, policy, platform grammar, conformance expectation, relied-on basis or correspondence. Retain unaffected claims; lower only a dependent claim whose required basis is unavailable. |
 
 ### A.6.M:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | `BoxIsModule` | A diagram box, package, or file boundary is treated as a module or as proof that a module relation obtains. | Recover the two holons, claim content, boundary, and interface specification; interpret the box under the diagram’s conventions and assess any claim-bearing content. Use a direct relation occurrence only after its governing predicate obtains. |
-| `SignatureAsInterface` | A signature declaration is treated as implemented compatibility. | Keep signature under A.6.0 and add interface-specification fields only when interface compatibility is being claimed. |
-| `PortAsProof` | Matching port or endpoint names are treated as integration proof. | Recover slot specs, protocol or schema, semantic conditions, and evidence, conformance, source relation, or reliance relation named by value. |
+| `SignatureAsInterface` | A signature declaration is treated as implemented compatibility. | Apply A.6.0 to the signature. Check implementation against the applicable interface conditions (§4.2). |
+| `PortAsProof` | Matching port or endpoint names are treated as integration proof. | Recover the declared positions (§4.2), protocol or schema and semantic conditions. Establish the conformance, evidence, source or reliance claim in use. |
 | `FunctionalLinkAsInterface` | A functional relation is treated as module boundary. | Keep `VP.Functional` and add correspondence or allocation only when module allocation or correspondence is being claimed. |
 | `OpenByPublicationOnly` | Published interface text is treated as open architecture. | Add substitution policy, conformance expectations, change policy, source or evidence relation, and data or access constraints when those conditions are part of the open-architecture claim; non-module selection, procurement, work, evidence, assurance, gate, mechanism, and decision claims are governed by the patterns named in `A.6.M:12`. |
 | `TeamBoundaryAsModule` | A team boundary, responsibility label, communication boundary or delivery unit is treated as a module interface. | Recover the team, Work, system-role or responsibility claim and its basis, without requiring the neighboring claims. Then assess the module-interface relation or correspondence. Use C.29 only when a separate mathematical representation, transfer or inference question remains. |
@@ -393,7 +393,7 @@ The pattern keeps measurement out of the first move. A module relation can be re
 | `C.30.STRAT` | Recovers stratification and architecture-operation source labels before A.6.M governs only recovered module-interface relation cases. |
 | `E.16` | Governs autonomy-budget, autonomous operation, independent acting, unsupervised decision or action, and freedom-of-action claims when those description or view uses are being made; A.6.M keeps only the module-interface relation, boundary, interface specification, and substitution or change-policy slice. |
 | `A.14` | Component and part-whole wording uses A.14 first unless a module-interface relation is being claimed. |
-| `A.6.0` and `A.6.5` | Signatures, slots, ports, endpoints, and field structure remain governed by signature and slot discipline. |
+| `A.6.0`, `A.6.1` and `A.6.5` | Use the applicable declaration for a signature, operation or position in a RelationSignature (§4.2). |
 | `A.6.B`, `A.6.C`, and `A.6.P:4.11a` | Boundary, interface-specification, API, protocol, service, promise, and duty wording uses A.6.M only when the claim is module-interface relation, interface specification, substitutability, change policy, platform grammar, or open-architecture module-interface claim. |
 | `C.30` and `C.30.ASV` | Architecture claims and module-interface structural views stay architecture-governed. |
 | `C.33`, `C.34`, and `C.35` | Use these only when a module carrier, interface carrier, view, source label, generated map, or discovered structure needs architecture-specific captured-structure adequacy, lost-structure adequacy, preservation adequacy, or generated-carrier admission support. Use A.6.M for module-interface relation, interface specification, substitutability, change-policy, and platform-grammar claims. |

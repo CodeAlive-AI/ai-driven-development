@@ -95,7 +95,7 @@ The count of marks is correct. To determine the decision, classify the four part
 
 Now change only the approval rule to more than half of all eligible participants. The same two favourable votes among four eligible participants no longer pass. The encompassing rule changes the input to the threshold comparison without changing the ballot marks.
 
-A secretary who divides by the same denominator in both cases needs the rule-to-calculation connection restored. A new calculator would not supply that understanding. A tool can calculate once given the proper inputs; the work still needs a competent determination of those inputs and the institutional result.
+If the secretary uses the same denominator twice, trace which rule was applied, how the count reached the calculation and what the calculator did with it. Repair the interpretation, the input or its use accordingly. The corporate procedure still governs who determines the outcome.
 
 #### CGOV.16:5.2 - A participant can hear the original proposal but not the amendment
 
@@ -127,7 +127,7 @@ The worked examples emphasize decisions because their participation and counting
 | --- | --- | --- |
 | Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
-| Training covers each operation only in isolation. | The performer cannot coordinate them under the real governing conditions. | Practise or obtain the contribution within the needed combination. |
+| Training covers each operation only in isolation. | Coordination under actual conditions remains untested. | Practise or obtain the contribution within the needed combination. |
 | Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Select the smallest supported correction that restores the required performance. |
 
 ### CGOV.16:9 - Consequences

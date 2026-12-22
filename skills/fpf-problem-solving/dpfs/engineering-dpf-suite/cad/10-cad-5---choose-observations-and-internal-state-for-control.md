@@ -113,7 +113,7 @@ Once no future packet can refer to a state older than $D$, project it out if the
 
 If the compatible set becomes empty, the current model, bounds, packet, timestamp or executed-input record is inconsistent. A reset to an arbitrary point would discard the inconsistency. Use a separately qualified fallback, obtain a new trusted initialization, or declare the demanded continuation unsupported. Packet loss or delay outside the allowed family likewise invalidates the relevant bound until a qualified recovery applies.
 
-Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, and the control law and constrained quantities depend only on $s$. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
+Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, the admissible future disturbances, errors and packet arrivals can be determined from the retained state and history, and the control law and constrained quantities depend only on $s$. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
 
 Thus two histories may be merged only when the merged representation still supports every required future update and action under the allowed future observations and disturbances. Equal current estimates are not enough. A.3.3.PI develops this general sufficiency test; here the joint-state construction provides a control-specific realization.
 
@@ -127,7 +127,7 @@ $$
 
 The enclosure can be obtained directly from $X_k-\hat x_k$. To qualify a continuing controller, obtain a bound valid over the whole allowed run, including startup, admissible delays, sample gaps and loss modes. A bound from one favorable packet sequence is insufficient.
 
-For scalar propagation from a measurement of age $d$, with coefficient $a$, measurement-error radius $\epsilon$, disturbance radius $q$ and known intervening inputs, a sufficient radius is
+For scalar propagation over $d$ steps with coefficient $a$ and known executed inputs, start with a radius $\epsilon$ **in state units** at sampling. For $y=cx+v$, $c\ne0$, $|v|\le b$, use centre $y/c$ and radius $b/|c|$. With saturation or incomplete observation, bound the compatible state set first. Given disturbance radius $q$, a sufficient propagated radius is
 
 $$
 r(d)=|a|^d\epsilon+q\sum_{i=0}^{d-1}|a|^i.
@@ -161,7 +161,7 @@ V_\eta=\left(\bigoplus_{s=k-L}^{k-1}A^{k-1-s}W\right)
        \oplus(-A^LJ)N.
 $$
 
-The Minkowski sum $\oplus$ adds all allowed elements of its operands. This enclosure may be conservative because the same disturbances occur in both terms; it does not assume their independence. Enumerate the admissible window and schedule modes, include the initial transient from $X_0$, and enclose their errors. Poor conditioning of $O$ can make a full-rank window useless for the required control margin.
+The Minkowski sum $\oplus$ adds all allowed elements of its operands. This enclosure may be conservative because the same disturbances occur in both terms; it does not assume their independence. Cover the admissible window and schedule modes by a common bound or by mode, including startup from $X_0$. Poor conditioning of $O$ can make a full-rank window useless for the required control margin.
 
 Full-state observability is sufficient for this construction, not necessary for the task. A stable hidden component may have a small enough reachable set; a reduced state from :4.4 may suffice. If the window has no left inverse, return to the compatible-set construction and the required actions rather than declaring every such design impossible.
 
@@ -208,7 +208,7 @@ These are sufficient conditions, not a universal synthesis algorithm. A stable h
 
 For a feasible observation history, intersect the admissible action sets for all histories still indistinguishable at the time of choice. An empty intersection rules out a guaranteed next action at that point. Pairwise checks can miss this failure. Suppose an unobserved planar integrator $x^+=x+u$ can start at any vertex of an equilateral triangle of side 2, and its next state must lie in the unit disk. A translation can place any two vertices at opposite ends of a diameter. The smallest circle containing all three has radius $2/\sqrt{3}>1$, so no translation meets the requirement for the full set.
 
-To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. Choosing $-2$ first gives states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
+To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. To separate their signs, subtract a value strictly between 1 and 3. Choosing their midpoint gives command $-2$ and states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
 
 #### CAD.5:4.7 - Connect the information result to a layered control construction
 
@@ -226,7 +226,7 @@ $$
 
 where $F=A+BK$, $H=AP+BQ-PA_p$, and $G=BR-PB_p$. The additional forcing $-BK\eta$ is the effect of acting on the estimate.
 
-Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. For every allowed nominal state and command, state admissibility requires $\lbrace Pz\rbrace\oplus E\subseteq X$, while the implemented input requires
+Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. To certify the constraints using separate bounds, check every allowed nominal state and command for $\lbrace Pz\rbrace\oplus E\subseteq X$, and
 
 $$
 \lbrace Qz+Rv\rbrace\oplus K E\oplus(-K)V_\eta\subseteq U.
@@ -252,7 +252,7 @@ Return according to what failed:
 | A feasible set is too large only after coarse approximation | Retain a useful correlation or use a tighter representation; include its execution cost. |
 | Estimation uncertainty fits, but the given feedback violates an input limit | Evaluate another feedback and its continuation, a feasible physical redesign, or a revision of the demand by the party authorized to change it. Do not label this a sensor impossibility. |
 | A longer observation gap or shared-resource delay breaks the bound | Restore a qualified timing arrangement or recalculate the information and control sets for the changed timing. |
-| A stable unobserved component fits the task without intervention | Remove an unnecessary channel and its associated internal history. |
+| A stable unobserved component fits the task without intervention | Retire a channel and its history only if the remaining observations still support every required decision. |
 | A mode switch changes the permitted error or invariant set | Prove that the actual state and information representation enter the new qualified set, or retain a common valid bound. |
 
 #### CAD.5:4.9 - Make the result executable and reusable
@@ -287,7 +287,7 @@ The offered sensor packages are:
 
 The sensor budget is 2. Estimator execution and transport capacity are assumed separately qualified for F+S; the sensor cost is not a claim about total implementation cost. Compare F, S and F+S under this budget, and retain H as the simpler alternative if the budget changes.
 
-With F+S, use F for the first coordinate. Propagate S's second coordinate using the executed inputs:
+With F+S, check where the delay in S would exhaust the error allowance. Only F can report the first coordinate without delay. Use F there and propagate S’s second coordinate using the executed inputs.
 
 $$
 \hat x_{2,k}=0.8^2y_{2,k-2}+0.8u_{2,k-2}+u_{2,k-1}.
@@ -451,7 +451,7 @@ The cost is explicit modeling and calculation. Exact joint sets can grow too exp
 
 Information matters through distinctions the next action must respect. A measurement can refine an old state while leaving recent disturbances unresolved. Applied-input history makes predictable change available to the controller; it does not create missing information about unpredictable change.
 
-The method therefore joins three constructions: compatible state histories, a sufficient internal update, and a common action with a qualified continuation. The two-channel example works because the rapid channel restricts a direction whose uncertainty grows too quickly, while the delayed complete channel is sufficient for the slower direction. The simpler changed-task case works because an unobserved direction remains bounded without intervention.
+The method therefore joins three constructions: compatible state histories, a sufficient internal update, and a common action with a qualified continuation. The two channels suffice together because the rapid channel restricts a direction whose uncertainty grows too quickly, while the delayed complete channel is sufficient for the slower direction. For the changed task an unobserved direction remains bounded without intervention.
 
 This separates two ideas often discussed together. **Diversity-enabled sweet spots (DeSS)** concern a favorable whole arrangement of components with different limitations under a specified task and resource model. **Internal feedback pathways (IFP)** concern reuse of internal action, prediction or state information in a controller's realization. One does not prove the other; the information and control calculations must establish how the two are connected in the controller under study.
 

@@ -45,7 +45,7 @@ Build an initial account of the invariants: what must remain true for all propos
 
 #### CUST.3:4.3 - Construct variations and choose their home
 
-For each observed or proposed difference, ask whether it changes only a value, selects an already understood alternative, changes an interface, requires a different method or defeats the common result. Choose the smallest form that preserves the needed distinction.
+For each observed or proposed difference, ask whether it changes only a value, selects an already understood alternative, changes an interface, requires a different method or defeats the common result. Among forms preserving the distinction, compare the work of provision and upkeep.
 
 | Proposed form | Construct it by | Return or rejection condition |
 | --- | --- | --- |
@@ -72,9 +72,9 @@ For each excluded case, explain which condition fails and what alternative remai
 
 Identify the materials and knowledge proposed for reuse, the next recipient and the purpose. Permission to perform local work, access information, learn from a case, disclose an example and redistribute an artifact can differ. Obtain the applicable result through [MKT.12 — Investigate a Customer or Market Question for a Decision](../mkt/27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) and [MKT.14 — Develop and Change a Programme for Selected Customer Organisations](../mkt/29-mkt-14---develop-and-change-a-programme-for-selected-custome.md), including their permitted-use and local-material conditions. Obtain specialist advice where the right or obligation depends on it.
 
-Construct the common contribution from permitted inputs. Options include a separately agreed use, a narrower explanation, independently obtained examples or another allowed component. Removing customer names or calling derived data synthetic does not alone establish that the receiving use is allowed.
+Construct the common contribution from permitted inputs. Options include a separately agreed use, a narrower explanation, independently obtained evidence or another allowed component. Removing customer names or calling derived data synthetic does not alone establish that the receiving use is allowed.
 
-If permission or an adequate replacement is absent, preserve the local result and stop that transfer. If a replacement changes the evidence basis, repeat the affected qualification.
+Replace an illustration with permitted material that helps the next reader recognise the same distinction. When the original also supplied evidence, qualify the affected properties on the new basis. Without permission or an adequate replacement, preserve the local result and stop the affected transfer.
 
 #### CUST.3:4.6 - Make provision part of the family
 
@@ -102,7 +102,7 @@ The provider constructs two members: hosted batch service and supported private 
 
 A common primitive is extracted as the eligibility operation with explicit input meaning and output basis. A deployment method, not another primitive, carries preparation and private-site setup. A local report service remains separately funded. The offering family combines these different types of contribution.
 
-Change the condition: customer samples used to establish the private profile cannot be distributed. The provider may use a qualified permitted explanation and independently obtained examples, then test the profile again. Without that basis the local deployment may remain valid while the proposed common package remains unavailable.
+If the provider cannot distribute the customer samples used for qualification, can the next team still verify the private profile on permitted evidence? Independently devised illustrations can help the team understand the procedure. The common offer still depends on the properties established.
 
 For a physical test-bench family, a common base and interchangeable measurement modules offer another construction. Connector fit does not prove measurement compatibility. A new module combination needs the corresponding calibration and technical qualification before it becomes an offering member.
 

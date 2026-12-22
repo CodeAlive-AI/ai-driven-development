@@ -66,7 +66,7 @@ For a target edit, determine whether it changes the rhythmic requirement or expr
 
 #### RHY.6:4.5 - Keep the translation at the needed scope
 
-Keep the correspondence, its reference, any required companion and material losses available to the receiving user. One example can establish a translation for that case. For a reusable family, establish the rule and the cases it covers.
+Keep the correspondence, its reference, any required companion and material losses available to the receiving user. For a given phrase align the two readings and check what the receiving musician can recover. For a family justify the correspondence across its intended range.
 
 Return the target and its supported use, or name the missing correspondence and the result that remains open. Seek further comparisons when their likely contribution to the requested finding, reliance or construction justifies the effort. Revisit a correspondence when the source or target interpretation, reference, receiving question or permitted edits change its grounds. Use NOT.5 for the general questions of preservation, reflection and return.
 
@@ -136,7 +136,7 @@ A shared spelling may carry different meanings in two practices. Identify the sy
 - Lost, added and unresolved distinctions receive a treatment the receiver can use.
 - The target gives a justified answer to the source question or identifies the consequential limit. If the player may choose one action, it works across the readings still possible when they must choose, or a timely cue supports the choice between them.
 - For an edited target, the account gives a compatible source interpretation, identifies a conflict or states which required assignment is missing.
-- Claims about an entire translation family have a basis beyond one successful example.
+- The argument for a family covers all the translations claimed.
 
 ### RHY.6:8 - Common Anti-Patterns and How to Avoid Them
 

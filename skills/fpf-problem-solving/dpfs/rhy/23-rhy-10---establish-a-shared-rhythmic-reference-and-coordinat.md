@@ -61,7 +61,7 @@ A controller can apply explicit feedback gains. Performers can also learn to adj
 
 #### RHY.10:4.4 - Preserve reference through gaps and plan a return
 
-When later entry depends on a continuing reference, identify or provide what carries it through rests, sustained actions and unarticulated beats. Possibilities include a familiar internal pulse or count, visible or felt movement, a partner’s continuing part, an appropriately timed cue or a representation that specifies duration.
+When later entry depends on a continuing reference, identify or provide what carries it through rests, sustained actions and unarticulated beats. Possibilities include a familiar internal pulse or count, visible or felt movement, a partner’s continuing part, or a timely cue. A score can tell you how many beats to wait. What lets you track them through the gap or recognise the return in time to prepare?
 
 A gesture on each beat can locate a landmark. When the passage also requires a particular sound, establish whether it continues, stops or changes between landmarks. Use RHY.5–RHY.6 if the available material leaves that duration or its correspondence with the passage unclear.
 
@@ -109,7 +109,7 @@ Suppose the learner can already sustain and release the sound, performs the give
 
 In a constructed remote-cue case, the receiver obtains events at 0.10, 0.62, 1.14 and 1.66 seconds. Their 0.52-second intervals fit both a source whose period is 0.52 with constant delivery delay and a source whose period is 0.50 with growing delivery delay. The intended coordination is with the source performance.
 
-A source-side record aligned to the same time reference gives 0.00, 0.50, 1.00 and 1.50 seconds. Subtraction from the matched received times gives delays of 0.10, 0.12, 0.14 and 0.16 seconds. Within the stated clock accuracy and event matching, the delivery delay grows while the source period stays at 0.50 seconds.
+Take the event matches and times as exact for this comparison. A source-side record aligned to the same time reference gives 0.00, 0.50, 1.00 and 1.50 seconds. Subtraction from the matched received times gives delays of 0.10, 0.12, 0.14 and 0.16 seconds. The delivery delay grows while the source period stays at 0.50 seconds.
 
 The source period can remain at 0.50 seconds for the proposed repair. Use a suitable joint observation to assess an available cue channel with stable delay at the intended entry, or try it if that evidence is needed and a trial is feasible. The calculation leaves the human response and the component responsible for the delay open.
 

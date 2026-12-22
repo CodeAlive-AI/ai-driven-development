@@ -58,7 +58,7 @@ For a mathematical interpretation, MATH.18 develops preservation and reflection 
 
 #### NOT.5:4.3 - Perform the receiving operation and recover its answer
 
-Start with what the translation must deliver. For one expression, perform the target operation and interpret its result. For a reusable translation, establish how to recover the required source answer across the admitted expressions, including where expressions are combined. A worked expression can help find or explain that correspondence. Show how the target result answers the source question. If the target gives a list of numbered nodes, say which source nodes those numbers refer to. If it supplies only a bound or a set of possible answers, retain that limitation on return.
+Start with what the translation must deliver. For one expression, perform the target operation and interpret its result. For a reusable translation, establish how to recover the required source answer across the admitted expressions, including where expressions are combined. Trace one expression to show the reader how to recover the source answer. If the target gives a list of numbered nodes, say which source nodes those numbers refer to. If it supplies only a bound or a set of possible answers, retain that limitation on return.
 
 Compare this result with what follows from the source under its declared interpretation. A mismatch locates a failed translation rule, a missing premise or a target operation that answers a different question. Repair the affected correspondence before relying on that answer.
 
@@ -84,7 +84,7 @@ For several translation stages, follow the information needed by the final opera
 
 Choose the least burdensome repair that restores the operation. Retain the original expression when an occasional return is enough. Add the missing distinction to the target when that expression must support the operation on its own. When the performer can consult a permitted key or other supplement in time, give them the supplement and a usable recovery rule. A person working independently may use such a key.
 
-Call that supplementary information a *complement* when the target and the supplement together permit the required source recovery. State what it contains and how the return uses it. In :5.2 the position of a cue complements its count; in :5.3 a retained phase duration selects one backward update.
+Call that supplementary information a *complement* when the target and the supplement together permit the required source recovery. State what it contains and how the return uses it. In :5.2 the position of a cue complements its count. In §5.3 the decision to preserve phase A selects the update policy. Its retained duration lets us compute B.
 
 Keep the target and its supplement associated with the same source. If the target is edited, check whether the old supplement still permits the intended reconstruction. A stored position can become invalid after deleting an event. Locate that conflict instead of returning an invented original.
 
@@ -131,7 +131,7 @@ The reading rule selects the pair whose receiver is C and returns its supplier, 
 
 **Return to the translation.** If the recipient needs the inquiry itself, preserve its starting question and the rule for continuing from each pair.
 
-A list of node names alone fails. The second drawing with A→B and A→C would give the same list but a different answer for C. Retaining the pairs repairs that loss. Retaining only pairs would create a different loss: isolated D would disappear from a reconstructed drawing.
+Return to the original drawing with D isolated. A list of node names alone fails. The second drawing with A→B and A→C would give the same list but a different answer for C. Retaining the pairs repairs that loss. Retaining only pairs would create a different loss: isolated D would disappear from a reconstructed drawing.
 
 Now suppose horizontal position additionally records a planned start time. The earlier translation still answers the direct-input question, but it cannot reconstruct that timing. Add a start-time value for each node if timing is now needed. That extension follows a changed interpretation or question; it is not evidence that the original drawing already specified times.
 

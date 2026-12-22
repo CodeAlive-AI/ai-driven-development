@@ -45,6 +45,6 @@ Give the board the configuration, period, operating modes, evidence and limits b
 
 If the evidence already settles operation, use it. Complete any check still owed under the agreement or obtain an authorized change. If the station meets the operating criteria, the provider has fulfilled its agreement and only safety permission remains open, the engineer can recommend release subject to that permission. The board can release the station to service when the applicable criteria and permissions are satisfied.
 
-If the component, software or source changes, reopen the conclusions that relied on it.
+Reopen conclusions that relied on a changed component, software or premise, including premises challenged by evidence from another source.
 
 For another project, start with the service the recipient counts on. Follow the contribution of each changed part to that service. The point where a difference could alter the result in use tells you which earlier evidence to reconsider, which observation could resolve the question and which conclusions remain available.

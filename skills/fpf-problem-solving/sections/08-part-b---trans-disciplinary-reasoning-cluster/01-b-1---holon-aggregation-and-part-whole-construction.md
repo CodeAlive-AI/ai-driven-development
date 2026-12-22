@@ -131,7 +131,7 @@ A pump skid can be a `U.System` holon whose parts include pumps, valves, control
 
 B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries characteristics of the whole such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
-A certified gross mass can settle the dispatch condition in §4.1. A certified load or applicable bound for each lifting point can settle a question about those loads. Otherwise locate the components and supports on the assembly drawing. Apply load balance under the specified conditions to find or bound the support reactions. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
+A certified gross mass may settle the dispatch condition (§4.1). For lifting, use a certified load or applicable bound at each lifting point if that settles the comparison. Otherwise locate components and supports. Apply the force and moment balances for the specified conditions. If several load distributions fit, use a sufficient bound or obtain the support characteristics or measurements needed to decide. For a range of layouts, use load bounds first. Distinguish layouts that could require different lifting decisions.
 
 #### B.1:5.2 - Evidence Corpus
 
@@ -195,7 +195,7 @@ A graph, algebra, tuple, matrix or embedding can support analysis once the pract
 
 For the question "does a collection-level calculation warrant treating the collection as a holon?", B.1 uses A.1:4.2's recognition criterion, A.14:4's distinction between belonging and parthood, and C.13:4.1's construction accounts. A collection account and a holon account support different claims; use the lighter account when it supplies the receiving result.
 
-The corpus in B.1:5.2 makes the comparison concrete. Its coverage or diversity can be assessed under the collection's inclusion and characteristic rules while constructive part relations and assembly remain unestablished. Those same collection facts remain insufficient for a holon claim under A.1, even if the aggregate value is correct. B.1:4.1–4.2 therefore preserve the collection result and require the six constructive components and kind-specific conditions for the stronger holon claim. In the pump-skid case, independently grounded component relations and assembly supply the corresponding part-whole basis.
+The corpus in §5.2 admits a coverage or diversity assessment as a collection. A correct aggregate alone supplies neither constructive part relations nor assembly. For a holon claim apply all six A.1 tests (§§4.1–4.2). In the pump-skid illustration the component relations and assembly are given as premises.
 
 This conceptual comparison settles which account these FPF claims require and states the additional construction and recognition burden for a holon claim. It does not rank external ontology or engineering methods. Reopen the choice of account when the receiving claim, construction facts or applicable identity criterion changes.
 

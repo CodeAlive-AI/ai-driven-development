@@ -10,7 +10,7 @@ Use this pattern when several mathematical accounts remain possible and the next
 
 The desired result may be a better decision, a supported prediction, a distinction between proposed mechanisms, or a new research direction. For example, two response laws agree at all previously tried inputs but imply different behavior in the intended use. Repeating those inputs more accurately may leave the disagreement untouched.
 
-This pattern constructs the mathematical design of an observation. It returns what to observe, what records the alternatives would produce, and how those records would change the answer. It can instead return a useful limitation: the available observation choices leave the needed distinction unresolved. The subject practice supplies feasible access and performs the observation; PHY.9 and PHY.10 do that work for a physical readout and test.
+Work out what to observe, what records the alternatives could produce and how the records would affect the answer. You may find that no available observation resolves the distinction. Use an existing record if it settles the question. For a new observation, design the readout (PHY.9) and test (PHY.10) as needed. The team must secure access, carry out the observation and interpret the record.
 
 Start with the receiving question, the alternative models and how each alternative constrains the record the observer can obtain. Disjoint sets of permitted readings can distinguish alternatives without assigning probabilities to them. Use the observation law from MMP.7 when the design depends on the probabilities of possible records. Probabilistic design also needs conditional probability and the inferential meaning chosen in MMP.13. An analyst can supply that mathematics while another participant supplies the observing conditions and interprets the result.
 
@@ -64,11 +64,11 @@ For an adaptive design, later observation choices depend on the records already 
 
 #### MMP.16:4.3 - Find what a design can distinguish
 
-First seek a simple consequential contrast. For a set-valued model, take the union of R(h,theta,d) over the remaining possible theta. Disjoint unions for two alternatives give a separating observation under those assumptions. If the unions overlap, identify records that would settle the needed distinction and records that would leave it open.
+For a unique required answer, group the remaining pairs `(h,theta)` by that answer. Take the union of R(h,theta,d) within each group. Disjoint unions allow recovery. A record in two groups leaves the answer open. If several actions are allowed, ask instead which actions work for **all** pairs admitting the record (MMP.8). A common action can make identification unnecessary.
 
 Equal sets alone do not establish equal statistical information: probability laws can weight the same possible records differently. In a probabilistic model, compare the full record laws or a statistic whose retained information suffices for the requested result. Differences between means are one possible contrast.
 
-An impossibility conclusion needs its scope. Two alternatives that give the same record law under every currently feasible design, yet different required answers, demonstrate a distinction unavailable through those designs. More repetitions under the same uninformative access do not resolve it. Changing the observation type, access or target may do so. Failure of a numerical search to find a good design establishes only that search result.
+An impossibility conclusion needs its scope. Two alternatives that give the same record law under every currently feasible design, yet different required answers, demonstrate a distinction unavailable through those designs. For repeated or adaptive observations establish agreement of the joint laws, including the stopping rule. Equal single-reading laws can hide different dependencies. Changing the observation type or access may make the distinction obtainable. Changing the target may remove the need for it. Failure of a numerical search to find a good design establishes only that search result.
 
 A narrower target can remain obtainable. Suppose all feasible records leave the individual parameters unresolved, but every compatible parameter pair gives the same total response. Return the total when it answers the work question. Recovering each parameter is then unnecessary.
 
@@ -76,7 +76,7 @@ A narrower target can remain obtainable. Suppose all feasible records leave the 
 
 For a required distinction with controlled statistical error, construct a rule T(Y) that returns the answer or an unresolved result. For example, let two specified hypotheses have record densities p0(y;d) and p1(y;d) relative to the same measure. For a chosen threshold c, the rule selects H1 on the region A={y: p1(y;d)>c\*p0(y;d)} and H0 otherwise. Calculate P0(A), the chance of selecting H1 under H0, and P1(A-complement), the opposite error. Compare designs and thresholds that meet the required error bound. For a composite hypothesis, the claimed protection across its parameter range requires controlling the error across that range, rather than only at a fitted value.
 
-Other decision rules can retain an unresolved answer when that is useful. Their comparison likewise follows from their record laws and the error consequences the use requires.
+If the rule can abstain, price an unresolved answer or require a minimum frequency of answers and specify how to measure their error. Otherwise a rule can avoid every wrong decision by making none.
 
 When probability, actions and losses are appropriate, let pi be the current joint law of the unknowns, a an available action, and L(a,h,theta) its loss. For a finite set of action choices and an observation that changes information alone, compare:
 
@@ -137,7 +137,7 @@ With a numerical readout r=y+e and a known error bound -0.1 <= e <= 0.1, the des
 
 Now recover a missed feature of the actual instrument: it saturates at 1. Its record is r=min(1,y+e). At x=2 both alternatives always record 1. The large latent response difference gives no distinction at all.
 
-Changing the input to x=0.5 yields:
+To separate the ranges below saturation, seek an input with `x − x² > 0.2`. On `[0,1]` the gap peaks at `x = 0.5`, where neither reading can reach 1. This gives
 
 | Design | H1 records | H2 records | Consequence |
 | --- | --- | --- | --- |

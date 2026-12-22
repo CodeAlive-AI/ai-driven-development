@@ -87,7 +87,7 @@ After performance, establish what changed. Use the terms and the event they spec
 
 Return the relationship's current practical condition: what continues or ends, what was fulfilled, what remains to be done and what event could justify another decision. Keep unknown reasons unknown. A legitimate refusal or a completed useful result can close the present work without predicting whether the customer will return.
 
-When evidence reveals a repeated mismatch, send its substance to the owning method. MKT.2 can narrow a misleading offer, MKT.5 can repair contradictory experience conditions, MKT.6 can reconsider the useful result, and MKT.11 can restore the contributor arrangement. Population-level economics or a causal claim about a retention intervention needs its own adequate comparison through MA.8 or MKT.10. One recovered relationship does not establish that a general programme works.
+When evidence reveals a material mismatch, send its substance to the owning method. MKT.2 can narrow a misleading offer, MKT.5 can repair contradictory experience conditions, MKT.6 can reconsider the useful result, and MKT.11 can restore the contributor arrangement. Population-level economics or a causal claim about a retention intervention needs its own adequate comparison through MA.8 or MKT.10. One recovered relationship does not establish that a general programme works.
 
 ### MKT.7:5 - Archetypal Grounding
 

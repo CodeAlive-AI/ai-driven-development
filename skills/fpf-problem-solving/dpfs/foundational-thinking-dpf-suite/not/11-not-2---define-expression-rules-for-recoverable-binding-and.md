@@ -54,7 +54,7 @@ Choose the structural distinctions needed by the operation. Some schemes identif
 
 #### NOT.2:4.3 - Define which declaration or external value a reference uses
 
-Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
+Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. For a moving label, decide when to resolve it. A stored referent may stay fixed across uses while a lookup at use can follow the label. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
 
 For a notation with lexical scope, a common rule resolves a name at its nearest enclosing declaration with that name; if there is none, the value must come from the declared external context. Adopt that rule only when it fits the intended interpretation. Other schemes can make references available through earlier statements, explicit identifiers or connections. Define their resolution accordingly.
 
@@ -78,7 +78,7 @@ Build the intended expression from the declared parts. Recover its grouping, res
 
 Establish that the formation and reading rules cover the expressions the user must handle. A contrast can expose a mistaken rule where an alternative reading would change the result. Depending on the chosen construction, change the grouping, reuse a name inside another scope, exchange two ports or introduce a shared component. Select the challenge because its interpretation can change the result.
 
-If two readers still recover different arrangements that matter to the work, locate the point of divergence. Add or repair the corresponding delimiter, reference rule or connection convention. If both arrangements express the intended equivalence, make that equivalence part of the scheme instead of forcing one arbitrary drawing.
+When two readings differ, decide whether both are allowed for this task. For a required distinction, trace the divergence to its first cause. Check access to the rule before changing a delimiter, binding or connection. Make any intended equivalence explicit.
 
 #### NOT.2:4.6 - Retain usable conventions and controlled abbreviations
 
@@ -114,7 +114,7 @@ add(sum(i, 1, 2, i), p)
 
 Its outer operation adds the external parameter once and gives 13. The notation now makes the two operand structures recoverable.
 
-Naming also matters. The expression `sum(p, 1, 2, add(p, p))` is a valid expression under the chosen lexical rule, but both occurrences in its body refer to the index. It gives 6 and no longer uses the external parameter. To rename the index while preserving that parameter, choose a name such as `j` that does not capture it: `sum(j, 1, 2, add(j, p))` still gives 23. This example identifies the binding condition; NOT.4 supplies the general transformation method.
+Naming also matters. The expression `sum(p, 1, 2, add(p, p))` is a valid expression under the chosen lexical rule, but both occurrences in its body refer to the index. It gives 6 and no longer uses the external parameter. To rename the index while preserving that parameter, choose a name such as `j` that does not capture it: `sum(j, 1, 2, add(j, p))` still gives 23. Trace each occurrence to its declaration before and after the edit (NOT.4).
 
 #### NOT.2:5.2 - Two ports of the same type with different roles
 
@@ -148,7 +148,7 @@ The abbreviation H retains a lookup to perform, not cup numbers fixed when H was
 
 ### NOT.2:6 - Bias-Annotation
 
-A designer can mistake their own intended grouping for a rule already available to the reader. Recover the expression from its declared conventions before relying on the intended result. The sum example separates those two readings with different outputs.
+A designer can mistake their own intended grouping for a rule already available to the reader. Recover the expression from its declared conventions before relying on the intended result. Moving `p` inside the sum changes how often it contributes. Renaming the index `p` captures the external reference.
 
 Familiar programming conventions can also be imported into another notation without justification. State the resolution policy that fits the represented work. An arrow, enclosure or repeated name acquires its binding and composition role through that policy.
 
@@ -201,7 +201,7 @@ Different graphical presentations or local names can express the same constructi
 
 When static references cross imports or other boundaries that simple nested environments do not handle conveniently, a scope-graph model can make the resolution policy explicit and reusable. It requires constructing those scopes, paths and priorities, and assessing the available implementation. Use that richer account when the reference problem calls for it. Likewise, choose a formal binding theory or diagram calculus when its laws are needed for repeated transformation or reasoning.
 
-Revisit the retained choice when a user cannot recover the references or composition of a needed expression, the interpreted operation changes, or a less costly available scheme preserves the same needed distinction. The synthesis is a way to construct and revise those rules.
+Revisit the retained choice when a user cannot recover the references or composition of a needed expression, the interpreted operation changes, or a less costly available scheme preserves the same needed distinction.
 
 
 ### NOT.2:12 - Relations

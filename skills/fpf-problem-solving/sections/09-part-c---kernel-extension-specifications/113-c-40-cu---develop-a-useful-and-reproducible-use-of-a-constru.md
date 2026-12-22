@@ -54,7 +54,7 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Describe a result the response could help obtain, the receiver, use and conditions of acceptability. Start from the effect rather than the construct's customary name or intended function. A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
+Start from what the construct can do. [Follow the effect to a possible use](117-c-40-nu---search-neighboring-uses-and-means.md#c40nu42---search-from-more-than-one-direction-when-it-can-change-the-answer). Who could obtain what result with it, on what terms? A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
 
 Try the connection between the available response and the needed intermediate result. If a gap appears, ask whether to change the problem, the construct, the method, the performer or the supporting conditions. C.40.CD develops that reciprocal change; C.39.RO makes a successful construction reusable.
 
@@ -175,9 +175,9 @@ A stipulated deterministic worker reads a payload through an environmental servi
 
 If the receiving use only needs the same 10 MB request within four seconds under these conditions, the stipulated three-second response supplies that bounded answer; identifying throughput adds no necessary result. Now consider the stronger question of whether b is at least 8 MB/s. One response, x=10 and t=3, fits both (a=1, b=5) and (a=2, b=10). The same successful response supports opposite answers. Repeating the identical request under unchanged conditions does not distinguish them.
 
-A 20 MB request predicts five seconds for the first account and four for the second. With shared a and b, subtraction gives b = 10/(t20 − t10). If t20=4, b=10 and a=2. If t20=5, b=5 and a=1. A result elsewhere must be interpreted through the relation rather than forced into these two example accounts. Timing uncertainty can yield an interval; changing setup, a nonpositive time difference or inferred negative setup defeats the stipulated inference.
+For a 20 MB request the first account predicts five seconds and the second predicts four. With shared a and b, subtraction gives b = 10/(t20 − t10). If t20=4, b=10 and a=2. If t20=5, b=5 and a=1. A result elsewhere must be interpreted through the relation rather than forced into these two example accounts. Timing uncertainty can yield an interval; changing setup, a nonpositive time difference or inferred negative setup defeats the stipulated inference.
 
-Suppose the first outcome obtains in the teaching case. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
+Suppose the 20 MB request takes four seconds. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
 
 Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A changed-condition attempt with caching exposes that gap more directly than another identical demonstration.
 
@@ -214,7 +214,7 @@ Environmental redesign can hide burden transfers to installers, maintainers or o
 | The environment is a single agent | Identify the contributing systems and relations needed by the claim. |
 | Two valid endpoints guarantee a valid transition | Examine trigger detection, changeover and transient result conditions. |
 | Repeat the successful demonstration with its expert | Use evidence for the receiver’s actual conditions and permitted support. Obtain a new performance when it is owed or needed to establish the claim. |
-| Matching words prove shared meaning | Compare consequential actions and expectations on the same object. |
+| Matching words prove shared meaning | For a shared criterion, compare judgements on the same facts and question. Roles can call for different actions. |
 
 ### C.40.CU:9 - Consequences
 
@@ -235,7 +235,7 @@ The contribution here is their conditional organization: qualify only what the a
 | Michael Levin, “Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments” (2026), Philosophies 11(5), 161, §§3–7. [Article](https://doi.org/10.3390/philosophies11050161) | Motivates exploration beyond assigned function, sensitivity to preparation and observation scale, alternative influence and recovery-sensitive inquiry. | The non-physical causal interpretation is the author's proposal, not a premise of this Method. Source examples do not establish the performance of a new application. |
 | Chris Fields and Michael Levin, “Cognitive Offloading Is a Cognitive Universal” (2026), v1, §§2–5. [Preprint](https://doi.org/10.20944/preprints202607.0507.v1) | Motivates operation elimination, probing environmental support through changed demands, reciprocal effects and retained environmental contributions. | The practical questions are used without relying on the preprint's universal proof. Physical or informational dependence alone does not establish that an environment models its performer. |
 
-**How should an unfamiliar response become a useful, repeatable arrangement?** The selected line couples application-relative inquiry to construction of the whole arrangement and a receiver's reproduction. An alternative is to qualify a response through causal or measurement Methods and leave application and transfer as separate expert work. That alternative is sufficient and cheaper when the receiving question is only the bounded response or throughput value, as the first branch in 5.2 shows. It is insufficient when a practitioner must decide what to build and preserve: 4.4–4.6 add operation elimination, allocation of environmental support, constituent conditions and the receiver's missing contribution.
+**When does the application matter?** If the question is limited to the response or throughput under specified conditions, an adequate causal or measurement method can finish the work (§5.2). To reproduce that performance in a new setting, find which operations can be eliminated, what the environment can supply and what the receiver still needs to provide (§§4.4–4.6).
 
 The two articles motivate these questions; their wider theoretical claims are not evidence for the effectiveness of this composition. The added cost is developing and trying the connections needed by the use. A directly usable existing whole can remove that cost; an unavailable domain operation or a failed receiving attempt reopens the affected construction. The changed deadline in 5.1 and changed service conditions in 5.2 show those returns without discarding the earlier bounded result.
 

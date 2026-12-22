@@ -47,7 +47,7 @@ To examine a performance, choose an episode in which an OCE move should matter. 
 
 Inspect the permitted work products and, where needed, a work observation or the practitioner's explanation. Establish the difficulty, the distinction used, what was done and what result the recipient could use. Consult the practitioner where their account would supply a missing ground. For an OCE.2 case, “we drew the process” is not yet the answer. Recover a particular input, its supplier and user, the occasion of its use, and the evidence or decision relation that mattered.
 
-Compare that occurrence with the relevant OCE Method and any declared local adaptation. Keep three possibilities open: the same operative move in different words; a genuinely different variant; and a familiar name with no evidence of the required move. A missing account can also be an observation gap rather than an absent practice. Use the smallest available evidence that distinguishes them or report the remaining limit. Seek a further observation when obtaining it is permitted and worthwhile.
+Compare that occurrence with the relevant OCE Method and any declared local adaptation. Keep three possibilities open: the same operative move in different words; a genuinely different variant; and a familiar name with no evidence of the required move. A missing account can also be an observation gap rather than an absent practice. Use available evidence that distinguishes them or report the remaining limit. Seek a further observation when obtaining it is permitted and worthwhile.
 
 Assess whether the work supplies the OCE result its recipient needs. If a short conversation and work trace make the relation recoverable, a missing chart does not defeat the result. If a polished chart cannot support the receiving decision, its presence does not supply it.
 
@@ -74,7 +74,7 @@ Identify which explanation matters to the requested finding or to the next work.
 | Workload, support or protection makes the practice impracticable. | Use available workload, service or protection evidence. Obtain a missing result where it matters to the action or conclusion. |
 | A previously qualified practitioner appears unable to perform the move. | For a question about a person, use HCD.3 when distinguishing a capability gap from access, current work conditions, adaptation or what was actually done could improve the answer or change the next action. |
 | The Method no longer fits the problem or causes unacceptable consequences. | Return the problem, failed move, conditions and evidence to OCE.15 and the applicable Method Engineering work. Do not propagate a replacement before its qualification. |
-| Later use cannot be observed. | State what remains unknown and the smallest permitted observation needed. Neither continuation nor loss has been established for that use. |
+| Later use cannot be observed. | State what remains unknown and which permitted observation would resolve it. Neither continuation nor loss has been established for that use. |
 
 Several explanations may apply to the same episode. A report of difficulty is evidence of that report; its proposed explanation may still need support. Stronger causal reliance uses the appropriate C.28 and professional result.
 
@@ -92,7 +92,7 @@ Choose an addition only for a useful difference it can attain in that window, or
 
 Use an existing response when it addresses the established difficulty. If it falls short, consider materially different ways to supply the missing contribution. The following moves apply under different conditions.
 
-For a transmission gap, let practitioners compare an actual organization-change result with the deficient example. Make the missing distinction visible in critique, preserve the exact source and a counterexample, and arrange a later opportunity to use it. For example, compare a filled organization chart with a recoverable evidence-supply and receiving-decision relation; ask what each lets the receiving practitioner decide.
+When an inadequate example obscures the move, let practitioners compare an actual organization-change result with the deficient example. Make the missing distinction visible in critique, preserve the exact source and a counterexample, and arrange a later opportunity to use it. For example, compare a filled organization chart with a recoverable evidence-supply and receiving-decision relation; ask what each lets the receiving practitioner decide.
 
 For misdirected recognition, change what the group asks contributors to show. A case can be recognized for tracing an actual contribution, exposing an authority limit, comparing serious alternatives or preserving conflicting consequences. Let practitioners challenge the judgement and show why a different form still supplies the result. A facilitator's permission to change peer feedback is not authority to change an employer's appraisal, credential or pay rule.
 
@@ -140,7 +140,7 @@ The facilitator compares the chart-only cases with a usable one. In the usable c
 
 **The competent current continuation is sufficient here.** The receiving result is a disposition for these eight practitioners' cases and support for the permitted later opportunities, not restoration of an old label. The group's existing qualified case help can compare the extracts, lead the critique, replace the deficient example and peer-feedback question, and discuss a later case. Its current participation arrangement permits those actions.
 
-The group uses the existing case help. It retains the four usable variants, replaces the deficient example with a source-linked case and counterexample, and asks in later feedback for the usable contribution and decision relation. The practitioners agree a permitted later opportunity where one exists. No employer is assumed to supply time or access merely because the group chose the response.
+The group uses the existing case help. It retains the four usable cases, replaces the deficient example with a source-linked case and counterexample, and asks in later feedback for the usable contribution and decision relation. The practitioners agree a permitted later opportunity where one exists. No employer is assumed to supply time or access merely because the group chose the response.
 
 Case owners prepare and authorize extracts; practitioners explain their work and perform the later OCE work; the helper prepares and leads the critique; the group changes its example and feedback practice; and participants interpret the follow-up and keep the changed material usable. Ordinary service and evidence protection remain in place. Those contributions already fit the agreed case-help provision and participants' available time in this constructed case. A second diagnostic or clinic would repeat them without changing the receiving result, so it is not selected. If later support were actually missing, that new question would require the comparison in section 4.4.
 
@@ -150,7 +150,7 @@ The continuation account names those cases and limits. The access question retur
 
 #### OCE.17:5.2 - A useful absence and a voluntary boundary
 
-An association sees fewer position-design diagrams and fears that its members have abandoned organization design. A permitted case shows why: the current OCE.5 question concluded that a short-lived editorial contribution needed direct assignments, not a continuing institutional position. For that short-lived contribution, the direct assignment supplies the needed relation. The group keeps the example and asks whether its recognition questions wrongly require the diagram.
+An association sees fewer position-design diagrams. Have members abandoned organization design? In one documented case, practitioners used OCE.5 and chose direct assignments for a temporary editorial contribution. That explains one missing diagram. The group checks whether it has been overlooking valid designs by requiring a diagram and investigates the remaining decline.
 
 Members work for independent employers. The association can offer a case clinic under its participation rules, but cannot promise employer evidence, assign protected work or extend an expired chair's authority. If access is denied, only the access-dependent use remains unobserved. The available authority determines which observations and activities the group can undertake.
 

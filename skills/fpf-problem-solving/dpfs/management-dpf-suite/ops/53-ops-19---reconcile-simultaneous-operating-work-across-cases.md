@@ -165,9 +165,9 @@ The practitioner identifies the patient cases, current clinical decisions, queue
 
 #### OPS.19:5.3 - AI-assisted software operation: generation rate is not release capacity
 
-An AI-assisted software operation can raise candidate-change or ticket-completion counts while incident recovery, human review, test and assurance Work, release queues, provider or compute limits, and deployment authority remain unchanged. Model calls, tool episodes, candidate artifacts, accepted changes, release results, and user service are different subjects.
+OPS.17 §5.3 derives what faster drafting does to the review queue. For a software release follow the accepted changes to the deployment window. Does the incident team need the same reviewers or test environment?
 
-The practitioner compares the locally faster generation arrangement with alternatives that limit admission to acceptance capacity, reserve incident and recovery margin, or hold Work when provider or evidence conditions are stale. A decision to protect acceptance capacity may reduce starts, reserve a compatible test environment, and return an unresolved release or assurance result. It does not infer model capability, accepted software, cultural adoption, or better service from more generated artifacts.
+If so, compare limiting starts, protecting recovery time and securing compatible access. Hold work whose provider or evidence no longer qualifies. Count drafts, accepted changes, releases and the service users receive separately.
 
 
 

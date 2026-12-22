@@ -59,7 +59,7 @@ Where legal liability, dismissal, a contested duty or a remedy is at issue, obta
 
 #### CGOV.13:4.4 - Select and perform the governing response
 
-When a decision falls to the governing organ, choose a response to the finding within its powers. Possible responses include accepting continued performance within the stated uncertainty, requiring a correction and later account, limiting commitments under an existing rule, revising a decision, or asking the competent organ to change an arrangement.
+For a decision within the organ’s powers, trace which obligations still bind and which new acts the finding precludes. Compare what continued performance, correction, limits on new commitments or a revised decision can still achieve in time. Take any necessary change beyond the organ’s powers to the competent body.
 
 If the executive already has the duty and authority to correct the problem, leave that work with the executive. The board may need only the observation prescribed by its oversight duty. Changing a queue, allocating available capacity or fixing a report need not change positions, delegation or corporate instruments. Conversely, asking a manager to act beyond their power does not repair the arrangement.
 

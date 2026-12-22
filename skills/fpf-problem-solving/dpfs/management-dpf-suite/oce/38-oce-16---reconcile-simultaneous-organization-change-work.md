@@ -24,7 +24,7 @@ Do not use OCE.16 merely because initiatives run at the same time, share a dashb
 | qualified cross-change question | A question that identifies the changes, condition and period, the work, decision or conclusion that may depend on it, the relevant participants and evidence, and what is established or still needed. Identify a suitable method and supplier when a contribution is missing. |
 | direct Method | A Method whose result answers the qualified question within its stated applicability. For example, C.32.MWA.PP compares ways of using Methods together; an appointment requires the applicable assignment Method and actual authority. |
 | per-change return | What an independently established result means for each affected change. Return that account to its commissioned recipient. Actual coordination can also require timely delivery to the parties who must act on it. |
-| direct exit | A stop in OCE.16 because no consequential consumer exists, the dependency is unsupported, or the direct answer and its per-change consequences are already available. |
+| direct exit | A stop in OCE.16 because no consequential consumer exists, the dependency remains unverified and is reported as open, or the direct answer and its per-change consequences are already available. |
 
 Different project, process, case, architecture, Method, organization, and operating descriptions remain different. OCE.16 asks which work in one change uses or would use a condition altered by another.
 
@@ -105,7 +105,7 @@ A practitioner can test a proposed alteration against the action or conclusion t
 
 ### OCE.16:5 - Archetypal Grounding -- PumpWorks Support Retirement
 
-PumpWorks already has an OCE.8 hybrid-trace probe recommendation, not a selected or enacted arrangement. Its trial DecisionSubject and trial authority are missing; provider repository access is decided but not effective; protection, recovery, burden, and specialist-safety results remain unresolved. Safety evidence acceptance and the release decision have separate authorities. Engineer-E27's integration assignment and rig access are also distinct from provider access.
+PumpWorks is considering the OCE.8 hybrid trace probe. Its trial DecisionSubject and trial authority are missing; provider repository access is decided but not effective; protection, recovery, burden, and specialist-safety results remain unresolved. Safety evidence acceptance and the release decision have separate authorities. Engineer-E27's integration assignment and rig access are also distinct from provider access.
 
 Now suppose a separately managed repository-consolidation change proposes to retire the existing Electrical evidence-return contribution when migration is declared complete. The hybrid-trace change may still need that contribution when Engineer-E27 handles a challenged package after the nominal migration date.
 
@@ -113,7 +113,7 @@ Apply OCE.16:
 
 1. **Bind.** Keep the hybrid-trace arrangement change and repository-consolidation change separate. Record their candidate/proposal statuses, owners, scopes, next decisions, and migration, probe, integration, Safety-acceptance, and release windows.
 2. **Find one dependency.** Ask whether retiring the existing evidence-return contribution at migration completion can remove evidence needed for E27's challenged-package integration action before Safety acceptance and release decision.
-3. **Qualify.** Treat “challenged packages can occur after migration” as an expected consequence until release history, migration scope, package provenance, current repository relation, participant accounts, and timing evidence support it. Keep decided-but-ineffective provider access, E27 assignment/rig access, Safety acceptance, release authority, protection, and recovery as separate claims. If the evidence shows that challenged packages cannot cross that boundary, return an absent dependency and exit.
+3. **Qualify.** Treat “challenged packages can occur after migration” as an expected consequence until release history, migration scope, package provenance, current repository relation, participant accounts, and timing evidence support it. Keep decided-but-ineffective provider access, E27 assignment/rig access, Safety acceptance, release authority, protection, and recovery as separate claims. Check also for later reliance on earlier evidence. If neither a package nor a consequential use of its evidence can cross that boundary, return an absent dependency and exit.
 4. **Route.** If the candidate accounts' co-use result depends on first-then order, evidence return, access, authority, or support, C.32.MWA.PP compares retirement at migration completion, bounded retention, qualified replacement, and the incumbent. The authorized decision owner chooses, applying C.11 when a precise choice result is needed. OCE.4 specifies any changed evidence-return contribution; OCE.6 establishes assignment, access, permission, authority, or provision relations; OCE.8 retains the arrangement/probe reroute and protected-condition duties. OCE.16 makes none of those selections.
 5. **Return.** Tell repository consolidation whether migration completion can also retire the contribution, what governed retention/replacement condition applies, and what observation reopens it. Tell the hybrid-trace change which evidence-return and access conditions it may rely on, which are still missing, and what stops its probe. Preserve the separate Safety and release decisions.
 
@@ -144,7 +144,7 @@ A distributed standards association changes its credential issuer while also cha
 
 OCE.16 binds the two proposal accounts and asks one consequential question: does the ballot action lawfully depend on credentials from the new issuer during a window in which that issuer itself lacks authorization? Participant accounts can expose the cycle, but the supplied bylaws, current authority relations, credential evidence, ballot rule, and term windows qualify it.
 
-Use C.32.MWA.PP if the proposal Methods or candidate accounts require a different order, support or authority arrangement. Use OCE.4 and OCE.6 for the credential contribution and its enabling relations. Apply the governing bylaws and any required governance decision. If a lawful sequence is available, identify it and the authority for any interim action. If the bylaws permit no interim participant and the election and credential steps each require the other, return the unresolved dependency to both changes.
+Use C.32.MWA.PP if the proposal Methods or candidate accounts require a different order, support or authority arrangement. Use OCE.4 and OCE.6 for the credential contribution and its enabling relations. Apply the governing bylaws and any required governance decision. If a lawful sequence is available, identify it and the authority for any interim action. If the bylaws permit no interim participant and each step requires completion of the other, neither issuing valid credentials nor holding the ballot is possible in that order. Return that conflict to both changes.
 
 Return the governed credential condition to the election change and the governed authorization/order condition to the issuer change. When an already authorized independent secretariat can continue narrowly, its decision owner may retain that contribution through the named credential and ballot obligations and move cutover afterwards. When no such permission exists, return the exact missing authority and affected continuations to both changes.
 
@@ -159,7 +159,7 @@ Return the governed credential condition to the election change and the governed
 | aggregate-capacity bias | Total FTE or team count is treated as proof of feasible participation. | Inspect exact role demands, consequential actions, access, timing, informational benefit, and burden. |
 | programme-superiority bias | A central view silently chooses for direct owners. | Route each substantive question to its governing Method and return its result without new authority. |
 | artifact inflation | A cross-change table or dashboard becomes a control structure or compatibility certificate. | Keep the note as ordinary decision-support content and recover actual subjects and relations. |
-| duplicate-decision bias | OCE.16 repeats C.32.MWA.PP or an OCE comparison after routing. | Attribute the comparison and choice to the direct result; apply its supported conclusion to each change that depends on it. |
+| duplicate-decision bias | OCE.16 repeats C.32.MWA.PP or an OCE comparison after routing. | Use the supplied comparison. Establish who chose which option under what authority. Apply that decision to the affected work. |
 
 ### OCE.16:7 - Conformance Checklist
 

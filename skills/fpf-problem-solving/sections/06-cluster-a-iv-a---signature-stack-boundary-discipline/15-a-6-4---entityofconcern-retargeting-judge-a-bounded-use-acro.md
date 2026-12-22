@@ -242,7 +242,7 @@ The A.6.4 split among r, q, and any application occurrence is a bounded FPF synt
 Use 1–2 to classify the arrow. Add 3–4 for a claimed use and 5 for a judgement in a particular case. Use 6–7 where relevant.
 
 1. **Does the EntityOfConcern change?** If no, use A.6.3 or another preserving pattern.
-2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Name them before naming a mapping technology.
+2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Recover the arrow rule or designator and the equivalence criterion. Check support for all receiving claims, including those outside the proposed use (ER-1, A.6.2 P2).
 3. **Which invariant does q state?** Name its proposition and case assumptions.
 4. **What is lost, and which receiving use tolerates that loss?** A broad "same meaning" answer is insufficient.
 5. **What do current facts establish?** Which would defeat q? For `cannot decide`, what fact would reopen the case?

@@ -134,13 +134,13 @@ For the separate organization-change claim, identify the organization and the ch
 
 Source wording: `The population evolved as the archive improved.`
 
-Split the claims. Recover the population relations the claim relies on—for example, membership, generation or lineage, variation, selection or retention, environment, or distribution—and their evidence under the applicable domain account. Keep a sufficient supported population claim; return only a definition, relation or evidential premise still missing for the receiving use.
+Does “as” mean during the same interval or because the archive changed? The second reading also needs evidence of that influence. Recover the population relations the claim relies on—for example, membership, generation or lineage, variation, selection or retention, environment, or distribution—and their evidence under the applicable domain account. Keep a sufficient supported population claim; return only a definition, relation or evidential premise still missing for the receiving use.
 
 Archive or front improvement uses the relevant `C.17`–`C.19` contribution. Establish any additionally claimed reproduction or population relation under its own domain rules.
 
 #### E.10.DEV:5.5 - Model and plan postures
 
-For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. Preserve each claim's predicted or proposed posture. Any claim that actual development occurred needs the applicable direct owner's evidence.
+For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. For “rapid”, specify the change, interval and comparison in each account. Any claim that actual development occurred needs the applicable direct owner's evidence.
 
 #### E.10.DEV:5.6 - Development trajectory
 

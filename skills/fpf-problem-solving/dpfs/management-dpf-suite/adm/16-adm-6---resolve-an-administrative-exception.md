@@ -72,13 +72,13 @@ An authorized exception can permit a bounded action under its actual conditions.
 
 Give the resolver the question, relevant facts, actual conflict or gap, intended use of the answer, and any time condition that changes its usefulness. Use existing evidence references and protect information according to the applicable rules. Avoid forwarding an entire personal file when a narrower account suffices.
 
-State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel; do not assume that sending a message appointed the recipient or established a response commitment.
+State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel. Where delay matters, work back from delivery and arrange what to do if the answer is late. Sending alone establishes no commitment.
 
 Independent work can continue when its own permissions and prerequisites hold. A spending-approval question can block booking while a permitted price inquiry proceeds. An unresolved earlier payment effect blocks a potentially duplicate payment, but may leave an evidence inquiry fully permitted.
 
 #### ADM.6:4.5 - Apply the actual answer or issue the reasoned disposition
 
-On return, check that the answer concerns this subject, action, scope and time. Apply a settled condition under the service instruction. A new authorization establishes permission. If the service owes provision, the provider must perform it under those terms.
+On return, check that the answer concerns this subject, action, scope and time. Apply a settled condition under the service instruction. Check that a new authorization is effective for the proposed use. If the service owes provision, the provider must perform it under those terms.
 
 For a refusal, explain the reason the applicable rule gives and the correction, alternative or challenge route that the applicable arrangement actually provides. A competent refusal may be the correct case disposition while the requested condition remains unprovided. Do not report the beneficiary's service as supplied merely because the administrative inquiry ended.
 

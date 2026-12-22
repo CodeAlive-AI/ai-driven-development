@@ -66,7 +66,7 @@ A funding route is incomplete until its later effects are included. A bridge dra
 #### FIN.15:4.3 - Derive a placement from genuinely available surplus
 
 
-For a placement that locks principal until T, begin with usable cash and every relevant cash need before T. Under a deterministic plan with no borrowing or sale of the placement, the maximum principal that can be locked is the smallest surplus above the required reserve over that interval, capped by cash actually available at placement. Include charges paid now and other committed uses. A forecast average balance can be positive while one intervening date has no investable surplus.
+For a placement locking principal until T, project usable cash without the placement up to the release, including other commitments. How much can you lock without borrowing or selling the placement? With fixed flows, deduct the required reserve and allow for charges and interim interest at each date. The least remaining surplus caps the principal, as does the cash available at placement. This gives the maximum for a divisible placement if charges and interim interest are independent of principal and no other limit binds. A deficit calls for a revised cash plan. If cash flows depend on principal, solve for the largest permitted placement that preserves each reserve.
 
 Assess the uncertainty that matters for access. If an essential outflow can arrive earlier or a receipt can arrive later, use the permitted protection or separate scenarios from FIN.2. A ladder of maturity dates can meet different cash needs where actual instruments permit it. Retaining immediately usable cash can be preferable to committing all of a modeled surplus. A higher yield does not repair a maturity or access mismatch.
 
@@ -121,7 +121,7 @@ Close the action at the result actually established. State what settled or other
 
 A constructed treasury plan has usable cash 160, a payment of 100 on day 7 and a required reserve of 20 throughout a 30-day horizon, with no other flows. At most 40 can be placed in an investment locked until day 30 on these grounds. Investing 60 would leave zero after day-7 payment and breach the reserve. A quoted higher yield does not correct that timing failure. The treasurer also needs acceptable provider and instrument terms before placing the 40.
 
-For FIN.14's partial-receipt hedge, the required foreign-currency purchase costs 38 home units. If only 20 is usable, execution has an 18-unit funding need. A submitted purchase order is not proof that 40 foreign units were delivered. After actual purchase and forward settlement, reconcile the home payments and receipt and retain the unpaid customer claim.
+Does a submitted purchase order cover the shortfall in FIN.14’s partial-receipt hedge? Follow funding, delivery, settlement and the unpaid claim in §5.2.
 
 
 
@@ -156,8 +156,8 @@ Continue the earlier physical-forward case. The customer has paid 60 foreign uni
 | Established event | Home cash after the event | Foreign cash after the event | Remaining relevant duty or claim |
 | --- | ---: | ---: | --- |
 | Customer receipt already available; before draw | 20 | 60 | Forward delivery 100; customer still owes 40 |
-| Facility funds 18 | 38 | 60 | Facility repayment 18.50; forward delivery 100 |
-| Spot purchase pays 38 and delivers 40 | 0 | 100 | Facility repayment 18.50; forward delivery 100 |
+| Facility funds 18 | 38 | 60 | Facility repayment 18.50; forward delivery 100, customer still owes 40 |
+| Spot purchase pays 38 and delivers 40 | 0 | 100 | Facility repayment 18.50; forward delivery 100, customer still owes 40 |
 | Physical forward exchanges 100 for 90 | 90 | 0 | Facility repayment 18.50; customer still owes 40 |
 | Facility repayment settles | 71.50 | 0 | Customer still owes 40 |
 

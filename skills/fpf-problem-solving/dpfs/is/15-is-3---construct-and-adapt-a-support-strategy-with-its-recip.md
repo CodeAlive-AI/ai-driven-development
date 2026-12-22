@@ -94,7 +94,7 @@ Use a local variation within the target’s qualified range. A simplified displa
 
 #### IS.3:4.5 - Make performance and support jointly obtainable
 
-For the option or options under consideration, identify who would perform each decisive operation and what it requires at that moment. Check actual capability, usable means, access, timing and permission.
+For the option or options under consideration, identify who would perform each decisive operation and what it requires at that moment. Check actual capability, usable means, access, timing and permission. Before any early commitment, check that the decision maker can choose with the information available then.
 
 Use C.32.MWA.PP to compare materially different arrangements for performance and provision. Examples include shared specialist service and provision within each branch, or expert execution and supported local performance. Consider where the work falls, simultaneous demands and dependencies. Use an applicable existing comparison or selected configuration. A proposal that depends on new relations still needs those relations to become effective. Use C.32.MWA, A.15.8.MS or OCE where the question concerns interacting structures, method-use support or organizational change. Continue with the helping operations and a receiving instruction where either is missing.
 
@@ -178,7 +178,7 @@ The arithmetic case favors a small initial slice because that is the stated rece
 - An adequate existing service or strategy can supply the requested result.
 - Target changes and changes to its introduction or support are distinguishable.
 - Local instructions preserve the decisive operation and its input and receiving conditions.
-- A feasible arrangement connects the necessary performers, means, access and authority at the times their contributions are needed, or identifies the shortfall. For a recurring commitment it also accounts for the choices each party may make and the information available when they must act.
+- Have you established who can act with the means, access, authority and information available at each choice? Distinguish a demonstrated shortfall from an unresolved question of feasibility.
 - A comparison includes the additional work of each alternative and distinguishes the results each promises.
 - If a start is promised, it has a defined scope, effective protection and suitable observations. Report a start as completed when the work has begun.
 - Where an unavailable Method or provider leaves a required contribution missing, its effect on the result is explicit.

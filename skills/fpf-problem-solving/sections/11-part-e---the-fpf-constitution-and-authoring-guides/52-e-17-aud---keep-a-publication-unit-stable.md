@@ -20,7 +20,7 @@ The check helps the team choose one response early: keep the unit as it is, repa
 
 Use `E.17.AUD.LHR` when an overloaded local head is the only defect. A stable unit presenting a bounded comparison calls for `E.17.ID.CR`; an explanation-use problem calls for `E.17.EFP`. If the text is already being used to approve, direct, assign, adjudicate, or support reliance, use the applicable decision, gate, work, evidence, or reliance pattern. In those cases the narrower or neighboring pattern governs the work.
 
-The first useful result is one of those five repair choices. If the reader can already identify the unit, its subject and move or its connected subjects and moves, and the boundary with outside work, return `stable for current use` and stop. Use the checks and examples as needed. Their order is optional.
+Try the reading in the inference or action the reader needs. Return `stable for current use` when it suffices. Stop the interpretation check there. If a comparison, verification or decision remains due, follow that question. Consult the checks and examples in any useful order.
 
 ### E.17.AUD:2 - Problem
 
@@ -63,17 +63,17 @@ Use the terms above only when their distinctions change the repair choice.
 
 #### E.17.AUD:4.1 - Minimum admissible interpretation
 
-A locally admissible interpretation keeps four entries available for inspection by value:
+Check whether the reader can recover:
 - one publication unit under review;
 - the primary subject, or the subjects whose relation matters to the reading;
 - the move about that subject, or the moves whose connection the reader needs for one question;
-- one outside boundary to work, work planning, decision, gate, or reliance claim, with one light boundary type when that distinction matters: neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation.
+- what remains to be done or established beyond this passage, including any related pattern application, downstream decision, effect or continuing engineering work.
 
 If the publication unit changes any of those four without saying so, its interpretation has shifted, however polished the sentences look.
 
 #### E.17.AUD:4.2 - Publication-unit stability vs whole-unit requirement
 **Ordinary result.** Choose one of the following responses.
-- `stable for current use`: the four-part interpretation is explicit enough and none of the neighboring questions named above is live;
+- `stable for current use` when this reading settles the interpretation the reader needs,
 - `local lexical-head repair`: apply `E.17.AUD.LHR` to the overloaded head;
 - `whole-unit stabilization`: apply `E.17.AUD.OOTD` to the unit;
 - `bounded comparison`: if the unit is stable, apply `E.17.ID.CR`;
@@ -83,7 +83,7 @@ Leave the narrower whole-unit check to `PublicationUnit Primary-Subject Discipli
 
 #### E.17.AUD:4.3 - Inherited dynamic frame
 
-When the unit describes a lineage or move, use `C.2.2a` or `A.16.0` for that subject and inspect how the unit expresses it.
+For a language-state chart or an account of moves between language states use `C.2.2a` or `A.16.0` respectively. For other moves use the method for the subject described. Inspect how the unit conveys the relevant changes.
 
 #### E.17.AUD:4.4 - Kind and boundary
 
@@ -130,7 +130,7 @@ When a wider repair needs these distinctions, use the seven questions to recover
 - If row 5 shows that readers cannot follow the subjects and moves the unit connects or the boundary with work, planning, decision, gate or reliance, apply `PublicationUnit Primary-Subject Discipline`.
 - If the publication unit is stable enough and its move is bounded comparison over available source publications, apply `E.17.ID.CR ComparativeReviewUnit`.
 - If the main problem is explanation classification over an existing face, apply the neighboring explanation pattern.
-- If claim content, representation, coarsening, or the primary EntityOfConcern changes, apply the relevant `A.6.3` or `A.6.4` pattern before checking a later publication form here.
+- Check a change of expression, claim content or deliberate coarsening under the applicable `A.6.3` pattern. For retargeting to another EntityOfConcern apply `A.6.4`.
 - If wording alone suggests approval, repair the unit to say what its source warrants. If an authorized decision exists, identify its issuer, scope and outcome. When a required decision is outstanding, tell the intended recipient what remains open and who can decide it. Refer the choice and grounds through an authorized route when the commission or a standing duty requires referral. Check which act the governing rule makes decisive. An authorized publication can constitute the decision itself or bring an earlier decision into effect. Establish the issuer, act and form required for the particular claim.
 - If the active problem concerns publication form, bridge or hypothesis work, or another downstream action, apply its direct pattern and identify the project object or record the work needs.
 
@@ -139,13 +139,13 @@ When a wider repair needs these distinctions, use the seven questions to recover
 Treat ordinary labels such as `note`, `memo`, `sheet`, `table`, `screen`, `review`, and `status` as clues to presentation form. A label alone does not establish the kind of publication unit.
 
 Working rule:
-- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head first through `Local Head Restoration`;
+- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then reread through the next judgement;
 - if the local lexical head does not explain the instability, keep the publication unit stable in the whole-unit stabilization pattern. Adding another qualifier could hide the shift in interpretation;
 - cleaner or more formal wording cannot make an inadmissible downstream claim, effect, or comparison source relation admissible.
 
 #### E.17.AUD:4.8 - Keep a needed model or rationale visible
 
-If the primary subject or the carried publication move depends on a modeling substrate or rationale, publish that substrate or rationale briefly in the unit or move the case to a fuller publication form or neighboring pattern that can carry it. When the interpretation depends on a formal model or rationale, wording repair alone is insufficient.
+If the reading depends on a model or rationale, provide its needed part here or direct the reader to a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
 
 #### E.17.AUD:4.9 - Keep stronger claims separate
 
@@ -188,7 +188,7 @@ Use this quick contrast set when the initial interpretation is unclear:
 | `whole-unit interpretation shift` | the publication unit under review changes its primary subject or carried publication move without marking the change | apply `PublicationUnit Primary-Subject Discipline` |
 | `stable comparison -> CR` | the unit is already stable and the live problem situation is bounded comparison over pinned source publications | apply `E.17.ID.CR ComparativeReviewUnit` |
 | `downstream claim or effect overread` | readers take the progress card as approval, assignment or a go/no-go decision | clarify a communication-only card, cite the applicable decision already made, or identify the outstanding choice and its authority. Refer it when that further work is due. Check the issuer, act and governing rule if this publication itself constitutes adoption or brings an earlier decision into effect |
-| `modeling-lens hidden` | the unit only makes sense because of one unpublished model, formal substrate, or rationale | publish that substrate or rationale briefly or use a heavier publication form or neighboring pattern |
+| `modeling-lens hidden` | the unit only makes sense because of one unpublished model, formal substrate, or rationale | supply the reasoning here or through a source the reader can use in time |
 
 ### E.17.AUD:6 - Common Anti-Patterns and How to Avoid Them
 
@@ -198,7 +198,7 @@ Use this quick contrast set when the initial interpretation is unclear:
 | Treating form labels as if they changed the publication unit under review | `table`, `sheet`, or `screen` is used as if it already named a different ontology or downstream claim or effect | treat those as presentation forms first; only leave this pattern when the problem situation changes |
 | Laundering comparison through stability language | teams keep saying the unit is unstable when the active problem situation is already bounded comparison | apply `E.17.ID.CR ComparativeReviewUnit` and name the exact source publications |
 | Treating clearer prose as evidence of approval or reliance | a well-written progress note is taken as a decision, gate or work order | clarify what the note communicates. For an actual decision or effect, identify the authority and effective act. An existing authoritative disposition can settle the question |
-| Letting three repair choices act at once | lexical-head repair, whole-unit stabilization, and a neighboring-pattern application are patched in parallel with no shared primary-subject interpretation | use the working card first and name one repair choice before patching the unit |
+| Letting three repair choices act at once | lexical-head repair, whole-unit stabilization, and a neighboring-pattern application are patched in parallel with no shared primary-subject interpretation | establish the subjects and intended use, use a local repair for a local cause and follow any remaining question |
 
 ### E.17.AUD:7 - Consequences
 
@@ -249,13 +249,13 @@ For a reader using the pattern, this matters in the Problem frame and slices 5.1
 3. **CC-AUD-3 — Outside-work boundary is explicit.**
    The case states what downstream `U.Work`, work planning, decision, gate, or reliance claim remains outside the publication unit under review, including neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation when that distinction matters.
 4. **CC-AUD-4 — The active repair choice is named.**
-   The case returns `stable for current use` when the unit, primary subject, carried publication move, and outside boundary already suffice. Otherwise it names local lexical-head repair, whole-unit primary-subject stabilization, bounded comparison, or the applicable neighboring pattern rather than patching several problem situations at once.
+   Try the repaired reading in the reader’s work. Return `stable for current use` if it settles the intended interpretation. Check any further claim on its own grounds. Otherwise identify the remaining problem and the local repair, whole-unit treatment, comparison or other method it calls for.
 5. **CC-AUD-5 - The next pattern and project-reference boundary is explicit.**
    When the problem calls for `Local Head Restoration`, `PublicationUnit Primary-Subject Discipline`, `E.17.ID.CR ComparativeReviewUnit`, an explanation-faithfulness pattern, or a downstream decision, gate, work, or reliance pattern, name the pattern to apply and the exact project object or record when one is needed.
 6. **CC-AUD-6 — Presentation-form labels do not launder publication-unit kind or downstream claim or effect.**
    `note`, `memo`, `sheet`, `table`, `screen`, and similar labels are clues to presentation form. They do not silently change the unit under review, create proof or evidence, make a release admissible, or establish a downstream claim or effect.
 7. **CC-AUD-7 - A claim-bearing modeling substrate or rationale remains visible.**
-   If the primary subject or carried publication move depends on a modeling substrate or rationale, publish that substrate or rationale briefly enough for review or handle the case by a fuller publication form or neighboring pattern that can carry the needed basis.
+   If the reader needs an underlying model or rationale, make it available where the choice is made (§4).
 8. **CC-AUD-8 — Clearer prose does not silently widen downstream claim or effect.**
    Readability, formatting, and wider circulation may improve the unit, but they do not by themselves turn the unit into approval, policy, assignment, gate, work, or reliance text.
 

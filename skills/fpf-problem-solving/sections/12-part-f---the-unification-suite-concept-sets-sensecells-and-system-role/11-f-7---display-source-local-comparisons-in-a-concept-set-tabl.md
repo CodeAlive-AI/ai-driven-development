@@ -43,7 +43,7 @@ Four common errors in cross-source comparison are:
 A **Concept-Set row** is a didactic grouping for one stated comparison or use. It contains:
 
 * the exact sources and editions;
-* each source-local claim, or its F.17 SchemeSenseCell when durable addressability is useful;
+* each local claim, with its F.17 SchemeSenseCell for an F.9 relation or when a durable address helps;
 * every **already obtaining** relation that matters here, with direction and declared loss;
 * the separate conclusion about the named receiving comparison or use;
 * the evidence or direct pattern that supports each substantive claim;
@@ -55,7 +55,7 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:5 - Minimal vocabulary
 
-* **Local entry** — an exact LocalSenseClaim or optional F.17 SchemeSenseCell, with its source and edition and effective scheme.
+* **Local entry** — the exact LocalSenseClaim, source, edition and effective scheme. Use an F.17 SchemeSenseCell for F.9 or for durable addressing.
 * **Obtaining relation** — a relation already supported under its direct pattern; it is not inferred from co-placement.
 * **Direction** — which participant is source and which is target when the relation is asymmetric.
 * **Loss or limit** — what the relation or receiving use does not preserve.
@@ -65,12 +65,12 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:6 - The table
 
-Choose the fewest columns that make the current argument recoverable:
+Choose columns that make the current argument recoverable. Try removing one. Which comparison would the reader lose?
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
 
-For a teaching contrast, the relation column may say **none asserted** and the conclusion may say **keep distinct**. For an F.9 relation, show its declared relation kind, direction, CL if the relation defines one, and loss. Do not compute a row-wide CL or replace the separate bounded-use claim with a table label.
+For a teaching contrast, **none asserted** and **keep distinct** can suffice. For an F.9 relation identify the two exact F.17 cells, relation and direction. Compare the loss under this correspondence with what the receiving use tolerates. Include CL where supplied and useful for that relation. Keep the use judgement separate.
 
 **Reading rules:**
 
@@ -87,7 +87,7 @@ For a teaching contrast, the relation column may say **none asserted** and the c
 * **Bring exact local meanings.** Use F.0.1, F.2, F.3, and F.17 only as needed.
 * **Show established relations.** Cite the direct pattern and evidence for each relation that matters.
 * **State the receiving-use conclusion separately.** Say what the current comparison permits, with its basis and limits.
-* **Keep the row focused.** Add an entry only when it changes the answer.
+* **Keep the row focused.** Include what the entries establish together. Two entries may affect the answer only in combination.
 * **State the outcome the evidence warrants.** Show a contrast when a supported difference answers the question. Where the evidence leaves the proposed relation open, say which further conclusion depends on it and what could settle it.
 
 ### F.7:8 - Invariants
@@ -99,7 +99,7 @@ For a teaching contrast, the relation column may say **none asserted** and the c
 5. **Direction, time stance, and loss.** Asymmetric relations show direction; any design-time, run-time, or other temporal difference that changes the comparison is explicit; every material limitation remains visible.
 6. **No automatic closure.** Relations are not completed pairwise or transitively merely to fill a row.
 7. **No universal row type.** A `senseFamily` label is not required and cannot substitute for an intensional account of what is being compared.
-8. **Parsimony.** Keep only entries and columns that change the current answer.
+8. **Parsimony.** When removing material, check what the remaining entries and columns still establish together.
 9. **Didactic bound.** Split a row when its combined distinctions prevent the intended reader from recovering the comparison. Keep related claims together when their joint reading is needed.
 
 ### F.7:9 - Micro-illustrations
@@ -119,12 +119,12 @@ For a teaching contrast, the relation column may say **none asserted** and the c
 
 #### F.7:9.2 - (b) Measurement comparison
 
-Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time for completed requests in that hour** to 200 ms. The monitor reports 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. The longer waits could put the mean on either side of 200 ms. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
+Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time over a nonempty set of all requests completed in that hour** to 200 ms. The monitor reports exactly 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. For a single request the median also gives the mean. With three requests, 180, 180 and 180 ms pass, while replacing the last duration by 300 ms raises the mean to 220 ms without changing the median. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Compare values against a service target | SOSA result claim; ISO 80000 quantity value; ITIL metric value | Exact measurement, scale and unit, and any source-local semantic relations that obtain | Composite ITIL indices may lack unit fidelity | C.16, F.9 when needed, cited observations | Comparable only for the named characteristic, scale conversion, population, and window. |
+| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | 180 ms meets 200 ms. For the three requests the same median allows both verdicts. |
 
 
 
@@ -144,7 +144,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 | **AP-3** | `senseFamily` typing | One broad label is used instead of explaining the comparison. | Hidden kinds and relations remain unnamed. | State the intensional comparison and direct relation. |
 | **AP-4** | Temporal blur | Design descriptions and Work occurrences are treated as interchangeable. | MethodDescription and Work collapse. | Show the distinction and any actual relation through F.11, A.3, and A.15. |
 | **AP-5** | Loss denial | A relation is shown without its material limitation. | Readers over-transfer. | Add the loss and a concrete counterexample. |
-| **AP-6** | Row CL | A minimum or average CL is computed across heterogeneous relations. | One number collapses unrelated claims. | Keep CL only on the F.9 relation that declares it; assess the receiving use separately. |
+| **AP-6** | Row CL | A minimum or average CL is computed across heterogeneous relations. | One number collapses unrelated claims. | Use optional CL only for its F.9 relation; assess the receiving use separately. |
 | **AP-7** | Overwide row | Many sources are added “for completeness”. | Differences hide and the entry cost rises. | Retain only answer-changing entries; split the display when needed without losing a required comparison. |
 | **AP-8** | Minted paraphrase | A cell replaces the source expression with a new umbrella term. | Provenance and locality vanish. | Cite the exact local claim; put any selected designation in its own column. |
 | **AP-9** | Duplicate rows by wording | The same argument is repeated under different labels. | Readers infer distinct concepts where none were established. | Keep one comparison and let F.5 manage aliases. |
@@ -166,15 +166,15 @@ Section 11.1 supplies exact source bases for one contrast row. Sections 11.2–1
 | --- | --- | --- | --- | --- | --- |
 | Report selected PLC task runs as provenance activities | IEC task-execution claim; PROV Activity claim | A stated source-local semantic or representation relation, direction IEC → PROV, when established for those entries | PROV omits scan-cycle and scheduling semantics | F.9 or the direct representation pattern plus evidence | Report only the covered occurrence facts; do not infer that every PROV Activity is an IEC task run. |
 
-Performed-Work attribution remains an A.15.1 and F.6 claim about actual Work and system-role assignment. The table supplies neither.
+For actual Work and its performer use A.15.1 and A.13. Add F.6 for attribution to an exact assignment. The table alone establishes none of these.
 
 #### F.7:11.3 - Measured value and target
 
-Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, let n requests complete with that 180 ms mean and m time out. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit if n is at least 90m. Knowing that ratio or a bound that settles the inequality is enough to decide acceptance.
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, bound the total before deciding. A sample or composite indicator requires separate grounds for the agreed statistic and population.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Judge an observed service characteristic against a target | SOSA observation and its result; ISO quantity value if used; ITIL service target | Measurement, scale, and unit relations; F.9 only for a relation between source-local meanings | Composite KPI, sampling, and unit limits | C.16, A.10, B.3, and F.12 | Compare only the named characteristic, population, and window with adequate evidence. |
+| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | With n completions and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Bounds may suffice. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 
@@ -192,7 +192,7 @@ Show NIST RBAC **role** as a permission grouping. Beside it, show the local clai
 4. **Judge the use separately.** Explain what the named use may conclude and why.
 5. **Keep open questions visible.** A row can display a supported difference or identify a relation still to be tested. If the reader needs a joint conclusion, establish how the entries support it.
 6. **Resist closure.** Do not invent missing pairwise or transitive relations.
-7. **Adding a source.** Include it only when its claim or relation changes the answer, then re-evaluate the conclusion for this use.
+7. **Adding a source.** What does it contribute jointly with the other claims? Re-evaluate the conclusion for this use.
 8. **Keep evidence visible.** A table cell never replaces the evidence-use or reliance relation.
 
 ### F.7:13 - Relations
@@ -200,7 +200,7 @@ Show NIST RBAC **role** as a permission grouping. Beside it, show the local clai
 **Builds on:**
 
 - Use **F.1** for the exact source cut and receiving question, and use **F.2** and **F.3** for exact expressions and source-local claims.
-- Use **F.17** only when durable local-meaning addresses are needed.
+- Use **F.17** cells for F.9 or where a durable local-meaning address is needed.
 - Use **F.5** for selected designations without making them the values being named.
 - When the relation is between distinct source-local meanings, use **F.9** to define and test it for those meanings and to state the separate bounded-use claim. A table creates none of these facts.
 
@@ -214,7 +214,7 @@ Show NIST RBAC **role** as a permission grouping. Beside it, show the local clai
 ### F.7:14 - Migration notes
 
 1. **Relation changes.** Update the exact relation cell and re-evaluate only the receiving-use conclusions that depended on it.
-2. **New source.** Do not auto-expand rows; add it only if it changes the stated comparison.
+2. **New source.** Check its contribution to the comparison, including with other new material.
 3. **Local claim splits.** Replace the old entry with the relevant child claim or split the comparison.
 4. **Use widens.** Re-evaluate the new use directly; a former row label grants no promotion.
 5. **Designation changes.** Update F.5 wording without changing source-local entries or relations.

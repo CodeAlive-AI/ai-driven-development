@@ -54,15 +54,15 @@ The practical gap lies between two existing results. `A.15.1` can identify what 
 
 ### A.3.1.MR:4 - Solution
 
-For every materially different reusable way that still fits the evidence, write a separate candidate account. Treat each account as one `U.Episteme`; use `A.3.1` to decide the candidate's Method identity while retaining the account's source support and limits. Apply `A.3.2` when the account concerns that admitted Method and a MethodDescription membership claim is needed.
+Start with the alternatives suggested by the work, sources or commission. Which differences would change the next decision? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
-Each positive candidate account is one `U.Episteme`. Before Method admission, give each possible reusable way a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
+Each positive candidate account is one `U.Episteme`. Before Method admission, give each candidate you can distinguish a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
 
 The account's effective reference scheme states only the designation and interpretation rules needed to read source terms such as performer, activity, cue, event, result, and stop. Add measurement or comparison rules only when the account uses them. This provisional entity identification admits neither a `U.Method` nor a `U.MethodDescription`.
 
-When two or more candidate reusable ways still fit the evidence, return one account episteme per candidate. Each account may mention the rivals while retaining its own `EntityOfConcern`.
+Return one account per candidate supported at that grain. Keep unresolved alternatives visible. Use `A.3.1` for Method identity and `A.3.2` for a claim that an account describes the admitted Method.
 
 Compare them in ordinary working prose. If a later use depends on a selected comparison structure, use `A.22` to identify its candidate constituents, independently obtaining relations, applied constraints and selection-use frame; a separate episteme can describe that structure. Retaining or reusing a comparison does not by itself require this construction. Several candidates do not by themselves form one subject for a combined account.
 
@@ -78,7 +78,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 4. **Expose how evidence was constructed and what it misses.** State which performers, objects, successful, failed, or atypical occurrences were observable and which contributions—such as embodied perception, conversation, manual adjustment, discretion, or tacit know-how—may be absent.
 
    For event data, name the preparation Method, relied-on description or configuration, source data, dated preparation Work, resulting event-log episteme, the identified event-data collection or structure that the log describes, and the interpretation scheme. If a relied-on Method, configuration, source, correlation key, event-state encoding, or observation window is unavailable, return that limit before mining.
-5. **Distinguish each candidate subject.** For every materially different possible reusable way, state the provisional identity and scheme from §4.1. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
+5. **Distinguish each candidate subject.** For each way distinguished under §4.1, state its provisional identity and scheme. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
 6. **Write one account per candidate.** Ask the `A.3.1` questions without granting Method membership: applicability, participant meanings, preconditions, intended result or preserved condition, reusable actions, supported parts or interfaces, allowed variation, and stops. Mark every unsupported position unknown rather than filling a familiar template.
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
 8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
@@ -104,7 +104,7 @@ Compare the candidates for the part of the work you need to explain. At the scal
 
 | Evidence state | Result |
 | --- | --- |
-| The evidence distinguishes one reusable way at the required grain, from one informative performance or from several, with source limits retained | One source-traceable candidate account. Seek held-out evidence only where the receiving claim still depends on it. |
+| The evidence distinguishes one reusable way within a justified range at the required grain, from one informative performance or from several, with source limits retained | One source-traceable candidate account. Seek held-out evidence only where the receiving claim still depends on it. |
 | Several accounts still explain the observations | One account episteme per candidate with source support, gaps and ambiguity; add a distinguishing question only when it changes recovery or downstream use, and a separate comparison episteme only for a named retained use. |
 | The material shows only what happened or one local regularity | A Work-related record, local regularity, observed sequence, or habit claim; no Method or MethodDescription. |
 | A required candidate identity, scheme, claimed Work occurrence, source support, or evidence-construction premise cannot be grounded | The missing information, relation, Method, configuration, source, or interpretation rule and the dependent claim or receiving use it blocks. Retain any independently supported account or record-only result. |
@@ -137,7 +137,7 @@ An analyst applying the recovery Method distinguishes two possible reusable ways
 
 A fifth occurrence is held out. A reversal when the vibration cue is present still fits both accounts while the fixed-order account's exception condition is unknown. If the cue-responsive account requires reversal under those conditions, keeping the fixed order would challenge it. Before using a reversal to reject the fixed-order account, recover its proposed exception condition and whether it obtained. Until a supported comparison separates them, both remain candidates; neither trace nor account is a MethodDescription.
 
-If that held-out occurrence and the remaining evidence support the cue-responsive account while the fixed-order rival no longer fits, recovery can return one candidate account ready for the `A.3.1` identity test.
+If the evidence covers the possible ways of acting in these inspections and leaves one at the required grain, take it to the `A.3.1` identity test. Otherwise report any exclusions and what remains open.
 
 **In this example, who chose the order?** Suppose a dispatch service receives the vibration reading and sends an ordered list of checks. A technician who always takes the first remaining check could produce the same reversals as one who chooses from the reading. Look for a visit where the list and the reading called for different orders. Recover the displayed list, the reading and what the technician did first. Could the technician see the reading by then? If a display sorted the list again, the order sent by the service may tell you too little. Where the service also selects which pumps to inspect, start from the pumps due for inspection. A pump omitted from every list may never appear in the visit records.
 
@@ -145,9 +145,9 @@ For a replacement, ask whether the new service must supply the order or only mak
 
 #### A.3.1.MR:5.2 - Process-mining case
 
-Which records belong to one inspection? Start with the occurrence whose order you want to reconstruct. If a pump was inspected twice, grouping by pump alone can splice the end of one visit to the beginning of the next. The team therefore names its event-data preparation Method: select inspection start and completion events from the source files, name activities under the plant vocabulary, correlate records by pump and maintenance visit, and collapse duplicate sensor bursts under a stated rule. It cites the selected configuration because that configuration affects the result. Dated preparation Work on the named files produces an event-log episteme about the selected event-data collection.
+Which checks belong to one inspection? Grouping by pump alone can splice two visits. The team reconstructs one inspection per pump and visit after verifying that limit. For repeat inspections within a visit they also need a way to distinguish the occurrences. Their event-data preparation Method correlates the inspection boundaries and check events on this basis, interprets activities in the plant vocabulary and merges duplicate sensor bursts under a stated rule. Dated preparation Work produces the event log for the selected files, window and configuration.
 
-If the correlation key, configuration, or source window cannot be recovered, the result is that limitation—not a raw-fact log. A separately named discovery Method returns a behavioural-model episteme with observed variants. Candidate-Method recovery then adds the two candidate reusable-way accounts, the gap concerning the tactile check absent from the video, the record-only branch, and the fifth-occurrence question.
+Verify the source window, correlation key and preparation settings (§4.2). Can you still see the order of the checks after grouping and merging? If you cannot establish it, withhold the dependent inference and report what was lost. With that order preserved, the discovery Method returns a behavioural model of the observed variants. Use §5.1 to recover the rival explanations, the gap concerning the tactile check and the question for the fifth inspection. A sequence alone may warrant only the record in §5.3.
 
 #### A.3.1.MR:5.3 - Record-only lowering
 

@@ -103,7 +103,7 @@ applicability:
   JournalReview-2026 assignment episodes
 ```
 
-`JournalReviewSystemRoleKindDomain` is the exact local C.3 domain defined by A.2. `CoolingPumpKind`, `ShortAssignmentKind`, and arbitrary local kinds cannot fill this species' assigned-kind slot merely because each is a `U.Kind`.
+`JournalReviewSystemRoleKindDomain` is the local C.3 domain defined by A.2. Check the contribution too. A circulation role can have a stable membership rule and still fail the journal’s requirement for a review function.
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
@@ -134,7 +134,7 @@ A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef con
 
 An assignment assertion or occurrence description can state `assignmentInterval` with a temporal reference, start, end or explicit open end, and continuity claim. A later assertion may close an open interval while referring to the same world-side occurrence when obtaining was uninterrupted. Changed claim content is separately identified under C.2.1.
 
-When evidence is missing, whether the assignment obtained remains `unknown`; the evidence gap by itself establishes neither continuity nor a split. The occurrence ends when its predicate ceases to obtain; evidence of cessation supports a conclusion about when it ended.
+A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`.
 
 Keep ordinary interval content here. When a positive temporal aspect itself becomes a relied-on object—its temporal reference, validity or currentness window, duration, cadence, rhythm, or interval structure—use `C.27.TA` for that aspect and keep the assignment occurrence separate. Use `C.27` only for the different question of whether a temporal claim is adequate.
 
@@ -142,7 +142,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-If Alice has overlapping `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
+If the appointment predicate holds for Alice under each of the overlapping commissions `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
 
 “Alice is the reviewer” is a readable existential projection over any qualifying occurrence. It is not a third assignment occurrence. Do not create a generic two-participant assignment beside either appointment simply to support that sentence or F.6.
 
@@ -279,7 +279,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 2. Select or admit the direct assignment species; do not start from a universal root signature.
 3. Confirm the holder and exact local system-role-kind domain.
 4. Declare every real additional participant and the species predicate; reject placeholder fields.
-5. Decide whether a receiver needs explicit occurrence identity. Stop at the readable assertion when it does not.
+5. For a positive claim establish the predicate for these participants over the claimed interval. Stop at the readable assertion if the receiver needs no explicit occurrence identity.
 6. Distinguish repeated episodes by uninterrupted predicate obtaining, not by storage identifiers.
 7. Keep classification, capability, state, Method, Work, responsibility, commitment, permission, authority, access, evidence, reliance, and publication under their direct patterns.
 8. Use reference fields ending in `...SystemRoleAssignmentRef` only with `U.RelationRef constrained to U.SystemRoleAssignment` and an exact recovered occurrence.
@@ -299,9 +299,9 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 | `CC-A2.1-8` | A specialized occurrence is itself a `U.SystemRoleAssignment`; no weaker generic duplicate is created. |
 | `CC-A2.1-9` | Every species declares the common holder slot that F.6 may use to compare an assignment's holder with an already recovered performer. The comparison erases no additional participants and discovers no performer. |
 | `CC-A2.1-10` | Classification and assignment remain independent; assignment is a criterion feature only when the signature explicitly says so. |
-| `CC-A2.1-11` | A.13 identifies the actual performer and A.15.1 independently admits the dated Work. F.6 checks the same assignment only if the current use must also say exactly under which assignment the Work was performed; a missing or failed check leaves the Work intact. |
+| `CC-A2.1-11` | A.13 identifies the actual performer and A.15.1 independently admits the dated Work. F.6 checks the same assignment only if the current use must also say exactly under which assignment the Work was performed; attribution failure alone leaves independently admitted Work intact. Recheck any admission premise it undermines. |
 | `CC-A2.1-12` | A `...SystemRoleAssignmentRef` field is typed by `U.RelationRef constrained to U.SystemRoleAssignment`, resolves to one exact occurrence, and keeps its declared species recoverable. |
-| `CC-A2.1-13` | Missing evidence leaves whether the assignment obtained unresolved or `unknown`. Actual predicate cessation or participant change ends the occurrence; evidence supports a conclusion about its boundary. |
+| `CC-A2.1-13` | Preserve established findings. Mark the claim `unknown` if the available evidence leaves it unresolved. Actual predicate cessation or participant change ends the occurrence; evidence supports a conclusion about its boundary. |
 | `CC-A2.1-14` | Reduced use stops before explicit individuation when no receiver needs an assignment reference. |
 
 ### A.2.1:9 - Common Anti-Patterns

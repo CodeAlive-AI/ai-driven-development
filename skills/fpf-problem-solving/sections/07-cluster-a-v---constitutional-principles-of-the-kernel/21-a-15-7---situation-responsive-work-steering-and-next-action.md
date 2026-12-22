@@ -89,13 +89,13 @@ To claim that the domain Method includes this steering Method, establish both id
 
    An observation sentence suffices for a directly checkable cue.
 3. **Recover both Method positions.** What does the domain Method allow or require? Where must you stop? What do you use to choose within those limits? Draw on descriptions, plans, policies, scores, case models, recommendations or displays for the information they supply. Add the §4.1 account of co-enactment or composition only when claiming or relying on it.
-4. **Which actions must you consider?** Keep to actions the domain Method and current constraints allow. If the Method requires one action and no material choice remains, follow it and stop using this pattern. If one workable response suffices, you can stop looking as soon as you establish one. To recommend it as the best, account for the alternatives you leave out (`C.11:4.2`).
+4. **Which actions must you consider?** Keep to actions the domain Method and current constraints allow. If the Method requires one action and no material choice remains, skip comparison. Check that the work can be allocated and performed in time, including any joint action or later appointment (step 6). Respect the Method’s stops. If one workable response suffices, you can stop looking as soon as you establish one. To recommend it as the best, account for the alternatives you leave out (`C.11:4.2`).
 
    **Could the list itself guide the choice?** Before dropping an unused offer, ask how it got on the list. Could two cases that led to different actions now give the chooser the same list?
 
    Suppose one decision settles the matter. Group the cases by the revised list and everything else the chooser can tell in time. To reproduce the old choices, apply the old rule to the original inputs. For every case in a group the old rule must select the same action, and it must still be available (C.29.1:4.4). To guarantee a result, any action that works throughout the group will do. Check every group. If a group has no common action, can you devise one? Could you split the group so each part admits a common response and signal the part in time?
 
-   **How many different messages will we need?** Ask what the recipient must still be able to report as well as do. For finitely many possible cases and actions, list the suitable actions per case. An empty list rules out a guarantee. The sender knows the case and can reliably send any agreed value before the choice. The recipient can apply any agreed rule in time. With no other clues, find the fewest actions that together cover all cases. Each message value can select only one action. Conversely, the sender can name a suitable action from that cover (C.39:4.3.4).
+   **How many different messages will we need?** Ask what the recipient must still be able to report as well as do. For finitely many possible cases and actions, use complete lists of feasible actions that would secure the result in each case. An empty list rules out a guarantee. Suppose the sender knows the case and can choose and reliably send any agreed value before the choice. The recipient can apply any agreed rule in time. With no other clues, find the fewest actions that together cover all cases. A feasible cover gives an upper bound. Cases with pairwise disjoint lists give a lower bound. If the bounds meet, stop. Each message value can select only one action. Conversely, the sender can name a suitable action from that cover (C.39:4.3.4).
 
    If the recipient must also recover a fixed earlier answer for each case, group cases by that answer. Let `k(g)` be the minimum number of actions covering group `g`.
 
@@ -131,7 +131,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
 | Situation | What to use now | Result and stop |
 | --- | --- | --- |
-| The domain Method already requires one action | Follow the Method or its selected description. | The required action and its existing stop; no steering or decision wrapper. |
+| The domain Method already requires one action | Skip comparison. Check timely allocation and performance under step 6. | Follow the Method or its selected description with its existing stop. |
 | One familiar live cue points to one response and a quick consequence check passes | Use the recognition branch in this pattern. | The decision, its live cue, any performer condition and any stop or feedback condition needed for the continuation. |
 | Several admissible actions remain and comparison can change the choice | Use `C.11`. Add `A.19` kernels only when their comparison or selection result matters. | For an action selected under the applicable constraints, return to §4.2 steps 6–7 to establish who will act or how that choice can be made later, and what feedback is needed. If the task accepts a set, distinguish ties, incomparability and uncertain comparisons and identify who may choose an action. If a single choice is still open, state what would settle it and who can decide. Follow any next question named in the `ChoiceResult`. |
 | Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` only for an open-ended archive/front question. | New candidates or a failure to generate; no premature choice. |
@@ -145,7 +145,7 @@ When an available method repeatedly goes unconsidered at a relevant moment, use 
 
 #### A.15.7:4.4 - Keep the first result light
 
-For a reversible local use, speak plainly: “Choose track B because the room response changed and it satisfies the promised genre constraint; the DJ performs the transition; abandon it if the next cue shows the transition is failing.”
+For a reversible local choice give the action, its grounds and stop, and who will act or how to assign the work in time. For the DJ in §5, “Choose track B. It keeps the promised genre and its beat matches the dancers’ pulse. If the decks drift apart before the change, hold the loop.”
 
 When a current or later use needs an identified claim-bearing episteme, reuse a sufficient one or identify one under `C.2.1`. State the decision or observation it concerns and the distinctions on which that use relies. Arrange durable access when later reliance requires it.
 
@@ -165,7 +165,7 @@ The genre condition eliminates one track. The crowd cue and the check in the hea
 
 #### A.15.7:5.2 - Social dance or jazz
 
-During one performance, a participant recognizes a familiar phrase ending and chooses a contribution that fits the domain Method and the other participants' current response. A quick forecast is enough because the contribution is reversible and the next cue arrives immediately. If several materially different contributions need comparison, the chooser forms a current option set and opens `C.11`; otherwise no formal comparison record is needed.
+During one performance, a participant recognizes a familiar phrase ending and chooses a contribution that fits the domain Method and the other participants' current response. A quick forecast is enough because the contribution is reversible and the next cue arrives while the participant can still correct it. If several materially different contributions need comparison, the chooser forms a current option set and opens `C.11`; otherwise no formal comparison record is needed.
 
 The performers, deciding System, musical or movement material, interaction, Methods, and Work occurrence remain distinct. “Improvisation” is a retrieval word here, not a universal Method or permission for random variation.
 

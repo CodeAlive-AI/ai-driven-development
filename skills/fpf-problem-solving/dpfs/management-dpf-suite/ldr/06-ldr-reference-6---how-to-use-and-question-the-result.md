@@ -1,6 +1,6 @@
 ## LDR.Reference:6 - How to use and question the result
 
-Start with the Solution of the pattern that answers the actual difficulty. A worked case can clarify a consequential choice. Carry its reasoning across to your own work where the conditions on which it depends hold. Use its direct suppliers for a missing professional result. Carry out the chosen contribution and follow it to its receiver. A declined proposal, a protected current arrangement or a precise unresolved condition can be the warranted outcome.
+Consult the method for the open choice. Where a case supplies the reasoning, check that its premises hold in your work. Obtain missing contributions from the named practices. Follow performance into use when commissioned. A declined proposal, retained arrangement or precise unresolved condition can also answer the question.
 
 The examples are constructed situations. Their stipulated capacities, rules, acceptances and technical results show how the methods work and which changes alter the conclusion.
 

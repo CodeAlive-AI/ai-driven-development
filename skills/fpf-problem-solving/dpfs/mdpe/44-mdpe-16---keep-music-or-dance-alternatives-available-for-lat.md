@@ -163,7 +163,7 @@ Check which distinctions the score, model or other representation preserves. A d
 | --- | --- |
 | live for named use | Evidence supports availability for the stated use, conditions and time. Include a real availability window or required review date. |
 | upkeep or reconstruction selected | Identify the work selected or begun. State what availability the work would preserve or restore. Use the achieved result and remaining conditions for a claim of restored availability. |
-| repair before trial | One named, recoverable defect blocks a useful availability check or trial. |
+| repair before trial | Identified recoverable defects block a useful availability check or trial. |
 | archive only | Source or lineage value remains, but current usability is not claimed. |
 | suspend | Reliance on the branch is suspended for the stated use because a required condition is missing or its status cannot yet be established. Report which applies. |
 | remove from this development set | State why the branch falls outside this use and whether source or archive value remains. |
@@ -172,16 +172,7 @@ These statuses refer to the stated use and time. A branch passed over in one sel
 
 #### MDPE.16:3.6 - Establish or restore availability
 
-For a claim of availability, identify which of the following conditions the use depends on and what the evidence establishes.
-
-1. The branch and the use for which its availability is being assessed at the relevant time.
-2. A capable performer or performing group.
-3. The dependencies, permissions, access, rights, resources and usable configuration required for the stated use.
-4. Responsibility and authority for any necessary upkeep or reconstruction.
-5. Any maintenance, rehearsal, reconstruction, training, relationship, configuration or access work needed to keep or restore availability.
-6. Which conditions held, what any completed work established and what is still proposed or underway.
-7. Evidence that covers the conditions of the claimed use, with its date and limits where they matter.
-8. Any real expiry of rights, qualifications or resources, the promised use window, or another condition that would change the finding.
+Use §3.3 to establish availability for the occasion. What still needs upkeep, rehearsal, reconstruction, training, permission or access? Separate completed work from plans. Can the group maintain the alternatives together until the programme is chosen? Count shared rehearsal once, include separate work on each version and allow time for the switch.
 
 Use the appropriate method for a required repair or reconstruction. Establish its result before relying on the restored branch. Existing evidence may already establish availability for rehearsal but leave public performance open, apply to one robot configuration only, or support use by one teacher with one group. State that scope.
 
@@ -195,7 +186,7 @@ Use the direct domain method for any selected trial. Distinguish its plan, execu
 
 #### MDPE.16:3.8 - Remove only for a supported reason
 
-Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal.
+Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Test proposed withdrawals together. Which promised use would lose its last playable version or way to recover one in time? Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal.
 
 
 
@@ -245,7 +236,7 @@ Visible footwork may interest a spectator while giving a partner a hard-to-read 
 
 A small ensemble wants to retain sparse acoustic and live-generated response arrangements for spring. The electronic branch appeared at one of the last four events. The trace leaves equipment access, venue rules, performer readiness, latency, curation, audience response and sampling as possible explanations.
 
-The ensemble suspends the electronic branch because the old plugin fails on the replacement laptop and the venue has yet to approve the networked setup. The production lead authorizes configuration and rehearsal work within the equipment budget. An audio engineer restores the project from its stems in a supported environment, identifies the changed plugin's audible limits, obtains equipment permission and prepares the acoustic fallback. The musicians rehearse for twenty minutes with the intended laptop and monitoring, testing response timing and a simulated network failure.
+The old plugin fails on the replacement laptop. The ensemble suspends the electronic branch pending repair and venue approval. The production lead authorizes configuration and rehearsal within budget. The audio engineer restores the live patch and control mappings in a supported environment, uses the recorded tracks as a sound reference and identifies the changed plugin’s audible limits. The venue approves the networked setup. With the intended laptop and monitoring, musicians vary their cues, confirm that the generated replies arrive within the agreed delay and confirm the acoustic fallback during a simulated network failure in a twenty-minute rehearsal.
 
 The rehearsal record, latency trace, successful fallback, musicians' reports and venue permission support availability for that spring event and configuration. Audience preference and longer cultural retention remain separate questions. If the project requires a second machine and cannot restore the setup on it in time, that use is unavailable by the deadline. If the fault is recoverable and a later trial is useful, identify the repair it requires. Loss of rights or source access may leave only archive use. A subsequent refusal by a venue establishes an access constraint there. To attribute rejection by curators to latency, examine evidence that distinguishes that explanation.
 
@@ -296,7 +287,7 @@ In the [shared-practice case](42-mdpe-25---renew-a-shared-music-or-dance-practic
 
 When the local challenge changes to responsive partnering, the performers try to insert the compact pause and recovery into the larger phrase. Jules, who teaches the advanced class, agrees to devote twenty minutes of that lesson to the transition, displacing another figure. At first the visible sequence obscures the partner's pause. The pair shorten the approach, resume in time and report comfortable continuation. This establishes the combined phrase for this pair and task. Combining the component skills with a different partner remains a separate question.
 
-The group retains the compact social response, prepared display and tested combination. Ren removes the large-change entry rule and observes from a position where the smaller response is visible. The earlier contest result remains evidence about display. The compact phrase contributed responsiveness, and the larger phrase a challenge its performers still valued.
+The group retains the compact social response, prepared display and tested combination. The separate showing of the small response in MDPE.25 established that it can meet both recovery conditions without the display gesture. Ren removes the large-change entry rule and observes from a position where the smaller response is visible. The earlier contest result remains evidence about display. The compact phrase contributed responsiveness, and the larger phrase a challenge its performers still valued.
 
 The participants permit internal teaching use of their recordings. The teacher can explain the three uses, and Ren allocates four minutes of the existing briefing to the new judging task. These resources and the pair’s earlier performances can support the three uses while their conditions hold. If the three versions start to displace needed practice, compare that loss with the uses actually served. A programme needing only the compact response can archive the other descriptions. If a required performer leaves, determine whether another capable pair or arrangement is available. The changed entry rule alone cannot supply the missing ability. Continued use across a population would require evidence at that scale.
 
@@ -321,7 +312,7 @@ For assurance, check the distinctions on which the finding relies.
 - Identify any musical, movement, partner, instrument, venue, source, access, capability or production difference that changes the finding or a proposed action, including a difference of style.
 - For an attributed pressure, identify the observation, constraint or hypothesis and the evidence for its strength and scope. Include consequential uncertainty or a reason to reconsider a current choice when relevant.
 - When keeping a weak branch for later use, identify the comparison, learning, combination, source access or other possibility it makes available.
-- For removal, state the use the branch would leave, the losses and who would bear them. Include conditions for reconsideration where they matter.
+- For simultaneous removals, consider their combined effect. For each removal, state the use the branch would leave, the losses and who would bear them. Include conditions for reconsideration where they matter.
 - Use evidence of the wider population for cultural retention beyond the project.
 
 ### MDPE.16:6 - Common Failures and Repairs
@@ -367,7 +358,7 @@ Costs and limits:
 | `MDPE.9` and its sources | Identify or develop performance candidates, compare them and use a performer-involving trial when it is needed. Return supported alternatives, rejection or a limit. | Continued availability for later development is a separate question. |
 | Chédin et al., [co-designing movement-generation models with Voguing and Dancehall dancers](https://doi.org/10.1145/3772318.3791515) and [repository copy](https://ualresearchonline.arts.ac.uk/id/eprint/26884/) | Dancers and researchers curated movement material and developed model and interface variants through improvisation and revision. Dancer-Y used outputs of differing fidelity for different purposes in the final comparison. | Use this finding within that case. A wider fidelity ranking, style authority or prevalence claim needs other evidence. |
 | Ableton Live 12, [Comping](https://www.ableton.com/en/live-manual/12/comping/) | Retaining and auditioning takes while keeping the source material. | A take lane can preserve takes for comparison. Establish their continued availability for the intended use and any subsequent selection from the relevant evidence. |
-| Timing examples in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Compare continuous movement, discrete articulation, perceived timing centers and timing that the partner can read. | Use the examples to design or compare teaching and movement variants. Evidence of a repertoire or cultural retention has a different scope. |
+| Timing in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Compare legato movement and discrete articulation at the same intended transfer time. Which cue reaches the partner? | For repertoire or cultural retention, trace actual performances over the period of interest. |
 | Shimon project sources in `MDPE.14` | Configuration-specific observations of gesture, timing, attention, noise and control in robotic music. | Compare studies only for claims and conditions they can support. Wider cultural continuation needs evidence at that scale. |
 
 Reconsider current availability when a relied-on source premise, configuration, population, right or intended use changes. An older record can remain adequate when the conditions still hold. Apply any actual deadline or warranted review policy. For a historical question, use the conditions at that time.

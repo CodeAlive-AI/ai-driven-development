@@ -104,7 +104,7 @@ For a finite probability question, specify the joint uncertain inputs, initial s
 
 Preserve dependence between arrivals, service durations, outages and returns. Equal marginal means or distributions do not make different joint models equivalent. Section 5.2 changes only service dependence and changes the probability while preserving the mean completion time.
 
-A scenario without probabilities supports a conditional consequence. A family of bounded disturbances can support a protective bound if the response is shown to work for every disturbance in that family. One successful replay supplies only its case. A mean replenishment time multiplied by a consumption rate gives no such worst-case or probability statement by itself.
+A scenario without probabilities supports a conditional consequence. A family of bounded disturbances can support a protective bound if the response is shown to work for every disturbance in that family. One successful replay supplies only its case. In general a mean alone leaves the exact shortage probability open. For nonnegative demand $D$ during replenishment and positive reserve $r$, demand alone exhausts the reserve at $D\ge r$ and exceeds it at $D>r$. Thus $E[D]\ge r\Pr(D\ge r)$, giving an upper bound without a full distribution.
 
 Include the starting backlog and horizon for a transient service question. Use a continuing-regime mean only for the mean question it answers. For an empirical claim, interpret source coverage and input/model uncertainty as well as calculation or sampling error. Obtain another observation when it could improve the required service estimate or the decision enough to justify its cost.
 
@@ -178,7 +178,7 @@ A familiar formula can survive after its regime disappears. Reconstruct the chan
 2. Are usable resources and each job's demands represented, with shared occupancy and losses counted once?
 3. Does a finite schedule preserve the initial backlog, policy, calendars and precedence it uses?
 4. Does a continuing-regime calculation retain its arrival, service, dependence and stability premises?
-5. Is a probability derived from the joint uncertain model, and a protective bound from its stated disturbance family?
+5. Is the probability or bound supported under the permitted dependence, and a protective bound from its stated disturbance family?
 6. Does the comparison distinguish a changed service mechanism from a changed measurement boundary?
 7. Can admission, protection or commitment use the result and identify what would reopen it?
 

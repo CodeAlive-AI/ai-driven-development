@@ -49,7 +49,7 @@ When the operations are functions, MATH.16 supplies the function object and eval
 
 For a partial operation, include its domain of definition. If f is defined on D within A and g on E within B, their composite is defined on `{x in D | f(x) in E}`. Whether this is an acceptable domain belongs to the current question.
 
-Changing the admissibility condition changes the collection. An update preserving a set of possible states and a map preserving an algebraic operation answer different requirements. State the requirement before using either as an admissible rule.
+Changing the admissibility condition can change the collection. An update preserving a set of possible states and a map preserving an algebraic operation answer different requirements. State the requirement before using either as an admissible rule.
 
 #### MATH.17:4.3 - Establish the composition that the work needs
 
@@ -119,7 +119,7 @@ Consider a different change: `S(h)=h∘h`, meaning repeat an operation twice. Th
 
 At n=0 the answers are 6 and 8. To repeat the complete sequence, retain `(g∘f)∘(g∘f)`. To run each stage twice, use `g∘g∘f∘f`. If f and g commute, rearrangement proves the two proposals equal; the present f and g do not.
 
-The construction therefore returns both a valid operation on operations and a failed composition-preservation claim. That failure determines which changed rule implements the intended repetition.
+So repeating an operation twice defines an operation on operations, yet fails to preserve composition. Choose what to repeat before reorganizing the stages.
 
 #### MATH.17:5.3 - An operator whose useful law has another form
 

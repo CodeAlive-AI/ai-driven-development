@@ -343,7 +343,7 @@ Changing the PrincipleFrame's own citation or dependency claim changes its claim
 
 Apply C.2.1 first. Every `U.Episteme` is identified by its complete interpreted claim content (`ClaimGraph`), one EntityOfConcern, and its effective interpretation rules (`ReferenceScheme`). Changing any member of this mandatory triple identifies another episteme. That episteme is a `U.Signature` only when it independently satisfies A.6.0 membership. A changed discriminator, `SignatureId`, or `signatureRef.edition` value does not by itself establish signature membership or historical continuity.
 
-A change to `imports` or `provides` changes the consumer signature's identity only when it changes that signature's own claim content. A changed provider or provider edition can instead leave the consumer episteme unchanged while requiring the named dependency or source-use assertion, resolution result, replay result, or currentness judgment to be reconsidered.
+Apply all three tests to a change in `imports` or `provides`. A new provider edition can change the interpretation of unchanged wording. If the consumer episteme is unchanged, recheck only the affected dependencies, source uses, resolution, replay or currentness claims.
 
 A changed later use does not change the signature unless the change alters one of its C.2.1 identity discriminators. For example, a new mechanism realization remains a new realization, and a new publication layout remains a new publication form.
 
@@ -425,7 +425,7 @@ The declaration imports the exact type-former `FiniteVector(RealScalar, n)` and 
 
 A Lean representation may write the result as `Vector Real n`. A proof-carrying record representation may write `entries: List Real` together with `lengthProof: entries.length = n`.
 
-Because both represent the same operation declaration and no mathematical lens changes the next comparison action, A.6.3.RT alone governs this representation transition. It preserves the result-length index and the all-zero law. Lean binder order, implicit elaboration, record field order, and the location of the length proof are representation-local and need not survive. Stop here: no C.29 result is needed.
+Both types fix length. To preserve the zero law, carry it separately and match entries at each index. This suffices under A.6.3.RT for the same operation declaration. Binder order, implicit elaboration, field order and the location of the proof can differ. No C.29 lens changes this comparison.
 
 If a later comparison uses a named free-module lens to decide algebraic reuse, that changed lens use opens C.29 and must separately state the preserved addition and scalar action and the lost coordinate or layout detail.
 
@@ -537,7 +537,7 @@ A practitioner can begin with a readable relation sentence and add a reusable de
 | Source | What it contributes | Use and boundary in this pattern |
 |---|---|---|
 | JuliaHub Dyad 3.2 component and analysis documentation; Modelica 3.7 as acausal-modeling lineage | Reusable components and connections are separate from selected analyses, solution objects, generated artifacts and schematic presentation. Modelica supplies the older declarative-connection lineage. | Keep connector or relation declarations separate from concrete assertions, analyses, generated equations, solver Work and diagrams. FPF relation-kind admission, participant meanings, predicate, applicability and identity still require their direct governor. |
-| Lean Language Reference, edition covering Lean `4.33.0-rc1` | Named structure fields may have types depending on earlier fields; the indexed `Vector Real n` representation makes the result-length dependence inspectable. | A.6.1 supplies the argument and result meanings. The comparison with a proof-carrying record stays under A.6.3.RT unless a named mathematical-lens use changes the comparison question. |
+| Lean Language Reference, edition covering Lean `4.33.0-rc1` | Named structure fields may have types depending on earlier fields; the indexed `Vector Real n` representation makes the result-length dependence inspectable. The entry values still need the zero law. | A.6.1 supplies the argument and result meanings. The comparison with a proof-carrying record stays under A.6.3.RT unless a named mathematical-lens use changes the comparison question. |
 | TypeDB 3.x relation declarations | Explicit related role types supply schema-local names for participant positions. | This is a representation precedent. A.6.5 SlotSpecs require an independently governed FPF relation kind and direct rule. |
 | SHACL 1.2 Core, Working Draft, 30 June 2026 | Separates shapes graphs, evaluated data graphs, validation and validation reports. | This work-in-progress validation precedent helps distinguish a constraint declaration, evaluated data, evaluation and result episteme. The clinical and learning claims retain their direct FPF governors. |
 | gUFO, March 2026 preprint | Reification patterns for relational aspects expose questions about arity, participant dependence and occurrence identity. | Use those questions to examine representation choices; FPF relation-kind admission, predicate and identity remain governed by their direct patterns. Section 4.8 selects declaration or occurrence identity according to the receiving use. |

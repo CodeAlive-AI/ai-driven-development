@@ -10,7 +10,7 @@
 
 Use this pattern when an inquiry either expands toward everything connected with the situation or excludes a concern, bearer, relation, horizon, or intervention family that could reverse the usefulness of the result. Use it after or alongside `PSDA.1` when plural formulations imply different boundaries.
 
-Choose the smallest boundary that supports the required result. Identify consequential exclusions and the conditions under which the inquiry would need a different scope. The recipient can use that boundary and see which conclusions it leaves open.
+Choose a boundary that supports the result. Several different boundaries can suffice. Identify consequential exclusions and the conditions under which the inquiry would need a different scope. The recipient can use that boundary and see which conclusions it leaves open.
 
 For exact membership of a `U.ContextSlice` in a declared `U.Scope`, use `A.2.6`. Document scope, organizational jurisdiction, an engineering System boundary and a settled project charter have their own questions. If the receiving use remains unclear, establish it from available evidence or report the missing premise. Use `PSDA.11` when the gap concerns a professional engagement.
 
@@ -21,7 +21,7 @@ For exact membership of a `U.ContextSlice` in a declared `U.Scope`, use `A.2.6`.
 | engagement boundary | The `PSDA.11` boundary around the decision-support return, recipient, subject, horizon, receiving use, and authority. |
 | problem boundary | The provisional cut that determines which formulations, bearers, concerns, relations, conditions, horizons, evidence, and intervention families are treated as material now. |
 | material exclusion | An omitted or deferred item that could change the current result and therefore must remain visible with a reason, uncertainty, and reopen condition. |
-| usable scope | The smallest current problem boundary adequate for a named next result and its assurance burden. Reconsider it if that use or its premises change. |
+| usable scope | A current problem boundary adequate for a named next result and its assurance burden. Reconsider it if that use or its premises change. |
 | reopen basis | An observable change or newly recoverable value that can make the current boundary too narrow, too broad, or otherwise unfit for the receiving use. |
 | `U.Scope` | A declared scope for exact `U.ContextSlice` membership, governed by `A.2.6`. An ordinary problem boundary need not be reified as one. |
 
@@ -105,7 +105,7 @@ PSDA.2 judges whether the problem boundary suits the inquiry. `A.2.6` governs ex
 
 #### PSDA.2:4.6 - Return the usable scope and reopen basis
 
-Return the scope in the smallest form that answers the current question. Use the applicable entries below. A local clarification can finish with the scope itself.
+Return the scope in a form the recipient can use. Use the applicable entries below. A local clarification can finish with the scope itself.
 
 | Result position | Content needed by the recipient |
 | --- | --- |
@@ -135,7 +135,7 @@ The practitioner can return a boundary that fits the current use, explain conseq
 
 For the board's pre-season decision, the current boundary includes the district pumping arrangement, permanent and mobile capacity, maintenance and staffing dependencies, deployment safety, district access, the next flood season, and material downstream transfer paths. It preserves the questions of capacity, unequal protection across districts and affected residents, maintenance and safe deployment from `PSDA.1`.
 
-Long-term watershed redesign and permanent residential relocation are outside the current investment return, for this season. Relocation rights and downstream consequences remain material exclusions because they can reverse a recommendation. The boundary records that verified cross-district flood transfer, a safety limit outside the assumed operating envelope, or evidence that no feasible pump branch protects mobility-constrained residents will reopen the relevant dimension.
+Defer long-term watershed redesign and permanent relocation. Check relocation rights now if they affect this season’s options. Reconsider the boundary if flooding can shift beyond the study area, a safety limit applies outside the assumed operating conditions or no feasible pumping arrangement protects residents with limited mobility.
 
 The result supports model and alternative work for the stated investment question. Claims that the consequences occur need evidence from the relevant setting. Funding, legal, ecological and safety determinations need the corresponding authority or specialist grounds.
 
@@ -164,7 +164,7 @@ The board later asks whether the district is ready for flood season. Apply its r
 | data-availability bias | Available variables define the problem. | Record excluded concerns and evidence gaps independently of the model. |
 | box-as-ontology bias | A drawn perimeter is treated as proof of a System boundary or exact scope membership. | State the ordinary decision-support cut; use the direct engineering practice for a System-boundary claim and `A.2.6` for contextual membership when either is needed. |
 | exclusion-as-falsehood bias | Outside the current inquiry becomes “does not matter”. | Record material exclusions, uncertainty, consequence, and reopen basis. |
-| boundary-freeze bias | Later contrary evidence is absorbed without revising scope. | Reopen the smallest affected dimension and dependent results. |
+| boundary-freeze bias | Later contrary evidence is absorbed without revising scope. | Reopen affected dimensions and dependent results. |
 
 ### PSDA.2:7 - Conformance Checklist
 
@@ -176,7 +176,7 @@ The board later asks whether the district is ready for flood season. Apply its r
 - [ ] The result carries the reason for the cut where the receiving use needs it, including any materially contested exclusion.
 - [ ] A claim about exact `U.ContextSlice` membership in `U.Scope` uses its own evaluation when that claim is required.
 - [ ] The scope identifies material missing premises, any supported narrower claim and any missing input worth obtaining.
-- [ ] Reopening changes the smallest affected dimension and identifies dependent results.
+- [ ] Reopening follows the change through affected dimensions and identifies dependent results.
 - [ ] Any attributed choice, authority or specialist judgement has the basis required by its legal, ethical, safety, scientific, engineering or governance practice.
 
 ### PSDA.2:8 - Common Anti-Patterns and How to Avoid Them

@@ -53,7 +53,7 @@ Verify build, persist, reload, find and read on a fixture that includes addition
 
 ### KCAE.SOURCE:5 - Archetypal Grounding
 
-CedarBench's table has two rows: protocol v1 requires receipt reconciliation; v2 permits idempotent resend after absence is confirmed. A flat extractor returns “v1 v2 No Yes” and loses the note. The engineer retains a row/column representation and source-page locator, verifies both rows against the page, and indexes each row with its heading and note. A query can now find the v1 limitation; opening it returns the complete condition. When a later PDF changes only its pagination, source content can remain semantically equal while exact page coordinates change; the new reader generation updates the locators.
+CedarBench's table has two rows: protocol v1 requires receipt reconciliation; v2 permits idempotent resend within the same stable batch for IDs missing from accepted-ID receipts. A flat extractor returns “v1 v2 No Yes” and loses the note. The engineer retains a row/column representation and source-page locator, verifies both rows against the page, and indexes each row with its heading and note. A query can now find the v1 limitation; opening it returns the complete condition. When a later PDF changes only its pagination, source content can remain semantically equal while exact page coordinates change; the new reader generation updates the locators.
 
 ### KCAE.SOURCE:6 - Bias-Annotation
 
@@ -65,7 +65,7 @@ Can every decisive hit return to its source edition and reading context? Are sou
 
 ### KCAE.SOURCE:8 - Common Anti-Patterns and How to Avoid Them
 
-If the index contains only summaries, material they omit cannot be found through it. Keep original units searchable. Hash-only identity merges unrelated copies; include source provenance. Returning a table cell without row, column and note creates a false claim; expand the reading unit. Treating OCR as semantic proof ignores its loss boundary; qualify the relied-on extraction.
+A summary can lead to omitted material when opened onto the source. Keep an independent search of originals for queries that would never select the summary. Content hashes alone can conflate distinct occurrences. Preserve provenance. Returning a table cell without row, column and note can leave its meaning open or lead to a false claim. Expand the reading unit. Treating OCR as semantic proof ignores its loss boundary; qualify the relied-on extraction.
 
 ### KCAE.SOURCE:9 - Consequences
 

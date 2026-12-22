@@ -8,7 +8,7 @@
 
 **Plain name.** Description of a system-role kind.
 
-Use F.4 when a project needs a short, reusable description that makes one exact local system-role kind recognizable, teachable, and checkable. The described kind is a C.3 kind whose candidates must first be independently admitted as `U.System`. For example, the inspection kind can admit a named technician, an inspection unit or a robot when that System meets the local criterion. If an operative rule requires personal certification or reserves a judgement to an office, include that condition and use it when classifying a candidate.
+Use F.4 when a project needs a short, reusable description that makes one exact local system-role kind recognizable, teachable, and checkable. The described kind is a C.3 kind whose candidates must first be independently admitted as `U.System`. For example, the inspection kind can admit a named technician, an inspection unit or a robot when that System meets the local criterion. Apply certification or office conditions to membership when the kind requires them. Check any separate restriction on assignment or authority at that decision.
 
 Typical moments:
 
@@ -116,7 +116,7 @@ These are claims or references in an episteme. They are not `SlotSpec` declarati
 | Conditional neighboring references | Add neighboring references for assignment state, capability, Method, naming, and Bridges only when the receiving use depends on them. |
 | Non-inference boundary | Keep description, classification, assignment and other neighboring claims separate; state an explicit contrast when it prevents a plausible mistake in the current use. |
 
-A recognition description can finish here. If someone must decide whether to admit a candidate to work, use the description to identify the right criterion and test the candidate under it. Select any further questions from the actual admission conditions.
+A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. If either lies outside its scope, return `not-applicable`. With a defined criterion, settle whatever the evidence warrants. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
 
 #### F.4:4.2 - Description versus Neighboring Values
 
@@ -200,11 +200,11 @@ Source says “episteme X has role Y”
 
 #### F.4:7.1 - Pump Inspector System Role
 
-`PumpInspectorSystemRoleKindDescription` is a C.2.1 episteme whose EntityOfConcern is the kind currently named `PumpInspectorSystemRole`. An admitted system counts when it obtains readings for the named pump and declared condition characteristics in the applicable inspection situation and returns the named pre-maintenance judgment from those readings. A maintenance technician, inspection robot or service team can be a member. Apply both conditions to the system the question names. The team can meet the criterion when a technician takes readings in the team’s inspection and another member uses those readings to return the team’s judgement on that pump. To classify the technician personally, establish what the technician does. A report, or a system missing either condition, falls outside this kind.
+`PumpInspectorSystemRoleKindDescription` is a C.2.1 episteme whose EntityOfConcern is the kind currently named `PumpInspectorSystemRole`. An admitted system counts when it obtains readings for the named pump and declared condition characteristics in the applicable inspection situation and returns the named pre-maintenance judgment from those readings. A maintenance technician, inspection robot or service team can be a member. Apply both conditions to the system the question names. The team can meet the criterion when a technician takes readings in the team’s inspection and another member uses those readings to return the team’s judgement on that pump. To classify the technician personally, establish what the technician does. A system that fails either condition is a non-member. A report is outside the domain.
 
 `PlantA-PumpInspector-KindSignature-v4` and `Plant-A-Maintenance-Scheme` state the current definition and interpretation. Plant A provenance locates that definition; it does not identify the kind. The same kind continues through an aligned edition while the candidate range and two-part distinction continue; a material change to either calls for another kind.
 
-For this inspection, each predicate declaration supplies participant meanings and applicability, and the current case supplies the satisfying facts. Use `A.6.F` only if source wording first hides those claims behind *function*; it establishes neither predicate. If either predicate or its case facts cannot be recovered, record the exact A.6.RCD `missing-governor` or missing-information result instead of classifying the candidate.
+To apply this definition establish what the system actually did. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. While they are unavailable, leave a judgement under a defined applicable rule `unknown`. Use A.6.F if the source hides the claims behind *function*.
 
 The description says the kind concerns pump-condition inspection and does not denote repair. It may cite pump-inspection capability conditions or an inspection Method when a receiving Work claim needs them. Its boundary says that an inspection report is an episteme used through evaluation, evidence, source, or publication relations, not a system-role holder.
 
@@ -212,11 +212,11 @@ The description makes `PumpInspectorSystemRole` recognizable. It does not say th
 
 #### F.4:7.2 - Reviewer System Role and Review Report
 
-`ReviewerSystemRoleKindDescription` may describe the kind currently named `ReviewerSystemRole`. An admitted system counts when it compares the named pattern claims with each selected scale in the applicable review situation and returns the named reasoned judgment with the assessed values or defects. A person, team, or review service satisfying both conditions can be a member; a review report, or a system that comments without applying the scales, is a relevant non-member.
+`ReviewerSystemRoleKindDescription` may describe the kind currently named `ReviewerSystemRole`. An admitted system counts when it compares the named pattern claims with each selected scale in the applicable review situation and returns the named reasoned judgment with the assessed values or defects. A person, team, or review service satisfying both conditions can be a member. A review report falls outside the candidate domain. A system that comments without applying the scales fails the test.
 
 `PatternReview-2026-Reviewer-KindSignature-v2` states the current condition. The PatternReview source locates that definition; it does not identify the kind. The same kind continues only while the candidate range and substantive-review distinction continue under aligned editions.
 
-In this review case, `A.6.F` is used only to unpack still-ambiguous function wording and establishes neither claim. If a predicate is missing, record the A.6.RCD `missing-governor`; if case facts are missing, record the corresponding unresolved result. This condition can be checked without asserting that any review appointment or dated review Work already exists.
+This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
 
 Alice's classification under that kind, any review appointment she holds, any dated review Work she performs, and any report used as evidence remain four separate claims. This compact description names none of their occurrence identities.
 
@@ -243,7 +243,7 @@ RBAC *role* often names a permission grouping. If the current claim concerns per
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Description as kind admission | A card is treated as if it constituted the local kind. | Establish the kind under A.2 with C.3; keep F.4 for its description. |
-| Description as classification | “The card lists Alice, so Alice is a reviewer.” | Evaluate the exact candidate under the current `KindSignature`. |
+| Description as classification | “The card lists Alice, so Alice is a reviewer.” | Test Alice in this situation against the applicable `KindSignature`. If it requires actual review, establish that performance. |
 | Description as assignment | “The inspector is assigned” appears without an exact holder, kind, direct species, and assignment occurrence. | Use A.2.1; keep F.4 for description of the kind. |
 | Description as capability proof | “ReviewerSystemRole can verify formal models.” | Put capability under A.2.2; F.4 may cite the requirement. |
 | Description as Method | The description contains a procedure. | Move the procedure to Method or MethodDescription patterns. |

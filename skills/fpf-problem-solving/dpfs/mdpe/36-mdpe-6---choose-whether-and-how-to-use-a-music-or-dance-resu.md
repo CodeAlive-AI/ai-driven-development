@@ -173,7 +173,7 @@ The arranger compares:
 
 The answering phrase must be audible at the concert. The rehearsal gives the arranger a reason to address balance before that performance. Keeping the score as a separate branch preserves the version. That leaves open how the phrase would sound with a different balance in performance. Changing the dynamics and one voice allocation offers a low-burden repair within the instruments’ ranges. More evidence about articulation could guide the edit. To judge whether the answering phrase is audible in the revised arrangement, use a performance under conditions relevant to the concert.
 
-The arranger chooses **revise before use** for this concert. The decision identifies the version, the balance problem, the proposed edit and the conditions that could change the choice. To report the actual revision, later rehearsal or permission to release it, use evidence of that work or authorization. An adviser with a narrower remit could instead recommend the same treatment.
+The arranger chooses **revise before use** and takes the edit to rehearsal. Concert use remains open until audibility is established. The decision identifies the version, the balance problem, the proposed edit and the conditions that could change the choice. To report the actual revision, later rehearsal or permission to release it, use evidence of that work or authorization. An adviser with a narrower remit could instead recommend the same treatment.
 
 The arrangement method is described by Matthew McCloskey, Gabrielle Curcio, Amulya Badineni, Kevin McGrath and Dimitris Papamichail in [*Automated Arrangements of Multi-Part Music for Sets of Monophonic Instruments* (2023)](https://arxiv.org/abs/2301.12084) (consulted 25 August 2026).
 

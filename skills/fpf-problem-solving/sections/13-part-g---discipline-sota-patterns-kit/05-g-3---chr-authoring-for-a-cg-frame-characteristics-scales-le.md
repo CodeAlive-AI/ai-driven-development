@@ -123,7 +123,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-Decide which entity has the property and what one observation of it represents. For example, to compare two ways of processing a library request, a reader may care about the elapsed time until the requested book is ready. The same time spent on each operation can give different completion times if the operations wait on one another. Measure the elapsed time for the request, or recover it from the actual sequence, including waits. A staffing decision may instead require hours of work across all requests. Counting seconds in place of minutes changes the unit of time. It leaves the request as the unit of observation and still gives no account of the staff hours spent on it. Retain the population, period and dependencies needed when combining observations for either decision.
+Name the entity and what one observation represents. A library reader may care how long one request takes. Measure time until the book is ready or recover it from the actual sequence, including waits. Concurrent and sequential work can take different elapsed times for the same operations. Switching from minutes to seconds leaves the request as the unit of observation. For staff hours instead sum each contributor’s time, counting shared work once across requests. Keep the population, period and dependencies for either decision.
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
 If evidence-lane tags are used, declare the lane regime and its meanings here so downstream evidence discipline can remain lane-pure. `B.3` and `B.3.3` govern the assurance claim, receiving use and selected contributions; `C.2.2:4.6` defines the KD-CAL `TA`/`VA`/`LA` lanes when that regime is selected. Evidence-path representation and audit remain governed by `G.6`; this pattern records wiring.
@@ -197,16 +197,16 @@ Rules (CHR‑governed intent, semantics governed by cited definitions where indi
 * If a characteristic is intended to be *promoted into* `CG‑Spec`, the linkage is explicit and edition‑pinned (wiring lives in an Extension; semantics governed by `G.0`).
 
 **S4 — Define `ScaleCard` and `LevelCard` (lawful measurement).**
-Publish the scale type and admissible transforms, plus levels or orders when applicable. Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
+Publish the scale type and admissible transforms, plus levels or orders when applicable. Could another allowed coding reverse the comparison? Convert each threshold on the scale of what it limits and check what survives. Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
 
 Represent the distinctions needed by the measurement. A scale type may be combined with counting, exposure or cyclic constraints:
 
 * **Nominal / categorical:** equality + counting; transforms are permutations.
 * **Ordinal:** order‑preserving transforms; no arithmetic that presupposes intervals.
-* **Interval:** positive affine transforms preserve order and ratios of differences. Differences are meaningful, and means may be lawful if justified.
-* **Ratio:** positive scalar transforms; ratios meaningful; products/sums subject to unit discipline.
-* **Count / rates:** explicit exposure/timebase requirements; rate conversions must be explicit.
-* **Cyclic:** wrap‑around discipline + principal interval declaration.
+* **Interval:** differences are meaningful. Under x′ = ax + b with a > 0 a difference and its limit scale by a alone. Ratios of differences with nonzero denominator persist. Justify a mean separately.
+* **Ratio:** changing the common unit by a positive factor preserves ratios with nonzero denominator. Check units for products and sums. For sums establish additivity and account for overlap.
+* **Counts and rates:** define what counts and the exposure or time base. Convert to comparable units. Divide only by positive exposure. Combine counts and exposure on the same basis before computing a pooled rate.
+* **Cyclic:** state the period and principal interval. Choose directed displacement or shortest separation and account for wraparound.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
 When a numeric coordinate/embedding is used for convenience or tooling, CHR MUST publish:
@@ -229,7 +229,7 @@ Authors may give a guard macro a convenient name. Its definition MUST cite the g
 * `METRIC_EDITION_REF(...)` (edition‑pin discipline governed by `G.Core`; metric semantics governed by `C.18`/`C.21` as applicable)
 
 **S7 — Publish `AggregationSpecs` (typed, admissible, reproducible).**
-CHR may publish typed aggregation/comparison specs whose admissibility follows from their declared scales, constraints and proof basis, for use by `G.4` and `G.5`. When deriving a characteristic of the whole from measurements of its parts, show that they concern compatible conditions and identify the joint dependency or bound supporting the aggregate (G.0:4.5.1). A direct measurement of the whole can supply the characteristic on its own measurement basis. For any published spec:
+CHR may publish typed aggregation/comparison specs whose admissibility follows from their declared scales, constraints and proof basis, for use by `G.4` and `G.5`. When deriving a characteristic of the whole from measurements of its parts, show that they concern compatible conditions and resolve overlap, justify any addition and identify the joint dependency or bound supporting the aggregate (G.0:4.5.1). A direct measurement of the whole can supply the characteristic on its own measurement basis. For any published spec:
 
 * The legality regime is explicit (scale/unit/polarity constraints + required proof hooks).
 * If a contributor folding policy (Γ‑fold) is used and not explicitly overridden, cite `DefaultId.GammaFoldForR_eff` through `G.Core.DefaultGoverningDefinitionIndex`; do not restate the default here.
@@ -362,19 +362,19 @@ All blocks below are `GPatternExtension` modules (PatternScopeId-scoped; **not**
 
 **AG‑1 — ML fairness auditing.** To compare deployed classifiers, first distinguish the fairness characteristic to be measured from the audit observations and from the later decision about an acceptable gap.
 *System:* deployed classifiers evaluated across cohorts in a CG‑Frame that makes abstention or deferral explicit.
-*CHR authoring:* publish `DemographicParityGap` and `EqualizedOddsGap` as Characteristics with:
+*CHR authoring:* For two groups define which binary decision is observed and how deferrals count. For `DemographicParityGap` take the absolute difference in positive decision rates. For `EqualizedOddsGap` here compare those rates within each binary reference class and take the larger absolute difference. Even equal class-specific rates can yield different overall rates when the mix of classes differs across groups and the positive rates differ between classes. Publish both definitions with:
 
 * explicit ReferencePlane, with deployment population and sampling regime recorded separately as scope and protocol conditions,
 * `ObservableOf` (audit protocol + uncertainty model + window),
-* interval scale (bounded; zero semantics explicit),
-* missingness semantics (cohort sparsity and label noise are typed),
+* the common scale of absolute differences in proportions (zero for equality of the compared rates, at most one, multiply by 100 for percentage points),
+* separate treatment of small groups (uncertainty), empty cells (rate undefined) and unreliable reference labels (assess misclassification),
 * legality surfaces and guard surfaces that forbid illicit cohort mixing and require explicit proof hooks for aggregation across cohorts.
 
 *Downstream:* CAL acceptance binds thresholds and failure behavior; selector remains set‑returning under partial orders and may treat “defer/abstain” as a first‑class outcome (tri‑state semantics pinned through `G.Core`).
 
 **AG‑2 — Clinical diagnostics.**
 
-An analyst wants to compare the observed sensitivity in two evaluation cohorts that use the same reference classification and inclusion rule. In cohort A, the system flagged 45 of the 50 reference-positive cases. The report for B says it flagged 30 reference-positive cases and omits the total number of reference-positive cases. The analyst can report A's observed sensitivity as 90% and B's count as 30. If B had at most 33 reference-positive cases, its sensitivity was higher than A's. If it had 34 or more, A's was higher. A bound that puts B on either side of that split settles the ranking. For specificity the comparison uses the reference-negative cases.
+An analyst wants to compare the observed sensitivity in two evaluation cohorts that use the same reference classification and inclusion rule. In cohort A, the system flagged 45 of the 50 reference-positive cases. The report for B says it flagged 30 reference-positive cases and omits the total number of reference-positive cases. The analyst can report A's observed sensitivity as 90% and B's count as 30. For B’s reference-positive total `n ≥ 30`, `30/n > 45/50` exactly when `n < 33⅓`. B leads up to 33, A from 34 on. A bound that puts B on either side of that split settles the ranking. For specificity the comparison uses the reference-negative cases.
 *System:* diagnostic pipelines compared in a CG‑Frame as datasets and protocols evolve.
 *CHR authoring:* publish `Sensitivity` and `Specificity` as ratio‑scale, dimensionless Characteristics on `[0,1]`, with:
 
@@ -386,7 +386,7 @@ An analyst wants to compare the observed sensitivity in two evaluation cohorts t
 
 **AG‑3 — Quality‑Diversity / Illumination (MAP-Elites/CMA-ME lineage).**
 
-A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. For the composer, count the two phrases in the same rhythmic-density cell. An editor matching cuts to musical events can use 120 and 240 onsets per minute when playback speed is fixed.
+A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. The phrases agree on this coordinate. Other descriptors can put them in different archive cells. An editor can use the onset rate to estimate how many cuts a minute might allow. To synchronize them, recover the event times.
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
 *CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
 
@@ -409,10 +409,10 @@ CHR authoring is where many biases become “baked in” as measurement choices.
 | CC-G3-02 | Every `CHR.Characteristic` names its exact characteristic and scale editions, its bearer as the `entityOfConcern`, claim scope and applicable slices, any applicable qualification and evaluation windows, `ReferencePlane`, method or model edition when it affects interpretation, evidence refs, intended downstream use, and a filled `ObservableOf` field (instrument or determination protocol, uncertainty treatment when it affects interpretation or use, and any temporal basis consumed by the definition or receiving use). |
 | CC‑G3‑03          | Every `CHR.Characteristic` declares its `ScaleRef`, `Polarity`, and `UnitSet` (or an explicit “unitless” declaration), plus bounds/zero semantics where applicable.                                                                   |
 | CC‑G3‑04          | Missingness is typed in the CHR artefacts such that downstream tri‑state handling is possible without silent coercion. *(Tri‑state semantics are governed by `G.Core`; the typing obligation is CHR‑local.)*                              |
-| CC‑G3‑05          | `CHR.Scale` / `CHR.Level` artefacts encode the scale type and admissible transforms, and make illicit arithmetic checkable by downstream consumers.                                                                                   |
+| CC‑G3‑05 | `CHR.Scale` and `CHR.Level` artefacts specify the scale type and admissible transforms. Justify each operation on the subject and check that conclusions survive allowed recoding. |
 | CC‑G3‑06          | Any published `CHR.Coordinate` includes a `CoordinatePolicy` that states preserved invariants and explicit non‑entitlements; coordinates do not silently upgrade measurement structure.                                               |
 | CC‑G3‑07          | `CHR.LegalityMatrix` and `CHR.Guards` exist and are referenced by downstream operator authoring; semantics are governed by cited definitions (MM‑CHR and `G.Core`), not duplicated locally.                                                        |
-| CC‑G3‑08          | `CHR.AggregationSpecs` are typed and legality‑constrained; where Γ‑fold is required and no explicit override is pinned, cite `DefaultId.GammaFoldForR_eff` through `G.Core.DefaultGoverningDefinitionIndex`. |
+| CC‑G3‑08          | `CHR.AggregationSpecs` are typed and legality-constrained, with grounds for combining contributions and accounting for overlap. Where Γ‑fold is required and no explicit override is pinned, cite `DefaultId.GammaFoldForR_eff` through `G.Core.DefaultGoverningDefinitionIndex`. |
 | CC‑G3‑09          | If any characteristic is intended for promotion into `CG‑Spec`, the linkage is explicit and edition‑pinned (no shadow ids). *(Governing definition: `G.0`; wiring via `G.3:Ext.CGSpecPromotionWiring`.)*                                             |
 | CC‑G3‑10          | UTS Name Cards exist for public ids minted or evolved by the CHR pack (designations under F.17/F.18 plus public-id continuity notes). *(Delegation target: `CC‑GCORE‑UTS‑1` via `CC‑G3‑CoreRef`.)*                                                                      |
 | CC‑G3‑11 | Worked examples and RSCR tests retain their source, proof or measurement basis, with G.6 path citations when used or required. They cover illegal-operation refusal, unit and scale constraints, polarity invariants and coordinate non-entitlements. |

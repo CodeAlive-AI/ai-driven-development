@@ -71,7 +71,7 @@ Identify a result that should recur beyond an initial example, or a recurrence t
   conditions where their response changes later Work.
 
 Identify what persisted in the recurrence being examined, or what should persist and what variation is valuable in the proposed practice. If the target is unclear, use an existing brief
-or MDPE.1 to clarify it. A commission for one work can be completed by its direct production method.
+or MDPE.1 to clarify it. Change a figure, instrument or setting. What must participants still be able to do together? A commission for one work can be completed by its direct production method.
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
@@ -194,7 +194,7 @@ teacher-minutes. Both already have the cue-response exercises and observation me
 | Short clinic followed by extended shared practice | One teacher would lead the cue task while the other observes, then both would support rotating-partner practice. The 120 minutes comprise 20 for setup and warm-up, 20 for cue work, 60 for shared practice, 10 for review and 10 for changeovers. | More receiving interaction with changed partners, less protected time for examining an individual difficulty in responding to a cue. |
 | Two teaching stations followed by a receiving attempt | Groups would rotate between cue-response work and guided improvisation, each with one teacher, then join the receiving attempt. The 120 minutes comprise 20 for setup and warm-up, two station blocks of 35, 10 for the receiving attempt, 10 for review and 10 for changeovers. | More individual feedback and a controlled return to the whole interaction, with 10 minutes of final shared practice and more coordination. |
 
-Both arrangements fit the stated room and teacher time and address unfamiliar-partner recurrence.
+Both arrangements fit the room and teacher time. Check which pairings will still be unfamiliar after six weeks of rotation.
 The school initially chooses the short clinic. Its priority is more receiving practice, and
 the teachers expect the cue task to fit the 20-minute block. The school accepts less protected
 feedback time and keeps the station arrangement available. It will reconsider the choice if

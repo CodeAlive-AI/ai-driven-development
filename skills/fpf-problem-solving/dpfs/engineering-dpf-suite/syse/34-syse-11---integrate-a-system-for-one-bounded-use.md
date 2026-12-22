@@ -138,7 +138,7 @@ prevents the dependent step, but may leave independent preparation or a useful p
 Keep the partial result's purpose explicit.
 
 **Choose what to bring together first.** Look for an interaction whose failure would defeat the use or make
-later rework costly. Select an available configuration sufficient to exercise that interaction meaningfully. It may be an actual subset, an existing test rig with a qualified substitute, or the whole System.
+later rework costly. Select an available configuration sufficient to exercise that interaction meaningfully. Allow for availability, total preparation time and the cost of delaying other checks. It may be an actual subset, an existing test rig with a qualified substitute, or the whole System.
 Identify the behavior the substitute can reproduce. For example, a controller rig can expose reversed signal polarity while leaving hydraulic loading untested. Where that matters in use, obtain the missing result from an applicable assessment or plan a check that can establish it.
 
 Compare feasible progressions where the choice matters. One whole assembly can avoid the expense of substitutes
@@ -272,7 +272,7 @@ the outage plan instead of treating software completion as permission to proceed
 
 #### SYSE.11:5.3 - Explain the Trial-to-Use Inference
 
-The whole-station trial lasts 30 minutes at the reference condition in E. Its lowest indicated discharge is 0.82 m³/s. With a qualified measurement error bound of 0.02 m³/s, the lower bound for the trial is 0.80 m³/s. The team also confirms the pressure response and independent stop in the installed configuration. To assess an episode later in the month the engineers now need grounds for extending all three findings.
+The whole-station trial lasts 30 minutes at the reference condition in E. Its lowest indicated discharge is 0.82 m³/s. With a qualified bound of 0.02 m³/s covering measurement error and any dips between readings, the lower bound for the trial is 0.80 m³/s. The team also confirms the pressure response and independent stop in the installed configuration. To assess an episode later in the month the engineers now need grounds for extending all three findings.
 
 The available specialist result H19 supplies the missing hydraulic extension. For this installed geometry,
 controller settings and correct pressure mapping, it bounds the reduction from the trial's lower flow bound
@@ -355,9 +355,9 @@ or failure rate.
 
 ### SYSE.11:10 - Rationale
 
-An engineered System changes through actual Work and transformations. A bounded increment exposes compatibility
-and use evidence before a larger commitment. Continuing modernization preserves the System's temporal identity
-and repeatedly returns evidence to engineering decisions.
+An engineered System changes through actual Work and transformations. A bounded increment can expose compatibility
+and use evidence before a larger commitment. Apply the reidentification rule to decide whether modernization
+continues the same System. Use evidence from each change in subsequent engineering decisions.
 
 ### SYSE.11:11 - SoTA and Source Use
 

@@ -49,7 +49,7 @@ For a common route, establish what connects the contacts and what would keep the
 
 #### MKT.8:4.3 - Choose a representation that exposes the live connection
 
-Use the smallest form that makes the decision understandable. A short story can recover a sequence; a table can compare actors, conditions and evidence; a diagram can show alternative continuations or overlapping work. A graphical template is useful only if it preserves the distinctions needed here.
+Stop adding detail once the reader can make and explain the decision. A short story can recover a sequence; a table can compare actors, conditions and evidence; a diagram can show alternative continuations or overlapping work. A graphical template is useful only if it preserves the distinctions needed here.
 
 Make the meaning of the representation explicit. Identify the actors or activities represented by rows or nodes, what an arrow means, and how a reader can distinguish observed, reported, inferred and proposed content. An arrow for time order does not assert a cause; an arrow for a planned handover does not establish that the receiving team can perform it.
 
@@ -91,7 +91,7 @@ Update only the reach affected by new evidence, a different customer situation o
 
 #### MKT.8:5.1 - An apparently abandoned trial
 
-In a constructed reporting-service case, a dashboard shows that Sever's purchaser read an invitation but no trial was booked. The team considers sending another invitation. Its live decision is whether to change communication or resolve a different condition before inviting again.
+In a constructed reporting-service case, a dashboard shows an invitation to Sever's purchaser marked as opened and no trial booking. The team considers sending another invitation. Its live decision is whether to change communication or resolve a different condition before inviting again.
 
 The provider reconstructs the relevant interval from the purchaser, operator and available correspondence. The purchaser understood the assisted scope and forwarded it internally. The operator found a suitable sample but could not obtain the required permission in time. A colleague recommended waiting for the next reporting period. That advice occurred outside the provider's channels.
 

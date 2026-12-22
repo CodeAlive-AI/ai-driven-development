@@ -114,7 +114,7 @@ The practitioner can compare materially different accounts, including accounts p
 Before the board chooses a pump or a deployment plan, it needs to decide which problem its pre-season decision should address. Read the flood account in `PSDA.12` with a question in mind. Even if the pumps could remove enough water in total, what else could leave people exposed? Protection may be uneven, the equipment may be unavailable when needed, or deployment itself may put people at risk. Conversely, well-maintained equipment deployed in suitable places can still move too little water. These possibilities give the board four formulations to examine.
 
 1. **Capacity shortage:** peak inflow can exceed available pumping capacity; flow, reliability, and deployment evidence matter; permanent or mobile capacity becomes salient.
-2. **Unequal protection:** current arrangements shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.
+2. **Unequal protection:** current arrangements may shift flood exposure toward particular districts and mobility-constrained residents; distribution, access, and representation evidence matter; allocation and protection rules become salient.
 3. **Maintenance fragility:** failures may depend on maintenance, spares, staffing or coordination even when the nominal pump count is adequate; readiness, contracting, and staged maintenance alternatives become salient.
 4. **Unsafe deployment:** emergency placement and operation can create worker, resident, traffic, or downstream risks; safe operating envelopes and restraint branches become salient.
 

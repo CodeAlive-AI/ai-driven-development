@@ -47,7 +47,7 @@ Define the useful outcome for rejected, delayed or degraded work. Preserve the d
 
 #### SYSE.40:4.3 - Construct admission and bounded waiting
 
-Start from the time by which the user needs the result. Allow for the remaining work, including the time to return the answer. How much of the interval is left for waiting? Compare that allowance with how long earlier work can hold up this task. If accepting the request would leave too little time, use the agreed response for overload. A waiting place in a queue alone cannot make the promise feasible.
+Start from the time by which the user needs the result. Allow for the remaining work, including the time to return the answer. How much of the interval is left for waiting? Compare that allowance with how long earlier work can hold up this task. Include time the new request would take from work already admitted. If accepting it would leave too little time for any protected task, use the agreed response for overload. A waiting place in a queue alone cannot make the promise feasible.
 
 Apply the resource and concurrency limits across simultaneous arrivals. Check the waiting arrangements against cancellations and the time needed to release occupied resources. Include the cost of holding and refusing requests.
 
@@ -138,7 +138,7 @@ Average throughput can conceal expensive requests and a small class losing all s
 
 - The constrained resources and workload/failure conditions are identified.
 - The protected envelope has supporting grounds, and priority trade-offs reflect a decision by their authorised holder.
-- Admission and waiting reflect the user’s deadline, the outstanding work and how soon any borrowed capacity can return.
+- Admission and waiting reflect the user’s deadline, the remaining effort and deadlines of all admitted work and how soon any borrowed capacity can return.
 - Isolation includes consequential downstream and control-path dependencies.
 - Repeats preserve the intended effects. The combined limits cover call counts, overlap and resource use for the work that can still run.
 - Rejected, delayed and degraded work remains visible in the results reported for each affected user class.

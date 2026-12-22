@@ -45,7 +45,7 @@ For each signal, compare the consequences of continuing unaided and obtaining he
 
 For a threshold rule, try each proposed cutoff on calibration cases. On which decisions would this cutoff send the performer for help? Check how often the aid would correct a mistake, introduce one, save effort or cause delay. Count unsupported decisions and needless interruptions separately. Check any agreed limit on a particular error even if the average result improves.
 
-A set-valued construction is another option: score the allowed candidate actions and calibrate which remain plausible under the source method's assumptions. One supported candidate can permit selection; several consequentially different candidates can trigger clarification. An empty or inapplicable set needs an explicit fallback. A probability or coverage claim requires the corresponding sampling, labeling and calibration basis; a hand-chosen cutoff is an engineering rule until such evidence exists.
+A set-valued construction is another option: score the allowed candidate actions and calibrate which remain plausible under the source method's assumptions. One supported candidate can permit selection; several consequentially different candidates can trigger clarification. An empty or inapplicable set needs an explicit fallback. If relying on unaided decisions, estimate error on precisely those decisions. A set can contain the right answer often yet be wrong every time it offers only one. Check how often help is needed and what it achieves. A probability or coverage claim requires the corresponding sampling, labeling and calibration basis; a hand-chosen cutoff is an engineering rule until such evidence exists.
 
 Give the performer the cue, the response, the question to ask or source to consult, how to use what comes back and when to stop. Keep the checks of current facts, permission and earlier effects. Confidence cannot authorize repeating an operation.
 
@@ -96,7 +96,7 @@ A labeler can mistake their own difficulty for another performer's need, or trea
 - Identify the decision and the cue this performer can recognize in time to obtain help. Include the configuration on which the rule depends.
 - Compare what the performer can accomplish with and without the aid. Check the need for help, its benefit, unsupported continuation and needless interruption separately.
 - The rule consumes information actually available at the decision.
-- Any calibration claim has a suitable calibration basis. Evidence for performance concerns the rule as used on the task.
+- Any calibration claim has a suitable calibration basis. For decisions without help, check reliability among those decisions. For the whole task include the frequency, timeliness and outcome of assistance.
 - Permission, current facts and unresolved effects keep independent conditions.
 - Drift, unavailable assistance and unrecognized inputs have a usable fallback.
 

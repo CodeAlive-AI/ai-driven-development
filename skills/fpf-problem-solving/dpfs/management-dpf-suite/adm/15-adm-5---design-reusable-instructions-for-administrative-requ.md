@@ -80,7 +80,7 @@ For potentially duplicate actions, include recovery of the earlier attempt befor
 
 #### ADM.5:4.6 - Exercise and publish the usable instruction
 
-Judge the instruction against the service it is meant to cover. Derive from the governing terms which differences can change the required response, who may decide or when a result is due. For each request the service undertakes to handle under those terms, the handler needs a permitted, timely way to act or to obtain the decision from the authority the policy designates. One rule can cover many requests when its premises hold across them. If two requests look alike to the handler at the time of choice yet require incompatible responses, give the handler a way to distinguish them in time or revise what the instruction promises. Where requests can be made together, check whether the permitted responses can also be provided together.
+From the service terms find which differences change the response, decision holder or deadline. For requests the handler cannot yet tell apart, find a permitted next step that keeps a timely response open for all of them. Apply overlapping requirements together. Before relying on a later ruling, check when it can reach the handler and whether the remaining time suffices. If none works, arrange earlier information or revise the promise. For overlapping obligations check whether the permitted responses can be supplied together.
 
 When a walkthrough is needed, use a representative case to check whether the instruction identifies each participant’s next action. A human handler can explain what they would do, and an automated handoff can be examined against its stated inputs and outputs. Repair missing handoffs and unnecessary requests. To establish that a person or service can perform the work and that the provider can deliver the promised condition, use applicable evidence of performance or a trial that covers the claimed result.
 
@@ -90,7 +90,7 @@ Return the instruction with the class of requests covered, its governing policy 
 
 #### ADM.5:5.1 - A reimbursement instruction
 
-Suppose policy P permits reimbursement of documented business-travel expenses up to 500 units for employees with an effective relevant assignment. P requires a named finance approver's case decision; treasury is authorized to pay approved claims. The payment terms define the promised effect as the approved amount credited to the claimant's designated account. These are supplied conditions for this example, not universal reimbursement rules.
+Suppose policy P permits reimbursement of documented business-travel expenses up to 500 units per claim for employees with an effective relevant assignment. P requires a named finance approver's case decision; treasury is authorized to pay approved claims. The payment terms define the promised effect as the approved amount credited to the claimant's designated account. These are supplied conditions for this example, not universal reimbursement rules.
 
 The service owner and participants develop this instruction:
 
@@ -103,7 +103,7 @@ The service owner and participants develop this instruction:
 | Who performs? | Treasury receives the approved claim and the account information through the authorized channel, then issues the permitted payment. |
 | When is provision complete? | Under P, the approved amount must reach the claimant's designated account. The credit date determines when provision occurred. A suitable bank statement or other reliable evidence can establish it later. An acknowledgement of the payment instruction leaves credit open. |
 | What is returned? | The claimant receives the decision and actual provision result or precise remaining condition. Finance and treasury retain the corresponding evidence needed for their duties. |
-| What requires resolution? | Conflicting assignment evidence, unclear approving authority or an unknown earlier payment effect goes to its competent resolver through ADM.6. Recover the earlier effect before a possible duplicate payment. |
+| What requires resolution? | For requests outside P, the handler explains its scope and refers the open question to the competent policy holder. Apply a settled refusal under P. Seek another basis if the request still calls for it. Conflicting assignment evidence, unclear approving authority or an unknown earlier payment effect goes to its competent resolver through ADM.6. Recover the earlier effect before a possible duplicate payment. |
 
 Later an employee claims 200 units. The supplied assignment and receipt support eligibility, and adequate records establish no earlier reimbursement. The handler prepares the case, the finance approver approves it, and treasury performs payment. Evidence of the credit supports completion and the returned record.
 

@@ -76,8 +76,8 @@ Use the least-committing continuity relation that tells the truth after recoveri
    *Use when:* The two exact label uses have the same scheme, local-sense claim, intended use and, where applicable, governed value.
    *Effect:* Keep the needed two-way read-paths; writing uses `label_pref`. Preserve historical aliases that readers still need, distinguished from the preferred current designation. When the two labels occupy the `LocalExpression` slot, they identify distinct F.17 cells.
 
-3. **`splits(label_old ⇒ {label_A, label_B})`** — one earlier label covered several senses or rows that are now distinguished.
-   *Use when:* F.3 recovers the distinct local senses, or F.7 establishes the required row refactor.
+3. **`splits(label_old ⇒ {label_A, label_B})`** — one earlier label gives way to distinct labels for previously combined senses or rows.
+   *Use when:* The designation decision distinguishes uses F.3 has recovered or comparisons F.7 requires separately. Preserve a comparison that still needs both meanings.
    *Effect:* Deprecate the old label for new writing and retain a disambiguating read-path. Neither new label is asserted to continue the whole earlier meaning.
 
 4. **`merges({label_A, label_B} ⇒ label_new)`** — several labels are consolidated for one recovered naming use.
@@ -104,7 +104,7 @@ A needed relation between different semantic projections is a separate F.9 quest
 
 ### F.13:8 - Self‑checks (mental, not procedural)
 
-* **Same-sense test.** Do the effective scheme, local-sense claim, intended use and any governed value stay the same? Then a rename or alias may be justified, with distinct cells when expressions differ. If meaning or the target changes, first recover that change under its subject rule.
+* **Same-sense test.** Do the effective scheme, local-sense claim, intended use and any governed value stay the same? Then a rename or alias may be justified, with distinct cells when `LocalExpression` values differ. A display label alone can change without changing the cell. If meaning or the target changes, first recover that change under its subject rule.
 * **Context test.** Are the semantic projections different, and is a current correspondence needed? If both hold, open F.9. Different context names alone establish no relation.
 * **Reader test.** Which legacy strings will readers encounter, and under which meanings and editions? Preserve the read-paths they need while keeping the preferred current designation clear.
 * **History test.** Does your “continuity” require editing old claims? If yes, you’re attempting a **retroactive rewrite**—stop.
@@ -130,7 +130,7 @@ A needed relation between different semantic projections is a separate F.9 quest
 *Context:* **BPMN 2.0**.
 Legacy label **“process”** was used to mean both **“collaboration”** and **“executable process”** in a team’s prose.
 **Relation:** `splits("process" ⇒ {"collaboration","executable‑process"})`.
-**Effect:** For an older note, ask what the writer attributed to the *process*. An instruction to start its executable instance can identify the team’s executable-process sense. A bare list of process names may leave both readings possible. Preserve that uncertainty in the reading note. Split a comparison row only if a row exists and its comparison now needs that distinction.
+**Effect:** For an older note, ask what the writer attributed to the *process*. An instruction to start its executable instance can identify the team’s executable-process sense. A bare list of process names may leave both readings possible. Preserve that uncertainty in the reading note. Split a row when its use now requires separate comparisons.
 
 #### F.13:9.4 - Merge duplicate comparison rows
 
@@ -185,7 +185,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 * **Contexts:** *OWL 2 (types, design)*; *SPEM 2.0 (methods, design)*.
 * **Issue:** A row labeled **“Class”** tried to absorb **“WorkProductKind”** by a `renames`.
 * **Diagnosis.** Here *Class* can apply to classes of people as well as classes of things made. *WorkProductKind* groups work products. Expressing such a category as a class can be useful, but replacing either term with the other would change what the reader could include.
-* **Move:** Reject the proposed rename. If the old row already combined both meanings, apply `splits("class" ⇒ {"type‑class","work‑product‑category"})` and preserve the earlier reading path.
+* **Move:** Reject the rename. If the team adopts distinct labels for the two meanings formerly sharing one, record `splits("class" ⇒ {"type‑class","work‑product‑category"})`. Preserve the earlier reading path and any comparison that needs both.
 * **Pay-off:** Later descriptions can cite the exact local meaning they use. Any SystemRoleKindDescription still describes its independently recovered system-role kind under F.4; a source-cell pointer does not establish that kind.
 
 #### F.13:11.4 - Enactment × KD‑CAL — replacing a misleading metaphor
@@ -220,7 +220,7 @@ Under the same conditions, a legacy expression may remain a read-path to `pref(t
 
 #### F.13:12.3 - Split detection
 
-If one label covered several independently recovered local senses or rows, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. When those grounds leave two meanings open, report both. The reader may still act if the same action is warranted under either reading.
+When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. When those grounds leave two meanings open, report both. The reader may still act if the same action is warranted under either reading.
 
 #### F.13:12.4 - Merge admission
 
@@ -274,7 +274,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 4. **Keep useful read-paths.** Preserve the legacy expressions readers need to interpret historical or continuing uses; keep unused synonyms out of the main presentation.
 5. **Keep historical reading clear.** For a rename, point from the legacy label to its preferred successor. For retirement without a single successor, point to the relevant meanings or rows.
 6. **Rows before names.** If a rename request coincides with a shift in what the row covers, **refactor rows** (F.7) first, then choose labels.
-7. **Edition changes.** Compare the affected definitions. When meaning changes, recover the revision, replacement, split, merge or retirement and preserve the earlier claim. If the source adopted a new designation for the same meaning and use, record that change and retain the historical alias. The new edition establishes its designation even when the audience preferred the old one.
+7. **Edition changes.** Compare the affected definitions. When meaning changes, recover the revision, replacement, split, merge or retirement and preserve the earlier claim. If the source adopted a new designation with scheme, local sense, named subject and use unchanged, record that change and retain the historical alias where readers need it. The new edition establishes its designation even when the audience preferred the old one.
 8. **Teach the delta.** In primers, show a **mini table** with legacy → preferred pairs only where readers will encounter both.
 
 ### F.13:15 - Acceptance tests (SCR/RSCR — concept‑level)
@@ -297,7 +297,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 
 ### F.13:16 - Didactic distillation (60‑second script)
 
-> **Preserve what the old words meant.** For unchanged meaning and use, record a local rename or alias. A changed expression has a distinct F.17 cell; keep its naming lineage.
+> **Preserve what the old words meant.** For an unchanged scheme, local sense, subject and use, follow the edition’s naming decision to record a local rename or alias. A changed `LocalExpression` has a distinct F.17 cell. Keep its naming lineage. A new display label alone leaves the cell intact.
 >
 > If meaning or the named value changes, recover that change under its subject rule before settling the later name. Split or merge only when those relations hold. Keep the historical aliases readers need and preserve the earlier text. Give the meaning its use supports, or the remaining readings and any conclusion they share. Trace each connection to a current name as far as the evidence allows.
 

@@ -49,7 +49,7 @@ Choose the next inquiry or trial by its ability to distinguish the consequential
 
 If the issue is the meaning of the customer's situation, use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md). If it is a concrete choice and transition, use MKT.4 with real conditions. If a decision or claim needs an estimate of an intervention’s effect, use [MKT.10](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md). If the missing contribution is the service itself, request the relevant engineering result through MKT.9 and MKT.11. Keep these different questions distinct even when one trial informs several of them.
 
-Use the smallest adequate means of inquiry. A sample output, terms of a limited service or a manual trial may answer a purchasing or use question more directly than a finished product. Conversely, a simulation that conceals the crucial operational difficulty may be inadequate. Judge the artifact by the evidence it can supply for the question.
+For the same answer, prefer the inquiry with less total burden. A sample output, terms of a limited service or a manual trial may answer a purchasing or use question more directly than a finished product. Conversely, a simulation that conceals the crucial operational difficulty may be inadequate. Judge the artifact by the evidence it can supply for the question.
 
 #### MKT.13:4.3 - Make search possible alongside ordinary work
 
@@ -61,7 +61,7 @@ Give those conducting the inquiry a way to report contrary evidence to whoever c
 
 Name the receiving work before the trial finishes. The operating team needs more than a favourable presentation: it needs a usable offer, performance conditions, remaining exceptions, training or access, and the support obligations it would inherit. The search can produce a useful negative answer or a smaller complete service; neither should be converted into a promise of the original scale.
 
-#### MKT.13:4.4 - Observe a complete attempt under relevant conditions
+#### MKT.13:4.4 - Establish what happened and what can be repeated
 
 For a claim about an actual attempt, trace it far enough to establish the result commissioned, from selection and terms through use or support where these matter. For a proposed repeatable service, identify what makes each required contribution available under the ordinary terms and variations. A binding restriction can already exclude the proposal, and an existing qualification can establish fitness under the conditions it covers. An expressly ordered new trial calls for that performance.
 
@@ -111,9 +111,9 @@ For the next month, the analyst's supported envelope is 48 hours. Current commit
 | Trial execution and ordinary trial support | 4 × 6 = 24 hours | 5 × 6 = 30 hours |
 | Total against the 48-hour envelope | 48 hours | 54 hours |
 
-Four trials fit this local burden comparison; a fifth exceeds the envelope by six hours. In this constructed case, the other contributors, calendar compatibility and cash conditions have separately adequate supply answers. Their unlike resources are not added to the analyst's hours. The responsible decision maker therefore permits at most four compatible trials with explicit review of exceptions. The calculation supports that bounded commitment, not a statistically proven population rate or scalable demand.
+Four trials fit this local burden comparison; a fifth exceeds the envelope by six hours. In this constructed case, the other contributors, calendar compatibility and cash conditions have separately adequate supply answers. Their unlike resources are not added to the analyst's hours. The responsible decision maker therefore permits at most four compatible trials with explicit review of exceptions. Four is a planning limit. A guaranteed date also needs provision for overruns. Two trials leave performance at larger scale open.
 
-If compulsory trial preparation increases by three hours, four trials would require 51 hours. Three would require 45 while preserving the protected four hours. The team must reduce or reschedule the new work, or obtain additional supported capacity, before promising the fourth trial. Broad promotion waits because it could create unsupported integration expectations and exceed the receiving team's capacity.
+If shared trial preparation increases by three hours in total, four trials would require 51 hours. Three would require 45 while preserving the protected four hours. The team must reduce or reschedule the new work, or obtain additional supported capacity, before promising the fourth trial. Broad promotion waits because it could create unsupported integration expectations and exceed the receiving team's capacity.
 
 When a new customer needs a different input repair, the team does not restore hidden founder work. It either obtains that service contribution and its cost, changes the offer, or declines the incompatible trial. The original batch-file result remains valid within its conditions.
 

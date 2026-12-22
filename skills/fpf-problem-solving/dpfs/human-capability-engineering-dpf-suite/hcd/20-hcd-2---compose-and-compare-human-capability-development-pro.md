@@ -7,7 +7,7 @@
 
 Use this pattern when one named person has a recoverable later-Work demand and a practitioner, manager, or that person needs to construct or compare ways of developing the required contributions, including finding out whether a candidate is feasible. Begin with the person's current mastered and supported configuration, the complete later-Work tasks, and the conditions of participation.
 
-The first useful result is a **programme-comparison account**. For a feasibility question, one supported route can be the whole answer. For a comparison, the account describes the candidates considered, the tasks each could complete, the division of contributions and access, their burden, uncertainty, evidence needs and applicability. Identify the smallest change that would warrant reconsideration. If exactly one of the permitted candidates is feasible, identify it and state the grounds. If none is feasible, show which binding requirement excludes each, or give a common bound that excludes all. Where an option has yet to be assessed, distinguish it from an excluded one. An authorized decision holder can use the comparison when a choice is requested.
+The first useful result is a **programme-comparison account**. For a feasibility question, one supported route can be the whole answer. For a comparison, the account describes the candidates considered, the tasks each could complete, the division of contributions and access, their burden, uncertainty, evidence needs and applicability. Name a change that would warrant reconsideration. Where the least costly change matters, compare feasible changes on the costs that matter to the decision holder. If exactly one of the permitted candidates is feasible, identify it and state the grounds. If none is feasible, show which binding requirement excludes each, or give a common bound that excludes all. Where an option has yet to be assessed, distinguish it from an excluded one. An authorized decision holder can use the comparison when a choice is requested.
 
 The comparison shows what each programme would change relative to what the person can already do with available support. The practitioner can see whether a proposed component completes a usable contribution, preserves a prerequisite, adds a future option, or merely displaces practice that another required result still needs. When another start competes with unfinished learning, §4.2a compares continuing, pausing and starting together.
 
@@ -119,7 +119,7 @@ Use the following positions to describe a route to the extent its feasibility or
 | access and provider basis | Available and assumed sources, tools, AI, people, environments, permissions, capacity, peak load, and missing enablement. |
 | resources and displacement | Learner time, provider time, preparation, assessment, transition, tool or material burden, and the useful activity displaced by the change. For concurrent unfinished learning, include the remaining commitments and pause/restart consequences from §4.2a. |
 | uncertainty and source limits | Evidence for each expected contribution, unsupported effect claims, transfer and retention limits, and the observation that could change the estimate. |
-| continuation | Future options opened, preserved or closed; applicability conditions; the feasible boundary on concurrent learning where relevant; exact constraint or evidence gap; and smallest change that reopens the comparison. |
+| continuation | Future options opened, preserved or closed; applicability conditions; the feasible boundary on concurrent learning where relevant; exact constraint or evidence gap; and a change that reopens the comparison. |
 
 Unequal detail is a comparison gap when it hides a difference that matters to the receiving use. Develop only the smallest missing fragment needed to compare the same task, output, conditions, support, and resource coordinates. Do not require complete competing courses when one closed task family can discriminate the alternatives.
 
@@ -154,7 +154,7 @@ Return an account of the scope and findings needed for the requested use. Includ
 | access allocations | Intended human, reference, AI, specialist, provider, environment, permission, and timing contributions, with actual availability distinguished from assumption. |
 | evidence and gaps | Sources and observations supporting each claim, missing values, unsupported stronger claims, and the conclusion each gap blocks. |
 | disposition | Return `feasible candidate for the requested use`, `comparable candidates`, `sole feasible candidate in the permitted set`, `one feasible candidate with comparison gap`, `current candidate set infeasible`, `personal comparison blocked with the exact missing input and its receiving owner`, or `learning-product design return for an unknown audience`, as the evidence warrants. One feasible programme answers a request for a feasible option. Establish that the set is exhaustive before reporting the only one. A programme choice is a separate result. |
-| continuation | The smallest comparable fragment, provider result, personal observation, budget change, target decision, or other condition that permits the next comparison or choice. |
+| continuation | A comparable fragment, provider result, personal observation, budget change, target decision, or other condition that permits the next comparison or choice. |
 
 If a final choice is requested, the authorized decision holder can use the comparison under the applicable decision Method. Preserve the options, preferences, belief state, outcome model, protected conditions and any authority still needed. For an inquiry that could improve the choice, include its expected contribution and full cost. Authorization, commitment, launch and actual learning effects each require grounds of their own.
 
@@ -247,7 +247,7 @@ Suppose instead that A's next attempt reveals another correction requiring one l
 - [ ] When another start competes with unfinished learning, the comparison recovers remaining work, compares closure with opening an option, and states which lines can remain active together, when another may start and what would change that boundary.
 - [ ] Supported, independent, changed-condition, transfer, and retention claims remain distinct, and unobserved gains remain hypotheses.
 - [ ] Any dominance wording is bounded to the candidates, coordinates, horizon, conditions, and evidence actually compared.
-- [ ] The recipient can identify what the comparison establishes, its limits and the smallest change that would reopen the affected comparison. A choice, authorization, launch, actual provider operation or effect draws on the evidence or authority for that separate claim.
+- [ ] The recipient can identify what the comparison establishes, its limits and a change that would reopen the affected comparison. A choice, authorization, launch, actual provider operation or effect draws on the evidence or authority for that separate claim.
 
 ### HCD.2:8 - Common Anti-Patterns and How to Avoid Them
 

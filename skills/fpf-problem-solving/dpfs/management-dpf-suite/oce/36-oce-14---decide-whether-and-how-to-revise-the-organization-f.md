@@ -7,7 +7,7 @@
 
 ### OCE.14:1 - Problem frame
 
-**Use this when** a qualified result challenges an organization relation or condition that was previously selected or put into use. A release-support arrangement improves evidence returns but occupies a service interval already promised to customers. The next question is whether to retain or change the relation, who may decide and what useful contribution must be preserved.
+**Use this when** a qualified result challenges an organization relation or condition that was previously selected or put into use. Evidence returns improve while release support occupies a service interval already promised to customers. The next question is whether to retain or change the relation, who may decide and what useful contribution must be preserved.
 
 Start from the challenged relation and the result that challenges it. Recover what obtains now, what was only proposed, and the current authority for a change. Use a sufficient current revision decision or comparison; form materially different bounded alternatives only for the question still open.
 
@@ -51,7 +51,7 @@ Identify the owner and scope of the contemplated decision, including its effecti
 
 Keep the governing evidence close to the claim. If current evidence does not establish whether the relation obtains, use OCE.2, OCE.6 or the relevant source to establish its status. If the status remains unknown, identify that uncertainty and its effect on the proposal.
 
-#### OCE.14:4.2 - Choose the smallest revision subject that answers the problem
+#### OCE.14:4.2 - Identify what the revision must cover
 
 First inspect any current revision already prepared or decided through competent operating review, adaptive management or a specialist contribution. Does it answer this organization question for the same contribution, period and protected conditions, with an applicable basis? A sufficient comparison can go directly to the actual decider. A sufficient decision within current authority needs only its remaining effective acts under §4.5; an already effective disposition goes to the receiving work in §4.6. Use the existing decision to identify any remaining integration or performance evidence required for reliance on the changed arrangement.
 
@@ -93,7 +93,7 @@ Compare the alternatives against the same intended contribution, decision window
 
 Also distinguish choosing an organization arrangement from choosing how much work to do to obtain that choice. A sufficient competent continuation may be a bounded repair or an authorized temporary recovery while a more ambitious revision waits. Use OCE.8:4.1, especially sufficient-result reuse and the full-effort comparison, to compare that actual continuation with the proposed addition. Keep the receiving result, decision window and protected conditions the same. Identify the unresolved relation and the difference establishing it would make to a claim, option or decision under consideration.
 
-Reuse the common preparation and qualified participant or provider results in both ways. Include added consultation and design, the actual decision and relation-establishment work, integration, continuing service, later observation and recovery through the same period. Use the applicable allocations and participants’ knowledge to establish which work would wait and when the answer can arrive. Seek a missing commitment from the participant able to make it. Keep their capacity and protected obligations visible even when no credible total of hours is available. Accept the addition for a stated useful difference and an explicit trade-off, or use the competent continuation. If a sufficient decision arrives or the useful window closes, withdraw the now-unneeded inquiry rather than charging its hoped-for benefit to the result. A changed mandatory condition still needs its own response.
+Reuse the common preparation and qualified participant or provider results in both ways. Include added consultation and design, the actual decision and relation-establishment work, integration, continuing service, later observation and recovery through the same period. Use the applicable allocations and participants’ knowledge to establish which work would wait and when the answer can arrive. Seek a missing commitment from the participant able to make it. Keep their capacity and protected obligations visible even when no credible total of hours is available. Accept the addition for a stated useful difference and an explicit trade-off, or use the competent continuation. If a sufficient decision arrives or the useful window closes, close any optional inquiry that has lost its purpose. Keep required work visible. A changed mandatory condition still needs its own response.
 
 Carry non-negotiable conditions separately from trade-offs. An organization owner cannot waive clinical, safety, legal, labor, privacy or financial conditions merely because the organization alternative looks attractive. Use the applicable professional result or obtain a missing required determination from its qualified source.
 
@@ -103,7 +103,7 @@ Request stronger evidence where its attainable result could improve the grounds 
 
 Make accepted losses explicit. A repair that protects service by reducing new change work can be preferable, but the surrendered change contribution remains a real consequence.
 
-If no currently admissible alternative answers the question, return that result and the smallest missing decision or condition.
+If no currently admissible alternative answers the question, return that result and which missing decision or condition could change it.
 
 #### OCE.14:4.5 - Make the authorized disposition effective
 
@@ -124,7 +124,7 @@ Give the recipient the requested comparison, proposal or decision, including any
 - OCE.9 receives the contribution still to be realized and its acceptance or failure conditions.
 - OCE.10 and LDR.1 receive the actual participation, explanation, challenge, leadership or learning-support need.
 - OCE.11 receives the permitted overlap, continuing-service protection, recovery and hand-back conditions.
-- OCE.16 receives a consequential dependency only if another separately managed change actually uses the altered condition.
+- Use OCE.16 for a consequential dependency when another separately managed change relies or is expected to rely on the condition.
 - OCE.13 receives a further observation needed to qualify or reconsider the disposition, including transferred burden or an anticipated effect that fails to appear.
 
 Use a direct contributor’s result wherever it already answers the remaining question.
@@ -156,7 +156,7 @@ The confirmed conflict concerns the support assignment and interval.
 | Move the cross-check/support interval and obtain the qualified substitute. | Preserves the weekly release contribution and protected service coverage; reduces the allowance for additional change work. | Selected by the proper owner within its allocation authority. |
 | Suspend the affected hybrid contribution and use the qualified manual recovery arrangement. | Avoids the hybrid-dependent support conflict but surrenders its expected contribution and consumes the manual recovery effort. | Retained as a recoverable alternative under the separately supplied conditions. |
 
-The choice uses the direct assignment conflict and qualified coverage result. The hybrid arrangement’s overall causal effect remains open.
+Given that conflict and qualified coverage, the owner prefers maintaining the weekly hybrid contribution to reserving more time for other changes or using manual recovery. The hybrid arrangement’s overall causal effect remains open.
 
 Suppose the required holder acceptance and allocation acts are then performed under the organization's rules. The support interval and assignment become effective at their stated time. That is the obtained relation result. The revised support integration has not yet demonstrated capability or produced a later release result.
 
@@ -171,7 +171,7 @@ For a different starting condition, suppose the conflict and manual recovery are
 | Way of obtaining and using the disposition over those two cycles | Work and consequence to compare |
 | --- | --- |
 | Use the competent current recovery decision. | Reuse the conflict, authority and protection results; obtain any remaining recovery-allocation acts. The existing support participants perform the qualified manual checks and hand-offs, service participants maintain protected coverage, and the ordinary review uses the next evidence-return and service observations. No special substitute-design session is required. The opportunity to resume the affected hybrid contribution is deferred for two cycles; manual work and its stated limits remain real costs. |
-| Complete the open support relation before the first release, with recovery if completion fails. | Reuse the same facts and use the qualified manual recovery until the new conditions actually obtain. The service planner, support specialist and proposed substitute jointly resolve compatible intervals and displaced commitments; the proper owners supply the needed coverage and allocation results. The receiving participants then prepare the revised hand-offs and obtain the required integration result before relying on the repair. This adds joint preparation, consultation and transition work, followed by support, service and observation during the same two cycles. If completion misses the cutoff or coverage fails, use the qualified recovery; the extra work is still spent. |
+| Complete the open support relation before the first release, with recovery if completion fails. | Reuse the same facts and use the qualified manual recovery until the new conditions actually obtain. The service planner, support specialist and proposed substitute jointly resolve compatible intervals and displaced commitments; the proper owners supply the needed coverage and allocation results. The receiving participants then prepare the revised hand-offs and obtain the required integration result before relying on the repair. This adds joint preparation, consultation and transition work, followed by support, service and observation during the same two cycles. Keep time and means for manual recovery if coverage fails or completion misses the cutoff. Use it then. The extra work is still spent. |
 
 Suppose those participants can resolve the bounded question before the first release only by deferring a noncritical process-improvement workshop, and the owners of that work accept the deferral. The organization owner chooses this addition for the opportunity to resume the hybrid contribution within these two cycles, accepting the joint work, possible unsuccessful completion and the reduced allowance for other change that the repaired arrangement requires. Only if the qualified owners supply the coverage and substitute results assumed in the original branch can the owner select its middle row and proceed to the separate effective acts and realization.
 
@@ -212,7 +212,7 @@ Sponsor power can hide burdens accepted by someone else. Identify the affected p
 
 | Anti-pattern | Better move |
 | --- | --- |
-| “One metric worsened; redesign the whole organization.” | Recover the challenged premise and the smallest revision that can answer it. |
+| “One metric worsened; redesign the whole organization.” | Recover the challenged premise and what must be revised as a result. |
 | “The sponsor approved it, so every condition is satisfied.” | Separate the sponsor's scope from other authority, protection, assignment and provision results. |
 | “The revised chart is now the organization.” | Identify which decisions and relations actually took effect and which contribution remains unrealized. |
 | “We can always roll back.” | Qualify the former holder, access, obligations, support and present recovery conditions. |
@@ -249,6 +249,6 @@ OCE.13 supplies a qualified consequence comparison when needed. A current direct
 
 OCE.3–OCE.8 supply the applicable concept, contribution, position, assignment, paired-architecture or whole-arrangement result. OCE.8:4.1 supplies sufficient-comparison reuse and the comparison of common and added work for a needed extension. OCE.6 establishes obtaining assignments and enabling relations; OCE.9 realizes the contribution; OCE.10 and LDR.1 support participation and leadership; OCE.11 coordinates change with continuing service.
 
-OCE.16 handles an actual consequential dependency on a condition another separately managed change uses. OCE.15 and Method Engineering receive a reusable-Method defect; OCE.17 can receive evidence about continuation of OCE practice. Use established authority, professional evidence and observed work where they support the question. Obtain any new decision or specialist contribution from the party able to supply it.
+OCE.16 handles an actual or anticipated consequential dependency between separately managed changes. OCE.15 and Method Engineering receive a reusable-Method defect; OCE.17 can receive evidence about continuation of OCE practice. Use established authority, professional evidence and observed work where they support the question. Obtain any new decision or specialist contribution from the party able to supply it.
 
 ### OCE.14:End

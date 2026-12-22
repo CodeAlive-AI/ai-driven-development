@@ -139,7 +139,7 @@ The profile states:
 - the C.2.6 account states that the console connects the alert to the operator's acknowledgement and diagnostic-check selection; this action condition is separate from the chart readings;
 - `RepresentationFactorBundle = {local, sparse, symbolic}` for the indicator-code component: one unit identifies the report, the active fraction `1/8` satisfies the stated local criterion, and the named units have an explicit decoding rule (C.2.7:4.1). These readings concern the code; assess the surrounding prose separately if its representation factors matter.
 
-**Changed condition.** Suppose an accepted reference-gauge reading for the same sample t21 becomes available: 72 kPa. Under the stated case implications it excludes sensor bias, while low supply and an open bypass remain live. The meaningful reduction from three candidates to two supports `CD2`; it selects neither remaining route. The updated diagnostic question still has its complete expression, and the pressure vocabulary, alarm predicate, indicator code, and operator-loop connection are unchanged. Apply the receiving pattern's own conditions when choosing the next question, check, or endpoint use.
+**Changed condition.** An accepted reference reading of 72 kPa for t21 excludes sensor bias by the table above. Low supply and an open bypass remain live. The revised diagnosis note narrows three alternatives to two (`CD2`) and still expresses the question fully (`AE4`). It preserves the pressure vocabulary, alarm rule, code and operator interaction. The original alert still presents three alternatives (`CD1`).
 
 **Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
 
@@ -158,7 +158,7 @@ For the formality comparison, ask whether each note gives an explicit threshold 
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
-After the reference reading in §13.1 the facet selection and form still apply. Keep the alert edition and cite the new grounds for CD2 in the revised assessment.
+After the reference reading in §13.1 keep CD1 for the alert. Reuse the facet selection and form for the revised diagnosis note. For its CD2 cite the reading and the excluded alternative.
 
 A diagnostic meeting needs the explicit question and contrasts supplied at AE4. A dispatcher asks which check the operator chose. CD2 still allows low supply and an open bypass. A protocol prescribing an upstream measurement tells us what was required. Look for evidence of the choice. Without it the dispatcher's question remains open.
 
@@ -238,6 +238,6 @@ An assurance reader should ask:
 When a receiving use depends on a source phrase such as "still immature" or "already stable enough", recover the claimed reading or relation, its grounds, any threshold or route consequence, and the cited rule that warrants that consequence. Add an external `authoritySourceRef` only when an external authority supplies the rule.
 
 #### C.2.LS:18.3 - Comparative profile use
-Compare profiles on the named facets. A missing reading leaves that facet's comparison unresolved. A reporting aggregate needs a declared local model and operations admissible for the Scales under A.18/A.19; publishing an aggregation rule alone does not establish that basis. The receiving rule determines whether the aggregate supplies a sufficient input. Keep component readings or an accessible return to them whenever that rule, interpretation or reliance needs their distinctions or grounds.
+Compare profiles on the named facets. A bound may settle a comparison over a nonempty range of jointly admissible readings. Leave it open if the remaining possibilities give different answers. A reporting aggregate needs a declared local model and operations admissible for the Scales under A.18/A.19; publishing an aggregation rule alone does not establish that basis. The receiving rule determines whether the aggregate supplies a sufficient input. Keep component readings or an accessible return to them whenever that rule, interpretation or reliance needs their distinctions or grounds.
 
 ### C.2.LS:End

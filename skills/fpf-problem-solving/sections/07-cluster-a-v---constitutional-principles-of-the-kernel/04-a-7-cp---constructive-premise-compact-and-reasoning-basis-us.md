@@ -119,7 +119,7 @@ The relation obtains during the maximal continuous interval in which the named w
 
 `reasoningUseScope` appears only when this premise use is narrower than or otherwise differs from the receiving result's declared claim scope; `modelUseStructureRef` appears only when an independently selected `BoundedModelUseStructure` changes interpretation. Source currentness, evidence, publication, work method, and the receiving result's own governance remain with their subject patterns.
 
-One occurrence is identified by the basis-claim edition and ID, reasoning-work occurrence, receiving-result edition, posture, optional narrower use scope, and maximal continuous reliance interval. If one Work uses the same basis claim for two independent results, record two relation occurrences that share the Work participant but name different receiving results; do not duplicate the Work. An actual change to any of these identity values identifies a different or later result-specific occurrence. Correcting a later assertion about the same historical use does not itself change that occurrence.
+One occurrence is identified by the basis-claim edition and ID, reasoning-work occurrence, receiving-result edition, posture, any distinct scope of that reliance, and maximal continuous reliance interval. If one Work uses the same basis claim for two independent results, record two relation occurrences that share the Work participant but name different receiving results; do not duplicate the Work. An actual change to any of these identity values identifies a different or later result-specific occurrence. Correcting a later assertion about the same historical use does not itself change that occurrence.
 
 #### A.7.CP:4.3 - Keep posture and transition explicit
 
@@ -131,8 +131,8 @@ The same claim can have different postures in different Work or for different re
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
 2. For each receiving result, cite only the compact IDs that are load-bearing.
-3. Record one relation occurrence per basis claim, receiving result, posture, and continuous reliance interval; reuse the same work reference across independent results.
-4. Name a narrower `U.ClaimScope` or selected `BoundedModelUseStructure` only when it changes this premise use.
+3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
+4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
 6. Stop when every load-bearing receiving result points to its premise-use occurrences. Do not inspect unused compact entries.
 
@@ -140,7 +140,7 @@ The same claim can have different postures in different Work or for different re
 
 **Relation-occurrence inquiry.** Ontology-analysis work returns `SupportOccurrenceInquiryDecision-17`: the receiving claim requires an occurrence distinction, but the applicable subject rule does not yet establish whether removal and reinstallation identify one occurrence or two. The result relies on `A7CP-01` and `A7CP-10` to keep the represented relation, its obtaining, occurrence identity, and currentness separate; it returns the missing subject rule instead of inventing that rule. Two reasoning-basis occurrences name the same work and receiving result but different basis claims. The other ten claims stay latent.
 
-**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Four result-specific relation occurrences connect that decision to `A7CP-01`, `A7CP-03`, `A7CP-05`, and `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
+**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Three reliance occurrences connect that decision to `A7CP-01`, `A7CP-03` and `A7CP-05`. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
 
 **Same-work selective reopen.** `ReasoningWork-19` returns `WarrantyClaimAnalysis-19` and `AlternativeOntologyComparison-19`. Each has its own relation occurrence to `A7CP-10`.
 
@@ -159,7 +159,7 @@ The main biases are foundation maximalism, premise-kind inflation, and trace-by-
 
 | ID | Check |
 |---|---|
-| `CC-A7CP-1` | Every relation occurrence names one basis-claim episteme/ID, dated reasoning-work occurrence, receiving-result episteme, posture, optional narrower use scope, and maximal continuous reliance interval. |
+| `CC-A7CP-1` | Every relation occurrence names one basis-claim episteme/ID, dated reasoning-work occurrence, receiving-result episteme, posture, any distinct scope of that reliance, and maximal continuous reliance interval. |
 | `CC-A7CP-2` | The work relies on the claim for that receiving result; citation, access, publication, or use elsewhere in the work is insufficient. |
 | `CC-A7CP-3` | `adoptedPremise` and `conditionalAssumption` are use postures, not intrinsic claim kinds. |
 | `CC-A7CP-4` | An actual change of posture or another occurrence-identity value identifies a different or later result-specific occurrence and reopens that result and its dependents. Correcting knowledge of a historical use changes the assertion, not the occurrence; reuse other results only when their consumed grounds remain unchanged. |
@@ -202,7 +202,7 @@ Claim content and reasoning posture vary independently. One source for the conte
 ### A.7.CP:12 - Relations
 
 - **Defines:** the twelve `A7CP-*` constructive claim contents and `ClaimUsedAsReasoningBasisRelation@Context`, whose direct result-specific edge states that dated reasoning work used one basis claim to form or revise one receiving result episteme.
-- **Is consumed by:** dated Work applying the Methods described by `A.7.1` or `A.7.2`, which cites compact claims and exposes relation occurrences only for load-bearing reliance. Their procedural epistemes may separately declare premises or branch conditions; any MethodDescription membership satisfies A.3.2. Neither a MethodDescription nor a Method is a participant of `ClaimUsedAsReasoningBasisRelation@Context`.
+- **Is consumed by:** dated Work applying the Methods described by `A.7.1` or `A.7.2`, which cites compact claims and exposes relation occurrences only for load-bearing reliance. Their procedural epistemes may separately declare premises or branch conditions; any MethodDescription membership satisfies A.3.2. A MethodDescription can be the receiving episteme when Work revises it using a compact claim. Identify the basis claim in the edition that bears it. The Method it describes occupies none of these slots.
 - **Coordinates with:** `A.7` for the object and relation distinctions needed by the receiving claim.
 - **Retains subject rules:** `A.10` and `G.11` govern evidence/currentness; `E.24`/`E.24.UK` govern applicable pattern/U-kind admissions; subject construction patterns govern constructive settlement; `A.7.2` governs ontology source-use relations.
 - **Does not define:** a premise method, source authority, evidence relation, work plan, performer kind, common realism checklist, or universal foundation ontology.

@@ -113,13 +113,13 @@ The method depends on which question remains open.
 | --- | --- | --- |
 | Several feasible commitments trade places across consequential plausible futures | Use a discriminating scenario and robustness comparison. | It identifies the conditions for a reversal. Probabilities and authority for a commitment require their own grounds. |
 | A qualified constraint settles the present eligibility question and no live alternative changes it | Use the direct constraint and sufficient current comparison. | The restriction holds for this commitment and window. |
-| A necessary cost component is unresolved and attainable costing can change the choice | Obtain the missing component and assess the complete cost on the stated boundary. | A sufficiently adverse cost result can end the inquiry. If the component stays unknown, retain that limit. |
+| A necessary cost component is unresolved and attainable costing can change the choice | Obtain the missing component if its decision value warrants the effort, and assess the complete cost on the stated boundary. | A sufficiently adverse cost result can end the inquiry. If the component stays unknown, retain that limit. |
 
 The board has authorized four preparation days. If a stronger comparison exceeds that allocation, consider a smaller sufficient result, a different way to obtain it or a request to the board for a different allocation.
 
 #### STR.13:5.2 - A wording repair and a candidate branch
 
-A strategy note says “approve the portfolio” where the established method distinguishes retaining a shortlist from authorizing joint work. Readers repeatedly use the shortlist as an allocation. The maintainer names the intended result in the instruction and checks the affected examples. The method and its allocation rule remain the same.
+A strategy note says “approve the portfolio” where the established method distinguishes retaining a shortlist from authorizing joint work. Readers repeatedly use the shortlist as an allocation. The maintainer names the intended result in the instruction and checks how readers now use it. Find who acted on the shortlist and return unsupported allocations to the decision holder. The method and its allocation rule remain the same.
 
 The team also proposes changing a routine that starts every direction inquiry with a full scenario workshop. Under the proposed branch, practitioners check decisive eligibility constraints first and use scenarios when they can distinguish the remaining choices. Record this change of order, the operations retained, its intended situations and limits.
 

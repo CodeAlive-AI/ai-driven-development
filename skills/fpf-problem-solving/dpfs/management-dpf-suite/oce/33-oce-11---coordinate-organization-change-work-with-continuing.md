@@ -83,7 +83,7 @@ Verify the operating conditions separately from approval of the change plan. Whe
 
 #### OCE.11:4.5 - Operate the overlap and respond to interruption
 
-Observe service and change separately where the observations can establish service or change results, or guide an action. Compare actual work and support with the agreed conditions. When a signal is reached, reduce the change slice, stop new starts, use the qualified fallback or begin recovery under the applicable rule.
+Observe service and change separately where the observations can establish service or change results, or guide an action. Compare actual work and support with the agreed conditions. Deduct work already done, irrevocable commitments and unavoidable recovery from the available change allowance. Where too little change time can be released, secure new coverage or return the conflict to the owners. At the agreed signal, reduce the change slice, stop new starts, use the qualified fallback or begin recovery under the applicable rule.
 
 Treat a hard safety, rights, security or legal condition as a condition, not a spendable reliability budget. A service-specific trade-off requires that service's own rule and observations; borrowing software percentages does not establish it.
 
@@ -119,7 +119,7 @@ The service owner supplies the following forty-hour envelope for E27. The calcul
 | At most change-related work | 6 hours | 4 hours |
 | Total envelope | 40 hours | 40 hours |
 
-Learning, setup, extra review and debrief all consume the change allowance. The incident takes four reserve hours and two hours returned from change. The responsible owners reduce the planned change start and make the necessary admission or commitment dispositions under OPS.5 or OPS.7. No overtime is assumed.
+Learning, setup, extra review and debrief all consume the change allowance. The incident arrives while at least two change hours can still be withdrawn. It takes four reserve hours and two hours returned from change. The responsible owners reduce the planned change start and make the necessary admission or commitment dispositions under OPS.5 or OPS.7. No overtime is assumed.
 
 The service is recovered under the service owner's rule. The displaced probe remains unperformed and its observation missing, regardless of the milestone status. Before restarting, check current access, support and service conditions. If the incident exceeds the supplied recovery envelope, the four-hour change remainder is not automatically available.
 

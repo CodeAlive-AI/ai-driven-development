@@ -182,16 +182,16 @@ A comparison depends on the meaning and basis of its values. Keeping that basis 
 
 ### A.19.CN:8 - Archetypal Grounding
 
-On the welding line, we need to distinguish a difference in physical porosity from a difference in grey-level calibration. The comparison below states which measured characteristic must survive normalization.
+On the welding line, we need to distinguish a difference in physical porosity from a difference in grey-level calibration. Which measurements go into a porosity estimate comparable across welds?
 
-> The cases use plain-language normalization descriptions to illustrate the choices. Applying a selected normalization requires its A.19.UNM method and instance references and the backing required by C.16.
+> For coordinate normalization identify the A.19.UNM method and instance and the backing required by C.16. Distinguish the work that produces the estimate to be compared.
 
 #### A.19.CN:8.1 - **Industrial line** — *Weld‑quality CN‑frame* (`AssemblyLine_2026`)
 
 * `cs_basis`: *BeadWidth\[mm] (target 6.0±0.2)*, *Porosity\[ppm] (↓)*, *SeamRate\[1/min] (↑ until limit)*
 * `chart`: reference jig, fixture ID, torch type; `MethodDescription#Weld_MIG_v3`
-* `normalization`: affine rescale on gray‑level calibration → invariant = physical porosity
-* `comparability`: **normalization‑based (UNM)** (calibration tables applied)
+* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. Does the uncertainty still support the decision?
+* `comparability`: compare the recomputed values coordinatewise on the common chart.
 * `aggregation`: a minimum bound only for a declared bottleneck quality model; commutative count addition only for disjoint contributions; time = per-shift histograms
 * **RSG hook.** This frame lets the evaluator compare bead width with its width tolerance and calibrated porosity with its porosity limit for the same seam. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
 
@@ -200,8 +200,8 @@ On the welding line, we need to distinguish a difference in physical porosity fr
 * `cs_basis`: *P50Latency\[ms] (↓)*, *P99Latency\[ms] (↓)*, *Load\[req/s]*
 * `chart`: client vantage, trace sampler v4; `MethodDescription#HTTP_probe_v4`
 * Before comparing a client end-to-end reading with a server processing reading, resolve their Characteristic and observation basis. Both may use ms yet answer different questions. Keep separate coordinates or obtain readings for the same declared characteristic and basis; a unit conversion alone cannot supply that match.
-* `normalization`: convert the start and finish of each request to the calibrated time scale, then subtract to obtain client latency in milliseconds. A common correction of the form `t_corrected = a × t + b` with `a > 0` multiplies each duration by the same factor and preserves their order. For a varying clock rate, recompute the latencies before finding P50 and P99. For example, if recorded times 0, 2 and 3 map to 0, 1 and 3 ms, consecutive durations of 2 and 1 become 1 and 2 ms.
-* `comparability`: **normalization‑based (UNM)** with declared normalization
+* `measurement`: convert the start and finish of each request to the calibrated time scale, then subtract to obtain client latency in milliseconds. A common correction of the form `t_corrected = a × t + b` with `a > 0` multiplies each duration by the same factor and preserves their order. For a varying clock rate, recompute the latencies before finding P50 and P99. For example, if recorded times 0, 2 and 3 map to 0, 1 and 3 ms, consecutive durations of 2 and 1 become 1 and 2 ms.
+* `comparability`: compare the percentiles coordinatewise on the common chart. For the same percentile reported in seconds, use the declared UNM instance to convert seconds to milliseconds.
 * `aggregation`: use a max-of-mins latency fold only when the declared service model justifies it; a WLNK bound needs its own bottleneck model. Neither follows from latency percentiles alone.
 * **RSG hook.** The client-side P99 reading can settle the named service-level condition over its admission window. Apply it to `DeployerRole.Active` only through the applicable role-state rule, for the holder and the service it covers. Establish that the particular assignment is in force at the relevant time and that its state predicate holds. The rule determines any further conditions for the transition.
 
@@ -221,8 +221,8 @@ On the welding line, we need to distinguish a difference in physical porosity fr
     scale: { type: ratio, unit: years }
     polarity: none
 * `chart`: cohort definition; `MethodDescription#TrialProtocol_v5`
-* `normalization`: the named propensity-score case-mix adjustment uses its declared covariates and target population to estimate the specified ΔBP contrast. Preserve the estimand, adjustment assumptions and residual limitations; the adjusted estimate is an output, not an invariant guaranteed by the method name.
-* `comparability`: **normalization‑based (UNM)** (post‑adjustment)
+* `chart` for comparison — estimate the same ΔBP contrast for the same target population under the declared covariates and propensity-score adjustment assumptions. Keep the residual limits visible. Case-mix adjustment needs the observations from which the contrast is estimated.
+* `comparability`: compare supported estimates **coordinatewise** on the common chart. Use UNM only for a declared conversion of individual Coordinates.
 * `aggregation`: recombine subcohorts only under the declared population and weighting model; select the law or supported bound for each named safety outcome under its own justified dependency model.
 * **RSG hook**: evidence-use validation of an admission requires CN-frame acceptance. A named assurance claim uses B.3 and the relation or bounded-use evidence its argument needs; CL may summarize that evidence but supplies no automatic assurance result.
 
@@ -263,7 +263,7 @@ _Relational stub:_
 | **STATE_ASSERTION** | `SA_ID`; `RA_ID`; `STATE_ID`; `CHK_ID`; `WINDOW_FROM`; `WINDOW_TO`; `VERDICT`; `NORMALIZATION_INSTANCE_ID?`; `BRIDGE_USE_CLAIM_REF?` |
 | **WORK** | `WORK_ID`; `PERFORMER_SYSTEM_ID`; `METHOD_ID`; `WINDOW_FROM`; `WINDOW_TO`; result and evidence refs as needed |
 
-The RCS snapshot keeps the characteristic, value, any applicable unit, scale, window, and result identity visible. A StateAssertion separately identifies any normalization instance and any claim that uses a Bridge. An enactment query can therefore ask whether the latest admissible assertion for this assignment has an enactable state and a passing verdict without treating a role label, CN-frame, or Bridge as the acting System.
+The RCS snapshot keeps the characteristic, value, any applicable unit, scale, window, and result identity visible. A StateAssertion separately identifies any normalization instance and any claim that uses a Bridge. For entry, find the assertions the rule requires for this assignment and window. Resolve conflicting reports by that rule. A later report may concern another state. Check the required state, verdict and other entry conditions (A.15.5). To claim performance, establish the acting System and Work (A.13, A.15.1).
 
 ##### A.19.CN:8.4.2 - Assurance CN‑frame — evidence freshness and related local meanings
 
@@ -336,7 +336,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 1. **Numbers travel with their basis.** Cite the characteristic and scale editions, bearer, reference or comparison basis, any qualifying scope/window, and result.
 2. **Expose a normalization used by the trend.** An undisclosed change leaves the comparison basis unresolved.
 3. **The intended result selects the law.** Use a weakest-part bound only when its declared dependency model justifies it; a safety label alone selects no fold.
-4. **Ground an RSG-based Work-admission decision.** Establish the required state assertion before relying on it for admission; establish the other Work-admission conditions separately under A.15.1.
+4. **Which state matters for entry?** Apply the assertion and conflict rules for that assignment and window (§8.4.1, A.15.5). Establish actual Work separately under A.15.1.
 5. **Ground the semantic correspondence needed by reuse.** Test the F.9 predicate between local senses; use an obtaining Bridge only through the separate bounded-use claim and required reliance. Retain a false or unresolved result when no positive relation is established.
 6. **When independence is required, check who made the basis.** A later role assignment does not remove self-certification; a sufficient uncertified comparison remains possible when no independent certification is required.
 7. **Ground each chart value.** Name the reference state and coordinate patch. For measured values, cite the applicable measurement method and protocol; for evaluated or otherwise ascribed values, cite their rule and basis.
@@ -352,14 +352,14 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 * **SCR‑A19.4‑S01 (Completeness).** CN-Spec has every applicable mandatory value. Each cs_basis position declares its Scale and value meanings, Unit when that Scale has one, and any preference rule used for desirability ranking. Descriptive comparisons need no preference rule. The chart names its reference state and coordinate patch; measured values cite their C.16 measurement method/protocol, while evaluated or otherwise ascribed values cite the rule and basis that establish them, as required by CC-A19.D1-2 and CC-A19.D1-3.
 * **SCR‑A19.4‑S02 (Normalization clarity).** Check CC‑A19.D1‑4. Resolve the configured instance and the description of its space for each application. If instances are referenced in assurance logs, their evidence/backing and validity constraints are handled by C.16, not by A.19.CN.
-* **SCR‑A19.4‑S03 (Comparability test).** Provide one worked coordinatewise or normalization-based comparison and the source/evaluation basis needed for its result. Use an Evidence Graph reference when that is how the required basis is represented.
-* **SCR‑A19.4‑S04 (Γ‑fold audit).** When aggregation is used, the rule states the intended result, law and applicability basis, with only the required property claims; the reviewer reconstructs the result on a toy set under that model.
+* **SCR‑A19.4‑S03 (Comparability test).** Establish that the basis supports the intended comparisons. Show one coordinatewise or normalization-based comparison with the grounds for its result. Use an Evidence Graph reference when that is how the required basis is represented.
+* **SCR‑A19.4‑S04 (Γ‑fold audit).** When aggregation is used, establish that the declared law and model support the intended result throughout the required domain. Reconstruct the calculation on its inputs. A replay checks the calculation on those inputs.
 * **SCR‑A19.4‑S05 (Required certification).** Identify the receiving claim/control and relied-on CN-Spec edition or admission basis. If independent certification is required, apply the control to the actual participants, their work, the authority to issue and the disposition for this edition. When testing the separation rule itself, try successive same-holder assignments and overlapping different-holder assignments. When neither an independent-certification claim nor a control applies, keep the sufficiently grounded comparison; add a certification status only when it matters to the receiving use.
 * **SCR‑A19.4‑S06 (Bearer and basis recoverable).** For each CN-Spec characteristic used in the worked example, retain its bearer, Characteristic and Scale editions, reference/comparison basis, any qualifying scope/window, and the measurement, evaluation or other value-ascription grounds required for the reading. Shared frame-level values need not be repeated for every characteristic. Use A.10 when provenance or bounded reliance must remain replayable.
 
 #### A.19.CN:11.2 - **RSCR — Regression (on change)**
 
-* **RSCR‑A19.4‑R01 (UNM edit).** When `normalization` changes, flag every comparison and Bridge-use claim that cites that normalization for affected-only reassessment, then rerun the corresponding worked comparisons.
+* **RSCR‑A19.4‑R01 (UNM edit).** When `normalization` changes, follow the changed relation to the comparisons and Bridge uses that depend on it, directly or indirectly. Reassess the affected claims and rerun the affected comparisons.
 * **RSCR‑A19.4‑R02 (Slot or basis change).** A changed definition receives a new edition. Preserve old results with their original basis; their present admissibility still depends on their evidence and intended use. A display-only correction that preserves the definition is handled as such.
 * **RSCR‑A19.4‑R03 (Chart drift).** Updating measurement protocol bumps edition; **historic Work** keeps old edition link.
 * **RSCR‑A19.4‑R04 (Fold change).** A changed fold requires reassessment of roll-ups that rely on the changed rule. Recompute dependent results; reuse unaffected results and retain historical outputs with their original rule.
@@ -369,7 +369,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 ### A.19.CN:12 - Interaction summary
 
-* **A.2 / A.2.5 (Roles / RSG).** RSG **checklists** quote **CN‑Spec.acceptance**; enactment gates rely on **admitted** CN‑frame data.
+* **A.2 / A.2.5 (Roles / RSG).** RSG checklists cite `CN‑Spec.acceptance` where required. Check state evidence against that basis and apply A.15.5 for work-entry readiness.
 * **B.1 and A.9.** B.1 supplies any claimed whole/part construction; A.9 supplies an unresolved aggregation-law choice or property check. CN-Spec records the justified `Γ_fold`, including its model and time policy.
 * **B.3 (Assurance).** For a named assurance claim, retain the relation and use evidence consumed by its argument. CL may serve as evidence shorthand; any quantitative effect needs a declared Scale and model. A safety roll-up requires the law or bound justified for its named outcome and dependency model.
 * **Proof/inference support and the C.16/A.19 characterization stack.** Scales, applicable Units and measurement guidance come from C.16, A.17, A.18 and A.19. Claims about folds use C.2.1 when claim/episteme identity matters, A.10 when evidence or provenance must remain replayable, B.3 for a named assurance claim, and C.23 when evidence is being used to admit a method family for a task.

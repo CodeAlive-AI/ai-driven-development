@@ -57,7 +57,7 @@ For an operation with effects, state what reuse preserves. Replacing two reads o
 
 For each distinct subproblem, identify which other results are needed to obtain its answer. Make the direction from prerequisite to consumer explicit. Count distinct states and the work needed to combine each state's prerequisites and alternatives; the number of states alone does not establish the total cost.
 
-If dependencies are acyclic, two standard constructions are available:
+For finitely many required states with acyclic dependencies and finite work at each state, two standard constructions are available. An acyclic chain of ever new prerequisites need never return.
 
 | Construction | How it obtains results | Useful condition |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ D(i,j) = min(D(i-1,j)+1,
              D(i-1,j-1) + (0 if A[i]=B[j] else 1))
 ```
 
-Here character positions start at 1. Each alternative identifies the last edit or match. Removing it leaves the corresponding smaller problem; adding it to a best smaller answer supplies a candidate for the whole prefix. Thus the minimum covers the possible last steps.
+The original characters that survive keep their order. Align them with their final positions. Each changed survivor costs at least one substitution, each lost original a deletion and each new character an insertion. Editing by columns attains that cost. Thus an optimal alignment suffices even when edits occur in any order. Its last column consumes A’s last character, B’s or both. Removing it gives a smaller prefix problem. Appending it to an optimal smaller alignment gives the corresponding candidate. Positions start at 1.
 
 Naively unfolding this recurrence repeatedly requests the same prefix pairs. Within one fixed pair of sequences and one cost rule, use `(i,j)` as the key. Dependencies have smaller `i+j`, so increasing rows and then columns gives a valid order.
 
@@ -119,7 +119,7 @@ For `A=CAB` and `B=AB`, the complete table is:
 
 The result is 1; deleting the initial C attains it. There are `(m+1)(n+1)` states for lengths `m,n`, with constant work per interior state under constant-cost character comparison and small-integer arithmetic. Full retention uses `O(mn)` cells. If only the distance is required, the preceding and current row suffice, giving `O(n)` working cells.
 
-**Changed output:** the recipient now needs an edit script. The final distance and two surviving rows do not supply the deleted path. One repair stores a minimizing predecessor for each cell and traces back from `(m,n)`. Another computes forward and backward costs to a middle row, chooses a column minimizing their sum, and recursively reconstructs the two halves. Every edit path crosses that row, which justifies the split. This second construction exchanges recomputation for storage; CMP.2 supplies the recursive decomposition. Neither choice alters the meaning of an allowed edit.
+**Changed output:** the recipient now needs an edit script. The final distance and two surviving rows do not supply the deleted path. One repair stores a minimizing predecessor for each cell and traces back from `(m,n)`. Another computes forward and backward costs to an interior middle row, chooses a column minimizing their sum, and recursively reconstructs the two halves. Every edit path crosses that row, which justifies the split. Solve directly when the first sequence has length zero or one. Otherwise each half strictly shortens it. This second construction exchanges recomputation for storage; CMP.2 supplies the recursive decomposition. Neither choice alters the meaning of an allowed edit.
 
 **Changed reuse scope:** for `A=CB`, `B=AB`, the value at `(2,2)` is 1; for `A=CA`, `B=AB`, it is 2. A global cache keyed only by `(i,j)` would conflate them. Restrict the cache to a fixed input pair or include the input identity and relevant conditions.
 
@@ -139,7 +139,7 @@ Results obtained from fixed data invite overgeneralization to changing environme
 
 ### CMP.3:7 - Conformance Checklist
 
-- The repeated question and its determining data are recoverable from the key and its stated scope.
+- Two questions sharing a key in its scope can use the same stored answer, including any required recovery of witnesses.
 - Equal keys justify the required reuse, including relevant effects, randomness and changed inputs.
 - Dependencies determine an evaluation order, or a separate method resolves the genuine cycles.
 - Completed results are distinguished from work still being evaluated.
@@ -151,7 +151,7 @@ Results obtained from fixed data invite overgeneralization to changing environme
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Key a subproblem by its position across changing inputs | The edit-distance example reuses an answer to another question. Bind the key to the input and conditions or narrow the cache's lifetime. |
+| Key a subproblem by its position across changing inputs | The same indices can name different pairs of prefixes. Bind the key to the input and conditions or narrow the cache's lifetime. |
 | Treat an in-progress entry as an answer | A cyclic dependency can return unsupported content. Keep completion explicit and supply the appropriate cycle-solving method. |
 | Discard predecessors while promising a witness | The optimum value remains but the attaining object cannot be returned. Retain choices or construct a reconstruction pass. |
 | Share effects as if they were pure calculations | Observations, updates or random dependence can change. Identify the fixed data calculation that is interchangeable. |
@@ -170,7 +170,7 @@ The mathematical identification is supplied by MATH.2, the subproblem constructi
 
 ### CMP.3:11 - SoTA-Echoing
 
-[Erickson, *Algorithms*, chapter 3](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. The CAB example is a small independent derivation of that general design approach.
+[Erickson, *Algorithms*, chapter 3](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. Follow the edit from CAB to AB to see why storage sufficient for a distance can lose the edit script.
 
 [Hirschberg's linear-space reconstruction](https://ics.uci.edu/~dhirschb/pubs/p341-hirschberg.pdf) is a historical counterexample to the assumption that reconstructing a sequence requires retaining a complete table. Its middle-split method also applies to edit paths. Adopt reconstruction as a choice between storage and additional calculation. Compare the costs for the input representation and machine in use.
 

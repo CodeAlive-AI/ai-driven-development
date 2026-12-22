@@ -69,7 +69,7 @@ Use the following questions to trace a premise into its intended use.
 
 A **signpost** is an observation that can reveal a material change. A **reconsideration condition** specifies when the observation warrants reopening a particular question. If an operational rule requires a response, establish its applicability, the response and who may carry it out.
 
-Choose timing from the consequence of late knowledge. If collecting and interpreting the observation, and providing any required response, would take longer than the receiving window allows, move the observation earlier, choose a feasible proxy with its limits, change the arrangement, or return that the promised follow-up is not adequate.
+Choose timing from the consequence of late knowledge. If collecting and interpreting the observation, and providing any required response, would take longer than the receiving window allows, move the observation earlier only if it can still reveal the relevant change, choose a feasible proxy with its limits, change the arrangement, or return that the promised follow-up is not adequate.
 
 #### PSDA.15:4.3 - Generate and compare follow-up arrangements
 
@@ -99,7 +99,7 @@ State whether the requested result is a proposal with conditions, an arrangement
 
 When evidence arrives, establish the subject, configuration, interval, provenance, Method, uncertainty and permitted use that matter to its interpretation. Use A.10 if the source-to-use grounds need reconstruction. An adequate existing interpretation can support the answer. If more is needed, identify what remains open. Obtain a separately commissioned specialist result under its agreed terms. For a discretionary inquiry, weigh its attainable contribution against the full burden within the receiving window under A.15.9 and C.11.DUA.
 
-Compare the qualified evidence with the exact condition it was meant to test. Distinguish a change in the world, a changed source claim, an expired reliance window, a changed value judgement, a revised model and a merely changed representation. A diary review date is not by itself an expired reliance window. When meaning, applicability and access remain compatible, a repaired reference may finish the source update without renewed advice, multi-use search or another result record. An expired qualification or missing required observation limits the use that depends on it.
+Identify the premise the evidence supports or calls into question, including when the evidence was unsolicited. Compare what it establishes with that premise. Distinguish a change in the world, a changed source claim, an expired reliance window, a changed value judgement, a revised model and a merely changed representation. A diary review date is not by itself an expired reliance window. When meaning, applicability and access remain compatible, a repaired reference may finish the source update without renewed advice, multi-use search or another result record. An expired qualification or missing required observation limits the use that depends on it.
 
 When the source changes from configuration A to B, check which grounds transfer to B. Preserve the earlier result for its earlier subject and conditions. State which conclusion about B the available evidence leaves unsupported. For additional evidence, apply the agreed undertaking or the discretionary inquiry decision above. Similarly, failure to observe a threshold crossing proves nothing unless the observation coverage and sensitivity support that inference.
 
@@ -133,7 +133,7 @@ If follow-up also serves a commissioned or otherwise required review of decision
 
 ### PSDA.15:5 - Archetypal Grounding
 
-The examples use stipulated arrangements, authorizations, observations and specialist results. Each supports a different part of the follow-up conclusion.
+Use these cases to see how to trace a change to the advice it affects. The arrangements, authorizations, observations and specialist results are stipulated.
 
 #### PSDA.15:5.1 - Follow a blocked flood-pump recommendation without inventing a decision
 

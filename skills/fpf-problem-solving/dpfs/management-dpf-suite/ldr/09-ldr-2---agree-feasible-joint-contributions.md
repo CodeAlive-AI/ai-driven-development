@@ -58,7 +58,7 @@ Use explicit conditions where uncertainty remains. “Read-only first use after 
 
 Compare proposals using the parties' relevant criteria and credible domain grounds. State who receives benefits, bears costs, defers work or accepts risk. Shared criteria can justify terms, but a combined score does not establish agreement. Do not compensate for an unavailable permission with a high benefit score.
 
-Apply C.11.DUA to the work of negotiation itself. Include preparation, representation, consultation, facilitation, subject inquiry, waiting, implementation, continuing support, monitoring, likely revision and displaced work. Agree an attainable effort and decision horizon. When the negotiation's burden exceeds its likely useful gain, reduce the question, use an adequate existing arrangement or stop.
+Apply C.11.DUA to the work of negotiation itself. Include preparation, representation, consultation, facilitation, subject inquiry, waiting, implementation, continuing support, monitoring, likely revision and displaced work. Agree an attainable effort and decision horizon. Where negotiation is optional and the burden exceeds its likely useful gain, reduce the question, use an adequate existing arrangement or stop.
 
 #### LDR.2:4.4 - Resolve a choice-changing unknown, then rebuild the proposal
 
@@ -104,7 +104,7 @@ Preserve unaffected results and commitments. A withdrawn support offer does not 
 
 An AI may calculate alternatives, examine resource conflicts, formulate a counteroffer or accept bounded terms when an effective mandate permits it. Establish whose contribution it controls or represents, the scope of that mandate, the counterpart's ability to identify and rely on the response, and the route for matters outside it. A convincing message from an agent is not evidence of a principal's authorization.
 
-Where qualified agents can exchange complete proposals and binding responses under agreed rules, a human negotiation meeting may be unnecessary. The substantive tests remain: feasible contributions, legitimate terms, consistent version and actual performance. Human preferences or consent need a permitted way of being represented; simulation of a person's likely preference is not that person's consent.
+Where qualified agents can exchange complete proposals and binding responses under agreed rules, a human negotiation meeting may be unnecessary. The substantive tests remain: feasible contributions, legitimate terms, a consistent version and, for a delivery claim, actual performance. Human preferences or consent need a permitted way of being represented; simulation of a person's likely preference is not that person's consent.
 
 Compare the new arrangement's setup, integration, computation, exceptions, oversight required by the work and consequences of error. Do not retain a human approval layer unless it supplies a necessary decision or guarantee. Do not remove a required approval merely because automated bargaining is cheap. C.11.DUA supports reconsidering both the arrangement and a disputed procedural burden through the proper authority.
 
@@ -120,7 +120,7 @@ They consider full control on day 20, postponing all value, and a read-only firs
 
 In the stipulated result, the qualified team obtains the required records and verifies those isolation conditions for the examined configuration. A provider offers six weeks of support for 15,000 currency units, requiring twelve local hours each week. The whole proposal now includes that price, scope, duration, local work and separate introduction decision. It promises no automatic-control date merely because day 28 is the earliest evidence date.
 
-Eight unallocated support hours plus four displaced improvement hours supply the twelve required. Four hours remain for improvement. Across six weeks, the improvement loses twenty-four hours, which its owner explicitly accepts. The customer accepts the reduced first scope and price; the provider accepts its support terms; the service owner accepts the allocation while preserving service; the engineer confirms the limited technical basis; operators confirm their tasks and conditions.
+Eight unallocated support hours plus four displaced improvement hours supply the twelve required. The twelve hours fall in the required support windows. Four hours remain for improvement. Across six weeks, the improvement loses twenty-four hours, which its owner explicitly accepts. The customer accepts the reduced first scope and price; the provider accepts its support terms; the service owner accepts the allocation while preserving service; the engineer confirms the limited technical basis; operators confirm their tasks and conditions.
 
 These responses concern the same complete version. Preparation, consultation, the probe, implementation, monitoring and possible revision remain costs beyond the quoted price and local hours. The accepted proposal supports the subsequent decisions; it is not itself permission for introduction.
 
@@ -130,13 +130,13 @@ Now suppose the provider withdraws before introduction. Replacing its work local
 
 No considered proposal now supplies a feasible accepted day-20 introduction. The participants return the changed conditions to product, organization and service decision makers. OPS.13 helps obtain an authorized response to the existing customer promise. The old promise is not silently cancelled, and the earlier technical finding remains useful within its scope.
 
-Change a different condition: the customer accepts day 27 and the second provider's terms fit the available local capacity. The affected parties can accept that revised whole and seek the corresponding introduction decision. There is no need to repeat the unaffected technical probe unless the new configuration changes its applicability.
+Change a different condition: the customer accepts day 27 and the second provider's terms fit the available local capacity. The affected parties can accept that revised whole and seek the corresponding introduction decision. Reuse the technical finding if it still applies. Perform any separately required probe.
 
 #### LDR.2:5.3 - Joint work without a common employer
 
 Suppose three independent researchers agree to publish a comparison. One offers a dataset, one analysis and one review. The analyst's promised date precedes the dataset's permitted release. No participant can assign another's time.
 
-They examine an earlier anonymized subset, a later analysis and independent preparatory work. The data owner determines which sharing permission actually exists; the analyst assesses whether the subset answers the research question. If it does, each participant accepts the revised scope and date. If it does not, the group retains useful independent preparation and defers the unsupported joint result.
+They examine an anonymized subset, a later analysis and independent preparatory work. Can the owner share the subset in time? Can the analyst answer the question with it? If both answers are yes, seek each participant’s agreement to the revised scope, work and date. Otherwise, retain useful independent preparation and reconsider when they can publish together.
 
 ### LDR.2:6 - Bias-Annotation
 

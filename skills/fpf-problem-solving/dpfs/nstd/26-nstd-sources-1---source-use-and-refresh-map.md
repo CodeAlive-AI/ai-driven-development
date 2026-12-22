@@ -1,6 +1,6 @@
 ## NSTD.Sources:1 - Source use and refresh map
 
-Use this table to find the source for a narrative choice or a finding about readers. The cited authors examined particular materials and uses. This framework draws on their work to address factual, mathematical, fictional, hypothetical and live accounts. The examples in the relevant method show how it makes that extension.
+Use this table to find the source for a narrative choice or a finding about readers. The cited authors examined particular materials and uses. This framework draws on their work to address factual, mathematical, fictional, hypothetical and live accounts. The methods explain how to adapt those contributions. The cases help readers follow particular choices.
 
 | Source | Contribution used here | Scope and limit |
 | --- | --- | --- |

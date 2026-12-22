@@ -71,7 +71,7 @@ Use FDM.3 when the question needs conditional events and flows. Use FDM.4 when i
 
 Suppose a lender considers advancing 100 to a borrower. The example stipulates currency, valid agreement formation and terms under which successful funding creates a position with 105 due on day 30. Identify the lender’s right, the borrower’s duty and the proceeds made available on funding.
 
-The lender has a score of 0.72 produced by a scoring method. To interpret it as a probability, establish the meaning and scale the method assigns to it. Establish a lending decision or repayment obligation from the relevant decision and formation evidence.
+The lender has a score of 0.72 produced by a scoring method. To interpret it as a probability, establish the meaning and scale the method assigns to it. Establish the decision from its record and the repayment duty from the operative terms and evidence of funding.
 
 Suppose the signed arrangement also obliges the lender to advance funds once a specified condition is met. This is a separate pre-funding duty under the stipulated terms. It can matter before any disbursement. If formation or the term is disputed in an actual case, report what the uncertainty leaves open.
 
@@ -81,7 +81,7 @@ Now suppose the advance of 100 has occurred and 105 is due on day 30. A payment 
 
 System designers may prefer facts represented in their own application; a contract specialist may emphasize the agreement while overlooking settlement or usable resources. Compare the accounts around the receiving financial question.
 
-For an ownership interest or a conditional instrument, establish the relation and terms governing that interest. The lender–borrower example grounds a debt case.
+In §5 funding activates the repayment duty under the stipulated terms. For an ownership interest or a conditional instrument, identify the relation and the terms governing that interest.
 
 ### FDM.1:7 - Conformance Checklist
 

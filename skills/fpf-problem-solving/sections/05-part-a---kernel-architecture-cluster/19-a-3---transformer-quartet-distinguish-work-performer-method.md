@@ -106,7 +106,7 @@ The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted 
 
 **Example of a choice hidden by a successful check.** Suppose the server returned the same checked proof twice. In the first run a developer supplied the step that completed the proof. In the second the server generated several candidate steps, tried them and retained the same one. Compare the submissions and the record of attempts. A record starting at the successful check could be identical in both runs. Even a complete record of the steps tried can leave open who chose the rule for generating them.
 
-**What would a replacement have to do in this example?** Ask what will arrive with the request. A server that can only check a supplied proof could do the first job. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
+**What would a replacement have to do in this example?** Ask what will arrive with the request. A checker alone could do the first job if it receives the whole proof, including that step. Otherwise someone must supply the rest. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
 
 **For your own trial**, give the replacement the inputs it will have in use. Leave it the choices you need it to make (A.3.1.WT §4.1).
 

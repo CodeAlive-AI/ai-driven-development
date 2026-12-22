@@ -1,6 +1,8 @@
 ## STR.Reference:16 - Refresh the smallest affected use
 
-Reconsider a source-dependent rule when a material later result changes the relevant comparison, transfer, burden or evidence reach. Reconsider a case use when its subject, horizon, assumptions, resources or authority no longer match. Preserve adequate independent results.
+Follow the changed premise to **every** dependent use. In each, reopen only what could change.
+
+Reconsider a source-dependent rule when a material later result changes the relevant comparison, transfer, burden or evidence reach. Reconsider a case use when its subject, horizon, assumptions, resources or authority no longer match. Preserve independent results.
 
 G.11 governs currentness and scoped refresh when those are the live questions. A.10.1 governs discovering and revalidating several changed-source uses when that is necessary. STR.13 returns the changed method-worth question; STR.12 returns the changed strategic decision. A corrected reference with unchanged meaning can finish without reopening either.
 

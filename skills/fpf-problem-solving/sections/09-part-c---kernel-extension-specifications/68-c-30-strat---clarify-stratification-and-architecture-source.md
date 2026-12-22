@@ -155,7 +155,7 @@ C.30 placement does not decide the recovered meaning. After recovery, use the ru
 
 | Wording | Repair |
 | --- | --- |
-| `The module layer is stable.` | Find out what the maintainer wants to keep stable. If clients must work across a replacement, compare the old and new contracts at the module boundary against the operations those clients use. If the author means that the same diagram has been published for two releases, compare the two diagram editions. Use only the matching pattern: for example `A.6.M`, `C.16.P`, `C.29`, `C.2.P`, `A.19.SPR`, `A.3.3`, `C.27.TA`, or `C.27`. |
+| `The module layer is stable.` | Find out what the maintainer wants to keep stable. If clients must work across a replacement, identify the interface guarantees they rely on. Check whether the replacement meets them for the calls those clients can make, including calls the new contract would exclude. If the author means that the same diagram has been published for two releases, compare the two diagram editions. Use only the matching pattern: for example `A.6.M`, `C.16.P`, `C.29`, `C.2.P`, `A.19.SPR`, `A.3.3`, `C.27.TA`, or `C.27`. |
 | `The expert routes the token.` | In mixture-of-experts prose, first test submodel or subholon, specialized transformation, path selection, architecture-to-flow relation, candidate selection, ordinary wording, or non-use. Only an unresolved claim-bearing use of *role* opens `E.10.ROLE`; any system-role kind, classification, assignment, performer, Work, responsibility, or authority claim must be established independently under its pattern. |
 | `The cache proves the architecture scales.` | Recover the cache's subject, the scaling claim and grounds appropriate to that claim. A formal bound may follow by derivation under stated assumptions; empirical performance and named assurance claims need their own grounds. Use only the corresponding domain, measurement, evidence or assurance branch. |
 | `The LCA upper layer guarantees safety.` | First decide whether `layer` names a control relation. If so, C.30.LCA records the relation, participant meanings, rate band, and relevant locality or model-use boundary. Safety, evidence, assurance, dynamics, temporal, and gate claims remain separate. |
@@ -171,29 +171,11 @@ For `The cache proves the architecture scales`, do not hide the split inside one
 2. `proves` needs grounds appropriate to the claim: a formal derivation under stated assumptions, support for an empirical claim, or the argument required by a named assurance use. Retain proof wording only within the established scope;
 3. `scales` requires a characteristic and bearer, comparison or scale construction, architecture scale-preference claim, or mathematical-lens use.
 
-The note can remain compact:
-
-```text
-StratificationSourceLabelRepairNote:
-  sourceLabel: cache
-  boundedTextSpan: “The cache proves the architecture scales.”
-  recoveredObjectRelationOrClaim: cache meaning unresolved; proof and scale are separate claims
-  sourceUseDisposition: keep cache as a source label until its relation or bearer is known
-  patternRef?: A.6.M, A.6.F, E.18, A.19.SPR, or A.3.3 for the cache;
-    the domain rule for a formal claim; C.16.P or C.31.ASAP for a scale/comparison question; C.29 only for unresolved mathematical formulation, transfer or reliance; A.10/G.6 for replayable source use or B.3 for named assurance
-  repairedWordingOrDemotion: “Identify what ‘cache’ names, the scaling claim and the grounds that support it.”
-  admissibleUse: start the three-way investigation
-  stopOrReturnCondition: return for the missing cache meaning, scaling basis or claim-specific grounds; finish with the supported result
-  blockedOverread?: the source's proof-and-scale claim remains unsupported while its subject, scaling basis or required grounds are unresolved
-  remainingReaderUse: state the smallest result for each recovered claim, or keep ordinary source wording
-  disposition: reduced-use-cue; direct-pattern-use only for claims being examined
-```
-
-The questions can be resolved separately. Recovering the cache referent does not establish the scaling claim; a sufficient answer to one question remains usable within its boundary.
+One compact repair note would read “Keep *cache* as a source label until we know what it names. As demand changes, which response should stay within bounds or improve, and why would this arrangement achieve it?” Identify what ‘cache’ refers to through `A.6.M`, `A.6.F`, E.18, `A.19.SPR` or `A.3.3` as appropriate. Use `C.16.P` for an unclear characteristic and `C.31.ASAP` to compare architecture preferences under scale. Return to `C.29` for unresolved mathematical formulation, transfer or reliance. Use `A.10` for a replayable source use, `G.6` for a citable provenance path and `B.3` for a named assurance use. A sufficient answer to one question remains usable within its boundary.
 
 For a formal result, suppose a memoizer processes requests one at a time, starts with an empty cache, uses exact input keys for a pure deterministic function `f`, stores each computed result, and retains all entries. On a hit it returns the cached value without calling `f`; on a miss it calls `f` once and stores the result.
 
-These steps preserve the invariant that, after each request, the cache contains `f(x)` for every input seen so far. Therefore `N` requests with `k` distinct inputs cause exactly `k` calls to `f`. This derivation can finish that mathematical question without measurement or an assurance record.
+These steps preserve the invariant that, after each request, the cache contains `f(x)` for every input seen so far. Therefore `N` requests with `k` distinct inputs cause exactly `k` calls to `f`. With distinct inputs `k = N`. Fewer calls than one per request require repeats. This derivation can finish that mathematical question without measurement or an assurance record.
 
 Eviction or state-dependent outputs change the premises and require a different argument. The result alone predicts neither wall-clock speed nor the behavior of an implementation that has not been shown to satisfy the premises.
 
@@ -208,7 +190,7 @@ Use ordinary wording or quotation when that is the intended result. Narrow or bl
 | Template element | `U.System` illustration | `U.Episteme` illustration |
 | --- | --- | --- |
 | Source-label cue | A neural-network source says an `expert block` sits above a `router layer`. | A publication note says a `cache layer` keeps a diagram or view current. |
-| Recovery result | Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Decide whether the cached diagram represents the required source revision. Compare the revision from which the cache entry was generated with the revision the recipient needs. If the revisions match and the entry is intact, use the copy. |
+| Recovery result | Check what ‘above’ means in that source before inferring any routing direction. Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Decide whether the cached diagram represents the required source revision. Compare the revision from which the cache entry was generated with the revision the recipient needs. Use the intact copy from the required revision if its generation preserved the relations needed here. |
 | Next move | Use `A.6.M`, `A.6.F`, E.18, C.30.TFS-REL, G.5, or C.11 only for the recovered claim. | Use the episteme/publication route in C.30.STRAT:4.2, or A.19.SPR, A.3.3, C.27.TA, or C.27 only for the recovered claim. |
 
 ### C.30.STRAT:6 - Bias-Annotation

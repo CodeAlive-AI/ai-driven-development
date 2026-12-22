@@ -99,10 +99,14 @@ Use `rateBandRef?`, `controlLayerRelationRef?`, and `externalityBoundaryRef?` on
 
 For a control arrangement organized into functional layers, identify the behavior their cooperation must provide and establish how a proposed decomposition or replacement preserves it. A qualified assumption–guarantee contract, a common constraint on the reachable joint states, or evidence that covers the combined behavior can supply the ground. Use `interLayerControlRelationRefs?` for an identified control relation on which the design or assurance claim relies.
 
+**Can the layers rely on each other?** Check that the commands, rates and disturbances admitted by the upper layer and environment stay within the lower layer’s assumptions. Does the response then meet the upper layer’s needs, including timing? If each guarantee assumes the other, establish how the loop starts and why the coupled evolution keeps both assumptions true. Two conditional promises alone can leave start-up impossible.
+
 ```text
 InterLayerControlRelationNote:
   upperLayerAssumptionRefs:
   lowerLayerGuaranteeRefs:
+  lowerLayerAssumptionRefs?:
+  upperLayerGuaranteeRefs?:
   observationConditionRefs:
   actuationAuthorityRefs:
   latencyBoundRefs?:
@@ -112,7 +116,7 @@ InterLayerControlRelationNote:
   nonAdmissibleUse?:
 ```
 
-Use this note only when a recovered control-layer relation is used for decomposition, substitution, a safety or stability claim, or an architecture decision. It is not proof and does not make the relation obtain. Otherwise keep C.30.LCA at the small note or ordinary description form, or use `C.30.STRAT` to recover the source label.
+Retain the note where comparison or reuse calls for it. Establish the relation and the grounds for reliance separately. A single control relation may be clear in ordinary wording. For an unresolved layer label start with `C.30.STRAT`.
 
 A full `ControlStructureView` carries the common `ArchitectureStructuralView` content from `C.30.ASV:4.1` plus the control-specific fields below. Here `selectedControlStructureRef` names the same structure as the common `selectedStructureRef`; the full view retains `hiddenOrLostStructure` and includes `viewConstruction?` when the receiving use needs that provenance even though this form does not repeat them.
 
@@ -192,32 +196,9 @@ The description, control note, view record, and diagram create none of these occ
 
 #### C.30.LCA:4.0a - Safety-loss control-structure note
 
-Use a `SafetyLossControlStructureNote` only when safety wording is being used for a loss-control claim and the practitioner first needs the architecture-side loss-control structure, not a safety-case verdict:
+Start with the loss to prevent. Which missing, late or inappropriate control action could lead to it? Trace the required control constraint back to the feedback and authority available in the relevant operating modes, including foreseeable misuse. Check when the controller could detect the condition and when its command would take effect (§4.1).
 
-```text
-SafetyLossControlStructureNote:
-  lossOrHarm:
-  hazardOrUnsafeState:
-  unsafeControlActionOrMissingControl:
-  controlledProcessOrPlantRef:
-  controlConstraintRef:
-  feedbackOrObservabilityBoundary:
-  timingOrRateBoundary:
-  operationalDesignScopeOrMisuseScope:
-  foreseeableMisuseRefs?:
-  architectureStructureKindRefs:
-    ControlStructure | ConstraintStructure |
-    SecurityTrustBoundaryStructure | InformationDataStructure |
-    EvidenceAssuranceStructure
-  claimPatternUseRefs:
-    A.3.3 dynamics, C.27.TA temporal aspect or rate, and C.27 authored temporal-claim adequacy,
-    C.28 causal-use, A.10 bounded source-to-use reliance, G.6 citable provenance paths,
-    B.3 named assurance, A.20 internal-constraint validity, A.21 gate decisions
-  nonAdmissibleUse?:
-    not safety proof, not safety-case verdict, not regulatory acceptance
-```
-
-The note gives a safety-triggered architecture move: find the loss-control structure, controlled process or plant, constraint, foreseeable misuse, operational design scope, and action-relevant boundary. It does not replace the generic control-structure view and does not replace evidence, assurance, gate, causal, dynamics, or temporal claims.
+Use the `SafetyLossControlStructureNote` in [C.30.ASV §4.5](69-c-30-asv---architecture-structural-view-adequacy.md#c30asv45---initial-architecture-structure-kinds-and-view-records) if its fields help. Its `claimPatternRefs` carry the references sometimes called `claimPatternUseRefs` here. Establish the control structure and any safety, assurance or acceptance claim under their respective rules.
 
 #### C.30.LCA:4.1 - Interpret control relations and the claims they support
 
@@ -241,6 +222,8 @@ For dated Work involving an episteme, such as applying a rule from a description
 
 **Use of a mathematical model.** A proof can settle the response of the modeled loop for all disturbances and operating conditions covered by its assumptions. To apply that proof to the installed loop, identify the operating mode and check the feedback path, plant response and timing on which the conclusion depends. A successful trial can establish the response in that trial. C.29 handles the transfer, A.3.3 the dynamics, C.27.TA and C.27 the temporal claims, and C.28 a claim about the effect of changing the controller.
 
+**Is the response in time?** Identify what must be detected and when the response must take effect. Trace the observation that can trigger it through the controller to the actuator. Bound waiting for detection, processing, communication and physical response over the allowed disturbances, relative phases and missed updates. Where a response is required, establish that the trigger will occur and the response will follow in time, even if another update intervenes. Where a limit must hold throughout, bound the worst excursion up to that effect.
+
 **Nesting and scale.** Identify the property at issue and which control relations could produce it. A regulator can use feedback while a supervisor supplies a fixed reference. For a claim of supervisory control, show how the reference, limit or operating mode set by the supervisor governs the regulator’s action. For supervisory feedback, also trace the observation returned to the supervisor and how it can affect that setting. Several regulators can produce a joint response through their interactions and shared limits. Trace these when they account for the behavior of the whole. Recover the bounds needed to judge latency, stability, observability, accountability or assurance, and keep a scale-audit reference when the receiving rule calls for it.
 
 In a view of control at pump and station scales, identify the pump quantity and the station quantity, which observation and intervention serve each, and how the pump participates in station delivery. One controller may regulate both. In a view of the functional layers regulating one pump, identify the functions grouped for observation, planning or regulation and the estimates, targets or commands they exchange. Name an inter-layer control relation where a decision in one layer can actually constrain or redirect a decision in another. C.43:4.1.1 follows both accounts through to the operating equipment.
@@ -249,7 +232,7 @@ In a view of control at pump and station scales, identify the pump quantity and 
 
 Use the applicable safety pattern for the safety claim, `B.3` only for a named assurance claim, `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, `C.27.TA` for temporal aspects and rate bands, `C.27` for authored temporal-claim adequacy, and `A.3.3` or the applicable dynamics pattern for dynamics or stability.
 
-**Worked slice B - multi-rate controller.** A source calls the arrangement a control stack. For a timing view, record the pressure sensor’s sampling interval, the regulator’s command-update period and the planner’s target-update period when those quantities are periodic. For an event-triggered command, name its trigger and the required delay from detection to application at the drive. Apply `C.30.LCA` only after the stack label has been recovered as reference-provision, regulation, observation, or other control relations with their participant meanings and rate bands; otherwise use `C.30.STRAT` first.
+**Worked slice B - multi-rate controller.** A source calls the arrangement a control stack. For a timing view, record the pressure sensor’s sampling interval, the regulator’s command-update period and the planner’s target-update period when those quantities are periodic. For an event-triggered command, name its trigger and the required delay from detection to application at the drive. Follow a pressure change just after sampling. Which sample could first cause the regulator to act, and at which update could the drive use that command? Can a later update replace the request before the drive acts? A target change can alter both timing and response. Check the remaining phases or establish a bound covering them before promising a response time.
 
 Systems, classifications, assignments, Methods, and Work are added only where independently current. A C.30.LCA description establishes no rate adequacy. If the rate relation matters for oscillation, latency, stability, or safety, next use `C.27.TA` for temporal aspect or rate-band structure, `C.27` when an authored temporal-claim adequacy question is under repair, and the dynamics or assurance pattern named by value when that claim kind is being made.
 
@@ -265,10 +248,10 @@ Authority, responsibility, gate passage, safety, stability, and policy-constrain
 - A changed direct control relation or participant meaning reopens that occurrence and its dependent structure selection.
 - A changed classification, assignment, Method, Work, or F.6 attribution reopens only that neighboring fact and any view use that relied on it.
 - A changed B.2.5 coupling rule, supervised set or report/return fact reopens the affected pair and interval assertion, its cited base relations where changed, and dependent structure uses.
-- Changed rate or control-layer relations reopen only their matching relation or boundary fields.
-- Changed view conformance reopens only the E.17.0 admission.
-- A changed source edition reopens its source-to-use and source-return locus.
-- A changed authority, responsibility, safety, proof, evidence, assurance, or gate claim reopens only that neighboring claim unless a control-structure input also changed.
+- For changed rates or control-layer relations, revisit the affected assumptions, response bounds and uses of them.
+- For changed view conformance, revisit E.17.0 admission and uses that require it.
+- A changed source edition reopens its source-to-use and source-return conditions and any conclusions that used what changed.
+- Recheck a changed authority, responsibility, safety, proof, evidence, assurance or gate claim and its dependent conclusions. Revisit the structure where an input to it changed.
 
 A communication break need not end an assignment; reconnection requires new supporting facts.
 
@@ -278,7 +261,7 @@ Update the affected locus, demote full view use to a note or orientation, narrow
 
 | Archetype | Without C.30.LCA | With C.30.LCA |
 |---|---|---|
-| System | A plant, controller, or supervisor diagram is treated as if the drawing itself established the controlled system's behavior. | The controlled system, controller, observer, planner, supervisor, boundaries, rate bands, control relations, and selected control structure remain separately recoverable. For a tank with a level sensor, “the shutdown controller samples once a second” states a timing condition. To establish shutdown before overflow, start from a reliable level reading and its uncertainty. Compare the least free volume consistent with it with an upper bound on the increase in stored volume at any time from that reading until inflow actually stops. Include sampling delay, command delay and valve travel. The final volume alone can hide an earlier peak. Free volume strictly above the bound rules out overflow throughout that interval. |
+| System | A plant, controller, or supervisor diagram is treated as if the drawing itself established the controlled system's behavior. | The controlled system, controller, observer, planner, supervisor, boundaries, rate bands, control relations, and selected control structure remain separately recoverable. For a tank with a level sensor, “the shutdown controller samples once a second” states a timing condition. To establish shutdown before overflow, start from a reliable level reading and its uncertainty. Establish that the shutdown threshold will trigger action on the rising trajectories of concern and that the valve will stop inflow within the assumed interval, including sampling, command delay and valve travel. Compare the least free volume consistent with the reading with an upper bound on the increase in stored volume at any time from that reading through shutdown. The final volume alone can hide an earlier peak. Free volume strictly above the bound rules out overflow throughout that interval. |
 | Episteme | A control-description publication is read as structure, `U.View`, or proof because it uses familiar control labels. | The description episteme has one selected-structure EntityOfConcern; it is a view only through E.17.0 conformance. Representation, publication, and proof-like claims stay separate. |
 
 ### C.30.LCA:6 - Bias-Annotation
@@ -312,7 +295,7 @@ This checklist verifies the preceding guidance after the practitioner has chosen
 | Control-layer-as-generic-level | `Layer`, `level`, `tier`, or `stack` is used without a direct control relation, inter-layer relation, rate band, or `B.2.5` supervisor-subholon relation. | Apply `C.30.STRAT`; use C.30.LCA only after a control-specific relation is recovered. |
 | Agentive episteme, kind, or assignment | A policy, model, dashboard, local system-role kind, assignment or architecture note is said to watch, decide, plan or adapt. | Recover the control relation and participant meanings. Ordinary instrumental wording alone makes no Work claim. For actual Work establish the performer and assignment under A.13 and the occurrence and Method under A.15.1. Apply F.6 for precise attribution. Check publication, supply, reliance, authority, responsibility, gates, safety and evidence separately. |
 | Transformation-flow and LCA substitution | A transformation-flow graph expression is treated as control architecture, or an LCA diagram is treated as the transformation-flow graph expression. | Recover both selected structures and description epistemes separately; use E.17.0 only for viewpoint conformance. |
-| Hidden rate claim | Multi-rate control is used to claim adequacy, but the timing relation needed by that property is not established. | Recover the stated rates, their relations and bounds. Use `C.27.TA` for temporal aspects or rate bands, `C.27` for an action-guiding temporal claim, and the applicable dynamics or control rule for stability or performance. Merely reporting different update periods need not assert adequacy. |
+| Hidden rate claim | Multi-rate control is used to claim adequacy, but the timing relation needed by that property is not established. | Trace the required response across the allowed phase offsets and delays (§4.1). Use `C.27.TA` for temporal aspects or rate bands, `C.27` for an action-guiding temporal claim, and the applicable dynamics or control rule for stability or performance. Merely reporting different update periods need not assert adequacy. |
 
 ### C.30.LCA:9 - Consequences
 

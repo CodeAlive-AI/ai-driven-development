@@ -93,7 +93,7 @@ Without a common numerical model, keep the separate support and limitations. A r
 
 You know the number of passes on each test. How many units qualified? Can you name one? For instance, a team might qualify by reproducing at least two of three findings. If there are three teams and each reproduces just one finding, a different one for each team, every finding has a replication and no team qualifies.
 
-For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. Qualification requires at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
+For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. A unit qualifies exactly when it has at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
 
 **Could at least `t` units qualify?** For `1 ≤ t ≤ n`, add the passes, counting at most `t` from each test. The answer is yes exactly when
 
@@ -224,7 +224,7 @@ If track telemetry is used as evidence for the road claim, establish the grounds
 
 `c2` can have strong VA under its axioms with empirical LA inapplicable. To use the proof for an implementation, connect D and the proved algorithm to its actual inputs and execution model. Termination permits a run too long for the intended use.
 
-**Can the recipient recheck `c3`?** Recover which datasets, preprocessing and scoring rule the claim requires and which the evaluator used. Suppose the rule is binary F1 pooled across a fixed set after P. Use §4.3 again. Of *n* items, *a* have a positive reference label, *b* a positive prediction and *x* both. For `a + b > 0`, `F1 = 2x/(a+b)`, so F1 is at least 0.92 exactly when `50x ≥ 23(a+b)`. Try the overlap bounds first. With *a = b = 90* the required count is at least 83. A pooled score can conceal a failure on one dataset. If each must meet the target, apply the comparison to each.
+**Can the recipient recheck `c3`?** Recover which datasets, preprocessing and scoring rule the claim requires and which the evaluator used. Suppose the rule is binary F1 pooled across a fixed set after P. Use §4.3 again. Of *n* items, *a* have a positive reference label, *b* a positive prediction and *x* both. For `a + b > 0`, `F1 = 2x/(a+b)`, so F1 is at least 0.92 exactly when `50x ≥ 23(a+b)`. Try the overlap bounds first. With *a = b = 90* the required count is at least 83. For `a = b = 0` use the prescribed zero-denominator convention or leave that verdict open. A pooled score can conceal a failure on one dataset. If each must meet the target, apply the comparison to each.
 
 **What if preprocessing changes?** Keep the items and reference labels fixed, with *a > 0*. Find the predictions you can still justify. A change to a shared normalization can affect even unedited items. Of the predictions you can keep, let *b₀* be positive and *x₀* true positives. Let *u* and *v* count the items still in question with positive and negative reference labels respectively.
 
@@ -285,7 +285,7 @@ Informative; non-binding.
 
 | Benefits                                                                                                     | Trade-offs and mitigations                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Conditional comparability.** Claims can be compared when their R meanings and models are compatible and F and G are explicit. | **No forced score.** Some useful syntheses retain heterogeneous support rather than invent numerical comparability. |
+| **Conditional comparability.** Keep F and G explicit and R meanings compatible. Ranking claims also requires a model justifying that comparison. | **No forced score.** Some useful syntheses retain heterogeneous support rather than invent numerical comparability. |
 | **Auditability.** Relation-specific reuse loss is visible and localised to R.                                | **Overhead.** Declaring the relations traversed and the evidence links is work; mitigate with templates and reuse of standard lane schemas. |
 | **Revisable warrant.** New support or counterevidence can change the bounded conclusion under its model. | **Scalar temptation.** Keep distinct support contributions and their limitations visible behind any numerical result. |
 

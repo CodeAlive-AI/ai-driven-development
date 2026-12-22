@@ -50,11 +50,11 @@ Identify whether a relation is observed or proposed. An instruction to align sou
 
 #### RHY.2:4.4 - Try the selection against the question
 
-Use the selected information to answer the question or reconstruct the relevant part of the activity. Test whether changing an omitted feature could change that answer. A contrasting example, an existing observation or a trial can make the difference visible.
+Use the selected information to answer the question or reconstruct the relevant part of the activity. Can two permitted passages agree on everything retained and still call for different readings or actions? Vary omitted features together where they interact. A contrasting example, an existing observation or a trial can make the difference visible.
 
 Keep the question and its interpretation fixed while comparing models. One score permits a note attacked at beat 2 to end at beat 3 or 4. A proposed refinement keeps all its requirements and prescribes release at 3. A playable version remains and the formerly permitted release at 4 is excluded. Writing the same release in seconds on a known beat reference can leave precisely the same performances possible. Changing the question from permitted release to how a partner responded calls for another decision about what to observe.
 
-If the answer could change, include the feature and its basis or state what remains unresolved. If the answer would hold, the omission simplifies the account for this operation under these conditions.
+If the answer could change, recover enough information to settle it or report what remains open. Otherwise the simpler account suffices for this use.
 
 For a numerical analysis, keep the rule that produced the numbers. An onset detector's threshold, the treatment of a cycle boundary, or the choice of a perceived rather than physical event can alter the result.
 
@@ -84,11 +84,11 @@ Use a suitable observation or a bounded trial to recover the relation. If the av
 
 #### RHY.2:5.3 - A smooth sound has a rhythmic shape
 
-Consider two smooth amplitude envelopes on continuously audible tones lasting two seconds. A completes one rise-and-fall cycle and B completes two. Both tones start and end at the same times.
+Consider two smooth amplitude envelopes on continuously audible tones lasting two seconds. A follows a two-second rise-and-fall cycle. B repeats the same one-second rise-and-fall cycle twice. Both tones start and end at the same times.
 
 Which modulation repeats once per second? A list of the two tones’ start and stop times is identical and leaves the answer open. Retain the amplitude course or its period. The period is two seconds for A and one second for B, so B satisfies the criterion. The attack list can still answer onset questions.
 
-The construction establishes the envelope periods. To find out what a listener hears as a beat, use evidence of the listener’s response under the relevant listening conditions.
+To find out what a listener hears as a beat, use evidence of the listener’s response under the relevant listening conditions.
 
 ### RHY.2:6 - Bias-Annotation
 

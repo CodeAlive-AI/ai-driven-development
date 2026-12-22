@@ -266,7 +266,7 @@ The gap test in §2.1 uses two established results. A history up to a decision c
 
 For a fixed count, the proof of [Amarilli et al., Lemma 21](https://pierre.senellart.com/publications/amarilli2019computing.pdf#page=12) uses the same property of prefixes closed under predecessors. The two sets of marks suffice for one count. For several counts, §2.1 adapts [precedence constraints and earliest deadlines](https://people.cs.pitt.edu/~melhem/courses/3530/L1.pdf#page=5) to one position per report. The exchange argument establishes feasibility for these position intervals.
 
-Revisit the rule when the question, input identities, time reference, relations or law of combination change. The examples establish conditional results, without comparing the empirical effectiveness of notations.
+Revisit the rule when the question, input identities, time reference, relations or law of combination change. The derivations give conditional results. The examples show how to identify the events, orders and windows. Empirical comparisons of notations require their own evidence.
 
 ### B.1.4:9 - Relations
 

@@ -133,7 +133,7 @@ That rejection completes the Method when it answers the requested question. The 
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Knowledge graph” as the requirement | Restate the receiving result and compare graph and non-graph realizations. |
+| Assuming a graph is required | Establish the answers and any required form. Compare realizations that can supply both. |
 | Virtual means no state | Record the state the virtual arrangement needs. Depending on the use, this can include mappings, caches, credentials, query occurrences, source snapshots and provenance. |
 | Materialized means reliable | Test refresh, invalidation, correction/deletion, recovery, and source-authority changes. |
 | Hybrid means best of both | Expose coherence, invalidation, fallback, and doubled operating responsibilities. |

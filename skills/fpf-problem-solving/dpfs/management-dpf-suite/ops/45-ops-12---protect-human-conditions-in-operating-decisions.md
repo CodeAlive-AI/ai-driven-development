@@ -43,7 +43,7 @@ Use ordinary descriptions first. A roster, service log and conversation with aff
 
 Compare planned work with what people have to do under normal and consequential adverse conditions. Distinguish assigned hours, time actually worked, interruptions, recovery opportunities and work left to someone else. Use affected people’s accounts of work the schedule or system record omits. Ask them about a consequential gap when needed. For work entered after it began, [OPS.22:4.3](56-ops-22---interpret-operating-performance-and-decide-the-resp.md#ops2243---examine-conditions-choices-and-the-contribution-to-the-whole) helps establish which demands the planner could have allowed for.
 
-Use existing permitted observations at the level needed by the decision. An exception log may show that a new intake policy creates repeated calls to one specialist. A participant's report may identify an exposure or conflict that has not yet been measured. Preserve that report's reach while deciding what action or further inquiry it warrants.
+Use existing permitted observations at the level needed by the decision. An exception log may show repeated calls to one specialist. Check what prompted them before attributing them to a new intake policy. A participant's report may identify an exposure or conflict that has not yet been measured. Preserve that report's reach while deciding what action or further inquiry it warrants.
 
 State the claim the evidence supports. A record of missed recovery is an operating observation. A report of exhaustion is the person's account of their condition. A health diagnosis or a general causal estimate requires the appropriate professional method. A narrow uncertainty about health effects does not erase a supplied operating limit or an observed service conflict.
 
@@ -145,7 +145,7 @@ The selected intervention staggers the arrivals and communicates the new times t
 
 An assisted service triples draft production while keeping the same acceptance team. Readers report more interruptions and unfinished reviews. The relevant operating work includes checking outputs, resolving errors and answering requests, so draft count does not represent the whole burden.
 
-The practitioner compares limiting generated drafts to the acceptance rate, obtaining qualified review capacity, and changing preparation so that fewer unusable drafts reach readers. An immediate admission limit can reduce the growing backlog under the existing service authority. A changed preparation method needs evidence that it preserves the required output quality; additional review capacity needs a real capability and staffing result.
+Compare limiting draft arrivals to the volume reviewers can handle including rework, adding qualified reviewers and changing preparation so fewer unusable drafts reach review. To reduce the backlog, get more drafts out of the queue than enter it, counting permitted withdrawals among exits and returns among arrivals. Reserving time for older drafts changes who waits. Check whether revised preparation preserves the required quality and whether the additional reviewers are qualified and available.
 
 The observation follows accepted results, rework, interruptions and the readers' accounts over the chosen window. If fewer drafts leave service commitments unsupported, use OPS.13 to obtain the needed service decision from the responsible parties. Requiring readers to clear every generated draft by extending their work would recreate the original burden.
 
@@ -206,7 +206,7 @@ The separation between protection and preference keeps a necessary condition int
 
 ### OPS.12:11 - SoTA-Echoing
 
-The practice question is how to improve service when the proposed change alters people's working conditions. For this question, the strongest supported starting line changes harmful demands and work arrangements at their source, then evaluates the actual consequences. It improves on an individual-coping response in the PumpWorks case because only a different duty arrangement preserves both recovery and service coverage.
+The practice question is how to improve service when the proposed change alters people's working conditions. For this question, the strongest supported starting line changes harmful demands and work arrangements at their source, then evaluates the actual consequences. It improves on an individual-coping response in the PumpWorks case because only a different duty arrangement preserves both recovery and all eight hours of coverage under those conditions.
 
 [HSE's guidance on work demands](https://www.hse.gov.uk/stress/standards/demands.htm) relates workload and work patterns to capability and reported concerns. [NIOSH's hierarchy of controls for Total Worker Health](https://www.cdc.gov/niosh/twh/php/hierarchy/index.html), published in 2024, prioritizes eliminating, substituting or redesigning harmful conditions before relying on education and individual behavior. Sections 4.1–4.3 adapt these moves to a bounded operating decision. The sources do not supply one safe workload threshold for all people, tasks and jurisdictions; the applicable condition must come from the current professional and operating basis.
 

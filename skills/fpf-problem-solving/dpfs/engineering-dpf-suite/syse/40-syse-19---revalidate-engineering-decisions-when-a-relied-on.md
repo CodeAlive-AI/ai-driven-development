@@ -35,9 +35,9 @@ decisions for a change in the claim, its applicability or access to it are unkno
 | source edition | An episteme related to an earlier episteme by the `C.2.1` edition-continuity predicate. A revision label or date is evidence to inspect, not the edition relation itself. |
 | replacement source | A later episteme proposed for the predecessor's use when edition continuity is absent or unresolved. Its applicability is decided for that use. |
 | publication or carrier change | A change to availability or presentation—for example, another URL, file, layout, form, or publication occurrence. Compare claim content before treating it as a semantic change. |
-| material claim change | A change in claim content or applicability that can alter engineering action—for example, a changed proposition, scope, assumption, limit, evidence status, or MethodDescription statement. |
+| material claim change | A change in meaning, applicability or evidential support that can change an engineering conclusion, its justification or the action taken. |
 | direct reliance | A named engineering decision or Work result whose justification or content depends on a source claim as a premise under stated conditions. A citation or link is discovery evidence until the receiving content confirms that dependence. |
-| affected reach | The set of decisions reached through direct-reliance relations whose engineering action can change because of the material claim change. |
+| affected reach | Decisions or Work results where a change transmitted through direct reliance can affect the conclusion, its grounds or the action. |
 | revalidation Work | Work that rechecks an affected claim or decision under the current configuration, conditions, Method, evidence needs, and authority. |
 | decision disposition | For the decision and use in question, select one of `preserve`, `narrow`, `reopen`, `supersede`, `withdraw reliance` or `blocked`. |
 
@@ -62,8 +62,8 @@ revalidation is needed for the current configuration.
 ### SYSE.19:2 - Problem
 
 Two damaging shortcuts recur. One repeats every downstream activity merely because the source label
-changed. The other keeps every decision merely because the engineered System did not change. Both avoid the
-central question: which relied-on claim changed enough to alter engineering action?
+changed. The other keeps every decision merely because the engineered System did not change. Both overlook
+the dependence of engineering conclusions, their justification and the resulting action on a premise now in doubt.
 
 Other recurring failures appear when the source episteme cannot be identified, reliance is known only at document
 level, a semantic difference is confused with a text diff, revalidation uses the wrong configuration, or a passing
@@ -89,8 +89,8 @@ whether the affected engineering decisions remain usable.
 #### SYSE.19:4.1 - Perform the Move
 
 1. **Start from the decision or the changed source.** If a receiving decision is known, state it, any Work result it relied on, the configuration, use and interval, and what action or warranted conclusion might change. If the
-   source change is the starting point, compare the editions or replacement in steps 2–3. Trace material claim changes to their uses in steps 4–5.
-2. **Identify the source epistemes.** Recover the predecessor and later claim-bearing epistemes, their applicability,
+   starting point is a change to a source, compare editions or replacements in steps 2–3. For independent evidence, first establish which premise it bears on and where. Follow that premise in steps 4–5. Keep separate what was known when the decision was made.
+2. **Identify the source epistemes.** For a revision, recover the predecessor and later claim-bearing epistemes, their applicability,
    provenance, and publication or carrier facts when those facts matter. Establish an edition relation only when
    its predicate obtains; otherwise treat the later source as a replacement candidate or record an identity gap.
 3. **What changed, and what does that change call for?** Compare the claims, their scope, assumptions, limits, evidence and any instructions for performing the method. Identify changes to publication, format or access separately. Check each applicable agreement or procedure. Does it call for action on every new edition or republication, on a change in meaning, or only when a particular use is affected? If meaning, applicability and access for this use are intact, correct the reference as needed and finish any action due for this change. If a comparison is still open, identify the fact you lack and which use depends on it.
@@ -202,7 +202,7 @@ forward: what input the engineer obtains, what operation transforms it, which re
 result would repair the specific inference. Keep a qualified available operation intact. Construct or obtain
 only the operation or connection that is missing.
 
-When a decision turns on a limit for the whole system, use the model that relates the contributions of the parts. Which contributions can you still bound? If the model adds upper bounds, subtract the bounds you can retain from the limit. The remainder tells you what bound on the other contributions would suffice. If the revised bounds add up to more than the limit, find which contributions can occur together and use the model to calculate their combined effect. For example, two errors at their largest magnitudes can partly cancel if their signs differ. One attainable combination that puts the whole-system quantity beyond its limit defeats the guarantee for that use. To report that a particular unit exceeded the limit, establish what happened on that unit. When the correction affects several contributions, reconsider them together.
+When a decision turns on a limit for the whole system, use the model that relates the contributions of the parts. Which contributions can you still bound? If the model adds upper bounds, subtract the bounds you can retain from the limit. The other bounds together must fit the remainder for this argument to work. Keep a strict inequality for a strict limit. If the revised bounds fail that test, find which contributions can occur together and use the model to calculate their combined effect. For example, two errors at their largest magnitudes can partly cancel if their signs differ. One attainable combination that violates the limit on the whole (including equality at a strict ceiling) defeats the guarantee for that use. To report that a particular unit exceeded the limit, establish what happened on that unit. When the correction affects several contributions, reconsider them together.
 
 | What prevents the receiving conclusion | Candidate way to obtain the needed contribution |
 | --- | --- |
@@ -272,10 +272,10 @@ Record only the content needed by the receiving decisions in their existing resu
 
 | Result position | Content when needed by this receiving decision |
 | --- | --- |
-| receiving decision | Engineering decision, any relied-on Work result, current configuration and use, relevant interval, deciding Agent, and action that may change. |
-| source comparison | Predecessor and later or replacement epistemes; material claim changes; publication or carrier changes; source-access and identity gaps. For action due on publication, identify the parties, applicable terms, trigger, timing and any gaps in coverage. |
-| direct reliance | For each decision or Work result affected by a change in content, applicability or access, identify the source claim it relied on and the premise or use of evidence that connects them. |
-| affected reach | Actual-use bases and unresolved candidates that affect the conclusion; equivalent irrelevant mentions may share one exclusion reason. Retain discovery coverage and the last action-changing decision. |
+| receiving decision | Engineering decision, any relied-on Work result, current configuration and use, relevant interval, deciding Agent, and what could change in conclusion, justification or action. |
+| evidence or source comparison | New evidence bearing on an existing premise, or the sources compared and changes in claims, publication or access. Identify gaps in source identity or access. For action due on publication, identify the parties, applicable terms, trigger, timing and any gaps in coverage. |
+| direct reliance | Connect new evidence to the affected premise. For each decision or Work result affected by a change in content, applicability or access, identify the source claim it relied on and the premise or use of evidence that connects them. |
+| affected reach | Actual-use bases and unresolved candidates that affect the conclusion; equivalent irrelevant mentions may share one exclusion reason. Show the scope of the search and how far each change in conclusion, grounds or action can travel. |
 | revalidation | For selected revalidation, identify the plan, performer, Method, configuration, conditions, evidence needed, authority, cost and stop. When Work has been performed, identify what was done, under which conditions, and the results returned. |
 | decision dispositions | One disposition from section 0.1 for each affected decision, with reason, evidence, interval and the uses or combinations it covers. Include next Work only when selected. |
 | continuation | Material gaps and historical source/decision references; a receiving Agent or reopen condition when the actual continuation needs one. |
@@ -416,12 +416,12 @@ claim or decision, and authority remains with the Agent who holds it.
 
 ### SYSE.19:7 - Conformance Checklist
 
-- [ ] The predecessor and later or replacement source epistemes are identified.
-- [ ] The relation between the sources is established for this comparison: apply `C.2.1` when they are editions of the same episteme, identify a replacement when supported, or state the identity gap.
+- [ ] Identify independent evidence and the premise it bears on, or name both sources for a comparison.
+- [ ] For a source comparison, apply `C.2.1` when they are editions of the same episteme, identify a replacement when supported, or state the identity gap.
 - [ ] The comparison distinguishes changes in claims from changes in publication or access. For the parties covered by the question, identify any action due on publication, even where the engineering conclusion stands. State where coverage is uncertain.
-- [ ] For changes to claims, applicability or access, each affected engineering use names the source claim, receiving decision or Work result, and direct-reliance relation.
+- [ ] For changes to claims, applicability or access, each affected engineering use names the challenged premise, receiving decision or Work result, and direct-reliance relation.
 - [ ] A searched frame distinguishes dependent, irrelevant and unresolved uses; equivalent irrelevant mentions can
-      be grouped. Actual-use support and coverage justify any no-impact claim. Stop tracing a branch once the changed premise can no longer affect a receiving conclusion.
+      be grouped. Actual-use support and coverage justify any no-impact claim. Stop tracing a branch once the changed premise can no longer change a conclusion, its grounds or an action.
 - [ ] Any prescribed revalidation is accounted for. Further discretionary Work warrants its complete burden for this use. Its plan identifies the performer, Method, configuration, conditions, evidence
       needed, authority, expected contribution and stop. If Work has been performed, identify the result returned.
 - [ ] Where a material claim change affects an engineering argument, its consequences have been examined in that argument. If revalidation is proposed,
@@ -463,7 +463,7 @@ The pattern separates a changed source claim from a world-side engineering chang
 warranted basis of a decision while the engineered System remains unchanged. Revalidation Work and later
 engineering change therefore receive separate identities.
 
-Keep revalidation proportionate by following changed claims only as far as they can alter engineering action.
+Stop tracing a change where it can no longer alter an engineering conclusion, its justification or action.
 Reopening whole files is too broad, while comparing isolated words cannot establish engineering meaning or reliance. Preserving source editions, actual uses, performed
 checks, and decision dispositions makes the Method replayable with project-local trace sources.
 

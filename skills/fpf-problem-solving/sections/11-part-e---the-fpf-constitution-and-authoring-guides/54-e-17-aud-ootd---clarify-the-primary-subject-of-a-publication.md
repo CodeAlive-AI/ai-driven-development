@@ -31,7 +31,7 @@
 - the question under repair is view, face, carrier, or publication architecture rather than publication-unit interpretation instability;
 - the unit is already being used to approve, assign, adjudicate, or direct work and should use the downstream decision, work, or reliance publication appropriate to that use.
 
-**Quick recovery.** If this situation fits, write the ordinary natural-language declaration in `E.17.AUD.OOTD:4.3` and compare it with the nearest worked slice in `E.17.AUD.OOTD:5.1` through `E.17.AUD.OOTD:5.6`. Use the six diagnostic prompts only if it is hard to state the declaration accurately. For a request to clarify scope, one or two sentences can finish the work. If the unit owes its reader an assessment, include the criterion, relevant facts and resulting judgment.
+**Quick recovery.** State the scope in ordinary language (§4.3). One or two sentences can suffice. If readers need an assessment, give the criterion, relevant facts and resulting judgement. Use the diagnostic or consult a worked passage (§5) where a difficulty remains.
 
 **What this pattern does.** `PublicationUnit Stability Discipline` names the broader family. `PublicationUnit Primary-Subject Discipline` is the local writing-and-review pattern for making one unit's primary subject, carried move, downstream-use boundary, and outside-work boundary clear together.
 
@@ -39,7 +39,7 @@
 
 ### E.17.AUD.OOTD:1 - Problem frame
 
-**Use the examples as alternatives.** The quick checks, ordinary declaration, optional diagnostic, heavier extension, and worked slices are alternative aids for one publication unit, not a required sequence. One case may stop after the declaration; another may reopen when outside observations change the concern, claim, or downstream use the unit can support; another may use the applicable neighboring pattern once approval, work, reliance, or another question becomes primary.
+**Choose the aid for the difficulty.** A change in evidence or use can reopen the question. Follow it into the neighbouring method when approval, work or reliance becomes the issue.
 
 Teams repeatedly write one publication unit that begins with one primary subject and ends with another subject, concern, carried move, or downstream use while still sounding like one unchanged text.
 
@@ -135,20 +135,20 @@ Once the carried episteme `E` is identified, the author may add the conditional 
 
 **Ordinary stop rule.** If the commission is to clarify what a unit covers, a clear declaration can finish it. When the reader needs a judgment about the subject, state the judgment and the grounds it needs. A transition is required only when one occurred, and a neighboring-pattern reference only when a concrete unresolved question remains. A unit that has established one primary subject, one carried move, and one outside-work boundary needs no further assurance solely to establish them again. Ordinary use requires no diagnostic card, `ClaimGraph`, evidence dossier, assurance result, work record, or `C.2.1` projection unless a separate receiving use independently needs one.
 
-#### E.17.AUD.OOTD:4.2.a - Choose the least-cost suitable unit architecture
+#### E.17.AUD.OOTD:4.2.a - Choose a suitable unit architecture
 
 “One primary subject” is a local default for a short unit meant to carry one readily recognizable move. It is not an ontological law and does not forbid a deliberately structured document that readers need as one unit.
 
-Compare four repairs before deciding to split:
+Consider how the reader could consult this material:
 
 | Repair | Retain it when | Reject it when |
 | --- | --- | --- |
-| **Retain one unit with one declared primary subject** | one reader goal, one bounded downstream use, and one umbrella subject organize all included material; subordinate paragraphs do not introduce an independent move | the umbrella is a vague label hiding unrelated subjects or uses |
-| **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | later readers are likely to extract either part independently, or the second part licenses a different use |
+| **Retain one unit with one declared primary subject** | one question explains why the reader needs the connected subjects and moves together | the umbrella is a vague label hiding unrelated subjects or uses |
+| **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | the transition leaves a change of use unclear, especially in an extract |
 | **Retain one multi-subject unit with marked sections** | the sections have clear local headings and moves, their dependency or shared decision question makes joint reading useful, and one scope/non-scope declaration prevents overread | section boundaries still leave audience, claim, or permitted-use changes hidden |
-| **Split into separate units** | subjects serve different readers or actions, need independent reuse or approval, or one part falls outside the declared scope of the other | the split creates navigation, duplication, synchronization, or decision-assembly cost without reducing ambiguity |
+| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit meets all requirements and the split adds cost without sufficient benefit |
 
-Choose the least-cost option that preserves the meaning of the claims and the reader’s intended use. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
+Compare the work and risk of feasible arrangements serving the intended uses. Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
 
 #### E.17.AUD.OOTD:4.3 - Ordinary declaration and optional diagnostic
 
@@ -162,7 +162,7 @@ One or two sentences can state that scope.
 
 > This review note compares the interface-boundary options under the current incident evidence. Rollout responsibility and approval remain outside this note.
 
-Do not require a separate card, record, identifier, table, or field set when that declaration is already clear. Add an explicit transition only when the unit changes subject, concern, carried move, or downstream use. Name a neighboring pattern only when one concrete unresolved question remains and that pattern supplies the needed instruction. Leave out an empty transition row or a search for a merely possible neighboring pattern.
+Do not require a separate card, record, identifier, table, or field set when that declaration is already clear. Add an explicit transition only when the unit changes subject, concern, carried move, or downstream use. Name a neighboring pattern for a specific remaining question it can answer. Leave out an empty transition row or a search for a merely possible neighboring pattern.
 
 When the sentence is hard to write or a reviewer suspects a hidden shift, use these six prompts privately as an optional diagnostic:
 
@@ -179,7 +179,7 @@ Use the six prompts to guide diagnosis. Once they yield a clear ordinary declara
 
 - If local repair is still enough, use `E.17.AUD.LHR` (`Local Head Restoration`) without adding more structure to the unit.
 - If the unit remains one publication unit but a claim or downstream use depends on the neighboring-boundary claim kind, misuse risk, or cross-interpretation ambiguity, use the heavier extension as the assurance section.
-- If the same unit is already stable as one primary subject, one carried move, and one outside-work boundary, and the remaining question is one bounded comparative review move over already available source epistemes or publications, apply `E.17.ID.CR` without expanding the declaration.
+- If the same unit is already stable as a connected account with clear subjects, moves and limits of use, and the remaining question is one bounded comparative review move over already available source epistemes or publications, apply `E.17.ID.CR` without expanding the declaration.
 - If the unit cannot stay stable even after local repair, reopen the unit or apply the neighboring pattern that answers the remaining question. Adding fields to the declaration will not stabilize the unit.
 
 #### E.17.AUD.OOTD:4.4 - Claim-bearing extension and quick boundary summary
@@ -199,14 +199,14 @@ These fields supplement the ordinary declaration without establishing a separate
 
 **Quick boundary to neighboring patterns and project records**
 - use `E.17.AUD.LHR` (`Local Head Restoration`) when the instability is still local to one lexical head, qualifier, or interpretation word;
-- use `E.17.ID.CR` when the same publication unit already holds one stable primary subject, one carried move, and one outside-work boundary, and the question under repair is one bounded comparative review move over already available source epistemes or publications;
+- use `E.17.ID.CR` when the same publication unit already holds the relevant subjects, connected moves and limits of use stable, and the question under repair is one bounded comparative review move over already available source epistemes or publications;
 - use this pattern when the unit's unstable subject, concern, carried move, downstream use, or outside-work interpretation extends beyond local lexical repair;
 - use the neighboring pattern that addresses the view, face, carrier, entityOfConcernRef-preserving transform, explanation, bridge, ontology, gate, approval, or execution question; keep any required project record with that question.
 
 #### E.17.AUD.OOTD:4.5 - Boundary-rule summary
 
 Use this summary to decide whether to stay with this pattern or move to a neighboring one.
-1. choose the least-cost suitable unit architecture under 4.2.a: retain one primary subject, declare a transition, keep an explicitly sectioned unit, or split;
+1. choose a suitable unit architecture under 4.2.a: retain one primary subject, declare a transition, keep an explicitly sectioned unit, or split;
 2. do not collapse primary subject, concern, `EntityOfConcern`, description, carrier, publication unit, carried move, process, and downstream use into one unchanged interpretation;
 3. keep the carried move and permitted downstream use distinct from the wider work around them;
 4. use `E.17.AUD.LHR` when one local head or qualifier is the defect; use this pattern when that repair cannot settle the unit's subject, move, use, or outside boundary;
@@ -227,7 +227,7 @@ Three paragraphs later it says:
 
 The memo moved from the interface to a proposal to assign and schedule rollout. Mark the transition if the reader needs both, or put independent rollout work in its own unit. Moving from describing to assessing the same interface need not change the `C.2.1` `EntityOfConcern` of the episteme.
 
-For an introduction, “This note introduces the service boundary between catalog and checkout. Rollout is outside its scope” can finish the job. For an assessment, keep the two sides together and give the finding. Suppose checkout must handle every agreed catalog response. The catalog can return “item unavailable” and checkout accepts only a priced item. The current interface therefore fails that requirement. One such response settles this failure. To establish compatibility for that requirement, show that checkout handles every agreed response under the stated conditions.
+For an introduction, “This note introduces the service boundary between catalog and checkout. Rollout is outside its scope” can finish the job. For an assessment, keep the two sides together and give the finding. Suppose checkout must handle every agreed catalog response. The agreement includes “item unavailable” as a response the catalog can send. Checkout cannot handle “item unavailable” as the agreement requires. The current interface therefore fails that requirement. One such response settles this failure. To establish compatibility for that requirement, show that checkout handles every agreed response under the stated conditions.
 
 Either finding can guide an interface decision. Where a broader assessment also depends on an unknown deployment condition, identify what remains open. A standing rule can assign qualifying rollout work to the duty shift. If a separate allocation is reserved to a particular party, establish that act before reporting who has been assigned.
 
@@ -249,13 +249,13 @@ Here the primary subject broadens from the selected section to the whole overlay
 - what concern and move it carries over that subject;
 - and what wider architecture strategy remains outside the current unit.
 
-If the commissioned question is the packaging strategy itself, inspect what the section establishes for it. For example, a distribution option that requires every section to stand alone can be ruled out by one section whose essential definition is available only in another. That finding can settle a request to assess this option. To design a workable distribution, establish which definitions readers need together and how each reader will obtain them when needed. The list of required terms from this one section can contribute to that design.
+If the commissioned question is the packaging strategy itself, inspect what the section establishes for it. For example, a section cannot be distributed unchanged for independent use if its reader needs a definition available only in another, inaccessible section. That finding can settle a request to assess this option. To design a workable distribution, establish which definitions readers need together and how each reader will obtain them when needed. The list of required terms from this one section can contribute to that design.
 
 #### E.17.AUD.OOTD:5.4 - Unit stabilizes and bounded comparison becomes primary
 
 A review note first shifts between the selected interface boundary, the move it is making over the current evidence, and the rollout implications around that boundary.
-Suppose the incident log records a catalogue update that checkout rejected. The reviewer narrows the note to the interface question the incident raises:
-`The catalogue accepted the update, and checkout rejected the message. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Compare what each design reports after a rejection.`
+Suppose the incident log records the catalogue sending an update and checkout rejecting it. The reviewer narrows the note to the interface question the incident raises:
+`The catalogue sent an update and checkout rejected it. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Trace a rejection through each interface to what the shop operator can see.`
 
 At that point the same unit already holds one stable primary subject, one carried comparison move, and one outside-work boundary.
 `PublicationUnit Primary-Subject Discipline` has done its job.
@@ -266,13 +266,13 @@ If the remaining question is now one bounded comparison between the already pinn
 A release-readiness note is already explicit that it is about one candidate publication or view and the risk state visible from the current evidence.
 Mid-review, an external vendor bulletin and a new field observation change the reported failure boundary for that same candidate.
 
-The candidate and the question about its current risk can both remain the same while new evidence changes the answer. For a request about an earlier date, preserve the finding within its stated evidence window. Reconsider a pending decision if its grounds have changed. An `EntityOfConcern` change arises only when a claim-bearing episteme has a different entity participant under `C.2.1`.
+The candidate and the question about its current risk can both remain the same while new evidence changes the answer. For an earlier date, distinguish what was known then from what later evidence establishes about that date. Reconsider the latter finding too. Reconsider a pending decision if its grounds have changed. An `EntityOfConcern` change arises only when a claim-bearing episteme has a different entity participant under `C.2.1`.
 For the unit and the further work it supports, choose the applicable continuation:
 - stop the current unit at the originally declared evidence boundary and open a new downstream record for the changed question;
 - revise the affected claim in the same unit, retaining the original question and bounds wherever they still apply;
 - or use the downstream decision or work pattern whose instructions now fit once approval, execution, or another downstream decision publication becomes the primary question.
 
-The bulletin and field observation remain sources until a support, evidence, or currentness claim makes `A.10` relevant. Use `C.11` for a later choice, `A.2.9` and `A.2.8.PER` for an approving act and its permission effect, `A.15` for a work claim, and `A.21` only for an actual gate decision.
+For an evidence claim trace the bulletin or field observation under `A.10`. For currentness use `G.11`. Use `C.11` for a later choice, `A.2.9` and `A.2.8.PER` for an approving act and its permission effect, `A.15` for a work claim, and `A.21` only for an actual gate decision.
 
 #### E.17.AUD.OOTD:5.6 - Deliberately sectioned multi-subject review packet
 
@@ -284,7 +284,7 @@ A release-readiness group needs one packet for one meeting. The packet contains 
 
 The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. Keeping the three section-level subjects together avoids navigation and synchronization cost, and the headings distinguish each section’s move from the others.
 
-An unsectioned version is rejected because readers cannot see the subject and move changes. A short narrative with only one small shift may instead declare that transition. Separate documents become the least-cost choice when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary.
+An unsectioned version is rejected because readers cannot see the subject and move changes. A short narrative with only one small shift may instead declare that transition. Reconsider separate publication when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary. Split if a section in the packet cannot meet those needs or the split saves enough work or risk to justify maintaining the connection.
 
 ### E.17.AUD.OOTD:6 - Bias-Annotation
 This pattern favors making the unit’s reading stable and visible. It discourages letting the unit take on wider work or decision pressure without marking that change.
@@ -310,8 +310,8 @@ To counter that bias, name the primary subject, concern, carried move, downstrea
    If an entityOfConcernRef-preserving transform, explanation, bridge, comparative-review, ontology, gate, approval, or execution claim becomes primary, use the neighboring pattern that defines or constrains that claim.
 8. **CC-OOTD-8 - Claim-bearing lens is stated when needed.**
    If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state that lens, projection, or policy.
-9. **CC-OOTD-9 - Choose the least-cost suitable unit architecture.**
-   Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependency, and overread costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
+9. **CC-OOTD-9 - Choose a suitable unit architecture at justified cost.**
+   Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependencies, authority requirements, risks of misreading and costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
 
 ### E.17.AUD.OOTD:8 - Common Anti-Patterns
 
@@ -336,7 +336,7 @@ The cost is that some notes must become shorter, split earlier, or reopen with t
 This pattern leaves the architecture of views, faces, carriers, epistemes, and downstream decision texts to their respective methods.
 It addresses a smaller problem. A publication unit can mislead even when each sentence appears acceptable on its own.
 
-`A.6.P`, `A.7`, `E.10`, and `F.18` already keep kinds, distinctions, and naming precise. `C.2.1` already identifies the entity participant of one claim-bearing episteme. This pattern adds a discipline for the bounded publication unit: choose the least-cost suitable architecture for that unit, make its primary subject or section-level subjects and moves visible, and keep downstream use and outside work explicit. It borrows `EntityOfConcern` only through the conditional projection in 4.1.b and does not extend that ontology.
+`A.6.P`, `A.7`, `E.10`, and `F.18` already keep kinds, distinctions, and naming precise. `C.2.1` already identifies the entity participant of one claim-bearing episteme. This pattern adds a discipline for the bounded publication unit: choose a suitable architecture at justified cost for that unit, make its primary subject or section-level subjects and moves visible, and keep downstream use and outside work explicit. It borrows `EntityOfConcern` only through the conditional projection in 4.1.b and does not extend that ontology.
 
 The pattern also draws on `E.14` and `E.19`.
 Recognition comes first through a manager-usable entry block and one ordinary natural-language declaration; the six prompts remain an optional diagnostic.

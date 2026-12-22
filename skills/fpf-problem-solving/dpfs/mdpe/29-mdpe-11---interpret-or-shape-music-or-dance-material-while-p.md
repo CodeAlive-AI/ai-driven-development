@@ -96,7 +96,7 @@ Perform the passage using the relevant domain method, or establish which methods
 partner interaction and an Urban Kiz method simultaneously. When these relations matter, establish the temporal order from the performance. To identify a submethod, establish which operation the encompassing method requires or accepts as one way of producing a required contribution. A passage can call for a cue to be prepared as part of performing it, or allow the players to use a cue prepared elsewhere. Which operation belongs to the method depends on those arrangements. To find which one the players used, examine the performance.
 
 When sound, movement, a partner’s or audience’s response, running code, equipment or safety changes what can be done
-next, use FPF situation-responsive work steering. Choose among the available actions from the facts, intended result,
+next, ask what remains open to change. After an attack the performer may still shape its duration or prepare the next entry. Use FPF situation-responsive work steering to choose from the facts, intended result,
 authority and conditions for stopping. A score, recommendation, signal or response can inform the choice. To explain
 a past choice, establish what was available to the performer at that point and what evidence supports the account.
 
@@ -160,11 +160,11 @@ can answer a historical question or help determine whether the material, interpr
 
 In a constructed case, live coder Ivo and vocalist Nara perform an
 eight-pulse cycle. The low percussion attacks at 0, 2, 4 and 6, with 0
-marking the start. The score permits removing or restoring an interior
-attack while retaining the cycle duration, pulse spacing and first attack.
+marking the start. The score permits removing or restoring any attack except the first
+while retaining cycle duration and pulse spacing.
 In their system a queued change becomes active at the next cycle boundary.
 
-Nara lengthens an answer into pulse 6, where the low attack now obscures its ending. Ivo hears that collision
+In cycle 21 Nara lengthens her answer into pulse 6, where the low attack now obscures its ending. Ivo hears that collision
 and chooses the permitted removal of attack 6, leaving attacks 0, 2 and 4. During cycle 22, at pulse 5, he edits
 the pattern and queues it for the next boundary. The screen already shows the sparser pattern, but the attack
 at pulse 6 of cycle 22 still sounds. At the start of cycle 23 the queued pattern takes effect; its final two
@@ -227,7 +227,7 @@ This realization adapts the progression in [*A Fresh Approach to the Drumset*, L
 
 For a **partnered Balboa fragment**, continuous support and weight organization carry time while a free foot can articulate without accepting weight. In a constructed fragment, the pair has a supported hold through beats 1 and 2 and a planned full weight arrival at 3. A small unweighted toe contact is wanted halfway between 1 and 2; another may be wanted halfway between 2 and 3. The standing leg continues its taught pressure–release, and the free foot makes the chosen contact without moving the body's support onto it. The foot then returns along a manageable path in time to prepare the scheduled weight arrival. Early floor contact is possible without early loading.
 
-At the full transfer, the previously free leg becomes the support. The pulse must continue through that exchange; later free-leg articulation belongs to the newly available leg. The action therefore preserves a temporal function through changing body-part roles. It cannot be implemented by freezing one leg as permanent timekeeper. If a large tap pulls the torso into premature loading, shorten or redirect that free-foot action while preserving its required accent. If the smaller action becomes inaudible when sound is required, select another available articulation or return the technique question. The partner's response checks usable weight arrival and continuation; sound locates an audible accent, and observation of loading checks a different event.
+At the full transfer, the previously free leg becomes the support. The pulse must continue through that exchange; later free-leg articulation belongs to the newly available leg. The action therefore preserves a temporal function through changing body-part roles. It cannot be implemented by freezing one leg as permanent timekeeper. If a large tap pulls the torso into premature loading, shorten or redirect that free-foot action while preserving its required accent. If the smaller action becomes inaudible when sound is required, select another available articulation or return the technique question. Listen for the accent and observe loading separately. Vary the tap against the count and ask what the partner followed. If count and transfer still coincide, timing alone cannot tell those two cues apart.
 
 Both constructions prepare and articulate a chosen event within continuing support and assess each against the intended time. Brushes require contact, stroke and sound control. The Balboa passage requires usable support, a timely exchange of bodily roles and a continuation the partner can read. This shared relation can guide design. Whether drum practice improved leg control would require evidence connecting that practice to a change in the dancer’s performance. The examples here are constructions. Measurements and the partner’s account can establish different features of a performed phrase, as in §4.5.1.
 

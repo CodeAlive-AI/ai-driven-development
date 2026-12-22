@@ -93,7 +93,7 @@ Use the next three tests with **that fixed ranking**. The reports may arrive in 
 
 **What if the ranking could depend on arrival?** With unknown results, excluding every potential rival while ensuring X is reported suffices. To disprove a guarantee, exhibit an allowed order **and** results that can occur with it. For example, X must precede B and always beats B. A beats X exactly when A arrives last. After two of these three reports X is certain to win, even though A can arrive first and can beat X on another occasion.
 
-**Back to replacement.** If acceptance depends only on comparing each completed result with a fixed threshold, the same verdicts follow for the original candidates even when the parent changes. Check the cost and authority to change the stopping rule (§§4.4–4.5), including any deadline in clock time. To try the other parent, restore the state before the first changed observation or choice (C.40 §4.8.3). If the parent was already lost there, go back to where it could still be kept or regenerated. Can the successor vary it and test the new child? Rescoring the old children leaves that open.
+**Back to replacement.** With a fixed acceptance threshold, a candidate assessed in both arrangements keeps its verdict if its result stays on the same side under the stated equality rule. Early stopping can leave it unassessed. If arrival order can change the result, check that verdict too, even when the parent stays the same. Check the cost and authority to change the stopping rule (§§4.4–4.5), including any deadline in clock time. To try the other parent, restore the state before the first changed observation or choice (C.40 §4.8.3). If the parent was already lost there, go back to where it could still be kept or regenerated. Can the successor vary it and test the new child? Rescoring the old children leaves that open.
 
 For an approximation identify what must survive, such as a bound, ordering, feasible action or error limit. Agreement after rounding in one case may leave that open.
 
@@ -141,9 +141,9 @@ The change from “estimate the quantity” to “support this decision” makes
 
 #### B.1.5.RS:5.3 - A quicker observation during coordinated work
 
-A group performs a movement sequence in response to a leader. A proposed observation Method uses occasional snapshots rather than continuous observation. It can suffice for an exercise in holding a static pose, but miss the cue that starts a coordinated transition.
+Could snapshots replace continuous observation as a group responds to its leader? A snapshot can show the pose at the instant of capture. Establishing that the group held it throughout the interval requires further grounds.
 
-Recover the timing needed by the encompassing sequence. If an allowed cue can arrive and its response window can close between successive snapshots, the snapshots alone cannot guarantee a timely response. Known synchronization or another timely source may still guarantee it. Keep more frequent observation, redesign the cue so it remains available, or change the coordinated sequence. Each proposal has a different burden and requires its bounded comparison.
+Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. Compare each proposed replacement under the whole task’s requirements (§4).
 
 #### B.1.5.RS:5.4 - Can a faster report spoil a correct decision?
 

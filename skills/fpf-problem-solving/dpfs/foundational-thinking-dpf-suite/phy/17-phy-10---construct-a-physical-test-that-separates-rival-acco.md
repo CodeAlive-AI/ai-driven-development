@@ -80,7 +80,7 @@ Use a reference or control for a named alternative explanation. A no-drive compa
 
 For each candidate design, obtain the readouts allowed by each physical account, including consequential parameter freedom and uncertainty in preparation, conversion and recording. MMP.7 supplies a probability law when records are random; C.16.IR helps determine what an indication can resolve.
 
-Separate two accounts if their sets of possible records are disjoint. Disjoint outer bounds suffice. Overlapping bounds can still enclose disjoint sets of attainable records. For several readings, retain the relations that a single preparation and the same physical parameters impose across the readings. Two accounts can allow the same range at each instant but predict different changes between instants. Check which complete records can actually arise under each account. A record possible under only one distinguishes them. A record possible under both leaves them compatible. Equal expected values need not mean equal distributions or equal time dependence.
+First check that the preparation can be made under each account or include an observable failure to prepare. Separate the accounts if their sets of possible records are disjoint. Disjoint outer bounds suffice. Overlapping bounds can still enclose disjoint sets of attainable records. For several readings, retain the relations that a single preparation and the same physical parameters impose across the readings. Two accounts can allow the same range at each instant but predict different changes between instants. Check which complete records can actually arise under each account. A record possible under only one distinguishes them. A record possible under both leaves them compatible. Equal expected values need not mean equal distributions or equal time dependence.
 
 When discrimination depends on statistical evidence, use the appropriate model-comparison method with its dependence, sampling and error assumptions. Repeated readings do not automatically supply independent trials. A mathematical design criterion is useful only after the physical design and the interpretation of its records are supplied.
 
@@ -114,7 +114,7 @@ For a decision about the physical accounts, stop investigating when the obtained
 
 #### PHY.10:5.1 - Change speed to separate two drag accounts
 
-A specimen moves through the same fluid at an imposed positive speed v. In the proposed operating range, account L takes the opposing force magnitude to be `F=b v`; account Q takes it to be `F=c v²`. The coefficients are positive and constant under their respective accounts.
+A specimen moves through the same fluid at an imposed positive speed v relative to the fluid. The fluid is at rest in the drive frame. In the proposed operating range, account L takes the opposing force magnitude to be `F=b v`; account Q takes it to be `F=c v²`. The coefficients are positive and constant under their respective accounts.
 
 At v=1 m/s, an earlier calibrated force comparison places the true drag between 0.95 and 1.05 N. Thus L permits b between 0.95 and 1.05 N·s/m, while Q permits c between 0.95 and 1.05 N·s²/m². Both explain that observation.
 
@@ -146,13 +146,13 @@ The resulting distinction changes use. A continuously held voltage dissipates po
 
 #### PHY.10:5.3 - Refocus a hidden physical difference
 
-A prepared ensemble has a transverse phase signal. Consider two idealized accounts of its free decay. In account S, each member has a fixed frequency offset delta, drawn from the Lorentzian density
+Prepare the ensemble with a common initial phase of zero. Read the normalized transverse signal as the ensemble mean of `exp(i φ)`, where φ is the accumulated phase. Consider two idealized accounts of its free decay. In account S, each member has a fixed frequency offset delta, drawn from the Lorentzian density
 
 `p(delta)=Gamma/[pi (delta²+Gamma²)]`, with Gamma>0.
 
-Each phase advances by delta t. Averaging over the ensemble gives `M_S(t)=exp(-Gamma t)` for t≥0. The individual offsets remain fixed even though the mean signal decays.
+Each phase advances by delta t. Averaging `exp(i delta t)` with this density gives `M_S(t)=exp(-Gamma t)` for t≥0. The individual offsets remain fixed even though the mean signal decays.
 
-In account D, the phase instead has independent Gaussian increments with variance `2 Gamma dt` over an interval dt. This Markov dephasing gives the same free signal, `M_D(t)=exp(-Gamma t)`. The two accounts agree on this free-decay observation.
+In account D, the phase instead has independent zero-mean Gaussian increments with variance `2 Gamma dt` over an interval dt. This Markov dephasing gives the same free signal, `M_D(t)=exp(-Gamma t)`. The two accounts agree on this free-decay observation.
 
 Apply a refocusing rotation at time tau and read the signal at 2 tau. In the ideal pulse comparison, the sign of phase accumulation is reversed for the second interval. Under S, each accumulated phase becomes `delta tau-delta tau=0`; the ensemble signal returns to 1. Under D, the two intervals have independent phase increments. Subtracting them leaves variance `4 Gamma tau`, so the signal remains `exp(-2 Gamma tau)`.
 
@@ -197,7 +197,7 @@ The calculation, apparatus and interpretation can be developed by different cont
 
 ### PHY.10:10 - Architectural Rationale
 
-B.5.TC compares how theoretical accounts answer a working question. This method develops a physical consequence of that comparison: how a preparation or interaction can expose the disputed dependence. PHY.9 supplies an observable readout; the statistical or mathematical design uses that physically realizable relation.
+B.5.TC compares how theoretical accounts answer a working question. This method develops a physical consequence of that comparison: how a preparation or interaction can expose the disputed dependence. Use PHY.9 to design the readout. Establish what the apparatus can sense before relying on that relation in a statistical or mathematical design.
 
 Equal unperturbed responses can conceal different retained state. Changing a drive or reversing an interaction therefore supplies more than another sample of the old observation. It asks the accounts how the physical system responds to a different operation. That response can also reveal how the system might be controlled or used.
 

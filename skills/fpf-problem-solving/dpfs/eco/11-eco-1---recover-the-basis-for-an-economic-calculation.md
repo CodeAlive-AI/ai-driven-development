@@ -33,7 +33,7 @@ For an offer, establish who can obtain which supply and under what terms. A nonm
 
 For a controlled resource, identify what alternative use would be displaced. Historical acquisition cost and the current forgone result can differ. For a new arrangement, use a comparable offer when its differences can be accounted for. Otherwise give a conditional value or compare physical outcomes against the participants’ purposes. Identify whose payment changes, whose existing authority can be exercised and whether a new opportunity is available during the released interval. An internal charge recorded against one department can change its reported cost while leaving the budget it may commit unchanged.
 
-Keep model weights with the objective and constraints that define them. A shadow price can show the marginal contribution of relaxing a specified constraint. If the number comes from a solver, establish what its multiplier measures or bounds in the proposed direction. For a finite purchase, compare the attainable outcomes over the actual change. To claim someone can buy the resource at that price, establish the available offer and their right to use it. [Comparing a change in capacity (FPF C.11.CRC:5.3)](../../sections/09-part-c---kernel-extension-specifications/22-c-11-crc---configuration-relative-contribution-comparison.md#c11crc53---operations-constraint-intervention)
+Keep model weights with the objective and constraints that define them. A shadow price can show the marginal contribution of relaxing a specified constraint. If the number comes from a solver, establish the rate per unit for a small change in the proposed direction, using the solver’s sign convention and units. Rescaling the constraint also rescales its multiplier. Establish whether it gives a rate of change or a bound. For a finite purchase, compare the attainable outcomes over the actual change. To claim someone can buy the resource at that price, establish the available offer and their right to use it. [Comparing a change in capacity (FPF C.11.CRC:5.3)](../../sections/09-part-c---kernel-extension-specifications/22-c-11-crc---configuration-relative-contribution-comparison.md#c11crc53---operations-constraint-intervention)
 
 #### ECO.1:4.3 - Return the comparison that the grounds support
 
@@ -49,13 +49,13 @@ If a missing price matters, identify what can already be established from a rang
 
 Suppose the repair depot can buy a compatible part for €90 delivered this week. Its spreadsheet prices an internal job at 40 machine credits plus €30 for material. Credits allocate booked machine time. They do not buy more machine time, and the machine has no slot this week. Treating a credit as one euro therefore leaves the apparent €70 plan unsupported.
 
-A nearby provider offers the machining this week for €65 with €30 of depot material. If fit and warranty are equivalent, the two available routes cost €95 and €90. If no matching machining offer can be found, the internal job still lacks a machine slot. Recomputing its allocation does not supply one.
+A nearby provider offers the machining this week for €65 if the depot supplies material it must replace for €30. If fit and warranty are equivalent, the two available routes cost €95 and €90. If no matching machining offer can be found, the internal job still lacks a machine slot. Recomputing its allocation does not supply one.
 
 The 40 credits can still be used for their scheduling purpose. Use euro terms for the monetary comparison and capacity evidence for this week’s availability.
 
 #### ECO.1:5.2 - A choice without a market quotation
 
-For a choice based on access, use the comparison of consequences in [ECO.1:4.3](11-eco-1---recover-the-basis-for-an-economic-calculation.md#eco143---return-the-comparison-that-the-grounds-support). If the community has two workable repairs and no agreed preference between their effects, take the access consequences to the people entitled to choose.
+One feasible repair closes access in the morning, the other in the evening. Find out who loses a use in each interval and what alternatives they have. Where preferences conflict, take [that comparison](11-eco-1---recover-the-basis-for-an-economic-calculation.md#eco143---return-the-comparison-that-the-grounds-support) to those entitled to choose.
 
 #### ECO.1:5.3 - A useful marginal value inside a model
 

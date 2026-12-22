@@ -106,7 +106,7 @@ evidence, a direct observation method or MDPE.12 as needed. Distinguish the foll
 - the world-side rhythmic, acoustic, movement, contact, spatial, or interaction difference;
 - its representation in notation, syllables, audio features, video, geometry, labels, or examples;
 - cues available and permitted in the task being investigated, including any receiving use; and
-- cues that can predict the required answer without the intended discrimination, wherever they occur.
+- clues that give away the answer without the intended discrimination, including trial order, known pair balance or earlier presentations.
 
 When capable observers disagree under a suitable task, examine access to the signal, the category boundary and the representation
 before proposing practice. The findings can support narrower categories, two separate distinctions, an altered signal or representation,
@@ -126,7 +126,7 @@ Consider alternative explanations where distinguishing them would affect the ans
 - the proposed distinction does not support the intended use.
 
 An incorrect movement leaves open whether the cue was recognized. A listener can identify a rhythm they cannot yet play, and a dancer may recognize a
-partner’s cue without being able to carry out the response. When the distinction matters, use suitable evidence of recognition on its own or choose a separating task if worthwhile.
+partner’s cue without being able to carry out the response. Can the learner respond in time when told which cue it is? For recognition, use suitable evidence of recognition on its own or choose a separating task if worthwhile.
 
 #### MDPE.23:2.4 - Develop capability through varied but relevant tasks
 
@@ -237,21 +237,17 @@ partners, randomized order, and gradual removal of labels. The recognition respo
 indication after a short partner cue and before the learner performs the target coordination. Inability to perform
 the subsequent movement therefore cannot be counted as a recognition error.
 
-A held-out test uses two unfamiliar partners and previously unheard excerpts, without supplied answers or style
-labels in the prompts. The learner identifies ten of twelve trials. In a second matched block, the signalling
-partner first presents A and then B in
-rapid succession while retaining the current recording and partner. The next recognition cue is independently
-selected as A or B, so the preceding movement sequence does not disclose the answer. The learner identifies
-seven of twelve cues. The second block adds the recent movement-task transition. If a later trial also changes
-the recording, report the combined condition separately.
+Test with two unfamiliar partners and previously unheard excerpts. In each block use six partner–excerpt pairings covering both partners. Test each pairing once with A and once with B. Shuffle the twelve trials without disclosing the balance. Give no answers or style labels. In the first block the learner identifies ten of twelve cues.
 
-The learner met the criterion with the tested unfamiliar music and partners under the ordinary presentation.
-Performance after the rapid transition fell below it. These results concern the specified recognition response.
+In the matched second block the partner first presents A and then B in rapid succession before the test cue, keeping the recording and partner fixed. Select the test cue independently of that sequence. The learner identifies seven of twelve. Both partners and music have now been encountered. Report any later change of recording as a different condition.
+
+The learner met the criterion on ordinary presentation of material new at entry.
+The second block fell short. To distinguish the effect of switching from order or fatigue, vary block order across comparable sets.
 Movement fluency, authority to classify styles and selection of either variant by practitioners have separate grounds.
 
 In the ordinary condition the criterion permits trying the supported partner-response exercise. For the remaining difficulty
 after rapid switching,
-the teacher stops adding blocked repetition, chooses interleaved transition practice and
+the teacher proposes interleaved transition practice and
 plans a later check before adding rapid switches. If retrieval and access to the cue would lead to different actions, compare
 rooms and partners separately and check how the cue was presented and accessed. When the learner recognizes
 the cue and still cannot perform the response, use MDPE.10. If competent recognizers cannot

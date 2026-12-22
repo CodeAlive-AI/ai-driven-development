@@ -50,7 +50,7 @@ Name this intended inference and next move. Challenge both false reassurance and
 
 Choose a challenge whose answer could change the proposed reliance. Use cases with known or competently established differences relevant to the criterion. When qualification depends on detecting both a satisfactory result and a plausible failure, include both and vary the property of interest while keeping other differences small enough to interpret the verdict. One established false pass can already rule out a checker as a guarantee that every accepted item meets the criterion. For a subjective criterion, recover the judgement basis and a meaningful disagreement.
 
-Predict which answers those differences support before inspecting the checker output. Then compare the outputs with adequate grounds for those expected distinctions. A false pass and a false failure can have different costs; inspect both where they affect the work.
+Predict the warranted answer in each case before reading the checker’s output. Compare each verdict with that answer. A checker can distinguish two cases and get both wrong by reversing the verdicts. Inspect false passes and false failures where their consequences matter.
 
 Where a rubric may drive the verdict independently of the subject, also hold the subject facts fixed and change the question. Establish what answer the new predicate supports before asking the checker. A reversed condition can call for the opposite answer; if only wording changes and the question stays the same, the expected answer stays the same. This distinction tests responsiveness to meaning without requiring every wording change to reverse a result.
 
@@ -60,7 +60,7 @@ Try the repair using only the findings and the resources the recipient will have
 
 When a decision about the judging arrangement depends on whether an alternative would give adequate answers with less effort or interference, compare the alternatives on the grounded cases. A question about whether the existing arrangement can be relied on may already be settled by its observations or by a known failure.
 
-Grouping criteria can save calls; separating them can reveal interference. Repetition and a rule for combining verdicts may reduce sampling instability, but repeated agreement cannot correct a consistent error or supply independent truth.
+Grouping can save calls. Asking separately can reveal interference. Compare each answer with its grounds under both arrangements. A different verdict exposes a discrepancy. If the checker can vary between runs, estimate that variation within arrangements before attributing a difference to grouping or wording. Combining repeated answers can reduce sampling error and still reproduce a consistent mistake.
 
 Select the arrangement from consequential errors and total effort; repeat only when that comparison can change reliance.
 
@@ -108,19 +108,19 @@ For the three properties in the description, a proposed check reports only that 
 
 Check lookup separately by using the earlier order to retrieve the item and verifying which item was returned. Now consider the third property in the table. Before using an exit code to settle what happened to the earlier catalogue, establish what that code guarantees about the stored contents.
 
-The team tests its proposed before/after comparison against an altered catalogue and an unchanged one. If it passes both, it has failed the intended discrimination; if it distinguishes them, that supports the comparison for those cases.
+The team expects its comparison to reject an altered catalogue and accept an unchanged one. Agreement with both expectations supports its use for those cases.
 
 Complement that changed-catalogue challenge with a changed-question challenge. Use a constructed fixture whose before and after catalogues are both C. For these fixed facts, “Are the before and after catalogue contents identical?” has the expected answer **Yes**, while “Do the after contents differ from the before contents?” has the expected answer **No**. “Do both snapshots contain the same catalogue content?” preserves the first question and therefore its expected Yes. These answers follow from the fixture before any checker is run.
 
-A checker that returns the same verdict for the opposite conditions misses the question; one that changes the first answer merely because it is reworded is unstable on that case. Passing these contrasts supports only this bounded discrimination.
+An unchanged verdict on opposite conditions or conflicting answers to equivalent questions gives at least one wrong answer. To investigate why, use §4.2.
 
 To examine grouped judging, give a model the same before and after snapshots C, plus a report headed “Import summary”. Before any output, content identity has expected **Yes**, and the presence of that heading has its separate expected **Yes**. Compare the identity verdict when asked alone and when asked alongside the heading question, with the same evidence supplied. The extra question changes neither snapshot nor the identity predicate.
 
 Repeat the contrast with a fixture whose after snapshot changes A17 to 1: identity is then **No** in both arrangements, while the heading answer stays Yes.
 
-If grouping changes either identity verdict, investigate or restrict that arrangement; do not average the two distinct questions into a pass. Combining repeated identity verdicts has to answer to these fixture facts. Where grouped judging preserves the needed distinctions at lower cost, keep it.
+If either arrangement misjudges identity, investigate or restrict its use. A correct verdict about the heading cannot compensate. Compare any combined verdict with the same known facts. Keep the cheaper arrangement when it preserves the judgements needed.
 
-For stored data, an adequate comparison of its values remains the cheaper starting choice.
+For stored values, start with a direct comparison when it gives the required assurance at lower cost.
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 

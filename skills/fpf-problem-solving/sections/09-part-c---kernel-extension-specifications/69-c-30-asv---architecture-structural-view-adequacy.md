@@ -6,40 +6,15 @@
 
 ### C.30.ASV:1 - Problem frame
 
-Use this pattern when you have a structural description of one selected architecture-relevant `U.Structure` and need to decide whether that same description is also a `U.View` under one viewpoint.
+Use this pattern to decide what a structural description must distinguish for an architecture decision, or to establish whether a description of one selected architecture-relevant `U.Structure` is a `U.View` under a particular viewpoint.
 
 Name the described holon or `ArchitectureRelation` when known and the structures whose relations matter to the audience. A question about information lost in a diagram can end with the consequential omission. A grounded dependency map can answer an architecture question even if its author is unknown. To assess a designer’s own work, recover which relations were supplied by the brief or the extraction tool and which the designer selected, discovered or justified. To establish that the description conforms to a particular viewpoint, apply its coverage and omission rules under §4.1 and report the outcome.
 
 For example: “The failover diagram describes runtime-interaction and control structures, but it hides the failover relation. Recover that relation before relying on the diagram to decide whether failover works.” This is a usable triage result. An adequate sentence can be retained, compared, or handed on. Use `ArchitectureStructureKindTriage@Project` when its fields help that work.
 
-```text
-ArchitectureStructureKindTriage@Project:
-  projectWorkOccurrenceRef?: U.EntityRef constrained to U.Work
-  architectureStructuralViewProjectUseRelationRef?: U.RelationRef, only when a named pattern defines this project-use relation and the occurrence obtains
-  architectureClaimRef?: U.EpistemeRef constrained to ArchitectureClaim
-  architectureRelationOccurrenceRef?: ArchitectureRelationRef
-  describedHolonRef?: U.HolonRef
-  candidateViewEpistemeRef?: U.EpistemeRef
-  exactViewpointRef?: U.ViewpointRef
-  viewpointConformanceRelationRef?: EpistemeViewpointConformanceRelationRef
-  claimScope?: U.ClaimScope, byValue
-  effectiveReferenceScheme?: EpistemeInterpretationScheme, byValue
-  modelUseStructureRef?: SelectedStructureReference
-  candidateStructureKindRefs: FinSet(ArchitectureStructureKindRef)
-  smallestUsefulStructureKindRefs: FinSet(ArchitectureStructureKindRef)
-  selectedStructureRefs?: FinSet(SelectedStructureReference)
-  claimPatternRefs?: FinSet(PatternRef), if another claim is being made
-  admissibleArchitectureMove:
-  stopCondition:
-```
+**What change of arrangement could change the answer or its grounds?** Follow the effect through the structures involved (§§4.2–4.3). A module view may locate the component to isolate. To check continuity of supply, compare what can reach the user through the remaining paths and reserves with demand throughout isolation. Include the time to switch. Stop when the remaining uncertainty cannot affect the answer, or name the missing relation and limit the use. Keep one sentence or use the fields in §4.3.
 
-`@Project` is a compatibility and retrieval cue for a project-side use record. It supplies no project identity, authority, context, viewpoint, parthood, or Work occurrence.
-
-When one actual project matters to this triage, `projectWorkOccurrenceRef` identifies the composite `U.Work` recovered under `A.15.6`. Include `architectureStructuralViewProjectUseRelationRef` only when a named pattern defines the relation by which this use concerns that Work and an occurrence of the relation obtains. A Work reference alone does not establish project locality. If locality matters but that relation is not yet defined, use A.6.RCD before filling the field; otherwise omit both project-local fields.
-
-`claimPatternRefs` points only to patterns that define or test separate claims; it does not identify a pattern-application occurrence.
-
-Start with `C.30` when the architecture relation, selected structure, or architecture claim is unclear. Use C.30.ASV only when a structural description over selected architecture-relevant structure changes the next architecture use. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
+Identify the selected structure through A.22. Start with `C.30` for the architecture relation or claim. Use C.30.ASV only when a structural description over selected architecture-relevant structure changes the next architecture use. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
 
 What goes wrong if C.30.ASV is missed: one favored diagram, module view, TEVB viewpoint, generated relation graph, control sketch, or neural-network block diagram is treated as the architecture, selected structure, `U.View`, or proof without naming the description episteme, selected structure kind, viewpoint-conformance occurrence, hidden or lost structure, correspondence, and next architecture use.
 
@@ -170,7 +145,7 @@ An architecture claim can carry positive, negative, unresolved, required, desire
 
 `viewConstruction?` records provenance when that history is known and needed. It is separate from the E.17.0 conformance test: a candidate can satisfy the fixed viewpoint rules even when its generation history is unknown. If the receiving use requires that history, the gap limits that use. Direct authoring, A.6.3 construction, query, extraction, selection or publication does not by itself establish conformance or the selected structure.
 
-`structureKnowledgeState?` states how the selected structure is known when partial knowledge matters: declared, observed, inferred, generated, simulated, extracted, hypothesized, or with an unknown region present. Unknown or inferred structure may guide inspection or source return; it cannot by itself supply architecture truth, assurance, gate, release, causal proof, or architecture decision.
+`structureKnowledgeState?` states how the selected structure is known when partial knowledge matters: declared, observed, inferred, generated, simulated, extracted, hypothesized, or with an unknown region present. Where several layouts remain possible, try bounding the effect over a nonempty range that covers them. A flow bound may settle capacity even though the actual path is unknown. To identify that path, recover the distinguishing connection. A status label supplies no proof of the layout, decision, assurance, gate, release or causal effect.
 
 #### C.30.ASV:4.2 - Architecture structure-kind classifier
 
@@ -213,11 +188,13 @@ Select the structure kinds by the distinction the recipient needs to explain or 
 - applicable patterns for non-ASV claims;
 - a selected-structure admission test, plus the effective `ReferenceScheme` when the local classifier name depends on one.
 
-Each structure kind needs a short definition, allowed relation families, locally triggered overreads, applicable patterns for its non-ASV claims, and example architecture structural-view records. This is a controlled classifier set over `U.Structure` values, not a new root-kind set.
+Each structure kind needs a short definition, allowed relation families, locally triggered overreads, applicable patterns for its non-ASV claims. Demonstrate a difficult classification where that helps the reader. This is a controlled classifier set over `U.Structure` values, not a new root-kind set.
 
 #### C.30.ASV:4.3 - Small triage output
 
 Retain an adequate triage sentence for comparison or handoff. `ArchitectureStructureKindTriage@Project` can organize the result when the practitioner needs its fields; it is not a required step before a full view record. In either triage form, include `effectiveReferenceScheme` only when the selected classification or description claim needs its interpretation rules stated separately, and name the claim those rules interpret. The value is an `EpistemeInterpretationScheme`; satisfying that range does not establish the selected-structure admission test or viewpoint conformance.
+
+The `@Project` suffix helps retrieve a record. If project locality matters, identify the composite `U.Work` under `A.15.6`. Establish how this use concerns it. Use A.6.RCD for a missing relation definition. For a known rule with an unresolved occurrence, retain the open question and omit the relation reference. When locality is immaterial omit both project fields.
 
 ```text
 ArchitectureStructureKindTriage@Project ::= {
@@ -236,7 +213,7 @@ ArchitectureStructureKindTriage@Project ::= {
   sourcePhrase?,
   inspectedDescriptionOrViewRef?: U.EpistemeRef,
   candidateStructureKindRefs: FinSet(ArchitectureStructureKindRef),
-  smallestUsefulStructureKindRefs: FinSet(ArchitectureStructureKindRef),
+  usefulStructureKindRefs: FinSet(ArchitectureStructureKindRef),
   selectedStructureRefs?: FinSet(SelectedStructureReference),
   hiddenOrLostStructureCueRefs?,
 
@@ -248,6 +225,8 @@ ArchitectureStructureKindTriage@Project ::= {
   stopCondition
 }
 ```
+
+In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move. Try dropping a kind. What can the practitioner no longer decide? An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
 
 `architectureConcernCue?` and `sourcePhrase?` are recognition wording. `claimPatternRefs?` names only patterns that define or test separate claims; it does not assert that a pattern-application occurrence exists. `inspectedDescriptionOrViewRef?` and `candidateViewEpistemeRef?` name epistemes only when identified under C.2.1. None creates an `ArchitectureStructureKindRef`, selected structure, architecture relation, or `U.View`.
 
@@ -287,7 +266,7 @@ ArchitectureCandidateStructuralDescription:
   NextQuestionPatternLocator:
 ```
 
-If the candidate cannot name a selected structure or structure kind, keep it in `C.18`, `C.19`, or `G.5`. If the description is used only to publish, compare, or explain the candidate, use `C.30.AD`, the comparison pattern, or the publication-use pattern named by value. It is an `ArchitectureStructuralView` only when the same candidate description episteme independently conforms to the viewpoint under E.17.0.
+If the candidate cannot name a selected structure or structure kind, keep it in `C.18`, `C.19`, or `G.5`. If the description is used only to publish, compare, or explain the candidate, use `C.30.AD`, the comparison pattern, or the publication-use pattern named by value. It is an `ArchitectureStructuralView` only when the description has the selected structure as its EntityOfConcern and conforms to the viewpoint under E.17.0. Relate a separate structural view to the candidate description on the grounds in §4.7.
 
 #### C.30.ASV:4.4 - Project-local architecture viewpoint-family template and binding rows
 
@@ -383,12 +362,12 @@ Classifier values defined outside C.30.ASV remain admissible when they are the a
 | Classifier value defined outside C.30.ASV | ASV use | Full semantics and applicable patterns |
 | --- | --- | --- |
 | `WorkMethodStructure` | A Method's organization or an arrangement of performed work changes the architecture move. | §4.5a selects the relevant questions for Methods. `A.3.1` supplies Method identity and relation recovery; `B.1.5` qualifies Method composition and interfaces. `A.15` keeps MethodDescription, one WorkPlan and dated Work occurrences separate. Use the rule for an allocation, exception, launch or gate claim when that claim is being made. |
-| `AllocationResponsibilityStructure` | Responsibility relations or enactor-allocation relations change the architecture move. | Preserve each admitted direct responsibility predicate and occurrence through the view. Keep the System, local system-role kind, separate System-classification judgment, assignment, enactor relation, organization relation, Work basis, concern or affected-party relation, authority, ownership, stewardship, and responsibility distinct. Recover `owner`, `steward`, and `stakeholder` from the claim they make and use the corresponding ownership, governance, stewardship, concern, affected-party, participation, responsibility, authority, or ordinary-label route. Use `E.10.ROLE` only when the source wording uses unresolved claim-bearing *role*. Return `missing-governor` for a required relation rather than treating an org chart, title, assignment, or Work as that relation. |
+| `AllocationResponsibilityStructure` | Responsibility relations or enactor-allocation relations change the architecture move. | Preserve each admitted direct responsibility predicate and occurrence through the view. Keep the System, local system-role kind, separate System-classification judgment, assignment, enactor relation, organization relation, Work basis, concern or affected-party relation, authority, ownership, stewardship, and responsibility distinct. Recover `owner`, `steward`, and `stakeholder` from the claim they make and use the corresponding ownership, governance, stewardship, concern, affected-party, participation, responsibility, authority, or ordinary-label route. Use `E.10.ROLE` only when the source wording uses unresolved claim-bearing *role*. Use `missing-governor` when the required rule is absent. With a rule, check the assignment, chart or act against it and leave an unestablished occurrence open. |
 | `EvidenceAssuranceStructure` | Evidence reuse or assurance arrangement changes affected structure or source return. | Use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim; the applicable result pattern establishes evidence sufficiency. ASV only names the structure and loss boundary. |
 | `ScaleEvolutionStructure` | Scale window, replacement or change policy, trajectory reference, or coarse-graining changes the architecture move. | Use `C.29`, `C.16`, temporal, source-return, or decision patterns for scale, characterization, or selection claims. |
 | `OtherDeclaredStructureKind` | A local structure kind is declared because none of the seed or externally defined values fits. | Name its definition, selected-structure admission test, relation families, applicable patterns, and effective reference scheme when local meaning depends on one; do not mint a root kind by label alone. |
 
-Minimum useful seed examples:
+How to recognise a structure kind and where the next claim belongs
 
 | Structure kind | Minimal example | False interpretation | Pattern for the first non-ASV claim |
 | --- | --- | --- | --- |
@@ -447,9 +426,9 @@ SafetyLossControlStructureNote:
     SecurityTrustBoundaryStructure | InformationDataStructure |
     EvidenceAssuranceStructure
   claimPatternRefs:
-    A.3.3 dynamics, C.27 temporal or rate,
-    C.28 causal-use, A.10 or G.6 evidence,
-    B.3 assurance, A.20 internal-constraint validity, A.21 gate decisions
+    A.3.3 dynamics, C.27.TA temporal aspect or rate, C.27 temporal claim adequacy,
+    C.28 causal use, A.10 bounded source-to-use reliance, G.6 citable provenance paths,
+    B.3 named assurance, A.20 internal-constraint validity, A.21 gate decisions
   nonAdmissibleUse?:
     not safety proof, not safety-case verdict, not regulatory acceptance
 ```
@@ -474,24 +453,20 @@ Start with the Method concern and intended effect or preserved condition under A
 | What changes the Method itself? | A proposed new or revised Method, the basis for its construction, and its justified introduction into later use. | Separate developing or revising a Method from enacting it, and preserve unaffected uses. A Method that develops another Method is not thereby its encompassing whole. |
 | What makes its performance possible, and where? | Separate structures of participating Systems, capabilities, resources, roles and assignments, Work and its spatial placement; relate them to the Method only through their own rules. | Check combined demand, available capability and access; change a performer or equipment placement without silently changing Method identity. The non-agentive Method is not the performer, and a box's position is not equipment placement. |
 
-**Connect the answers through one changed condition.** Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation of the correction, a domain basis for applying it between marks, a suitable editing operation, and a check against the receiving-use criterion.
+**Connect the answers through one changed condition.** Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation, grounds for applying it between marks, a qualified edit and a check against each receiving use.
 
-B.1.5 supplies the question for admitting the constituent calculation as part of this preparation Method under its stable construction rule. Another calibration Method could include that same calculation under its own rule; the shared part would not merge the two wholes.
+**Which choices can share the calculation?** The offsets at three marks are 40, 42 and 45 ms. Subtracting 42.5 ms leaves −2.5, −0.5 and 2.5 ms. No constant shift can bring the extremes closer together. Thus one residual must reach at least 2.5 ms in magnitude (C.39.RO:5.1).
 
-At three marks the observed offsets are 40, 42 and 45 ms. Subtracting 42.5 ms gives residuals −2.5, −0.5 and 2.5 ms; no constant correction can lower the largest absolute residual at these marks below 2.5 ms.
+**What carries over to the recording?** Suppose the engineer establishes that the offset stays within 40–45 ms throughout the interval and the editor can apply the shift exactly without adding distortion. Only with those further grounds does this argument give the 2.5 ms bound throughout. Losing either leaves the calculation at the marks intact.
 
-**Separately**, stipulate that the recording engineer supplies a justified domain claim that the relative offset remains within 40–45 ms throughout the stated interval, and an editing operation qualified to apply the chosen constant correction without adding timing distortion. That timing envelope is a supplied premise of this hypothetical case, not an inference from three observations.
+Now select the structures the studio needs.
 
-Applying this 42.5 ms correction to the identified recording with the qualified editor would bound its absolute timing error by 2.5 ms throughout the interval. If the interval envelope loses its basis, the three marks still settle a narrower mathematical question about constant corrections. If the edit itself is unqualified, the calculated residuals describe the specified operation. For a delivered file, establish which edit actually produced that version or check the file directly for the receiving use.
+1. **Composition.** The construction rule admits the calculation as a constituent (B.1.5). A calibration Method can share it and remain a separate whole.
+2. **Interface and result use.** Does the recipient get the corrected recording and its qualification? Under both premises, preparation serves analysis at 3 ms and viewing at 8 ms. Neither use thereby becomes part of preparation. For a delivered file, establish the edit applied to that recording or check it directly.
+3. **Change of use.** At 2 ms for analysis, the 5 ms separation already defeats every constant shift, even without the interval premise. Viewing remains qualified on the original grounds. If those lapse, obtain a sufficient bound or check the recording. For analysis try a different correction, another recording or a justified revision of the tolerance.
+4. **Change of means.** Suppose the replacement editor can apply any one constant shift in whole milliseconds to the original recording. Under the same interval and accuracy premises, 42 ms meets 3 ms. At 2.5 ms the old file still qualifies but no such shift works. If only the workstation moves, check access, timing and resources. Method identity changes only if its defining conditions change. Check any new rule against preparation and each affected use before introduction.
 
-Now select only the structures needed by the studio's choice:
-
-1. The composition account explains why the calculation is a constituent of preparation. An interface account says whether the receiving Method gets the corrected recording alone or also the timing qualification and its limits.
-2. The result-use account connects preparation to movement analysis and demonstration viewing. If the specified edit is applied under the interval and editing premises, its 2.5 ms bound meets the 3 ms analysis and 8 ms viewing tolerances. The studio can select that preparation. To accept a delivered file under the same argument, establish that this correction was applied to the right recording. Consuming the file makes neither receiving Method a constituent of preparation.
-3. The analysts narrow the timing tolerance to 2 ms. The two extreme marks alone rule out every constant correction for this recording: their 5 ms separation exceeds the 4 ms span the analysis tolerance allows. That rejection still holds if the interval envelope is withdrawn, provided the extreme readings and constant-correction model remain valid. The proposed preparation still meets the 8 ms viewing criterion under the interval and editing premises. If an interval-wide viewing decision is still needed after losing those grounds, obtain a sufficient bound or check the actual recording. The analysis team can instead try a different correction, another recording or a justified revision of the tolerance.
-4. If the team develops a replacement correction rule, compare it against the affected preparation and receiving uses before introduction. If only the editor workstation moves to another room, inspect the changed access, timing or resource conditions; Method identity changes only if its own defining conditions change.
-
-C.39:5.3 develops the same calculation and changed-condition case for ordinary method development; E.4.CM:5.4 applies it to framework authorship. The interval claim here depends on the separately stipulated domain envelope and editing qualification; neither the numbers at the marks nor a diagram supplies those premises. This is a conditional construction, not evidence of practitioner success. Performing the preparation later supplies Work occurrences and evidence under their own rules.
+These are design choices. Actual performance needs its own evidence. C.39:5.3 develops the preparation and E.4.CM:5.4 the account for a framework.
 
 **Choose the picture last.** A composition drawing may place the preparation above its constituents, with each edge naming Method parthood. A result-use drawing may place preparation to the left of analysis and viewing, with each edge naming the used result and its acceptance condition. These are the vertical and horizontal directions of those representations, as A.22:4.3a explains. Neither axis gives a universal Method level, a lattice, a performer hierarchy or a place in a room.
 
@@ -574,7 +549,7 @@ Compositional formalisms may express composition structures, view relations, and
 
 #### C.30.ASV:4.7 - Correspondence and source return
 
-When a view relates structures, state the correspondence and its basis. An ordinary sentence can carry a warranted correspondence claim; use a record when it helps retain or compare that content. Shared packaging or graph adjacency alone supplies no correspondence.
+When a view relates structures, state the correspondence and its basis. An ordinary sentence can carry a warranted correspondence claim; use a record when it helps retain or compare that content. Shared packaging or graph adjacency alone supplies no correspondence. For a timing comparison, match the events at the two ends, their operating conditions and the clocks or time bases used. Follow the intervening path. An allowance for a whole connection must cover its interactions as well as the component delays.
 
 Correspondence examples:
 
@@ -582,7 +557,7 @@ Correspondence examples:
 | --- | --- |
 | "This function is implemented by that module." | `FunctionToModuleAllocationRef` or the allocation or relation record named by value. |
 | "This flow crosses that runtime boundary." | `FlowToRuntimeInteractionCorrespondence`. |
-| "This evidence covers the replacement." | `EvidenceReuseToAffectedStructure`; use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim. Establish sufficiency under the applicable result pattern. |
+| "This evidence covers the replacement." | `EvidenceReuseToAffectedStructure`; use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim. Identify which premises of the old result still hold for the replacement. Under the applicable rule, does that result suffice for the new use? Recheck where the conditions or the requirement change. |
 | "This requirement constrains that structure." | Identify the condition, its basis and which structural choices it rules out. Use `ConstraintStructure` for their organization. |
 | "This scale window changes the structure kind." | `ScaleWindowToStructureKindCorrespondence`; assign scale-lens claims to `C.29` when those claims are being made. |
 
@@ -610,7 +585,7 @@ SourceReturnAction:
     openNeighborPattern | stop
 ```
 
-Require source return when a hidden distinction carries a selected reliance relation, assurance, law-domain, comparison, causal, gate, or decision commitment. The condition is needed only when the repaired text still relies on the hidden source-side distinction. Keep source return optional for ordinary local recognition when no hidden distinction is being used for action.
+Before relying on a hidden distinction, follow the return to a source that resolves it. If an omission cannot affect the decision, show why. Otherwise narrow reliance until it can be resolved. Naming a source or recording a loss leaves the distinction unresolved.
 
 Model cards, system cards, and evaluation harness reports may publish or substantiate an architecture structural view only when the structural-view claim is recoverable. The view must name the relevant structure kind, such as `RuntimeInteractionStructure`, `InformationDataStructure`, `SecurityTrustBoundaryStructure`, `EvidenceAssuranceStructure`, `ModuleInterfaceStructure`, or another declared structure kind.
 
@@ -682,7 +657,7 @@ stop condition:
   the account explains continuity or loss of the required separation under the permitted changes, or identifies the unresolved path that changes the answer
 ```
 
-**Chiplet or device architecture.** A team wants to know whether a replacement can meet the agreed interface and timing conditions in its assembled package. A packaging diagram or interconnect sketch may describe several relevant structures.
+**Chiplet or device architecture.** A team wants to know whether a replacement can meet the agreed interface and timing conditions in its assembled package. A packaging diagram or interconnect sketch may describe several relevant structures. Match the events at both ends under the required operating conditions (§4.7). Include propagation along the package path when comparing assembled timing with the allowed window.
 
 ```text
 Chiplet and device architecture first recovery:
@@ -816,8 +791,8 @@ Structural AI-agent security is architecture structure when these structure kind
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. C.30.ASV turns that question into structure-kind triage or a full description-plus-conformance record. |
-| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she follows the flow from the source to that user in the remaining installation. |
-| Show: `U.Episteme` | A diagram, model, generated relation graph, ADR, dashboard, SysML view, or C4 diagram may express or publish a description episteme. That same episteme is an architecture structural view only when C.2.1 identity, selected structure, structure kind, viewpoint, obtaining E.17.0 conformance relation, hidden and lost structure, correspondence, source or reliance relation, and admissible use are recoverable. |
+| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she checks supply throughout isolation, including the switch to an alternative source or reserve. |
+| Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§4.1). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
 
 The Method case in §4.5a shows a different use: composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
 
@@ -843,13 +818,13 @@ This checklist verifies the preceding guidance after the practitioner has chosen
 | **CC-ASV-2 Structure kind.** | Every architecture structural view names `structureKindRef`. | Identify the structure kind in ordinary wording or `ArchitectureStructureKindTriage@Project`; if no structure-kind claim is needed, keep the text as ordinary prose or a source note. |
 | **CC-ASV-3 Episteme identity and subject trace.** | The view preserves one claim graph, one selected-structure EntityOfConcern, effective `ReferenceScheme`, and the subject trace to the holon and any obtaining `ArchitectureRelation`; optional architecture claim, ClaimScope, empirical grounding, and model-use structure remain separate. | Restore the episteme identity and subject trace, or identify a new description before relying on it; do not derive identity from an architecture-claim field or context bundle. |
 | **CC-ASV-4 Viewpoint conformance.** | The candidate episteme and viewpoint episteme satisfy the fixed five-part E.17.0 predicate, and `viewpointConformanceRelationRef` names the participant-determined obtaining occurrence. A bundle or viewpoint label is only discovery support. | Apply E.17.0. If the predicate does not obtain, keep a structural description or triage result and do not call it `U.View`. |
-| **CC-ASV-5 Lost structure.** | The view makes any hidden or lost structure relevant to its intended use recoverable. A use with no relevant omission needs no invented loss. | Add a one-line hidden-structure note or lost-structure note, or narrow the admissible use so omitted structure is not relied on. |
+| **CC-ASV-5 Lost structure.** | The view makes any hidden or lost structure relevant to its intended use recoverable. A use with no relevant omission needs no invented loss. | Identify the loss and recover what the decision requires, or limit use to what remains warranted (§4.7). |
 | **CC-ASV-6 Correspondence.** | Cross-view use rests on a warranted correspondence claim or independently established obtaining relation. Ordinary prose can state that claim; shared packaging or graph adjacency alone cannot supply its basis. | Add a correspondence claim or direct relation, or stop at a single-view statement without a cross-view consistency claim. |
 | **CC-ASV-7 No representation or publication collapse.** | A diagram, model, table, dashboard, generated relation graph, ADR, publication occurrence, form, or carrier is kept separate from the view episteme and selected structure. | Identify the description and any representation or publication objects needed by the use. Use C.29 when a mathematical representation or transfer needs its construction; use E.24.PUB for the publication occurrence, form and carrier. Claim `U.View` only when E.17.0 conformance obtains. |
 | **CC-ASV-8 No single-view architecture.** | If a decision uses an architecture view, it names the affected structures and views, not only one favored diagram. | Add affected structure and view refs, or narrow the decision to the single view's admissible use. |
 | **CC-ASV-9 No proof overread.** | The view does not stand in for empirical grounding, evidence, safety proof, causal proof, gate decision, or work record; each such claim needs the basis required by its pattern. | Use `EpistemeEmpiricalGroundingRelation` for grounding, `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, `B.3` only for named assurance, `A.20` for internal-constraint validity, `A.21` for gate decisions, `C.28` for causal support, and the applicable safety or Work pattern for its result; mark an unsupported claim as such. Do not add more ASV fields as a substitute. |
 | **CC-ASV-10 Relation or correspondence record named by value.** | Every cross-reference names the kind, claim, relation, or record: selected structure, structure kind, viewpoint, conformance occurrence, correspondence claim or relation, allocation record, bridge record, evidence relation, publication relation when publication is at issue, interface specification, or applicable record kind named by value. | Replace the ambiguous reference with the object that carries the claim, or split the sentence into separate objects. |
-| **CC-ASV-11 Source return.** | When compression, extraction, coarsening, evidence reuse, publication, or many-to-many allocation hides distinctions on which the intended use relies, `SourceReturnCondition` is present. | Add one source-return trigger, or narrow the view's admissible use so omitted distinctions are not used for action, assurance, causal use, law-domain review, regulatory review, or reopening. |
+| **CC-ASV-11 Source return.** | When compression, extraction, coarsening, evidence reuse, publication, or many-to-many allocation hides distinctions on which the intended use relies, `SourceReturnCondition` is present. | State when to return and resolve the distinction in time for the affected use. Otherwise narrow that use. |
 | **CC-ASV-12 Architecture-name recovery.** | When `<X>Architecture` carries a technical claim, its selected structure, structure kind, relation or claim must be recoverable. | Repair the phrase in ordinary wording or a triage note if needed. Keep an already clear name or ordinary prose; word shape alone supplies no ontology. |
 | **CC-ASV-13 Useful action.** | The repair leaves an admissible architecture move: inspect, split, relate, downgrade, generate candidates, state a structural description or view, add correspondence, add source return, use the applicable pattern, or stop. | Restore one move, or classify the phrase as reduced-use cue, quote-only wording, blocked transfer, or incomplete rewrite. |
 
@@ -864,7 +839,7 @@ For a Method-architecture use, check that the selected questions in §4.5a recov
 | **Structure kind as viewpoint** | `FunctionalStructure` or `ControlStructure` is treated as if it were already an admitted viewpoint P. | Keep structure-kind classification separate; identify P and test E.17.0 conformance. When reusing a declared family, resolve its `U.ViewpointRef` from the materialized catalogue declaration. |
 | **Publication-face collapse** | A diagram, model, table, dashboard, generated relation graph, ADR, or C4 view is treated as the view episteme. | Recover description episteme, representation, and E.24.PUB occurrence, form, and carrier separately; use `ArchitectureStructuralView` only if conformance obtains and the view changes action. |
 | **Single-view decision** | A decision uses one architecture view as if it covered all affected structures. | Name affected structures and view refs, or narrow the decision to the single view's admissible use. |
-| **Lost-structure silence** | Extracted, generated, coarsened, or compressed views hide distinctions but still justify action. | Add hidden structure and lost structure and source-return condition, or narrow admissible use. |
+| **Lost-structure silence** | Extracted, generated, coarsened, or compressed views hide distinctions but still justify action. | Recover the omitted distinctions the action requires (§4.7) or narrow admissible use. |
 | **Proof overread** | The structural view is used as evidence sufficiency, safety proof, causal proof, gate decision, or work record. | Use the applicable evidence, assurance, causal, gate, or work pattern and keep ASV only to view adequacy. |
 | **Risk color as security architecture** | A red, yellow, or green risk cell, risk matrix, maturity score, or compliance color stands in for `SecurityTrustBoundaryStructure` or resource-allocation priority. | Recover protected asset or effect, trust boundary, untrusted input, privilege or authority relation, data flow or control flow, abuse or misuse path, and the evidence named by value, assurance, measurement, causal, gate, selection, or allocation claim kind if that claim is being made; do not treat ordinal risk color as security architecture adequacy, resource-allocation priority, or gate passage. |
 | **Taxonomy without action** | The text classifies a view but does not say what changes in practice. | Add `admissibleArchitectureMove` or stop at Plain recognition wording. |

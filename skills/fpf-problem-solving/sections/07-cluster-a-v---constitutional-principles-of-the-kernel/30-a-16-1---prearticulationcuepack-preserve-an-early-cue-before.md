@@ -12,9 +12,9 @@
 
 **What this buys.** A recipient can recover what stood out and why it was worth keeping, even before anyone has an explanation.
 
-**First output.** One `PreArticulationCuePack` with an explicit cue nucleus, preservation rationale, primary witness or anchor when one is load-bearing, and any early lane candidates or route-candidate hints that are already visible.
+**First output.** One `PreArticulationCuePack` with an explicit cue nucleus, recoverable reason to preserve it, primary witness or anchor when one is load-bearing, and any early lane candidates or route-candidate hints that are already visible.
 
-**Typical next patterns.** Use `B.4.1` when route plurality or route selection becomes publishable; `B.5.2.0` for cue-derived abductive prompting; `A.6.P` when a relation-bearing claim needs repair for a named receiving use and you can name at least one grounded candidate relation, its participants, and a discriminating check; `A.6.A` to recover an unclear action-oriented claim or question and return it to its subject pattern; `C.16.Q` under its own entry conditions; and `A.16.2` when reopening or retirement is warranted. Use `C.2.4` for any additional local articulation threshold declared for a receiving branch.
+**Typical next patterns.** Use `B.4.1` when the work calls for publishing the live routes or selection and its conditions hold; `B.5.2.0` for cue-derived abductive prompting; `A.6.P` when a relation-bearing claim needs repair for a named receiving use and you can name at least one grounded candidate relation, its participants, and a discriminating check; `A.6.A` to recover an unclear action-oriented claim or question and return it to its subject pattern; `C.16.Q` under its own entry conditions; and `A.16.2` when reopening or retirement is warranted. Use `C.2.4` for any additional local articulation threshold declared for a receiving branch.
 
 **When to move on.** Once a specific claim or question is clear, use its subject pattern to test and publish the result. See §4.2 for the limits of the cue itself.
 
@@ -37,14 +37,14 @@ Without an explicit cue-pack publication form, such epistemes either disappear, 
 ### A.16.1:4 - Solution
 `PreArticulationCuePack` is a publication form for preserving a cue while its interpretation and next use remain open. A filled account can state what was observed and why it merits preservation. That content does not by itself establish a causal explanation, evaluative result, selected route, Method or Work occurrence. When rendered, the form appears on an ordinary MVPK face; it defines no face kind.
 
-A cue pack may exist before any route is selected and even before route-candidate hints can yet be named clearly. When route plurality or selection becomes explicit enough to publish, use `B.4.1` to state it and publish the next form as a `RoutedCueSet`.
+A cue pack may exist before any route is selected and even before route-candidate hints can yet be named clearly. When the work calls for publishing live routes or a selection and the entry conditions hold, use `B.4.1` to state it and publish the next form as a `RoutedCueSet`.
 
 #### A.16.1:4.0a - Publication form and filled account
 
 PreArticulationCuePack names the publication form defined here; it is not an admitted U-kind. A filled claim-bearing preservation account is an episteme only when its claim content, EntityOfConcern and effective ReferenceScheme satisfy C.2.1. The form, that episteme, its cue and witnesses, its carrier and any E.24.PUB publication occurrence remain distinct.
 
 #### A.16.1:4.1 - Core shape
-`cueNucleus` is required. Fields marked `?` are optional and selected for the receiving use:
+Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationRationale` when no route hints can yet be named. Otherwise choose the fields marked `?` as the use requires.
 
 - `cueNucleus`
 - `preservationRationale?`
@@ -68,7 +68,7 @@ PreArticulationCuePack names the publication form defined here; it is not an adm
 
 `cueNucleus` names what is being kept visible. When several sources contribute, state what unifies their traces, tensions or contrasts into this cue; a collection of unrelated fragments supplies no common nucleus. Distinguish supplying the observation, recognizing its significance and passing on the cue. Identify the contributions that the requested attribution depends on. A participant’s own response can establish recognition even when the later intermediary is unknown. To credit independent recognition, use grounds from an occasion when the choice of distinction was left to the participant.
 
-When the nucleus is still unclear, try arranging the available material as in [the operator example](30-a-16-1---prearticulationcuepack-preserve-an-early-cue-before.md#a161131---operator-cue-pack).
+To find a contrast, group observations of the same subject by a condition that might matter. What difference should the recipient still be able to see? Keep the relevant scope and witnesses with that contrast, as in [the operator example](30-a-16-1---prearticulationcuepack-preserve-an-early-cue-before.md#a161131---operator-cue-pack).
 
 Use `primaryWitnessRef` or `primaryAnchor` when one witness or anchor carries the preservation need. If several grounds are jointly essential, preserve that joint basis instead of inventing a single primary one. Add secondary material only for the contribution it makes to understanding or using the cue.
 
@@ -94,16 +94,16 @@ A cue pack may feed:
 ### A.16.1:5 - Archetypal Grounding
 A cue pack says "there is a preserve-worthy cue nucleus here" without falsely claiming that a later route or endpoint form already exists.
 
-**System case.** A console alert with traces and tension indicators may be worth preserving as a cue pack before there are grounds to publish route selection, gate logic, or work execution.
+**System case.** After a restart, the same system first times out and then responds. Keep both observations and their times. A record of failures alone could hide the successful request. That success alone cannot establish service recovery (§13.1).
 
-**Episteme case.** A researcher's stabilized discrepancy cue from bodily observation or inspection of a trace with exemplars and contrasts can be published as a cue pack before it becomes a routed cue set, an abductive prompt, or an anomaly statement.
+**Episteme case.** A summary can lose both observations and explanations. Preserve the contrasting passages. Which observations limited the diagnosis and which rivals disappeared (A.16.0 §14)? Deciding who omitted them needs other evidence.
 
 ### A.16.1:6 - Bias-Annotation
 This pattern biases authors toward preserving low-articulation meaningful cues instead of discarding them or disguising them as later publication forms with higher closure, a selected route, or a passed endpoint test. The counter-bias is deliberate as well: a cue pack must still name what is being preserved and why.
 
 ### A.16.1:7 - Conformance Checklist
 - `CC-A.16.1-1` Cue preservation **SHALL NOT** be presented as sufficient grounds for an endpoint claim, Characteristic, Method, Work occurrence or route decision. A filled account may state its observations and preservation grounds.
-- `CC-A.16.1-2` A cue pack **SHALL** make `cueNucleus` explicit.
+- `CC-A.16.1-2` A cue pack **SHALL** make `cueNucleus` explicit and the reason to preserve it recoverable, even with route hints.
 - `CC-A.16.1-3` When one witness or anchor carries the preservation need, `primaryWitnessRef` or `primaryAnchor` **SHALL** be explicit. When several grounds are jointly essential, their joint contribution **SHALL** remain recoverable.
 - `CC-A.16.1-4` `laneCandidates` and `routeCandidateHints` **MAY** be published early, but `selectedRoute`, `routeRationale`, and route-selection status **SHALL NOT** be included in the cue pack.
 - `CC-A.16.1-5` If route-candidate hints are not yet nameable, publication is still admissible only when `preservationRationale` and grounding make the preservation need explicit.
@@ -142,7 +142,7 @@ If an existing incident note carries this content and the source return, use it 
 
 
 #### A.16.1:13.2 - Inquiry cue pack
-An inquiry cue pack may preserve exemplars, contrasts, a discrepancy cue nucleus from bodily observation or inspection of a trace, and candidate anchor fragments. This is admissible even before route publication is needed or an under-specified relation-bearing claim requires `A.6.P`.
+For an inquiry, keep what would let another investigator see the contrast again. For the spectra in A.16 §5.2, that includes the speed paired with each spectrum. A bodily observation may need an exemplar and a contrasting observation. Preserve the cue even while the route or the need for precision repair under `A.6.P` remains open.
 
 #### A.16.1:13.3 - Invalid publication to reject
 It is invalid to publish a cue pack and then cite it as if it were already an anomaly statement, a routed cue set, an explanatory bundle, or a control obligation. The cue pack is only the preservation form.
@@ -160,7 +160,7 @@ A cue pack should answer four questions:
 #### A.16.1:14.2 - Practitioner check
 A practitioner should check:
 
-- whether the pack has a clear cue nucleus;
+- what the cue is and why to keep it, even when directions for inquiry are already visible,
 - whether primary witness or primary anchor triage is explicit when needed;
 - whether preservation is being treated as sufficient grounds for an endpoint conclusion or route decision;
 - whether route language is still an early directional hint rather than route selection.
@@ -189,7 +189,7 @@ One cue pack may later split into several route-bearing continuations if its pre
 ### A.16.1:18 - Worked Cue Complexes and Practitioner Tests
 
 #### A.16.1:18.2 - Practitioner test for under-specified packs
-A practitioner may ask whether the intended recipient can name the cue nucleus and understand its preservation rationale from the account and the referenced material they can access and interpret. If the required meaning remains unclear, revise the account to supply it, retire the pack, or postpone publication.
+A practitioner may ask whether the intended recipient can name the cue nucleus and understand its preservation rationale from the account and the referenced material they can access and interpret. If the required meaning remains unclear, revise the account to supply it, retire the pack, or postpone publication while protecting the witnesses still needed.
 
 #### A.16.1:18.3 - Practitioner test for covert endpoint capture
 Check any proposed inference from the cue pack to an endpoint result, publication availability or authority. Apply the pattern that establishes the required claim; if its grounds are missing, retain the supported observation and withhold that additional conclusion. Preserve any independently established facts needed to understand the cue.
@@ -200,7 +200,7 @@ Check any proposed inference from the cue pack to an endpoint result, publicatio
 A cue pack should make visible which continuations apply: keeping the cue open, later route publication, a split or merge of cue packs, or retirement of the cue, publication, or branch.
 
 #### A.16.1:19.2 - Preservation worthiness test
-Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Keep the earlier pack only where dropping it risks losing or distorting something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
+Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Before dropping several records, check what would remain accessible without all of them together. Keep earlier material where its loss would remove or distort something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
 
 #### A.16.1:19.3 - Comparative preservation rule
 Compare cue packs for a named preservation use and criterion, recovering their nuclei and the grounds that criterion needs. Felt intensity or urgency may explain the need for attention; neither by itself establishes stronger warrant or endpoint admission.

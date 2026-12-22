@@ -53,9 +53,9 @@ When both changed and the receiving decision needs their separate contributions,
 | A | Prior | Prior | The earlier usable answer and its limits. |
 | B | Added or revised | Prior | B against A: the content difference in the prior form. |
 | C | Same revised content as B | Proposed | C against B: the form difference at the revised content. |
-| D, conditional | Prior | Proposed | Complete the crossed comparison if content/form interaction or transfer of the form effect across contents matters. |
+| D, conditional | Prior | Proposed | D against A isolates form at the prior content. C against D isolates content in the proposed form. |
 
-The three-variant arrangement gives two local contrasts. It does not identify an interaction. Four cells make that question inspectable but supply neither replication nor causal identification by themselves.
+A, B and C give two local contrasts. If B is unavailable, try A, D and C. For interaction compare the two form differences, C against B and D against A, on the same scale. Four cells alone supply neither replication nor causal identification.
 
 If a cell cannot be constructed without changing another load-bearing feature, say so. A bundle comparison may still support a local choice. Do not describe it as an isolated content or form result.
 
@@ -71,13 +71,13 @@ Ask the reader to do the work on which the comparison turns, through the explana
 
 When the question is how much selected structure the reader can extract, use [`C.2.8 ExtractableStructuralInformation`](12-c-2-8---extractablestructuralinformation-structure-this-read.md). Identify the expressed account, the expression being tested and the reader, with selected relations, correctness criterion, prior knowledge, operations, help, access and budget qualified for this comparison. A qualitative account of recovered and missing relations often suffices. A number needs a declared structural scale and fixed units or denominator, not counts of words or arrows.
 
-Keep a design estimate separate from an actual recovery observation or a mapped formal estimate. A response establishes what was returned in that trial. Attribute recovery or application to the reader when their observed work and the help available support that inference. A correct answer of unknown origin can still serve its intended use while authorship stays open. One response cannot establish maximum performance or reliability across a population.
+Keep a design estimate separate from an actual recovery observation or a mapped formal estimate. A response establishes what was returned in that trial. Attribute recovery or application to the reader when their observed work and the help available support that inference. A correct answer of unknown origin can still serve its intended use while authorship stays open. One response reaching a proven upper bound establishes attainability of that maximum. To estimate reliability across a population, justify how the observations represent it.
 
 Before interpreting a correct answer, reconstruct what each reader received. The text, prompt, examples, available tools or another participant may already have chosen the unit of comparison, the rule for matching two entries, or the action to take. Credit the reader with the choice they made. Following a supplied rule can be exactly the intended use.
 
 A stronger claim may be that the reader can turn a general method into a rule for work in a discipline. Give the reader the general method and material from that discipline. Leave the consequential modeling choices open. Ask them to construct and justify a rule that another practitioner could apply. Where plausible rules remain and their difference matters, use a change that distinguishes them. A justified construction can already cover the variations in the commission. A request for an actual trial also requires its execution. An illustration of the principle or a fresh set of numbers for an already specified calculation provides different evidence. B.5.MR:4.3 explains how to test a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
 
-If the comparison also concerns selecting the general approach, begin a later trial with the recipient’s request in an unfamiliar field. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
+If the comparison also concerns selecting the general approach, start a later trial with a new request in the relevant practice. Use an unfamiliar field when the claim includes that transfer. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
 
 A missing basis leaves the affected conclusion open. A result under changed conditions can support that use within the conditions examined.
 
@@ -109,21 +109,21 @@ An ordinary comparison can remain short prose. When another decision will rely o
 
 This constructed comparison uses the texts below; it reports no reader study.
 
-The receiving action is deciding whether an earlier review may support a current description revision.
+A reviewer must decide whether to reuse a previous review after a display-only change.
 
 **A, earlier prose:** “Reuse the previous review for a display-only change.”
 
-**B, revised prose:** “For a display-only change, reuse the previous review only while the reviewed claims, question and qualification window still match. If a required source argument cannot be recovered for a new recheck, stop that recheck and return to its source; preserve unrelated earlier results.”
+**B, revised prose:** “For a display-only change, you may reuse the previous review if and only if the reviewed claims, question and qualification window still match and the display preserves what the user needs to act. If a required source argument cannot be recovered for a new recheck, stop that recheck and return to its source; preserve unrelated earlier results.”
 
 **C, the same revised content in a table:**
 
 | Condition | Action |
 | --- | --- |
-| The change is display-only, and reviewed claims, question and qualification window still match | Reuse the previous review only under this full condition. |
+| The change is display-only, and reviewed claims, question and qualification window still match, and the display preserves what the user needs to act | This full condition is necessary and sufficient for permission to reuse the review. |
 | A required source argument cannot be recovered for a new recheck | Stop that recheck and return to its source. |
 | An earlier result is unrelated to the missing argument | Preserve that result. |
 
-Initially, the facts say that the change is display-only, the claims and question are unchanged, and the qualification window is current. All variants can support reuse. The later condition says that a new recheck needs an argument outside the available excerpts and that the retained dossier contains only its locator.
+Initially, only the display has changed. The claims and question still match, the qualification window is current and users can recover each instruction with the conditions for acting on it. All three versions permit reuse. A new recheck then calls for a source argument missing from the excerpts. The dossier gives a locator, but the reviewer cannot retrieve the argument for this check.
 
 B and C state the local stop and preservation instructions; A does not contain that distinction. This establishes a content-coverage difference in the constructed texts. It does not show that an actual reader preferred or used C more effectively than B. A reader comparison would still be needed for that form claim. The first task lets the reader use a stated review rule. To find out whether they can devise a review rule for their own discipline, give them records from that practice and leave the criteria for reusing work for them to choose and justify.
 
@@ -131,7 +131,7 @@ For the revision, retain the missing stop information and withhold the table-sup
 
 #### C.37.CF:5.2 - A graph that adds a claim
 
-A proposed graph draws an unconditional edge from “review complete” to “publish”. The prose requires a separate publication decision. The graph has added a consequential claim; it is not another form of the same content. Repair the edge and its condition before testing a pure form contrast, or compare the changed bundle with that difference explicit.
+A proposed graph draws an unconditional edge from “review complete” to “publish”. Its legend says an edge authorizes the next action. An edge showing sequence alone would leave authorization open. The prose requires a separate publication decision. The graph has added a consequential claim; it is not another form of the same content. Repair the edge and its condition before testing a pure form contrast, or compare the changed bundle with that difference explicit.
 
 #### C.37.CF:5.3 - Compare explanations of a pattern language
 
@@ -205,7 +205,7 @@ The constructed examples expose content and inference boundaries. They contain n
 | --- | --- |
 | Better answers prove that the new form is better. | Check whether the new form also supplied new content or tools. |
 | A four-cell table is treated as a causal study. | Establish sampling, allocation, repetition and inference separately when that claim is needed. |
-| A reader sees the changed condition before giving the initial answer. | Run the initial and changed-condition probes separately. |
+| A reader sees the changed condition before giving the initial answer. | Keep the answers as prompted. For independent recognition use another task that leaves the relevant choice open and gives no such hint. |
 | A diagram is declared equivalent because its labels match. | Inspect edges, polarity, conditions, uncertainty and source return. |
 | No difference in one probe is called universal equivalence. | Retain the local no-distinguishing-result conclusion and its sensitivity limits. |
 

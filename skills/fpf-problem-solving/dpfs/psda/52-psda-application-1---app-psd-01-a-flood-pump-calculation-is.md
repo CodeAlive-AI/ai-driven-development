@@ -70,7 +70,7 @@ The team uses [PSDA.14](30-psda-14---prepare-and-return-a-decision-support-recom
 
 > Retain fixed and mobile pumping for the stated comparison of service loss and cost. Their order changes with the declared assumptions. Access when the road fails, reachable assistance, the distribution of protection and the baseline, staged and other material options still limit a whole-investment recommendation. Include the separately attributed service concern in the board’s return.
 
-This answers the question at the stated scope. If further inquiry is under consideration, use A.15.9 to compare an obtainable access or consequence result with proceeding on the available answer, narrowing the action, deferring or stopping. Request the result if its expected contribution before the board’s deadline warrants the work of obtaining and using it. The supplying practice qualifies its result for the named configuration and flood period. Establishing access can leave the value disagreement open.
+This answers the question at the stated scope. If further inquiry is under consideration, use A.15.9 to compare an obtainable access or consequence result with proceeding on the available answer, narrowing the action, deferring or stopping. Request the result if its expected contribution before the board’s deadline warrants the work of obtaining and using it. The supplying practice qualifies its result for the named configuration and flood period. Establishing access leaves open how much weight to give to each service concern.
 
 The board could separately commission an access study. Receiving the recommendation, authorizing the study, funding a pump and deploying it are different events.
 
@@ -96,4 +96,4 @@ The constructed PSDA.18 case specifies the service assignments of the East and W
 
 During the exercise, West distinguishes the usable F/M calculation from the unresolved staging and assistance questions. An independent observer later sees West carry a corrected concern and the limits of the comparison into one inquiry. This establishes that later use under its observed conditions. Long-term retention, profession-wide adoption, teaching effectiveness and flood outcomes each need evidence at the scope claimed. The late-correction method remains a proposal.
 
-The board can use the calculation now, with an account of the affected groups, their service requirements, the other options and the operating conditions the calculation omits. How another team uses the advice is a separate practice question when that use matters.
+For the board after the access finding (§1.6), the old comparison explains the earlier advice. The fixed-pump result remains usable under its stated conditions. The April observation establishes one use by West. It leaves the choice of method and its wider adoption open.

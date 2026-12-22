@@ -131,7 +131,7 @@ Start with what the practitioners need to produce, once or repeatedly. Who will 
    and evidence. A decision record does not change the platform. When the current arrangement is retained,
    continue to the readiness or use assessment that the receiving decision needs without creating development Work.
 8. **Assess readiness before use.** Work through the planned tasks with the access, permissions, provider support and capacity available when each will need them. For a shared resource, find which demands can coincide. What becomes available to the next team when the first finishes? For example, ending a test may free the rig immediately while the hours already used count against a monthly allowance. Check both limits where they apply. Would moving the work to another time help? If the team relies on a fallback, can it detect the loss, switch and finish in time? Use an adequate current assessment or give the supported answer with its evidence date, period of validity, limits and reasons to stop.
-9. **Assess observed use for a later decision.** Use an adequate existing assessment or identify what work took place and how the platform, practitioners and providers contributed. Distinguish evidence that a resource was available from evidence of its use. When a provider returns a result, establish which platform it used if the decision depends on that claim. To assess total effort, include the work that moved between the team and the provider. Seek further observations of delay, error, rework, recovery, evidence continuity or the engineering result where they could affect the decision or a separate obligation calls for them. Keep this assessment distinct from readiness.
+9. **Assess observed use for a later decision.** Use an adequate existing assessment or identify what work took place and how the platform, practitioners and providers contributed. Distinguish evidence that a resource was available from evidence of its use. When a provider returns a result, establish which platform it used if the decision depends on that claim. To assess total effort, include the work that moved between the team and the provider. Seek further observations of delay, error, rework, recovery, evidence continuity or the engineering result where the expected gain to the decision justifies the cost and delay, or a separate obligation calls for them. Keep this assessment distinct from readiness.
 10. **Return and reopen locally.** Supply only the supported claims needed by each receiving decision—for
     example, capability, condition, participation, provision, use, failure, or platform-change claims. Reconsider only
     the claims affected by a changed Work, Method, practitioner population, configuration, provider, condition,
@@ -210,8 +210,8 @@ on the same basis. These two assemblies differed by three and a half person-hour
 the arrangements over the same campaign, counting provider and practitioner effort on a comparable
 basis. The outage duration alone does not measure recovery effort.
 
-If obtaining those observations is not worth its cost for the next decision, leave total burden open and
-decide from the supported result and the platform team's commitment to maintain the bindings. If the extra work of maintenance and recovery
+If further observation would cost more than its value to this choice, leave total burden open. Can the team
+accept that uncertainty under its rule for relying on the platform and its provider? If the extra work of maintenance and recovery
 outweighs the assembly saving, revise the prediction of lower total effort. The verified links and completed integration
 remain established. These constructed observations support this case and can inform later decisions.
 Earlier reliance must be judged on the evidence then available.

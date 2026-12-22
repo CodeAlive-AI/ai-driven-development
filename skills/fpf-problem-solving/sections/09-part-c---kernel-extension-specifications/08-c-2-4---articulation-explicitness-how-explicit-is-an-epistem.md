@@ -66,7 +66,7 @@ Use `C.2.8` to compare how much selected structure a reader can correctly extrac
 | `AE2` | candidate anchors, participants, actions, fields, or meanings are visible, but the branch or structure remains partial | route candidates and missing pieces can be stated |
 | `AE3` | the claim structure is recoverable enough to choose its direct semantic branch | the relevant repair or authoring pattern may receive it if the local threshold is met |
 | `AE4` | a complete branch-appropriate form is publishable with the participants, conditions, and bounds needed by the current use | the direct subject pattern can check or use the publication |
-| `AE5` | the meaning remains stable in one named receiving use, and a later change can be reviewed without reconstructing it from the source | the receiving use is straightforward; the level alone does not settle truth, closure, trust, or use authorization |
+| `AE5` | the complete form required at `AE4` keeps its meaning in one named receiving use, and a later change can be reviewed without reconstructing it from the source | the receiving use is straightforward; the level alone does not settle truth, closure, trust, or use authorization |
 
 The anchors are a starter set. A local use may refine them, but it shall keep the common direction and the distinction from `F` intact. A refined anchor may be branch-relative; it may not make relation structure the universal measure of articulation.
 
@@ -134,9 +134,9 @@ A cue that names a stable trigger and two candidate interpretations, but leaves 
 
 #### C.2.4:13.5 - Recovering what a clearer summary lost
 
-In the constructed case in A.16.0:14, an initial note preserves three timeouts just after a restart, a later successful request, and two rival explanations. A summary says that the system is permanently undersized and recommends adding replicas. That diagnosis and action are more explicit, but comparison with the original note reveals the lost observation window, success and rivals.
+Compare the expression of the proposed **response to the same incident** in [the incident notes](../07-cluster-a-v---constitutional-principles-of-the-kernel/29-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md#a16014---filled-history-a-restart-incident-loses-its-scope). The first note shortlists two causes from a wider field and leaves the next inquiry vague (`AE2`). The summary chooses a diagnosis (`CD3`) and specifies an intervention (`AE3`). It has lost the observation window, the later success and the rivals. What warrants the diagnosis?
 
-The revised account returns to the original observations, withdraws the permanent-capacity conclusion and formulates a question about an observation that could distinguish the rivals. Under the case's stated readings, the summary raised `AE` from `AE2` to `AE3` and `CD` from `CD2` to `CD3`; the revision keeps `AE3` while reopening to `CD2`. Comparing the written contents supplies the reason for revision. The levels report different aspects of that change; neither a clearer summary nor its higher closure establishes the capacity claim. The full case distinguishes the supported edition-continuation claim from the rejected one and identifies the permitted next use.
+In the revised note the investigator can identify the observations, the rivals and what needs distinguishing. The response is again explicit (`AE3`), now an inquiry. The first and revised notes support `CD2` for diagnosis because the field was narrowed. A list of two without grounds for that narrowing would leave the level open (C.2.5 §4.5).
 
 ### C.2.4:14 - Authoring and Review Guidance
 
@@ -147,7 +147,7 @@ To assign `AE`, ask:
 - which anchors, participants, actions, fields, or meanings are visible;
 - is the direct semantic branch recoverable;
 - is a complete form for that branch publishable;
-- can the named receiving use interpret it without reconstructing the meaning from the source?
+- does the complete form keep its meaning through the named use and support review of a later change without reconstructing it from the source?
 
 #### C.2.4:14.2 - Review prompt
 A reviewer should reject an `AE` claim based only on rhetorical confidence or relation-shaped presentation. The claimed level should be supported by the branch-appropriate anchors, participants, actions, fields, meanings, conditions, bounds, or stable receiving-use structure.
@@ -171,8 +171,8 @@ When routing or use depends on words such as "still vague", "more explicit now",
 An `AE` claim that changes routing or use should be published with more than a level token. State:
 
 - the episteme publication being judged;
-- the stable cue, question, or contrast;
-- the candidate anchors, participants, actions, fields, or meanings relevant to the current branch;
+- the cue or observation, including what cannot yet be named at `AE0`,
+- any anchors, participants, actions, fields or meanings already recoverable,
 - the branch-appropriate structure already recoverable and any decision-relevant gap;
 - the grounds for the level;
 - the named next use and its local threshold when the level is used to change route.

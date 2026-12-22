@@ -21,7 +21,7 @@ To determine how a corporate body made a decision, identify the procedure it use
 
 For example, consider how counting votes contributes to deciding a resolution. In a counted-vote procedure, the arithmetic contributes to applying the governing decision rule while that procedure is part of making the corporate decision. The encompassing rule determines who counts and which denominator applies.
 
-In a constructed case, four eligible directors participate: two vote in favour, one against and one abstains. The first rule excludes abstentions from votes cast and requires more than half of those votes; two of three is sufficient. Under a rule requiring more than half of all four eligible participants, two is insufficient. Correct arithmetic using the first rule would answer the second question incorrectly. The condition of the encompassing work changes the constituent operation.
+The voting rule supplies the denominator in [CGOV.16 §5.1](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md#cgov1651---correct-addition-wrong-decision-denominator). Counting the same ballot marks correctly under a different rule can reverse the decision.
 
 An explanation has a similar connection. A financial analyst supplies a conditional forecast. A director's interpretation of the assumption contributes to deliberation, while deliberation contributes to deciding the corporate matter. If the director can repeat the numbers but cannot identify the assumption, competent analysis and a correctly convened meeting can coexist with the missing intermediate capability.
 

@@ -51,14 +51,14 @@ The following are recurring examples of questions to resolve, not a closed taxon
 
 ##### C.2.6:4.1.1 - Recover the relations needed for one receiving use
 
-1. Identify the episteme edition, the claim or cue being used and the receiving judgement or action. Keep a source episteme and an analyst's resulting account distinct under C.2.P when their contents or concerns differ.
+1. Identify the episteme edition, the claim or cue being used and the receiving judgement or action. Keep a source episteme and an analyst's resulting account distinct under C.2.P when their contents, concerns or effective reference schemes differ.
 2. Ask which facts the receiving work needs: for example, the source of a reading when diagnosing a calculation, the relevant observation when checking a pressure claim, or an acknowledgement condition when arranging an operator's next check. Obtain only the relations that can change that work. The table in :4.1 helps locate common questions; the subject of the work determines the answer and can require another relation.
-3. State each needed relation with its participants, applicable scope and grounds. When a trace is used as evidence, establish its relation to the target claim as well as its provenance. When an action is claimed, establish the interaction or governing condition and the relevant performer. Preserve a consequential unknown instead of filling it from a neighbouring fact.
+3. State each needed relation with its participants, applicable scope and grounds. When a trace is used as evidence, establish its relation to the target claim as well as its provenance. For an actual action, establish who performed it and how. Separate what was required, what was possible and what happened. Preserve a consequential unknown instead of filling it from a neighbouring fact.
 4. Compare what the source and recipient can observe, obtain or do. Which claims or actions still have the conditions they require? For a blocked check, identify what is missing. An instrument, a calibration reference, access to a record or authority to act each calls for a different response. For an event that cannot be repeated, seek a contemporaneous record or limit the conclusion to what the surviving evidence supports. Another performer can supply a present check. For the recipient’s ability, use evidence of the recipient’s own work under the assistance and access conditions at issue. A further occasion can establish a still-open question about independent choice, transfer or retention.
 
 For example, an alert can be computed from a measurement, delivered in a report and acknowledged by an operator. Replacing the report file while preserving the accessible assertions can leave the derivation and evidence unchanged. Discovering that the measurement concerned another pump changes its evidential use for the pressure claim. Disabling an acknowledgement channel changes the interaction available to the operator. These changes call for different continuations, so the account must keep their predicates distinct.
 
-**Can one observation serve several uses?** For each use, work back from the claim to the observation that supports it. If the claim has to be certain, try to explain how the same reading could arise if the claim were false. Keep the other facts known to the recipient fixed. If both explanations fit, look for an observation that would tell them apart. A reading can settle one question while leaving another open. Even when it settles both, check what each recipient asked someone to do.
+**Can one observation serve several uses?** For each use, work back from the claim to the observation that supports it. If the claim has to be certain, try to explain how the same reading could arise if the claim were false. Keep the other facts known to the recipient fixed. For certainty establish that the evidence fits at least one account and excludes every admissible failure. If both explanations fit, look for an observation that would tell them apart. A reading can settle one question while leaving another open. Even when it settles both, check what each recipient asked someone to do.
 
 For example, two analysts can each calculate the mean temperature at the sampling times from the same readings without seeing the other analyst's calculation. Comparing their answers can expose a calculation error. If the thermometer reads two degrees high throughout, both analysts can compute the mean of the readings correctly and still overestimate the mean temperature by two degrees. To check that offset, obtain a comparison with a suitable independent reference. Repeating the calculation or taking more readings with that thermometer alone will not supply that comparison.
 
@@ -126,7 +126,7 @@ The following sources contribute particular distinctions and alternatives for th
 An operator first notices vibration through bodily sensation. A prose report describes that observation. A later analyst who has only the report can recover its assertions but cannot repeat the operator's sensation from the text. Distinguish the source cue from the analyst's episteme; identify which observation circumstances the intended comparison or check needs and whether the report preserves them. Apply F.9 when the use claims a semantic correspondence between local senses from different semantic contexts.
 
 #### C.2.6:13.2 - Model-derived score used by an operator
-An episteme records a probe score obtained from a model state. A receiving alert reports that score in a procedure that requires operator acknowledgement before selection of the next diagnostic check. Keep both the source/probe derivation and the acknowledgement condition visible. A console display establishes the latter connection only when the required interaction is provided; the displayed score alone does not show that.
+A score was calculated from a model state and published in an alert. Recover the inputs and calculation to check its derivation. The operator’s procedure requires acknowledgement before the next diagnostic choice. The console can supply the means. To establish acknowledgement, check what the operator actually did.
 
 #### C.2.6:13.3 - Provenance, evidence and interaction in one alert
 An alert E asserts that Pump P's pressure is below 90 kPa. The software produced E from trace T. An operator has acknowledged E and selected a diagnostic check under the stated procedure. Inspection then shows that T was a measurement of Pump Q.
@@ -169,7 +169,7 @@ Identify the episteme and the receiving use, then state or cite only the source,
 Distinguish the source episteme, any receiving episteme and their publication forms under C.2.P. State provenance, evidence and use claims about the participants. A prose form alone establishes neither a document as the original source nor a change in the observation or interaction being reported.
 
 #### C.2.6:16.3 - Joint-use account
-When several relations jointly enable the use, identify their separate contributions and which facts establish each. Retain the known relations while recovering a missing one; uncertainty about one does not erase the others or establish a mixture.
+When several relations jointly enable the use, identify their separate contributions and which facts establish each. Can the recipient obtain those contributions together (§15.1)? Retain the known relations while recovering a missing one; uncertainty about one does not erase the others or establish a mixture.
 
 ### C.2.6:17 - Changed Sources, Access and Use
 
@@ -185,7 +185,7 @@ Two cues may be paraphrased into the same sentence while being produced by diffe
 ### C.2.6:18 - Review and Extension Tests
 
 #### C.2.6:18.1 - Review matrix
-For the stated use, check the original source and relevant transformations, what the recipient can recover or do now, and the grounds for the resulting claims. Include the separate F.9 question when a semantic correspondence is claimed. A joint-use account identifies each relation that matters.
+For the stated use, check the original source and relevant transformations, what the recipient can recover or do now, and the grounds for the resulting claims. Include the separate F.9 question when a semantic correspondence is claimed. A joint-use account identifies the relations that matter and establishes their joint availability where needed.
 
 #### C.2.6:18.2 - Local extension test
 Add another direct relation when the receiving work needs it. Introduce a nominal summary only when :15.1's aspect, mapping and comparison are supplied; a common word for several dependencies is insufficient.

@@ -47,7 +47,7 @@ Calling a cooling pump a pump claims inclusion for all members under the stated 
 | `U.SubkindOf` | The admitted direct relation kind whose occurrences relate narrower and broader `U.Kind` participants within declared applicability. Its obtaining facts form a preorder. | It is not a predicate expression, assertion episteme, dependency, part-whole relation, construction, system-role assignment, or admission relation. |
 | `SubkindOfObtains(k1, k2)` | The relation-obtaining condition. It holds either because the exact membership criterion for `k1` entails the criterion for `k2` under an aligned interpretation and applicability, or because an exhaustive evaluation over a declared common finite domain establishes that every member of `k1` there is also a member of `k2` (§4.1). | The first branch is criterion-based. The second is explicitly domain-bounded. Non-exhaustive observations support a separate assertion but do not make the relation obtain. |
 | `R_sub : U.SubkindOf` | One obtaining relation occurrence between narrower kind `k1` and broader kind `k2`. | Use a designator only when a receiver needs it. The ordered kind participants determine occurrence identity; schemes, signatures, evidence, assertions, and publications do not. |
-| subkind assertion episteme | A C.2.1 episteme that affirms, denies, or leaves unresolved the obtaining condition and cites its interpretation, applicability, branch, and support. | The assertion does not make the relation obtain; a negative or unresolved assertion designates no obtaining occurrence. |
+| subkind assertion episteme | A C.2.1 episteme that affirms, denies or reports uncertainty about the obtaining condition and cites its interpretation, applicability, branch, and support. | The assertion does not make the relation obtain; denial or reported uncertainty establishes no occurrence. |
 | classification equivalence for an alignment | Mutual obtaining `U.SubkindOf` facts between two kinds within the same declared applicability. | It says that the two membership distinctions classify alike there. It does not identify the kinds. A consumer that needs a partial order may order these equivalence groups. |
 | `KindSignature` edition | The C.3.2 declaration episteme used to interpret and evaluate one kind. | It is neither the kind nor the subkind relation. |
 
@@ -90,13 +90,13 @@ Compare the old and proposed declarations in this order:
 
 | Question | Continuity consequence |
 | --- | --- |
-| What candidate domain and operative membership condition did the old kind use? | Write at least one intended member and one relevant non-member or boundary case that exposes the discriminator. |
+| What candidate domain and operative membership condition did the old kind use? | Use an intended member and a relevant boundary or non-member where available to expose the distinction. |
 | What criterion, domain, assumption, dependency, or interpretation changed? | Separate a wording, unit, source, or scheme change from a changed membership law. |
-| Under an explicit alignment, do the old and new conditions classify the boundary probes alike for the receiving typed use, and does the operative discriminator keep the same meaning? | If yes, the same kind may continue; cite the actual declaration edition in each judgment. If no, identify another kind. |
+| Under an explicit alignment, do the full domain and operative distinction continue under the identity rule? | If both continue, retain the kind. A changed membership distinction requires another kind. Matching probes alone cannot establish continuity. If the alignment is missing, leave the comparison open. Cite the actual declaration in each judgement. |
 | Did only the practice, source, team, or publication locality change? | Run the same comparison. Locality alone supplies no result and no `KindBridge`. |
 | Are two distinct kinds now being related? | State an obtaining `U.SubkindOf` fact when its criterion or closed-domain branch passes. Use C.3.3 only for a separately justified directional correspondence. |
 
-**Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; new judgments cite edition 3.
+**Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; cite the declaration used. A new rendering alone would leave the declaration episteme unchanged (C.2.1).
 
 **Changing the criterion or the candidate?** Suppose a pump now qualifies when the register lists it as `CoolingPump`. With complete registration data, a working cooling pump known to be unlisted fails this new criterion. Now suppose we classify the rows themselves by label. Asking whether the physical pump is such a row returns `not-applicable`. Neither change preserves the original kind.
 
@@ -108,8 +108,8 @@ Compare the old and proposed declarations in this order:
 | --- | --- | --- |
 | `CoolingPumpKind` is below `PumpKind`. | Use criterion entailment: the cooling-pump condition already requires the governed pump condition. State the readable relation and its applicability. | Do not infer a public `U.CoolingPump`, and do not use current extension rows as the truth-maker. |
 | A closed cabinet inventory contains five cabinets. Four satisfy both criteria. For the fifth, the narrower judgement is `unknown` and the broader is `false`. | Inclusion on this inventory is still open. If the fifth satisfies the narrower criterion it is a counterexample. Establish its narrower classification or use a valid criterion-entailment argument. | An unresolved narrower judgement in a cabinet already known to meet the broader criterion could not conceal that counterexample. Even a settled result for the five cabinets covers only this lot. |
-| The shift qualification register and the union register identify the same people on a complete current roster. | Once the identities, register meanings and completeness for this roster are established, the equality gives inclusion in both directions there. | Qualification depends on the shift credential and union membership on enrollment. A later enrollment can change the agreement while both kinds retain their criteria. |
-| A signature adds an aligned unit conversion. | Apply section 6, keep the kind, identify the new signature edition, and retain edition-specific judgments. | Do not rewrite earlier judgments as if the new edition had been used. |
+| The shift qualification register and the union register identify the same people on a complete current roster. | Once the identities, register meanings and coverage of this roster without omissions or false inclusions are established, the equality gives inclusion in both directions there. | Qualification depends on the shift credential and union membership on enrollment. A later enrollment can change the agreement while both kinds retain their criteria. |
+| A signature adds an aligned unit conversion. | Apply §6 to the kind. Identify the declaration under C.2.1 and test any edition link under its §4.5. Retain judgements under the declarations used. | Do not rewrite earlier judgments as if the new edition had been used. |
 | A signature replaces cooling performance with a label. | Does it classify pumps by their registration or rows by their text (§6)? | A change of criterion can break continuity even on the same domain. |
 | Pump #14 changes state in a later plant slice. | Re-evaluate the admissible candidate and allow the extension to change. | Candidate-state change alone does not create a kind, signature, or relation occurrence. |
 | `InspectionWorkKind` is used locally. | Classify only an independently identified `W : U.Work`. | `U.Work`, a plan, or a log row cannot occupy W's candidate position. |
@@ -132,7 +132,7 @@ Try one exception to the proposed inclusion. Would the reaction be to revise the
 | `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
 | `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
 | `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
-| `CC-C31-6` | Test continuity on the domain, criterion, contrasting candidates and receiving use. Preserve old judgments under their own editions. |
+| `CC-C31-6` | Test continuity on the domain, criterion, any contrasting candidates and receiving use. Preserve old judgments under their own editions. |
 | `CC-C31-7` | On a locality change test identity before any proposed C.3.3 correspondence. |
 | `CC-C31-8` | Scope is absent from the kind, and `U.Work`, one `W : U.Work`, and any episteme about W remain distinct. |
 
@@ -165,6 +165,6 @@ For a closed inventory the exhaustive branch can use records that cover every po
 - **Specializes:** `A.6.REL` for `U.SubkindOf`: ordered kind participants, criterion-entailment or exhaustive closed-domain obtaining, applicability, lightweight occurrence use, and participant-determined identity; schemes and declaration editions qualify interpretation and assertion rather than occurrence identity.
 - **Builds on:** `C.3`, A.6.0 declaration identity, C.2.1 episteme and assertion identity, A.2.6/USM context-slice and scope discipline, F-G-R, and C.2.3 formality.
 - **Coordinates with:** `C.3.2` judgments and extensions, `C.3.3` correspondence between independently identified distinct kinds, `A.2` when one local kind is a system-role kind, `A.6.5` declaration-slot uses that consume an already obtaining subkind relation, `C.29` representations, `E.24.UK` durable U-kind admission, and `A.8`, `A.11`, `F.8`, and `F.5` when public kind governance is current.
-- **Other governing patterns:** Use C.2.1 for subkind-assertion epistemes, whether affirmative, negative, or unresolved; candidate features, classification assertions, kind declarations, context bridges, and public naming decisions retain their own governing patterns.
+- **Other governing patterns:** Use C.2.1 for subkind-assertion epistemes, including those reporting denial or uncertainty; candidate features, classification assertions, kind declarations, context bridges, and public naming decisions retain their own governing patterns.
 
 ### C.3.1:End

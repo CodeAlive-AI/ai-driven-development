@@ -87,13 +87,17 @@ If a normalization procedure instead supplies h with `h*d=d0`, return `h^-1*y0`.
 
 #### MATH.9:4.4 - Cover the requested input range
 
-For a finite group acting on a finite input set, enumerate input orbits as in MATH.8. Pick one representative d0 per orbit, find T(d0), choose one of its members and extend it by :4.3. The local fixed-output test B(d0) suffices when admissibility throughout the orbit follows from the known solution relation. An empty T(d0) blocks a total rule on a range containing that orbit.
+If a direct formula works, check membership in A(d) and equivariance. For a finite input set closed under the action, try constructing the rule **from a finite set of group generators**. Link each input d to its image under each generator g. Choosing y at d forces `g*y` at the other end. With a bijection, use its inverse to go back. Connected components are orbits. The links give the entire law since respecting each generator and its inverse gives the law for every product.
 
-For a larger or infinite range, give the representative construction and a compatible answer for each orbit needed by the claimed rule. These choices can be supplied by formulas or previously established mathematical results. Existence of a suitable answer on each orbit still leaves the construction of the choices across an arbitrary infinite family and any required evaluation algorithm to be justified.
+**How much has to agree?** In each component start anywhere. Try one permitted answer there. Follow a spanning tree, carrying that answer to each input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. With no survivor, that component alone defeats the rule. Try the other starting answers before concluding that none works. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
 
-When an existing direct formula can be checked against A(d) and equivariance, use it without building an orbit table. The stabilizer argument can still expose a failed input or explain why its tie-break works.
+This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, find a root from which all sites in the component are reachable in the given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
-Before returning the rule, check the other properties requested for it. If a geometric or learned model must vary continuously with its data, continuity requires its own argument: the pointwise construction here permits unrelated choices on different input orbits. If the result will be computed repeatedly, compare its evaluation cost with the available direct rule.
+For V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
+
+**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. This suffices mathematically. Draw once and propagate. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
+
+For a larger or infinite range give a formula or other grounds for the compatible choices across the required orbits. Existence on each orbit can leave both the simultaneous choice and its evaluation unresolved. Check further demands such as continuity separately. Pointwise choices on nearby orbits can be unrelated. Compare the cost of repeated use with a direct rule.
 
 #### MATH.9:4.5 - Repair an obstructed choice
 
@@ -133,25 +137,13 @@ With c=(1,3,1,3) and m=3, the distances of minimizers 0 and 2 are 1 and 3, so th
 
 For the unmarked input, returning {0,2} is a compatible set answer. If a probability distribution is wanted, assign probability 1/2 to each of those positions. Both alternatives retain the choice left open by the input.
 
-A change of costs can also settle it: (1,3,0.9,3) has the unique minimizer 2; (1,3,1.1,3) has the unique minimizer 0. Their closeness to the tied input does not preserve that input's fixed-point obstruction. It also exposes a discontinuity for a rule required to return one minimizing index as these costs vary through the tie.
+Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. No rule returning a single minimizing index can be continuous there.
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
-Let x1,x2 be nonnegative real numbers with x1+x2=10, and minimize J=x1²+x2². Exchanging the two allocations preserves feasibility and cost.
+For `x1,x2 ≥ 0` with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. The exchange must fix a unique optimum. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
 
-If the minimizer is known to exist uniquely, the exchange must fix it. Hence x1=x2, and the constraint gives the candidate (5,5). For this example, existence, uniqueness and its optimality can also be established directly: every feasible point has the form (5+h,5-h), and
-
-`J(5+h,5-h)=50+2h²`.
-
-The minimum is attained only at h=0. The direct calculation can finish this small problem; the symmetry deduction is reusable when uniqueness has another available justification.
-
-If the same J is maximized on the segment, its maxima are (10,0) and (0,10). The exchange moves one to the other. Its fixed midpoint is the minimum, so the fixed-point equation alone would solve the wrong optimization question.
-
-Now minimize x1²+2x2² with the same resource constraint. Exchange changes the criterion. Substituting x2=10-x1 gives
-
-`J=3*(x1-20/3)²+200/3`,
-
-so the unique optimum is (20/3,10/3). The old equality x1=x2 no longer follows. MATH.10 supplies the more general admissible-variation construction when the remaining optimization is the difficulty.
+Change the cost to `x1²+2x2²`. Exchange no longer preserves it. Substitute `x2=10−x1` to obtain `3*(x1−20/3)²+200/3`. The unique minimum moves to `(20/3,10/3)`. For a more general way to vary the allocation within the constraints see MATH.10.
 
 #### MATH.9:5.3 - Return a direction after geometric normalization
 
@@ -187,7 +179,7 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 ### MATH.9:7 - Conformance Checklist
 
-- The permitted-answer set and both group actions belong to the declared input range.
+- For symmetry, identify the permitted answers and both group actions. When using the more general links in :4.4, what forces each step from the root and what checks every other constraint?
 - Each selected representative answer is fixed by the representative's whole stabilizer and transports to an allowed answer at every input of its orbit. Preservation of the full permitted-answer relation can establish transport for all candidates at once.
 - When the result promises correspondence of the entire solution sets, that stronger correspondence has been established.
 - Different transformations reaching the same input return the same answer.
@@ -200,7 +192,7 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 **Infer a symmetric optimum from a symmetric feasible set.** Preserve the criterion and establish the premise needed for the fixed-point deduction. The sum-of-squares maximum and weighted minimum give different answers.
 
-**Normalize the input and discard the transformation.** An answer in source coordinates needs the inverse return. If several normalizing transformations remain, check their agreement on the proposed output.
+**Normalize the input and discard the transformation.** An answer in source coordinates needs the inverse return. If several normalizing transformations remain, check that their inverse actions agree on the proposed output.
 
 **Average valid answers into an invalid answer.** The zero mean of opposite unit directions is outside the required output set. Test the averaged result's membership or retain the set.
 
@@ -231,6 +223,8 @@ Orbit-by-orbit construction is preferable when its fixed-point test settles exis
 [Ma and colleagues, A Canonicalization Perspective on Invariant and Equivariant Learning, 2024](https://proceedings.neurips.cc/paper_files/paper/2024/file/702b67152ec4435795f681865b67999c-Paper-Conference.pdf), §2.1, distinguishes canonicalized inputs from a single equivariant group-valued canonicalizer, which can be obstructed at inputs with nontrivial stabilizers. **Adapt** this distinction in :4.3/:5.3/:10. It gives a concrete alternative to assuming normalization has selected a unique return transformation.
 
 [Dym, Lawrence and Siegel, Equivariant Frames and the Impossibility of Continuous Canonicalization, 2024](https://arxiv.org/html/2402.16077), §2.2, separates orbit and group canonicalization and examines continuity; §6 retains stabilizer-related conditions when extending weighted constructions to equivariant outputs. **Adopt** the separate regularity question in :4.4. Their weighted-frame methods address additional geometric-learning requirements.
+
+**Adapt** [Williamson and Shmoys, §13.3, p. 345](https://www.designofapproxalgs.com/book.pdf#page=345), on satisfying every permutation constraint. In :4.4 the input transformations supply the links. [Gao, Brodzki and Mukherjee, Proposition 2.1](https://arxiv.org/pdf/1610.09051#page=17) distinguish synchronising frames from consistent values carried in them. Requiring agreement on a whole frame can exclude a usable answer.
 
 An arbitrary tie-break is cheaper but can fail the requested transformation law. A supplied direct rule with that law is preferable when it already works. The orbit construction earns its cost by revealing impossible outputs or generating a consistent rule.
 

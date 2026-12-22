@@ -66,7 +66,7 @@ Publish one human-facing Working-Model with its assurance available underneath.
    Present the readable claim before its needed Mapping, Logical, Constructive, or Empirical support. Assurance notation and record structure do not dictate the Working-Model's wording or layout. If support defeats or narrows the claim, revise that claim under its direct governing rule and make the change visible.
 
 5. **Trans‑disciplinary unification vs. local dialects.**
-   The Working‑Model must reconcile different disciplines’ habits **without erasing them**; Mapping captures dialects, while the Working‑Model exposes a **single usable choice**.
+   When different disciplines share a meaning, give it one usable name. Keep distinctions that change what practitioners can infer or do.
 
 6. **Auditability vs. readability.**
    Any Working-Model statement can be **audited on request** under the pattern that defines or tests its direct claim and any assurance profile selected for the current use; day-to-day views **hide the scaffolding** unless summoned.
@@ -98,7 +98,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Present the Working-Model text first. Readers can consult the assurance text underneath when they need to inspect a claim's grounds. That text remains available for audit.
+Put the working explanation first. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 
@@ -125,7 +125,7 @@ An ordinary result may omit identifiers it does not consume while keeping all fa
 > The Working-Model exposes a **small set** of names chosen through E.10's Plain and Tech registers for the intended reader, and a compact family of relations used in everyday reasoning; the assurance text makes their meanings, basis, limits, and support inspectable below.
 
 > **E.14‑P.4 – Human registers first.**
-> Terms in the Working‑Model are chosen for **human legibility** (register‑badged, synonym‑aware). Synonym capture and language variance belong to Mapping; **only the chosen canonical label appears in the Working-Model text**.
+> Use one canonical label for each shared meaning. Give the local word alongside it where readers need to recognize the connection. Keep the wider set of synonyms in Mapping.
 
 > **E.14-P.5 – Required assurance postures are explicit.**
 > A Working-Model relation covered by an elected `B.3.5` profile **declares** `validationMode ∈ {axiomatic, inferential, postulate}`. Another named current assurance requirement may require its own declared posture. A direct relation outside such a profile needs no E.14 assurance field.
@@ -148,7 +148,7 @@ An ordinary result may omit identifiers it does not consume while keeping all fa
 > Use A.10 when the source-to-use relationship must be made explicit or replayable, retaining already sufficient direct support; use F.6 for consumed assignment-bound attribution and B.3 for a current assurance claim. Each remains governed by its own conditions.
 
 > **E.14‑P.8 – Explain what the working model lets the reader decide.**
-> When a pattern claims a Working‑Model benefit, it **SHALL** state the problem and give the grounds the reader needs to recognize it, use the model’s distinctions and know when the decision also needs assurance. A direct account, a comparison or a worked case can supply those grounds under E.7. Preserve the part of the explanation on which the reader’s judgement depends.
+> When a pattern claims a Working‑Model benefit, it **SHALL** state the problem and give the grounds the reader needs to recognize it, use the model’s distinctions and know when the decision also needs assurance. What observations or premises warrant that judgement? Give the argument. Use E.7 when a reader needs help following its application.
 
 ### E.14:5 - Layer Standard & Downward Flow (Working‑Model → Assurance)
 
@@ -177,7 +177,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 This can contribute to **Concept-Bridge Assurance (CBA)** under B.3.3 when it establishes a claim-relevant meaning correspondence; collecting labels alone does not raise assurance.
 
-**Deliverable.** When the current use needs source-word alignment, provide a compact alignment account for that scope. Identify the **one label** used in the Working-Model and the background labels retained as source wording.
+**Deliverable.** When alignment matters, identify the scope, chosen label for each meaning and corresponding source terms.
 
 *Teams can keep their local terms. Mapping shows how those terms correspond to the shared Working-Model vocabulary.*
 
@@ -237,7 +237,7 @@ Under B.3/B.3.3, Empirical Validation contributes what its result establishes fo
 
 #### E.14:5.6 - Purpose-selected support for a single Working-Model statement
 
-Start with the direct Working-Model arrow **A –Component-of→ B**. It can settle which whole a specified part belongs to. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
+Start with the direct Working-Model arrow **A –Component-of→ B**. Establish the component’s place in this whole under the applicable assembly and identity rules. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
 
 1. **Mapping**, when source-word alignment matters, shows that *A* and *B* are the chosen labels for their model values and records background labels without making them Working-Model names.
 2. **Logical**, when the relation reading needs assurance, states what **Component-of** means here and the boundaries of that use.
@@ -252,18 +252,18 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 * **Publication (Working‑Model).** Authors state structure using familiar relations (e.g., *Impeller* **ut\:ComponentOf** *Pump*; *Pump* **ut\:ComponentOf** *Skid*).
 
-  For the installed skid, establish the impeller's place in this pump and this pump's place in this skid. A drawing may prescribe these connections for every conforming assembly. To use that drawing for a claim about the delivered skid, connect it to this configuration and its actual assembly. The drawing itself can settle what the design prescribes.
-* **Assurance (downward grounding).** When the publication elects `B.3.5`, first recover the exact skid, parts, direct fastening, coupling, enclosure, terminal, flange, and seal occurrences, the applicable skid assembly rule, and the skid reidentification rule.
+  A drawing can settle what the design prescribes. For an installed skid, establish the pump’s place in that skid. A sealed pump may have arrived assembled. Evidence of installation alone can leave the actual impeller unknown.
+* **Assurance (downward grounding).** For each assertion covered by `B.3.5`, recover the relevant whole, its parts, the direct connections, assembly rule and reidentification rule. For the pump on the skid these may include fastenings and couplings. For the impeller use the pump’s own assembly evidence.
 
-  Then link the readable claim to one current C.2.1 `sum` trace that reports those facts and declare `validationMode=axiomatic`.
+  Link each covered assertion through `tv:groundedBy` to one current C.2.1 `sum` trace reporting the relevant facts and declare `validationMode=axiomatic`.
 
   If another named current requirement calls for a construction account, follow its stated obligations instead of borrowing `B.3.5` automatically. The account remains below the Working-Model; order and time stay in their own relation families.
 * **Reading result.** Readers see the Working-Model relations first. A construction account supports those claims; the relations retain their own definitions.
 
 #### E.14:6.2 - `U.Episteme` - Working-Model first; Logical, Mapping, and exact empirical support as appropriate
 
-* **Publication (Working-Model).** Authors connect meaning-bearing epistemes or publications using exact knowledge relations (for example, **RepresentationOf** or **UsageOf**) in the same human-oriented style.
-* **Assurance (downward grounding).** If the direct knowledge relation is sufficient, stop after the readable claim. When interpretation or alignment needs assurance, select Logical or Mapping support.
+* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval.
+* **Assurance (downward grounding).** If interpretation alone suffices, stop there. Use Mapping for the channel names and Logical support for the rule relating chart values to readings where needed.
 
   When observation supplies the needed basis, retain the target claim, supported result, scope and temporal qualification required by the use.
 
@@ -278,13 +278,13 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 **Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
 
-**Assurance text.** This worked slice elects empirical assurance for a current reliance question.
+**Assurance text.** Suppose we need empirical grounds for attributing the measurement to the station.
 
 `Pump37InspectionPlan-E3`, admitted as a `U.WorkPlan`, had designated the intended measurement and selected `PumpVibrationMeasurementMethod-E2`, admitted as a `U.Method`; it cited `PumpVibrationProcedure-E5`, admitted as a `U.MethodDescription`, only for the setup and calibration claims used by the plan.
 
 The measurement domain declares `PumpVibrationMeasurementAssignment` as the assignment species for this work. `RA-ConditionMonitoring-7-E4` is its occurrence, is held by `ConditionMonitoringSystem-7`, and covers the measurement interval.
 
-During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. A display that relayed the same value could answer the reader’s question about the reading while leaving the performer of the measurement unknown.
+During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. To see why those records matter, imagine a display relaying the same value. You could report the reading without knowing who measured the vibration.
 
 The applicable A.6.1 bindings identify `Pump-37`, the sensor indication, calibration coefficients, and returned measurement value. Classification of the System under `PumpVibrationMeasurementSystemRole` is a separate claim.
 
@@ -382,7 +382,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 **Known consequences**
 
-* **Stable queries, fewer surprises.** Working labels retain one direct meaning across disciplines. When a structural assertion is covered by an assurance profile, readers can also follow it to the facts and identity conditions reported in its construction account.
+* **Stable queries.** Distinguish local meanings and use the shared label where they coincide. For a covered structural assertion readers can check the assembly facts for the whole in question.
 * **Audit trail without jargon.** When construction assurance is current, reviewers can follow a structural claim to its participants, direct relation occurrences, construction rule, identity conditions, and trace edition while everyday collaborators keep using familiar relation names.
 
 ### E.14:9 - Common Anti-Patterns and How to Avoid Them
@@ -391,7 +391,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 | --- | --- | --- |
 | Machinery-first working text | The reader meets constructor traces, proof apparatus, or evidence ids before the working model. | Put the recognition text and chosen Working-Model labels first; keep assurance below. |
 | Assurance leakage upward | Mapping, proof, or empirical records rename the public working vocabulary. | Preserve downward grounding: Working-Model terms are not back-defined by assurance publications. |
-| Slash-label compromise | Several source labels are displayed because no model value was chosen. | Use Mapping to record source labels and show one chosen Working-Model label. |
+| Slash-label compromise | Several source labels are displayed because no model value was chosen. | Establish which labels share a meaning. Keep separate names for consequential differences. |
 | Structure-time collapse | Sequence, phase labels, or temporal coverage are treated as sufficient grounds for parthood. | Recover the Work-part or proper-phase relation under A.15.1 or A.14 respectively, and keep order and temporal claims separate. |
 | Forever-light prose | The reader cannot tell which problem the working model resolves or what further evidence its use requires. | Restore what the reader needs to draw the conclusion and recognize its grounds. The statement of a reading in E.14:6.3 can carry this distinction directly. Use a worked case when it makes a necessary relation accessible. |
 
@@ -435,7 +435,7 @@ Reconsider it when a reader cannot recover a consumed condition or a competing p
 **Builds on:**
 
 * **E.8 Authoring Conventions & Style Guide** — section order, style principles, and mandatory safety subsections used here.
-* **E.7 Archetypal Grounding** — grounds a claim in the relation that warrants its use. In E.14:6.1 an installed configuration supports a claim about this skid. In E.14:6.2 the asserted knowledge relation determines which mapping, argument or observation the reader needs.
+* **E.7 Archetypal Grounding** — helps an author show readers how to apply a relation warranted in the practice. In E.14:6.1 an installed configuration supports a claim about this skid. In E.14:6.2 the asserted knowledge relation determines which mapping, argument or observation the reader needs.
 * **C.2.3 Formality of an Episteme (F)** — governs assessment of expression properties and any local ordered summary. The assessment establishes neither readability nor assurance; a notation change preserves it when the relied-on properties and interpretation remain unchanged.
 
 **Coordinates with.**

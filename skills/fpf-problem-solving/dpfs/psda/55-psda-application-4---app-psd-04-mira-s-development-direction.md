@@ -5,7 +5,7 @@
 
 Mira prepares release-review handovers and has four months to improve that work. Her first idea is to learn more patterns. The needed contribution is to recognize when a specialist result already answers the question, identify a worthwhile missing result and check applicability before using a result for a changed configuration.
 
-For this case, an HCD practitioner establishes the later-work demand and examines Mira’s representative performance with her checklist and technical reference, using qualified criteria from the target practice. She adequately qualifies three of five uses. In the two changed configurations she relies on unsupported transfer. These observations describe those tasks with those supports. Independent performance elsewhere needs its own evidence.
+For this case, an HCD practitioner establishes the later-work demand and examines Mira’s representative performance with her checklist and technical reference, using qualified criteria from the target practice. She adequately qualifies three of five uses. In the two changed configurations she accepts the technical handover by relying on unsupported transfer. These observations describe those tasks with those supports. Independent performance elsewhere needs its own evidence.
 
 With C.40.OI, Mira defines the later work, four-month horizon and first direction question due Friday. Two short discussions are available, but the support provider cannot establish capacity this week. The existing HCD result already supports conditional personal-practice and review-support directions. Mira can return these now and identify capacity as unresolved. Seek further evidence when an attainable answer would justify the work for the intended use.
 

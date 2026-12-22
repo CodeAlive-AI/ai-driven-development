@@ -17,7 +17,7 @@ Use STR.13 when the question concerns the practical worth of an analytical metho
 
 ### STR.15:2 - Problem
 
-An experiment form can establish that someone described a procedure. Stored reports can establish what information was available. To describe experimentation or the selection of evidence in practice, trace what participants did in a relevant instance and which contributions they recognized or retained. Examine the use of a form or report when it was part of that work.
+An experiment form can establish that someone described a procedure. A report establishes what was recorded. Check who could obtain that version before the decision. To describe experimentation or the selection of evidence in practice, trace what participants did in a relevant instance and which contributions they recognized or retained. Examine the use of a form or report when it was part of that work.
 
 To see how a practice can be influenced, examine who introduces alternatives, how newcomers encounter them, which objections remain visible, what decision holders reward and what later users can recover.
 
@@ -62,7 +62,7 @@ Use the questions that help establish the answer or its limits.
 | Memory and retention | What reasons and examples remain available, and what reached or was used in later work? |
 | Loss and mediation | Which distinctions disappear or become inaccessible, and how do tools, access or selection arrangements affect that? |
 
-A retained document can establish what was available. For retrieval, establish which version the later user obtained. For reliance, trace how it entered their work. Attendance establishes presence at a demonstration. Capability requires evidence of performance, and attributing a favourable decision to a cultural relation requires evidence of its causal contribution.
+Retention preserves a version. For retrieval, establish which version the later user obtained. For reliance, trace how it entered their work. Attendance establishes presence at a demonstration. Capability requires evidence of performance, and attributing a favourable decision to a cultural relation requires evidence of its causal contribution.
 
 Use the relevant evidence, Work, measurement or causal method when the receiving claim needs its result. An unresolved causal question can leave an adequate description of what happened.
 
@@ -112,9 +112,9 @@ The following cases use stipulated observations to illustrate the conclusions th
 
 Consider SensorCo's strategy team and Board in its main office during the first quarter. For this exercise, materials from two successive decision discussions show that analysts preserve rejected directions and their reasons. The Board receives qualified uncertainty statements, including the distinction between interest from six customers and a supported sales forecast.
 
-The chair praises confident sales numbers, and the next discussion omits unresolved travel and incident costs. The meeting evidence covers those two discussions and their materials. A claim about every department or about future commercial performance would need a different basis.
+The chair praises an unsupported sales projection from the six expressions of interest, and the next discussion omits unresolved travel and incident costs. The meeting evidence covers those two discussions and their materials. A claim about every department or about future commercial performance would need a different basis.
 
-The archive retained the alternatives. The omission occurred in the discussion and its use by the decision makers. Replacing the archive or issuing another template would leave the chair’s response to unsupported certainty unaddressed.
+The archive retained the alternatives. The discussion omitted the costs. Check whether the decision makers used them elsewhere. Replacing the archive or issuing another template would leave the chair’s response to unsupported certainty unaddressed.
 
 Compare three responses. Keep the useful archive and current discussion arrangement; add a template reminder; or change the decision discussion so the chair asks which qualified premise supports the preferred commitment and which serious rival remains. The third directly addresses the observed omission, while requiring discussion time and an authorized change in how contributions are considered.
 
@@ -138,7 +138,7 @@ For the present question, the evidence identifies no material loss or use beyond
 
 A team moves an old strategic-method example into an easily found shared collection. That establishes a change in the example's availability under the supplied access conditions.
 
-To establish that the example reached another practitioner or influenced their work, look for evidence of retrieval, transmission or use. The old horizon, customer conditions and permissions may affect what the new reader can rely on. Improving access, assessing current applicability and developing ability to use the method are separate tasks.
+Establish receipt from the transmission or retrieval record where sufficient. For influence, trace what the practitioner took from the example into their work. The old horizon, customer conditions and permissions may affect what the new reader can rely on. Improving access, assessing current applicability and developing ability to use the method are separate tasks.
 
 The useful immediate result may be the accessible, qualified example. A claim about actual transmission or cultural persistence can remain unresolved without blocking that result.
 

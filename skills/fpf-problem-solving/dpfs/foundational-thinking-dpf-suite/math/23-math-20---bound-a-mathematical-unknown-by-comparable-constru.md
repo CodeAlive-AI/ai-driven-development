@@ -66,7 +66,7 @@ A comparator can be a different kind of object from the result. In :5.1 the edge
 
 Prove the inequality or inclusion for every admitted case to which the result will apply. A feasible witness establishes one attainable value. A claim about all candidates needs a relation covering all of them, as the edge inequalities in :5.1 cover every path.
 
-Track the assumptions used. For a relaxed feasible set, establish the original set's inclusion in it and keep the objective unchanged on original candidates. For a norm estimate, specify the norm and the operator property that supports it. For a probabilistic inequality, retain its distributional conditions and probability claim.
+Track the assumptions used. For a relaxation giving a lower bound on a minimum, map every original candidate to a feasible relaxed candidate of equal or lower cost. Reverse the cost inequality for an upper bound on a maximum. For a norm estimate, specify the norm and the operator property that supports it. For a probabilistic inequality, retain its distributional conditions and probability claim.
 
 Use a known comparison theorem when it settles this question. If it does not, MATH.19 can construct the missing intermediate inequality and MATH.6 can test a suspected overclaim with a separating case.
 
@@ -92,7 +92,7 @@ Improve the part that can change the receiving result. Construct a better feasib
 
 Check attainability and equality conditions. When a feasible value meets a proved bound in the opposite direction, the optimum is established. When equality conditions conflict, the current bound can remain valid while failing to identify an attainable result. A sequence approaching a bound can establish an infimum or supremum without an attaining object.
 
-If the gap reflects missing information, expose it. Two admissible constructions with different answers can show why the current assumptions do not determine a narrower result. That identifies a useful next assumption, observation or mathematical question.
+To expose an information limit, construct two cases that agree on the information available but give different answers to the question. A guaranteed interval must cover both and be at least as wide as their absolute difference. Look for an observation that distinguishes the cases.
 
 #### MATH.20:4.6 - Use the bounded result and stop at the needed strength
 
@@ -126,9 +126,9 @@ Take nodes s,a,b,t and these edges:
 | b to t | 1 |
 | a to b | 1 |
 
-The path s-a-t gives U=7. Choose `p(s)=0, p(a)=2, p(b)=3, p(t)=4`. The edge differences are respectively 2,2,3,1,1, each no larger than its edge weight. Thus `4≤D≤7`.
+The path s-a-t gives U=7. To build a lower bound, start all potentials at zero. These weights are nonnegative. Keep p(s) fixed and visit a, b, t in order. At v raise p(v) by the least remaining slack `w(u,v) + p(u) − p(v)` on incoming edges. Outgoing inequalities only loosen. This gives `p(a)=2`, `p(b)=min(4,2+1)=3`, `p(t)=min(2+5,3+1)=4`, so `4≤D≤7`. A single pass need not give the best bound on a different graph.
 
-The equality cases suggest s-a-b-t. It has length 4, meeting the lower bound, so D=4. The proof of optimality uses a feasible path and the comparison applying to every path; it does not need a list of every possible path.
+Follow edges attaining equality back from t to obtain s-a-b-t. It has length 4, meeting the lower bound, so D=4. The proof of optimality uses a feasible path and the comparison applying to every path; it does not need a list of every possible path.
 
 **Changed condition.** Add an edge s-to-t of weight 1. The old potential violates its new edge inequality, since `4>1`; its lower bound is invalid for the enlarged graph. The old path still supplies upper bound 4, and the new edge improves that to 1. The potentials `p(s)=p(a)=p(b)=0, p(t)=1` satisfy every new edge inequality, proving D=1. Only the comparison affected by the new edge had to be replaced.
 
@@ -181,7 +181,7 @@ For the comparison being used:
 - The unknown, comparison relation and requested consequence are identifiable.
 - A feasible witness, enclosing object or inequality supplies the claimed direction.
 - The proof covers the domain and assumptions of the intended use.
-- Operations preserve or reverse the comparison under stated conditions.
+- Propagation uses a justified order comparison or a bound on the entire image.
 - Shared variables and dependencies are retained when their loss matters.
 - The bound on a value is distinguished from an object attaining it.
 - The remaining gap identifies either sufficient precision or a useful refinement.
@@ -211,7 +211,7 @@ The unknown is reached through another construction whose mathematical relation 
 
 Constructing bounds and choosing between alternatives have different results. The first supplies an inequality or enclosure; the second uses it with the purposes and costs of the work. This lets the same mathematical method serve proofs, computations and modeling without adding a separate preference system.
 
-The gap is itself useful mathematical information. Matching attainable bounds can establish an optimum; a failed equality condition or two separating cases can show what prevents a narrower answer.
+Matching attainable bounds can establish an optimum. Two attainable answers can limit how much tighter a bound can get. Failure to attain an endpoint alone leaves open whether it can be approached.
 
 ### MATH.20:11 - SoTA-Echoing
 
@@ -223,7 +223,7 @@ Higham's [What Is Backward Error?](https://nhigham.com/2020/03/25/what-is-backwa
 
 The current [Mathematics in Lean treatment of monotonicity](https://leanprover-community.github.io/mathematics_in_lean/C03_Logic.html) and [set inclusion](https://leanprover-community.github.io/mathematics_in_lean/C04_Sets_and_Functions.html) makes the quantified preservation steps explicit. It supports :4.3-.4 and the set branch of :5.3. These arguments can be used in ordinary proofs or checked formally.
 
-The synthesis retains the cheapest comparison that supports the requested result and exposes the part of its proof that could be tightened. Reopen it when the domain, objective, available premises or required operation changes, or when a different bound would resolve a still-open use with less work.
+Keep a justified comparison sufficient for the requested result. Locate the inequality that would need tightening. Reopen it when the domain, objective, available premises or required operation changes, or when a different bound would resolve a still-open use with less work.
 
 ### MATH.20:12 - Relations
 

@@ -136,7 +136,7 @@ When one decision changes another, use explicit supersession or amendment links.
 
 **Example of recording a choice left to developers.** A team adopts event delivery. The decision fixes how consumers recognize the same event across consumers and retries. Developers choose the local storage layout. To assess another layout, they need to recover which identifier survives a retry, where the rule applies and any exceptions. They can then check whether a change to storage could make a repeated delivery look like a new event. A separately commissioned notice of adoption can be complete once it identifies the effective decision and its scope.
 
-**Manufacturing trade-study record.** A fixture decision is published as an engineering trade-study memo rather than a Markdown ADR. The memo carries candidate fixture variants, selected universal-fixture scope, accepted setup-time loss, cell-design method instruction, evidence links, and reopen threshold. C.32.ADR admits the memo because it projects the decision description for the intended reader.
+**Manufacturing trade-study record.** A fixture decision is published as a trade-study memo. It names the variants, the products that can share a base and the accepted setup time. The architect asks designers to check location accuracy and tool access together. The decision leaves adapter design to them (C.32.PAD §5). Preserve that freedom in the memo, along with the evidence and the condition for reopening the choice.
 
 **Certification rationale.** A regulated product records a safety-architecture decision in a certification rationale. The record carries the decision outcome, rationale, evidence refs, architecture-description refs, and confirmation path, while evidence validity retains its direct grounds and assurance uses `B.3`. Use `A.10` when the source-to-use account needs recovery or replay.
 
@@ -160,8 +160,8 @@ When one decision changes another, use explicit supersession or amendment links.
 | `CC-ADR-1` | The projection identifies the proposal under discussion or the decision in force. A claim of adoption cites the decision relation or makes the act, authority, scope and effect recoverable by value. |
 | `CC-ADR-2` | The record's publication carrier, intended readers, scope, and status are explicit. |
 | `CC-ADR-3` | Needed decision functions are recoverable through headings or carrier positions; an explicit mapping is added only when useful. |
-| `CC-ADR-4` | The question, outcome, rationale, material consequences, status and update condition are recoverable, with candidate options, forces and confirmation/eval when needed for the declared use. |
-| `CC-ADR-5` | Can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? If it prescribes a method, is the source of that instruction clear? |
+| `CC-ADR-4` | Can readers recover the question, outcome, rationale, consequences, status and update condition? Supply the options, forces and checks needed for that use. Distinguish the decision’s requirements from the writer’s suggestions. |
+| `CC-ADR-5` | Can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
 | `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |
 
@@ -171,7 +171,7 @@ When one decision changes another, use explicit supersession or amendment links.
 |---|---|---|
 | `BlankTemplateADR` | A template is filled with plausible prose but no PAD relation can be cited. | Develop or recover the decision content with `C.32.PAD`, using the same draft if useful. Publish its status rather than treating completed template fields as a made decision. |
 | `ArchitectureDescriptionDump` | The ADR copies diagrams, views, or model text and the decision outcome is hard to find. | Keep the record small; cite architecture-description refs and restore decision outcome, rationale, consequences, and work effects. |
-| `OptionsInventedInRecord` | The ADR lists options that were not part of candidate synthesis or accepted decision basis. | Use `C.32`, `A.19.CPM`, or PAD; update the decision relation before updating the record. |
+| `OptionsInventedInRecord` | The ADR lists options that were not part of candidate synthesis or accepted decision basis. | Check which options informed the decision. Correct a false attribution in the record. Identify a later proposal as such. Reopen under the decision’s conditions and authority (C.32.PAD). |
 | `MethodInstructionHiddenInRationale` | A decision requires developers to change their practice, but the instruction is buried in rationale prose. | Record the prospective content through the exact plan, policy, commitment, permission, decision, responsibility, authority, or other direct relation that states it, with Method refs, intended Systems, expected structure effect, and readiness or gate exit. If no applicable predicate is admitted, return the missing governor; keep an unresolved application premise distinct. Do not manufacture a current assignment or performed Work. If performance later occurs, recover every performer's A.13 core and independently admit the Work under A.15.1; add F.6 only when precise assignment-bound attribution is current, and add only the other direct relations that independently obtain. |
 | `NoConfirmationPath` | Future teams cannot tell whether the decision holds or has been violated. | Add confirmation, eval, guardrail, source-return, or supersession condition; use the receiving evaluation or governance pattern. |
 | `PackageOrderAsGovernance` | The latest file by number is treated as active without explicit status or supersession. | Add package map or status fields; make active, proposed, superseded, and related relations explicit. |
@@ -180,7 +180,7 @@ When one decision changes another, use explicit supersession or amendment links.
 
 | Consequence | Benefit | Cost |
 |---|---|---|
-| ADR is a publication projection. | Records stay readable while decision authority remains in PAD. | Authors must maintain the relation between record and decision. |
+| ADR is a publication projection. | Readers can trace the choice through PAD to whoever made it. Authority needs its own grounds. | Authors must maintain the relation between record and decision. |
 | Section functions are stable even when headings vary. | Software ADR, engineering memo, and certification rationale can be compared by function. | Local templates must preserve the needed decision functions; a separate mapping is optional. |
 | Method and work effects are visible. | Developers can act on the decision instead of only reading rationale. | Records may need exact method refs and work-split refs. |
 | Supersession is explicit. | Future readers can distinguish history from current decision. | Record packages need simple upkeep. |

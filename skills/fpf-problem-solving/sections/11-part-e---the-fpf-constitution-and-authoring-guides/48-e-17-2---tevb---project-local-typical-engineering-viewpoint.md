@@ -8,7 +8,7 @@
 
 **What this buys.** TEVB supplies a four-position authoring template. Once a project has constituted its own catalogue L and bound four local references to four viewpoint epistemes, that project can reuse the resulting local family while keeping candidate episteme, described holon, conformance, cross-view relations, and publication separate. One use may select just one bound member.
 
-**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If L or the declaration is new, missing, or disputed, use E.17.1:4.2 to constitute or verify `<G_L, K_L, R_L>` for that edition. If a needed P edition is missing, author and admit it under E.17.0 before binding its reference.
+**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, first obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
 
 Reuse those results while the catalogue edition, effective scheme, declaration, and relied-on premises remain unchanged.
 
@@ -20,7 +20,7 @@ Before the four bindings exist, the result is only an authoring template, not a 
 
 Add another member, structured viewpoint-authoring witness, C.13/A.22 organization, construction history, cross-view relation, evaluation, or publication object only when a named receiving use depends on it.
 
-**Not this pattern when.** Keep a one-off viewpoint local when no recurring four-position family is needed. Author another E.17.1 declaration for safety, assurance, information, mission, deployment, business, publication, or architecture-framework-specific concerns outside the four TEVB positions. TEVB is not a universal architecture framework.
+**Not this pattern when.** Keep a one-off viewpoint local when no recurring four-position family is needed. Consider another E.17.1 declaration for recurring safety, assurance, information, mission, deployment, business, publication, or architecture-framework-specific concerns outside the four TEVB positions. TEVB is not a universal architecture framework.
 
 > **Tech-name:** `TEVB` — the template name, not a family designator or catalogue value
 > **Plain-name:** project-local typical engineering viewpoint bundle template for holons
@@ -73,7 +73,7 @@ Without that separation, a label such as `functional view` can stand for a conce
 
 ### E.17.2:4 - Solution
 
-**Local mantra.** To materialize a local instance, constitute L and bind `f_eng`, four references, and four P targets. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
+**Local mantra.** To materialize a local instance, obtain four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
 
 Use the mantra to recall the procedure. The rules below specify the positions, how to materialize a local family, how to use the conformance test and when to stop. Their variables do not denote repository-shipped values.
 
@@ -105,17 +105,17 @@ The four `r_*` variables must be bound to local `U.ViewpointRef` values. The fou
 
 The template does not admit P as `U.Viewpoint`, make another episteme a `U.View`, or establish publication. Use E.17.0 for both dependent-kind membership tests, E.17.1 for L and its declaration claim block, and E.24.PUB for publication.
 
-The four positions are fixed for a project declaration that claims conformance to this template. Safety, assurance, information, mission, deployment, business, and publication-oriented viewpoints use another local E.17.1 declaration or a later project catalogue edition with an explicitly revised declaration. A recurring label alone neither binds nor extends `f_eng`.
+The four positions are fixed for a project declaration that claims conformance to this template. For other viewpoints use E.17.0 directly. When reusable import is needed use another local E.17.1 declaration or a revised declaration in a later catalogue edition. A recurring label alone neither binds nor extends `f_eng`.
 
 #### E.17.2:4.2 - Materialize each local viewpoint before binding its reference
 
 Each `P_*` variable must be bound to one C.2.1 episteme that independently gains `U.Viewpoint` membership under E.17.0.
 
-Start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
+Reuse an adequate viewpoint. For new ones start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
 
-Use the structured C/Q/S branch below only when separately versioned convention components and their organization change a named project reuse, comparison, or maintenance action.
+Choose the structured branch for a new P under E.17.0:4.6.2.
 
-For any one of the four positions:
+To establish any of the four positions for a new P:
 
 1. identify the target kind and the complete fixed claims required by E.17.0;
 2. in the ordinary self-contained branch, constitute P with that target kind as EntityOfConcern;
@@ -184,7 +184,7 @@ A label creates no kind, classification, or assignment. A classification judgmen
 
 **Module-interface.** A conforming candidate episteme foregrounds constituent holons, dependency structures, boundaries, interfaces, compatibility, substitutability, and change policy. It remains distinct from the functional viewpoint. Many modules may support one transformation, one module may support several transformations, and either description may be incomplete without becoming the other.
 
-The following are practitioner recognition and claim-shape cues, not embedded `StakeholderFamilies` or `AllowedEpistemeKinds` fields. A reader label creates neither a system-role classification nor an assignment and enters neither viewpoint nor view identity. Every example needs its EntityOfConcern, the predicate and participants of each claimed relation, its obtaining test, and its E.17.0 conformance result.
+The following are practitioner recognition and claim-shape cues, not embedded `StakeholderFamilies` or `AllowedEpistemeKinds` fields. A reader label creates neither a system-role classification nor an assignment and enters neither viewpoint nor view identity. When illustrating view recognition, identify the subject of E and show which rules of P its claims satisfy. For another question, show the participants and grounds of the relation on which its answer depends.
 
 | Template position | Typical readers or concern holders | Distinctive claim-shape and conformance cues |
 |---|---|---|
@@ -204,7 +204,7 @@ TEVB keeps two subjects explicit:
 
 `EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then is the same episteme E a `U.View`. Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
 
-For one current describing use, its use qualification carries a single `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
+For each selection in a describing use, including each of several used together, carry one `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. An account can satisfy two viewpoints even when only one was selected for use. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
 
 Recover H only as `EntityOfConcern(E)` from E's C.2.1 constitution. Do not import a legacy context tuple, generic bounded-context object, or model-use identity field into E, P, S, conformance, or selection. Another use may select another P while E remains unchanged. For a combined reading, resolve each viewpoint separately and establish how the descriptions relate to the same H. Use C.13 when the question concerns the collection or its membership.
 
@@ -260,12 +260,12 @@ The cases below assume one hypothetical project has already constituted `L_local
 
 The plant `Plant_X : U.System` is the EntityOfConcern of four separately identified epistemes.
 
-- E1 states transformations, capabilities, material-flow effects, and functional boundaries. `r_functional` resolves `P_functional`; E1 conforms to that P and is a functional `U.View`.
+- `r_functional` resolves `P_functional`. Suppose it admits plant descriptions and requires the capabilities, transformations and flow between functional boundaries with the output conditions there, separately from the choice of modules. E1, a description of `Plant_X`, identifies what the plant can process, the transformations, the boundary output conditions and how their outputs feed the next inputs, independently of how the equipment is divided into modules. Under these rules E1 conforms to `P_functional` and is a functional `U.View`.
 - E2 states claims about admitted method `PlantOperation`, A.19.SPR operational-state structure `PlantRunState`, and E.18 transformation-flow structure `PlantRunFlow`. Its order, failure, and recovery claims designate the transition conditions and flow relations in those structures. It conforms to `P_procedural`. It is not a method description because its EntityOfConcern is the plant. No safety-bearing claim or named reliance is present in this case, so no safety-analysis, A.10, or B.3 branch is opened.
 - E3 states that `PumpUnit-3` counts as local kind `CoolingCirculatorSystemRole` in the plant slice through a separate C.3.2 judgment over the candidate, kind, `KindSignature` edition, and slice. That claim needs no assignment. E3 separately states any obtaining assignments, capabilities, transformations, and governed responsibility structures that are current. It conforms to `P_allocation`. Neither E3 nor `P_allocation` makes the classification criterion true or creates an assignment or responsibility relation.
 - E4 states constituent equipment holons, dependency structure, pipes, interfaces, substitutability, and change policy. It conforms to `P_module`. E4 remains separate from the diagram rendering in which it is published.
 
-The four conformance occurrences make E1-E4 views. Their shared holon and common local declaration do not establish any cross-view realization or consistency relation. Those claims are tested separately.
+Take conformance of E2 through E4 as given here. The four conformance occurrences make E1-E4 views. Their shared holon and common local declaration do not establish any cross-view realization or consistency relation. Those claims are tested separately.
 
 #### E.17.2:5.2 - Query output missing a required concern
 
@@ -293,7 +293,7 @@ A responsibility-diagram episteme E concerns System H. Local reference `r_alloca
 
 **Diagram cue.** One box names `MaintainerSystemRole@Plant`. That spelling can help locate the plant-side definition. By itself it establishes neither a local system-role kind, an assigned-kind domain, a C.3.2 judgment, nor an assignment.
 
-**Classification-only claim.** If a current claim says `PumpUnit-3` counts as `CoolingCirculatorSystemRole` for `CoolingCirculatorKindSignature-2` and `PlantSlice-7`, recover `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2. No assignment is required.
+**Classification-only claim.** Apply the criterion in `CoolingCirculatorKindSignature-2` to `PumpUnit-3` for `PlantSlice-7`. Report `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2 only if the pump meets that criterion. A label such as ‘spare’ can leave its present operation open. No assignment is required.
 
 **Assignment claim.** If a separate claim says admitted System S holds an assignment, first recover the local kind (here `MaintainerSystemRole`) through C.3 and declare the assigned-kind domain (here `PlantMaintenanceSystemRoleKindDomain`). The diagram cue identifies neither. Then recover `RA : MaintenanceWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with S in `HolderSystemSlot`, `PlantMaintenanceSystemRoleKindDomain` as the declaration-local assigned-kind domain, and `MaintainerSystemRole` as RA's assigned-kind value.
 
@@ -326,7 +326,7 @@ If the map represents independently recovered domain regions or relations, recov
 
 Reopen the TEVB template when its four positions no longer give a small useful engineering concern family for routine holon description.
 
-Reopen one materialized local instance when a bound P's target criterion or conformance rules change, or when a candidate concern cannot be expressed without changing a local binding. Author another local family instead when the concern is orthogonal rather than a replacement for the four.
+Reopen one materialized local instance when a bound P's target criterion or conformance rules change, or when a candidate concern cannot be expressed without changing a local binding. If the need warrants reusable import, author another family when the concern is orthogonal rather than a replacement for the four.
 
 ### E.17.2:7 - Provisional local design rationale and source status
 
@@ -343,13 +343,13 @@ The template uses four positions to keep this family small and makes no claim to
 
 | Omitted candidate family | Current local disposition |
 |---|---|
-| information/data | Orthogonal when data meaning, schema, information flow, or information lifecycle is the primary action-changing concern; author another local family rather than treating module-interface as data semantics. |
+| information/data | Orthogonal when data meaning, schema, information flow, or information lifecycle is the primary action-changing concern; consider another local family for recurring reuse rather than treating module-interface as data semantics. |
 | safety/assurance | Orthogonal when hazard, safety, evidence, confidence, or reliance is current; use the applicable safety pattern, A.10 for evidence, and B.3 only when a named assurance claim for that use is current, and author a separate viewpoint family if recurring. Ordinary failure and recovery remain procedural without a universal assurance burden. |
 | mission/context | Often ordinary target, use, or scope claims; author another family when mission or environment becomes a recurring independent comparison and selection concern. |
 | deployment/operational | May use procedural, module-interface, and allocation positions together; author another family when deployment topology or operational environment changes a distinct recurring action. |
 | business/usage/publication | Keep service, promise, stakeholder-use, and publication questions under their direct patterns; author another family only when their recurring concern cannot be represented without changing the TEVB positions. |
 
-**Source status.** ISO 42010 is historical vocabulary lineage only. Function–behaviour–structure language is also lineage and a recognition aid, not evidence for this four-position cut. Query or projection production uses C.2.1 to identify the candidate episteme and A.6.3 to state its construction. That construction supplies no external basis for choosing the viewpoints.
+**Source status.** ISO 42010 is historical vocabulary lineage only. Function–behaviour–structure language is also lineage and a recognition aid, not evidence for this four-position cut. Query or projection production uses C.2.1 to identify the candidate episteme and, for a viewing construction preserving the subject, A.6.3 to state its construction. Use A.6.4 for retargeting. That construction supplies no external basis for choosing the viewpoints.
 
 Responsibility/allocation is retained because it changes the practical question and avoids a recurrent function/actor collapse.
 
@@ -372,13 +372,13 @@ Responsibility/allocation is retained because it changes the practical question 
 1. The pattern is used as an authoring template until one project supplies `<G_L, K_L, R_L>`, ordinary `f_eng`, four `r_* : U.ViewpointRef` values, four P targets, and their resolution path. Labels or variable names fill none of those positions.
 2. `G_L` contains one local declaration claim block with the four bound references; it is not an inferred bundle U-kind, separate bundle entity, embedded viewpoint value, view, document, form, carrier, or publication occurrence.
 3. Each reader-facing viewpoint name is only the project-local designator of P; designator, reference, P, any structured-branch S, and declaration position remain distinct.
-4. Each P passes all five E.17.0 viewpoint-membership conditions. It uses the self-contained branch by default; a C/Q/S witness is required only when separately versioned convention organization changes a named action.
+4. Each P passes the five E.17.0 membership conditions. Apply E.17.0:4.6.2 when choosing the form of a new P. Reuse an adequate admitted P.
 5. In a triggered structured branch, each witness names least-powerful constituent editions, every selected obtaining dependency occurrence, ordinary `Q_org`, A.22-selected S, and ordinary P; optional dependency-use decisions and evaluations remain named-use neighbors.
 6. Each concern episteme has one independently recoverable EntityOfConcern. Every relation claim names its predicate, participants, obtaining test, and applicable pattern; a multi-subject phrase is split or retained as a constraint claim, never promoted to a hidden group kind.
 7. Candidate E has one holon H as EntityOfConcern and becomes `U.View` only through obtaining `EpistemeViewpointConformanceRelation(E,P)`.
-8. A singular describing-use reference selects P without entering E/P identity or conformance; A.6.3 construction, declaration membership, naming, evaluation, rendering, and publication grant no membership.
-9. Every procedural failure or recovery claim has an operational subject and admitted Method, state-transition, or transformation-flow basis. A safety-analysis episteme or A.10 evidence path appears only for a safety-bearing claim or named reliance. Within that branch, use B.3 only when a named assurance claim for that use is current. A procedural view also qualifies as a MethodDescription when the same episteme describes how its own admitted Method subject is carried out under A.3.2. An assertion of performed Work requires its own basis. Allocation-responsibility views keep the local system-role kind, any four-input C.3.2 classification judgment, optional extension, assignment, performer System, and responsibility relation distinct. Module-interface views remain distinct from direct module relations or functional views.
-10. DDD Context Mapping remains a `U.Method`; a product called Context Map is a separately identified episteme and becomes a View only through E/P conformance.
+8. Each selection has one describing-use reference resolving P without entering E/P identity or conformance; A.6.3 construction, declaration membership, naming, evaluation, rendering, and publication grant no membership.
+9. Every procedural failure or recovery claim has an operational subject and admitted Method, state-transition, or transformation-flow basis. A safety-analysis episteme or A.10 evidence path appears only for a safety-bearing claim or named reliance. Within that branch, use B.3 only when a named assurance claim for that use is current. A procedural view also qualifies as a MethodDescription when the same episteme describes how its own admitted Method subject is carried out under A.3.2. An assertion of performed Work requires its own basis. Allocation-responsibility views keep the local system-role kind, any four-input C.3.2 classification judgment, optional extension, assignment, performer System, and responsibility relation distinct. Module-interface views remain distinct from direct module relations and are tested separately for conformance to a functional viewpoint.
+10. DDD Context Mapping remains a `U.Method`; a Context Map may be just a carrier. Identify any claim-bearing episteme separately. It becomes a View only through E/P conformance.
 11. Every cross-view relation names its predicate, participants, obtaining test, and applicable pattern; a diagram edge, correspondence label, citation, shared holon, or common template is insufficient.
 12. Form expression, carrier bearing, five-participant publication and recurrence, rendering work, mathematical representation under C.29, and any publication-side viewpoint remain distinct and make no represented world-side relation obtain.
 13. Cross-project reuse is claimed only for the same resolved L, declaration, and member references. Equal TEVB position labels or independently filled templates establish no shared family.

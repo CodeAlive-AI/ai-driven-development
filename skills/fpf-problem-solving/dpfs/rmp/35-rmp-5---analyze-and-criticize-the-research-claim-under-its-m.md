@@ -159,7 +159,7 @@ An authenticated earlier ledger then establishes that the practice occurred befo
 
 A reflexive thematic analysis examines a small set of maintenance-team interviews under an explicit interpretive approach. A proposed theme presents record keeping as a means of blame. The supporting extracts describe defensive documentation, while another account treats the same records as useful protection during shift handover.
 
-Examine how the investigator developed the theme and how their position shaped the reading. Include the discordant account. Here the extracts support a tension between blame and practical protection. State that interpretation and its grounds in the existing annotated material.
+Examine how the investigator developed the theme and how their position shaped the reading. Include the discordant account. A handover record can help the next shift and protect its writer at once. Which accounts show who attaches blame to whom using the record? Without such grounds, keep blame as a proposed reading. Annotate what each account supports.
 
 The interpretation concerns these accounts. Estimating a workforce percentage would need a suitable sampling and measurement design. Attributing change to a training programme would need a credible causal comparison. Coder agreement addresses neither question by itself.
 

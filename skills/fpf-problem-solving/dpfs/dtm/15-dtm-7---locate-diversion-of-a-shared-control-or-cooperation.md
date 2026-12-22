@@ -93,7 +93,7 @@ Return the mechanism and conditions, not a permanent classification of an agent 
 
 #### DTM.7:5.1 - A catalogue recommends descriptions instead of usable methods
 
-In a hypothetical catalogue, a familiar-looking description increases the chance that a method is recommended. Recommendation produces trial use, and trial-use counts increase its later visibility. Suppose a method B resembles a trusted method A in description but omits an operation necessary for the advertised result.
+In a hypothetical catalogue, a familiar-looking description increases the chance that a method is recommended. Recommendation produces trial use, and trial-use counts increase its later visibility. Suppose a method B resembles a trusted method A in description but may omit an operation necessary for the advertised result.
 
 The candidate loop is:
 
@@ -112,9 +112,9 @@ One possible correction is to connect recommendation to demonstrated result unde
 
 Suppose a team receives support for the number of completed cases, while downstream users need resolved cases. Closing a record is necessary for the administrative measure but does not establish resolution. A procedure that closes records early can raise the measured output and therefore receive more support.
 
-First recover whether support really depends on that count and whether unresolved cases impose the stated downstream cost. If both links hold, the candidate diversion lies in treating record closure as evidence of resolution. It does not require anyone to intend harm: all participants may be following their assigned criteria.
+Check whether support depends on the count and whether extra support keeps the early-closing procedure in use. Check resolution and the cost to downstream users separately. Rewarding closure can sustain an ineffective procedure even when everyone follows the stated rules.
 
-A sampled follow-up on outcomes can distinguish premature closure from a real improvement in resolution speed. Changing the measure without ensuring that resolution can be observed would leave the original difficulty intact.
+Follow a comparable sample of incoming cases for the same length of time. Find when users could resume their work and which cases remained unresolved, including cases never closed. Compare resolution over that period with administrative closure. Faster closure alone leaves the effect on resolution open.
 
 #### DTM.7:5.3 - Resource competition is not necessarily diversion
 

@@ -66,7 +66,7 @@ For a **directed acyclic graph (DAG)**, trace paths between distinct endpoints, 
 
 Given a conditioning set W disjoint from the endpoints, a path is open if every internal noncollider is outside W and every collider is in W or has a descendant in W. With no open path the endpoints are d-separated. Under the graph's Markov property this implies conditional independence. An open path permits dependence. Inferring structure from independences needs adequate data and further assumptions, often faithfulness (no extra independences).
 
-**Check the graph without listing paths.** Include selection in W, even if “reported” is absent from the regression but only reports enter the sample. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
+**Check the graph without listing paths.** To check which dependencies the graph permits in a selected sample, include selection in W. Analysing only reports conditions on reporting even if no such column enters the regression. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
 
 | Arrive from | Send the search to |
 | --- | --- |
@@ -86,7 +86,7 @@ S → D
 
 Condition on Z to block X ← Z → Y while retaining X → M → Y. Add M and both routes close. On X → S ← Y the visit from X cannot turn to Y until S is marked. Selecting on S or on its child D marks S and opens the third route.
 
-For a total effect, one sufficient back-door test uses measured W excluding descendants of X in the original causal DAG. Run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Failure leaves other identification methods open (C.28).
+For a total effect, one sufficient back-door test uses a measured adjustment set excluding descendants of X in the original causal DAG. With that set as W run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Establish separately whether the sample supports those comparisons and how to recover the target population. Selection on a descendant such as S above can distort them. A failed test leaves other identification methods open (C.28).
 
 For feedback, separate times where justified. An outcome today can affect tomorrow's workload. Check initial conditions and omitted influences. Simultaneous feedback at equilibrium requires an appropriate cyclic model, solution conditions and separation rule.
 
@@ -146,7 +146,7 @@ These accounts make different conditional predictions. If missing identifiers ar
 
 Now recover the observing process. Let R be a log saying the identifier is missing. A logging defect can make R=1 while M=0. Inspecting the submitted report and the importer’s actual inputs can therefore resolve a recording question before further causal research is useful.
 
-Let S=1 mean a report entered the incident sample, either because R=1 or because matching work was severe. The structure R → S ← Y means that analyzing only S=1 conditions on a collider. The four tickets cannot by themselves establish the population association or the effect of correcting identifiers. Obtain the needed comparison cases if they could change the decision; retaining a qualified unresolved answer is also possible.
+Let S=1 mean a report entered the incident sample, either because R=1 or because matching work was severe. The structure R → S ← Y means that analyzing only S=1 conditions on a collider. We still need grounds for the number and composition of the reports outside the incident sample, including those without an incident. The four tickets cannot by themselves establish the population association or the effect of correcting identifiers. Obtain the needed comparison cases if they could change the decision; retaining a qualified unresolved answer is also possible.
 
 The first return is specific: determine which joining inputs were actually missing or wrong, then distinguish the two modeled failure mechanisms. If all retained accounts support a cheap temporary manual check under the decision's own conditions, using it does not establish which account caused the incident.
 
@@ -189,7 +189,7 @@ If you must ask, compare ordinary work with asking and carrying out the reported
 
 For example, suppose there are two repair routes, each uniquely right for half the jobs. Asking prompts reconsideration. In each group the share choosing correctly rises from a quarter to three quarters. The route totals stay equal. Reversing the reported choice now succeeds on a quarter, even with unchanged fixed-action outcomes. Looking only at how often each route was chosen would miss the reversal of the recommendation.
 
-**Which attempts reached the test?** In a search for better methods, work from the same starting tasks. For each rule distinguish “tested” from “tested and successful”. Dividing the second rate by the first, when the first is positive, describes success among those tested. An untried variant has no observed test result. A lost report may conceal an actual test. For a defined yes/no outcome, a known success share s and unresolved share u of all starts give limits s to s + u. For example, if timely advice yielded a recorded success share 0.6 with 0.2 unresolved, and later advice 0.5 with 0.3 unresolved, the difference could range from −0.2 to +0.3 given just those shares. Those are bounds for the assigned groups. A causal inference still needs its design and uncertainty assessment.
+**Which attempts reached the test?** In a search for better methods, work from the same starting tasks. For each rule measure both “tested” and “tested and successful” as shares of all the same starts under that rule. With both rates known and the first positive, their ratio (second over first) gives success among those tested. Restrict both counts to complete reports and the result applies only to those reports. An untried variant has no observed test result. A lost report may conceal an actual test. For a defined yes/no outcome, a known success share s and unresolved share u of all starts give limits s to s + u. For example, if timely advice yielded a recorded success share 0.6 with 0.2 unresolved, and later advice 0.5 with 0.3 unresolved, the difference could range from −0.2 to +0.3 given just those shares. Those are bounds for the assigned groups. A causal inference still needs its design and uncertainty assessment.
 
 Count rejection as zero only for a goal it really precludes, such as delivery through that test. A different generator may offer different variants. Return to the first changed choice and obtain the missing continuations (C.26.1:4.4.1, C.28.MR:4.3).
 

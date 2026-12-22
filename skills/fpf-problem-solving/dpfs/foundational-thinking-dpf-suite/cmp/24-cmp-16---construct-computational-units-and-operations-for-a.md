@@ -87,7 +87,7 @@ For a pure summary `h` and a source composition `*`, a useful obligation is:
 
 `h(x * y) = combine(h(x), h(y))`.
 
-This equation explains why independently obtained summaries can replace the source parts at that join. It is a claim to derive from their meanings, not an instruction to assume a homomorphism. If it fails, identify the lost distinction, strengthen the summary or restrict the proposed use. A relation rather than a single function can be needed for nondeterminism or multiple acceptable implementations; CMP.12 develops behavior preservation and CMP.14 supplies the interaction conditions.
+Derive `combine` from what each summary means. If your rule fails, try to find two permitted joins with the same input summaries and different required output summaries. No rule on just those inputs can work for both. Retain the missing distinction or restrict the use. Otherwise the error may lie in the rule alone. For nondeterminism or multiple acceptable implementations the corresponding obligation can be relational. CMP.12 develops behavior preservation and CMP.14 supplies the interaction conditions.
 
 Also connect progress and resource claims. A lower-level operation can preserve every completed observation while looping forever before producing one. A correct response can miss the required deadline. A finite sequence of abstract operations can expand into unaffordable work. Do not transfer termination, responsiveness or unit cost merely because a value correspondence holds.
 
@@ -115,7 +115,7 @@ Finish with the usable units and operations, their construction, the reason thei
 
 A text is a finite sequence of opening and closing parentheses. The required answer is whether its parentheses are balanced: every prefix has at least as many openings as closings, and the totals agree at the end. The text arrives as independently obtained fragments, which must be combined in their original order.
 
-The first proposal records only whether each fragment is balanced. It fails on the fragments `(()` and `())`: neither is balanced alone, while their concatenation `(()())` is balanced. Requiring every fragment to be balanced would change the admitted splits rather than solve the original problem.
+The first proposal records only whether each fragment is balanced. Neither `(()` nor `())` is balanced alone. In that order the concatenation `(()())` is balanced. In reverse order a closing parenthesis is unmatched in the first fragment. The same two local answers allow different answers for the whole. Requiring every fragment to be balanced would change the admitted splits rather than solve the original problem.
 
 Recover what the whole needs from a fragment. Treat an opening as `+1` and a closing as `-1`. Let `d` be the total change in balance and `m` the minimum of all prefix balances, including the empty prefix with balance zero. The pair says both where the fragment leaves a caller's balance and how far below that starting balance it can go. For a caller entering with balance `b`, the fragment never becomes negative exactly when `b + m >= 0`; its ending balance is `b + d`.
 
@@ -165,11 +165,11 @@ The original balance decision remains valid. The stronger observation changes th
 
 #### CMP.16:5.2 - Construct an operation boundary for a continuing capacity condition
 
-A service grants permission to use at most `K` resource slots at once, where `K` is a fixed nonnegative integer. Its computational responsibility is to track outstanding grants and refuse another when `K` are active. The relation between a grant and resource use is a further requirement: cooperating clients begin use under their own grant and release it only after use ends. Authentication against a caller trying to release another caller's grant is a separate requirement. The computation alone cannot prevent an uncooperative client from using a physical resource.
+A service limits simultaneous use to `K` resource slots, for a fixed nonnegative integer `K`. Track outstanding grants and refuse another when `K` are active. For the limit on grants to bound use, each occupied slot needs its own active grant throughout use. Cooperating clients obtain a distinct ticket for each slot and release it only after use ends. Preventing a caller from releasing another caller's ticket requires access control. Enforcing the physical limit against uncooperative users needs control of the resource itself.
 
 Exposing `read_count` and `write_count` leaves each client to reconstruct admission and release. A more useful unit is the grant service itself, with `acquire` and `release(ticket)` operations. In an initially sequential model, retain a set `active` and a monotonically increasing ticket number. `acquire` returns `Busy` if `len(active) == K`; otherwise it obtains a fresh ticket, adds it to `active` and returns it. `release` removes a ticket only if it is active, otherwise reports that no active grant matches it. The ticket, rather than an unqualified decrement, identifies what can be released.
 
-Initialization establishes `active = {}`. An admitted acquisition changes its size from a number below `K` to at most `K`; release cannot increase it. Thus every permitted sequence preserves `0 <= len(active) <= K`. Fresh tickets ensure that a delayed second release of an old grant cannot release a later grant. The sequence `acquire -> 0`, `release(0)`, `acquire -> 1`, `release(0)` leaves ticket 1 active: the final release reports no matching active grant.
+Initialization establishes `active = {}`. An admitted acquisition changes its size from a number below `K` to at most `K`; release cannot increase it. Thus every permitted sequence preserves `0 <= len(active) <= K`. Fresh tickets ensure that a delayed second release of an old grant cannot release a later grant. For `K ≥ 1`, the sequence `acquire -> 0`, `release(0)`, `acquire -> 1`, `release(0)` leaves ticket 1 active: the final release reports no matching active grant.
 
 This is a safety argument for the stated operations. It does not establish that a waiting caller eventually receives permission; that requires available releases and a selection policy. Nor does it settle retry after a lost acquisition reply. If the required behavior gives one grant per logical request, request identity and the retry protocol must be added through CMP.14. The old operations still explain their narrower behavior but not that stronger service.
 
@@ -216,7 +216,7 @@ The burden is designing and maintaining the boundary, its operations and their g
 
 ### CMP.16:10 - Architectural Rationale
 
-The intended whole constrains the units, and attempted composition tests that choice. This makes synthesis and abstraction mutually informative without identifying them. The fragment example constructs a new summary from the observation needed at the join; the grant example constructs an operation boundary from a continuing state condition. A general claim follows only after the allowed constructions and their preservation grounds have been established.
+To choose a unit, derive what its neighbours must know or be able to do. At a fragment join, the caller needs the balance change and the worst prefix deficit. In the grant service, the capacity limit requires the check and the grant to act as one step. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
 
 Choosing a data structure is a serious alternative when the operations are already adequate; CMP.10 supplies it. Recursive decomposition is useful when subproblems and sufficient returns yield a finite answer; CMP.2 supplies that construction. Direct validation of a complete candidate can be cheaper than restricting every intermediate state. The present method is needed when units and operations must change together to make the whole obtainable or its repeated use tractable. CMP.13's approximate analysis can help establish a property, but it has a different result from the computational interface being designed.
 

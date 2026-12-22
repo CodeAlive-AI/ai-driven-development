@@ -10,7 +10,7 @@ Use it also when an earlier architecture decision appears in a record, but chang
 example, use, integration, configuration, evidence, or operation—may have made its accepted losses and open
 refinements stale.
 
-The result is **one choice of architecture for the work now being planned**, with the constraints it fixes and the grounds for reconsideration. Use `C.32.PAD` for the `ArchitectureDecisionRelation@Project` that links the project work, the decision maker and the selected option. For an engineering decision, connect the use to each candidate's functional organization, bearers, interfaces, realization, integration, effects on other Systems and supporting evidence. Identify what later work can rely on and which results it still needs.
+Seek **one architecture choice for the work now being planned**. State what it fixes and when to reconsider. If none can be justified, identify the conflict or missing grounds and what can proceed independently. Use `C.32.PAD` for the `ArchitectureDecisionRelation@Project` that links the project work, the decision maker and the selected option. For an engineering decision, connect the use to each candidate's functional organization, bearers, interfaces, realization, integration, effects on other Systems and supporting evidence. Identify what later work can rely on and which results it still needs.
 
 **First move.** Identify who needs the architecture decision and which structural commitment depends on it. For a new choice, name a difference between candidates that can change the commitment. For a review, check which changed premise could invalidate the existing choice. If the existing arrangement still meets the governing constraints and preference, explain why it can stand. When authority is required, establish the separate authority relation.
 
@@ -133,7 +133,7 @@ Use `C.32.PAD` to select the structures that will guide the project. Compare wha
    input. The identified deciding Agent remains responsible for the choice. A claim of physical adequacy needs
    evidence about the physical System; selecting an option with stated residual uncertainty does not assert
    that stronger claim.
-7. **Make the decision relation explicit.** Reuse an applicable `ArchitectureDecisionRelation@Project`. For a new or revised choice, identify the
+7. **Make the decision relation explicit.** Reuse an applicable `ArchitectureDecisionRelation@Project`. Keep a new choice provisional until the checks below support it. Identify the
    candidate basis, selected option, affected structures, criteria and trade-offs, accepted losses, rationale,
    consequences, effectivity and currentness claims, horizon, and rejected or retained alternatives. A bounded exception is a decision only
    when its scope, cost, protected loss, and reopen condition are explicit.
@@ -160,7 +160,7 @@ Use `C.32.PAD` to select the structures that will guide the project. Compare wha
 11. **Check what actually obtains when that is the question.** An architecture decision can be complete before realization. For a subsequent implementation or conformity decision, compare the actual configuration and structures with the selected option, using applicable evidence. Record a divergence separately from the decision. Reconsider a choice when a material changed claim alters the selected option, accepted loss, fixed or open constraints, or receiving Work.
 12. **Stop at coordination sufficiency.** Return when affected practitioners can tell what current structures
     and constraints guide their work, which choices remain open, any losses accepted, any result they need to
-    return and what can reopen the choice. This can be settled before detailed design is complete.
+    return and what can reopen the choice. If no compatible arrangement is available or shown feasible, return that result and bound any provisional work.
 
 Use the numbered questions to learn or reason through the decision. Work on candidate
 development, specialist analysis, realization preparation, evaluation, configuration and architecture revision
@@ -258,10 +258,10 @@ or 125 items/s. Executing all three transformations on one worker would allow at
 83 items/s. Pipelining can therefore improve throughput without reducing that item's service latency.
 
 Two independent workers at the middle stage raise its ideal capacity to 250 items/s; the other stages
-each allow 500 items/s. That bound assumes independent items can be routed to either worker and there is
-no shared serialization point. If every item
-must update the same locked state, or a later stage waits for a complete batch, this calculation does not
-apply. Queueing, retries and networking add elapsed time. At a sustained arrival rate above the slowest
+each allow 500 items/s. Reaching the bound requires routing each item to a free worker without a
+shared bottleneck. If every item
+must update the same locked state, or a later stage waits for a complete batch, 250 can remain an upper
+bound without being attainable. Queueing, retries and networking add delay. Above the slowest
 stage's capacity, backlog grows unless work is rejected, reduced or capacity changes. Below that bound,
 variability can make a tail-latency target fail. Calculate the dependency path and capacity constraints.
 Use qualified evidence for the performance commitment. Obtain representative measurements if the commitment needs them and the existing evidence falls short.
@@ -299,11 +299,11 @@ and what would reverse the choice for this use.
 
 This example tests how far to separate work that can change independently. A field-service organization needs equipment booking, a searchable catalogue and inspection reports. Assume one development team, a common weekly release, moderate booking load and a promise to reserve a given kit for at most one crew in any time slot. Inspection photographs arrive in bursts. Search results may lag by a minute. Two crews may therefore both see the same kit as free. What has to stay together when they try to book it?
 
-The two requests can race. Both checks could find the kit free before either request reserves it. Make the availability check and reservation indivisible with respect to competing requests. Until the first assignment is released, reject another assignment for the same kit and slot. For this booking decision, the catalogue and inspection display can change separately if neither can make an assignment.
+The two requests can race. Both checks could find the kit free before either request reserves it. Make the availability check and reservation indivisible with respect to competing requests. Until the first assignment is released, reject another assignment for that kit in any overlapping interval. For this booking decision, the catalogue and inspection display can change separately if neither can make an assignment.
 
 For the withdrawal case in `SYSE.54:5`, ask a further question. Could maintenance bar issue after the store’s last check and before handover? If so, identify how the store and maintenance coordinate the decision to issue the kit. A single reservation operation settles the conflict between crews. To rely on it for withdrawal as well, establish when maintenance decisions take effect and whether that operation can account for them up to handover.
 
-Candidate A uses one application deployment with separate catalogue, reservation and inspection modules. A transaction serializes reservations for the same kit and slot and a queued worker processes images. Module interfaces isolate reservation internals from inspection-screen changes. Candidate B uses independently deployed services with separate stores. A single reservation service performs the same indivisible booking operation. Both can use ports and adapters for external maintenance reports.
+Candidate A uses one application deployment with separate catalogue, reservation and inspection modules. A transaction serializes reservations for overlapping intervals on the same kit and a queued worker processes images. Module interfaces isolate reservation internals from inspection-screen changes. Candidate B uses independently deployed services with separate stores. A single reservation service performs the same indivisible booking operation. Both can use ports and adapters for external maintenance reports.
 
 A saves distributed-operation work under the team's common release arrangement. The queued worker can scale for photograph processing while booking state stays together. B would allow separate inspection releases at the cost of version compatibility, message recovery, replicated search data and tracing. The team has little use for that freedom today. A third proposal lets two services accept bookings against separately updated copies of availability. Both could confirm the same slot before either sees the other's change. That risk rules out this proposal even if it replies faster.
 
@@ -313,8 +313,8 @@ Now suppose a separate provider releases inspection changes several times a day 
 
 For another example of independent changes, consider an offline inspection tool that accepts third-party file readers
 but has no independent service operators. A stable core with compatible plugins and an isolation mechanism
-for untrusted readers may address its variation. A network service per reader would add an availability
-condition the offline use cannot meet.
+for untrusted readers may address its variation. Depending on a remote service would require connectivity
+the offline tool lacks. A local service remains an option.
 
 ### SYSE.6:5 - Worked Case: Architecture Decision for the Heat-Pump Plant Controller
 
@@ -357,7 +357,7 @@ The resulting `ArchitectureDecisionRelation@Project` fixes these structures:
 
 A 30-second gap with 20-second expiry leaves the unit in local mode for ten seconds. Both teams have met their limits. The other three combinations pass this timing check. Requiring a fresh command at least every 15 seconds would let the unit team choose either expiry time. To keep the slower design as well, the teams could agree to use it only with the longer lifetime.
 
-The same relation matters when changing settings. If the teams start with a 15-second gap and 20-second expiry, slowing the refresh first can produce the very combination they ruled out. Have the unit confirm receipt of a command valid for 40 seconds before allowing a 30-second gap. This way the teams coordinate the change while keeping the internal design of each controller open. Check the agreed behaviour after communication loss separately.
+The same relation matters when changing settings. If the teams start with a 15-second gap and 20-second expiry, slowing the refresh first can produce the very combination they ruled out. Keep the short gap until the unit confirms receipt of a command valid for 40 seconds. Bound the first new gap from actual receipt, including any delay awaiting the acknowledgement. If needed, keep sending under the old schedule. Check the agreed behaviour after communication loss separately.
 
 Algorithm choice, hardware supplier, detailed state estimator and user-interface design remain open
 provided they preserve those constraints. The controller and integration teams use the constraints while
@@ -406,7 +406,7 @@ the subject-specific Methods and safeguards needed for the engineering question.
 | `CC-SYSE6-3` | admits candidates only with explicit functional, bearer, interface, realization, integration, affected-System, and evidence consequences or bounded residuals. |
 | `CC-SYSE6-4` | defines decision-specific architecture-characteristic criteria before relying on eval results or scores. |
 | `CC-SYSE6-5` | justifies retaining a decision whose comparison still applies or compares the coherent alternatives where the choice is open, including gains, accepted losses, uncertainties and burdens transferred elsewhere. |
-| `CC-SYSE6-6` | returns one `C.32.PAD` decision relation and grounds the architecture claim, description, actual architecture, Work, and evidence through their own kinds and relations. |
+| `CC-SYSE6-6` | for an established choice, returns one `C.32.PAD` decision relation. Otherwise identifies what prevents it and any supported provisional decisions. In either case grounds architecture, description, Work and evidence separately. |
 | `CC-SYSE6-7` | identifies what later work can choose independently and how the proposed limits or joint choices preserve the agreed result across the combinations they allow, with any limits on that conclusion. Specialist authority stays with the responsible parties. |
 | `CC-SYSE6-8` | names each result needed by receiving Work—for example, a realization, configuration, specialist, description, assurance, supporting-System, operating, or maintenance result. |
 | `CC-SYSE6-9` | states observable reopen conditions, the decision subject for reconsideration, and the question reopened. |

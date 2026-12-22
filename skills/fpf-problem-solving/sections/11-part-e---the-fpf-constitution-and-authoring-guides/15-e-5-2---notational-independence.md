@@ -68,13 +68,13 @@ The diagram can help the user examine connections across the boundary. That oper
 
 In the episteme case, F-G-R assurance components can be described in prose and represented in a diagram. Explain which elements denote the assurance components and which relations denote their connections. A triple-store serialization stores this content using tooling conventions. Its storage names do not define the components.
 
-An R-score table can also be rendered as a heatmap. State which score or interval each colour denotes and how the review threshold treats equality. For a cell that represents several scores, apply the review rule to every score still possible. If all would be flagged, flag the cell. If all would pass, the cell passes this threshold check. If some would be flagged and others would pass, consult the values or other available evidence for that decision. For an order requiring the numeric table itself, deliver the table even if the heatmap settles every flag.
+An R-score table can also be rendered as a heatmap. State which score or interval each colour denotes and how the review threshold treats equality. Establish that the colour admits a score. If none fits, check the encoding. Otherwise apply the rule across the possible scores. If all would be flagged, flag the cell. If all would pass, the cell passes this threshold check. If some would be flagged and others would pass, consult the values or other available evidence for that decision. For an order requiring the numeric table itself, deliver the table even if the heatmap settles every flag.
 
 A project instruction permits a motor to start only while both the clamp-closed and pressure-present signals are true. A local sketch replaces this with `clamp closes -> pressure arrives -> motor starts`, where each arrow means only that one event precedes the next.
 
 The sketch shows an event order but omits the required overlap: it does not rule out the clamp reopening before pressure arrives.
 
-Compare the source condition with the sketch's timing relations. Show that motor start falls within the overlap of the two true signals, or limit the sketch to showing a proposed event order and use the source instruction to decide whether starting is permitted. This comparison is needed because the sketch is used in place of the instruction.
+To replace this instruction, show the overlap at start and preserve the permitted starts. Either signal can arrive first and both must still hold. An ordered trace can instead show one compliant run if it establishes both signals at start.
 
 ### E.5.2:6 - Conformance Checklist
 

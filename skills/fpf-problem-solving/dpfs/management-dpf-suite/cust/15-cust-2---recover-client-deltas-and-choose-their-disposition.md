@@ -63,7 +63,7 @@ Remove incidental details that cannot change the decision. Keep an apparently sm
 
 #### CUST.2:4.4 - Choose disposition on separate axes
 
-Decide first whether the difference should be accepted at all. A useful customer result may still be unavailable under actual capacity, rights or professional conditions. A smaller result or later date can be preferable to an unsupported exception.
+Which differences could the provider accept? Rule one out now only if the obstacle holds across the permitted ways of supplying it. Otherwise decide on the combined arrangement (§4.5). Compare a smaller result or later date where capacity, rights or professional conditions limit the choice.
 
 Then distinguish three choices:
 
@@ -96,12 +96,12 @@ In the analytical-service case, an initial request lists five features. For each
 | Request wording | Recovered difference | Disposition and join |
 | --- | --- | --- |
 | “Use our login” | Existing identity interface, customer-specific credentials and access conditions. | Supported configuration, after access is supplied. |
-| “Use our active-account count” | A different operational meaning, not only a column rename. | Semantic clarification and qualified mapping before computation. |
-| “Run inside our network” | Hosting, monitoring and upgrade access differ together. | Bounded field inquiry; support conditions remain open. |
+| “Use our active-account count” | Renewals may count differently. | Agree the mapping when the answer depends on it or a repeatable rule is due. |
+| “Run inside our network” | Hosting, monitoring and upgrade access differ together. | Investigate access, manual corrections and recurring support separately. |
 | “Add our report” | A local output with monthly preparation. | Funded local service; no automatic common feature. |
 | “Respond immediately” | A new service obligation using scarce capacity. | Accept only a feasible response arrangement, otherwise narrow it. |
 
-A developer who starts by adding five product features misses the status decision and continuing service obligations. A practitioner using the recovered differences can keep the supported identity path, investigate only hosting and preserve the report locally.
+Treating all five as feature requests would miss the status decision and continuing service obligations. Keep the supported identity path and local report. Only hosting needs the field attempt here. Resolve status and the required support response time as well.
 
 Change the setting to a public literacy service. “Translate the course” can hide language, reading ability, device access and facilitator help. Translation alone cannot repair missing devices or different prior capability. The same delta recovery separates the contributions while preserving the participant's intended activity.
 

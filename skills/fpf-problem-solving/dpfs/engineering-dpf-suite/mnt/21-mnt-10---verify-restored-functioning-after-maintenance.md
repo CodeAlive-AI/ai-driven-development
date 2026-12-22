@@ -63,7 +63,7 @@ A supported current-use answer closes this question. It does not claim long-term
 
 ### MNT.10:8 - Common Anti-Patterns and How to Avoid Them
 
-“Part replaced” is used as evidence of service. Establish the functioning the recipient needs with applicable evidence. Perform a new test where the order requires one or the present grounds leave a consequential question open. “It ran unloaded” becomes permission for full-duty operation. Qualify the operating envelope or obtain the evidence that changes that use.
+“Part replaced” is used as evidence of service. Establish the functioning the recipient needs with applicable evidence. Perform a required test. For an open question, consider existing records, a sufficient bound or a test that could settle it. “It ran unloaded” becomes permission for full-duty operation. Qualify the operating envelope or obtain the evidence that changes that use.
 
 Every historical test is repeated after a small change. Reopen the affected claims, while preserving any concrete requirement for the current verification.
 

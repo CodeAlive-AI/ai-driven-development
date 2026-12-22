@@ -3,20 +3,20 @@
 | PatternID | Task | Result and limits |
 | --- | --- | --- |
 | HCD.1 | Derive human capability demand from representative later Work. | Demand account, prospective hypothesis, outside-HCD return or discriminated evidence blocker. |
-| HCD.3 | Diagnose whether a capability, misconception or behaviour limits Work. | Qualified intervention target or non-training return. |
+| HCD.3 | Diagnose whether a capability, misconception or behaviour limits Work. | A supported target, an external constraint or evidence gap, or both findings. |
 | HCD.4 | Architect a balanced profile across simultaneous Work. | Profile comparison, recommendation, unresolved question, bounded choice or exact blocker. |
 | HCD.2 | Compose and compare capability-development programmes for later Work. | Same-holder programme comparison, exact missing input, or learning-product design return when the person is not yet known; no programme choice. |
 | HCD.5 | Select a capability-development Method. | Bounded Method selection or shortlist, non-training return, or exact missing input; no effectiveness claim. |
 | HCD.6 | Design representative practice, including preparation for a later explanation. | Criterion-bearing task set with whole action, support, critical errors, correction, meaningful variation and resource fit; §4.2.2 and §5.7 compare constructing a solution with explaining a worked solution. |
 | HCD.6.1 | Make a needed distinction discernible in practice. | Accessible contrast, action using the distinction and a learner response that guides correction, variation or whole-task use. |
 | HCD.7 | Arrange providers, access, tools and AI support. | Enabled contribution arrangement with competence, access, capacity, checking and fallback, or the exact gap. |
-| HCD.8 | Obtain or build missing capability-development support with bounded recursion. | Obtain/build decision, bounded provider or environment preparation, representative operating test, or first unsupported dependency. |
+| HCD.8 | Obtain or build missing capability-development support with bounded recursion. | A comparison of routes, preparation, an operating contribution or a gap and its effect on the service. |
 | HCD.9 | Perform deliberate practice with feedback. | Focused-practice episode preserving first attempt, help, feedback and response; observed correction or justified retention, with a targeted retry where required. |
 | HCD.10 | Choose whether and how to vary, space, interleave or progress practice. | Condition-sensitive next episodes with timing, retrieval, sources, support, challenge, observation and response rule kept distinct. |
-| HCD.11 | Assess performance in representative Work. | Observed contribution and bounded capability inference, or a distinct evidence or assessment gap. |
+| HCD.11 | Assess performance in representative Work. | Observed contribution, the capability inference it warrants if any, and any remaining evidence gap. |
 | HCD.12 | Test transfer to unfamiliar Work or learning from a new source. | Transferred contribution, adaptation need and tested limits, with new-source learning separate. |
 | HCD.13 | Test retention and dependence on tools or other support. | Condition-qualified retention, independent-core and support-dependence findings or unresolved comparison. |
-| HCD.14 | Revise the development arrangement from evidence. | Specific revision hypothesis, test, cost, protected conditions and conditional update. |
+| HCD.14 | Revise the development arrangement from evidence. | Keep a suitable arrangement or give the proposed change, its cost, test and conditions for adoption. |
 | HCD.15 | Sustain continuing Human Capability Development, including a worthwhile lesson from successful Work. | Qualified development question or return to Work; where needed, a holder-specific continuing arrangement with triggers, contributions, evidence, burden, authority, re-entry and stops, or an exact blocker. |
 | HCD.16 | Keep HCD Method claims current. | Exact Method/candidate, supported bounded use and limits, narrowed claim, unresolved comparison or real protection stop; a justified change or obtainable worthwhile inquiry may select `adopt`, `revise`, `branch`, `retire` or `further probe`. |
 | HCD.17 | Deliberately continue and change HCD culture. | Truthful enacted/candidate account and bounded `continue`, `revise`, `branch`, `replace`, `stop` or `unknown`; current grounds can suffice, and a new intervention is conditional on its useful attainable contribution. |

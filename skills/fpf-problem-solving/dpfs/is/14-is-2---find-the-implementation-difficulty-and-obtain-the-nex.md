@@ -13,7 +13,7 @@ For a question about one episode, ask what result was needed, what was available
 
 Investigate the implementation difficulty and any response the task requires. Use a qualified current finding directly when it settles the question. An interview, observation or small comparison can resolve a remaining uncertainty. The result may explain the episode, supply useful help, specify an obtainable contribution or identify a limit.
 
-When the commission is to restore the work, use an adequate known response directly. If the recipient also asks why the difficulty arose, establish the cause or say which explanations remain possible after the repair. When an unexpected result after an intervention needs explanation before adaptation, A.3.1.MI:4.5 supplies that developed comparison. When the question is already a human capability diagnosis or an organizational participation difficulty, use HCD.3 or OCE.10, or apply a sufficient diagnosis already available from that practice.
+When the commission is to restore the work, use an adequate known response directly. If the cause also matters, secure perishable evidence before the repair where immediate protection allows. Establish the cause or identify the live explanations. When an unexpected result after an intervention needs explanation before adaptation, A.3.1.MI:4.5 supplies that developed comparison. When the question is already a human capability diagnosis or an organizational participation difficulty, use HCD.3 or OCE.10, or apply a sufficient diagnosis already available from that practice.
 
 ### IS.2:2 - Problem
 
@@ -69,7 +69,7 @@ Silence or non-use can have several explanations. When the question concerns a p
 
 #### IS.2:4.3 - Decide whether another observation is worth obtaining
 
-First establish what the existing evidence supports. If all live explanations warrant restoring the same unavailable input, that response can proceed with its cause open. If the question asks which explanation accounts for past work, or if training and a change in sanctions are competing responses, a discriminating observation may matter.
+First establish what the evidence supports. Where diagnosis matters, preserve evidence that repair would destroy, as far as urgent protection permits. If restoration is within your task and authority and all live explanations warrant restoring the same input, you can proceed with the cause open. To establish what happened, or to choose between training and a change in sanctions, a discriminating observation may matter.
 
 Before commissioning an inquiry, identify an attainable answer and how it could affect the finding, its grounds or the next action. Establish the necessary work, access, provider and timing. With C.11.DUA, compare the full burden with using the current evidence, a reversible start, narrowing the promise or stopping.
 
@@ -150,7 +150,7 @@ A successful contrast can also mislead when it changes several conditions. Keep 
 ### IS.2:7 - Conformance Checklist
 
 - The difficulty is located in the performance, arrangement or range of receiving work the question concerns.
-- Live explanations differ in the action or warranted conclusion they imply.
+- Where the choice or finding still depends on the cause, identify which explanations would change it.
 - Does the finding settle the question the recipient asked? One response may work under several explanations. It can complete a commission to restore service while the cause still requires investigation.
 - A selected inquiry can answer a consequential question about the finding, its grounds or a decision, and warrants its burden.
 - The finding answers the receiving question within its evidence. When a further contribution or action is needed, its scope and availability are clear.

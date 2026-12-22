@@ -82,7 +82,7 @@ These deductions use preservation and, where stated, uniqueness or equivariance.
 
 When symmetry reduces a calculation, state what the reduced answer means in the original problem.
 
-An invariant output can often be calculated from a representative of a symmetry class. An equivariant output may need the transformation used to choose that representative so the answer can be returned to the original coordinates. If several transformations give the same representative, their different output actions must agree on the returned answer, or the result remains ambiguous.
+For an invariant output use any representative. For an equivariant output, if `h*d=d0` and the answer there is `y0`, use the inverse output action to return `r(h)^(-1)(y0)`. When several transformations normalize the input, compare their **inverse** actions on `y0` to see whether the choice affects the answer.
 
 For example, rotating an image to a standard orientation can help classify the object. Reporting a location in the original image additionally requires the corresponding inverse coordinate transformation. If the task distinguishes orientations, the normalization must retain that information.
 
@@ -166,7 +166,7 @@ A conserved-looking scalar can also invite the wrong inference from equivariance
 | Mistake | Repair |
 | --- | --- |
 | Swap components but ignore their different costs. | Apply the transformation to the complete criterion and identify whether the data remain fixed. |
-| Infer a symmetric individual solution from a symmetric solution set. | Establish uniqueness or retain the whole transformed family of solutions. |
+| Infer a symmetric individual solution from a symmetric solution set. | Verify symmetry of the chosen solution directly, derive it from uniqueness, or retain the transformed family. |
 | Rotate a law while silently keeping changed initial data as the same problem. | Track the transformed initial or boundary values. |
 | Demand an invariant output when the task needs an equivariant position or direction. | Specify and apply the output action. |
 | Normalize an input and lose the original coordinate relation. | Retain the transformation needed to return the answer or expose the remaining ambiguity. |
@@ -192,7 +192,7 @@ The selected approach defines the structure and input-output action before using
 
 [Bronstein, Bruna, Cohen and Veličković, *Geometric Deep Learning*, draft chapter 3, §§3.1-3.2](https://geometricdeeplearning.com/book/algebraicpriors.html) develops symmetries as invertible structure-preserving maps and distinguishes invariant and equivariant outputs. Adopt that explicit action and output discipline. Whether a transformation preserves a label or target still comes from the modeled task. Architecture construction and learning-performance claims need the corresponding further Methods and evidence.
 
-[Tong, *Classical Dynamics*, §2.4](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) derives conserved quantities from continuous symmetries of a Lagrangian using its equations of motion. The useful contribution is the extra argument connecting symmetry with time evolution. The simple oscillator calculation above performs that connection directly.
+[Tong, *Classical Dynamics*, §2.4](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) derives conserved quantities from continuous symmetries of a Lagrangian using its equations of motion. The useful contribution is the extra argument connecting symmetry with time evolution. For the oscillator, radial acceleration gives zero torque.
 
 [Hairer, *Geometric Numerical Integration*, lecture 2, §1](https://www.unige.ch/~hairer/poly_geoint/week2.pdf) supplies the symplectic Euler formulas and their Hamiltonian conditions. The direct comparison above shows why a requested invariant must be examined under the numerical update. A different model or requested accuracy can favor a different scheme.
 

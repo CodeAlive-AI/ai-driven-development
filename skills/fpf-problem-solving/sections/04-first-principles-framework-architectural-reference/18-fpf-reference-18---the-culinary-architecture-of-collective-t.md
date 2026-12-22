@@ -1,10 +1,8 @@
 ## FPF.Reference:18 - The Culinary Architecture Of Collective Thought
 
-FPF combines familiar ideas about evidence, roles and comparison into a shared account of how reasoning can be organized. A kitchen analogy helps explain the contribution.
+FPF connects evidence, roles and comparison in a shared account of how people can organize reasoning. Which parts must work together?
 
-A documented procedure is like a recipe for obtaining a particular result. A skilled practitioner may also perform the task using tacit knowledge.
-
-FPF's architectural guidance concerns how such contributions work together. In the analogy, this is the arrangement of stations, instruments, roles, timing and checks that lets people prepare different dishes. In reasoning, it is the relations that make different Methods and results usable together.
+A recipe can call for a temperature reading. Who takes it, and will the cook receive it before deciding to serve? Even a cook working from experience may need that reading. Ask the same questions when a comparison depends on a measurement. Trace how the observation reaches whoever must decide, and what it lets them conclude.
 
 In FPF terms:
 

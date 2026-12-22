@@ -144,7 +144,7 @@ Construct both accounts, including the unchanged opening invoices:
 | 45 | 10 | 121.72 | 111.72 |
 | 60 | 95 | 0 | −95 |
 
-On day 30 the no-change account receives 95 from its first new cohort and pays 70 for its second. The changed account has already collected its first cohort and pays 84 for the second. Opening-invoice collections cancel in the incremental column because their terms and performance have not changed; they still belong in each absolute cash account.
+On day 30 the no-change account receives 95 from its first new cohort and pays 70 for its second. With 48 at opening, the 95 must be usable before the 70 falls due to avoid a funding need of 22. The changed account has already collected its first cohort and pays 84 for the second. Opening-invoice collections cancel in the incremental column because their terms and performance have not changed; they still belong in each absolute cash account.
 
 The no-change cash path is 10, 48, 73, 83 and 178. The changed path is −4, 145.72, 61.72, 183.44 and 183.44 before any new finance. Earlier collection reduces later receivable funding, but the larger first delivery needs at least 4 of obtainable net finance immediately. Future expected receipts cannot make that payment now. Before relying on the changed policy, use FIN.2 to add the obtainable financing terms and test the relevant adverse collection cases.
 

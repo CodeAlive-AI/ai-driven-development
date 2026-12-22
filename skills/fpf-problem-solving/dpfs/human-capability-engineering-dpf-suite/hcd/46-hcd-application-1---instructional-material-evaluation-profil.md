@@ -69,7 +69,7 @@ For a narrative question, NSTD.6 distinguishes the product, the fidelity promise
 
 M0’s uninterrupted example is compatible with both active effort and elapsed turnaround. A prepared reader distinguishes them and identifies prior knowledge that the material did not supply. M1 revises the definitions, columns, interruption example and population denominator. The same reader then correctly compares three consumed person-hours with four available in a changed two-person case. These observations support the material repair and this prepared reader’s use. A claim about learning by novices remains open.
 
-The full Time-use S1 specification also requires an example with concurrent participants, an inspected task and key, and evidence of explanatory and feedback support for the intended audience. After the successful agent answers, the HCD.19 assessment identifies which material changes and audience observations would address the remaining gaps. The material judgement can finish before the wider audience question is resolved.
+The replay supplies the interrupted and concurrent contrasts required by Time-use S1. Inspection of the offered task, key and correction remains incomplete. Verify what the intended learners receive and what they can explain with the available feedback. The judgement about which rules the task distinguishes can stand meanwhile.
 
 
 ### HCD.Application:1.4 - Why this profile is useful, and when a simpler alternative suffices

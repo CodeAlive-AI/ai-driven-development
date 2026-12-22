@@ -71,7 +71,7 @@ For asynchronous work, identify the response windows, partners, providers or mat
 
 #### HCD.27:4.4 - Restore a missed contribution and resume from supported work
 
-After a missed occasion, establish which contribution, if any, is missing. It might be information, an opportunity to explain, a response to the learner’s work or an assessment. A summary can restore information. Dialogue or a first independent judgement needs the conditions of that action. If restoration is needed, use the smallest feasible replacement that supplies the missing contribution, or report the limit.
+After a missed occasion, establish which contribution, if any, is missing. It might be information, an opportunity to explain, a response to the learner’s work or an assessment. A summary can restore information. A fresh case can offer another independent choice. It cannot recover a missed first judgement on the original case. Restore the contribution the learner still needs where feasible or report the limit.
 
 Keep valid completed work and identify the next unfinished action when a continuation is needed. Re-establish any changed criterion, source, permission or help condition before relying on it. Use HCD.21 if a new partner is needed. A later exchange can restore an opportunity to explain; a contrasting case with suitable feedback may serve individual practice. Interpret resulting observations under the assistance and conditions that applied.
 
@@ -112,7 +112,7 @@ The visits require eighteen direct mentor-minutes. Two two-minute transitions, t
 
 Each group has thirty active minutes without waiting for its mentor; the cohort spans 18:00–18:46. Confirm the relevant participants’ availability before offering this schedule. If everyone must leave at 18:30, A can finish but B and C cannot complete their personal returns; B’s mentor visit is interrupted and C misses its visit entirely. Obtain a compatible schedule or qualified capacity for the promised result, or report the limit. Longer movement, another group or further demand can also reopen feasibility. The planning assumption is that the existing coordination allowance covers confirming the starts. Include preparation, reading, exchange, return and correction in learner time. Price and learning outcomes require their own grounds.
 
-Four initial fragments arrive without grounds. Prepared, permitted contrasts can preserve a Wednesday comparison while those learners complete their own grounds for personal application if feasible. Use the substitute for the work it supports. It cannot establish that the four learners supplied the missing grounds before the meeting. If a necessary subject method is unavailable, name the dependency. A later deadline alone cannot supply it.
+Four initial fragments arrive without grounds. Prepared, permitted contrasts can preserve a Wednesday comparison while those learners complete their own grounds for personal application if feasible. If responding to a peer is part of the task, preserve the peer’s own contribution and the chance to reply. A substitute cannot establish that the four learners supplied the missing grounds before the meeting. If a necessary subject method is unavailable, name the dependency. A later deadline alone cannot supply it.
 
 #### HCD.27:5.2 - A missed conversation is not a missed file
 

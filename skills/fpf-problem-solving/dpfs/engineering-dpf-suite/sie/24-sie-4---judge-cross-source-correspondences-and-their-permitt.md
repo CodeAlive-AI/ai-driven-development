@@ -143,7 +143,7 @@ Reopen when an endpoint meaning or edition changes, a counterexample defeats the
 - `SIE.3` is a conditional return when available models cannot express a required endpoint distinction.
 - `SIE.5` consumes rows that expose a load-bearing cross-source identity question.
 - `SIE.6` uses correspondences to decide which source claims are comparable or composable without erasing scope or conflict.
-- `SIE.7` consumes only accepted rows under their stated use and loss conditions; it adds executable transformation semantics.
+- `SIE.7` uses accepted rows within their scope to assert correspondences. Other dispositions determine what to withhold or report.
 - `SIE.10` tests correspondence truth and use qualification independently from mapping execution.
 
 ### SIE.4:End

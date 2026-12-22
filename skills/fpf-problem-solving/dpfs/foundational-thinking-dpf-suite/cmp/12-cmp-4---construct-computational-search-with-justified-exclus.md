@@ -51,7 +51,7 @@ Select a reason for omitting `s` according to the result required:
 | --- | --- | --- |
 | Infeasibility | No completion of `s` can satisfy the original conditions. | Discard `s` when looking for admissible answers. |
 | Bound | Every completion has a value no better than a bound compared with an already admissible answer. | Discard `s` for the corresponding optimization conclusion. |
-| Dominance | Another retained choice supplies an admissible answer at least as good for every continuation that matters. | Omit dominated work while retaining the stated result. |
+| Dominance | For one optimum a retained choice can replace the discarded one if it is feasible and at least as good on every relevant continuation. | For all optima preserve ties with the required multiplicities. To count all feasible answers, also account for strictly worse ones. |
 | Equivalent completions | A retained representative accounts for the answers required from `s`. | Share or omit duplicate work with the appropriate treatment of identity and multiplicity. |
 
 Construct these arguments from the constraints and the partial state. Propagating a choice can shrink the permitted values of other variables; an empty remaining domain then excludes that branch. A bound may come from relaxing the remaining problem through CMP.5. Dominance must include future possibilities, not merely compare the current partial scores.
@@ -104,15 +104,15 @@ Compare the cost of an exclusion with the work it is likely to avoid. It can be 
 
 #### CMP.4:4.5 - Preserve the meaning of bounds during computation
 
-A mathematical bound must retain its direction in the arithmetic that computes it. For a maximizing search, an upper bound rounded downward without justification may exclude a better answer. Conservative rounding, interval bounds or a justified rational calculation can preserve the exclusion. A score predicted by a model is an estimate unless a suitable bound property has been established.
+A mathematical bound must retain its direction in the arithmetic that computes it. For a maximizing search, an upper bound rounded downward without justification may exclude a better answer. So may rounding the incumbent up. Compare a safe upper bound for the branch with a guaranteed lower bound on the value attained. Conservative rounding, interval bounds or a justified rational calculation can preserve the exclusion. A score predicted by a model is an estimate unless a suitable bound property has been established.
 
 Use stronger arithmetic or independent checking where an erroneous exclusion could alter a consequential result. Ordinary exploratory search can instead keep a borderline branch or report a qualified result. C.11.DUA selects that extra work by its possible effect on the receiving decision.
 
-Keep a bound for the unprocessed work, including a state whose expansion is interrupted. For maximization with an incumbent `L`, the whole optimum is at most `max(L, max U(s))` over the states still pending. The incumbent supplies a lower bound. If a pending state lacks an upper bound, a finite global upper bound is not yet supplied by this account.
+For maximization keep a lower bound attained or exceeded by a feasible answer. With exact best value `L` so far, the optimum is at most `max(L, max U(s))` for pending states, including interrupted expansions. For interval scores, use the largest upper endpoint among evaluated contenders in place of `L` in that upper bound. Unbounded pending work can leave the upper bound open.
 
 #### CMP.4:4.6 - Return the strongest result actually obtained
 
-On finding a witness, return it with the meaning of its admissibility. For optimization, include its objective value and any remaining bound that the recipient needs. On complete exhaustion, sound exclusions and covering extensions justify optimality if a feasible answer was found, or absence of a feasible answer if none was found.
+Return the witness and what establishes admissibility. For optimization include the value or interval and remaining bounds. Once coverage and sound exclusions leave no pending work, absence of a feasible witness proves infeasibility. Otherwise check that the score comparisons justify the requested optimum. Overlapping intervals can leave the winner open even with an empty queue.
 
 On interruption, return the available candidate and unresolved possibility. “No witness found within this run” is useful information but does not establish that no witness exists. If the recipient requested only a satisfactory candidate, finding one can finish the work before the search is exhausted.
 

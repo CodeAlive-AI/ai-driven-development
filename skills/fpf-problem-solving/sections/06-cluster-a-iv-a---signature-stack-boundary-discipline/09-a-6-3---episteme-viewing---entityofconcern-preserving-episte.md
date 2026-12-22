@@ -139,9 +139,9 @@ The viewing declaration cites the source epistemes and correspondence claims on 
 
 Each requirement rules out `N − nᵢ`. Together the exclusions can remove at most their sum. The smallest group meeting any one requirement limits the total. With only these totals, both bounds are attainable. For the lower bound, assign each requirement’s exclusions to distinct configurations, using those still eligible first. For the upper bound, use one fixed list. Let its first `nᵢ` meet requirement `i`. Known links can tighten either bound. See FPF.Reference §16.7.2 for a decision from trial counts.
 
-**Which combinations can we promise?** For example, a catalogue pools the complete lists of requirements met by each of a finite, nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request.
+**Which combinations can we promise?** Suppose a catalogue pools the requirements met by a finite nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request. What will be known when it must be chosen?
 
-Take the finite family of permitted requests from the catalogue. A configuration meeting a request meets any subset. Test each request that no other in the family strictly contains (C.29.PO §4.2.1). Each can use a different configuration. One failure defeats the promise. If any combination is allowed, just test the entire list. For a new request, reuse a configuration meeting a request that contains it, or return to the links (§5.5).
+If the supplier learns the request first, each permitted request can use a different configuration. In a finite family, test the requests that no other strictly contains (C.29.PO §4.2.1). Their solutions cover their subsets. One failure defeats the promise. For a choice in advance, test the union of all possible requests. With partial notice test the union still possible on each signal. One configuration must cover that whole union since it must work whichever request follows. Recover the links to find it (§5.5).
 
 #### A.6.3:4.6 - Keep mathematical construction, work, production, and publication distinct
 
@@ -161,13 +161,13 @@ The selected formal substrate supplies the identities, admitted compositions, an
 - random seeds, model editions, external service state, or timing that can change Y are explicit inputs to the work or declaration;
 - a normalization repeat claim identifies `n_X : X -> Y` and the next arrow `n_Y : Y -> Z`, establishes `Z = Y` under C.2.1, and witnesses `compose(n_Y,n_X) ≃ n_X` under the declared arrow equivalence. One `X -> Y` arrow is self-composable only when X = Y.
 
-A composition requires the middle episteme to match. A claim that two routes yield the same receiving episteme requires equality of all three C.2.1 identity discriminators; representation equivalence alone does not establish that identity. The repeat claim requires a fixture or proof under A.6.2 P4.
+A composition requires the middle episteme to match. A claim that two routes yield the same receiving episteme requires equality of all three C.2.1 identity discriminators; representation equivalence alone does not establish that identity. The repeat claim requires a witness covering the arrows claimed (A.6.2 P4).
 
 #### A.6.3:4.8 - Stop at the lightest sufficient statement
 
 For ordinary use, this can be enough:
 
-> `Safety summary Y is conservatively constructed from plant description X; both concern Plant-7; Y omits maintenance-cost claims and introduces no safety claim not recoverable from X.`
+> For a hazard review of Plant-7 in configuration C, copy from its description X to summary Y the hazards and linked mitigations with their conditions. Omit maintenance costs unless a retained claim depends on them. Check that X supports every claim in Y.
 
 Add a reusable declaration, explicit mathematical arrow, correspondence episteme, evaluation result, work occurrence, production claim, or publication objects only when a named receiving work or decision depends on that object.
 
@@ -187,7 +187,7 @@ Query Q constructs Y from source X while preserving the same system and making o
 
 #### A.6.3:5.4 - Normalized publication card
 
-X and Y are separately identified epistemes about morphism f. Y reorders claims and normalizes names without changing their interpretation. `NormalizeTechCard : X -> Y` is a direct viewing. For a repeat claim under the same scheme and normalization rules, identify the next normalization arrow `n_Y : Y -> Z`; establish `Z = Y` under C.2.1 and `compose(n_Y, NormalizeTechCard) ≃ NormalizeTechCard` under the substrate's declared arrow equivalence, with a fixture or proof.
+X and Y are separately identified epistemes about morphism f. Y reorders claims and normalizes names without changing their interpretation. `NormalizeTechCard : X -> Y` is a direct viewing. For a repeat claim under the same scheme and normalization rules, identify the next normalization arrow `n_Y : Y -> Z`; establish `Z = Y` under C.2.1 and `compose(n_Y, NormalizeTechCard) ≃ NormalizeTechCard` under the substrate's declared arrow equivalence, for those arrows. Extending the conclusion to a family requires grounds covering it.
 
 A later publication occurrence makes Y available through a TechCard form. Y is called `U.View` only if it conforms to the publication viewpoint; the form and carrier remain separate.
 
@@ -197,7 +197,7 @@ Requirements episteme R and design episteme D concern system S. Realization rela
 
 Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
 
-**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair when we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
 
 Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
 

@@ -84,9 +84,11 @@ $$
 e_{\mathrm{new}}=e_N+P(z-z_{\mathrm{new}}).
 $$
 
-A reset is thus an error input, even when the tracker is stable. If the planner instead propagates z every fast step, use that evolution in :4.2; do not also treat z as held.
+A reset is an error input even for a stable tracker. For a planning state propagated every fast step, use :4.2 instead of the held model.
 
-Model a known delay through the state and commands available to the controller. Replacing $x_k$ by $x_{k-d}$ changes the law; augmenting the state with the necessary history is one way to derive its dynamics. If an estimator supplies x, include estimation error and its qualification. A full-state result cannot simply be relabeled output feedback.
+**How far may the planner move the target?** At reset the target moves and the plant stays put. In one coordinate let `e` be the signed tracking error just before the jump (state minus target), `d` the target shift and `E` the allowed error magnitude just after. To keep `|e − d| ≤ E`, choose a shift between `e − E` and `e + E`. If the planner only knows that `e` lies in `[l,u]` with both ends possible, the largest error sets the lower limit and the smallest sets the upper. This leaves `[u − E, l + E]`. [Reverse the design](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence) for a planner free to choose any shift in `[a,b]`. The tracker must first bring the error into `[b − E, a + E]`. Reversed bounds leave no common choice. To use an earlier reading, carry its uncertainty through the motion up to the jump. Would measuring closer to the jump narrow the range in time to use it?
+
+Model a known delay through the state and commands available to the controller. Replacing $x_k$ by $x_{k-\tau}$ changes the law for a delay of $\tau$ steps. Augmenting the state with the necessary history lets us derive the resulting dynamics. If an estimator supplies x, include estimation error and its qualification. A full-state result cannot simply be relabeled output feedback.
 
 A variable delay or missed update needs an explicit admissible timing set and an error model covering it. A bound for one fixed period does not establish a bound for arbitrary switching among periods.
 
@@ -110,13 +112,13 @@ $$
 u_k=(1-a)(r_k-x_k),\qquad a=\tfrac12.
 $$
 
-With a held reference r, $e_{k+1}=ae_k$. Let the reference change by $\Delta r_j$ at the start of each N-step block. The error immediately after that change obeys
+With a held reference r, $e_{k+1}=ae_k$. Let the reference change by $\Delta r_j$ between the end of block $j$ and the start of block $j+1$, after $N$ steps. The error immediately after that change obeys
 
 $$
 e_{j+1,0}=a^Ne_{j,0}-\Delta r_j.
 $$
 
-To check a proposed tracking tolerance $E$ for every reference jump $|\Delta r_j|\leq\delta$, start with an error of at most $E$ at the current block start. At the next block start the old error contributes at most $a^N E$ and the new jump contributes at most $\delta$. The interval is therefore invariant if
+At reset the possible errors before the jump and the allowed shifts have centres zero and radii $a^N E$ and $\delta$ respectively. The [compatible range in :4.3](12-cad-2---construct-the-planning-and-feedback-interface.md#cad243---add-the-clock-held-values-and-reset-events) gives invariance for every initial block error in $[-E,E]$ and every $|\Delta r_j|\leq\delta$ exactly when
 
 $$
 a^N E+\delta\leq E,\qquad\text{equivalently}\qquad E\geq E_{\min}=\frac{\delta}{1-a^N}.

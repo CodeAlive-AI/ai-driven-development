@@ -14,7 +14,7 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running and was the exchanger’s only connected supply in that interval. The exchanger meter recorded coolant flow, so #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
+**First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running. The meter established coolant flow through the exchanger. Under the operating conditions in that interval only #14 could have driven that flow. Thus #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
@@ -54,7 +54,7 @@ Keep these four objects separately recoverable:
 | classification judgment | One evaluation for an admissible exact candidate, kind, signature edition, and context slice with result `true`, `false`, or `unknown`. It is not a direct relation occurrence by default. | `C.3.2` |
 | `KindExtension(k, slice)` | An optional set-valued representation of candidates whose admissible judgment is `true` for the fixed signature edition and slice. | `C.3.2`; `C.29` when a separate mathematical representation or transfer issue affects the use |
 
-Before the judgment, C.3.2 returns `admissible` or `not-applicable`. Candidate mismatch with the declared `ValueKind`, or a slice outside declared applicability, is `not-applicable` and no three-valued judgment is formed. For an admissible candidate, return `unknown` when the available grounds leave the criterion unsettled.
+A settled admissibility check under C.3.2 returns `admissible` or `not-applicable`. Candidate mismatch with the declared `ValueKind`, or a slice outside declared applicability, is `not-applicable` and no three-valued judgment is formed. If applicability is still open, withhold both results. For an admissible candidate, return `unknown` when the available grounds leave the criterion unsettled.
 
 The kind does not carry scope. A `KindSignature` episteme may carry its own `U.ClaimScope`, and a separate classification assertion carries the scope of that assertion. The `U.ContextSlice` is an evaluation input.
 
@@ -78,7 +78,7 @@ For example, to order fittings for **all** compatible seats, the buyer needs a w
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
 3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
 4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
-5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. Otherwise report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
 6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
 7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 
@@ -108,7 +108,7 @@ To compare a constructive trace or working model with its typed or logical repre
 | A maintenance episteme is classified by its instruction content while PDF and HTML forms circulate. | Judge the exact episteme against the local kind criterion. | Changing only publication form or carrier leaves this content-based judgment unchanged. |
 | A temperature value is classified into an interval. | Keep the value under its unit and measurement interpretation and judge the value directly. | Do not fabricate a value-shaped entity merely to classify it. |
 | A schema labels a row `Customer`. | Treat the label as a cue to recover the candidate and criterion. | Schema spelling alone yields neither `true` nor a public U-kind. |
-| A flow reading is missing for a criterion that requires both operation and adequate flow. | If the pump was off, return `false`. If it was running and the available facts leave its flow undecided, return `unknown`. | A guard can decline either result. Record the classification separately. |
+| For an admissible pump a flow reading is missing for a criterion that requires both operation and adequate flow. | If the pump was off, return `false`. If it was running and the available facts leave its flow undecided, return `unknown`. | A guard can decline either result. Record the classification separately. |
 | A log row is labelled `inspection work`. | First identify any exact dated `W : U.Work` under `A.15.1`; only then can W be a candidate for a local kind. | The row, plan, or label is not W, and `U.Work` never occupies W's individual position. |
 
 ### C.3:8 - Bias-Annotation
@@ -153,7 +153,7 @@ A revised declaration can preserve a kind. A change of state can move a candidat
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits all the desks.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
 
 ### C.3:14 - Detail Map
 | I need to… | Use | Recover |

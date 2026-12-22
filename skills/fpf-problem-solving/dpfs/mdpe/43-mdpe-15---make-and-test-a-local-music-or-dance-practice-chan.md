@@ -162,7 +162,7 @@ Report the change the evidence supports. If the plan changed, identify the revis
 
 #### MDPE.15:4.6 - Examine or design a representative trial
 
-When the claim calls for performance evidence, use evidence suited to it, including a representative earlier trial or an observation of ordinary practice. If a new trial is warranted, choose feasible, safe conditions. Identify
+When the claim calls for performance evidence, use evidence suited to it, including a representative earlier trial or an observation of ordinary practice. If a new trial is warranted, choose a safe passage that brings out the intended effect of the change. For a change in a cue, does the partner still recognise what to do? Could the partner still get the right turn by counting? If so, vary the cue while keeping the count fixed where the task allows. Identify
 
 - the subject and configuration tested or proposed for testing;
 - the intended performer and observer for a planned trial, or who or what performed and observed the work in a completed trial,
@@ -178,7 +178,7 @@ Use the performed work to determine which account fits. `A.15.1` and `B.1.5.EW` 
 - A trial forms part of a change attempt when carrying it out is among the actions that constitute that attempt. An earlier independent rehearsal may supply evidence the team uses in making the change.
 - Other work may overlap or follow the attempt, or supply evidence about it. Editing an arrangement today and rehearsing it tomorrow are separate occurrences.
 
-Sera and Dima spend forty seconds adjusting the size of Sera's torso cue in a constructed partner exercise. They keep the agreed phrase, music, comfortable contact and stop signal. Sera reduces the cue, Dima responds within the phrase and both report comfortable continuation. The pair adjust the cue and use the response to judge its readability in the same forty elapsed seconds. Together the two dancers contribute eighty person-seconds. The changed cue and the observations are distinct results. A claim about durable skill or the independent effect of the adjustment would require other evidence.
+Sera and Dima spend forty seconds adjusting the size of Sera's torso cue in a constructed partner exercise. They keep the agreed phrase, music, comfortable contact and stop signal. Sera reduces the cue, Dima responds within the phrase and both report comfortable continuation. The pair adjust the cue and observe Dima’s timely response in the same forty elapsed seconds. Together the two dancers contribute eighty person-seconds. If the count gives away the turn, that response alone leaves readability open. The changed cue and the observations are distinct results. A claim about durable skill or the independent effect of the adjustment would require other evidence.
 
 Identify a constituent or separate occurrence when its extent, performer, result, resource use or correction matters. Determine which actions overlapped or followed others and which were parts of a larger performance. Two simultaneous actions can be independent.
 
@@ -250,9 +250,9 @@ Report the edited arrangement and what any rehearsal established about antiphona
 
 #### MDPE.15:5.2 - Dance translation: preserve source and receiving branches
 
-The constructed dance case in `MDPE.6` draws on Stopgap's inclusive choreography to develop a receiving version for dancers with different physical means. The source phrase and the receiving phrase or its description are separately identified for the pair.
+In the constructed dance case in MDPE.6, inspired by Stopgap’s inclusive choreography, Ada originated Phrase-P3. Together Ada and Bo developed P3-T. The choreographer chose both versions for the next block to preserve the contrast between rolling travel and changing elevation.
 
-With the needed authority, permission and consent, the choreographer or dancers can make the receiving version. Retain an authorized route back to the source. In a pair trial, observe the relevant elevation, contact geometry, timing and cue response. Use the dancers’ accounts or other suitable evidence for effort, felt contact and expressive intention. Report what the branch preserves or changes and what the pair did. Other performers' ability and recognition in a scene require their own grounds.
+With permission and consent, brief partners and rehearse each version with its own contact and cue conditions. Retain the link to Ada’s source. Observe how changes of focus invite the answering turn through different movements. Ask the dancers about effort, felt contact and expressive intention. Report what the pair preserves and changes. Other performers’ ability and recognition in a scene require their own grounds.
 
 Use existing permission where it covers changing the source, making the receiving version or changing their relationship. A missing permission prevents the action for which that permission is required even if the dancers could perform it. Publishing a particular source or lineage account for a named audience and use has its own permission and publication work. Apply `E.24.PUB` to making that edition available. For a claimed dated work occurrence, establish the performer's `A.13` agency and independently admit the work under `A.15.1`. Add `F.6` for attribution under a particular assignment. A limitation on publication leaves separately permitted choreography available.
 

@@ -109,7 +109,7 @@ StatusUseRelation:
 
 For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support applying `V` to `T`; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
 
-When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
+Apply the rule that assigns the value. If it states only prerequisites, find what else settles the assignment. When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
 
 One F.10 occurrence is identified by the exact ordered tuple `<B,T,V,G,W,U>`. Repeated evaluations, assertions, displays, rows, records, or citations create no duplicates. A changed bearer, target, value cell, scope, window, or intended use identifies another candidate.
 
@@ -128,7 +128,7 @@ Use this order:
 5. resolve the local status expression to its exact F.17 cell and F.10 family;
 6. recover the source, edition, scheme, scope, conditions, window, provenance, and currentness required by this status use;
 7. recover the exact rule and any direct/A.6.1 application and evaluation-result claim needed by the use; identify dated evaluation Work and its enacted Method only when that history is current and independently admitted under A.13/A.15.1;
-8. test the status-use relation under §4.2 and state the corresponding C.2.1 status assertion; then separately recover publication/display and any actual later premise, decision-use, status-use, gate-use, or operation-argument relation.
+8. test the status-use relation under §4.2 and state the C.2.1 status assertion where warranted; then separately recover publication/display and any actual later premise, decision-use, status-use, gate-use, or operation-argument relation.
 
 Status never defines or constitutes the target. A changed status may change a receiving disposition without changing target identity or the earlier domain result. Conversely, a changed target or direct result requires the status application to be re-evaluated; copying the old value is not continuation proof.
 
@@ -202,7 +202,7 @@ StatusInterpretationRelation:
   IntendedUse:
 ```
 
-It obtains only when the named interpretation rule admits that source occurrence for the exact target question, direction, scope, window, and use. Its occurrence identity is the exact ordered `<SourceStatusUseOccurrenceRef, TargetStatusQuestionRef, Direction, InterpretationRuleRef, ClaimScopeAndWindow, IntendedUse>` tuple; a Bridge ref is a separate qualifying premise when the use needs an obtaining F.9 semantic relation between different local-sense projections.
+Apply the named rule of interpretation, including any other prerequisites. The relation requires that the named interpretation rule admits that source occurrence for the exact target question, direction, scope, window, and use. Its occurrence identity is the exact ordered `<SourceStatusUseOccurrenceRef, TargetStatusQuestionRef, Direction, InterpretationRuleRef, ClaimScopeAndWindow, IntendedUse>` tuple; a Bridge ref is a separate qualifying premise when the use needs an obtaining F.9 semantic relation between different local-sense projections.
 
 A family edge, shared word, Bridge, table row, or source order is not this relation. The rule application and its result claim remain separate. Identify dated evaluation Work only when its history is current and independently admitted under A.13/A.15.1. A positive interpretation relation alone does not produce `ClauseStatus=Satisfied`, `StandardStatus=Approved`, a gate result, permission, assurance, or actual later reliance.
 
@@ -224,7 +224,7 @@ Check which input the evaluation rule calls for. An evaluator can use runtime me
 
 **Which conclusion does the availability figure support?** The service operator reports 99.95% availability in July. The measured result (C.16) is the share of the agreed service hours during which users could connect. The report states that claim (C.2.1). Under the monitoring scheme, the calibrated observations and the coverage of those hours warrant `EvidenceStatus=Measured` for the claim (A.2.4).
 
-**Compare two uses of the same threshold.** A customer shortlists services with at least 99.9% availability over those July hours, using this measure. The reported 99.95% qualifies the service for the shortlist. The customer had also asked the operator for 99.9% availability. What did the operator undertake to provide? Look for the terms the parties accepted. If they agreed on that same measure, period and threshold, the comparison establishes fulfilment of the availability clause as well. Until you know what was agreed, report the selection result and leave fulfilment open.
+**Compare two uses of the same threshold.** A customer shortlists services when the reported value of this measure for those July hours reaches 99.9%. The reported 99.95% qualifies the service for the shortlist. The customer had also asked the operator for 99.9% availability. What did the operator undertake to provide? Look for the terms the parties accepted. If they agreed on the same test on that reported value, the comparison establishes fulfilment of the availability clause as well. Until you know what was agreed, report the selection result and leave fulfilment open.
 
 For the agreed clause, report `ClauseStatus=Satisfied` for July if the status rule assigns that value to a passing result. To explain how the evaluator obtained it, identify the evaluation Work, the rule applied and the values used.
 
@@ -232,7 +232,7 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available whenever either of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 
@@ -260,7 +260,7 @@ F.10 addresses five recurring biases:
 * **family/bridge explanation bias:** a family edge, shared spelling, row, Card, or Bridge replaces the exact interpretation relation and rule; and
 * **system-role drift:** an evidence, status, standard, or clause use is treated as proof that its bearer is a `U.System`, has a local system-role classification, or holds a system-role assignment.
 
-The repair is to recover target and direct result first, then the exact local value, relation occurrence, assertion, evaluation basis, display, and receiving use.
+Recover the target and direct result. What rule assigns a status to that target? Apply it before relying on a display or using the status for another purpose.
 
 None of those use facts establishes System admission, a local system-role classification, or an assignment. Recover System admission and any local system-role classification separately. If an assignment is claimed, identify its obtaining occurrence and declared species, with the independently admitted System as holder.
 
@@ -276,7 +276,7 @@ None of those use facts establishes System admission, a local system-role classi
 | `CC-F10-06` Assertion/display | Is the C.2.1 status-assertion episteme distinct from publication occurrence, form, rendering, carrier, row, and dashboard cell? |
 | `CC-F10-07` Grounds | Which claim does the evidence support? Which source establishes the standing of the standard? For a clause, which rule makes it applicable and which result or authorized act supports the status? If you report a failure to fulfil a duty, who owed what under which rule or agreement? |
 | `CC-F10-08` Bridge | When the use needs semantic correspondence between different local-sense projections, are the exact F.9 occurrence, separate bounded-use claim and required reliance recoverable, while Card/description remains separate? |
-| `CC-F10-09` Interpretation | Does cross-family or cross-modality explanation name the exact `StatusInterpretationRelation`, direction, rule, scope/window, and use? |
+| `CC-F10-09` Interpretation | Does cross-family or cross-modality explanation name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
 | `CC-F10-10` Design-run | Are standard approval, runtime evidence, clause evaluation, and runtime satisfaction separate? |
 | `CC-F10-11` Receiving use | Is each actual premise/gate/assurance/permission/release/decision use grounded under its direct governor, with dated Work separately admitted only when that occurrence is claimed, rather than inferred from intended use or display? |
 | `CC-F10-12` No creation | Does status neither define/create its target nor turn evidence absence into target falsity? |

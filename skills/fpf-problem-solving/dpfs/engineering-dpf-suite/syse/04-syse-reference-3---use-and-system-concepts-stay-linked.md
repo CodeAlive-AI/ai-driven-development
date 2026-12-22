@@ -15,6 +15,6 @@ contribution under conditions. A bearer claim identifies what could supply it. U
 for the current engineering use, record the selected result, and state the evidence and conditions that would
 reopen the choice.
 
-When participants disagree about what happens in use, follow one case with them (`SYSE.54`). What did each know when deciding? What did the next participant receive? A disagreement about events may call for evidence. Different practices may both work in their own settings. A new promise needs a decision by the parties who can make it. Return the supported explanation and any changed proposal to `SYSE.2` before choosing functions or software boundaries. For software architecture candidates, SYSE.6:4.4 explains
+If available records leave a consequential disagreement about behaviour, follow a case with the participants (`SYSE.54`). What did each know when deciding? What did the next participant receive? A disagreement about events may call for evidence. Different practices may both work in their own settings. A new promise needs a decision by the parties who can make it. Return the supported explanation and any changed proposal to `SYSE.2` before choosing functions or software boundaries. For software architecture candidates, SYSE.6:4.4 explains
 why different arrangements change performance, state coordination and release coupling; `SYSE.6:4.4.4` shows a
 bounded choice and its reconsideration. Start with the relevant method when one of those questions is open.

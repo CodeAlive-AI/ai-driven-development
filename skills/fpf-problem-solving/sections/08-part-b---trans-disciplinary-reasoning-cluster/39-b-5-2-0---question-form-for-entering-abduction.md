@@ -36,10 +36,10 @@ If anomaly is the only admissible input, pre-anomaly opportunity cues and route-
 
 #### B.5.2.0:4.1 - Starter canonical species and conditional extension species
 - starter canonical species:
-  - `AnomalyStatement`
-  - `ProblemCuePrompt`
-  - `OpportunityCuePrompt`
-  - `ProbeCuePrompt`
+  - `AnomalyStatement` asks how a failure, contradiction or surprising departure from the current model arose.
+  - `ProblemCuePrompt` asks what sustains a difficulty in obtaining an intended result.
+  - `OpportunityCuePrompt` asks what explains an indicated advantage.
+  - `ProbeCuePrompt` asks for explanations of an observation or predicted contrast associated with a stated probe.
 - conditional extension species:
   - `TaskFamilySpecializationPrompt`
   - `AdaptationProbePrompt`
@@ -200,7 +200,7 @@ An assurance reader should watch for the common mistake where authors silently u
 
 ### B.5.2.0:15 - Species boundary reminders
 
-Use anomaly species for an explanatory question arising from a failure, contradiction or surprising departure from the current model. Use opportunity species for an explanatory question arising from an indicated advantage. Use probe species for rival explanations of an observation or predicted contrast associated with a stated probe.
+Choose by the question and its motivating grounds (§4.1). A probe can reveal an anomaly. Preserve both grounds when they matter to the explanation.
 
 For the four specialization-sensitive species, use the explanatory questions and conditions in §4.1.1. Questions asking which option to acquire, which probe to perform or which substrate to try follow the choice routes in §4.3.
 
@@ -229,6 +229,6 @@ One note may contain a bundle of closely related prompts. If so, the bundle memb
 An assurance reader can test prompt readiness with three questions:
 
 1. **Is there an open explanatory question?** An asserted answer is no longer a prompt; narrowing the scope must leave the answer open. An action-choice question needs its Method.
-2. **Does the prompt species fit its initiating grounds?** If those grounds are an opportunity or a probe-related contrast, forcing anomaly species misclassifies the question.
+2. **Does the prompt species fit its initiating grounds?** Retain the grounds for the actual question. A difficulty, opportunity or probe contrast can prompt inquiry without a departure from the model.
 3. **Is the question explicit enough to generate and compare explanations for the needed use?** Check the stated scope against what the recipient asked to understand. For a subquestion, establish what its answer can contribute there. The receiving investigator can generate the rivals in B.5.2.
 ### B.5.2.0:End

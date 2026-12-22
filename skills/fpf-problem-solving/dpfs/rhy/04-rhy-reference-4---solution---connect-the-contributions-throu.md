@@ -23,4 +23,4 @@ Use RHY.12 to develop a human rhythmic capability through representative practic
 | A performance or reported response | Use RHY.14 to establish what was observed and what it supports for rehearsal, design, teaching or a report. | Correct an observation condition if it matters and the correction is attainable, or state what remains unknown. |
 | A usable rhythmic way of working | Use C.36.RP and, in music or dance, MDPE.17–.20 when the task requires another user to obtain the practice, an account of its continuation or a forecast. | Identify a limit on receipt, continuation or forecasting. Address it when the requested work calls for a repair and the affected conditions can be changed. |
 
-A short reminder can help during rehearsal. Identify the relation and what the next use requires. Obtain any missing performing contribution and try the whole action when the question needs another attempt. Keep the result that answers the question, or return to a specific difficulty the observation reveals.
+During rehearsal, identify the relation the next action needs. Restore any missing contribution. Return to the passage to check the correction.

@@ -3,7 +3,7 @@
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Working result:** a **Method-focus result** that selects a Method, a proposed Method to investigate or construct, an established family or local grouping, a set of Method relations, or a non-Method return for one project decision. The result preserves every Method or candidate-account status and names one observation that would reopen the focus.
+> **Working result:** a **Method-focus result** that identifies what to work on. It can recommend a Method, a proposed Method to investigate or construct, an established family or local grouping, a set of Method relations, or a non-Method return for one project decision. Where the choice remains open, identify what would settle it. The result preserves every Method or candidate-account status and names one observation that would reopen the focus.
 
 ### C.39.MF:0 - Use This When
 
@@ -55,7 +55,7 @@ The project then asks the wrong downstream question. It builds a repertoire for 
 
 C.39 supplies the receiving-result and missing-way inquiry. Use this narrower Method-focus construction when it is not yet clear whether changing a Method, a relation among Methods, or its support would answer that inquiry. An adequate focus supplied by C.39 or A.15.6 is an input, not work to repeat.
 
-Select a focus whose subject and status are supported. Compare what addressing each plausible focus could contribute to the receiving decision, together with all the work and resources it requires, using `C.11` or a domain decision Method.
+**What could a change here achieve?** Suppose the proposed contribution were available alongside the others we can count on. What would still prevent the result? Try a rival contribution in its place. Two changes may work only together. Compare the effects and full burdens of viable options (`C.11`). Where the choice remains open, which decision can you make now and what would settle the rest?
 
 Retain the dependencies needed for that contribution, including relations among several Methods when they affect the result. Keep the rejected focus options and one observable reopen condition in the result.
 
@@ -67,7 +67,7 @@ Retain the dependencies needed for that contribution, including relations among 
 4. **Recover Method-status candidates.** List Methods already identified under `A.3.1`, candidate Method accounts, established family facts, local groupings, related Methods, and support or capability alternatives. Preserve their statuses.
 5. **Form different focus options.** Include each plausible one-Method, plurality, relation, and non-Method branch. A renamed package or differently drawn view is not another focus option.
 6. **Test family and relation claims.** Apply the rule that defines the claimed family and the applicable relation pattern for each relation. Use `G.5` when the question needs its Method-family registry or selector-facing result. For use in current work, claim a composite Method only on grounds for the whole and its constituent relations. For design or investigation, a proposed whole can be the focus. State what would constitute it and what still has to be developed or established.
-7. **Choose and record.** Use `C.11` or a domain decision Method to select the subject for the receiving work. State whether the project is choosing an established way to use or choosing what to investigate or construct. State rejected options, evidence limits, next useful result, and the observation that reopens the focus.
+7. **Choose and record.** Use the comparison above. Distinguish what to use from what to investigate or construct. Retain viable alternatives and give reasons for rejecting others. State the limits of the evidence, the next useful result and what would reopen the choice.
 
 #### C.39.MF:4.2 - Record the Result
 
@@ -77,7 +77,7 @@ Retain the dependencies needed for that contribution, including relations among 
 | representative Work | Actual or intended Work relevant to the decision, with its result and participant meanings. |
 | accounts used | Each account's subject, claim, question, important loss, and effect on the focus; viewpoint and conformance result when a view is claimed. |
 | Method-status inventory | Identified Methods, candidate accounts, established family facts, local groupings, related Methods, and non-Method alternatives. |
-| options and choice | Plausible focus options, selected class and subject, any rejected options, basis, and unresolved claims. |
+| options and choice | Options, subject and class of any selection, grounds for selection or rejection, alternatives still open and what could decide between them. |
 | continuation | Next result needed and one observable reopen condition. |
 
 #### C.39.MF:4.3 - What Changes in Practice
@@ -105,15 +105,15 @@ The PLM, CI, test rig, AI provider, safety capability, and supplier responsibili
 | one Method: `C-EC-Release-v2` | the project has no grounds to rely on this whole as an established Method for the current release |
 | established release-Method family | rejected because no governed family membership is supplied |
 | project-local `LG-EC417-ReleaseMethods` grouping | retained only as a comparison locator; no family claim |
-| candidate account: `C-AI-Trace-Review` | not selected as the focus because its bounded trace suggestions supply neither the evidence-reconciliation result nor a release-authorization result; candidate-account status is preserved |
-| relations among the four Methods and two reconciliation accounts | selected because evidence timing, result use, allocation, and authority relations change the release decision |
+| `C-AI-Trace-Review` | a trace suggestion could locate a missing link to an approved revision. It cannot determine whether integration may precede signature. |
+| relations among verification, integration, approval and release | investigate which evidence integration requires and when it must be available |
 | test-rig support decision | retained as a rival non-Method return, but evidence does not make it the sole focus |
 
-The schedule puts the planned signature after integration. If integration requires that signature first, the plan conflicts with the required order. If the applicable method permits provisional integration and reconciliation before release, the dates alone leave feasibility open. Recover which evidence rule governs this case. These connections support a Method-relation focus without making the three subjects one Work.
+Integration is planned before signature. If signature must come first, even perfect tracing and immediate rig access leave the schedule infeasible. If provisional integration is allowed, check whether reconciliation and the remaining work can finish before release. So recover the applicable rule first. The schedule alone leaves the causes of the eight reopenings open.
 
-The release team can now investigate the Method relation that affects integration. If a later commission asks whether these contributions could form one whole Method, that proposed whole can itself become the design subject. Its constitution and adequacy then have to be established.
+With the rule known, reconsider tracing, rig access or the plan where they could change the decision. A proposal to constitute a single release Method would pose a separate design question.
 
-Reopen to a test-capability focus if two of the next three comparable delays occur while required evidence is complete and the rig is unavailable.
+The team also agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable. Check access now if this release already depends on it.
 
 ### C.39.MF:6 - Bias-Annotation
 
@@ -126,13 +126,13 @@ Reopen to a test-capability focus if two of the next three comparable delays occ
 
 ### C.39.MF:7 - Conformance Checklist
 
-- [ ] The selected subject and its status answer the receiving question. The focus can be an established Method to use, a possible Method to investigate or construct, a relation among Methods, or a condition such as access or provision that can settle the work directly.
+- [ ] The choice and its grounds answer the receiving question, or the result shows what remains undecided and why. The focus can be an established Method to use, a possible Method to investigate or construct, a relation among Methods, or a condition such as access or provision that can settle the work directly.
 - [ ] Every Method and candidate account keeps its prior status.
 - [ ] An established family cites an independent classification or membership basis.
 - [ ] A project-local grouping states its criterion, use, and non-family status.
 - [ ] Project, process, and case accounts preserve their subjects and intended or performed status; a claimed view has its viewpoint-conformance basis.
 - [ ] The options include a non-Method return whenever a tool, capability, support arrangement, description, resource, or System could be decisive.
-- [ ] The selected focus states rejected focus options, uncertainty, next useful result, and an observable reopen condition.
+- [ ] The result identifies rejected alternatives, uncertainty, the next useful contribution and an observable reason to reconsider.
 - [ ] Method, family, relation and composite claims rely on their identifying evidence; package position, a view or shared use alone is not that evidence.
 
 ### C.39.MF:8 - Common Anti-Patterns and How to Avoid Them

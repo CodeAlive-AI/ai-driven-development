@@ -117,7 +117,7 @@ Identify the last point at which the design can still change. Work back from it 
    classification, especially for a collection treated as one whole. A role label or an appointment to represent a group
    does not establish the group’s identity or boundary. Return any unresolved recognition question that matters to the decision.
 
-   For a complete list, check that each entry qualifies and that you have included every qualifying System in the agreed scope. A named register also needs recoverable identities. For notification through an authorised group channel, establish who it reaches and whether the agreed delivery occurred.
+   For a complete list, show why tracing the effects across these places and times would reveal every qualifying System, including indirect recipients. Compare with independent evidence, resolve omissions and check each entry. Where coverage remains open, identify the list as partial. A named register needs recoverable identities. For an authorised group notice, establish reach and delivery.
 
    **Which question would an empty list answer?** For example, if the list is to include Systems that would lose access, a design that preserves everyone’s existing access leaves it empty. If the question is which Systems would lack access, check who already lacks it and would still do so. Use the comparison with the previous arrangement for a claim about change. Check the proposed arrangement itself for a claim about the resulting state.
 5. **Qualify the consequence.** State the characteristic or condition that may change, bearer, configuration,

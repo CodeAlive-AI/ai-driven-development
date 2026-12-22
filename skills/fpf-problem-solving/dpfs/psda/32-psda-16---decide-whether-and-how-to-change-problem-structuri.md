@@ -149,7 +149,7 @@ This boundary applies equally to new software support and AI-assisted practice. 
 
 Keep the supporting sources and conditions of use available to practitioners who rely on the repertoire. Reopen an entry when new evidence, a source claim, changed Method semantics, participation or authority conditions, support, qualification window or receiving need can change its offering. A new publication date or a file rename alone is not such a change.
 
-For a changed claim, identify which repertoire entries relied on it. Determine which claims remain supported, which need narrower conditions or further evidence, and which uses should be withdrawn. Preserve independent entries and the earlier evidence for its original conditions. If applicability remains unresolved, state the uncertainty rather than assigning an unsupported negative or positive status.
+For new evidence, recover which claims it bears on, then find all entries that rely on them. Determine which claims remain supported, which need narrower conditions or further evidence, and which uses should be withdrawn. Preserve independent entries and the earlier evidence for its original conditions. If applicability remains unresolved, state the uncertainty rather than assigning an unsupported negative or positive status.
 
 A changed service rule might restrict the human career-advising branch without changing the corresponding findings about organizations or software. A new AI configuration may invalidate evidence for a software-assisted offering without changing the manual Method. If the reusable decision-support action itself changes, identify and assess that semantic change rather than hiding it as maintenance.
 
@@ -165,7 +165,7 @@ The following cases illustrate a source description, a proposed change, a constr
 
 A public decision-support practice serves flood-investment engagements. It maintains an identified one-session inquiry Method: elicit and attribute concerns, compare the admitted alternatives with qualified inputs, record material dissent, and close the session with a bounded return. The Method presumes that all decision-bearing contributions needed for that return are available within the session. The practice has nevertheless offered it as the sole inquiry option for these engagements, including ones in which necessary input can arrive later.
 
-The `PSDA.15` pump follow-up case supplies a changed mobile-deployment premise and the resulting blocker. That alone is not a Method defect: the follow-up correctly prevented an unsupported investment use. The follow-up therefore supports retaining that stop under the stated conditions.
+In the pump follow-up (`PSDA.15`), the changed access premise undermines advice about mobile deployment. Withholding that advice protects the board from relying on it. Retain that safeguard.
 
 A separate examination of the one-session offering finds the action-changing mismatch. Engagements in this service can receive a qualified access correction after the meeting, while the reusable closing rule provides no way to bring it into the same pending recommendation. The practice must not advertise that offering as sufficient for such engagements.
 
@@ -175,7 +175,7 @@ The third proposal changes a reusable join and closing condition by allowing a r
 
 In the constructed case, the practice tests the two rules in an exercise. The investment decision remains with its holder. Both the incumbent and proposed rule are examined on the same two realistic situations: all required inputs available at the meeting, and a material access correction arriving afterward. Participants' access, analyst time and the receiving deadline are made explicit. The test is whether the correction changes the exact affected comparison while preserving dissent and independent usable claims.
 
-In the illustration, the incumbent gives an adequate bounded return when the inputs are available at the meeting. Its closing rule excludes a material correction received later even if the investment decision still lies ahead. That exclusion follows wherever the same rule closes the only permitted intake before a required correction arrives. The proposed rule can preserve the correction and its unresolved consequence where someone can receive and qualify it and return its effect in time to inform the decision. The additional work needs analyst and facilitator capacity. If the decision was already made, the recipient faces a different question about reconsidering it. The exercise establishes feasibility in its stated conditions. Actual adoption elsewhere and any effect on public decisions remain separate empirical questions.
+With all inputs available, the incumbent gives an adequate answer. Its closing rule excludes a later correction even while the investment choice remains open. Any rule that closes the sole channel before required information arrives has that limitation. In the exercise the facilitator obtained the correction and the analyst revised the affected comparison in time, retaining the independent calculation and the residents’ objection. The proposed rule was feasible with that support. If the board has already decided, ask whether to reconsider. Use elsewhere and effects on public decisions remain open.
 
 The practice reaches the following conclusions for this service.
 

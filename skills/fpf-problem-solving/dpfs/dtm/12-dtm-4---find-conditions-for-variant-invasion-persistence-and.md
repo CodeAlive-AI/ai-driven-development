@@ -44,7 +44,7 @@ If a capability, permission or resource required for uptake is absent, preserve 
 
 Place the proposed variant at a small positive amount in an otherwise specified regime. Determine its initial growth from the modeled receiving events and losses.
 
-For one rare quantity y, a local form y'=r y plus smaller terms gives growth when r>0 and decline when r<0. r concerns this surrounding regime and these assumptions. If r=0 or the neglected terms can dominate at the relevant scale, the first-order test does not decide.
+For one rare quantity y, a local form y'=r y plus smaller terms gives growth when r>0 and decline when r<0. This sign describes an instantaneous change. For a step `y_next ≈ m y`, compare m to one. To estimate the chance of retaining the practice by a particular date, model the transitions and possible loss of all practitioners up to that date. If r=0 in continuous time, m=1 in the step model, or the neglected terms can dominate at the relevant scale, the first-order test does not decide.
 
 With several linked rare states, use the appropriate coupled linearization or generation-to-generation operator supplied by the mathematical modeling method. Do not assign one scalar “reproduction number” until its construction and threshold apply to that model.
 

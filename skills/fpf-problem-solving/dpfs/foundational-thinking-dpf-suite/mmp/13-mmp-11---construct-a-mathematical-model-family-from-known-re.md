@@ -48,9 +48,9 @@ Use the smallest part that can be varied without silently changing another retai
 
 Translate each retained property into a mathematical condition, then choose a construction that satisfies it. MMP.10 supplies the general work of representing candidate objects and their conditions. Here the object being constructed is a family of relations to insert into the model. Direct conditions may give a workable representation of that family. Constructing through free elements is useful when their variation should preserve the conditions; compare its obtaining and revision operations with those of the direct representation.
 
-A useful construction separates a fixed part from free variation. If the unknown g must satisfy `L(g)=b` for a given linear operator L, find one particular solution g0 and choose a correction h with `L(h)=0`. Then `g=g0+h` retains the condition. This describes every solution only if the admitted corrections cover the whole null space in the chosen function domain. Restricting h to a few basis functions supplies a smaller family. Establish the linearity and domain before using this construction.
+A useful construction separates a fixed part from free variation. If the unknown g must satisfy `L(g)=b` for a given linear operator L, find one particular solution g0 and choose a correction h with `L(h)=0`. Then `g=g0+h` retains the condition. Every solution differs from g0 by such a correction. With further restrictions retain exactly those h for which g0+h is admissible. A few basis functions may miss some of them. Establish the linearity and domain before using this construction.
 
-For a sign, bound or shape condition, construct through a map whose output has that property. Nonnegative weights can be normalized to probabilities. Integrating a nonnegative function can produce a nondecreasing response. Work out the domain and boundary of the resulting family: strict positivity excludes zeros, and an integral of an ordinary integrable function produces an absolutely continuous curve. Section :5.1 develops one such construction and its restriction.
+For a sign, bound or shape condition, construct through a map whose output has that property. Normalize nonnegative weights with a positive finite sum to obtain probabilities. Integrating a nonnegative function can produce a nondecreasing response. Work out the domain and boundary of the resulting family: strict positivity excludes zeros, and an integral of an ordinary integrable function produces an absolutely continuous curve. Section :5.1 develops one such construction and its restriction.
 
 When a property depends on coupling, construct the coupled contribution. Using the same transfer with opposite signs in two balance equations preserves their total. Two separately fitted right-hand sides have no such identity unless their joint conditions supply it. Use A.3.3.TR to assemble a change rule from the interacting relations.
 
@@ -80,7 +80,7 @@ For a dynamic or implicitly defined model, obtain the consequence through its co
 
 Ask what the available observations constrain: the adjustable parameters, the unknown function over a stated domain, or a particular consequence. Use C.16.IR on the resulting observation relation. The function can remain undetermined away from the observed inputs even when its recorded values are fixed.
 
-When ambiguity could change the answer, construct two admitted candidates with the same relevant observations and different receiving consequences. Such candidates show what further information must distinguish. If all compatible candidates or a sufficient bound give the same answer to the present question, use that answer without resolving unrelated differences.
+Before reasoning from the whole compatible family, establish that at least one candidate fits. If they agree on the required answer or a bound settles it, use that result. To show that further information matters, find two admitted candidates with the same observations but incompatible answers. What would distinguish them?
 
 Repeated numerical fits can discover alternatives. Agreement of finitely many fitted instances leaves unsearched alternatives possible. A claim of uniqueness needs its mathematical or statistical grounds; a sufficient decision can require much less. Numerical search failure also differs from a proof that the family is inconsistent with the observations.
 
@@ -157,7 +157,7 @@ A subject law can also be applied outside its range or boundary. Preserve its gr
 - The construction shows why admitted adjustable values preserve the required properties.
 - Restrictions introduced by representation are carried into conclusions that depend on family coverage.
 - Coupled effects and the relation between the modeled quantities and the observations determine the fitting or inference question.
-- Remaining parameter, function and consequence ambiguities are distinguished when they change use.
+- For a design, specify the family to test. With observations, distinguish established fit, demonstrated conflict and unresolved compatibility. Keep ambiguities in parameters, functions and consequences that can change use.
 - A changed intervention or receiving question reopens the relevant contribution.
 - The result can be used, qualified or passed to a named next method without requiring unrelated identification work.
 
@@ -179,7 +179,7 @@ The cost is constructing and checking the representation. Strong restrictions re
 
 ### MMP.11:10 - Architectural Rationale
 
-Constructing the free part through the retained relations makes the reason for a property inspectable. A shared transfer preserves a total because the same quantity enters with opposite signs. A shape-constrained response preserves monotonicity because its increments are integrals of nonnegative values. Those reasons remain available when coefficients or learned functions change.
+Constructing the free part through the retained relations makes the reason for a property inspectable. A shared transfer preserves a total because the same quantity enters with opposite signs. In §5.1 the response is nondecreasing because each increment is an integral of a nonnegative function divided by the positive total H. Those reasons remain available when coefficients or learned functions change.
 
 Separating function, representation and receiving consequence also permits economical inference. Many representations of the same function need not be distinguished. Functions that agree on the needed consequence may remain as alternatives. A new intervention can make a formerly irrelevant difference decisive.
 

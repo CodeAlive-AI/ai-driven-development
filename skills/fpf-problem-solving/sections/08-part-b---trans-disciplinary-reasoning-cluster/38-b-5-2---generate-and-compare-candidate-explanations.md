@@ -223,7 +223,7 @@ The evening timing keeps the backup conjecture live. The queue alone cannot rank
 
 **Suppose we can still vary the number of reads per request.** In a controlled replay, two accounts of extra elapsed time remain. One adds a fixed wait per request. The other adds a known positive delay `q` per read. Each allows an arbitrary timing offset fixed across replays. Assume the errors of §4.4. Which two requests should we try?
 
-Ask for the least and greatest feasible read counts in one series. If they differ by `k`, the predicted increases are zero and `qk`. We need `qk > 4e` for a guarantee. With that margin, an increase above `qk/2` picks the second account if one of the two holds. Applying the result to the original spikes still requires comparable conditions.
+Choose two counts attainable together in one series. With a difference of `k` reads, the predicted increases are zero and `qk`. A guarantee requires `qk > 4e`. Maximize the feasible separation if needed. Does the observed change fit either prediction within `2e`? With that margin and assuming one account holds, an increase above `qk/2` selects the second. Applying this to the original spikes still requires comparable conditions.
 
 **What should a successor ask the supplier for?** Who chose the counts, who ran the pair and who used the comparison? If the timing offset can reset arbitrarily between runs, even both readings leave the added delay open. With one offset keep the signed change `d` and the conditions. A new rival predicting change `p` fits exactly when `|p − d| ≤ 2e`. For example, with `e > 0`, changes of `qk` and `qk + 2e` both favour the second account over the first. Only the latter admits `p = qk + 4e`.
 
@@ -236,6 +236,10 @@ As the window moves right, neither count falls. When a prediction enters or leav
 Allow **any real prediction** and every difference matters. For `d₁ < d₂`, prediction `d₁ − 2e` fits only the first. No finite codebook covers a continuous range exactly.
 
 **What if the supplier kept only a range?** Suppose every `d` in `[a,b]` and no other is possible. The prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. Otherwise the lost reading matters. For a finite set of possible differences, check the nearest to `p`. At least one fits if and only if that distance is at most `2e`. For rounded readings first check the error model.
+
+**How could we have found a different explanation?** Keep even the exact times at both settings. Which part of the delay could move? Suppose the runs share a prefix of reads and we can add individual delays. Under the second account each extra read adds q. For k ≥ 2, move q from the first extra read to the last, if the mechanism allows this. This changes neither endpoint. For the first extra read this rival predicts zero instead of q. This way we can construct a rival before anyone names a particular fault (B.5.QD §5.3).
+
+Would timing just one more setting help? Suppose stopping after the first extra read preserves the delay up to that point. Compare with the original low setting under the same offset. If `q > 4e` and one account holds, an increase above q/2 identifies uniform delay. For `q ≤ 4e`, the two ranges of possible increases overlap. The earlier guarantee `qk > 4e` can hold while this one fails. If intermediate settings are inaccessible, retaining the old readings more precisely cannot supply that experiment.
 
 **Return to the service decision.** C.11 can support diverting this traffic to a spare instance if an independent qualification covers the interval, capacity, permission and remaining causal possibilities. Conjecture alone cannot justify diversion. A successful diversion still leaves the causal question to C.28.
 
@@ -253,11 +257,11 @@ In the trial, smooth and ribbed specimens from each of two batches ran at the sa
 
 #### B.5.2:15.3 - Probe-driven theory repair
 
-A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In matched trials the short jobs still take 2 minutes and the long jobs 10. Which assumption in a model that treats the mean as a property of the equipment should the group reconsider? This is its `ProbeCuePrompt`.
+A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In a probe that holds job class fixed, matched trials show that the short jobs still take 2 minutes and the long jobs 10. How could the production mean rise while neither class slowed in the trials? This `ProbeCuePrompt` leads the team to reconsider treating the mean as a property of the equipment.
 
 The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
 
-The mix can reconcile the two observations and the booking notes support the direction of change. Retain it as the working conjecture. Counts by class and start-to-finish times from the two reporting periods would distinguish that account from a production delay missed by the trials.
+The bookings make the changed mix a live conjecture. Weight each class’s earlier production mean by its later share and sum. Compare that prediction with the later overall mean. This calculation needs an earlier mean for each class with positive later share. Compare the two production means within each class as well. Opposite shifts can cancel. A changed mix and a delay can occur together.
 
 ### B.5.2:16 - Authoring and Review Guidance
 

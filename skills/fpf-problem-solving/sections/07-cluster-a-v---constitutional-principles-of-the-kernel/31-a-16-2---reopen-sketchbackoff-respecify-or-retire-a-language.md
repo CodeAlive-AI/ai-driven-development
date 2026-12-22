@@ -35,7 +35,7 @@ Identify the claim or question being reconsidered, its subject, the intended nex
 | `reopen` | the inquiry or intended use remains appropriate, but closure was over-committed | the supported inquiry or intended use and relevant witnesses | closure, rival set, guards |
 | `sketchBackoff` | the current publication form overstates articulation or stability | witnesses, traces, some anchors | publication form, articulation-explicitness value, route certainty |
 | `respecify` | the inquiry or intended use remains appropriate, but the framing, route specification, or facet-profile reading is wrong | the supported inquiry or intended use and relevant witnesses | framing, route specification, facet-profile reading |
-| `retire` | a cue, route-bearing publication, episteme, or branch is no longer current or no longer worth preserving | recorded history and any cited witnesses that still matter | current-use or retirement status, successor information, and any separately established relation change |
+| `retire` | a named use of the cue, publication, episteme or branch has ended, been superseded or lost its grounds | recorded history and any cited witnesses that still matter | current-use or retirement status, successor information, and any separately established relation change |
 
 One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions.
 
@@ -63,14 +63,14 @@ Backoff is admissible when the current publication form over-commits. Retirement
 
 **System case.** On a rollback cue, a practitioner may reopen a prior decision path instead of pretending the original operationalization still holds, or retire one branch once a better-supported successor line has taken over.
 
-**Episteme case.** When new observations undermine a formalized hypothesis, the investigator can return to a cue pack or change the framing. Use the governing pattern for any separate precision repair (§4.1).
+**Episteme case.** Keep a warranted refutation. Can the inquiry continue with a rival hypothesis? Reframe it if the question itself relied on the rejected premise. If only the cue remains grounded, return to the cue pack (§18.2). For a separate precision repair see §4.1.
 
 ### A.16.2:6 - Bias-Annotation
 The pattern pushes against false linear progress narratives. The cost is that teams must expose when closure, route selection, endpoint-use disposition, publication availability, or current use is being relaxed, replaced, or retired.
 
 ### A.16.2:7 - Conformance Checklist
 - `CC-A.16.2-1` Retreat or retirement moves **SHALL** cite the trigger or counter-evidence that justifies them.
-- `CC-A.16.2-2` Reassess claims that depend on the changed basis. Revise an endpoint-use, gate, publication-availability or current-use conclusion when it is no longer supported; preserve the historical test result and unaffected claims.
+- `CC-A.16.2-2` Reassess claims that depend on the changed basis. Revise unsupported conclusions within your authority (§4). For someone else’s decision use §15.2. Preserve the historical test result and unaffected claims.
 - `CC-A.16.2-3` Reopen / backoff / respecify / retire moves **SHOULD** preserve witnesses and trace links whenever still valid.
 - `CC-A.16.2-4` Target articulation, closure, route selection, endpoint-use disposition, publication availability, and current-use or retirement status **SHALL** remain separate and be explicit when the move substantively changes them.
 - `CC-A.16.2-5` `respecify` **SHALL NOT** be used to transfer slot-explicit epistemic precision repair out of governing patterns.
@@ -102,17 +102,17 @@ Language-state history is not one-way tightening. Without retreat and retirement
 A routed evaluative note may retain its evaluative question but move from high closure to lower closure when a rival frame becomes a live alternative again. This is `reopen`; a move to a less articulated publication form would additionally need the grounds for `sketchBackoff`.
 
 #### A.16.2:13.2 - Sketch-backoff to cue pack
-An account recovered through `A.6.A` may assert more than its grounds support. For example, a supposed pulling opportunity may have only a detector cue and no established physical predicate. First select the account-identity case under A.16:4.3 and C.2.1, then express the publication-form change:
+An account recovered through `A.6.A` may assert more than its grounds support. For example, a supposed pulling opportunity may have only a detector cue and no established physical predicate. If the detector cue and its grounds still merit preservation, first select the account-identity case under A.16:4.3 and C.2.1, then express the publication-form change:
 
 `source form: physical-opportunity account; move: sketchBackoff; target form: PreArticulationCuePack`
 
-Withdraw the unsupported claim and any route selection or endpoint-use claim that depended on it. This changes the account; a change to the physical opportunity or an actual authority relation requires that subject's own predicate.
+Withdraw the unsupported claim. Reassess the routes and uses that depended on it. Keep any independently supported route or negative result separately from the cue pack. This changes the account; a change to the physical opportunity or an actual authority relation requires that subject's own predicate.
 
 #### A.16.2:13.3 - Respecify without repair-pattern drift
 To retain the inquiry but replace its framing or route specification, use `respecify`. Make the change and its grounds visible. Apply the governing pattern separately if a semantic slot also needs repair.
 
 #### A.16.2:13.4 - Retire an obsolete branch
-A route-bearing branch may later become obsolete because another branch now carries the governing pattern and witness support for the current use. The admissible continuation is explicit `retire`, not silent disappearance.
+Retire the old branch for a specified use when its replacement now carries the required rule and accessible witnesses and the old branch is no longer needed there. Check other uses separately.
 
 ### A.16.2:15 - Migration Notes
 
@@ -134,7 +134,7 @@ In `sketchBackoff` withdraw the publication form and any closure, route selectio
 `respecify` retains the inquiry or intended use but changes its framing, route specification or facet-profile reading. Retain the supported content and identify any changed episteme under C.2.1. Assert continuity only when its relation obtains; apply governing patterns for semantic slot repair.
 
 #### A.16.2:17.4 - Retire
-`retire` ends current use of the cue, episteme, route-bearing publication, or branch while preserving its history. Report supported successor information or an unresolved successor question as §4.2 requires. Publication availability and any actual authority relation remain separate claims.
+`retire` marks the cue, episteme, route-bearing publication or branch as no longer current for the specified use. Preserve its history. Report supported successor information or an unresolved successor question as §4.2 requires. Publication availability and any actual authority relation remain separate claims.
 
 ### A.16.2:18 - Worked Recovery Cases
 
@@ -142,13 +142,13 @@ In `sketchBackoff` withdraw the publication form and any closure, route selectio
 For §13.1 keep the witnesses that still support the question. For example, return to the [restart incident](29-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md#a16014---filled-history-a-restart-incident-loses-its-scope). The next shift can now consider both explanations again. Suppose a buyer ordered extra capacity on the strength of the original briefing. The correction shows why the incident did not justify the order. Even if the buyer received it, can anyone still change the order? Check the terms and what the authorized party actually did.
 
 #### A.16.2:18.2 - Sketch-backoff from prompt to cue pack
-An abductive prompt may later prove over-committed because its open question was formulated before the cue anchors had stabilized. The admissible recovery is to sketch-backoff to `PreArticulationCuePack`, preserving the cue carriers while withdrawing the prompt-readiness and current-use claims.
+If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
 For a change of governing pattern within the same inquiry, use A.16.2:13.3.
 
 #### A.16.2:18.4 - Retiring a route branch
-For the last use of a superseded branch and the grounds for its retirement, see A.16.2:13.4.
+For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.
 
 ### A.16.2:19 - Review Matrix for Retreat Integrity
 
@@ -169,7 +169,7 @@ Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, 
 If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](../09-part-c---kernel-extension-specifications/111-c-40---develop-branching-search-from-reusable-material.md#c40421---which-part-of-the-search-must-we-be-able-to-change)).
 
 #### A.16.2:20.3 - Retreat timestamping and witness continuity
-Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.
+Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. Where timing matters, distinguish when the correction took effect from when the recipient received it. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.
 
 ### A.16.2:21 - Comparative Retreat Rule
 

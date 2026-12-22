@@ -43,7 +43,7 @@ $$
 |\eta|\le r=.005+2(.005)=.015.
 $$
 
-Known $x_0$ gives a startup radius at most $.01$ before the first two-tick-old sample is usable. Thus the uniform radius $.015$ covers startup as well. A current complete observation would need less memory and give a smaller radius; the example uses the delayed sensor because it is available.
+Known $x_0$ gives a startup radius at most $.01$ before the first two-tick-old sample is usable. Thus the uniform radius $.015$ covers startup as well. A current complete observation would need less memory and give a smaller radius. Only the delayed sensor is available here.
 
 CAD.2 models the timed segment by $d_k=z_{k+1}-z_k$, so
 
@@ -59,8 +59,8 @@ $$
 
 The initial error is inside it. The input bound is $.5(E+r)=.06$; the state bound is $.5+E=.605\le .65$; the required tracking bound is met. At the end of a nominal motion, holding $z$ sets $d=0$, which stays inside the same admitted increment set and preserves the continuation. The conclusion is conditional on the stated sample, plant and timing bounds.
 
-This also explains the decomposition and interface choice. Asking the two-tick planner for a fresh result every tick misses its assumed deadline. Sending a held target that jumps by $4(.04)=.16$ can fail immediately: from exact initial alignment and zero estimation error, that jump requests input $.08>.06$. Sending a joined segment at the same four-tick planning rate preserves the requested nominal rate and the bound above. CAD.4 compares this whole realization with a faster planner, another controller or a current sensor, including their actual costs; the input margin alone does not rank them.
+This also explains the decomposition and interface choice. A plan based on this tick’s observation cannot be ready next tick with two ticks of latency. Sending a held target that jumps by $4(.04)=.16$ can fail immediately: from exact initial alignment and zero estimation error, that jump requests input $.08>.06$. Sending a joined segment at the same four-tick planning rate preserves the requested nominal rate and the bound above. CAD.4 compares this whole realization with a faster planner, another controller or a current sensor, including their actual costs; the input margin alone does not rank them.
 
 Now suppose shared computation increases the maximum observation age to four ticks. CAD.5 gives $r=.025$; the same construction gives $E=.115$ and input allowance $.07$. It no longer establishes the required tracking or input limits. Reducing the allowed increment to $.03$ gives $E=.095$ and input allowance $.06$, but does not satisfy the unchanged request for the full $.04$ rate. Recovering the old age bound, using a more timely observation, changing the interface or controller, or obtaining a less conservative joint bound are different repairs to compare. This failed sufficient calculation is not a proof that every controller with four-tick-old observations is impossible.
 
-The example connects information, command exchange, feasibility and implementation for a specified feedback law. It is an application of CAD.5:4.5–4.7, CAD.2's substitution and timing construction, CAD.3's invariance test and CAD.4's whole-candidate comparison. The larger task determines whether a smaller command domain remains useful.
+When sharing a processor makes observations older, propagate the added uncertainty (CAD.5:4.5–4.7) through the feedback calculation (CAD.2). Recalculate the tracking bound and actuator reserve (CAD.3). Does the remaining command range still admit the requested motion (CAD.4)?

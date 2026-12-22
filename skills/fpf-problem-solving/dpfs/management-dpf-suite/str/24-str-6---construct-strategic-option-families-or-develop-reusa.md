@@ -35,7 +35,7 @@ Construct whole alternatives for a stated strategic question, or develop reusabl
 
 Use a direction from STR.5 or another sufficient source. State the result, recipient, situation, horizon and conditions that an option in this family must address. Recover continuing obligations and the question or decision the family will inform.
 
-Identify what each proposed option needs to obtain the customer result. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Keep the proposals in one family when both meet the same receiving requirement, even if their implementations or additional benefits differ. If only one supplies the result as commissioned and the other addresses a different need, identify the separate families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
+Identify what each proposed option needs to supply the result to its recipient. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Keep the proposals in one family when both meet the same receiving requirement, even if their implementations or additional benefits differ. If only one supplies the result as commissioned and the other addresses a different need, identify the separate families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
 
 #### STR.6:4.2 - Find and explain complete ways
 
@@ -51,7 +51,7 @@ Describe how each serious option could obtain the contribution. Identify who or 
 
 Distinguish an available premise, a proposed arrangement and an unresolved condition. An existing tool may be usable now, while the specialist, permission or incident response needed around it is still missing. A proposed external provider is not an available service until the relevant contribution and terms are established.
 
-FPF C.39, *Find and Develop a Way to Obtain a Result*, helps investigate the missing connection between a proposed operation and its promised result. One explained candidate or a precise missing contribution can finish that search; further options are needed only for a live comparison.
+FPF C.39, *Find and Develop a Way to Obtain a Result*, helps investigate the missing connection between a proposed operation and its promised result. One explained candidate or a precise missing contribution can finish that search; continue when asked to generate further options or when a comparison needs them.
 
 FPF C.38, *Construct Comparable Ways to Obtain One Result*, supplies the same-result formation method when the alternatives mix unlike results or omit necessary work. Compare adequately specified ways on a common basis and identify any consequential gaps. If a direct professional result already answers this same question, reuse it without producing another account.
 
@@ -90,7 +90,7 @@ A new beneficiary, result, constraint, means or useful characteristic may make t
 
 Enter coupled problem-and-way search directly when several working problems and available ways need development together. FPF C.40:4.3 supplies that conditional problem-construction and target-transfer contribution. State each problem's required result and protected conditions. Vary a recipient, operating condition, demanded result or available means where the difference matters. Explain why the changed problem warrants attention and how its difficulty can be examined. A conjectured opportunity still needs its receiving problem qualified.
 
-Recover or develop ways through section 4.4. For a proposed transfer, identify the relation that made the way effective at the source, which target conditions it requires and what result the target recipient needs. An applicable rule and evidence of those conditions can support a forecast before anyone has tried the way there. A suitable earlier performance can establish what happened there and can inform a forecast when the conditions carry over. Carry out a new trial when it is commissioned, or seek authorization when it could resolve a material uncertainty. Say what the grounds establish about prospective use or about the performance that occurred, according to the question.
+Recover or develop ways through section 4.4. For a proposed transfer, identify the relation that made the way effective at the source, which target conditions it requires and what result the target recipient needs. An applicable rule and evidence of those conditions can support a forecast before anyone has tried the way there. A suitable earlier performance can establish what happened there and can inform a forecast when the conditions carry over. For a commissioned trial, secure the permissions and means, carry it out and assess the results. Propose a further trial where the attainable answer warrants the burden and delay. Say what the grounds establish about prospective use or about the performance that occurred, according to the question.
 
 Use that result to choose the next problem or way change: recover a missing target condition, narrow the requested result, revise the operation or stop the unsupported transfer. Return the examined problem–way combinations and any remaining question worth pursuing. Try only transfers whose attainable contribution warrants their burden. If an existing way already answers the fixed target problem adequately, use it without generating more problems.
 
@@ -119,13 +119,13 @@ For this family, the proposed contribution is accountable inspection support at 
 
 AI-assisted interpretation could be part of either way. Training could prepare a participant in either way. Compare the two provision arrangements on the same customer result and support conditions.
 
-A cross-customer pooled-data proposal pursues a different provision arrangement with an unresolved reuse-right dependency. It stays outside the present permitted service comparison. A short description may be retained for reconsideration if the required right and a relevant use become available; data collection or a provider reservation would require a separate decision.
+A cross-customer pooled-data proposal pursues a different provision arrangement with an unresolved reuse-right dependency. It stays outside the comparison of customer-local approaches. Check permission for each proposed local use in its own right. A short description may be retained for reconsideration if the required right and a relevant use become available; data collection or a provider reservation would require a separate decision.
 
 The immediate four-day internal preparation can improve the cost and trial-specification answer. It does not establish either delivery capability, authorize a trial or select the twelve-month service direction. If complete costing rules out every relevant arrangement at the prospective customers' price ceiling, generation returns the negative comparison and viable device continuation instead of requiring a trial.
 
 #### STR.6:5.2 - Retaining the device fallback has an opportunity cost
 
-In SensorCo's proposed first-month configuration, six platform-preparation person-days include two days for device-compatible interfaces and maintenance instructions. That leaves four for the service-specific platform subset and postpones a two-day service-diagnostic enhancement.
+In SensorCo's proposed first-month configuration, the only six person-days available for platform preparation include two days for device-compatible interfaces and maintenance instructions. That leaves four for the service-specific platform subset and postpones a two-day service-diagnostic enhancement.
 
 The two days preserve the ability to return to device-only provision through the first staged decision. They are included in the configuration's work demand, not taken again from unallocated capacity. Retention beyond that point needs its own support and cost answer.
 
@@ -169,7 +169,7 @@ The linking operation groups cases by a recoverable setup reference and can repo
 
 The diagnostic contribution remains selected. The team applies two output variants to the six records. A returns the comparable error/acceptable pairs E1–N1 and E2–N2. B returns those pairs and retains E3 and N3 with their source times and missing-reference flags. The output shows which records each variant retains. The cause of the errors remains open.
 
-A supplied planning estimate gives B five minutes more review work than A. Retaining B's small output and its linking rule is nevertheless worthwhile for one identified continuation: determining whether setup records for 09:40 and 11:15 can recover the missing conditions. The preserved material makes that question specific. It does not make B preferable for every comparison or allocate the later records inquiry. Another practitioner also needs permitted inputs and the capability to carry out that inquiry.
+Keep B’s output and linking rule for the question of whether setup records for 09:40 and 11:15 could recover the missing conditions. The output is already available. For future reviews, B is estimated to take five minutes more than A. Compare what the extra linkage could change with that cost. The records inquiry itself still needs permitted inputs, competence and a decision to undertake it.
 
 If the existing pairs already provide an adequate specialist answer to the current question and the missing intervals cannot change it, use that answer.
 

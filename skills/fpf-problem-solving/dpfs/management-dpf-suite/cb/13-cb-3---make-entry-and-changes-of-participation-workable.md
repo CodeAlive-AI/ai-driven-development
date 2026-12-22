@@ -33,7 +33,7 @@ How can the organiser make useful participation obtainable while allowing people
 
 ### CB.3:4 - Solution
 
-Establish what the participant wants to do and what conditions affect it. Offer a manageable way to start. If you promise a response, provide it or let the participant know what you can supply. Support a change of involvement or a return after absence. For an order to provide access, establish that the recipient can use the offered route. For a question about actual participation, follow their attempt and change any obstacle it exposes.
+Establish what the participant wants to do and what conditions affect it. Offer a manageable way to start. If you promise a response, provide it. If you cannot, notify the participant and seek a replacement they accept or a release under the agreement. Support a change of involvement or a return after absence. For an order to provide access, establish that the recipient can use the offered route. For a question about actual participation, follow their attempt and address obstacles within the agreed protections and authority.
 
 
 

@@ -43,7 +43,7 @@ State the actual contribution in the vocabulary of the work: “Help the authors
 
 Locate the cause only as far as the current choice needs. If a permission or tool failure is already established, ask its responsible provider for the missing condition. If the observed non-use has several plausible causes, OCE.10 supplies the organization-specific investigation; do not infer unwillingness from absence of performance. A voluntary community may need a question about participation, not an employer's assignment.
 
-Name the receiving occasion and a small observation that would reveal whether the help worked. If a participant should raise an exception, the relevant observation is the exception raised and received, with its consequence for work. Attendance at a session would not establish that result.
+Identify where the recipient needs the result and how to observe it. For exception handling, look for the exception raised, received and acted on as required. Attributing the outcome to the help calls for a further comparison (§4.6).
 
 #### LDR.1:4.2 - Select a capable arrangement and retain an adequate one
 
@@ -53,7 +53,7 @@ Identify the actual contributions required to perform the selected method. Facil
 
 Compare the available arrangements against the same result and period. Begin with competent ordinary coordination, including its existing assistance and follow-through. Compare an additional helper, another provider, supported development, autonomous qualified AI or a changed scope only when the alternatives matter. Include preparation, participants' consultation, representation, inquiry, allocation, execution, continuing help, checking, waiting and displaced work. Include overlaps: do not allocate the same time twice to contributions that require the mentor's separate attention. Qualify any combined or concurrent performance under the performer's actual capacity and the required guarantees.
 
-Suppose competent current help supplies all three discussions required in six weeks. That arrangement is sufficient if those are the only required results. Preparing a second facilitator may be justified by future volunteer rotation, but it adds provider preparation, practice, feedback and later observation. If the same windows remain reserved for the expert as fallback, those windows are still committed. Decide whether the additional continuation evidence is worth the added burden; retain competent help if not.
+Retaining expert cover during practice still reserves the expert’s time. Weigh the future benefit of another facilitator against that commitment, preparation, feedback and follow-up ([§5.1](08-ldr-1---obtain-and-continue-the-leadership-contribution-need.md#ldr151---a-mentor-who-does-not-control-assignments)).
 
 C.11.DUA supplies the appraisal of an additional inquiry or optional change. Ask what a plausible answer would change before commissioning another assessment. When present evidence already supports the next contribution, perform it. When no feasible competent arrangement exists, narrow, defer or decline the unsupported work; do not turn a hopeful development plan into present capacity.
 
@@ -63,7 +63,7 @@ For each contribution that changes the arrangement, recover what the performer w
 
 If the help changes a person's work, examine a representative task together with the current aims, instructions, time allocation and evaluation conditions. Identify who may alter each condition. A person asked to practise careful challenge while being rewarded for immediate closure faces a work-design conflict. More persuasion does not remove it. Obtain the change from its authorized owner or choose a feasible form of help under the existing conditions.
 
-Account for displaced work. Reserving four hours for practice in a forty-hour week requires a feasible thirty-six-hour delivery allocation, another contributor, an accepted later result or some other actual adjustment. Obtain the affected receiver's contribution to that adjustment; a mentor's advice does not revise another team's promise.
+Account for displaced work. Reserving four hours exclusively for practice in a forty-hour week requires a feasible thirty-six-hour delivery allocation, another contributor, an accepted later result or some other actual adjustment. Obtain the affected receiver's contribution to that adjustment; a mentor's advice does not revise another team's promise.
 
 Use OCE.4 to design necessary organizational contribution relations, OCE.6 to establish actual assignments and enabling conditions, and OCE.5 only if a continuing position is needed. In a voluntary association, use the participant's own agreement and the association's actual decision rules. A participant needing employer time or permission to share material obtains it from the relevant provider.
 
@@ -117,7 +117,7 @@ Arrange the next contribution: when it is needed, who can supply it, what assist
 
 For a prospective assignment, establish what the next performer can contribute with the support actually available. Comparable earlier work may answer that question. For a claim that the work continued after a handover, establish what happened under the new arrangement. State the retained help. A performance in which the initiator supplies the decisive question does not establish independence in asking that question. It can still be a useful assisted result. Rotate responsibilities only among willing, capable and properly supported performers; rotation alone does not develop them.
 
-After a failure, identify the missing contribution. Revise the learning target or instruction for a human limitation, obtain workplace support for an unavailable condition, repair a tool, secure a qualified subject method or revise the promise. Repeating the same conversation is useful only if its contribution remains the actual gap.
+When the contribution fails, identify the obstacle. For a human limitation, distinguish what can be learned from a need to adjust support, scope or allocation. Repair a tool, obtain a qualified method or revise the promise as warranted. Repeat a conversation only where it can supply what is missing.
 
 The selected leadership Method can itself be inadequate. If capable participants with sufficient means, effective authority and a qualified subject method still cannot obtain the required contribution, examine the way the leadership work is being performed. If the assignment is to design how participants obtain a missing result, use C.39 to work back from the receiver’s decision. Choose the contributions and the rule or working relationship that makes their combined result usable. Establish how to tell whether that arrangement works. A participant using a supplied procedure may perform the contribution successfully. Credit for designing the procedure depends on who chose those connections. Give A.3.1.QM the identified Method or candidate account, the receiving result, situation and allowed variation, its claimed contribution, and the available evidence about performance and local connections. Its bounded qualification can retain a usable Method, reject its use or expose an unresolved connection without demanding a new trial when current evidence suffices. Revise the failed operation or choose an adequate alternative, then qualify the affected contribution before relying on it. Where this repair needs an organization-change contribution to be constructed or specified, OCE.15 supplies that subject work. Ordinary joint work and independent-community cases need no organizational-change branch merely to question their leadership Method.
 
@@ -141,7 +141,7 @@ An experienced colleague can lead all three with the necessary preparation, sour
 
 There are two adequate proposals for the current discussions. Continue with the colleague, or retain that competent fallback while adding learning. The second proposal includes varied practice, provider preparation, feedback, a new-case observation and later workplace use. The expert's reserved availability is retained, so the proposal claims no time saving. The association accepts the extra work because continuation during volunteer rotation matters to it.
 
-HCD.7 establishes that the colleague can teach and assess these steps and has time in the weeks when facilitation and mentoring overlap. The learner and mentor agree what the observations may be used for. Participants obtain any employer time or evidence-use permission they need. The chair arranges the actual editorial opportunity under the bylaws; the mentor cannot make the chair's decision or allocate an employer's time.
+Using HCD.7, the association checks how the colleague has taught these steps and assessed others’ work. It confirms the colleague’s competence and the time available for both roles in the weeks they overlap. The learner and mentor agree what the observations may be used for. Participants obtain any employer time or evidence-use permission they need. The chair arranges the actual editorial opportunity under the bylaws; the mentor cannot make the chair's decision or allocate an employer's time.
 
 On a new practice case, the learner preserves the objection and forms an appropriate inquiry question without prompts. In the later editorial discussion, the learner again supplies those steps, with the mentor available but not substituting for them. A qualified member checks the source; the elected chair makes the reserved editorial decision. The result is bounded evidence for those contributions under the observed conditions.
 
@@ -151,11 +151,11 @@ If the learner instead needs the mentor to form the question, the discussion con
 
 Suppose an engineer and an electrical peer are preparing an evidence package. Their ordinary brief already identifies source revisions, the receiver's acceptance boundary and the person who can answer a missing-source question.
 
-A rehearsal exposes confusing old and current version labels. In the debrief, the peer shows how the obsolete revision could be mistaken for the current one. The tool owner receives a concrete display-repair request. A qualified coach supplies practice in challenging an unsupported claim; the line manager provides its time without breaking the current service allocation.
+A rehearsal exposes confusing old and current version labels. In the debrief, the peer shows how the obsolete revision could be mistaken for the current one. The tool owner receives a concrete display-repair request. With corrected labels, the peer can reach the source owner but cannot frame the question in a fresh rehearsal. A coach helps the peer practise asking for the missing source. The manager provides the time while maintaining service.
 
 In the next episode the peer raises the missing-source question without the initiating facilitator. The source owner investigates. The engineer and peer return claims that remain unsupported to their authors before completing the evidence package. This is useful continuation with the stated support. It establishes neither enduring culture nor general leadership mastery.
 
-If the only problem had been a broken access link, restoring the link would have been sufficient. The brief can show whether coaching would add anything.
+Check which obstacle remains before adding coaching. Restoring a broken link can suffice where access alone failed.
 
 #### LDR.1:5.3 - An experienced engineer can perform a role but does not want its present terms
 

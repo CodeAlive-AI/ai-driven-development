@@ -104,7 +104,7 @@ If a computed consequence fails, locate whether the fault is the physical princi
 
 #### PHY.7:5.1 - Represent a constraint, then move its support
 
-How does a physicist derive the motion of an object whose support limits its movement? Choose coordinates that admit exactly the allowed configurations. Recover velocity in the physical frame from that description, include the interactions that do work in the allowed motion, and derive the resulting evolution. That choice of coordinates can spare us calculating an ideal support reaction when the desired result is angular acceleration. Moving the support changes the velocity even if we keep the same angle as our coordinate.
+How does a physicist derive the motion of an object whose support limits its movement? Choose coordinates that admit exactly the allowed configurations. Recover velocity in the physical frame from that description, include interactions with a component along an allowed virtual displacement, and derive the resulting evolution. That choice of coordinates can spare us calculating an ideal support reaction when the desired result is angular acceleration. Moving the support changes the velocity even if we keep the same angle as our coordinate.
 
 A point mass m moves in a vertical plane on an ideal rigid, massless rod of length l. Its frictionless pivot is initially fixed. Gravity is uniform with acceleration g. Let theta be the angle from the downward vertical; relative to the pivot,
 
@@ -132,7 +132,7 @@ With pivot acceleration `X_ddot=2 m/s^2` at the same angle, the angular accelera
 
 **Changed interaction.** For the fixed pivot, add an established damping torque `Q=-b*theta_dot`, with `b>=0`. The virtual-work equation gives `m*l^2*theta_ddot+b*theta_dot+m*g*l*sin(theta)=0`. The mechanical energy has derivative `-b*theta_dot^2`. Appending this dissipative torque to a conservative scalar potential would require a different physical account. PHY.6 supplies the corresponding balance and receiving energy form; a more elaborate dissipative action is useful only when the intended work needs it.
 
-For another constrained system, ask what the support prescribes and which forces can do work in the permitted motion. A prescribed displacement can change the kinetic energy through velocity. An added dissipative force can change the work balance even when the allowed positions stay the same.
+For another constrained system, ask what the support prescribes. Identify every interaction with a component along an allowed virtual displacement, even when its power along the actual motion is zero. A prescribed displacement can change the kinetic energy through velocity. An added dissipative force can change the work balance even when the allowed positions stay the same.
 
 #### PHY.7:5.2 - Recover an interaction that energy alone would miss
 
@@ -184,7 +184,7 @@ Compact energy expressions can also hide how a constraint is maintained. The ide
 
 - The selected physical theory or stated hypothesis supplies the principle and its range.
 - Coordinates or fields recover the needed physical quantities, including time-dependent mappings.
-- The action includes consequential interactions and boundary contributions.
+- The action and any separately specified virtual work account for the relevant interactions and boundary terms.
 - Allowed variations and constraints follow the selected physical principle; endpoint restrictions are explicit.
 - Interior, force and boundary terms produce the conditions used for the requested consequence.
 - The interpreted result retains compatible preparation and the reach of its stationarity or conservation claim.
@@ -199,7 +199,7 @@ Compact energy expressions can also hide how a constraint is maintained. The ide
 | Discard a boundary term before deciding what is fixed | A loaded or free endpoint receives the wrong condition. | Retain the term until the boundary freedom and physical contribution are specified. |
 | Use one constraint rule for every velocity restriction | Different variational constructions are treated as the same physical model. | Recover the constraint's reaction or admissible-variation premise. |
 | Read stationary as minimum | A saddle history receives an unsupported optimality claim. | Use the first-variation result at its established scope and perform the stronger comparison when needed. |
-| Read a changed canonical expression as changed motion | Gauge-related descriptions appear to disagree physically. | Recover the physical quantities and the endpoint term preserved by the transformation. |
+| Read a changed canonical expression as changed motion | Gauge-related descriptions appear to disagree physically. | Recover the physical quantities and show that the added endpoint term has zero variation for the imposed endpoint conditions. |
 
 ### PHY.7:9 - Consequences
 

@@ -66,7 +66,7 @@ Assign signs and their temporal or spatial arrangement to the selected distincti
 
 Provide a way to distinguish a specified absence from a missing observation. A rest within a known beat and a recording gap can both be silent, but only the former supplies the intended absence. Use a marker, an accompanying record or another recoverable convention where the difference affects the next operation.
 
-Inspect discriminability under the intended conditions: speed, overlap, background sound, viewing direction or available sensors. A symbol family that is distinct on a page can become confusable when sounded or gestured. Change the encoding or access arrangement if the needed contrast disappears.
+Inspect discriminability under the intended conditions: speed, overlap, background sound, viewing direction or available sensors. A symbol family that is distinct on a page can become confusable when sounded or gestured. If a needed contrast disappears, change the encoding or the reader’s access. For performance, find the last moment to choose a preparation. Which continuations can still sound or look alike then?
 
 Choose detail for the receiving use. A movement score can constrain endpoints while leaving the route open; a different use can require the route, timing or body-part coordination. If carrying out the work requires a choice that the score leaves open, identify the performer or construction method that supplies it.
 
@@ -76,9 +76,9 @@ State how the reader establishes the reference, identifies the current part, com
 
 For a transient carrier, choose how earlier parts remain usable: replay, a persistent companion record, a repeated reference, trained retention or another available means. Use only what the receiving conditions permit. NOT.6 connects a score, sound and event table when several forms remain necessary.
 
-If the task is performance, connect the decoded instruction to the performer's available method. A person may already know how to realize a gesture or syllable. A machine may need a parser, state representation, control algorithm and physical realization. CMP.12 constructs an effective interpreter; B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
+If the task is performance, connect the decoded instruction to the performer's available method. At each choice try a preparation that keeps a playable continuation for every version still indistinguishable (NOT.1, NOT.5). Can the performer choose again in time with the cues available? If the versions never separate, find a common performance or restore the missing cue. If no preparation works, move the cue earlier or change the tempo or movement within the commission. A person may already know how to realize a gesture or syllable. A machine may need a parser, state representation, control algorithm and physical realization. CMP.12 constructs an effective interpreter; B.5.MPC connects the abstract construction to preparation, execution and interpreted observation.
 
-A demonstration can be part of the supplied interpretation. Identify what it teaches and keep it available if the text relies on it. If another prepared reader can use the expression without that demonstration, the reading condition is different; assess the contribution at the condition offered.
+If a demonstration supplies a missing convention or shows how to apply it, keep it available and specify which step depends on it. Compare readers’ work under the conditions offered. Someone who knows the convention may use the expression without that help.
 
 #### NOT.8:4.5 - Challenge the relation with a meaningful change
 
@@ -124,7 +124,7 @@ A tabletop movement score uses two signs. `R` means move one grid unit to the pe
 
 A performer initially facing north reads `R; F(2)` as an eastward unit displacement followed by two northward units. The endpoint is (1, 2). The reading procedure first recovers the starting orientation, translates each body-relative direction into the grid frame, updates the position and continues from there.
 
-Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, choose a grid-relative notation or construct the appropriate body-relative instructions; keeping the marks unchanged does not meet that new task.
+Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, the current signs cannot do it. Facing east, neither sign moves north. Use the grid-relative instructions in the Readme or extend the movement vocabulary.
 
 A player can use the score to move a token on the table. For a robot following the same score, its motion method supplies the speed and trajectory left open by each displacement.
 
@@ -143,7 +143,7 @@ When the expression needs checking, ask the questions that can change its use.
 - Can the reader segment occurrences and distinguish the relevant order, overlap or duration?
 - Is a specified absence distinguishable from missing information where it matters?
 - Does the reading procedure identify the retained state or replay that it needs?
-- Are perception, interpretation and physical performance contributions supplied at their stated scopes?
+- Can the performer perceive and interpret the cue in time to prepare and act, or prepare before the cue and still choose the right continuation?
 - Does a meaningful change preserve the intended relation or reveal the required repair?
 
 ### NOT.8:8 - Common Anti-Patterns and How to Avoid Them
@@ -151,7 +151,7 @@ When the expression needs checking, ask the questions that can change its use.
 | Failure | Repair |
 | --- | --- |
 | Providing a list of sounds or gestures without their temporal or spatial reference | Establish the beat, origin, participant or frame needed to interpret occurrences. |
-| Equating recording silence with a specified rest | Preserve the observation gap and request the missing contribution only if the use needs it. |
+| Equating recording silence with a specified rest | Distinguish an observed silence from an unrecorded interval. Use the score to establish a prescribed rest. |
 | Reading body-right as page-right | Recover the frame and transform directions, as in :5.2. |
 | Counting correct sign recognition as successful enactment | Connect the decoded result to a capability or control method that can realize it. |
 | Claiming original-speed competence from slowed replay | Limit replay to the property it preserves; inspect performance under the required timing when that claim matters. |
@@ -176,13 +176,13 @@ Reading and enactment are connected methods. To connect them, decode what the sc
 | Source and contribution | Adoption and limit |
 | --- | --- |
 | Nelson, [Solkattu Manual](https://www.weslpress.org/9780819574480/solkattu-manual/), Introduction, pp. 2–3 | The account connects spoken patterns with recurring hand references and distinguishes spoken from played realization. It informs :4.2 and :4.4. The book explicitly resists a simple one-syllable/one-stroke identification; the method keeps the convention and training on which performance depends. |
-| [Takadimi Basics](https://www.takadimi.net/basics.html) and [Teaching with Takadimi](https://www.takadimi.net/teachingWithTakadimi.html) | The position-based syllable convention supplies :5.1; coordinated pulse and voice illustrate a reading procedure. Takadimi and Nelson use different conventions. Neither the example nor the stated convention establishes how well the instruction works. |
+| [Takadimi Basics](https://www.takadimi.net/basics.html) and [Teaching with Takadimi](https://www.takadimi.net/teachingWithTakadimi.html) | In §5.1 maintain the pulse and voice each syllable at its assigned position. Takadimi and Nelson use different conventions. Neither the example nor the stated convention establishes how well the instruction works. |
 | Salaris, Abe and Laumond, [A Worked-Out Experience in Programming Humanoid Robots via the Kinetography Laban](https://doi.org/10.1007/978-3-319-25739-6_16), 2016, §1 and pp. 346–348 | The worked connection distinguishes a score's action constraints from detailed human or robot motion and exposes the control-space contribution. Adapt that distinction in :4.3–.5. The earlier robotic demonstration supplies a constructive anchor, not a claim that any score automatically yields feasible robot motion. |
 | Guerreiro, Amaral and Goulão, [Unleashing the Power of Sound](https://arxiv.org/abs/2304.08654), 2023, §§III and VI.D–E | Adopt the question of audible discrimination and context into :4.3. The UML sound study measures bounded preferences and perceived relevance, with limitations in baseline choice, sample and setting; it does not establish general comprehension, multi-representation integration or universal sound meanings. |
 
 **Choosing a form for the same operation.** In :5.1 the reader must locate and shift two onsets within a beat. Compare a static position grid with a sounded score, for a reader who knows the syllables and can count the four positions. The grid already answers the question and remains available for inspection. Keep it when that is the whole task; adding voiced practice would cost effort without improving this answer. A familiar convention also needs no extra account when its references and reading operations are already available to the reader.
 
-For following the onsets during a performance, both a retained grid and a sounded score still need a way to keep place in the beat. Here we adapt Nelson's recurring reference and Takadimi's positional reading into :4.2 and :4.4: maintain the reference, locate each occurrence and retain or replay the parts needed for the next operation. This repairs the case in which a sign legend identifies syllables but leaves their positions unavailable. A prepared reader may maintain the reference while reading the grid; a sounded or embodied form is preferable only when its coordination benefit warrants the added perception or practice.
+For following the onsets during a performance, both a retained grid and a sounded score still need a way to keep place in the beat. Here we adapt Nelson's recurring reference and Takadimi's positional reading into :4.2 and :4.4: maintain the reference, locate each onset and supply the next cue in time for any preparation that depends on it. This repairs the case in which a sign legend identifies syllables but leaves their positions unavailable. A prepared reader may maintain the reference while reading the grid; a sounded or embodied form is preferable only when its coordination benefit warrants the added perception or practice.
 
 The beat calculation in :5.1 shows the information gained from the reference; it does not compare human performance speeds. The source table supplies the limits of transferring this reasoning to movement and audible interfaces: a recovered instruction still needs its performer method, and preferred sounds need not improve interpretation. Reopen this choice if a simpler available convention supports the same operation and timing with less burden, or if the chosen reference or reading procedure fails under the receiving conditions.
 

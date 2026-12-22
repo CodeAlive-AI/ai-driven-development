@@ -101,7 +101,7 @@ where their conditions match. A proposal can answer a design brief before that w
 
 Identify what the project must preserve and what it may vary. Rhythm, timing, sound, movement
 quality, partner response, form, improvisational freedom, instrument relations, participation,
-social function, authorship, lineage or another characteristic may matter differently to different projects.
+social function, authorship, lineage or another characteristic may matter differently to different projects. Try another figure or instrument. What would a partner or listener lose? Could another part restore it?
 
 Holding one version fixed can prevent the variation a living practice requires. Broad variation
 can also erase the distinction the project seeks to retain. Use MDPE.12 to examine an
@@ -179,13 +179,11 @@ social event to a changed partnered practice. Its brief is:
 > - **Participants and rights:** the two teachers decide on the local teaching trial. Dancers
 >   give or withhold consent and may leave an exercise. The venue sets its safety conditions.
 > - **Planned trial:** teachers would run the changed classes and observe unfamiliar pairs
->   across two music conditions for readable response, balance loss, recovery and refusals.
+>   across two music conditions for readable response, balance loss, recovery and refusals. Reserve willing first-time pairings for the trial or arrange them at the event.
 > - **Stop or reconsider:** stop work under unsafe conditions or without the required consent. Reconsider
 >   the teaching choice if transfer fails across unfamiliar partners or the timing distinction disappears.
 
-Without the conflict in view, the team would have funded a fixed showcase and treated its results as
-evidence of social transfer. The agreed brief instead selects the unfamiliar-partner trial. What
-happens in that trial and what the wider Zouk population later takes up require their own evidence.
+The brief defines the unfamiliar-partner trial for the funding decision. What happens there and what the wider Zouk population later takes up need separate evidence.
 
 Suppose the first class trial yields the observation in MDPE.8:4.1. The learner maintains
 balance but continues a taught sequence when an unfamiliar partner pauses. The teachers revise

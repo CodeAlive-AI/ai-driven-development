@@ -48,7 +48,7 @@ Locate a consequential change and carry it through the question:
 
 - **A premise or condition failed.** Ask which result remains obtainable under the supported conditions, or which missing condition would permit the wanted result.
 - **A construction succeeded.** Vary an input, condition or required output to find a useful broader operation or its limit.
-- **A new operation became available.** Find a problem whose needed intermediate result that operation can supply; work the connection through to a possible use.
+- **A new operation became available.** [Trace its effect into other work](117-c-40-nu---search-neighboring-uses-and-means.md#c40nu42---search-from-more-than-one-direction-when-it-can-change-the-answer). What problem could someone now solve there?
 
 Use B.5.QD to form and examine the new question. Change a named condition, demanded result, available means or composition of operations. Explain how that change affects what an answer would need to establish.
 
@@ -76,7 +76,7 @@ Keep distinguishable the useful result, the part still unresolved and any attemp
 
 #### C.40.CD:4.5 - Use the result to choose the next problem
 
-Use a sufficient result and stop this development. Otherwise follow the part of the outcome that can change receiving work:
+A sufficient result can close the original problem. When choosing what to do next, [look for a worthwhile question](125-c-40-np---continue-from-a-result-to-new-attainable-problems.md#c40np42---construct-the-next-worthwhile-attainable-problem). What can the result change in the work that follows?
 
 - A **partial result** can support a narrower use while another condition remains open.
 - A **failure witness** can support a revised problem, a necessary-condition question or a justified change of operation.
@@ -85,7 +85,7 @@ Use a sufficient result and stop this development. Otherwise follow the part of 
 
 For each continuation, state what it would permit and which earlier requirement it answers, changes or leaves open. A problem constructed for exploration can be retained for a later possible use without claiming present demand. Its interest lies in the further reasoning or action it may enable.
 
-Retain the material and explanation needed to continue. Compare the prospective gain with the cost of the attempt, adaptation and retention, including displaced work. C.11.DUA helps when the value of further information work is unsettled. Close an unwarranted branch without discarding an earlier qualified use of its source method.
+To keep a later choice open, [what must the next user retain or distinguish in time](121-c-40-op---maintain-opportunities-and-stepping-stones.md#c40op441---which-alternatives-will-we-need-if-a-service-becomes-unavailable)? Preserve the material and explanation they need. Compare the prospective gain with the cost of the attempt, adaptation and retention, including displaced work. C.11.DUA helps when the value of further information work is unsettled. Close an unwarranted branch without discarding an earlier qualified use of its source method.
 
 #### C.40.CD:4.6 - Coordinate several attempts only when their results warrant it
 
@@ -188,7 +188,7 @@ An automated problem generator supplies one implementation of problem constructi
 
 ### C.40.CD:11 - SoTA-Echoing
 
-The selected line combines constructive problem development, operation reuse and target examination. Compare it with keeping the target fixed and improving a sufficient existing way: that cheaper alternative is preferred when it supplies the wanted result without developing a new question.
+The selected approach connects developing the problem, reusing operations and examining the target. Keep the target fixed when improving the existing method already supplies the wanted result at acceptable cost.
 
 [POET v3](https://arxiv.org/html/1901.01753v3), §3, supplies a paired environment/agent construction with environment generation, optimization and cross-environment transfer. Adapt those connections in :4.2–4.5. Its fixed thresholds and copying of policy parameters belong to that computational implementation.
 

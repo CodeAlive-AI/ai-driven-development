@@ -92,7 +92,7 @@ B' = B[(1−A−B) − 0.3 − 0.2a − v].
 
 Here u is additional broad checking and v selectively stops established B activity. A, B and remaining capacity are nonnegative. Time and activity are normalized; coefficients are chosen for this example. The equation for a assumes fast adjustment with no consequential memory.
 
-With positive initial presence and the stated model, the stable stationary comparisons are:
+To find a stationary regime set each activity or its growth rate to zero. Check local stability. At coexistence the two diagonal entries of the linearisation are −4A and −1.1B. Its determinant is (4×1.1−2.5×1.4)AB = 0.9AB, so small disturbances decay. For one surviving activity its own growth rate falls with its amount. The missing activity would decline from rarity (A at about −0.0091 per unit time with broad checking, B at −0.23 with selective action). This gives the following locally stable stationary regimes.
 
 | Condition | A | B | a |
 | --- | ---: | ---: | ---: |
@@ -100,7 +100,7 @@ With positive initial presence and the stated model, the stable stationary compa
 | Broad response: u=0.4, v=0 | 0 | 0.56364 | 0.68182 |
 | Selective action: u=0, v=0.3 | 0.45 | 0 | 0.90 |
 
-Increasing broad checking removes the more sensitive A and releases capacity for B. The larger response therefore leaves more B. This conclusion follows from the stipulated resource and sensitivity relations; it is not an empirical claim about procedure catalogues or a general argument against checking.
+Increasing broad checking can drive the more sensitive A towards zero and release capacity for B. At the two stationary regimes with v=0, increasing u from 0 to 0.4 leaves more B. This conclusion follows from the stipulated resource and sensitivity relations; it is not an empirical claim about procedure catalogues or a general argument against checking.
 
 Selective action succeeds here only if B can actually be distinguished and stopped at the assumed cost. It cannot be presented as an available improvement before that capability is established.
 
@@ -116,9 +116,9 @@ L measures a specified local impairment in normalized units; h is its rate per u
 
 With h=r=1, the three rows above give stationary L of approximately 0.37778, 0.63182 and 0.105. Broad checking worsens both useful activity and this local consequence. These results do not collapse all affected interests into L.
 
-If groups share the same settled internal regime and between-group spread is slower, an illustrative coupling is z'=βBz(1−z)−γz, with z the fraction of groups in which B is established. At β=2 and γ=0.5, the positive stationary fractions are approximately 0.19643 for the baseline and 0.55645 for broad checking. The zero state remains invariant without an introduction.
+If groups with established B share the same settled internal regime and between-group spread is slower, an illustrative coupling is z'=βBz(1−z)−γz, with z the fraction of groups in which B is established. At β=2 and γ=0.5, the positive stationary fractions are approximately 0.19643 for the baseline and 0.55645 for broad checking. The zero state remains invariant without an introduction.
 
-Reducing h or increasing r can improve the local consequence without changing B and therefore without changing this spread law. Conversely, reducing β can stop continued spread while leaving the established internal activity untouched. DTM.8 explains the distinct intervention targets. If affected groups differ materially or are still learning, use DTM.3 to repair the coupling instead of inserting an unsupported average B.
+Reducing h or increasing r can improve the local consequence without changing B and therefore without changing this spread law. Conversely, for γ positive and βB below γ the fraction of established groups declines, even with new uses elsewhere. Explain why groups leave at rate γ. A change in β alone leaves internal activity in remaining groups untouched. DTM.8 explains the distinct intervention targets. If affected groups differ materially or are still learning, use DTM.3 to repair the coupling instead of inserting an unsupported average B.
 
 #### DTM.9:5.3 - A successful restriction may leave another continuation route
 

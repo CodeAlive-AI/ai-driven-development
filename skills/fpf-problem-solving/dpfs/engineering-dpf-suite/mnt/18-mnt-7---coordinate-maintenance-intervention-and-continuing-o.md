@@ -31,7 +31,7 @@ A critical path computed from precedence alone can leave two activities assigned
 
 Compare the resulting demand with the whole available service envelope. If it does not fit, change a real variable: another window, another supported intervention, qualified fallback, additional capable provider, permitted rate adjustment or a justified deferral. A smaller written estimate does not change the work. A rate change is useful only when its service and deterioration consequences are supported.
 
-Agree what happens when a condition changes during the window. The relevant response can be a safe hold, restoration to a supported condition, a separately permitted extension or a revised operating decision. Identify the latest decision point before loss of a viable return becomes consequential. Do not treat an allowance as permission to omit a required check when time runs short.
+Agree what happens when a condition changes during the window. The relevant response can be a safe hold, restoration to a supported condition, a separately permitted extension or a revised operating decision. Work back from required service through restoration, preparation and time to stop the current job. Keep that opportunity open (MNT.6 §4). Do not treat an allowance as permission to omit a required check when time runs short.
 
 Return the coordinated arrangement to those responsible for controlling operation and maintenance. Preserve the service assumptions, actual resource commitments, protection transitions and stopping conditions that they need to act. Those conditions support the feasibility of the plan. An interruption can still occur.
 

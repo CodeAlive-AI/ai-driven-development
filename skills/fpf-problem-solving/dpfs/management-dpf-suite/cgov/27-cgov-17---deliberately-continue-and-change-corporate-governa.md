@@ -43,7 +43,7 @@ Recover the applicable responsibilities, powers and information conditions. Use 
 
 Start with what the commission asks about the practice. An acknowledgement identifying the case, receiving committee and time can establish timely receipt. It can also establish the team’s escalation if it identifies the team as the sender or other grounds connect the transfer to that team. To find where escalation broke down, trace the preparation and transfer of the notice for that same case. A record of preparation in one case and receipt in another can leave both histories incomplete. For a claim about an individual’s capability, establish the work that person carried out under the help conditions in question, including their own choices where the assignment requires them.
 
-Keep the cultural claims distinct. Distribution shows that material was sent. A demonstrated receiving use can show a transferred operation. Continued use within an observed period supports a claim about that period. Selection or rejection of a method needs its own basis. C.36 supplies these distinctions.
+Distribution shows that material was sent. For transfer, trace the recipient’s use of an operation to what was supplied. Establish continued use over the period claimed. For selection or rejection, recover who made the choice and on what grounds (C.36).
 
 The observations need only answer the current question. A known departure can justify arranging a replacement contributor without a study of the entire board's culture. A broader claim about persistence or consequences may remain open.
 
@@ -95,7 +95,7 @@ This is a constructed case. CairnCo appoints three new directors. Its rules requ
 
 The board's guide instructs readers to identify assumptions that could change an investment judgement. An outgoing director usually did this aloud. New directors can repeat the instruction but, in an induction case, do not connect a proposed facility's first deliveries with the expiry of the customer's current contract.
 
-The gap concerns use of the reasoning operation. The chair arranges a demonstration of how an assumption changes the proposed judgement. The newcomers then examine a different proposal with the company's analyst available for calculations.
+The chair marks the first delivery after the contract expires. Without renewal, which forecast sales would need another buyer? Could losing them change the decision? The directors see how the chair finds the assumption and asks the analyst to estimate its effect. They try that reasoning on a different proposal with the analyst available for calculations.
 
 In the next board matter, the directors identify that the forecast relies on renewal of an unconfirmed customer contract. They ask for the consequence of non-renewal and use the analyst's answer in deliberation. The board makes its decision under the existing procedure.
 

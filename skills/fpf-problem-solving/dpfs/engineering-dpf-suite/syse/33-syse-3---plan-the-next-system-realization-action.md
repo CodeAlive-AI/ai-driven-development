@@ -139,7 +139,7 @@ When a branch is unsupported, identify the decision it prevents. When each branc
 
 #### SYSE.3:4.4 - Recurse only when the next action depends on it
 
-Open another branch when someone has to create or change a transformer System, capability, Method, tool or platform contribution before the planned operation can proceed. Apply the same questions to that branch if its answer could affect what to do now. Follow the dependencies between the work that supplies the means and the work that uses them. One transformer can serve several branches or projects. Evidence from a later operation can change an earlier feasibility judgement.
+Open another branch when someone has to create or change a transformer System, capability, Method, tool or platform contribution before the planned operation can proceed. Apply the same questions to that branch if its answer could affect what to do now. Follow the dependencies between the work that supplies the means and the work that uses them. If two means each require the other for their creation, find an available starting tool, a simpler initial build or an outside contribution. Otherwise the cycle supplies no way to start. One transformer can serve several branches or projects. Evidence from a later operation can change an earlier feasibility judgement.
 
 When several branches must be considered together, begin with a Plain provisional realization-network
 description. Name the proposed members and any missing cross-branch relation or binding. Use `E.18` only for one
@@ -203,7 +203,7 @@ When support is missing, the project-local `RecursiveRealizationArrangementResul
 4. **Next Work:** one WorkPlan item that can resolve or avoid that gap, with the reason to start there.
 5. **Affected earlier answer:** the branch, architecture answer, linked concept, or project-focus claim to reopen if the result defeats it.
 
-Stop when the branch description and WorkPlan make the next action and affected earlier answer clear. Expand only when interacting branches or
+Stop when the branch description and WorkPlan establish a feasible next action and its bearing on earlier answers. Expand only when interacting branches or
 build-the-builder recursion changes that next action.
 
 Reuse the branch description and distinct WorkPlan already supplied by an implementation-preparation account

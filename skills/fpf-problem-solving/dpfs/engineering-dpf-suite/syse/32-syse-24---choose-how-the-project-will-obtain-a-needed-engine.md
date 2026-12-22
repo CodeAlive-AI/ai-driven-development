@@ -234,7 +234,7 @@ configuration, timing, meaning, or authority assumptions are incompatible.
 
 ##### SYSE.24:4.3.1 - Make the material and evidential joins work
 
-Use an ordinary representative case and a consequential exception from the declared use. For a System,
+Use an established bound covering the declared use where sufficient. To find weak joins, try an ordinary case and a consequential exception. For a System,
 follow its inputs, states, interactions, identification, and necessary recovery. For an account, follow
 observations through interpretation to the claims the receiver will use. For access or performed Work, follow
 eligibility, preparation, actual performance, result recognition, and return from an interrupted or unsuccessful
@@ -398,7 +398,7 @@ Preserve the valid parts and repair the affected continuation.
 
 Construct the new whole by the same moves: change the supplied result, performer, Method, means, access,
 sequence, or support boundary; then follow the repair forwards through interfaces and shared resources. Recheck
-every surviving candidate on the changed parity basis. A repair's extra qualification days may make an option
+each candidate, including any exclusion that lost its grounds. A repair's extra qualification days may make an option
 infeasible even when the technical defect can be fixed. Reusing the old quote, schedule, or evidence after
 changing their premises would compare a whole that nobody has proposed.
 
@@ -508,7 +508,7 @@ Use the evidence for the choice it can settle.
 
 `ChoiceResult-GH2-1` is **probe again**. The team judges that the chance of retaining a workable option before the deadline warrants the cost. The engineers, integrator and laboratory can work together during the decision week without displacing higher-priority work. The two options still need evidence for the selection.
 
-This example ends with the decision to investigate. APP-SYSE-04 continues through the replay and the selection for further engineering. Use `SYSE.3` for any missing means of carrying out the trial or realizing the retained option. Before committing to a commissioning date, establish how the team will deliver the agreed performance by that date.
+This example ends with the decision to investigate. [APP-SYSE-04 §4.3](78-syse-application-4---app-syse-04-worked-application-obtain-c.md#syseapplication43---3-restore-parity-and-choose-the-next-probe) continues through the replay and the selection for further engineering. Use `SYSE.3` for any missing means of carrying out the trial or realizing the retained option. Before committing to a commissioning date, establish how the team will deliver the agreed performance by that date.
 
 **Example of a comparison that leaves one choice open.** Suppose the replay and support checks qualify both arrangements for development. Now vary one premise of the selection. Management has yet to say how much extra it will pay for faster future changes. The engineers can report both options, what the extra EUR 12,000 and fourteen days of internal work would buy, and which changes depend on continued vendor support. If management asked which of these two alternatives qualify, this answers the question. If it wanted one recommendation, ask whether that gain warrants the premium. With the original preference limits restored, the same estimates favour the hybrid.
 
@@ -564,7 +564,7 @@ The two survivors are compared on the same basis:
 | Interpretation capability | The provider presents three comparable surveys and blind-sample results within the required location and wall-loss limits. | The utility's two asset-integrity analysts have replayed the identified analysis Method on held-back observations from the same instrument family and pipe material; all six blind samples met the same limits. |
 | Field access and time | The provider mobilizes the qualified field team and leased equipment in six weeks and supplies the account in eight weeks. | The same field team completes collection in six weeks; utility interpretation and acceptance take four more weeks. Both arrangements fit the three-month limit. |
 | Evidence custody | The utility receives raw observations in an open format and an interpreted account, but only a summary of the provider's analysis Method. | The utility receives the raw observations, keeps the identified MethodDescription and analysis configuration, and produces the account itself. |
-| Repeatability and support | Reanalysis depends on the provider's analysts; the price includes eighteen months of analysis support. | The utility can repeat the analysis; the provider supports instrument calibration and collection for twelve months. |
+| Repeatability and support | Repeating the provider’s analysis requires their help, included for eighteen months. The open data allow separate analysis by a qualified user. | The utility can repeat the analysis; the provider supports instrument calibration and collection for twelve months. |
 | Resources | EUR 230,000 and eight utility analyst-days. | EUR 185,000 and twenty-four utility analyst-days. |
 | Capability and exit | The utility obtains inspection data and relies on a qualified provider for interpretation. After exit it needs a qualified analyst with access to the required means. | The utility can assign its two already qualified analysts and retains the account, observations, MethodDescription and configuration. Provider exit affects later collection; the retained access and means support reanalysis of observations already held. The six blind results support this assignment; a claim that the purchase taught the analysts would require evidence of change. |
 
@@ -670,7 +670,7 @@ burden; certainty about every later event is not required.
 | `CC-SYSE24-7` | Commercial, legal, financial, governance, organization, operations, asset, HCD, safety, security, and other specialist claims are obtained from their practices and used within those practices' conditions and authority boundaries. Claims about obtaining help, independent current performance and development of the holder's capability each have grounds for that outcome. |
 | `CC-SYSE24-8` | What did the project ask for? A comparison identifies what qualifies and why. Where `C.11` supports a conclusion, give its grounds for choosing now, rejecting the current set, investigating further or referring a changed question to the appropriate practice. If several options are retained, state which tie, which remain incomparable and whether the project accepts a set. If one choice remains open, identify what would settle it and who can decide. |
 | `CC-SYSE24-9` | The team identifies what it can prepare, promise or use on the available grounds. It states which decisions, work, agreements, permissions and evidence are still needed for each further commitment. It has assessed any missing contribution that could reverse the choice or limited the decision accordingly. |
-| `CC-SYSE24-10` | Reopening follows changed premises through affected operations, joins, and shared conditions, reconstructs the whole alternatives on the changed basis, and preserves valid branches without automatically reopening the project focus. |
+| `CC-SYSE24-10` | Reopening follows changed premises through affected operations, joins, and shared conditions, reopens affected exclusions, reconstructs the whole alternatives on the changed basis, and preserves valid branches without automatically reopening the project focus. |
 | `CC-SYSE24-11` | The method supports separate comparisons for different result kinds, including a System configuration and an engineering episteme. |
 
 

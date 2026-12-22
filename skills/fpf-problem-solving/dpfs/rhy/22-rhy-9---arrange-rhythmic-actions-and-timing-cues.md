@@ -46,7 +46,7 @@ Choose actions each performer or device can supply with the support available. W
 
 Follow the cue from its production to the receiver’s access, interpretation, preparation and action. An advance cue may identify the target time before the final attack occurs. The sound of that attack arrives later. RHY.4 can help distinguish the physical event from the feature or time the receiver uses.
 
-For a controller or a measured arrangement, follow the time from sending a usable cue through its delivery, interpretation and preparation to the response the player owes. Use a common time reference or an established relation between clocks. Add upper bounds for successive stages when they cover the same path and apply together. If the total fits the available advance time, readiness by the target is assured under those conditions. If it exceeds the available time, check which combinations can actually occur. An attainable late case defeats an every-entry guarantee. To assess an allowed frequency of late entries, use evidence of that frequency or a justified bound for the relevant passages. Keep any additional actuation or sound delay needed by the receiving task.
+For a controller or a measured arrangement, follow the time from sending a usable cue through its delivery, interpretation and preparation to the response the player owes. Use a common time reference or an established relation between clocks. Add upper bounds for successive stages when they cover the same path and apply together. Can the sender know and signal the change that early? Can the receiver hold the preparation until the target? If so and the total fits the available advance time, readiness by the target is assured under those conditions. If it exceeds the available time, check which combinations can actually occur. An attainable late case defeats an every-entry guarantee. To assess an allowed frequency of late entries, use evidence of that frequency or a justified bound for the relevant passages. Keep any additional actuation or sound delay needed by the receiving task.
 
 In rehearsal, a short joint trial with a clear preparatory gesture may answer the question. Existing observations can also supply the answer. Estimate a delay when the result it could establish for the explanation or choice justifies the work. A command timestamp can establish when the command was issued. Establish the action and the cue available to the receiver from evidence of those events.
 
@@ -75,11 +75,11 @@ In a constructed stage controller, the receiver must trigger an event at 2.00 se
 
 Sending at 1.65 seconds gives a readiness bound of 1.65 + 0.05 + 0.40 = 2.10 seconds. The stated limits alone leave the 2.00-second deadline open for that send. For example, delays of 0.02 and 0.30 give readiness at 1.97; delays of 0.03 and 0.40 give 2.08. Both histories respect the stated limits. To reject a guarantee for this particular installation, establish that a late history is attainable there or give another proof of the violation. For example, a synchronized record of this installation receiving the cue at 1.68 and becoming ready at 2.08 on an admitted run would establish that late case. Sending at 1.50 instead gives readiness by 1.95, leaving at least 0.05 seconds. This conclusion holds even if the two maximum delays never occur together.
 
-The earlier send is sufficient for the proposed trial under the stated conditions. A record of this run can establish when the receiver was actually ready or triggered the event. If the order concerns sound reaching an audience, include the path from triggering to that acoustic event. If a change in delivery or preparation could use up the margin, reassess that bound; a design task can finish with an arrangement that supplies enough advance time.
+Use the earlier send if the target is known and can be sent by 1.50. A record of this run can establish when the receiver was actually ready or triggered the event. If the order concerns sound reaching an audience, include the path from triggering to that acoustic event. If a change in delivery or preparation could use up the margin, reassess that bound; a design task can finish with an arrangement that supplies enough advance time.
 
 #### RHY.9:5.2 - Preserve the sound while changing cue access
 
-A constructed ensemble passage requires a player to sustain an already learned brush motion while making an accent with the other hand. The partner needs a visible preparation cue before entering. Suppose a short rehearsal establishes the following:
+A constructed ensemble passage requires a player to sustain an already learned brush motion while making an accent with the other hand. The partner needs a visible preparation cue before entering. Suppose the accent stays on time in the third arrangement and the partner can see the cue before deciding to enter. The pair records the following results.
 
 | Arrangement | Sustained motion retained | Partner enters without an added pause | Following action retained |
 | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Retain the third arrangement under the observed conditions. Changing the partner
 
 A learner recites an onset-syllable pattern while a teacher marks every beat. The gesture locates even an unspoken beat. To establish whether the earlier sound continues or a rest occurs, use the duration-bearing score, a timed demonstration or an agreed instruction that specifies it.
 
-Use RHY.5 to choose a representation when one is needed and RHY.6 to check its correspondence with the performance. In this example the teacher’s gesture marks the beats and the demonstrated durations guide the sustain and release. If either source becomes unavailable, identify which part of the performance can still be specified.
+Use RHY.5 to choose a representation when one is needed and RHY.6 to check its correspondence with the performance. If the teacher also demonstrates the durations, the gesture marks the beats and the demonstration guides sustain and release. If either source becomes unavailable, identify which part of the performance can still be specified.
 
 ### RHY.9:6 - Bias-Annotation
 

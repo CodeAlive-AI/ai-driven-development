@@ -95,9 +95,9 @@ The onset pattern remains the same. The two-actuator allocation satisfies the st
 
 #### RHY.7:5.3 - A cue can help entry without supplying the wanted phrasing
 
-Suppose a partnered exercise has two variants. In the relevant practice A gives the partner a readily identifiable recurring reference. B preserves the desired continuous articulation but gives a less usable entrance cue. The case stipulates these observations.
+In a partnered exercise, suppose A gives the partner a clear entrance cue but interrupts the continuous articulation the passage needs. B preserves the articulation but gives a less usable cue.
 
-For entry training A has the advantage the partner needs. For a performance requiring B’s articulation, a separate cue may support entry without changing that articulation. If that combination is needed, use RHY.3 and RHY.9 to construct or assess it.
+A helps train the entry if it can be practised separately with the needed cue intact. For a performance requiring B’s articulation, a separate cue may support entry without changing that articulation. If that combination is needed, use RHY.3 and RHY.9 to construct or assess it.
 
 The observations establish a trade-off and identify a design question about the cue. A single ranking would require a justified basis for comparing clarity of entry with the desired articulation.
 
@@ -148,7 +148,7 @@ Toussaint’s *The Geometry of Musical Rhythm* (2020), chapters 8 and 17, develo
 
 [Senn and colleagues (2024)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311877) found no overall effect of perceived complexity on urge-to-move ratings for their forty idiomatic drum patterns. Their comparison with earlier syncopation studies shows why the stimuli and the meaning assigned to complexity matter. The forty-pattern result can coexist with earlier inverted-U findings. To choose a complexity level for a performance, establish how the relevant findings apply to its conditions.
 
-The ordered-gap and actuator examples derive their results from stated inputs. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
+Keep the gaps in order to locate an entrance. For recovery, measure between strikes of the same actuator, including across the return to the first beat. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
 
 In their [meter comparison](https://doi.org/10.1038/s44271-025-00360-0) (2025), Spiech and colleagues found different complexity–groove relationships for common and less-common meters among Western listeners. Preserve the metrical reference and relevant listener preparation when interpreting such comparisons. Familiarity is a proposed explanation. Establish its causal contribution separately for a claim that depends on it. Choosing a complexity level for a performance requires grounds for that use.
 

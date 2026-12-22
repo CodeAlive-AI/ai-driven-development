@@ -39,13 +39,13 @@ Construct a semantic contract that covers the commissioned receiving work, inclu
 #### SIE.1:4.1 - Pattern-Use Unfolding
 
 1. **Name the receiver and receiving Work.** Identify the System or role that will use the result, the query, decision, operation, or workflow, the horizon, and the answer due and any separately useful intermediate result. For separate receiving decisions, establish what each recipient may see and accept by its deadline. For one joint result, identify whose contributions count under which rule and whether participants must exchange them or agree. One result can serve both uses if it meets both sets of conditions.
-2. **State the answer claims.** Write the fields or propositions the receiver needs, including scope, grain, interval or effectivity, and the action each claim can change. Keep a value, its provenance, its authority, and the receiver's decision distinct.
-3. **Select the source cut.** Name only the governed contexts and candidate source assets that can change the answer. Mark sources whose inclusion is uncertain rather than adding them silently.
+2. **State the required result.** Give the claims, scope, grain and interval or effectivity. Keep the value, its provenance, the authority for it and the receiver’s decision distinct. Include any evidence or representation the receiver requires in its own right.
+3. **Select the source cut.** Name only the governed contexts and candidate source assets that can affect that result. Mark sources whose inclusion is uncertain rather than adding them silently.
 4. **Choose which distinctions to preserve.** Hold the local value fixed and vary the object or work in which it occurs. Then hold the whole result fixed and vary its parts, timing or allocation. Which change would alter a recipient's permitted action or the grounds requested for it? Use those differences to select the entity kinds, part relations, model constraints and source claims needed at each scale. Accept a coarsening under the agreed criterion when the required conclusion or choice is still warranted throughout its scope.
 5. **State currentness, latency, availability, and quality conditions.** Specify thresholds or unresolved returns where they change use. A deadline for one query, a time bound for every admitted request and a percentile over a specified workload call for different evidence.
 6. **Recover authority, permission, and protection boundaries.** Name who defines source meanings, who may grant access, who decides identities or authoritative values, who accepts semantic loss, and who owns the receiving action. Identify any missing authority or permission that blocks the use.
 7. **Choose evidence for the claimed use.** Identify what would discriminate an acceptable answer from a consequential error. A definition, complete plan, proven bound or previous observation can settle a requirement when it covers the subject and conditions. Design tests for behaviour that still needs observation and for any trials specifically ordered. For each selected challenge state the expected branch.
-8. **State pass, narrow, unresolved, and stop outcomes.** Where the receiver accepts a bounded subset or a finding of incompatibility, state what can be delivered on those terms. Identify which required answer an unavailable meaning, edition, authority, permission or acceptance rule prevents. Return a common conclusion if it is warranted under all remaining possibilities. Keep an unresolved required answer visible when delivering a permitted subset.
+8. **State pass, narrow, unresolved, and stop outcomes.** Where the receiver accepts a bounded subset or a finding of incompatibility, state what can be delivered on those terms. Identify which required answer an unavailable meaning, edition, authority, permission or acceptance rule prevents. Return a common conclusion if the premises admit at least one interpretation and all admissible interpretations warrant it. Keep an unresolved required answer visible when delivering a permitted subset.
 9. **State reopen conditions and next result.** Identify observations that change the contract and the smallest next result, often `SourceSemanticInventory@Use` from `SIE.2`.
 
 #### SIE.1:4.2 - Record the Result
@@ -53,7 +53,7 @@ Construct a semantic contract that covers the commissioned receiving work, inclu
 | Contract position | Required content |
 | --- | --- |
 | receiver and use | named recipients, query or operation, horizon, work each must complete, and any partial result they can use |
-| answer claims | propositions or fields, grain, scope, interval/effectivity, and action changed |
+| answer claims | required propositions or fields, grain, scope, interval/effectivity, evidence or form, and any action served |
 | source cut | governed contexts, candidate assets, inclusion reason, and known access limits |
 | semantic boundary | distinctions to preserve, permitted loss, uncertainty treatment, unmatched/incompatible behavior |
 | service conditions | currentness, latency, availability, recovery, and quality thresholds that change use |
@@ -77,7 +77,7 @@ A quality engineer asks which QIF inspection plan and result concern feature `F`
 | tolerated loss | display may coarsen source-local labels after exact identifiers and relations remain available; no unmatched feature or incompatible characteristic may become a positive relation. For this constructed evidence-return review, the receiver permits the qualified row set with unresolved local-extension and unknown-unit branches shown separately |
 | currentness and latency | for this constructed review at time T, the receiver requires the released AP242 configuration applicable to the review, QIF observations from T minus 24 hours through T, and a response to this review query within two seconds. |
 | authority | in this project the configuration authority identifies the applicable released configuration and effectivity, the quality authority decides inspection acceptance, and the integration team qualifies the mapping against the source definitions |
-| tests | known match; unmatched feature; changed revision; incompatible characteristic; stale QIF result; missing provenance; source timeout |
+| tests | Qualify the supported match. Return unmatched or incompatible as such. Withhold a result for the wrong revision. Report stale data, missing provenance, an unknown unit and an unresolved extension even in combination. Signal an incomplete query on timeout. |
 | stop/reopen | withhold each dependent result when the remaining configuration, effectivity, edition, identity, permission or acceptance uncertainty changes its use. Reopen when a relied-on AP242/QIF edition, review use or protected condition changes. |
 
 This result does not claim that the two source models correspond or that an interface works. It makes those later claims testable. AP242 edition 4 is recorded by `SIE.2` with its current source status; SIE.1 only requires the edition and reopen rule to be explicit.
@@ -89,7 +89,7 @@ This result does not claim that the two source models correspond or that an inte
 | Governance | The integration team silently accepts loss or acts as source/value authority. | Name each decision subject and the direct authority relation; make absence a blocker. |
 | Architecture | Platform boundaries define the semantic use. | Begin from the receiving result and keep realization alternatives open. |
 | Ontology/Epistemology | A shared label or data field is treated as a shared meaning or true claim. | State answer claims, source contexts, preserved distinctions, and uncertainty separately. |
-| Pragmatics | The contract becomes a complete requirements catalogue rather than a decision tool. | Keep only conditions that can change the receiving action or stop. |
+| Pragmatics | The contract becomes a complete requirements catalogue rather than a decision tool. | Keep only conditions that can change the required result, its use or a stop. |
 | Didactics | Readers infer that SIE.1 must precede every other pattern. | Enter directly elsewhere when an equivalent current contract exists; verify compatibility instead of repeating it. |
 
 ### SIE.1:7 - Conformance Checklist
@@ -98,7 +98,7 @@ This result does not claim that the two source models correspond or that an inte
 - [ ] The required answer and any useful intermediate result are expressed at the subject, grain, scope and interval the receiver needs.
 - [ ] The source cut is justified by the use rather than by reachability.
 - [ ] Preserved distinctions, permitted loss, uncertainty, and unmatched/incompatible behavior are explicit.
-- [ ] Currentness, latency, availability, recovery, and quality are included only where action-changing.
+- [ ] Currentness, latency, availability, recovery, and quality are included where required for the result or its use.
 - [ ] Meaning, identity/value, access, semantic-loss, and receiving-action authorities remain distinct.
 - [ ] The proposed evidence covers the claimed distinction. Selected tests have expected outcomes, and any separately commissioned trial is specified.
 - [ ] Pass, narrow, unresolved, stop, next-result, and reopen rules are stated.
@@ -109,7 +109,7 @@ This result does not claim that the two source models correspond or that an inte
 | Anti-pattern | Repair |
 | --- | --- |
 | “Integrate all enterprise data.” | Name the receiving decision, those who use its result, and the smallest source cut that can change it. |
-| “The knowledge graph is the deliverable.” | State the receiving answer and treat graph materialization as one later realization option. |
+| “The knowledge graph is the deliverable.” | If the receiver requires a graph, retain it and state what they must be able to recover from it. Otherwise compare ways to supply the requested answers. |
 | “No information loss.” | Name the distinctions and tests; unlimited preservation is not an operational contract. |
 | “Real time.” | State a measurable currentness and latency condition for the use. |
 | “Single source of truth.” | Name source, identity, and value authorities and the claims each may establish. |

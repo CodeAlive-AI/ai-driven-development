@@ -67,7 +67,7 @@ Performative-prediction analysis can explain behavior changed by a deployed pred
 
 #### C.26.1:4.2 - Finish conditions
 
-The pattern emits one of these results:
+Give the supported interpretation or the gap. A change of procedure or further inquiry may also be warranted.
 
 | Result | Meaning |
 | --- | --- |
@@ -84,7 +84,7 @@ The pattern emits one of these results:
 
 #### C.26.1:4.3 - Probe-coupled context-cut worked use slice
 
-The following constructed case shows a DDD workshop that changes the meaning and use of its own result.
+In this workshop suppose that comparing recovery paths leads the teams to adopt a new escalation rule. What can a participant infer about their earlier practice?
 
 Ask whether the bounded-context cut was only discovered or whether the interaction changed alignment, ownership, vocabulary, export validity, or viability. Examine the workshop, dashboard use, API extraction, bridge use, split, merge, or orchestration involved.
 
@@ -94,9 +94,9 @@ Ask whether the bounded-context cut was only discovered or whether the interacti
 | Ordinary DDD finding | Checkout and Payment use different local meanings for `Order.status`, `PaymentFailure`, and `Retryable`; an ordinary `F.9` bridge is needed. |
 | Probe / intervention | The event-storming workshop starts from payment-failure dashboards and asks teams to place incidents by owner, customer impact, and recovery path. |
 | Post-probe reading | Product, Support, and Payment start treating payment failure as a customer-risk gate, not only a technical retry condition. |
-| Evidence | Incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |
+| Subsequent observations | After agreement, incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |
 | Export loss | Copying `PaymentFailure = customer risk` into both contexts loses the difference between retryable technical failure, promise breach, and support escalation trigger. |
-| Decision output | Treat the workshop result as evidence of the post-workshop reading; recover the separate local senses and their `F.9` correspondence/loss before export. Assess the proposed split and escalation promise under their ordinary design and authority grounds; the probe effect alone does not select or authorize them. |
+| Decision output | The agreement supports the new rule. Earlier agreement and the cause of later changes need separate grounds. Recover the separate local senses and their `F.9` correspondence/loss before export. Assess the proposed split and escalation promise under their ordinary design and authority grounds; the probe effect alone does not select or authorize them. |
 
 #### C.26.1:4.4 - Boundary interaction under concern and operational sequence
 
@@ -166,7 +166,7 @@ A useful result remains incomplete when the receiving use still depends on an un
 A minimal supported result may be:
 
 - "this dashboard value evidences readiness behavior while the displayed score is used to allocate staffing";
-- "the workshop changed agreement, so its closing note is evidence of the resulting alignment";
+- "the signed workshop agreement records the new escalation rule. Check later incidents for its use",
 - "this API response contains the value sampled before the write."
 
 Add a limit or further route only for a live unsupported use.
@@ -211,7 +211,7 @@ Use the direct relation pattern when the relation and participants are known, `A
 | Service split | To learn how Checkout normally handles failures, the team separates Checkout and Payment during a trial. Its routing log then records recovery under the split. To apply that reading to the original service, establish which recovery paths the trial preserved or use evidence from the original arrangement. | A prediction of how a proposed split would affect support load can be assessed under the boundary and quality patterns. |
 | Incident metric | Publishing "cache failover is the primary risk" shifts attention, staffing, and reproduction work. | If the metric is only a report of already-carried evidence, use `A.10` for any source-recovery or bounded-reliance question, and `B.3` only for a named assurance claim. |
 
-The positive examples establish probe-coupled interaction readings. Use those results without QL wording when the ordinary subject patterns carry the case. Retain QL only when the additional C.26 activation test establishes one named contextual-model obstruction that survives those patterns and changes the admissible inference or action.
+These cases stipulate the effects. Establish any effect in your own work from the interaction (§4.4). Use an adequate ordinary explanation directly. Retain QL only for a contextual-model obstruction that survives the ordinary explanation and changes what can be inferred or done (C.26 §4).
 
 #### C.26.1:4.9 - Evidence posture for probe-coupled claims
 
@@ -254,7 +254,7 @@ The pattern also biases authors against overusing QL. When no probe-coupled read
 | CC-C26.1.8 | State history, memory, path dependence or order/frame sensitivity is stated when load-bearing. |
 | CC-C26.1.Order | An explanation by order accounts for selection into the later check, starting conditions and what linking or summarizing the records preserved. |
 | CC-C26.1.9 | The result distinguishes a supported passive reading, a supported probe effect and an unresolved interpretation; only the positive effect claim asserts a change caused by the interaction. |
-| CC-C26.1.10 | The output is one of the pattern finish conditions. |
+| CC-C26.1.10 | The output meets the applicable finish conditions. |
 | CC-C26.1.11 | The decoupling, probe-redesign, order-redesign, frame-redesign, bridge-redesign, or boundary-redesign option is stated when it could reduce the problem. |
 | CC-C26.1.12 | The receiving claim retains the evidence and uncertainty qualifications it needs; reuse of an adequate account alone requires no additional posture record. |
 | CC-C26.1.13 | Ordinary intervention, bridge, work, measurement, and viability routes are tried before QL wording is retained. |
@@ -273,7 +273,7 @@ The pattern also biases authors against overusing QL. When no probe-coupled read
 
 ### C.26.1:9 - Consequences
 
-This pattern corrects the interpretation used by a boundary decision. It turns "the workshop showed the split" into "the workshop both showed and changed the split-relevant state." It turns "the dashboard says ready" into "the dashboard is probe-coupled evidence with a limited decision use."
+The team can now tell which boundary decision the evidence supports. An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
 
 Dashboards, workshops, surveys, API reads and messages remain useful. A supported probe effect changes only the readings it affects; an unresolved effect limits the dependent conclusion.
 
@@ -292,7 +292,7 @@ Use this account while the interaction leaves a material uncertainty or error in
 | Classical instrument models may explain some sequential-decision data, so QL is useful but not uniquely necessary by default. | [Quantum-like Cognition in Process Theories: An Analysis](https://arxiv.org/abs/2604.08604). | Keep rival routes visible; QL remains a modeling lens, not a necessity claim. | Use as non-exclusivity discipline. |
 | A prediction, score, or metric can change the target distribution because people act on it, without requiring a QL probe reading. | [Performative Prediction](https://proceedings.mlr.press/v119/perdomo20a.html). | Use the performative-prediction account to explain dashboard-induced or score-induced behavior. Apply C.26.1 when the output still needs a corrected state/use interpretation; add QL only under C.26's separate activation test. | Adopt as a classical rival path that sharpens when C.26.1 is useful. |
 | Boundaries can be modeled by what a system can measure, model, and affect, while mathematical boundary descriptions are not new worldly substances. | [The Computational Boundary of a Self](https://philpapers.org/rec/LEVTCB-3) and [The Markov blankets of life](https://philarchive.org/rec/KIRTMB). | Make the boundary/probe relation explicit without reifying the boundary or coupling phrase. | Adapt for boundary-function discipline. |
-| Bounded-context and microservice practice already governs ordinary domain cuts and integration points. | [Use domain analysis to model microservices](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis) and [DDD in software development: a 2025 SLR](https://www.sciencedirect.com/science/article/pii/S0164121225002055). | Use C.26.1 only when the cut, workshop, bridge, dashboard, API extraction, split, or merge changes represented boundary state or export validity. | Use DDD as baseline; add C.26.1 only for the probe-coupled support load. |
+| Bounded-context and microservice practice already governs ordinary domain cuts and integration points. | [Use domain analysis to model microservices](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis) and [DDD in software development: a 2025 SLR](https://www.sciencedirect.com/science/article/pii/S0164121225002055). | Use C.26.1 when a possible change to the represented state or export validity during the procedure matters to the decision. | Use DDD as baseline; add C.26.1 only for the probe-coupled support load. |
 
 Apply these source contributions:
 

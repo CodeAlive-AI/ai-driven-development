@@ -4,8 +4,8 @@ Use these methods when a recurring performance or practice question requires a m
 contribution, or when specialist results must be used together. A composer’s material may exceed
 what an ensemble can perform. A pupil may repeat a phrase fluently with a teacher and lose it with
 a new partner. An event can attract an audience while the intended practice becomes harder to learn or
-sustain. One pattern can supply the performance, capability, integration or decision result you
-need, including an explanation of what already happened or why a proposed arrangement cannot work.
+sustain. Use the relevant method to design a performance, assess capability, coordinate an ensemble or reach a decision.
+It can also help you explain what happened or why a proposed arrangement cannot work.
 
 Combine the Methods by what each contributes to the question. A candidate may
 require a capability the performers do not yet have. A configuration may permit

@@ -103,9 +103,9 @@ In this stipulated case, Sever's reporting department wants less repeated entry 
 
 “Eliminate reporting work with our automation platform” implies more than this contribution. The constructed proposal is an assisted trial over two working weeks: configure one permitted file mapping, provide the mapped output and exception explanation, and help the operator compare the resulting work with the current procedure. The offer names the sample, operator inspection, limited support, quoted fee, access prerequisite and end of the trial. It does not promise production integration or a specified time saving before evidence exists.
 
-The proposed reason to prefer this trial is reduced repeated entry; permitted data and operator inspection keep it feasible. If recurring support failures prompted the search, dependable assistance could itself become a supported reason to choose.
+Less repeated entry could justify the trial. Check sample approval and time for operator inspection. Where unreliable support triggered the search, dependable assistance could itself be a reason to choose.
 
-Positioning it as a file-mapping trial makes the relevant comparison intelligible. In a stipulated understanding test, the purchaser correctly recovers the limited result but expects the fee to include future production use. The team clarifies the trial's end and the separate continuation decision. That repairs the offer's interpretation; it does not establish willingness to buy or achieved benefit.
+The team offers a file-mapping trial. In a stipulated test the purchaser describes the limited result correctly but expects the fee to cover future production use. The team revises the wording about the end of the trial and the separate continuation decision. Ask the purchaser what the fee now covers. Understanding, willingness to buy and achieved benefit each need evidence.
 
 #### MKT.2:5.2 - Change a whole condition
 

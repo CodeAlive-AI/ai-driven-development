@@ -74,9 +74,9 @@ A known fulfilled part and an uncertain remainder can coexist. Report each with 
 
 When correction of a recording defect is required and performance is adequately evidenced, use the authorized correction procedure and retain the needed connection to the original event and prior account. Correcting a description does not undo or repeat the historical action. If the governing rule gives a recording act a constitutive effect, apply that rule explicitly.
 
-For established missing performance, identify the provider action and permission actually required to complete it. ADM.8 supplies a live permission inquiry; ADM.9 supplies provision. A handler authorized to edit a case record is not thereby authorized to issue payment or amend the obligation.
+What remains due at the cutoff? What could existing instructions still deliver? Choose a way to complete performance that neither duplicates nor disrupts their effect. For a divisible payment, deduct possible pending credits from the outstanding amount to find how much is free for a new instruction. Protect it against concurrent approvals. Establish who may act (ADM.8) and how to obtain the result (ADM.9). Permission to edit a case record alone gives no authority to issue payment or amend the obligation.
 
-For an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider when that result is missing. If the effect occurred, reconcile the account and correct any discrepancy. If it did not occur, use the applicable authorized continuation. If it remains unknown, preserve that uncertainty and the next recovery action before any repetition that could duplicate performance.
+For an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider when that result is missing. Reconcile any effect already obtained. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve that uncertainty. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
 
 Resolve a dispute about the obligation or its interpretation from an applicable rule or existing authorized decision when that settles it. Use ADM.6 for the question still requiring a competent decision. The reconciliation cannot settle that dispute by choosing one participant's preferred record.
 
@@ -104,7 +104,7 @@ For the exact balance, establish how much of the second instruction reached the 
 | --- | --- |
 | The 400 was credited to Q's designated account | The supplied terms establish full fulfillment. The authorized handler corrects the account or evidence linkage as needed; there is no remaining payment to issue. |
 | The attempt failed without a credit | The available evidence establishes 400 still outstanding under the stated assumptions. The competent participants arrange the properly authorized remaining provision. |
-| Only 150 of the second instruction was credited | A further 250 remains under these terms. Establish any permissible next payment without duplicating the credit already made. |
+| Only 150 of the second instruction was credited | At the cutoff 250 remains. Before issuing any of it check what the earlier instruction could still deliver. Prevent concurrent approvals from committing the same remainder. |
 | The effect still cannot be established | Retain the confirmed 600 and the 400-unit uncertainty. Keep any potentially duplicate payment on hold. Pursue the effect inquiry while an authorized, attainable route remains. |
 
 Suppose the confirmed second credit occurred on 10 September but the provider's report arrived on 12 September. The event time remains 10 September. A report made on 11 September with only the earlier evidence should have stated uncertainty. The later evidence supports a better historical account, not a new credit on 12 September.

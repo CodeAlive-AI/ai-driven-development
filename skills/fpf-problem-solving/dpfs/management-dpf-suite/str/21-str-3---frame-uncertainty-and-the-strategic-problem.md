@@ -37,7 +37,7 @@ Identify whose contribution, interest or obligation is at stake and what conditi
 
 #### STR.3:4.2 - Contrast formulations only where the contrast changes work
 
-Ask which different account could change the beneficiary, objective, included consequences or action family. Where a serious competing account would change the scope, evidence or options that matter, test the strongest plausible one. A useful contrast might shift attention from protecting a product margin to obtaining a reliable customer outcome with a different business arrangement.
+Ask which different account could change the beneficiary, objective, included consequences or action family. Where a serious competing account would change the scope, evidence or options that matter, test the strongest plausible one first and return to any unresolved differences that matter. A useful contrast might shift attention from protecting a product margin to obtaining a reliable customer outcome with a different business arrangement.
 
 For each retained formulation, explain the difference it makes to the required evidence, scope or possible action. What does it foreground? Which evidence would support or weaken it? What action does it make worth considering that the initial wording excluded? A renamed problem with the same consequences adds no useful plurality.
 
@@ -115,7 +115,7 @@ Plurality can also favour articulate participants. Recover a material affected c
 
 ### STR.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**The solution in the question.** “How should we implement service strategy?” turns one proposal into the premise. Recover the contribution sought and retain device continuation when it is a serious rival.
+**The solution in the question.** “How should we implement service strategy?” turns one proposal into the premise. Recover the contribution sought and include device continuation among the serious alternatives where it can contribute.
 
 **The infinite uncertainty list.** An inventory grows without a clear use for its answers. Identify what a finding could establish, narrow or rule out, and which action, if any, needs separate authority or provision. Set aside unrelated unknowns.
 

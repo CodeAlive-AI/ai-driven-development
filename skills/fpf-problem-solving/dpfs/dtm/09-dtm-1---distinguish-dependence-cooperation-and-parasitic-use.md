@@ -38,7 +38,7 @@ Choose the unit whose continuation is in question. For a working practice, disti
 
 State the criterion by which a later occurrence counts as continuation or a changed variant. A short operational distinction may suffice: “a report prepared with this procedure and checked against independent measurements,” rather than “the same culture.” Where learning changes the method, retain that change for DTM.2.
 
-Then identify the participants and means that enable this continuation: an executor, a provider, an organization allocating time, a communication channel, or an archive. These examples are different relations, not a compulsory list of parts.
+Who performs the work? What lets them continue? Trace how the provider, allocated time, communication channel or archive contributes where it matters.
 
 #### DTM.1:4.2 - Recover the enabling relation
 
@@ -65,7 +65,7 @@ Now compare the variant's continuation with the effects just recovered.
 | Observed or modeled relation | Working characterization and consequence |
 | --- | --- |
 | Continuation depends on another contribution, while effects are unresolved | Dependence is established; usefulness and harm remain open. |
-| Participants obtain useful contributions from the arrangement under the stated comparison | Cooperation is supported for those participants and conditions. Inspect any relevant omitted recipient before generalizing. |
+| Participants support one another’s work | Identify who contributes what to whose result and how they work together. Two beneficiaries of the same supplier may each cooperate with the supplier and have no part in one another’s work. |
 | A variant or participant gains continuation through another's resources while impairing that other's stated work | Parasitic use is a candidate explanation of this relation. Identify the causal extraction or diversion; disadvantage alone does not establish it. |
 | Effects change with access, scale, time or allocation of costs | Retain a conditional relation; model the condition that changes its character. |
 
@@ -93,7 +93,7 @@ If the supplier benefits from continued use, that fact also does not settle para
 
 Suppose 30%, 25% and 45% of a team use three different ways of working. The manager wants to know how the team’s output compares with the previous arrangement on two tasks. In this comparison every participant spends the same time on each task, so the population shares also give the shares of working time. For each task, take the old number of accepted results per hour as its own baseline of 1. On the first task the three modes deliver 1, 0.5 and 0.1 times that baseline. Weighting those rates by the shares of hours gives 0.47 of the old rate. On the second task, with the same shares of hours, rates of 1, 1.4 and 0.9 times its baseline give 1.055 of its old rate.
 
-Under these assumptions the team loses output on the first task and gains on the second. To use this comparison for the team’s actual work, the manager needs to know which task the order concerns and how many acceptable results each mode delivers per hour on that task.
+Output per hour falls on the first task and rises on the second. For each actual task, weight each mode’s rate of acceptable results by its share of hours on that task. If the time spent differs, a head count can give the wrong weights.
 
 #### DTM.1:5.3 - A remembered movement is not the promised capability
 

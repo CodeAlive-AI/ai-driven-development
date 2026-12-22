@@ -17,7 +17,7 @@
 **Intent.** Give the reader four practical questions that prevent common category errors:
 
 1. What **`U.Method`**, the way of doing, is meant?
-2. What **`U.MethodDescription`**, the episteme whose one exact `EntityOfConcern` is that Method, is being used?
+2. Which **`U.MethodDescription`** concerns that Method alone and makes a substantive claim about it, even just a precondition? Which edition, if any, did the performer use?
 3. What dated **`U.Work`** occurred?
 4. Did that Work produce a domain-specific output that matters to this claim?
 
@@ -64,7 +64,7 @@ A claim that a System or Work used, followed, deviated from, conformed to, or re
 ### F.11:5 - Minimal vocabulary
 
 * **Method** — a `U.Method`, the way of doing.
-* **MethodDescription** — a `U.MethodDescription`, the already identified episteme that A.3.2 recognizes as having one admitted Method as its exact `EntityOfConcern`; *describes* is plain shorthand for that judgement.
+* **MethodDescription** — an episteme whose exact `EntityOfConcern` is one admitted Method and which makes a substantive claim about it, such as a precondition (A.3.2).
 * **Work** — a dated `U.Work` occurrence.
 * **Control or transformation output** — the exact signal, command, value, output, or changed entity defined by the direct domain pattern when the case contains one.
 * **Description use** — the exact claim that a System or Work used, followed, interpreted, or departed from a MethodDescription; do not assume one universal relation.
@@ -80,7 +80,7 @@ Work back from the result the way of doing is meant to obtain. If a submethod ca
 
 #### F.11:6.2 - Which description?
 
-Name the already identified episteme and the one admitted Method that is its exact `EntityOfConcern`. State edition or version when it matters.
+Name the episteme, the one admitted Method that is its exact `EntityOfConcern` and a substantive claim it makes about the way of doing. Give the edition when it matters.
 
 Several epistemes may each concern the same Method. One episteme may concern one admitted composite Method, while a document or publication may present several separately identified epistemes; one MethodDescription episteme never has several Methods as its `EntityOfConcern`.
 
@@ -114,7 +114,7 @@ Use F.17 only when these local meanings need stable addresses. Use F.9 only if a
 
 ### F.11:8 - Invariants
 
-1. **Method and description distinction.** A MethodDescription is the same episteme recognized by A.3.2, with one admitted Method as its exact `EntityOfConcern`; it is not the Method, and *describes* adds no binary relation.
+1. **Method and description distinction.** Apply A.3.2 to the episteme’s exact subject and substantive content (§4). Saying it *describes* the Method adds no binary relation.
 2. **Occurrence distinction.** Work is an actual dated occurrence, not its plan, report, record, or output.
 3. **No universal actuation kind.** A control or transformation output is typed and related under its direct pattern.
 4. **Supported enactment.** Assert that Work enacts a Method only when the exact relation and its basis are established.
@@ -128,8 +128,8 @@ Use F.17 only when these local meanings need stable addresses. Use F.9 only if a
 For each dated Work named here and in §11, take independent A.13/A.15.1 admission as a case premise. Its actual performers and obtaining assignments are recovered through that basis. Add F.6 only when a case also needs precise assignment-bound attribution.
 
 1. **Data pipeline deployment.** Method: delta-load transformation. MethodDescription: `etl_delta.py@v3` plus its documented rules. Work: the nightly run on 2025-07-14. No control output is material. Approval of the description and measured rows processed are separate claims.
-2. **Valve control.** The PLC runs the PID control method using gains recorded on its tuning sheet. The cycles from 18:00 to 18:30 produce PWM duty commands from a setpoint and measured temperature. A higher loop may produce the setpoint supplied to this loop. To establish tuning, identify the work in which someone selected or adjusted the gains. Judging settling time requires observations of the controlled temperature.
-3. **Clinical assay.** Method: ELISA. MethodDescription: kit IFU v7. Work: the assay run on batch B217. Robot commands are outputs during the Work; absorbance observations support the batch evaluation. IFU approval does not settle the batch verdict.
+2. **Valve control.** To judge settling time, look for temperature observations. To establish tuning, look for the work of choosing the gains (§11.2).
+3. **Clinical assay.** Robot commands are outputs. The batch verdict needs assay observations (§11.3).
 
 ### F.11:10 - Anti-patterns & remedies
 
@@ -165,15 +165,15 @@ For Tuesday's release the engineer uses CanaryGuide-v3 as the description of the
 
 * **Method:** PID with feed-forward.
 * **MethodDescription:** controller tuning sheet and program description.
-* **Work:** the actual PLC task cycles in the stated interval.
-* **Outputs:** valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
+* **Work:** the PLC cycles from 18:00 to 18:30, using the recorded gains, setpoint and measured temperature.
+* **Outputs:** PWM valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
 * **Evidence:** temperature observations and their scale and unit basis.
 
 If the IEC task expression and a PROV Activity expression are related for reporting, state that exact F.9 relation and loss. It does not create the Work-to-output or evidence relations.
 
 #### F.11:11.3 - Clinical assay
 
-The Method is ELISA, its MethodDescription is kit IFU v7, and the Work is the assay run on batch B217. Robot commands are optional output detail. Absorbance observations support the quality verdict. Any deviation from the IFU is an explicit description-use or conformance claim, not a property inferred from the four-question layout.
+The Method is ELISA, its MethodDescription is kit IFU v7, and the Work is the assay run on batch B217. In this run the robot issued commands. They are outputs. Absorbance observations support the quality verdict. Any deviation from the IFU is an explicit description-use or conformance claim, not a property inferred from the four-question layout.
 
 #### F.11:11.4 - Incident response
 
@@ -188,7 +188,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 5. **State description use separately.** Say whether and how the Work or performing System used, followed, deviated from, or conformed to the versioned description, and cite the rule that defines or tests that claim; otherwise return the bounded missing-governor result.
 6. **Locate outputs.** Relate a signal or changed value to the Work through its direct pattern.
 7. **Bind agency at the scale claimed.** Use A.13 for the performer of the job or the contributors whose work is in question and A.15.1 for the actual Work. To credit a participant with choosing the Method, determine which options or advice were supplied and what that participant chose. Use F.6 for a precise attribution of a contribution under its performer's obtaining assignment.
-8. **Use evidence of the outcome in question.** An authenticated command or approval can establish that the authorized act took place. Follow it to a changed state, completed work or usable result only where the records or governing relation support that further conclusion.
+8. **Use evidence of the outcome in question.** Check who issued the command or approval and whether the rule gives that act the force of authorization. Follow it to a changed state, completed work or usable result only where the records or governing relation support that further conclusion.
 9. **Preserve history.** A new description does not alter past Work or its evidence.
 10. **Recover words locally.** Use F.9 only when a relation between local meanings is part of the question.
 
@@ -226,17 +226,17 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 * **SCR-F11-S03 (no universal actuation).** Outputs are typed and related by their direct patterns.
 * **SCR-F11-S04 (agency).** Every claimed actual performer has the A.13 core before independent A.15.1 Work admission; any precise assignment-bound attribution has its later F.6 basis through the same obtaining assignment.
 * **SCR-F11-S05 (separate claims).** MethodDescription membership, enactment, description use, output, observation, and evidence claims use their defining or testing patterns and are not replaced by a generic Bridge or invented description relation.
-* **SCR-F11-S06 (evidence).** The grounds concern the outcome actually at issue. A command or approval can establish a commissioned act of authorization. A claim about subsequent execution or effects has grounds reaching those events.
+* **SCR-F11-S06 (evidence).** The grounds concern the outcome actually at issue. Does this command or approval by this issuer constitute authorization under the applicable rule? A claim about subsequent execution or effects has grounds reaching those events.
 
 #### F.11:15.2 - Regression
 
 * **RSCR-F11-E01 (description update).** Earlier Work and its actual description-use claims remain unchanged.
-* **RSCR-F11-E02 (source drift).** Changed source-local wording reopens only the affected F.9 relation or citation.
+* **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.
 
 ### F.11:16 - Didactic distillation
 
-> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`—plainly, describes it? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. Use observations for outcome claims, and use F.9 only for a real relation between source-local meanings.”
+> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`? Which substantive claim does it make about the Method? A precondition can suffice. Which edition, if any, did the performer use? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. Use observations for outcome claims, and use F.9 only for a real relation between source-local meanings.”
 
 ### F.11:End

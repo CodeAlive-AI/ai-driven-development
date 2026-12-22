@@ -57,7 +57,7 @@ In a constructed corporation, the supplied rules and effective instruments estab
 - Dana's appointment as a director takes effect on 1 October.
 - The board can validly decide the present matter with its existing eligible members; no other consent is required in this case.
 
-On 25 September, a purchase of 120 is proposed. Applying the amount condition sends the decision to the board. Dana's future appointment supplies no present participation right. After a valid board decision, the purchasing officer can sign under the signing authority. The officer's ability to sign did not authorize the purchase.
+On 25 September, an ordinary equipment purchase of 120 is proposed. Applying the amount condition sends the decision to the board. Dana's future appointment supplies no present participation right. After a valid board decision, the purchasing officer can sign under the signing authority. The officer's ability to sign did not authorize the purchase.
 
 Change the purchase to 80 with the other conditions unchanged. The existing delegation lets the operations director approve it without a separate board decision.
 

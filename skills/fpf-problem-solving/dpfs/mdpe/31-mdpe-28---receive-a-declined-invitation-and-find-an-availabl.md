@@ -99,7 +99,7 @@ State the relevant local convention about sociability, outward behaviour or repe
 
 For a claim that pressure ended, examine what the inviter did after the answer. For a question about continuation, establish the result it asks for. This may be the available options, the person’s choice or the action they took. Include any help or obstacle that bears on that result.
 
-For a claim about past performance, use evidence of what the person did and under what conditions. For a claim about capability, assess how well those conditions represent the intended use. To establish that the person learned something, compare their contribution with an appropriate earlier basis. An earlier observation can suffice when it covers those conditions. For a claim about distress, use evidence about that experience. A smile or outward compliance may be observed while its emotional meaning remains open. Report any continuing obstacle to the action the person wanted.
+For a claim about past performance, use evidence of what the person did and under what conditions. For a claim about capability, assess how well those conditions represent the intended use. To establish that the person learned something, compare their contribution with an appropriate earlier basis. Existing observations can cover both occasions. For a claim about distress, use evidence about that experience. A smile or outward compliance may be observed while its emotional meaning remains open. Report any continuing obstacle to the action the person wanted.
 
 ### MDPE.28:8 - Common Anti-Patterns and How to Avoid Them
 

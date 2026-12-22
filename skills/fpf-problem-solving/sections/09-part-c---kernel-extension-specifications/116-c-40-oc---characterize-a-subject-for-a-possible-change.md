@@ -17,7 +17,7 @@ Use it after `C.40.OI` when the subject, receiving use, and horizon were loose, 
 
 **Cheap exit.** Reuse an existing characterization when it covers the same subject and configuration, receiving use, horizon, characteristic meanings and scales, applicable time and evidence conditions, protected conditions, and current question. If one domain practice already supplies the complete adequate characterization, use that result and retain its qualification.
 
-**Ordinary non-use boundary.** Do not build a characterization merely because a dashboard exists. If no characteristic could change the next action, stop. Characterizations of populations, lineages, cultures, organizations, people, AI models, and engineered systems rely on different domain owners and evidence; similar metric labels do not justify transfer.
+**Ordinary non-use boundary.** Do not build a characterization merely because a dashboard exists. Stop optional characterization when no further reading could affect the answer, its grounds or the next action. Complete measurements still owed. Characterizations of populations, lineages, cultures, organizations, people, AI models, and engineered systems rely on different domain owners and evidence; similar metric labels do not justify transfer.
 
 Development talk often compresses a subject into “junior,” “mature,” “ready,” “high potential,” “advanced,” “safe,” or a composite score. A list of methods or technologies can create the same illusion: possession or use is treated as proof of the needed capability or useful change.
 
@@ -45,7 +45,7 @@ The resulting direction may sound specific while remaining unmeasurable, incompa
 
 | Force | Tension to preserve |
 | --- | --- |
-| Selectivity | The account should include only characteristics that can change the inquiry, but omitted protections can reverse the answer. |
+| Selectivity | Keep required readings and the distinctions the answer or its grounds depend on. Dropping a protection can reverse the answer. |
 | Cross-holder form | A common characterization move aids reuse, while characteristic meanings and evidence remain holder-specific. |
 | Readability | A few ordinary claims should guide action, but scales, polarity, uncertainty, and time stance cannot disappear when relied on. |
 | Direction | Intended change needs an orientation, while *development* and *maturity* do not establish that higher is better. |
@@ -67,9 +67,9 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 #### C.40.OC:4.2 - Select characteristics by decision difference
 
-For each candidate characteristic, ask: if its current reading, intended reading, polarity, or uncertainty were different, could the worthwhile problem, contribution, direction, reachability, protection, advice, or next question change?
+Start with required measurements. For an optional characteristic, could a different reading, aim, preference or uncertainty change the problem, proposed contribution, direction, reachability, protection, advice or next question?
 
-Also try changing the relations among the parts while holding their individual readings fixed. If either the answer or its required grounds can change, retain that relation or obtain the information that distinguishes the arrangements. Keep an individual characteristic when it makes a consequential difference alone or in combination. Otherwise omit it from the working account, while naming any intentionally unsearched area whose omission could reverse the result.
+Consider combinations that can actually occur. Can two arrangements have the same reported values yet call for different action because their parts work together differently? Identify the missing relation or observation. When two readings each determine the other, either might suffice. To drop both, show how the remaining information still supplies the distinctions you need. Apply the same test to a larger reduction. If the answer or its grounds could still change, keep the distinction or state the limit on the inquiry.
 
 Start from several directions when useful:
 
@@ -85,7 +85,7 @@ A generic capability, maturity, readiness, quality, or performance catalogue is 
 
 #### C.40.OC:4.3 - Define each selected characteristic and reading
 
-For every selected characteristic, state in ordinary language:
+For each selected characteristic, make the applicable points clear to the practitioner.
 
 1. what subject or relation bears it;
 2. what the characteristic means for this receiving use;
@@ -96,7 +96,7 @@ For every selected characteristic, state in ordinary language:
 7. intended, threshold, exploratory, or comparison reading;
 8. explicitly protected reading or boundary when current;
 9. source, method, and qualification needed for reliance; and
-10. the next claim that this reading can change.
+10. the requirement this reading fulfils or what it could change, alone or with other readings.
 
 Use [`C.16`](../03-first-principles-framework-readme/_index.md) when a value, score, sensor indication, rating, or comparison must be made interpretable as a measurement. A display or source link can report or locate a result; reliance needs its measurement basis and supported relation to the subject. A MethodDescription explains a way of obtaining a result without establishing that the result was obtained.
 
@@ -113,7 +113,7 @@ Keep four coordinate families visible:
 
 State required authority separately as a condition for proceeding. Include the time, fees or other resources needed to obtain or maintain permission when they matter, without treating permission itself as a consumed quantity.
 
-Do not hide one family inside another or average incomparable scales. A Pareto-improvement claim is warranted only when the declared complete set has no worsening coordinate and at least one improving coordinate under the same basis. Otherwise use only supported language such as `beneficial`, `harmful`, `dominated`, `non-dominated`, or `indeterminate`. None of these selects the direction.
+For a Pareto improvement, establish that the proposed state is at least as good on every coordinate of the declared complete comparison and better on at least one. An incomparable pair fails the first test. An unknown comparison can leave the question open. Keep the grounds for any value judgement separate. Keep the four families visible and avoid averaging incompatible scales. A comparison leaves selection open.
 
 #### C.40.OC:4.5 - Return characteristic meaning and evidence to owners
 
@@ -133,7 +133,7 @@ When a reading was established for a different bearer or configuration, rely on 
 
 #### C.40.OC:4.6 - Write the bounded characterization
 
-Use ordinary prose first. This compact form can carry a characterization across a multi-practice handoff:
+Use the representation that makes the differences at issue clear. When several practices need one account, this form can help.
 
 ```text
 ChangeRelevantCharacterization@Context:
@@ -163,7 +163,7 @@ Include only fields that serve the receiving use; an inactive request needs no f
 
 #### C.40.OC:4.7 - Choose the next result
 
-Return one of these outcomes:
+Follow each affected question to the outcome it warrants. Several can apply together.
 
 - an adequate characterization ready for opportunity search or construction;
 - a worthwhile obtainable measurement or evidence request tied to one affected claim;
@@ -191,7 +191,7 @@ The practitioner replaces “more mature,” “AI-ready,” “senior,” or �
 
 Mira has four months to improve what an incident reviewer can hand on to the next reviewer. To choose characteristics, try two ways the later work could turn out. A gap found too late can delay the handoff. A gap found early but reported without giving the grounds may still leave the next reviewer unable to act. This leads Mira to look for the time taken to identify a material gap and for the adequacy of the explanation at handoff. The possibility of an unsupported model answer makes detection relevant. The service must also protect confidential data and keep review workload sustainable. Since the commission covers two representative incident classes, it matters whether the contribution carries to both. Each reading now has a use that the label “better at AI” left open.
 
-The current account has qualified examples for explanation quality and workload, but no comparable evidence for transfer or unsupported-output detection. Those readings remain unknown. The intended contribution is faster detection without worsening explanation quality, confidentiality, or sustainable workload. The applicable human-capability practice supplies the human demand, capability, support, and transfer evidence. The characterization returns those useful readings and unknowns; it supplies no course recommendation or transfer claim. If the commission calls only for this account, Mira can stop here. If it also calls for observing both incident classes, the observations are still due.
+Observations of past handoffs support judgements about explanation quality and workload. Mira lacks comparable evidence for transfer or detection of unsupported answers. These remain unknown. She wants earlier detection while protecting explanation quality, confidentiality and sustainable workload. If asked only for an account of current evidence, she can stop here. To assess her capability, look for performance on the intended work with the help she will be allowed. If asked to observe both incident classes, she still owes those observations. Neither a course recommendation nor a transfer claim follows.
 
 #### C.40.OC:5.2 - Organization without one maturity score
 
@@ -201,7 +201,7 @@ Lead time has a lower-is-better quantity scale under a stated window. Team auton
 
 #### C.40.OC:5.3 - AI arrangement and configuration identity
 
-A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, tool permissions, evaluator, human escalation path, and operating environment. Selected characteristics include task success under the declared evaluation, false-action rate, explanation adequacy, data exposure, escalation latency, compute use, operator workload, and robustness to changed inputs.
+A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, tool permissions, evaluator, human escalation path, and operating environment. Can a wrong answer trigger an action through a tool before anyone can intervene? Compare escalation and response time with the time still available. Include the false-action rate. The team also examines task success under the declared evaluation, explanation adequacy, data exposure, compute use, operator workload, and robustness to changed inputs.
 
 A benchmark from the bare model does not characterize the deployed arrangement. Human learning evidence does not establish model adaptation. The next question is whether the current evaluation covers the intended tool-enabled configuration and protected safety/security conditions.
 
@@ -225,7 +225,7 @@ A facility team already has current, source-qualified service, safety, operabili
 A conforming characterization or companion account:
 
 1. **MUST** identify the subject and configuration, receiving use, horizon and scenarios, together with any time stance or evidence window required to interpret or rely on the selected readings.
-2. **MUST** select each characteristic by an explicit way it can change the current inquiry or a protected condition.
+2. **MUST** identify the requirement for each characteristic or show what it can change in the inquiry, alone or with others.
 3. **MUST** state the bearer, meaning, Scale or levels, Unit when applicable, and polarity for every relied-on characteristic. Include any time stance or evidence window required by its value, support or measurement claim.
 4. **MUST** distinguish current, intended or exploratory, protected, and unknown readings.
 5. **MUST** keep result, resource, affected-System or distributional, and explicitly protected coordinate families visible when finite comparison is current.
@@ -249,7 +249,7 @@ A conforming characterization or companion account:
 | Person-to-system transfer | Human capability or learning evidence is reused for an AI model or organization. | Identify the bearer and configuration, then obtain the transfer basis from the practice owning the receiving characteristic and its evidence under `C.40.OC:4.5`. |
 | Benefits-only comparison | Resources, affected Systems, distribution, and protections vanish. | Orient the complete coordinate set before finite comparison. |
 | Unknown as favorable | A missing premise enters a direction as if it had passed. | Preserve `unknown` and identify each dependent claim that remains unsupported. |
-| Characterization as diagnosis of everything | Entry burden expands beyond the decision. | Keep only action-changing characteristics and name relevant unsearched areas. |
+| Characterization as diagnosis of everything | Entry burden expands beyond the decision. | Keep required readings and the distinctions the answer or its grounds depend on. Identify relevant gaps. |
 
 ### C.40.OC:9 - Consequences
 

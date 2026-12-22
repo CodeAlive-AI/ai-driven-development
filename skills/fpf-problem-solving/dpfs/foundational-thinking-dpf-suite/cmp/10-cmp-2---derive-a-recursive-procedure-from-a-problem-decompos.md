@@ -79,7 +79,7 @@ This is the algorithmic use of strengthening an inductive result in MATH.4. The 
 
 #### CMP.2:4.4 - Supply base cases and a decreasing measure
 
-Give a direct result for each case on which recursion stops. Then show that every recursive call reaches such a case after finitely many steps. A nonnegative integer that strictly decreases is often enough. A finite input constructor or a well-founded ordering can supply the same argument when one numerical size is awkward.
+Give a direct result for each base case and establish finite local work and finitely many calls at each node. Then show that every recursive call reaches such a case after finitely many steps. A nonnegative integer that strictly decreases is often enough. A finite input constructor or a well-founded ordering can supply the same argument when one numerical size is awkward.
 
 For the segment procedure, a singleton `v` returns `(v,v,v,v)`. Split every longer interval into two nonempty shorter intervals. Its length decreases along every call path. This also explains why an empty interval needs its own convention or must be excluded before calling the procedure.
 
@@ -109,7 +109,7 @@ For `[-2,3,-1,4,-5]`, split into `[-2,3,-1]` and `[4,-5]`. Their best sums are 3
 
 The strengthened summaries are `L=(0,1,2,3)` and `R=(-1,4,-1,4)`, ordered as `(T,P,S,B)`. The join yields `(-1,4,1,6)`. With attaining endpoints retained, it returns the segment from the second through fourth element. The user can now obtain the segment rather than merely knowing its value.
 
-**Changed condition:** suppose the wanted segment may contain at most two elements. The former crossing winner has length three. The four maxima have discarded the sums of shorter candidate suffixes and prefixes. Add prefix and suffix results indexed by permitted length, combine only lengths whose sum is at most two, and keep the same restriction on internal best segments. In this case the answer becomes 4, attained by `[4]`. For a general limit `k`, a straightforward join over length pairs costs `O(k²)`; the resource consequence can justify a different algorithm. Reusing the old four-value join would silently answer the earlier question.
+**Changed condition:** suppose the wanted segment may contain at most two elements. The former crossing winner has length three. The four retained values have discarded the sums of shorter candidate suffixes and prefixes. Keep segment lengths. A prefix extending into the right part spends the full left length before using any right prefix. Apply the reverse rule for suffixes. Store results by permitted length, combine only lengths whose sum is at most two, and keep the same restriction on internal best segments. In this case the answer becomes 4, attained by `[4]`. For a general limit `k`, a straightforward join over length pairs costs `O(k²)`; the resource consequence can justify a different algorithm. Reusing the old four-value join would silently answer the earlier question.
 
 #### CMP.2:5.2 - A subproblem obtained by a transformation
 
@@ -121,13 +121,13 @@ If the next use also needs coefficients `u,v` with `u*a+v*b=gcd(a,b)`, the retur
 
 Familiar syntax can make one decomposition appear inevitable. Compare its join and cost with another plausible decomposition when those differences can change the choice. Conversely, an elegant asymptotic bound can hide operations that the representation in use makes expensive.
 
-A successful example demonstrates the construction and can expose a missing case. The general result depends on the base, joining and progress arguments, with any additional assurance selected for the intended use.
+To see what crosses the split, trace which operands the join reads. For the general result, justify the base, the join and progress, then obtain any further assurance the intended use requires.
 
 ### CMP.2:7 - Conformance Checklist
 
 - The input and wanted result distinguish a value from any witness or continuation information that is needed.
 - Each subproblem is constructible from available data, and its returned specification supplies the join.
-- The base cases cover the stopping situations; every recursive path has the stated progress toward one of them.
+- Each node does finite work, generates finitely many calls and reaches the covered base cases along every recursive path.
 - The join preserves the answer property, including boundaries and the chosen treatment of ties.
 - The cost account includes branching, recombination and representation costs material to the decision.
 - A changed requirement is followed through the returned information and affected clauses before the procedure is reused.
@@ -136,7 +136,7 @@ A successful example demonstrates the construction and can expose a missing case
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Return only the final scalar from each part | The segment example loses crossing answers. Derive the join and retain the boundary summaries it consumes. |
+| Return only the final scalar from each part | The best segment may cross the split. Derive the join and retain the boundary summaries it consumes. |
 | Treat a changed input as a smaller input | Calls can continue indefinitely. State a well-founded decrease and check every recursive branch against it. |
 | Treat termination as affordability | An exponential call tree can terminate correctly. Count calls and local work; share repeated subproblems when useful. |
 | Keep the old summary after changing the question | A length constraint or witness request can be lost. Reconstruct what the new join needs and revise the affected result. |

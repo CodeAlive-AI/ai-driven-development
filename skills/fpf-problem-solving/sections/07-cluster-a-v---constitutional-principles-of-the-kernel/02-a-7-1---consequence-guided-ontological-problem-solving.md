@@ -8,7 +8,7 @@
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-The first useful move is to state the affected engineering result and the smallest defeated or disputed claim, then enter the first diagnostic locus that can change that result. Stop as soon as an admitted working account determines the next move truthfully.
+Name the engineering result and the disputed claim. Start where resolving a difference could change that result. Follow the remaining differences that matter until the next action is warranted or you can identify what blocks it.
 
 **Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
@@ -22,13 +22,13 @@ The reader, performer System, description episteme, Method, any assignment and a
 
 A maintenance sentence can be lexically clear and still merge two relation occurrences across removal and reinstallation. A responsibility claim can use a plausible system-role word or assignment while omitting the direct responsibility predicate and its participants. A graph or logical type can look exact while omitting the construction that changes the action. In these situations, a glossary is too little and an exhaustive ontology exercise is too much.
 
-The concern is the smallest ontology-analysis application that changes one declared engineering use, result, or guarantee. The ordinary product is a repaired statement, Method choice, action, subject-qualified result, or explicit blocker—not an ontology artifact by default.
+Choose how far to take ontology analysis for one engineering use and its required guarantee. The result can be a repaired statement, Method choice, action, subject-qualified result or explicit blocker.
 
 ### A.7.1:2 - Problem
 
 Ontology work often starts from available vocabulary rather than a failed consequence. That encourages blanket constructive replay, premature kind admission, and durable records even when direct kinds and relations already decide the next action. The opposite failure treats clear words as sufficient and leaves a category error inside Work, evidence, system-role-kind, assignment, state, capability, relation, responsibility, or representation claims.
 
-The practical question is which distinction changes the engineering move at the required guarantee, and which sufficient return requires the least effort.
+Which distinction could change the engineering decision? Stop when the grounds suffice for that decision. A claim of least effort needs a comparison with the other feasible ways to obtain those grounds (C.19.2).
 
 ### A.7.1:3 - Forces
 
@@ -75,11 +75,11 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
-1. Select the first locus capable of resolving the delta.
+1. Start with a difference that could affect the result. Which of the four inquiries can resolve it?
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.
-5. Return the repaired result immediately when the next action is truthful at the declared guarantee.
+5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the decision they block.
 
 The method result uses one of these closed local dispositions in its result episteme:
 
@@ -112,7 +112,7 @@ A reusable CGUS requires one identified A.22 structure, local locus bindings, se
 
 **Support occurrence inquiry.** A maintenance claim says bearing B1 continued supporting shaft S1 after removal and reinstallation. The A.7.1 analysis method is already selected; the bearing/shaft subject and the applicable subject predicate are inputs and constraints, so the work creates no option set.
 
-Recover the load-bearing relation and its obtaining and occurrence-identity rules before counting occurrences. If an admitted subject rule makes removal end one occurrence and reinstallation begin another, apply that rule and the current facts to repair the warranty and incident-attribution claim. If the receiving use needs that distinction but no applicable rule defines it, return the missing governor and blocked claim.
+Check the rule for when support holds and what makes it one occurrence. Suppose removal ends one occurrence and reinstallation begins another. This settles the count if both periods of support are established. For warranty coverage and incident attribution apply their own terms to the history. Would either decision change if support counted as one occurrence? Where it would, identify any missing rule or fact and the claim it blocks.
 
 Use `A7CP-01` and `A7CP-10` only when their claims are load-bearing in this reasoning; neither compact claim defines the subject relation.
 
@@ -123,7 +123,7 @@ Use `A7CP-01` and `A7CP-10` only when their claims are load-bearing in this reas
 ### A.7.1:6 - Bias-Annotation
 
 
-Ontology-display bias favors elaborate category systems even when existing predicates and current facts already decide the case. Lexical bias treats clear wording as proof of sound ontology. Evidence bias converts unresolved reliance into a third world state. The mitigation is a defeated consequence, first-capable locus, subject-qualified result or blocker, and positive stop.
+Ontology-display bias favors elaborate category systems even when existing predicates and current facts already decide the case. Lexical bias treats clear wording as proof of sound ontology. Evidence bias converts unresolved reliance into a third world state. Ask which consequence would differ. Pursue the distinctions that matter until §4.5 warrants stopping or the missing grounds are clear.
 
 ### A.7.1:7 - Conformance Checklist
 
@@ -131,7 +131,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 |---|---|
 | `CC-A7.1-1` | The use names one engineering result, guarantee, smallest disputed claim, and consequence failure. |
 | `CC-A7.1-2` | One grounded defeated reading can trigger the method; fabricated alternatives are not required. |
-| `CC-A7.1-3` | The work enters the first capable domain, wording, typed-account, or constructive-ground locus rather than a mandatory ladder. |
+| `CC-A7.1-3` | The inquiry addresses differences that can change the result through the relevant domain, wording, typed account or constructive grounds (§§4.3–4.5). |
 | `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Candidate generation and choice open only for alternative direct-kind apparatuses eligible for the same use and guarantee. |
 | `CC-A7.1-5` | Keep the reader, description episteme, Method and problem-facing result distinct. A MethodDescription claim satisfies A.3.2; an asserted dated Work uses the independent A.13/A.15.1 basis in §0, with F.6 only for the precise attribution consumed. Local system-role-kind classification and the obtaining assignment remain separate claims. |
 | `CC-A7.1-6` | Cite only load-bearing `A.7.CP` claims; identify their reasoning-basis occurrences when the receiving use needs the reliance account under §4.4. |
@@ -144,7 +144,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 
 | Anti-pattern | Repair |
 |---|---|
-| Begin from a glossary or full ontology checklist. | Begin from the affected result and defeated claim; enter only the capable locus. |
+| Begin from a glossary or full ontology checklist. | Begin from the affected result and defeated claim; follow the distinctions that can change the decision until §4.5 holds or the missing grounds are clear. |
 | Treat missing evidence as a missing kind. | Return to measurement/evidence with the blocked claim. |
 | Run constructive analysis for every typed relation. | Stop when direct kinds, positions, direction, time, and identity already determine the move. |
 | Treat a graph, predicate, or formal class as the world construction. | Recover CT2R loss and the direct subject construction before reverse inference. |
@@ -165,7 +165,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 
 | Practice question | Source contribution | FPF alignment | Disposition |
 |---|---|---|---|
-| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | The useful threshold, first-capable locus, and positive subject-qualified result or blocker bound current ontology work. The missing-telemetry case demonstrates non-use. | **Adapt.** No universal cost scalar decides ontology truth. |
+| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | Apply §4.5 to the consequences that could still change the decision. The missing-telemetry case demonstrates non-use. | **Adapt.** No universal cost scalar decides ontology truth. |
 | How much model detail is useful? | Resolution is question-relative and balances decision distortion against parsimony (Merrick & Weyant 2019). | A working account is enough when alternatives cannot change the result or guarantee; consequence-changing cases reopen it. | **Adapt.** FPF preserves multiple direct ontological accounts under their applicable patterns rather than one resolution axis. |
 | Do different ontology questions need different methods and outputs? | Competency-question research distinguishes purposes and expected products (Keet & Khan 2024). | The four diagnostic loci and result dispositions keep domain, wording, typed, constructive, and return outcomes distinct. | **Adapt.** No mandatory competency-question artifact is imposed. |
 | When should a coarse account be refined? | Counterexample-guided abstraction refinement repairs only distinctions exposed by a consequential counterexample (Clarke et al. 2000, canonical verification lineage). | A grounded counterexample can trigger one application and reopen the smallest receiving claim. | **Comparator only.** Model-checking authority and tooling are not generalized to ontology. |

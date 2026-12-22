@@ -81,7 +81,7 @@ In this constructed case, an employee travels to negotiate a supply agreement. T
 | Negotiating work | The parties reached no agreement. | Use the negotiating mandate to determine who may revise the offer, continue talks or end them. The traveller may be authorized to pursue only some of those choices. |
 | Administrative handling | The stated travel conditions and required expense settlement were satisfied. | The handler may report that administrative result complete under the supplied rule. |
 
-Report the completed travel service and the failed negotiation separately. The service can close even while the parties entitled to revise the offer or continue talks have yet to decide. If the accommodation had been unusable and the employee had arranged a replacement personally, the administrative account would instead retain that failure and the displaced effort even if the negotiations later succeeded.
+Report the completed travel service and the failed negotiation separately. The service can close even while the parties entitled to revise the offer or continue talks have yet to decide. If the accommodation had been unusable and the employee had arranged a replacement personally, the administrative account would record the unmet accommodation requirement and the displaced effort even if the negotiations later succeeded.
 
 #### ADM.1:5.2 - An ordinary request that needs no reframing
 
@@ -107,7 +107,7 @@ These questions assess the framing. Whether the service was actually supplied re
 
 ### ADM.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Closing the form while the condition is absent.** An account-creation ticket says “done”, but the person cannot read the authorized material. Return the usable-access question to the provider with the actual failed use and applicable grant.
+**Closing the form while the condition is absent.** An account-creation ticket says “done”, but the person cannot read the authorized material. If usable access is owed, the ticket alone cannot settle it. Return the access question to the provider with the actual failed use and applicable grant.
 
 **Treating one label as one subject.** A report counts “completed trips” without distinguishing journeys, business results and administrative cases. State which result is counted and retain any correspondence needed for the decision.
 

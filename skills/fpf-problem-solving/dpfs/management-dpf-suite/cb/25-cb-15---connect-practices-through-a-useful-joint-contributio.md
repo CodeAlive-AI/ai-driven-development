@@ -54,7 +54,7 @@ Look for an action that is feasible with limited preparation and useful even if 
 
 | Needed result | Possible form | What must come back |
 | --- | --- | --- |
-| An answer to a bounded question. | Consultation or case discussion with qualified contributors. | An answer, applicability limit or question the recipient still needs answered. |
+| An answer to a bounded question. | Consultation or case discussion with qualified contributors. | An answer within its scope. A remaining question alone can complete a request to locate the gap. |
 | A concrete understanding of how another practice works. | A prepared visit, demonstration or learning expedition. | An account of the observed work and conditions, with what the visitor could try or still needs. |
 | A working connection between recurring contributions. | A trial of one handover or jointly produced item. | The received result and an identified correction or condition for repeat use. |
 | A larger new contribution. | A bounded joint project. | The agreed product and its use conditions; CB.14 governs a shared repertoire contribution. |
@@ -140,11 +140,11 @@ If demand grows beyond the contact's availability, they revisit provision before
 
 A group of volunteer archivists wants to understand how another group recovers the history of an incompletely labelled photograph. A general talk could describe the collection, but the visitors need to see how practitioners combine clues and preserve uncertainty.
 
-The hosts arrange a permitted case and a practitioner who can show the relevant sources. During an online visit, the practitioner reconstructs the investigation, identifies where an attribution remained uncertain and answers questions. The visitors distinguish the reconstructed account from live investigative work.
+The hosts arrange a permitted case. During an online visit an archivist traces a number on the print to two catalogue entries, shows which date both support and points out the conflicting attributions. Visitors can ask how the archivist ruled out other entries. They are watching a reconstruction of an earlier investigation.
 
 One visitor wants to find the date that their own accession register records for another photograph. Their collection lacks the hosts' catalogue link. If an existing concordance reliably connects that photograph's former number to its current entry, the visitor can consult the entry and report its date. Suppose a reused number could refer to either of two entries. If these exhaust the possibilities and give the same date in the relevant field, the visitor can report that date. To cite one specific entry, or to decide between two different dates, the visitor needs a way to identify the entry for this photograph. An inscription could independently help date the photograph while leaving the catalogue lookup unresolved. To recommend that lookup for the collection, establish which records its concordance covers. To promise a time saving, compare the lookup with the home team’s current way of obtaining an answer of the same quality on comparable cases. Timing one investigation establishes its duration.
 
-The visitors return a short account for the host to correct. The hosts identify a step that their demonstration left implicit and add it to the explanation they use for later visits.
+In their account the visitors assume that the host ruled out other entries. The host explains how the original register established that and adds the step to later demonstrations.
 
 #### CB.15:5.3 - From a small exchange to a supported project
 
@@ -156,7 +156,7 @@ The first route account remains useful even if the larger project is deferred.
 
 #### CB.15:5.4 - An answer can finish the connection
 
-In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, the groups can close the exchange. They can decide separately whether another collection needs help with its register.
+In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, check what the other participants were promised before closing the exchange. They can decide separately whether another collection needs help with its register.
 
 ### CB.15:6 - Bias-Annotation
 

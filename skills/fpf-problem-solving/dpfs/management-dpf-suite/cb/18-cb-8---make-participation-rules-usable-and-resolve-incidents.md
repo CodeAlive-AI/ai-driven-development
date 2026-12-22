@@ -64,7 +64,7 @@ Keep the process small enough to operate. A small group may need two named conta
 
 #### CB.8:4.3 - Establish what happened and what needs action now
 
-Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Use the available evidence when it suffices for the next decision; otherwise obtain the missing evidence and context, such as a complete exchange rather than one isolated sentence, an account from the people present, or a relevant observation.
+Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Provide any immediate protection needed under the terms below. Use the available evidence when it suffices for the next decision; otherwise obtain the missing evidence and context, such as a complete exchange rather than one isolated sentence, an account from the people present, or a relevant observation.
 
 Separate what was observed, what someone reports, their interpretation and what remains disputed. Retain enough context for later review. Restrict access to sensitive material and avoid reproducing it in a public discussion of the case.
 
@@ -158,7 +158,7 @@ In another constructed repairer group, a member repeatedly inserts advertisement
 
 The member later asks to return. An authorised alternate confirms the original basis and offers a supported return within the existing moderation mandate. The member wants to answer questions about work they also sell. Together they examine a proposed answer: it needs to address the question, disclose that interest and keep unrelated offers in the offer space. A willing moderator can check the next two technical answers within an agreed response time. They agree to resume ordinary posting once the member has prepared those two answers to meet the stated expectations.
 
-The administrator enables submission for approval. In the first answer, the member explains which repair their service cannot perform and supplies a relevant alternative; the moderator approves it. For the second answer, the member removes an unrelated discount before submission; the moderator approves the technical comparison. The questions receive usable answers. After these two exchanges, the moderator confirms the agreed condition and the administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the proportionate account of the case.
+The administrator enables submission for approval. In the first answer, the member explains which repair their service cannot perform and supplies a relevant alternative; the moderator approves it. For the second answer, the member removes an unrelated discount before submission; the moderator approves the technical comparison. Both answers address the question and disclose the member’s commercial interest. After these two exchanges, the moderator confirms the agreed condition and the administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the proportionate account of the case.
 
 Further unrelated advertising would reopen the response from the new conduct and its effect. If the promised moderation support becomes unavailable, the reviewer and member need another workable arrangement before relying on it.
 

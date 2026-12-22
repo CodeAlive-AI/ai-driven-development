@@ -161,7 +161,7 @@ Existing content can serve as that publication when it exposes the needed distin
 #### B.4.1:13.1 - Multi-route operator case
 **Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
 
-After a configuration change, reported latency rises. The operator can publish three routes for the recipients of the alert:
+After a configuration change, reported latency rises. The operator can publish these three routes if the recipients need all three inquiries:
 
 - `ActionInvitationRoute`,
 - `ProblemAbductionRoute`,
@@ -172,7 +172,7 @@ The investigator would need grounds for explaining the delay. The duty manager w
 Suppose the only question now is whom to notify. The record establishes that the trigger was reached at one of two service desks during the covered window, but leaves the desk unidentified. If the current rule sends alerts from both desks to the same manager, the operator can notify that manager now. If the rules require different recipients and restrict disclosure to the responsible one, the same record leaves the choice open until the desk can be identified or an authorized disposition valid in both cases is found. A commission to publish the continuations for later shifts still requires an available publication. Neither a route choice nor its publication establishes that the notification was sent.
 
 #### B.4.1:13.2 - Inquiry case
-Two service reports use “latency” for different intervals. One measures from submission to reply. The other measures from worker start to reply. Tell the investigator which timestamps each report used. Subtract submission time from worker start for the same request on a common time base. That interval may explain the discrepancy. If either timestamp is missing, capture both on the next test. To isolate time in the service queue, measure from entry into that queue to worker start. The report editor can label the two intervals as soon as their definitions are known.
+Two reports measure “latency” from submission to reply and from worker start to reply. Match the same attempt and reply on a common time base. The difference is worker start minus submission time. To isolate time in a queue, measure from entry to exit. Check whether submission coincides with entry and worker start with exit. Recover missing times for this attempt where possible. Otherwise capture them on the next test and leave the old interval open. The editor can label the intervals as soon as their definitions are known.
 
 Suppose a queue warning prompted the team to move waiting requests to another service. The next shift inherits the change and its rationale. If the new service records only worker start and reply, a long wait and no wait can now look alike. Match starts to original submissions to recover the full delays to start. To intervene within five minutes, the shift could use a warning from the submission service while the request is still waiting. Allow time for action after the warning. The recipient may never need the timestamp. To establish excessive **total** delay afterwards, submission and reply times alone may suffice.
 
@@ -228,7 +228,7 @@ For a selected further question or task, continue under the subject pattern when
 - a request, an inferred need, a proposal or a clause whose force matters to the choice: use E.10:0.2b.1 to recover the claim, A.6.B for its force and A.2.8 for an individual commitment;
 - or an alignment question involving Method, WorkPlan, or Work: `A.15`; use `A.3.1`, `A.15.2`, or `A.15.1` when only the Method, WorkPlan, or dated Work is in question.
 
-`ActionInvitationRoute` names the route to this wording-recovery use; it does not require an invitation occurrence. A.6.A can return an open question without settling its answer. If the selected next-use entry conditions cannot be established, keep that proposed use unresolved and retain the supported route account.
+`ActionInvitationRoute` lets the recipient pursue the action question. If the wording is still ambiguous and §15.4 applies, use A.6.A to recover the supported claim or question. An intervention needs its own grounds and authority. The route alone establishes neither those grounds nor an invitation occurrence. Leave a proposed use open if its entry conditions are unresolved.
 
 ### B.4.1:20 - Route Evidence and Discrimination Package
 
@@ -245,5 +245,5 @@ One routed cue set may keep several candidate routes live without forking lineag
 A typed downstream projection publication or prompt may be shown as one admissible continuation; the other live routes, their grounds and any unresolved conditions relevant to their use or selection shall remain readable.
 
 #### B.4.1:20.5 - Review test for false single-route certainty
-Consider the alternatives permitted by the original question. Would the same cue, in a different covered use, require a different recipient, continuation or reason? If so, preserve the distinction or state which needed fact is missing. If one ground establishes the requested continuation in all those cases, a single route suffices. For an account of an actual choice or publication, what establishes who chose or what was made available to whom?
+Consider the alternatives permitted by the original question. Would the same cue, in a different covered use, require a different recipient, continuation or reason? If so, preserve the distinction or state which needed fact is missing. For one requested continuation one route suffices if its grounds cover every case still possible. For all admissible continuations, show coverage (§4). For an account of an actual choice or publication, what establishes who chose or what was made available to whom?
 ### B.4.1:End

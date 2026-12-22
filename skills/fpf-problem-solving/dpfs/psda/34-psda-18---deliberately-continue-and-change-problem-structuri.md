@@ -107,7 +107,7 @@ Keep the choice local. A team may change its own case discussion, mentor arrange
 
 Match the basis to the decision. A reversible exercise with non-sensitive material may proceed on a stated mechanism hypothesis and modest evidence. A consequential service change may need stronger grounds for capability, professional practice, participant protection and governance. Use applicable existing results. Obtain missing support or state the condition preventing the change.
 
-Retain any serious alternative and expected loss that matter to the choice. The useful return can be “try one receiving exercise for this cohort, keep the present route for experienced staff, and do not extend the change until an independent receiving use has been observed.” That is a completed bounded decision even though its later effect remains unknown.
+Retain serious alternatives and likely losses. An adviser might propose “Try one guided exercise with this group, keep the current approach for experienced staff and await independent observation of later use before extending the change.” If the team with authority adopts the proposal, it has made that decision. Its effect remains open.
 
 #### PSDA.18:4.5 - Perform and observe only the intervention that was chosen
 
@@ -190,7 +190,7 @@ East and West consider the following alternatives.
 | Keep sending the existing packet | Cheap and adequate for already experienced practitioners; the observed interpretation gap remains for this receiving group. |
 | Add one guided qualification exercise using an explanation-rich case packet | West must explain what the comparison supports, what remains unclosed and why. This may address the observed gap, at the cost of experienced facilitator time. |
 | Keep separate receiving routes | Experienced staff continue with the compact packet; practitioners needing the explanation use the exercise. This preserves differentiated support but requires clear entry conditions. |
-| Stop the transfer attempt for this case | Necessary if source qualification, protected information, receiving capability or facilitation support cannot be secured. |
+| Set aside a proposed transfer route | Do this if a condition that route requires cannot be secured. Loss of the facilitator rules out the guided exercise. Look for another way to resolve the receiving group’s difficulty before abandoning transfer. |
 
 Within their remits, the teams choose the guided exercise for this group and keep the compact route for experienced staff. They test the exercise and packet together. Attributing any improvement to the packet alone would require evidence that distinguishes its contribution.
 
@@ -207,8 +207,8 @@ The observations support the following claims about the named groups and period.
 | Claim | Supported result or gap in this case |
 | --- | --- |
 | Generation and memory | The new receiving exercise and explanatory packet can be recovered with their source and intended use. Admission of a new decision-support Method remains open. |
-| Transmission and receiving use | The teaching interaction conveyed the qualified-return distinction, and West's later observed inquiry followed the attributed-inquiry and conditional-analysis Method under the stated conditions. |
-| Recognition and selection | The exercise feedback recognized preservation of the conditional comparison and honest gaps. West selected that way for the named April engagement; this is not selection by the whole service or profession. |
+| Transmission and receiving use | West preserved the distinction during the exercise and used the attributed-inquiry and conditional-analysis Method in the observed April inquiry. |
+| Recognition and selection | Who recognised the merit of West’s work? Who chose the method for April? The observations leave both questions open. |
 | Retention and loss | One later receiving use is observed. Continuation beyond that interval, use by other teams and loss elsewhere remain unproved. |
 | Intervention consequence | The intended distinction appeared in the receiving return. The evidence does not isolate the contribution of the exercise from prior skill, added attention or other conditions, and supplies no investment-effect claim. |
 
@@ -218,17 +218,17 @@ The observations support retaining the receiving arrangement for one further coh
 
 A non-contested development-advising service is considering a change to its case library. The display currently promotes the most-viewed positive recommendations. The service suspects that this makes a decisive-looking answer easier to copy than a warranted request or blocker.
 
-The access records establish which cases were viewed and how often. The display may shape what newcomers imitate, or familiarity may account for the greater number of views. The visibility finding can answer the present question. Receiving use and the display’s effect on it remain open. Select a study if obtaining that answer warrants the work.
+The counts establish which cases were viewed and how often. What newcomers copy and why remain open. Compare their advice with the cases and ask how they used them. If the effect of the display matters, decide whether a comparison with different displays would justify the work.
 
-One proposed arrangement pairs a positive example with a qualified non-choice return and asks a receiving practitioner to explain the difference. Retaining the current display is the cheaper alternative; removing the automated promotion rule is a possible fallback. The service must establish its own deciding System, remit, professional conditions and permission before changing the live arrangement; the flood-service authority does not transfer.
+One proposal puts a recommendation beside advice that justifiably stops short of choosing. Ask new advisers to explain the difference. Keeping the display would cost less. Removing automatic promotion is another option. Establish who can change the display under this service’s remit and professional obligations.
 
-The library's constructed client is the Northbank service organization. It needs reliable incident recovery over the next ninety days. Internal development would train its existing recovery team and rehearse revised procedures. The alternatives are an external recovery provider and the existing team assisted by AI configuration B for diagnosis. Critical-service coverage, the customer-data boundary and a capped probe budget remain protected.
+**Try the distinction before reading the advice.** What can you tell Northbank now? What would you still need to rank the three options for reliable incident recovery over ninety days? Northbank could train its team and rehearse revised procedures. It could hire a provider. Or its team could use AI configuration B for diagnosis. Protect critical coverage, the customer-data boundary and the limit on trial costs.
 
-For this teaching case, assume a qualified allocation result confirms that two recovery engineers are available for four hours each per week for twelve weeks of training and rehearsal, with the required on-call shifts still fully staffed. This establishes that Northbank has staff time for that internal-development programme under the stated coverage condition. Whether the programme will improve recovery remains unverified.
+Assume a verified staffing plan frees two recovery engineers for four hours each per week over twelve weeks of training and rehearsal. All required on-call shifts remain staffed. The AI evaluation covers configuration A. B uses different tools. The provider’s arrangement has yet to be assessed.
 
-The available AI evaluation covers configuration A, while B uses different tools; it does not qualify B for this use. The external provider's arrangement has not been assessed. Report the supported staffing finding: Northbank can allocate those two engineers to the programme while maintaining on-call coverage. Retain the separate gaps in recovery effectiveness, B's qualification and the provider assessment, and leave the three-way ranking unresolved. Check whether B’s evaluation is already due. If Northbank is free to decline it, use A.15.9 to compare its likely contribution with its full cost.
+**How to reach the advice.** Match each finding to the option and to the question it answers. The plan establishes staff time for internal development under the coverage requirement. It leaves the effect on recovery open. The evaluation of A cannot qualify B on that evidence. With the provider assessment also missing, leave the ranking open. Check whether evaluation of B is due. For an optional evaluation compare what its answer could change with the full cost of finding out (A.15.9).
 
-The exercise tests reconstruction of the distinction under its stated conditions. Actual client use or continued practice needs receiving evidence. If the library lacks qualification for configuration B, use a suitable available evaluation, seek it when warranted or correct the library’s claim to reflect the gap. Changing the display would leave B’s qualification open.
+Check whether the adviser can explain why the staffing conclusion survives while the ranking stays open. To establish later use, observe another inquiry. If the library promises a qualified assessment of B, obtain one or correct that claim. Changing the display cannot supply the assessment.
 
 The culture at issue is the advisers' way of handling evidence and returns. The human client's learning, an organization's allocation capability, an AI configuration's performance and a population's evolution remain separate subjects. Better teaching of their boundaries supplies none of those domain conclusions.
 

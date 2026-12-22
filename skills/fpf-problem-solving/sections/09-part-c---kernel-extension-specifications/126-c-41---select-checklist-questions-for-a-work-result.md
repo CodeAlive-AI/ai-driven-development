@@ -134,7 +134,7 @@ When the questions also determine rejection, ask whether any allowed satisfactor
 
 #### C.41:4.3 - Select coverage and a useful stopping point
 
-Retain questions whose expected contribution warrants their interruption and interpretation cost. Remove decorative, redundant or routinely unanswerable items, unless naming the unresolved contribution is itself useful. Keep the wider Method description or domain instruction reachable rather than copying it into a long list.
+Which answers will the user still have after the proposed cuts? Two checks may each replace the other. Removing both would leave the decision without grounds. Other answers become useful only together, as when two edition numbers reveal a mismatch. Judge the contribution of the questions in the proposed set against their cost in attention and interpretation. Drop an unanswerable item if even knowing what remains unresolved serves no purpose. Keep the wider Method or domain instruction within reach.
 
 State the useful coverage in ordinary language: “These questions concern the physical set's contents, wording and assembly.” State an uncovered question when it changes use: “They do not establish that the exercise teaches the intended distinction.” [FPF B.1.5](../08-part-b---trans-disciplinary-reasoning-cluster/06-b-1-5---gamma-method---order-sensitive-method-composition-an.md) helps distinguish the constituent result from the encompassing result; adding a whole-result question is worthwhile only when someone can supply its grounds.
 
@@ -200,7 +200,7 @@ To examine this Method's use, inspect the selected questions:
 
 - Can a user identify the work result, each subject and the intended occasion?
 - Can the user tell why a characteristic matters in use, which terms govern acceptance and what any participant undertook to deliver?
-- Does each question contribute a consequential distinction, with adequate grounds obtainable or the missing contribution explicit?
+- Which consequential distinction does each question help establish? Which answers work together? With the proposed omissions made together, can the user still obtain the grounds for the decision or recognise what is missing?
 - What do the answers establish for the work entrusted to this checklist? If they are to decide acceptance or rejection of the whole, do the grounds cover the required connections and allowed alternatives?
 - Is the bounded coverage usable at its cost, with a concrete reason to reopen selection?
 

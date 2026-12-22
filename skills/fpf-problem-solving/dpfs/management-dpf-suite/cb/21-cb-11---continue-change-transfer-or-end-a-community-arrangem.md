@@ -36,7 +36,7 @@ How can participants choose and carry out a continuation or ending that preserve
 
 ### CB.11:4 - Solution
 
-Determine what users still need and what has changed. Compare feasible arrangements and obtain the decisions and support for the chosen change. Specify whose responsibility, access or work passes, on what terms and when. Return the result the order calls for, including evidence of use where continued service is the claim. Settle commitments that end or change under those terms.
+Determine what users still need and what has changed. Compare feasible arrangements and obtain the decisions and support for the chosen change. Specify whose responsibility, access or work passes, on what terms and when. Return the result the order calls for, distinguishing readiness during a quiet period from service actually delivered. Settle commitments that end or change under those terms.
 
 
 
@@ -54,7 +54,7 @@ Respond to an immediate harmful or unsupported condition through the applicable 
 
 Use CB.10's current account or a bounded inquiry to identify what is worth continuing, what has failed and what is no longer needed. Recover the received benefit and the burden of providing it. A founder's preferred form and a sponsor's preferred metric are inputs to the choice, not a substitute for the affected uses.
 
-Follow one consequential use through the contributions it depends on. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
+Follow one consequential use through the contributions it depends on. Check the others for different dependencies and demands they can place on the same contributors at once. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
 
 Use [C.36.RP (FPF C.36.RP:4)](../../../sections/09-part-c---kernel-extension-specifications/136-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
 
@@ -121,7 +121,7 @@ Close the promised work at the scope achieved. An activity can end successfully 
 
 #### CB.11:4.7 - Observe the chosen continuation and revise its limits
 
-After a transition, use a small number of relevant returns through CB.10. Can the next host obtain the necessary help? Can independent users still find and use the practice? Did separation remove the conflict or merely move an unresolved shared-resource burden?
+After a transition, use returns sufficient for the decision through CB.10. Can the next host obtain the necessary help? Can independent users still find and use the practice? Did separation remove the conflict or merely move an unresolved shared-resource burden?
 
 Compare the result and cost with the choice. Revise the activity, provide a missing contribution or end the trial when its grounds fail. Preserve the distinction between a successful first use and continuation across later people or time; C.36 supplies the broader cultural question and its evidence requirements.
 
@@ -155,7 +155,7 @@ Both later request the set for a Saturday. The informal group's booking was conf
 
 A professional discussion forum has few new questions, while a qualified guide continues to be used. A bounded CB.10 inquiry finds that several users can perform their intended work from the guide and existing professional help; they do not need regular discussion.
 
-The organiser confirms maintenance and correction support for the guide, settles open forum questions and announces the end of new posts. One later independent user retrieves the guide and obtains a correction through the retained contact. The organised discussion has ended. Independent users retain the guide, its correction route and the professional help already available to them.
+Suppose the organiser has authority to close the forum and establishes that other users’ needs and commitments are covered. The organiser confirms maintenance and correction support for the guide, settles open forum questions and announces the end of new posts. One later independent user retrieves the guide and obtains a correction through the retained contact. The organised discussion has ended. Independent users retain the guide, its correction route and the professional help already available to them.
 
 #### CB.11:5.4 - A pause that does not promise an unavailable service
 

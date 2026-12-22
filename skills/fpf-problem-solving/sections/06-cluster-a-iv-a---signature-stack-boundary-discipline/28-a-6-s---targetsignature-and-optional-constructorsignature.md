@@ -9,7 +9,7 @@
 
 **Use this pattern when** a project already has, or needs, a reusable signature that declares how another signature is to be authored or revised, and at least one named receiving use needs that declaration to remain stable across applications, editions, or publishers.
 
-**Do not use this pattern** merely because one signature is edited, one direct relation is stated, one view is prepared, or one work occurrence changes a carrier. Apply that direct rule and stop. A one-off revision needs no ConstructorSignature.
+**Do not use this pattern** merely because an edit, direct assertion, view or carrier write occurred. Apply its direct rule. A single revision alone gives no reason to add a ConstructorSignature.
 
 **First useful move.** Say what changes in ordinary language: for example, `The editor added the refund law to PaymentBoundarySignature and issued edition 4.` Identify the changed signature episteme and, when current, the operation application, System, Work, result, or edition relation. Only then ask whether a later receiver needs a reusable declaration of the constructor operations.
 
@@ -82,7 +82,7 @@ When dated authoring, deriving, materializing, validating, storing, or publishin
 
 #### A.6.S:4.1 - Decide whether a second signature is needed
 
-Start with the **TargetSignature**: the `U.Signature` being authored, stabilized, or revised. Its A.6.0 declaration content identifies its subject and value or result range and supplies the reusable vocabulary, laws, and applicability that make it a signature. It contains neither operational gates, deontic duties, evidence claims, nor construction Work merely because those topics occur nearby.
+Start with the **TargetSignature**, the `U.Signature` to construct, stabilize or revise. From partial input recover its subject, value or result range, vocabulary, laws and applicability (A.6.0 §§4.1–4.2). Establish any gate, duty, evidence or performed construction Work separately.
 
 Add a **ConstructorSignature** when a named receiving use needs reusable constructor-operation vocabulary, laws and applicability under A.6.0:4.8. This may serve later editioning, another authoring System, publication or another use that would otherwise reconstruct the same declaration. A concrete anticipated use can justify it; an observed second consumer is not required. A one-off edit, assertion, arrow, application or Work occurrence by itself supplies no such need.
 
@@ -98,7 +98,7 @@ The two signatures remain separate C.2.1 epistemes. State only the relation that
 
 #### A.6.S:4.2 - Choose the constructor vocabulary that the receiving use needs
 
-A ConstructorSignature declares only operation families that a named receiver will reuse. It need not contain both A.6.5 slot operations and A.6.6 declaration-change labels, and it need not contain either family when another direct operation declaration is enough.
+**What must the next author be able to change?** Identify the starting declaration, the changes that count as this operation and which laws and limits of applicability it must preserve. Can the author distinguish a permitted revision from one that would alter another promise? Declare those distinctions as the operation’s vocabulary, laws and applicability. Choose only the operation families the receiver will reuse. Both the slot operations and the declaration-change labels below are optional.
 
 **Designation operations, when current.** Use A.6.5 for designations governed by a compatible RelationSignature SlotSpec: supplying or replacing a designation, typed substitution, reference retargeting and reference resolution. Keep the declaration, designation and actual participant distinct. Operation arguments and results remain A.6.1 declarations, and durable naming follows F.18. A reference retargeting and a change in its referent are different operations; ordinary wording may state either without a new SlotSpec.
 
@@ -129,7 +129,7 @@ Rule of thumb:
 
 * If only the publication form or carrier changes, use E.17/E.24.PUB and stop; no slot/base declaration is required unless another receiving use needs it.
 * If the change is “new TargetSignature edition for consumers”, identify the new edition and retarget the references whose receiving use now selects it.
-* If the change is a different EntityOfConcern, use A.6.4 to identify the arrow `r`. State a separate C.2.1 bounded-use assertion `q` when a receiving use is claimed, and a separate current-case judgement when that case is evaluated. A kind difference alone identifies none of them.
+* If you need a retargeting between epistemes about different entities, use A.6.4 to identify the arrow `r`. State a separate C.2.1 bounded-use assertion `q` when a receiving use is claimed, and a separate current-case judgement when that case is evaluated. A kind difference alone identifies none of them.
 
 **EFEM discipline.**
 When a constructor operation uses an A.6.2 arrow family, declare its endpoint comparison and `entityOfConcernChangeMode` under A.6.2. An operation description that needs no mathematical arrow introduces none.
@@ -148,10 +148,10 @@ If a team represents actual signature-construction Work as an E.18 `Transformati
 
 * Declared constructor arrows may appear at transformation-flow loci as independently defined A.6.2 values over signature epistemes. An actual operation application and any performed Work remain separately identified.
 * Concrete carrier writes (commits, releases, registry writes, and carrier and source-currentness pinning) may be admitted as Work under §4.0; an E.18 Work locus may bind that already admitted Work. Use F.6 afterward only when the receiving flow account consumes precise attribution through the performer's obtaining A.13 assignment; missing or failed attribution alone leaves the carrier-write Work intact. Use A.10 for evidence and provenance, E.17 for publication, and the relevant carrier patterns for carriers. The constructor-operation declaration, any identified application that writes a carrier, and the admitted Work remain distinct.
-* For validation and admission, E.18 governs any selected gate/check position; each check follows its own subject rule. When an actual gate decision is present, use A.21 and name its exact `GateDecisionResult`, bounded action, applicable `GateProfile` application, complete required `GateCheckApplicationResult` set, decision value, consequence, scope/window, and recheck condition. Use a short `GateCheckRef` only when a selected publication structure needs one, and a `DecisionLog` only when audit or reuse is current.
-* When the source and receiving `EntityOfConcernRef` values resolve to different EntitiesOfConcern, use A.6.4: identify the arrow `r`. Add a separate bounded-use assertion `q` when a receiving use is claimed and a separate current-case judgement when that case is evaluated. Let E.18 place each only when that transformation-flow use is current. A kind change without that basis supplies no positive claim, and any actual operation application remains separate.
+* For validation and admission, E.18 governs any selected gate/check position; each check follows its own subject rule. When an actual gate decision is present, use A.21 and name its exact `GateDecisionResult`, bounded action, applicable `GateProfile` application, each required check with its `GateCheckApplicationResult` or the profile’s treatment of its absence, decision value, consequence, scope/window, and recheck condition. Use a short `GateCheckRef` only when a selected publication structure needs one, and a `DecisionLog` only when audit or reuse is current.
+* For retargeting between epistemes about distinct EntitiesOfConcern, identify the arrow `r` under A.6.4. Add a separate bounded-use assertion `q` when a receiving use is claimed and a separate current-case judgement when that case is evaluated. Let E.18 place each only when that transformation-flow use is current. A kind change without that basis supplies no positive claim, and any actual operation application remains separate.
 
-This mapping is optional. A one-off revision needs neither an E.18 flow nor a ConstructorSignature. When a flow is current, use E.18 for its structure and E.18.2 for any mathematical description of that selected structure, including a graph or path description. Use C.29 only for a declared mathematical-lens use. A.6.S identifies the TargetSignature and any independently justified ConstructorSignature and operation declarations.
+This mapping is optional. A revision alone requires neither an E.18 flow nor a ConstructorSignature. When a flow is current, use E.18 for its structure and E.18.2 for any mathematical description of that selected structure, including a graph or path description. Use C.29 only for a declared mathematical-lens use. A.6.S identifies the TargetSignature and any independently justified ConstructorSignature and operation declarations.
 
 #### A.6.S:4.6 - State during construction (informative)
 
@@ -174,7 +174,7 @@ Where state-change policy is normative, express it as a status or state-transiti
 
 **TargetSignature:** `PaymentBoundarySignature` declares operations such as `Authorize`, `Charge`, and `Refund`; the participant meanings and ref modes reused in any relation declaration; laws such as idempotent charging; and the external-API applicability boundary. Keep operation arguments and results under A.6.1; A.6.5 governs participant positions only in a RelationSignature.
 
-**ConstructorSignature:** `PaymentSignatureEngineering` is justified because the named authoring and review uses reuse the same operation vocabulary and laws. It may declare:
+**ConstructorSignature:** The teams need to revise `Refund` without revising `Charge`. A change that allows an identical in-scope retry to charge twice would exceed that remit, even if all refund checks passed. Declare preservation of charging idempotence over its original scope as a law of this edit. The teams reuse this rule in `PaymentSignatureEngineering`. Other operations they can declare as needed include
 
 * a by-value law revision and a reference-retargeting operation when those distinctions are reused; apply A.6.5 only if the move concerns a SlotSpec in a RelationSignature, keeping ordinary law-content revision under its declaration rule and operation arguments/results under A.6.1;
 * a direct calibration, provenance, or other relation assertion under its own pattern, with an A.6.6 declaration-change label only when a receiver tracks its represented history; and
@@ -182,7 +182,7 @@ Where state-change policy is normative, express it as a status or state-transiti
 
 `PaymentSignatureEngineeringPipeline`, if admitted as a System, may apply the described operations. Any claimed dated authoring or publication Work requires its complete A.13 performer core and independent A.15.1 admission as in §4.0. The ConstructorSignature does not act. Add the separate F.6 Work-assignment relation only for precise attribution through that same obtaining assignment; state an application binding, carrier, evidence relation, or additional classification or assignment only when its own claim is current.
 
-The sentence `Charges are recorded in Ledger L for the external API` must first name and test its direct relation. Do not replace it with `declareBase`, a generic `baseRelation`, or a witness package. If later comparison needs a stable representation of that assertion and its scope, A.6.6 may add the optional declaration history.
+To test `Charges are recorded in Ledger L for the external API`, identify the charges in scope independently of L. Match them to entries under the recording rule and check coverage, including unresolved matches. Establish any duty to record separately. A.6.6 can preserve the history of this assertion when later comparison requires it.
 
 The publication faces are faithful forms over the TargetSignature edition for their bounded readers and uses. Any claim that the selected episteme is a `U.View` requires its own E.17.0 conformance under §4.4. `Guarantees idempotency` is unpacked into the law, any separate mechanism admission condition, deontic commitment, and evidence-use claim; the word *contract* creates none of them.
 
@@ -198,7 +198,7 @@ If the project only changes one reference dataset window once, state that direct
 
 ### A.6.S:6 - Bias-Annotation
 
-Scope: signature-engineering uses that meet the entry condition; ordinary one-off revisions remain outside the two-signature branch.
+Scope: signature engineering under the entry condition. The two-signature branch requires an identified reuse.
 
 * **Architecture bias (Arch):** a reusable ConstructorSignature can improve repeated work but can also turn one edit into a framework.
   *Mitigation:* require a named receiver for the reusable vocabulary and laws; otherwise use the direct move and stop.

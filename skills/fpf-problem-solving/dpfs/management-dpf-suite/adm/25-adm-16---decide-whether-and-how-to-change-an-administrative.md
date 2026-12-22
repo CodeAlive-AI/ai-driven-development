@@ -50,7 +50,7 @@ For a change proposal, identify the object and intended difference: rule, contro
 
 Identify the materially different open and foreseeable case groups, active grants, obligations, unresolved effects, disputes and required historical uses. Use evidence about dependencies as well as current traffic. For example, a quiet week may precede an outstanding annual payment.
 
-For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. If the permitted classifications all justify the same present action, that action can be taken on the common grounds. Retain any separately required classification or record.
+For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. Before paying, check what the payment would settle, including any election still open. If at least one classification is possible and all justify the same present action, that action can be taken on the common grounds. Retain any separately required classification or record.
 
 Use ADM.2–ADM.3 to establish the relation or its effective conditions when needed and ADM.13 for required record use. An inventory label is not evidence that a grant expired, an obligation ended or a disputed claim was resolved.
 
@@ -80,7 +80,7 @@ For a claim of provision, establish that the receiving participant obtained the 
 
 When the remaining question concerns staff handling the administrative cases independently or retaining that ability later, name the handling practice, staff, applicable rule and interval. State the behavior the evidence must establish: correct ordinary disposition, recognition of the relevant legitimate exception, and a usable return for an unresolved condition, including the competent source where known.
 
-Reuse adequate existing observations within their scope. Select a new observation only when its attainable result could change the decision or warranted claim enough to justify the work and burden. Publication, attendance and coached performance retain their actual evidence value; they do not automatically establish independent later handling or a causal improvement.
+Reuse adequate existing observations within their scope. Seek further evidence at your discretion only if what you could learn warrants its cost for this decision. Publication, attendance and coached performance leave independent later handling and the cause of improvement open.
 
 The instructions for administrative staff adapt the population, interval, independent-use and inquiry conditions of [FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/137-c-36-mc---qualify-and-develop-a-method-culture.md) §§4.1 and 4.4. C.36.MC itself governs Method Engineering practice. Use it directly when the question concerns how method engineers transmit or retain their practice of constructing, checking or revising methods; apply the administrative instruction above to staff handling the cases.
 

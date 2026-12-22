@@ -18,7 +18,7 @@ Use an adequate existing answer. When the question is already clear, use its sub
 
 A worker receives enormous values from a familiar calculation and says, “It sometimes does that.” A team meets every deadline through repeated manual repair. An assistant answers a colleague's objection with a familiar recommendation, then treats the colleague's inability to name a better answer as closure. The work continues without a question about the unexplained part.
 
-More searchable advice cannot help until something makes that advice worth seeking. “Ask for help when there is a problem” assumes the recognition that is missing. “Look for anomalies” leaves both the occasion for looking and the relevant comparison unspecified. A passed checklist establishes only the conditions it checked.
+Improving search alone can leave the occasion to seek advice unnoticed. “Ask for help when there is a problem” assumes the recognition that is missing. “Look for anomalies” leaves both the occasion for looking and the relevant comparison unspecified. A passed checklist establishes only the conditions it checked.
 
 The difficulty is to let ordinary work generate a question without requiring a prior diagnosis, a permanent observer or an expert who knows the answer. The opposite error is to manufacture a defect whenever something differs from expectation, or to turn every small uncertainty into an expensive investigation.
 
@@ -75,7 +75,7 @@ A felt difficulty can lead to the same questions by tracing what the work should
 
 #### B.5.PI:4.3 - Keep the part that the familiar account loses
 
-Retain the episode, expression or contrast that cannot yet be explained. B.5.EA helps a participant develop a distinction when familiar words conceal it. The listener should try the proposed interpretation on the original case: if following the offered advice would leave the concern untouched, reconsider the interpretation.
+Retain the episode, expression or contrast that cannot yet be explained. B.5.EA helps a participant develop a distinction when familiar words conceal it. The listener should try the proposed interpretation on the original case: if the advice would leave the concern untouched, check the reading and the proposed action separately.
 
 Use the conversation, document or work already available before asking the participant to collect more evidence. Ask for a missing fact when it is needed; do not require the participant to supply the diagnosis that the joint work is meant to develop.
 
@@ -99,9 +99,9 @@ An adequate known explanation, instruction or correction may finish this use. If
 
 Choose what is missing: an existing answer, one discriminating comparison, accessible expertise, a capability to develop, or a larger inquiry. Judge the effort against what the answer could change in the encompassing work. C.11.DUA examines burdens imposed by advice; C.11.CRC compares an attainable change with continuing as now. They help choose an intervention, not decide whether a participant is allowed to voice an unresolved concern.
 
-Carry an answer back to the receiving use. Does it let the recipient act, understand or ask a better question? If a small comparison can discriminate between plausible explanations, make that comparison before prescribing a larger change. If the performer understands the needed action but cannot execute it, obtain support or a suitable learning method; repeating the question does not develop the capability.
+Carry an answer back to the receiving use. Does it let the recipient act, understand or ask a better question? Before prescribing a larger change, use a small comparison if it can distinguish plausible explanations and change the choice enough to warrant its cost. If the performer understands the needed action but cannot execute it, obtain support or a suitable learning method; repeating the question does not develop the capability.
 
-If no worthwhile improvement is available, retain the adaptation with its relevant conditions. If inquiry cannot be afforded or a needed observation is inaccessible, say what remains unknown and what that means for the use. Inability to investigate does not certify adequacy. A retained cue and an available later occasion can be the bounded result. Where consequences require a decision now, obtain it through the applicable subject and authority rules rather than letting unresolved uncertainty authorize continuation.
+If no worthwhile improvement is available, retain the adaptation where continuation remains justified and permitted. If inquiry cannot be afforded or a needed observation is inaccessible, say what remains unknown and what that means for the use. Inability to investigate does not certify adequacy. A retained cue and an available later occasion can be the bounded result. Where consequences require a decision now, obtain it through the applicable subject and authority rules rather than letting unresolved uncertainty authorize continuation.
 
 #### B.5.PI:4.6 - Keep the opening usable while the whole work continues
 
@@ -141,7 +141,7 @@ If the receiver shows that the marker means “no production”, is never used i
 
 A reader says, “This guide misses something,” and points to its instruction to ask for help when trouble occurs. The assistant proposes a more visible help button. The reader objects again but cannot name the missing method.
 
-The assistant returns to the available exchange and tests its advice. A person who regards the work as ordinary would still have no reason to use the button. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
+The assistant returns to the available exchange and tests its advice. Suppose the button makes help easier to reach without prompting the worker to notice a difficulty. A person who regards the work as ordinary would still see no reason to use the button for this difficulty. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
 
 If the reader can only point to the phrase and must leave, keep that passage and the unresolved concern in the existing conversation. A usable question may come later. Neither a polished paraphrase nor the reader's departure proves that the concern has been answered.
 
@@ -204,7 +204,7 @@ The whole method is longer than a reminder because its intermediate results diff
 
 ### B.5.PI:11 - SoTA-Echoing
 
-The practice question is how ordinary work becomes open to useful inquiry before its performer recognizes a problem. The synthesis combines problem detection, questioning of assumptions and examination of successful work.
+Before anyone reports a problem, look at a successful outcome. Was an adjustment needed? If so, recover what it supplied and why it mattered. Where would that contribution be missing or insufficient next time? Use the difference to question an assumption of the current method (§§4.1–4.3).
 
 **Interpretation, not only signal strength.** Klein, Pliske, Crandall and Woods, [Problem detection](https://doi.org/10.1007/s10111-004-0166-y) (2005), is a historical account of how context and interpretation affect recognition. It motivates comparing accounts and revisiting explanations in §§4.2–4.3.
 

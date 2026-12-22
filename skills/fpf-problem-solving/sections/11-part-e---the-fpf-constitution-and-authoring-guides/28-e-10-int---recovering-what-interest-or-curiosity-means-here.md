@@ -14,7 +14,7 @@ The first result is a clearer sentence and a next action that follows from its m
 
 ### E.10.INT:2 - Problem
 
-The same word connects several different questions. An informative observation changes beliefs. A learning-progress signal compares what a learner can do. A promising stepping stone offers further possibilities, and an affected participant has something to gain or lose. In a joint project these relations often coexist.
+The same word connects several different questions. An informative observation changes beliefs. A learning-progress signal tracks change on a chosen measure. A promising stepping stone offers further possibilities, and an affected participant has something to gain or lose. In a joint project these relations often coexist.
 
 Their differences matter when a phrase becomes an instruction. Asking an agent to maximize “surprise” may reward unpredictable observations instead of observations that help it distinguish its hypotheses. Requiring a promising idea to demonstrate progress toward a distant goal may discard the very construction from which another goal could emerge. Selecting an “interesting rhythm” leaves the choice unresolved until the listener, performer or musical use is known.
 
@@ -59,7 +59,7 @@ A prospective continuation can be supported by a hunch, a newly available operat
 
 #### E.10.INT:4.2 - Recover the model behind the comparison
 
-For **surprise**, identify the quantity first. The surprisal of an observation, `-log p(observation)`, concerns its probability under a selected model. Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. Before choosing a query, expected information gain averages what its possible outcomes would tell the agent about the variables of interest, using their probabilities under the model. A learning-progress signal compares successive predictive or constructive performance under a learning procedure. Those comparisons can disagree, as §5.1 shows.
+For **surprise**, identify the quantity first. The surprisal of an observation, `-log p(observation)`, concerns its probability under a selected model. Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. Before choosing a query, expected information gain averages what its possible outcomes would tell the agent about the variables of interest, using their probabilities under the model. For progress under given support, compare earlier and later performance on comparable tasks with that support and the same scoring rule. For growing independence, compare how much help is needed for the same result. Gains in prediction or compression can guide practice while leaving unaided performance open. Section 5.1 distinguishes surprisal from information about a relation.
 
 In **active inference**, distinguish updating beliefs from selecting actions. Predictive coding uses prediction errors to update beliefs about hidden states and, in learning formulations, model parameters. Policy selection also depends on the information and outcomes expected from action. Recover the prior preferences when a source explains avoiding an outcome through its expected surprise. The source's account may couple epistemic and pragmatic value. Preserve that coupling together with the quantities and assumptions that give it meaning.
 
@@ -73,7 +73,7 @@ A project can use information-seeking to distinguish alternatives, learning prog
 
 For example, a group can test the controller in §5.1 during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
 
-Recover their claims as three instructions: “Query input 1 to choose the command”; “Keep this construction available for exploration of other interfaces”; and “Schedule controller work within the available window.”
+Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit trial, response and return to service inside the window.
 
 If the relation is supplied, the query becomes unnecessary. The potential use of the construction remains, and the window still constrains any remaining controller work.
 
@@ -83,11 +83,11 @@ C.11 compares formed options when a choice is needed. C.19 helps decide which di
 
 #### E.10.INT:5.1 - An informative controller query
 
-A controller must choose an input that gives output 5. It has two equally plausible candidate relations, `y=x` and `y=-x`, and can first query input 0 or input 1. “Choose the more surprising query” leaves the criterion unclear.
+A controller must choose an input that gives output 5. The relation is either `y=x` or `y=-x`, equally plausible, and stays fixed through trial and command. The controller can first query input 0 or input 1. “Choose the more surprising query” leaves the criterion unclear.
 
-At input 0 both candidates return 0. At input 1 they return 1 and -1 respectively. The second query distinguishes the candidates: after observing 1, command 5; after observing -1, command -5. The recovered instruction is “query input 1 to distinguish the relations, then choose the command.”
+At input 0 both candidates return 0. At input 1 they return 1 and -1 respectively. If the signed response arrives before the decision, command 5 after observing 1 and -5 after observing -1. Magnitude alone cannot distinguish the relations with either query.
 
-A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Querying input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
+A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Observing the signed response to input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
 
 The example constructs an information-seeking policy. Whether a particular controller can execute it is a further capability question.
 

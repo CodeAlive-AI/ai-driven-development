@@ -39,7 +39,7 @@ occurrence, an actual provider System, its capability, its Method, and its dated
 Many engineered results are usable only through an arrangement that continues beyond transfer of a product.
 For example, software needs operating infrastructure and change capability; a machine may need consumables,
 calibration, maintenance, logistics, data, trained operators, or financing; and a promised condition such as
-temperature, availability, or stock level needs Systems that can observe and restore it. Changing the commercial
+temperature, availability or stock level may be maintained by design alone or need observation and intervention. Changing the commercial
 or access relation can also change the technical architecture and the allocation of risks—for example,
 variability, failure, asset, or update risk.
 
@@ -51,7 +51,7 @@ provider capability.
 ### SYSE.8:2 - Problem
 
 A plausible technical product concept can coexist with an impossible provider concept. Recurring mismatches
-include promising availability without observing the relevant state, retaining ownership without financing or
+include promising availability without the observations needed to maintain or confirm it, retaining ownership without financing or
 maintenance capability, automating access while transferring exception Work to users, and depending on partner
 Systems whose responsibilities and interfaces are not engineered.
 
@@ -112,8 +112,8 @@ Reuse an existing account when it covers those choices, the work on both sides a
    example, the product, provider capability, interfaces, data, operating arrangement, or shared enabling
    Systems. State what later evidence or change will reopen the concept—for example, evidence from a new
    configuration, update, migration, maintenance event, partner change, or recovery attempt.
-8. **Obtain specialist results.** Use an available, applicable specialist result when it bears on the candidate. Request a missing result when it could establish or change its disposition—for example,
-   a result from strategy, marketing, commercial analysis, finance, law, organization change, operations,
+8. **Obtain specialist results.** Use an available, applicable specialist result when it bears on the candidate. Request a required result. Use SYSE.9 to decide whether obtaining further advice could change the decision enough to justify its cost and delay. Sources include
+   strategy, marketing, commercial analysis, finance, law, organization change, operations,
    supporting-System engineering, safety, security, or environmental engineering. Preserve its source and
    authority boundary. When finance depends on the engineering result or its acceptance, use :4.4 to develop the connected alternative.
 9. **Compare what each arrangement makes possible.** What may the provider change without consulting the recipient? What can each recipient decide? Follow those choices through the resources, interfaces and work on both sides. If a change allowed to one party would defeat another’s use, compare what to settle in advance with what they could still agree in time (`SYSE.6:4.1`, `SYSE.18`). When several uses share a plan, check simultaneous and accumulated demand over the promised period. If provision can vary, what will the provider know in time to act? What can each recipient obtain then? For a fallback, start at the moment someone can recognize the need to switch. Check which choices, resources and permissions are still available then and whether the transition can finish in time. An option available before the first commitment may already have expired.
@@ -135,7 +135,7 @@ subject, one actual provider System or named possible-future provider referent, 
 relation, and one evidence gap or receiving decision. An adequate existing result can be referenced and used
 directly; adopting this Method does not require recopying it.
 
-Expand this account through the moves in :4.1 only where another fact can change the current candidate.
+Expand the account through :4.1 where the choice, its justification or a required contribution remains open.
 Details that cannot yet change it may remain *not yet needed*. Mark a needed but unavailable answer as
 *unknown* and name the claim or decision it blocks. The account can use several representations; use those
 descriptions as sources and ground the provider arrangement in its actual Systems and relations.
@@ -161,7 +161,7 @@ For every serious variation, explain what changes in functioning, realization, o
 
 An earlier milestone can become a financing condition if a participant accepts the result it establishes and the exposure that remains. A readiness test might justify an advance while leaving performance in use to later acceptance. State that allocation in the proposal. Use the earlier test for the decision it supports. If a payment moves to that milestone, the later service performance needs evidence from the applicable configuration and period.
 
-**Return one compatible alternative to both decisions.** Send the changed configuration, evidence needed for acceptance, preparation and operating work to the financial contributor. Return the resulting cash dates, conditions and restrictions to the engineering and provider decisions. Replace the affected premises together: a new advance changes the later amount due, while a new operating method can change the cost and meaning of acceptance. Use FIN.10 for participation, financing claims and closing, and ECO.3–ECO.4 when the missing contribution is a different exchange or combination of commitments. The participating decision-makers retain their respective authority.
+**Return one compatible alternative to both decisions.** Send the changed configuration, evidence needed for acceptance, preparation and operating work to the financial contributor. Return the resulting cash dates, conditions and restrictions to the engineering and provider decisions. Replace the affected premises together: apply the agreed credit for any advance to the amount due, while a new operating method can change the cost and meaning of acceptance. Use FIN.10 for participation, financing claims and closing, and ECO.3–ECO.4 when the missing contribution is a different exchange or combination of commitments. The participating decision-makers retain their respective authority.
 
 **What would a delay prevent?** Follow an ordinary completion and a consequential interruption through the proposed arrangement. Distinguish when the provider can do the work, when the parties permit it to start and when money becomes available. Which of these depends on the delayed result? If only payment has to wait, other funds could keep the start date. If the provider still lacks the means or permission to start, work out how to obtain them by that date or reconsider the offer. If evidence arrives late, a test fails or a result applies to another configuration, determine which payments, draws or actions can still proceed and what remains due. Reconsider the dependent construction or service commitment while it can still be changed. If the contract compensates the recipient for a loss, check separately who could restore the service, by what means and how soon.
 
@@ -338,8 +338,8 @@ contribution by recovering the work and constraints behind a price or promise. *
 when those consequences can change the receiving decision.
 
 The local synthesis connects these design contributions to scoped evidence, separate specialist authority and
-the next engineering decision. In :5, both this account and a PSS comparison containing the same client Work
-and schedule grounds select delivery: EUR 42,050 against EUR 42,200. An already adequate account has no missing
+the next engineering decision. In :5, a PSS comparison reproduces the choice of delivery given the same
+schedules, acceptance, authority, charges, hourly rate and selection rule. Both give EUR 42,050 against EUR 42,200. There is no missing
 connection for this Method to repair. For the fixed lot and known options, further analogy or business-model
 development has no demonstrated decision benefit. For the changed question of continuing stock availability,
 that exploration can reveal different allocations and provider arrangements.

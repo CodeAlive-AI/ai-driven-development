@@ -29,7 +29,7 @@ With adequate financial grounds, the six steps in §4.1 can suffice. Sections 4.
 #### FIN.18:4.1 - Short working route
 
 
-1. Name the financial difficulty, intended gain and current method's observed or otherwise supported limit. State what result or action would change if the proposed method helped.
+1. State the financial result sought and the current limitation or attainable gain. What decision or outcome could change?
 2. Compare variants that differ in how they produce the financial result, including continued use or a smaller repair. Recover the relevant current professional or research contribution and its conditions; a task syllabus establishes repertoire, not method effectiveness.
 3. Choose a comparison appropriate to the claim. For forecasting, use information available at the forecast date and periods withheld from method selection when estimating predictive performance. Include the errors that change cash or action, not only an aggregate fit measure. For valuation or exposure, compare assumptions, limiting cases and decision reversals on the relevant objects.
 4. Include implementation, data, explanation, review, runtime and participant burdens. If a trial could improve the choice or the evidence for relying on it, compare what it could add to available evidence with its whole cost and delay using [FPF C.11.DUA][DUA] as needed.
@@ -38,10 +38,10 @@ With adequate financial grounds, the six steps in §4.1 can suffice. Sections 4.
 
 
 
-#### FIN.18:4.2 - Diagnose the financial failure that a method change must repair
+#### FIN.18:4.2 - Identify what a method change could improve
 
 
-Begin with the financial result to improve and what the proposed change could contribute. A forecast repeatedly missing a payment gap, a valuation using a financing policy unlike the actual one and an execution process that cannot distinguish a failed payment from an unknown outcome are different difficulties. Recover the expected financial use and the condition under which it fails. FIN.17 can correct changed inputs within an adequate construction; FIN.18 becomes useful when the construction, selection rule or operating procedure itself needs comparison.
+Begin with the financial result to improve and what the proposed change could contribute. A forecast repeatedly missing a payment gap, a valuation using a financing policy unlike the actual one and an execution process that cannot distinguish a failed payment from an unknown outcome are different difficulties. Recover the expected financial use and the condition under which it fails or could improve. FIN.17 can correct changed inputs within an adequate construction; FIN.18 becomes useful when the construction, selection rule or operating procedure itself needs comparison.
 
 Distinguish a method's limit from missing or incorrect inputs, faulty implementation and failure to use an adequate result. A collection model receiving obsolete customer data may improve most through a timely source. A sound forecast overwritten with a negotiated target needs attention to its use through MA.6, MA.9 and FIN.20. A model that describes monthly totals when the action depends on next-day balances may need a different temporal construction. These diagnoses lead to different repairs even when the visible symptom is the same unexpected cash shortage.
 
@@ -101,7 +101,7 @@ A method can be unsuitable before arithmetic begins. A perpetuity model cannot d
 
 For exposure, match the modeled outcome and horizon to the decision, and examine stability under changed quantities, timing and business mix. FIN.13 supplies the distinction between contractual calculation and an estimated operating response. A sector coefficient on annual market value does not become a next-week cash coefficient through improved statistical fit. For protection, FIN.14 compares actual residual exposure, collateral and rights; a new valuation engine cannot cure a contract whose quantity is wrong.
 
-For execution procedures, compare the ability to obtain the required effect and recover exceptions under actual provider and mandate conditions. A faster instruction path may add duplicate-payment or settlement risk. Demonstrate the ordinary path and the failure that motivated the change, including what happens when a provider is unavailable or a result is unknown. A prototype can establish that a procedure can be performed in its test setting, while live performance and authority remain separate questions.
+For execution procedures, compare the ability to obtain the required effect and recover exceptions under actual provider and mandate conditions. A faster instruction path may add duplicate-payment or settlement risk. Check the required effect in ordinary use and the exceptions that can change the decision, including an unavailable provider or an unknown result. A prototype can establish that a procedure can be performed in its test setting, while live performance and authority remain separate questions.
 
 These comparisons can use analytical examples, independently reconstructed cases, a shadow calculation, historical replay or a prospective trial. Select the form whose evidence can distinguish the candidate claims. Do not demand a forecasting-style holdout from a deterministic contractual identity, or infer a live operational benefit from an algebraic identity alone.
 
@@ -110,7 +110,7 @@ These comparisons can use analytical examples, independently reconstructed cases
 #### FIN.18:4.7 - Include the work needed to obtain and sustain the gain
 
 
-Estimate the data collection, preparation, specialist judgement, explanation, review and ongoing operation required by each alternative. Include the participants who supply information and the finance work displaced by that demand. A method that saves the analyst an hour while imposing several hours of collection work on every subsidiary has moved part of its cost. A provider's availability, retention of required data and ability to recover when the service fails can alter the usable method.
+Estimate the data collection, preparation, specialist judgement, explanation, review and ongoing operation required by each alternative. Who can supply the information when needed? What other finance work would they have to set aside? A method that saves the analyst an hour while imposing several hours of collection work on every subsidiary has moved part of its cost. A provider's availability, retention of required data and ability to recover when the service fails can alter the usable method.
 
 Separate initial transition from recurring burden. Training and parallel running may be worthwhile for a repeated use but excessive for a one-time small decision. Compare over the horizon on which the gain can actually be obtained. A supposed long-term saving needs enough continued use to recover the change cost. Include the cost of preserving a necessary fallback and explaining the new result to its receivers.
 
@@ -127,7 +127,7 @@ In the assessment, state which operation the evidence supports, its suitable use
 
 Carry the choice into its receiving advice. Explain why an output may differ from the earlier method and which differences are expected consequences of the new construction. Retain comparable earlier results where they help establish whether the change works. Avoid switching methods halfway through a decision comparison without recomputing the alternatives on an adequate common basis.
 
-Specify a fallback proportionate to the ongoing use. It may be the adequate incumbent, a restricted manual calculation or a temporary reliance limit while a missing input is restored. The fallback must remain feasible with the available skills and data. FIN.20 becomes relevant when participants need help learning, recognizing or retaining the chosen operation; FIN.19 handles an arrangement that makes its inputs or decisions unavailable.
+Specify a fallback proportionate to the ongoing use. It may be the adequate incumbent, a restricted manual calculation or a temporary reliance limit while a missing input is restored. Check the skills, information and time available. In a payment fallback, can the team establish the first instruction’s status and still finish before cutoff? FIN.20 becomes relevant when participants need help learning, recognizing or retaining the chosen operation; FIN.19 handles an arrangement that makes its inputs or decisions unavailable.
 
 Reopen on a supported new failure, a changed business or provider condition, or a materially better attainable alternative. Continued success can justify retaining the method without repeatedly proving it best against every newly advertised tool. The conclusion belongs to the declared use and evidence, so a useful local improvement can coexist with an unresolved claim of broader superiority.
 

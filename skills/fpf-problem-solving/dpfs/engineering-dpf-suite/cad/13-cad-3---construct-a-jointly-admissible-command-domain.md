@@ -58,7 +58,7 @@ E=\lbrace e:\lVert e\rVert_M\leq\varepsilon\rbrace,\qquad
 \varepsilon\geq\max\lbrace\lVert e_0\rVert_M,d/(1-q)\rbrace
 $$
 
-is invariant. For a stable fixed F, a positive-definite solution of a discrete Lyapunov equation is a candidate M; verify the displayed norm inequality for the values used. Failure of this sufficient construction does not prove that no controller or invariant set exists.
+is invariant. For a range of initial errors use the supremum of their norms. For a stable fixed F, a positive-definite solution of a discrete Lyapunov equation is a candidate M; verify the displayed norm inequality for the values used. Failure of this sufficient construction does not prove that no controller or invariant set exists.
 
 For multiple timing modes, one sufficient condition for arbitrary admissible switching is a common set E containing the initial error and preserved by every admitted mode and reset map. This includes resets caused by a changed reference or error coordinate. Each step then starts in the same E, so induction covers any admitted sequence.
 
@@ -112,7 +112,7 @@ Z_{n+1}=
 \lbrace z\in Z_n:\exists v,\ (z,v)\in S,\ A_pz+B_pv\in Z_n\rbrace.
 $$
 
-An exact fixed point is controlled invariant under the stated model. A finite iteration gives an outer candidate, not automatically an invariant set; test the successor condition before relying on it. Gridding a continuous set needs an approximation-error argument.
+At an exact fixed point $Z$, check initialization in $Z$. At each step restrict the planner to commands $v$ satisfying both $(z,v)\in S$ and $A_pz+B_pv\in Z$. Choosing among them preserves a next choice by induction. When $z$ is only partly known, find a common command on the available information and verify continuation after each possible observation. A finite iteration gives an outer candidate. Check the successor condition before relying on it. Gridding requires an error bound.
 
 An alternative is to exhibit a smaller terminal set T and an explicit admissible terminal law. A finite plan ending in T then has a feasible continuation by appending that law. For receding-horizon use, the standard shift argument also needs the actual next nominal state, retained feasible tail, modeled uncertainty and implementation to match the argument. A measurement-based reset must preserve the initialization and feasibility conditions or use an independently qualified recovery.
 

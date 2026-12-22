@@ -9,7 +9,7 @@
 
 Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for a practical decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
 
-**What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, entropy and concentration are read in the same direction, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
+**What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, one reads entropy as concentration, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
@@ -31,7 +31,7 @@ Five recurrent failures make discipline-health claims unreliable:
 1. **Object collapse.** A definition set, Method, MethodDescription, measurement Work, result episteme, series episteme, publication occurrence, form, and carrier are called one “DHC artefact.”
 2. **Scope slippage.** `ClaimScope` and a selected `TargetSlice` are treated as interchangeable, although the scope states where the claim holds and the slice is only an optional computation or publication input.
 3. **False crossing.** Different sources or editions are assumed to require a Bridge even when C.16 direct-comparability conditions hold; conversely, distinct local senses are compared without their obtaining F.9 relation and loss account.
-4. **Scale collapse.** Formal recognition is ordered with adoption, alternative ratios are called one Characteristic, or entropy and HHI are placed in one field despite opposite directions.
+4. **Scale collapse.** Formal recognition is ordered with adoption, alternative ratios are called one Characteristic, or entropy and HHI are placed in one field despite measuring different properties.
 5. **Assurance inflation.** A cheap readable claim is forced through evidence graphs, registries, dashboard pins, and publication machinery that its receiving use does not consume.
 
 ### C.21:3 - Forces
@@ -86,19 +86,19 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others.
 
-4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. Count only exact obtaining directed F.9 relations in the declared F.17 cell set. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. A higher value means denser declared alignment for that set; any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
+4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. A higher value means denser declared alignment for that set; any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
 
 5. **DisruptionBalance** — interval reading over one exact disruption/consolidation method and corpus. A receiving use may select target-is-best polarity with an explicit target band and distance rule. The raw reading supplies no preferred band; use G.4 when formal acceptance is required.
 
 6. **EvidenceUnitResolution** — ordinal, compare-only, under one exact segmentation scheme whose levels are nested, for example `artifact < section < claim < subclaim`. Higher means a finer addressable unit under that scheme. It does not say how many claims an artifact contains or how densely claims are supported.
 
-7. **ClaimsPerArtifact** — ratio; Unit `claims/artifact`, with exact claim segmentation and artifact population. It measures claim breadth or packing, not support density. Declare a target band when the use needs one; no universal monotone health polarity applies.
+7. **ClaimsPerArtifact** — ratio; Unit `claims/artifact`, with exact claim segmentation and nonempty artifact population. It measures claim breadth or packing, not support density. Declare a target band when the use needs one; no universal monotone health polarity applies.
 
-8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and claim segmentation. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
+8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
 
-9. **TraditionShareEntropy** — one exact entropy Characteristic and Scale, with log base, normalization, category set, and population fixed. Higher entropy means greater dispersion on that scale. Any desired band is separate.
+9. **TraditionShareEntropy** — one exact entropy Characteristic and Scale, with log base, normalization, category set, and population fixed. For normalization by the logarithm of the number of categories, require at least two. Higher entropy means greater dispersion on that scale. Any desired band is separate.
 
-10. **TraditionShareConcentration** — HHI or another exact concentration Characteristic, normally ratio in `[0,1]`; higher HHI means greater concentration and therefore lower dispersion. Do not place it in the entropy field. `1 - HHI` may be introduced only as an explicit transformation to a separately declared receiving Scale. Comparing that result with normalized entropy still requires an explicit common comparison rule.
+10. **TraditionShareConcentration** — HHI or another exact concentration Characteristic, normally ratio in `[0,1]`; higher HHI means greater concentration on that measure. Entropy need not fall when HHI rises (§6.4). Do not place it in the entropy field. `1 - HHI` may be introduced only as an explicit transformation to a separately declared receiving Scale. Comparing that result with normalized entropy still requires an explicit common comparison rule.
 
 #### C.21:4.1a - Engineering-grade extension Characteristics
 
@@ -125,7 +125,7 @@ When either extension is active, explain the claim kind or use boundary and the 
 | ordinal resolution | order, median or mode where meaningful | mean, ratio, or affine arithmetic |
 | ratio rate or density | operations allowed by its exact Scale and Unit | unit mixing or comparison across changed construction |
 | interval balance | differences and target distance under its exact rule | ratios or silent target-band polarity |
-| entropy and concentration | operations under their own definitions | treating entropy and HHI as interchangeable or equally directed |
+| entropy and concentration | operations under their own definitions | treating entropy and HHI as interchangeable or assuming their changes always have opposite signs |
 
 ### C.21:5 - Three progressive uses
 
@@ -149,7 +149,7 @@ Two `ReproducibilityRate` results concern the same named set of tested benchmark
 
 **Which team reproduced enough findings?** The rate alone may leave open how many teams succeeded on each claim. Now follow each team across claims. Which did it attempt, after what preparation and with whose help? Running the supplier’s program can reproduce a score while leaving independent implementation untested.
 
-For example, count a claim as replicated if at least one independent team reproduces it. Ten such teams each try the same three claims. The numbers succeeding are 10, 7 and 1 respectively. The rate is 3/3. How many teams reproduced at least two? All ten reproduced the first claim. If the team that reproduced the third was among the seven that reproduced the second, seven qualify. Otherwise eight do. The general calculation gives the same upper bound. Nine teams would need 18 passes and could account for at most 9 + 7 + 1 = 17. With only the three totals and no further restrictions, at least seven qualify, but you cannot name one yet. To nominate one, inspect up to three team records or have the record holder pick from four agreed names ([C.2.2:4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests)). Requiring **all three** changes the answer to zero or one.
+For example, count a claim as replicated if at least one independent team reproduces it. Ten such teams each try the same three claims. The numbers succeeding are 10, 7 and 1 respectively. The rate is 3/3. How many teams reproduced at least two? All ten reproduced the first claim. If the team that reproduced the third was among the seven that reproduced the second, seven qualify. Otherwise eight do. The general calculation gives the same upper bound. Nine teams would need 18 passes and could account for at most 9 + 7 + 1 = 17. With only the three totals and no further restrictions, at least seven qualify, but you cannot name one yet. To nominate one, inspect up to three team records (after three failures every remaining team qualifies) or have the record holder pick from four agreed names ([C.2.2:4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests)). Requiring **all three** changes the answer to zero or one.
 
 **For a new assignment**, check whether the qualifying performances used the same preparation and help the team will have. To assess who can revise the supplier’s method, examine that work (C.22.1:7.1).
 
@@ -165,11 +165,13 @@ The compared cells are `OpenTelemetry:SLO/latency-objective@E4` and `VendorB:SLO
 
 A separate C.2.1 bounded-use claim states suitability for “compare service-latency objective coverage in the 2026 survey” in that direction, using only rows with the aligned 30-day window and tolerating no rolling-window mismatch. The evidence loss note records that the target cell permits a different rolling-window convention; the comparison still requires current A.10 reliance on the bounded-use claim.
 
-That directed relation is one counted member of the declared AlignmentDensity cell set; it does not make all tracing-ecosystem readings comparable.
+Count that directed relation once in the numerator of AlignmentDensity and the compared cells in the denominator (§4.1). The relation leaves other tracing-ecosystem comparisons open.
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-What aspect of a field's traditions matters to the decision maker? If two contributions are sampled independently from the declared population with its observed shares, the probability that they come from the same tradition is the sum of the squared shares, the HHI used by `TraditionShareConcentration`. `TraditionShareEntropy` uses normalized Shannon entropy with base and category set fixed. It describes the uncertainty about the tradition of one draw. A view may show both. `1-HHI` reverses the concentration orientation and gives the probability of different traditions in the two draws. Its meaning still differs from normalized entropy.
+Draw twice independently from the same distribution of traditions. The probability of a match is HHI, the sum of squared shares (`TraditionShareConcentration`). `1 − HHI` gives the probability of different traditions. For uncertainty about one draw use Shannon entropy `−Σ pᵢ log₂ pᵢ` over positive shares. Here `TraditionShareEntropy` divides this value by `log₂ K` for a fixed set of `K > 1` categories.
+
+**Both can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 
@@ -180,8 +182,8 @@ What aspect of a field's traditions matters to the decision maker? If two contri
 1. State the question about the field and what result the recipient needs.
 2. Identify the discipline under C.20. Select the Characteristics and Scales that distinguish the answers that matter for this use.
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
-4. Give the resulting health claim with its grounds. Stop when it answers the question.
-5. If measuring, recover the C.16 chain and DHC replay basis. If comparing or aggregating, retain the compatible inputs and legal operation, adding the measurement, crossing or formal-interface conditions used.
+4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
+5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.
 6. If repeated windows matter, construct a series episteme from exact result refs.
 7. Use G.12 when the needed dashboard represents measured DHC coordinate results.
 8. If audience availability matters, establish E.24.PUB publication separately.
@@ -197,12 +199,12 @@ C.21 counters dashboard, standard-status, popularity, and pseudo-precision bias.
 | `CC-C.21-1` | The discipline, intended use, ClaimScope, observation or comparison basis, and time stance are recoverable. Each Characteristic needed for the conclusion has a defined Scale. A joint conclusion has grounds that connect the readings for the units and period it concerns. |
 | `CC-C.21-2` | `ClaimScope` is authoritative. A `TargetSliceRef` appears only when consumed and its exact relation to the scope is stated. |
 | `CC-C.21-3` | A minimal readable claim may stop without a definition set, EvidenceGraph, registry, dashboard, or publication apparatus. |
-| `CC-C.21-4` | Every persisted, compared, aggregated, or published coordinate carries the active DHC replay basis; no generic “metric edition” substitutes for an exact object. |
+| `CC-C.21-4` | Every persisted, compared, aggregated, or published measurement coordinate carries the active DHC replay basis; no generic “metric edition” substitutes for an exact object. |
 | `CC-C.21-5` | Characteristic, Scale, applicable Unit, polarity or target rule, and legal operations are coherent. Ordinals are not averaged and Units are not mixed. |
 | `CC-C.21-6` | Direct comparison uses the compatible-semantics branch in section 4.2, with C.16 conditions for measured readings. A comparison relying on cross-local semantic correspondence keeps the obtaining F.9 relation, separate bounded-use claim, observed loss and current reliance distinct. |
 | `CC-C.21-7` | Formal recognition and actual adoption or convergence are separate Characteristics; neither reading proves health or SoTA. |
 | `CC-C.21-8` | EvidenceUnitResolution, ClaimsPerArtifact, and SupportAnchorsPerClaim are separate; their constructions and Units are not interchanged. |
-| `CC-C.21-9` | Entropy and concentration are separate, with opposite directions explicit; any transformation and receiving Scale are declared. |
+| `CC-C.21-9` | Distinguish entropy from concentration. Say what an increase in each means and declare any transformation and receiving Scale. |
 | `CC-C.21-10` | Measurement definition, exact Method, MethodDescription, model, calibration, Work, result, result episteme, series episteme, dashboard representation, publication occurrence, form, and carrier remain distinct where present. |
 | `CC-C.21-11` | Freshness, evidence reliance, assurance, acceptance, public naming, and refresh machinery appear only when a named receiver consumes them. |
 | `CC-C.21-12` | Unknown inputs remain unknown under the receiving method; missing inputs are not coerced to zero or to a health verdict. |

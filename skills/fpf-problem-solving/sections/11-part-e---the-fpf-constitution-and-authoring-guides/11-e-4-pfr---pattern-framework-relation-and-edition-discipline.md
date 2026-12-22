@@ -139,7 +139,7 @@ FrameworkPackageManifest@Context:
 
 The dependency record mirrors one already stated direct dependency and cites that assertion through `subjectAssertionRef`. It names one dependent edition, one relied-on edition, the exact content from that relied-on edition, the named use, direction, reason, and refresh conditions as one unit.
 
-If one edition has several direct dependencies, write one record per relied-on edition or use a keyed collection of those records. Never pair parallel edition and content lists or read them as a cross-product. A useful aggregate is only a projection over those direct records, not a second maintained truth.
+If one edition has several direct dependencies, write one record per dependency, distinguishing uses and relied-on content for the same edition pair or use a keyed collection of those records. Never pair parallel edition and content lists or read them as a cross-product. A useful aggregate is only a projection over those direct records, not a second maintained truth.
 
 The record contains no compatibility boundary. `compatibilityClaimRefs`, when present, points only to a separately stated pairwise compatibility claim because a named maintenance receiver needs that connection. The reference does not create or complete the compatibility claim.
 
@@ -230,13 +230,13 @@ A same-scheme use invents no Bridge. The serialized form is a representation, no
 
 #### E.4.PFR:3.6 - Optional high-cost basis analysis
 
-Open a basis analysis only for a named automated candidate comparison, reproducible cross-edition replay, same-subject conflict whose resolution can change the cell disposition or named receiver action, or bounded reliance/assurance receiver.
+Open a basis analysis only for a named automated candidate comparison, reproducible cross-edition replay, same-subject conflict whose resolution can change the cell disposition, named receiver action, requested family or grounds, or bounded reliance/assurance receiver.
 
 One analysis is one C.2.1 episteme identified by `<AnalysisClaimGraph, BasisAnalysisQuestion@QGroup, effective ReferenceScheme>`.
 
-The question includes every independently current discriminator: `S`, `U`, derive/evaluate mode, bounded receiving use, the identities of the actual-use claims, the effective scheme, optional exact ClaimScope, and the exact temporal-policy branch. Include the receiving edition whenever changing it can change candidate applicability, the cell disposition, or the named receiver’s action.
+The question includes every independently current discriminator: `S`, `U`, derive/evaluate mode, bounded receiving use, the identities of the actual-use claims, the effective scheme, optional exact ClaimScope, and the exact temporal-policy branch. Include the receiving edition whenever changing it can change candidate applicability, cell disposition, receiver’s action, requested family or grounds.
 
-The analysis ClaimGraph carries a finite candidate universe containing only bases whose inclusion or exclusion can change the cell disposition or named receiver action. It carries a closure claim only when the enumeration rule, source boundary, completeness evidence, qualification window, and exclusion argument are exact.
+The analysis ClaimGraph carries a finite candidate universe for the requested result. Keep bases that matter individually or jointly to the disposition, action or requested family and its grounds. Check proposed exclusions together. It carries a closure claim only when the enumeration rule, source boundary, completeness evidence, qualification window, and exclusion argument are exact.
 
 Each candidate is a finite nonempty set of semantic-base subgraphs used conjunctively. Each `CandidateEvaluation` keeps exactness, applicability, acceptance, witness, sufficiency and minimality independent, with supporting claim refs and a reconsideration condition for every unresolved or negative axis.
 
@@ -248,11 +248,11 @@ Derive-mode sufficiency requires derivation of the exact proposition under the n
 
 These candidate tests establish neither R7 actual-premise use nor actual criterion selection. A minimal-family request adds a separately qualified minimality answer.
 
-Compatibility is pairwise, not a candidate property. Every overlapping established pair whose resolution can change the cell disposition or named receiver action receives an exact result naming both alternatives, overlap, supporting claims, and, when conflicting, incompatible consequences plus a bounded E.9 decision.
+Compatibility is pairwise, not a candidate property. Every overlapping established pair whose resolution can change the cell disposition or the required family, its use or the grounds for either receives an exact result naming both alternatives, overlap, supporting claims, and, when conflicting, incompatible consequences. Open the bounded E.9 question for a conflict and record the decision when made.
 
 Candidate axes, pairs, conflicts, and receiving-edition distinctions enter the analysis only under that same effect test.
 
-The temporal partition is maximal and non-overlapping under the selected policy and this candidate set. A no-time-dependence policy yields one atemporal cell. Changes to scope, temporal policy, candidate inclusion, or applicability reopen only the assertions and cells whose disposition or named receiver action can change.
+The temporal partition is maximal and non-overlapping under the selected policy and this candidate set. A no-time-dependence policy yields one atemporal cell. Changes to scope, temporal policy, candidate inclusion, or applicability reopen only the assertions and cells whose disposition, use, requested family or grounds can change.
 
 Apply conflict precedence, then exactly one disposition in each cell:
 
@@ -365,7 +365,7 @@ Can the advertised premises yield the requested conclusion, and would a smaller 
 
 | Bounded cell case | Exactly one disposition and retained distinction |
 | --- | --- |
-| Closed universe {{p},{p,q}}, required axes true, both yield p and their required pair is compatible | `established-compatible`; optional minimality can remain unknown without changing that result. |
+| Closed universe {{p},{p,q}}, required axes true, both yield p and their required pair is compatible | `established-compatible`; removing either base can leave that disposition intact. Removing both loses it. Removing either changes the reported family. |
 | Closed universe with one otherwise sufficient candidate and an unknown witness required by this receiver | `open-no-established`; the missing witness leaves the conjunction unresolved. |
 | Closed universe with one candidate whose exactness is false and required witness unknown | `closed-insufficient`. False exactness defeats the candidate. |
 | One established candidate in an open universe | `established-with-open-candidates`; retain the candidate while admitting further alternatives may matter. |
@@ -416,8 +416,8 @@ The fourth drift is to mistake definition, citation, evidence, or later sufficie
 | CC-PFR.7a Optional link only | A dependency record cites `compatibilityClaimRefs` only for a named maintenance consumer and only after the pairwise compatibility assertion exists independently. The reference creates neither claim. |
 | CC-PFR.8 Carrier meanings preserved | Publication, access, preservation, admission, source, Work/tool, evidence, assurance, and currentness claims keep their exact patterns and identities. |
 | CC-PFR.9 Actual-use truth | `derivedUsingRuleContent` or `evaluatedAgainstRuleContent` cites the exact actual-use claim and satisfies its truth condition. |
-| CC-PFR.10 Analysis threshold | Candidate-family analysis exists only for a named comparison, replay, same-subject conflict, or reliance receiver and includes only candidates, axes, pairs, conflicts, and receiving-edition distinctions whose resolution can change the cell disposition or named receiver action. |
-| CC-PFR.11 Analysis closure | The candidate universe, contract-required axes, candidate establishment results, required pairwise results, temporal cells and established family determine exactly one §3.6 disposition. Any false required axis defeats a candidate despite other unknowns. Optional minimality remains separate. Recompute the affected results together when their cell disposition or named receiver action can change, using the exact RuleContentBasisFamilyAlgebra declaration edition. |
+| CC-PFR.10 Analysis threshold | Candidate-family analysis exists only for a named comparison, replay, same-subject conflict, or reliance receiver and includes only candidates, axes, pairs, conflicts, and receiving-edition distinctions that matter individually or jointly to the requested disposition, family, grounds or use. |
+| CC-PFR.11 Analysis closure | The candidate universe, contract-required axes, candidate establishment results, required pairwise results, temporal cells and established family determine exactly one §3.6 disposition. Any false required axis defeats a candidate despite other unknowns. Optional minimality remains separate. Recompute the affected results together for changes to those answers (§3.6), using the exact RuleContentBasisFamilyAlgebra declaration edition. |
 | CC-PFR.12 Non-permissive boundary | A basis answer supplies no authority, permission, gate passage, Work, actual use, evidence, assurance, or reliance by implication. |
 
 ### E.4.PFR:7 - Common Anti-Patterns and How to Avoid Them
@@ -468,7 +468,7 @@ The three-lane split also controls cost. Use Lane 1 whenever it closes the task.
 
 - **Builds on:** C.2.1 for subject-assertion and analysis-episteme identity, A.6.P and A.6.RCD for exact relation recovery and reusable predicate definition, A.6.0 for `RuleContentBasisFindingDefinition@R7`, A.6.5 for the boundary that keeps predicate parameters outside SlotSpec, and A.6.6 for claim-scoped basedness. This pattern's §3.4 defines framework-edition dependency. E.5.3 constrains only its allowed direction and Core acyclicity.
 - **Coordinates with:** E.4 for framework-family architecture, G.5 for `JointUseSet` and other selected-set results without importing their membership into edition relations, E.4.FPF for FPF form and carriers, E.9 with the E.4.PFAD profile for a framework-architecture answer, C.32.PAD only for an exact project architecture decision, E.11.PUR for recommendation, E.11 for discovery, E.17 for a source-backed publication face and return to source, E.24.PUB for the publication occurrence, form, carrier, audience, bounded use, and availability, and F.18 for names after the value is settled.
-- **Coordinates with:** G.11 for edition pins, currentness, and refresh after a dependency is established, never for the dependency predicate. Use E.22, E.2.DA, E.4.DPF.DA, E.21, and E.23 for quality framing, evaluation, and improvement. Use G.2 for source use, E.9 for DRR and selected-answer reuse, and the exact separate acceptance decision and its authority relation or local rule for accepted-decision reuse. Use A.10 and B.3 for downstream evidence, reliance, and assurance, C.33 and C.34 for selected-structure capture and preservation, and C.35 for exact-result admission to an intended architecture use.
+- **Coordinates with:** G.11 for edition pins, currentness, and refresh after a dependency is established, never for the dependency predicate. Use E.22, E.2.DA, E.4.DPF.DA, E.21, and E.23 for quality framing, evaluation, and improvement. Use F.1 or F.0.2 for source selection or comparison, G.2 for a broad refreshable pack feeding G.3–G.5, E.9 for DRR and selected-answer reuse, and the exact separate acceptance decision and its authority relation or local rule for accepted-decision reuse. Use A.10 and B.3 for downstream evidence, reliance, and assurance, C.33 and C.34 for selected-structure capture and preservation, and C.35 for exact-result admission to an intended architecture use.
 - **Does not replace:** any direct subject pattern, C.2.1 assertion, publication or source decision, evidence or assurance result, authority or permission claim, Work, Method, Transformation, transformation-flow structure, or registered edition.
 
 ### E.4.PFR:End

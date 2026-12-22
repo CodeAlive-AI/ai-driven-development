@@ -131,7 +131,7 @@ Identify the aspect of lineage the question concerns. Relevant histories can inc
 - name, institutionalization, or publication line; or
 - population transmission and continuation.
 
-Compare the explanations the evidence still allows where the difference matters. Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
+Could the later performer have learnt this feature from the proposed source in time? What traces distinguish borrowing from a shared predecessor or an independent response to the same constraint? Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
 
 Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question.
 
@@ -179,7 +179,7 @@ A festival workshop team must choose an attribution note and movement and partne
 | Gwany and Liliana practitioner profile | The profile credits Gwany with creating Tarraxo, dates the partnership and reports that they trained other teachers. | These are claims made in the profile. Sole origin would need independent historical grounds. | Cite the profile for those attributed claims. |
 | TOCA Method page | This teaching account emphasizes touch, observation, control, awareness, connection, musicality, drills, isolation and placement. | It is a commercial practitioner description. Learners’ capabilities and the effectiveness of instruction require evidence of the relevant work. | Select specific distinctions to try in a workshop. |
 
-These sources leave Angolan antecedents, predecessor relations, independent corroboration and current receiving capability open. The team can publish the attributed note and try the selected teaching approach. Use `MDPE.17` for a further question about how to arrange reception, what the learners actually did or how a source contributed.
+These sources leave Angolan antecedents, predecessor relations, independent corroboration and current receiving capability open. The team can publish the attributed note and propose a workshop trial of their own. Can the partners feel a change of contact in time to redirect? Use `MDPE.17` for a further question about how to arrange reception, what the learners actually did or how a source contributed.
 
 #### MDPE.18:4.2 - Music: an Algorave brief uses a pinned community source
 

@@ -51,7 +51,7 @@ Use a sufficient current answer directly. Where a material rule is ambiguous or 
 
 Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. Reuse OCE.14 when its comparison of organizational revisions supplies the needed analysis.
 
-If retaining the current arrangement or repairing its operation answers the difficulty, return that choice and any needed execution repair. Continue below only for a selected arrangement change.
+Retaining the arrangement or repairing its operation can resolve a difficulty. If asked to improve it, compare the benefit of changing it with the burden of transition and continued use. Continue below for a selected change.
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
@@ -69,7 +69,7 @@ If a condition remains unsatisfied, return the achieved result and the next need
 
 Provide the operative wording and its practical consequences to those who rely on it. Update the affected instructions, assignments, permissions, services and records. Explain how a pending matter should proceed and who answers a remaining authority question.
 
-To assess the arrangement before use, establish which capabilities the organ needs and whether the participants can draw on them together on the terms promised. An authoritative record can establish that the corporate act took effect. When the conclusion depends on its constituent operations or they are themselves under review, trace those required by the procedure, such as casting and counting votes in the matter. An earlier explanation of a limit may inform the vote. A secretary’s ability to give that explanation can remain available on a day when the vote is cancelled. A representative trial can resolve a remaining question about the arrangement.
+Before use, check whether participants can exercise the required capabilities together on the terms promised. A representative trial may settle a remaining doubt. An authoritative record can establish that a corporate act took effect. Trace its constituent operations, such as casting and counting votes, when they are in question or the conclusion depends on them.
 
 Correct an operating defect through the appropriate method. Do not treat an unchanged software limit as the law, or a changed software limit as a grant of authority.
 

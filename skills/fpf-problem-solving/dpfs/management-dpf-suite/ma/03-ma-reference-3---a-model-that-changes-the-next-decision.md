@@ -1,7 +1,7 @@
 ## MA.Reference:3 - A model that changes the next decision
 
-In MA.1's constructed test-order case, 100 accepted units require 26–29 rig-hours. The supplied arrangement has 20 usable hours and one additional ten-hour block costing 240. Materials and supplier use add 300. The model therefore supplies 540 of additional payments, rather than the report's 1,500 assigned cost.
+When a report suggests declining an order, recover the work and payments that taking it would change. In [MA.1 §5.1](08-ma-1---build-the-resource-consumption-and-cost-model.md#ma151---a-test-order-below-reported-average-cost) that changes a reported loss into a prospective gain before financing.
 
-OPS.14 uses those quantities and the stated absence of displacement to compare the 1,200 receipt with 540, giving 660. Its funding question uses the whole timed cash position. Under the example's baseline cash assumption, 440 is paid now, 100 is due on day 7 and the receipt arrives on day 28; a 40 day-7 funding gap remains. The favorable comparison and the unresolved funding are both useful results.
+Can we fund it? Follow the balance through the payment dates. An obligation common to both choices cancels in the comparison and can still prevent payment.
 
-Other entries change different actions. MA.4 explains how inventory and receivables connect profit to cash. MA.6 preserves an expectation of 100, ambition of 120, request for provision covering 130 and authorization covering 110. MA.8 distinguishes the recovery of past acquisition or development payments from a new continuation choice. MA-E4 joins two cohorts before testing the common capacity and payment dates.
+Use MA.4 to reconcile profit with cash and MA.6 to compare provision with demand. MA.8 separates past outlays from the choice to continue. For two cohorts sharing resources, begin with MA-E4.

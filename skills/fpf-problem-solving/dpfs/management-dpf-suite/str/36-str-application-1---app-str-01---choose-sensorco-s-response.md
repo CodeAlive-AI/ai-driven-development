@@ -24,7 +24,7 @@ The lower price weakens the case for another generic device offer. Existing devi
 
 The PSDA.7 account concerns the same decision. Six interviewed customers expressed interest. The installed-base conversion rate remains unknown. The service-cost estimate omits travel and incident coverage. Licensing still lacks evidence of the required data-reuse right.
 
-Two of the six customers are willing to discuss a bounded paid trial next quarter at a stated price ceiling. Agreement to participate and permission for the proposed use remain open. Four already-funded internal engineer-days can complete costing from existing records and specify the smallest relevant trial. This preparation needs no new purchase or customer-data use. Only four discretionary days fall before the Board’s next trial decision.
+Two of the six customers are willing to discuss a bounded paid trial next quarter at a stated price ceiling. Agreement to participate and permission for the proposed use remain open. Four already-funded internal engineer-days can complete costing from existing records and specify the scope and cost of a sufficient trial. This preparation needs no new purchase or customer-data use. Only four discretionary days fall before the Board’s next trial decision.
 
 The Board’s criterion protects current service and its incident reserve first. It then seeks a repeat paid contribution less exposed to generic-inspection price competition. The Board is willing to postpone four days of device-diagnostic improvement for an attainable answer that could alter the service decision.
 
@@ -43,10 +43,10 @@ STR.4 and STR.9 compare the same twelve-month question under three plausible con
 | Future condition | Device-only continuation | Four-day service preparation | Consequence for the present choice |
 | --- | --- | --- | --- |
 | Commoditization continues and customers seek accountable service | Sustains contracted service. The differentiated contribution remains missing. | Can establish whether a bounded paid trial is economically plausible and worth pursuing. | The Board’s accepted trade-off favours four days of preparation over device diagnostics. The twelve-month direction remains open. |
-| Purchasing freezes for the full horizon | Sustains existing contracts without service-development work. | No customer can undertake a paid trial in time to inform this choice. | If established before preparation, continue device-only and retain the four days for diagnostics. |
+| Purchasing freezes for the full horizon | Sustains existing contracts without service-development work. | No customer can undertake a paid trial in time to inform this choice. | If the freeze is known before preparation and only the trial could use the estimate, propose keeping the four days for device diagnostics. |
 | Customer-data reuse is restricted | Continues under existing permitted uses. | A customer-local service may be possible under an applicable permission. | Continue preparation if an attainable permission determination could leave a worthwhile local option. Otherwise favour device-only. Cross-customer licensing needs its own rights. |
 
-The futures are conditions for comparison. Their occurrence remains unknown. STR.5 distinguishes the directions and their selection rules. STR.6 develops complete courses within them. AI, training and a platform make different contributions to those courses.
+Data restrictions can coincide with a freeze. If these futures are still indistinguishable when the team must allocate the four days, compare what each allocation can achieve across them. STR.5 distinguishes the directions and their selection rules. STR.6 develops complete courses within them. AI, training and a platform make different contributions to those courses.
 
 SensorCo could deliver a customer-local service internally or use a provider. Those options need different support and access. The team can retain an unselected option’s description without funding its trial. A new contribution or constraint may justify constructing a different option.
 
@@ -70,11 +70,11 @@ The team has 80 engineer-days. Current service needs 52 and incident recovery ha
 
 The smaller proposal assigns 8 days to preparation and, if separately permitted, initial use and interpretation. It assigns 6 to the platform subset and 4 to learning and support. Service and reserve bring the total to 78. The two unallocated days carry no extra recovery commitment.
 
-Within the six platform days, two preserve device-compatible interfaces and maintenance instructions. Four remain for the service-specific subset, postponing a two-day service-diagnostic enhancement. The two fallback days are included in 78. The two unallocated days and the four-day device improvement forgone for preparation are separate. Maintaining the fallback keeps a device-only return possible through the first decision. Longer retention needs its own cost and capability assessment.
+Only six available days in the window can cover platform work. Of those, two preserve device-compatible interfaces and maintenance instructions. Four remain for the service-specific subset, postponing a two-day service-diagnostic enhancement. The two fallback days are included in 78. The two unallocated days and the four-day device improvement forgone for preparation are separate. Maintaining the fallback keeps a device-only return possible through the first decision. Longer retention needs its own cost and capability assessment.
 
 The smaller configuration fits the aggregate workload assumptions. A critical-day collision or unavailable skill can still make it infeasible. If the reduced scope cannot deliver the complete service and handle its exceptions, the proposal needs revision or rejection.
 
-OCE.9 can help design an organization-capability increment. If the Board selects implementation, check whether the platform provider can supply the tool and access, whether the necessary human preparation is available and how the service owner will protect the operating limit. Use existing adequate provision or arrange the missing contribution. Customer time, vendor charges, financing and consequences for affected parties also matter to the economic comparison.
+Use OCE.4 to design the organizational contributions and OCE.9 to realize them. If the Board selects implementation, check whether the platform provider can supply the tool and access, whether the necessary human preparation is available and how the service owner will protect the operating limit. Use existing adequate provision or arrange the missing contribution. Customer time, vendor charges, financing and consequences for affected parties also matter to the economic comparison.
 
 
 
@@ -92,11 +92,11 @@ STR.11 carries the PSDA.7 limits into the decision. The six reports establish in
 
 STR.12 connects two illustrative signals to different returns.
 
-A qualified forecast above 80 engineer-days next month, including the protected 8-day reserve, must arrive before allocation. During preparation the team returns the infeasible allocation proposal. If a trial has since been authorized and the agreed suspension rule applies, the service owner suspends it under that authority and the Board reconsiders its scope.
+Before allocation, suppose the qualified forecast for this proposal exceeds 80 engineer-days next month including the protected 8-day reserve. During preparation the team returns the proposal for review with the forecast overrun. If a trial has since been authorized and the agreed suspension rule applies, the service owner suspends it under that authority and the Board reconsiders its scope.
 
 If the costs or justified bounds during preparation rule out every worthwhile service configuration, the team can end the inquiry and recommend device-only continuation. The same finding after an authorized trial blocks expansion and returns the preference to the Board. If the possible values of a missing cost could change the recommendation, identify which choice remains open.
 
-Changes in permissions, finance or conditions for affected parties can also require reconsideration in this case. Keep independent device commitments and service protection while their grounds hold.
+Changes in permissions, finance or conditions for affected parties can also require reconsideration in this case. Identify outstanding device and service commitments. Seek recovery or an authorized change if their basis fails.
 
 
 

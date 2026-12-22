@@ -11,7 +11,7 @@ HCD.4 compares current and target capabilities across simultaneous work. Preserv
 | The conclusion you want to support | Evidence it needs |
 | --- | --- |
 | “This release work occurred.” | Evidence of that release operation on the relevant configuration within the stated period. To attribute it to a particular performer or Method, establish that additional fact. |
-| “That occurrence produced this result or consequence.” | The result or a supported result claim connected to the occurrence. |
+| “That occurrence produced this result or consequence.” | Identify the result and what links it to that occurrence. To attribute an effect, examine what would have happened without it. |
 | A conclusion that depends on a work record | A record connected to the occurrence and result. Other conclusions may use adequate direct observations. |
 | Current demand, a constraint on performance, or a current capability profile | For demand, establish what work will be required and when. An assignment or access rule can already establish a need or an obstacle. For the engineer’s capability, use evidence of their own performance under relevant conditions, including permitted assistance, unfamiliar work where needed, and available results from specialists. Seek another observation when it can settle a remaining question. |
 

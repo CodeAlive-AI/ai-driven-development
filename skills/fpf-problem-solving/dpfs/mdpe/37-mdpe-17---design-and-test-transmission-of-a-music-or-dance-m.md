@@ -119,7 +119,7 @@ State which differences are acceptable, which changes are wanted and which would
 
 #### MDPE.17:3.4 - Design support and context variation for the claim
 
-For a proposed arrangement, choose the method needed for teaching, rehearsal, reconstruction, learning, evaluation or control. For earlier work, establish which method was used when that matters. Use existing observations when they cover the question and conditions. Design a trial when its answer could justify the effort. If the necessary observation is unavailable, identify the conclusion that remains open.
+What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides it, vary the cue, let the receiver choose a continuation and use the outcome for correction. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Design a trial where the answer warrants the effort or say what remains open.
 
 | Claim | Evidence to seek in existing work or obtain in a trial |
 | --- | --- |
@@ -271,7 +271,7 @@ Select the questions that bear on the design, observation or decision requested.
 - Which method did the receiver use, what difference supports a variant claim, and which features are still proposed or uncertain?
 - For a further decision, what supports retaining, changing, narrowing or stopping the arrangement? What would warrant reconsidering that choice?
 
-Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material. A repeated example or a recorded concert can establish a bounded performance, while transfer and retention require evidence under the relevant conditions. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
+Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material. Observe the learner repeat the demonstrated phrase. What did that learner do with the help available? A concert recording can document an actual performance. For transfer or retention examine the changed conditions or later occasion. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
 
 ### MDPE.17:6 - Common Failures and Repairs
 

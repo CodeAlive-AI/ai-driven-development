@@ -10,15 +10,15 @@ CUST.1 first places the existing provision beside the customer's required result
 
 CUST.3 constructs a candidate family: a common monthly reporting purpose, qualified input meanings, an ordinary hosted member and a private member with stated access and preparation conditions. A disconnected immediate-response service is excluded because its operation and support do not fit the common basis.
 
-CUST.4 sets aside the hosted member because this order requires private hosting, then tests whether the private member fits. It makes the necessary customer work visible. CUST.5 investigates the unsettled access condition through a permitted bounded attempt. The field result supports local use with assistance, but reveals manual input correction that was absent from the shared-delivery claim.
+The order excludes hosting by the provider. For private hosting the engineer checks access (CUST.4) and investigates the first setup (CUST.5). In a successful attempt the team both obtained access and corrected the input by hand. Which difference mattered? What must recur for the next delivery?
 
-CUST.6 reconstructs that correction, makes input interpretation and exception handling explicit, and supplies preparation and scheduled help. Another prepared performer then performs the work. If extra author assistance remains necessary, the provider can retain it as explicit assisted provision, improve the method or narrow the supported class.
+The delivery lead makes the correction, input decisions and handling of exceptions explicit (CUST.6), arranges preparation and schedules help. Check what another prepared performer can now deliver. If the service still requires help from the author, secure it, improve the method or narrow the offer.
 
-CUST.7 compares the full work at the intended volume. Under illustrative assumptions, six bespoke cases at six hours each require 36 hours; twelve hours of common preparation plus six deliveries at three hours each require 30. At two cases the shared arrangement requires 18 hours against 12. A ten-hour transition obligation makes the six-case shared arrangement require 40. These comparisons support only the stated work boundary; they still need timing, capability, funding and service conditions.
+Include the transition for existing customers. [CUST.7 §5](20-cust-7---evaluate-growth-and-customization-with-full-resourc.md#cust75---archetypal-grounding) shows how this can reverse the advantage of shared preparation at the intended volume. Check timing, capability, funding and service terms too.
 
 CUST.8 then asks what a changed “active” rule does to existing reports. Technical interface compatibility does not preserve an old report's meaning. The provider constructs a supported old profile, an agreed transition or another feasible continuation before changing that customer's provision.
 
-Change one premise: the customer's data and worked examples may be used locally but not for a later customer or partner. Local success can remain valid. The common package needs a permitted alternative basis and requalification of any affected property. Its additional work belongs in CUST.7; technical portability supplies no permission.
+Suppose the customer’s data and teaching materials may be used only locally. Replace illustrations with permitted ones. If evidence needed to qualify the shared service becomes unavailable too, obtain adequate grounds for each affected property. Account for the extra work in CUST.7. Local success can stand.
 
 ### CUST.Reference:5.2 - Repeatable public learning provision
 
@@ -28,7 +28,7 @@ The useful result is participation in a specified learning activity with the nee
 
 CUST.4 compares an assisted group session, a supported remote session and a local individualized arrangement. The choice includes the resident's actual preparation and access. CUST.5 uses permitted participation to learn whether the obstacle is the language, the device or missing help; it does not infer a general causal effect from one session.
 
-CUST.6 prepares another facilitator through examples and practice, supplies device support and lets the receiving branch perform the session under the promised conditions. If one central expert is still needed for every difficult device, the method may be repeatable with that help, but expanding branches has not removed the central constraint.
+Show facilitators how to tell when device help is needed. Arrange practice and that help (CUST.6). Can the receiving branch now run the session under the promised conditions? If one central expert is still needed for every difficult device, the method may be repeatable with that help, but expanding branches has not removed the central constraint.
 
 CUST.7 compares the common preparation, facilitation, equipment, travel, coordination and continuing help against the programme's resource basis and public purpose. Donated time and residents' effort remain real contributions. A positive financial margin per participant is not an acceptance condition.
 

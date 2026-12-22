@@ -103,9 +103,9 @@ Stop with the established formula, impossibility result, useful restriction or i
 
 #### MATH.11:4.6 - Retain the construction through a change
 
-For a changed initial state, retain the preservation equations and recompute the initial invariant value. For a changed target, compare its value using the same proved relation.
+For a changed start, check preservation over all newly reachable transitions and compute the new initial value. A changed target can be tested by the same invariant within the established domain.
 
-For an added or altered transformation, substitute that rule into the current invariant first. If it fails, include the new preservation equation and solve the affected system again. Removing transformations preserves any old invariant, although further invariants may become available.
+For a changed rule, check the old invariant on all transitions now possible. If it fails, rebuild the equations from the rules still allowed and solve again. Removing transitions alone preserves old invariants and can admit new ones.
 
 A change of arithmetic, rounding or retained state can change the algebra itself. Recompute the affected identity before using its consequence. MATH.7 can transport the expression through a reversible representation; MATH.2 addresses an identification that must preserve a requested operation or answer. B.5.RR follows the changed mathematical result through a larger argument.
 
@@ -183,7 +183,7 @@ For the construction and use at hand:
 3. The preservation equations cover all allowed rules, with any stronger polynomial-identity requirement visible.
 4. The constructed expression satisfies those equations. For an initial-value claim, it gives the stated value on the specified starting state.
 5. The finite-sequence argument supplies the reach of the conclusion.
-6. An impossibility claim separates invariant values; a reachability claim also has its sequence or sufficient theorem.
+6. To prove impossibility by this invariant, exhibit distinct values. To establish reachability, give a sequence or a sufficient theorem.
 7. A failed invariant search retains the family and scope searched.
 8. Changes to initial data, target, transformations or arithmetic reopen the corresponding calculation.
 

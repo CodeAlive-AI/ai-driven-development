@@ -81,7 +81,7 @@ At the start, restate the purpose, result and limits. Use the question the recip
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
-When accounts differ, first ask whether they change the commissioned action or its required grounds. The recipient can take a step supported by both accounts. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
+When accounts differ, first ask whether they change the commissioned action or its required grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
 
 Protect the distinction between interaction and professional action. A repairer receiving advice still needs to judge its applicability and satisfy the conditions governing the actual repair. An author owns changes to a draft. A neighbourhood volunteer can propose an action without acquiring authority over other residents.
 
@@ -116,7 +116,7 @@ Do not use group size as the sole continuation test. A small group can deliver t
 | Useful result, acceptable burden, and willing continuation | Keep the working arrangement and change only a demonstrated obstacle. |
 | A relevant question, but no willing capable contributor | Revise the request or terms, obtain another supplier, or return the offer to CB.1. |
 | A helpful discussion, but no evidence of application yet | Preserve the useful discussion result and the unanswered application question. |
-| Conflicting advice with no available deciding basis | Give the recipient any step and grounds common to the remaining accounts. If a required choice depends on the difference, return the open question to a qualified contributor. |
+| Conflicting advice with no available deciding basis | Give the recipient a step justified across the remaining possibilities if one exists. If a required choice depends on the difference, return the open question to a qualified contributor. |
 | Results depend on organising work that exceeds available support | Obtain provision, agree a feasible division of work or use the terms of the exchange to settle what participants are still owed. |
 | A resource or individual service would answer the recurring need more directly | Use that route and retain only the mutual activity that still adds value. |
 
@@ -187,7 +187,7 @@ A proposed exchange may satisfy the planning conditions while its practical outc
 | Select helpers by visible status alone | Establish their suitability, availability and permission for the specific question. |
 | Treat every answer as equally valid to maintain harmony | Compare the assumptions and domain basis; retain uncertainty or seek a qualified contribution where needed. |
 | The organiser answers, prompts and follows up everything, then declares the community independent | Identify the organising contributions, retain necessary support and test a specific redistribution. |
-| Count a useful discussion as successful application or learning | Establish who performed the relevant action and under what conditions. Evidence from the exchange itself may suffice. |
+| Count a useful discussion as successful application or learning | The exchange may show who applied the method and with what help. For learning, establish what they can now do that they could not do before with comparable help. |
 
 ### CB.2:9 - Consequences
 

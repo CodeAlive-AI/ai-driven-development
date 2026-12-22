@@ -83,7 +83,7 @@ Write the result at the smallest affected scope.
 
 | What the qualification establishes | Useful return |
 | --- | --- |
-| A compatible route or an applicable existence argument supports the transitions and their joint limits for this subject, configuration, use, and horizon | State bounded reachability, the supporting conditions, residual uncertainty, and the event that would reopen it. |
+| A compatible route or an applicable existence argument supports the transitions and their joint limits for this subject, configuration, use, and horizon | State the reach and conditions. For a guarantee show how one rule works on timely information (§4.1, C.40.OP §4.4.1). Retain uncertainty and the reason to reopen. |
 | A material premise is missing but the candidate is specified well enough to qualify | Retain a conditional opportunity; name the claim withheld, supplying practice, and result that could support or defeat it. |
 | A qualified constraint defeats the proposed transition or combination | Reject that route for the stated use, or construct a revised candidate; retain independently supported alternatives. |
 | The starting condition, finite change, or jointly necessary conditions are too unclear to test | Return an unresolved candidate and the missing description or evidence, without asserting reachability or impossibility. |
@@ -108,9 +108,7 @@ Reopen only the affected claim when its subject, starting configuration, use, ho
 
 #### C.40.JF:5.1 - Two feasible support directions cannot share the same hours
 
-Consider a constructed engineering-organization case. Two departments want better acceptance preparation during an eight-week period. The current arrangement is manual review. Candidate A supports one department with a qualified reviewer; candidate B supports the other with the same specialist. The following are stipulated case premises, not reported field evidence.
-
-The relevant practice has qualified each direction separately for its own use. Each requires the same specialist to review its own confidential work for two hours every week for all eight weeks. Each review occupies the specialist for the full two hours, and the departments' access conditions require separate reviews. The organization has confirmed only two hours per week for this inquiry, after existing obligations. The protected condition is no overtime or loss of urgent operating cover. Setup and the remaining dependencies are covered in each separate qualification.
+Two departments want better acceptance preparation for eight weeks. Suppose the practice has qualified each proposal separately. In A a specialist reviews one department’s work. In B the same specialist reviews the other’s. Each review takes two full hours every week. Access to confidential work requires separate reviews. After existing commitments the specialist has two hours a week available. The organisation must preserve urgent cover and avoid overtime. Each proposal covers its own setup and other dependencies.
 
 | Claim | Joint test and result |
 | --- | --- |
@@ -138,11 +136,11 @@ In this constructed case, a team has a model benchmark result and permission to 
 
 The benchmark does not establish the receiving configuration's performance. To rely on the new arrangement, establish permission for operational processing, continuing access, evaluation coverage and the oversight required by its operating terms. Where those terms reserve disputed assessments to a person, establish that the cases can reach that person in time. Use the AI, data-governance, and operating practices' results through A.15.9. Until the required transfer and support results exist, retain the arrangement as conditional.
 
-If the qualified data result excludes that operational use, reject the access-dependent route for that use. Preserve a permitted manual route when its evidence is independent. A population or lineage can likewise be the subject of a scientist's reachability hypothesis, but it is not thereby an advice recipient or authorized chooser; a proposed intervention remains the scientist's or organization's separately governed case.
+If the qualified data result excludes that operational use, reject the access-dependent route for that use. Preserve a permitted manual route when its evidence is independent.
 
 #### C.40.JF:5.4 - All pairs fit but the whole combination does not
 
-All pairs can fit while the whole set does not. In a separate arithmetic illustration, three non-shareable seven-hour activities each draw on one eighteen-hour budget. Every pair needs fourteen hours; all three need twenty-one. The deficit rules out that combination under those premises. It does not choose an optimal subset. Two separate six-hour reviews likewise exceed eight available hours if each occupies the same reviewer throughout.
+All pairs can fit while the whole set does not. Three non-shareable seven-hour activities draw on one eighteen-hour budget. Every pair needs fourteen hours. All three need twenty-one. This rules out taking all three together and leaves the choice among smaller sets open.
 
 ### C.40.JF:6 - Bias-Annotation
 
@@ -192,7 +190,7 @@ Separating the qualification of each premise from the joint test also makes work
 
 **Best-known line for this use.** Reuse holder-qualified results, then test their finite configuration and joint constraints. This pattern **adopts** A.15.9's single result-acquisition method in `:4.2` and **adapts** C.11.CRC's finite-change, interaction, transition, and option-effect analysis in `:4.3`–`:4.4`. The supplying domain retains the feasibility model and evidence. This division makes the resource conflict visible without requiring a second domain investigation.
 
-**Serious alternatives and trade-off.** A list of separately qualified premises is cheaper to maintain, but in the eight-week case it admits a combination that requires twice the available support. At comparable reading effort, the joint row reveals the decisive conflict. A complete domain schedule or feasibility analysis is the stronger alternative when the question is already an implementation problem and its conditions are stable; reuse that result. For an early opportunity inquiry, constructing such a model for every candidate can cost more than the bounded rejection or gap requires. This is a proportionality judgement, not a measured efficiency result.
+**How far to develop the comparison?** Listing separate qualifications leaves the shared demand open. Counting the two separate reviews against the same two hours rules out the combination (§5.1). When deciding how to implement a feasible direction, use a suitable domain schedule or feasibility analysis. Reuse its answer where it covers the joint question.
 
 **AI-specific source return.** The current [NIST AI RMF Playbook, MAP 1.1 and MAP 4.1](https://airc.nist.gov/airmf-resources/playbook/map/) provides guidance for mapping receiving context, non-AI alternatives, third-party components, and continuing support risks. This pattern **adapts** that line in `:4.2` and `:5.3`: a model result and data access are ingredients whose receiving-use limits matter. Its AI risk guidance does not supply the missing client results or establish a common human/AI development mechanism.
 

@@ -67,7 +67,7 @@ For a yes/no-preserving decision reduction, establish both directions:
 
 `A(x) iff B(f(x))`.
 
-Then the B-answer is the A-answer. If recovery reverses or otherwise changes the returned answer, state that rule and prove the resulting correspondence. For example, one positive implication alone leaves the no branch undecided.
+Then the B-answer is the A-answer. If recovery reverses or otherwise changes the returned answer, state that rule and prove the resulting correspondence. If all we have is `A(x) implies B(f(x))`, a no for B rules out A. A yes for B leaves A open.
 
 When several queries are needed, construct the calling algorithm. State how a returned answer determines the next query and retained state, why every query is admitted, and why correct target answers lead to termination with the required A-answer. An adaptive reduction is a procedure using the solver, rather than one fixed input map.
 
@@ -88,7 +88,7 @@ For a complexity consequence, use a reduction with the required resource bound. 
 
 #### CMP.1:4.5 - Derive the cost that can change the choice
 
-When cost matters, include input conversion, query size, solver calls and answer recovery under a named computational model. If conversion costs `T_f(n)`, its output has size at most `m(n)`, B costs `T_B(m(n))`, and recovery costs `T_r(n,m(n))` including the returned answer size relevant to it, the one-query construction has the corresponding total bound:
+When cost matters, include input conversion, query size, solver calls and answer recovery under a named computational model. If conversion costs `T_f(n)`, its output has size at most `m(n)`, B and recovery cost at most `T_B(m(n))` and `T_r(n,m(n))` over all sizes up to that limit including the returned answer size relevant to it, the one-query construction has the corresponding total bound:
 
 `T_A(n) <= T_f(n)+T_B(m(n))+T_r(n,m(n))`.
 

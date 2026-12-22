@@ -15,7 +15,7 @@ For twelve participants, `32 × 6.5 + 2 × 16 = 240` teaching hours, averaging 2
 
 For the intended learning action, use HCD.5 to select a method on the starting evidence, mechanism, task, provider, risk and observation need. Before the audience is known, make the choice conditional and identify the evidence needed at entry. HCD.6 can supply representative action and refusal cases using compatible FW8 data and the changed 24- or 22-hour limit. Use HCD.7 to assess sources, tables, calculator, AI conditions, assessor competence and capacity, human checking and fallback. Use HCD.8 for a remaining contribution that must be obtained or developed.
 
-Assessor preparation can use three contrasting answers, a ten-change proposal supported by 24 hours, an unsupported promise of twelve under the same limit, and a justified request when firmware evidence is missing. The prospective assessors judge independently and resolve differences against the criterion. In the proposed operating test, examine whether judgement on a 22-hour case is consistent and timely. Evidence from that test concerns the observed service and conditions. Wider competence, whole-window provision and learner effect each need their own basis.
+Use [HCD.8 §5.1](25-hcd-8---obtain-or-build-missing-human-capability-development.md#hcd851---calibrate-assessors-on-three-contrasting-answers) to prepare assessors. Can each preserve a limited valid recommendation, reject an infeasible promise, distinguish a justified request for evidence and return the judgement in time? Compare their judgements with the qualified answers. Check whole-window capacity separately. Learner effects need observations of learners.
 
 With HCD.9, retain the first response, help received, criterion-bearing feedback and the learner’s subsequent action. In practice, give the learner a targeted opportunity to use the correction. For a finding about subsequent performance, use an adequate observation of the affected action. An adequately supported first response may stand. Use HCD.10 to vary a consequential condition, return after an interval, interleave plausible methods or change support or challenge. Learning, transfer, retention and causal effect require corresponding evidence.
 
@@ -36,7 +36,7 @@ The proposed Q2 unfamiliar-Method instrument remains a distinct design task:
 
 | Minutes | Intended observation |
 | ---: | --- |
-| 5 | Prior familiarity and relevant conditions. |
+| 5 | Prior familiarity and relevant conditions. Use records or questions that leave the method unnamed until after recognition. |
 | 8 | Unannounced recognition and finding a usable source, without a PatternID cue. |
 | 22 | First application after every participant receives the same exact new source. |
 | 15 | Adaptation to a material changed condition. |

@@ -44,23 +44,23 @@ Return to DTM.1 if “the variant” sometimes means the description and sometim
 
 Trace how a recipient encounters an actionable variant. A contact matters only through what it makes available. Identify any condition whose absence prevents the receiving event: a needed capability, usable tool, compatible interface, time or authority, for example.
 
-For one period, let E be relevant exposure, G the required opportunity or support, and U the receiving event. When U requires E and G, the chain rule gives:
+For one period let E be relevant exposure, G the required opportunity or support and U the uptake event through this route. If U requires both and P(E∩G) = 0, then P(U) = 0. Otherwise, when U requires both, use the chain rule
 
 ~~~text
 P(U) = P(E) × P(G | E) × P(U | E,G).
 ~~~
 
-The conditional terms retain dependence; multiplying three unrelated marginal probabilities would assume more. If use can begin through independent invention or another channel, add that event path rather than treating all use as transmission from the selected source.
+Each factor refers to the recipients reaching that step. If independent invention or another channel can produce the same first use, count that use once. Distinguish exclusive paths, including joint contributions, or estimate the probability of their union.
 
 A brief account such as “the group saw the method but cannot run the required tool” may finish this step. Estimate numerical terms only when they change the next use.
 
 #### DTM.2:4.3 - Choose a contact law that matches the mechanism
 
-For independent opportunities with per-contact success probability p and n contacts, the chance of at least one success is 1−(1−p)^n. This construction requires comparable independent trials. It is not justified merely by counting contacts.
+Track those who have yet to adopt. If, in each of n periods, the conditional probability of first uptake in that whole remaining group is p, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
-In continuous time, define the hazard for a specified recipient who is still eligible for the event. The conditional probability of its first event over a small interval Δt is approximately hΔt; h has units of inverse time. Under a constant hazard, the interval probability is 1−exp(−hΔt), not h itself.
+For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
 To construct the population flow, count the eligible recipients once. In an illustrative fixed population of N participants, with fraction f already using the variant, homogeneous mixing may support an eligible recipient's hazard h=βf. Then:
 
@@ -78,9 +78,9 @@ If competing variants or mechanisms could explain the same uptake, retain those 
 
 After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Keep the change conditional on the source, receiving conditions and chosen event.
 
-For discrete alternatives, K(i|j) can represent the probability that an uptake from source variant j yields recipient variant i. Each source column sums to one over the included possible outcomes. If a failed or unclassified outcome matters, include it or separately state the conditioning that excludes it.
+For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
-With accepted source flows a_j, the receiving flow is:
+With accepted source flows a_j, counting each uptake under one source or combination, the receiving flow is:
 
 ~~~text
 b_i = Σ_j K(i|j) a_j.
@@ -100,7 +100,7 @@ Stop when the law supports the intended comparison. Return to the event path if 
 
 #### DTM.2:5.1 - Transmission can reconstruct the practice
 
-Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Among their accepted source encounters, 60% carry A and 40% carry B. The accepted flows are therefore 18 and 12.
+Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Among these first uses, 60% carry A and 40% carry B. The expected flows are 18 and 12.
 
 Assume the recipient retains A after an A encounter with probability 0.9, while a B encounter yields A with probability 0.2. The other outcomes yield B. The receiving flows are:
 
@@ -111,7 +111,7 @@ B: 0.1 × 18 + 0.8 × 12 = 11.4.
 
 These are expected counts, not fractions of a particular person. Thirty uptakes do not mean thirty faithful copies. If accepted encounters favour one source differently, use their composition rather than the source population's composition.
 
-An intervention that helps more recipients obtain the required tool changes uptake. An intervention that helps recipients preserve a needed operation changes K. They are different proposed effects and need different observations.
+Tool access may change uptake. Teaching the operation that distinguishes A from B may change K, the probabilities of reconstructing either variant. Check the two effects separately.
 
 #### DTM.2:5.2 - Reinforcement is a different law
 
@@ -125,7 +125,7 @@ The useful result is a choice between mechanisms to investigate, rather than adj
 
 A dance workshop distributes a turn demonstration. A view count records what the platform calls a view. It can measure exposure among these learners if its coverage and counting rule support that interpretation. A learner's attempt, successful execution with a cue, uncued execution and later teaching provide different events.
 
-If the learner needs a coordination method not supplied by the demonstration, raising the number of views need not increase the target performance. HCD and the relevant movement methods supply the acquisition work. The transmission model records its effect on the chosen transition, rather than treating a missing capability as unwillingness or resistance.
+If learners miss the coordination, more views may leave performance unchanged. Use HCD and the movement method to arrange practice and feedback. Assess the change in the selected task, keeping the help available explicit. Distinguish difficulty performing the turn from unwillingness to try.
 
 #### DTM.2:5.4 - A recipient hazard becomes a population flow
 

@@ -82,7 +82,7 @@ The suite user needs one description that can:
 
 ### A.6.7:4 - Solution
 
-Start with what the users must obtain and the conditions of use. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Compare the candidate combinations against the required results and any constraints on using the operations together. Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
+Start with what the users must obtain and the conditions of use. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Check forward too (§4.4). Can the members deliver those results together starting with the available inputs? Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
 
 #### A.6.7:4.1 - `MechSuiteDescription` (data model)
 
@@ -234,7 +234,11 @@ SuiteSpecPins := ⟨
 
 #### A.6.7:4.4 - SuiteProtocols
 
-A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. Express it for the permitted combination. A shared edition alone leaves their order open. The protocol description:
+A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition constrains the combination but leaves the order open.
+
+**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? Carry their actual or guaranteed outputs forward, checking joint conditions as you go. A cycle of promises may supply no starting input. Where a step can be skipped or a guard can abstain, follow what remains possible. State when the protocol can still deliver the promised result and when it stops short.
+
+The protocol description:
 
 * MUST name the member mechanisms it uses,
 * MAY mark steps as optional,
@@ -289,7 +293,7 @@ The case's independently stipulated specification editions are:
 
 These definitions are the cited case specifications, outside the suite description. `OfferBasis@1` gives position `cost` the price Characteristic and EUR ratio scale, and position `quality` the declared defect-free proportion Characteristic and a dimensionless ratio scale. The already admitted measure profiles are A=(10 EUR, 0.8), B=(12 EUR, 0.9). Both use these positions, with complete exact stipulated values.
 
-**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared conditions are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. The one protocol contains four required steps:
+**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared conditions are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. Successful selection requires all four steps. On abstention skip the barred operation. `SelectEligibility` can still assess a proposal with missing comparisons.
 
 | Selected member | Operation | Required references |
 | --- | --- | --- |
@@ -332,7 +336,7 @@ Gate decisions remain at the gate; acceptance clauses, task signatures or gate p
 
 ### A.6.7:5 - Archetypal Grounding
 
-A suite is an archetypal mechanism-suite “passport”:
+Read §4.6 from the question of which offers to retain. Leaving out comparison loses the basis for selection. Leaving out selection still lets the buyer compare the offers. The suite description is the mechanism-suite “passport”:
 
 * It answers **what mechanisms exist in the bundle** and **what shared invariants** make their composition lawful.
 * It provides **shared governing spec anchors** (pins) that downstream planning and work must cite.
@@ -379,7 +383,7 @@ A `MechSuiteDescription` is conformant iff all applicable items hold:
 
 **CC‑A.6.7‑13 (No Pack conflation).** The suite MUST NOT be introduced, named, or used as a publication/shipping `Pack`.
 
-**CC‑A.6.7‑14 (Protocol closure & explicitness).** Each step resolves to one member declaration edition and one operation designator in that declaration (WF‑MS‑2). The operation's argument, result, law and admission meanings are recoverable. No unresolved edition choice, implicit operation or implicit crossing can supply that resolution. Where a step uses a preceding result, the protocol identifies which result meets its input conditions. Its invariants cover the conditions on the permitted combination.
+**CC‑A.6.7‑14 (Protocol closure & explicitness).** Each step resolves to one member declaration edition and one operation designator in that declaration (WF‑MS‑2). The operation's argument, result, law and admission meanings are recoverable. No unresolved edition choice, implicit operation or implicit crossing can supply that resolution. Where a step uses a preceding result, the protocol identifies which result meets its input conditions. Check joint conditions and trace how available inputs lead to the promised result or to a stated stop, including omissions and abstentions.
 
 **CC‑A.6.7‑15 (P2W split preserved when applicable).** If the suite requires a planned-baseline pin, that baseline MUST be content of an A.15.2 `U.WorkPlan`. Preserve its intended values and references. Actual launch values require independently established facts under E.18:5.6; any `FinalizeLaunchValues` witness remains a separate episteme.
 

@@ -8,9 +8,9 @@
 
 Use this pattern when a named person's later-Work demand is recoverable, performance is inadequate or unstable, and distinguishing plausible explanations could change the finding or subsequent work.
 
-The first useful result is either a **qualified intervention target**, the smallest changeable human limitation supported by current evidence, or a **non-training return** explaining an external constraint, identifying missing evidence or returning a specialist question to the practice that can answer it when known. For a target, state the grounds, any plausible rivals, the conditions protected during observation and what would reopen the finding. A non-training return explains what the evidence settles. For a conclusion that remains blocked, identify the missing input and what would permit reconsideration.
+A **qualified intervention target** names a changeable human limitation supported by the evidence. A **non-training return** identifies an external constraint, missing evidence or a question for a specialist. Both can apply when access and skill each limit the work. State what warrants each finding, which rivals remain, what was held fixed and what would reopen the diagnosis.
 
-Use the diagnosis to decide whether human development work is warranted. Use `HCD.1` when the later-Work demand itself is unclear. Use `HCD.4` after a compatible demand and claim-level evidence exist and simultaneous capability claims must be compared. A separate programme comparison (`HCD.2`) may use a target or another qualified basis; HCD.3 stops at the target or non-training return.
+Use the diagnosis to decide whether human development work is warranted. Use `HCD.1` when the later-Work demand itself is unclear. Use `HCD.4` after a compatible demand and claim-level evidence exist and simultaneous capability claims must be compared. A separate programme comparison (`HCD.2`) may use a target or another qualified basis; HCD.3 stops at the findings.
 
 Clinical diagnosis, choice of intervention, claims of development, surveillance, assignment, safety, employment and provider decisions each require evidence and authority suited to that use.
 
@@ -21,7 +21,7 @@ Clinical diagnosis, choice of intervention, claims of development, surveillance,
 | diagnostic question | A bounded question about which live explanation best accounts for an observed later-Work gap and would affect the warranted conclusion or the next Work. Clinical diagnosis belongs to the clinical practice. |
 | rival branch | A materially different explanation whose plausibility matters to the diagnosis, choice of observation, responsible source or development question. |
 | human limitation | A difficulty this person has in making a required contribution under the named later-Work conditions. Current evidence supports treating that difficulty as changeable and relevant to the decision. |
-| qualified intervention target | The smallest supported human limitation, with evidence, any still-plausible rivals, conditions, intended observation, specialist boundary, and reopen condition. “Intervention target” names what a later choice might try to change; it selects no intervention. |
+| qualified intervention target | A specific supported human limitation, with evidence, any still-plausible rivals, conditions, intended observation, specialist boundary, and reopen condition. “Intervention target” names what a later choice might try to change; it selects no intervention. |
 | non-training return | A finding that identifies an external constraint, a question outside the demand envelope or missing evidence for a human target. If another practice must supply a result, return the question there when known. |
 | protected condition | A condition held stable or bounded so that an observation can discriminate rivals without quietly changing the holder, task, tool, authority, or support arrangement. |
 | observed target change | A difference in the selected target between observations under stated conditions. It can inform the next development decision before its cause is established. |
@@ -54,7 +54,7 @@ The opposite shortcut refuses any bounded target while uncertainty remains. That
 
 ### HCD.3:4 - Solution
 
-Compare plausible explanations in the detail needed to distinguish the findings or next actions they would support. Use existing evidence where it suffices. If further observation is needed, seek a safe, attainable observation that can distinguish the explanations. State the smallest supported human limitation, explain an established external constraint or identify the evidence still missing. Give a question that requires another practice to the practice that can answer it, when known.
+Compare plausible explanations in the detail needed to distinguish the findings or next actions they would support. Use existing evidence where it suffices. If further observation is needed, seek a safe, attainable observation that can distinguish the explanations. Narrow the human target to the contribution the person needs to change. Can you leave a part unchanged and still close the gap? Preserve it if so. Explain any external constraint or missing evidence separately. Give a question that requires another practice to the practice that can answer it, when known.
 
 #### HCD.3:4.1 - Bind the Diagnostic Use
 
@@ -84,7 +84,7 @@ Consider explanations that are plausible for this gap and could affect the diagn
 | human change target | Does the evidence support a particular capability, knowledge, skill, discrimination, misconception, behaviour, self-regulation, or commitment as limiting and changeable? |
 | measurement artefact | Could a scoring, recording, or interpretation error explain the poor indicator without the corresponding failure in Work? |
 
-Use evidence about an actual condition or a consequential gap to decide which explanations warrant comparison.
+Use evidence about an actual condition or a consequential gap to decide which explanations warrant comparison. Where would you first expect their predictions to diverge? Check whether you could observe that difference.
 
 Too few or poorly linked observations, coupled conditions, contamination, or unsafe collection can prevent this comparison from distinguishing the live branches. Narrow the conclusion or give a non-training return that names the evidence limit, what observation could distinguish the remaining explanations and any conditions for obtaining it safely.
 
@@ -106,7 +106,7 @@ A qualified intervention target contains:
 | --- | --- |
 | use boundary | Human holder, later-Work demand, configuration, horizon, evidence window, receiving question or decision, participation basis, and governance limits. |
 | observed gap | Claim-sized Work observation, intended result or critical-error boundary, and why the gap matters. |
-| target | The person's difficulty with the required contribution and the smallest supported human change to target under the named conditions. A later decision selects any practice or other intervention. |
+| target | The person's difficulty with the required contribution and a specific supported change to target under the named conditions. A later decision selects any practice or other intervention. |
 | evidence | The observations, work products or contrasts used, how they support the target, and any uncertainty, contamination or measurement limits. |
 | rival disposition | The explanations considered, any still-plausible alternatives, and their effects on the target and next observation. When none remain, keep the evidence limits and reopen condition explicit. |
 | protected conditions | Method, task, tools, prompts, information, time, environment, assignment, authority, supports, and specialist routes held or bounded. |
@@ -121,7 +121,7 @@ A non-training return contains:
 | --- | --- |
 | actual owner or missing result | The established external constraint or the specific input still needed, with the party responsible for any further action where known. |
 | conclusion and limits | What the external condition establishes and which human-target conclusion or development decision, if any, remains unsupported. |
-| evidence and rival disposition | What is known, what remains unresolved, and why a human target is not supported. |
+| evidence and rival disposition | What is known, what remains unresolved, and what training alone would leave unresolved. |
 | safe interim boundary, when needed | While a conclusion is unresolved, state which assignments, inferences, prescriptions or other uses the available evidence does not warrant. |
 | reconsideration | If a conclusion remains blocked, name the result, observation, decision or evidence that would permit a retry. For a settled finding, identify a change that would matter if it were revisited. |
 
@@ -147,7 +147,7 @@ The two misses identify an operation to investigate. To decide whether a limitat
 
 The stipulated review permits an ordinary reminder to construct and test a competing hypothesis, but the engineer must supply the case-specific rival and its test. In the proposed comparison, the neutral prompt is “Review this AI claim against the current configuration.” The other prompt adds “Before accepting it, construct and test a competing configuration hypothesis.” Neither supplies the alternative or tells the engineer which claim to reject.
 
-The evidence is narrow: two unfamiliar misses inside eight constructed cases. A prompt-design rival remains live because the neutral prompt may have suppressed the counter-hypothesis move. The protected conditions are the same source, configuration, AI assistant, time limit, authority, and specialist routes. The intended observation is whether Engineer-P14 produces and tests a competing configuration hypothesis and rejects the planted wrong claim in each of two further unfamiliar cases: one first attempt with a neutral prompt, and one first attempt on the other case with an explicit counter-hypothesis prompt. Success with the reminder supports performance under that permitted condition and may justify returning prompt design to the Method/tool owner; it does not establish self-initiated use of the operation. Different cases leave case-difference uncertainty; the comparison informs the next decision without isolating a causal prompt effect. Reopen when the prompt, configuration, case family, source access, tool posture, time, observation count, or target-domain oracle changes.
+The evidence is narrow: two unfamiliar misses inside eight constructed cases. A prompt-design rival remains live because the neutral prompt may have suppressed the counter-hypothesis move. The protected conditions are the same source, configuration, AI assistant, time limit, authority, and specialist routes. The intended observation is whether Engineer-P14 produces and tests a competing configuration hypothesis and rejects the planted wrong claim in each of two further unfamiliar cases: one first attempt with a neutral prompt, and one first attempt on the other case with an explicit counter-hypothesis prompt. Success with the reminder supports performance under that permitted condition and may justify returning prompt design to the Method/tool owner; it does not establish self-initiated use of the operation. Different cases and learning from the first attempt can affect the second. To observe selection before the reminder, give the neutral prompt first. This still leaves the reminder’s causal contribution open. Reopen when the prompt, configuration, case family, source access, tool posture, time, observation count, or target-domain oracle changes.
 
 The case supports investigating this operation. If the required work cannot fit the allowance, take the resource question to the work owner. Evidence that P14 still needs help constructing the rival when the required work fits and the permitted support is available can support a personal development target. Operational use requires current domain criteria and evidence for the actual engineer and work.
 
@@ -169,14 +169,14 @@ HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment ch
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| training-default bias | A poor result becomes a course or practice assignment. | Compare plausible explanations with different implications for the finding or subsequent Work and return the smallest supported target or a non-training result. |
+| training-default bias | A poor result becomes a course or practice assignment. | Compare explanations that would call for different action. Report the supported target, any external constraint or evidence gap, or both. |
 | dispositional bias | A configuration-dependent observation becomes a stable trait, attitude, or motivation label. | Bind holder, Work, conditions, horizon, observations, and any still-plausible rivals. |
 | tool-blame or human-blame bias | Responsibility is assigned to the AI tool or person before the joint arrangement is separated. | Distinguish the contributions of the person, tool, Method, prompt, authority and specialists. Vary a condition in an authorized comparison if that would provide needed evidence. |
 | familiar-mechanism bias | “Forgot,” “misconception,” or “not motivated” substitutes for a controlled differential. | Use `E.23.CAE` where applicable and retain any still-plausible explanation that could change the next decision. |
 | target-rhetoric bias | Naming autonomy, confidence, motivation, or practice is treated as evidence that it is limiting. | Require holder-specific evidence for the proposed target. A later claim that an intervention worked through that target also needs target-engagement evidence. |
 | clinical appropriation bias | A disorder or treatment process is recast as development. | Return diagnosis, treatment, provider, safety, consent, and clinical outcomes to qualified clinical ownership. |
 | surveillance bias | More data collection is assumed to be harmless and authorized. | Name declared use, participation, access, privacy or worker-governance conditions, and direct authority before collection. |
-| intervention leakage | The target wording quietly names a programme, provider, schedule, or method. | Name the person's difficulty with the required contribution, the smallest supported human change to target, and the intended observation; select any intervention separately. |
+| intervention leakage | The target wording quietly names a programme, provider, schedule, or method. | Name the person's difficulty with the required contribution, the specific supported change to target, and the intended observation; select any intervention separately. |
 
 ### HCD.3:7 - Conformance Checklist
 
@@ -185,7 +185,7 @@ HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment ch
 - [ ] The comparison covers the credible explanations that could change the finding or the next Work.
 - [ ] An applicable `E.23.CAE` disposition is used before capability loss or more practice is declared when its differential can change the decision.
 - [ ] Method, tool, AI, cue, information, access, environment, workload, recovery, assignment, authority, organization, provider, specialist, and human-target branches keep their own kinds.
-- [ ] Any qualified target names the person's difficulty with the required contribution and the smallest supported human change under the named conditions.
+- [ ] Any qualified target names the person's difficulty with the required contribution and a specific supported change under the named conditions.
 - [ ] The result explains how the evidence supports its finding, which alternatives were considered, which remain plausible and which conditions were protected. It identifies any observation or specialist contribution still needed, the limits of HCD's judgement and what would reopen the conclusion.
 - [ ] A non-training return states the external constraint, specialist question or missing result and the limits of the finding. If a conclusion remains blocked, it names the interim boundary and the condition for retry.
 - [ ] Evidence collection names collector, declared use, holder participation, access, privacy or worker-governance boundary, and required direct owners.
@@ -204,7 +204,7 @@ HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment ch
 | “The AI made the error” or “the human made the error” | The joint Method, prompt, source, review, and authority arrangement is hidden. | Separate the contributions using available evidence. If a consequential difference remains unresolved, use a safe, attainable comparison that can distinguish the contributions, or state what remains unresolved. |
 | “A clinical technique is just another learning intervention” | HCD lacks diagnosis, treatment, provider, consent, safety, and clinical outcome authority. | Return the case to qualified clinical ownership and retain only a legitimate non-clinical Work question. |
 | “The target is practice” | Practice is an activity intended to produce a change; it does not identify the person's difficulty. | Name the difficulty making the required contribution, what must change, and the observation that would show that change. |
-| “Diagnosis chooses the programme” | A target is evidence for a later decision, not a programme or authorization. | Keep programme comparison (`HCD.2`) separate; stop at the target or non-training return. |
+| “Diagnosis chooses the programme” | A target is evidence for a later decision, not a programme or authorization. | Keep programme comparison (`HCD.2`) separate. Return all supported findings. |
 
 ### HCD.3:9 - Consequences
 

@@ -97,7 +97,7 @@ When introducing a selected change, establish who will carry out the revised wor
 
 A team with the necessary capability can make a small correction directly. A wider change may call for preparation or follow-up. Select a later observation when its attainable result could reveal an important failure, clarify an effect or affect a decision.
 
-When two variants serve different situations, give the feature that distinguishes those situations and the evidence supporting each use. To qualify a local adaptation, establish what changed and where the evidence applies.
+When two variants serve different situations, how can the practitioner tell which to use in time? Give the observable distinction and evidence for each use. If the data to be analysed also determine the procedure, assess performance with that selection included. Count failed choices and failed analyses. For a local adaptation, establish what changed and where the evidence applies.
 
 #### RMP.9:4.5 - Return the actual consequence and finish
 
@@ -125,21 +125,21 @@ The known-answer check can establish that the implementation now produces the sp
 
 #### RMP.9:5.2 - Select a worthwhile comparison without inventing its result
 
-Suppose a programme now needs an equally weighted mean across independent sites. Site sample sizes differ, and observations within a site are dependent. Pooling observations weights sites by sample size. Under these conditions the former analysis does not provide the required weighting or uncertainty calculation.
+Suppose a programme now needs the mean outcome at a site drawn from a specified population, giving each eligible site equal weight. Suppose the sites are sampled independently and representatively, and the observations at each give an unbiased estimate of that site’s mean. Site sample sizes differ, and observations within a site are dependent. Pooling observations weights sites by sample size. Under these conditions the former analysis does not provide the required weighting or uncertainty calculation.
 
 Both candidate procedures use the mean of the site means. One constructs a t interval from the independent site means. The other resamples whole sites to construct an interval. For few sites, skewed outcomes and plausible heterogeneity, compare how the intervals perform under conditions relevant to their intended use.
 
-Suppose a qualified statistician and existing code put the comparison within a two-day allocation, including design, code checks, computation, investigation of failed runs, Monte Carlo uncertainty and interpretation. Include the cost of introducing a chosen procedure in the decision. The programme would reuse the analysis across several studies whose uncertainty claims matter.
+Suppose a qualified statistician and existing code put the comparison within a two-day allocation, including design, code checks, computation, investigation of failed runs, Monte Carlo uncertainty and interpretation. Include the cost of introducing a chosen procedure in the decision. Suppose several studies could use either procedure. The programme would reject one whose intervals miss the target more often than its stated allowance. The proposed comparison can distinguish consequential shortfalls in coverage with adequate precision in the situations specified.
 
-Select a simulation that compares performance for the shared estimand across the relevant generating situations. Include adverse and inconclusive results. If neither procedure meets the requirement, consider a narrower supported claim or stop the proposed use.
+The programme judges the opportunity to prevent those repeated errors worth the two days after considering alternative uses of the time. Select a simulation that compares performance for the shared estimand across the relevant generating situations. Include adverse and inconclusive results. If neither procedure meets the requirement, consider a narrower supported claim or stop the proposed use.
 
-These premises justify obtaining the comparison. Decide which procedures fit the proposed use when adequate performance evidence is available. Reconsider the investigation if its access, capability, cost or expected contribution changes.
+Decide which procedures fit the proposed use when adequate performance evidence is available. Reconsider the investigation if its access, capability, cost or expected contribution changes.
 
 #### RMP.9:5.3 - Repair interpretation within reflexive thematic analysis
 
 A reflexive thematic analysis team is asked to maximize agreement among coders. Suppose its topic list gives little interpretation and the research question calls for a coherent thematic account. Examine how the team developed the themes. Coder disagreement alone has yet to explain the interpretive weakness.
 
-Clarify with the commissioner whether agreement was proposed as a way to improve the interpretation or is itself a required output. For the thematic question, develop the themes through interpretation and reflexive discussion, then judge them against the research purpose. If the commission is to measure agreement, return the assessment. If it is to improve agreement, choose or develop a way to raise it while protecting the intended meaning of the categories, and provide the design or improvement promised. Calling an outcome the maximum requires grounds covering the allowed alternatives. If that aim conflicts with the interpretive work, take the proposed change to the commissioner. If the question requires repeatable fixed-category counts, select and qualify a Method and criteria for that purpose. Agreement among coders can be relevant to the latter task.
+Clarify with the commissioner whether agreement was proposed as a way to improve the interpretation or is itself a required output. For the thematic question, compare passages where the same action serves different purposes. Examine discordant accounts and how your standpoint shaped the proposed reading (RMP.5 §5.4). Does it explain what matters to the inquiry? If the commission is to measure agreement, return the assessment. If it is to improve agreement, choose or develop a way to raise it while protecting the intended meaning of the categories, and provide the design or improvement promised. Calling an outcome the maximum requires grounds covering the allowed alternatives. If that aim conflicts with the interpretive work, take the proposed change to the commissioner. If the question requires repeatable fixed-category counts, select and qualify a Method and criteria for that purpose. Agreement among coders can be relevant to the latter task.
 
 #### RMP.9:5.4 - Correct source extraction without certifying a new tool
 
@@ -170,7 +170,7 @@ Check the conclusion against the question and conditions it covers.
 - If further evidence is needed, what could it establish, is it attainable, and does its contribution warrant the full effort?
 - If a needed basis is missing, is the limit clear to the person or service considering that use?
 - Does the conclusion distinguish proposed change, actual performance, qualification and observed consequence?
-- Does a changed Method retain the necessary variant, provenance, receiving-condition and recovery distinctions?
+- Can practitioners select a supported variant in time? Does the evidence cover that selection, its use, provenance and recovery?
 - Do the people or services relying on the result have the information they need about its scope and consequences?
 
 ### RMP.9:8 - Common Anti-Patterns and How to Avoid Them

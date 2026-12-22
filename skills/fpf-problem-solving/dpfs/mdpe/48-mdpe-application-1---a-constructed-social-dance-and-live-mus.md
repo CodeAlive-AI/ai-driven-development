@@ -53,8 +53,8 @@ were. The team compares keeping the showcase arrangement, limiting musical chang
 partner cues and using different arrangements for the showcase and social floor. It
 retains the showcase and chooses a trial of a separate social-practice arrangement.
 
-To carry out the selected trial (`MDPE.15`), the live coder moves large changes
-of accent outside partner-cue intervals. The sound operator re-aims the monitor
+For the trial (`MDPE.15`), agree an interval within which partners choose the release. Can the coder place large accent changes
+clear of all eight pairs’ cues? If necessary, stagger trials or hold the accents steady. Here the coder places the changes outside the reserved intervals. The sound operator re-aims the monitor
 toward the social floor. In the second round the same observations of release, entrance and the cue each dancer used establish partner-responsive timing for six of the eight pairs. In the other two, dancers enter on the teacher’s cue and report using it. What those two pairs could do on their own remains open. Both the music and monitor changed, and the pairs had encountered the material in round one. The comparison leaves open the contribution of each change and whether the result would recur with other pairs.
 
 
@@ -66,7 +66,7 @@ the round order reversed, offering practice to the two pairs who used a teacher 
 and stopping the social trial while retaining the showcase. It considers partner readability
 and safety, performer effort, the time available and what another observation could
 change for the intended social use. It chooses one unfamiliar-partner transfer trial,
-retains the twenty-minute event block for one month and defers buying the larger slot.
+retains the twenty-minute block for a month and defers buying the slot. Give the revised arrangement first. Reconsider expansion if new pairings respond without the teacher. Otherwise work on the cue or response that failed.
 
 
 

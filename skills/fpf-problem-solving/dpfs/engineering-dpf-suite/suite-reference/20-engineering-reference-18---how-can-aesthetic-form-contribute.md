@@ -9,7 +9,7 @@ There are two independent entries:
 - [Obtain a distinction](20-engineering-reference-18---how-can-aesthetic-form-contribute.md#engineeringreference181---obtain-a-distinction-that-explains-recognizable-character) when you need to discover which relation carries the character you want to recognize or preserve. The result can be useful without producing another work.
 - [Construct an expressive variant](20-engineering-reference-18---how-can-aesthetic-form-contribute.md#engineeringreference182---construct-an-expressive-variant-for-the-intended-use) when you need a form that contributes to an experience or activity. Use an existing distinction if it suffices.
 
-A competent direct correction or an already adequate example can settle a small task. Use the fuller comparison when an unresolved difference could change the construction or its use. The author’s own exploration can be the activity the form serves.
+A direct correction can settle a design problem. A familiar illustration may clarify a relation the reader already has grounds to use. Compare alternatives when a difference could change the construction or its use. The author may need the form for exploration.
 
 
 ### Engineering.Reference:18.1 - Obtain a distinction that explains recognizable character
@@ -50,7 +50,7 @@ Keep the answers separate whenever they can lead to different next actions:
 
 Select the questions needed for the decision. [FPF E.10.INT](../../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/28-e-10-int---recovering-what-interest-or-curiosity-means-here.md) helps recover what “interest” means in the work. A bodily signal is useful only with grounds relating it to the question; it does not automatically overrule a person's account.
 
-The return to construction depends on where the proposed contribution failed. If the intended presentation never occurred, repair the presentation. If it occurred but the response differed, reconsider the relation between form and response. If the response occurred but did not support the receiving activity, change that contribution. An animation may attract attention while making a diagram difficult to inspect; the next move could be a pause control or less motion.
+The return to construction depends on where the proposed contribution failed. If the intended presentation never occurred, find what prevented it. If it occurred but the response differed, reconsider the relation between form and response. If the response occurred but the next activity failed, check what else it required before changing the presentation. An animation may attract attention while making a diagram difficult to inspect; the next move could be a pause control or less motion.
 
 [C.40.CU, §§4.4–4.6 (FPF C.40.CU:4.4)](../../../sections/09-part-c---kernel-extension-specifications/113-c-40-cu---develop-a-useful-and-reproducible-use-of-a-constru.md#c40cu44---construct-alternative-ways-of-obtaining-the-useful-result) carries a response into an obtainable use, examines the critical joins and distinguishes a supported demonstration from another performer's ability to reproduce it. In a customer encounter, [MKT.5](../../management-dpf-suite/mkt/20-mkt-5---develop-and-align-a-customer-experience-concept.md) supplies the connected experience design.
 
@@ -86,7 +86,7 @@ Use [SYSE.2](../syse/23-syse-2---develop-linked-use-and-system-concepts.md) for 
 
 ### Engineering.Reference:18.4 - Narrative style: transfer the relation and expose an impossible separation
 
-The writer builds this example from knowledge of the system. Water can flow through a main path A or a parallel bypass B. Closing A while B remains open does not stop the flow; closing both does. The explanatory task is to help a beginner understand why one intervention can leave the outcome unchanged.
+A beginner wonders why closing a valve leaves water flowing. The writer knows the system. With a maintained pressure difference between inlet and outlet, water can pass through either of two parallel branches, A and B. Closing A leaves B open. Closing both cuts off flow.
 
 A writer constructs:
 
@@ -110,7 +110,7 @@ Specify what “same content, different form” must preserve. Both scenes can u
 
 There is a separate source constraint. Adding “Nina angrily closed valve A” attributes an inner state absent from the stipulated facts. [NSTD.4](../../nstd/19-nstd-4---choose-narrative-voice-and-focalization-while-keepi.md) returns that choice to the grounds for voice, focalization and agency. The independently published Narrativization DPF supplies that narrative method; it is not a member of the Engineering Suite.
 
-The narrative contributes an unresolved event to a larger explanation. Show the parallel paths and explain why either open path sustains flow. To examine whether a learner can use that relation, consider a changed arrangement. A common upstream valve C shuts both branches, while A still controls only one. A learner who explains why closing C suffices has supplied a different answer from repeating “always close the second valve.” The diagram and subject explanation must make the relevant connections available.
+Draw the branches and mark the maintained pressure difference. To find out whether the learner can use the relation, put a valve C in the only feed to both. Ask which single valve could stop the flow and why. Explaining how C cuts both paths takes more than repeating “always close the second valve.”
 
 An interested reader may still be unable to explain the flow. Use [EXD.6](../../exd/14-exd-6---compare-explanations-for-the-recipient-s-use-and-dec.md) to identify what needs attention. If the explanation omits why either open path sustains flow, supply that relation from the subject account. If the relation is present, check whether the reader can access and interpret its expression, including the diagram labels. Use [NSTD.5](../../nstd/20-nstd-5---choose-narrative-engagement-devices-for-the-intende.md) when changing the narrative entry, pace or expressive device would address the difficulty. A recorded response can establish what this reader explained with the help given. For a claim about independent performance, use evidence from the corresponding conditions and the [capability-development methods](03-engineering-reference-1---find-a-starting-pattern.md#engineeringreference112---develop-a-practice-or-a-persons-capability).
 
@@ -119,7 +119,7 @@ The result is a narrative construction joined to an explanation and a task that 
 
 ### Engineering.Reference:18.5 - Expressive material as a discriminating research presentation
 
-Research can contribute material to aesthetic work. A perceptible arrangement can, in turn, propose a useful research distinction. The sequences 1,1,4,1,1,4 and 1,4,1,4,1,1 contain the same numbers with the same frequencies. Grouping the first into two copies of 1,1,4 exposes a repetition absent from the second. Finite comparison establishes that structure; its attractiveness establishes no physical cause. A researcher can return the proposed grouping to a domain question about what repeats and why. Direct calculation can settle this case without any aesthetic work.
+Research can contribute material to aesthetic work. A researcher can also notice a candidate grouping in a perceptible arrangement. The sequences 1,1,4,1,1,4 and 1,4,1,4,1,1 contain the same numbers with the same frequencies. Only the first consists of two copies of the same three terms. Direct comparison establishes this. The appeal of that arrangement can prompt a question about what repeats in the subject and why. A physical cause needs its own evidence.
 
 The other direction begins with a made image, phrase or movement and uses the response to it as research material. The task is to construct presentations on which consequential explanations disagree. A presentation can serve that purpose without maximizing surprise or pleasure. An expressive work can supply a stimulus, but becoming research material requires a question, an obtainable presentation and an observation that bears on it.
 
@@ -167,7 +167,7 @@ The valve story offers the sequence its author selected. Suppose the explanatory
 
 An interactive model is one possible means. C.40's material-and-construction method helps expose the needed operations: select a valve, change its state and obtain the resulting flow. The engineering and subject contributions must make those operations available and qualify the response. Aesthetic construction determines how state and change can be perceived without hiding the mechanism.
 
-Try the proposed means in the receiving task. If the model computes correctly but the changed path is invisible, repair the representation. If the display is clear but the computation is wrong, repair the subject model. If the reader can explore but cannot recover the relation needed afterwards, reconsider the explanation and practice. A working medium, one effective use and another person's ability to construct a similar explanation are distinct outcomes.
+Try the proposed means in the receiving task. If the model computes correctly but the changed path is invisible, repair the representation. For a wrong computation check inputs, implementation and subject model before choosing a repair. If the reader can explore but cannot recover the relation needed afterwards, reconsider the explanation and practice. A working medium, one effective use and another person's ability to construct a similar explanation are distinct outcomes.
 
 For continuing use by others, [FPF C.36.RP](../../../sections/09-part-c---kernel-extension-specifications/136-c-36-rp---sustain-and-renew-shared-ways-of-working.md) connects acquisition, available means and renewal. A copied finished work can preserve an experience while leaving its productive method unavailable. Keep the editable material and support for the changes future users need to make.
 

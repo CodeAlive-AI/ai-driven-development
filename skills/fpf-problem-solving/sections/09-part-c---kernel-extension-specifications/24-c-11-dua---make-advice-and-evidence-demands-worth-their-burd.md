@@ -45,7 +45,9 @@ Start from what the recipient is trying to settle. Recover the work hidden in th
 
 #### C.11.DUA:4.1 - Recover the receiving question and demanded work
 
-Identify the question the recipient needs answered and the horizon at which an improvement matters. Read an existing instruction as something somebody would have to perform: what would they believe, do, stop doing, postpone or spend if they followed it?
+Identify the question, the recipient and the horizon. If they followed the advice, what would they believe, do, stop doing, postpone or spend?
+
+**Does the advice only describe success?** Start where the recipient still has to make a choice. What could they tell apart and change there? Work back from the desired result to what would produce it. Give the operation they need to find or create a suitable option, or take them directly to it. If different options would be needed in situations they cannot distinguish, look for a way to distinguish them, a course that works across them or a way to defer the choice (C.43 §4.2). Say what remains out of reach. A criterion for judging the result can suffice when judgement alone is the task.
 
 Recover the performer, resources, access, time or authority that affects feasibility. A study ending after the decision window serves a different use. For a request for help, establish whose result is wanted. For a shared deliverable, identify the work each participant can supply. If the recipient is to acquire an ability, identify what they must later do under the support conditions intended for that use and what performance would show it. Successful joint work alone warrants the claim about the deliverable (Library Reference §9.3.1).
 
@@ -69,7 +71,7 @@ For an optional inquiry, identify a plausible result that would change the concl
 
 Compare what the inquiry adds over the same horizon (C.11.CRC). Allow for cost, delay, displaced work and downside. **What could the recipient still do after finding out that way?** If a test closes an option, compare another way to learn the same thing. If the tester knows more than the chooser, [try choosing with the report](21-c-11---decision-theory.md#c11422---probe-worthiness-rule) and only the other information the chooser will have in time.
 
-Qualitative or ordinal judgement often suffices. Where plausible judgements could reverse important advice, examine them at proportionate effort. Estimate the value of information or computation when that helps. Keep distinct consequences visible where a single score would hide the trade-off.
+Qualitative comparison often suffices. Compare the expected gain with the burden. Rule out an optional inquiry if even its greatest gain falls short of its least cost on a scale adequate for this choice (C.11 §4.2.4). For a close choice examine what could reverse it and what it would cost to find out. Keep distinct consequences visible where a single score would hide a trade-off.
 
 An inquiry can be useful even if the physical action stays the same. It may establish which claim is warranted, meet an applicable evidence condition or make a proposed use admissible. Conversely, inability to obtain evidence does not make the stronger claim true or admissible.
 
@@ -103,7 +105,7 @@ For an activity specified by a proposal or rule, compare what it adds to the pro
 
 For example, a reported limit below the incoming background raises a question about **which quantity the criterion governs**. If it limits the increase attributable to an operation, estimate that increase. If it limits the total, account for the incoming background as well. Reducing the total can involve changing the incoming conditions. That distinction tells the engineer which effects to compare before judging the limit (§5.1).
 
-**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result in time, say so.
+**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result under the required conditions, including any time limit, explain what prevents it.
 
 When applying apparatus under `C.19.2`, compare eligible applications under the current result, guarantee and constraints. A cheaper method that drops a required guarantee is a different proposal. Resume under a revised declaration only when that revision is available through its governing authority or agreement.
 
@@ -166,7 +168,7 @@ The distinction between the two quantities answers the colleague’s question. T
 
 In this example both formats cover the agreed content and comply with the rules protecting participants. The course permits either without the proposed study. The teaching team will use the revision only if it works with the tools in the room. A thirty-minute setup rehearsal by the instructor in that room can settle compatibility before any students take part.
 
-For planning, the team estimates ninety minutes of preparation per session with the current exercise and thirty with the revision if it works. The room and tools will be the same for all four sessions. The team puts the chance of compatibility at one half and can fit the rehearsal into the preparation window. Among the permitted options the team prefers the one that takes less instructor time.
+Preparation takes an estimated ninety minutes per session now, thirty with a compatible revision. All four sessions use the same room and tools. The team estimates an even chance of compatibility. Time allows for the rehearsal and preparing either exercise afterwards. Among the permitted options the team prefers lower expected instructor time.
 
 If the tools are compatible, the instructor saves an hour of preparation per session, four hours in all. Otherwise the team retains the current exercise and saves nothing. The expected saving is two hours before the rehearsal and ninety minutes after allowing for it. Keeping the current exercise without a rehearsal would forgo that opportunity.
 
@@ -179,13 +181,13 @@ The advice gives the team a decision it can now make about the rehearsal. Compat
 
 #### C.11.DUA:5.4 - Earn a long research horizon
 
-**Example of judging the value of research before an intervention is available.** A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting their predicted ranges overlap in the middle and differ at the ends, even after allowing for measurement error. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
+**Example of judging the value of research before an intervention is available.** A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting the two ranges of possible readings, including measurement error, overlap in the middle and differ at the ends. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
 
 The group must choose a design for its next instrument. A result compatible with only one model would change that design. The group judges the chance and value of resolving this design choice worth the four weeks, after comparing the best other use of that time. A result in the overlap would leave both models in contention.
 
-**Completed advice.** “Use the four weeks for the measurement. Compare the observed result, including its uncertainty, with both prediction ranges. If only one accommodates it, use that finding in the design choice. If both do, retain both explanations. If neither does, check the measurement and reconsider both models. The broader survey offers no comparable basis for the design choice.”
+**Completed advice.** “Use the four weeks for the measurement. Compare the reading with both ranges of possible readings. If only one accommodates it, use that finding in the design choice. If both do, retain both explanations. If neither does, check the measurement and reconsider both models. The broader survey offers no comparable basis for the design choice.”
 
-The attainable gain is a better basis for instrument design. No immediate operational intervention is required. If instrument uncertainty makes every attainable result compatible with both predictions, or a more valuable use of the four weeks becomes available, reconsider the allocation.
+The attainable gain is a better basis for instrument design. No immediate operational intervention is required. If instrument uncertainty leaves the same range of possible readings under both models, or a more valuable use of the four weeks becomes available, reconsider the allocation.
 
 ### C.11.DUA:6 - Bias-Annotation
 
@@ -205,14 +207,15 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
 | CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Inactive inquiry adds no placeholder, waiver or omission account. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
-| CC-C11DUA.7 | The stated continuation is feasible under the current conditions, or the answer identifies the impasse. Future authorization or evidence is not treated as obtained. |
+| CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |
 
 ### C.11.DUA:8 - Common Anti-Patterns and How to Avoid Them
 
 | Misuse | Consequence and repair |
 | --- | --- |
-| Limitation becomes a study order | An unsupported stronger claim is followed by infeasible acquisition. Preserve the limitation and compare available continuations, as in 5.3. |
+| Advice restates a desired result | Give the recipient a way to obtain it from the means at hand. Identify any remaining gap (§4.1). |
+| Limitation becomes a study order | State what is supported and compare attainable continuations. Keep binding requirements (§5.3). |
 | Uncertainty alone justifies investigation | A large unknown consumes resources although resolving it cannot improve this use. Identify the possible change and attainable contribution. |
 | Cheapness substitutes for support | A convenient action is presented as validating its premise. Keep the claim boundary and examine whether a check could change the warranted use. |
 | Optional inquiry returns as a mandatory waiver | The reader finishes the choice and must then account for unused fields. Make the completion form conditional, as in T0. |

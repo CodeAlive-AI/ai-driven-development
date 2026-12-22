@@ -87,7 +87,7 @@ When the current arrangement already serves the practice question, retain it. Ot
 | Must the learner distinguish which response or method fits a case? | interleaving | Which alternatives are mixed, which similarities cause confusion, and what response will reveal the needed discrimination? |
 | Is stable performance ready for a changed level of challenge or help? | progression | Which feature changes, what prior evidence supports the change, and what condition pauses or reverses it? |
 
-Keep changes together when later work requires their interaction. Performance under the combined conditions can settle whether to entrust that whole job. If one attempt fails, it can establish the failure there while leaving its cause open. Isolate a feature or compare branches when the learner needs practice on that feature or the next decision depends on attributing the effect.
+Change one condition if it distinguishes the choices. Keep changes together when later work requires their interaction. Performance under the combined conditions can settle whether to entrust that whole job. If one attempt fails, it can establish the failure there while leaving its cause open. Isolate a feature or compare branches when the learner needs practice on that feature or the next decision depends on attributing the effect.
 
 #### HCD.10:4.3 - Design Variation around the Needed Discrimination
 
@@ -115,7 +115,7 @@ When using a return to judge access after the interval, preserve the learner’s
 | --- | --- |
 | A required contribution is missing. | Establish whether the learner could enter the task and reach or recover the contribution. Restore instruction, access or help as needed and obtain a usable retry before choosing another delay. If the response was accessible before the interval but is unavailable under comparable conditions now, try a shorter feasible gap after relearning when planning the next opportunity. |
 | The response is inaccurate. | Address the observed misconception, discrimination or execution error with feedback and a comparable retry. Try a nearer return when the delay has exposed unreliable access to an earlier response. Repeated error directly after feedback points to a change in learning method or support. |
-| The answer is accurate but too slow for the criterion. | Identify which contribution took too long, including any legitimate source search. Practise it with feedback while preserving correctness. Keep or shorten the gap while speed remains the unresolved requirement. |
+| The answer is accurate but too slow for the criterion. | Locate the delay. Could the learner speed up a needed search, or does a provider keep them waiting? Practise the learner’s part with feedback if that is where time can be saved. Preserve correctness. Keep or shorten the gap while speed remains the unresolved requirement. |
 | The required response is accessible with effort and meets the working criterion. | Keep a comparable gap while that challenge is useful. A further comparable response can support trying a longer gap. |
 | The response is readily accessible and meets the criterion. | Try a longer feasible gap when it serves the later-use horizon and still leaves a repair opportunity. Change the gap without simultaneously withdrawing useful support. |
 | A change in access, help, task or intervening use prevents interpretation. | Restore the relevant condition or use a comparable observation where possible. Otherwise identify the limit and leave the interval provisional. |
@@ -225,7 +225,7 @@ Variation can also preserve the answer. A learner had chosen a measure by the vi
 
 #### HCD.10:5.4 - Choose the Order for the Missing Contribution
 
-A learner who cannot yet compare energy per volume receives a worked example, integrated data and stable supported practice. The next attempt changes the values and keeps the operation and source access. Once the learner can perform the operation, a mix of pump explanations, ticket-load comparisons and release-configuration cases can address a separate need to choose the method.
+A learner who cannot yet compare energy per volume receives a worked example, integrated data and stable supported practice. The next attempt changes the values and keeps the operation and source access. Once the learner can perform the operation, leave the choice of operation open. In work on the same pump, when is a comparison per unit of flow needed and when is total electrical demand the concern? Then vary the equipment or the field if transfer matters.
 
 A block can help a learner who already follows every arrow in a diagram and can find what stops when an input is removed. In this constructed case, the learner recognizes a shared prerequisite only in a familiar layout. The teacher presents three layouts together, each showing one result required by both later actions. The learner points to that result and explains what its loss would prevent. The block enables comparison of the common relation.
 

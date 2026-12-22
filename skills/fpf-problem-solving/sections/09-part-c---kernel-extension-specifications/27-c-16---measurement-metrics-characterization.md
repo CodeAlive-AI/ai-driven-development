@@ -175,15 +175,15 @@ A.18 governs operation admissibility by Scale type; CG-frame admissibility profi
 | Scale type   | Comparisons    | Location          | Differences        | Ratios                   | Admissible summaries                                  | Typical unsupported anti-patterns                                   |
 | ------------ | -------------- | ----------------- | ------------------ | ------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------- |
 | **Nominal**  | =, ≠           | mode, frequencies | —                  | —                        | counts, proportions                                   | averaging labels; ordering categories without a declared order      |
-| **Ordinal**  | <, =, > (rank) | median, quantiles | **not meaningful** | —                        | order‑respecting summaries (median rank, percentiles) | arithmetic mean of ranks; variance on ranks; linear blends of ranks |
+| **Ordinal**  | <, =, > (rank) | order statistics | **not meaningful** | —                        | quantiles from order alone, retaining the central pair for an even sample median | treating means, variances or blends of ranks as magnitudes of the original property |
 | **Interval** | <, =, >        | mean location     | Δ meaningful       | ratio **not** meaningful | mean, sd of **differences**, correlation              | ratio claims (“twice as hot” in °C); geometric mean                 |
-| **Ratio**    | <, =, >        | mean location     | Δ meaningful       | ratios meaningful        | arithmetic/geometric means, cv, growth rates          | adding heterogeneous units; log on nonpositive values               |
+| **Ratio**    | <, =, >        | mean location     | Δ meaningful       | ratios with nonzero divisor        | arithmetic mean, geometric mean for positive values, CV for positive mean, growth from a positive base          | adding heterogeneous units; log on nonpositive values               |
 
 **Reminders (informative; see A.18 for normative rules).**
 
 - G‑1 (Order). Ordinal transforms preserve the declared order and distinctions.
 - G‑2 (Differences). On interval or ratio, **Δ** is meaningful; on ordinal or nominal, it is undefined.
-- G‑3 (Ratios). Ratios of raw values require a ratio Scale. Ratios of derived differences require their own quantity interpretation and model conditions.
+- G‑3 (Ratios). Ratios of raw values require a ratio Scale and a nonzero divisor. Ratios of derived differences require their own quantity interpretation and model conditions.
 - G‑4 (Unit coherence). Interval or ratio arithmetic presumes compatible units (or a declared conversion).
 - G‑5 (Target polarity). If polarity is targeted, comparisons use distance‑from‑target semantics as declared by the relevant subject pattern, template, and cited method or mechanism.
 
@@ -217,7 +217,7 @@ The carrier, dashboard, ledger, criterion clause, and evidence path may represen
 
 ### C.16:8.3 - Archetypal Grounding
 
-**Calibrated detector receiver.** Follow the gas-pressure reading from raw counts to an estimate for port P. What licenses the pressure estimate, and what more would a leak diagnosis require? The detector emits raw counts. Its processing yields an indication of `41.8 kPa`. The measurand is gas pressure at port P over the stated sampling window; Characteristic is Pressure; Scale is a ratio quantity scale; Unit is kPa. Measurement model `PressureModel-4` uses counts, reference offset, temperature, and calibration coefficients as inputs and pressure as output. Dated measurement work names its performer, detector, port, resources, bindings, calibration basis, and uncertainty propagation. The C.16 result attributes `41.8 kPa ± 0.6 kPa` to the measurand under that basis; one C.2.1 episteme states it. The raw counts, displayed indication, actual pressure, result episteme, a later leak diagnosis, and a pressure-limit verdict remain different objects.
+**Calibrated detector receiver.** The target is mean absolute gas pressure at port P over a specified window. `PressureModel-4` converts detector counts using reference offset, temperature and calibration coefficients. The calibrated display incorporates these corrections and averaging. It reads `41.8 kPa` on the ratio scale for Pressure. The dated measurement account identifies the performer, detector, port, resources, input bindings, calibration and uncertainty propagation. Suppose these establish an error bound of `0.6 kPa` under the measurement conditions. A C.2.1 episteme reports the estimate and bound. To judge a limit, compare it with the supported range for the quantity the limit governs. To diagnose a leak, also distinguish pressure changes due to other causes.
 
 **Internal-combustion-engine test bench.** One dated test-bench work occurrence binds the engine, dynamometer, fuel batch, ambient conditions, method, model, and calibration records. Torque, exhaust temperature, and emissions are three Characteristics with separate Scales and result epistemes; their input quantities, output quantities, covariance where relevant, and uncertainties remain separately recoverable. Aggregation work may later construct a declared performance summary, and evaluation work may apply an emissions criterion. Neither the summary nor the pass/fail verdict is the torque or emissions measurement result.
 
@@ -231,7 +231,7 @@ If we know only that Rs is between 0.8 and 1.2 MΩ, the same indication gives 9 
 
 #### C.16:8.3.2 - Interpreting an assessment of independent performance
 
-For a specified action, population, time and working conditions, let p be the fraction able to perform independently. Suppose an assessment gives a positive response with probability s for those able and f for the others. The expected positive fraction is q = s·p + f·(1 − p). If s = f it tells us nothing about p. With s = 0.9 and f = 0.1 an observed fraction 0.7 gives an estimate of 0.75, subject to sampling and calibration uncertainty.
+For a specified action, population, time and working conditions, let p be the fraction able to perform independently. Suppose an assessment gives a positive response with probability s for those able and f for the others. The expected positive fraction is q = s·p + f·(1 − p). If s = f, q leaves p open. Otherwise p = (q − f)/(s − f). To estimate p from observations, justify using their fraction to estimate q and applying these rates to this population. With s = 0.9 and f = 0.1 an observed fraction of 0.7 then gives 0.75, subject to sampling and calibration uncertainty.
 
 **Now give a hint.** It may change the response rates, teach the way to do the work, or both. To estimate the fraction capable **before** the hint, [check which capability the rates refer to](28-c-16-mr---construct-a-measurement-relation.md#c16mr52---build-the-relation-for-an-assessment-of-independent-performance). A new attempt without help can show what someone does **now**. To find out who chose the method in the original attempt, [recover what each participant saw and did](134-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
 
@@ -268,7 +268,7 @@ For a proposed model, apply the subject, scale, model and applicable calibration
 7. **Separation:** raw output, indication, actual subject state, result, result episteme, diagnosis, verdict, and decision are not collapsed.
 8. **Comparability:** direct or transformed comparison names its basis and does not upgrade the Scale or mint a common scale.
 9. **Provenance/use:** A.10/G.6 provenance, G.11 currentness, bounded reliance, assurance, and later work remain under their subject patterns.
-10. **Boundary:** no method description, plan, signature, carrier, ledger row, evidence edge, or stored reference is used to infer actual participation, work, or result identity.
+10. **Boundary:** distinguish a record’s existence from grounds in its content for inferring actual participation, Work or result identity. A method description, plan, signature, carrier, ledger row, evidence edge or reference alone need establish none of them.
 
 ### C.16:11 - Common Anti-Patterns and How to Avoid Them
 

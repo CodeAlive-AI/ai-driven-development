@@ -8,13 +8,13 @@
 
 A colleague writes “Checked against the original.” Was it the number copied into the table, the meaning of the reading or the inference drawn from it? Which check would let the next team use the result?
 
-Use C.2.P when one unresolved distinction keeps the reader from selecting or safely using the direct pattern. It may concern a source expression, claim-bearing episteme, publication or bounded unit, view, carrier or display, the relation from a source to its use, or which uses remain open.
+Use C.2.P when an unresolved distinction keeps the reader from selecting or safely using the direct pattern. It may concern a source expression, claim-bearing episteme, publication or bounded unit, view, carrier or display, the relation from a source to its use, or which uses remain open.
 
 **First useful move.**
 
 1. Say what the sentence is doing: defining, claiming, instructing, comparing, locating a source, describing a publication, or supporting a project use.
-2. Recover the one unresolved episteme, publication, source-to-use, carrier, or use-disposition distinction.
-3. Rewrite the sentence, or hand the remaining claim to the pattern that defines, constrains, or tests it. Then stop.
+2. Recover whichever distinctions still affect that use. Resolve dependent ambiguities together.
+3. Rewrite directly or take the remaining claim to the pattern that governs it. Check completion under §4.6.
 
 **Not this pattern when.** If the receiving pattern and its field at issue are already recoverable, apply that pattern directly. A clear ordinary phrase needs no C.2.P record. Use A.6.P for a relation problem whose publication or source-expression side is already clear, F.18 for a stable reusable name, A.7 for EntityOfConcern-description-carrier separation, E.17 for reader-facing publication of an accepted account, and E.24.PUB for publication-occurrence, form, or carrier distinctions.
 
@@ -42,7 +42,7 @@ The immediate cost is that engineers and FPF authors start making action, eviden
 
 An author, reviewer or engineer-manager can repair one expression in a pattern or project text while keeping its meaning and the work the reader needs to do. Recover the kind and relations before choosing the words. A statement about applying an FPF pattern may leave the project's facts to be established.
 
-**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Keep any further guidance the reader needs to act, judge or explain. Name a pattern where it supplies that contribution. This applies to problem frames, recognition text and worked cases too (`E.2`, especially `P-2 Didactic Primacy`, and `E.12`).
+**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Judge an example by the step it helps the reader follow (`E.7 §4.1`).
 
 Where both registers apply, recover the Tech interpretation of each claim in the Plain account (`E.10:6.2`). Ordinary metaphors can stay light. Recover every consequential claim through the named kind, relation, pattern, project reference or use decision (§4).
 
@@ -104,7 +104,7 @@ A successful rewrite satisfies these field-validity constraints:
 
    Ordinary Plain wording and intentional didactic metaphor stay light when they carry no FPF-governed use, but ontological, evidence, causal, assurance, bridge, gate, work, decision, or use-boundary claim in a more expressive Plain line must be recoverable through the repaired Tech fields.
 
-   FPF-governed Problem frames, Problem sections, recognition texts, examples, and worked slices must still show the broad working situation and first useful move, or the rewrite is incomplete.
+   Across the accessible explanation keep the situation and first useful move recognizable (`E.2`, `P-2`, `E.12`). A worked passage can focus on a single difficulty.
 7. the final phrase preserves the distinction without adding another claim;
 8. unrecoverable meaning, kind, register mapping, or remaining reader use fails closed.
 
@@ -135,13 +135,13 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 
 #### C.2.P:4.1 - General Recovery Check
 
-Run this check only while one C.2.P distinction remains unresolved.
+Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
 2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. A missing convention matters if two readings would classify the item differently or change the action. Obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
-3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P.
+3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
-Fail closed when the kind, relation, use, or remaining reader action cannot be recovered. A type-correct sentence that no longer shows the working situation or useful action is an incomplete rewrite.
+Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
 
 ##### C.2.P:4.1.1 - Slash Discipline
 In conventional abbreviations, source titles, mathematical notations, standards, URLs, file paths, and ordinary notations, a slash can be part of an accepted designation rather than a hidden FPF kind. In FPF-facing episteme and publication ontology, a slash is still a recovery trigger before it is a synonym marker unless the mark is part of such accepted notation, carrier syntax, or conventional designation.
@@ -197,7 +197,7 @@ Once the remaining question is clear, stop C.2.P and choose the direct branch:
 
 These branches are alternatives. C.2.P may expose a naming or authority question, but it neither renames an accepted FPF pattern nor admits a reusable head; use `F.18` and the applicable accepted decision source for that change.
 
-Carrier-like words are only recognition cues. Once the category is clear, use one row below and stop C.2.P as soon as that contribution closes the question.
+Once a category is clear, use its row. Stop under §4.6.
 
 | Recovered category | Use the contribution that answers the remaining question |
 | --- | --- |
@@ -260,7 +260,7 @@ The same local-aid rule applies to neighboring field names such as `sourceRelati
 
 For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading and for selection of an already known applicable pattern.
 
-This pattern is applicable only when one C.2.P-specific source-expression, episteme, publication, carrier, source-to-use, or use-disposition distinction is still needed to select or safely use the direct receiving pattern. When the pattern and field at issue are already recoverable, apply it directly.
+Apply the direct pattern as soon as its contribution is clear. Resolve any remaining ambiguity affecting use under §0.
 
 When this pattern is applicable, do not restart from word taste. Keep any `E.10` cue or routing result as input and recover source-expression clarification, FPF-governed use, current episteme-publication relation set, use disposition, and remaining reader use.
 
@@ -387,7 +387,7 @@ For a project reader deciding whether a screen authorizes launch, use the displa
 
 | Item | Check |
 | --- | --- |
-| `CC-C2P-1` | C.2.P opens only while one source-expression, episteme, publication, carrier, source-to-use, or use-disposition distinction remains unresolved. |
+| `CC-C2P-1` | At least one unresolved distinction in §0 affects the choice or use of the direct pattern. |
 | `CC-C2P-2` | If the receiving pattern and field are already recoverable, the practitioner uses them directly. |
 | `CC-C2P-3` | The selected product is direct repair, the five-field compact row, a materially justified full check, or an explicit non-use result. |
 | `CC-C2P-4` | A direct repair needs no record; optional fields appear only when changing them could change the claim or use. |
@@ -403,7 +403,7 @@ For a project reader deciding whether a screen authorizes launch, use the displa
 #### C.2.P:7.1 - Current Scan Boundary
 For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading.
 
-`C.2.P` conformance begins only when one C.2.P distinction remains unresolved under §0's entry condition. This same condition covers non-FPF source text being unpacked before possible FPF transfer; source status creates no separate entry branch.
+The entry condition in §0 also covers unpacking a source before possible FPF transfer.
 
 Do not copy the `E.10` trigger list into this pattern as a second registry. Keep any `E.10` cue or routing result as input and recover source-expression unpacking mode, FPF-governed use mode, current episteme-publication relation set, use disposition, and remaining reader use. Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
 
@@ -413,9 +413,9 @@ Do not copy the `E.10` trigger list into this pattern as a second registry. Keep
 | --- | --- | --- |
 | Token swap | Replace `display` with `face` or `host` with `file` without recovering kind and sentence function. | Apply head-kind and relation recovery before rewriting. |
 | Group-kind list | Leave a list such as `pattern, record, relation, or action` as if the list names one kind. | Decide whether the sentence needs one kind, a relation record, a tuple-like record, alternative cases, or a blocked ontology. |
-| Type-correct but inert rewrite | All overread is removed, all heads are typed, and no practical guidance remains: the reader can see that local checks passed but cannot tell why the distinction matters, what to do, or which FPF pattern application or project-side FPF kind carries the claim. | Recover the didactic or recognition function in wording whose claim is recovered through the named FPF pattern, keep any Plain line mapped to the recovered Tech interpretation when both registers are current, state the remaining reader use, or demote the phrase to reduced-use cue, blocked use, or rewrite incomplete instead of treating the repair as complete. |
+| Type-correct but inert rewrite | The terms are precise but the reader loses the reason to act. | Recover the practical judgement, its grounds and any pattern that supplies it (§4.6). Restore the connection to Tech under `E.10:6.2` or limit the use. |
 | Expressive overread rebound | A repair restores practical guidance with a memorable Plain or didactic line, but that line carries a claim not recoverable from the Tech fields, named FPF kind, recovered relation, project-side reference, disposition, or pattern application. | Map the line to the recovered Tech interpretation under `E.10:6.2`; use the FPF pattern that defines, constrains, or tests the claim; or demote the phrase to reduced-use cue, blocked use, or rewrite incomplete. |
-| Pillar-blind precision pass | A broad cleanup proves trigger removal and kind recovery, but never checks whether `E.2` `P-2`, `E.6`, `E.8`, or `E.12` still let the intended reader see the working situation, why it matters, and what first useful move remains. | For FPF-governed Problem frames, Problem sections, recognition texts, examples, and worked slices, state the remaining reader use or FPF pattern application. Preserve intentional didactic metaphors when they are ordinary recognition aids or when their claim maps back to Tech. If the didactic function was harmed, repair the Plain wording so it maps back to the recovered Tech interpretation, or mark the rewrite incomplete instead of accepting type-correct but inert wording. |
+| Pillar-blind precision pass | The wording passes lexical checks but readers can no longer recognize their situation or make the first move. | Read the explanation they receive (§4). Keep ordinary recognition aids. Where a metaphor conveys a claim, recover it in Tech. Restore the aid or repair the wording. |
 | Source-companion header leakage | Carry a source-companion header into a pattern and let `Authority: none` or `Current use` define the new pattern. | Replace the copied metadata with the pattern’s own subject, use, and applicable normative status. |
 | Pattern as procedure | Treat a pattern episteme as executable code or performed Work merely because an instruction says to call, route to, or invoke it. | Keep ordinary instrumental wording when it clearly means that a practitioner uses the pattern. For an asserted dated Work occurrence, use A.13 and independent A.15.1 admission; add F.6 only for precise assignment-bound attribution. Use A.3.2 when a claimed `U.MethodDescription` membership needs checking. |
 | Strength metaphor | Say a claim is strong or weak without a recoverable comparison basis, such as a characteristic, threshold, evidence class, scope, gate condition, or use-boundary relation. | Name that basis, or replace the metaphor with the recovered use-boundary claim when that is what the sentence means. |
@@ -434,18 +434,18 @@ Do not copy the `E.10` trigger list into this pattern as a second registry. Keep
 For each repair:
 
 1. start from the sentence's function and practical consequence, not from a word list;
-2. preserve any E.10 cue or routing result and recover only the one still-hidden episteme, publication, carrier, source-to-use, or use-disposition distinction;
+2. preserve any E.10 cue or routing result and recover the distinctions still needed under §0,
 3. use the direct pattern as soon as it is known;
 4. choose direct repair before a compact row, and a compact row before a full check;
 5. keep the final sentence readable to a cold practitioner and state what action or non-use remains;
-6. reopen only when a material field or use changes.
+6. use §4.6 for completion and reopening, including a surviving earlier reading.
 
 Do not perform global lexical replacement. Do not treat every FPF pattern edit as a full epistemic-restoration case. Do not retain a compatibility field whose only function is to remember a previous internal schema.
 
 ### C.2.P:10 - Rationale
 FPF already contains the relevant ontology. The recurring defect was not lack of concepts but ad hoc wording that bypassed them: `source`, `target`, `display`, `object`, `host`, `route`, `supported use`, and similar trigger terms packed several FPF kinds and relations into one convenient phrase; they are examples of wording to unpack, not current replacement vocabulary.
 
-For FPF-governed wording, use `F.19` with the `E.10` cues, then use only the pattern whose field remains unresolved: `F.18` for a reusable name, `A.6.P` for relation precision, and `A.7`, `C.2.1`, `E.17.0`, `E.17`, MVPK, or `E.24.PUB` for the relevant EntityOfConcern, episteme, view, publication, or carrier distinction. C.2.P stops as soon as the direct pattern and field are known.
+For FPF-governed wording, use `F.19` with the `E.10` cues, then apply the patterns for the distinctions still open. Use `F.18` for a reusable name, `A.6.P` for relation precision, and `A.7`, `C.2.1`, `E.17.0`, `E.17`, MVPK, or `E.24.PUB` for the relevant EntityOfConcern, episteme, view, publication, or carrier distinction. Stop under §4.6.
 
 Because every normative FPF pattern must satisfy `E.2`, epistemic precision is not a value apart from `P-2 Didactic Primacy`. A stricter repair is incomplete if it turns reader-facing problem text into a kind inventory with no working situation or first useful move. The remedy is recognition wording whose claim remains recoverable through the Tech interpretation or a named FPF pattern application, with a declared-use boundary when that boundary matters.
 

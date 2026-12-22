@@ -30,7 +30,7 @@ OPS.13 therefore supports a proposal for four additional routine visits under bo
 
 OPS.12 follows the support team's work. Suppose the six routine visits can occur in two groups of three within their permitted windows, preserving the support team's other duty and recovery. The coordinator can select that authorized schedule and observe actual arrivals, support work and delayed cases. OPS.14 compares the real payments and displaced service if the alternative is extra qualified cover. An allocated share of existing room or salary cost alone does not establish an avoidable payment.
 
-OPS.15 makes the service report answer the recipient's question. For example, consider forty requests whose deadlines have passed. Twenty-seven finished on time, three late and ten remain open. Timely service is 27/40 = 67.5% for the group due and 27/30 = 90% for completed requests. Transfer and cancellation meanings come from the actual service agreement. The coordinator uses that account to handle overdue service while retaining any required clinical inquiry.
+OPS.15 §5.1 derives 67.5% on time for requests due and 90% for those completed. Use the due group to assess the promise. Check what transfer and cancellation mean under the agreement. Follow overdue care through the appropriate clinical inquiry.
 
 OPS.17 selects conditional case planning where changed clinical or home-support facts make the fixed next step inadequate; the recurring qualified subprocedure remains usable inside the case. OPS.18 selects the operating response to a missed service requirement and checks continuation conditions after the intervention. Those results coordinate the service; clinical assessment and treatment evidence come from the responsible practitioners.
 

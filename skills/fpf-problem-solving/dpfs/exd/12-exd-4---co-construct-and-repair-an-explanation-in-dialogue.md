@@ -73,7 +73,7 @@ If the exchange ends with a gap, report the established part and the missing inp
 
 ### EXD.4:5 - Archetypal Grounding
 
-The two groups give the listener and the explainer a way to change the conversation. A request about a mean across individuals calls for one explanation. A report that weights branches equally calls for another.
+When the listener changes the reporting purpose, the explainer must reconsider the calculation. With the same two groups the listener can follow what changes when each branch, instead of each person, has equal influence.
 
 In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals.
 

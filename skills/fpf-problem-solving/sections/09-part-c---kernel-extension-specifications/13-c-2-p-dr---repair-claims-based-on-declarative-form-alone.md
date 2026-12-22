@@ -202,7 +202,7 @@ If the issue is a *paradigm of thinking*, recover the choices open to the agent 
 
 Wording: "The P2W path routes the team from principle to work."
 
-What would the team need the highlighted path to establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. To decide who should act next, look for a work plan or an instruction that actually orders the actions. The task order can change even while the same record links stay highlighted. The repair records the first use:
+What would the team need the highlighted path to establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. To decide who should act next, check which sequence or next choices the applicable instruction or plan permits, under whose authority and who is assigned. The task order can change even while the same record links stay highlighted. The repair records the first use:
 
 ```text
 DeclarativeRepresentationRepair:
@@ -221,7 +221,7 @@ DeclarativeRepresentationRepair:
 
 Wording: "The evidence path authorizes release."
 
-Repair: the release instruction requires a passing test report and the publisher’s approval for this edition. The evidence links lead to the signed report, so the publisher can use it for the test condition. Look up the approval against the same edition to determine whether release has been authorized. Use A.10 if a later reader must be able to retrace these sources.
+Repair: the release instruction requires a passing test report and the publisher’s approval for this edition. Follow the links. Does the signed report record a pass here? Check what the publisher decided, its scope and validity. Apply any remaining release conditions. Use A.10 if a later reader must be able to retrace these sources.
 
 #### C.2.P.DR:5.3 - Query plan and access path
 
@@ -235,7 +235,7 @@ Repair: the optimizer proposes an `Index Scan` for this table. An engineer can c
 
 Wording: "The dashboard green path lets the release move."
 
-Repair: find out what turns the indicator green. If it shows successful tests, the operator can accept that test condition on the indicator’s stated source and revision. If it reads the publisher’s signed release decision for this exact edition, the same display can tell the operator that release has been authorized. A.21 governs which facts satisfy the release rule.
+Repair: check what turns the indicator green. Which tests, revision and period does it cover? A reliable display can also report the publisher’s current signed approval for this edition. To act, check what that approval permits this operator to do now and what other conditions apply (A.21 §4).
 
 #### C.2.P.DR:5.5 - Pattern relation
 

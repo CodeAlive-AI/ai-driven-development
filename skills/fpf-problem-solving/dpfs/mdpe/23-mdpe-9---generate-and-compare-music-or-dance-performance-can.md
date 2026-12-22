@@ -72,7 +72,7 @@ Identify the assumption on which a preference or design depends. The following a
 
 #### MDPE.9:2.2 - Produce materially different candidates
 
-Use existing candidates where they represent the difference at issue. To produce another, use a suitable domain method.
+Start with existing versions. To generate another, find what a part contributes and how else to supply it. What work does the doubling do? Try keeping a pitch in one instrument while freeing the answering part to breathe. When either change alone loses the exchange, change both parts together.
 Identify the derivation, edition, configuration or relation that distinguishes each candidate for the comparison.
 
 A material difference could change the answer or the choice for the intended use. It may concern
@@ -178,9 +178,9 @@ Drum brushes offer a useful design analogy: a brush can keep sweeping across a d
 
 In this **constructed comparison**, a teacher and pair start from a familiar small-step phrase with continuous floor contact. The brief asks for an audible free-leg ornament while preserving the agreed transfer timing, comfortable connection and the following change of direction. They compare the same phrase, pair, recording and pace, beginning with the unornamented phrase as a reference. They then generate two candidates: A adds a distinct tap while that foot is still unloaded; B keeps the sliding preparation but makes the tap quieter and lets the body's continuing transfer carry the partner cue. Both candidates retain the same intended weight-arrival point.
 
-The stipulated trial makes the choice consequential. The reference supports the next direction change but lacks the requested audible ornament. In A, the partner begins that change at the tap, before the transfer is ready. In B, the ornament remains audible and the partner continues at the intended transfer. After each phrase, the partner identifies the moment taken as the cue; the teacher compares that report with the pair's continuation. Listening to the recording lets the teacher compare the ornaments' audible prominence; video helps inspect movement and interruption. Neither substitutes for the partner's experience.
+In the trial the unornamented phrase supports the next change of direction but lacks the requested sound. In A the partner starts that change at the tap, before transfer. In B the ornament remains audible and the partner continues at transfer. The partner reports following the tap in A and the transfer in B. Both report comfortable contact in B. To examine that account, keep count and sound fixed, vary transfer timing within the agreement and see whether the response shifts with it, after the partner can feel it. Compare sound recordings with the movement on video.
 
-Retain B for the next rehearsal under these conditions and revise A's misleading accent. Keep the unornamented phrase as the available simpler version if readability is lost. A deliberately later transfer could instead become a separate candidate under a brief permitting delayed articulation; it does not meet this brief merely because its delay is expressive. This comparison supports the local disposition. To report capability with unfamiliar partners or music, use evidence from those conditions. MDPE.11:4.5 addresses the different decision of changing articulation while a phrase is already being performed.
+Retain B for the next rehearsal under these conditions and revise A's misleading accent. Keep the unornamented phrase for rehearsing the response if readability is lost. It still lacks the required accent. A deliberately later transfer could instead become a separate candidate under a brief permitting delayed articulation; it does not meet this brief merely because its delay is expressive. This comparison supports the local disposition. To report capability with unfamiliar partners or music, use evidence from those conditions. MDPE.11:4.5 addresses the different decision of changing articulation while a phrase is already being performed.
 
 
 For a brief with a regular supporting pulse and movable accent positions, compare how each candidate delivers both the requested accent and the following supporting event, then change the required accent position. [MDPE.11:4.5.2](29-mdpe-11---interpret-or-shape-music-or-dance-material-while-p.md#mdpe11452---one-coordinating-method-two-physical-realizations) supplies alternatives such as earlier preparation, a shorter feasible articulation or a different allocation. A quieter accent may qualify if it still meets the brief. Omission or movement onto a convenient beat fails a brief requiring that accent at its stated place. If a selected construction requires coordination the performer still needs to acquire, use MDPE.10:4.6 to design its practice. Establish capability from the relevant performance.
@@ -194,9 +194,9 @@ composites create different breath or ensemble demands or the producer needs to 
 
 #### MDPE.9:4.5 - Shimon and the development decision
 
-In Georgia Tech’s account, people provided a four-measure seed and Shimon generated subsequent music and performed it on marimba.
-The report describes two pieces from different seeds. Those performances demonstrate generation and playing under the reported
-conditions. A comparison of alternatives for a particular purpose and authority to decide their later use have their own grounds.
+Georgia Tech describes how Shimon generated continuations from four-measure seeds supplied by people.
+The two performances show how it played the pieces on marimba. To choose a continuation for another use,
+compare alternatives for that musical purpose and establish who can decide.
 
 Use `MDPE.9` when identifiable continuations or gestures need comparison for a musical purpose. Compare scores or suitable recordings where they answer the
 question. Consider an attainable, worthwhile performance trial for a consequential remaining question and return the finding, recommendation or authorized choice the task calls for.
@@ -207,9 +207,7 @@ One duet rule says that dancer P changes travel direction only after dancer Q pr
 event. Another permits either dancer to initiate while the other preserves contact through the response. The
 cards describe candidate constraints.
 
-In a partnered trial, dancers can use the cards and observers can record which relation held and whether the receiving partner could distinguish the cue. If a pressure change proved
-ambiguous, that finding can support revising the first rule. If mutual initiation aided recovery but weakened the intended
-asymmetry, the second may suit a different branch. For a past trial, use its observations and report what those observations and any other available evidence establish.
+In a duet trial use the cards to compare continuations. Ask what the receiving partner detected or vary the cue against the shared count and watch which one the response follows. If the pressure cue is ambiguous, check how Q gives it and how long P has to respond before revising the first rule. If mutual initiation helps recovery but weakens the intended asymmetry, consider the second rule for a different purpose. Base claims about an earlier trial on the observations and other applicable evidence.
 
 #### MDPE.9:4.7 - Build and adapt a whole rhythmic performance from learned sections
 

@@ -73,7 +73,7 @@ Read the two thoughts with their grounds. Try the relevant operation:
 
 State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
 
-A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When a connection works, **try to use it without the help that first made it visible**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
+A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When the connection works and later use requires independence from the original help, **try making the first choice the help supplied**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
 
 Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
 
@@ -119,11 +119,11 @@ Assess a stronger claim with the evidence it requires. A coherent note connectio
 
 #### B.5.WN:5.1 - From a duration note to a new cross-case question
 
-A practitioner is investigating reports that a bench is slow. Job Q41 is received at 09:05 and has a usable result at 10:00; the bench is occupied from 09:30 to 10:00. Q42 is received at 11:00, occupies the bench immediately and has a usable result at 11:30. The comparison developed in A.6.3.RT.OE distinguishes 55 versus 30 minutes until a result from equal 30-minute occupation.
+A practitioner is investigating reports that a bench is slow. Job Q41 is received at 09:05 and has a usable result at 10:00; the bench is occupied from 09:30 to 10:00. Q42 is received at 11:00, occupies the bench from 11:00 to 11:30 and has a usable result at 11:30. The comparison developed in A.6.3.RT.OE distinguishes 55 versus 30 minutes until a result from equal 30-minute occupation.
 
 A rough cue says “same bench time, different speed”. Before its context disappears, the practitioner writes a usable thought:
 
-> **Compare the same beginning and result events.** Q41 and Q42 both occupy the bench for 30 minutes. Their receipt-to-result durations differ because Q41 begins occupation 25 minutes after receipt. These observations distinguish waiting from occupation; they do not explain why the wait occurred.
+> **Compare the same beginning and result events.** Q41 and Q42 both occupy the bench for 30 minutes. Their receipt-to-result durations differ because Q41 begins occupation 25 minutes after receipt. Establish what happened during those 25 minutes before calling them a wait.
 
 The note returns to the two jobs' observed times. An entry for “apparent speed differences” makes it available beyond a folder devoted to this bench.
 
@@ -139,7 +139,7 @@ In another project, all reviews are reported as completed, but the receiving com
 
 This note states the practitioner's cross-case conjecture and question. Its links name the bench and review contributions and preserve their different grounds. It proposes an inquiry; it does not establish a common cause.
 
-Now change the review facts: all reviewers used a common valid basis, but the recipient has not opened their results. The missing-basis explanation fails in that case. The practitioner narrows the connection to the distinction between a result's availability and its use, retaining the original bench observations.
+Now change the review facts: all reviewers used a common valid basis and made their reports available. The recipient has yet to consult the findings by any channel. The missing-basis explanation fails in that case. The practitioner narrows the connection to the distinction between a result's availability and its use, retaining the original bench observations.
 
 The records already account for the 25-minute difference between receipt and result for Q41 and Q42. Whether the bench is generally slow requires a comparison standard and grounds that cover the jobs to which it applies. In an open inquiry the practitioner can choose the new question about reviews and leave a route back to the bench question. When a decision about the bench is due, return the supported local finding and identify what the decision still requires.
 
@@ -161,11 +161,11 @@ What if the recipient needs **one guaranteed pair**? Suppose the writer can pass
 
 An engineer has the notes in :5.1, including their corrected question about availability and use. The engineer keeps an entry for “completed activity, receiving result still unavailable”.
 
-At an authorized support handover, a customer asks whether faster export workers would make a checked report available by 08:45. The current export delivers the file by 08:00. The senior analyst starts at 08:30 and the required duplicate check takes at least 30 minutes. The proposed workers would only advance delivery of the file. Private row contents remain in the customer's system. The engineer may examine the support question and recommend further work.
+At an authorized support handover, a customer asks whether faster export workers would make a checked report available by 08:45. The current export delivers the file by 08:00. Only the senior analyst may do the required duplicate check. It takes at least 30 minutes and can start no earlier than 08:30. The proposed workers would only advance delivery of the file. Private row contents remain in the customer's system. The engineer may examine the support question and recommend further work.
 
 The engineer follows the entry and brings the earlier question to this episode: which result must “finished” supply to the analyst, and what work remains after that event? The comparison produces a note:
 
-> **Time the result the customer needs.** With this staffing and check, the report cannot be released before 09:00. Earlier export still leaves the analyst starting at 08:30. The proposed purchase cannot meet 08:45 on those terms. The bench and review notes suggested looking beyond the recorded completion event. The grounds for the answer come from this customer's schedule and required check.
+> **Time the result the customer needs.** With this staffing and check, the report cannot be released before 09:00. Earlier export cannot advance that 08:30 limit. The proposed purchase cannot meet 08:45 on those terms. The bench and review notes suggested looking beyond the recorded completion event. The grounds for the answer come from this customer's schedule and required check.
 
 This answers the purchase question. Suppose the customer also asks whether the manual reconciliation work can be reduced. Follow what happens to the data, which duplicate the analyst removes, and which transfer or check creates the work. A repeated delivery of a valid export and duplicate rows already present inside one export can both lead to a morning correction. Changing the resend procedure could affect the first cause while leaving the second untouched.
 
@@ -177,7 +177,7 @@ The ordinary case record retains the duplicate episode, the protocol question an
 
 The longer-lived note contributes a separately developed question, its grounds and its limits across the bench, review and export occasions. Making that thought available costs the formulation and maintenance of the note and entry. Use the record when it supplies the needed question. Keep the network contribution only for continuations that use it.
 
-Finally change the governing source. A new manual describes v2 but additionally requires destination certification. The available report identifies v2 and says nothing about certification. Preserve that observation, the original duplicate episode and the question that connected them. Revise the conditional advice: the former basis is insufficient for this proposed resend. Obtain the certification contribution through an authorized route or withhold the action; the protocol fact need not be collected again merely because another premise is missing.
+Finally change the governing source. A new manual describes v2 but additionally requires destination certification. The available report identifies v2 and says nothing about certification. Preserve that observation, the original duplicate episode and the question that connected them. Revise the conditional advice: the former basis is insufficient for this proposed resend. Require both authorized certification and confirmation of the missing receipt before resend. The protocol fact need not be collected again merely because another premise is missing.
 
 The note has helped construct and carry a question into work. The allowed encounter, configuration read, interpretation of the manual and controlled operational action remain contributions with their own conditions.
 
@@ -191,7 +191,7 @@ Use the case. If several cases later expose a recurring unexplained relation, fo
 
 The method favors work in which thoughts can be expressed, compared and revisited. Tacit performance can supply observations, but written description does not by itself teach the performance. Source familiarity affects how much context a useful note needs.
 
-The examples are constructed reasoning cases. They establish their calculations and inferences. Assistance may produce a useful formulation while leaving the user's own ability to formulate and connect unchanged.
+The stated premises and reasoning warrant the conclusions. In these constructed cases the reader can follow how a practitioner chooses which question to carry over. Assistance can supply a formulation while leaving the user’s own ability to make the connection open.
 
 ### B.5.WN:7 - Conformance Checklist
 

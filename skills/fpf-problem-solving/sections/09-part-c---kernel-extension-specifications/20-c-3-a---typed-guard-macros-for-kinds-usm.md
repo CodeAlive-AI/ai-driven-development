@@ -35,8 +35,8 @@ All guards obey these invariants.
 
 1. **Declarations.** Identify the exact `KindSignature` editions behind the kind names.
 2. **Candidate.** A quantified claim can be checked without a wildcard candidate. To apply it, attach a test or rely on a capability input or output, identify the actual candidate.
-3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. Otherwise evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
-4. **Disposition.** Preserve the result used. Refuse on `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
+3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. If applicability itself is unsettled, withhold judgement. For admissible cases evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
+4. **Disposition.** Preserve the result used. When membership is required, refuse on unresolved admissibility or `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
 5. **Scope.** Check coverage of the exact slice under USM. This can neither classify the candidate nor repair kind compatibility. Translate scope when the local senses require it under A.2.6. A locality or scheme change alone is insufficient.
 
    The Scope Bridge shorthand below denotes the obtaining F.9 Bridge, while a separate affirmative C.2.1 claim states this translation's direction, rule, and permitted loss. Reliance uses the current A.10 disposition or, when a named assurance claim is current, a B.3 result supporting this same use.
@@ -54,7 +54,7 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 `Guard_TypedClaim(C, k_claim, claimSignatureEdition, k_receive, receiveSignatureEdition, TargetSlice, thresholds?)` SHALL:
 
 1. recover both exact `KindSignature` editions with the respective kinds as `EntityOfConcern`. Their domains and effective schemes must cover the use. Record an identical declaration once.
-2. Establish declaration compatibility by one of these means.
+2. For a universal claim, establish coverage by one of the following means. For other quantifiers justify the intended inference under their own rules. In particular, existence in a broader kind alone gives no witness in a narrower one.
    - Identity or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` under C.3.1. Identify `R_sub : U.SubkindOf` only when occurrence identity matters.
    - An obtaining directional KindBridge from `k_claim` to the independently identified distinct `k_receive` under the paired editions. Recover the current separate assertion with mapping, applicability, definedness, pinned editions, loss, evidence, admitted use and any `CL^k` the assurance or calibration account requires.
 3. require `U.ClaimScope(C)` to cover the exact `TargetSlice`, preserve every declared slice selector, and name an explicit `Gamma_time` when membership depends on time under A.2.6;
@@ -74,8 +74,8 @@ Cover the receiving candidates for which the claim will be used. Inclusion prove
 
 1. identify the candidate under its direct governor before classification;
 2. perform the declaration, kind-compatibility, and Scope/time checks in `Guard_TypedClaim` steps 1–3 for the same editions and slice;
-3. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`;
-4. continue candidate-bearing use only on `true`: for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone claim-kind consequence; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
+3. check receiving admissibility. Refuse on `not-applicable`. If admissibility is unresolved, withhold judgement and refuse use. Only on `admissible` evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`.
+4. continue candidate-bearing use only on `true`. Establish the intended inference from `C` and the candidate facts. Then for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone consequence for a universal rule; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
 5. refuse on known `false` while retaining that value;
 6. refuse on `unknown` and retain what remains unsettled and why, including any missing dependency or support.
 7. for a `true` receiving judgment, complete the R, freshness, and policy checks in `Guard_TypedClaim` steps 4–6 before allowing use.
@@ -96,7 +96,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
 
-A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3).
+A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3). For acceptance of actual work match what was due to what was produced (Annex C §C.2).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 
@@ -107,7 +107,7 @@ A filter can ensure every forwarded output meets B's criterion by forwarding not
 1. recover the exact C.3.4 RoleMask declaration episteme, its base kind, pinned base signature edition, intended use, candidate-feature constraints, bindings, dependencies, and definedness;
 2. for cross-context use, compare base-kind identity and recover target declarations; when this use requires a correspondence between distinct kinds, establish the KindBridge relation and assertion under C.3.3 and recover any needed `MaskAdapter` declaration;
 3. check artifact scope separately through USM;
-4. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)`;
+4. check receiving admissibility and refuse use without forming a judgement if outside applicability or if admissibility remains open. Distinguish `not-applicable` from unresolved admissibility. Only when admissible evaluate `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)`;
 5. continue only on `true`, refuse while preserving known `false`, and fail closed while preserving `unknown`;
 6. keep context predicates out of the candidate-feature criterion; and
 7. apply any justified bridge consequence to R and complete required freshness and policy checks before allowing use.
@@ -122,7 +122,7 @@ For each line, the guard SHALL:
 
 1. recover the same governed claim, quantified kind, and signature edition;
 2. perform the declaration, kind-compatibility, and Scope/time checks in `Guard_TypedClaim` steps 1–3 for that line's slice;
-3. when a line's evidence is candidate-specific, bind each exact candidate, check admissibility, and retain its judgment when admissible;
+3. for candidate-specific evidence bind each candidate, check admissibility and, if admissible, retain its membership judgement separately from the test of the claimed property (EA-3). Exclude defeated support from the union;
 4. complete that line's R, freshness, and policy checks, preserving its bridge consequences;
 5. provide the USM independence justification; and
 6. include no slice outside the union of covered line scopes.
@@ -153,7 +153,7 @@ Use an earlier judgment for the target only when its conditions apply or its res
 
 **E-03 (Admissibility and three values).** Retain the §3 result for every classification consumed. Keep `not-applicable` outside the three values. Missing support or an unavailable dependency does not itself mean `false`.
 
-**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
+**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, if a required admissibility check remains open, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
 
 **E-05 (Composition).** For a chain apply C.3.3 KB-10. Establish joint definedness and preservation of the needed distinctions across the intermediate interpretations. A minimum of comparable ranks summarizes only the links. On the receiving R path record each bridge and assertion used and apply §3 item 7.
 
@@ -184,7 +184,7 @@ When a receiving R model uses penalties `Phi(CL_scope)` and `Psi(CL_kind)`, each
 
 **D1 — Admit a quantified claim.**
 
-Apply §4.1. Is every receiving case covered, in the direction the claim needs? Check Scope and time, then R, freshness and policy. For individual use take D2 instead.
+For a universal rule, establish that every receiving case falls under it. For other quantifiers establish the needed inference (§4.1). Check Scope, time, R, freshness and policy. For individual use take D2.
 
 **D2 — Apply the claim to a candidate.**
 
@@ -222,11 +222,11 @@ For example, a shop examined brake readings only for vehicles fitted with ABS. R
 
 ### C.3.A:9 - Worked examples (informative)
 
-**E1 — Same-context braking claim.** A policy quantified over `Vehicle` pins `VehicleSignature@v4`; the receiver pins `PassengerCarSignature@v3`. Declaration admission establishes `SubkindOfObtains(PassengerCar, Vehicle; plantVehicleScheme)`.
+**E1 — Same-context braking claim.** A universal policy for `Vehicle` pins `VehicleSignature@v4`; the receiver pins `PassengerCarSignature@v3`. Declaration admission establishes `SubkindOfObtains(PassengerCar, Vehicle; plantVehicleScheme)`.
 
 Applying the policy to VIN-17 evaluates `J(VIN-17, PassengerCar, v3, S-plant)`; on `true`, C.3.1 monotonicity supplies the Vehicle-side consequence needed by the universal claim. If axle data are missing and the remaining facts do not settle this VIN’s classification, the judgement is `unknown` and the guard separately refuses the use.
 
-**E2 — Cross-plant reuse.** An obtaining KindBridge relates source `Vehicle` to target `TransportUnit`; its assertion records a collapsed EV/ICE distinction and `CL^k=2`. The target signature is independently authored.
+**E2 — Cross-plant reuse.** An obtaining KindBridge relates source `Vehicle` to target `TransportUnit`; its assertion records a collapse of the EV/ICE distinction for passenger cars (C.3.3 §9.1). The target signature is independently authored.
 
 Plant B evaluates the candidate under its target edition. Suppose the source rule requires every mapped vehicle to carry the same identifier. It can apply where the mapping covers the target units and preserves that identifier requirement. A source rule specific to battery-electric vehicles needs to distinguish those vehicles. If Plant B's classification combines them with vehicles powered only by combustion, establish the propulsion type from another admissible source or restrict the rule to a supported subset. The `CL^k` rating alone supplies neither this distinction nor a numerical R decrement.
 
@@ -294,7 +294,7 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 ##### C.3.A:A.4 - Worked examples [I]
 
 
-**Adult dosage across jurisdictions.** In this example the authority kind `AdultPerson@RegY` uses threshold 18 and the hospital kind `AdultPatient` uses 21. The obtaining KindBridge and its assertion state the boundary loss and `CL^k=1`. The hospital evaluates its target signature edition in the dated formulary slice. For candidate P-44, suppose the only age information is that P-44 met the authority threshold that day. Ages of 20 and 22 are both compatible. The target age condition remains `unknown`, and the guard refuses a use requiring positive classification. An attested bound of at least 21 would settle the hospital's age condition under these rules.
+**Age criteria across jurisdictions.** In this example the authority’s `AdultPerson@RegY` threshold is 18 and the hospital’s `AdultPatient` threshold is 21. Apply the age comparison of C.3.3 §9.3 with these local kinds and the dated formulary. For admissible P-44, suppose the bridge preserves age on that date. A source pass on the same date alone leaves the target age condition `unknown`. Refuse a use requiring positive classification. A supported lower bound of 21 would settle that condition.
 
 **GDPR and CCPA.** Two source kinds relate to independently identified product-context kinds through separate bridges/assertions. Each policy has its own jurisdiction/time Scope. For the data item, establish classification under the applicable target criterion. A table of corresponding names leaves differences in membership conditions open.
 
@@ -338,7 +338,7 @@ Verification (VA) can establish a consequence for all members of the declared ki
 
 **EA-2 (Subkind coverage).** Justify coverage of relevant subkinds under their paired signature editions. RoleMask rows cover procedures and cannot stand in for subkinds.
 
-**EA-3 (Three values in evidence use).** Evidence may support a classification assertion. Failed retrieval alone cannot establish failure. Preserve a settled result, including a known false conjunct (C.3.4). Otherwise retain `unknown` for an unsettled admissible case.
+**EA-3 (Three values in evidence use).** Evidence may support a classification assertion. Failed retrieval alone cannot establish failure. Preserve a settled result, including a known false conjunct (C.3.4). Otherwise retain `unknown` for an unsettled admissible case. To refute “all K meet P”, establish an in-scope member of K that fails P. Non-membership alone leaves that claim open. Preserve the counterexample even when refusing a proposed use.
 
 **EA-4 (Independent unions).** Apply §4.5 to SpanUnion.
 
@@ -403,7 +403,7 @@ Qualify provers, checkers, measurement pipelines and classifiers separately. Cla
 
 **Guard_EvidencePlan_Typed** SHALL check planned declarations and slices, required bridges and assertions, candidate selection, freshness, independence and tool qualification. A plan supplies no candidate judgment.
 
-**Guard_EvidenceAttach_Typed** SHALL bind each unit to its claim and use, declaration edition, slice, support relation, freshness and bridge consequences. For candidate-specific evidence or use, bind candidate and §3 result. Separate attachment or refusal from judgment.
+**Guard_EvidenceAttach_Typed** SHALL bind each unit to its claim and use, declaration edition, slice, support relation, freshness and bridge consequences. For candidate-specific evidence or use, bind candidate and §3 result. Record membership and the tested property separately. State what the evidence supports or challenges. Refusing candidate use can leave valid negative evidence to attach (EA-3).
 
 Both checks can use direct inputs or accessible exact references.
 
@@ -462,16 +462,16 @@ Method–Work use has two different boundaries.
 
 A conforming Method–Work check SHALL:
 
-1. pin every expected input/output local kind and signature edition;
+1. recover the required inputs and outputs, their quantities, timing and dependencies. Pin the expected kinds and signature editions;
 2. for cross-context candidates, compare kind identity and recover target declarations and any required bridges;
 3. require the capability's governed Work scope to cover exact JobSlice with explicit time;
 4. for every actual input candidate and, after execution, every actual output candidate relied on, check admissibility and evaluate the four-input judgment under its pinned expected declaration only when admissible, preserving all three values;
 5. use exact RoleMask declarations and masked judgments when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
 7. before execution, return only an entry disposition and keep W absent;
-8. after execution, ground result or acceptance in the independently identified W;
+8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to all obligations in step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
 9. keep W, inputs, outputs, JobSlice, capability, plan, logs, and assertions distinct; and
-10. refuse fail-closed on `false` or `unknown` without rewriting either value.
+10. refuse the affected use when a requirement fails or remains unestablished. Preserve the actual finding (E-04).
 
 
 
@@ -482,7 +482,7 @@ A conforming Method–Work check SHALL:
 
 **MethodWork_EntryGate(Capability, WorkPlanRef, JobSlice, inputCandidates, inputDeclarations).** Recover the method, holder and promised output declarations from the referenced plan and capability. Check [prospective entry](20-c-3-a---typed-guard-macros-for-kinds-usm.md#c3ac2---methodwork-obligations-normative) and freshness in E-01 order. Return entry allowed or refused. Leave W absent.
 
-**MethodWork_ResultGate(W, JobSlice, actualInputs, actualOutputs, declarations, ResultRecordRef?).** Identify W under A.15.1. Recover its performer, method, capability and any governing plan. Apply the [Method–Work obligations](20-c-3-a---typed-guard-macros-for-kinds-usm.md#c3ac2---methodwork-obligations-normative) in E-01 order before acceptance. Keep the optional record as a separate episteme about W.
+**MethodWork_ResultGate(W, JobSlice, actualInputs, actualOutputs, declarations, ResultRecordRef?).** Identify W under A.15.1. Recover its performer, method, capability and any governing plan. Apply the [Method–Work obligations](20-c-3-a---typed-guard-macros-for-kinds-usm.md#c3ac2---methodwork-obligations-normative) in E-01 order before acceptance. Was everything due obtained from the right inputs? Keep the optional record as a separate episteme about W.
 
 
 
@@ -495,7 +495,7 @@ For VIN-17, apply §9 E1 in this slice. If missing brake-configuration data leav
 
 **Risk-score Work entry and occurrence.** For `ComputeRiskScore` in JobSlice `api-v2.3/eu-west/t-204`, suppose the missing grounds in §9 E3 are now available and establish that `req-884` meets the pinned `AuthenticatedRequest` criterion. With the other entry conditions met, allow execution. This still leaves performance open.
 
-After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition.
+After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition. To accept this run establish that the required score was produced for `req-884` under the prescribed scoring rule and within any required window. A valid score from another request could pass the type check.
 
 **Cross-context plant use.** The source claim and source kind cross via separate Scope and KindBridge channels. Plant-B recovers its own target declaration and evaluates TransportUnit candidate TU-9. Bridge assertions affect R; they do not classify TU-9 or create the later Work occurrence.
 

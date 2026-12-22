@@ -45,7 +45,7 @@ Attend to how a workable combined change starts, develops and releases. Practise
 
 When coordination has to continue across a join, practise portions that overlap through the change if that helps the performer. A pause can serve preparation, and an intended pause can be part of the performance. To establish uninterrupted coordination, use evidence that covers the join. Use SOM.5 if changing support or load affects the connection.
 
-When a bodily contribution is added or changed, check whether the other required actions still work with it. Use an already workable revised combination, and practise it when it is missing.
+When a bodily contribution is added or changed, check whether the other required actions still work with it. Use a workable combination if available. Otherwise find a stretch where the actions fit. Extend it towards the first breakdown, varying one demand while keeping the others in view.
 
 #### SOM.4:4.4 - Return to whole performance
 

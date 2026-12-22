@@ -7,7 +7,7 @@
 
 **Use this when** the agents responsible for the work need to establish or sustain a goal practice, repeated failures persist, or the present practice should change or end. The result depends on the decision at hand. For a proposed launch, establish how the participants could provide the practice. For an appointment, establish the contribution available under the intended conditions. For a report that the practice has continued, use evidence of its use in the period claimed.
 
-If competent participants supply the needed result under current conditions, use that contribution. Add an intervention only for a contribution that is missing.
+Use competent existing provision where it suffices. Consider a change for a missing contribution or an attainable gain after transition and continuing costs.
 
 ### GOALS.9:2 - Problem
 
@@ -59,7 +59,7 @@ A group introduces OKRs through a presentation and a tool. Participants can fill
 
 The first repaired cycle meets its terms with the provider's assistance. That evidence can close a commission for this cycle. For a promise of continuing supported use, establish that participants and the provider can cover the coming work, including timely help with exceptions. If another team is to continue after the provider leaves, establish how its members and any available support can supply the required work together. Use comparable earlier performance where it establishes that conclusion. To establish that it did continue, use evidence from its work after the departure.
 
-For a constructed cost comparison, 20 participants spend 30 minutes every two weeks on a review: 10 participant-hours per event. Adding 15 minutes adds 5 participant-hours each time. If an existing event actually supplies the same decisions, combine or replace it rather than count both. If the extra time settles an otherwise costly dependency, its burden may be justified. The arithmetic alone says nothing about the decision's value.
+For a constructed cost comparison, 20 participants spend 30 minutes every two weeks on a review: 10 participant-hours per event. Adding 15 minutes adds 5 participant-hours each time. If an existing event serves the same decisions, consider combining the meetings. Count both until one actually stops. If the extra time settles an otherwise costly dependency, its burden may be justified. The arithmetic alone says nothing about the decision's value.
 
 ### GOALS.9:6 - Bias-Annotation
 

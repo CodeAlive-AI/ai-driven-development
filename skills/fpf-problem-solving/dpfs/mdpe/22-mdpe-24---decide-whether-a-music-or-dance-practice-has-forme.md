@@ -248,8 +248,8 @@ cross-city recurrence and reallocation, the six A.1 conditions and the separate 
 condition establish Series Operations as the relevant whole under B.2. Its boundary
 includes the three component units with their allocation, handover and exception relations.
 This operating boundary confers no ownership of the dance style. The attending public participates without becoming part of the production organization. For
-a funding recommendation, support the recurring organization and budget for each edition
-as separate work. The authorized funder decides whether to commit the resources.
+a funding decision, budget separately for each event and for work between editions. Compare what joint and feasible local arrangements deliver
+at the required dates and cost before recommending support. The authorized funder decides.
 
 Suppose the scheduling service briefly fails and the continuing commitments and control are
 restored through the agreed handover. Series Operations retains its identity. If a repair is
@@ -260,7 +260,7 @@ Suppose the surviving records establish the three-unit organization and the cros
 they can establish that Series Operations existed by 12 June. Without evidence of how or when joint allocation began, its formation date and predecessor remain open.
 For a present funding or recurrence decision, establish whether the organization continued past the archived event and what it can deliver now.
 
-In the same setting, a commission to design reliable rescheduling for next season leaves the organization open. If each city has its own confirmed substitute, the producers might reschedule locally. If the same teacher can be promised to both cities, trace who can see and bind the available time before either promise is made. An agreement that assigns exclusive booking rights in advance can remove the double booking without a new joint office. Check which sessions each city may reschedule and which requests can occur together. For reliable rescheduling, the permitted requests must also have a timely, feasible arrangement under the agreed conditions, including any permitted postponement or shared session. If rights must be reassigned during the season, specify who can reassign them and how both producers will learn of the change in time. These choices can be assessed before the next edition. Use the earlier festival as evidence where its conditions carry over, and use records of next season's work for a later claim about what was actually implemented.
+In the same setting, a commission to design reliable rescheduling for next season leaves the organization open. If each city has its own confirmed substitute, the producers might reschedule locally. If the same teacher can be promised to both cities, trace who can see and bind the available time before either promise is made. An agreement that assigns exclusive booking rights in advance can remove the double booking without a new joint office. Check which sessions each city may reschedule and which requests can occur together. Can today’s booking cover them until the producers can revise it? Would it still leave them able to meet their later commitments? Include any permitted postponement or shared session. If rights must be reassigned during the season, specify who can reassign them and how both producers will learn of the change in time. These choices can be assessed before the next edition. Use the earlier festival as evidence where its conditions carry over, and use records of next season's work for a later claim about what was actually implemented.
 
 
 #### MDPE.24:4.4 - A new genre label

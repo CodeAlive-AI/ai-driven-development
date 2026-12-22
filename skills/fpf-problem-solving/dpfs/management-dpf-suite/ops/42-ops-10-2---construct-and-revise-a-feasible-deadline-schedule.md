@@ -113,7 +113,7 @@ With shared resources, retain the selected allocations and orders when making th
 
 To assess a proposed postponement, hold the stated commitments fixed, delay that start, and refit the affected work. Identify the latest feasible placement or the set of feasible start windows that still meets the protected event. Calendar gaps can make intermediate start times infeasible even when a later window exists. A backward arithmetic pass that ignores those gaps supplies no usable postponement permission.
 
-Call a sequence critical for a stated plan, resource order and target event. Test a claimed critical operation by varying its duration or availability and recalculating that event. A throughput bottleneck limits sustained flow under a workload. A different condition can govern the first result by a deadline. Use OPS.9 to diagnose the constraint on the result in question.
+Call a sequence critical for a stated plan, resource order and target event. Test a claimed critical operation by varying its duration or availability and recalculating that event. Shortening just one of two paths tied for last can leave completion unchanged. A throughput bottleneck limits sustained flow under a workload. A different condition can govern the first result by a deadline. Use OPS.9 to diagnose the constraint on the result in question.
 
 #### OPS.10.2:4.5 - Choose early work, deferred starts and protection
 
@@ -123,7 +123,7 @@ When protection is needed, name the event and disturbance to be absorbed. Choose
 
 When several operations protect the same delivery, compare keeping their individual protection with placing protection before the common delivery or a feeding join. Revise the operation estimates and protection together, preserving the required work, intermediate obligations and execution conditions. Size the shared protection for the joint delays it must absorb: delays that can occur together cannot be treated as mutually exclusive. Check the new plan and the participants' release and handover rules; moving reserve into one place does not make it available before every earlier commitment. Keep or restore local protection where the joint arrangement cannot protect that earlier result.
 
-For known deterministic conditions, the feasible schedule can be enough. To protect against a stated extra hour of review, add that hour to the appropriate operation and recompute the plan. This answers the scenario without inventing its probability. A service-probability claim needs the corresponding duration and dependence model; OPS.10.1 supplies that construction.
+For known deterministic conditions, the feasible schedule can be enough. To protect against a stated extra hour of review, add that hour to the appropriate operation and recompute from the point at which the delay becomes known. Earlier choices must work with or without the delay. This answers the scenario without inventing its probability. For a probability target use a sufficient bound or a qualified model of durations and dependence (OPS.10.1).
 
 After inserting protection, recheck resource and calendar feasibility. Moving a feeding operation earlier can take another task's reservation. Keeping two hours before final delivery does not make those hours usable before an earlier calendar closure. Do not allocate the same margin to several independent promises without checking their combined delay.
 
@@ -217,7 +217,7 @@ The examples assume that named people and machines are interchangeable only wher
 - The completion event, waiting origin, deadlines and any optimization preference are explicit.
 - Each dependency links the events that actually constrain one another. The plan includes the remaining operations and the intervals in which each resource is occupied.
 - Resource sharing, capability, calendars and interruption conditions are jointly respected.
-- A claimed feasible result includes an executable assignment of the required work.
+- A feasibility claim establishes a workable placement. Give the executable assignment when required.
 - An impossibility or optimality conclusion has the necessary bound or complete-search basis.
 - Float, feasible postponement windows and final margin retain their target and resource-order conditions.
 - Protection has a named event, burden and delay basis, and the protected plan remains feasible.

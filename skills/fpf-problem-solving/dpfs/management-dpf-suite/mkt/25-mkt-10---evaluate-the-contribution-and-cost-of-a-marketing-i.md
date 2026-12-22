@@ -24,7 +24,7 @@ Begin with the decision or claim at issue. For a causal claim, state which inter
 | Immediate responses are easier to observe than useful results. | The distinction between exposure, response, acquisition, performance and benefit. |
 | Customers and staff choose whom to contact or help. | Selection and other explanations of observed differences. |
 | A decision is needed before all long-term effects are visible. | A bounded horizon, material delayed consequences and stated uncertainty. |
-| More detailed data can improve a comparison while increasing burden. | The smallest adequate observation and permitted use of its information. |
+| More detailed data can improve a comparison while increasing burden. | Enough evidence for the choice and permission to use it. |
 | A positive effect can consume scarce support or arrive after bills are due. | Complete incremental work, dated flows and feasible delivery. |
 
 ### MKT.10:4 - Solution
@@ -99,11 +99,11 @@ In a constructed trial, 2,000 eligible customers are randomly assigned equally t
 
 For this illustration, an approximate 95% confidence interval uses the difference plus or minus 1.96 times its standard error. With independent binary outcomes, that standard error is the square root of (0.12 × 0.88 / 1,000 + 0.10 × 0.90 / 1,000). The interval is approximately −0.7 to 4.7 percentage points. The positive point estimate is compatible with both a small loss and a worthwhile gain. It does not establish that the intervention improves outcomes. The interval also depends on the stated trial and estimation conditions; it says nothing about an omitted delayed outcome.
 
-Suppose a qualified prospective account values each additional useful completion at 40 monetary units of contribution after its associated delivery expense, and another campaign for 1,000 customers would require 500 units of additional fixed preparation and help capacity. Assume these flows occur within the decision's funded period. The point estimate gives 20 additional completions, a contribution of 800 and a net increment of 300. Roughly carrying the effect interval through this simplified account gives about −800 to 1,400, even before uncertainty in the value per completion. A positive expected increment alone is therefore a weak basis for an expensive irreversible expansion.
+Suppose a qualified prospective account values each additional useful completion at 40 monetary units of contribution after its associated delivery expense, and another campaign for 1,000 customers would require 500 units of additional fixed preparation and help capacity. Assume these flows occur within the decision's funded period. Breaking even calls for 500 ÷ 40 = 12.5 extra completions per thousand in expectation, a gain of 1.25 percentage points. The interval straddles that threshold. The point estimate gives 20 additional completions, a contribution of 800 and a net increment of 300. Under the same conditions the interval translates to roughly −800 to 1,400 net. Check what loss the owner can bear before an irreversible expansion.
 
 Another comparison is useful here if it can inform the decision before it is due and its prospective value warrants the work and the next group’s participation. If even a supported upper bound on the gain cannot cover the prospective burden, the owner can stop. Customers entitled to help under an existing promise can receive it independently of this marketing experiment.
 
-The next proposed group includes organisations with restrictive data access and would exhaust specialist capacity. It is no longer the same deployment condition. MKT.11 establishes a feasible service variant before its benefit is tested; multiplying the earlier 2% by the new audience would conceal the changed intervention.
+The next proposed group includes organisations with restrictive data access and would exhaust specialist capacity. It is no longer the same deployment condition. MKT.11 establishes a feasible service variant before its benefit is tested; the earlier gain of two percentage points need not carry over to this group or service.
 
 #### MKT.10:5.2 - More support accompanies more failures
 

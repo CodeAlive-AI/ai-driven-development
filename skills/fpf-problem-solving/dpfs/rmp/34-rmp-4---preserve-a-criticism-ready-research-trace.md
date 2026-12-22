@@ -56,9 +56,9 @@ Use a compatible question, design or operational decision that is already availa
 
 Identify the part of the study, sources, encounters, specimens or computation in question and the relevant period or version. For a different examination, check whether the material still suffices.
 
-#### RMP.4:4.2 - Preserve the smallest material whose loss would matter
+#### RMP.4:4.2 - Preserve what the critic needs to distinguish the accounts
 
-Ask which different accounts the critic would have to distinguish and what surviving material could do so. If records substitute for each other, retain an adequate available source. If records work only together, preserve their connection, including the identifiers, timing or definitions the comparison needs. Examples include which specimen was measured, which document was inspected, why a source was excluded, or whether an outcome was already visible when a choice was made.
+Ask which different accounts the critic would have to distinguish and what surviving material could do so. Consider proposed omissions together. If records substitute for each other, retain an adequate available source. To minimise what you keep, specify the cost and show why no less costly option suffices. If records work only together, preserve their connection, including the identifiers, timing or definitions the comparison needs. Examples include which specimen was measured, which document was inspected, why a source was excluded, or whether an outcome was already visible when a choice was made.
 
 For ongoing work, capture the event or choice while it can be observed. If a suitable laboratory or data practice already preserves it, cite the record with its relevant qualifications.
 

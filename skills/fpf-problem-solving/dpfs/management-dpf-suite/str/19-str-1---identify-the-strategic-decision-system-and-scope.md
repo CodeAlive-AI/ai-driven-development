@@ -73,7 +73,7 @@ State the horizon over which consequences will be compared and the point by whic
 
 Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same performers at the same time.
 
-Include the current contribution that must continue during transition, relevant resource or exposure limits and serious exclusions. Explain exclusions that affect how the answer can be used. “This question concerns one segment because the remaining product lines have different contracts” is more useful than “out of scope” without explanation.
+Include the current contribution that must continue during transition, relevant resource or exposure limits and serious exclusions. Explain exclusions that affect how the answer can be used. Other product lines can have separate contracts yet use the same scarce specialists. Establish what remains available after their commitments.
 
 Do not settle a value conflict by hiding it in the boundary. If two participants disagree about whose service may be reduced, retain that disagreement for the comparison. If two plausible framings imply different beneficiaries or strategic responses, use STR.3. The current frame can state that unresolved distinction without claiming consensus.
 

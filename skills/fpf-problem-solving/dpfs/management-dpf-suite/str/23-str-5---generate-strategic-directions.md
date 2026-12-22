@@ -69,7 +69,7 @@ Keep the direction conditional when its support is unresolved. “Offer an accou
 
 State what makes a proposal fit this direction, which conditions exclude it, and how to decide when evidence is missing. Apply the filter to the proposal or set the recipient is considering. Several proposals may qualify on the same grounds. When the commission also requires choosing which one to fund, establish what distinguishes them for that choice and who can make it.
 
-Apply all conditions that currently govern the proposal. A proposal may fit the contribution but fail the resource or reversibility condition. Failure of one mandatory condition rules the proposal out. If all other conditions can hold and the outstanding evidence could decide eligibility either way, record that decision as open. Use the rule in force for the actual choice. Compare a proposed condition provisionally when the question asks what would change under it.
+Check whether the same arrangement can meet the governing conditions together. A proposal may fit the contribution but fail the resource or reversibility condition. Failure of one mandatory condition rules the proposal out. If all other conditions can hold and the outstanding evidence could decide eligibility either way, record that decision as open. Use the rule in force for the actual choice. Compare a proposed condition provisionally when the question asks what would change under it.
 
 Explain why each exclusion matters. The filter's protection and opportunity cost can themselves become questions for the responsible chooser. An analyst may propose changing a poor condition; that appraisal does not change its current force or retrospectively alter earlier observations.
 
@@ -104,7 +104,7 @@ The team returns all four accounts with their different conditions. The later co
 
 #### STR.5:5.2 - A four-condition filter used on three proposals
 
-Suppose the direction owner screens changes to start this quarter. Each must reduce total customer rework on orders handled by the affected process in the first two weeks after the change starts, compared with continuing that process. The result must be checkable by the end of those two weeks. Irreversible migration is excluded for now. The following proposals illustrate the filter separately from SensorCo's time plan.
+Suppose the direction owner screens changes to start this quarter. Each must reduce total customer rework on orders handled by the affected process in the first two weeks after the change starts, compared with continuing that process. Track diverted orders separately before inferring any saving across all orders. The result must be checkable by the end of those two weeks. Irreversible migration is excluded for now. The following proposals illustrate the filter separately from SensorCo's time plan.
 
 A reversible correction to error-handling information may fit when it can start this quarter and reduce rework under the two-week test. If the rework effect is merely asserted, its fit remains conditional on the missing answer. A branding proposal with no supported rework contribution does not yet satisfy the filter. An irreversible migration fails the current filter even if it promises a large rework reduction.
 
@@ -118,7 +118,7 @@ The professional enjoys explaining difficult choices, can already analyse altern
 
 The person first reuses two accounts of actual Work, stipulated as teaching inputs here. Existing clients still need the dependable analysis already supplied. A colleague in another group reports repeated difficulty preparing a planning decision. A bounded neighboring search contrasts continued analytical provision with helping that group make its alternatives and constraints inspectable. The proposed course is a possible means. Assess the proposed new practice against the receiving group’s difficulty.
 
-The problem/contribution inquiry then asks whether the reported delay comes from unclear alternatives and constraints or from an unavailable decision holder. An inspectable comparison could address the first difficulty; it would not supply the missing authority in the second. The immediate return is the supported continuing contribution and a provisional new problem/contribution with that discriminating question. If the second explanation is supported, the person revises or rejects this lead rather than selling a comparison as a remedy for absent authority.
+The problem/contribution inquiry then asks whether the reported difficulty comes from unclear alternatives and constraints or from an unavailable decision holder, or both. An inspectable comparison could address the first difficulty; it would not supply the missing authority in the second. The immediate return is the supported continuing contribution and a provisional new problem/contribution with that discriminating question. If the second explanation is supported, the person revises or rejects this lead rather than selling a comparison as a remedy for absent authority.
 
 If the receiving inquiry supports the first explanation, the person can develop a conditional direction: help this client group prepare a bounded planning decision, using a qualified comparison contribution, while protecting current obligations and the eight-hour limit. Study and client development are possible ways to prepare that service. The proposed six-hour study plus six-hour client-development package fails that time condition.
 
@@ -155,7 +155,7 @@ Growth and novelty are not universal strategic purposes. A professional may pref
 
 The recipient gains directions that can be challenged, developed and used to guide later proposals. The result explains what proposed capability work and initiatives would contribute, and viable continuation remains available for a fair comparison.
 
-The result can expose a direction that depends on support the organization cannot obtain. State which dependent direction remains conditional or infeasible. Maintaining several directions costs attention, so retain contrasts only while they can change the next choice.
+The result can expose a direction that depends on support the organization cannot obtain. State which dependent direction remains conditional or infeasible. Maintaining several directions costs attention, so retain contrasts only while they can affect a choice, its grounds or what it protects.
 
 ### STR.5:10 - Rationale
 

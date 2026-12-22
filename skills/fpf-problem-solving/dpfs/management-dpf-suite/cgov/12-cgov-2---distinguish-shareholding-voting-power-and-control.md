@@ -41,7 +41,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-State the resulting abilities separately. For example: the holder can block this amendment; the two holders together could pass this resolution under the supplied conditions; the board still has the power to decide the operating transaction. A right to influence who sits on the board does not by itself give the holder the board's powers.
+Distinguish what holders can do alone or together. To show that a holder can block an otherwise attainable act, establish a route with their support and rule out every permitted route without it. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 
@@ -60,7 +60,7 @@ Consider a constructed corporation whose supplied, legally applicable terms are:
 | Founder | 40 class A | 10 per share | One equal unit per share in an ordinary distribution |
 | Investor | 60 class B | 1 per share | One equal unit per share in the same distribution |
 
-The founder has 40% of the units in that distribution but 400/(400 + 60), approximately 86.96%, of the eligible votes on this resolution. The investor has 60% of those economic units and approximately 13.04% of those votes. These fractions determine the entitlements for the stipulated distribution. To say how much a holder received, establish what distribution was made and what reached the holder.
+The founder has 40% of the units in that distribution but 400/(400 + 60), approximately 86.96%, of the eligible votes on this resolution. The investor has 60% of those economic units and approximately 13.04% of those votes. The respective shares of economic units determine the entitlements for the stipulated distribution. To say how much a holder received, establish what distribution was made and what reached the holder.
 
 Now include the supplied term that new borrowing above 50 requires class B consent. A proposed borrowing of 80 falls within it. Even if the general resolution receives enough votes, its passage alone leaves that consent unresolved. Use CGOV.3 also to establish which corporate organ may authorize the borrowing. The founder's voting weight answers neither question by itself. If the sole class B holder votes in favour and that vote also counts as class consent, it supplies the class consent and contributes 60 votes to the general tally. Whether the general resolution passed depends on the whole tally and its rule. One certified record may establish both outcomes.
 

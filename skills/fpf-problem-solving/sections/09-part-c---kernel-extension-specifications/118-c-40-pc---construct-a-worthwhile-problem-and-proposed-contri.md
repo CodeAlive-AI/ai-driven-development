@@ -72,7 +72,7 @@ Return the strongest supported statement:
 - a worthwhile problem for this receiving use under stated conditions;
 - an attributed or contested value claim requiring a named resolution;
 - an unconfirmed problem hypothesis with the confirming question; or
-- rejection or revision of the lead because no worthwhile problem is supported at the chosen scale.
+- rejection or revision where the evidence rules out the proposed value at this scale. Inquiry can stop with value still unknown if no further work is justified.
 
 A receiver's desire alone does not defeat a binding protection. Conversely, missing feasibility does not disprove the problem: retain the worthwhile problem and name the unresolved way of addressing it. For a comparative claim such as “worth the transition cost,” obtain the comparison rather than treating this inquiry as its proof.
 
@@ -88,7 +88,7 @@ A research contribution can be a criticism, a discriminating experiment, a repro
 
 Explain why the proposed result could address the missing receiving result. Mark that connection as supported, conditional, disputed, or hypothetical according to its evidence. Identify what a plausible contrary answer would change.
 
-When a consequential uncertainty remains, ask a discriminating question whose attainable answer warrants the inquiry. “Does the reviewer need a source-traceable account of unsupported claims, or is the delay caused by unavailable acceptance authority?” can redirect the contribution. “Would you like better AI?” cannot distinguish the problem from the preferred solution.
+Suppose the contribution were available now. What difficulty would disappear? What would persist? Try supplying a rival contribution instead. Pursue differences worth resolving. “If the approver were available now, which claims would the reviewer still need to trace? Once traced, what decision would still have to wait for authority?” These questions let both problems surface. “Would you like better AI?” leaves both open.
 
 Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](../03-first-principles-framework-readme/_index.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 
@@ -106,9 +106,9 @@ Reopen the affected problem or contribution under `C.40.RQ` when the receiving u
 
 #### C.40.PC:5.1 - Qualification support is not faster approval
 
-This constructed example stipulates an engineering-services unit's ninety-day inquiry. Its acceptance engineer reports repeated difficulty finding unsupported claims in incoming evidence packages; the example's review records corroborate that bounded concern. Confidentiality, traceability, independent acceptance, and tolerable review burden are protected.
+Suppose an engineering services unit has ninety days for its inquiry. The acceptance engineer reports repeated difficulty tracing claims to evidence. Review records confirm it. Without the link, the reviewer cannot tell which claims to return for more evidence. Protect confidentiality, traceability, independent acceptance and a tolerable review burden.
 
-The technology lead was “use a long-record model.” The problem/contribution account instead proposes a claim-to-evidence account for one class of package. The acceptance expectation is that the reviewer can recover the claims the order covers, their available support and any unresolved premises. A limited review can report its findings when it identifies the covered subset. A manual index and bounded retrieval assistance could both serve that proposal.
+The initial offer was to use a model for long records. For one class of package, can the reviewer identify the claims under review, their support and any missing grounds? A limited review can identify the subset it covers. An index compiled by hand and retrieval assistance could both help.
 
 No result yet establishes faster approval or representative model accuracy. The first useful return preserves the worthwhile qualification problem while marking the processing route as conditional on purpose-specific access and evaluation. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible; the original representative-use claim remains unsupported.
 
@@ -178,7 +178,7 @@ An explicit confirming question gives provisional value a practical use. It says
 
 **Best-known line for this use.** Combine receiver-grounded problem inquiry with an explicit problem/contribution distinction. [ISO 56007:2023](https://www.iso.org/standard/75068.html) supplies the bounded opportunity/concept front-end before solution development. Problem-structuring Methods supply materially different formulations and their evidence consequences; A.2.3 supplies promise-content identity without conflating commitment and fulfilment. This pattern **adapts** those contributions in `:4.1`–`:4.6` to one prospective development contribution and its confirming return. Domain evidence, rather than the source combination, supports the worth claim.
 
-**Serious alternative and trade-off.** An offer-led brief is cheaper when a qualified receiving need and acceptance basis already exist. When they do not, it hides the problem inside the offered answer. At comparable bounded inquiry effort, asking what result is missing and what would count as a supplied contribution can distinguish qualification support from faster approval and from shift handoff in `:5.1`. A full decision-modeling engagement can handle richer competing values, but is unnecessary when a short receiver account or a negative answer resolves the lead. Use that fuller work when it changes the decision rather than making it an entry requirement.
+**When to look beyond an offer.** A brief built around an offer can suffice when the recipient has established the need and how to recognise a suitable result. Otherwise find out what the recipient cannot yet do. Helping an engineer check claims leaves approval delays and shift handover open (§5.1). For competing values that change the choice, use an appropriate decision method.
 
 **Source roles and limits.** ISO supplies normative scope, problem-structuring Methods supply formulation guidance, and A.2.3 supplies semantic distinctions. None establishes this receiver's need, a causal benefit, professional authority, or the empirical effectiveness of this cross-holder inquiry. A commercial promise is one possible use, not the template for every epistemic or community contribution.
 

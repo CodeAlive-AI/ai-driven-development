@@ -15,15 +15,13 @@ You have the FPF specification as a file.
 Help me with this current project question:
 [short project description and question]
 
-Use plain language for engineer-managers. The Readme examples are clues,
-not a list of the questions FPF allows. If one direct pattern can answer
-the difficulty, start there. If the answer needs several pattern
-contributions, give me a short attention map and open only the
-contributions whose questions are current.
+Use the language of our work. Start from my question. The Readme gives
+some possible starts. Use one sufficient method or show which contributions
+must fit together and consult the patterns needed now.
 
-Use my question to determine what I must be able to decide, explain or do.
-Give the answer and its grounds first. If a result establishes only a premise,
-use it to continue the reasoning and tell me what remains open. Explain which
-missing fact, rule, evidence or authority would change the answer. Add the
-PatternIDs after the plain explanation so I can inspect the Solutions and checks.
+If I need to practise this judgement, let me try before giving the choice
+or a hint. Otherwise give the answer and its grounds first. Carry partial
+results back to my question and say what remains open. Which missing fact,
+rule, evidence or authority could change the answer? Give PatternIDs so I
+can inspect the methods and checks.
 ```

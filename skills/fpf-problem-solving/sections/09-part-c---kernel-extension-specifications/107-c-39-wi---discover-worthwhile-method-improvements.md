@@ -43,7 +43,7 @@ Use an occasion already available: planning an undertaking, reviewing a service 
 
 Look beyond reported failures. Examine a successful result whose preparation or support remains expensive, a recurring difficulty treated as normal, and an important contribution nobody can yet obtain. The last case may have no hours recorded because the work was abandoned or never attempted. State that opportunity and its basis; do not assign it an invented cost.
 
-Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use existing traces, invoices, examples and competent accounts. A sample can reveal a mechanism or supply a rough bound without establishing its prevalence.
+Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. A sample can reveal a mechanism or supply a rough bound without establishing its prevalence.
 
 Collect only enough serious possibilities to make the present choice. Do not convert this into a taxonomy exercise or an exhaustive audit. A broader survey earns its cost when plausible unseen alternatives could change an important allocation and the narrower basis cannot answer it.
 
@@ -173,7 +173,7 @@ Select verification that can expose the remaining failure: does the corrected cr
 
 Reuse checks whose grounds apply. Include diagnosis, transition, verification and continuing support in sections 4.2–4.5's comparison.
 
-**Restore dependent work and return what happened.** Establish the affected set from reliance on the changed basis: instructions derived from it, conclusions using it and results consumed later. Use existing source and use records, the work and relevant participants to establish this reach.
+**Restore dependent work and return what happened.** Start both from the commission and from what was produced. Which proposals, questions or operations could the old criterion have screened out before anyone recorded a decision? Compare what the work required with what reached consideration. Bring omissions back to the choice they could affect. Use the records and participants to follow the changed premise into instructions, judgements and later work. Keep any unresolved cause of an omission open.
 
 Shared wording can locate candidates; their dependence determines inclusion. A sampled failure can expose a cause while leaving the affected population unknown.
 
@@ -201,7 +201,7 @@ When a change is worthwhile, choose one whose required conditions can be met whe
 
 #### C.39.WI:4.6 - Follow the change into use and renew the search
 
-Develop, introduce and qualify the chosen contribution through the Methods governing its subject. Keep three conclusions separate: the recipient can recognize the applicable Method; the recipient or provider can perform it under the intended conditions; and the receiving work obtains a worthwhile effect. A readable publication or completed training can support the first two without establishing the third.
+Develop, introduce and qualify the chosen contribution through the Methods governing its subject. Readable guidance and training can help. To assess recognition, observe what the recipient notices before a prompt. To assess execution, examine the recipient’s or provider’s performance with the intended support. Check the effect and its worth in the receiving work.
 
 Observe the effect at the promised scope, including new burdens and displaced problems. Reuse existing service or work observations where adequate. Do not require another study merely to repeat a known result, and do not declare success from a proxy that improved while the receiving result deteriorated.
 
@@ -275,7 +275,7 @@ An AI-assisted author repeatedly starts new source searches after it already has
 
 The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis.
 
-The next ordinary task is the relevant observation. It should complete its assigned substantive scope, use adequate existing evidence and stop optional inquiry whose possible answers do not change the decision. Merely obtaining the phrase “I applied DUA” proves none of those actions. A shorter turn that omits required content is not an improvement.
+On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 
@@ -322,7 +322,7 @@ The examples simplify demand, cost and effects to expose consequential distincti
 - The comparison follows local change into encompassing work, including constraint, payment, capacity, human and future-use consequences that matter.
 - Overlapping effort and already counted foregone contributions are not added twice.
 - The remedy distinguishes a missing Method or connection, explanation, access, provision and execution as the evidence warrants.
-- When a failure survives correction, the repair addresses the supported conditions of production, checking and the earlier intervention, reaches the working forms, and restores the established dependent set while retaining independent grounds.
+- When a failure survives correction, the repair addresses the supported conditions of production, checking and the earlier intervention, reaches the working forms, and restores dependent results and reopens choices that may have lost an option before consideration. Preserve independent grounds.
 - A source-based adequacy conclusion covers the assigned source and practitioner scope; successful examples do not redefine it.
 - The decision follows from a comparison of feasible alternatives, including their implementation and continuing burdens. A selected undertaking has an attainable next action. A deferred decision identifies when to reconsider. A conclusive appraisal gives the recipient the grounds for closing the question.
 - Recognition, execution and useful effect receive their own supported conclusions.
@@ -391,7 +391,7 @@ The [RCA² guidance, Appendix 6, p.39](https://www.ihi.org/sites/default/files/R
 
 These are established professional contributions. Their clinical investigation and reporting arrangements remain specific to that practice.
 
-This branch connects a supported cause repair with revision and delivery of results that relied on the defective basis. A sufficient specialist repair can finish. The wider connection is useful when changing a source leaves its working forms or earlier products unchanged. Its general explanation and constructed case support examination of that choice; effects in a practice require that practice's evidence.
+Trace the defect to what produced it. A specialist may be able to repair it there. When other results depend on the old version, follow those dependencies into use and revise the affected results. In §5.4 the reader can see why changing a review template still leaves earlier instructions in circulation. Establish effects in practice from evidence of that practice.
 
 ### C.39.WI:12 - Relations
 

@@ -14,7 +14,7 @@
 
 **Use this when.** Several expressions or uses from a selected source may carry one meaning, or one expression may carry several meanings that matter to the receiving question. Repeat when a changed passage, edition, or interpretation basis changes that partition.
 
-**Do not use this when.** The local meaning is already clear enough, or the question is whether two meanings from distinct interpretation bases are related. That is an F.9 question. F.3 creates no kind, assignment, cross-source sameness, or permission.
+**Do not use this when.** The local meaning is already clear enough. For a proposed correspondence between two distinct `⟨ReferenceScheme, LocalSenseClaim⟩` pairs use F.9, even within one source. F.3 creates no kind, assignment or permission.
 
 ### F.3:2 - Problem Frame
 
@@ -47,7 +47,7 @@ The cluster’s outcome is a **LocalSenseClaim**, with supporting expressions, a
 
 ### F.3:5 - Minimal vocabulary (this pattern only)
 
-* **Interpretation basis** — the exact source and edition and the effective reference scheme used to understand the selected passages.
+* **Interpretation basis for clustering** — the exact source, edition and effective scheme used to read the passages. For F.9 compare the effective scheme and local claim (§1).
 * **Unit** — a source-local lexical note from F.2.
 * **LocalSenseClaim** — the claim that a cluster of source uses supports under that basis, explained at the detail needed by the receiving question.
 * **Supporting expressions** — the F.2 expressions consolidated by the claim.
@@ -65,9 +65,9 @@ If spelling variants, abbreviations, or explicit synonyms are interchangeable in
 
 #### F.3:6.2 - Split incompatible argument patterns
 
-Split when the same head takes materially different participants or occupies a different place in the source’s propositions.
+Which role does each argument play, and what kind of participant does the source require in that role? Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
 
-*Example:* in a BPMN diagram, *event* names a node. In a tutorial’s account of an outage, the same word can name an occurrence.
+In one manual, ‘event’ can denote a node in a process diagram and an occurrence in the account of an outage. The diagram editor moves the node. The outage can interrupt service.
 
 #### F.3:6.3 - Split divergent entailments
 
@@ -115,9 +115,9 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 ### F.3:9 - Self-checks
 
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
-* **Argument probe.** Substitute the participants from one use into the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
+* **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
 * **Entailment probe.** Does one use imply an occurrence while the other implies a description, kind, or status? Split.
-* **Label inversion.** When a Plain label is used, read it alone. If it invites a broader claim, tighten it.
+* **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
 
@@ -132,7 +132,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 | **A5** | Imported definition | A dictionary replaces the selected source passages. | The result is no longer source-local. | Ground the claim in the passages from the selected source. |
 | **A6** | Label drift | Plain adds scope not present in Tech or the claim. | The cold reader learns the wrong concept. | Keep both labels within the same claim. |
 | **A7** | Meaning used as factual warrant | A sense claim is used to establish that a policy, equation or kind criterion holds for an instance. | Interpreting a substantive condition and establishing its application are different questions. | Keep defining content needed to explain the source meaning; test the separate substantive claim under its direct pattern. |
-| **A8** | Edition blend | Two editions with changed usage share one unqualified claim. | Replay and comparison become unreliable. | State each basis; merge only if evidence supports the same claim. |
+| **A8** | Edition blend | Two editions with changed usage share one unqualified claim. | Replay and comparison become unreliable. | Keep the editions identifiable. Reuse a reading only where the scheme and claim still hold. |
 | **A9** | Cue worship | Similar collocations are treated as proof. | Correlation replaces source meaning. | Use cues to locate passages, then test propositions. |
 | **A10** | Time blur | A design-time use and a run-time occurrence are clustered together. | MethodDescription and Work collapse. | Split and use F.11, A.3, and A.15 for the substantive distinction. |
 
@@ -166,7 +166,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 **Source basis.** [W3C PROV-O Recommendation, 30 April 2013](https://www.w3.org/TR/2013/REC-prov-o-20130430/), §1.3 fixes the `prov` namespace; §3.1 states the class meanings; §4.1 gives the class IRIs. The effective scheme is that edition's PROV-O vocabulary.
 
-**Activity.** Consolidate the prefixed name and its full IRI: both address the class whose Tech label is **activity (PROV-O)** and Plain label is **occurrence that acts on or with entities**. LocalSenseClaim: an occurrence over an interval that acts on or with entities. A sorting algorithm as a reusable way of doing is not thereby such an occurrence.
+**Activity.** Consolidate the prefixed name and its full IRI: both address the class whose Tech label is **activity (PROV-O)** and Plain label is **occurrence over time that acts on or with entities**. LocalSenseClaim: an occurrence over an interval that acts on or with entities. A sorting algorithm as a reusable way of doing is not thereby such an occurrence.
 
 **Agent.** Keep a separate local meaning. Tech **agent (PROV-O)**; Plain **responsible participant**. LocalSenseClaim: something responsible for an activity, an entity's existence or another agent's activity. An RBAC permission role is not thereby a PROV agent.
 
@@ -195,14 +195,14 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 ### F.3:13 - Reasoning about a local-sense cluster
 
 1. **Alias consolidation.** Merge expressions only when the source uses them interchangeably for the current question.
-2. **Argument split.** Split uses whose required participants differ materially.
+2. **Argument split.** Split for material differences in required roles or participant kinds.
 3. **Entailment split.** Split when the meaning of an expression changes what the source claim entails. Two instances can yield different factual answers under the same meaning.
 4. **Parsimony merge.** Merge source-supported interchangeable uses when no relevant conclusion is lost; leave the comparison unresolved when the source basis cannot establish that result.
 5. **Counterexample trigger.** Tighten or split a claim that admits a concrete excluded use.
-6. **Label check, when labels are used.** Tech stays idiomatic; Plain explains without widening.
+6. **Label check, when labels are used.** Tech stays idiomatic; Plain preserves the relevant scope and conditions.
 7. **Address check.** Create an F.17 cell only when the receiving use needs a stable address.
 8. **Edition check.** Re-evaluate the interpretation basis before carrying a claim across an edition change.
-9. **Check coverage.** If a frequent source expression that matters to the receiving question has no local-sense claim, check whether one useful cluster is missing.
+9. **Check coverage.** If a source expression that matters to the receiving question has no local-sense claim, check whether a useful cluster is missing. A rare exception can change the answer.
 10. **Stop rule.** Do not infer a relation to another local meaning from clustering alone.
 
 ### F.3:14 - Relations
@@ -219,7 +219,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 - **F.4** may cite an exact cell but never infers a local system-role kind from it.
 - **F.7** displays exact local claims or cells and already obtaining relations for one stated comparison or use; F.3 clustering creates neither a row relation nor permission.
 - **F.8** compares proposed wording with exact existing designations and claims without treating either as the value being named.
-- **F.9** tests a relation only between exact local meanings whose interpretation bases differ. F.3 establishes no Bridge, cross-source sameness, substitution, or use licence.
+- **F.9** tests a relation only between two cells with different `⟨ReferenceScheme, LocalSenseClaim⟩` pairs. F.3 establishes no Bridge, cross-source sameness, substitution, or use licence.
 
 **Used by.** Part C patterns may cite a local-sense claim under its exact source and scheme; the direct pattern defines or constrains the substantive value or relation in the example.
 
@@ -253,6 +253,6 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 ### F.3:17 - Didactic close
 
-> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Split uses when their participants, entailments, or time stance differ. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings from different sources, use F.9.”
+> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Split uses when their required argument roles or kinds, entailments, or time stance differ. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings with different schemes or claims, use F.9.”
 
 ### F.3:End

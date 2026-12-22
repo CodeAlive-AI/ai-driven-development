@@ -7,7 +7,7 @@
 
 Use this pattern to decide whether an actual system or party has a duty to perform or avoid a specified action within a stated scope and time. The modality distinguishes obligation, recommendation-as-duty, and prohibition.
 
-Start with the ordinary question: **does this actual bearer have this duty now?** Name the bearer and the duty content. Then find the policy or prescription, the rule by which it creates an individual duty, and the actual event or other basis that the rule requires. The first useful result is one obtaining `U.Commitment`, a demonstrated non-obtaining result, `unknown` reliance when required evidence is unavailable, or `missing-governor[individual commitment institution]`.
+**Does this bearer have this duty now?** Identify the bearer, content and applicable prescriptions. Test the basis each requires (§4.2). One current `U.Commitment` can establish the duty. To rule it out, cover the other possible grounds too.
 
 **What goes wrong if missed.** A policy sentence, system-role kind, assignment, publication, ticket, interface description, or complete-looking record is treated as the duty itself. A named office is called responsible without a responsibility predicate. Evidence is made constitutive merely because the duty is auditable.
 
@@ -92,7 +92,7 @@ For proposed occurrence `C`, the direct predicate `C : U.Commitment` obtains onl
 
 For the A.2.9 path, establish the act or combination of acts that the current rule recognizes. One representative can act for several parties within a mandate. A joint declaration can have several performers. Separate approvals may together institute one bearer’s duty. For each act, establish the contributions, representation and any assignment-bound attribution on which institution depends. Another actual basis, including a condition under an applicable rule, is usable when the pattern for that subject gives its obtaining conditions.
 
-If the corpus lacks the constitutive rule or the required instituting-relation predicate, return `missing-governor[individual commitment institution]`. If available facts establish that a required obtaining condition is false, the proposed commitment does not obtain. If a required evidence dependency is unavailable, reliance on the assertion is `unknown`; do not invent the relation or infer its negation.
+A failed necessary condition rules out this occurrence. If deciding evidence is still missing, reliance on the unresolved assertion is `unknown`. If the corpus lacks the constitutive rule or the required instituting predicate, return `missing-governor[individual commitment institution]`. Neither gap rules out a duty under another prescription.
 
 #### A.2.8:4.3 - Occurrence Identity and Continuity
 
@@ -221,7 +221,7 @@ A policy-recognized speech act can also institute `ShutdownNoticeCommitment-7` d
 
 `IncidentResponseCommitment-2026` can obtain while no incident-ownership responsibility relation exists. Conversely, an admitted `MaintenanceActionResponsibilityRelation@Plant` can obtain while no `U.Commitment` obtains. Both can obtain for the same system and interval only as separately identified relations with separate predicates, participants, bases, and occurrence identities.
 
-If the corpus lacks the constitutive rule or the required instituting-relation predicate, return `missing-governor[individual commitment institution]`. If the available facts establish that the rule's required instituting act did not occur, `IncidentResponseCommitment-2026` does not obtain under §4.2. If deciding evidence is unavailable, reliance on the commitment assertion is `unknown`.
+If the required act did not occur, this proposed `IncidentResponseCommitment-2026` fails §4.2. Another policy could still oblige the team to respond. Use §4.2 for missing rules or evidence.
 
 #### A.2.8:5.2 - Protocol Rule
 
@@ -243,7 +243,7 @@ A `ParticipantImplementerSystemRole` reference in the policy names a kind. Ident
 3. Generic normative content, individual relation, and describing assertion remain separate.
 4. The direct predicate includes an applicable constitutive rule and the actual basis that rule requires.
 5. Modality, scope, validity, and referents are explicit.
-6. Missing evidence makes reliance unresolved; it does not invent or negate the relation.
+6. Missing evidence leaves open only claims that still depend on it.
 7. Assignment turnover does not transfer a duty automatically.
 8. Responsibility, permission, authority, access, Work, result, and compliance remain separately governed.
 9. Compatible record correction does not decide world-side continuity.
@@ -288,7 +288,7 @@ policy mentions one system-role kind
 | `CC-A2.8-7` | System-role kind, classification, assignment, policy, publication, assertion, and evidence are not commitment participants or duty bearers by form. |
 | `CC-A2.8-8` | When the receiving use needs responsibility, permission, authority, access, Work, result or compliance, its claim is separately governed; the commitment alone supplies none of those results. |
 | `CC-A2.8-9` | An occurrence-description reliance or audit record names its exact `U.Commitment` EntityOfConcern and does not claim to create it. |
-| `CC-A2.8-10` | A missing constitutive rule or instituting-relation governor returns `missing-governor[individual commitment institution]`. Unavailable required evidence leaves reliance `unknown`; demonstrated failure of an obtaining condition yields non-obtaining. Do not complete a placeholder relation. |
+| `CC-A2.8-10` | Apply §4.2 to each material basis. Distinguish a refuted commitment, `unknown` reliance and `missing-governor[individual commitment institution]`. Do not invent a relation or extend one negative result to independent grounds. |
 
 ### A.2.8:9 - Common Anti-Patterns and How to Avoid Them
 

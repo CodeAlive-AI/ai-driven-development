@@ -9,7 +9,7 @@ Use this pattern when you need to understand, perform, teach, divide or change a
 
 Start from the work the recipient needs to explain, carry out or change. If the question starts from an action, ask what encompassing work is being done through it and how. If it starts from a delivery, an ongoing service or a shared performance, work back to the actions that constitute it and to the contributions it receives from elsewhere.
 
-Show how the action and its constituents perform the encompassing work and what, if anything, needs to change in the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
+To locate the change, identify what the whole needs from the action, what the participants can do together and what they actually do (§§4.2–4.5). Keep an account of the connection when someone must use it again.
 
 Reuse understood connections. Stop where further detail would leave performance, learning, division of work and correction unchanged. Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
 
@@ -32,7 +32,7 @@ The reverse mistake is to call every concurrent or indispensable activity a cons
 
 ### B.1.5.EW:4 - Solution
 
-Trace the constituent–whole connection in the direction needed for this question. From an action, recover what larger work is performed through it. From an encompassing performance, recover how the actions together constitute it. Preserve before-and-after dependencies wherever they affect that inference.
+**Locate the contribution before correcting the action.** What larger work is performed through this action? What does the whole now require of it? Recover how the actions together meet that requirement. Preserve earlier-result dependencies wherever they affect the answer.
 
 #### B.1.5.EW:4.1 - Choose an action and the work being explained
 
@@ -44,7 +44,7 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
 
-For example, a receiver can explain why choosing the sampling points was part of receiving a shipment. “On yesterday’s receipt we were assigned to choose the locations and draw samples there. Our work record shows us doing both on that assignment.” Sampling encompasses the choice and is itself part of receipt.
+Take the choice of sampling points. The receiving crew chose them as part of inspecting the shipment, drew samples there and used the findings in deciding whether to accept it. The inspection instructions assigned the crew that choice during receipt. The record shows when they made it and links their locations to the samples and the decision. This is how the choice participated in receipt.
 
 The same crew might have prepared the same map that morning on a separate survey order. Producing the map would belong to the survey. Using it would belong to the receipt. Either history gives the receiver the same locations. Establish when and for which job they were chosen.
 
@@ -78,7 +78,7 @@ When the question concerns coordination at a particular moment, identify what mu
 
 Follow the direction of dependence the question asks you to explain. To determine what a change in the encompassing work requires of a constituent, vary the relevant whole condition and trace it to the action or its coordination. To determine what a constituent permits the encompassing work to achieve, carry its constraint into the proposed organization. Apply an established rule directly when it answers the question. A comparison or trial is useful when a consequential dependency remains open.
 
-Where control is involved, first check whether the feedback concerns the response and interval being judged. Delayed or misleading feedback can make adequate execution look wrong. Then distinguish failure to follow the reference from accurate execution of a reference that is no longer feasible or useful. A reference may remain in force between updates; generating or revising it is separate work. C.30.LCA helps recover the control relations when those are unclear. Claims about dynamics, feasible response or timing need their subject-specific basis; a conflict requiring architecture change can continue through C.30.ILC.
+For controlled work, compare the reference, feasible responses and actual response over the same interval. Which reference reached the performer and when did it take effect (C.43 §§4.5.1, 4.6)? Does the feedback faithfully report the relevant response for that interval? A delay can make correct execution look wrong. The performer may have tracked the reference so far yet lack the means to finish. And even a feasible reference may have ceased to serve the purpose. Before correcting execution, check both remaining feasibility and current purpose. A reference can stay in effect between updates. Generating or revising it is separate work. Use C.30.LCA to recover unclear control relations and C.30.ILC for an architecture conflict. Ground the dynamics, feasibility and timing in the subject.
 
 #### B.1.5.EW:4.5 - Use the explanation to continue or correct the work
 
@@ -89,7 +89,7 @@ Where correction is needed, choose the correction that the recovered connection 
 | A needed operation is unknown or cannot be performed. | Recover, learn or obtain that contribution; retain the whole conditions while doing so. |
 | The operation is understood but this execution violates its conditions. | Correct the execution and inspect the affected encompassing result. |
 | Individually adequate operations do not fit together. | Change their coordination, order, shared conditions or allocation; examine the burden moved elsewhere. |
-| The reference or requested result cannot be met under current conditions. | Reconsider that reference, demand or available means with the participant who can change it. |
+| The reference or required result cannot be met or meeting it no longer serves the purpose. | Reconsider it with whoever can change the reference, demand or available means. |
 | The description assigns a connection that the work does not support. | Repair the account; do not change the work merely to fit the diagram. |
 | A constituent could be replaced. | Use B.1.5.RS to preserve the requirements of its receiving wholes. |
 
@@ -103,7 +103,7 @@ Return the explanation, any selected correction and the conditions that matter f
 
 During one beat, a dancer transfers weight while adjusting the direction and size of the step to the partner's movement. That adjustment is part of performing the coordinated turn; the turn is part of performing the phrase with its intended timing. The turn and phrase are ongoing through this action, although neither is yet complete.
 
-A solo drill established that the dancer can make a large turn. In the partnered phrase, that amplitude pulls the partner off the shared line. The correction is to reduce the step and preserve the connection, not to repeat the large turn more accurately. A slower musical phrase changes when weight transfer must finish and how long the connection must remain available.
+A step the dancer can perform alone pulls the partner off the shared line. Here a shorter step keeps both partners on the line through the turn at the required time. That is why the partnered figure calls for a smaller step. A slower phrase changes when weight transfer must finish and how long the connection must last.
 
 A different dancer has adequate strength and static axis control and knows the figure, but cannot maintain balance during its rotation. The missing performance lies between available muscular actions and the known figure. More strength practice or sequence recall need not repair this stipulated gap. If the dancer needs to maintain balance during the turn themselves, develop that coordination in practice and return to the figure under the relevant variations. If a supported turn meets the performance brief, establish how the partners maintain it together. The supported turn can meet the joint aim while leaving each dancer’s unaided balance open.
 
@@ -113,7 +113,7 @@ The selected Work structure here connects the performed movement, coordinated fi
 
 An analyst is totaling accepted observations as part of preparing a report. The algorithm maintains a running sum. On reading the next value, adding it to the accumulator is a constituent of computing the total; computing that total is part of the report preparation currently under way. Because this minute of addition forms part of computing the total within the current report preparation, those descriptions account for one minute of work.
 
-The addition is correct over the supplied numbers. The report, however, requires excluding duplicate observations. If duplicate detection is missing, more precise addition cannot repair the report. If every intermediate sum must count only accepted observations, apply the eligibility rule before each affected update. If the report promises a final total, documented reconciliation of duplicates before delivery can also give the required result. In the running-sum algorithm each new addition consumes the previous accumulator.
+The addition is correct over the supplied numbers. The report, however, requires excluding duplicate observations. If duplicate detection is missing, more precise addition cannot repair the report. If every intermediate sum must count only accepted observations, apply the eligibility rule before each affected update. If the report promises a final total, reconciliation before delivery also works when the retained observations or corrections determine what to subtract. In the running-sum algorithm each new addition consumes the previous accumulator.
 
 A scheduler running on the same machine overlaps the calculation. That overlap alone makes it neither an arithmetic constituent nor report-preparation Work.
 
@@ -132,7 +132,7 @@ An observer can recognize their specialist operation while missing the connectio
 - Can the reader identify the action and actual or proposed work being explained?
 - Is each claimed encompassing connection explained through performed or proposed organization, rather than timing or importance alone?
 - Do the selected actions, enclosing work and any external contributions explain the result at the scope requested? A common organizing rule may cover several connections.
-- Where the question involves a change, does the account explain the dependency in the required direction between constituent action, coordination and encompassing Work?
+- Where the question involves a change, does the account explain the dependency in the required direction between constituent action, coordination and encompassing Work? Where control matters, can the recipient distinguish a missed reference, an infeasible demand and a reference that no longer serves the purpose?
 - Are result dependencies and relevant external support retained?
 - Does the result identify a useful continuation without claiming that recognition establishes success or assurance?
 
@@ -156,17 +156,17 @@ Recovering these connections takes effort. Bound it by the action or explanation
 
 Work can be described at several grains without becoming several successive activities. Constitution explains why doing a part is already participating in doing the whole. Temporal order explains a different dependence, including order among those parts.
 
-One can explain an occurrence before qualifying a reusable composite Method. Synthesize several practice structures when their different organizations affect the decision.
+For work already performed, explain the action’s contribution to it before deciding whether you also need to identify a reusable composite Method. For several interacting ways of working see C.32.MWA.
 
 ### B.1.5.EW:11 - SoTA-Echoing
 
 Craver and Bechtel's [mechanistic account](https://mechanism.ucsd.edu/bill/research/topdownfinal.pdf) is a historical anchor for distinguishing constitutive organization from causal interaction. [Weinberger's critique](https://philsci-archive.pitt.edu/13333/) shows why identifying intermediaries does not settle every explanatory question. This pattern adopts the need to explain organized participation; it imports no universal theory of causation or experimental test for parthood.
 
-[Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions with different rates and recursively refinable organization. Their formal control constructions support the control example; they do not establish the constitution of every human practice. The practical recovery operation here is a methodological synthesis under FPF's Method and Work distinctions.
+[Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions at different rates. Their analysis helps distinguish a reference update from continuing regulation under that reference. Combine this with the mechanistic question in §4.2. Which contribution performs the enclosing work? What must that contribution achieve now? Across both accounts, compare the required contribution with what the parts can do together and what they actually do. This can locate the intervention in execution, coordination or the demand itself (§§4.4–4.5).
 
 A lifecycle account preserves preparation, delivery and precedence. It leaves open why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 recover organized participation and vary a condition of the whole. For an earlier-result dependency alone, keep the lifecycle account and stop.
 
-Use a control-layer diagram where the controller, reference and plant have been identified. The Matni–Ames–Doyle account helps interpret their differing rates. Section 4.4 distinguishes inadequate execution from an infeasible reference. For other work the diagram can suggest an analogy. Explain participation independently of diagram depth (§4.2). Reconsider the connection if only causal influence supports it or the comparison contradicts it. Use a simpler subject Method when it supplies the same result.
+Where the controller, reference and plant are identified, §4.4 lets a designer ask which reference still governs an action at the faster rate. A control diagram alone cannot show which work an action performs. For other subjects establish the organizing connection independently and use their own grounds for feasible performance.
 
 ### B.1.5.EW:12 - Relations
 

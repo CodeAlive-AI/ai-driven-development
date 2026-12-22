@@ -35,7 +35,7 @@ Compare the changed fact, claim or rule with the premise the strategic conclusio
 
 #### STR.2:4.1 - State what changed and what remains unknown
 
-State the observation for the relevant subject, interval and conditions. Three lower renewal quotes establish a change for those offers. A permanent market-wide decline would require broader evidence. Withdrawal of a supplier’s June delivery promise changes the commitment; delivery may still be possible.
+State the observation for the relevant subject, interval and conditions. Three lower renewal quotes establish a change for those offers. A permanent market-wide decline would require broader evidence. Check whether a warning changes the June delivery forecast and what still binds the supplier.
 
 Recover the earlier premise at comparable scope. It may be an explicit model input or an assumption implicit in the chosen direction. Distinguish changes in the situation, in its description and in the governing comparison rule.
 
@@ -97,15 +97,15 @@ The comparison produces three findings: generic expansion needs a new comparison
 
 #### STR.2:5.2 - A changed forecast source
 
-Suppose a planning team has used a demand report both in a channel-expansion proposal and in a staffing discussion. A revised report narrows its population to existing customers. The headline estimate is unchanged.
+A planning team uses the estimated demand among prospective buyers to justify expanding a sales channel and to discuss staffing. A revised report gives the same number for existing customers only.
 
-A citation search finds the channel proposal; inspection of the staffing assumptions finds an uncited use of the old population claim. Both uses need comparison at their actual scope. A training note that merely lists the report does not. The source revision affects what the estimate can support, not necessarily the underlying demand.
+The channel proposal cites the report. The staffing assumptions use its earlier population without citing it. Check whether the earlier estimate still applies. Does independent evidence support the demand expected from prospective buyers? A training note that merely lists the report needs no such inquiry. The revision changes what readers can infer from this number. Demand itself may be unchanged.
 
-The accessible proposal is enough to establish the effect on the channel comparison. If the staffing discussion cannot be recovered, the effect on staffing remains unknown.
+The proposal reveals the gap in the channel comparison. If the team cannot recover what it decided about staffing, the effect of the gap on staffing remains unknown.
 
 #### STR.2:5.3 - The observations stay the same, but the filter changes
 
-Suppose a direction owner sets four conditions for a change. Start it this quarter. Reduce total customer rework on the orders handled by the affected process in the first two weeks after the change starts, compared with continuing that process. Make the reduction checkable by the end of those two weeks. Avoid irreversible migration for now. A reversible correction to error-handling information may qualify under that rule. A proposal that requires irreversible migration fails its last condition. Neither finding awards resources.
+Suppose a direction owner sets four conditions for a change. Start it this quarter. Reduce total customer rework on the orders handled by the affected process in the first two weeks after the change starts, compared with continuing that process. Track diverted orders. Rework on all orders could rise even as rework in this process falls. Make the reduction checkable by the end of those two weeks. Avoid irreversible migration for now. A reversible correction to error-handling information may qualify under that rule. A proposal that requires irreversible migration fails its last condition. Neither finding awards resources.
 
 The responsible body later adopts a revised policy permitting irreversible migration subject to specified transition protections. The analyst can reconsider the migration proposal on those terms. The starting quarter, the measured rework and its two-week check still govern. The new protection condition replaces the previous bar on irreversible migration. Whether the transition can be carried out with the available means is a separate feasibility question.
 

@@ -58,7 +58,7 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 A compact account states the input, proposed temporal change, relevant window, resistance or cost and grounds. Its length follows the explanation needed by the receiving use.
 
-For example: "Adding two reviewers is expected to increase completed reviews during the next two weeks. That forecast assumes sufficient independent review capacity; the shared approval bottleneck remains unmeasured, so doubling throughput is not yet supported."
+For example, will two extra reviewers increase completions in the next two weeks? Suppose they can run more reviews independently but every case still needs shared approval. How much extra work can that step pass in time? Until that is known, the gain in completions remains open.
 
 The optional record below is useful when separately identified claims must be referenced or reviewed:
 
@@ -94,7 +94,7 @@ For a non-system input, name its actual direct relation to the temporal behavior
 
 #### C.27:3.3 - Rhythm, Coasting, and Reversibility
 
-Observed cadence can remain Dyn1. A rhythm claim becomes Dyn2 only when effort pattern, coordination, recovery, stabilization, or another intervention-sensitive use changes the supported action.
+Observed cadence can remain Dyn1. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
 
 For coasting, ask what continues after effort changes or stops, why it may continue, over which window, what use that reading supports, and what change reopens it. Possible bases include habit, automation, stored work, queue pressure, learned capability, commitment momentum, social norm, physical inertia, or unknown.
 
@@ -135,7 +135,9 @@ Suppose an error must stay at or below `B`. It can change in either direction by
 
 If the marks cover the required period, the limit held. Include both ends. Sort the intervals by their starts and extend the covered stretch until you finish or find a gap. Consistency and coverage take two linear scans after sorting the readings and the marks in their respective orders. For exact rational data compare endpoints by multiplication if division would round away a gap. With zero possible change, intersect all the ranges once and use that constant range everywhere.
 
-**What does a gap mean?** For a nonempty finite record under just these restrictions, follow the lowest of the upper bounds `u + L|t − s|` at each instant. This curve obeys the rate bound because none of the individual bounds changes faster. At each reading its own bound keeps the curve at or below the upper end. The curve stays above or at the lower end because it dominates every compatible history, and the first check found that one exists. So it is itself possible and exceeds the limit in every gap. Where every reading was taken in the required period and every lower end is at most `B`, clipping this curve at `B` also fits. Then the same readings allow both outcomes. A lower end above `B` inside the period already proves a breach. If the equipment imposes further restrictions, check the proposed curves against them before concluding that both are possible.
+**What does a gap mean?** For a nonempty finite record under just these restrictions, follow the lowest of the upper bounds `u + L|t − s|` at each instant. This curve obeys the rate bound because none of the individual bounds changes faster. At each reading its own bound keeps the curve at or below the upper end. The curve stays above or at the lower end because it dominates every compatible history, and the first check found that one exists. So it is itself possible and exceeds the limit in every gap.
+
+**Was a breach unavoidable?** Use the highest lower bound `maxₛ(lₛ − L|t − s|)` and include zero among the bounds for nonnegative error. By the same argument this is a possible curve below or equal to every compatible history. Over a closed period each term peaks at the point nearest its reading time. If any such bound exceeds `B` there, even a reading outside the period can force a breach. Otherwise the lower curve stays within the limit and a gap leaves both answers possible. Check both curves against any additional restrictions before relying on them.
 
 **Example.** A printer checks the alignment of two colours. The absolute error can change by at most one micrometre per second. The limit is 10 micrometres. Exact readings of 6 and 8, six seconds apart, cover four seconds from the left and two from the right. The limit held throughout. Using only the larger reading and the distance to the nearest sample gives 11 and leaves the question open. Change the last reading to 9. A straight rise from 6 to 9 fits. So does a rise at unit speed to 10.5 at 4.5 seconds followed by a fall at unit speed to 9.
 
@@ -215,7 +217,7 @@ Comparable records before and during the scheduled period can establish a change
 | More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
 | Can we halve review time for a regulated release? | Time saved leaves the grounds for release open. | Legal, quality, safety and gate requirements |
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
-| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to decide, compare, promise or intervene. | §0 |
+| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 
 ### C.27:5 - Optional Boundary-Trigger Reference
@@ -280,7 +282,7 @@ Unknown resistance can support a diagnosis. Before relying on a trend to interve
 | C27-4 | The positive temporal aspect retains its bearer, predicate, temporal reference and required extent or condition under C.27.TA. A separate exact reference is used only when needed. |
 | C27-5 | Dyn0, Dyn1, and Dyn2 classify claims, not Systems or other world objects. |
 | C27-6 | Ordinary prose or a record supplies the required explanation. A fuller profile adds only the direct-result references and contributions needed by its use. |
-| C27-7 | The assessment recovers the claimed input, temporal effect, relevant time, resistance or cost, grounds and supported use. State a limitation or reopening condition when it changes what the recipient may conclude or do. |
+| C27-7 | For Dyn2 the assessment recovers the claimed input, temporal effect, relevant time, resistance or cost, grounds and supported use. State a limitation or reopening condition when it changes what the recipient may conclude or do. |
 | C27-8 | Performed Work names the actual System actor, whose A.13 core precedes independent A.15.1 Work admission. F.6 follows only when precise assignment-bound attribution is current. An assignment remains a separate obtaining relation and never acts. |
 | C27-9 | A non-system input uses its actual direct relation or remains an unresolved or source-side intervention claim. |
 | C27-10 | A viability use retains the C.26.3 envelope claim and the bearer's direct identity; an exact separate claim reference is added when the receiving use requires it. |

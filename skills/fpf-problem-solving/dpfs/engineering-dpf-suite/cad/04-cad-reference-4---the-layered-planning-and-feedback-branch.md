@@ -60,7 +60,7 @@ An engineer with a simple controller that already serves the intended use can st
 
 When an existing loop tracks and rejects disturbances adequately, but abrupt or excessive commands violate constraints, command admission can be the remaining problem. [Garone, Di Cairano and Kolmanovsky's survey, §2.1 and §6.1](https://merl.com/publications/docs/TR2016-102.pdf) develops reference and command governors as additions before a stabilized loop. They modify commands using the current closed-loop state and predicted constraint admissibility, rather than merely applying a fixed low-pass filter.
 
-For the basic held-command construction, use a model whose state includes the plant and controller. Obtain a set of state-command pairs from which holding the selected command satisfies the constraints at all claimed future instants. A scalar reference governor selects the largest admitted step along the line from the previous command toward the desired one; a command governor can optimize the command vector. The previous command supplies continuation only under the construction's admissibility and initialization conditions. Scalar search is smaller, while the restricted search direction can sacrifice response.
+For the basic held-command construction, use a model whose state includes the plant and controller. Obtain a set of state-command pairs from which holding the selected command satisfies the constraints at all claimed future instants. A scalar reference governor selects an admitted step (the largest if attained and desired) along the line from the previous command toward the desired one; a command governor can optimize the command vector. The previous command supplies continuation only under the construction's admissibility and initialization conditions. Scalar search is smaller, while the restricted search direction can sacrifice response.
 
 As a control architecture option, a governor can preserve a qualified lower controller and avoid introducing a reduced planning model. Compare its reference distortion, progress and computation with the required task. If filtering makes the requested arrival time unattainable, constraint satisfaction alone has not solved that task. After a change to the lower controller, sensor or timing, check whether the governor model and its admissible sets still cover the realized behavior. Revise the model or sets wherever their premises no longer hold.
 
@@ -68,7 +68,7 @@ Later constructions change different premises: observer-dependent domains in CAD
 
 ### CAD.Reference:4.6 - Worked joint revision
 
-The running example begins with two different concerns: a planner needs two fast ticks of computation, while an inexpensive feedback law runs every tick. CAD.1 makes the reason for separation explicit. The separation does not yet decide the command: a held target and a timed segment remain alternatives.
+Return to the exact-state, disturbance-free axis of CAD.2:5 and CAD.3:5. A planner needs two fast ticks to compute a plan. Feedback runs every tick. Even if we separate them (CAD.1), should we hold a target or send a timed segment? Raise the requested progression from 0.025 to 0.05 per tick while retaining the four-tick planning interval.
 
 CAD.2 derives how their meanings change the error. A held target creates a boundary jump; a joined segment supplies bounded increments at every fast tick. CAD.3 turns that difference into actuator reserve. At the doubled demand, the first input for the four-tick held target violates the limit; the joined-segment command has a sufficient input bound of 0.05 under the toy model. Its limited reference interval also has a continuation by holding the reference.
 
@@ -80,7 +80,7 @@ As the engineer calculates an error margin, that work contributes to constructin
 
 An engineer can recognize a candidate organization from a layered diagram and a candidate behavior from a plausible trace. Mathematical invariance establishes a conditional property. Before physical reliance, establish that the plant model, disturbance envelope and execution arrangement support its premises. Use the grounds the intended claim requires.
 
-The primary trade-off is between cheaper or more specialized local decisions and the burden of maintaining their coupling. The arrangement earns its cost when separate decisions remain useful and their conditions can be made compatible. A direct controller or direct existing Method remains preferable when it already serves the task.
+Compare what cheaper or more specialised local decisions gain with the cost of keeping them compatible. Retain an adequate direct controller when the extra benefit would not justify that cost.
 
 A whole-use inspection therefore asks whether the selected split has a useful reason, whether the derived exchange is the one realized, whether its command/error dependence closes, whether continuation and performance are distinguished, and whether implementation conditions fit. These questions use the full constructions of CAD.1–CAD.4.
 

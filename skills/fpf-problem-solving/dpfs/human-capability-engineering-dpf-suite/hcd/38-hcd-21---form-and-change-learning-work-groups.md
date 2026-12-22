@@ -53,7 +53,7 @@ Separate necessary conditions from preferences. A participant needs permission f
 
 #### HCD.21:4.2 - Construct and compare feasible compositions
 
-Check proposed combinations against necessary access, preparation and timing. Exclude combinations with a failed necessary condition from the feasible set. Keep a combination conditional when the basis is missing. Compare viable alternatives on useful differences, common preparation, existing relationships and coordination cost. An explained manual comparison can suffice. An algorithm may propose groups from explicit criteria and weights; check its proposal against the task and constraints.
+To form groups, start with a required contribution few participants can supply. Distribute it and check whether you can complete every group. Revisit the placement if another group is stranded. Check access, preparation and timing. Exclude combinations with a failed necessary condition from the feasible set. Keep a combination conditional when the basis is missing. Compare viable alternatives on useful differences, common preparation, existing relationships and coordination cost. An explained manual comparison can suffice. An algorithm may propose groups from explicit criteria and weights; check its proposal against the task and constraints.
 
 When groups draw on the same cohort, check each affected group. Moving a participant may help the group they join and take a necessary contribution from the group they leave. Check each group’s minimum inputs before trading preferences or changing their weights. A cohort average can conceal a missing contribution.
 
@@ -107,7 +107,7 @@ An employer can release four colleagues at one time and permit use of an interna
 
 #### HCD.21:5.4 - Improve the cohort without concealing its weakest group
 
-Eight participants A–H have permitted cases, compatible confirmed windows and the calculation preparation needed for the diagnostic comparison. Their first responses differ. A and B can already reconstruct the supplied evidence-to-model relation; C, D, G and H favour the resistance account; E and F favour the measurement account. The chosen peer-explanation task needs at least one usable initial reconstruction and contrasting grounds in every group. This is a condition of this task, not a permanent rank of the people or a requirement for all group learning. Qualified help and personal turns remain under HCD.20 and HCD.22.
+Eight participants A–H have permitted cases, compatible confirmed windows and the calculation preparation needed for the diagnostic comparison. Their first responses differ. A and B can already reconstruct the supplied evidence-to-model relation; C, D, G and H favour the resistance account; E and F favour the measurement account. Each gives a reason the others can examine. The chosen peer-explanation task needs at least one usable initial reconstruction and contrasting grounds in every group. This is a condition of this task, not a permanent rank of the people or a requirement for all group learning. Qualified help and personal turns remain under HCD.20 and HCD.22.
 
 The organiser compares two allocations manually. Familiar pairs A/B and E/F would prefer to stay together.
 
@@ -116,11 +116,11 @@ The organiser compares two allocations manually. Familiar pairs A/B and E/F woul
 | X | A, B, C, D; E, F, G, H | 2 and 0 | A/B and E/F |
 | Y | A, C, D, E; B, F, G, H | 1 and 1 | Neither A/B nor E/F |
 
-Both allocations average one usable reconstruction per group. In X the second group has none. Swapping B and E gives each group one reconstruction and a rival account. Y meets the stated learning-task minimum on the available first responses. Its operation also depends on permitted exchange, participant agreement and the coordination resources. Establishing a learning outcome or claiming that Y is optimal would require further grounds.
+There are exactly two usable reconstructions. To have one in each group, separate A and B. In X the average is one but the second group has none. Swapping B and E puts one reconstruction and both rival accounts in each group. Y meets the learning-task minimum. Check permission, consent and coordination before using it. Actual learning and the best allocation remain open.
 
 The organiser allows eight minutes to reconfirm the two changed groups and each moved learner four minutes to read the new counterpart's short material: eight additional learner-minutes across B and E, apart from the organiser’s eight minutes. These are finite planning allowances to verify. If participants decline the change or confirmation takes longer, Y's availability or burden changes. A large-cohort algorithm could propose the same swap, but its aggregate score would still need this check.
 
-Keeping X is a serious alternative when continuity supplies a needed contribution. It first needs a qualified preparation opportunity that produces the missing usable account in the second group, or a different task whose initial conditions that group meets. For the original task, use evidence that the second group has obtained the required contribution. A higher weight on familiarity does not supply it. If B and E cannot exchange material under their permissions, Y is excluded and the preparation or task alternative becomes the live question.
+If B cannot share the required evidence with F, G and H, Y is unavailable. To keep the familiar pairs in X, prepare a participant in the second group to supply the missing reconstruction. Check the resulting reconstruction there and ensure both groups have contrasting grounds. If the first group lacks a rival account, obtain one there too. Where continuity matters more, consider a different task that both groups can already undertake.
 
 ### HCD.21:6 - Bias-Annotation
 

@@ -42,7 +42,7 @@ Say what you want to explain, predict, construct or decide, and what would count
 
 Compare applications, including what each can actually deliver. A rival theory may promise more than the calculation you have. Construct its application or identify the missing contribution.
 
-If the accounts address different questions, find a shared question. Agreement about what was observed can still leave a proposed intervention in dispute. What new question does this open? What did we establish for the original one? B.5:4.4 connects this result to problem development.
+For rival answers, identify the shared question. Accounts answering different questions may instead contribute together. What does the intended use require from each? Agreement about what was observed can still leave a proposed intervention in dispute. What new question does this open? What did we establish for the original one? B.5:4.4 connects this result to problem development.
 
 #### B.5.TC:4.2 - Recover an application of each account
 
@@ -66,17 +66,17 @@ Agreement of reported numbers is informative only after their meanings and condi
 
 #### B.5.TC:4.4 - Locate what causes the difference
 
-Follow each answer back to the first step where the applications cease to agree. Use the following distinctions where they resolve that case.
+For rival answers, follow each back to the first step where the applications cease to agree. Use the following distinctions where they resolve that case.
 
 | What differs | Next useful operation |
 |---|---|
-| The question or output meaning | Restate the common question; keep other answers as complementary contributions. |
+| The question or output meaning | Look for a supported correspondence. The answers may be complementary or unrelated. |
 | A premise, boundary or retained distinction | Work the accounts under aligned premises, or show which case requires the additional premise or information. |
 | A construction or inference | Recover the competing steps. Derive their relation or exhibit where one fails under its stated conditions. |
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
 | The proposed physical or causal account | Derive the consequence on which they disagree; use the available domain knowledge and evidence for that consequence. |
 
-Aligning one premise may expose another difference. If a correspondence or operation is missing, give the conditional answers or a useful weaker result. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
+Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
 
 **What exactly did we rule out?** If both theories require a property that the proposed method loses, try to derive the missing operation from that property. Which relation would make the loss vanish? Can we use it to construct the next step? Check the remaining requirements separately.
 
@@ -170,7 +170,7 @@ The cases use small formal constructions so their decisive steps can be inspecte
 
 | Failure | Repair |
 |---|---|
-| Comparing unlike outputs as rivals: reachability and minimum cost are both called a route answer. | State the question each answers, then construct the common question or their complementary use. |
+| Comparing unlike outputs as rivals: reachability and minimum cost are both called a route answer. | State which question each answers. Compare or combine them only where the use warrants it (§§4.3–4.4). |
 | Identifying theoretical accounts because a fitted case gives the same number. | Compare the meanings and decisive operations; derive the range of agreement when a broader claim is needed. |
 | Treating a numerical discrepancy as a physical-theory disagreement. | Recover the formulation and approximation, as in the oscillator case, before changing the physical account. |
 | Selecting a more elaborate account for capabilities the question does not use. | Compare the adequate answers and their burdens; retain the further capability for the question that needs it. |
@@ -198,7 +198,7 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-This pattern combines these constructive contributions into a common comparison method.
+Give rival accounts the corresponding inputs for the disputed inference. For complementary contributions establish which premises hold together and derive the result they make available.
 
 ### B.5.TC:12 - Relations
 

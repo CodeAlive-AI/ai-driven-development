@@ -116,7 +116,7 @@ The constraints are linear in the unknown contributions. Use direct algebra for 
 
 ##### PSDA.6:4.5.4 - Distinguish an open answer from a failed construction
 
-First check whether at least one model satisfies the joint constraints. For a small interval family, exhibit an admitted parameter; for a larger system, obtain a feasible witness or a justified infeasibility result. A solver timeout leaves this question unanswered.
+First check whether any model satisfies the joint constraints. A single verified parameter choice settles feasibility even if the solver later times out. To establish infeasibility, exclude the whole family. Without either result the question stays open.
 
 If the family is empty, locate a conflicting subset of the elicited rows and form assumptions. Check transcription, units, profile meanings and attribution against the available sources. Seek clarification from the holder where the intended judgement remains uncertain. Two opposite weak comparisons may express indifference; they are not a contradiction. A strict preference for `x` over `y` together with `y` no worse than `x` under the same conditions conflicts with the claimed preference relation. Other failures can arise because the chosen form cannot express otherwise coherent judgements. Do not resolve either failure by silently deleting a row or returning the best fitting weights. Revise a judgement only with its holder, change the form with an explicit basis, or return the unresolved conflict. An approximate fit needs an admitted error interpretation before it can support advice.
 
@@ -186,7 +186,7 @@ The analyst replaces a generic “service quality” score with this account:
 
 The analyst removes a second “reliability benefit” entry that merely repeats the same pumping-service hours. Reachable assistance stays separate even if failures often occur in the same storms.
 
-If the board adopts a trade-off between operating-service hours and budget units for a narrow analytical slice, the account names that value judgement, range, and limit. It does not present the slice as the residents' common value function. If the association and the other group reject a common trade-off, the return carries separate accounts and a stated disagreement; another hydraulic simulation cannot resolve that disagreement.
+If the board adopts a trade-off between operating-service hours and budget units for a narrow analytical slice, the account names that value judgement, range, and limit. It does not present the slice as the residents' common value function. If the association and the other group reject a common trade-off, keep their positions separate. They can agree on that refusal. Establish any disagreement from their expressed judgements.
 
 #### PSDA.6:5.2 - Development directions do not share a universal improvement score
 
@@ -248,9 +248,9 @@ Later the same manager states that C is no worse than A. Its new row is `45 + 3r
 
 Consider a different continuation from the original `[10,20]` family. The manager additionally says that `(20,5)` is no worse than `(44,2)`. In the affine form this yields `20 + 5r <= 44 + 2r`, or `r <= 8`. That row and the first original row `r >= 10` cannot hold together. Return this specific conflict; the former comparison no longer has a compatible affine basis.
 
-Ask whether the equal-increment assumption still expresses the manager's values. They may care much more about reducing two hours to one than about reducing five hours to two. For example, a curved time-loss contribution taking values `0,20,28,36,44` at times `1,2,3,4,5`, with loss `c + h(t)`, satisfies all three profile comparisons: `60 <= 64`, `56 <= 80` and `64 <= 64`. This constructed witness proves only that those three judgements need not contradict one another. It is not an elicited curve and supplies no recommendation by itself.
+Does the manager value the hour saved from two to one more than any single hour saved between five and two? Try a loss `c + h(t)` with `h` equal to `0,20,28,36,44` at times `1,2,3,4,5`. The first increment costs 20 and each later one 8. All three comparisons hold (`60 <= 64`, `56 <= 80` and `64 <= 64`). This proves their compatibility. We have yet to elicit the manager’s curve.
 
-If the manager withdraws constant time increments but retains addition, §4.5.3 constructs the whole compatible monotone family at the relevant levels. If the manager instead states the noncompensatory two-hour rule in §4.5.1, that different value account prefers A to B and C directly. Either change needs its stated basis; neither is a convenient parameter adjustment inside the old affine model. If no clarification is available, retain the attributed comparisons, D's independently established exclusion and the exact failed form. Return the numerical ranking as unresolved.
+If the manager withdraws constant time increments but retains addition, §4.5.3 constructs the whole compatible monotone family at the relevant levels. If the manager instead states the noncompensatory two-hour rule in §4.5.1, it favours A over B and C but reverses two comparisons. Does the manager now prefer `(60,2)` to `(20,4)` and `(44,2)` to `(20,5)`? If no clarification is available, retain the attributed comparisons, D's independently established exclusion and the exact failed form. Return the numerical ranking as unresolved.
 
 #### PSDA.6:5.7 - Separate an uncertain result from its value
 

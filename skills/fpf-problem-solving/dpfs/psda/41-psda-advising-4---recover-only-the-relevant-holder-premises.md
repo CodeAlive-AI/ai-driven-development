@@ -1,6 +1,6 @@
 ## PSDA.Advising:4 - Recover only the relevant holder premises
 
-Identify which facts about the developing subject and configuration affect a direction, protected condition, comparison or return. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Seek further evidence when its expected value warrants the burden.
+Identify which facts about the developing subject and configuration affect a direction, protected condition, comparison or return. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Obtain what the engagement requires. For further evidence weigh its expected value against the burden.
 
 | Developing holder | Premises that can matter | What cannot substitute |
 | --- | --- | --- |

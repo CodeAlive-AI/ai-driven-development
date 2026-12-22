@@ -51,17 +51,17 @@ Show how the participants will obtain the necessary contributions by the time th
 
 Return the selected allocation with its reasons, unresolved conditions and required corporate acts. An existing arrangement may be retained with one repaired information path. A changed power may require an amendment or delegation by the authorized organ.
 
-Distinguish that design from its adoption and later use. Appointment, access, resources and competence must support the contributions when they are performed. Reopen the affected design if its intended result repeatedly fails to reach its receiver or if the corporation's powers, business or participants materially change.
+Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure reveals an uncovered requirement. One failure under conditions promising success on every occasion defeats that guarantee.
 
 ### CGOV.4:5 - Archetypal Grounding
 
-#### CGOV.4:5.1 - A board receives an investment after the choice has been made
+#### CGOV.4:5.1 - Management prefers a supplier before the board sees alternatives
 
 In a constructed manufacturer, investment above 500 is reserved to the board. Management may investigate alternatives. It prefers a supplier for a proposed investment of 700. The supplier has offered a delivery date and the corporation has made no binding purchase commitment. The board has yet to see a smaller option or the consequences of postponement.
 
-The missing contribution is preparation for a real choice. The repaired design has management bring the alternatives, financial consequences and unresolved technical assumptions while the board can still choose. A relevant specialist answers the technical question. The board considers the reserved investment; management selects the implementation details within the resulting decision and its existing authority. If management has already bound the corporation, first establish the effect of that commitment and what the board may now decide. Changing the procedure for future investments cannot by itself reverse the earlier act.
+While the board can still choose, management brings the alternatives, their financial consequences and the unresolved technical assumptions. A specialist answers the technical question. If the board approves the investment of 700, management chooses how to implement it within that decision and its existing authority.
 
-The proposed arrangement leaves the decision on the investment of 700 with the board. If the board approves it, management handles implementation within the decision and its existing authority.
+If management has already bound the company, first establish the effect of that commitment and what the board can still decide. Changing the procedure for future investments cannot by itself reverse the earlier act.
 
 #### CGOV.4:5.2 - One person contributes as executive and director
 

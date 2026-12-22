@@ -15,7 +15,7 @@ Use this pattern to identify the current front, decide which variants to keep fo
 
 If unsure why to keep a candidate, source or failed attempt, use B.5 §4.1.2. What could it let you investigate or do, and under what conditions? Weigh that attainable contribution against the commitment to retain it (C.11.DUA §§4.2–4.2.1, C.19 §4.0 for a live pool). Use sufficient grounds directly. Give the decision or say which prospective use remains to be established.
 
-A set and its explanation can suffice. Add reusable records when you need references, editions or history. You can generate variants without keeping an archive or identifying a front (§4.3). Use C.40 to develop the material itself.
+A set and its explanation can suffice. Keep records for later reference or revision. You can generate variants without an archive or front (§4.3). In evolutionary search, does population diversity preserve the ability to produce a new behaviour? [Trace what develops and passes on](111-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change) before retiring a line.
 
 #### C.18:0.1 - What Goes Wrong If Missed
 
@@ -155,7 +155,7 @@ For this example's current question, the field names `C.30` as the next applicab
 
 For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
 
-Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. The record below can preserve a generation account. To obtain variants, run the generator or perform the Method another way.
+Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. A generation record preserves what ran. If the gains of an evolutionary algorithm disappear between runs, [trace which parts of the winner the next run actually uses](111-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change). The answer can change what you retain. To obtain variants, run the generator or perform the Method another way.
 
 When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
 
@@ -218,7 +218,7 @@ Use this record when a generation account needs the retained references and hist
 
 Use this distinction between exploring and changing the space when it could change retention, comparison, generation, architecture or the next decision. Describe or cite what determines the effective space here. Include the relevant candidate types or grammar, generator, operators, building blocks, evaluator or comparator, retention or reproduction rule, goals or actions and environment.
 
-Then state the smallest supported mode:
+What has changed, and for which part of the search? One development may expand the reachable designs and transform how successors qualify. Establish each claim separately. Where the evidence leaves the mode open, report what it does establish.
 
 | Mode wording | Required claim | Blocked overread |
 | --- | --- | --- |
@@ -226,20 +226,21 @@ Then state the smallest supported mode:
 | **expansive** | A new dimension, candidate type, operator, building block, goal/action, or reachable region becomes admissible while the higher-order generation/evaluation regime remains sufficiently comparable for the stated use. | A newly visited region is not expansion unless it was unavailable under the earlier effective space. |
 | **transformational** | The rule or representation that generates, admits, evaluates, retains, reproduces, or environmentally enables candidates changes so that what counts as a candidate, successor, or acceptable result changes. | Rewording, a new score, or one surprising candidate does not establish a changed regime. |
 
-In one `C.2.1` claim give or cite both space descriptions, the change and its mode, the trajectory or counterfactual evidence, uncertainty, any stronger claim still open and the next relation. Use `C.28` for causation, `C.11.CRC` to compare a finite intervention with the current configuration and `C.11` to choose.
+In one `C.2.1` claim give or cite both space descriptions, the change and any supported modes, the trajectory or counterfactual evidence, uncertainty, any stronger claim still open and the next relation. Use `C.28` for causation, `C.11.CRC` to compare a finite intervention with the current configuration and `C.11` to choose.
 
 What can you reach now? Which old constraint excluded it? An old search may simply have missed it. For expansion of the whole space also find a counterpart for every old possibility. Some changes close options while opening others.
 
-Stop at exploration if no decision needs more. Revisit the claim when the determinants above, evidence or decision change.
+An established exploratory result can suffice. Revisit the claim when its conditions, evidence or use change.
 
-For example, take rectangular cooling layouts with the same connection operators and a fixed comparison of thermal performance and maintainability. A novel layout within those rules is exploratory. A validated curved channel and its operator expand the space if they enable previously impossible layouts under a comparable regime. If the operator is missing, develop it first (C.39.RO and subject Methods). For a new adaptive retention rule to count as transformational, show by matching rules and examining reachability how it changes which successors qualify.
+For example, take rectangular cooling layouts with the same connection operators and a fixed comparison of thermal performance and maintainability. A novel layout within those rules is exploratory. A validated curved channel and its operator expand the space if they enable previously impossible layouts under a comparable regime. A proposed operator supports a conditional claim. To use it, obtain, compose or develop it. C.39.RO helps make a working construction reusable. For a new adaptive retention rule to count as transformational, show by matching rules and examining reachability how it changes which successors qualify.
 
 
 #### C.18:4.4 - Front And Archive Are Different Returns
 
 
 - Identify the population, compared candidates (`candidateSetRef`) and comparator reference for the characteristics and dominance rule. What could occur outside the evaluated or retained set that would change your answer?
-- Compare eligible candidates. With incomplete evidence consider all **joint accounts** of eligibility and performance consistent with observations and shared constraints. Require at least one. A candidate makes the front if eligible and undominated. To guarantee membership establish both in each account. Exclude it if whenever eligible it faces a superior eligible rival, possibly a different one each time. Two accounts with different verdicts leave membership open. A bound can settle it (§4.4.2 for fixed comparisons).
+- Compare eligible candidates. With incomplete evidence consider all **joint accounts** of eligibility and performance consistent with observations and shared constraints. Require at least one. A candidate makes the front if eligible and undominated. To guarantee membership establish both in each account. Exclude it from every such front if, whenever eligible, it faces a superior eligible rival, possibly a different one each time. Two accounts with different verdicts leave membership open. A bound can settle it (§4.4.2 for fixed comparisons).
+- **Must you commit before clarification?** Different rivals winning later can leave you with no replacement now. Compare what can be chosen on the information available at commitment, including any later switches still feasible ([C.32.LCA §4.4.2](77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca442---can-we-still-make-the-earlier-choices-in-time)). Before discarding a candidate, check what you could build with it (§4.4.3) and whose future preferences matter (§4.4.4).
 - Check which candidates and comparisons the records cover. Do they show a trade-off or leave the comparison open?
 - Justify every inclusion and exclusion in each account. Tied candidates can all qualify. For distinct objective values give each nondominated vector once. For one realization per vector add one eligible candidate attaining each. For all efficient candidates give or make recoverable every qualifying identity. A bound may settle only the vectors.
 - Which candidates did you keep for coverage, diversity, later use or further search? Occupied cells count retained niches under the specified descriptors. Two runs can fill the same cells after testing different regions. Use evidence of visits or tests, including discarded candidates when they count.
@@ -250,7 +251,9 @@ For example, take rectangular cooling layouts with the same connection operators
 
 ##### C.18:4.4.1 - Which exclusions survive a change of candidates?
 
-**Who counts as a rival?** If even ineligible candidates count, apply the revised eligibility test to the front over the full set, assuming unchanged comparisons (C.29.1 §4.3.1). If only eligible candidates count, one eligible rival still dominating a candidate keeps it off the front, even if another dominates that rival. An eligible candidate returns exactly when **no** dominating rival remains eligible.
+**Who counts as a rival?** If even ineligible candidates count, take the front over the full fixed population once, assuming unchanged comparisons (C.29.1 §4.3.1). Keep its eligible members. For uncertain eligibility, intersect that same front with the always eligible candidates for guaranteed membership and with the ever eligible candidates for possible membership.
+
+In the rest of §§4.4.1–4.4.2 only eligible rivals count. One such rival dominating a candidate keeps it off the front, even if another dominates that rival. An eligible candidate returns exactly when **no** dominating rival remains eligible.
 
 **Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and any joint requirements for a portfolio.
 
@@ -264,11 +267,11 @@ Below the cutoff, deduct each reported rival loss once. If notices name only dep
 
 **What if suppliers fail?** Suppose losses come only from failure of up to *k* arbitrary suppliers, one supplier per design. A dominating rival using the candidate’s supplier excludes it whenever the candidate survives. Otherwise count distinct suppliers of its dominating rivals. You need *k* + 1 to ensure exclusion. When each design needs several services, try to disable all rivals while sparing every service the candidate needs (C.40.OP §4.4.1).
 
-For uncertain eligibility under fixed comparisons use §4.4.2. If the comparisons can also change, use §4.4.
+For uncertain eligibility with fixed comparisons among eligible rivals use §4.4.2. If the comparisons can also change, use §4.4.
 
 ##### C.18:4.4.2 - Which eligibility questions can we leave open?
 
-**Can I name a candidate sure to be on the front? Do I know the whole front?** Fix a strict partial order on a finite population. Only eligibility varies across the joint accounts (§4.4).
+**Can I name a candidate sure to be on the front? Do I know the whole front?** Fix a strict partial order on a finite population. Only eligibility varies across the joint accounts (§4.4). In each, take the front among eligible candidates.
 
 1. Pool the candidates eligible in **any** account, even mutually exclusive ones. Call this union *U*. Those eligible in **every** account form *I*.
 2. Take the front of *U* **before** restricting to *I*. The guaranteed members are exactly `I ∩ front(U)`. Each always qualifies and has no possible dominator. A candidate in *I* beaten by any member of *U* loses at least where that rival qualifies.
@@ -309,13 +312,17 @@ For restricted batches, show that the small case can occur. A larger batch may o
 
 **Which inputs must I secure now?** Choose one package for any one request from a finite list. You learn which request before deciding how to use the package. For each request, which inputs suffice together and in time? To preserve a fixed output front, treat each member as a possible request (§4.4.1).
 
-Does the package contain a sufficient set for each request? These sets may differ. If one package suffices, try combining one sufficient input set per request. Check the union against capacity and cost. If it fails, another combination may still fit. For all minimal packages with small lists, start with the empty set. For each request extend each union so far by one sufficient set, trying alternatives. Keep distinct unions, dropping strict supersets. Any package containing the larger union with later additions also contains the smaller one with those additions. For a quick exclusion, take requests with disjoint pools of possible inputs. Add lower bounds on how many inputs each needs. If that exceeds the number of available places, no package fits. Otherwise, to claim impossibility account for all the alternatives.
+Can extra inputs interfere with execution? Can removing unused inputs make a package infeasible? If so, test whole packages (C.43 §4.2). Otherwise combine one sufficient set per request and check the union against capacity and cost. One failure leaves other combinations open.
+
+For all inclusion-minimal packages use complete lists of sufficient sets. Their lengths multiply to give the number of combinations before pruning. For a manageable search, start with the empty set. For each request extend each union so far by one sufficient set, trying alternatives. Keep distinct unions, dropping strict supersets. Any package containing the larger union with later additions also contains the smaller one with those additions. Retain only feasible packages in the result. For a quick exclusion, take requests with disjoint pools of possible inputs. Add lower bounds on how many inputs each needs. If that exceeds the number of available places, no package fits. Otherwise, to claim impossibility account for all the alternatives.
 
 For example, the customer will require C or D as the second test. The fastest plans BC and AD require all four tests on hand. With three places you need C and D. Adding A costs four extra minutes with C. Adding B costs one with D. Choose BCD to minimize the worst delay. With notice before ordering, two tests suffice. If you must start the first test before notice, even four cannot guarantee both best times. BC and AD start differently.
 
-For each request q find the best time t(q) with advance notice and the same limits. Assume these times are finite. If no package can serve every request, as with only two places here, seek earlier notice or more access. Among packages X that can, minimize `max_q [T(X,q) − t(q)]` where T(X,q) is the best time with X.
+To minimize the worst extra time due to late notice, for each request q find the best time t(q) with advance notice and the same limits. Assume these times are finite. If no package can serve every request, as with only two places here, seek earlier notice or more access. Among packages X that can, minimize `max_q [T(X,q) − t(q)]` where T(X,q) is the best time with X when q is known before execution choices.
 
-The union rule assumes that extra inputs never interfere. If they can consume a shared budget, examine the actual choices (C.43 §4.2). If several jobs must run together, take their combined demands as one request. Check shared resources through execution (A.22.CGUS §4.1.1). Reachability leaves open how often a sampler finds a result (§4.3).
+**Test a proposed worst delay `d`** by keeping for each request only ways that finish within `t(q) + d`. Apply the package construction above to these tighter requirements, including when dropping supersets. A package minimal for feasibility alone can be too slow. With four places ABCD achieves zero delay here. For finite complete lists with known times, the least attainable delay is one of the listed time differences from `t(q)`. Feasibility persists at larger delays, so test a middle candidate. If feasible, keep it as a bound and try smaller delays. Otherwise discard it and all smaller ones. Stop when the bounds settle the choice.
+
+If several jobs must run together, take their combined demands as one request. Check shared resources through execution (A.22.CGUS §4.1.1). Reachability leaves open how often a sampler finds a result (§4.3).
 
 ##### C.18:4.4.4 - What if the next developer changes the preference?
 
@@ -323,7 +330,7 @@ Before giving up access, work out which **complete methods** the developer could
 
 Suppose each method has two comparable times `a, b` for two workloads. The customer will choose the weight `p` anywhere in `[0,1]` before the developer chooses a method. Minimize `(1 − p)a + p b`. Keep feasibility and both times fixed. One old score per method can hide which workload took longer. Given exact scores `u, v` for the same method at distinct weights `r, s`, recover the score at `p` as `u + (p − r)(v − u)/(s − r)`.
 
-**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** for every weight would omit Y.
+**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** by their time before verification for every weight would omit Y.
 
 **How much could the cut cost?** Use this test for two nonempty finite sets of complete methods, with the reduced set contained in the original. Each cost must follow a straight line (an affine function) on the same closed bounded interval.
 
@@ -407,13 +414,11 @@ For cultural variants, C.18 records the generated or retained variant set and it
 
 ### C.18:6 - Archetypal Grounding
 
-**System-facing case.** A robotics team uses gait variants to distinguish the speed–energy trade-off from the range of movement patterns retained for further search. Suppose two gaits run equally fast and use equal energy but coordinate their legs differently on the new terrain. Compare the leg movements under the archive’s descriptor rule. If they occupy different cells, retaining both represents both coordination patterns within that archive. The front records non-dominated speed and energy relations under declared measures. The archive retains diverse coordination patterns because some are stepping stones for new terrain. Telemetry reports coverage. A selected-set result may later be declared through `G.5`. If it must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. Performed test runs use A.15.
+**System-facing case.** A robotics team uses gait variants to distinguish the speed–energy trade-off from the range of movement patterns retained for further search. Suppose two gaits run equally fast and use equal energy but coordinate their legs differently on the new terrain. Compare the leg movements under the archive’s descriptor rule. If they occupy different cells, retaining both represents both coordination patterns within that archive. The front records non-dominated speed and energy relations under declared measures. To justify a gait as a stepping stone, identify a change for the new terrain that depends on its coordination. What else could supply that starting point?
 
-**Architecture case.** A cooling-module project keeps an archive of modular layout variants and a front over maintainability and energy use. C.18 records descriptors, archive policy, front relation, and telemetry. Use C.30 to name the selected structure and affected architecture characteristic, then decide whether to make an architecture move with a retained variant.
+**Cultural case.** Two dance labs submit variants under different style names. In an archive organised by steps and timing the variants may occupy the same cell. An archive organised by lines of transmission can distinguish two lineages of the same sequence. Which difference must survive for the next search? Establish the local senses before matching names (F.17, F.9). To tell whether dancers have adopted a variant, investigate its use (C.36).
 
-**Cultural case.** A dance-lab project generates movement variants around several source labels. C.18 records generated variants, descriptors, archive membership, front relation, and lineage. Use C.36 to determine whether the lab is deliberately changing the cultural practice; use F.17/F.9 when a label correspondence is needed and F.18 when the work needs a durable new name.
-
-**Completed front/archive comparison.** Suppose three eligible cooling-module candidates have comparable readings for energy per operating cycle and time for the same service operation. Both quantities are minimized under the declared comparator.
+**Architecture case. How does the archive differ from the front?** Suppose three eligible cooling-module candidates have comparable readings for energy per operating cycle and time for the same service operation. Both quantities are minimized under the declared comparator.
 
 | Candidate | Energy per cycle | Service-operation time |
 | --- | --- | --- |
@@ -425,7 +430,7 @@ A dominates B because both readings are lower. A and C are incomparable: A uses 
 
 Suppose a fourth eligible module matches A on both comparison coordinates. For these four modules the two nondominated objective vectors stay (8 kWh, 20 min) and (12 kWh, 15 min). A purchaser seeking one design per vector can use A and C. A request for the identities of every efficient module also requires the fourth identity. This conclusion extends to a larger eligible population only when the remaining designs are accounted for under the same comparison.
 
-For the original three modules, return front `{A, C}` and retain B in the archive as the family-J representative. No selected-set declaration or design choice follows automatically. If another J-family variant arrives, reconsider retention under the same policy; if the comparator or measurement basis changes, recompute the affected front relations.
+For the original three modules, return front `{A, C}` and retain B for recombination. Another member of J would reopen that retention decision. A change of measurement basis calls for rechecking the affected comparisons. To decide on a change to the cooling system, identify the structure and characteristic it affects (§4.5, C.30).
 
 **Why retain comparisons after rejecting B?** Withdraw A and keep the other readings. B consumes less energy than C and takes longer to service. Both are now on the front.
 

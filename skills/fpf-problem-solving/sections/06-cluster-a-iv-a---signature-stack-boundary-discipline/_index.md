@@ -2,9 +2,9 @@
 
 ## Contents
 
-- [A.6 - Signature Stack: Classify and Place Boundary Claims](01-a-6---signature-stack-classify-and-place-boundary-claims.md) (626 lines) — Type: Architectural (A)
-- [A.6.RSIG - Recognition Signatures: Find the Defining Episteme for a Description](02-a-6-rsig---recognition-signatures-find-the-defining-episteme.md) (347 lines) — Type: Architectural pattern
-- [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](03-a-6-b-boundary-norm-square.md) (888 lines) — Type: Architectural (A)
+- [A.6 - Signature Stack: Classify and Place Boundary Claims](01-a-6---signature-stack-classify-and-place-boundary-claims.md) (615 lines) — Type: Architectural (A)
+- [A.6.RSIG - Recognition Signatures: Find the Defining Episteme for a Description](02-a-6-rsig---recognition-signatures-find-the-defining-episteme.md) (343 lines) — Type: Architectural pattern
+- [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](03-a-6-b-boundary-norm-square.md) (892 lines) — Type: Architectural (A)
 - [A.6.C — Contract Unpacking for Boundaries](04-a-6-c-contract-unpacking-for-boundaries.md) (465 lines) — Type: Architectural (A)
 - [A.6.REL - Relation Obtaining and Individuation: Distinguish Occurrences When Needed](05-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md) (475 lines) — Type: Architectural (A)
 - [A.6.0 - U.Signature - Reusable Law-Governed Declaration Episteme](06-a-6-0---u-signature---reusable-law-governed-declaration-epis.md) (566 lines) — Type: Architectural (A)
@@ -27,7 +27,7 @@
 - [A.6.M - Module and Interface Claim Repair](23-a-6-m---module-and-interface-claim-repair.md) (409 lines) — Type: Architectural pattern
 - [A.6.5 - Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline](24-a-6-5---relation-declaration-slot-discipline---slotkind-valu.md) (359 lines) — Type: Architectural (A)
 - [A.6.6 - Base Declaration Discipline: Say What Something Depends On](25-a-6-6---base-declaration-discipline-say-what-something-depen.md) (441 lines) — Type: Definitional relation-discipline pattern
-- [A.6.7 - MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms](26-a-6-7---mechsuitedescription-shared-conditions-for-joint-use.md) (451 lines) — Type: Architectural pattern.
+- [A.6.7 - MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms](26-a-6-7---mechsuitedescription-shared-conditions-for-joint-use.md) (455 lines) — Type: Architectural pattern.
 - [A.6.9 - Cross-Context Sameness Disambiguation - Restoring the claim behind "same", "equivalent", and "align" (RPR-XCTX)](27-a-6-9---cross-context-sameness-disambiguation---restoring-th.md) (364 lines) — Type: Relational precision-restoration pattern; Architectural (A) — A.6.P specialisation (RPR)
 - [A.6.S - TargetSignature and optional ConstructorSignature - demand-driven signature engineering](28-a-6-s---targetsignature-and-optional-constructorsignature.md) (293 lines) — Type: Architectural (A)
 - [A.6.H - Wholeness Language Unpacking — RPR-WHOLE](29-a-6-h---wholeness-language-unpacking-rpr-whole.md) (316 lines) — Type: Relational-precision specialization

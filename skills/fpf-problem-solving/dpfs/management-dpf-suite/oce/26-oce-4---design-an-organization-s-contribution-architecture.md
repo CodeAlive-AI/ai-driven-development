@@ -64,7 +64,7 @@ First inspect an existing coordination model, if one is available. A competent t
 
 For a small first use, keep the selected concept and already qualified constraints fixed and resolve one troublesome contribution crossing. Suppose a small engineering organization has the authority and participant inputs needed to decide how compatibility evidence reaches its release integrator. A short design note can state:
 
-> Electrical supplies a configuration-C7 compatibility-evidence package to Integration for Friday's review. Each claimed interface must have a traceable source and test; Integration returns an unsupported claim to Electrical before evidence closure. The design decision keeps electrical expertise with Electrical and package assembly with Integration, using the agreed review time rather than merging the two specializations. Safety acceptance and release remain separate decisions. A missing source or an unworkable review burden reopens this design. Use the first package to test whether the planned supply and exception return actually work.
+> Electrical supplies a configuration-C7 compatibility-evidence package to Integration for Friday's review. Each claimed interface must have a traceable source and test; Integration returns an unsupported claim to Electrical before evidence closure. The design decision keeps electrical expertise with Electrical and package assembly with Integration, using the agreed review time rather than merging the two specializations. Safety acceptance and release remain separate decisions. A missing source or an unworkable review burden reopens this design. Check supply on the first package. A package without an exception can leave the return path untested.
 
 This is one bounded design result, not evidence that the supply relation already obtains. Reuse the supporting focus, current account, participant correction and decision basis instead of restating them. Add another structure, alternative or specialist result when it could change the decision or its grounds. State which decision or work a missing authority or protection premise limits. The same short note can carry the needed content listed below. Elaborate the questions that remain open rather than turning this first use into a full-organization redesign.
 
@@ -95,7 +95,7 @@ The steps are a reasoning aid. Existing structures may be repaired, new boundari
 | participant knowledge | Relevant evidence or participant contribution, what it supports or changes, and any material missing voice, burden or protection condition. |
 | architecture decision | Design proposal or authorized selection, fixed constraints, any accepted losses or rejected alternatives, and the grounds for its stated status. |
 | downstream returns | Any position, paired product/service, realization or specialist questions that remain, and the source or holder needed for each. |
-| continuation | Realization observations, evidence windows, and the smallest event that reopens the decision. |
+| continuation | Realization observations, evidence windows, and what would reopen the decision. |
 
 #### OCE.4:4.3 - What Changes in Practice
 
@@ -131,7 +131,7 @@ The table describes proposed relations. In later realization, use `OCE.9` to com
 | Setting | Reusable move | Required return or changed content |
 | --- | --- | --- |
 | public-hospital emergency flow | Start from the patient-care contribution, separate clinical decision, diagnostic-information, transfer, access, escalation, and continuing-service structures | Use clinical terms. Apply the legal, clinical-authority, labor, privacy, safety, bed-access or Operations findings the case needs. Identify the limit or obtain the missing professional decision where necessary. |
-| distributed standards association | Design how edited wording reaches the people entitled to adopt it. Suppose the bylaws reserve adoption to the members' ballot. The volunteer editor sends the text and its revision to the ballot secretary, who puts that revision to the members. | The editor's handover establishes which text can be put to the vote. Adoption depends on the members' decision under the voting rule. An employer offering the editor's time supplies staffing for the revision. |
+| distributed standards association | Design how edited wording reaches the people entitled to adopt it. Suppose the bylaws reserve adoption to the members' ballot. The volunteer editor sends the text and its revision to the ballot secretary, who puts that revision to the members. | The editor's handover establishes which text can be put to the vote. Adoption depends on the members' decision under the voting rule. Even if an employer frees the editor’s time, confirm the volunteer’s availability and acceptance. |
 
 These are hypothetical transfer probes of the design move. Adoption and benefit would require evidence from actual use.
 
@@ -164,7 +164,7 @@ These are hypothetical transfer probes of the design move. Adoption and benefit 
 | --- | --- |
 | “Create product teams and define interfaces.” | Name the contribution and Work basis for each boundary, then write separate possible-future specifications for supplied-result, decision, information-use, access, service, and coordination relations. |
 | “One owner per deliverable.” | Recover the result, receiver, acceptance decision, contributing Systems, authority, and exception path; choose an ownership predicate only when it is actually governed. |
-| “Put everyone involved in one team.” | Select the smallest contribution-bearing boundaries and preserve scarce capability homes, independent acceptance, providers, and continuing service where they change the decision. |
+| “Put everyone involved in one team.” | Compare the cost of coordinating across boundaries with that of transferring work and preserve scarce capability homes, independent acceptance, providers, and continuing service where they change the decision. |
 | “The matrix has two reporting lines.” | State which contribution, decision, authority, access, or coordination relation each line is intended to represent. |
 | “The architecture is now implemented.” | Compare actual Work and obtaining relations after change; retain the current item as decision and possible-future description until then. |
 

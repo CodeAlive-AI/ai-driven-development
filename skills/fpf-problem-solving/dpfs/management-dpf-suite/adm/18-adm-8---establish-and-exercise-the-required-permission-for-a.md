@@ -48,7 +48,7 @@ Use ADM.2 for an unclear participant or relation and ADM.3 for uncertain effecti
 
 #### ADM.8:4.2 - Recover the required positive basis and conditions
 
-Identify the applicable grant or rule-derived permission and its source. Use an existing adequate basis, or seek any missing authorization from its holder. Match the beneficiary, action, resource, extent and effective conditions to the proposed exercise. Check a relevant revocation, suspension or unmet prerequisite when it can alter this use.
+Identify the applicable grant or rule-derived permission and its source. Use an existing adequate basis, or seek any missing authorization from its holder. Match the performer, beneficiary, action, resource, extent and effective conditions to the proposed exercise. Check a relevant revocation, suspension or unmet prerequisite when it can alter this use.
 
 Establish separately any eligibility condition required by the grant. A valid appointment can meet an appointment condition while leaving the required read grant absent. A technical credential can support authentication without supplying spending authority.
 
@@ -56,7 +56,7 @@ If the governing arrangement requires a positive grant, a non-prohibition findin
 
 #### ADM.8:4.3 - Resolve only the conflict that actually applies
 
-Determine whether the apparently competing conclusions concern the same beneficiary and action with overlapping scope and time. A download restriction may leave a permitted read untouched. A restriction from 09:00 to 11:00 does not by itself govern an action at noon.
+Determine whether the apparently competing conclusions concern the same exercise, considering the rules for the beneficiary, performer, action, scope and time. A download restriction may leave a permitted read untouched. A restriction from 09:00 to 11:00 does not by itself govern an action at noon.
 
 For an actual conflict, follow [FPF A.2.8.PER][PER]'s distinction. First apply a matching current precedence rule when it selects the applicable conclusion. Otherwise reuse an adequate authorized resolving decision for this scope and time. For a remaining conflict, identify the question for the authority competent to resolve it.
 
@@ -74,7 +74,7 @@ Keep a request for permission separate from the received grant. Use ADM.6 to obt
 
 If the present task is only to answer the permission question, stop with that answer and its conditions. When the task includes the action, the authorized performer carries it out under those conditions and obtains the evidence of actual performance needed by its consumer.
 
-Before a delayed exercise, revisit only facts that can change the permission: expiration, revocation, changed amount, resource, purpose or performer. A permission for one date does not extend because provision was late. A different permitted action may proceed while a separate grant remains pending.
+For a one-use grant or shared limit, secure the amount needed against competing uses when committing. Check this reservation and the grant at execution. The unreserved balance can then be zero. For delay consider expiration, revocation, changed amount, resource, purpose or performer. A permission for one date does not extend because provision was late. A different permitted action may proceed while a separate grant remains pending.
 
 Establish what the institutional rule permits. If technical enforcement matters, establish what the mechanism permits or prevents in practice. A successful operation supplies evidence about the operation and effect it actually achieved. Use ADM.9 when the beneficiary's promised condition still needs to be provided or established; use ADM.10 when performance and records disagree.
 

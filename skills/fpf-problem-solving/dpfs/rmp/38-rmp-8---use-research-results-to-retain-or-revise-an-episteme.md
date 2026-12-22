@@ -99,7 +99,7 @@ When a practical choice is required, the receiving practitioner weighs alternati
 
 Use this branch when a publication presents a Method someone needs to understand, repeat, adapt or combine with other work. Identify the contribution and the intended use before choosing a publication form.
 
-A practitioner pattern explains a Method and its use. It identifies a recurring problem, the conditions and competing demands that matter, the way of acting and its grounds, worked applications, limits, consequences and relations. Its SoTA comparison examines what the best available approaches and serious alternatives change in the Method. These elements give the operations their rationale and scope. If claiming that a particular episteme is a U.MethodDescription, establish under A.3.2 that it describes an admitted Method.
+A practitioner pattern explains a Method and its use. It identifies a recurring problem, the conditions and competing demands that matter, the way of acting and its grounds, worked applications, limits, consequences and relations. Its SoTA comparison examines what the best available approaches and serious alternatives change in the Method. Explain why the operation works under the stated conditions. Use a worked application to help readers follow a difficult inference. If claiming that a particular episteme is a U.MethodDescription, establish under A.3.2 that it describes an admitted Method.
 
 Choose a section structure, language, notation, reading order, medium and publication arrangement that give the reader access to that content. A translation or a change in file layout may preserve the contribution. Omitting a constraint that changes the choice of solution alters it. A short entry can direct readers to a developed explanation if that explanation is available.
 
@@ -127,9 +127,9 @@ When a research design still needs choosing, RMP.2 helps compare designs. For a 
 
 Repeated failures in selecting or performing research Methods can identify a question for RMP.9 or FPF Method development. State what needs improvement and which practice could address it, if known. The present research result can be returned while that work remains open.
 
-**Continue an inquiry from a result that changes the question.** Formulate each live hypothesis as a claim about its object and conditions. Derive an observation, argument or construction on which the plausible accounts differ. State what each possible result would justify retaining, revising or testing next. A judgement that a branch is promising can justify the cost of such a test. Support for the claim comes from what the examination can establish. If no feasible examination can distinguish the alternatives, report the unresolved distinction and the missing means.
+**Continue an inquiry from a result that changes the question.** Formulate each live hypothesis as a claim about its object and conditions. Can a shared consequence settle the new question even while the explanation remains open (RMP.2 §4.2)? Where the difference matters, derive an observation, argument or construction on which the plausible accounts differ. State what each possible result would justify retaining, revising or testing next. A judgement that a branch is promising can justify the cost of such a test. Support for the claim comes from what the examination can establish. If no feasible examination can distinguish the alternatives, report the unresolved distinction and the missing means.
 
-Carry shared material forward at its warranted scope. Preserve the source, conditions and reasoning that a new branch uses. Mark which conclusions depend on the same measurements, calibration or assumptions. Several analysts can expose sensitivity to analytic choices on one data set. An error in their common source can still affect all of them. In [Silberzahn et al.'s many-analyst study](https://doi.org/10.1177/2515245917747646), teams working on a shared question and data obtained a range of estimates. Reanalysis is a suitable way to examine that dependence. A claim about reproducibility with independently obtained observations calls for a different design.
+Carry shared material forward at its warranted scope. Preserve the source, conditions and reasoning that a new branch uses. Mark which conclusions depend on the same measurements, calibration or assumptions. Several analysts can expose sensitivity to analytic choices on one data set. An error in their common source can still affect all of them. In [Silberzahn et al.'s many-analyst study](https://doi.org/10.1177/2515245917747646), teams working on a shared question and data obtained a range of estimates. Reanalysis is a suitable way to examine that dependence. Replication calls for new observations and can use the same protocol.
 
 When the question changes, keep the supported answer to the old one. Carry forward only the premises that serve the new inference. RMP.1 and RMP.2 determine whether the new question needs a study and whether a feasible design could answer it. If the branches compete for a scarce facility or specialist, the research contribution identifies which tests share inputs and what each test could establish. STR.16 supports the separate decision about commitments.
 
@@ -139,11 +139,11 @@ The research results and communications in these cases are stipulated for illust
 
 #### RMP.8:5.1 - Keep the laboratory result, withdraw the unsupported field prediction
 
-In the example an engineer receives a synthesis supporting a positive mean difference in seal lifetime under specified accelerated laboratory conditions. The existing model makes the following three claims.
+Suppose an engineer has two results. An analysis of dry laboratory wear measurements supports the fitted rate over the tested range. A synthesis estimates a different quantity, a positive mean difference in seal lifetime under specified accelerated laboratory conditions. Which claims of the existing model can the engineer retain?
 
 | Existing contribution | Supplied criticism and revision |
 | --- | --- |
-| The fitted wear relation describes the dry laboratory material over the tested range. | The analysis supports the relation within that range. Retain the parameter, fit and uncertainty for that scope. |
+| The fitted wear relation describes the dry laboratory material over the tested range. | The wear analysis supports the relation within that range. Retain the parameter, fit and uncertainty for that scope. |
 | The same wear rate applies in the wet service environment. | The synthesis covers dry accelerated tests. Withdraw the statement that this research demonstrated the wet-service rate. Its applicability there remains open. |
 | A service replacement time follows from the laboratory rate and the engineering wear limit. | The arithmetic can still be correct. Its use for replacement time depends on the unestablished wet-service rate, so withdraw the prediction as an established field result. The engineering authority retains its wear-limit criterion. |
 
@@ -163,7 +163,7 @@ For the broader assertion that “the protest affected the closure,” distingui
 
 A community synthesis links distrust in monitoring to withheld feedback in its examined settings. An earlier briefing says that this is the principal reason most local residents do not participate.
 
-The examined accounts link withheld feedback to distrust, with the stated exceptions and contexts. They supply neither a population denominator nor comparative frequencies for “most” or “principal.” Revise the briefing to report the connection attributed in those accounts. Distinguish the source authors’ interpretations from the broader explanation developed in the synthesis.
+The accounts relate withheld feedback to distrust in the settings examined. To explain nonparticipation, distinguish residents who never joined from those who left. Who in each group reported distrust and what reasons did they give for their decision? For “most”, establish the population and how many residents reported distrust as their main reason. Frequency of mention alone establishes neither personal priority nor the causal effect of distrust. Report the narrower connection, distinguishing the authors’ interpretations from any explanation the synthesis adds.
 
 The group can use this finding to consider how it returns monitoring information. Predicting how many residents would participate after a change requires other evidence, and implementation requires the applicable authority. Consider a frequency survey if it can answer a question the group needs and its contribution justifies the work.
 

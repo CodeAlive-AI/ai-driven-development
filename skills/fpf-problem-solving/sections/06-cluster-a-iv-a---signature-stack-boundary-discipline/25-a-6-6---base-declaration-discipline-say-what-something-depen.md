@@ -98,9 +98,9 @@ Typical failure modes this pattern is designed to eliminate:
 
 Name the thing whose interpretation or use is at issue, what it depends on, and the specific relation between them. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
 
-> `Thermocouple channel TC-17 is calibrated to standard ITS-90 for rig R3.`
+> `Thermocouple channel TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3.`
 
-Here the channel designated by `TC-17` and the standard designated by `ITS-90` are the two participants. Test the `calibratedTo` claim for the stated rig under the applicable calibration rule. If the task only asks whether that calibration relation obtains for this rig, the sentence and predicate result are complete. Do not create a declaration record, witness set, edition, or assurance package merely because those fields could be written down.
+The channel and the reference standard `CalStd-2025-09` are the participants. ITS-90 names the temperature scale. Test `calibratedTo` under the rule for that rig. For a question about the scale alone, establish the calibration on that scale. Stop when the direct result answers the question.
 
 Add a qualifier only when it changes the direct assertion or a named receiving use:
 
@@ -174,7 +174,7 @@ A basis-family analysis is a separate, optional C.2.1 episteme opened only for a
 
 #### A.6.6:4.4.1 - Perspective and voice
 
-State the relation in the shortest ordinary sentence that keeps both participants and direction recoverable: `TC-17 is calibrated to ITS-90` is valid. Functional or arrow notation may be added when it helps a formal receiver; it is not the default. Base-view wording is also valid when it preserves the same relation and direction. Do not turn `B validates X` into an inverse relation unless that inverse is independently defined.
+State both participants and direction. For calibration against a named standard, retain `TC-17 was calibrated against CalStd-2025-09`. Add notation where useful. Wording from the base side can preserve the direction. Any inverse relation needs its own definition.
 
 #### A.6.6:4.5 - Lexical discipline
 
@@ -261,7 +261,7 @@ If the sentence is not basedness, use the matching ontology:
 | a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
 | a condition enables work | identify the condition and the action it makes possible |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
-| a file, section, packet, or companion helps a reader | E.17, E.11, or ordinary orientation |
+| a file, section, packet or companion helps a reader | Name the step the reader needs to understand and what the passage shows. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
 | a source, model, diagram, or view describes something | A.7, C.2.1, E.17, and the direct describing or source-use relation |
 
 Do not create `SupportRelation`, `SupportBasis`, `SupportRecord`, `validatedBy`, or `verifiedBy` as a fallback. Work, a result episteme, its carrier, provenance, evidence use, and later reliance remain separate.
@@ -272,21 +272,21 @@ Do not create `SupportRelation`, `SupportBasis`, `SupportRecord`, `validatedBy`,
 
 A lab instrument channel `TC‑17` is described as “anchored to ITS‑90”. Later, the reference standard is swapped, the phrase “still anchored” is kept, and the applicability window silently expands. Downstream work disagrees and nobody can reconstruct what changed.
 
-First state the direct assertion: `TC-17 is calibrated to ITS-90 for rig R3 over 0–200 °C during the stated calibration interval.` Apply the calibration predicate and stop there if this answers the use. When a later publication or comparison needs the assertion edition, show the same claim in an optional scoped record:
+Which reference was used? `TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3 over 0–200 °C during the stated calibration interval.` Apply the rule in that scope. Stop if it answers the question. For an assertion edition used again, retain the same qualifications.
 
 ```
 BD#Calib_TC17_v5 :=
 〈 dependent    = ThermocoupleChannelRef(TC-17),
-base         = StandardRef(ITS-90 / CalStd-2025-09),
+base         = StandardRef(CalStd-2025-09),
 directRelationKind = calibratedTo,
 assertionPolarity  = affirmative,
-scope        = WorkScope{rig=R3, range=[0..200]°C},
+scope        = ClaimScope{rig=R3, scale=ITS-90, range=[0..200]°C},
 gammaTime          = interval[2025-09-01, 2026-03-01] 〉
 ```
 
 When a later decision relies on this assertion, identify the calibration-certificate episteme and its A.2.4 evidence-use relation to the assertion. Use A.10 when the decision needs a bounded-reliance judgment or the producing Work, operation result, carrier, provenance or currentness path. Distinguish changes by what changed:
 
-* New standard ⇒ **rebase**; establish the evidence-use relation required for the new assertion, reusing suitable witnesses or refreshing them when needed.
+* A replacement standard changes the base of this calibration claim. **Rebase** and establish the new evidence use. Keep the historical claim. The same scale preserves only a condition here. A separate claim whose base is the scale can retain that base. Check the evidence for the new calibration.
 * The certificate ends on 1 March. To use TC-17 in April, establish which calibration covers the new date. If the later use instead calls for 250 °C, look for evidence covering that temperature. Extending the dates keeps the original 0–200 °C range.
 * Relation-kind change (“not calibration, just normalisation”) ⇒ **changeDirectRelationKind** is not an edit; mint a new assertion or declaration. Claim continuity with the prior episteme only when that history is needed and C.2.1:4.5's rule and case facts establish it.
 
@@ -294,7 +294,7 @@ When a later decision relies on this assertion, identify the calibration-certifi
 
 A report says that model M improved accuracy by 4%. The team points to `EvalRun-2025-10-12`, but that Work occurrence is neither the claim nor an evidence relation, and its log carrier does not become evidence merely by being attached.
 
-First recover the accuracy measure, reference condition or population, and percentage convention from the reported comparison. If those operands cannot be recovered, the 4% comparison claim remains unidentified; stop before relying on that numerical target. Once they are recovered, identify the result episteme that states the measured comparison and the target claim about the 4% improvement. State the A.2.4 evidence-use relation between that episteme and claim, including the ClaimScope, polarity, window, and receiving use. If the decision also needs replayable source, carrier, provenance, currentness, or bounded-reliance information, use A.10 to cite the evaluation Work, its operation-result binding, the result episteme, the log carrier, and their independently obtaining direct relations.
+First recover the accuracy measure, comparator, populations or conditions compared and whether 4% means a relative gain or four percentage points from the reported comparison. If those operands cannot be recovered, the 4% comparison claim remains unidentified; stop before relying on that numerical target. Once they are recovered, identify the result episteme that states the measured comparison and the target claim about the 4% improvement. State the A.2.4 evidence-use relation between that episteme and claim, including the ClaimScope, polarity, window, and receiving use. If the decision also needs replayable source, carrier, provenance, currentness, or bounded-reliance information, use A.10 to cite the evaluation Work, its operation-result binding, the result episteme, the log carrier, and their independently obtaining direct relations.
 
 Stop with the short evidence-use statement when it answers the question. No `validatedBy(claim, Work)` edge or scoped base-declaration record is required. If a project later needs a reusable evidence-relation declaration, that direct relation must first have its own participant meanings, predicate, applicability, and occurrence-identity rule.
 
@@ -310,11 +310,11 @@ BD#EdgeGrounding_ComponentOf_17 :=
 base         = TraceRef(Γ_m:ComposeCAL#c17),
 directRelationKind = tv:groundedBy,
 assertionPolarity  = affirmative,
-scope        = PublicationScope{view=WMCardLite, system=S, line=L3},
+scope        = ClaimScope{view=WMCardLite, system=S, line=L3},
 gammaTime          = snapshot(2025-11-02) 〉
 ```
 
-The printed trace reference names the intended constructor trace; its presence does not establish the trace or the grounding relation. If another use relies on the assertion that the grounding relation obtains, cite its evidence-use and provenance relations separately. This example shows why “grounding” must be disambiguated: here it is a declared constructive relation with an explicit base (trace).
+State any restriction on publication separately from the scope of the grounding claim. The printed trace reference names the intended constructor trace; its presence does not establish the trace or the grounding relation. If another use relies on the assertion that the grounding relation obtains, cite its evidence-use and provenance relations separately. This example shows why “grounding” must be disambiguated: here it is a declared constructive relation with an explicit base (trace).
 
 ### A.6.6:6 - Bias-Annotation
 
@@ -372,7 +372,7 @@ An A.6.6 use conforms when the checks for its selected branch pass:
 - The author must identify the direct relation instead of hiding it behind *support* or *anchor*. The mitigation is one ordinary sentence and the direct predicate, not a universal form.
 - A later replay or publication use may require more detail. Add only the missing declaration, qualifier, assertion, evidence, or occurrence identity at that point.
 
-**Adoption test (informative).** A team has adopted A.6.6 when it can answer three questions in order: What are the participants and direct relation? Does its predicate hold for this case? Does a named later use require a reusable declaration, occurrence identity, scope, time, evidence, or history? A negative answer to the third question is a valid stop.
+**Adoption test (informative).** Which participants and relation matter? Under which scope and time rule does the predicate hold or fail? What remains open? Add a reusable declaration, identity, evidence or history only when required for use.
 
 ### A.6.6:10 - Rationale
 

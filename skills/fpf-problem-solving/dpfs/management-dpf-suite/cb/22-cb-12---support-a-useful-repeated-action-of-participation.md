@@ -53,7 +53,7 @@ For a shared activity, obtain the other participants' contributions too. One per
 
 #### CB.12:4.2 - Reconstruct what happens at an actual opportunity
 
-Use a recent episode or observe the next relevant one when a missing distinction affects the choice of support. Recover the situation in which the action would have helped, what the person noticed, what they began, what they could complete and what they received.
+Use a recent episode or observe the next relevant one when a missing distinction affects the choice of support. Find occasions independently of the reports, for instance from the underlying work, so missed occasions can enter the comparison. Recover the situation in which the action would have helped, what the person noticed, what they began, what they could complete and what they received.
 
 Keep four questions distinct:
 
@@ -66,7 +66,7 @@ Keep four questions distinct:
 
 Ask for the participant's account rather than inferring a motive from silence. A person who reads an applicable answer without posting may have completed the wanted action. A daily visitor may be unable to obtain help.
 
-If the same support is wanted and justified under the remaining explanations, the person can select it now. When the cause is the question, or the explanations call for different action, choose a change or observation that distinguishes them. For example, making the return link available at case closure can test a findability problem; sending more reminders while the response team is absent tests no useful repair. Preserve the other relevant conditions so that the observation remains interpretable, and keep its conclusion local.
+If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, look for a change that separates the explanations. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
 
 If the expected benefit is unclear, ask what the person hoped the episode would settle and what remained afterwards. Compare plausible results rather than selecting a reward in advance. A maintained explanation may settle one question; another needs a peer to inspect unfamiliar conditions; a desired social encounter can have a different useful result. Agree a small trial of the relevant alternative using the applicable guidance in CB.1 and CB.5, then use the person's account and the receiving result to decide whether the original action is still worth repeating.
 
@@ -102,7 +102,7 @@ An organiser may also recognise a contribution through CB.6. Keep that response 
 
 #### CB.12:4.5 - Observe the next episodes and distinguish the result
 
-Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon; an uncommon fault cannot. Do not manufacture irrelevant activity to fill an observation calendar.
+Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon. An uncommon fault may take longer. Do not manufacture irrelevant activity to fill an observation calendar.
 
 Retain only information needed to decide what to change. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
 
@@ -136,9 +136,9 @@ The organiser and one willing participant examine recent cases. Some advice has 
 
 One episode can be complete with a short account of what was tried, the resulting condition and any unresolved limit. Confidential details stay in the authorised route. The organiser confirms that a respondent will inspect the return and revise the explanation if necessary.
 
-At later relevant closures, the participant can use the link without a separate platform reminder. This supports retaining the simpler arrangement. It shows useful returns under those conditions; it does not establish a general habit-strength value or a community-wide causal effect.
+At later closures the participant follows the link and reports the results without a separate reminder. Respondents use the reports to check the advice. These uses support keeping the arrangement. Their persistence and the effect across the community remain open.
 
-If the participant begins the return but lacks a confirmed outcome, the remedy is to wait for or obtain that information.
+If the outcome is still unknown, check what is due. Report the unresolved status by the agreed time if required. Obtain the outcome before reporting it as established.
 
 #### CB.12:5.2 - A rare need requires access, not daily participation
 

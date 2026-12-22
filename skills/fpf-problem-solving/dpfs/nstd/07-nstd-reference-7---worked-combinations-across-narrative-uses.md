@@ -1,16 +1,12 @@
 ## NSTD.Reference:7 - Worked combinations across narrative uses
 
-These cases show how a teacher, fiction author, mathematical expositor and live commentator can combine narrative methods. Follow the part that addresses the task.
-
-Use a case to develop a narrative or examine a difficulty in an existing one. A draft can reveal a missing connection even when its production history is unknown. Return to its construction where a repair needs it.
+Follow a teacher, fiction author, mathematical expositor or live commentator through a choice of what to disclose and when. Which step in planning or revising your own account do you need to understand?
 
 
 
 ### NSTD.Reference:7.1 - Case A - FPF Learning Route Probe With Seminar Carrier
 
-A seminar author wants learners to decide which claim a record supports. What must the first slides make available before learners try that choice themselves? The author uses one shift log for two questions. It records that a pump stopped at 10:12. When was the stop recorded? The timestamp answers. What caused it? Several faults could produce the same entry. Showing how the same record answers one question and leaves another open prepares learners to judge a new log entry. The case illustrates how to order a lesson. A complete course is a teaching publication in its own right.
-
-The example draws on NSTD.1, NSTD.2, NSTD.3, NSTD.5, NSTD.6 and NSTD.8.
+A seminar author wants learners to decide which claim a record supports. A shift log says a pump stopped at 10:12. When did the pump stop according to the log? What caused it? The timestamp answers the first question. Several faults could have produced that entry. Show how to compare the recorded fact with each proposed claim. Give learners another entry and let them decide which claim it supports before naming the distinction for them. The author must decide how much help to give at each step.
 
 Learners need to recognize what a pattern concerns, when and how to apply it, how it connects to other methods, when to consult a source, and how to assess or improve the result.
 
