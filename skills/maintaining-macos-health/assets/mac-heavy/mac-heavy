@@ -2,6 +2,7 @@
 use strict;
 use warnings;
 use Fcntl qw(:flock);
+use POSIX qw(WNOHANG);
 use File::Path qw(make_path);
 use File::Basename qw(basename);
 use JSON::PP;
@@ -12,6 +13,11 @@ my $GRACE = $ENV{MAC_HEAVY_GRACE} // 45; # Seconds before an idle holder can len
 my $BUSY_CPU = $ENV{MAC_HEAVY_BUSY_CPU} // 50; # Tree CPU percentage considered busy.
 my $BUSY_RSS_MB = $ENV{MAC_HEAVY_BUSY_RSS_MB} // 1024; # Tree RSS considered busy.
 my $MAX_BUSY = $ENV{MAC_HEAVY_MAX_BUSY} // 1; # Busy holders that prevent admission.
+# Whole-Mac CPU, the owner's applications included (owner, 2026-12-23: at most 70 %).
+my $CPU_TOP = $ENV{MAC_HEAVY_CPU_TOP} // 70; # Above this the job of this wrapper pauses.
+my $CPU_START = $ENV{MAC_HEAVY_CPU_START} // 55; # Below this a job starts or continues.
+my $CPU_EVERY = $ENV{MAC_HEAVY_CPU_EVERY} // 5; # Seconds in one measurement.
+my $CPU_METER = $ENV{MAC_HEAVY_CPU_METER} // '/usr/sbin/iostat'; # Prints "us sy id" lines.
 
 # Paths for the queue, compatibility lock, guard, and ledger.
 umask 077;
@@ -91,6 +97,37 @@ sub snapshot {
     close $ps;
     return \%processes;
 }
+# The Mac's CPU use in percent over one interval, or undef when it cannot be read.
+sub mac_cpu {
+    my ($seconds) = @_;
+    open my $meter, '-|', $CPU_METER, '-n', '0', '-c', '2', '-w', $seconds or return undef;
+    my @lines = <$meter>;
+    close $meter;
+    return @lines && $lines[-1] =~ /^\s*\d+\s+\d+\s+(\d+)\s/ ? 100 - $1 : undef;
+}
+# The pids of a process tree, parents before children.
+sub tree {
+    my ($root_pid) = @_;
+    my $processes = snapshot();
+    return () unless $processes->{$root_pid};
+    my %children;
+    push @{ $children{ $processes->{$_}[0] } }, $_ for keys %$processes;
+    my @out = ($root_pid);
+    for (my $i = 0; $i < @out; $i++) {
+        push @out, @{ $children{ $out[$i] } // [] };
+    }
+    return @out;
+}
+# The memory guard's log format: readers of that log (ARAI's land gate) learn of this pause too.
+sub log_signal {
+    my ($signal, $pids, $use) = @_;
+    my $path = $ENV{MAC_HEAVY_SIGNAL_LOG} // "$ENV{HOME}/Library/Logs/mac-health/memory-guard.log";
+    open my $out, '>>', $path or return;
+    my @t = gmtime;
+    my $at = sprintf '%04d-%02d-%02dT%02d:%02d:%02dZ', $t[5] + 1900, $t[4] + 1, @t[3, 2, 1, 0];
+    print $out join('', map { "$at signal=$signal name=mac-heavy pid=$_ cpu=$use%\n" } @$pids);
+    close $out;
+}
 sub measure {
     my ($pid, $epoch, $processes) = @_;
     my %tree = ($pid => 1);
@@ -160,6 +197,7 @@ sub holders {
             next;
         }
         my ($cpu, $rss, $busy) = measure($pid, $holder->{epoch}, $processes);
+        $busy ||= suspended($pid); # A paused job comes back: it does not lend its place.
         push @out, { %$holder, pid => $pid, cpu => $cpu, rss => $rss, busy => $busy };
     }
     # Remove this transitional v1 lock block after all v1 wrappers have exited.
@@ -285,6 +323,9 @@ while (@ARGV && $ARGV[0] =~ /^-/) {
 }
 $wait =~ /^\d+$/ && $wait <= 21600 or refuse('bad --wait value');
 @ARGV or refuse('missing command');
+# RAE 2 Electron launched by automated runs stays hidden on macOS (no window, no Dock icon,
+# no focus steal); RAE2_HEADED=1 opts out. Effective only in RAE 2 dev/e2e mode (RAE2_E2E=1).
+$ENV{RAE2_HEADLESS} //= '1' unless ($ENV{RAE2_HEADED} // '') eq '1';
 $label !~ /[\r\n\t]/ or refuse('label must be a single line');
 my $executable = basename($ARGV[0]);
 my $project = basename($ENV{PWD} // '.');
@@ -330,6 +371,7 @@ if (!$bypass) {
         start => $self, boot => $boot, project => $project, executable => $executable,
     });
     my ($last, $last_at, $notice) = ('', 0, 0);
+    my ($measured, $use) = (0, undef);
     while (1) {
         open my $gate, '>>', "$dir/lock"
             or die "mac-heavy: cannot open lock: $!; nothing ran\n";
@@ -337,11 +379,22 @@ if (!$bypass) {
         my @holders = holders();
         my @busy = grep { $_->{busy} } @holders;
         my ($level, $line) = guard_status();
+        # Measured outside the lock, and only when the queue would admit: a waiter behind
+        # a busy job costs nothing.
+        my $free = @busy < $MAX_BUSY;
+        if ($free && !$measured) {
+            close $gate;
+            $use = mac_cpu(2);
+            $measured = 1;
+            next;
+        }
+        $measured = 0;
+        my $loaded = defined $use && $use > $CPU_START;
         if ($level eq 'unavailable' && !$notice++) {
             warn "mac-heavy: memory guard status unavailable ($line); "
                 . "admitting on the queue alone\n";
         }
-        if (($level eq 'CALM' || $level eq 'unavailable') && @busy < $MAX_BUSY) {
+        if (($level eq 'CALM' || $level eq 'unavailable') && @busy < $MAX_BUSY && !$loaded) {
             $beside = @holders;
             $basis = $level eq 'unavailable' ? 'guard-unavailable' : 'calm';
             write_file($own, {
@@ -362,6 +415,10 @@ if (!$bypass) {
             $key = "guard $level";
             $reason = "memory guard $line";
             $message = "mac-heavy: waiting: $reason";
+        } elsif (@busy < $MAX_BUSY) {
+            $key = 'cpu';
+            $reason = "the Mac uses $use% of its CPU, a job starts below $CPU_START%";
+            $message = "mac-heavy: waiting: $reason; a dev VM can run it now";
         } else {
             my $holder = $busy[0];
             $key = "pid=$holder->{pid}";
@@ -403,12 +460,38 @@ ledger('start', {
     admission => $basis, beside => $beside,
 });
 my ($child, $term, $hup, $term_sent, $hup_sent);
+my (%paused, $paused_at, $paused_seconds);
+$paused_seconds = 0;
+# Only this wrapper's own child tree is ever stopped, by pid and not by name.
+sub pause_job {
+    my ($use) = @_;
+    # A tree that is starting processes needs a second look for the ones born meanwhile.
+    for (1 .. 3) {
+        my @new = grep { !$paused{$_} } tree($child) or last;
+        kill 'STOP', @new;
+        @paused{@new} = (1) x @new;
+    }
+    $paused_at = time;
+    log_signal('SIGSTOP', [keys %paused], $use);
+    warn "mac-heavy: paused: the Mac uses $use% of its CPU (limit $CPU_TOP%)\n";
+}
+sub continue_job {
+    my ($use) = @_;
+    return unless %paused;
+    kill 'CONT', $_ for reverse sort { $a <=> $b } keys %paused;
+    my $seconds = int(time - $paused_at);
+    $paused_seconds += $seconds;
+    log_signal('SIGCONT', [keys %paused], $use // 0);
+    %paused = ();
+    warn "mac-heavy: continued after ${seconds}s\n";
+}
 $SIG{INT} = 'IGNORE';
 $SIG{QUIT} = 'IGNORE';
 $SIG{TERM} = sub {
     $term = 1;
     if ($child && !$term_sent) {
         $term_sent = 1;
+        continue_job();
         kill 'TERM', $child;
     }
 };
@@ -416,6 +499,7 @@ $SIG{HUP} = sub {
     $hup = 1;
     if ($child && !$hup_sent) {
         $hup_sent = 1;
+        continue_job();
         kill 'HUP', $child;
     }
 };
@@ -438,9 +522,46 @@ if ($hup && !$hup_sent) {
     $hup_sent = 1;
     kill 'HUP', $child;
 }
+# A second process measures, so that waiting for the job stays immediate.
+my $meter;
+my $meter_pid = $bypass ? undef : open $meter, '-|', $CPU_METER, '-n', '0', '-w', $CPU_EVERY;
+undef $meter unless $meter_pid;
+my ($high, $quiet, $rows, $partial) = (0, 0, 0, '');
+sub watch_cpu {
+    my $ready = '';
+    vec($ready, fileno($meter), 1) = 1;
+    return unless select($ready, undef, undef, 0);
+    my $chunk;
+    if (!sysread($meter, $chunk, 4096)) {
+        close $meter;
+        undef $meter;
+        continue_job(); # Without a measurement nothing would ever continue it.
+        return;
+    }
+    $partial .= $chunk;
+    while ($partial =~ s/^(.*)\n//) {
+        next unless $1 =~ /^\s*\d+\s+\d+\s+(\d+)\s/;
+        next unless $rows++; # The first row is the average since boot.
+        my $use = 100 - $1;
+        $high = $use > $CPU_TOP ? $high + 1 : 0;
+        $quiet = $use < $CPU_START ? $quiet + 1 : 0;
+        if (!%paused && ($high >= 2 || $use > 85)) {
+            pause_job($use);
+            $quiet = 0;
+        } elsif (%paused && $quiet >= 2 && (guard_status())[0] =~ /^(?:CALM|unavailable)$/) {
+            continue_job($use);
+            $high = 0;
+        }
+    }
+}
 my $result;
 while (1) {
-    my $pid = waitpid($child, 0);
+    my $pid = waitpid($child, $meter ? WNOHANG : 0);
+    if ($pid == 0) {
+        watch_cpu();
+        select(undef, undef, undef, .1);
+        next;
+    }
     if ($pid == $child) {
         $result = $?;
         last;
@@ -449,10 +570,15 @@ while (1) {
     $result = 1 << 8;
     last;
 }
+continue_job();
+if ($meter) {
+    kill 'TERM', $meter_pid;
+    close $meter;
+}
 unlink $own unless $bypass;
 my $code = ($result & 127) ? 128 + ($result & 127) : $result >> 8;
 ledger('end', {
     %base, wait_seconds => $waited, run_seconds => int(time - $run),
-    exit_status => $code, admission => $basis,
+    exit_status => $code, admission => $basis, paused_seconds => $paused_seconds,
 });
 exit $code;

@@ -9,6 +9,20 @@ chmod +x "$tmp/bin/getconf"
 export MAC_HEAVY_TEST_LOCKROOT="$tmp/lockroot" HOME="$tmp/home" MAC_HEAVY_DIR="$tmp/queue" MAC_HEAVY_STATUS_PATH="$tmp/status" PATH="$tmp/bin:$PATH"
 export MAC_HEAVY_GRACE=2 MAC_HEAVY_BUSY_CPU=10 MAC_HEAVY_BUSY_RSS_MB=1024
 heavy="$root/mac-heavy"
+# A meter with iostat's rows: it prints 100 minus the number in $tmp/cpu, now and at every interval.
+cat > "$tmp/bin/meter" <<'METER'
+#!/bin/sh
+count=0; every=1
+while [ $# -gt 0 ]; do case "$1" in -c) count=$2; shift;; -w) every=$2; shift;; esac; shift; done
+echo "      cpu    load average"; echo " us sy id   1m   5m   15m"; n=0
+while :; do
+  n=$((n+1)); echo " 0 0 $((100 - $(cat "$MAC_HEAVY_TEST_CPU")))  1.0 1.0 1.0"
+  [ "$n" -ne "$count" ] || exit 0
+  [ "$count" -ne 0 ] || sleep "$every"
+done
+METER
+chmod +x "$tmp/bin/meter"; echo 10 > "$tmp/cpu"
+export MAC_HEAVY_CPU_METER="$tmp/bin/meter" MAC_HEAVY_TEST_CPU="$tmp/cpu" MAC_HEAVY_CPU_EVERY=.2 MAC_HEAVY_SIGNAL_LOG="$tmp/signals"
 boot=$(sysctl -n kern.boottime | sed -n 's/.*sec = \([0-9]*\), usec = \([0-9]*\).*/\1 \2/p' | awk '{printf "%s.%06d", $1, $2}')
 calm() { printf '%s %s CALM 20 0 0 1 0\n' "$(date +%s)" "$boot" > "$MAC_HEAVY_STATUS_PATH"; }
 fail() { echo "FAIL: $*" >&2; exit 1; }
@@ -257,4 +271,29 @@ child_group=$(ps -p "$child" -o pgid= | tr -d ' ')
 [ "$wrapper_group" = "$child_group" ] || fail process_group
 stop "$group"
 echo 'PASS: shared process group'
+stats() { ps -o stat= -p "$1" 2>/dev/null | tr -d ' '; }
+until_stat() { local i=0; while [ "$i" -lt 100 ]; do case "$(stats "$1")" in $2) return 0;; esac; sleep .05; i=$((i+1)); done; fail "$3: $(stats "$1")"; }
+echo 90 > "$tmp/cpu"; calm
+expect75 "$heavy" --wait 0 touch "$tmp/loaded-ran"
+[ ! -e "$tmp/loaded-ran" ] || fail started_on_a_loaded_mac
+grep -q 'the Mac uses 90% of its CPU' "$tmp/expect.err" || fail loaded_reason
+echo 10 > "$tmp/cpu"; calm
+sleep 40 & stranger=$!
+"$heavy" /bin/sh -c 'sleep 40 & echo $! > "$1.part"; mv "$1.part" "$1"; wait' _ "$tmp/grandchild" 2> "$tmp/pause.err" & paused=$!
+waitfile "$tmp/grandchild"; grandchild=$(cat "$tmp/grandchild")
+echo 80 > "$tmp/cpu"
+until_stat "$grandchild" 'T*' not_paused
+case "$(stats "$stranger")" in T*) fail stopped_a_stranger;; esac
+sleep 3; "$heavy" status | grep -q 'BUSY.*SUSPENDED' || fail paused_job_lends
+echo 60 > "$tmp/cpu"; sleep 1
+case "$(stats "$grandchild")" in T*) ;; *) fail continued_too_early;; esac
+echo 10 > "$tmp/cpu"; calm
+until_stat "$grandchild" 'S*' not_continued
+grep -q "signal=SIGSTOP name=mac-heavy pid=$grandchild " "$tmp/signals" && grep -q "signal=SIGCONT name=mac-heavy pid=$grandchild " "$tmp/signals" || fail signal_log
+echo 80 > "$tmp/cpu"; until_stat "$grandchild" 'T*' not_paused_again
+kill -TERM "$paused"; rc=0; wait "$paused" || rc=$?
+[ "$rc" -eq 143 ] || fail "paused job after TERM: $rc"
+until_stat "$grandchild" 'S*' orphan_left_paused
+kill "$grandchild" "$stranger"; echo 10 > "$tmp/cpu"
+echo 'PASS: a loaded Mac delays the start and pauses only this job'
 echo 'PASS: all tests'
