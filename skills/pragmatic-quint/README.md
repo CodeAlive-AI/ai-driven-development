@@ -2,7 +2,7 @@
 
 **Formal models for application code, only where they beat a simpler check.**
 
-[Quint](https://quint-lang.org) lets you write a small executable model of a protocol and ask a
+[Quint](https://quint.sh) lets you write a small executable model of a protocol and ask a
 checker whether some order of events can break a rule. That is powerful for a narrow class of
 questions and a waste for everything else. This skill gives a coding agent the judgement around
 the tool: when a model is worth writing, how to keep it faithful to the code that exists, what
@@ -15,6 +15,7 @@ whether a model is needed at all and hands over only the questions that pass a t
 
 [What a model adds](#what-a-model-adds-over-tests) ·
 [How it works](#how-it-works) ·
+[Two more jobs](#two-more-jobs) ·
 [What it costs](#what-it-costs) ·
 [Evidence](#evidence) ·
 [What is inside](#what-is-inside) ·
@@ -44,9 +45,24 @@ whether a model is needed at all and hands over only the questions that pass a t
    run of the real code is checked to be a path of the model.
 5. **Keep the least.** Usually the regression test stays and the model is deleted.
 
+## Two more jobs
+
+**Does the model describe the code?** Record what is visible after each step of a real run, and
+`scripts/history_check.mjs` lets the model checker search for a path of the model that shows the
+same rows. It also damages copies of the recording and expects them to be refused, so an acceptance
+means something. In the bundled example it catches a model that contains an ownership check the
+code lacks: the usual way a model written by an agent drifts from the code. One recording takes a
+few seconds.
+
+**Hunt for unknown bugs** in a component, on request and with a budget. The work is split between
+agents that cannot adjust each other's part: a scout writes the rules with their sources, a
+modeller has to make the model follow the running code, a hunter attacks and reproduces, a judge who
+wrote none of it tries to refute. In Claude Code it is a ready workflow, `workflows/bug-hunt.js`; in Codex
+and elsewhere the lead follows the same pages by hand.
+
 ## What it costs
 
-Measured on macOS with Quint 0.35.0: 5 seconds and 42 MB to install the CLI into scratch
+Measured on macOS with Quint 0.35.1: 5 seconds and 42 MB to install the CLI into scratch
 space, about a minute for the first model-checker start, then seconds per run. A model of a
 real 458-line program took an agent about 15 minutes to write. Nothing is installed into the
 project.
@@ -68,11 +84,18 @@ application code.
   finds that this replay is the only phase that separates models, and that the shape a
   specification must fill, not the language it is written in, governs fidelity.
 - **The loop with the running code is what finds bugs.**
-  [Specula](https://arxiv.org/abs/2607.25333) (preprint, 2026): on five systems an agent with
-  the model-checking tools alone found 3 bugs. With models corrected against traces of the
-  code and each violation reproduced on the code, the same model found 62. Across 48 systems
-  it reports 249 bugs, 68 confirmed by maintainers so far, at 19 to 168 US dollars per system.
-  About half of the violations taken to the code turned out to be mistakes in the model.
+  [Specula](https://arxiv.org/abs/2607.25333) (preprint, version of December 2026): on six
+  systems an agent with ready-made TLA+ skills found 29 bugs and a bare agent 46. The full loop,
+  with models corrected against recorded runs and each violation reproduced on the code, found 194;
+  without a formal model 106, without the recorded runs 166. A system took 9 to 17 hours and 204 to
+  475 US dollars. In an earlier version about half of the violations taken to the code turned out
+  to be mistakes in the model.
+- **The makers of Quint check recorded runs too.** They
+  [rewrote their evaluator](https://quint.sh/posts/rewriting-quint-with-quint) (December 2026) with
+  agents and accepted it by replaying its recorded state changes on a specification.
+- **No single method is enough.** A lock client with proofs, model checking and simulation still got
+  [37 issues](https://brooker.co.za/blog/2026/12/08/incorrectness.html) in eight days, most of them
+  about progress and in integration code.
 - **A passing check can be empty.** In [TLA+-Bench](https://arxiv.org/abs/2607.23425)
   (preprint, 2026), of 30 generated specifications that passed the checker, 12 stated
   anything substantive.
@@ -92,25 +115,27 @@ with TLA+ as a language for agents.
 
 ```text
 SKILL.md                  the screen, the rules, what to read when
-references/               recovering a model, evidence, bridge to code, toolchain,
-                          codebase screen, a worked example with real output
-assets/example/           the example model and its real-code replay
+references/               recovering a model, following the code, bridge to code, evidence,
+                          toolchain, codebase screen, bug hunt and its roles, a worked example
+workflows/bug-hunt.js     the hunt as a Claude Code workflow
+scripts/history_check.mjs can the model take the path the code took; tests beside it
+assets/example/           the example model, its real-code replay and recorder
 assets/checker-smoke.qnt  toolchain smoke check
-upstream/                 the official Quint agent skills, pinned and unedited
+upstream/                 the official Quint agent skill, pinned and unedited
 scripts/sync_upstream.py  refresh or verify upstream/
 ```
 
-The official [Quint agent skills](https://github.com/quint-co/quint/tree/main/skills)
-(`quint-lang`, `quint-modeling`, `quint-verification`) are carried in `upstream/`, so nothing
-else has to be installed: `SKILL.md` says which guide to open and when. They are copied
-unchanged, apart from renaming each `SKILL.md` to `GUIDE.md` so that agents do not load them
-as separate skills. They are Apache-2.0 and belong to the Quint authors; see
+The official [Quint agent skill](https://github.com/quint-co/quint/tree/main/skills) is carried in
+`upstream/`, so nothing else has to be installed: `SKILL.md` says which guide to open and when. It
+is copied unchanged, apart from renaming its `SKILL.md` to `GUIDE.md` so that agents do not load it
+as a separate skill. It is Apache-2.0 and belongs to the Quint authors; see
 [upstream/UPSTREAM.md](upstream/UPSTREAM.md) for the pinned commit and
 [upstream/LICENSE](upstream/LICENSE). To move to a newer release:
 
 ```bash
-python3 scripts/sync_upstream.py --ref v0.35.0 --check   # exit 1 if upstream/ differs
-python3 scripts/sync_upstream.py --ref <new tag>         # replace, then review the diff
+python3 scripts/sync_upstream.py --check              # exit 1 if upstream/ was edited
+python3 scripts/sync_upstream.py --ref main --check   # exit 1 if upstream moved on
+python3 scripts/sync_upstream.py --ref <tag or commit>   # replace, then review the diff
 ```
 
 ## Install

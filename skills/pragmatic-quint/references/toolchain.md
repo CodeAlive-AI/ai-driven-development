@@ -1,16 +1,18 @@
 # Toolchain
 
-Checked on 2026-12-04 with Quint 0.35.0, Node 24, Java 21, Apalache 0.62.4 on macOS. Versions
+Checked on 2026-12-24 with Quint 0.35.1, Node 24, Java 21, Apalache 0.62.4 on macOS. Versions
 move: match the project's pins, and read `--help` of the installed tool before relying on a
-flag. Every command and flag is documented in `../upstream/quint-lang/guidelines/cli.md`.
+flag. Every command and flag is documented in
+`../upstream/quint/guidelines/language/cli.md`.
 
 ## Contents
 
 1. What it costs
 2. Install and smoke-check
 3. Which command answers which question
-4. Practical notes
-5. Primary sources
+4. What changed since 0.33
+5. Practical notes
+6. Primary sources
 
 ## What it costs
 
@@ -32,7 +34,7 @@ Otherwise install into scratch space, pinned, and leave the project untouched.
 quint_pilot=$(mktemp -d)
 export QUINT_HOME="$quint_pilot/quint-cache"
 npm install --prefix "$quint_pilot" --cache "$quint_pilot/npm-cache" \
-  --no-audit --no-fund --ignore-scripts --save-exact @informalsystems/quint@0.35.0
+  --no-audit --no-fund --ignore-scripts --save-exact @informalsystems/quint@0.35.1
 quint_cli="$quint_pilot/node_modules/.bin/quint"
 smoke_model="$PRAGMATIC_QUINT_DIR/assets/checker-smoke.qnt"   # this skill's directory
 "$quint_cli" --version
@@ -40,6 +42,8 @@ smoke_model="$PRAGMATIC_QUINT_DIR/assets/checker-smoke.qnt"   # this skill's dir
 "$quint_cli" test "$smoke_model" --backend typescript
 "$quint_cli" run "$smoke_model" --backend typescript --seed 0x1234 --max-steps 2 --invariant staysAtZero
 ```
+
+`staysAtZero` is a plain `val`, so only the last command asks for it.
 
 The last command must exit 1 with `Invariant violated` and `phase` going from 0 to 1. A
 download error, a parse error or any other failure does not count as the expected red. For the
@@ -62,16 +66,37 @@ distinct states and an empty queue.
 |---|---|---|
 | Is the model well formed? | `quint typecheck m.qnt` | Syntax and types only |
 | Do my scenarios behave? | `quint test m.qnt` | Each `run ...Test` passed or failed |
-| Can the model do real work? | `quint run m.qnt --witnesses delivered retried` | Each witness seen in N of M traces; 0 means dead |
+| Can the model do real work? | `quint run m.qnt --no-invariant` | Each declared `observation` seen in N of M traces; 0 leaves it open, not impossible |
+| How does it get there? | `quint run m.qnt --observation delivered --no-invariant` | The first trace that reaches it; exit 1 when none did |
+| Does the model take the path the code took? | `node scripts/history_check.mjs ...` | Accepted, or the first row that does not fit: [follow-the-code.md](follow-the-code.md) |
 | Is there a quick counterexample? | `quint run m.qnt --step stepGuarded --invariants p1 p2 --max-samples 5000 --max-steps 20` | A trace, or "no violation in these samples" |
 | Can it ever happen, in this finite model? | `quint verify m.qnt --backend tlc --step stepGuarded --invariant p1,p2 --verbosity 4` | A shortest trace, or the count of distinct states with an empty queue |
 | Can it happen within k steps, with large or symbolic domains? | `quint verify m.qnt --backend apalache --max-steps k --invariant p1` | A trace, or no violation up to depth k |
-| Does it hold for every size? | Inductive invariants, or `--backend veil` | `../upstream/quint-verification/GUIDE.md` |
+| Does it hold for every size? | Inductive invariants, or `--backend veil` | `../upstream/quint/guidelines/verification/index.md` |
 
-The usual order is typecheck, test, witnesses, simulation, then TLC. Simulation finds shallow
+The usual order is typecheck, test, observations, simulation, then TLC. Simulation finds shallow
 violations in milliseconds, but its silence means little: the default is 20 steps per trace,
 and real interleavings have needed 26 to 57. When the model is finite, run TLC before
 concluding anything in either direction. It takes seconds and returns the shortest trace.
+
+## What changed since 0.33
+
+- **`invariant` and `observation` are definitions** (0.34). `quint run` and `quint verify` check
+  every `invariant` of the main module without a flag, and `quint run` counts the traces that
+  reach every `observation`. `--invariant` and `--invariants` replace the declared ones, and
+  `--no-invariant` turns them off. A run stops at the first violation, so count observations of
+  an as-is model that is expected to fail with `--no-invariant`.
+- **`--witnesses` is deprecated** for `quint run`. It still works and prints a warning. `quint
+  verify --search-observations` searches for every observation once the invariants hold.
+- **A declared property is checked by default, so a hypothesis needs care.** Keep a guess that is
+  meant to be refuted as a `val` and pass it by name, or every default run goes red on it.
+- **`quint test` fails when no test matches** (0.34); earlier versions reported success.
+- **`--backend veil`** (0.35) adds a compiled complete checker, induction for every value of the
+  constants, and Lean proofs. The first use downloads and builds Lean, so keep TLC for a
+  one-off model. In the authors' benchmark TLC was faster on a check of 1.1 million states and
+  Veil on the ones above 10 million.
+- **0.35.1** fixes names that became the same TLA+ identifier and built-ins that Apalache lacks.
+  A model that failed in TLC or Apalache for no visible reason is worth one retry on it.
 
 ## Practical notes
 
@@ -103,14 +128,18 @@ concluding anything in either direction. It takes seconds and returns the shorte
 
 ## Primary sources
 
-- [Quint repository](https://github.com/quint-co/quint), [CLI manual](https://quint-lang.org/docs/quint),
-  [model checkers](https://quint-lang.org/docs/model-checkers)
-- [Model-based testing](https://quint-lang.org/docs/model-based-testing),
+- [Quint repository](https://github.com/quint-co/quint) and its
+  [changelog](https://github.com/quint-co/quint/blob/main/CHANGELOG.md),
+  [CLI manual](https://quint.sh/docs/quint),
+  [checking properties](https://quint.sh/docs/checking-properties),
+  [model checkers](https://quint.sh/docs/model-checkers)
+- [Model-based testing and trace validation](https://quint.sh/docs/model-based-testing),
+  [connectors by language](https://quint.sh/docs/model-based-testing/other-languages),
   [ITF trace format](https://apalache-mc.org/docs/adr/015adr-trace.html)
-- [quint-connect (Rust)](https://github.com/quint-co/quint-connect),
-  [quint-connect-ts (community)](https://github.com/dearlordylord/quint-connect-ts)
-- [quint-llm-kit](https://github.com/quint-co/quint-llm-kit): a container image with MCP
-  servers for the Quint docs and language server. Not needed here: its guides overlap with
-  `../upstream/`, and its authors describe it as not thoroughly evaluated.
+- [Specify with Quint, prove with Lean](https://quint.sh/posts/quint-and-lean), November 2026:
+  what each method claims, and TLC, Apalache and Veil timings
+- [Rewriting Quint with Quint](https://quint.sh/posts/rewriting-quint-with-quint), December 2026:
+  the Quint team checks recorded runs of its evaluator against a specification
+- `quint-llm-kit` is archived in favour of the official skill that `../upstream/` carries.
 - [Field report: Quint and TLC on application code](https://github.com/sequelcore/tesota/issues/539),
   October 2026: checker timings, trace lengths, and what the model missed.

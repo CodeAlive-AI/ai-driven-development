@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Vendor the official Quint agent skills into upstream/ at a pinned ref.
+"""Vendor the official Quint agent skill into upstream/ at a pinned commit.
 
 Reads https://github.com/quint-co/quint through git and writes only inside this skill's
 upstream/ directory. Standard library and git only; runs no code from the fetched tree.
 
-    python3 scripts/sync_upstream.py --ref v0.35.0          # replace upstream/
-    python3 scripts/sync_upstream.py --ref v0.35.0 --check  # exit 1 if upstream/ differs
+    python3 scripts/sync_upstream.py --check           # exit 1 if upstream/ was edited
+    python3 scripts/sync_upstream.py --ref main --check  # exit 1 if upstream moved on
+    python3 scripts/sync_upstream.py --ref <tag, branch or full commit>  # replace upstream/
 
-Each skill's SKILL.md is stored as GUIDE.md, and the token SKILL.md inside the vendored
-Markdown is rewritten to match, so that no agent discovers the guides as separate skills.
-Nothing else is changed. UPSTREAM.md records the source commit and the files touched.
+SKILL.md is stored as GUIDE.md, and the token SKILL.md inside the vendored Markdown is
+rewritten to match, so that no agent discovers the guide as a separate skill. Nothing else is
+changed. UPSTREAM.md records the source commit and the files touched. Refs older than
+2026-12-23 hold three separate skills instead of one and are refused.
 """
 
 import argparse
 import filecmp
+import json
+import re
 import shutil
 import subprocess
 import sys
@@ -21,7 +25,7 @@ import tempfile
 from pathlib import Path
 
 REPO = "https://github.com/quint-co/quint"
-SKILLS = ("quint-lang", "quint-modeling", "quint-verification")
+SKILL = "quint"
 TARGET = Path(__file__).resolve().parent.parent / "upstream"
 
 
@@ -42,70 +46,74 @@ def git(*args, cwd=None):
 def build(ref, repo, work):
     """Return (staged tree, commit sha)."""
     src = work / "src"
-    git("clone", "--quiet", "--depth", "1", "--branch", ref, "--filter=blob:none",
-        "--sparse", repo, str(src))
+    git("init", "--quiet", str(src))
+    git("remote", "add", "origin", repo, cwd=src)
     git("sparse-checkout", "set", "skills", cwd=src)
+    # fetch, unlike clone --branch, also accepts a full commit id
+    git("fetch", "--quiet", "--depth", "1", "--filter=blob:none", "origin", ref, cwd=src)
+    git("checkout", "--quiet", "FETCH_HEAD", cwd=src)
     sha = git("rev-parse", "HEAD", cwd=src)
+    version = json.loads(git("show", "HEAD:quint/package.json", cwd=src))["version"]
+    origin = src / "skills" / SKILL
+    if not (origin / "SKILL.md").is_file():
+        sys.exit("sync_upstream: skills/" + SKILL + "/SKILL.md is missing at " + ref
+                 + "; the upstream layout differs, review it before syncing")
     out = work / "out"
     out.mkdir()
-    changed = []
-    for skill in SKILLS:
-        origin = src / "skills" / skill
-        if not (origin / "SKILL.md").is_file():
-            sys.exit("sync_upstream: " + skill + "/SKILL.md is missing at " + ref
-                     + "; the upstream layout changed, review it before syncing")
-        shutil.copytree(origin, out / skill, symlinks=False)
-        (out / skill / "SKILL.md").rename(out / skill / "GUIDE.md")
-        changed.append(skill + "/GUIDE.md (renamed from SKILL.md)")
-        for page in sorted((out / skill).rglob("*.md")):
-            text = page.read_text(encoding="utf-8")
-            if "SKILL.md" in text:
-                page.write_text(text.replace("SKILL.md", "GUIDE.md"), encoding="utf-8")
-                name = page.relative_to(out).as_posix()
-                if not name.endswith("/GUIDE.md"):
-                    changed.append(name + " (SKILL.md references rewritten)")
+    shutil.copytree(origin, out / SKILL, symlinks=False)
+    (out / SKILL / "SKILL.md").rename(out / SKILL / "GUIDE.md")
+    changed = [SKILL + "/GUIDE.md (renamed from SKILL.md)"]
+    for page in sorted((out / SKILL).rglob("*.md")):
+        text = page.read_text(encoding="utf-8")
+        if "SKILL.md" in text:
+            page.write_text(text.replace("SKILL.md", "GUIDE.md"), encoding="utf-8")
+            name = page.relative_to(out).as_posix()
+            if not name.endswith("/GUIDE.md"):
+                changed.append(name + " (SKILL.md references rewritten)")
     shutil.copyfile(src / "LICENSE", out / "LICENSE")
     files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file())
-    (out / "UPSTREAM.md").write_text(notice(ref, sha, repo, files, changed), encoding="utf-8")
+    (out / "UPSTREAM.md").write_text(notice(version, sha, repo, files, changed),
+                                     encoding="utf-8")
     return out, sha
 
 
-def notice(ref, sha, repo, files, changed):
+def notice(version, sha, repo, files, changed):
     lines = [
-        "# Vendored Quint agent skills",
+        "# Vendored Quint agent skill",
         "",
-        "The folders here are the official Quint agent skills, copied so that this skill",
-        "works without installing them. Generated by `scripts/sync_upstream.py`; do not",
+        "The `" + SKILL + "` folder is the official Quint agent skill, copied so that this",
+        "skill works without installing it. Generated by `scripts/sync_upstream.py`; do not",
         "edit by hand, resync instead.",
         "",
-        "- Source: " + repo + "/tree/" + sha + "/skills",
-        "- Ref: `" + ref + "`, commit `" + sha + "`",
+        "- Source: " + repo + "/tree/" + sha + "/skills/" + SKILL,
+        "- Commit: `" + sha + "`, Quint " + version + " in the same tree",
         "- License: Apache-2.0, see [LICENSE](LICENSE). Copyright belongs to the Quint authors.",
         "- Not copied: `skills/README.md` and `skills/install.sh` (installation of the",
-        "  standalone skills).",
+        "  standalone skill).",
         "",
         "## Changes from the source",
         "",
-        "Each `SKILL.md` is stored as `GUIDE.md`, so that agents do not discover the guides",
-        "as separate skills, and the token `SKILL.md` in the Markdown is rewritten to",
-        "`GUIDE.md`. Files touched:",
+        "`SKILL.md` is stored as `GUIDE.md`, so that agents do not discover the guide as a",
+        "separate skill, and the token `SKILL.md` in the Markdown is rewritten to `GUIDE.md`.",
+        "Files touched:",
         "",
     ]
     lines += ["- `" + item.replace(" (", "` (", 1) for item in changed]
-    lines += [
-        "",
-        "## Reading the guides",
-        "",
-        "The guides name each other as skills. Here `quint-lang`, `quint-modeling` and",
-        "`quint-verification` are the sibling folders, and `<name>/GUIDE.md` is that",
-        "skill's entry page. A skill the guides mention that is not in this folder is not",
-        "vendored.",
-        "",
-        "## Files (" + str(len(files) + 1) + ")",
-        "",
-    ]
+    lines += ["", "## Files (" + str(len(files) + 1) + ")", ""]
     lines += ["- `" + name + "`" for name in files + ["UPSTREAM.md"]]
     return "\n".join(lines) + "\n"
+
+
+def pinned():
+    """The commit recorded by the last sync."""
+    try:
+        text = (TARGET / "UPSTREAM.md").read_text(encoding="utf-8")
+    except FileNotFoundError:
+        sys.exit("sync_upstream: upstream/UPSTREAM.md is missing; pass --ref")
+    found = re.search(r"commit:? `([0-9a-f]{40})`", text, re.IGNORECASE)
+    if not found:
+        sys.exit("sync_upstream: no commit in upstream/UPSTREAM.md; pass --ref")
+    return found.group(1)
 
 
 def differences(left, right):
@@ -130,11 +138,16 @@ def differences(left, right):
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--ref", required=True, help="upstream tag or branch, e.g. v0.35.0")
+    parser.add_argument("--ref", help="upstream tag, branch or full commit id; with --check "
+                        "it defaults to the commit in upstream/UPSTREAM.md")
     parser.add_argument("--repo", default=REPO)
     parser.add_argument("--check", action="store_true",
                         help="compare only; exit 1 when upstream/ differs from the ref")
     args = parser.parse_args()
+    if not args.ref:
+        if not args.check:
+            parser.error("--ref is required unless --check is given")
+        args.ref = pinned()
     with tempfile.TemporaryDirectory(prefix="quint-upstream-") as tmp:
         staged, sha = build(args.ref, args.repo, Path(tmp))
         if args.check:

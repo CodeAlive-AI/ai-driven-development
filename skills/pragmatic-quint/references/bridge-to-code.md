@@ -2,16 +2,16 @@
 
 A counterexample is a hypothesis about the implementation until the real code shows it. This
 file covers the cheap default (one replay as an ordinary test), the expensive option (maintained
-conformance), observed histories, and changes to an area that already has a model.
+conformance), and changes to an area that already has a model. The opposite direction, whether
+the model can take a path that the code took, is [follow-the-code.md](follow-the-code.md).
 
 ## Contents
 
 1. Check the seams first
 2. Default: replay one counterexample as an ordinary test
 3. Maintained conformance
-4. Observed histories
-5. A change to an area that has a model
-6. Stack notes
+4. A change to an area that has a model
+5. Stack notes
 
 ## Check the seams first
 
@@ -62,7 +62,7 @@ A replay that passes on code the model says is broken means the model, the mappi
 is wrong. Find out which before reporting anything.
 
 The opposite direction is as cheap and guards the opposite mistake: a run the real code makes
-must be a path of the model (recover-model.md, section 7). The replay shows that a model
+must be a path of the model ([follow-the-code.md](follow-the-code.md)). The replay shows that a model
 finding is real; the real run shows that a silent model was able to follow the code at all.
 
 ## Maintained conformance
@@ -92,19 +92,19 @@ Rules that keep the connection honest:
   code, must turn it red for the right reason. A crash or a syntax error is not detection.
 - A sequential replay of a concurrent model covers only the schedules that were replayed.
 - Trace generation is `quint run --mbt --n-traces=<n> --out-itf=<path>`. The official connector
-  is Rust-only; for other stacks a small explicit ITF driver is usually less work than adopting
-  a library. Inspect a real emitted trace before writing the driver.
+  is for Rust; the Quint docs list
+  [community ports](https://quint.sh/docs/model-based-testing/other-languages) for a dozen other
+  languages. Before adopting one, check who maintains it and which Quint its CI runs. A small
+  explicit ITF driver is often less work, and it can also replay a trace you saved. Inspect a real
+  emitted trace before writing the driver.
+- Generated traces follow the model's random choices, so rare orders stay rare. Declare an
+  `observation` for each order that matters and generate traces that reach it
+  (`--observation <name>`), then keep the shortest of them as named tests.
+- `../upstream/quint/guidelines/model-based-testing/` has the official guides to drivers, trace
+  generation and judging a suite.
 
 New checks start as informative. They become blocking only by the project's own decision, once
 their runtime, stability and failure meaning are known.
-
-## Observed histories
-
-Checking logs against a model needs a telemetry contract first: entity and correlation ids,
-event identity, what was committed versus merely attempted, duplicates, and how complete the
-collection is. Do not infer a global order from wall-clock timestamps across processes. A
-sample of history can reveal a violation; the absence of one establishes nothing universal.
-Use minimized, authorized data and never export raw customer payloads.
 
 ## A change to an area that has a model
 
@@ -115,7 +115,7 @@ Use minimized, authorized data and never export raw customer payloads.
    report the difference, do not overwrite the specification with the current behaviour.
 3. If the contract changes on purpose, record who decided, then update properties and checks
    together. Do not derive the new contract from the patch under review.
-4. Rerun the affected checks on the final model and code, with witnesses and one negative
+4. Rerun the affected checks on the final model and code, with observations and one negative
    control when the model or adapter changed.
 
 Never weaken a property, remove a forbidden case, shrink bounds or change the projection to get
@@ -136,9 +136,15 @@ cheaper baseline for a single-process state machine.
 point, and several instances or workers run at once. For an in-memory state machine,
 fast-check commands are the cheaper baseline. Its scheduler orders promise *resolution* only:
 the scheduled call itself starts immediately, so it does not control when a side effect begins.
-Use the real database for conditional writes, uniqueness and isolation. A community
-TypeScript connector exists (`quint-connect-ts`); state comparison is optional there, and a
-replay without it is only a smoke test.
+Use the real database for conditional writes, uniqueness and isolation.
+
+For maintained conformance there is a community connector, `@firfi/quint-connect`. Checked on
+2026-12-24: version 4.0.0 with Quint 0.35.1 replayed 50 generated traces of a toy model in about a
+second under Vitest 5 on Node 24, Vitest on Bun 1.5 and plain `bun test`, and a planted fault failed
+at the right step. It generates the traces itself and does not read saved ones, it brings the
+Effect library in, and it has one main author whose CI pins an older Quint. State comparison is
+optional there, and a replay without it is only a smoke test. A new dependency is the caller's
+decision.
 
 **Any stack.** A status field that matches is not the effect. Assert what the provider
 received, what was charged, what was published.

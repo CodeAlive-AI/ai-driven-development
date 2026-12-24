@@ -1,7 +1,7 @@
 # Worked example: an outbox row under a lease
 
 The whole loop on one small behaviour, with the commands that were run and what they printed
-(Quint 0.35.0, TLC through Apalache 0.62.4, 2026-12-04). The model is
+(Quint 0.35.1, TLC through Apalache 0.62.4, 2026-12-24). The model is
 [outbox_lease.qnt](../assets/example/outbox_lease.qnt), 111 lines; the replay is
 [test_outbox_replay.py](../assets/example/test_outbox_replay.py).
 
@@ -76,14 +76,14 @@ Bounds: two workers, one row, at most three claims. All three are exploration li
 ```bash
 quint typecheck outbox_lease.qnt                       # exit 0
 quint test outbox_lease.qnt                            # 2 passing
-quint run outbox_lease.qnt --witnesses delivered retried twoInFlight --max-samples 2000 --max-steps 20
-quint run outbox_lease.qnt --step stepGuarded --invariants deliveredAtMostOnce sentIsFinal \
-  --max-samples 5000 --max-steps 20
+quint run outbox_lease.qnt --no-invariant --max-samples 2000 --max-steps 20
+quint run outbox_lease.qnt --step stepGuarded --max-samples 5000 --max-steps 20
 quint verify outbox_lease.qnt --backend tlc --step stepGuarded --invariant sentIsFinal --verbosity 4
 ```
 
-Witnesses: `delivered` in 86.6% of 2,000 traces, `retried` in 80.9%, `twoInFlight` in 73.7%.
-The model does real work. The as-is variant violating both properties is the negative control.
+The model declares its properties with `invariant` and its signs of life with `observation`, so
+a plain run checks the first and counts the second. `delivered` was reached in 88.7% of 2,000
+traces, `retried` in 80.0%, `twoInFlight` in 72.2%. The model does real work. The as-is variant violating both properties is the negative control.
 
 | Step variant | P1 `deliveredAtMostOnce` | P2 `sentIsFinal` |
 |---|---|---|
@@ -91,7 +91,7 @@ The model does real work. The as-is variant violating both properties is the neg
 | `stepGuarded` | Violated, the same 6 states | Holds: 277 distinct states, depth 12, queue empty |
 | `stepGuardedIdempotent` | Holds | Holds: 225 distinct states, depth 11, queue empty |
 
-Simulation found each violation in 12 to 17 ms. Each TLC run took 4 s of wall time, 0.4 s of
+Simulation found the first violation in 16 ms. Each TLC run took 4 s of wall time, 0.4 s of
 it in the checker.
 
 ## 5. The two counterexamples

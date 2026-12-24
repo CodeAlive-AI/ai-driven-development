@@ -90,14 +90,18 @@ module outbox_lease {
   action stepGuardedIdempotent = stepWith(true, true)  // plus an idempotency key at the provider
 
   // P1, contract: one logical message is delivered at most once.
-  val deliveredAtMostOnce = effects <= 1
+  invariant deliveredAtMostOnce = effects <= 1
   // P2, descriptive: a row marked Sent stays Sent.
-  val sentIsFinal = not(leftSent)
+  invariant sentIsFinal = not(leftSent)
 
-  // Witnesses: the model can do real work.
-  val delivered = status == Sent
-  val retried = attempts >= 2
-  val twoInFlight = WORKERS.forall(w => workers.get(w).progress != Idle)
+  // Observations: the model can do real work.
+  observation delivered = status == Sent
+  observation retried = attempts >= 2
+  observation twoInFlight = WORKERS.forall(w => workers.get(w).progress != Idle)
+
+  // What a reader of the table and the provider's log can see. scripts/history_check.mjs
+  // compares it with rows recorded from the running code.
+  val observed = { status: status, attempts: attempts, effects: effects }
 
   run happyPathTest =
     init.then(claim("w1")).then(providerAccepts("w1", false)).then(record("w1", false))

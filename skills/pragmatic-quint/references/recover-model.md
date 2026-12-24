@@ -37,7 +37,8 @@ stays the same (section 9). If it grows past that, the question is too wide.
 | Operation | One action per uninterruptible piece | The transaction or lock that makes it atomic |
 | Interruption point | The boundary between two actions | Why another actor can run there |
 | Failure outcome | An environment action, or a branch | The guarantee that allows or forbids it |
-| Property | `val` over state, with a history variable when it speaks of the past | Role and source |
+| Property | `invariant` over state, with a history variable when it speaks of the past; a guess meant to be refuted stays a `val` | Role and source |
+| "This can happen" | `observation`, one per kind of work the model must be able to do | The action that should reach it |
 
 Anchor each element to revision, path and symbol. Line numbers go stale. Separate what the code
 shows, what is inferred, and what the environment is assumed to do.
@@ -49,16 +50,16 @@ right. In application backends the plumbing is often the question.
 
 | Official default | For application code | Because |
 |---|---|---|
-| Message queue as `Set[Message]`, "message soup" | A list or a counted map when the same message can arrive twice | A set silently removes the duplicate delivery under study |
-| Hide retry, backoff and timeout plumbing | Model the retry, the lease expiry and the lost answer as actions | "Processed twice" and "written by a stale worker" live exactly there |
-| Fuse a multi-step operation into one atomic action | Split at every `await`, commit and external call | Fusing assumes away the interleaving that is being asked about |
+| Abstract time to a round counter | Model the retry, the lease expiry and the lost answer as actions | "Processed twice" and "written by a stale worker" live exactly there |
 | Failed operation is a guarded action that does not fire | Distinguish *failed before the effect* from *effect happened, answer lost* | They need different handling and only one is harmless |
 | The spec is the persistent source of truth; update it first | The model is one-off by default; the code and its tests stay primary | Upkeep must be earned by a real change, see evidence.md |
 | Review with `quint run` only | Use a complete finite exploration when the question is "can it ever happen" | A sample cannot answer "never" |
-| Propose scope and wait for approval of each sketch | Proceed inside the caller's authorization; ask only what changes the model | The caller already bounded the task |
+| Propose scope and wait for approval of each type sketch | Proceed inside the caller's authorization; ask only what changes the model | The caller already bounded the task |
 
-Everything else in the official guides applies as written: state shape, pure functions, thin
-actions, witnesses before invariants, sum types over strings.
+Everything else in the official guides applies as written: state shape, pure functions, guarded
+actions, observations before invariants, sum types over strings. Since December 2026 they also
+ask to split steps at awaits, lock boundaries and transactions, and to keep repeated messages
+when the property depends on them, so those are no longer departures.
 
 ## 4. Fidelity rules
 
@@ -112,7 +113,7 @@ A property about the past needs a history variable, because an invariant sees on
 var leftSent: bool   // history: the row moved out of Sent
 // in the action that writes the row:
 leftSent' = (leftSent or (status == Sent and written != Sent)),
-val sentIsFinal = not(leftSent)
+invariant sentIsFinal = not(leftSent)
 ```
 
 When a contract fails, look for the strongest property that does hold and name both. "One
@@ -145,8 +146,11 @@ The same shape isolates environment behaviours: a `stepCore` without crashes or 
    existing integration test or the log of one request, and write it as a `run` with the
    observed states. If the model cannot take a step the code took, it is narrower than the
    code, and "holds" means nothing.
-3. **Witnesses are reached.** Define `val`s for "delivered", "retried", "two in flight" and
-   check them with `--witnesses`. A model in which nothing can happen satisfies every invariant.
+   When the code can be run at all, do this for whole recorded runs instead of one written by
+   hand: [follow-the-code.md](follow-the-code.md).
+3. **Observations are reached.** Declare an `observation` for "delivered", "retried", "two in
+   flight" and count them with `quint run`. A model in which nothing can happen satisfies every
+   invariant.
    Check them again under each step variant a claim rests on: a guard added as a fix can leave
    nothing reachable.
 4. **The model can fail.** The as-is variant violating the property, or one deliberately broken
@@ -199,4 +203,4 @@ the source can be reported as seen by reading, without claiming a run.
   labelled with the action and its arguments, which makes it the easiest trace to read.
 - `quint verify` writes `_apalache-out/` into the current directory. Run it from scratch space.
 
-More in `../upstream/quint-lang/guidelines/constraints.md`.
+More in `../upstream/quint/guidelines/language/constraints.md`.

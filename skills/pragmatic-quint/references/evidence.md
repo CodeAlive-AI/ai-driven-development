@@ -15,7 +15,7 @@ or deciding whether anything outlives the task.
 | Replay on the real code | The implementation showed that behaviour on the executed schedule. Not refinement |
 
 An explicit violated property is a violation. A timeout, a solver "unknown", an unsupported
-construct, an unreached witness, an empty batch of traces or a harness error is
+construct, an unreached observation, an empty batch of traces or a harness error is
 **inconclusive**. None of them is a pass.
 
 Every reported result names its subject (model, implementation or observed history), the
@@ -24,9 +24,11 @@ versions.
 
 A model that parses, typechecks and passes its own checks has shown nothing about the code
 yet. Two runs of the real code connect it: one the model can follow, and a counterexample the
-code reproduces. In the largest study of agents modelling real systems, an agent with the
-checking tools alone found 3 bugs in five systems; with the model corrected against the
-running code and each violation reproduced on it, the same model found 62.
+code reproduces. In the largest study of agents modelling real systems (Specula, version of
+December 2026, six systems), an agent given ready-made TLA+ skills found 29 bugs and the bare
+agent 46. The full loop, with the model corrected against recorded runs and each violation
+reproduced on the code, found 194. The same loop without a formal model found 106, and without
+the recorded runs 166: the loop matters more than the checker.
 
 Two models that keep the same invariants are not shown to behave alike. For "the new version
 behaves as the old one", compare the two implementations on the same inputs
@@ -60,6 +62,30 @@ When the claim is that the model found something a cheaper check would not:
   "found by the model, kept as a test".
 - A baseline that missed the bug in one experiment is not shown to be incapable of finding it.
 - States explored, traces generated and mutation percentages are not a reliability gain.
+
+## What a blind trial of the hunt showed
+
+December 2026, one fixed revision of a chat backend, seven agents with the roles of
+[bug-hunt.md](bug-hunt.md). Another agent had searched the same revision with
+[Specular](https://github.com/specular-org/Specular) Lite (TLA+), with the same model family at a higher
+effort setting. Neither saw the other's result. One system, one run each: this is no ranking of tools.
+
+| | This hunt | Specular Lite |
+|---|---|---|
+| Defects reproduced, counted by cause | 12, of which a fresh judge confirmed 9 | 7, no judge |
+| Found by both | 2 | 2 |
+| Agents, wall time to the last check | 7 agents, 174 min | 1 agent, 77 min |
+| Output tokens | 493 thousand | 207 thousand |
+| Model compared with recorded runs | 71 of 71 accepted, 282 of 283 damaged copies refused | not done |
+
+- **The two overlap little, so one does not replace the other.** Each missed most of what the other found.
+- **Its costliest miss came from the recorder.** The recorder played the other process and reported back
+  in a form that the schema allows and the real process never sends. The receiver treats the two forms
+  differently, and the lost message was exactly there. Model and histories agreed with each other, not with
+  the system. Specular's agent had run the real process with a scripted partner and saw it.
+- **Most findings were first seen by reading or modelling,** a few by the checker, as in the other trial.
+- **The judge earned its cost:** it refuted one reproduced finding that a substitute in the test had
+  made look real, and corrected the schedule of another.
 
 ## Keep or drop
 

@@ -5,7 +5,9 @@ module checker_smoke {
   action step = phase' = if (phase == 0) 1 else phase
 
   val staysAtZero = phase == 0
-  val phaseIsKnown = Set(0, 1).contains(phase)
+  invariant phaseIsKnown = Set(0, 1).contains(phase)
+
+  observation leftZero = phase == 1
 
   run reachesOneTest = init.then(step).expect(phase == 1)
 }
