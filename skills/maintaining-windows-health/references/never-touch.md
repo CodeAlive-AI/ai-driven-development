@@ -120,7 +120,7 @@ Windows has no bundle-ID namespace, so protection is **path-based** under `%APPD
 | WSL distros | `%LOCALAPPDATA%\Packages\<distro>\LocalState\ext4.vhdx` | the **entire Linux filesystem** — compact, never delete |
 | Docker Desktop | `%LOCALAPPDATA%\Docker\wsl\...\*.vhdx` | images + volumes — compact, never delete |
 | Password managers | `%LOCALAPPDATA%\1Password`, `%APPDATA%\Bitwarden` etc. | vault/session state |
-| Crypto wallets | `%APPDATA%\Exodus`, `Ledger Live`, browser-extension state | encrypted wallet / seed-derived data |
+| Crypto wallets | `%APPDATA%\Exodus`, `Ledger Live`, `%APPDATA%\nault`, `%LOCALAPPDATA%\Nano\wallets.ldb`, browser-extension state | encrypted wallet / seed-derived data |
 
 When unsure for an AppData folder: only `Cache`/`Code Cache`/`GPUCache`/`Service Worker` subdirs are safe. Everything else, ask.
 
