@@ -43,6 +43,14 @@ Explain how the KRs combine. Some are jointly necessary conditions; some express
 
 For necessity, ask whether another permitted way could achieve the objective while a proposed KR fails. If so, passing that KR is unnecessary on this way of achieving the objective. It may still identify a legitimate alternative, supply a diagnostic signal or express an independently wanted result. State how it is used. Revise a rule that makes it mandatory for every legitimate success.
 
+**Did the same recipients get both parts?** Follow the [deliveries](../ops/44-ops-11-1---construct-and-reconcile-operating-models-across-s.md#ops11144---connect-the-quantities-and-events-across-scales) to the unit the goal concerns. If both parts must reach the same person on the same order, match by person and order. Receiving each part on a different order will not do. Count recipients only when meeting both conditions for the person suffices.
+
+Of the same N eligible recipients, let a be the number who got the first part and b the number who got the second. The number who got both is at most min(a, b): they belong to both groups. At most N − a of the second group can lie outside the first, so at least max(0, a + b − N) got both. With these counts alone both extremes are attainable: place as many of the second group as possible outside the first or as many as possible inside it.
+
+For a goal requiring at least k recipients to meet both, a lower bound of k or more settles success; an upper bound below k settles failure. If the bounds leave both answers open, seek a tighter constraint or link the observations for the recipients who could change the verdict. Knowing that the threshold was met need not tell you who still needs help.
+
+A sound verdict can leave another question. If the KRs now determine which cases, proposals or performers get a chance, [derive which choices that use permits](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md#goals104---solution). Recheck the evidence if selection changes who is seen or what can be reported.
+
 #### GOALS.2:4.4 - Preserve exceptions, learning and uncertainty
 
 A genuine final exception is handled according to the goal's actual terms. Define who may decide it and what evidence makes it final. Keep unresolved cases open with the action and response they still require. An explanation, escalation or future answer can be essential accompaniment without completing the original result. If an authorized agreement changes the result or date, preserve the original basis for interpreting what happened.

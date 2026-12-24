@@ -71,24 +71,24 @@ If the input cannot be set, change the encoding, apparatus, admitted inputs or c
 
 #### C.29.3:4.3 - Construct the actions that execute the operations
 
-Follow the state that each operation leaves for the next (A.3.3, A.6.1:4.6). Establish the circuit, interaction or operating procedure that realizes it.
+Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6.1 §4.6)?
 
-* **Several actions.** A visitor can be outside with the card already reserved or awaiting return. Model the intervening states or establish that they preserve the result.
-* **Shared state.** What prevents two overlapping admissions from obtaining the same card? Show how one common stock or disjoint allocations secure exclusive use.
-* **Repetition.** Check completion, reset and ordering. Completed relative increments can add. Repeating an absolute target ordinarily asks for that target again.
-* **Physical evolution.** Choose the preparation, controls, interval and readout. A continuing process may require a temporal model. A sampler may need stationarity while an estimator uses a transient.
+* **Several actions.** A card can be reserved before entry or outstanding after exit. Include such states or justify ignoring them.
+* **Shared state.** Prevent overlapping admissions on one card by exclusive use of a common stock or disjoint allocations.
+* **Repetition.** Check order, completion and reset. Completed relative increments can add. Repeating an absolute target usually asks for it again.
+* **Physical evolution.** Choose preparation, controls, interval, readout and, where needed, a temporal model. A sampler may need stationarity, an estimator a transient.
 
-**Can we start before the entire input is known?** For a guarantee over all permitted histories work back from completion. Which states admit a successful continuation? Group possibilities by what the performer can distinguish at each choice, including observations still accessible then. Require one command per group whose every possible outcome leaves a successful continuation within the limits. At the next choice require a common action again for each group then distinguishable (C.43 §4.3). One command can leave devices in different states. Separate successful programs can depend on information unavailable at the first choice. For a statistical target instead establish the distribution or statistic the executable rule produces (§§4.4–4.5).
+**Can we start before we know the whole input?** [Bring the requirement back](99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent) through the actual device. For a guarantee, work back from completion. Where the performer cannot yet distinguish histories, seek one command covering them. After it, can the performer still finish within the limits, whatever happens? At each choice group all histories still possible by what the performer can then tell, including earlier information still accessible (C.43 §4.3). If histories merge, reconcile earlier plans. Can one executable rule still secure completion? A command can leave several possible states. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
 
 ##### C.29.3:4.3.1 - Which command can I issue before I know the target?
 
-Two commands contribute additively to the result. Issue the first, learn the exact target r, then issue the second. Take finite sets A of first increments, B of second increments and R of possible targets, with R nonempty. Suppose any combination is possible and you can issue a command for each permitted increment. To construct the sets from optional increments use C.29.2 §4.3.1.
+Issue increment `x` from A, learn the exact sum `r` required from the two increments (one of the targets in R), then add an increment from B. Suppose the sets are finite, R nonempty and each target possible after any first command and every pair of commands executable (C.29.2 §4.3.1 for optional increments). The last step turns “can I hit r?” into “is `r − x` in B?” Keep x only if the answer is yes throughout R. A refusal gives a missed target. A survivor works by commanding the remainder. No survivor means no guarantee. If the first action affects B, use the B that x actually leaves.
 
-Keep x in A exactly when **every** `r − x` belongs to B. One failed lookup identifies a target you could miss. If no x survives, no first command guarantees success. Otherwise choose any surviving x and, on learning r, command the remainder. With indexed membership in B allow one lookup per pair of first increment and target. For integer increments and targets, if B is the entire interval from L through U, intersect A with `[max(R) − U, min(R) − L]`. The endpoints enforce the largest and smallest targets respectively (§5.1). If the first command changes the second set, use the set it actually leaves.
+Allow one indexed lookup per pair. With integers and fixed B the full interval L through U, intersect A with `[max(R) − U, min(R) − L]`. The bounds come from the largest and smallest targets (§5.1).
 
-**Which lots can I commit before I know the order?** The target is one unit or three. Each command dispatches a whole lot or nothing. With one unit available now and a lot of two later, A = {0, 1} and B = {0, 2}. Send one. Reverse their availability. Sending two rules out one. Sending nothing rules out three. The same stock can fill either order if you learn it before committing. Ask for the distinction earlier or change which lot can leave first.
+**Does the order matter?** For targets 1 and 3 and optional increments 1 then 2, issue 1 first. In reverse order 2 precludes 1 and 0 precludes 3. Learn the target earlier or change which increment is available first. Delegating the same early choice cannot help without better information or means.
 
-Who holds the packing list and can reserve the lots? If the dispatcher sees only amounts, the warehouse can choose the lots from its list. For a plan check availability and authority. To credit a dispatch, trace the request to the lots actually shipped. If the dispatcher must name the lots now, two plausible lists can support the same amount yet require different commands.
+**Who can issue the command?** Even for an attainable amount, different packing lists with identical totals may require naming different indivisible lots. Can the holder of the list select and reserve them on request? Check authority and availability. To credit a dispatch, trace the lots actually sent.
 
 #### C.29.3:4.4 - Construct result interpretation
 

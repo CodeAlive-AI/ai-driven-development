@@ -259,9 +259,9 @@ The core account ends before stronger neighboring claims. Continue only when the
 | Does a mathematical scale, aggregation, optimization, or representation lens preserve what the receiver needs? | `C.29`; use `C.30.ILC` only for a current cross-scope architecture residual. |
 | Would a particular further inquiry warrant its full attainable burden? | `C.11.DUA`; `A.15.9` for a selected outside-practice contribution. |
 | How does a finite configuration change compare, and what is chosen? | `C.11.CRC`, then `C.11`. |
-| Does a later question concern value, benefit, harm, responsibility, admissible sacrifice, or a conflict between ethical claims? | Enter through `D.1`; use `D.2` for who may benefit or bear harm, `D.3` for an actual conflict description, `D.4` for mediation or decision use, and `D.5` for its bounded audits. |
+| Does a later question concern value, benefit, harm, responsibility, admissible sacrifice, or a conflict between ethical claims? | Enter through `D.1`; use `D.2` for who may benefit or bear harm, `D.3` for an actual conflict description, `D.4` for mediation or decision use, and `D.5` for its bounded audits. Use `D.6` to decide what to pursue and whether to take part when constituents and wholes change one another’s prospects. |
 
-For the last branch, one admissible D.1 value-frame edition is multilevel holonic consequentialism: inspect consequences for every constructively identified affected holon without automatic priority for a person, collection, or larger whole. That frame is conditional and plural under D.1. It adds no field to the A.1.CSD account. Establish any conflict, priority, or decision claim under its direct pattern.
+One possible value frame in D.1 is **multiscale holonic consequentialism**. Examine consequences for each affected holon identified through the inquiry. Neither a person, a collection nor a larger whole has priority by virtue of scale alone. This is one way to evaluate consequences, not a condition for finding who could bear them. Ask separately what obligations bind the actors. D.6 connects these questions when a part can undermine what sustains the whole or the whole can undermine its parts.
 
 ### A.1.CSD:11 - Rationale
 

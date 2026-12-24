@@ -48,6 +48,8 @@ Follow the changed proposition through semantic dependencies to the results and 
 
 **A correction can affect an entry that nobody edited.** When two records competed for the same place, changing one entry can free that place for the other. Follow each reassignment that could affect the answer. Include shared assumptions about coverage, timing and repeated entries. Recompute the result the recipient uses. A new pairing can become possible without changing a total, or a count for one group can lose its support even though the overall count stays the same. [SIE.5 §4.1.1](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together) shows how to test this.
 
+A correction can also leave the result of a calculation intact and change who owes a response. Where the use depends on who may or must act, [check the party, the grounds and the choices still available](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain) before returning an unchanged answer for use.
+
 When additional evidence is being considered, apply `C.11.DUA` to compare its attainable contribution to the receiving decision with its cost, delay, downside, and displaced work. A gap can remain a qualified gap when further inquiry cannot support a worthwhile next action; that limitation does not warrant a stronger claim.
 
 #### SIE.11:4.2 - Domain Returns

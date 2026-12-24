@@ -266,6 +266,8 @@ repair or direct engineering answer already finishes the question.
 
 Follow a change in the source, use, agreement, configuration, operating conditions, quality of evidence or available support to the inferences it affects. Retain the other supported results. If the decision has to wait, what could the engineer lose by waiting? When is the last chance to secure the evidence? When is the last chance to act on it? How will the engineer learn of the change during other work and still have time for both jobs? If the question first arises later, use §4.1.2 to find out what can still be recovered. Further work can involve repeating a test by a valid method, changing the method or revising its description.
 
+When a change of evidence alters what the team can do next, use [SYSE.20 §4.1.7](43-syse-20---reconcile-overlapping-engineering-work-and-require.md#syse20417---change-a-system-in-service-when-the-grounds-for-the-next-step-change) to revise the transition. An authorized change to a known configuration may settle the technical problem sooner than identifying the old one. What finding, if any, must authorize that change?
+
 #### SYSE.19:4.2 - Record the Result
 
 Record only the content needed by the receiving decisions in their existing result. The rows below apply to the branch taken; a harmless reference repair needs no revalidation dossier.

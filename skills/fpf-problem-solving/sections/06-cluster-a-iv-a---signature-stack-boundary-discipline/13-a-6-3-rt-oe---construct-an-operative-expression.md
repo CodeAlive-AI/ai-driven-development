@@ -165,11 +165,11 @@ When the expression is used as a replacement for another, A.6.3.RT compares the 
 
 #### A.6.3.RT.OE:4.5 - Perform the operation and repair the expression
 
-Use the subject Method to perform the intended operation on the prepared expression. Inspect the transition: which parts were selected, how they were combined and what result followed.
+Perform the intended operation. Where did the expression help you see what to use together? If it hid a dependency, a scope or a reference, restore it. Missing distinction in the notation? Change the language. Missing premise or operation? Return to the subject Method.
 
-If the operation cannot be followed, locate what is missing. The expression may hide a shared part, omit a scope delimiter or lack a stable reference. Repair that contribution. If the notation lacks a required distinction, return to selection or design of the representation language. If the subject inference or construction lacks a premise or operation, return to that Method.
+**How can I stop working this out each time?** Change just the expression. What does it take to prepare it? Now keep it fixed and vary how you reason with it. Put the result of a recurring step where you can use it directly. Which change would make it mislead you? Can you [prepare the step](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent) while leaving that choice open?
 
-**Try a change in each direction.** Keep the reasoning and express it another way. What do you now see at once? Recover the work it took to put that information there. Then keep the expression and try a different way of reaching the conclusion. Which observations, calculations or inferences would you repeat if the subject changed? Which could you keep up to date as you went?
+**Keep the result up to date.** Find what you relied on to select the inputs as well as what you did with them. Reconsider selection when its grounds change. Update references to any grounds that changed even if the answer stayed the same. A note now supported by a different source can look unchanged until that source issues a correction. Keep a way to notice it or return to the sources when needed ([B.5.RR §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/30-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md#b5rr42---recover-the-dependence-that-matters)).
 
 **Example. Which methods work for every required task (§4.1)?** When every outcome is known, list the methods that fail each task, one row per task. Keep methods with zero failures. Suppose other rows stay fixed. Adding tasks can only shrink the list. When a task leaves, recheck the rows or deduct its failures using its row or a notice naming the affected methods.
 
@@ -177,7 +177,7 @@ If the operation cannot be followed, locate what is missing. The expression may 
 
 **Did the task leave, or did we lose its report?** Cross out the row only if the task leaves. Otherwise keep the task and reconsider its evidence. A surviving total can still prove at least one failure without identifying the task. If the evidence allows both success on every task and failure on some task, mark the verdict open. Would recovering a record settle it? A repeat trial can support a new judgement. It may leave the original outcome unknown.
 
-**How much of a proof must the shorter record keep?** Try to finish the proof using only what the record will show. At the first gap ask which choice the missing entry could change. Can two different ways of completing the record settle the question differently? To find out, keep everything recorded and try to make the claim true, then false. Check each completion against the subject. If both work, look for a fact that separates them. Test what the answer to that further question would still leave open.
+**How much of a proof must the shorter record keep?** Try to finish from it. Keep what the record says. Under the subject’s rules try to make the claim true, then false. If both work, find a fact that separates the two completions. What would it still leave open?
 
 **Example of changing the question about one table.** The only methods are A, B and C. The only tasks are X, Y and Z. Each method either works or fails on each task. I shorten the full table by keeping a count and one failure per method.
 
@@ -229,11 +229,9 @@ I give my verdict later using only the evidence available then. I can always tel
 
 Try the same comparison on a chart with a mark at the intersection of a method column and a task row. Which coordinate can I read from my position? Which part of the chart will I be able to consult when the reply comes?
 
-**Return to the choice.** A representation of a method description may tell you how to choose, while the record of earlier work supplies the facts you need to choose now. Try changing each in turn. Can you still recover the rule? Can you tell which case you face in time to act? Use A.3.2 for the description, C.40:4.11 for developing the material together with its future revisions and C.39:4.3.4 when the method itself needs inventing or changing. To establish how someone actually arrived at an expression, seek evidence of that work (A.3.1.MR).
+**Return to the choice.** Vary the rule and the record of what happened in turn. Can I recover the rule (A.3.2) and identify the situation in time? What must survive the next edit (C.40:4.11)? If I must invent the method, use C.39:4.3.4. For how someone actually arrived at the expression, seek evidence of that work (A.3.1.MR).
 
-Keep a new conclusion with the construction or argument that establishes it. A diagram can make the argument possible while the argument still supplies the conclusion's justification. Drawing scale, apparent symmetry or a coincident mark supports a subject claim only through the applicable rules.
-
-An inspectable worked operation shows how the expression is used under the stated conventions. It does not establish another recipient's fluent execution, learning or transfer. When those results or explanation quality are the question, select the corresponding assessment. Use C.2.8 for a recipient's recoverable structure and the relevant Explanation Design or learning Method for the needed change.
+A diagram can enable a proof. Apparent symmetry, coincidence or scale warrants an inference only under the subject’s rules. Keep the grounds with the conclusion. A worked operation leaves another agent’s recovery (C.2.8), fluency and transfer to be assessed separately.
 
 #### A.6.3.RT.OE:4.6 - Return the expression for its next use
 
@@ -392,6 +390,8 @@ E.5.2 keeps interpretation portable across notations. C.37 helps choose represen
 ### A.6.3.RT.OE:11 - SoTA-Echoing
 
 **Practice question and selected answer.** How can available content be made usable in a notation for an operation? Prepare the participating parts, their common relations and a workable reference; try the subject operation and repair the expression.
+
+**When maintaining the expression (§4.5)** adapt the distinction between a dependency known beforehand and one discovered during the work ([Mokhov, Mitchell and Peyton Jones](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf)). Ask when updating has the effect of a fresh computation ([Acar, Blume and Donham](https://arxiv.org/abs/1106.0478)). A fresh derivation need not recover the original evidence.
 
 **A comparison for the phrase/cycle use.** Consider a performer who knows the syllable-duration and hand-cycle conventions of :5.3 but still needs to locate the cycle boundaries within this phrase. Pulse-labelled syllables and a joint phrase/cycle expression are both available under the same pulse, duration assignments and six-pulse preparation. The compact syllable notation preserves the phrase and its durations; the performer must derive where the cycle boundaries occur. The joint expression adds the three boundary cues developed in :5.3: hold the first group's `ki` at pulse 12, begin the second group's `ṭa` at 24 and complete the final syllable as the next cycle begins at 36.
 

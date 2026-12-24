@@ -61,7 +61,7 @@ Are the compared Methods and their practical differences identifiable? Do they a
 
 A discretionary trial has an attainable purpose worth its burden. A supported comparison can close while a separately required trial or adoption decision remains due.
 
-A research finding about a laboratory result can establish which assumption to withdraw. For example, if the mechanism is established on the bench but its transfer to service is open, that result alone cannot justify lengthening the service interval. The engineer can still decide the interval from sufficient field evidence and the applicable maintenance criterion. Return to [RMP.Application:1.6](../../rmp/42-rmp-application-1---app-rmp-01-pump-p4-accelerated-seal-evid.md#rmpapplication16---from-a-corpus-answer-to-the-exact-model-return) when the commissioning question concerns the reach of the research finding.
+A research finding about a laboratory result can establish which assumption to withdraw. For example, if the mechanism is established on the bench but its transfer to service is open, that result alone cannot justify lengthening the service interval. The engineer can still decide the interval from sufficient field evidence and the applicable maintenance criterion. Return to [RMP.Application:1.6](../../rmp/43-rmp-application-1---app-rmp-01-pump-p4-accelerated-seal-evid.md#rmpapplication16---from-a-corpus-answer-to-the-exact-model-return) when the commissioning question concerns the reach of the research finding.
 
 ### MNT.14:8 - Common Anti-Patterns and How to Avoid Them
 

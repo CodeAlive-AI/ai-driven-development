@@ -55,9 +55,9 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
 
-To construct a candidate, work back from the unexplained contrast. What relation could produce both the observed outcome under one condition and the comparison outcome under the other? Hold the proposed factor fixed and look for another way to obtain the contrast. It might arise from an interaction among components, from how the observation was made, or from an assumption in the account. In a theoretical inquiry, trace apparently incompatible results to their assumptions and vary one that could change what each result says. Keep a candidate when you can show what would follow from it for the prompt.
+**Where would a rival explanation come from?** Work back from the contrast. What could produce the observed outcome under one condition and the comparison outcome under the other? Hold that factor fixed. Could an interaction, the way we observed, or an assumption produce the contrast instead? For an apparent theoretical conflict, recover each result’s premises. Vary one that could change what follows.
 
-The loop is iterable. A selected prime hypothesis may later be replaced, narrowed, or reopened if deduction, probe work, or evidence reveals a better rival.
+What do even my rivals assume? Can I explain the contrast without that assumption? Could the [choice of evidence](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference93221---how-can-selection-suggest-a-rival-explanation) account for the agreement? If so, model the observer’s choice too. Would I still expect the contrast with material selected another way? Keep a candidate when I can show what follows for the prompt. A rival strengthened by deduction, evidence or a probe may lead me to replace, narrow or reopen the prime hypothesis (§14.3).
 
 #### B.5.2:4.3 - Entry discipline via `U.AbductivePrompt`
 
@@ -151,6 +151,8 @@ For the hypothesis-led empirical inquiry described in B.5, B.5.2 supplies explan
 
 ### B.5.2:11 - SoTA-Echoing
 
+[Yu and Zenker’s distinction between abduction and inference to the best explanation](https://doi.org/10.1007/s10503-017-9443-9) matters in §4.2. Changing which observations we seek can suggest another explanation. Comparing rivals still takes its own grounds.
+
 [Heirung and Mesbah](https://doi.org/10.1016/j.arcontrol.2019.03.002) distinguish separating possible outputs in active fault diagnosis from controlling the probability of an error. [Niu, Shen and Yong](https://doi.org/10.1016/j.automatica.2026.113067) design inputs for uncertain affine models using information that arrives during the experiment. The bound in §4.4 follows here from the fixed offset and the admitted errors. It also shows when adapting the settings cannot help with a guarantee.
 
 ### B.5.2:12 - Relations
@@ -202,9 +204,9 @@ Not every abductive run should end in a prime hypothesis. Three non-selection ou
 
 #### B.5.2:14.3 - Reopening and rival reinstatement
 
-On reopening, name the prior prime hypothesis and the new evidence, changed scope or contradiction that prompted review. Which rival returns or enters? Has the ranking changed, the account of the question, or the question itself? A changed question needs its own entry grounds (`B.5.2.0:4.2.1–4.2.2`).
+Name the prior prime hypothesis and what prompted review. New evidence, changed scope or a contradiction? Which rival returns or enters? Did the ranking, the account of the question or the question change? A new question needs entry grounds (B.5.2.0:4.2.1–4.2.2).
 
-**What if the rival is missing?** Did a filter exclude it, or did an observation contradict it? For a known entrant, trace the first exclusion if the records allow it (C.40:4.2.1). Reconsider the grounds. If it was never proposed, try constructing it (§4.2). If you can express it but the search missed it, try a directed change. If the form itself rules it out, change the representation (C.40:4.11).
+**Missing rival?** Recover what [reached comparison](../09-part-c---kernel-extension-specifications/112-c-40---develop-branching-search-from-reusable-material.md#c40484---what-can-i-learn-from-the-winners-when-i-do-not-know-who-competed). If a rival was proposed, trace its first exclusion where possible (C.40:4.2.1). Did it fail a filter or contradict an observation? Reconsider the grounds. To introduce a rival try §4.2. Direct the search if it missed an expressible alternative. Change the representation if it precludes one (C.40:4.11).
 
 
 #### B.5.2:14.4 - Scope discipline during iteration

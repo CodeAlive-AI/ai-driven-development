@@ -6,7 +6,7 @@
 
 **Use this when.** A decision puts ethical claims about affected parties, activities or uses in tension and their incompatibility, trade-off or unresolved priority needs explaining. The claims can concern different constituents, overlapping populations or different uses of the same arrangement. State each concern in ordinary language.
 
-**Not this pattern when.** If only the ethical value frame is missing, use `D.1`. If only entry recognition is needed, use `D.2`. If D.3 has already described the conflict and the question is mediation or decision use, use `D.4`. If the question is bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance, use `D.5`.
+**Not this pattern when.** If only the ethical value frame is missing, use `D.1`. If only entry recognition is needed, use `D.2`. If D.3 has already described the conflict and the question is mediation or decision use, use `D.4`. If the question is bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance, use `D.5`. To decide which aim and arrangement to support before any conflict has been identified, use `D.6`.
 
 **What goes wrong if missed.** The team debates values or decisions before it can say who or what is affected, under which value frame and scope, over what horizon, and why the claims are in tension.
 
@@ -47,6 +47,8 @@ Identify the sides needed to explain the conflict. At least two claims are invol
 4. the value premise under which the consequence matters, with a frame-edition reference when the reasoning uses one;
 5. the expected benefit, harm, or constraint and its consequence horizon; and
 6. the evidence use or uncertainty only when the side relies on it.
+
+**When the conflict crosses scales.** How does the achievement of a part impair something worth protecting in the whole, or the reverse? Give the connection, including what happens when others follow suit and how the changed conditions affect the parts in turn (D.6:4.2). The same fact can support a local claim of improvement and a wider objection. State the grounds for both, even when one side has no spokesperson. A shortfall in a required contribution establishes a practical difficulty. To call it an ethical conflict, show what justifies the competing claims. A clash under this arrangement may disappear under another.
 
 An analyst can describe a concern under an explicit value premise. Report a representative’s act with its mandate and its effect for the represented party. To attribute words, personal endorsement or an act reserved to the affected party, establish that party’s own contribution. Explain which claims can hold together and what makes them incompatible or leaves the answer open. When several arrangements meet the constraints, explain what each would preserve or sacrifice under the competing value premises, or why their priority remains unsettled. Three claims can be jointly incompatible although each pair can be met. For one agreed combination, a feasible arrangement can establish compatibility. If the parties retain choices about future work, identify who decides, what each can know in time and which combinations the arrangement must accommodate. A plan for one combination establishes that combination. A constraint covering every permitted arrangement can establish impossibility. Give the conclusion this supports for the original decision and the alternatives that still matter.
 
@@ -230,13 +232,13 @@ The comparison below selects contributions from the named sources and editions f
 
 **Decision, receiving locus, and reopen.** **Adapt** traceability from each value-frame claim to the affected design move and receiving decision in D.3:2.2-2.3; **reject** compulsory transfer of the full process. Reopen on a new edition or evidence that a lighter method gives better traceability.
 
-**Must every value conflict become a single-scale trade-off or optimization?**
+**Must every value conflict be settled by a trade-off or optimization on a single measure?**
 
 **Source and status.** Atay Kozlovski, “Parity and the Resolution of Value Conflicts in Design,” *Science and Engineering Ethics* 28, 22 (2022), DOI `10.1007/s11948-022-00375-4`.
 
 **Selected contribution and limit.** The paper compares three VSD conflict approaches and argues that incommensurable values may stand in parity rather than in a better, worse, or equal ordering. It is a proposed repair, not a universal conflict-resolution procedure.
 
-**Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing one scale in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
+**Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing all values onto one scale of evaluation in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
 
 **How can cross-scope benefits, harms, and uncertainty be mapped in a living technical programme?**
 

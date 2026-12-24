@@ -47,6 +47,8 @@ Establish whether the next use requires a change. If a reference has moved, rest
 
 Specify the receiving result and horizon for the comparison. A completed task and a promise of later mastery can have different value to the recipient. Compare them against the declared requirements and preferences, and use the appropriate decision authority if a trade-off must be settled.
 
+**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](../../sections/09-part-c---kernel-extension-specifications/137-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). Can a person who never attends discover the need and get a suitable contribution in time?
+
 #### IS.3:4.2 - Generate alternatives by changing the obtaining way
 
 Establish the baseline from what the current arrangement can provide, what it leaves unmet and the work it requires. If another way is needed, vary how the contribution would be obtained. Possibilities include the following.

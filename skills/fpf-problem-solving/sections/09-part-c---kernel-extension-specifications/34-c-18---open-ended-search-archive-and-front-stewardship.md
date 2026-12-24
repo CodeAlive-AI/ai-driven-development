@@ -9,13 +9,13 @@
 
 ### C.18:0 - Use This When
 
-Use this pattern to identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3).
+Use this pattern to identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before reducing an archive, [which rejections will stand as new candidates arrive?](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18446---what-can-i-set-aside-before-more-candidates-arrive)
 
 **What does the recipient need?** One authenticated entry can establish presence at a given time. A complete inventory needs evidence of coverage. For the reason behind a choice, see §4.1. For a front, establish eligibility, comparisons and what to return. Do you need all nondominated candidates, the distinct values they attain or one candidate per value (§4.4)? Report settled memberships and any still open.
 
 If unsure why to keep a candidate, source or failed attempt, use B.5 §4.1.2. What could it let you investigate or do, and under what conditions? Weigh that attainable contribution against the commitment to retain it (C.11.DUA §§4.2–4.2.1, C.19 §4.0 for a live pool). Use sufficient grounds directly. Give the decision or say which prospective use remains to be established.
 
-A set and its explanation can suffice. Keep records for later reference or revision. You can generate variants without an archive or front (§4.3). In evolutionary search, does population diversity preserve the ability to produce a new behaviour? [Trace what develops and passes on](111-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change) before retiring a line.
+A set and its explanation can suffice. Keep records for later reference or revision. You can generate variants without an archive or front (§4.3). In evolutionary search, does population diversity preserve the ability to produce a new behaviour? [Trace what develops and passes on](112-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change) before retiring a line.
 
 #### C.18:0.1 - What Goes Wrong If Missed
 
@@ -153,11 +153,11 @@ For this example's current question, the field names `C.30` as the next applicab
 
 #### C.18:4.3 - Generation And Downstream-Use Record
 
-For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
+For variants such as prompts or harnesses, what ran and what did it produce? Keep descriptors, retention grounds and lineage for archive or front claims. When a change in sampling is requested, compare the decision and its grounds (C.19 §4.4) with the settings used. A pending request differs from an empty run. Even identical variants can come from different sampling temperatures.
 
-Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. A generation record preserves what ran. If the gains of an evolutionary algorithm disappear between runs, [trace which parts of the winner the next run actually uses](111-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change). The answer can change what you retain. To obtain variants, run the generator or perform the Method another way.
+**What could I still make with a discarded variant?** It may have lost or never competed. Which edit does it suggest? Recover the parent and operator needed. [Could I make that edit with what would remain](112-c-40---develop-branching-search-from-reusable-material.md#c4047---develop-a-way-by-what-its-use-produces) if I let the variant go? To explain a past decision, recover what competed. For insertion into an archive cell, which offspring reached it, who held it then and which comparison applied? For selection as a parent, which entries could actually be drawn? A displaced incumbent may already have offspring. [What follows from winners alone?](112-c-40---develop-branching-search-from-reusable-material.md#c40484---what-can-i-learn-from-the-winners-when-i-do-not-know-who-competed)
 
-When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
+Use C.40 to find material and vary it, C.40.CD to develop problems and solutions together. If gains disappear between runs, [trace what carries over](112-c-40---develop-branching-search-from-reusable-material.md#c40425---how-does-the-capacity-for-further-variation-change). To obtain variants run the generator or perform the method another way. Establish improvement by evaluation. Use E.23 for repeated change and reassessment of one retained object under its declared evaluation, G.9 for parity and G.5 for declaring a selected set.
 
 ```text
 OpenEndedVariantGenerationRecord@Project:
@@ -257,7 +257,7 @@ In the rest of §§4.4.1–4.4.2 only eligible rivals count. One such rival domi
 
 **Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and any joint requirements for a portfolio.
 
-For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings.
+For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings. For other selection rules see [§4.4.6](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18446---what-can-i-set-aside-before-more-candidates-arrive).
 
 **Who can reach the front after withdrawals?** With fixed comparisons a surviving front member stays there. For any candidate ask whether an allowed loss can remove every dominating rival **and leave the candidate eligible**. If a source takes away tests that determine the comparison, see §4.4.5.
 
@@ -387,6 +387,38 @@ Could they choose A and B respectively? A loses to B, forcing loss of X. Now A b
 
 Changing the encoder, averaging over neighbors or changing eligibility calls for a fresh derivation. Here one surviving entry fixes one maximum while its rival’s cannot rise.
 
+##### C.18:4.4.6 - What can I set aside before more candidates arrive?
+
+*What did I leave out? → What could make me choose it? → What else would it change? → Where could I see that coming? → What must still be within reach then?*
+
+Try bringing back a rejected candidate. What would have to arrive for it to win? Could bringing it back change the choice **between other candidates**? A report might show that two apparent successes came from a single trial. Follow the effect into the comparison you intend to repeat. To recover the same **grounds**, the same **choice** and the same [opportunity for development](112-c-40---develop-branching-search-from-reusable-material.md#c40412---develop-and-use-materially-different-continuations) you may need different material.
+
+**When do today's choices suffice?** Suppose you want exactly the same selection by identity. Apply the same rule to any finite set of candidates, choosing from that set alone. Allow any additions. You get to keep candidates, with their evidence, and apply the rule again on what you kept plus later arrivals. Repeated offers of the same item count once. No other record enters the choice. Two questions settle whether you can always keep just the selection.
+
+* Could removing one rejected candidate change the selection? If so, after keeping just the selection, offer all the others again. Your reduced archive sees just those others. The full archive still has them all.
+* Could adding one candidate bring a rejected one into the selection? Then the reduced archive would have to return something it no longer has.
+
+If neither can happen, add the arrivals one at a time in thought. All old rejections stand. Remove the old rejects that did not arrive again, one at a time. The result stands. This explains why [the old front and newcomers suffice](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18441---which-exclusions-survive-a-change-of-candidates) under fixed dominance. A rule that chooses its own test cases from the candidates needs its own argument.
+
+**An old loser could win later.** If removing rejects is harmless on every set, keep precisely those old candidates that the rule could select after some addition, including none. To prove the need for one, exhibit such an addition. To justify an omission, show why it stays out. You can discard all such permanent losers together by the removal argument above. This is the least archive by inclusion under these conditions.
+
+What if you can fetch candidates only once, before the final offer is known? At the last moment to order, take together the additions still possible on your information. Under the same removal condition, have ready every old candidate that any of them would select and that the offer need not supply again. If you can obtain them together and will see the final offer before choosing, that suffices. If you cannot tell the offers apart even then, [what choice would work for all of them?](77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)
+
+**Even a permanent loser can affect the choice.** Which old items could I lose together? Take a possible addition of new candidates. Find the groups of old items whose removal would change the answer with that addition. Keep track of each **minimal loss**, a group with no smaller such group inside it. Do this over all possible additions, including none. Each such loss tells you to retain **at least one** of its members.
+
+Why? If you kept none, offer the new candidates and reoffer every old one outside that loss. You would get the changed answer. Conversely, if the answer changes later, take the old items still missing after the arrivals. Their absence changed it. Among them there is a minimal loss. [Choose a package meeting these needs](../08-part-b---trans-disciplinary-reasoning-cluster/30-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md#b5rr431---which-losses-would-remove-every-ground-for-a-conclusion). Passing tests on isolated removals can miss a joint loss. A complete search can be costly. One damaging addition suffices to reject a proposed reduction. Where the rule tells you which comparisons could change, work back from those to the additions and omissions that could change them.
+
+The same argument works for any result determined by the set. With arbitrary additions you can reduce separate batches, combine them and reduce again. Each reduction preserves the result with the others as additions. If only certain offers are possible, test the histories the supplier can actually produce. A proposed loss might require a reoffer that cannot occur. When selection steers what gets made, [start again where generation could first change](112-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another).
+
+**Could I fetch the rest later?** Choose what to keep at hand and which arrivals should start recovery together. Take one of the losses above and the additions that would make it matter. Could such an addition be in front of you before you could get the missing items back?
+
+Suppose new candidates arrive one by one. Until recovery is complete, **any subset** of the old items you put aside might still be missing. Once ready, you have them all. You need the same answer at every decision.
+
+* From a proposed reserve, find the combinations of new arrivals for which a whole minimal loss could still be missing. [Choose warnings early enough](135-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c44421---what-should-set-off-the-first-alert) to finish recovery by the first such need. If today's answer is already at risk, restore what it needs now.
+* From a proposed warning, find each combination of arrivals that could precede full recovery. For each such combination keep at hand at least one item from every minimal loss that would matter then. Otherwise just that loss could remain when you have to decide. Meeting all those needs suffices by the same argument as above.
+
+Compare the work of holding material ready, looking out for arrivals and fetching the rest, including false alarms. If you can choose what comes back first, test those actual intermediate selections. You may be able to keep less at hand.
+
 #### C.18:4.5 - Cultural And Architecture Variant Boundaries
 
 For architecture-candidate generation, C.18 records generation, archive, front, descriptor, telemetry, and retained exploration value. C.30 governs the architecture claim: `ArchitectureOf@Context`, selected structure or structure kind, affected characteristic, and next architecture move.
@@ -469,6 +501,9 @@ The cited editions contribute different parts of archive and front practice. Ret
 
 | Source and scope | Contribution | Use boundary |
 | --- | --- | --- |
+| [Danilov, *Introduction to the theory of choice and stable contracts*, I §1, (1)](https://www.mathnet.ru/eng/rm10231) | Consistency and substitutability let us select again from the selections made separately. | §4.4.6 derives both conditions from the permission to keep just the selection on every offer. Keeping some rejected candidates can still allow a reduction where that permission fails. |
+| [Litvakov (1985), p. 127, Theorem 5, first row](https://www.mathnet.ru/eng/at6893) and [MathEconLib, Substitute hull](https://mathecon.dev/docs/MathEconLib/Choice/SubstituteHull.html) | Take the candidates chosen on some larger offer, including the offer itself. This gives the least enlargement under which rejection persists with additions. | To choose again from that stock by the original rule, §4.4.6 also asks what removing rejected candidates can change. |
+| [Sfikas, Liapis and Yannakakis](https://arxiv.org/abs/2104.08781) and [Calamita et al.](https://arxiv.org/abs/2611.06522) | The first use offspring survival in parent selection. In the second study a predictor of retention gave no gain when used to bias parent sampling. | Recover the actual sampling policy (§4.3). Persistence alone cannot establish the value of an edit to another lineage. |
 | [Dowson, Gandibleux and Kof, *MultiObjectiveAlgorithms.jl*, §1.1](https://optimization-online.org/wp-content/uploads/2025/07/MOAjuly2025.pdf) | Separates efficient decisions, their nondominated objective images and representative decisions for those images. | State which of these the receiving use requires and the eligible domain of the claim. |
 | [Tamby and Vanderpooten, *Enumeration of the Nondominated Set of Multiobjective Discrete Optimization Problems*](https://doi.org/10.1287/ijoc.2020.0953) | Rules out regions that could otherwise contain further nondominated points. | A valid exclusion argument can establish completeness without individually testing every candidate. |
 | [Papadias et al., *Progressive Skyline Computation in Database Systems*](https://home.cse.ust.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf), §§3.4 and 4.6 | Incremental maintenance after withdrawal and the skyband of points dominated by at most *k* others. | Section 4.4.1 derives what a developer can keep for bounded withdrawals. A bound on suppliers lost need not bound the number of candidates lost by the same amount. |

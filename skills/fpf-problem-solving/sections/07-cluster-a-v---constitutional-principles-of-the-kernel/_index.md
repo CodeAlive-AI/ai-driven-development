@@ -27,7 +27,7 @@
 - [A.15.8.MS - Configure Methodological Support for Work](23-a-15-8-ms---configure-methodological-support-for-work.md) (370 lines) — Working result: an arrangement shown to support the named users’ tasks under the required conditions. A design can be supported by access rules and resource guarantees. A claim about performance...
 - [A.15.9 - Use or Request a Bounded Result from Another Practice](24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) (228 lines) — Normativity: Normative unless marked informative
 - [A.15.10 - Resume Work](25-a-15-10---resume-work.md) (187 lines) — Normativity: Normative unless marked informative
-- [A.15.11 - Make Methods Noticeable in Work](26-a-15-11---make-methods-noticeable-in-work.md) (281 lines) — Normativity: Normative unless marked informative
+- [A.15.11 - Make Methods Noticeable in Work](26-a-15-11---make-methods-noticeable-in-work.md) (273 lines) — Normativity: Normative unless marked informative
 - [A.15.PROD - Production Work, Entity-Identity Inception, and Production Completion Recovery](27-a-15-prod---production-work-entity-identity-inception-and-pr.md) (610 lines) — Type: Architectural (A)
 - [A.16 - Language-State Moves: Choose the Next Publication and Use of a Cue or Claim](28-a-16---language-state-moves-choose-the-next-publication-and.md) (243 lines) — Type: Architectural (A)
 - [A.16.0 - Keep an Episteme's Language-State and Publication History Recoverable](29-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md) (291 lines) — Type: Architectural (A)

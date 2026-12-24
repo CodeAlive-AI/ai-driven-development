@@ -98,6 +98,6 @@ Doerr's difficult introductions, participation cases, CFR and resources show tha
 
 ### GOALS.9:12 - Relations
 
-GOALS.1–8 supply the subject operations to be performed. HCD develops and qualifies human contributions; OCE realizes the organizational arrangement; LDR provides help. C.11.DUA appraises additional work. A recurring substantive omission returns to its method owner rather than being hidden in local coaching.
+GOALS.1–8 and GOALS.10 supply the subject operations to be performed. HCD develops and qualifies human contributions; OCE realizes the organizational arrangement; LDR provides help. C.11.DUA appraises additional work. A recurring substantive omission returns to its method owner rather than being hidden in local coaching.
 
 ### GOALS.9:End

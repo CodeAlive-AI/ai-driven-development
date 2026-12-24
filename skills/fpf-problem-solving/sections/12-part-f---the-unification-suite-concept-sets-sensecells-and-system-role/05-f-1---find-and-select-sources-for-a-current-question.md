@@ -87,6 +87,8 @@ Use the sources together. One passage may identify the item to which another sup
 **Step 5 — Record exclusions, gaps, limits, and reopen conditions.**
 Name deliberate exclusions and why they do not change this answer. State a load-bearing source gap rather than treating an unavailable source as irrelevant. Say which question, use, edition, rival, counterexample, or transfer-boundary change would reopen the cut.
 
+If you rely on reopening the choice, **where could you notice the change without the sources you excluded**? A discarded report can identify the work behind two findings or supply a term needed to discover a rival. [Trace what you would miss](../09-part-c---kernel-extension-specifications/100-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms421---how-do-i-find-the-sources-my-question-left-out). Preserve access to that contribution or find another way to obtain it in time.
+
 **Step 6 — Return one `SourceCutNote`.**
 Identify it under C.2.1 by three values: the ClaimGraph produced by Steps 1–5, the exact receiving question from Step 1 as EntityOfConcern, and the named effective ReferenceScheme that resolves the question, cited editions, and role claims. Keep the intended use in the ClaimGraph. Use a one-screen representation when it helps the receiver hold the result in view. Detailed source analysis stays with the receiving comparison, synthesis, or evidence method.
 

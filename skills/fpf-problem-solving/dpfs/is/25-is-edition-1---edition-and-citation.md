@@ -1,6 +1,6 @@
 ## IS.Edition:1 - Edition and citation
 
-**Implementation Facilitation — edition of 22 November 2026.** Framework reference code: `IS`. This revision builds on the edition of 21 November 2026.
+**Implementation Facilitation — edition of 24 December 2026.** Framework reference code: `IS`. This revision builds on the edition of 22 November 2026.
 
 This edition includes seven Methods, a Readme, an Architectural Reference, the Harbor Design application and an account of the sources and related frameworks. Use it when helping a recipient establish, restore, adapt or continue a practice under its working conditions. A practitioner introducing a Method independently can use A.3.1.MI. When the undertaking calls for a result supplied by a service, use a qualified service that can deliver it. When it calls for the recipient to learn an operation, establish what the recipient can do under the promised conditions.
 

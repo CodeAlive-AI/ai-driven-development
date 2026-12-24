@@ -101,21 +101,13 @@ If neither account suffices, identify the gap. For a consequential audience, sup
 
 #### E.4.CM:4.5 - Choose the public owner by problem and scale
 
-Keep the contribution in the existing pattern when it completes that pattern's promised result without introducing a separately selectable recurring problem. Give it a normal pattern when practitioners need to recognize and apply the whole's distinct problem–move–result relationship. Its constituents can remain independently usable patterns.
+What can practitioners now do? Complete an existing pattern if the contribution fills out its promised result. Give a distinct recurring problem with its own remedy a pattern when practitioners can recognise and select it independently. Its constituents can remain patterns too. Apply this at each useful scale, regardless of novelty, length or file boundaries.
 
-Make that owner decision from the action and result being supplied, not from whether the wording or its ingredients are new. A full explanation hidden in a Reference can describe a separately useful Method.
+For instance, assembling compatible answers, deciding what to ask next and revising dependent answers can itself be a method. Compare its whole problem, action and result with the proposed owner even if the ingredients are familiar and one can teach them in several orders.
 
-For example, a practitioner may need a repeatable way to assemble compatible answers, choose the next unresolved question and revise dependent answers after change. That Method of reasoning is distinct from the Methods whose answers it connects. Recover its whole problem, action and result and compare them with the complete candidate owner. Existing constituent Methods, a nonlinear teaching order and the absence of a new theory do not settle that comparison.
+**What belongs in the Architectural Reference?** Explain why the language is organised this way. For independently usable methods show entry, results used by others, composition where present, independent branches, changed conditions and returns (E.11.PFP §4.7). An explanation or worked application of an existing method can stay here. Name its pattern. If a distinct recurring method is available only here, give it a full pattern. Preserve the reasoning in the move and retain the rationale and useful applications here.
 
-An Architectural Reference can explain why a language is organized as it is, how its Methods relate and how an already described Method applies to that assembly. Name the ordinary pattern that supplies such a Method. When a separately selectable recurring Method has no adequate pattern owner, give its full account one; do not leave it discoverable only as a Reference section. Preserve the complete explanation during the move, while keeping architectural rationale and useful applications in the Reference. This does not turn every explanatory relation or worked application into another Method.
-
-Place transdisciplinary guidance in FPF and domain-specific fillings in the relevant DPF. Use E.4.PFAD when a material placement, framework boundary or cross-framework relation remains open. Shared constituents do not establish a parent DPF, and a cross-DPF method does not by itself require a Suite.
-
-A developed example or reference treatment can be the right owner when it explains an application of an already available Method rather than a new recurring move. For several independently usable Methods, develop the material relations in the pattern language's Architectural Reference as E.11.PFP:4.7 provides. Explain entry, result use, composition where present, independent branches, changed conditions and returns. Such an account need not become a new Method pattern.
-
-Preserve the reusable explanation at a stable public location needed by that use. Campaign decisions and private source notes can retain provenance, but must not carry essential practitioner instructions that the public owner omits.
-
-There can be several useful scales of pattern. Select them by independently recognizable difficulties and reusable remedies, not by equal text length, one file per step, or a rule against “large” methods.
+**What if one synthesis runs through several patterns?** [Locate the common argument](08-e-4-pfad---principle-framework-architecture-decision.md#e4pfad411---choose-a-contribution-through-attainable-use-and-its-whole-cost). Test its use from each pattern. Keep the reusable explanation at a stable public address. Readers must be able to act without the private decision or source notes. Put transdisciplinary guidance in FPF and field contributions in the relevant DPF. Shared parts alone justify neither a parent DPF nor a Suite. Using one method in several DPFs need not make them parts of a Suite. Return unresolved placement, field or cross-framework decisions to E.4.PFAD.
 
 #### E.4.CM:4.6 - Apply the pattern functions to the developed explanation
 

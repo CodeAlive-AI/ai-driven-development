@@ -158,6 +158,8 @@ Current permission remains a condition. If access to the old source is revoked, 
 
 ### Engineering.Reference:24.11 - Reconsider the affected reliance and feed discovery back into composition
 
+Start with what each colleague used the source to establish or rule out. If several results depend on one premise, [apply the correction to all of them together](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md#a10144---confirm-direct-reliance-before-following-reach). An unchanged passage can acquire a new exception elsewhere. A change to one match can free a record for another. [Which conclusions, grounds and permissions still hold?](../sie/33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1347---reopen-changed-reliance-and-reconnect-the-result) If a participant needs the grounds before choosing, establish how to supply them in time under current permissions. Reuse an independent result if it still serves the task and its use remains permitted.
+
 Content, addresses and reader implementations can change independently:
 
 | Change | Affected work |

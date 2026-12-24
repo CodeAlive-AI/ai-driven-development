@@ -62,21 +62,21 @@ Inputs sharing one representation must agree on any exact answer required. When 
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
-Choose data that support the next operation. How will you initialize and interpret each value? An integer, interval and symbolic expression for the same quantity support different operations.
+Choose state and operations together. An integer, interval and symbolic expression for one quantity support different next moves.
 
-* **State.** For each step, what does it read, change and preserve? Keep the control position and intermediate values that matter. When two histories reaching the same state demand different continuations, recover the missing distinction (A.3.3).
-* **Operations.** State what each elementary operation means. For example, does addition give the exact sum or wrap at the word limit? Are we comparing exact rational numbers or rounded readings? Include the conditions and cost of any procedure implementing the operation when these matter.
-* **Equations and constraints.** Identify givens, boundary conditions, admitted solutions and requested outputs. Connect them by a solver or modeled process. Evaluation order can remain open. Preserve required solutions under restructuring and retain expressions for eliminated outputs. Equations alone can leave the construction in :4.3 open.
+* **State.** How do I initialise and interpret each value? What does each step read, change and preserve? Include control and intermediate values. Recover distinctions between histories requiring different continuations (A.3.3).
+* **Operations.** State what each elementary operation means. Exact addition or wraparound? Compare rationals or rounded readings? Include implementation conditions and cost when consequential.
+* **Equations and constraints.** Connect givens, boundary conditions, admitted solutions and requested outputs by a solver or modelled process. Preserve required solutions and means of reconstructing eliminated outputs. The order may remain open.
 
-You can also start from the device (C.29.3). Which inputs can you prepare? Which changes can you control and which outputs can you read? Use these capabilities and limits to choose a useful computation. State the physical model and what was assumed or observed. A new language needs both formation rules and meanings. Use A.6.3.RT for expression under available rules. Designing missing rules is a separate task.
+Starting from a device (C.29.3), which inputs, changes and readings can I produce? What physical model or observation warrants this? For expressions use A.6.3.RT. Invent any missing formation and interpretation rules.
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-Recover the steps, inputs and assumptions of a known construction (B.5). Check that you can perform the steps and interpret the result. For a library or solver check accepted inputs, guarantee and failure behavior.
+Recover a known construction, its inputs, steps and assumptions (B.5). Check executability and interpretation, including the inputs, guarantees and failures of libraries and solvers.
 
-Otherwise work back from the output. Which operation could give it? How could you obtain the inputs? A substitution may suffice. For a longer procedure, what remains after one step? Keep what the next step needs and show how the results combine. A small case can expose a hidden dependency.
+**Change what I compute with.** What operation could give the output? How would I get its inputs? Can I [move the question through the program](99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent)? For a terminating deterministic step `f` and a test `Q` on its result, derive the earlier test by substituting `f(x)` for that result in `Q`. Simplify before evaluating. If nothing cancels, writing `Q(f(x))` may save no work. Can I use the simplified test on many inputs? Or compute one state for many tests?
 
-Use the relevant method for recurrences, search, optimization or discretization. Use C.39 to develop a missing method, C.40 for branching search once a change and test are available. Specify any missing contribution by inputs, available operations, needed result and constraints. For example, after §5.3 ask for a representation, update and readout for the given circuit family and observable with justified error and peak memory below budget, including conversions.
+For a longer computation derive what to pass between steps and how to combine results. A small case can reveal a dependency. Use the relevant recurrence, optimisation, search or discretisation method. Develop missing operations with C.39. Branch with C.40 once you can vary and test. Specify a missing contribution by inputs, available operations, required result and constraints. For §5.3, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](../../library/reference/08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7333---which-way-of-thinking-should-i-learn)).
 
 ##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
 

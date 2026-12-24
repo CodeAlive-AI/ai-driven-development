@@ -6,7 +6,7 @@
 - [F.0.2 - Semantic Synthesis across Source Ontologies](02-f-0-2---semantic-synthesis-across-source-ontologies.md) (256 lines) — Type: Architectural (A)
 - [F.0.2.MA - Synthesize and Allocate Method Contributions](03-f-0-2-ma---synthesize-and-allocate-method-contributions.md) (161 lines) — Use this when. You have recovered useful Method-related material from several sources, but still have to decide which contributions belong together and where they should be used. Documentary sources...
 - [F.0.2.RC - Test Constructive Coverage and Refresh Dependent Explanations](04-f-0-2-rc---test-constructive-coverage-and-refresh-dependent.md) (180 lines) — Use this when. A Method-description language claims to preserve useful source contributions, but you need to find out whether a user can recover the promised action, conditions and source basis. Use...
-- [F.1 - Find and Select Sources for a Current Question](05-f-1---find-and-select-sources-for-a-current-question.md) (484 lines) — Type: Architectural (A)
+- [F.1 - Find and Select Sources for a Current Question](05-f-1---find-and-select-sources-for-a-current-question.md) (486 lines) — Type: Architectural (A)
 - [F.2 — Source-Local Term Harvesting & Normalisation](06-f-2-source-local-term-harvesting-normalisation.md) (211 lines) — “Harvest the source’s own words, recover what they mean there, and stop before comparison.”
 - [F.3 - Source-Local Sense Clustering](07-f-3---source-local-sense-clustering.md) (259 lines) — “Under one explicit interpretation basis, merge aliases that make the same local claim and split uses that do not.”
 - [F.4 - SystemRoleKindDescription — Describing an Exact System-Role Kind](08-f-4---systemrolekinddescription-describing-an-exact-system-r.md) (344 lines) — Type: Definitional (D)

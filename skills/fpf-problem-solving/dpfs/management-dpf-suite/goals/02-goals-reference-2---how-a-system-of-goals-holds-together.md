@@ -12,6 +12,8 @@ Fourth, agents perform the work through which a goal can be achieved. The holder
 
 Fifth, GOALS.4 connects observation to diagnosis and a warranted continuation. It uses [C.43](../../../sections/03-first-principles-framework-readme/_index.md), which supplies the full connection of observation, choice and action. The domain addition here concerns which goal-related meaning changes: a forecast, a means hypothesis, an achievement test, a resource allocation, an aspiration or a commitment. An adverse observation can leave the goal sound; a goal can become obsolete while every indicator is green.
 
+**What if the assessment directs the work?** One arrangement may recognize every delivery correctly yet leave urgent jobs waiting. [GOALS.10](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) takes the obligations from GOALS.1, evidence from GOALS.2 and feasible allocations from GOALS.3. Which allocations would the assessment allow someone to choose? Use the result to revise the way work is assigned. If that changes whose work is observed, return to GOALS.2 before using the next report.
+
 These are relations to use as needed. A service with an established goal and valid evidence can enter at a capacity conflict. A new inquiry may start with the decision it could improve. A participant may first expose an unwanted consequence that requires revising the aim. The organization does not need to restart goal construction whenever a current report changes.
 
 ### GOALS.Reference:2.1 - The whole changes a constituent action

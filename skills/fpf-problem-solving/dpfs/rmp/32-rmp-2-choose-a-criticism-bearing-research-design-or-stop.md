@@ -122,6 +122,8 @@ Use a supplied strategy directly when it fits the question, evidence, criticism 
 
 Explain how the material and operation would expose the relevant error, including any premise whose failure would defeat the comparison. One adequately developed strategy can suffice. Develop another when it could change the choice. Use available professional results directly where they fit. RMP.3 specifies the consequential operations of a selected strategy when that work is required.
 
+If the proposed design relies on several inquiries exposing one another's mistakes, use [RMP.12](33-rmp-12---design-studies-that-can-challenge-one-another.md) to work out how they could do so. Which mistake might they share? Keep an adequate arrangement. If the mistake could still pass undetected and it is worth the work, change what one inquiry could reveal or how it relates to the others. Check that the findings would still bear on the question.
+
 For the same brief, compare strategies that differ in what the evidence could establish, their feasibility or cost. Include a current routine where it is a serious option and weigh further research against no new study when that choice is open. If an established source or constraint rules out a proposal, state that reason.
 
 If a single research strategy remains, assess whether it can expose the relevant error, is feasible and contributes enough to justify the full burden when choosing whether to commission it. If the study is already required, report a feasibility or validity problem to whoever can change that commitment. Consider another strategy when it offers a consequential difference in evidence, cost or constraints.

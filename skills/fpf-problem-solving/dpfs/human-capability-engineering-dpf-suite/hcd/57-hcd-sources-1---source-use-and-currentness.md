@@ -8,7 +8,7 @@ For HCD.3, Melanson and Fahmie’s [Functional analysis of problem behavior: a 4
 
 For HCD.4, Winget and Persky’s [A practical review of mastery learning](https://doi.org/10.5688/ajpe8906) (2022, `COG-06`) informs local thresholds, correction and retesting. Gutierrez de Blume’s [Calibrating calibration](https://doi.org/10.1037/edu0000674) (2022, `COG-07`) informs self-monitoring accuracy. Arieli-Attali and colleagues’ [Expanded evidence-centered design](https://doi.org/10.3389/fpsyg.2019.00853) (2019, `COG-08`) connects claims, tasks, evidence and inference. Abdelrahman and colleagues’ [Knowledge tracing: a survey](https://doi.org/10.1145/3569576) (2023, `COG-09`) informs the limits of model predictions. C.32.MWA, C.11 and task evidence supply the relevant architecture, choice and case conditions. For each claim about P14’s capability, transfer, retention or a causal learning effect, establish whether the available evidence supports that inference. The cited design work does not establish those effects or a universal progression.
 
-HCD.2 and HCD.5–HCD.10 use the following sources for programme comparison, method selection, task design, support, provider and environment operation, focused practice and progression. The relevant method explains how the source is used and what would change that reliance.
+HCD.2 and HCD.5–HCD.10 use the following sources for programme comparison, method selection, task design, support, provider and environment operation, focused practice and progression. The relevant method explains how the source is used and what would change that reliance. The contributions of Braas and colleagues on preparation, van de Pol and colleagues on support between attempts and Shen and Tamkin on programming with AI are discussed in HCD.6:11, HCD.9:11 and HCD.28:11 respectively (24 December 2026).
 
 | Source group | Contribution and limit used by HCD.2 and HCD.5–HCD.10 |
 | --- | --- |
@@ -20,7 +20,7 @@ HCD.2 and HCD.5–HCD.10 use the following sources for programme comparison, met
 | Tullis, Goldstone, and Hanson ([2015; `COG-11`](https://doi.org/10.1080/00222895.2015.1008686)), Dell’Acqua and colleagues ([`AI-03`](https://doi.org/10.1287/orsc.2025.21838)), and Bastani and colleagues ([2025; `AI-04`](https://doi.org/10.1073/pnas.2422633122)) | Assisted and later unassisted performance, human checking, and AI-support conditions remain distinct; laboratory, consulting-task and school-mathematics results establish neither a universal support schedule nor an adult workplace effect or AI ban. |
 | Macnamara, Hambrick, and Oswald ([2014; `BEH-02`](https://doi.org/10.1177/0956797614535810)), Nurse and colleagues ([2024; `BEH-03`](https://doi.org/10.1080/10503307.2024.2308159)), and Sheeran and colleagues ([2020; `MOT-01`](https://doi.org/10.1037/ccp0000501), [2024; `MOT-03`](https://doi.org/10.1080/10463283.2024.2334563)) | Limits on universal deliberate-practice doses, bounded focused-practice ingredients, target engagement, and conditional if–then planning; no fixed hours threshold, cross-domain causality or professional transfer guarantee. |
 
-The source uses for HCD.11–HCD.14 were qualified on **3 September 2026**. The table identifies the assessment or revision contribution of each.
+The comparison for HCD.11–HCD.14 dates from **3 September 2026**. The addition on choice in HCD.12 dates from **23 December 2026**.
 
 | Source | Contribution and limit used here |
 | --- | --- |
@@ -30,6 +30,7 @@ The source uses for HCD.11–HCD.14 were qualified on **3 September 2026**. The 
 | [Carpenter, Pan and Butler, 2022](https://www.nature.com/articles/s44159-022-00089-1) and [Yang and colleagues, 2021](https://pubmed.ncbi.nlm.nih.gov/33683913/) | Retrieval/testing can affect learning under specified conditions; no universal delay, engineer effect size or all-domain transfer guarantee. |
 | [Bastani and colleagues, 2025](https://pubmed.ncbi.nlm.nih.gov/40560616/) | Assisted practice and later unassisted performance can differ; school-mathematics evidence is not adult occupational transfer or long retention. |
 | [Schwartz and Martin, 2004](https://aaalab.stanford.edu/assets/papers/2004/Inventing_to_prepare_for_future_learning.pdf) | Historical design evidence for distinguishing learning with a new resource from performance without it; not a claim that this programme accelerates learning. |
+| [Schwartz and Arena, 2009](https://aaalab.stanford.edu/assets/papers/2009/Choice_based_assessments_for_the_digital_age.pdf) | Choosing what to do as a subject of assessment. Identifying the opportunities missed before a referral takes additional evidence (§4.2 of HCD.12). |
 
 The applied-learning source uses for HCD.15–HCD.17 were qualified on **1 September 2026**. The cultural-continuation comparison was checked on **24 August 2026**. The table identifies the work each source informs.
 

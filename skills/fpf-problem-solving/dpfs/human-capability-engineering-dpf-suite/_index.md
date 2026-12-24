@@ -26,11 +26,13 @@ Choose an entry by the work it will let you do. For example, a performance can s
 
 For teaching, [check who has the expertise to choose tasks, recognise performance and offer a useful correction (HCE.Reference:4.2)](suite-reference/05-hce-reference-4---what-changes-when-a-teacher-learner-instru.md#hcereference42---connect-subject-expertise-learning-design-and-teaching). A course, completed exercise or another performer's output alone does not show the person's capability in later work.
 
+[The learner’s part as help changes (HCE.Reference:4.3)](suite-reference/05-hce-reference-4---what-changes-when-a-teacher-learner-instru.md#hcereference43---revise-the-professional-arrangement-when-the-learning-promise-changes). When help on the job changes, find out what the person will still have to decide. What can you give them now that brings the decision within reach while leaving it theirs? Who can cover the work until they are ready?
+
 ## Frameworks in this Suite
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](hcd/_index.md) · [Markdown](hcd/_index.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.263 |
+| [Human Capability Development (HCD)](hcd/_index.md) · [Markdown](hcd/_index.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.275 |
 | [Somatic Movement Modeling (SOM)](som/_index.md) · [Markdown](som/_index.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.082 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
@@ -45,7 +47,7 @@ The [Human Capability Engineering Architectural Reference](suite-reference/_inde
 
 Successful work with external help may meet the immediate need without the person learning the helper's method. Learning a known method can also be a complete bounded result. Continuing development asks a further question: what new attainable problems and ways of further development does the acquired capability make available?
 
-Use [Core's connected development method (C.40.OD)](../../sections/09-part-c---kernel-extension-specifications/123-c-40-od---construct-and-continue-open-ended-development.md) for that wider undertaking and this Suite for its human mechanisms. The Reference distinguishes [the different results (HCE.Reference:1)](suite-reference/02-hce-reference-1---what-is-being-changed-and-for-which-result.md).
+Use [Core's connected development method (C.40.OD)](../../sections/09-part-c---kernel-extension-specifications/124-c-40-od---construct-and-continue-open-ended-development.md) for that wider undertaking and this Suite for its human mechanisms. The Reference distinguishes [the different results (HCE.Reference:1)](suite-reference/02-hce-reference-1---what-is-being-changed-and-for-which-result.md).
 
 This is the human specialization of [Engineering](../engineering-dpf-suite/_index.md). Use [Management](../management-dpf-suite/_index.md) when the required change concerns an organization's capability, commitments, authority or resources. A person can use a suitable individual activity directly. When choosing how people will practise their roles, [compare individual and group arrangements (HCD.20)](hcd/37-hcd-20---compose-and-compare-arrangements-for-individual-and.md) if the choice is open. When a shared activity calls for a group, [arrange its membership and contact (HCD.21)](hcd/38-hcd-21---form-and-change-learning-work-groups.md).
 

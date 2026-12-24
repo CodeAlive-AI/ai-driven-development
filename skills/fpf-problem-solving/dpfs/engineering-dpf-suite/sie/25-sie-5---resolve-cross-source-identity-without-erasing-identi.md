@@ -68,7 +68,7 @@ When each contribution depends on one pair alone and only the allowed pairs and 
 
 **Example of recovering a group result.** An engineer asks whether the tests of two spare units both passed. One log identifies the units tested. A and B are the main units, C and D the spares. A second log gives a reliable result for each of the four runs in order. Run 1 failed. Runs 2, 3 and 4 passed. Each unit was tested once. The logs cover the same tests, but the link between the entries is missing. The only timing constraint is that A and B were tested in the first two runs. Either order is possible. The entries for C and D give no time.
 
-A and B together account for runs 1 and 2. That leaves 3 and 4 for C and D. Both spares passed. The engineer can also report one failure among A and B without knowing which unit failed. An order to remove the failed unit would need more evidence.
+A and B together account for runs 1 and 2. That leaves 3 and 4 for C and D. Both spares passed. The engineer can also report one failure among A and B without knowing which unit failed. To name the unit to remove, the engineer needs the missing link. Could the engineer instead ask the test crew to remove the unit from run 1? The run number identifies the unit for the crew if they still have the link. For removal, check that both parties have the necessary authority and that the crew can receive the order and carry it out in time.
 
 **Now correct one entry in the example.** B could also have been tested on run 3. Everything else stays the same. Try these two accounts.
 
@@ -79,7 +79,7 @@ A and B together account for runs 1 and 2. That leaves 3 and 4 for C and D. Both
 
 Even finding a ticket confirming run 3 for B would leave the two answers open. A reliable entry saying whether the failed run tested a spare would settle the question. A new test can tell the engineer about present functioning. By itself it cannot identify the unit in that earlier run.
 
-**Back to your decision.** State the result at the precision established. Keep the alternatives that matter to a different use. When a correction lets one entry take a different place, check who else could have occupied either place. Follow those dependencies even to records whose own contents have not changed ([SIE.11](31-sie-11---trace-semantic-change-and-revalidate-affected-uses.md)).
+**Back to your decision.** State the result at the precision established. Keep the alternatives that matter to a different use. When a correction lets one entry take a different place, check who else could have occupied either place. Follow those dependencies even to records whose own contents have not changed ([SIE.11](31-sie-11---trace-semantic-change-and-revalidate-affected-uses.md)). When the answer stands, [can the recipient act on it without identifying the match?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain)
 
 #### SIE.5:4.2 - Record the Result
 

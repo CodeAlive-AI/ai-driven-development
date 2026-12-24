@@ -1,0 +1,273 @@
+## RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence
+
+> **Type:** Research Method Practice practitioner method pattern
+> **Status:** Stable
+
+### RMP.8:1 - Problem Frame
+
+Use this pattern to determine whether research results support, qualify or change a claim in a wider account, or to return evidence with the conditions its recipient needs. Identify the claim, model assumption or explanatory relation at issue and the finding that bears on it.
+
+A synthesis can support a laboratory seal comparison while leaving its application to field conditions open. An archival record can rule out a proposed cause of a decision without establishing the cause or what happened during implementation. Match the earlier assertion and the supplied result to the subject, conditions and question of use.
+
+The **EpistemeChangeAndEvidenceReturn** identifies what the account can now assert, its grounds and limits, and what the receiving work needs from it. A corrected sentence and a source reference may suffice. A model with dependent outputs or an assertion already used elsewhere may require a fuller correction.
+
+An episteme here is a knowledge account such as a model, interpretation or pattern about a Method. Identify the particular claim in that account and what it means for the use at issue. A document’s name or publication status does not identify a change to its asserted content.
+
+Use a compatible analysis, credibility result or synthesis already available. An answer from RMP.5, RMP.6 or RMP.7 may finish its task. Use RMP.8 when the result bears on a wider account or someone’s reliance needs examination. When a practical decision is required, establish its criteria and who has authority. The researcher can also be the decision-maker if they hold that authority.
+
+### RMP.8:2 - Problem
+
+A limited research finding can acquire an unsupported recommendation as it circulates. Criticism of one assumption can be read as rejection of the model, and a corrected decision date can be mistaken for a new account of the event’s cause. Someone using the earlier claim may also miss a correction made in the source.
+
+An unresolved question can lead to an unnecessary new investigation even when a qualified answer already suffices. A proposal reports what a future examination could establish. Present credibility depends on the evidence available, even when no further inquiry is feasible.
+
+Identify which assertion the evidence supports, carry the conclusion through the dependent parts of the account and return the limits relevant to its use.
+
+### RMP.8:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Correcting the same claim | A short conclusion can suffice. A difference in subject, context or time can change what the evidence establishes. |
+| Coherent models | A failed premise can affect several outputs, while unaffected claims should remain usable. |
+| Receiving use | Evidence can change a practical choice, while the choice also depends on values, constraints and authority outside the research result. |
+| Recoverability | A critic or earlier user may need both the earlier statement and its correction. A local draft edit may require only a source reference. |
+| Disclosure | A recipient needs enough basis to judge reliance, while source rights, confidentiality and community authority constrain access. |
+| Presentation and content | A familiar form may help a particular reader. It can also hide a missing problem, rationale, operation or condition of use. |
+| Further inquiry | An open question may be worth investigating. The current answer can still suffice, or access and resources may place the investigation out of reach. |
+
+### RMP.8:4 - Solution
+
+Match the result to the assertion it bears on. Establish what should be retained, added or changed, follow its implications through the account and return the answer with the grounds, uncertainty and limits the receiving question requires.
+
+#### RMP.8:4.1 - Locate the assertion and its receiving question
+
+Identify the earlier statement or model relation, including its subject, comparison, conditions and time. Specify the supplied result, the examination that supports it and the part of the account it addresses.
+
+Check whether the result bears on the same assertion. A factory’s decision to close and the subsequent closure are different events. A laboratory rate may refer to different conditions from a field rate. A finding about another population can extend an account without contradicting the original claim.
+
+When developing a new account, identify the contribution and the material it would add to or qualify. If there is no earlier assertion to correct, treat the contribution as an addition.
+
+Establish what the recipient needs to understand or do when it affects the explanation or evidence required. A scientific explanation or a reusable finding can answer the question, as can evidence for an engineering, public or personal decision.
+
+If the source, its relation to the subject or the examination result is missing, say what conclusion this prevents. A plan can establish which test or synthesis was selected. A claim about its outcome needs evidence of what happened.
+
+#### RMP.8:4.2 - State the warranted retention or change
+
+State the contribution at the strength and scope its grounds warrant. Identify a stronger inference if a recipient could reasonably draw it from the wording or intended use.
+
+| Warranted disposition | What to state |
+| --- | --- |
+| Retain | State why the assertion still holds under the conditions examined. Identify the basis and limits of that judgement. |
+| Narrow | Restrict the population, context, time, relation or transfer to what the result supports, preserving the supported part. |
+| Qualify | Keep the assertion and state the uncertainty, alternative explanation or condition of use that matters to it. |
+| Reject | Remove the defeated claim or inference and explain what defeated it. Assess a proposed replacement from its own grounds. |
+| Add | State the new contribution and its relation to the existing account, including whether it is supported information, an interpretation or a hypothesis for further inquiry. |
+
+One model may need different conclusions about its premises and outputs. Give the grounds for each. To raise confidence, identify what adds support. Repetition of the assertion, a later document date or inability to inspect criticism adds none by itself.
+
+Describe uncertainty under the method that produced the result. Give the quantity and assumptions for a numerical interval and the basis of a qualitative confidence judgement. Identify whether the open step is attribution, extrapolation, prevalence or another inference.
+
+A result compatible with zero and nonzero effects can leave the effect unresolved. To establish equivalence, use the applicable margin and comparison rule. Limited access shows what could be examined. An inference from a missing record to the underlying event needs further grounds.
+
+#### RMP.8:4.3 - Reconcile the affected account
+
+Trace the premise to the conclusions and outputs that use it. Identify those that retain their support, those that change and any newly required relation.
+
+In a model, distinguish the target, structure, parameter, assumption, calculation and interpretation when their grounds differ. An arithmetically correct output may rely on a failed transfer assumption for its field interpretation. The same parameter can remain useful within its calibration conditions.
+
+If a conclusion’s warranted content or stated grounds change, give the corrected conclusion and identify the affected outputs. If the task is to assess the change, give its consequences and the grounds for them. Apply an amendment when it falls within your assignment or standing duties and you have authority over that output. To pass a correction to another holder or inform an affected user, follow [§4.4](39-rmp-8---use-research-results-to-retain-or-revise-an-episteme.md#rmp844---return-evidence-to-the-actual-use). Establish whether the receiving output has changed when that fact is part of the commission. Preserve access to the earlier wording when a citation, correction or existing use requires it. An unused draft can often be edited in place with a source reference.
+
+A replacement explanation needs grounds of its own. If the evidence rules out only the earlier explanation, retain the alternatives still possible. Use RMP.1 or RMP.2 when an unresolved question or design choice warrants further research.
+
+Use existing records and source links when they let the intended reader examine the reasoning.
+
+#### RMP.8:4.4 - Return evidence to the actual use
+
+Give the answer to the receiving question first. For a change or retention, identify the earlier assertion it concerns. Cite the source or examination that supports the answer, with the conditions, uncertainty, dependence or access limits that affect reliance.
+
+If the requested assessment or an applicable duty depends on other uses, establish which of them relied on the assertion and what the correction changes for them. A list of citations can help locate those uses. When your commission or an applicable duty requires informing another holder, provide the correction through an authorized route. Use FPF A.10.1 when affected uses need discovery or several need revalidation together.
+
+The responsible editor, maintainer or practitioner can apply a correction to the account or decision they control. A correction that others rely on may also require notifying them. If communication or access is unavailable, identify the return still outstanding and what would enable it. The supported local correction can stand.
+
+Observe applicable source rights, confidentiality, participant protection and community authority. Disclose only what the receiving question needs and permits. A qualified redacted account can convey a finding. If it lacks material needed for a particular inspection, say what cannot be checked. A reader’s own inspection requires their own access.
+
+When a practical choice is required, the receiving practitioner weighs alternatives, values and constraints under the applicable authority. The research result supplies the evidential premise within its scope.
+
+
+
+##### RMP.8:4.4.1 - Make a research Method contribution recoverable across publication forms
+
+Use this branch when a publication presents a Method someone needs to understand, repeat, adapt or combine with other work. Identify the contribution and the intended use before choosing a publication form.
+
+A practitioner pattern explains a Method and its use. It identifies a recurring problem, the conditions and competing demands that matter, the way of acting and its grounds, worked applications, limits, consequences and relations. Its SoTA comparison examines what the best available approaches and serious alternatives change in the Method. Explain why the operation works under the stated conditions. Use a worked application to help readers follow a difficult inference. If claiming that a particular episteme is a U.MethodDescription, establish under A.3.2 that it describes an admitted Method.
+
+Choose a section structure, language, notation, reading order, medium and publication arrangement that give the reader access to that content. A translation or a change in file layout may preserve the contribution. Omitting a constraint that changes the choice of solution alters it. A short entry can direct readers to a developed explanation if that explanation is available.
+
+An article may present several connected claims and Methods with their construction, evidence and limits. Its contributions may warrant one pattern, several related patterns, a change to an existing language or a different knowledge product. A pattern language connects recurring problems and ways to resolve them. A DPF serves a field of practice with a defined scope and maintenance boundary. Use E.4.DPF when deciding which framework contribution the material warrants.
+
+Explain how to recognize another instance of the problem, the conditions that matter, which actions recur, what can vary, and the preparation, support and result required. Another qualified application can reproduce the intended effect while yielding a different object or number. Recomputing a reported number establishes that computation. Applying the Method to a new case tests a different claim. Correct recognition that the Method does not apply can answer a boundary question. A derivation can establish what follows under the Method’s assumptions. A claim of an achieved effect in practice requires evidence that the effect occurred, and a causal claim needs grounds for attributing it to the Method.
+
+For a reader to use the published Method, establish the following connections as the task requires.
+
+1. **Explain how the Method works.** Identify the recurring problem, situation, objects and relations, the competing demands and how the way of acting addresses them. A construction may combine, adapt or reinterpret existing Methods. Show the sequence, alternatives, feedback and returns where they matter. If readers must construct or adapt the Method, explain how they can decide which operations belong to it, which usable results can be obtained from others and which connections the whole requires. Show how those operations could be arranged for their conditions. For an account of one performance, identify the actions that actually realized it. E.4.CM helps establish compatible contributions and construct the connections a list of source methods leaves open.
+2. **Specify the intended repetition.** Distinguish reconstructing a derivation, rerunning a computation on the same inputs, making new measurements and applying a Method under changed conditions. State what remains comparable, what changes, the result to compare and the criterion for agreement. Equality can be appropriate for a derivation or deterministic calculation. New measurements usually need a justified uncertainty or agreement criterion. RMP.6 helps choose an examination or interpret its observed result.
+3. **Provide the means the examination needs.** Supply or locate the relevant definitions, assumptions, input preparation, reasoning, operations, material, comparison and interpretation. Give versions, environment, calibration, timing, randomization or required capability when a difference could change the result. For a reused Method, identify the usable instructions and their conditions. RMP.4 helps establish what surviving records show about conduct. State what they leave unknown.
+4. **Connect the publication forms.** An empirical article often separates the question, methods, results and interpretation. A theoretical or methods article may develop a construction and its argument. A protocol or Stage 1 Registered Report specifies proposed work. A results report gives what was done and found. Apply the reporting requirements of the relevant venue and study type. A pattern explains the recurring problem, competing demands, solution, grounds, cases, boundaries and comparison with other approaches. Preserve the substance when changing section names or order.
+5. **Explain what readers can examine.** Link each presentation to the source contribution and the material needed for the stated examination. Give access conditions and consequential omissions. A protocol supports a claim about intended work. An available artifact can permit a rerun. To report that a rerun occurred, identify the repeated computation and the grounds that it took place. Establish the particular inputs and version when the requested claim depends on them, as it does for a repeat of a named edition on its original data. To report what it produced or whether the results agree, establish the outputs required for that conclusion. A repeatable calculation needs an additional applicability basis for a different setting. Use §§4.3–4.4 to assess effects on other uses, amend an account or notify its users when the undertaking or an applicable duty calls for that work and within the authority for it.
+
+Choose an explanation and access arrangement sufficient for the receiving use. A theoretical derivation may be reproducible from its premises without an empirical dataset. Respect restrictions on protected participant material. If they prevent the requested public inspection, identify the limit and any qualified finding available to that reader.
+
+#### RMP.8:4.5 - Finish the answer and select further inquiry only when warranted
+
+Finish when the account and its required recipients have the conclusion the evidence warrants, or when the specific missing input or delivery limit has been identified. Distinguish a supported local correction from an outstanding promised delivery. A broader open question can be reported separately.
+
+If further inquiry could improve an explanation, reusable finding or receiving decision, compare its attainable contribution with the work it requires. Include preparation, access, execution, interpretation, protection, shared resources and displaced work. Keep the present conclusion within the evidence already obtained.
+
+When a research design still needs choosing, RMP.2 helps compare designs. For a question about credibility, use an adequate existing result or use RMP.6 to assess the examination. Distinguish a supported decision to commission no further study from a choice that remains open because a needed input is missing. Revisit the choice if a useful investigation becomes feasible.
+
+Repeated failures in selecting or performing research Methods can identify a question for RMP.9 or FPF Method development. State what needs improvement and which practice could address it, if known. The present research result can be returned while that work remains open.
+
+**Continue an inquiry from a result that changes the question.** Formulate each live hypothesis as a claim about its object and conditions. Can a shared consequence settle the new question even while the explanation remains open (RMP.2 §4.2)? Where the difference matters, derive an observation, argument or construction on which the plausible accounts differ. State what each possible result would justify retaining, revising or testing next. A judgement that a branch is promising can justify the cost of such a test. Support for the claim comes from what the examination can establish. If no feasible examination can distinguish the alternatives, report the unresolved distinction and the missing means.
+
+Carry shared material forward at its warranted scope. Preserve the source, conditions and reasoning that a new branch uses. Mark which conclusions depend on the same measurements, calibration or assumptions. Several analysts can expose sensitivity to analytic choices on one data set. An error in their common source can still affect all of them. In [Silberzahn et al.'s many-analyst study](https://doi.org/10.1177/2515245917747646), teams working on a shared question and data obtained a range of estimates. Reanalysis is a suitable way to examine that dependence. Replication calls for new observations and can use the same protocol.
+
+When the question changes, keep the supported answer to the old one. Carry forward only the premises that serve the new inference. RMP.1 and RMP.2 determine whether the new question needs a study and whether a feasible design could answer it. If the branches compete for a scarce facility or specialist, the research contribution identifies which tests share inputs and what each test could establish. STR.16 supports the separate decision about commitments.
+
+### RMP.8:5 - Archetypal Grounding
+
+The research results and communications in these cases are stipulated for illustration.
+
+#### RMP.8:5.1 - Keep the laboratory result, withdraw the unsupported field prediction
+
+Suppose an engineer has two results. An analysis of dry laboratory wear measurements supports the fitted rate over the tested range. A synthesis estimates a different quantity, a positive mean difference in seal lifetime under specified accelerated laboratory conditions. Which claims of the existing model can the engineer retain?
+
+| Existing contribution | Supplied criticism and revision |
+| --- | --- |
+| The fitted wear relation describes the dry laboratory material over the tested range. | The wear analysis supports the relation within that range. Retain the parameter, fit and uncertainty for that scope. |
+| The same wear rate applies in the wet service environment. | The synthesis covers dry accelerated tests. Withdraw the statement that this research demonstrated the wet-service rate. Its applicability there remains open. |
+| A service replacement time follows from the laboratory rate and the engineering wear limit. | The arithmetic can still be correct. Its use for replacement time depends on the unestablished wet-service rate, so withdraw the prediction as an established field result. The engineering authority retains its wear-limit criterion. |
+
+The engineer can report that the laboratory relation holds within the tested range. The synthesis supplies no basis for carrying the dry wear rate unchanged into wet service, so it cannot establish the derived replacement time there. Cite the laboratory result and identify the missing transfer premise.
+
+Different dry and wet rates are one hypothesis. A suitable field comparison could examine it if the work is feasible and what it could establish warrants the cost. RMP.2 and RMP.6 can help make that choice. Give the reliability authority the bounded finding for its maintenance decision. The research return can finish with that correction even if the operational choice remains open.
+
+#### RMP.8:5.2 - Correct the same historical event
+
+Use the chronology established in [RMP.7:5.4](38-rmp-7---synthesize-a-research-evidence-corpus.md#rmp754---shared-memoir-and-contrary-chronology). The authenticated decision predates the protest, and the later histories draw on one memoir.
+
+A museum description attributes the decision to the protest. The editor responsible receives the corrected chronology, its source and the remaining causal limit. The correction concerns the decision to close. The timing and cause of the physical closure need their own evidence. Restrict protected detail to permitted uses and identify what an outside reader can authenticate from the public summary.
+
+For the broader assertion that “the protest affected the closure,” distinguish the disproved cause of the decision from the unresolved influence on implementation. The same dated record has different consequences for those assertions.
+
+#### RMP.8:5.3 - Return a situated finding without inventing prevalence
+
+A community synthesis links distrust in monitoring to withheld feedback in its examined settings. An earlier briefing says that this is the principal reason most local residents do not participate.
+
+The accounts relate withheld feedback to distrust in the settings examined. To explain nonparticipation, distinguish residents who never joined from those who left. Who in each group reported distrust and what reasons did they give for their decision? For “most”, establish the population and how many residents reported distrust as their main reason. Frequency of mention alone establishes neither personal priority nor the causal effect of distrust. Report the narrower connection, distinguishing the authors’ interpretations from any explanation the synthesis adds.
+
+The group can use this finding to consider how it returns monitoring information. Predicting how many residents would participate after a change requires other evidence, and implementation requires the applicable authority. Consider a frequency survey if it can answer a question the group needs and its contribution justifies the work.
+
+#### RMP.8:5.4 - An adequate answer and a later correction
+
+A requester receives an existing synthesis that answers the specified comparison. A brief answer citing the synthesis, its applicability and uncertainty completes the return.
+
+Later, an erratum reverses a result on which a finding relied. Recompute or reinterpret the affected finding, correct the claims whose grounds or content changed, and inform the people or services that relied on them through an authorized route. They can reconsider their conclusion or decision on the corrected basis. Retain unaffected results. A later date by itself supplies no reason for this reanalysis.
+
+#### RMP.8:5.5 - Valuable uncertainty without an obtainable study
+
+A synthesis establishes a chronology but leaves a historically important mechanism unexplained. The only study proposed would require access to records the historian cannot lawfully inspect. No worthwhile authorized alternative is available under the stated conditions.
+
+The historian returns the chronology and identifies the mechanism that remains unexplained. No further study is selected under these conditions. If an archive later becomes available and could distinguish the explanations, weigh its contribution against the work required. The historical question has scientific value in its own right.
+
+
+
+#### RMP.8:5.6 - One calibration contribution, an article and a pattern
+
+Consider a temperature instrument with displayed value y and reference value x, both in degrees Celsius. Suppose a separate characterization supports the affine relation y = a + bx under the stated operating conditions over 0–20 °C. The two reference points below determine its coefficients under that premise.
+
+The reference pairs are (0, 2) and (20, 24). They give b = (24 − 2)/(20 − 0) = 1.1 and a = 2, so x = (y − 2)/1.1. A display of 13 °C gives a corrected value of 10 °C. A reader can reconstruct the derivation and recompute the answer from these pairs. Observing the instrument again would be a separate examination.
+
+An article can present the instrument problem, the independent characterization, the derivation, the observation procedure and data, and the scope of the result. A pattern for correcting readings would explain when offset and scale errors matter, what justifies the affine approximation, and how nonlinear response could defeat it. It would show how to obtain suitable references, apply the correction and respond to disagreement in an independent comparison. Its cases, consequences, relations and comparison with alternative methods help another practitioner use it. Giving the equation a section heading supplies none of the missing operations.
+
+Now suppose the instrument displays 13.2 °C for a newly obtained reference of 10 °C. The corrected reading is 10.1818… °C. The difference of about 0.18 °C is within the prespecified allowance of ±0.3 °C, which includes reference uncertainty. This observation meets the agreement criterion at that point. Agreement at other points needs corresponding grounds. Use RMP.6 if the scope of the comparison is at issue.
+
+The same correction Method accepts a different qualified input and can return a different value. Recomputing 10 °C from the earlier display of 13 °C repeats the reported calculation. Applying the rule to 13.2 °C returns 10.1818… °C. Copying 10 °C would give the wrong corrected value. In either case, establish that the calibration and affine approximation apply.
+
+An English or Russian account may publish the pattern separately or as part of a framework. Its calculation and the conditions for using it can be preserved in either form. Removing the 0–20 °C condition changes the warranted scope. A proposed use at 40 °C needs a basis for extrapolation. Agreement at 10 °C cannot establish that. If a later investigation defeats the affine premise, retain the arithmetic and correct the calibration claim in affected articles, pattern accounts and uses that relied on it.
+
+#### RMP.8:5.7 - A calibration result changes what to investigate next
+
+In a constructed inquiry, an optical sensor begins to overread during a long run. The original question is whether the error is associated with elapsed time. The existing record shows that it is. The association answers the original question. Suppose the recipient now wants to know whether a proposed temperature correction will bring the residual error within the agreed tolerance throughout the stated operating range. Temperature also rose during the run. A temperature-dependent offset and drift with elapsed time both fit the record. Each branch inherits the original reference readings and the definition of error. Neither can count the same readings a second time as independent support.
+
+A controlled comparison can make the two accounts disagree. Specify the temperature contrast at a matched elapsed time, then test for a time contrast at matched temperature. The resulting design needs matched instruments or repeated runs with starting state restored, a common reference of adequate accuracy, and a check for effects of order and prior exposure. One chamber and one calibrated reference constrain the schedule. Sharing the reference saves preparation while carrying its uncertainty into both branches. If the two factors cannot be varied independently in this setup, these readings alone leave their contributions unresolved. An applicable calibration or another observation that distinguishes the accounts can still establish which dependence is present.
+
+Suppose the controlled readings support a temperature effect and establish a sufficiently tight upper bound on any practically relevant drift within the tested interval. These results support designing a temperature correction. To accept the proposed correction, compare the corrected readings against the reference and account for its uncertainty, remaining offset and variation across the range in the order. A justified bound within tolerance settles that question. Readings that establish only the temperature dependence leave it open. Preserve the paired observations, uncertainty, calibration and tested interval. A later branch can ask whether the correction transfers to another enclosure. It inherits the correction and its grounds. The new enclosure's temperature field and response relation still need examination. A provider's decision to fund that comparison commits resources. It supplies no additional observation of transfer.
+
+### RMP.8:6 - Bias-Annotation
+
+One identifiable recipient makes a short correction easy to deliver. Distributed reliance, conflicting editions and protected material can require more investigation and communication. Determine that work from what used the affected claim and what requires correction.
+
+The engineering examples show research informing a practical decision. Basic explanation, interpretation and reusable knowledge can also be valuable outcomes when considering further research.
+
+### RMP.8:7 - Conformance Checklist
+
+Check the account and its return against the following questions.
+
+- Do the earlier assertion and new contribution address the same subject under comparable conditions? Where the comparison, time or context differs, has the account distinguished the claims?
+- Is each retained, narrowed, qualified, rejected or added contribution supported to the extent stated?
+- Have the affected outputs and explanations been reconsidered, and can the reader still use the conclusions that retain their support?
+- Can the recipient recover the answer, its basis, uncertainty and any limits affecting reliance?
+- Where someone relied on a materially changed claim, did the permitted correction reach the affected use, or can the reader identify the delivery that remains outstanding?
+- Are the available evidence, any proposed inquiry and any authority needed for a practical decision identified on their own grounds?
+- If the task is to repeat, construct or adapt a Method, can the reader recover the problem, way of acting, grounds, scope and means of checking the intended result from the presentation available to them?
+
+Use the working situation to recognize when this Method applies. Judge the resulting account from its evidence and the return required for its use.
+
+### RMP.8:8 - Common Anti-Patterns and How to Avoid Them
+
+| Failure | What changes in practice |
+| --- | --- |
+| A new label is taken as evidence that a claim changed. | Locate the assertion, assumption or explanatory relation and establish whether its content changed. Correct it when the evidence requires it. |
+| Pattern headings are taken to establish that a Method can be repeated. | Preserve the problem, conditions, competing demands, construction, grounds and limits. Identify what a particular repetition needs, what is available and what an actual examination established. |
+| The decision date is treated as the date of physical closure. | Identify which event the document dates and which event the causal explanation concerns. |
+| Failure of one premise is taken to defeat the entire model. | Trace the conclusions that depend on it and retain supported parameters, observations and calculations within their scope. |
+| An unrestricted conclusion survives beside a caveat. | Qualify the conclusion itself and reconsider outputs that use it. |
+| Correcting the source is assumed to have corrected reliance elsewhere. | Establish which use relied on the changed assertion. Supply the correction through the permitted route, or explain which required delivery remains outstanding. |
+| Every remaining uncertainty leads to a new study. | Compare the attainable contribution with access, cost and displaced work. Return the current conclusion and its limits when further inquiry is unnecessary or unobtainable. |
+
+### RMP.8:9 - Consequences
+
+The recipient can see which findings remain supported, which extrapolation or explanation has been defeated and which proposed alternative still needs evidence. The account can retain one claim while correcting another.
+
+The effort depends on the account’s dependencies and who relied on it. A short answer may suffice. A change to a published model can require recovering the earlier meaning and notifying affected users.
+
+### RMP.8:10 - Rationale
+
+Research bears on a receiving use through an assertion, assumption or interpretation. Tracing that connection shows how far the result extends and which earlier conclusions continue to hold.
+
+A research answer can settle an evidential question while a practical choice remains open. An account can also identify an important unexplained mechanism and finish its present task. Future studies can change that account when they provide evidence.
+
+### RMP.8:11 - SoTA-Echoing
+
+**What does the evidence establish for its recipient?** Cochrane [chapter 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) distinguishes interpretation of an observed effect, uncertainty about it and a recommendation about use. A positive finding can supply a premise for advice. An inconclusive result can leave the effect open. Sections 4.2 and 4.4 return the warranted finding and its conditions. A short qualified answer can avoid an unnecessary new study, but a consequential transfer limit needs explanation. Reconsider interpretation if the target, uncertainty, result or use changes. Criteria for a practical action come from the receiving practice.
+
+**Which historical claim does the correction affect?** The AHA [professional standards](https://www.historians.org/resource/statement-on-standards-of-professional-conduct/) guide source integrity, interpretation, treatment of contrary material and confidentiality. Sections 4.1–4.4 and 5.2 use those distinctions to match the correction to its event. A dated decision can correct the museum’s account without establishing when physical closure occurred or why the decision was made. Comparing the events costs little and prevents an unsupported historical inference. Reconsider it if the asserted event, dating or provenance changes.
+
+**Which accounts and uses need correction?** FPF C.2.1 identifies the knowledge account, A.10 relates evidence to a claim and A.10.1 helps recover affected uses or revalidate them together. Sections 4.1, 4.3, 4.4 and 5.1 trace the premise to the output, preserve the laboratory finding and correct its unsupported field interpretation. Discarding the whole model would lose the supported part. Editing only the source could leave an earlier user relying on the affected claim. Scale the work to that reliance and reconsider it when the relied-on content changes or another consequential use is discovered.
+
+**When is further inquiry worth obtaining?** FPF C.11.DUA compares the epistemic or practical value of the attainable contribution with its full cost. RMP.2 and RMP.6 address research designs and credibility examinations. Sections 4.5 and 5.5 weigh scientific value, access, shared resources and protection. Insisting on immediate operating payoff would discard useful explanations. Commissioning every possible study can consume resources without resolving the question. Return the evidence already available and revisit the decision if a worthwhile study becomes feasible or the inputs to an open choice change.
+
+**What would enable a reader to repeat the Method?** Nature Portfolio’s [reporting and availability policy](https://www.nature.com/ncomms/editorial-policies/reporting-standards) identifies the design information and access conditions for data, code, materials and protocols that readers need within the policy’s scope. The [Registered Reports description](https://www.cos.io/initiatives/registered-reports) distinguishes assessment of proposed methods from reporting obtained outcomes. Sections 4.4.1 and 5.6 connect these reporting questions to RMP.4 on the record of actual work, RMP.6 on the intended examination and FPF E.8 on the substance of a pattern. Publication and a filled template can leave the problem, grounds or means of repetition unexplained. Give the detail needed for the intended repetition or adaptation. If a consequential input is missing, a Method condition changes or an observed comparison fails, reconsider the affected claim.
+
+These sources inform interpretation and reporting in their respective fields. Evidence about use of this Method across research traditions or a stronger methodological account can change how it should be applied.
+
+### RMP.8:12 - Relations
+
+- **RMP.5, RMP.6 and RMP.7** can supply an analysis, an examination result or a synthesis. Use an adequate result directly when it answers the question.
+- Use **RMP.1** for a changed research question or **RMP.2** for a choice of design when needed. **RMP.3** and **RMP.4** help distinguish proposed operations from the evidence of conduct.
+- Use **FPF C.2.1** for the knowledge account and **A.10** for its link to the evidence. When materially changed source content requires discovery of affected uses or joint revalidation, use **A.10.1**. **C.11.DUA** helps compare further inquiry with its attainable benefit and burden.
+- The **receiving domain or practice** establishes any action alternatives, values, safety conditions, access, confidentiality and authority needed for the intended use. A bounded research finding can supply evidence for a decision.
+- Use **RMP.9** or applicable FPF Method-development guidance when the issue concerns how research Methods are selected, improved or used.
+- **FPF E.8** explains a pattern’s substantive functions and publication conventions. **E.4.CM** guides the construction of a composite Method. Use **E.4.DPF** when deciding whether the contributions warrant a new or revised DPF.
+
+### RMP.8:End

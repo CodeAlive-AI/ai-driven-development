@@ -221,6 +221,17 @@ Choose the pattern for your question:
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
 | "How do new users find and read FPF?" | `E.11` and `E.17` |
+| "Which changes to Core and its readers' other sources should reach them together?" | [§4.1](07-e-4-fpf---fpf-edition-assembly-publication-forms-carriers-an.md#e4fpf41---which-changes-belong-in-one-fpf-release) |
+
+#### E.4.FPF:4.1 - Which changes belong in one FPF release?
+
+**Start with the last edition the recipient can use.** Follow a question from its entry in Core, a Reference or a domain pattern to the first choice that would change. What must a reader learn together to make and justify that choice? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns) separately from the publication units.
+
+For instance, this pattern directs authors to a way to divide a release. A Reference can point to the same method from the question of moving an explanation. A reader with that entry and an older Core lacking the method needs a compatible Core, an accessible equivalent or a way to recover both from one identified edition. The new Core can serve an author who starts here before the Reference changes. If discovery from the Reference is part of the promise, supply that entry as well.
+
+One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Recheck the choice from the affected entry in the resulting edition.
+
+Use [C.32.MWA §4.3.1](../09-part-c---kernel-extension-specifications/84-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
 
 ### E.4.FPF:5 - Archetypal Grounding
 

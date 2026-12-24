@@ -134,6 +134,16 @@ Return the judgment to the original decision. Recognition can supply the systemh
 
 **Historical read path.** Older FPF writing may use `super-holon`. Under `F.13`, read it either as the larger system of which `S` is an admitted part under one part-whole relation, or as the rejected inference that interaction, change, control, teaching, measurement, or repair alone makes such containment obtain. Current FPF does not use that historical expression as a head. `Environment` means the external referents and crossing relations made relevant by a stated system delimitation and use; a medium is named as such only when that medium is the subject. Neither denotes a generic `Context` or identifies a containing whole. A containing-system claim names the larger system and the obtaining part-whole relation.
 
+##### A.1:4.2.1 - How do I find the whole?
+
+*Where does the result come from? → What has to work together? → Which contributors belong to this whole? → What could change while it remains the same whole? → Where could the whole itself serve as a part?*
+
+**From a result to its possible sources.** Trace the result back to the contributions that could produce it together ([B.1 §4.4](../08-part-b---trans-disciplinary-reasoning-cluster/01-b-1---holon-aggregation-and-part-whole-construction.md#b144---use-mathematical-and-other-representations)). Where two arrangements could give that result, try moving a contribution across the proposed boundary. Could an outside source supply it? If so, what would distinguish that exchange from including the source itself? Use the construction rule for this kind of whole. Find a connection or event the rule requires for inclusion and check whether it obtains. If it could be missing while the result stays the same, the result alone leaves the composition open. For a Method, its construction can admit an alternative submethod no one has used yet. To count work as part of a particular performance, establish how the actions combined to make up that performance (§4.3, B.1.5, B.1.5.EW). Even an indispensable input can come from separate work.
+
+**From this whole to a larger one.** Start with a contribution the candidate could make. Find a larger whole that could use it. Under what rule would the larger whole incorporate the candidate itself? Work back from that rule to what the candidate and the other parts must allow. Follow the proposed assembly forward. Do those conditions hold together, and does this very candidate survive as a part? If the construction calls for a substitute, ask which condition forced the substitution and look for another way to meet it.
+
+One admissible construction establishes possibility for condition 6. To rule out participation, find a condition every such construction needs that the candidate cannot meet, or account for all alternatives and show why each fails. A failed attempt rules out only the possibilities its grounds cover. If the evidence leaves several cases open, a construction in each can establish possibility throughout. To commit to a way of assembling before learning which case holds, find one that works across the cases or show how to learn enough and adapt in time. To claim actual inclusion, establish which part relation holds.
+
 #### A.1:4.3 - Admitted Holon Kinds
 
 Current accepted holon-kind examples are:

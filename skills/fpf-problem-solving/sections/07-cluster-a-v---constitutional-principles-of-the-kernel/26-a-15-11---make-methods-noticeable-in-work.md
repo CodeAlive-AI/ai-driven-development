@@ -73,31 +73,23 @@ A shared word can suggest a method. What would it do here?
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-Choose an existing occasion: preparing a plan, receiving a result, changing a tool, estimating an addition or revisiting a commitment. Put the cue in material used at that occasion, or arrange an intervention by a participant who already attends to it.
+**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394341---which-question-can-i-afford-to-leave-until-later) Follow an ordinary attempt to the [last useful choice](../08-part-b---trans-disciplinary-reasoning-cluster/43-b-5-pi---initiate-inquiry-from-work.md#b5pi41---give-the-work-an-occasion-to-become-a-question). Place the cue where someone already looks. A visible comparison, a specialist at a meeting or an event sent to an AI agent may suffice.
 
-A visual comparison can help a person notice a relation. A team might bring a specialist into its regular review. A software event can bring instructions to an AI agent. The means can differ even when they serve the same purpose.
+**How selective can the cue be?** Who can recognise the need in time? At the last chance to send the only cue, silence risks a miss wherever the issuer cannot rule out a need. What else could the issuer notice without the recipient’s help? Could the source itself signal a change? Could we wait for better evidence or [let either participant initiate contact](../09-part-c---kernel-extension-specifications/135-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4442---work-out-what-a-cue-needs-to-tell-you)? Can the recipient act on so many cues? If the cue settles the choice, try pointing to an earlier decision shared by different answers. Check what the recipient already knows.
 
-A short execution checklist is one possible cue. Give it an occasion and user, express each check as something that user can inspect, and say what to do when a condition is unmet or cannot be determined. Distinguish checking a known condition from discovering whether the chosen method and its result fit the work.
+A short [checklist](../09-part-c---kernel-extension-specifications/127-c-41---select-checklist-questions-for-a-work-result.md#c4142---propose-questions-and-test-their-contribution) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](../08-part-b---trans-disciplinary-reasoning-cluster/43-b-5-pi---initiate-inquiry-from-work.md#b5pi43---keep-the-part-that-the-familiar-account-loses) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
 
-A pattern's Conformance Checklist can supply content, but copying it does not automatically produce a usable execution aid.
+**Could the occasion itself give away the answer?** Take a yes-or-no question. What can the performer already tell? Where both answers are possible, would both remain possible after any signal, including its timing or silence by a deadline? Even then the odds may change.
 
-For example, before using a calculated amount in a quotation, a check can ask whether the amount is defined for these inputs and means what the quotation requires. An unresolved item leads to examination of that case, not a forced tick.
-
-Keep a way to raise a consequential concern that none of the listed checks expresses; use B.5.PI to develop the question and B.5.EA when a participant cannot yet put the difference into words. Passing the listed checks establishes only what those checks support.
-
-An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
-
-**Could the occasion itself give away the answer?** Name the choice the performer should make. A cue can make one answer more likely without revealing it. To leave both answers to a yes-or-no question possible, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
-
-Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](../09-part-c---kernel-extension-specifications/134-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
+Suppose the cue follows a known rule. Among the situations the performer sees as alike, just one requires “no”. If the signal there is fixed, every other signal reveals “yes”. To keep both answers open, use that same signal throughout. Reverse the answers and repeat for other performers. Where two groups each require a constant signal and overlap, a signal observed alike by both performers must be the same throughout both groups. If they see different parts of a message, check what each can tell. If necessary, offer common help or [check independence separately](../09-part-c---kernel-extension-specifications/110-c-39-rq---derive-criteria-for-a-method-in-use.md#c39rq411---what-do-the-tests-specify). For several suitable actions see [C.44:4.6](../09-part-c---kernel-extension-specifications/135-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
 
 #### A.15.11:4.4 - Make the next operation attainable
 
-Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
+What will let the recipient start? A colleague’s answer, a pattern name or a contrast showing why the method fits may suffice.
 
-Must recipients recognize the relation themselves? Check what they can see with the aids allowed. Give access to a missing fact. For a person, explain the distinction or demonstrate what to notice. Arrange practice if needed or commissioned. For a deployed agent, compare what reaches the running system in each case and whether its selection policy can use the difference. Check performance on the intended work before attributing a capability gain to new instructions or routing.
+For independent recognition, check what is visible with the aids allowed. Give access to a missing fact. Teach a distinction if needed. With a deployed agent, can the running system use the difference that reaches it? Check performance on the intended work before crediting instructions or routing with a capability gain.
 
-What does the task require? A clearer cue or a colleague’s answer may suffice. For repeated use, the performer may need a method or practice under changed conditions. If they recognize the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
+For repeated use, consider practice under changed conditions. If the recipient recognizes the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
 
 #### A.15.11:4.5 - Try the intended arrangement
 

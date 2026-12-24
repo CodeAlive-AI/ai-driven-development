@@ -1,6 +1,6 @@
 ## When Several Transformation Flows Form One Network
 
-To follow a result from its production to its use, identify the work that produced it and the work that used it. Which systems did that work? Which methods did they use? Keep the same occurrences of work and the same result in view when you switch between these accounts ([E.18.NET:4.7](../11-part-e---the-fpf-constitution-and-authoring-guides/59-e-18-net---network-of-transformation-flow-structures.md#e18net47---keep-descriptions-demonstrations-architecture-and-work-outside-identity)).
+To follow a result from its production to its use, identify the work that produced it and the work that used it. Which systems did that work? Which methods did they use? Keep the same occurrences of work and the same result in view when you switch between these accounts ([E.18.NET:4.7](../11-part-e---the-fpf-constitution-and-authoring-guides/60-e-18-net---network-of-transformation-flow-structures.md#e18net47---keep-descriptions-demonstrations-architecture-and-work-outside-identity)).
 
 First identify the flows separately. Several stages, paths or valuations can belong to one flow (`E.18`). To connect flows, establish which relation held, who or what took part and where each participant belongs in its flow. Here are two examples.
 

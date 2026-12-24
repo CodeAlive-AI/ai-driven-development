@@ -6,9 +6,9 @@
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result changes what you could investigate but the next question is unclear. A failed conjecture can reveal a missing condition. A successful calculation may make another inquiry affordable. Even an unbroken run of successes can hide a choice (§4.2).
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. Where did the argument fail? Can you recover part of it? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
 
-**First useful move.** Where did the argument fail, or what operation became available? What can you now distinguish, build, explain or change? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
+**On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](35-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd422---what-can-i-ask-when-everything-works)).
 
 Give the question an answer form, a way in and a reason to pursue or retain it. That may complete a request to formulate a question. If an earlier answer is still owed, explain the contribution to it. In open research you can develop a concept or an operation before knowing its eventual use.
 
@@ -127,37 +127,47 @@ Now suppose the service merely withheld Q for X and you have no other grounds fo
 
 To see what two tests together could establish, allow time to check both P and Q on X. Matching still requires P to qualify and Q to fail, since Q shares Y’s label and P cannot do Y. Ranking allows either answer for each method separately. But Q ranks above P. If P qualifies, ranking requires Q to qualify too. Start with P. After a no you can stop. After a yes, check Q. Either answer rules out one rule.
 
-**Back to the choice of question.** Check how the earlier work established the answers your prediction depends on. A record showing why a method was excluded may save you a test. If the answer could still change the decision, find out who can establish it in time. Pass on which alternatives the result excludes and why. A tighter deadline for testing can change which question a successor should ask. A tighter deadline for doing the job can change which methods qualify. Recheck the affected answers before using them to choose a test.
+**Back to the choice of question.** Why was a method excluded? Its record might save a test. Who could settle a consequential doubt in time? Pass on which answers exclude which rules and why. Less time to test can change the best question. Less time to do the job can change which methods qualify. Recheck those premises.
+
+##### B.5.QD:4.2.2 - What can I ask when everything works?
+
+**Turn an operation into a way of asking.** Take a question you can settle. Choose something you can do to the subject. Ask *before* acting, “What would the answer be *after* that?” Now you have both a question and a way to investigate it.
+
+*What do I treat alike? → What can I do to both? → What could I tell afterwards? → What would I need to know now to predict that? → What else could I do with that knowledge?*
+
+**Find the distinction without guessing its name.** Where do you drop information? Recover two ways of reaching the same outcome. Choose an operation that uses something you left out. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
+
+If the answers must differ, the old account cannot predict both. If they can vary, compare the chance of the same answer after the same action. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
+
+**Will asking spoil my next question?** A test can work before you know why. To infer the earlier condition, justify how the response depends on it. To compare two interventions, [recover what the second needs](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394343---how-can-i-try-a-change-and-still-try-another). Otherwise you may learn only how the second works *after the first*. That can itself be worth asking.
+
+**Still no difference?** Which earlier action could change the new answer? Build a longer experiment backwards. Agreement can last several steps. An unavailable trial, a missing observation or chance variation can leave the comparison open ([C.40 §4.2](../09-part-c---kernel-extension-specifications/112-c-40---develop-branching-search-from-reusable-material.md#c4042---continue-without-losing-the-question-or-the-material)).
+
+**When to change the repertoire.** Suppose that at every reachable stage the answers you keep settle which operations are possible and what those answers will be after each permitted operation. Then they settle the same things after any finite sequence, one step at a time. To discover a difference they hide, seek a new observation or an operation outside that repertoire. Ask [what another school can do](../09-part-c---kernel-extension-specifications/100-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms43---derive-a-principle-that-changes-a-decision).
+
+For a finite model with one outcome per available action, [split groups by where a step leads](../09-part-c---kernel-extension-specifications/112-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another). For each split keep the action and the question that separated the outcomes. Follow them back to a familiar observation or a difference in what you can do. This gives the experiment, provided you can tell which actions are possible. With a large or incomplete model, try a promising dependence directly. Incompatible predictions can settle insufficiency. Unsuccessful trials alone leave other possibilities open.
 
 #### B.5.QD:4.3 - Give the question an answer form
 
-Say what would answer the question: for example, a construction, an explanatory relation, a bound, a counterexample or a condition under which an operation works. State the objects, allowed changes and premises that can alter the answer.
+State what you want to explain, build, bound or rule out. What can vary? Which premises matter? What would the answer enable? An odd cycle explains why a proposed division fails. Returning a division or an obstruction settles feasibility.
 
-What would the answer enable? An odd cycle explains why the requested division fails. Returning either the division or an obstruction can therefore settle feasibility. A bound on position may settle the same decision as an exact prediction at less cost.
+A procedure that can run forever suggests “When does it stop?” or “Which one will always stop?” A failed answer can leave a good question.
 
-A false answer need not spoil the question. A failure to terminate on a finite input can lead from “Does it always terminate?” to “Under what conditions?” or “Which procedure will?”
-
-Which contribution is missing first? For example, a physical calculation may need a model, a computation and an interpretation for action. B.5.MPC connects them. Give the person, AI agent or group taking it up a way to begin there.
+Give the person, AI agent or group a start at the first missing contribution. For a physical calculation this could be the model, computation or interpretation for action (B.5.MPC).
 
 #### B.5.QD:4.4 - Find an entry that reveals what the question requires
 
-Choose an entry that exposes what must be done. A small case is useful when changing one condition reveals an obstruction or a lost distinction. If the relevant dependence already follows from an argument or a construction over arbitrary admissible inputs, use that reasoning directly. To distinguish two possible explanations of an occurrence, seek grounds about that occurrence. A new hypothetical case can show how the explanations differ.
+Try a change that exposes a dependency. If two situations fit the description but give different answers, what would distinguish them? What holds either way? A success can reveal a reusable relation. A failure can expose a missing premise, conflict or operation.
 
-A success can reveal a reusable relation. A failure can expose a missing premise, a conflict or an operation to develop. If admissible cases sharing the description give different answers, what would distinguish them? What would still hold for both?
-
-The premises and reasoning establish the particular result. A counterexample can settle a universal claim. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
-
-Begin with what you can already establish. A bound or conditional answer may suffice. Seek evidence only if the possible answers could change the inquiry enough to warrant the effort (C.11.DUA).
+Use a general argument directly when it settles the issue. One counterexample can defeat a universal claim. A hypothetical case can separate explanations. To decide what happened, seek evidence from that occurrence. Check the model before extending a conclusion to a physical system.
 
 #### B.5.QD:4.5 - Choose an attainable inquiry
 
-What would each answer enable? Where could you start with the available capabilities, collaborators and resources? Include the cost of learning or obtaining a missing operation when it affects the choice.
+Which answer would change how you proceed? A bound, conditional result, witness or lemma may suffice. Weigh its contribution to the larger question against the cost of obtaining it, including any learning or help (C.11.DUA).
 
-A limiting case, witness, lemma or connection may be within reach. How would it serve the larger question? Use any contribution already available and find the next unresolved step.
+A question can open other inquiries before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. [C.40 §4.6](../09-part-c---kernel-extension-specifications/112-c-40---develop-branching-search-from-reusable-material.md#c4046---develop-a-set-of-challenges-and-ways-of-handling-them) develops tasks and solutions together. Keep promising alternatives.
 
-A question can open other inquiries, explanations or constructions before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. Use C.40 to develop problems and solutions together. Keep alternatives worth retaining for later use.
-
-Continue with the chosen question, its entry and the dependency at issue. Stop at the requested result. In open research, a better use of the effort may justify a change of direction. On a fixed assignment, stopping short leaves a limit on the answer unless the person responsible changes the assignment.
+Pursue the question from the entry you found. Reopen the dependency if it changes. In open research, a better prospect can justify switching. Finish an assigned result or agree on a change with whoever can decide it. State what remains open.
 
 #### B.5.QD:4.6 - Separate question recognition from answer assurance
 
@@ -185,9 +195,9 @@ The new procedure also works on disconnected graphs by treating each component, 
 
 #### B.5.QD:5.2 - From a position to a sufficient state or useful bound
 
-A model describes a point moving along one line in an inertial frame. During the next two seconds there is no net force; use the classical relation q(t) = q(0) + v(0)t. The supplied position is q(0) = 0. Someone asks where the point will be two seconds later.
+**Form the question (§4.2.2).** I can locate a moving point on a line. Take two motions through the same position. I can wait and locate the point again. What could I tell now about where it will be two seconds later?
 
-Construct two cases allowed by this description. With v(0) = +1 metre per second, q(2) = +2 metres. With v(0) = -1 metre per second, q(2) = -2 metres. Position alone leaves the requested answer undetermined.
+Use an inertial frame with no net force during that interval and the classical relation q(t) = q(0) + v(0)t. At q(0) = 0 the two motions can have velocities +1 and −1 metre per second. They give q(2) = +2 and −2 metres respectively. Agreement in position now leaves the prediction open.
 
 One next question is **what information completes the state for this prediction?** Under this model, initial velocity together with position suffices. Obtaining velocity could use an available displacement over a known interval of constant velocity. A.3.3 and C.16 develop state and measurement when those contributions are needed.
 
@@ -270,6 +280,8 @@ A small case can expose the difference. Returning to the broader question tells 
 An intelligible next contribution can justify inquiry even with later uses open.
 
 ### B.5.QD:11 - SoTA-Echoing
+
+For §4.2.2 **adapt** [Angluin’s repair of an inconsistent observation table in L*, pp. 93–95](https://neurart.tmit.bme.hu/sites/default/files/learningRegSetsFromQueriesAndCounterExamples.pdf#page=8). When two histories give identical rows but appending the same symbol gives different rows, put that symbol before the test that distinguishes them. This constructs a question without naming a hidden state. [Littman, Sutton and Singh’s predictive representations of state](https://papers.neurips.cc/paper/1983-predictive-representations-of-state.pdf) use predictions of observations under actions. For uncertain responses the predicted probabilities can differ while individual observations agree. Neither a reliable answer to every query nor a complete model is generally available in field inquiry.
 
 For developing a question after a failed proof or conjecture, **adapt** Lakatos's proof-analysis method in *Proofs and Refutations (I)* (1963), §3 and the beginning of §4. Distinguishing a counterexample to a lemma from one to the main conjecture preserves recoverable reasoning; asking for the missing construction improves on protecting the claim by convenient restrictions alone. Sections :4.1–:4.3 and :5.1 use that contribution.
 

@@ -47,6 +47,8 @@ Before claiming completion, compare the actual result with the original goal and
 
 Distinguish the result wanted by the recipient, the criterion and environment used to evaluate it, and any reward used to train or select the model. Establish what a reported score warrants under that configuration. When the agent can alter tests, data or a judge that supplies completion evidence, preserve an independently controlled basis for the consequential claim or arrange a suitable independent replay. An authorized improvement to the evaluator needs its own grounds. Use GOALS.2 to examine how apparent success could leave the wanted result absent, and obtain the technical evaluation method appropriate to the system and consequence.
 
+When choosing an answer, a policy or a reward, [recover the selection procedure](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md#goals1044---find-out-what-gives-one-action-an-advantage). A check on the final answer may leave the learner free to pursue a different result.
+
 Use checks selected for the actual failure consequence, including independent judgement where required. The authoring agent cannot supply independence from its own authorship. Reuse matching results when the candidate and conditions are unchanged. An inability to complete a required step yields a bounded result and a precise unmet condition, rather than a changed definition of success.
 
 Report what was obtained, the material limits and the next action required of the recipient. For continuing work, distinguish the completed current contribution from the still-active wider aim. End when the assigned result is complete or return the actual impasse; continued activity is not itself the goal.

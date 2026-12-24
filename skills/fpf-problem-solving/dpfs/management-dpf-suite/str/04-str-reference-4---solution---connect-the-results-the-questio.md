@@ -18,6 +18,8 @@ An adequate Decision Design uncertainty or robustness result can likewise be reu
 
 STR.16 adds the independently useful construction of a feasible portfolio with shared or branch-specific support. It preserves the different grounds of scientific inquiry, products, performer capability and cultural contribution. STR.8 supplies real result dependencies; STR.16 compares common production plus each application's effort against adequate separate provision; STR.14 reconciles competing demand across horizons; the authorized decision holder can use STR.11 to make a bounded commitment. A changed capacity or participation condition returns to the affected construction without erasing independent purposes. A sufficient current arrangement can finish the question without a new office or platform.
 
+If choices must remain open, [what can each branch change on its own?](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str16441---what-can-each-branch-change-on-its-own) Derive what must be secured before those choices and return to each participant with the decisions the arrangement can support.
+
 
 STR.17 compares dated observations when a technological change, possible contribution or relied-on signal still needs investigation. It distinguishes technical effects from attention, provision and gaps in evidence. A supported account of the period can complete the task. An explained possibility can enter STR.5, an implication for an existing choice can enter STR.12, and a worthwhile inquiry can enter STR.7. Use an adequate existing assessment directly. If a proposal depends on technical qualification or commitment authority, establish those separately.
 

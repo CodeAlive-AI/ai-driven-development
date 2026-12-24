@@ -3,7 +3,7 @@
 ## Contents
 
 - [A.0 - Generative Search Onboarding Glossary (NQD & E/E‑LOG)](01-a-0---generative-search-onboarding-glossary.md) (262 lines) — Use this when deciding what a generative search should return, or interpreting a search someone has already run. Start from the decision the recipient has to make. Section 4.3 shows when one usable...
-- [A.1 - Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)](02-a-1---recognize-a-whole-with-parts.md) (385 lines) — Type: Part A architectural ontology pattern
+- [A.1 - Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)](02-a-1---recognize-a-whole-with-parts.md) (395 lines) — Type: Part A architectural ontology pattern
 - [A.1.RI - Reidentifying an Object across Observations](03-a-1-ri---reidentifying-an-object-across-observations.md) (208 lines) — Normativity: Normative
 - [A.1.1 - Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)](04-a-1-1---bounded-model-use-structure-applicability-use-and-ex.md) (510 lines) — Type: Part A architectural ontology pattern
 - [A.1.SCR - Finding the Acting or Changed System](05-a-1-scr---finding-the-acting-or-changed-system.md) (271 lines) — Type: Part A practitioner application pattern

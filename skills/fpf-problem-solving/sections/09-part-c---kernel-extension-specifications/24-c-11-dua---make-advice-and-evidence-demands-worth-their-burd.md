@@ -12,6 +12,8 @@
 
 **Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out.
 
+If the advice could change the very evidence you need, start [before the first question or suggestion](24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua422---what-should-i-find-out-before-i-give-advice).
+
 **What would a better answer let the recipient do?** The same uncertainty can justify different amounts of work. For example, an engineer recalls a discharge limit below the incoming background level. To explain what such a limit might govern, distinguish the total level from the contribution of the operation. To publish who set this limit, look for the record of that decision. The purpose of the inquiry determines which evidence is worth seeking.
 
 Examine the **advice, proposed criterion or rule** that calls for the work. An empirical claim may inform a choice. A recommendation proposes a course of action. An instruction may describe an operation needed to achieve the result by a particular Method. A rule or undertaking can make that operation binding for a particular participant. Establish which of these grounds apply before asking the recipient to act.
@@ -93,6 +95,22 @@ If presenting the advice has no proportionate basis, continue without presenting
 
 An existing obligation still constrains the available continuations. Examine its merits and possible revision through section 4.3 when that question is live.
 
+##### C.11.DUA:4.2.2 - What should I find out before I give advice?
+
+*What can I already recommend? What might we still need to learn? What could asking change? What could telling put beyond reach? What has to come first?*
+
+**What could I recommend for different reasons?** Start with the result the recipient needs. For each way it might come about, ask what the recipient could do, what would follow and what would justify that choice. Trace the claims that matter back to their grounds. Two apparently separate arguments can depend on the same observation. Conversely, one sound argument may suffice if another fails ([B.1.3](../08-part-b---trans-disciplinary-reasoning-cluster/04-b-1-3---knowledge-aggregation-synthesis-and-target-scheme-co.md)).
+
+If no account fits, revisit the observations and the explanations before relying on their consequences. Otherwise keep the explanations that fit the evidence. In each, work out what would follow from the proposed action and from each alternative ([C.28.CM:4.5](56-c-28-cm---construct-and-challenge-a-causal-model.md#c28cm45---derive-a-consequence-that-can-distinguish-the-accounts)). If the advice must hold across these explanations, draft one rule the recipient could follow in all of them. Wherever the recipient would have to act differently, how could they tell which way to go in time? Include what they may do, what they can do and what they have to establish before acting. If the same rule works throughout, explain why. You may be able to recommend it without knowing which explanation is right. If the reasons have to be established individually, agreement on the action alone will not do.
+
+**What else is at stake?** Which difference left open matters for a later choice, a claim someone needs to make or a question worth answering in its own right? Predict the consequences of offering the advice, including refusal and partial use. That can improve the proposal now. Keeping the prediction lets you examine your reasoning later. It cannot show what the recipient would actually have done without the advice.
+
+**Work back from two occasions.** When could the recipient last use the advice? Allow for recognizing the occasion, understanding the message and acting. When could you last obtain the evidence? Start with what an investigator could still establish afterwards. Try accounts that would give different answers. When might their last distinguishing traces disappear? Include anticipation of help and your first question. Check other sources before concluding the difference will be lost ([C.28.CM:4.6.1](56-c-28-cm---construct-and-challenge-a-causal-model.md#c28cm461---what-can-the-response-still-tell-us-about-the-past)). To assess the effect of the advice you also need a basis for comparison. An earlier intention and a later action alone cannot supply it ([§4.6.2](56-c-28-cm---construct-and-challenge-a-causal-model.md#c28cm462---what-if-asking-changes-the-answer)).
+
+**Consider a different order before you act.** Could an authorized observer preserve the evidence now while someone provides help in time? Could interpretation wait until it is needed? If the answer has to guide the advice, allow time for it to reach the adviser. What will they do if it is late or inconclusive? If asking gives a hint, compare the whole course starting with that hint against giving advice directly and the other choices available at the outset. Check both occasions again for each proposal. A different message might leave a choice open or reveal a distinction that would otherwise be lost.
+
+Compare what each course still lets the participants do and learn, at the cost to each (§4.2). Losing a last chance to find out can justify arranging an observation even when today's advice will stand. It gives no reason by itself to delay help or collect information. Give help that is due in time and limit any later claim to what the evidence can support. If duties conflict, bring the conflict and feasible changes to whoever can resolve it while they can still act.
+
 #### C.11.DUA:4.3 - Appraise a disputed criterion and establish which rule applies
 
 **What would change if the criterion changed?** Start with the decision in which it is used. Identify what the criterion is meant to protect and for whom. If the concern is called “safety” or “security”, find the particular hazard and how it could cause harm. What could the proposed action prevent or limit? Establish what is being judged and when. A limit on an activity, a test for admitting an option and an agreement to report the result of a test can all refer to the same measurement.
@@ -120,6 +138,8 @@ Follow the chosen Method to the point where the recipient can use the answer. Ke
 Apply the same appraisal to any prescribed record. If it has binding force, distinguish its usefulness from what the current procedure requires and use the available revision route. This appraisal does not grant permission to disregard it.
 
 Finish when the recipient has the warranted answer and continuation for the present question, including a justified stop when necessary. Reopen when the receiving use, possible consequence, feasible means, source basis or information opportunity changes materially.
+
+**What if a source changes?** Find who used the affected claim and how (A.10:4.6c). Which explanations does the new evidence exclude or let back in? Check both the advice and what you said you knew. An observation can stand while its interpretation fails. An action can still be justified on other grounds. Correct the reason for those relying on it. If a new possibility calls for a different response, can the recipient still recognize it and change course in time? Reconsider any arrangement for finding out that relied on the same premise (B.3.4:4.5).
 
 If it is still unclear how a recommendation could take effect, use **C.43:4.3–4.6** to identify the choice it could inform or the action it could affect. The recipient may be free to take up new work or already responsible for a required action. Establish who has the means to act in time and what would warrant revision. To explain what happened, trace which advice reached the recipient, what they actually did, and what the evidence supports about its effect (**C.43:4.1–4.2**).
 
@@ -209,6 +229,7 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
 | CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |
+| CC-C11DUA.9 | If giving advice can affect the inquiry or the inquiry can affect the advice, compare the orders that could change what participants can do or learn. Include the effect of asking. |
 
 ### C.11.DUA:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -245,6 +266,7 @@ Value of information already supplies an answer to whether uncertainty is worth 
 | --- | --- | --- |
 | Preliminary inquiry prioritization: Runge and colleagues, [A Simplified Method for Value of Information Using Constructed Scales](https://pubsonline.informs.org/doi/10.1287/deca.2023.0474), 2023. | Constructed scales make preliminary comparison possible before full outcome predictions; uncertainty magnitude and decision relevance make different contributions. Use a scale when it improves on a less costly qualitative comparison. | **Adapt:** first identify what resolving uncertainty can change; use a qualitative comparison when sufficient, adding scales when they improve the choice. |
 | Robustness of elicited priorities: Davis and colleagues, [constructed information value with uncertain scoring](https://pubmed.ncbi.nlm.nih.gov/41678595/), 2026. | Their kestrel research case extends constructed information value with iterative scoring and parametric uncertainty. Changes in elicitation and scores can change priorities. The domain case does not validate this entire advice method. | **Adapt:** examine plausible scoring differences when they could reverse an important recommendation. Repeated elicitation is conditional, not a routine prerequisite. |
+| Advice that also changes what we can learn: Moore and colleagues, [two-step adaptive management](https://doi.org/10.1002/eap.1515), 2017. | Their two-action model counts gains during learning as well as later gains, direct costs and opportunities lost. Its allocation thresholds depend on that model. | **Adapt** in §4.2.2: compare whole courses of work, including the consequence of asking and the evidence lost by acting. Keep separate obligations, recipients and consequences when a common budget cannot express them. |
 | Imperfect evidence: Gutierrez, Glymour and Davey Smith, [Evidence triangulation in health research](https://link.springer.com/article/10.1007/s10654-024-01194-6), 2025. | Differently biased lines can strengthen inference through triangulation. The relevant biases and inference rules depend on the domain. | **Adapt:** compare a feasible complementary source with the ideal-study demand. Triangulation itself must earn the work; it is not a universal preliminary condition. |
 | Protection requirements: IAEA, [GSR Part 3, general principles of protection and safety](https://nucleus.iaea.org/sites/nss-oui/Published%20Collections/m_3761d926-c16f-4477-a63b-741a9db1c16c/m_3761d926-c16f-4477-a63b-741a9db1c16c__50_0.Html), §§1.13–1.15 and 1.22. | Justification and optimization provide an established protection practice that considers social and economic factors. The engineer’s recollection in §5.1 has its own source. The rule in force in a project depends on its governing instruments. | **Adapt:** compare protective contribution and burden, including the governing quantity and present force. Use the applicable domain standard and authority for an actual operating decision. |
 
@@ -253,7 +275,7 @@ Compared with demanding the ideal evidence package first, this method can reach 
 ### C.11.DUA:12 - Relations
 
 - **Uses:** `A.10` for source-reliance boundaries; `C.11` for local choice and probe-worthiness; `C.11.CRC` when a finite contribution comparison is missing; `C.19.2` for economical application under the current declaration.
-- **Coordinates with:** `C.18` when useful options or hypotheses must be generated; `C.28` and direct domain methods when the advice depends on causal inference; `D.4` for ethical mediation; the applicable assurance method for a stronger guarantee.
+- **Coordinates with:** `C.18` when useful options or hypotheses must be generated; `C.28`, `C.28.CM` and direct domain methods when the advice depends on causal inference; `D.4` for ethical mediation; the applicable assurance method for a stronger guarantee.
 - **Used by:** `F.19` when clear wording leaves a questionable substantive demand; `E.19` when advice usefulness, feasibility or evidence burden is the live review question; `E.11.PUA` when a pattern's demanded work obstructs its first useful result.
 - **Leaves with their owners** the authority to decide, adoption of a rule, domain research design, actual Work and evidence of performance. The advice identifies which of these the recipient needs to proceed.
 

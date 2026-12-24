@@ -47,7 +47,7 @@ Goal evidence can inform a personnel decision when its interpretation fits that 
 
 Apply the remuneration or progression rule in force. Which result qualifies, who is eligible and what further decision, if any, does the rule require? The terms may reward a shared achievement or specify an act the individual must perform. A valid fixed rule can settle entitlement and amount as soon as its conditions are established. A discretionary award requires the decision entrusted to its holder. HRM.3 supplies the relevant remuneration process.
 
-When someone proposes to use goal evidence for a different personnel decision, establish whether that use is permitted, what the evidence supports for this decision and who has authority to act. Give the recipient the supported finding and any uncertainty that matters to the choice.
+When someone proposes to use goal evidence for a different personnel decision, establish whether that use is permitted, what the evidence supports for this decision and who has authority to act. Give the recipient the supported finding and any uncertainty that matters to the choice. Before using the assessment to steer future effort, [compare the work it could encourage or displace](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md#goals1044---find-out-what-gives-one-action-an-advantage).
 
 ### GOALS.8:5 - Archetypal Grounding
 
