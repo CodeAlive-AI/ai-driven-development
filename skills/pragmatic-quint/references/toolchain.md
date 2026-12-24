@@ -121,7 +121,8 @@ concluding anything in either direction. It takes seconds and returns the shorte
 - **Simulator backend** (`typescript` or `rust`) is unrelated to the verification backend
   (`apalache`, `tlc`, `veil`) and to the language of the application.
 - **Do not run cold verifier starts in parallel** on one machine; they share a server port. If
-  the port is taken, pass a free `--server-endpoint`.
+  the port is taken, pass a free `--server-endpoint` from below 32768: a higher one can be given to an
+  outgoing connection of another program before the server starts.
 - **Behind a proxy,** if Node reports `fetch failed` while the system client works, set
   `NODE_OPTIONS='--use-env-proxy --use-system-ca'` for the download. Keep TLS verification on.
 - **Never fall back to an unpinned `npx quint`** to get past a failure.

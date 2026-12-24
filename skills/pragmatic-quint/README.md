@@ -60,6 +60,11 @@ modeller has to make the model follow the running code, a hunter attacks and rep
 wrote none of it tries to refute. In Claude Code it is a ready workflow, `workflows/bug-hunt.js`; in Codex
 and elsewhere the lead follows the same pages by hand.
 
+> **The hunt is expensive.** One trial with two components took 7 agents, 3 hours and half a million output
+> tokens, besides 59 million read from cache. On a subscription that is a visible part of the limits; with an
+> API key it is money. The agent has to show you the estimate and wait for your yes, and the workflow
+> refuses to start without it. `components` sets the cost, `parallel` the time, `heavy` the load on your machine.
+
 ## What it costs
 
 Measured on macOS with Quint 0.35.1: 5 seconds and 42 MB to install the CLI into scratch
@@ -119,6 +124,7 @@ references/               recovering a model, following the code, bridge to code
                           toolchain, codebase screen, bug hunt and its roles, a worked example
 workflows/bug-hunt.js     the hunt as a Claude Code workflow
 scripts/history_check.mjs can the model take the path the code took; tests beside it
+scripts/slots.mjs         lets several agents share a machine; tests beside it
 assets/example/           the example model, its real-code replay and recorder
 assets/checker-smoke.qnt  toolchain smoke check
 upstream/                 the official Quint agent skill, pinned and unedited

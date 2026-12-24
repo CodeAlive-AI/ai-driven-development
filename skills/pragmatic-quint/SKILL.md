@@ -19,7 +19,9 @@ code says otherwise.
 in `upstream/` own how to write and check Quint.
 
 A request to hunt for unknown bugs in a whole component is a different job with its own budget and
-separate roles: go to [bug-hunt.md](references/bug-hunt.md).
+separate roles: go to [bug-hunt.md](references/bug-hunt.md). **It is expensive** (one trial: 7 agents,
+3 hours, half a million output tokens). Never start it, nor any agent of it, before the user has seen
+that warning with the figures for their scope and said yes to it.
 
 ## First: is there a question for a model?
 
@@ -64,7 +66,7 @@ happen", and on telling which of several suspects is the cause.
 | A question handed over, or "is a model worth it here?" | The screen above | Skip with the reason, or the threshold sentence |
 | Model this component; what can go wrong in this protocol | Recover an as-is model, check it, triage | Findings with their replay status and what to keep |
 | Where would models pay in this codebase | Screen behaviours; three finalists and one pilot at most | A ranked shortlist with the cheaper alternative beside each |
-| Find unknown bugs in this component or subsystem | The hunt in bug-hunt.md, only when asked for, with scope and budget fixed first | Findings confirmed by an agent that did not write them, and what stayed open |
+| Find unknown bugs in this component or subsystem | The hunt in bug-hunt.md: fix the scope, warn about the cost, start only after an explicit yes | Findings confirmed by an agent that did not write them, and what stayed open |
 | Does this model describe our code? | Record histories from the running code and check them, follow-the-code.md | Accepted with damaged copies refused, or the first step the model cannot explain |
 | A counterexample or a model already exists | Replay it on the real code, or check the change against the model | A test that fails for that reason, or a named gap |
 

@@ -9,6 +9,7 @@
      --corrupt <n>        also try n damaged copies of each history, default 4, 0 to skip
      --quint <path>       the quint command, default: $QUINT_BIN, then quint on PATH
      --timeout <seconds>  for each checker run, default 120
+     --jobs <n>           checker runs at once, each a JVM, default 3
      --out <dir>          keep the generated modules and logs there
 
    A history is a JSON array of rows, each an object with fields of <observed>. A row may leave
@@ -31,7 +32,6 @@ import { tmpdir } from "node:os";
 import { basename, join, relative, resolve } from "node:path";
 import { parseArgs } from "node:util";
 
-const PARALLEL = 3; // each run starts a JVM
 const IDENT = /^[A-Za-z_][A-Za-z0-9_]*$/;
 
 class Usage extends Error {}
@@ -124,14 +124,15 @@ export function damage(rows, count, gaps) {
   return mixed.slice(0, count);
 }
 
-const freePort = () => new Promise((done, fail) => {
-  const probe = createServer().once("error", fail).listen(0, "127.0.0.1", () => {
-    const { port } = probe.address();
-    probe.close(() => done(port));
-  });
+// Below the ranges systems hand out for outgoing connections: a port that is free now can be given
+// away before the JVM behind quint has started and taken it.
+const freePort = () => new Promise((done) => {
+  const port = 10000 + Math.floor(Math.random() * 10000);
+  const probe = createServer().once("error", () => done(freePort())).listen(port, "127.0.0.1", () => probe.close(() => done(port)));
 });
 
-async function reaches(file, target, { quint, timeout }) {
+async function reaches(file, target, options, tries = 3) {
+  const { quint, timeout } = options;
   const cwd = `${file}.${target}`; // parallel runs would share _apalache-out
   mkdirSync(cwd, { recursive: true });
   const args = ["verify", file, "--main", "history_check", "--init", "hc_init", "--step", "hc_step", "--no-invariant",
@@ -148,6 +149,7 @@ async function reaches(file, target, { quint, timeout }) {
   });
   writeFileSync(`${file}.${target}.log`, output);
   if (code === 0) return "yes";
+  if (/address already in use/i.test(output) && tries > 1) return reaches(file, target, options, tries - 1);
   // Only a finished search may say no: every other failure is a failure of the check.
   if (/not observed|not reached/i.test(output) && /\b0 states left on queue/.test(output)) return "no";
   const reason = output.split("\n").filter((x) => /error|timed out|QNT\d+/i.test(x)).slice(0, 3).join(" | ");
@@ -175,10 +177,10 @@ async function lastRow(file, count, options) {
   return low;
 }
 
-async function pool(jobs) {
+async function pool(jobs, atOnce) {
   const results = [];
   let next = 0;
-  await Promise.all(Array.from({ length: Math.min(PARALLEL, jobs.length) }, async () => {
+  await Promise.all(Array.from({ length: Math.min(atOnce, jobs.length) }, async () => {
     while (next < jobs.length) { const i = next++; results[i] = await jobs[i](); }
   }));
   return results;
@@ -199,9 +201,11 @@ async function main() {
     observed: { type: "string", default: "observed" }, init: { type: "string", default: "init" },
     step: { type: "string", default: "step" }, gaps: { type: "boolean", default: false },
     corrupt: { type: "string", default: "4" }, quint: { type: "string", default: process.env.QUINT_BIN ?? "quint" },
-    timeout: { type: "string", default: "120" }, out: { type: "string" },
+    timeout: { type: "string", default: "120" }, jobs: { type: "string", default: "3" }, out: { type: "string" },
   } });
   if (!o.model || !o.history?.length) throw new Usage("--model and --history are required; the header of this file has the options");
+  const jobs = Number(o.jobs);
+  if (!Number.isInteger(jobs) || jobs < 1) throw new Usage("--jobs is a whole number from 1");
   const histories = o.history.map((path) => ({ path, rows: readHistory(path) }));
   const dir = o.out ? resolve(o.out) : mkdtempSync(join(tmpdir(), "history-check-"));
   mkdirSync(dir, { recursive: true });
@@ -210,14 +214,14 @@ async function main() {
   const options = { ...o, dir, model: model.startsWith(".") ? model : `./${model}`, main: o.main ?? basename(o.model, ".qnt"), timeout: Number(o.timeout),
     quint: o.quint.includes("/") ? resolve(o.quint) : o.quint };
 
-  const intact = await pool(histories.map(({ rows }, i) => () => check(`history${i}`, rows, options)));
+  const intact = await pool(histories.map(({ rows }, i) => () => check(`history${i}`, rows, options)), jobs);
   let status = 0;
   for (const [i, { path, rows }] of histories.entries()) {
     const { file, verdict } = intact[i];
     if (verdict === "yes") {
       console.log(`ACCEPTED ${path}: the model can show all ${rows.length} rows`);
       const copies = damage(rows, Number(o.corrupt), o.gaps);
-      const results = await pool(copies.map((copy, k) => () => check(`history${i}_damaged${k}`, copy.rows, options)));
+      const results = await pool(copies.map((copy, k) => () => check(`history${i}_damaged${k}`, copy.rows, options)), jobs);
       const words = { yes: "accepted", no: "rejected" };
       results.forEach((result, k) => console.log(`  damaged copy, ${copies[k].what}: ${words[result.verdict] ?? result.verdict}`));
       const refused = results.filter((result) => result.verdict === "no").length;

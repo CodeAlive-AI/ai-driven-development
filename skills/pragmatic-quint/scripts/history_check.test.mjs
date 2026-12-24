@@ -37,6 +37,27 @@ test("damaged copies differ from the original and leave it alone", () => {
   assert.ok(damage(rows, 9, true).every((copy) => copy.rows.length === rows.length), "a lost row is legal between snapshots");
 });
 
+test("a port taken by another program is tried again, three times at most", () => {
+  const dir = mkdtempSync(join(tmpdir(), "history-check-port-"));
+  const calls = join(dir, "calls");
+  // Stands in for quint: the first `busy` runs fail to bind, then intact rows are reached and damaged ones are not.
+  const fake = join(dir, "quint");
+  const check = (busy) => {
+    writeFileSync(calls, "");
+    writeFileSync(fake, `#!/bin/sh
+echo x >> "${calls}"
+[ $(wc -l < "${calls}") -le ${busy} ] && { echo "Failed to bind to address: Address already in use"; exit 1; }
+case "$2" in *damaged*) echo "0 states left on queue. Observation not reached"; exit 1;; esac
+`, { mode: 0o755 });
+    writeFileSync(join(dir, "n.json"), JSON.stringify([{ n: 0 }, { n: 1 }, { n: 2 }]));
+    const { status } = spawnSync(process.execPath, [join(here, "history_check.mjs"), "--model", model, "--history", join(dir, "n.json"), "--corrupt", "1", "--quint", fake]);
+    return [status, readFileSync(calls, "utf8").length / 2];
+  };
+  assert.deepEqual(check(0), [0, 2]);
+  assert.deepEqual(check(2), [0, 4]);
+  assert.deepEqual(check(9), [2, 3]);
+});
+
 const quint = process.env.QUINT_BIN ?? "quint";
 const ready = spawnSync(quint, ["--version"]).status === 0;
 

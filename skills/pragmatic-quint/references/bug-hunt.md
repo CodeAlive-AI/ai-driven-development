@@ -1,8 +1,20 @@
 # Hunt for bugs
 
 Use when the caller asks to look for unknown correctness bugs in a component or a subsystem, not
-to answer one question. A hunt costs hours of agent time and many tokens, so it runs only on
-request, with a scope and a budget. For one question use the screen in `../SKILL.md`; for "where
+to answer one question.
+
+> **Expensive. Warn, then wait for a yes.** Before any agent starts, tell the user in their language what
+> this hunt will take: the number of agents, the hours, the output tokens, and that it uses up a visible part of a
+> subscription's limits or is paid for with an API key. Then ask whether to start. A request to "find bugs"
+> or an earlier yes to something else is not that answer. This holds for every way of running it, by hand
+> and in Codex too, and again when the scope grows.
+>
+> Measured once, in December 2026, on a chat backend: 7 agents for two components, 174 minutes, 493
+> thousand output tokens, and about 59 million read from cache. Roughly 41 thousand output tokens for the scout and
+> 226 thousand for each component. Yours can be twice that. Offer a smaller start: one component,
+> or the scout alone, which took 7 minutes and gives the rules and the suspicions.
+
+For one question use the screen in `../SKILL.md`; for "where
 would a model pay" use [screen-codebase.md](screen-codebase.md).
 
 The official guide,
@@ -145,12 +157,26 @@ Workflow({ scriptPath: "<this skill>/workflows/bug-hunt.js", args: {
   out: "<absolute path of the hunt folder>",
   target: "what to investigate, in plain words, with directories",
   limits: "where models run, cores, minutes; which tests may run and how; what not to open",
-  components: 2
+  components: 2,   // how much is hunted: sets the cost
+  parallel: 2,     // components at once, one agent each: sets the time, not the cost
+  heavy: 1,        // checker and test commands at once on this machine
+  agreed: true     // the user saw the warning at the top of this page and said yes to it
 } })
 ```
 
 The tool loads a script only from the working folder or a folder added to the session. When it refuses
 this path, pass the text of `bug-hunt.js` as `script`, unchanged, with the same `args`.
+
+Without `agreed: true` it does not start: it returns the warning with the figures for your settings. Show
+that to the user, and set it only after their yes.
+
+| Setting | Raise it when | Lower it when |
+|---|---|---|
+| `parallel` | More components than lanes, and the hours matter | The subscription's limits are close, or somebody else needs them: 1 runs one agent at a time |
+| `heavy` | The checkers run on a machine with memory and cores to spare; a checker is a JVM of 1 to 4 GB | Others work on this machine. 0 when the project has its own queue: then describe it in `limits` |
+
+The agents share the `heavy` slots through [slots.mjs](../scripts/slots.mjs). Inside one slot
+`history_check.mjs` runs 3 checkers at once; `--jobs 1` makes it one.
 
 It starts one scout, then a modeller, a hunter and a judge for each component, seven agents for two
 components. It returns findings and what stayed open; the lead writes `report.md` from the files.
@@ -160,7 +186,8 @@ components. It returns findings and what stayed open; the lead writes `report.md
 its own agent or session, with only the folder in common. Without subagents, do the roles in order
 in one session and mark every finding `awaiting review`.
 
-Run one checker at a time per machine unless the limits allow more. Follow the project's own rules
+Without the workflow use `slots.mjs` by hand in the same way, one slot per machine unless the limits
+allow more. Follow the project's own rules
 for tests, servers and commits; they win over this page. Fixes are a separate request.
 
 ## 8. Report
