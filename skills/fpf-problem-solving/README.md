@@ -14,22 +14,28 @@ design, systems engineering, explanation, mathematics, human capability developm
 
 ## How it works
 
-The skill is **agentic RAG** without a vector database: the agent is the retriever, the router and the
-reasoner.
+Start with the question the answer must settle. If you ask for a rewrite, the agent needs the text.
+If you ask how a method works, it can explain it from the local library.
 
-1. **Entry.** `SKILL.md` Step 0 asks how FPF came up: a named pattern (`F.19`, `C.11.DUA`, `GOALS.7`),
-   a familiar trouble, a question inside a field, or a general thinking need.
-2. **Three maps.** Map A (`references/core-router.md`, with an overview in `SKILL.md`) routes a thinking
-   need to Core patterns, in five groups. Map B routes a field
-   question to its domain framework. Map C maps frequent troubles in work with an agent — hedging
-   instead of judgment, a lost original question, resuming after a handoff, look-alike options — to the
-   pattern that addresses them, following Anatoly Levenchuk's cheatsheet of frequently used patterns.
-3. **Resolution.** `scripts/find_pattern.py <ID>` resolves a PatternID or a section reference
-   (`HCD.12:4.1`) to a card — when to use the pattern and when not to, its family, its file and section
-   map; several IDs give one card each, to choose between them. A DocID lists the framework's entries
-   (situation → start with) and patterns; `--search <words>` ranks entries, titles and keywords.
-4. **Reading.** The agent opens the narrowest file: Problem frame and Solution first, then the
-   Conformance Checklist to check its own result, and stops at the first useful result.
+1. **Choose a route.** Map A in [the Core router](references/core-router.md) groups general reasoning
+   needs. Map B covers the fields. Map C extends Anatoly Levenchuk's cheatsheet with common agent
+   problems. For example, when a benchmark improves while the experience gets worse, start with E.13.
+2. **Read the source.** Run these from the skill directory. A framework name gives its entries.
+   Multiple IDs give short cards to compare. Search includes Map C situations and flags partial matches.
+
+   ```bash
+   python3 scripts/find_pattern.py GOALS
+   python3 scripts/find_pattern.py C.38 C.40
+   python3 scripts/find_pattern.py --search agent handoff
+   python3 scripts/find_pattern.py --read E.13
+   python3 scripts/find_pattern.py --read SYSE.Reference:5.2
+   ```
+
+   `--read` shows excerpts from the problem frame, solution and checklist or the requested section.
+   A cut is marked with the remaining line range. A missing heading returns a nonzero exit status.
+3. **Use the result.** Check the proposed answer against the original question. For the benchmark,
+   inspect the real user task and any regression before claiming a gain. Stop reading once you can
+   complete the requested work.
 
 The upstream publications are split into one file per section, and every link between them —
 in-document anchors, relative paths, GitHub and fpf.tools links — is rewritten to the local file, so
@@ -102,6 +108,7 @@ content-free `FPF.Reference:End` boundary marker.
 git clone --depth 1 https://github.com/ailev/FPF.git /tmp/fpf-upstream
 python3 scripts/split_spec.py --source /tmp/fpf-upstream
 python3 scripts/check_skill.py
+python3 scripts/test_navigation.py
 ```
 
 The splitter replaces `sections/`, `dpfs/`, `library/` and `PATTERN-INDEX.md` only after every

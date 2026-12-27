@@ -1,89 +1,72 @@
 ---
 name: fpf-problem-solving
-description: "Use the First Principles Framework (FPF) Library, Core plus 36 domain frameworks (DPFs) stored locally, to think more rigorously than the situation's default: decompose problems, architect systems, generate real alternatives, decide under uncertainty, reconsider decisions, establish causality, design control loops, recover and improve methods, steer, hand off or resume agent work, check sources and evidence, explain, rewrite text plainly, define quality, and apply field methods for strategy, goals/OKR, operations, management, research, decision design, systems engineering, knowledge access, mathematics, notation, narrative and human capability. Triggers: FPF, DPF, fpf.tools, Levenchuk, a pattern ID such as F.19, C.11.DUA, A.15.10, GOALS.7 or STR.18, bounded contexts, assurance, SoTA packs, operational parsimony, causal/temporal reasoning, modularity, lexical discipline. Not for simple task planning, general philosophy, or Agile unrelated to FPF."
+description: "Apply the First Principles Framework (FPF) Library, Core and 36 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
 ---
 
 # First Principles Framework (FPF) Library
 
-A transdisciplinary architecture for reasoning — an "Operating System for Thought" that turns raw
-intelligence, human or machine, into organisationally usable reasoning: bounded contexts, auditable
-artefacts, multi-view descriptions and disciplined hand-offs.
-
-The Library has two layers, both stored locally:
-
-- **FPF Core** (`sections/`) — transdisciplinary patterns with IDs such as `A.7`, `C.11.DUA`, `F.19`.
-- **36 domain frameworks (DPFs)** (`dpfs/`) — methods of one field, with IDs such as `GOALS.7`,
-  `STR.18`, `RMP.7`, most of them grouped into four Suites (Management, Engineering, Foundational
-  Thinking, Human Capability Engineering). A DPF method builds on the Core patterns it names.
-
 ## When to use
 
-Use FPF whenever you need to think more rigorously than the situation's default:
+Use the local Core (`sections/`) and 36 domain frameworks (`dpfs/`) to do any of the following.
 
-- Apply a named FPF or DPF pattern (F.19, C.11.DUA, GOALS.7) to the current text, answer or task
-- Repair a recurring trouble in work with an agent: hedging instead of judgment, a lost original question, restarting after a handoff, look-alike alternatives, a plan passed off as done work
-- Answer a field question — strategy, OKR, operations, research, engineering, software delivery and reliability, teaching — with that field's framework
-- Decompose a messy, cross-domain problem; identify the system that acts or changes; keep a plan, a description and a running system apart
-- Decide under uncertainty: real alternatives, quality defined before comparing, causal claims checked, a decision reconsidered when its basis changes
-- Find, qualify, steer or improve a way of working: methods, the next action, resuming work, removing ceremony, checklists, capability
-- Architect systems and compare structures; rewrite, shorten, explain or publish an account without losing what matters
-- Check sources and evidence: what to read, what an author means, whether a source supports the claim
+- Apply or explain a named pattern, check a source, or revise reasoning after a correction
+- Choose between real alternatives, test a cause, reconsider a decision or make advice actionable
+- Model a system, improve a method, or expose what a test or delegated result leaves unsettled
+- Answer a field question or make an explanation easier to follow without losing its meaning
+
+Answer routine questions directly. Honour explicit FPF requests.
 
 ## How to navigate
 
-Paths are relative to this skill's directory. One script resolves every reference and says where to start:
+### Step 0 — What must the user be able to do with the result?
+
+Recover the question, the subject and any constraints from the conversation or supplied work.
+**“Apply F.19” with no text** → look for the text first. Ask for it if missing. **“What is F.19?”**
+→ explain it from the source. Keep tentative ideas distinct from confirmed constraints, including in briefs to other agents.
+
+| Situation | First move |
+|---|---|
+| Named pattern or section | Go straight to `--read`. For a framework or a location only, look up the ID without the flag. |
+| A familiar failure, even inside a field | **Map C** → choose by symptom. |
+| Field-specific result, such as release recovery or an OKR | **Map B** → open the DocID, choose a matching entry. Use its Core dependencies where the result needs them. |
+| General reasoning or design question | **Map A** → choose a group in the Core router. |
+| No clear fit | Search one to three English terms or try `FPF`. Clarify only if the answer depends on it. |
+
+Run here or use the absolute path to the script. Output paths are relative to the printed root.
 
 ```bash
-python3 scripts/find_pattern.py C.11.DUA           # card: use when / not when, family, section lines
-python3 scripts/find_pattern.py C.38 C.40 SYSE.24  # one card each, to choose
-python3 scripts/find_pattern.py HCD.12:4.1         # the line of a section
-python3 scripts/find_pattern.py GOALS              # a framework: entries (situation → start with), patterns
-python3 scripts/find_pattern.py FPF                # the Core's practical entries and parts
-python3 scripts/find_pattern.py --search okr       # ranked English-word search
+python3 scripts/find_pattern.py --read C.39.QR     # source excerpts with continuation lines
+python3 scripts/find_pattern.py --read SYSE.Reference:5.2
+python3 scripts/find_pattern.py C.38 C.40         # compare cards only if both could fit
+python3 scripts/find_pattern.py C.40              # family, file and section map
+python3 scripts/find_pattern.py GOALS             # entries and methods. Also FPF or a Suite
+python3 scripts/find_pattern.py --search shared specialists okr
 ```
 
-Without Python: `grep -F "| C.11.DUA |" PATTERN-INDEX.md` (file in the third column).
-
-### Step 0 — Choose the map by how FPF came up
-
-| What you have | Go to |
-|---|---|
-| A **pattern ID, section reference or DocID** — "apply F.19", "use C.11.DUA", "GOALS.7", "HCD.12:4.1", "EXD" | Resolve it with `find_pattern.py` and read that file (Step 2) once the text, answer or task to apply it to is at hand. Skip the maps. |
-| A **familiar trouble** in work with an agent, a text, sources, an explanation, options or a plan | **Map C — Common troubles** |
-| A **question inside a field** — strategy, goals/OKR, operations, marketing, finance, research, decisions, systems engineering, software architecture, delivery and reliability, AI-agent work, knowledge access, mathematics, explanation, teaching people | **Map B — Domain frameworks** |
-| A **general thinking need** — decompose, identify, decide, compare, establish cause, architect, revise, publish | **Map A — Core router** |
-| Nothing above fits, or you are unsure | `find_pattern.py --search <one to three English words>` (translate a non-English request; partial matches are weak evidence), or `find_pattern.py FPF` for the Core's practical entries |
-
-Before reading a pattern:
-
-- **Have the object in hand.** If the request points at something you lack ("the advice you just gave",
-  "my report"), find it in the conversation or ask for it.
-- **Choose by the cards.** When several rows or patterns could fit, pass them all to `find_pattern.py`. If
-  none fits, ask the user one clarifying question rather than forcing a pattern.
-- **Use both layers for a field question.** The DPF gives the field's method and conditions, the Core
-  patterns it cites the general reasoning.
+Without Python, use `grep -F "| C.39.QR |" PATTERN-INDEX.md`, then read the third column's file.
 
 ### Map A — Core router (thinking need → Core pattern)
 
-For a general thinking need, read [references/core-router.md](references/core-router.md): one row per need,
-with the Core section and the patterns to start with. Its groups and needs:
+Open the matching group in [references/core-router.md](references/core-router.md).
 
 - **A1. Model the subject** — decompose and model; identify, trace, and discover; assign roles and permissions; recover what project or case language refers to; set boundaries on what statements mean; prevent category errors; model context-dependent or indeterminate states; classify; govern ontology
 - **A2. Reason, evaluate, and decide** — evaluate confidence; reason through or coordinate development; measure and compare; decide, reconsider, appraise advice, or compare contributions; reason about time and change; establish causality; design a control loop; connect mathematical and computational reasoning; resolve conflicts; define quality
-- **A3. Find ways to obtain results and improve work** — recover, qualify, and develop methods; steer, resume, and recovery-test Work, including attention across demands; screen mandatory work; request or reuse specialist results; choose and revise help; generate alternatives; compose; use checklists; probe or develop capability; orchestrate agentic tool use; reason about cultural evolution; survey a discipline
+- **A3. Find ways to obtain results and improve work** — recover, qualify, and develop methods; steer, resume, and recovery-test Work, including attention across demands; screen mandatory work; request or reuse specialist results; choose and revise help; generate alternatives; compose; use checklists; probe or develop capability; orchestrate agents and tools; reason about cultural evolution; survey a discipline
 - **A4. Architecture and structure** — describe architecture or structural views; connect transformation flows; synthesize architecture; assess structural information
 - **A5. Express, publish, and work with sources** — enter and apply; sharpen expression; select and combine representations; find, read, and check sources; unify vocabulary or synthesize source ontologies; transform, document, publish, and reuse epistemes, views, or frameworks; trace provenance and revalidate affected uses
 
 ### Map B — Domain frameworks (field question → DPF)
 
-`find_pattern.py <DocID>` prints a framework's entries and patterns — usually the fastest second step;
-a Suite name (`Management`, `Engineering`, `Foundational`, `HCE`) prints its "Choose an entry" table.
+A DocID shows entries and methods. For a whole Suite try `Management`, `Engineering`, `Foundational` or `HCE`.
 
-| Field | Frameworks (DocID — what it works on) |
+| Field | Frameworks and starting points |
 |---|---|
-| **Management** | STR — direction, investment, business models, the strategizing mantra STR.18 · GOALS — goals and OKR/CFR: achievement evidence (GOALS.2), feasibility across shared people and capacity (GOALS.3), revising or ending a goal (GOALS.4), assigning work to AI agents (GOALS.7) · OPS — operations, service delivery, queues, capacity · ADM — requests, permissions, obligations, records · CGOV — corporate governance · MA — management accounting, costs, forecasts · FIN — corporate finance · MKT — markets and customers, offers, acquisition, distribution, market entry · CUST — client variation and repeatable offerings · EAM — engineering asset renewal and replacement · LDR — leadership, joint direction · CB — communities and participation · OCE — organizational change: roles, authority, capabilities · HRM — workforce, selection, reward, voice |
-| **Engineering** | SYSE — systems engineering: system and use concepts, architecture, build/buy/reuse (SYSE.24), integration; its software and AI-agent parts are the next row · KCAE — finding, reading and using documentary knowledge, search that finds nothing · SIE — semantic integration across separately governed meanings · CAD — control architecture: observations, memory, planning and feedback · MNT — maintenance and restoration after failure |
-| **Software and AI-agent engineering** | SYSE, by its software and agent parts — software arrangements (layers, pipelines, plugins, services, events) compared by mechanism (SYSE.6:4.4); domain behaviour made explicit with EventStorming (SYSE.54); a delivery and recovery path (SYSE.30–SYSE.41, connected in SYSE.Reference:5 §5.2): builds, CI and flaky feedback (SYSE.31), environments, schema or data migration with a recovery boundary (SYSE.34), deployment and partial failure (SYSE.41), release exposure (SYSE.35), reliability objectives and alerts (SYSE.36, SYSE.37), diagnosis and restoration (SYSE.38), capacity, retries and overload (SYSE.40); agent work and support (SYSE.42–SYSE.52, entries in `find_pattern.py SYSE`): using a tool's result, external memory, dividing work across agents, testing an agent, its execution procedure |
+| **Strategy and goals** | STR — direction, investment, business models, STR.18 · GOALS — OKR/CFR, achievement evidence (GOALS.2), shared capacity (GOALS.3), revision (GOALS.4), agent assignments (GOALS.7) |
+| **Operations and business** | OPS — service, queues, capacity · ADM — requests, permissions, obligations · CGOV — governance · MA — accounting, costs, forecasts · FIN — corporate finance · MKT — markets, offers, distribution · CUST — repeatable offerings · EAM — asset renewal |
+| **People and organizations** | LDR — leadership · CB — communities · OCE — organizational change · HRM — workforce, selection, reward |
+| **Engineering** | SYSE — system and use concepts, architecture, build/buy/reuse (SYSE.24), integration · KCAE — documentary knowledge and search · SIE — semantic integration · CAD — control architecture, planning, feedback · MNT — maintenance and restoration |
+| **Software** | SYSE.6:4.1 architecture decision · SYSE.6:4.4 compare software styles by mechanism · SYSE.54 EventStorming · SYSE.Reference:5.2 delivery and recovery across stages · SYSE.31 CI and flaky feedback · SYSE.34 migration · SYSE.35 release exposure · SYSE.36–SYSE.37 objectives and alerts · SYSE.38 restoration · SYSE.40 overload · SYSE.41 deployment |
+| **AI agents** | SYSE.44 split and recombine work · SYSE.46 evaluate an agent with its support · SYSE.47 repair a procedure · SYSE.52 working material · SYSE.42 tool use · SYSE.43 external memory |
 | **Foundational thinking** | MATH — mathematical objects, proofs · MMP — mathematical modeling of a subject question · PHY — physical accounts and idealizations · CMP — algorithms under correctness and resource conditions · NOT — notation: tables, diagrams, formulas people can read, trace and change |
 | **Human capability** | HCD — human capability development: what to teach for later work, programmes, feedback, assessment, transfer · SOM — somatic movement, effort and coordination |
 | **Decisions and research** | PSDA — decision design: reformulate the problem, construct alternatives, compare consequences and uncertainty · RMP — research method: frame and design research, criticize evidence, synthesize studies (RMP.7) |
@@ -92,27 +75,31 @@ a Suite name (`Management`, `Engineering`, `Foundational`, `HCE`) prints its "Ch
 | **Practice change and spread** | IS — implementation facilitation: put an evidence-informed practice to use locally · DTM — how practices persist and spread, and how protective action changes outcomes |
 | **Rhythm, music and dance** | RHY — embodied rhythmics · MDPE — music and dance practice engineering |
 
-The Library's own map of how these fields connect: `dpfs/_index.md` (catalogue) and
-`library/reference/_index.md` (Library Architectural Reference).
+For connections between fields see `library/reference/_index.md`.
 
 ### Map C — Common troubles (what went wrong → pattern)
 
-Frequent situations in work with an agent, as people notice them. The first ID is where to start; an ID
-after · covers the neighbouring case named before it. For a near miss, compare cards: `find_pattern.py C.42 A.11.OP`.
+Start with the first ID for the trouble at hand. Switch when the condition on the right fits better.
+These routes extend Anatoly Levenchuk's cheatsheet with situations from agent work.
 
-| What went wrong | Pattern |
+| What needs to change | Start here and distinguish |
 |---|---|
 | **The answer itself** | |
 | Bureaucratic, mumbling text with needless caveats | F.19 |
 | Asked for expertise, the agent repeats "not proven, not verified" instead of giving a judgment from the available evidence | C.11.DUA |
-| After a long dig into details, the original question is still unanswered | C.39.QR |
-| "Make it three times shorter" drops what matters or turns "sometimes helps" into "always works" | A.6.3.CSC |
+| A useful subtask, delegated result or report leaves the original question open | C.39.QR — what carries over to the requested whole, and what is still missing? |
+| Benchmark or test passed, but the result got worse for users | E.13 — check the intended benefit and what regressed · C.16.MR if the measurement itself needs repair |
+| Shorten a text without losing meaning or turning “sometimes helps” into “always works” | A.6.3.CSC |
 | A written plan passed off as done work, a description as a running system, a tool as a skill | A.7 |
 | **Working with an agent over time** | |
-| Hand over a job without nudging after every step: the result, means, authority and a clear "done" | GOALS.7 |
-| Continue after a break or a handoff from the right place, with what is done and what remains | A.15.10 |
-| After "no, I meant something else", redo the reasoning and conclusions that depended on it | B.5.RR |
-| A discussion that goes nowhere: work through objections, combine useful ideas, reach an answer | B.5.SD when no shared answer has been built · CB.13 when no one has the mandate to decide (unsure which: ask) |
+| Give an agent a goal, means, authority and a clear “done” | GOALS.7 when an ordinary instruction leaves these unclear |
+| Multi-agent orchestration or delegation to subagents may lose something between contributors | SYSE.44 — what decision can their results jointly support? · A.15.7 if the next action is undecided · C.24 for tool calls once it is fixed |
+| An agent keeps missing applicable methods | A.15.11 for a missed cue · SYSE.47 when a known step loses a needed result |
+| Did a skill improvement actually help the agent? | SYSE.46 — compare performance on representative work with the previous support |
+| Restart interrupted work or resume after an agent handoff | A.15.10 when purpose, method or remaining work is in doubt. Continue directly when clear. |
+| Wrong premise or “I meant something else” | B.5.RR — revise affected conclusions and briefs, preserve independent evidence |
+| New evidence challenges a decision already made | C.11.DBR — which grounds changed, and should the choice stand? |
+| A discussion goes in circles or reviewers agree without resolving objections | B.5.SD to resolve objections against evidence · CB.13 if nobody has the mandate to decide |
 | **Explaining and writing** | |
 | Explain exactly where the reader stopped understanding, with an example that shows how it works | EXD.4 repair in dialogue · EXD.2 the example · EXD.1 when it is unclear what needs explaining |
 | Turn scattered thoughts into a text people can follow that still sounds like its author | NSTD.1 purpose and what must survive · NSTD.3 missing connections · B.5.WN while they are still working notes |
@@ -122,70 +109,64 @@ after · covers the neighbouring case named before it. For a near miss, compare 
 | Recover what an author means by familiar words before inventing a meaning | F.0.1 |
 | "Author A thinks…, author B…" — compare their ideas and show what follows from them together | F.0.2 |
 | Choose what is worth reading for the question instead of fifty random links | F.1 |
-| "Nothing found" — reformulate queries, read the sources themselves, state what they give the answer | KCAE.SEARCH · KCAE.ASSESS for what a found source supports |
+| Search failure or “nothing found” | KCAE.SEARCH — change queries and inspect sources · KCAE.ASSESS for what a source supports |
 | Trace each important claim to a source that actually supports it | A.10 |
 | A pile of studies: where they agree, why they differ, how many independent results versus retellings | RMP.7 |
 | **Explanations and options** | |
-| The agent falls for the first plausible explanation | B.5.2 |
-| "It is all because of X" → how X produces the result, rival causes, observations that tell them apart | C.28.CM |
-| Five "different" options that are one idea under five names | C.40 · ways to obtain one result → C.38 · structures of a system → C.32 |
-| "We have only two options and both are bad" — restate the problem, find other moves, compare consequences | PSDA.1 → PSDA.5 → PSDA.8 |
+| The agent accepts the first plausible explanation | B.5.2 — generate and compare rival accounts |
+| A list mixes symptoms, causes and effects, or someone claims a single root cause | C.28.CM — trace the mechanism, identify a rival and a distinguishing observation. Check it before recommending a fix. |
+| Five “options” are the same idea under different names | C.38 for different ways to one result · C.40 to develop a branching search · C.32 for alternative structures |
+| “Both options are bad” | PSDA.1 if the framing rules out useful responses · PSDA.5 to construct options · PSDA.8 to compare consequences |
 | **Systems, strategy and ways of working** | |
 | "Improve collaboration" or "adopt AI" without a way to get the result: who does what, with what, how actions connect | C.39 |
 | A project whose answers to "for whom and why", "how it works", "what it is made of" and "who builds it" do not line up | A.1.STM |
 | Only one system design on the table: alternative structures, what each part does, and what each sacrifices | C.32 (it starts from one described system, C.30) · from an outside need through structure to a decision → C.32.P2S |
 | Buy, build or "give it to AI": the same result compared by implementation, upkeep and later exit | C.38 · inside an engineering project → SYSE.24 |
-| A fashionable practice, a rewrite or a replacement versus how you already work: the real gain, switching and running costs | C.11.CRC |
-| "Collect metrics and make a plan" → who chooses which action from which observations, and when to change the decision | C.43 |
+| Compare contributions of a rewrite or a new practice against current work, including switching and running costs | C.11.CRC |
+| We collect metrics but nothing changes | C.43 — who can act on which observation, and what would change the next action? · C.28.CM for the cause · E.13 for a misleading metric |
 | Strategy versus reality: the wanted result, the way to it, and enough people and money for every promise | STR.18 · field detail: MKT market, MA costs, FIN finance |
 | **Improving work** | |
 | What to improve next: where effort is lost or a useful result is missed, and which change pays off | C.39.WI |
-| Remove make-work while keeping the needed result — including "time saved" by an agent that costs an hour to fix | C.42 · whether a mandatory step, check or record (proposed or already required) earns its place → A.11.OP |
+| Remove make-work without shifting the cost downstream | C.42 · A.11.OP for whether a discretionary step earns its place. Check binding obligations at their source before proposing removal. |
 | Reviews that actually improve the result: check that edits help, keep what worked, stop endless polishing | E.23 |
 | Training after which people can do the new work, checked in the work rather than in a retelling | HCD.1 what later work needs · HCD.11 check in representative work · HCD.12 transfer |
 
-### Step 1 — Resolve the starting point
+### Step 1 — Choose the smallest useful starting point
 
-Resolve every ID from a map with `find_pattern.py`: its *use when* and *not when* lines say whether the
-pattern fits before you open the file. A framework's entries run Situation → Start with → Stop or return.
+Pick the pattern whose result would change your next move. A card or keyword match is a lead.
+Read the source before claiming application. If the problem frame rules it out, change course.
 
-### Step 2 — Read the narrowest part of the pattern
+### Step 2 — Read only the part that does the work
 
-1. Read only the file you need. Do NOT load entire sections or whole frameworks.
-2. Pattern files share one layout. Read `:1 Problem frame` (does it fit the case?) and `:4 Solution`
-   first; some patterns open with `:0 Use this when`. Use `:7 Conformance Checklist` to check your own
-   result and `:8 Anti-patterns` to spot a known failure. `:12 Relations` names neighbouring patterns.
-   `find_pattern.py` prints the line of each part, so a long file can be read by line range.
-3. Links point to local files. Follow one only when the current result needs what it supplies; a
-   citation can be enough as it is.
+`--read ID` shows source excerpts from the problem frame, solution and checklist where present.
+For a cut passage follow the printed lines or open a specific subsection with `--read ID:4.1`.
+Use the section map for exceptions, examples or nonstandard layouts. Follow another pattern only
+for a contribution still missing. Reuse an adequate result already in hand.
 
-### Step 3 — Apply in plain language
+### Step 3 — Do the requested work
 
-Use plain language for the user. Introduce FPF-internal names (U.Holon, Gamma, F-G-R)
-only when they add precision the user needs. Stop at the first useful result — a practical entry's
-"Stop or return" line says when (E.11.PUA). Cite the full ID (for example `GOALS.7:4`) when the user
-may want to read the source. Your own answer is subject to the first group of Map C: say plainly what
-you conclude (F.19, C.11.DUA) and bring it back to the original question (C.39.QR).
+Apply the method to the user's facts. Give the decision and what would change it, a diagnosis
+supported by the evidence, or the requested artifact. If new evidence overturns earlier advice,
+say why. Use ordinary language. Cite the exact ID when it helps someone return to the source.
 
-### Step 4 — Compose findings across sections and frameworks
+### Step 4 — Return to the original question
 
-1. State each pattern's contribution in one line ("Bounded Contexts gives the parts; Trust Calculus scores our confidence in each").
-2. An apparent conflict between patterns is usually a level confusion (role vs. function, method vs. work): check it with A.7 Strict Distinction.
-3. Order the synthesis: the parts first, then confidence, then what to do about the gaps.
-4. A DPF method and the Core patterns it cites are one line of reasoning; do not restate a Core pattern the DPF already applies.
-5. Weave the patterns into an answer to the user's actual question; do not just list them.
+When delegating or combining results, ask whether correct parts could still leave the whole unusable.
+If checkout got faster but returns rose, compare the full cost per completed order. Agreement among reviewers alone cannot settle it.
+
+Stop following references when you have enough to proceed (E.11.PUA). Finish the user's task.
+Check the result against the intended use and constraints. If blocked, say what remains open and
+what would settle it. Keep these checks in the work itself, without a separate FPF report.
 
 ## Library layout
 
-`PATTERN-INDEX.md` maps every ID to its file (generated). `sections/` is the Core, one folder per Part with
-an `_index.md`; `dpfs/` the frameworks (`dpfs/_index.md` catalogue, Suite and framework `_index.md`
-entries); `library/USING-FPF.md` the upstream rules for references, editions and citations;
-`library/CHANGELOG.md` the upstream changes by date.
+See `PATTERN-INDEX.md` for IDs and files, `dpfs/_index.md` for fields, `library/USING-FPF.md` for
+citations and editions, and `library/CHANGELOG.md` for upstream changes.
 
 ## Attribution and license
 
 Adapted from the *FPF Library* by Anatoly Levenchuk ([ailev/FPF](https://github.com/ailev/FPF), upstream
 commit `891e266e252832781c8ffc078cddff0eb0a77958`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
-split into section files with generated indexes and local links; routing and Map C (a paraphrase of
-Anatoly Levenchuk's cheatsheet of frequently used patterns) added. Not endorsed by the FPF author. Full
+split into section files with generated indexes and local links; routing and an extended Map C based on
+Anatoly Levenchuk's cheatsheet added. Not endorsed by the FPF author. Full
 notice and the list of changes: [README.md](README.md#license). Skill packaging and scripts: MIT.
