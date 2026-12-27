@@ -24,7 +24,7 @@ Use this skill when the user asks:
 - "Is this project actively maintained?"
 - Before onboarding onto an unfamiliar codebase.
 
-Do not use this skill for file-level blame or provenance — use `investigating-repository-history` for that.
+Do not use this skill for file-level blame or provenance — use `tracing-decision-history` for that.
 
 ## Quick start
 

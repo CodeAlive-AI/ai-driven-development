@@ -163,8 +163,8 @@ kubernetes. The SQLite index pays that cost once and then answers in ~0.1 s, whi
 it wins as soon as you have more than a couple of names to settle. `--pickaxe-regex` (for
 whole-identifier matching) is another ~40× slower again; don't reach for it.
 
-The agent may also use the [investigating-repository-history](../../investigating-repository-history/)
-skill when an item needs PR discussion and review comments, not just commits — that
+The agent may also use the [tracing-decision-history](../../tracing-decision-history/)
+skill when an item needs agent sessions, PR discussion and review comments, not just commits — that
 is where the human reasoning behind a rename usually lives.
 
 ## Protocol

@@ -76,7 +76,7 @@ On `simonw/llm` that path triggers at 56% — the agent reclassifies and the fin
 correct, whereas asserting the keyword guess would have shipped `Other: 56%` as the headline
 finding. Technology labels carry the same caveat: they are path heuristics, not an import graph.
 
-## How it complements `investigating-repository-history`
+## How it complements `tracing-decision-history`
 
 That skill answers "why does this specific code exist" at the file/symbol level. This one answers "what has the whole repo been doing" — useful for onboarding, maintenance triage, or understanding a codebase before diving in.
 

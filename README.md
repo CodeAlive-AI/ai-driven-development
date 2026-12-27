@@ -77,7 +77,7 @@ Disciplined approaches that improve how agents and humans collaborate on code.
 | [pragmatic-verification](skills/pragmatic-verification/) | Helps an agent choose which checks earn their keep, from unit and integration tests to contracts, e2e and exploratory QA in a browser or on a device. Covers what to mock, how to spot misleading or flaky checks and when a few examples suffice. Includes property-based testing across levels, from finding a rule to generating histories, checking what ran and replaying failures. Hands bounded protocol questions to `pragmatic-quint`. Audits tests and gates with parallel reviewers. Thanos mode proposes cuts and moves to cheaper levels, identifying which surviving checks still catch the same defects. |
 | [pragmatic-quint](skills/pragmatic-quint/) | Formal models with [Quint](https://quint.sh) for application code, only where they beat a simpler check. A reading screen and a threshold sentence decide whether an ordering question (retries, redeliveries, leases, crashes, concurrent actors) deserves a model; the model is recovered from the code as it is, checked, and its counterexample replayed against the real code as an ordinary test. Says what each result proves and keeps the least: usually the test stays and the model goes. Checks that a model can follow runs recorded from the real code, and refuses damaged ones. On request hunts for unknown bugs with separate agents for the rules, the model, the attack and the verdict, as a Claude Code workflow or by hand elsewhere. Carries the official Quint guides inside, pinned, so nothing else needs installing; includes a worked example with real output. Manual by default: called by name or handed a question by `pragmatic-verification`, so it costs nothing in the startup catalog; "no model" is a valid outcome The hunt is expensive (one trial: 7 agents, 3 hours, half a million output tokens), so it shows an estimate and starts only after your yes. |
 | [plan-mode](skills/plan-mode/) | Planning gate for any project change. Investigate context → analyse the task → surface ambiguities, contradictions, risks, and blockers → ask focused questions → produce an evidence-based, step-by-step plan → implement **only after explicit approval**, then validate. Compact always-on `SKILL.md` + full `PROTOCOL.md` |
-| [investigating-repository-history](skills/investigating-repository-history/) | Reconstruct historical intent before risky edits. Local `git blame`/`log` + GitHub PR/review evidence (via `gh`, never direct API), with squash/rebase/cherry-pick/rename/revert anomaly handling, decision-atom extraction, and confidence-scored output — produces a cited history note instead of guessing |
+| [tracing-decision-history](skills/tracing-decision-history/) | Find out why something in a repository is the way it is, and tell a recorded reason from a guess. Follows the trail agent-written projects leave: docs → full commit descriptions → the coding-agent session named in the commit (`Agent-Session:`) → the first conversation that raised the subject → pull requests, where there are any. A read-only script searches local Claude Code and Codex logs, compressed and archived ones included, and prints only what people and agents wrote |
 | [refactoring-csharp](skills/refactoring-csharp/) | One-shot Roslyn contract for renaming C# symbols from `file + 1-based line + oldName`, with dry-run preview, safe file moves for supported named types, and explicit error codes |
 | [repo-activity-summary](skills/repo-activity-summary/) | Summarize what a repository has *been doing* from local `git log` — technologies, work types, churn hotspots, contributor patterns, velocity, and health signals. Stdlib-only Python, no network or API keys. Benchmarked at **−42% cost / −37% wall clock** versus the same agent answering the same question unaided, at equal factual accuracy; flags its own low-confidence classification instead of asserting it |
 
@@ -148,7 +148,6 @@ ai-driven-development/
 │   ├── fetch-url-as-markdown/
 │   ├── fpf-problem-solving/
 │   ├── installing-cli-tools/
-│   ├── investigating-repository-history/
 │   ├── maintaining-macos-health/
 │   ├── maintaining-windows-health/
 │   ├── plan-mode/
@@ -160,6 +159,7 @@ ai-driven-development/
 │   ├── repo-activity-summary/
 │   ├── semantic-scholar-deep/
 │   ├── skills-management/
+│   ├── tracing-decision-history/
 │   ├── ubiquitous-language/
 │   ├── ux-best-practices/
 │   └── windows-qa-engineer/
