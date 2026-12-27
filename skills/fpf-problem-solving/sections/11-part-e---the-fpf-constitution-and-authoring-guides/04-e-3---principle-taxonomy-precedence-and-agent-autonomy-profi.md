@@ -3,7 +3,7 @@
 > **Status:** Stable
 
 ### E.3:1 - Problem frame
-When several provisions govern a decision, start with [the decision and the applicable provisions in §4.2](#e342---precedence-stack). Establish whether you can meet them together, which rule takes priority if they conflict, and who can settle an outstanding case or change the standing rule. Use §6 to design or select an autonomy oversight profile. Specify the decisions it permits, the limits, and the independent authority that can withdraw permission. When applying the profile, bind it to the actual action, budget and permission window. E.2 supplies the eleven constitutional pillars; their names alone do not settle a conflict.
+When several provisions govern a decision, start with [the decision and the applicable provisions in §4.2](04-e-3---principle-taxonomy-precedence-and-agent-autonomy-profi.md#e342---precedence-stack). Establish whether you can meet them together, which rule takes priority if they conflict, and who can settle an outstanding case or change the standing rule. Use §6 to design or select an autonomy oversight profile. Specify the decisions it permits, the limits, and the independent authority that can withdraw permission. When applying the profile, bind it to the actual action, budget and permission window. E.2 supplies the eleven constitutional pillars; their names alone do not settle a conflict.
 
 ### E.3:2 - Problem
 

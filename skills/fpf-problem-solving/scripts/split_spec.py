@@ -52,7 +52,7 @@ ROOT_FILES = {
 ROOT_IGNORED = {"LICENSE"}  # plain license text; SKILL.md links the upstream licensing scope
 
 FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
-HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
+HEADING_RE = re.compile(r"^ {0,3}(#{1,6})\s+(.*?)\s*$")
 # A heading that starts with an identifier: A.1, C.11.DUA, GOALS.7, KCAE.USE,
 # GOALS.Reference:2, HCD.12:4.1, FPF.Reference:16
 ID_HEADING_RE = re.compile(
@@ -121,6 +121,8 @@ def first_sentence(lines_block: list[str], max_chars: int = 200) -> str:
         if not stripped or stripped.startswith(("#", "|", "---")):
             continue
         desc = re.sub(r"[*`>]", "", stripped).strip()
+        # The summary lives in a different file. A bare fragment would point into the index.
+        desc = re.sub(r"\[([^\]]+)\]\(#[^)]+\)", r"\1", desc)
         if len(desc) > 20:
             if len(desc) > max_chars:
                 desc = desc[:max_chars].rsplit(" ", 1)[0] + "..."

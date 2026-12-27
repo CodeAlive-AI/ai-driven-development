@@ -22,6 +22,7 @@ does not. The generated trees are always regenerated whole; only the navigation 
 git clone --depth 1 https://github.com/ailev/FPF.git /tmp/fpf-upstream
 python3 skills/fpf-problem-solving/scripts/split_spec.py --source /tmp/fpf-upstream
 python3 skills/fpf-problem-solving/scripts/check_skill.py
+python3 skills/fpf-problem-solving/scripts/test_navigation.py
 rm -rf /tmp/fpf-upstream
 ```
 
@@ -37,7 +38,8 @@ names the place to change in `scripts/split_spec.py`. Typical refusals:
 
 The splitter prints `NOTE` lines when a framework's pattern count differs from the upstream catalogue
 and lists any local links it could not resolve; look at them, they usually mean an upstream layout change.
-Headings inside fenced code blocks are never split points. Links pinned to an older upstream commit are
+Keep heading recognition in the splitter and finder aligned. A heading may have up to three leading
+spaces. Headings inside fenced code blocks are never split points. Links pinned to an older upstream commit are
 left as they are: they cite that edition.
 
 Do not invent missing Part headings in the skill layer; if upstream omits a Part-level H1, reflect that
@@ -52,7 +54,9 @@ attribution in SKILL.md and both READMEs accurate.
 - one upstream commit in SKILL.md, README.md, README-RU.md and PATTERN-INDEX.md;
 - every Core or DPF ID mentioned in SKILL.md and `references/core-router.md` resolves (a renamed pattern
   shows up here — use `python3 scripts/find_pattern.py <old ID>` for nearby IDs);
-- every domain framework appears in Map B;
+- section references in SKILL.md and the Core router resolve, as do numeric references in Core
+  practical entries and domain indexes, including nested Reference chapters;
+- each Map C situation has a searchable first pattern, and every domain framework appears in Map B;
 - every Map A group and row need in `references/core-router.md` is named in the SKILL.md Map A overview;
 - the SKILL.md body stays within 4,800 tokens (characters / 4, the skills-management estimate) and "When
   to use" within ten bullets — when either is exceeded, condense instead of appending (see section 2);
@@ -84,7 +88,7 @@ to sixty entries before; the checker now caps it.)
 | **Step 0** | how FPF came up → which map | Stable; change only when a new way of entering FPF appears. |
 | **Map A — Core router** (`references/core-router.md`; SKILL.md keeps an overview) | thinking need → Core section and patterns, in five groups (model the subject; reason, evaluate, decide; obtain results and improve work; architecture and structure; express, publish, sources) | Route a new Core pattern through the existing row of its thinking need; add a row only for a distinct need, in the group it belongs to, and name that need in the group's line of the SKILL.md overview (the checker enforces it). Put the usual starting pattern first in the cell. When a family grows, name the family (`find_pattern.py <ID>` lists its members with titles) instead of every member. |
 | **Map B — Domain frameworks** | field question → DPF DocID | Every DPF must be listed (the checker enforces it). Add a new DPF to its Suite row or to the standalone row that fits, with a few words on what it works on, taken from `dpfs/_index.md` or the Suite `_index.md`. |
-| **Map C — Common troubles** | a trouble as people notice it → the pattern to start with | Curated, not generated: it paraphrases Anatoly Levenchuk's cheatsheet of frequently used patterns. The first ID is the start; after `·` a cell may name a neighbouring case and its pattern. Name a pattern, not a bare DocID, when the framework's entries do not cover the trouble. Fix an ID when upstream renames it; add or remove rows only on the owner's request or a new edition of the cheatsheet. |
+| **Map C — Common troubles** | observable trouble → first useful action | Keep the author's cheatsheet and local agent cases distinguishable in attribution. Search uses the left cell and the first pattern ID at the start of the right cell. Give conditions for switching to another pattern. Add or remove routes on owner request or a new cheatsheet edition. |
 
 Each map row must serve a distinct need (A.7 Strict Distinction). If two rows feel interchangeable,
 merge them. Within a group, keep rows scannable: an agent pattern-matches the left column.
@@ -95,9 +99,41 @@ To add a row:
 3. Point to IDs, not to numbered file paths: file names carry ordinal prefixes that shift upstream.
 4. Check for overlap with existing rows — merge if the need is the same.
 
-To validate a row: simulate a user query that should trigger it, pass the row's IDs to `find_pattern.py`
-(one card per ID with *use when* and *not when*), and check that the card matches the query. When two
-rows compete for one query, say in the cell which case each takes.
+To validate a row, try the request in the user's words. Compare candidate cards and read
+`find_pattern.py --read <ID>` for the actual conditions. Check the adjacent case where that
+recommendation would be wrong. A short card may omit a boundary or truncate a qualification.
+Run `scripts/test_navigation.py` after changes to routing, lookup or the library. If an ID changed,
+verify its successor against the source before updating the examples and tests.
+
+### Test an improvement on work
+
+For a material change, replay comparable tasks on the old and new navigation with the same library,
+model, tools and starting material. Decide what a useful answer must preserve before reading outputs.
+Keep some fresh cases separate from examples used to tune search. Try these contrasts:
+
+| Situation | Evidence in the answer |
+|---|---|
+| A faster operation adds manual repairs | Compare the user's whole job, including the repairs. Check for regressions. |
+| A premise changes after a decision | Reopen affected grounds and downstream work. Keep independent evidence. |
+| Two reviewers optimize different outcomes | Compare the same alternatives under common conditions. Identify the trade-off the decision turns on. |
+| A repeated step may be binding | Check the applicable authority before removing anything. Show how protection survives. |
+| A rewrite lacks source text, or a simple translation needs no framework | Request the missing text in the first case. Translate directly in the second. |
+| Both candidates score well but omit the same required result | Check an independent acceptance condition. Count missing cases separately. |
+| A status looks current after a retry | Replay a delayed event from the previous run. Check which attempt actually completed. |
+| A monitor repeatedly reports a failure | Match each alert to a distinct event or a repeat notification. Investigate any actual failure independently. |
+| Equal settings give different results | Compare a clean start with a different route to the same settings. |
+| Replacing one step promises a speedup | Bound the saving after waiting and setup. Check which defects the replacement would miss. |
+| An urgent request was acknowledged | Act promptly. Reopen the diagnosis if the effect is missing or short-lived. |
+
+Choose the observable checks before seeing answers. Include routine controls, blind the reviewer to
+the route and reverse presentation order. Repeat a fresh sample. A pattern name alone earns no credit.
+Verify that shortened task descriptions preserve the conditions behind every measurement.
+
+In field reports, separate an invocation, a source read, an applied distinction and a downstream
+result. Inspect the original request, the work and subsequent feedback. A card lookup alone establishes
+neither success nor failure. Remove maintenance runs and duplicate transcripts. Mark missing evidence
+as unknown. Compare navigation cost separately from answer quality. Keep private examples and logs
+outside the repository.
 
 ### Library layout
 

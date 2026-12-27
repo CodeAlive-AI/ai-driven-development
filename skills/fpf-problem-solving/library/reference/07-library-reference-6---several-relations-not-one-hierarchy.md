@@ -117,7 +117,7 @@ Use a qualified expression where it affects what the reader can infer or do.
 | Position among narrower or broader kinds | taxonomic level; specialization |
 | The temporal quantity being compared | timescale; update period; planning horizon |
 | Who may change an identified choice or commitment | decision authority |
-| Which applicable provision governs a disputed choice in FPF | FPF precedence rank and any applicable priority. Use [E.3:4.2](FPF-Spec.md#e342---precedence-stack) to decide the case or identify who can resolve it. |
+| Which applicable provision governs a disputed choice in FPF | FPF precedence rank and any applicable priority. Use [E.3:4.2](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/04-e-3---principle-taxonomy-precedence-and-agent-autonomy-profi.md#e342---precedence-stack) to decide the case or identify who can resolve it. |
 
 Keep a source's well-defined term. For example, the ISA-95 account in [OPC 10030 §4.2.3](https://reference.opcfoundation.org/specs/OPC-10030/4.2.3) uses *activity levels*. Recover that activity relation rather than automatically replacing *levels* with *layers*. [FPF C.30.STRAT:4.2](../../sections/09-part-c---kernel-extension-specifications/68-c-30-strat---clarify-stratification-and-architecture-source.md#c30strat42---recovered-meanings-and-patterns-to-use) gives the local functional-layer/modular-level distinction and the other meanings to recover. A spatial or temporal “scale” does not automatically identify a *Scale* in a measurement model. State the quantity, unit and comparison required by the present measurement claim.
 

@@ -4,10 +4,12 @@
   python3 scripts/find_pattern.py F.19               a PatternID: when to use it, its family, its section map
   python3 scripts/find_pattern.py C.38 C.40 SYSE.24  several IDs: a short card each, to choose the one that fits
   python3 scripts/find_pattern.py HCD.12:4.1         a section reference: the line of that section
+  python3 scripts/find_pattern.py --read GOALS.7     source excerpts for fit, application and checking
+  python3 scripts/find_pattern.py --read C.40:4.8.1  read one section with exact line bounds
   python3 scripts/find_pattern.py GOALS              a DocID: its entries (situation -> start with) and patterns
   python3 scripts/find_pattern.py FPF                the Core: practical entries and parts
   python3 scripts/find_pattern.py --search shared specialists okr
-                                                     English words: ranked entries, titles, keywords and
+                                                     English words: ranked Map C routes, entries, titles, keywords and
                                                      "use this when" text; partial matches are labelled
 
 Paths are relative to the skill directory printed on the first line.
@@ -31,7 +33,7 @@ ID_RE = re.compile(rf"\b({ID_PAT})")
 LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)\s]*)\)")
 TOKEN_RE = re.compile(rf"\[([^\]]*)\]\(([^)\s]*)\)|\b({ID_PAT})")
 USE_RE = re.compile(r"use this (?:pattern )?when", re.I)
-NOT_RE = re.compile(r"not this pattern when|cheap non-use", re.I)
+NOT_RE = re.compile(r"^\W*(?:not this pattern when|cheap non-use|ordinary non-use boundary)\W*", re.I)
 SCRIPT = "python3 scripts/find_pattern.py"
 STOP = set("a an and are as at be by can could do does for from how i in into is it its my no not of on or our "
            "should so that the their them they this to us we what when where which who why will with without "
@@ -58,12 +60,21 @@ def headings(rel: str) -> list[tuple[int, int, str]]:
     for n, line in enumerate(file_lines(rel), 1):
         f = re.match(r"^\s*(`{3,}|~{3,})", line)
         if f:
-            fence = None if fence and f.group(1)[0] == fence[0] else (fence or f.group(1))
+            if not fence:
+                fence = f.group(1)
+            elif f.group(1).startswith(fence) and not line[f.end():].strip():
+                fence = None
             continue
-        h = re.match(r"^(#{1,4})\s+(.*)$", line)
+        h = re.match(r"^ {0,3}(#{1,6})\s+(.*)$", line)
         if h and fence is None:
             out.append((n, len(h.group(1)), h.group(2).strip()))
     return out
+
+
+def heading_ref(title: str) -> str:
+    """Keep the letter in a spaced reference such as 'C.3.A:Annex B'."""
+    annex = re.match(r"(\S+:Annex [A-Z])\b", title)
+    return annex.group(1) if annex else title.split()[0]
 
 
 @dataclass
@@ -91,6 +102,7 @@ class Library:
             m = ROW_RE.match(line)
             if section is not None and m and not m.group(1).startswith(("DocID", "ID", "---")):
                 section[m.group(1)] = (m.group(2), m.group(3), m.group(4))
+        self.canonical = {k.lower(): k for k in [*self.pats, *self.pubs]}
         self.by_path: dict[str, str] = {}
         for ident, (_, rel, _) in self.pats.items():
             self.by_path.setdefault(rel, ident)
@@ -100,7 +112,7 @@ class Library:
     # ------------------------------------------------------------------ IDs and entries
 
     def known(self, token: str) -> bool:
-        return token in self.pats or token in self.pubs or token.partition(":")[0] in self.pats
+        return token in self.pats or token in self.pubs or (":" in token and self.lookup(token) is not None)
 
     def ids_in(self, text: str, base: Path) -> list[str]:
         """IDs in order of appearance, from ID text and from links to local pattern or framework files."""
@@ -186,6 +198,21 @@ class Library:
         flush()
         return entries
 
+    def trouble_routes(self, lines: list[str] | None = None) -> list[Entry]:
+        """Index only the leading recommendation for each Map C situation."""
+        routes = []
+        active = False
+        if lines is None:
+            lines = file_lines("SKILL.md")
+        for n, line in enumerate(lines, 1):
+            if line.startswith("#"):
+                active = line.startswith("### Map C ")
+            if active and line.startswith("|"):
+                cells = line.strip("|").split("|")
+                if len(cells) == 2 and (match := ID_RE.match(cells[1].strip())):
+                    routes.append(Entry("SKILL.md", n, plain(cells[0]), "", [match.group(1)]))
+        return routes
+
     def entry_files(self) -> list[str]:
         files = [CORE_ENTRIES] if (SKILL_DIR / CORE_ENTRIES).is_file() else []
         files += sorted(p.relative_to(SKILL_DIR).as_posix() for p in (SKILL_DIR / "dpfs").rglob("_index.md"))
@@ -227,8 +254,8 @@ class Library:
                 use = plain(para_after(frame))
         notwhen = ""
         for i, l in enumerate(head):
-            if NOT_RE.search(l) and not l.startswith("#"):
-                text = re.sub(r"^\W*(not this pattern when|cheap non-use)\W*", "", plain(l), flags=re.I)
+            if NOT_RE.match(plain(l)) and not l.startswith("#"):
+                text = NOT_RE.sub("", plain(l))
                 notwhen = text if len(text) > 60 else (text + " " + plain(para_after(i))).strip()
                 break
         return use, notwhen
@@ -242,9 +269,9 @@ class Library:
         print(f"  file: {rel} ({n} lines)")
         use, notwhen = self.fit_lines(rel)
         if use:
-            print(f"  use when: {short(use, 420)}")
+            print(f"  use when: {short(use, 420 if titles else 250)}")
         if notwhen:
-            print(f"  not when: {short(notwhen, 320)}")
+            print(f"  not when: {short(notwhen, 320 if titles else 200)}")
         fam = self.family(ident)
         if fam and titles:
             print(f"  family ({len(fam)}):")
@@ -265,15 +292,52 @@ class Library:
             print(f"  publication: FPF Core — {self.pubs.get('FPF', ('', 'sections/'))[1]}")
         hs = headings(rel)
         if section:
-            ref = f"{ident}:{section}"
-            hit = [h for h in hs if h[2].startswith(ref + " ") or h[2] == ref]
-            print(f"  section {ref}: " + (f"line {hit[0][0]} — {hit[0][2]}" if hit else "heading not found; see the section map"))
+            n, _, title = next(h for h in hs if heading_ref(h[2]).lower() == section.lower())
+            print(f"  section {section}: line {n} — {title}")
         print("  sections:")
         for n, level, text in hs[1:]:
             if level <= 3:
                 print(f"    L{n:<5} {text}")
-        print("  read: Problem frame and Solution first; check your result against the Conformance Checklist;\n"
-              "        Relations names neighbouring patterns. Stop at the first useful result.")
+        print(f"  read: {SCRIPT} --read {section or ident}")
+        print("  Stop following links when you can finish the original task. Check the result in its intended use.")
+
+    def read(self, ident: str, section: str | None) -> bool:
+        """Show bounded source text, retaining reliable file coordinates for continuation."""
+        rel = self.pats[ident][1]
+        lines = file_lines(rel)
+        hs = headings(rel)
+        print(f"file: {rel}")
+        if not lines:
+            print("Source file missing.", file=sys.stderr)
+            return False
+        targets = [f"{ident}:{n}" for n in (1, 4, 7)]
+        if section or not any(heading_ref(title) in targets for _, _, title in hs):
+            targets = [section or ident]
+        seen = False
+        for target in targets:
+            for start, depth, title in hs:
+                if heading_ref(title).lower() != target.lower():
+                    continue
+                end = next((n - 1 for n, level, _ in hs if n > start and level <= depth), len(lines))
+                budget = 8000 if len(targets) == 1 else 2400
+                print(f"\n{target} (lines {start}–{end})")
+                seen = True
+                for n in range(start, end + 1):
+                    line = lines[n - 1]
+                    if len(line) > budget:
+                        print(f"[excerpt ends here. Continue at L{n} through L{end} in {rel}]")
+                        children = [(i, t) for i, level, t in hs if n <= i <= end and level == depth + 1]
+                        for i, t in children[:6]:
+                            print(f"  L{i} {short(t, 100)}")
+                        if len(children) > 6:
+                            print(f"  … {len(children) - 6} more subsections")
+                        break
+                    print(f"L{n} {line}" if section and line else line)
+                    budget -= len(line) + 1
+                break
+        if not seen:
+            print(f"No standard sections here. Open {rel} directly.", file=sys.stderr)
+        return seen
 
     # ------------------------------------------------------------------ publications
 
@@ -315,25 +379,48 @@ class Library:
 
     # ------------------------------------------------------------------ resolution and search
 
+    def section_line(self, ident: str, ref: str) -> int | None:
+        hits = [n for n, _, title in headings(self.pats[ident][1]) if heading_ref(title).lower() == ref.lower()]
+        return hits[0] if len(hits) == 1 else None
+
     def lookup(self, arg: str) -> tuple[str, str, str | None] | None:
-        """(kind, id, section) for a PatternID, DocID or section reference, case-insensitively."""
-        lower = {k.lower(): k for k in list(self.pats) + list(self.pubs)}
-        for c in (arg, lower.get(arg.lower(), "")):
-            if c in self.pats:
-                return "pattern", c, None
-            if c in self.pubs:
-                return "publication", c, None
-        if ":" in arg:
-            base, _, sec = arg.partition(":")
-            c = base if base in self.pats else lower.get(base.lower(), "")
-            if c in self.pats:
-                return "pattern", c, sec
+        """Return kind, indexed ID and full heading reference, if requested."""
+        key = arg.lower()
+        ident = self.canonical.get(key)
+        if ident:
+            return ("pattern" if ident in self.pats else "publication", ident, None)
+        if ":" not in key:
+            return None
+        # A pattern owns :4.1, but a Reference chapter can itself be indexed
+        # as e.g. SYSE.Reference:5 and own the nested heading :5.2.
+        base, _, section = key.partition(":")
+        if not section:
+            return None
+        parent = key
+        while parent != base:
+            parent = parent.rsplit(".", 1)[0] if "." in parent.partition(":")[2] else base
+            ident = self.canonical.get(parent)
+            if ident in self.pats:
+                ref = ident + arg[len(ident):]
+                if self.section_line(ident, ref):
+                    return "pattern", ident, ref
+                break
         return None
 
     def not_found(self, arg: str) -> None:
+        base, _, _ = arg.partition(":")
+        parent = self.canonical.get(base.lower())
+        if ":" in arg and parent in self.pats:
+            rel = self.pats[parent][1]
+            refs = [heading_ref(t) for _, _, t in headings(rel)]
+            nearby = difflib.get_close_matches(arg, refs, n=5)
+            print(f"{arg}: no unique section heading in {rel}", file=sys.stderr)
+            if nearby:
+                print("  nearby headings: " + ", ".join(nearby), file=sys.stderr)
+            return
         close = difflib.get_close_matches(arg, list(self.pats) + list(self.pubs), n=8, cutoff=0.6)
         prefix = [k for k in self.pats if k.lower().startswith(arg.lower().rstrip(".") + ".")][:8]
-        print(f"{arg}: not in PATTERN-INDEX.md.", file=sys.stderr)
+        print(f"{arg}: no matching ID or section heading.", file=sys.stderr)
         if prefix or close:
             print("  nearby IDs: " + ", ".join(dict.fromkeys(prefix + close)), file=sys.stderr)
         print(f"  next: {SCRIPT} --search <English words from the pattern's subject>", file=sys.stderr)
@@ -367,10 +454,13 @@ class Library:
         for ident, (title, rel, _) in self.pats.items():
             use = self.fit_lines(rel)[0] if ":" not in ident else ""
             items.append(("pattern", ident, f"{ident} {title}", " ".join(keywords.get(ident, [])) + " " + use))
+        entries = self.trouble_routes()
         for rel in self.entry_files():
-            for e in self.entries_in(rel):
-                entry_by_label[f"{e.path}:{e.line}"] = e
-                items.append(("entry", f"{e.path}:{e.line}", e.name, e.text + " " + " ".join(e.starts)))
+            entries.extend(self.entries_in(rel))
+        for e in entries:
+            label = f"{e.path}:{e.line}"
+            entry_by_label[label] = e
+            items.append(("entry", label, e.name, e.text + " " + " ".join(e.starts)))
         for docid, (title, rel, _) in self.pubs.items():
             items.append(("publication", docid, f"{docid} {title}", ""))
 
@@ -428,9 +518,21 @@ def main(argv: list[str]) -> int:
     print(f"skill: {SKILL_DIR}")
     if argv[0] == "--search":
         return 0 if lib.search(argv[1:]) else 1
+    if argv[0] == "--read":
+        if len(argv) != 2:
+            print(f"usage: {SCRIPT} --read <one pattern or section>", file=sys.stderr)
+            return 1
+        hit = lib.lookup(argv[1])
+        if not hit:
+            lib.not_found(argv[1])
+            return 1
+        if hit[0] != "pattern":
+            print(f"Choose a pattern first: {SCRIPT} {hit[1]}", file=sys.stderr)
+            return 1
+        return 0 if lib.read(hit[1], hit[2]) else 1
     args = [a.strip().rstrip(",;") for a in argv if a.strip().rstrip(",;")]
     found = [(a, lib.lookup(a)) for a in args]
-    ok = all(hit for _, hit in found)
+    ok = bool(found) and all(hit for _, hit in found)
     if len(found) == 1:
         arg, hit = found[0]
         if not hit:
@@ -451,10 +553,8 @@ def main(argv: list[str]) -> int:
         else:
             lib.card(hit[1])
             if hit[2]:
-                ref = f"{hit[1]}:{hit[2]}"
-                line = next((h[0] for h in headings(lib.pats[hit[1]][1]) if h[2].startswith(ref + " ") or h[2] == ref), None)
-                print(f"  section {ref}: " + (f"line {line}" if line else "heading not found"))
-    print(f"\nnext: {SCRIPT} <one ID> — its section map with line numbers")
+                print(f"  section {hit[2]}: line {lib.section_line(hit[1], hit[2])}")
+    print(f"\nnext: {SCRIPT} --read <one ID> for source excerpts, or omit --read for the section map")
     return 0 if ok else 1
 
 
