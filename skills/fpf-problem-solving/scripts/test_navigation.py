@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import check_skill as checker
 import find_pattern as finder
+import split_spec as splitter
 
 
 def run(*args):
@@ -17,6 +18,38 @@ def run(*args):
 
 
 class Navigation(unittest.TestCase):
+    def test_indented_headings_in_source_and_lookup(self):
+        lines = ["## E.3 - Example", " #### E.3:4.2 - First", "   #### E.3:4.3 - Second",
+                 "    #### E.3:4.4 - Code", "~~~", "  #### E.3:4.5 - Fenced", "~~~"]
+        doc = splitter.Doc("FPF-Spec.md", "core", "sections", lines)
+        splitter.scan(doc)
+        expected = [(1, 2), (2, 4), (3, 4)]
+        self.assertEqual([(h.line + 1, h.level) for h in doc.headings], expected)
+        with patch.object(finder, "file_lines", return_value=lines):
+            self.assertEqual([(n, d) for n, d, _ in finder.headings("example")], expected)
+
+    def test_installed_precedence_section(self):
+        code, text = run("--read", "E.3:4.2")
+        self.assertEqual(code, 0)
+        self.assertIn("#### E.3:4.2 ", text)
+        self.assertIn("Precedence Stack", text)
+        self.assertNotIn("#### E.3:4.3 ", text)
+
+    def test_summary_does_not_copy_the_chapters_fragment_to_the_index(self):
+        self.assertEqual(splitter.first_sentence(["Start with [the disputed case](#case) and test it."]),
+                         "Start with the disputed case and test it.")
+
+    def test_search_by_symptom(self):
+        for query, expected in (("test passed users", "E.13"), ("shared failure", "E.13"),
+                                ("missing cases", "C.16.MR"), ("repeated alerts", "C.16.MR"),
+                                ("progress indicator", "A.3.3.TR"), ("urgent fix", "C.43"),
+                                ("same settings", "C.28.CM"), ("slow component", "C.39.WI")):
+            with self.subTest(query=query):
+                code, text = run("--search", query)
+                self.assertEqual(code, 0)
+                first = next(line for line in text.splitlines() if line.startswith("["))
+                self.assertIn(f"→ {expected} ", first)
+
     def test_nested_headings_in_both_layouts(self):
         for ref, parent in (("C.40:4.8.1", "C.40"), ("SYSE.Reference:5.2", "SYSE.Reference:5"),
                             ("FPF.Reference:16.7.2", "FPF.Reference:16"), ("HCD.12:4.1", "HCD.12")):

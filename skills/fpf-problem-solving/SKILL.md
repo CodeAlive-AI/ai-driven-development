@@ -1,6 +1,6 @@
 ---
 name: fpf-problem-solving
-description: "Apply the First Principles Framework (FPF) Library, Core and 36 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
+description: "Apply the First Principles Framework (FPF) Library, Core and 36 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Check what a score or progress signal guarantees, why the same settings give different results, whether replacing a slow component will help, or why an urgent fix did not hold. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
 ---
 
 # First Principles Framework (FPF) Library
@@ -15,6 +15,8 @@ Use the local Core (`sections/`) and 36 domain frameworks (`dpfs/`) to do any of
 - Answer a field question or make an explanation easier to follow without losing its meaning
 
 Answer routine questions directly. Honour explicit FPF requests.
+For an obvious urgent action, act within authority first and check the effect. If delivery failed,
+the problem recurs, signals disagree or the effect remains unknown, return to Map C with that evidence.
 
 ## How to navigate
 
@@ -88,7 +90,8 @@ These routes extend Anatoly Levenchuk's cheatsheet with situations from agent wo
 | Bureaucratic, mumbling text with needless caveats | F.19 |
 | Asked for expertise, the agent repeats "not proven, not verified" instead of giving a judgment from the available evidence | C.11.DUA |
 | A useful subtask, delegated result or report leaves the original question open | C.39.QR — what carries over to the requested whole, and what is still missing? |
-| Benchmark or test passed, but the result got worse for users | E.13 — check the intended benefit and what regressed · C.16.RM to repair a faulty measurement · C.16.MR to establish what an indication measures |
+| A test passed but users fare worse. Could a benchmark hide a shared failure? | E.13 — test each option against one mandatory outcome both could miss. Two fast exports can both drop rows. Check what regressed for users. |
+| A score, rate or count hides missing cases or repeated alerts | C.16.MR — trace one observation back to its source. Who entered the denominator? Match alerts to event IDs and times before counting incidents. Keep failures and unknown outcomes visible. C.16.RM to repair a faulty measurement. |
 | Shorten a text without losing meaning or turning “sometimes helps” into “always works” | A.6.3.CSC |
 | A written plan passed off as done work, a description as a running system, a tool as a skill | A.7 |
 | **Working with an agent over time** | |
@@ -96,6 +99,8 @@ These routes extend Anatoly Levenchuk's cheatsheet with situations from agent wo
 | Multi-agent orchestration or delegation to subagents may lose something between contributors | SYSE.44 — what decision can their results jointly support? · A.15.7 if the next action is undecided · C.24 for tool calls once it is fixed |
 | An agent keeps missing applicable methods | A.15.11 for a missed cue · SYSE.47 when a known step loses a needed result |
 | Did a skill improvement actually help the agent? | SYSE.46 — compare performance on representative work with the previous support |
+| Does a progress indicator guarantee the right state? | A.3.3.TR — find two runs that look alike but need different actions. Replay a late event from a cancelled run after restart. Compare views at the same event position, then check recovery. |
+| A warning, intervention or urgent fix may arrive too late | C.43 — work back from the last useful moment (C.43:4.5). Check delivery, action and effect. Count preventable rework and needless interruptions. |
 | Restart interrupted work or resume after an agent handoff | A.15.10 when purpose, method or remaining work is in doubt. Continue directly when clear. |
 | Wrong premise or “I meant something else” | B.5.RR — revise affected conclusions and briefs, preserve independent evidence |
 | New evidence challenges a decision already made | C.11.DBR — which grounds changed, and should the choice stand? |
@@ -115,6 +120,7 @@ These routes extend Anatoly Levenchuk's cheatsheet with situations from agent wo
 | **Explanations and options** | |
 | The agent accepts the first plausible explanation | B.5.2 — generate and compare rival accounts |
 | A list mixes symptoms, causes and effects, or someone claims a single root cause | C.28.CM — trace the mechanism, identify a rival and a distinguishing observation. Check it before recommending a fix. |
+| Same settings, different results after a switch, retry or restart | C.28.CM — hold input and final settings fixed. Compare a clean start with the failing sequence. Find the first state that differs. Check whether that difference should persist. |
 | Five “options” are the same idea under different names | C.38 for different ways to one result · C.40 to develop a branching search · C.32 for alternative structures |
 | “Both options are bad” | PSDA.1 if the framing rules out useful responses · PSDA.5 to construct options · PSDA.8 to compare consequences |
 | **Systems, strategy and ways of working** | |
@@ -127,6 +133,7 @@ These routes extend Anatoly Levenchuk's cheatsheet with situations from agent wo
 | Strategy versus reality: the wanted result, the way to it, and enough people and money for every promise | STR.18 · field detail: MKT market, MA costs, FIN finance |
 | **Improving work** | |
 | What to improve next: where effort is lost or a useful result is missed, and which change pays off | C.39.WI |
+| Replace a slow component to speed up the whole job | C.39.WI — time waiting, setup, execution and cleanup separately. What delay remains if the component takes zero time? For tests, use SYSE.31 to replay known defects and preserve feedback needed before acceptance. |
 | Remove make-work without shifting the cost downstream | C.42 · A.11.OP for whether a discretionary step earns its place. Check binding obligations at their source before proposing removal. |
 | Reviews that actually improve the result: check that edits help, keep what worked, stop endless polishing | E.23 |
 | Training after which people can do the new work, checked in the work rather than in a retelling | HCD.1 what later work needs · HCD.11 check in representative work · HCD.12 transfer |
@@ -146,8 +153,12 @@ for a contribution still missing. Reuse an adequate result already in hand.
 ### Step 3 — Do the requested work
 
 Apply the method to the user's facts. Give the decision and what would change it, a diagnosis
-supported by the evidence, or the requested artifact. If new evidence overturns earlier advice,
-say why. Use ordinary language. Cite the exact ID when it helps someone return to the source.
+supported by the evidence, or the requested artifact. Before relying on a signal, try one case
+where it looks right but the required result is absent. For repeated reports, verify that the event recurred.
+When judging past decisions, assess what
+was knowable before revealing outcomes. Include cases with no subsequent feedback.
+If new evidence overturns earlier advice, say why. Use ordinary language. Cite the exact ID
+when it helps someone return to the source.
 
 ### Step 4 — Return to the original question
 

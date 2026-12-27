@@ -19,7 +19,8 @@ If you ask how a method works, it can explain it from the local library.
 
 1. **Choose a route.** Map A in [the Core router](references/core-router.md) groups general reasoning
    needs. Map B covers the fields. Map C extends Anatoly Levenchuk's cheatsheet with common agent
-   problems. For example, when a benchmark improves while the experience gets worse, start with E.13.
+   problems. If a benchmark picks a winner, E.13 helps test a requirement both candidates might miss.
+   Other routes cover delayed progress events, failures after a switch and proposed speedups.
 2. **Read the source.** Run these from the skill directory. A framework name gives its entries.
    Multiple IDs give short cards to compare. Search includes Map C situations and flags partial matches.
 
@@ -33,9 +34,10 @@ If you ask how a method works, it can explain it from the local library.
 
    `--read` shows excerpts from the problem frame, solution and checklist or the requested section.
    A cut is marked with the remaining line range. A missing heading returns a nonzero exit status.
-3. **Use the result.** Check the proposed answer against the original question. For the benchmark,
-   inspect the real user task and any regression before claiming a gain. Stop reading once you can
-   complete the requested work.
+3. **Use the result.** Check the proposed answer against the original question. For example, two
+   exports can both be fast and both lose rows. Check completeness before ranking by speed.
+   Take an obvious urgent action first, within your authority. Return to Map C if it fails, the
+   problem recurs, or the effect is unclear. Stop reading once you can finish the work.
 
 The upstream publications are split into one file per section, and every link between them —
 in-document anchors, relative paths, GitHub and fpf.tools links — is rewritten to the local file, so

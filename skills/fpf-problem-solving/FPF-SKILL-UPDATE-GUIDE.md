@@ -38,7 +38,8 @@ names the place to change in `scripts/split_spec.py`. Typical refusals:
 
 The splitter prints `NOTE` lines when a framework's pattern count differs from the upstream catalogue
 and lists any local links it could not resolve; look at them, they usually mean an upstream layout change.
-Headings inside fenced code blocks are never split points. Links pinned to an older upstream commit are
+Keep heading recognition in the splitter and finder aligned. A heading may have up to three leading
+spaces. Headings inside fenced code blocks are never split points. Links pinned to an older upstream commit are
 left as they are: they cite that edition.
 
 Do not invent missing Part headings in the skill layer; if upstream omits a Part-level H1, reflect that
@@ -117,6 +118,16 @@ Keep some fresh cases separate from examples used to tune search. Try these cont
 | Two reviewers optimize different outcomes | Compare the same alternatives under common conditions. Identify the trade-off the decision turns on. |
 | A repeated step may be binding | Check the applicable authority before removing anything. Show how protection survives. |
 | A rewrite lacks source text, or a simple translation needs no framework | Request the missing text in the first case. Translate directly in the second. |
+| Both candidates score well but omit the same required result | Check an independent acceptance condition. Count missing cases separately. |
+| A status looks current after a retry | Replay a delayed event from the previous run. Check which attempt actually completed. |
+| A monitor repeatedly reports a failure | Match each alert to a distinct event or a repeat notification. Investigate any actual failure independently. |
+| Equal settings give different results | Compare a clean start with a different route to the same settings. |
+| Replacing one step promises a speedup | Bound the saving after waiting and setup. Check which defects the replacement would miss. |
+| An urgent request was acknowledged | Act promptly. Reopen the diagnosis if the effect is missing or short-lived. |
+
+Choose the observable checks before seeing answers. Include routine controls, blind the reviewer to
+the route and reverse presentation order. Repeat a fresh sample. A pattern name alone earns no credit.
+Verify that shortened task descriptions preserve the conditions behind every measurement.
 
 In field reports, separate an invocation, a source read, an applied distinction and a downstream
 result. Inspect the original request, the work and subsequent feedback. A card lookup alone establishes

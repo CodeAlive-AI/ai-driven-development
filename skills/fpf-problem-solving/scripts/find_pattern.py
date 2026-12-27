@@ -65,7 +65,7 @@ def headings(rel: str) -> list[tuple[int, int, str]]:
             elif f.group(1).startswith(fence) and not line[f.end():].strip():
                 fence = None
             continue
-        h = re.match(r"^(#{1,6})\s+(.*)$", line)
+        h = re.match(r"^ {0,3}(#{1,6})\s+(.*)$", line)
         if h and fence is None:
             out.append((n, len(h.group(1)), h.group(2).strip()))
     return out
