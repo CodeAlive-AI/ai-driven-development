@@ -9,7 +9,7 @@ Checks:
   - one upstream commit in SKILL.md, README.md, README-RU.md and PATTERN-INDEX.md
   - every Core or DPF ID mentioned in SKILL.md and references/core-router.md (Map A) resolves
   - Map C recommendations use the same IDs as search. Section references in the maps and
-    Core practical entries lead to actual headings, including nested Reference chapters
+    numeric references in Core and domain entry files lead to actual sections, including nested chapters
   - every domain framework (DPF) appears in SKILL.md Map B
   - every Map A group and row need in references/core-router.md is named in the SKILL.md Map A overview
   - SKILL.md body stays within BUDGET_TOKENS (characters / 4, the skills-management estimate) and
@@ -106,14 +106,25 @@ def check_routes(lib: Library, skill_text: str) -> int:
                     "start the right cell with one indexed pattern ID")
     if not mapped:
         problem("SKILL.md", "no Map C routes", "restore the common troubles table")
-    entries = file_lines(CORE_ENTRIES)
-    if not entries:
+    if not (SKILL_DIR / CORE_ENTRIES).is_file():
         problem(CORE_ENTRIES, "no Core practical entries", "check the generated path in find_pattern.py")
-    for n, line in enumerate(entries, 1):
-        for ref in ID_RE.findall(line):
-            if ":" in ref and lib.lookup(ref.rstrip(".")) is None:
-                problem(f"{CORE_ENTRIES}:{n}", f"no heading for {ref}", "verify the upstream reference and resolver")
     return len(mapped)
+
+
+def check_entry_sections(lib: Library) -> int:
+    """Validate before the finder filters out unknown IDs from suggested starts."""
+    count = 0
+    for rel in lib.entry_files():
+        for n, line in enumerate(file_lines(rel), 1):
+            for ref in ID_RE.findall(line):
+                ref = ref.rstrip(".")
+                # Publication indexes also contain :End markers and :n syntax examples.
+                if not ref.partition(":")[2][:1].isdigit():
+                    continue
+                count += 1
+                if lib.lookup(ref) is None:
+                    problem(f"{rel}:{n}", f"no heading for {ref}", "verify the upstream reference and resolver")
+    return count
 
 
 def check_frontmatter(text: str) -> None:
@@ -136,13 +147,11 @@ def check_frontmatter(text: str) -> None:
 
 def check_ids(name: str, lines: list[str], lib: Library) -> int:
     pats, pubs = lib.pats, lib.pubs
-    known = {"FPF", "Library"} | {d for d in pubs} | set("ABCDEFGHIJK")
     seen = 0
     for n, line in enumerate(lines, 1):
         for token in TOKEN_RE.findall(line):
             token = token.rstrip(".")
-            prefix = token.split(".")[0]
-            if prefix not in known:
+            if token.endswith(".md"):
                 continue
             seen += 1
             if resolves(token, pats, pubs) or (":" in token and lib.lookup(token)):
@@ -289,6 +298,7 @@ def main() -> int:
 
     lib = Library()
     routes = check_routes(lib, skill_text)
+    refs = check_entry_sections(lib)
     ids = check_ids("SKILL.md", skill_lines, lib)
     router_lines = ROUTER.read_text(encoding="utf-8").splitlines() if ROUTER.is_file() else []
     ids += check_ids("core-router.md", router_lines, lib)
@@ -317,7 +327,8 @@ def main() -> int:
         print("\n".join(problems))
         return 1
     print(f"check_skill: OK — {ids} ID mentions resolve, {mapped} domain frameworks mapped, {rows} Map A rows "
-          f"in the overview, {routes} searchable Map C routes, {len(counts)} Core sections counted, {len(pats)} patterns indexed, SKILL.md body "
+          f"in the overview, {routes} searchable Map C routes, {refs} section references checked, "
+          f"{len(counts)} Core sections counted, {len(pats)} patterns indexed, SKILL.md body "
           f"~{body_tokens(skill_text)}/{BUDGET_TOKENS} tokens, upstream {sha[:12]}")
     return 0
 

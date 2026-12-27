@@ -53,8 +53,8 @@ attribution in SKILL.md and both READMEs accurate.
 - one upstream commit in SKILL.md, README.md, README-RU.md and PATTERN-INDEX.md;
 - every Core or DPF ID mentioned in SKILL.md and `references/core-router.md` resolves (a renamed pattern
   shows up here — use `python3 scripts/find_pattern.py <old ID>` for nearby IDs);
-- section references in SKILL.md and the Core router and in Core practical entries reach actual source headings,
-  including deep subsections and nested Reference chapters;
+- section references in SKILL.md and the Core router resolve, as do numeric references in Core
+  practical entries and domain indexes, including nested Reference chapters;
 - each Map C situation has a searchable first pattern, and every domain framework appears in Map B;
 - every Map A group and row need in `references/core-router.md` is named in the SKILL.md Map A overview;
 - the SKILL.md body stays within 4,800 tokens (characters / 4, the skills-management estimate) and "When

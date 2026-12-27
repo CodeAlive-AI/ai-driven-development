@@ -70,15 +70,28 @@ class Navigation(unittest.TestCase):
         fixture = """### Map C — Common troubles
 | Situation | Start |
 |---|---|
-| A genuine case | C.38 |
+| A genuine case | C.38 — see GOAL.7 |
 | Missing route | Unknown |
 """
         with patch.object(checker, "problems", []) as errors:
             lib = finder.Library()
             checker.check_routes(lib, fixture)
             checker.check_ids("map", ["C.40:4.8.999 and SYSE.Reference:5.999"], lib)
-            self.assertEqual(len(errors), 3, errors)
+            checker.check_ids("map", fixture.splitlines(), lib)
+            self.assertEqual(len(errors), 4, errors)
+            self.assertIn("GOAL.7", errors[-1])
             self.assertIn("SKILL.md:5", errors[0])
+
+    def test_bad_domain_start_is_reported_before_search_drops_it(self):
+        lib = finder.Library()
+        rel = lib.pubs["GOALS"][1]
+        lines = ["- **Start with:** GOALS.7:999. See GOALS.Reference:End."]
+        with patch.object(checker, "problems", []) as errors, patch.object(lib, "entry_files", return_value=[rel]), \
+                patch.object(checker, "file_lines", return_value=lines):
+            self.assertEqual(checker.check_entry_sections(lib), 1)
+            self.assertEqual(len(errors), 1)
+            self.assertIn(f"{rel}:1", errors[0])
+            self.assertIn("GOALS.7:999", errors[0])
 
     def test_search_and_existing_entries(self):
         for query, expected in (("agent handoff", "A.15.10"), ("subagent", "SYSE.44"),

@@ -88,7 +88,7 @@ These routes extend Anatoly Levenchuk's cheatsheet with situations from agent wo
 | Bureaucratic, mumbling text with needless caveats | F.19 |
 | Asked for expertise, the agent repeats "not proven, not verified" instead of giving a judgment from the available evidence | C.11.DUA |
 | A useful subtask, delegated result or report leaves the original question open | C.39.QR — what carries over to the requested whole, and what is still missing? |
-| Benchmark or test passed, but the result got worse for users | E.13 — check the intended benefit and what regressed · C.16.MR if the measurement itself needs repair |
+| Benchmark or test passed, but the result got worse for users | E.13 — check the intended benefit and what regressed · C.16.RM to repair a faulty measurement · C.16.MR to establish what an indication measures |
 | Shorten a text without losing meaning or turning “sometimes helps” into “always works” | A.6.3.CSC |
 | A written plan passed off as done work, a description as a running system, a tool as a skill | A.7 |
 | **Working with an agent over time** | |
