@@ -104,7 +104,7 @@ An organiser may also recognise a contribution through CB.6. Keep that response 
 
 Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon. An uncommon fault may take longer. Do not manufacture irrelevant activity to fill an observation calendar.
 
-Retain only information needed to decide what to change. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
+Within the agreed permissions, retain only what the decision, the inquiry or an existing commitment requires. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
 
 Compare the episodes with the expected connection. If the person notices the occasion but cannot finish, repair completion conditions. If they complete the action but receive no useful result, repair the contribution or reconsider the action. If they do not notice an otherwise feasible occasion, change the cue or agreed support. If the person no longer wants the result, reconsider the arrangement with them.
 
@@ -190,7 +190,7 @@ A useful repeated-action arrangement establishes:
 - real opportunities for that action;
 - the conditions on which the selected support depends and any unresolved explanation that could change the person’s choice;
 - feasible conditions, wanted support and a useful fallback;
-- observations that can change the arrangement without equating frequency with habit;
+- observations that help explain what happens or guide the choice of support, without equating frequency with habit;
 - an understandable way to retain, revise, reduce or stop the support and any affected commitment.
 
 A feasible first episode is enough to try the arrangement. A claim about automaticity, durable capability, causal benefit or continued performance under different support requires evidence suited to that claim.
@@ -240,7 +240,7 @@ Source returns: [Spinks](https://www.wiley-vch.de/en/areas-interest/finance-econ
 - **Uses CB.3 and CB.4:** attainable participation and a setting in which the action can be completed.
 - **Combines with CB.6:** a meaningful acknowledgement where useful.
 - **Uses [HCD.3 (HCD.3:4)](../../human-capability-engineering-dpf-suite/hcd/18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md#hcd34---solution):** diagnosis when a possible human limitation must be compared with conditions and non-training explanations.
-- **Uses [HCD.15 (HCD.15:4)](../../human-capability-engineering-dpf-suite/hcd/32-hcd-15-sustain-continuing-human-capability-development.md#hcd154---solution):** a continuing professional-development arrangement when later capability is the result.
+- **Uses [HCD.15 (HCD.15:4)](../../human-capability-engineering-dpf-suite/hcd/33-hcd-15-sustain-continuing-human-capability-development.md#hcd154---solution):** a continuing professional-development arrangement when later capability is the result.
 - **Returns to CB.1:** a different contribution or simpler route now serves the person better.
 
 ### CB.12:End

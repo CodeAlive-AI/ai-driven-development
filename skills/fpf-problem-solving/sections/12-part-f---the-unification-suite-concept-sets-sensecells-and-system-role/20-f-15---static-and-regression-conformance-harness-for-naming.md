@@ -8,7 +8,7 @@
 **Normativity:** Normative.
 **Builds on:** F.17 for exact `SchemeSenseCell`, local-sense basis, and row epistemes; F.18 for naming-settlement `NameCard` epistemes and selected designation expressions; F.14 and F.8 for anti-explosion and mint-or-reuse decisions; F.13 for lineage; F.9 for actual cross-local Bridge occurrences and separate bounded-use claims; F.4 for system-role-kind-description epistemes; F.10 or the current pattern that defines the status values and windows; C.2.1 for exact claim and record epistemes; A.2.6 for ClaimScope; A.1.1 and A.22 only when a selected bounded-model-use Structure changes the checked use; and E.24.PUB for publication.
 
-**Coordinates with:** A.6.1 for exact check-application bindings; A.13 for the local core of each System credited at the scale claimed, A.15.1 for independent dated assessment-Work admission, and F.6 only for a current precise assignment-bound attribution; A.10 and B.3 for evidence reliance and assurance; G.11 for currentness; A.2, A.2.1, A.2.5, and A.2.7 for system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds; E.17 and E.10.D2 for view, description, and source-use claims; A.6.5 for relation declaration; and the pattern that defines each non-naming object included in the selected slice.
+**Coordinates with:** A.6.1 for exact check-application bindings; A.13 for the local core of each System credited at the scale claimed, A.15.1 for independent dated assessment-Work admission, and F.6 only for a current precise assignment-bound attribution; A.10 and B.3 for evidence reliance and assurance; B.3.4 for currentness and G.11 for refresh; A.2, A.2.1, A.2.5, and A.2.7 for system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds; E.17 and E.10.D2 for view, description, and source-use claims; A.6.5 for relation declaration; and the pattern that defines each non-naming object included in the selected slice.
 
 **Plain entry cues (informative).** Static or regression check over a finite naming slice; selected-name regression; exact before/after naming continuity check.
 
@@ -87,7 +87,7 @@ If the result or example reports dated assessment `U.Work`, establish the A.13 b
 
 A short record may omit an assignment identifier unused by its receiving claim only when every relation it consumes remains recoverable. Name the A.6.1 application and bindings when that application is also asserted.
 
-C.2.1 separately constitutes the result claims and optional conformance-record episteme. A.10 and B.3 supply evidence-reliance and assurance rules. E.24.PUB governs publication, and G.11 governs currentness.
+C.2.1 separately constitutes the result claims and optional conformance-record episteme. A.10 and B.3 supply evidence-reliance and assurance rules. Use E.24.PUB for publication, B.3.4 for currentness and G.11 for refresh.
 
 ### F.15:5 - Minimal vocabulary
 
@@ -163,7 +163,7 @@ UnificationConformanceRecord:
   ReopenTrigger:
 ```
 
-The checked scope, rule declaration, ordinary checking action or admitted dated assessment Work, exact application, result claim, witness, A.10 evidence-provenance path, conformance-record episteme, E.24.PUB occurrence, publication form, carrier, and G.11 currentness relation remain distinct.
+The checked scope, rule declaration, ordinary checking action or admitted dated assessment Work, exact application, result claim, witness, A.10 evidence-provenance path, conformance-record episteme, E.24.PUB occurrence, publication form, carrier, and B.3.4 judgement about continued use remain distinct.
 
 A result ref is included only after its C.2.1 claim exists.
 
@@ -206,7 +206,7 @@ Each cited row is one exact F.17 `UnifiedTermRow` episteme that records one valu
 Each row cell remains an exact SchemeSenseCell. NameCard, local-sense basis relation, Bridge, Bridge description/Card, selected Structure, source publication, row id, and carrier remain separate refs and substitute for no cell component.
 
 **SCR-F15-S11 (Reuse before minting).**
-When an existing NameCard or row supports the same governed value and admitted use, reuse it or record the exact F.8 decision that justifies another naming settlement. A new label, table, project, or edition is not a visible value difference.
+When an existing NameCard or row supports the same governed value and admitted use, reuse it unless the intended citation exposes a gap. For another row, check F.17 §6. For a new settlement, give the F.8 grounds and check F.18. A new label, table, project, or edition is not a visible value difference.
 
 **SCR-F15-S12 (Actual Bridge before Bridge use).**
 A cited F.9 Bridge has two exact endpoint cells, one exact relation-semantic profile, a currently true kind-defined predicate, and all required dependencies. Its assertion/description episteme and optional Card remain separate.
@@ -241,7 +241,7 @@ Both expressions resolve through the same current NameCard to the same governed 
 The Plain expression does not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence, or permission from the Tech expression's exact governed object.
 
 **SCR-F15-T3 (Ambiguous head guarded).**
-A high-risk Plain head receives a kind head or short recognition gloss at first use without turning the gloss into a second selected designation.
+At first use in a document or screen, check the Plain twin, its Tech designation and local gloss together (E.10 §6.2.2). Require the explicit head wherever that rule calls for it. The gloss explains the selected name.
 
 **SCR-F15-T4 (No normative displacement).**
 Reader-facing Plain wording does not silently replace the selected Tech designation in normative Core claims; both remain expressions, not the governed value.
@@ -306,7 +306,7 @@ Preserve, retire, or restate each exact incompatibility, monotonic kind order, r
 #### F.15:11.7 - Public naming, publication, and currentness
 
 **RSCR-F15-E13 (Public name continuity).**
-F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
+F.13 and F.18 record the selected expression’s lineage and any change to the NameCard. For an affected row, check its later disposition and admitted use under F.17. E.24.PUB publication occurrence/form/carrier and B.3.4 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
 
 ### F.15:12 - Reasoning primitives
 
@@ -405,7 +405,7 @@ F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
 * RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
-* Use F.10 or the applicable status pattern for the status claim; F.14/F.8/F.18 block a new durable name until a distinct governed value is independently recovered.
+* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, state it with the existing status. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 
 ### F.15:13.6 - Bias-Annotation
 
@@ -438,7 +438,7 @@ F.15 counters unification bias by comparing definitions, local senses and contin
 | H6 | System-role fusion by convenience | Description, bundle, incompatibility, or name becomes one system-role kind | Hides kind, relation, assignment, and work | SCR-F15-S7 and SCR-F15-S15 require F.4 and the exact patterns that define the relations |
 | H7 | Alias as merge | Expression lineage hides value, scheme, or sense change | Loses history and identity | RSCR-F15-E7/E8 require exact continuity before alias treatment |
 | H8 | `CL` or witness optimism | Evidence shorthand silently strengthens relation or use authority | Confuses evidence, relation truth, and bounded use | RSCR-F15-E9/E10 re-test the exact occurrence and separate use claim |
-| H9 | Plain label drift | Plain expression suggests another kind or claim | Reader imports a wrong prototype | SCR-F15-T1-T4 require the current F.18 settlement |
+| H9 | Plain label drift | Plain expression suggests another kind or claim | Reader imports a wrong prototype | Check both the F.18 settlement and the wording readers encounter under SCR-F15-T1–T4 and E.10 §6.2.2 |
 | H10 | Scope membership as evidence | A member is considered supported because it is listed | Selection has no evidential force | CC-F15-3/9 require exact result and evidence refs |
 | H11 | Record performs check | Filling `StaticRuleResults` is treated as an application or Work | Erases occurrence and result identity | For ordinary checking, apply the questions directly. If dated assessment Work is asserted, establish the A.13 performer basis at the claimed scale and the independent A.15.1 Work facts stated in the Solution. Add F.6 for precise attribution of a particular contribution under its assignment. Keep any A.6.1 application and the separate C.2.1 result distinct. |
 | H12 | Witness is result | A trace, example, or report is labelled `pass` | Carrier presence establishes no claim | Cite the result episteme and A.10 path separately |

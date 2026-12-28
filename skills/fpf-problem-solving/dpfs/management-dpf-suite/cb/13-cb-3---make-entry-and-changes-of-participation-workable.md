@@ -39,11 +39,11 @@ Establish what the participant wants to do and what conditions affect it. Offer 
 
 #### CB.3:4.1 - Recover where entry becomes difficult
 
-Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only the parts that can change this participation.
+Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only what could affect participation or help establish what you need to know about the attempt.
 
 Compare the person's account with the arrangement they actually encounter. A link can work for the organiser and fail for an outside participant. A newcomer can understand the instructions yet expect that a basic question will be mocked. A returning member can have a valid account but no longer have the time required by an old responsibility.
 
-Keep action-changing distinctions visible. Formal membership may permit access to a space; it does not establish that the person identifies with the group, feels welcome, is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
+Keep distinctions that matter to the action or to the finding you owe. Formal membership may permit access to a space; it does not establish that the person identifies with the group, [feels welcome](13-cb-3---make-entry-and-changes-of-participation-workable.md#cb344---provide-support-before-demanding-visible-contribution), is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
 
 Use OCE.10 when an actual work episode needs comparison of rival explanations—for example, lack of access, unavailable time, uncertain role expectations or a punishing response to questions. Its inquiry and qualified return can prevent the organiser from treating a design defect as an individual attitude.
 
@@ -83,7 +83,7 @@ Sometimes the obstacle is the person's interpretation of an ordinary transition 
 
 Use such accounts only when the available opportunities support them. If participants ridicule mistakes, correct that practice and its consequences. If no one answers newcomers, obtain the missing response.
 
-Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask where the answer can change the next action, and respect a decision not to participate further.
+Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask when the answer matters to that judgement or to the next action, and respect a decision not to participate further.
 
 #### CB.3:4.5 - Prepare changes of participation and return
 
@@ -178,7 +178,7 @@ The practical comparison is between a generic induction or escalating participat
 | Spinks, The Business of Belonging (2021), physical PDF 102–118 | Proportion the invitation, make small entries intelligible, support quiet use, and prepare each change of responsibility. | The commitment curve is a heuristic. Increased activity and leadership are optional choices; artificial difficulty is not a reason to restrict useful access. |
 | Self-determination theory; Slemp, Lee & Mossman (2021) | Provide meaningful choices and reasons, attainable action with useful feedback, and an available interpersonal response. | The workplace intervention review supports bounded design proposals; it does not establish their causal effect in every voluntary community. Observe the recipient's experience and the real work conditions. |
 | Walton et al. (2023) | Truthful accounts of ordinary transition difficulties can support a newcomer's interpretation before visible contribution. | The studied student transition and actual opportunities constrain the inference. Use the adapted move only with real help and opportunity; it cannot correct actual rejection by reinterpretation alone. |
-| OCE.10 and OCE.6 | Distinguish action-changing explanations; obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
+| OCE.10 and OCE.6 | Distinguish explanations that change the finding or response. Obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
 
 The accepted cost is deliberate inquiry and support in place of cheap uniform induction. Reconsider the entry when the offered help is unavailable, people experience pressure or exclusion, conditions change, or a simpler route supplies the same wanted result.
 

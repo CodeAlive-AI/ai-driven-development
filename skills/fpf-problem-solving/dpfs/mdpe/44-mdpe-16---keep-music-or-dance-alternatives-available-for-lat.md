@@ -204,7 +204,7 @@ Any upkeep or reconstruction required, its method, status and any result obtaine
 Existing arrangement and limits of availability:
 Evidence under the relevant conditions, including its date and any actual deadline:
 Observation, applicable constraint, causal hypothesis or supported causal finding under its stated conditions:
-Selected worthwhile and feasible trial or observation, if any:
+Required or selected trial or observation, if any, and any obstacle:
 Source return or archive relation when needed:
 When the supported use ends or a decision or availability finding needs reconsideration, if relevant:
 ```

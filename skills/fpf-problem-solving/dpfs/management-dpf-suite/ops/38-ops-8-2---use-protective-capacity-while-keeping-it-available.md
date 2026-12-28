@@ -56,13 +56,13 @@ For that unit, establish how progress and resources can be released:
 | Finish before a known protected start | The unit, cleanup and restoration fit the available calendars before that start. |
 | Pause and resume later | A permissible stopping point can be reached; the needed resources are released; sufficient state remains for resumption. |
 | Abandon and later restart | Abandonment is permissible, resources can be recovered in time, and lost work and any remaining effects are included in the choice. |
-| Transfer the auxiliary work | A capable recipient with the required access and authority can take over and perform the work when due. The handover and the ensuing work leave the resources the protected service needs available when required. |
+| Transfer the auxiliary work | Who may transfer the work? Who can take over with the necessary access and authority? Allow time for any approval still needed and for the handover. Use the recipient’s rate for the remaining work. Can both the transferred and the protected work obtain the resources they need in time? |
 
-For human work, a short note of the current state, next step and unresolved difficulty can reduce later reconstruction when that information would otherwise be lost. Use the existing work materials when adequate. Include the time to leave that note and the effort of repeated transitions.
+**What has to be released and what must survive?** Work back from the state the protected operation needs. When can the equipment stop? Allow for indivisible work, unloading, cleaning and restoration. A computing job can stop executing while still holding memory, an accelerator or a licence. Check what the actual suspension releases ([§5.3](38-ops-8-2---use-protective-capacity-while-keeping-it-available.md#ops8253---suspending-a-background-ai-job-leaves-its-accelerator-occupied)).
 
-For equipment, recover the work needed to leave a usable state: for example completing an indivisible cycle, removing material, cleaning or restoring a fixture. For computing, distinguish pausing execution from releasing the memory, accelerator, license or other allocation the protected job needs. A saved computation can help auxiliary resumption without itself preparing the protected job.
+For work to resume later, establish what the next performer must know. For a person resuming, a short note on progress, the next move and an open question may suffice. Use existing material where it already supplies that information. Count the time to leave it and the cost of repeated interruptions. A saved state can help resumption without freeing the resources.
 
-Retain effects outside the suspended activity. Stopping an AI computation does not undo a request it already sent to a person or another service. Establish what has occurred before deciding how to resume or repeat that activity.
+What could still take effect elsewhere after the stop? Account for requests in flight before assigning the resource or repeating an operation. If a reply is missing, [establish what the provider can still do](../../engineering-dpf-suite/syse/47-syse-26---design-a-supported-platform-use-path.md#syse2643---make-progress-result-and-uncertainty-distinguishable).
 
 #### OPS.8.2:4.3 - Construct the return to protected work
 
@@ -72,11 +72,11 @@ For a simple serial return with the supporting resources immediately available, 
 
 **Return delay = detection and recognition time + time to obtain any further authorization + time to reach a permissible interruption + time to save or discard work and release the resource + transfer time + time to restore readiness.**
 
-Count each duration once. For example, if stopping already saves the work and releases the resource, the time to stop covers both.
+Count each duration once. If stopping already saves the work and releases the resource, the time to stop covers both.
 
 Where operations can overlap or must wait for a performer, tool or access window, construct their precedence and resource placement through OPS.10.2. Adding durations alone then does not determine the return time. End the schedule when the protected work is ready to start. Include any restoration still required after a pause or transfer.
 
-Will the resource be ready in time for the protected work (§4.1)? If a call can come at any time, check how long the return can take from each stage of the auxiliary work, including setup and the longest segment that cannot be interrupted. For a fixed start, allow enough time to finish or interrupt the auxiliary work and restore the resource by that start. Use the information each participant can have at the time of the decision. For example, in a replay, choose when to start the auxiliary work before looking up when the next call came.
+Will the resource be ready in time for the protected work (§4.1)? If a call can come at any time, check how long the return can take from each stage of the auxiliary work, including setup and the longest segment that cannot be interrupted. For a fixed start, allow enough time to finish or interrupt the auxiliary work and restore the resource by that start. Use the information each participant can have at the time of the decision. In a replay, make the start decision with only the information then available. If waiting for a fresh instruction would lose the response, [find what the local agent must be able to decide](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2342---what-can-we-leave-to-local-decisions-between-changes-of-plan).
 
 Use a bound, a finite set of scenarios or a joint probability model according to the service question. A typical transition time does not establish a maximum or a percentile. OPS.10.1 supplies the corresponding uncertain-capacity comparison. If a material duration remains unknown, retain what the comparison does establish and decide whether obtaining a better estimate could justify or change the choice enough to warrant the work.
 
@@ -106,11 +106,11 @@ Establish in advance how late a change can still help and who may authorize it. 
 
 If you plan to resume, decide before you leave what will bring you back in time. Count any time spent setting up a reminder or leaving a note in §4.3. The note might tell you where you stopped even if nothing prompts you to open it.
 
-On recall, carry out the selected interruption and restoration. Start the protected action when its inputs are ready.
+On recall, carry out the selected interruption and restoration. Start the protected action at the permitted time once its inputs, authorization and other prerequisites are in place.
 
 **When can you resume the auxiliary work?** Once the protected service can spare the resource again, find out where the auxiliary work stopped and what has changed since. Continue from a still-valid checkpoint, revise the plan, restart or discard the unit as the applicable rules or agreements allow. Account for work already done and any effects it has had.
 
-**What happened during the interruption?** This question can arise later even for work nobody planned to resume. Look for evidence of what the earlier action set in motion. For example, a saved plan can show what someone intended to send. To establish what the recipient actually received, follow the message to them ([A.15.8:4.2.1](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/22-a-15-8---work-performance-configuration-and-recovery-testing.md#a158421---recover-the-past-and-remember-what-to-do-in-time)).
+**What happened during the interruption?** This question can arise later even for work nobody planned to resume. Look for evidence of what the earlier action set in motion. Follow an intended action to what it achieved. For a message, establish what the recipient actually received ([A.15.8:4.2.1](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/23-a-15-8---work-performance-configuration-and-recovery-testing.md#a158421---recover-the-past-and-remember-what-to-do-in-time)).
 
 Reopen the arrangement when call timing, service demand, resource access, capability, auxiliary stopping behavior, restoration or repeated interruption costs change. Stop elaborating once the operation has a usable choice under the conditions it needs to protect.
 
@@ -146,9 +146,9 @@ A machine must be ready for its protected job at 09:30. Readiness for an earlier
 
 The durations total thirty minutes. Setup at 09:00–09:05 and running at 09:05–09:25 leave restoration waiting until 09:40–09:45. The trial does not fit the protected start.
 
-If a separately useful ten-minute trial is available, setup at 09:00–09:05, running at 09:05–09:15 and restoration at 09:15–09:20 fit both calendars. The machine is ready before 09:30. Alternatively, prepare a different unit or obtain another qualified setter; merely labeling the trial low priority changes none of these times.
+If a separately useful ten-minute trial is available, setup at 09:00–09:05, running at 09:05–09:15 and restoration at 09:15–09:20 fit both calendars. Can we keep the full trial if a different qualified setter may now restore the machine? With the handover complete by 09:25 and the substitute ready then, five minutes of restoration fit exactly. Seven would delay the protected job until 09:32. Lowering the trial’s priority gains no time ([§4.2](38-ops-8-2---use-protective-capacity-while-keeping-it-available.md#ops8242---choose-a-unit-that-can-yield-the-required-resources)).
 
-This arrangement protects the named start. It has not established immediate recall during the trial's indivisible machine cycle.
+The shorter trial protects the 09:30 start. It does not permit immediate recall during the indivisible machine cycle.
 
 #### OPS.8.2:5.3 - Suspending a background AI job leaves its accelerator occupied
 
@@ -159,6 +159,8 @@ A “suspend on arrival” rule therefore fails to provide the needed resource e
 Suppose the protected computation has to start within three minutes of the call. For example, allow one minute to receive the call, checkpoint the background job and terminate it. Allow another minute to release and clean up the allocation and a third to load the protected computation. With those serial bounds and resources available, the computation can start on time. The protected computation's subsequent capacity needs are also assumed to fit.
 
 Additional cleanup waiting can take the return past the deadline. A permitted run requiring the full three minutes of work plus that wait rules out the three-minute guarantee. When the separate maxima need not coincide, use a supported joint bound or examine the timing that remains possible. Include the cost of restarting the auxiliary computation and the consequences of any external actions already taken.
+
+Before suspension the background job asked another service to start an evaluation. The checkpoint saved the request identifier but no reply. Terminating this job need not stop the evaluation. On resumption [check the original attempt](../../engineering-dpf-suite/syse/47-syse-26---design-a-supported-platform-use-path.md#syse2643---make-progress-result-and-uncertainty-distinguishable) before ordering another. If that evaluation could itself claim the protected resource, account for it before admitting the background job ([§4.2](38-ops-8-2---use-protective-capacity-while-keeping-it-available.md#ops8242---choose-a-unit-that-can-yield-the-required-resources)).
 
 ### OPS.8.2:6 - Bias-Annotation
 
@@ -209,7 +211,7 @@ The selected approach compares a complete return with the protected service, the
 
 Steve Tendon, *The Book of TameFlow* (2022), printed pp. 226–229, distinguishes productive, protective and excess capacity and uses excess capacity for preparation and development. Adopt that distinction. Applying it to temporary use of the reserve adds an explicit interruption and restoration construction; the source's use of excess capacity does not itself establish that permission. Its fixed-expense argument also leaves transition burden, consumables, lost alternatives and changed service consequences to the receiving comparison.
 
-Hopp and Spearman, *Factory Physics*, third edition, §4.4.3 and §§7.4.2–7.4.3, supplies two ways to preserve capacity: move eligible preparation outside machine downtime, and use already-capable workers where work needs them. The simple worker-transfer equivalence assumes no handoff delay. Adapt preparation and transfer to the actual return calendars in 4.2–4.3 and identify whether the transferred worker is already capable and how long the handover actually takes.
+Hopp and Spearman, *Factory Physics*, third edition, §4.4.3 and §§7.4.2–7.4.3, show how to move preparation outside machine downtime and how workers can take over one another’s jobs. Their comparison of direct handoffs with workers staying with jobs (p. 256) assumes equal working speeds and no handoff delay. Adapt both arrangements to the actual calendars in §§4.2–3. Recalculate when a change of performer changes the time to hand over or finish (§5.2).
 
 [Van Zoonen and Scharp, *Managing Daily Work Intrusions* (2025)](https://doi.org/10.1037/str0000362), describes a ready-to-resume planning intervention. Adopt the small state-and-continuation aid when it reduces reconstruction. Their field study reports reduced attention residue alongside increased general exhaustion, so include the intervention's burden and do not infer a universal response-time benefit. Sections 4.2 and 4.4 keep those two effects in the choice.
 

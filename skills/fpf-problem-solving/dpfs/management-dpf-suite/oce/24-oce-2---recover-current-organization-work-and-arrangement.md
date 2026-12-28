@@ -92,7 +92,7 @@ Keep alternative explanations when they affect the requested finding or the choi
 
 ##### OCE.2:4.1.3 - Stop in proportion to the decision
 
-Ask which unresolved claim could change the answer, its limits or the next decision. Seek another permitted observation when its attainable contribution justifies retrieval, participant effort and delay; use `C.11.DUA` when that appraisal is itself difficult. A sufficient existing result can end the inquiry. If neither rival explanation changes the current concept boundary, carry both into OCE.3 and stop. If a missing authority basis prevents an intervention, stop that intervention while preserving the account and permitted design work.
+Ask which unresolved claim could change the answer, its limits or the next decision. Carry out any required checks. For a further optional permitted observation, weigh what you could establish against retrieval, participant effort and delay (see `C.11.DUA` if that appraisal is difficult). A sufficient existing result can end the inquiry. If you need only the boundary for comparing concepts and the remaining explanations support the same boundary, carry them into OCE.3 and stop. If a missing authority basis prevents an intervention, stop that intervention while preserving the account and permitted design work.
 
 The result can be a few linked claims with a stated missing path. It need not be a census, a complete model, agreement among all participants or an admitted Work occurrence for every observation. Protect personal and commercially sensitive material according to the actual permission and professional conditions. If a source cannot be used, retain the resulting evidence limit; do not fill it with an inference from an unrelated case.
 

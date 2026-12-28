@@ -21,22 +21,24 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [GOALS.1 - Choose the goal and the kind of reliance it creates](09-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md) | Stable | purpose; ambition; forecast; commitment; research; learning; maintenance | C.43; OPS.21; STR.7; HCD |
-| 2 | [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](10-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md) | Stable | objective; key result; outcome; proxy; cohort; completion; qualitative evidence | GOALS.1; OPS.15; HCD.11; subject criteria |
-| 3 | [GOALS.3 - Make a goal set feasible across commitments and shared capacity](11-goals-3---make-a-goal-set-feasible-across-commitments-and-sh.md) | Stable | priorities; BAU; shared specialist; alignment; dependencies; resource conflict | GOALS.1; OPS.19; OPS.13; LDR.2 |
-| 4 | [GOALS.4 - Use progress evidence to continue, change or end a goal](12-goals-4---use-progress-evidence-to-continue-change-or-end-a.md) | Stable | check-in; forecast; diagnosis; revision; stop; disengagement; closure | C.43; GOALS.1–3; OPS.22; STR.12 |
-| 5 | [GOALS.5 - Organize focused joint work with a complete OKR practice](13-goals-5---organize-focused-joint-work-with-a-complete-okr-pr.md) | Stable | OKR; objective; committed; aspirational; alignment; check-ins; CFR; cycle | GOALS.1–4; GOALS.8–9; OPS; STR; LDR |
-| 6 | [GOALS.6 - Make a professional goal workable for the person pursuing it](14-goals-6---make-a-professional-goal-workable-for-the-person-p.md) | Stable | personal goal; intention; planning; competing aims; learning; persistence | GOALS.1–4; LDR.1; HCD.2; human planning research |
-| 7 | [GOALS.7 - Assign and continue goal-directed AI work](15-goals-7---assign-and-continue-goal-directed-ai-work.md) | Stable | AI agent; mandate; context; completion; persistence; autonomy; blocked task | GOALS.1–4; C.43; actual system capabilities and authority |
-| 8 | [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](16-goals-8---use-goal-evidence-in-conversations-recognition-and.md) | Stable | CFR; feedback; recognition; compensation; promotion; privacy; attribution | LDR.1; HRM.1–3; OPS.22; GOALS.2 |
-| 9 | [GOALS.9 - Acquire, sustain or replace the practice of working with goals](17-goals-9---acquire-sustain-or-replace-the-practice-of-working.md) | Stable | adoption; OKR learning; capability; culture; support; practice cost; retirement | HCD; OCE.9–10; GOALS.1–8, GOALS.10; C.11.DUA |
-| 10 | [GOALS.10 - Design how goal measures guide the choice of work](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) | Stable | incentives; priority; allocation of effort; selection; reward hacking; ties | GOALS.1–3; C.11; ECO.5; MA.9; OPS.22 |
+| 1 | [GOALS.12 - Pursue a goal from agreement to revision](09-goals-12---pursue-a-goal-from-agreement-to-revision.md) | Draft | How do we carry an agreed aim through to a result? What must we still be able to change? Is that contribution essential (§4.3)? | GOALS.1–4, GOALS.6–7, GOALS.10; C.43 |
+| 2 | [GOALS.1 - Choose the goal and the kind of reliance it creates](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md) | Stable | purpose; ambition; forecast; commitment; research; learning; maintenance | C.43; OPS.21; STR.7; HCD |
+| 3 | [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](11-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md) | Stable | objective; key result; outcome; proxy; cohort; completion; qualitative evidence | GOALS.1; OPS.15; HCD.11; subject criteria |
+| 4 | [GOALS.3 - Make a goal set feasible across commitments and shared capacity](12-goals-3---make-a-goal-set-feasible-across-commitments-and-sh.md) | Stable | priorities; BAU; shared specialist; alignment; dependencies; resource conflict | GOALS.1; OPS.19; OPS.13; LDR.2 |
+| 5 | [GOALS.4 - Use progress evidence to continue, change or end a goal](13-goals-4---use-progress-evidence-to-continue-change-or-end-a.md) | Stable | check-in; forecast; diagnosis; revision; stop; disengagement; closure | C.43; GOALS.1–3; OPS.22; STR.12 |
+| 6 | [GOALS.5 - Organize focused joint work with a complete OKR practice](14-goals-5---organize-focused-joint-work-with-a-complete-okr-pr.md) | Stable | OKR; objective; committed; aspirational; alignment; check-ins; CFR; cycle | GOALS.1–4; GOALS.8–9; OPS; STR; LDR |
+| 7 | [GOALS.6 - Make a professional goal workable for the person pursuing it](15-goals-6---make-a-professional-goal-workable-for-the-person-p.md) | Stable | personal goal; intention; planning; competing aims; learning; persistence | GOALS.1–4; LDR.1; HCD.2; human planning research |
+| 8 | [GOALS.7 - Assign and continue goal-directed AI work](16-goals-7---assign-and-continue-goal-directed-ai-work.md) | Stable | AI agent; mandate; context; completion; persistence; autonomy; blocked task | GOALS.1–4; C.43; actual system capabilities and authority |
+| 9 | [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](17-goals-8---use-goal-evidence-in-conversations-recognition-and.md) | Stable | CFR; feedback; recognition; compensation; promotion; privacy; attribution | LDR.1; HRM.1–3; OPS.22; GOALS.2 |
+| 10 | [GOALS.9 - Acquire, sustain or replace the practice of working with goals](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md) | Stable | adoption; OKR learning; capability; culture; support; practice cost; retirement | HCD; OCE.9–10; GOALS.1–8, GOALS.10; C.11.DUA |
+| 11 | [GOALS.10 - Design how goal measures guide the choice of work](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) | Stable | incentives; priority; allocation of effort; selection; reward hacking; ties. Can the same priorities govern what we offer and what may replace it (§4.5)? | GOALS.1–3; C.11; ECO.5; MA.9; OPS.22; GOALS.11 |
+| 12 | [GOALS.11 - Build a priority scale for offers and replacements](20-goals-11---build-a-priority-scale-for-offers-and-replacement.md) | Draft | Ranking; ties. Can one scale preserve both the offers and the right to change them? How many ranks (§4.4)? What would we have to tell apart (§4.5)? | GOALS.10; C.40; PSDA.6; CAD.3 |
 
 # Goals and OKR Readme
 
 ## Practical entries
 
-These entries help you find a useful first operation. If you have been asked to choose what to improve, GOALS.1:4.1 starts from the work the result must serve. If the goal has already been adopted, start with the decision you still have to make. The Table of Contents gives further routes. If you involve an assistant, ask for the contribution you need. A planning service with access to bookings can compare a proposed service objective with capacity already committed. Changing those commitments requires a decision by whoever holds that authority. An explanation in the working language may be enough when the question is how the objective was derived.
+These entries help you find a useful first operation. If you have been asked to choose what to improve, GOALS.1:4.1 starts from the work the result must serve. If you have to bring about the result and keep a way to revise the work, start with [GOALS.12](09-goals-12---pursue-a-goal-from-agreement-to-revision.md). If the goal has already been adopted, start with the decision you still have to make. The Table of Contents gives further routes. If you involve an assistant, ask for the contribution you need. A planning service with access to bookings can compare a proposed service objective with capacity already committed. Changing those commitments requires a decision by whoever holds that authority. An explanation in the working language may be enough when the question is how the objective was derived.
 
 ### ACHIEVEMENT — The numbers improved, but the wanted result is missing
 
@@ -51,7 +53,7 @@ These entries help you find a useful first operation. If you have been asked to 
 - **Situation:** We know what counts as success. We now want to use the count to allocate work or choose a method.
 - **Question:** Which work could that decision displace?
 - **First useful result or blocker:** A way to select work that protects the required results, or the choice that makes a proposed rule fail.
-- **Start with:** [GOALS.10](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md). Find the last decision that can still protect the contribution at risk.
+- **Start with:** [GOALS.10](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md). When is the last chance to protect the contribution at risk? Who could still decide then? If the commitments and choices are settled, [build a scale for the choices they require](20-goals-11---build-a-priority-scale-for-offers-and-replacement.md).
 - **Stop or return:** Keep a rule that already does the job. Reconsider it when the work on offer, the grounds for choosing or the obligations change.
 
 ### REVISION — A goal no longer fits the work
@@ -107,20 +109,22 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Patterns
 
-- [GOALS.1 - Choose the goal and the kind of reliance it creates](09-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md) (99 lines)
-- [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](10-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md) (107 lines)
-- [GOALS.3 - Make a goal set feasible across commitments and shared capacity](11-goals-3---make-a-goal-set-feasible-across-commitments-and-sh.md) (99 lines)
-- [GOALS.4 - Use progress evidence to continue, change or end a goal](12-goals-4---use-progress-evidence-to-continue-change-or-end-a.md) (104 lines)
-- [GOALS.5 - Organize focused joint work with a complete OKR practice](13-goals-5---organize-focused-joint-work-with-a-complete-okr-pr.md) (124 lines)
-- [GOALS.6 - Make a professional goal workable for the person pursuing it](14-goals-6---make-a-professional-goal-workable-for-the-person-p.md) (93 lines)
-- [GOALS.7 - Assign and continue goal-directed AI work](15-goals-7---assign-and-continue-goal-directed-ai-work.md) (110 lines)
-- [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](16-goals-8---use-goal-evidence-in-conversations-recognition-and.md) (97 lines)
-- [GOALS.9 - Acquire, sustain or replace the practice of working with goals](17-goals-9---acquire-sustain-or-replace-the-practice-of-working.md) (104 lines)
-- [GOALS.10 - Design how goal measures guide the choice of work](18-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) (164 lines)
+- [GOALS.12 - Pursue a goal from agreement to revision](09-goals-12---pursue-a-goal-from-agreement-to-revision.md) (139 lines)
+- [GOALS.1 - Choose the goal and the kind of reliance it creates](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md) (109 lines)
+- [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](11-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md) (121 lines)
+- [GOALS.3 - Make a goal set feasible across commitments and shared capacity](12-goals-3---make-a-goal-set-feasible-across-commitments-and-sh.md) (109 lines)
+- [GOALS.4 - Use progress evidence to continue, change or end a goal](13-goals-4---use-progress-evidence-to-continue-change-or-end-a.md) (116 lines)
+- [GOALS.5 - Organize focused joint work with a complete OKR practice](14-goals-5---organize-focused-joint-work-with-a-complete-okr-pr.md) (124 lines)
+- [GOALS.6 - Make a professional goal workable for the person pursuing it](15-goals-6---make-a-professional-goal-workable-for-the-person-p.md) (95 lines)
+- [GOALS.7 - Assign and continue goal-directed AI work](16-goals-7---assign-and-continue-goal-directed-ai-work.md) (114 lines)
+- [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](17-goals-8---use-goal-evidence-in-conversations-recognition-and.md) (101 lines)
+- [GOALS.9 - Acquire, sustain or replace the practice of working with goals](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md) (104 lines)
+- [GOALS.10 - Design how goal measures guide the choice of work](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) (175 lines)
+- [GOALS.11 - Build a priority scale for offers and replacements](20-goals-11---build-a-priority-scale-for-offers-and-replacement.md) (149 lines)
 
 ### Source return and continued use
 
-- [GOALS.Source:1 - Grounds and source return](19-goals-source-1---grounds-and-source-return.md) (17 lines)
-- [GOALS.Source:2 - Contemporary contributions and their limits](20-goals-source-2---contemporary-contributions-and-their-limits.md) (15 lines)
-- [GOALS.Source:3 - Interpretation and maintenance](21-goals-source-3---interpretation-and-maintenance.md) (8 lines)
-- [GOALS.Source:End](22-goals-source-end.md) (1 lines)
+- [GOALS.Source:1 - Grounds and source return](21-goals-source-1---grounds-and-source-return.md) (17 lines)
+- [GOALS.Source:2 - Contemporary contributions and their limits](22-goals-source-2---contemporary-contributions-and-their-limits.md) (15 lines)
+- [GOALS.Source:3 - Interpretation and maintenance](23-goals-source-3---interpretation-and-maintenance.md) (8 lines)
+- [GOALS.Source:End](24-goals-source-end.md) (1 lines)

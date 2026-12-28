@@ -35,11 +35,17 @@ A System exercising delegated autonomy must stay within declared safety, risk, r
 * **Arch.** Bias toward gate‑and‑ledger structure (Green‑Gate + Work‑anchored `AutonomyLedger`). Mitigation: `telemetrySpecRef` can scope what is emitted when full deltas are unnecessary.
 * **Onto/Epist.** A low-risk use may omit optional fields. Keep enforceable limits on the autonomy actually granted.
 * **Prag.** Bias toward measurable quotas may under‑express “soft” autonomy goals. Mitigation: pair `decision_tokens` with `risk_bands` to capture non‑counting limits.
-* **Did.** Bias toward explicit mechanics increases authoring surface area. Mitigation: provide a default `AutonomyBudgetDecl` template and minimal harness cases in **F.15**.
+* **Did.** Bias toward explicit mechanics increases authoring surface area. Mitigation: use the `AutonomyBudgetDecl` in S1 and test an override and depletion against S4 and S5.
 
 ### E.16:4 - Solution — **Rule‑of‑Constraints (RoC) for Autonomy**
 
 This RoC **applies whenever** wording about a local system-role kind, Method, or Service claims that a System may perform Work involving unsupervised decision or actuation.
+
+**How much can be left to the performer?** Start with the decisions the performer must be free to make. Before granting that freedom, [follow a proposed choice into its consequences and back](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
+
+For a shared spending limit, subtract expenditure and outstanding unavoidable charges from the limit, counting each once. How much more could all holders commit between the last reliable observation and an effective stop? Each unit of time can add at most the upper bound on their combined rate of continuous commitments. Multiply that rate by the longest possible interval, including the wait for the next observation. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
+
+Where even one permitted action could have an unacceptable effect before intervention, identify the last choice that could prevent it. Reserve that choice for prior approval, limit the action itself or provide an independent stop that can take effect in time. Check that the performer can still deliver what was entrusted to them under the proposed [oversight profile](04-e-3---principle-taxonomy-precedence-and-agent-autonomy-profi.md#e36---governing-policies-and-conflict-resolution).
 
 **E.16-S1 (Autonomy Budget - mandatory).**
 Any autonomy claim **MUST** publish a named, versioned **AutonomyBudgetDecl**. A prospective declaration fixes what is being claimed and how later Work will be bounded. It makes no claim that a performer, assignment, Work item, or authority occurrence already exists. An action-bound declaration supplies the proposed-action and actual allocation references for A.21 permission to start. An enactment-bound declaration additionally refers to already admitted Work.
@@ -271,8 +277,8 @@ At comparable operational effort, the selected line wins only when an action-sen
 
 * **E.10** — uses LEX‑BUNDLE: Scope via **ClaimScope (G)**, time via **Γ_time**, and **L‑AUTO** for autonomy wording.
 * **Mint/reuse authority (policy-ids).** Mint/reuse authority is expressed via **F.8:8.1** (`PolicyIdRef`: `PolicySpecRef` + `MintDecisionRef?`) and explicit **GateCrossing** checks (**E.18**) evaluated by the active **GateProfile/GateFit** (**A.21**); no tier ladder is required.
-* **Part F** — integrates with **F.4** Role Description (RCS includes *AgencyLevel*; RSG gates), **F.6** for exact performed-Work attribution after independent A.15.1 admission, **F.15** SCR/RSCR (harness includes depletion/override tests), **F.17** UTS (columns, incl. optional ScaleLens fields).
-* **Part G** — **G.4/G.5**: method authors must declare budgets & guards; **G.9** parity includes autonomy consumption & violations; **G.10** shipping requires UTS autonomy fields.
+* **Part F** — use **F.4** for a description of a local system-role kind and **F.6** for S3’s attribution to each required assignment after independent A.15.1 admission. Use **F.15** for the applicable naming and relation checks. Apply S4 and S5 here to overrides and depletion. For a **F.17** term row carrying an autonomy claim, apply S6 here, including its condition for optional scale fields.
+* **Part G.** For an autonomy claim, apply E.16-S1 and S2 to the budgets and guards that G.4 clauses or G.5 selection rely on. When autonomy interacts with open-ended search, carry consumption and violations into selection and parity (G.5, G.9) under S7. In a G.10 shipment, apply S6 to UTS rows that carry the claim.
 
 ### E.16:9 - Mini conformance checklist (cross-E-F; author's quick use)
 

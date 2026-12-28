@@ -29,9 +29,9 @@ Identify the engineered asset, interacting asset System or portfolio. State the 
 
 Recover the required outcomes and their sources. A water-delivery commitment, desired reduction in energy use and available capital are different conditions. Name who can change each consequential commitment or allocation. Do not treat a proposed improvement as an existing obligation.
 
-Choose the horizon and perspective of comparison. State whose costs, service, risk and continuing burden matter. Include an outside dependency when changing it could alter eligibility or preference: power supply, a shared standby unit, access, disposal or a receiving service can matter even outside ownership.
+Choose the horizon and perspective of comparison. State whose costs, service, risk and continuing burden matter. Include an outside dependency when changing it could alter eligibility, preference or the grounds the recipient needs: power supply, a shared standby unit, access, disposal or a receiving service can matter even outside ownership.
 
-Write a short framing that identifies the assets, use, desired result, horizon and material constraints. It can be ordinary prose. Keep unresolved facts only when they change the next question. Use [EAM.2](11-eam-2---relate-assets-to-strategy-services-and-required-capa.md) for an unclear service contribution and [EAM.3](12-eam-3---establish-the-asset-information-and-configuration-ba.md) for an unclear information basis.
+Write a short framing that identifies the assets, use, desired result, horizon and material constraints. It can be ordinary prose. Keep uncertainties that matter to the question, its answer or the grounds the recipient must give. Use [EAM.2](11-eam-2---relate-assets-to-strategy-services-and-required-capa.md) for an unclear service contribution and [EAM.3](12-eam-3---establish-the-asset-information-and-configuration-ba.md) for an unclear information basis.
 
 Stop when the framing allows the recipient to ask or answer the intended asset question. Reopen when the service, asset boundary, horizon or actual decision scope changes.
 

@@ -5,7 +5,7 @@
 
 ### DTM.6:1 - Problem frame
 
-**Use this when** a method spreads, persists or works differently in the presence of another variant, and treating the two independently would change the decision.
+**Use this when** a method spreads, persists or works differently in the presence of another variant, and treating the two independently could change the explanation, prediction or decision.
 
 Two procedures may draw on the same limited capacity. One practice may teach a notation needed by another. A shared response to both may restrict them unequally. These are different mechanisms; identifying the connection comes before choosing an equation.
 
@@ -30,7 +30,7 @@ A useful model must show what one variant changes for the other. It must also di
 
 ### DTM.6:4 - Solution
 
-**Identify the affected result, recover the connecting relation, construct its effect and compare joint with independent action.**
+**Whose use of a method changes? → Through what common resource, response or dependence? → How does each variant change it? → What does that do to the others now and later? → What would we predict if they acted independently? → What observation could tell the accounts apart? → If we change the connecting relation, who could start or continue?**
 
 #### DTM.6:4.1 - Name the variants, result and comparison
 
@@ -54,8 +54,20 @@ The construction follows the intermediary:
 
 - **Shared limited capacity:** account for available capacity and the amount each variant occupies or consumes. Derive each variant's feasible execution or growth from what remains. A replacement assumption is needed if one unit displaces another.
 - **Shared response:** relate each variant to formation of the response, then relate that response to each variant's continuation. Unequal sensitivity matters. DTM.9 develops response dynamics, costs and memory.
-- **Compatibility:** relate partner composition and conversion arrangements to successful exchange, its cost and the consequences of adopting the variant. Existing incompatibility need not make exchange impossible.
+- **Compatibility:** for each participant, find which exchanges each method permits and what conversion would cost over the same period. Who bears that cost? Which partners would have to change for this participant to gain by switching? Use the [participant’s own exchanges](11-dtm-3---couple-change-within-carriers-to-spread-between-them.md#dtm344---choose-an-aggregation-that-preserves-the-needed-effect) in this comparison.
 - **Prerequisite capability:** relate execution or transmission to the capability supplied by another practice. Separate acquiring the prerequisite from encountering a description of it.
+
+**Who could switch together?** Take the participants’ actual conditions for switching. Which partners could each participant count on? A conversion service might already cover an exchange. A promised switch could come too late. Check what each participant would gain relative to staying with the old method given the same choices by the others.
+
+Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing.
+
+**What would enable a first move?** Work back from the exchanges that would still need conversion. How many of them, or which costly ones, would have to change before the gain becomes positive? Try an adapter, new terms for bearing the cost or a commitment by a partner. Recalculate the gain to everyone affected.
+
+Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
+
+**Who could keep going once the help ends?** At the next renewal compare continuing the practice with going back, given the same choices by the others. Ignore past outlays common to both choices. Include refunds and costs that would recur. Which partners could still commit for that period?
+
+Suppose only present users can take part. They can commit together and each finds that acceptable exactly when its own gain is positive. Additional partners can only help. Start with all present users and remove anyone who cannot gain even with everyone left. Repeat until the remaining users could agree to continue. Could we have removed a member of a workable agreement? The first such member would still have had every partner in that agreement and so would have passed the test. If the work needs someone we lost, [who else should have had help to start](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available)? For a forecast, establish how participants actually decide and [what changes by the following period](12-dtm-4---find-conditions-for-variant-invasion-persistence-and.md#dtm444---distinguish-a-temporary-displacement-from-a-changed-law).
 
 MMP supplies the representation and admissible operations for the dependence. Do not infer any of these mechanisms from the word “competition.”
 
@@ -103,6 +115,18 @@ g(f) = 2 − 0.5 − 3(1−f).
 An independent estimate that omits partner conversion gives 2−0.5=1.5. The coupled estimate instead gives −0.9 at f=0.2 and 0.9 at f=0.8. At the lower share, ignoring compatibility therefore reverses the sign of the choice. Here other adopters facilitate adoption by reducing conversion work. No shared defensive response is needed.
 
 An available adapter costing 0.4 over the same horizon and reducing the conversion coefficient to 0.2 changes the gain to 2−0.5−0.4−0.2(1−f), or 0.94 at f=0.2. The participants, cost allocation and horizon are unchanged. If costs instead shift to old-method partners, both parties' consequences must be recomputed.
+
+**Could the teams start without the adapter?** Three teams each have five equally important partners. The other two teams are among the five. Of the three outside partners, one uses the new method and two will stay with the old. Each team requires a positive gain. All three are ready to switch. Each counts only partners already committed to using the new method over the comparison period. They may also make a binding agreement to switch together for that period.
+
+A team switching alone would lose 0.9. Even a pair would give each member only two partners out of five on the new method, a loss of 0.3. All three together give each member three out of five, a gain of 0.3. Thus all three could agree to switch, even though no team or pair meets its condition for going first. If they can commit only one at a time, how many need the adapter? Two. The first team can secure a gain of at least 0.94 with an adapter. The second can count on two partners using the new method. To secure a gain it too needs an adapter. The third can count on three and switch without one. This assumes each adapter serves one team at the stated cost and all three decisions can take effect in time.
+
+**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for it, keep the gains above and let teams ready at the same time make a joint commitment. The adapter stays with its user throughout. An adapter covers conversion only.
+
+With no adapter C cannot go in the first round. That leaves A and B, who would both lose. Give A the adapter. It can go first and teach C. Now B and C can count on A and each other, so both gain 0.3. One adapter suffices. Give it to B instead and C still needs a demonstration. A cannot count on C when deciding whether to go next. With two partners out of five, A would lose 0.3. Giving the adapter to C cannot supply the missing demonstration. The effect of the adapter depends on whose change makes the next one possible.
+
+**Can A and B continue?** After all three have switched, take another period of the same length. The adapter is gone. C must use the old method again. The outside partners stay as before. Keep the same benefit and conversion cost. A and B can agree to continue together. Either can go back at no cost. Neither has to pay the adoption cost again. If both continue, each has two partners in five using the new method and gains `2 − 3(1−2/5) = 0.2`. So both could continue.
+
+What if A has new staff and would have to spend 0.5 on training to continue? Even with B, A would lose 0.3. Without A, B has just one partner in five and would lose 0.4. Giving B alone an adapter on the earlier terms could keep B going. A would still lose even with B. If the only change we can make is to reduce A’s training cost, it must fall below 0.2 to keep both teams willing to continue.
 
 To test whether conversion work explains refusal, look for a change in that work with comparable partners, benefits, authority and opportunity. A calculated change in gain alone leaves the reason for refusal open. Adoption still requires opportunity, capability and authority; a positive gain is not a transmission event. DTM.2/.4 supply those further questions.
 

@@ -65,17 +65,15 @@ In **active inference**, distinguish updating beliefs from selecting actions. Pr
 
 For a **Goldilocks region**, recover what varies, for which agent and use, and over which range. It might concern an attainable learning challenge, a listener's response to syncopation or a combination of rhythmic properties. Use the applicable account of the relation between those characteristics and the desired result. The useful region can move as the agent learns or as the task changes. In a search algorithm, a difficulty screen can select candidates for learning while novelty and transfer still govern which possibilities are retained.
 
-When a quantitative answer is needed, C.16 supplies measurement and C.17 separates novelty, usefulness and sample surprise. Keep an adequate qualitative comparison when it already settles the action.
+C.17 distinguishes novelty, usefulness and sample surprise. Keep a qualitative comparison when it answers the question. For a value, identify the measurement (C.16) or rule and inputs that establish it (C.17 §6.1).
 
 #### E.10.INT:4.3 - Combine contributions in a development project
 
 A project can use information-seeking to distinguish alternatives, learning progress to choose a promising practice opportunity, and novelty or diversity to retain further possibilities. State the contribution of each rule to that project.
 
-For example, a group can test the controller in §5.1 during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
+For each use of *interesting*, which choice does the stated ground support? Hold the other grounds fixed. Would the work still be worth doing if that question had been answered, or if the opportunity for practice disappeared? Keep the uses that remain justified. To combine them, work back from the last choice each result can affect. Can the participants obtain and use the results, meet their other commitments and restore what the inquiry interrupts in the time available?
 
-Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit trial, response and return to service inside the window.
-
-If the relation is supplied, the query becomes unnecessary. The potential use of the construction remains, and the window still constrains any remaining controller work.
+**Which use survives a change?** Suppose one line of inquiry has its answer. What can the others still gain from the proposed trial? Can you preserve the way of constructing it for another problem without running this trial? Check what the remaining work still requires ([§5.1](28-e-10-int---recovering-what-interest-or-curiosity-means-here.md#e10int51---an-informative-controller-query)).
 
 C.11 compares formed options when a choice is needed. C.19 helps decide which directions in an active search pool to continue, retain or stop. A single agent's information-seeking policy uses the applicable subject method; choosing among formed queries can use C.11. C.40 supports the development of problems and ways. The field's methods supply the experiment, training activity or construction itself.
 
@@ -90,6 +88,12 @@ At input 0 both candidates return 0. At input 1 they return 1 and -1 respectivel
 A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Observing the signed response to input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
 
 The example constructs an information-seeking policy. Whether a particular controller can execute it is a further capability question.
+
+**Why keep the construction?** A group can test this controller during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
+
+Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit the trial, the response and the return to service inside the window.
+
+If the relation is supplied, the query is no longer needed to identify it. The potential use of the construction remains, and the window still constrains any remaining controller work. Return to [§4.3](28-e-10-int---recovering-what-interest-or-curiosity-means-here.md#e10int43---combine-contributions-in-a-development-project) to reconsider what to keep.
 
 #### E.10.INT:5.2 - Progress and a stepping stone
 
@@ -118,7 +122,7 @@ Rhythm examples also depend on musical experience. A result for Western listener
 ### E.10.INT:7 - Conformance Checklist
 
 - The repaired sentence identifies the participant and the contribution that matters to the work.
-- Combined meanings remain recoverable when both affect the action.
+- Combined meanings remain recoverable when both matter to the explanation or action.
 - A proposed score retains its model, comparison and receiving use.
 - An exploratory continuation can proceed from its present basis while its eventual destination remains unknown.
 - The reader can resume the relevant activity, or identify the particular unresolved meaning that prevents it.
@@ -137,7 +141,7 @@ Rhythm examples also depend on musical experience. A result for Western listener
 
 A clarified interest claim can guide an experiment, an exploration policy, a practice choice or a discussion of stakes. A project can combine these contributions while preserving what each one explains.
 
-Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Obtain more information only when its possible contribution warrants the work, using C.11.DUA when the advice or demand itself needs examination.
+Recovery sometimes reveals that the needed information is absent. Keep that uncertainty attached to the claim. Make any required checks. For further inquiry, weigh what an obtainable answer would add to the finding or decision against the work it would take. Use C.11.DUA §4.2 when the advice or demand itself needs examination.
 
 ### E.10.INT:10 - Architectural Rationale
 

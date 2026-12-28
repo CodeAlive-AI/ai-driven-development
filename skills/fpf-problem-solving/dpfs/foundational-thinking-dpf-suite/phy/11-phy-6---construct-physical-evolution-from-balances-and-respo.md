@@ -86,7 +86,7 @@ For a twice differentiable motion, differentiate a continuing smooth position co
 
 An equation count can expose an omitted relation, but equal counts do not establish a consistent or uniquely determined problem. Examine the dependence of the relations and the existence conditions needed for the intended result. C.29.2 supplies the subsequent computational formulation; a solver diagnostic can help locate a problem without deciding whether the physical preparation should change.
 
-If the preparation is incompatible, identify the conflict and its physical alternatives. Correct a mistaken initial value, relax an unjustified ideal constraint, or describe the interaction that establishes the new state. Choose the alternative that fits the physical preparation.
+If the preparation is incompatible, identify the conflict and its physical alternatives. Correct a mistaken initial value, relax an unjustified ideal constraint, or describe the interaction that establishes the new state. Choose the alternative that fits the physical preparation. If a constraint changes during the motion or transfer, use MMP.20 to derive a missing restart from the preceding state and the physical transition law.
 
 #### PHY.6:4.6 - Derive the consequence and return through the implicated premise
 

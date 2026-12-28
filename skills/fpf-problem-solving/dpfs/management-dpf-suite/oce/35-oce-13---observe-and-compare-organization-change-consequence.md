@@ -37,6 +37,8 @@ The practitioner needs to assemble the consequences relevant to the requested fi
 
 ### OCE.13:4 - Solution
 
+*What must the recipient be able to conclude or decide? → Who gained, who bore the work and whom did the observations miss? → What can we still compare if the rules changed? → Which additional observation could matter in time? → What remains open?*
+
 Select the consequences from the receiving question. Use applicable observations or obtain those still needed, compare them on a common basis and return the supported findings, including any conflicts or limits. If a decision is due, identify which findings bear on it.
 
 Recognition needs only a consequential unanswered question. Assurance depends on how the comparison will be used. An ordinary count under an agreed procedure can support a bounded descriptive claim. A patient-effect estimate, a causal claim, a general reliability claim or an assertion about a whole population requires the corresponding professional method and evidence.
@@ -45,7 +47,7 @@ Recognition needs only a consequential unanswered question. Assurance depends on
 
 Identify the arrangement or change, the organization it concerns, the contribution, current commitments and protected conditions. Establish the recipient’s question and required period from the request or clarify what remains uncertain. For a decision, establish which findings could justify retention, repair, stopping or further inquiry and when that choice is still possible.
 
-A report might ask how timely the release handoffs and service replies were over the two eight-week windows. A different request asks whether the release-support assignment should continue. Both can use the historical observations. The assignment decision can also require current evidence about the service burden and the intervals during which both contributions draw on the same performers.
+For a historical comparison, establish what the observations support in the period concerned. For a decision to continue, identify what would have to remain true now. Which commitments could draw on the same people or means at the same time? Check their current allocation when the answer could change that decision (§5.1).
 
 Use the available accounts of affected participants to identify omitted consequences. Use relevant work records to establish otherwise omitted effort where they cover it. Seek a participant’s account for their experience or for a consequential detail about the burden that available evidence cannot supply. Follow the contribution outward and the work backward: who receives the result, who supplies it, who handles failures, whose work is displaced and which surrounding System could bear a material consequence? Participant accounts can reveal a question without yet settling its answer.
 
@@ -59,6 +61,8 @@ Compare the complete work required to reach and use each return. Include common 
 
 Look across operating results, contribution crossings, coordination, human conditions, customers and relevant surrounding Systems. Use these areas to find a missed consequence. Select the measures and questions that can establish or qualify the answer the recipient needs.
 
+For a transfer, compare what each party can still do, as well as the products delivered. Identify who noticed an exception, who supplied the grounds and who corrected it before the deadline. To observe lost options, start from the requests, drafts or jobs available **before** selection. A count of accepted packages can miss both an omitted check and an alternative nobody could bring to discussion. Use [OCE.7 §4.0](29-oce-7---coordinate-product-or-service-and-organization-archi.md#oce740---one-first-paired-decision) for the choices available to designers and [OCE.9 §4.4](31-oce-9---realize-a-bounded-organization-capability-increment.md#oce944---run-a-bounded-integrated-attempt) for exercised interventions. An available option, an attempt and its effect each need their own evidence.
+
 For each selected comparison, make the following recoverable in ordinary language or an existing measurement account:
 
 - the exact subject and eligible episodes, including which people, recipients, failures or diverted cases are excluded;
@@ -68,7 +72,13 @@ For each selected comparison, make the following recoverable in ordinary languag
 - missing observations, uncertainty and the basis on which the readings can be compared;
 - the interpretation the recipient needs and any claim the evidence leaves open.
 
-For a late evidence-return proportion, for example, identify the eligible requested crossings, the agreed receiving deadline, the observed return time and the rule for cases still open at the end of the window. “Late” must mean the same thing on both sides of the proposed contrast. If the rule changes, use the underlying observations or a known relation between the rules to establish the contrast the decision needs. A bound may settle a threshold or the direction of change even when the exact difference remains unknown.
+Apply one rule to both sets of observations, including the treatment of unfinished work. If a change of rule prevents direct comparison, can the underlying observations supply the answer under a common rule? Otherwise use any known relation between the rules. A bound may settle a threshold or the direction of change even when the exact difference remains unknown (§5.3).
+
+For the same eligible occasions, would every case counted under the old rule also count under the new one? If so, the old count is a lower bound on the revised count. Reverse the implication for an upper bound. To compare proportions, establish the eligible total in each period and divide the bounds by the corresponding positive total. If eligibility itself changes, recover the possible counts and totals together.
+
+To recover these possibilities, start with the work that could qualify in either account. For each episode ask whether it belongs in the comparison and, if it does, which outcomes fit the evidence. What evidence covers cases absent from the records? Check the work due against a source that can reveal them. Without evidence of complete coverage, what limits the number missing? Use the same uncertain fact consistently wherever it matters, including across periods. For each possible account tally eligible episodes and outcomes together. A zero eligible count leaves the proportion undefined. If even the size of the population is unbounded by the evidence, say which narrower population or one-sided conclusion the records support.
+
+First check that the evidence admits at least one consistent account and the measure is defined in every account in scope. Otherwise report the conflict or limit the comparison to the conditions under which it is defined. On the common basis, an increase follows if the later lower bound exceeds the earlier upper bound. Equality of these two bounds rules out a decrease. Reverse the comparison for a decrease. If the bounds leave the answer open, which pairs of values can actually occur together? For a finite set of possibilities, keep the pairs consistent with all the observations and constraints. A direction is established exactly when at least one pair remains and every remaining pair gives that direction. If no pair fits, check the conflicting grounds. If two pairs give different answers, look for evidence that could exclude one.
 
 Use C.16 for the exact measurement question, including the applicable model, calibration, scale and uncertainty. Reuse a qualified measurement procedure instead of inventing a new one to suit the desired conclusion. A survey response about burden, an observed missed deadline and an inferred workload mechanism remain unlike results.
 
@@ -84,7 +94,7 @@ Use an applicable professional result where one is available. For a material gap
 
 Triangulate a consequential self-report with appropriate other evidence when this can distinguish live explanations. Two sources can share the same omission or incentive. Establish the independence of the sources where the conclusion depends on independent corroboration.
 
-Keep observation, report and interpretation separate. “Six returns were late under the stated rule” differs from “participants report doing checks after hours” and from “the new assignment caused overload”. Preserve missing or incompatible evidence locally: an absent customer result may block a customer-benefit claim while leaving the evidence-return comparison usable.
+Keep observation, report and interpretation separate. What did the observer establish? Whose experience does the report describe? What further assumptions would connect the two or explain either? Identify the particular conclusion for which the missing or conflicting evidence matters. Retain the other findings (§5.1).
 
 #### OCE.13:4.4 - Compare consequences under their supported basis
 
@@ -102,9 +112,7 @@ A stronger causal study is not a universal prerequisite for a bounded response. 
 
 Give the recipient the supported contrasts, their subjects and periods, conflicting benefits and burdens, and the uncertainty or explanations that still matter. Preserve the source and applicability of each observation. Where a decision is required, identify which findings support or limit it and any remaining question that could affect it.
 
-For example, a short report can give the following result.
-
-> In the declared release family and observation windows, late evidence returns decreased while late service follow-ups increased. The counting rules are aligned. Staffing and case mix may differ between the two periods, so the comparison leaves the hybrid arrangement’s causal contribution open. If the release-support assignment is now under review, check whether it occupies the interval needed for service returns.
+When a comparison shows a gain for one recipient and a loss for another, return both findings together. Which task, allocation or decision could still be changed in time? If the earlier observations no longer describe it, establish what remains true before recommending a change (§5.1).
 
 Use OCE.14 when that result challenges an organization relation and a revision is the next question. Use OCE.10 for a supported participation or target-culture question, OCE.11 for a service/change conflict, or the direct measurement, safety, customer or other owner for its missing result. Give OCE.15 or OCE.17 feedback only when a reusable Method or practice-continuation question actually arises.
 
@@ -118,7 +126,7 @@ The recipient can report an observed gain and a displaced loss together, identif
 
 In this constructed extension of the PumpWorks example, the following observations are stipulated. A separately authorized limited hybrid arrangement is in use for the weekly evidenced release family.
 
-The receiving decision is whether the current release-support assignment should continue. The example supplies permitted records and a locally qualified counting procedure. It defines an eligible evidence crossing and service follow-up, the agreed information deadline and how open cases are handled. The same definitions apply in two declared eight-week windows.
+The receiving decision is whether the current release-support assignment should continue. The example supplies permitted records and a locally qualified counting procedure. It defines an eligible evidence crossing and service follow-up, the agreed information deadline and how open cases are handled. The same definitions apply in two declared eight-week windows. Here a return is late if the deadline passes without the requested evidence. Include requests due within the window even if the evidence has still not arrived at the close. Use the corresponding rule for service replies (§4.2).
 
 | Observation under the supplied procedure | Before | After | Supported descriptive contrast |
 | --- | --- | --- | --- |
@@ -126,9 +134,13 @@ The receiving decision is whether the current release-support assignment should 
 | Eligible field-service follow-ups that missed their agreed information window | 2 of 20: 10% | 6 of 20: 30% | The observed late proportion is higher by 20 percentage points. |
 | Protected reports of unplanned cross-checking after formal hours | The supplied material does not give a comparable earlier report set. | Some interviewed participants describe additional checking. | This is a bounded report, not a measured population change or causal result. |
 
-Staffing, incident mix and product mix may differ. The equal denominators do not make the before and after cases a controlled experiment or identical population.
+Staffing, incident mix and product mix may differ. The equal denominators do not make the before and after cases a controlled experiment or identical population. Six service replies missed their deadlines in the second window. The interviews describe work after hours. To attribute an overload to the new assignment we would still need to establish what happened to that workload and why (§§4.3–4).
 
 The observed late-return proportion falls by 12.5 percentage points, and the late service-follow-up proportion rises by 20 points. Retain both contrasts and the scope of the interview reports. If the request asks only what changed during those windows, this is the answer. Attribution to the hybrid arrangement or a claim about customer benefit would need other evidence.
+
+**What should the owner hear before deciding (§4.5)?**
+
+> In the declared release family and observation windows, late evidence returns decreased while late service follow-ups increased. The counting rules are aligned. Staffing and case mix may differ between the two periods, so the comparison leaves the hybrid arrangement’s causal contribution open. If the release-support assignment is now under review, check whether it occupies the interval needed for service returns.
 
 A competent evaluation team can already supply these contrasts, participant accounts and limits. Producing them includes permitted record extraction, checking the counting procedure, participant consultation, interpretation with qualified providers, reconciliation and a usable return. Check the arrangement, intervals and intended use against the question. Consult the relevant participants where their knowledge or commitment is still needed. If the result also contains a qualified current assignment account that answers the overlap question, return it directly. Obtain the service owner's coverage and substitution conditions only where the receiving revision needs them. This is a sufficient evaluation result, not a reason for another observation cycle.
 
@@ -151,13 +163,17 @@ Change one condition: the custodian can release the needed records only after Fr
 
 A public hospital reports shorter emergency-department waiting times after a flow change. The supplied observation covers admitted cases, while more severe cases are diverted and some have no comparable follow-up in the available material.
 
-Report the waiting time for the admitted cases covered by the observations. The changed population and missing follow-up for diverted cases limit any claim about all arrivals. If the request concerns patient benefit or diversion, identify the missing eligibility, observation or clinical interpretation and seek a qualified contribution where it could resolve the question.
+Report the waiting time for the admitted cases covered by the observations. The changed population and missing follow-up for diverted cases limit any claim about all arrivals. If the request concerns patient benefit or diversion, identify the missing eligibility, observation or clinical interpretation and seek a qualified contribution where it could resolve the question. Use §4.2 to recover who could be missing from each period before comparing results for all arrivals.
 
 An authorized clinical decision-maker may separately require a protective pause. OCE.13 preserves that result and its basis; OCE.14 can carry only the actual authorized organization scope. Neither pattern supplies treatment advice or creates clinical, statutory or worker-protection authority.
 
 #### OCE.13:5.3 - A changed counting rule
 
-A service team compares two late-reply proportions after changing the rule from elapsed hours to working hours between periods. If retained timestamps and the applicable collection procedure permit recalculation, compute both sets under one justified rule. If the exact counts cannot be reconstructed, ask which comparisons the definitions still permit. With the same start, endpoint and hour threshold, working time is at most elapsed time. For a fixed set of eligible replies within each period, a breach in working time is therefore also a breach in elapsed time. The former elapsed-time count then bounds the former working-time count from above. A new working-time proportion above the old elapsed-time proportion establishes an increase on the working-time criterion. A lower reported proportion can still leave the direction open. State the warranted result and the uncertainty that matters to the decision.
+A service team compares two late-reply proportions after changing the rule from elapsed hours to working hours between periods. Use one justified rule for both periods. Recalculate from the retained records where needed and possible. What can the definitions settle without reconstructing every case? With the same start, endpoint and hour threshold, working time is at most elapsed time. For a fixed set of eligible replies within each period, a breach in working time is therefore also a breach in elapsed time. The former elapsed-time count then bounds the former working-time count from above. A new working-time proportion above the old elapsed-time proportion establishes an increase on the working-time criterion. A lower reported proportion can still leave the direction open. State the warranted result and the uncertainty that matters to the decision.
+
+Suppose both periods had 20 eligible replies. Four were late by elapsed time in the first period and three by working time in the second. If all four first-period breaches were also late in working time, the late count fell. If only two were, it rose. Assume either pattern is compatible with the records. Must we recover all four durations? Evidence that two of the four met the working-time deadline would already establish an increase. The other sixteen cannot have missed it (§4.2).
+
+Now change the assumption about coverage. The later record lists twenty completed replies. An independent check establishes that the requests due that month were exactly those twenty and two more. Use the same eligibility rule in both periods. Did the apparent fall survive? If both additional requests had missed their working-time deadlines, the later proportion is 5 out of 22. Even the earlier upper limit of 4 out of 20 is lower. If the two were eligible but their timing is unknown, the later count could be anywhere from 3 to 5, absent further constraints. Check those two outcomes or narrow the conclusion. Do not count a single unrecorded reply twice because it is missing from two reports.
 
 Resolving the difference between the counting rules can finish the comparison without an organization-revision decision.
 
@@ -173,6 +189,7 @@ Participant evidence can expose what records omit, but contributors may face une
 - [ ] The chosen consequences follow the contribution and affected parties rather than a compulsory metric panel.
 - [ ] A sufficient evaluation can finish the inquiry. Any extension has a useful attainable conclusion, a known time for its use and an accepted burden, including the additional and common work.
 - [ ] Subjects, eligible episodes, windows, conditions, measurement procedures and comparison basis are recoverable.
+- [ ] A comparison using incomplete records or changed rules retains feasible counts and denominators together. The conclusion holds across the remaining accounts, with any undefined comparison identified.
 - [ ] Reports, observations, interpretations, uncertainty and missing evidence retain their different meanings.
 - [ ] Relevant gains, losses, transferred burdens and subgroup differences remain visible.
 - [ ] Live rival explanations are addressed to the degree needed by the receiving use; causal claims have separately qualified support.
@@ -210,13 +227,15 @@ Determine whether the existing evidence answers the organization’s consequence
 
 The [Magenta Book (HM Treasury, May 2026)](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html), especially §§2.2.2, 3.1–3.2 and 4.2, supplies the strong evaluation line: purpose and use, feasible timing, participant burden and explicit methodological trade-offs. Sections 4.1/4.3/4.5 adapt it to the receiving organization question. Use applicable measurements and professional interpretations. Where an action requires an organizational decision, establish the responsible authority.
 
+**When eligibility or definitions change**, a fresh classification of the original episodes under one agreed rule can give the exact comparison. Choose it when the records permit and the decision needs it. Sections 4.2 and 5.3 derive what less information can settle by implication and by testing the accounts consistent with both periods. This can avoid recovering every timestamp. Reconstructing all possible accounts can itself cost more than resolving a disputed record. Use the simpler sufficient argument and retain the limits on attribution.
+
 The constructed PumpWorks comparison specializes this evaluation line for an organization decision. The owners separately supply a permitted temporary arrangement. A timely current-assignment check costs additional participant/provider work and displaces a documentation review, but can change which specific relation the owner considers repairing before the next releases. That accepted trade-off, including continuing support and the uncredited cost of any later repair, justifies the addition in the stated case. A sufficient current assignment result removes the need for it; late access removes its Friday payoff. Sections 4.1/4.5 and 5.1 make the choice depend on the available evidence, burden and time left to use the result.
 
 Check whether the existing indicators omit a material burden. Obtain stronger causal evidence where the receiving claim requires it. Reopen the comparison when the decision window, available answer, population, procedure, arrangement, provider access, burden or a serious evaluation alternative changes.
 
 ### OCE.13:12 - Relations
 
-[FPF C.16](../../../sections/09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md) supplies measurement and comparability distinctions. [FPF A.10](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) governs claim-bound provenance and gaps. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/55-c-28---causaluse-cal-causal-use-questions-identification-and.md) governs the support needed for a particular causal use. The applicable domain professional still supplies the measurement, interpretation or causal result.
+[FPF C.16](../../../sections/09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md) supplies measurement and comparability distinctions. [FPF A.10](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) governs claim-bound provenance and gaps. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/56-c-28---causaluse-cal-causal-use-questions-identification-and.md) governs the support needed for a particular causal use. The applicable domain professional still supplies the measurement, interpretation or causal result.
 
 Use OCE.1 and OCE.2 to recover the organization and actual work from the current arrangement when those facts are not already known. OCE.9–OCE.11 and LDR.1 keep the observations and corrections needed for their own bounded Methods; they need not wait for a wider OCE.13 comparison.
 

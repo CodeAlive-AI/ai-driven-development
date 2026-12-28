@@ -29,11 +29,11 @@ Local delivery produces rich experience but often returns only requests, anecdot
 
 #### CUST.5:4.1 - Establish the live question and protected work
 
-Establish what each receiver is asking. Their questions can coincide, or each may need a different answer. “Can this private environment support the monthly service?” is local. “Which setup and support conditions can define a repeatable private-hosting profile?” is shared.
+Establish what each receiver is asking. Their questions can coincide, or each may need a different answer. Which particular performance or proposal is at issue? What, if anything, must the finding establish about the conditions for repeating it?
 
 For a choice, identify the unresolved condition that could change the choice or its grounds. For an explanation, identify what would distinguish the possible causes of the observed result.
 
-A customer and the family owner ask why a row is missing from the first delivery report. Both will keep the installed profile through Friday. The selection record from that delivery may show that the applicable policy excluded the row before conversion. That gives the customer a reason for the omission and the family owner an instance of the policy operating as intended. Alternatively, the converter may have received the eligible row and omitted it from its output despite the mapping that required it. That locates a loss in this conversion. The final report alone looks the same in both cases. A later trial can show what happens under its test conditions. Using it to explain the first delivery also requires grounds that connect the finding to that delivery.
+When different courses of work could produce the same result, find where they would first leave distinguishable evidence. For an explanation of a past delivery, look for evidence from that delivery before testing a new one. Carry a later finding back only if the relevant conditions and the connection to that earlier work warrant it ([§5](18-cust-5---run-field-learning-and-return-a-productization-cand.md#cust55---archetypal-grounding)). The two recipients can need this explanation even when neither has an immediate choice to make.
 
 Protect the operating baseline: current service, support commitments, access conditions and participants whose work the attempt could disrupt. For field work still needed, agree on resources, an observation window and when to stop. The answer may already be established, the permitted work may be exhausted or continuing may endanger current service. Revisit the bounds if the commission changes.
 
@@ -59,7 +59,7 @@ Distinguish permission for local performance, observation, use of findings, disc
 
 #### CUST.5:4.4 - Perform the attempt and keep deviations interpretable
 
-Carry out the permitted work with the support and stop conditions established. When a deviation occurs, preserve what it changes in the question. If a specialist quietly performs the hard part, record that contribution; do not later describe the result as independent repetition.
+Carry out the permitted work with the support and stop conditions established. When a deviation occurs, preserve what it changes in the question. Who performed the decisive operation, under what conditions and with what assistance? An intervention that saves delivery may leave independent performance untested.
 
 Address urgent local failure through its proper operating response. Do not delay it for a convenient research report. Conversely, a repair that restores service need not answer the shared hypothesis. State the narrower result when that is all the evidence supports.
 
@@ -69,12 +69,12 @@ If successive improvisations change the object of the trial, re-establish the qu
 
 For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty.
 
-If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
+If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. When both recipients asked only for an explanation, an account that answers both questions can complete the work. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
 
 | Local answer | Shared answer | Valid continuation |
 | --- | --- | --- |
-| Supported | Supported candidate | Continue local provision and construct or qualify the common contribution. |
-| Supported | Not transferable or not permitted for the next use | Retain the local result; seek a different common basis only if worthwhile. |
+| Supported | Supported candidate | Continue the supported local work. If common development is agreed, construct or qualify the contribution. |
+| Supported | Not transferable or not permitted for the next use | Retain the local result. Establish an alternative basis if required. Otherwise weigh the likely gain against the cost of further inquiry. |
 | Not yet supported | Useful negative or limiting knowledge | Protect or end the local attempt; revise the shared assumption without claiming delivery success. |
 | Uncertain | Uncertain | Seek evidence that could resolve the commissioned question, narrow the promise or stop within the agreed boundary. |
 | Unsupported | No useful further answer | End the attempt and preserve the customer's feasible remaining continuation. |
@@ -89,13 +89,15 @@ A permanent field function repeats this method across changing questions. It nee
 
 ### CUST.5:5 - Archetypal Grounding
 
-A private-hosting attempt initially appears to fail because installation is difficult. The field team recovers two explanations: the deployment tool is inadequate, or the customer's access policy prevents the ordinary setup path.
+A private-hosting attempt initially appears to fail because installation is difficult. The field team recovers two explanations: the deployment tool is inadequate, or the customer's access policy prevents the ordinary setup path. “Can this private environment support the monthly service?” is local. “Which setup and support conditions define a repeatable private profile?” is shared.
 
 The tool worked in a permitted simulation and one supervised setup with access supplied. The author corrected the input by hand. Trace where the first attempt stopped. Compare its access and input with the assisted run. Leave the cause open while either change could account for success. Before promising recurring service, secure the access, correction and help in each required window. For independent delivery, how will the team obtain valid inputs or repair them itself?
 
 CUST.3 receives the access and input constraints; CUST.6 receives the observed input correction and the question of how ordinary delivery would handle it. For another private environment, the maintainer still needs grounds that its access, preparation and support conditions fit.
 
 Now suppose the customer cannot grant the access specified by this private profile. That excludes this profile in this environment and the team stops before live deployment. For an answer about the customer’s order, consider any other permitted way to meet its requirements. A hosted alternative is available only where the customer’s terms allow it. If a necessary condition fails for every permitted route, the provider can give a definitive negative answer.
+
+**What if neither party is considering a change?** Apply [§4.1](18-cust-5---run-field-learning-and-return-a-productization-cand.md#cust541---establish-the-live-question-and-protected-work) to another delivery. A customer and the family owner ask why a row is missing from the first delivery report. Both will keep the installed profile through Friday. The selection record from that delivery may show that the applicable policy excluded the row before conversion. That gives the customer a reason for the omission and the family owner an instance of the policy operating as intended. Alternatively, the converter may have received the eligible row and omitted it from its output despite the mapping that required it. That locates a loss in this conversion. The final report alone looks the same in both cases. A later trial can show what happens under its test conditions. Using it to explain the first delivery also requires grounds that connect the finding to that delivery.
 
 For a public service, field inquiry might compare whether a difficulty comes from translated instructions, device access or missing facilitator help. Arrange participation with the required permission and give the local recipients a useful answer. Evidence from one session may leave open which of the three difficulties caused the outcome.
 
@@ -119,7 +121,7 @@ The method can favor what product teams can incorporate. Preserve local benefits
 
 **Demo success becomes production evidence.** Preserve the difference between the demonstrated conditions and ordinary use.
 
-**Every field engineer is a product approver.** Obtain the actual common-admission decision.
+**Every field engineer is a product approver.** For admission, establish who can decide and what they have decided. An investigator may have been asked only for a finding.
 
 **Only success is reported.** Return the supported negative boundary and its implication.
 

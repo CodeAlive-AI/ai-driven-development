@@ -17,7 +17,7 @@ For a qualifying brief, use sufficient existing evidence. If the explanatory que
 | --- | --- |
 | Current validated monitoring and source results already discriminate the bounded anomaly. | `EvidenceSufficientStop`. |
 | The proposed space–time comparison distinguishes the serious rivals. Measurement validity, safe and lawful site access and suitable comparison reaches and periods are established. Its expected contribution warrants the fieldwork over the available alternatives. | Select the field or observational design. Defer only record-locator details whose possible values cannot change that selection. |
-| Sensor validity, safe access, outfall records, or seasonal comparison availability can still eliminate or replace the field relation in a selection still needed. | `ResearchDesignHold` identifying the exact measurement, site, record or authority result. |
+| Uncertainty about sensor validity, safe access, outfall records or seasonal comparison prevents a justified choice that is still needed, even allowing for a design that could adapt in time. | `ResearchDesignHold` identifying the exact measurement, site, record or authority result. |
 | The bounded evidence remains insufficient and the informative comparison is no longer obtainable, with no worthwhile current substitute. | `QualifiedNoNewStudy` preserves the observed account and unresolved explanation without commissioning a replacement study. |
 
 Citizen researchers can use any of these branches. Obtain permission for site entry or sampling where required. The regulator or another responsible holder decides whether to order remediation using the applicable evidence and criteria.

@@ -35,7 +35,7 @@ Start from the rules and qualified interpretations available for this corporatio
 
 Locate the provisions that address the question in the applicable law, constitution and relevant agreements or delegations. Determine how those provisions interact. A shareholders' agreement can create a contractual obligation between its parties without itself changing an organ's legal power. A recommended governance code can guide a choice without imposing the same obligation as law. Where the distinction is decisive and unresolved, obtain a bounded interpretation of that interaction.
 
-Ask, for example, “Does this provision reserve this guarantee for a board decision?” Seek additional material only when it could change the proposed action or the grounds for relying on the answer. A disputed interpretation with serious consequences may justify a specialist opinion.
+Ask, for example, “Does this provision reserve this guarantee for a board decision?” Obtain what the applicable rules or the assignment require. Beyond that, look for material that could change the answer, its grounds or the proposed action. A disputed interpretation with serious consequences may justify a specialist opinion.
 
 #### CGOV.1:4.3 - Identify the affected rights and the receiving decision
 
@@ -43,7 +43,7 @@ Name the participants whose rights or duties the act engages and why. An economi
 
 Specify what the receiving practitioner needs next. For example, a finance team may need to know which corporation can commit to a guarantee and whose decision is necessary. That differs from estimating whether the guarantee is financially attractive or preparing the organ's actual decision.
 
-Return the bounded matter, the applicable basis and any unresolved condition that changes the next action. This can be a short answer in the existing working material. Record or retain sources to the extent needed to use, challenge or refresh that answer.
+Return the bounded matter, the applicable basis and any unresolved condition that affects the answer, its grounds or the next action. This can be a short answer in the existing working material. Record or retain sources to the extent needed to use, challenge or refresh that answer.
 
 ### CGOV.1:5 - Archetypal Grounding
 
@@ -72,7 +72,7 @@ Can the recipient identify the act, corporation and time in question and use the
 - **“The group approved it.”** Recover the corporation and the act attributed to it; use the relevant decision or delegation.
 - **One legal regime silently governs every question.** Identify the additional regime only for the issue it controls, and resolve a material interaction.
 - **A code recommendation is treated as law.** Determine whether it is guidance, an adopted commitment, a listing condition or a legal duty for this case.
-- **A complete document pack becomes the goal.** Stop gathering when the next corporate question has sufficient grounds.
+- **A complete document pack becomes the goal.** Stop gathering when you have the grounds the question needs and have met any specific collection requirements.
 
 ### CGOV.1:9 - Consequences
 

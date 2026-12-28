@@ -1,6 +1,6 @@
 ## KCAE.Reference:6 - Scope, preparation and evidence
 
-The recurring domain questions covered here are use selection; source preparation; persistent and adaptive finding; candidate assessment; multi-contribution construction; delivery; source/view maintenance; authorized encounter; revisable memory; and comparative evaluation. Retrieval algorithms, database engines, OCR systems, LLMs and event platforms are replaceable means. KCAE.Profiles explains how their capabilities fill the methods without making any provider mandatory.
+The recurring domain questions covered here are use selection; source preparation; persistent and adaptive finding; reporting what a collection says; candidate assessment; multi-contribution construction; delivery; source/view maintenance; authorized encounter; revisable memory; and comparative evaluation. Retrieval algorithms, database engines, OCR systems, LLMs and event platforms are replaceable means. KCAE.Profiles explains how their capabilities fill the methods without making any provider mandatory.
 
 Follow the CedarBench analyst’s choice as the destination protocol or purpose of the answer changes. Evidence of successful deployment must come from use. Cited research supports particular mechanisms or bounded observations at its stated scope. No benchmark on code, synthetic questions or another corpus establishes the benefit of this framework in the reader's installation. KCAE.EVAL gives the way to obtain that evidence.
 

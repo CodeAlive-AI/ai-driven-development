@@ -119,7 +119,7 @@ A handler might instead compare 25 September with the directory's 22 September e
 
 The reservation case in §5.2 changes the connection: its supplied rule makes registration at 13:00 decisive. Copying the appointment case's treatment of registration would now produce the wrong condition. Being able to compare times does not supply the ability to identify their institutional meaning.
 
-The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. After a valid grant, arrange configuration. If Mara opens the document, that establishes access. Whether she read it remains a separate question.
+The date comparison is part of the same handler’s examination of the request. Count that work once. A permission decision may use its temporal conclusion. If the service must provide access under an applicable grant, the authorized provider arranges any configuration still needed. If Mara opens the document, that establishes access. Whether she read it remains a separate question.
 
 ### ADM.3:6 - Bias-Annotation
 
@@ -142,7 +142,7 @@ The same result can be reused while the relation, time, governing conditions and
 
 ### ADM.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**Treating future registration as present eligibility.** A directory shows next month's appointment. Apply the effective date to the intended action.
+**Treating a future appointment as already effective.** A directory shows next month's appointment. Apply the effective date to the intended action.
 
 **Assuming that every record merely reports.** A reservation rule expressly requires entry in a designated registry before the reservation is effective. Inspect that constitutive condition rather than copying an appointment example's different rule.
 

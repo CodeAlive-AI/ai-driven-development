@@ -31,7 +31,11 @@ To present a tree, graph, mechanism, set of alternatives or architecture view in
 
 ### NSTD.2:4 - Solution
 
-Choose an order for the reader’s task or examine the existing one. At a consequential point, identify what the text has stated, which clues it has supplied and what can be inferred with the reader’s relevant prior knowledge. Supply needed grounds by the point of use. If independent discovery matters, when could a clue give away the choice? Compare the sequence with the source. If it obscures a needed relation, a short revision or usable source return may suffice. Use the note below when another worker or a later comparison needs the choices.
+Start at the point where a reader will need to draw an inference, make a choice or form an expectation. Work back from the inference, choice or experience to what the reader must have encountered by then. For a disputed connection, use NSTD.3 to establish what supports it. Distinguish the dependencies in the material from the order in which the reader needs to learn about them. Then take the reader’s starting knowledge and follow the telling forward to that point. What does it state, what does it suggest and what can the reader now infer? Try this with the existing order or sketch one that supplies the missing grounds in time. A short clarification or a usable return to the source can be enough.
+
+**What could change the order?** Hold the reported events fixed. Would the reader’s judgement change if a different reason explained the same outcome? Find what would tell those reasons apart. Give the reader access to it before they must decide, or show what remains open. If the reader must discover the reason, check whether a heading, the selection of details or the order of two clues gives it away. Try delaying the cue until after the attempt. Keep the evidence available. For a moment of suspense, try the same change and ask what the reader could still hope or fear (NSTD.5).
+
+Compare the result with the source. Use the note below when another worker or a later comparison needs the choices.
 
 ```text
 NarrativeOrderingRule@Context:
@@ -71,7 +75,7 @@ The following difficulties can arise in a passage or appear in a reader’s resp
 | --- | --- | --- |
 | A reader takes the first-mentioned cause to be strongest. | Placement makes one cause salient. | Check the evidence for relative causal strength. If presentation invites the overreading, explain what the order shows or revise it. |
 | Learners can retell the lesson but miss a formal exercise. | A story may have omitted a prerequisite or blurred example order and proof dependency. | Examine the task, the attempted reasoning and the available support. Restore the mathematical relation or the return to the proof when that is the missing contribution. |
-| Stakeholders interpret the explanation as a sequence of decisions or work. | The passage may make an explanatory order look historical or prescriptive. | Identify the order the account intends. For an actual decision or implementation sequence, use the record of what happened. Use the plan for what was intended. |
+| Stakeholders interpret the explanation as a sequence of decisions or work. | The passage may make an explanatory order look historical or prescriptive. | Identify the order the account intends. Would the reasons for a preference still hold if the chosen option had been tried first? Look for the comparison or for a condition that made timing matter. For the sequence itself, use the record of what happened. Use the plan for what was intended. |
 | A reveal is well received, but a character lacked the means for an earlier action. | Delayed disclosure may conceal a gap in the events. | Check the selected canon or premises for the means at the time of the action. Revise the events if they lack it, or decide when to disclose existing support. |
 | A generated story has plausible steps but drops a required source relation. | Generated sequence obscures its source constraint. | Compare the candidate with that relation; repair its plan or realization through `NSTD.7`. The defect can be evaluated before either is repaired. |
 
@@ -166,18 +170,20 @@ One teaching order for homotopy moves from spaces and paths to homotopy, the fun
 
 In this constructed case two teams maintain the same validation rule in separate modules. They compare a library with a shared service and choose the service so that a rule change can be deployed once. They accept an extra service call and client handling of version mismatches. These are the decision and its anticipated consequences. The example supplies no runtime measurement.
 
-Two short orders preserve the same source:
+Try the same sentences in two orders.
 
-- **Cost first:** “The chosen service adds a call and requires version-mismatch handling. The teams accepted these costs to deploy a shared validation rule once, after comparing a library with a service. The runtime effect is not yet measured.”
-- **Decision first:** “To deploy a shared validation rule once, the teams chose a service over a shared library. They accepted the extra call and version-mismatch handling; the runtime effect is not yet measured.”
+- **Cost first.** “The teams accepted an extra service call and the need for clients to handle version mismatches. To deploy each change to the validation rule in one place, the teams chose a shared service over a shared library. The account gives no runtime measurement.”
+- **Decision first.** “To deploy each change to the validation rule in one place, the teams chose a shared service over a shared library. The teams accepted an extra service call and the need for clients to handle version mismatches. The account gives no runtime measurement.”
 
-For a new maintainer asking why the teams selected the service, the second version foregrounds the reason. For an investigation of the extra call, the first foregrounds the cost. A decision record can supply more detail about the alternatives. To report a realized improvement, use relevant measurements or observations.
+For a maintainer asking why the teams chose the service, the second opening gives the stated reason. For someone tracing the extra call, the first identifies the cost the teams anticipated. Pause after the first sentence in each version. What can the maintainer answer already? Neither version tells us whether anyone measured a delay. To report an effect in operation, find the relevant measurements or observations.
 
 A continuation can present scenes for suspense. Establish what the chosen events require in the story, including any necessary means, motive or prior event. The author can disclose those conditions later. If a twist contradicts a fixed premise, revise the event or change a premise the task permits changing. If the basis is uncertain, return to the selected canon.
 
 A scientific account can build tension around a failed attempt, a surprising measurement and a revised hypothesis. If the explanation remains uncertain, keep the unresolved alternative in view. Identify the calculations, proposed mechanisms and experimental observations needed to check the resulting claims.
 
-For the repair in [NSTD.2:5.2](17-nstd-2---choose-a-narrative-order-that-keeps-needed-source-r.md#nstd252---before-and-after-repair-architecture-order), the decision record supplies what the teams accepted. A maintainer investigating a delayed request may instead need the client’s exception path and the order of the deployed calls. Use that sequence for the incident account and keep the design trade-off available for the question about the choice.
+In [NSTD.2:5.2](17-nstd-2---choose-a-narrative-order-that-keeps-needed-source-r.md#nstd252---before-and-after-repair-architecture-order), would the case for one eligibility service change if the designers had tried it first? With the same evidence and criteria, a reader can still weigh the work of keeping two copies in step against the extra call and the risk of service failure. But a design tried later might have benefited from a change in the platform. Check which alternatives were available, what counted in the comparison and what the decision makers accepted. A record giving only the order of trials leaves their reasons open.
+
+For a delayed request, the maintainer may need a different sequence. Trace the calls in the deployed system and check whether the client took an exception path. Use the architecture description for the intended structure and the decision record for the agreed trade-off. If an omitted exception or rejected design changes the answer, bring it back into the account.
 
 For a mathematics lesson, the corresponding revision might run as follows.
 
@@ -234,7 +240,7 @@ Both serialization and narrativization can choose an order for material whose re
 
 ### NSTD.2:11 - SoTA-Echoing
 
-Schmid's [Narratology: An Introduction](https://doi.org/10.1515/9783110226324) distinguishes happenings, story, narrative and presentation. Chihaia's [survey of narratology introductions](https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/71) shows differences of tradition and audience. These are historical conceptual anchors. Gatt and Krahmer's [NLG survey](https://arxiv.org/abs/1703.09902) distinguishes content selection from text structuring and realization. Cardona Rivera, Jhala, Porteous and Young's [The Story So Far on Narrative Planning](https://ojs.aaai.org/index.php/ICAPS/article/view/31509) examines plan-based construction and communication of stories. This pattern synthesizes those distinctions into an ordering method; it does not require a formal plan for every account.
+Schmid's [Narratology: An Introduction](https://doi.org/10.1515/9783110226324) distinguishes happenings, story, narrative and presentation. Chihaia's [survey of narratology introductions](https://ejournals.bib.uni-wuppertal.de/diegesis/en/article/view/16) shows differences of tradition and audience. These are historical conceptual anchors. Gatt and Krahmer's [NLG survey](https://arxiv.org/abs/1703.09902) distinguishes content selection from text structuring and realization. Cardona-Rivera, Jhala, Porteous and Young's [The Story So Far on Narrative Planning](https://qed.games.utah.edu/wp-content/uploads/2025/10/cardona-rivera2024story.pdf#page=5) examines plan-based construction and communication of stories.
 
 These sources contribute distinct operations to the comparison.
 
@@ -246,7 +252,7 @@ These sources contribute distinct operations to the comparison.
 
 For a short account of the incident in the Readme, try two versions. One can report the change at 14:00, failures at 14:02, rollback at 14:05 and recovery at 14:07. The other can use the same chronology and add that the log leaves open what caused the failures and whether the rollback produced the recovery. Choose the detail the reader needs to reconstruct the sequence or assess a causal claim.
 
-Section 4 adapts the distinctions between content, structure and wording in natural language generation, and between events and their presentation in narrative planning. For an ordinary passage, a direct comparison of the relevant relations may suffice. For suspense or aesthetic rhythm, consider an order that serves that aim while preserving the relations the work needs. Reconsider the choice when the task changes, an observed difficulty concerns the order, or another equally economical arrangement would make the needed relations clearer.
+The two incident accounts differ in what they say. To isolate what order contributes, keep the statements and vary their positions (§5.5). Ask what the reader can infer where the disputed connection first matters. If both sequences leave the question open, look for missing grounds or a change of wording that would make an existing connection clear (NSTD.3). For an ordinary passage, a direct comparison of the relevant relations may suffice. For suspense or aesthetic rhythm, consider an order that serves that aim while preserving the relations the work needs. Reconsider the choice when the task changes, an observed difficulty concerns the order, or another equally economical arrangement would make the needed relations clearer.
 
 ### NSTD.2:12 - Relations
 

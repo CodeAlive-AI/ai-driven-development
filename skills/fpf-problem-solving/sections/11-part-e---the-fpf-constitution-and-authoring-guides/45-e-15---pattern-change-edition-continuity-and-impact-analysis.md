@@ -67,7 +67,7 @@ For every plausible consumer, decide one of three things:
 
 A practitioner can still choose the same action after losing the reason for it or the ability to tell when to choose another. If the repair starts in an example, trace the disputed step to the rule it illustrates and to other uses of the same premise. For an impact assessment, identify which uses need what change. A known repair may await its authorized maintainer even though its need is settled. When the commission includes implementation, make or arrange the authorized repairs and verify their effects. Reuse an earlier result without rechecking it only when its conclusion and conditions remain unchanged and the changed premise lies outside its actual dependency. Reopen the smallest affected premise, consumer, example, check, or result; do not rerun an unrelated whole programme merely because an edition number changed.
 
-An undeclared consumer can depend on the changed premise, and a declared dependency can be unused in the current question. Check actual and declared reach when the distinction matters.
+An undeclared consumer can depend on the changed premise, and a declared dependency can be unused in the current question. Check actual and declared reach when the distinction matters. [Find the direct uses of the changed grounds](../07-cluster-a-v---constitutional-principles-of-the-kernel/08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md#a10144---confirm-direct-reliance-before-following-reach) within the [scope of the inquiry](../07-cluster-a-v---constitutional-principles-of-the-kernel/08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md#a10143---bound-the-search-frame-and-make-coverage-reproducible). Change a shared premise everywhere it enters the same inference. If one reason survives removal of another, check what happens when the proposed changes take effect together.
 
 #### E.15:4.3 - Classify the actual delta
 
@@ -199,7 +199,7 @@ The method biases toward continuity and inspectability (**Arch**, **Onto/Epist**
 | **Version number supplies semantics** | `major`, `minor`, or `patch` is treated as proof of compatibility. | Decide continuity first; use a version label only to communicate that decision. |
 | **A new trace for every change** | DRR, review, source, check, and landing facts are copied into another authoring-trace record. | Keep the minimum change account in the receiving workflow and cite existing results. |
 | **Precise fragment, unreadable pattern** | A formal repair passes a token check while the whole pattern loses recognition and practical entry. | Read the whole changed pattern for practitioner recoverability and simplify non-load-bearing formal language. |
-| **Self-log as practitioner guidance** | The pattern publishes its own authoring history where a practitioner needs grounds to act. | Explain the method at the reach promised to its users. Use a worked case when it makes a needed relation recoverable and carry that relation back to their own work. Keep actual work and evaluation evidence in their direct records. |
+| **Self-log as practitioner guidance** | The pattern publishes its own authoring history where a practitioner needs grounds to act. | Explain the method at the reach promised to its users. Identify the relation on which the reasoning depends. When that relation changes, follow it into the choices it supports. Update any illustration that would suggest the old choice. Keep actual work and evaluation evidence in their direct records. |
 
 ### E.15:9 - Consequences
 

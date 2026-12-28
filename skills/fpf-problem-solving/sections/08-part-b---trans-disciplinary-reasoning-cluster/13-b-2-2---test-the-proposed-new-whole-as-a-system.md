@@ -86,7 +86,7 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - functioning claims through their subject patterns; use `A.6.F` for unresolved function-like wording, `E.18` for a selected transformation-flow structure, and `C.30.TFS-REL` for its bounded architecture use;
 - architecture through `C.30` and its selected `A.22` structure; use `C.30.ASV` when a structural description must also be assessed as a `U.View`;
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
-- temporal claims under their patterns, with `C.27` for a dynamics question and `A.19` for a characteristic-space claim.
+- temporal claims under their patterns, with `C.27.TA` for temporal properties, `C.27` for what they support, `A.3.3` for a dynamics model and `A.19` for a characteristic-space claim.
 
 For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
 
@@ -101,7 +101,7 @@ B.2’s optional `MHTTriggerProfile` describes the existing whole. Use its cues 
 | Supervision or coordination change | Recover how constituent behavior is regulated for the result whole, including controller or distributed-coordination facts; name any protocol or governance claim separately. | `B.2.5` only for supervisor-subholon feedback; `A.12`, `A.3.4`, `A.15.1` for their separately current claims |
 | Capability or closure claim | Recover the capability envelope and closure relations of the proposed new whole after recognition under `U.System`; keep supporting evidence separate. | `A.2.2`, `C.16`, `B.2.4` when whole reidentification is current; `A.10` for a needed replayable source-to-use account |
 | Agency threshold | Determine whether the proposed system crosses the agency threshold for this concern. | `A.13`, `A.19`, `C.16` |
-| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27`, `A.15.1`, temporal patterns |
+| Temporal consolidation | Does commissioning, a new phase or a release affect the identity claim under the rule in force? | `C.27.TA`, `C.27`, `A.15.1` |
 | Context reframe | Does the new question or model use concern another whole? A change of focus alone leaves identity intact. | `A.1.1`, `A.22`, `B.2`, and the whole's identity pattern |
 
 Use the cues to locate the facts that decide the question. One such fact can refute recognition if it contradicts a necessary condition. A single adequate engineering account can also supply all the grounds for a positive recognition. In either case, return the consequence for the commission. Whether the prior whole is sufficient is decided by B.2's comparison.
@@ -115,13 +115,17 @@ For system-result MHT, distinguish:
 - an environment or resource that participates in work;
 - a description, dashboard, twin, model, diagram, or publication about the result system.
 
-A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. Use part-whole patterns only when parthood is admitted.
+A lathe making a workpiece, a controller steering a plant, or a teacher changing a learner does not thereby become a part of the changed holon or the larger whole containing it. Use `A.12`, `A.3.4`, and `A.15.1` for acting side, transformation, and work. To decide whether it also belongs to the whole, test that relation separately (B.1.2, A.14).
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
 When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-**When a service changes, who can still do what?** Recover the input and conditions of a component test. Can the new assembly supply that input in operation? Trace the result to whoever must act on it. If continued adaptation matters, vary what that party may change while the provider keeps its rules fixed. A service can still pass its test after the assembly loses the ability to use it.
+**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. A claim that together they cover a requirement calls for more. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](03-b-1-2---coordinate-decisions-about-system-aggregation-and-de.md#b1244---characteristics-of-the-whole)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
+
+**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](../09-part-c---kernel-extension-specifications/122-c-40---develop-branching-search-from-reusable-material.md#c40421---which-part-of-the-search-must-we-be-able-to-change)). This can settle the response to that input while leaving production of the input open.
+
+For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check who may change each condition, including any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](15-b-2-4---do-capability-or-functioning-changes-require-whole-r.md#b2443---existing-whole-explanation)
 
 ### B.2.2:5 - Archetypal Grounding (Worked Cases)
 
@@ -145,7 +149,7 @@ For example, a platform generates questions and checks whether the answers disti
 * If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
 * If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
 
-Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test shows that the replacement accepted that input. If the same conditions determine its response, this settles the check for that input under those conditions. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, obtain a way to generate it, for instance by extending or replacing the generator (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 
@@ -183,7 +187,7 @@ A fixture being manufactured as a workpiece is not part of the machine merely be
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Named aggregate as system | "The platform" or "the fleet" is treated as a system because it has a name. | Identify one candidate and apply the A.1 and `U.System` criteria; if either fails or cannot be determined, withhold system-result recognition and return that failure or `unknown` to B.2 without inferring that the old whole is sufficient. |
-| Component certificate transfer | Individual part certificates are used as result-system assurance. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
+| Component certificate transfer | Certificates for all the parts are taken to establish that their combined performance meets the requirement. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
 | Controller as containing whole | A controller or external system is treated as the new whole because it changes the parts. | Use A.12 and A.3.4 for the acting-side and transformation claims. Use B.2.5 for a supervisor-subholon feedback question and a part-whole pattern for the claimed parthood. |
 | Dashboard as represented system | A monitoring model is identified with the system it monitors. | Use episteme, publication, source-use, C.30.AD, or digital-twin description patterns for the monitoring account; recover the monitored system independently. |
 | Capability jump as system MHT | A metric improves and the result is called a new system. | Perform B.2's ordinary existing-whole comparison; return to capability, characteristic, Method, Work, or architecture patterns if the existing whole remains sufficient. |
@@ -202,7 +206,7 @@ A historical comparison clarifies the coordination question. [Maier (1998), *Arc
 
 FPF adapts this distinction in B.2.2:4.3 by recovering the controller or distributed-coordination facts and naming any protocol or governance claim separately. Maier's taxonomy does not supply the A.1 or `U.System` recognition tests.
 
-In :5.2, access to a provider's check and authority to change it can come apart. Verify each commitment and its effect on the assembly before relying on either.
+Section 4.5 separates access to a service from authority to change it. Section 5.2 illustrates how to locate the restriction that would survive replacing one service.
 
 ### B.2.2:11 - Relations
 

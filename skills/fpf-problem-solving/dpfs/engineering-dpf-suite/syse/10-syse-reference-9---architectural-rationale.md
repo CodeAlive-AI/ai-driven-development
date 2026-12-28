@@ -31,7 +31,7 @@ use conditions, horizons, authority and shared resources. SYSE.2 supplies a miss
 construction, SYSE.3 the realization branch, and SYSE.6 a needed architecture decision. Their numbers do not
 prescribe the order of Work.
 
-Platform Engineering uses `SYSE.12` for the enabling-System question, `SYSE.24` for obtaining alternatives
+Platform Engineering uses `SYSE.12` for the enabling-System question, `SYSE.24` for ways to obtain an engineering contribution
 and `SYSE.18` for independent provider decisions. For supported interaction, interface change, control
 placement or migration, choose the Method by the result needed. Likewise, enter the software Method for a
 build, data change, alert or restoration question when its operation or evidence is needed.
@@ -47,7 +47,7 @@ performing the complete path would add no necessary result.
 
 To choose a platform architecture, compare keeping a repaired local arrangement, sharing selected operations, obtaining a contribution elsewhere and adding an interface where these are real alternatives. What work could one provider do for several users and which work remains specific to each? Compare how the alternatives cope when several users need the same scarce resource.
 
-For example, in [APP-SYSE-05](79-syse-application-5---app-syse-05---worked-application-constr.md) the repaired local and shared arrangements both handle the ordinary change in a matched trial. The teams still need to compare the work of adapting to provider changes, supporting users and recovering from failure. Developing the shared candidate makes that comparison possible.
+For example, in [APP-SYSE-05](80-syse-application-5---app-syse-05---worked-application-constr.md) the repaired local and shared arrangements both handle the ordinary change in a matched trial. The teams still need to compare the work of adapting to provider changes, supporting users and recovering from failure. Developing the shared candidate makes that comparison possible.
 
 The common and software Methods are available together so that a reader can follow these result
 dependencies without duplicating the common Methods in every profile. A focused profile can reuse that

@@ -8,7 +8,7 @@
 
 ### SIE.1:1 - Problem Frame
 
-**Use this when** a request says “integrate the data”, “align the models”, “build the knowledge graph”, or “make one source of truth”, but the intended receiver and decision-changing answer are not yet explicit. Recover which results or means the requester has already prescribed and which design choices remain open. The recognizable failure is an integration whose values cannot be interpreted, trusted, or used safely by the Work that requested it.
+**Use this when** a request says “integrate the data”, “align the models”, “build the knowledge graph”, or “make one source of truth”, but it is unclear who needs which answer and what they must be able to establish or do with it. Recover which results or means the requester has already prescribed and which design choices remain open. The recognizable failure is an integration whose values cannot be interpreted, trusted, or used safely by the Work that requested it.
 
 The subject is one semantic-integration use: a specified query, decision, operation or engineering workflow and the recipients who use its answer under stated conditions. The first move is to state that use and the answer claims it needs. The first result is a bounded contract that lets later workers decide which semantic loss, source age, unresolved row, and test outcome are acceptable.
 
@@ -34,17 +34,25 @@ Technology then supplies the hidden contract. A graph platform encourages graph-
 
 ### SIE.1:4 - Solution
 
-Construct a semantic contract that covers the commissioned receiving work, including the limits of an acceptable partial answer. Begin from the receiver and work backward to required answer claims, source contexts, meanings, losses, currentness, quality, authority, grounds for acceptance, and conditions for stopping. Treat the contract as an input to later SIE patterns, not as proof that any source, correspondence, identity, mapping, interface, or implementation exists.
+*Who needs to do what with the answer? Which situations must the receiver tell apart? What may the answer leave open? Under what conditions could the same reply lead to a wrong decision? What would show that the answer arrived and meant what the receiver needed in time?*
+
+The semantic contract states what counts as a usable answer, including any permitted partial result. Work back from that use to the source contexts, meanings, permitted losses, service conditions and authority the answer requires. Whether any available arrangement can meet those terms remains to be established.
 
 #### SIE.1:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiver and receiving Work.** Identify the System or role that will use the result, the query, decision, operation, or workflow, the horizon, and the answer due and any separately useful intermediate result. For separate receiving decisions, establish what each recipient may see and accept by its deadline. For one joint result, identify whose contributions count under which rule and whether participants must exchange them or agree. One result can serve both uses if it meets both sets of conditions.
-2. **State the required result.** Give the claims, scope, grain and interval or effectivity. Keep the value, its provenance, the authority for it and the receiver’s decision distinct. Include any evidence or representation the receiver requires in its own right.
+1. **Name the receiver and receiving Work.** Identify the System or role that will use the result, the query, decision, operation, or workflow, the horizon, and the answer due and any separately useful intermediate result. For separate receiving decisions, establish what each recipient may see and accept by its deadline. For one joint result, identify whose contributions count under which rule and whether participants must exchange them or agree. One result can serve both uses if it meets both sets of conditions and the conditions on joint delivery.
+2. **Express the answer as a test of use.** Given the situation and query, what must the recipient be able to establish or do by when? Specify the acceptable replies through the claims they must support, including scope, grain, effective interval and any evidence or form owed. Keep the value, its provenance, the authority for it and the receiver’s decision distinct. For behaviour under design this is [the acceptance test](../syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). Check with the receiver whether it describes the use.
 3. **Select the source cut.** Name only the governed contexts and candidate source assets that can affect that result. Mark sources whose inclusion is uncertain rather than adding them silently.
-4. **Choose which distinctions to preserve.** Hold the local value fixed and vary the object or work in which it occurs. Then hold the whole result fixed and vary its parts, timing or allocation. Which change would alter a recipient's permitted action or the grounds requested for it? Use those differences to select the entity kinds, part relations, model constraints and source claims needed at each scale. Accept a coarsening under the agreed criterion when the required conclusion or choice is still warranted throughout its scope.
-5. **State currentness, latency, availability, and quality conditions.** Specify thresholds or unresolved returns where they change use. A deadline for one query, a time bound for every admitted request and a percentile over a specified workload call for different evidence.
-6. **Recover authority, permission, and protection boundaries.** Name who defines source meanings, who may grant access, who decides identities or authoritative values, who accepts semantic loss, and who owns the receiving action. Identify any missing authority or permission that blocks the use.
-7. **Choose evidence for the claimed use.** Identify what would discriminate an acceptable answer from a consequential error. A definition, complete plan, proven bound or previous observation can settle a requirement when it covers the subject and conditions. Design tests for behaviour that still needs observation and for any trials specifically ordered. For each selected challenge state the expected branch.
+4. **Choose which distinctions to preserve.** Hold the local value fixed and vary the object or work in which it occurs. Then hold the whole result fixed and vary its parts, timing or allocation. Which change would alter the requested finding, a recipient's permitted action or the grounds needed for either? Use those differences to select the entity kinds, part relations, model constraints and source claims needed at each scale. Accept a coarsening under the agreed criterion when the required conclusion or choice is still warranted throughout its scope.
+5. **State currentness, latency, availability, and quality conditions.** Specify thresholds or unresolved returns where they change use. Distinguish a deadline for one query, a bound for every admitted request and a percentile over a specified workload. For a target fraction of successes, define the population before any choice of which requests to serve. What counts as a success? How do refusals, retries and missing observations affect the count? Which conditions still apply to each request?
+6. **Recover authority, permission, and protection boundaries.** Name who defines source meanings, who may grant access, who decides identities or authoritative values, who accepts semantic loss, and who owns the receiving action. Where the terms restrict inference, whose observations count together, what must remain open to them and for how long? Identify any missing authority or permission that blocks the use.
+7. **Check what the test distinguishes.** Group the possible situations by what the recipient can tell in time, including the reply. Use one choice per group. Check permissions and any evidence owed in each case.
+
+   For an exact answer the cases in a group must agree. For a guarantee, one feasible choice must achieve the required effect throughout the group. If each case allows a successful choice but none works throughout, could a reply help the recipient tell the cases apart or [make a common action possible](29-sie-9---connect-a-receiving-use-through-a-semantic-interface.md#sie951---when-does-the-desk-need-the-certificate)? If a case allows no successful choice, seek another option or an agreed change to the requirement.
+
+   For a target fraction, assess the choice rule across the agreed population. Count successes under that rule and compare the result with the target ([§5.1](21-sie-1---bound-the-receiving-use-and-semantic-contract.md#sie151---which-service-should-get-the-query)). A late reply can defeat a guarantee yet leave the target within reach. If the rule falls short, [check what other choices could achieve](29-sie-9---connect-a-receiving-use-through-a-semantic-interface.md#sie941---pattern-use-unfolding) on the same information before requiring a new distinction. Consider a [different handover](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain) or agree on a narrower use where needed.
+
+   Check what a definition, plan, proven bound or earlier observation settles. For each remaining uncertainty choose a test that could reveal a consequential error. State the expected response for each challenge. [SIE.10 §4.1](30-sie-10---validate-a-semantic-integration-result-for-its-rece.md#sie1041---pattern-use-unfolding) covers the remaining evidence and any trial owed in its own right.
 8. **State pass, narrow, unresolved, and stop outcomes.** Where the receiver accepts a bounded subset or a finding of incompatibility, state what can be delivered on those terms. Identify which required answer an unavailable meaning, edition, authority, permission or acceptance rule prevents. Return a common conclusion if the premises admit at least one interpretation and all admissible interpretations warrant it. Keep an unresolved required answer visible when delivering a permitted subset.
 9. **State reopen conditions and next result.** Identify observations that change the contract and the smallest next result, often `SourceSemanticInventory@Use` from `SIE.2`.
 
@@ -58,7 +66,7 @@ Construct a semantic contract that covers the commissioned receiving work, inclu
 | semantic boundary | distinctions to preserve, permitted loss, uncertainty treatment, unmatched/incompatible behavior |
 | service conditions | currentness, latency, availability, recovery, and quality thresholds that change use |
 | authority and protection | meaning owner, identifier or value authority, access/permission, receiver authority, and protected conditions |
-| validation | evidence or tests that distinguish the required outcomes, including any required new performance |
+| validation | conditions, query, acceptable responses, their use and the evidence needed, including any new performance owed |
 | disposition | pass, narrow, unresolved, or stop rules; next result and observable reopen conditions |
 
 #### SIE.1:4.3 - What Changes in Practice
@@ -80,7 +88,15 @@ A quality engineer asks which QIF inspection plan and result concern feature `F`
 | tests | Qualify the supported match. Return unmatched or incompatible as such. Withhold a result for the wrong revision. Report stale data, missing provenance, an unknown unit and an unresolved extension even in combination. Signal an incomplete query on timeout. |
 | stop/reopen | withhold each dependent result when the remaining configuration, effectivity, edition, identity, permission or acceptance uncertainty changes its use. Reopen when a relied-on AP242/QIF edition, review use or protected condition changes. |
 
-This result does not claim that the two source models correspond or that an interface works. It makes those later claims testable. AP242 edition 4 is recorded by `SIE.2` with its current source status; SIE.1 only requires the edition and reopen rule to be explicit.
+Hold the feature label and measured value fixed. Move the result to an obsolete revision. If the quality engineer could still enter it as evidence for R, the test missed the link to the applicable revision. Ask the engineer to try that return as well as the intended match ([SIE.10 §5.1](30-sie-10---validate-a-semantic-integration-result-for-its-rece.md#sie1051---positive-ap242qif-subset-validation)). This contract specifies the test. The applicable edition and its status come from SIE.2.
+
+#### SIE.1:5.1 - Which service should get the query?
+
+Keep the requirement for the right configuration and its evidence. Consider a separate timing decision for twenty inspection queries. The dispatcher must choose one of two permitted services for each query. Both supply the right answers with the required evidence. For this fixed workload assume we know how each service would perform on each query, independently of the other choices. East would answer nineteen within two seconds, West just the remaining one. The dispatcher sees the same routing information for every query and has no other way to distinguish them before choosing.
+
+If at least nineteen must arrive in time, always choosing East works. Now require every reply within two seconds. Neither constant choice works. Suppose the source knows which query needs West and can flag it before routing, with permission and within the same time budget. Forward that query to West and the others to East. [When is the extra field worth sending?](29-sie-9---connect-a-receiving-use-through-a-semantic-interface.md#sie941---pattern-use-unfolding)
+
+Return to the target of nineteen. If East lacks permission to receive one query, sending all twenty there is forbidden even if East would answer every one in time. If a required configuration reference is missing on a late answer, the evidence obligation still fails. The timing allowance changes neither condition.
 
 ### SIE.1:6 - Bias-Annotation
 
@@ -100,7 +116,7 @@ This result does not claim that the two source models correspond or that an inte
 - [ ] Preserved distinctions, permitted loss, uncertainty, and unmatched/incompatible behavior are explicit.
 - [ ] Currentness, latency, availability, recovery, and quality are included where required for the result or its use.
 - [ ] Meaning, identity/value, access, semantic-loss, and receiving-action authorities remain distinct.
-- [ ] The proposed evidence covers the claimed distinction. Selected tests have expected outcomes, and any separately commissioned trial is specified.
+- [ ] The proposed evidence covers the claimed distinction. Selected tests have expected outcomes, and any separately commissioned trial is specified. A target over a population and conditions on each reply are checked on their own terms.
 - [ ] Pass, narrow, unresolved, stop, next-result, and reopen rules are stated.
 - [ ] The contract claims no correspondence, implementation, validation, authorization, or outcome that has not been obtained.
 
@@ -108,7 +124,7 @@ This result does not claim that the two source models correspond or that an inte
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Integrate all enterprise data.” | Name the receiving decision, those who use its result, and the smallest source cut that can change it. |
+| “Integrate all enterprise data.” | Name the required result and who will use it. Include the sources needed to establish or qualify it. |
 | “The knowledge graph is the deliverable.” | If the receiver requires a graph, retain it and state what they must be able to recover from it. Otherwise compare ways to supply the requested answers. |
 | “No information loss.” | Name the distinctions and tests; unlimited preservation is not an operational contract. |
 | “Real time.” | State a measurable currentness and latency condition for the use. |
@@ -127,7 +143,7 @@ Semantic adequacy is relative to a use. The receiving action, answer claim, sour
 
 ### SIE.1:11 - SoTA-Echoing
 
-The best-known line for this question combines use-bounded representation selection, situational Method criteria, quality-for-use, and explicit source/provenance practice. The serious default alternative is technology- or source-led integration. The difficulty arises when the choice of graph, warehouse or federation defines the answer and loss boundary. SIE.1 applies these contributions by making the whole semantic contract, including authorities and legitimate unresolved branches, the first domain result.
+Which source distinctions matter? In §4.1 steps 2, 4 and 7, **adapt** [SYSE.2 §4.3](../syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together) to derive tests of the exchange from the work the answer must support. Selecting fields from the chosen platform alone lets an unavailable distinction disappear from the promise. Testing the difference with the recipient costs work. Reuse a contract that already distinguishes the cases and covers the loss and authority decisions.
 
 | Source line | Adopt, adapt, or reject | Role and limit |
 | --- | --- | --- |

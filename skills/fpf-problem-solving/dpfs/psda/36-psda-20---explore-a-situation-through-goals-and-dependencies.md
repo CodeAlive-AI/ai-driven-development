@@ -17,9 +17,9 @@ The performer can conduct this inquiry independently or with others when they ha
 
 ### PSDA.20:2 - Problem
 
-A proposal can improve one visible result while relying on work that nobody has provided. A replacement sensor may improve a count without settling who keeps the service operating during installation. A diagram can make the dependency visible yet still conceal its purpose, timing or competing assignment. Evaluating the diagram as if those conditions already held produces an answer to a different question.
+A proposal can improve one visible result while relying on work that nobody has provided. A diagram can make the dependency visible yet still conceal its purpose, timing or competing assignment. Evaluating the diagram as if those conditions already held produces an answer to a different question.
 
-An unexpected result can expose an incomplete question. The immediate difficulty may be staffing two services together. Trace the answer to its premises, revise the affected question and retain earlier conclusions whose grounds still hold.
+An unexpected result can expose an incomplete question. Trace the answer to its premises, revise the affected question and retain earlier conclusions whose grounds still hold.
 
 ### PSDA.20:3 - Forces
 
@@ -33,25 +33,23 @@ An unexpected result can expose an incomplete question. The immediate difficulty
 
 ### PSDA.20:4 - Solution
 
+*What has to happen for whom? Who would have to do what to bring it about? What else are they counting on? If someone objects, would the objection hold if we got the same result another way? What changes in the consequences, in how people value them or in what they can do together? Which alternatives should we bring back? What can we now answer and what question has changed?*
+
 Connect the question to the relevant purposes and provision. Use the model to infer what follows from its relationships and stated premises, then interpret that result in the working situation. If an omitted condition affects the answer, revise the relevant model or question. Close with the finding, limit or next inquiry the receiving work needs.
 
 The connected contributions are [PSDA.12](28-psda-12---recover-participants-concerns-and-affected-systems.md) for whose concerns enter, [PSDA.3](20-psda-3---construct-complementary-situation-and-option-models.md) for what the model can answer, [PSDA.5](22-psda-5---generate-decision-alternatives.md) for alternatives, and [PSDA.8:4.2.1](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network) for qualitative analysis. Enter at the unresolved question and retain usable answers. If a current direct calculation or an already qualified comparison settles it, use that result.
 
-The car-park case follows the inquiry through a staffing conflict and a revised allocation. Enter the general method at the part the question needs. An existing model may supply the relationships, a precise question may be ready for analysis, and an unexpected result may identify one missing premise. The exhibition case in §5 examines permissions and supply.
+Enter at the question you need to answer. An existing model may supply the relationships, a precise question may be ready for analysis, and an unexpected result may identify one missing premise. Follow the [permissions inquiry in §5.1](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda2051---a-searchable-exhibition-whose-material-cannot-simply-be-published) or the [staffing conflict in §5.3](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda2053---should-the-car-park-replace-its-guidance-system).
 
 #### PSDA.20:4.1 - Let the question determine what to model
 
-Identify what the inquiry needs to explain or support. Follow the result from the recipient that needs it to the work or outside provision on which it depends. Open a contribution when two ways of supplying it could change the answer, its grounds or the permissible action. Stop at a supplier's qualified result when it settles the commissioned question. If a specific performance was promised, establish whether it was carried out. Use existing records, relevant accounts and observations that establish the operating conditions. For a participant’s intention or experienced burden, use an attributable account or ask when needed and feasible. State any material gap. Participation in building the model may help correct it. To report agreement with a proposal, use evidence of the relevant response.
-
-**Car park.** Consider a car park whose unreliable sensors sometimes send drivers towards occupied floors. Attendants walk the floors and correct the displayed counts. Management proposes replacing the entire system, since the sensors cannot simply be exchanged in the current design. The inquiry asks, **Does replacement address the service difficulty better than continuing manual correction?** This is an adaptation of the parking exercise in the [iStar tutorial, slide 57](https://zenodo.org/records/10637477/files/iStar-tutorial-online.pdf?download=1). The following participants, conditions and judgements are constructed for this walkthrough.
-
-Include drivers because the guidance affects finding a place; attendants because correction requires their work; the operations manager because staffing and service arrangements are theirs to decide; and the technical supplier because replacement feasibility and installation depend on its contribution. Management cares about operating cost and reputation. Drivers care about usable guidance and protection of their cars. An attendant's account of an assignment is evidence about that work, not a statement of every driver's preferences.
-
-Keep the questions distinct. What would make the displayed count trustworthy? Can the work supply it when needed? How would the alternatives affect cost and the concerns behind reputation? A model of intentions can expose these questions before it has the technical estimates needed to answer all of them.
+Identify what the inquiry needs to explain or support. Follow the result from the recipient that needs it to the work or outside provision on which it depends. Open a contribution when two ways of supplying it could change the answer, its grounds or the permissible action. Stop at a supplier's qualified result when it settles the question at hand. If a specific performance was promised, establish whether it was carried out. Use existing records, relevant accounts and observations that establish the operating conditions. For a participant’s intention or experienced burden, use an attributable account or ask when needed and feasible. State any material gap. Participation in building the model may help correct it. To report agreement with a proposal, use evidence of the relevant response. See [§5.3](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda2053---should-the-car-park-replace-its-guidance-system).
 
 #### PSDA.20:4.2 - Connect provision to the reasons on both sides
 
 For a material dependency, identify who needs the contribution, why, and what must be supplied. Establish who could or did supply it and how, insofar as the question needs those facts. Keep an unknown provider or an unsettled means open. State any missing method, deadline or condition that limits the result. To claim availability, acceptance or completed work, use evidence for the particular claim.
+
+In [iStar 2.0, §5](https://arxiv.org/html/1605.07767v3), distinguish the recipient’s reason for relying on another actor, the object of that dependence and the means the provider intends to use. Even if all three have the same name they have different roles. The recipient’s reason or the provider’s means can be left out of a view. Find out whether it is known before reasoning from its absence. An intended means alone establishes neither a promise nor performance. See [§5.3.1](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20531---what-must-the-attendant-supply).
 
 Distinguish a desired state, an action, a required entity and a quality. If the commitment specifies only a result and its required qualities, the provider can choose among permitted ways to obtain it. A requirement to perform particular work restricts that choice. Ask which condition the recipient relies on. Two recipients who use the same name for a contribution may still need different things.
 
@@ -59,33 +57,17 @@ Distinguish a desired state, an action, a required entity and a quality. If the 
 
 Give each relationship its intended meaning, such as necessity, sufficiency under stated conditions, a favorable or adverse contribution or a quality of a provision. Which contributions are needed together? Which could replace each other, and under what operating conditions?
 
-**Car park.** Current guidance is a desired result. An instruction to walk the floors and enter a corrected count prescribes work. The supplied count is information used in the display. Accuracy concerns how well it represents available and occupied spaces for the intended guidance. Evidence of a completed round needs a further connection to support a claim about accuracy.
-
-An agreed assignment might read as follows.
-
-> The operations manager needs a checked floor count from the attendant so that the service can issue current guidance; the attendant obtains the count by inspecting the floor and entering the result before the next update.
-
-Requiring a count with stated fitness conditions leaves room to choose its production method. Requiring a specified inspection task restricts that choice. Two recipients needing information called “the floor count” may need different intervals or accuracy; matching names do not establish interchangeable provision.
-
-For this service, a suitable count and a working display are both needed. A recent manual inspection or supported automatic sensing might supply the count. Check the operating conditions for the means under consideration. Manual correction needs staff time and access. Replacement needs an applicable design, installation and operation. Investigate a proposed external delivery as a supplier contribution.
-
-The manager considers accuracy helpful to reputation and also values protection of parked cars. Evidence of protection is still needed to count it as provided.
-
 #### PSDA.20:4.3 - Show the part of the model needed for the current question
 
 **Which relationships must I see together?** Start with a view of who needs what from whom. Consider two arrangements that look alike in that view. Could they give different answers? Examine the provider’s work where the difference lies in how the result is obtained. Examine the recipient’s use where the same delivery could serve one purpose and defeat another. To check competing demands, show them against the same provider, resources and times. Keep a simpler view where the hidden differences cannot affect the required conclusion or its grounds.
 
 In iStar the strategic dependency view shows who relies on whom for what. The strategic rationale view also shows the reasons and means the model attributes to each participant. Combine the views selectively, preserving the same dependency across them. Check underlying conditions when the display omits a detail that matters. The [iStar 2.0 Guide, §§2–8](https://arxiv.org/html/1605.07767v3) supplies the notation, distinctions and integrity rules when an actual iStar model is wanted.
 
-**Car park.** We use the distinctions in prose. A view showing only participants and external provision helps locate a missing supplier. Opening the manager's and attendant's internal reasons exposes why the count is needed and what work supports it. Opening the supplier's proposed arrangement becomes useful when installation or later maintenance can change the answer.
-
-For this car park, an overview can show “attendant supplies count”. To examine availability during a shift, open the checking task and its staffing conditions. For a whole-cost comparison, use an applicable cost account, calculate it from qualified inputs or state the cost still unknown.
-
-What if the decision is where to direct a driver? A total can settle how many spaces remain while leaving the driver’s choice of floor open. Use a model that retains the locations, or a timely observation that distinguishes the available floors, when answering that question.
+Before replacing a set of indications by a total, try redistributing that total. Does the same total support different answers to a question you must settle? Recover the missing distinction in time or state the limit. For a guarantee, group the cases by what the person can tell in time. For each group, find one action the person can take that works in every case in that group. Can the person carry out those choices as one rule ([PSDA.7 §4.5](24-psda-7---represent-decision-relevant-uncertainty-and-evidenc.md#psda745---form-a-discriminating-question))? If that fails, try changing what they can learn or do. See [§5.3.2](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20532---what-must-the-model-show).
 
 #### PSDA.20:4.4 - Turn a working question into an analysis, then recover its meaning
 
-**Compare the ways to provide the result.** For each alternative, identify which work or assumptions differ from the current arrangement. State what has been observed, what you assume and what remains unknown. Follow the change from the provider’s work to what the recipient would actually get. Which further conditions must hold for them to use it? Compare with what would happen without the change under the same relevant conditions. Hold common influences fixed in the comparison, but allow the proposal to change what depends on it. Use [PSDA.8 §4.2.1](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network) to follow several routes together. Keep the assumptions and intermediate judgements with the result.
+**Compare the ways to provide the result.** For each alternative, identify which work or assumptions differ from the current arrangement. State what has been observed, what you assume and what remains unknown. Follow the change from the provider’s work to what the recipient would actually get. Which further conditions must hold for them to use it? Compare with what would happen without the change under the same relevant conditions. Hold common influences fixed in the comparison, but allow the proposal to change what depends on it. Use [PSDA.8 §4.2.1](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network) to follow several routes together. Keep the assumptions and intermediate judgements with the result. Removing an operation from a proposal changes what the proposal requires. It tells us nothing by itself about whether the former performer can still do it. Conversely, retain a contribution in the comparison only for the conditions and period for which it is supported. See [§5.3.3](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20533---which-consequences-can-we-compare).
 
 Distinguish an unexamined element, an examined effect for which evidence is insufficient, a negative observation and conflicting grounds. Use the source that can support an unresolved contribution, such as a relevant participant’s stated judgement, an operating record or a specialist assessment.
 
@@ -95,63 +77,29 @@ Return the result in the participant’s terms. What can they count on, and what
 
 * **What follows?** Trace the consequence back to the work and conditions that could produce it. Revise the prediction wherever that dependence matters. Different alternatives can share a provider or impose the same burden on different parties. Check the other alternatives and the other affected parties. Omission from a description leaves open whether the consequence occurs.
 * **How does it count?** Hold the predicted consequences fixed. Would the participant now compare them differently? Recover the judgement over those consequences ([PSDA.6 §4.5](23-psda-6---represent-values-and-trade-offs.md#psda645---construct-preferences-from-comparisons-of-consequences)). An additional concern can require a new comparison and another look at [alternatives set aside](25-psda-8---compare-consequences-of-decision-alternatives.md#psda845---apply-only-an-admitted-comparison-rule). A newly established duty can change which alternatives are admissible in the first place. Where the parties disagree over what is required, identify the authority and terms that can settle it.
-* **Can we obtain the benefit another way?** Suppose another provider or method supplied the same result. Which burden would disappear, which would move and which would remain? If it is the way of supplying the result that causes the objectionable effect, keep the result and seek a change at that connection ([PSDA.5 §4.2](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents)). Check whether the way itself was valued or required. Where the effect follows from the result itself, changing suppliers alone cannot remove it. Reopen what is wanted and who can agree to a different undertaking.
+* **Can we obtain the benefit another way?** Suppose another provider or method supplied the same result. Which burden would disappear, which would move and which would remain? If it is the way of supplying the result that causes the objectionable effect, keep the result and seek a change at that connection ([PSDA.5 §4.2](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents)). If a different arrangement would remove the burden, [what else would it have to achieve to compete](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md#psda944---map-holding-regions-and-reversals)? Check whether the way itself was valued or required. Failing to find a substitute does not show that the burden is necessary. Where the effect follows from the result itself, changing suppliers alone cannot remove it. Reopen what is wanted and who can agree to a different undertaking.
 
-Test the changes together in each proposed arrangement (§4.5). Two individually feasible changes may compete for the same resource. Explain what each party could now do, what it would take and which differences still matter. Retain a prediction or comparison wherever its grounds still hold. If accounts conflict, identify the conclusions that hold across them and those that depend on resolving the disagreement. Agreement on a course of action can leave the reasons disputed.
-
-**Car park.** Alternative A retains the existing displays and uses manual correction. Alternative B installs the proposed replacement and uses its automatic counts. For the initial comparison, suppose staffing for A is available and the supplier has described a technically plausible B, while B's installation interval and whole cost remain unknown. Do not compare A in its troublesome current state with B in an unexplained ideal state.
-
-In this question, label each initial value as an observation or a stipulated assumption. To examine B if installed and operating as proposed, assume installation and the specified sensing performance. Keep installation and whole cost open for any investment decision. The conditional service comparison can proceed on its stated inputs.
-
-Omitting manual rounds from B defines the proposal. It supplies no evidence about the attendants’ capability to inspect a floor. Use any independent evidence available for that question.
-
-For A, a sufficiently recent and correctly performed round supports a corrected count; publication still needs the working display. For B, the stipulated sensing performance supports the count conditionally; it does not establish the installation date or remove all future maintenance work.
-
-Here management judges that fewer misleading indications would help reputation. That supports a favorable contribution from guidance. The overall judgement about reputation remains open while protection is unresolved. Manual inspection can improve counts and increase staff burden at the same time. Assess those effects on their own grounds.
-
-Return the conditional comparison in the terms of the car-park inquiry.
-
-| Question | A: retained system with manual correction | B: proposed replacement |
-| --- | --- | --- |
-| Can it provide useful counts? | Supported only while the stated inspection, freshness, staffing and publication conditions hold. | Supported conditionally on the proposed installation and sensing performance. |
-| What happens to work and cost? | Inspection remains a recurring demand. | Some inspection may be displaced, but acquisition, transition and operating costs remain to be established. |
-| Does it meet the concerns behind reputation? | If fewer indications mislead drivers than under the current arrangement, one concern is addressed. Protection needs its own grounds. | The same limit applies; compare errors with current counts at the time drivers use them. |
-
-The comparison identifies conditions for useful counts. To claim an improvement, establish the corresponding baseline and compare under like demand. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work.
+Test the changes together in each proposed arrangement (§4.5). Two individually feasible changes may compete for the same resource. If a burden moves, [who else needs a say](37-psda-21---plan-whom-to-consult-before-giving-advice.md) before you settle on the remedy? Explain what each party could now do, what it would take and which differences still matter. Retain a prediction or comparison wherever its grounds still hold. If accounts conflict, identify the conclusions that hold across them and those that depend on resolving the disagreement. Agreement on a course of action can leave the reasons disputed.
 
 #### PSDA.20:4.5 - Use surprising results to discover a different problem
 
 Trace a surprising answer to the relationships, premises and analysis rules that produced it. Check whether the model misrepresents the work or the original question omitted a consequential condition. Correct an established error and reconsider the affected conclusions. Use the corrected model if it answers the original inquiry.
 
-When the original question omits a necessary contribution, state the required joint result and the conditions that make it possible. Explain how the dependency changes the question for the intended use. A supported account of that dependency can finish an inquiry about the original proposal.
+When the original question omits a necessary contribution, state the required joint result and the conditions that make it possible. Explain how the dependency changes the question for the intended use. A supported account of that dependency can finish an inquiry about the original proposal. For [a different formulation of the problem](18-psda-1---generate-plural-problem-formulations.md#psda142---generate-structural-contrasts), ask what could still go wrong if the proposal succeeded. Even if every proposal succeeds, what does that enable someone to do? If that is what matters, [which other means could provide it](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents)? To [rebuild the set of alternatives](22-psda-5---generate-decision-alternatives.md#psda545---challenge-coverage-and-stop-proportionately), ask what the old formulation kept out of consideration.
 
-If the task needs another arrangement, work backward from the joint requirement. Look for feasible changes to the provider, means, timing or support. Use PSDA.5 when generating alternatives needs further work. A proposed relaxation of the requirement needs the applicable authority and the conditions of the recipient’s use.
+If the task needs another arrangement, work backward from the joint requirement. Look for feasible changes to the provider, means, timing or support. Follow [PSDA.8 §4.2.1, step 7](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network). Keep the alternative ways of providing each result. Give a shared assignment one meaning across the chosen ways. A conflict requires changing at least one of the ways that produced it. Retain combinations of changes as well as changes taken singly. Use PSDA.5 when generating alternatives needs further work. A proposed relaxation of the requirement needs the applicable authority and the conditions of the recipient’s use.
 
-Test each candidate combination under the same conditions, including competing assignments and shared resources. When a premise changes, revise the dependent conclusions and keep those still supported. Return the resulting candidate, supported rejection or open condition with the reason it matters.
+Test each candidate combination under the same conditions, including competing assignments and shared resources. When a premise changes, revise the dependent conclusions and keep those still supported. Return the resulting candidate, supported rejection or open condition with the reason it matters. See [§5.3.4](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20534---can-the-attendant-cover-both-assignments).
 
 Retain the failed combination and its reason where another decision or attempt depends on it. In formal backward analysis, identify which premises or judgements produce the incompatibility. A proof of incompatibility establishes it within the encoding, premises and restrictions. A search that exhausted its allowance without finding a solution leaves compatibility unresolved. An organizational claim about all remedies needs evidence covering those remedies.
 
-**Car park.** Suppose the first model gave A an unqualified favorable result because it represented the round but omitted other assignments. Ask what must be true for that result to hold. Inspecting the rota now reveals that the same attendant must be at the security desk from 10:00 to 10:15, while the modeled correction requires leaving it for a round from 10:00 to 10:10. No substitute is assigned. These stipulated facts defeat the simultaneous arrangement.
-
-The discovery changes the model and the problem. Add the required desk coverage and its relation to the attendant's available work; then revise A's count availability for this interval. The earlier claim that a completed, timely inspection can supply a count still holds. B's separate technical hypothesis also survives. What fails is the premise that A's work can coexist with the retained service obligations.
-
-If the manager needs a remedy, the next question is **how can the service provide current guidance and cover the desk during this interval?** A different allocation or contributor would need to meet both requirements. The manager holds assignment authority. Use [OCE.11](../management-dpf-suite/oce/33-oce-11---coordinate-organization-change-work-with-continuing.md) when the proposed change competes with continuing service.
-
-Current guidance requires an adequate count and publication. Desk coverage requires someone at the desk. A competent relief checker could perform the round while the attendant remains at the desk. Establish whether the checker could obtain and publish the count in time with the required access and without leaving another necessary assignment. Until then the proposed allocation is conditional.
-
-For a bounded continuation, suppose the manager assigns a competent relief worker for this interval, verifies that no other required assignment overlaps, and provides the permitted access and existing checking procedure. In the stipulated trial the relief worker obtains and publishes a count meeting the agreed freshness and accuracy conditions, while the attendant remains at the desk. Both required contributions are supplied in this interval. The added staffing cost belongs in A's cost account. If relief is available only today, retain today's result and reopen the staffing question before promising tomorrow's service; the earlier investment question remains open.
-
-A different candidate might change the update interval or the information promised to drivers. That changes the service requirement, so return to whether the altered guidance remains useful and acceptable. Do not weaken the criterion silently to make the diagram succeed. An incompatible candidate can be rejected without proving that all possible arrangements fail; an unsupported candidate stays conditional.
-
 #### PSDA.20:4.6 - Stop with a usable answer and preserve the right return
 
-Close when the result answers the receiving question at the required strength. Return the supported comparison, explained incompatibility, fact about provision or precise missing information with the conditions needed to use it.
+Close when the result answers the receiving question at the required strength. Return the supported comparison, explained incompatibility, fact about provision or precise missing information with the conditions needed to use it. If the finding concerns a single occasion, which premises would have to hold again? Check their continued availability before promising repeated delivery. A comparison conditional on a completed change leaves the cost, feasibility and authority to make that change open wherever the comparison assumed them. See [§5.3.4](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20534---can-the-attendant-cover-both-assignments).
 
 When a new fact matters, trace it to the affected premise, relationship and dependent conclusions. Keep independent results. For a needed technical result such as an accuracy bound or failure probability, use suitable existing evidence or an appropriate model. If the input or model is unavailable, identify the remaining limit.
 
 If the analysis is difficult to interpret, try a small question whose expected answer can be traced through the relationships. Check for omitted providers or intentions relevant to the claimed coverage. You can also use extreme hypothetical settings and realistic alternatives for examining a model. Their usefulness for diagnosis and their feasibility as actual plans are separate questions. If the chosen language is unfamiliar, seek or provide the preparation the task needs.
-
-**Car park.** In the stipulated interval the original assignments conflicted and the revised allocation supplied both services. The initial conditional comparison leaves the replacement investment open. A repaired rota can settle allocation for the interval. A cost comparison contributes to an investment question, while assignment of a checker needs a separate authorized act.
 
 ### PSDA.20:5 - Archetypal Grounding
 
@@ -173,11 +121,79 @@ The next question becomes: can the remaining approved bilingual material be obta
 
 Suppose a contributor supplies suitable translations for the fifteen stories but permits exhibition use only. The translations retain their qualified content. The permission leaves online publication unavailable. An on-site search route would change the proposal. The curator can ask whether it serves the intended audience and seek any needed decision. The access finding can complete the present inquiry before either service is implemented.
 
-The car-park trial records that timely guidance and desk coverage were both supplied in the stipulated interval. In the exhibition case, the analysis locates an unresolved provision and a restriction on public use. Each supplies an answer under its conditions. A change to the promised language coverage or access would need a separate decision.
+The [car-park trial in §5.3.4](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20534---can-the-attendant-cover-both-assignments) records that timely guidance and desk coverage were both supplied in the stipulated interval. In the exhibition case, the analysis locates an unresolved provision and a restriction on public use. Each supplies an answer under its conditions. A change to the promised language coverage or access would need a separate decision.
 
 #### PSDA.20:5.2 - A sufficient direct answer
 
 The editor’s immediate task is to post the ten existing bilingual excerpts. Their permissions and the archive’s publication instruction cover those versions on the website during the opening period. The editor can publish that batch directly.
+
+#### PSDA.20:5.3 - Should the car park replace its guidance system?
+
+Consider a car park whose unreliable sensors sometimes send drivers towards occupied floors. Attendants walk the floors and correct the displayed counts. Management proposes replacing the entire system, since the sensors cannot simply be exchanged in the current design. The inquiry asks, **Does replacement address the service difficulty better than continuing manual correction?** This is an adaptation of the parking exercise in the [iStar tutorial, slide 57](https://zenodo.org/records/10637477/files/iStar-tutorial-online.pdf?download=1). The following participants, conditions and judgements are constructed for this walkthrough.
+
+Include drivers because the guidance affects finding a place; attendants because correction requires their work; the operations manager because staffing and service arrangements are theirs to decide; and the technical supplier because replacement feasibility and installation depend on its contribution. Management cares about operating cost and reputation. Drivers care about usable guidance and protection of their cars. An attendant's account of an assignment is evidence about that work, not a statement of every driver's preferences.
+
+Keep the questions distinct. What would make the displayed count trustworthy? Can the work supply it when needed? How would the alternatives affect cost and the concerns behind reputation? A model of intentions can expose these questions before it has the technical estimates needed to answer all of them. Even a sensor that improves the count will not settle who keeps the service operating during installation (§4.1).
+
+##### PSDA.20:5.3.1 - What must the attendant supply?
+
+Current guidance is a desired result. An instruction to walk the floors and enter a corrected count prescribes work. The supplied count is information used in the display. Accuracy concerns how well it represents available and occupied spaces for the intended guidance. Evidence of a completed round needs a further connection to support a claim about accuracy.
+
+An agreed assignment might read as follows.
+
+> The operations manager needs a checked floor count from the attendant so that the service can issue current guidance; the attendant obtains the count by inspecting the floor and entering the result before the next update.
+
+Requiring a count with stated fitness conditions leaves room to choose its production method. Requiring a specified inspection task restricts that choice. Two recipients needing information called “the floor count” may need different intervals or accuracy; matching names do not establish interchangeable provision.
+
+For this service, a suitable count and a working display are both needed. A recent manual inspection or supported automatic sensing might supply the count. Check the operating conditions for the means under consideration. Manual correction needs staff time and access. Replacement needs an applicable design, installation and operation. Investigate a proposed external delivery as a supplier contribution.
+
+The manager considers accuracy helpful to reputation and also values protection of parked cars. Evidence of protection is still needed to count it as provided. The reason for the count, the count owed and the work of inspecting the floor belong in three places in the account (§4.2).
+
+##### PSDA.20:5.3.2 - What must the model show?
+
+We use the distinctions in prose. A view showing only participants and external provision helps locate a missing supplier. Opening the manager's and attendant's internal reasons exposes why the count is needed and what work supports it. Opening the supplier's proposed arrangement becomes useful when installation or later maintenance can change the answer.
+
+For this car park, an overview can show “attendant supplies count”. To examine availability during a shift, open the checking task and its staffing conditions. For a whole-cost comparison, use an applicable cost account, calculate it from qualified inputs or state the cost still unknown.
+
+What if the decision is where to direct a driver? A total can settle how many free spaces remain while leaving the driver’s choice of floor open. If the only vacancy moves to another floor, the driver may have to turn the other way. What must the model retain or the driver learn in time to identify one floor with space (§4.3)? Suppose two spaces remain on different floors of a car park with floors 1, 2 and 3. It suffices to know whether floor 1 has a space. Send the driver there if it does and to floor 2 otherwise. To report the count on each floor, you may still need another observation.
+
+##### PSDA.20:5.3.3 - Which consequences can we compare?
+
+Alternative A retains the existing displays and uses manual correction. Alternative B installs the proposed replacement and uses its automatic counts. For the initial comparison, suppose staffing for A is available and the supplier has described a technically plausible B, while B's installation interval and whole cost remain unknown. Do not compare A in its troublesome current state with B in an unexplained ideal state.
+
+In this question, label each initial value as an observation or a stipulated assumption. To examine B if installed and operating as proposed, assume installation and the specified sensing performance. Keep installation and whole cost open for any investment decision. The conditional service comparison can proceed on its stated inputs.
+
+Omitting manual rounds from B defines the proposal. It supplies no evidence about the attendants’ capability to inspect a floor. Use any independent evidence available for that question.
+
+For A, a sufficiently recent and correctly performed round supports a corrected count; publication still needs the working display. For B, the stipulated sensing performance supports the count conditionally; it does not establish the installation date or remove all future maintenance work.
+
+Here management judges that fewer misleading indications would help reputation. That supports a favorable contribution from guidance. The overall judgement about reputation remains open while protection is unresolved. Manual inspection can improve counts and increase staff burden at the same time. Assess those effects on their own grounds.
+
+Return the conditional comparison in the terms of the car-park inquiry.
+
+| Question | A: retained system with manual correction | B: proposed replacement |
+| --- | --- | --- |
+| Can it provide useful counts? | Supported only while the stated inspection, freshness, staffing and publication conditions hold. | Supported conditionally on the proposed installation and sensing performance. |
+| What happens to work and cost? | Inspection remains a recurring demand. | Some inspection may be displaced, but acquisition, transition and operating costs remain to be established. |
+| Does it meet the concerns behind reputation? | At the instant a driver needs guidance, compare the raw and corrected readings with the spaces actually available on that floor. Fewer misleading signs after correction would show what the rounds contribute. A already includes them. | Compare the frequency of misleading signs under B with that under A **with correction**, under like conditions. Neither comparison settles protection. |
+
+The comparison identifies conditions for useful counts. To claim an improvement, establish the corresponding baseline and compare under like demand. Installation timing and total cost remain open, so it leaves the investment decision unresolved. Return the conditional comparison if that answers the question. Seek the missing facts when their attainable contribution warrants the work. The investment question needs the missing premises even if the comparison of operating services stands (§4.4).
+
+##### PSDA.20:5.3.4 - Can the attendant cover both assignments?
+
+Suppose the first model gave A an unqualified favorable result because it represented the round but omitted other assignments. Ask what must be true for that result to hold. Inspecting the rota now reveals that the same attendant must be at the security desk from 10:00 to 10:15, while the modeled correction requires leaving it for a round from 10:00 to 10:10. No substitute is assigned. These stipulated facts defeat the simultaneous arrangement.
+
+The discovery changes the model and the problem. Add the required desk coverage and its relation to the attendant's available work; then revise A's count availability for this interval. The earlier claim that a completed, timely inspection can supply a count still holds. B's separate technical hypothesis also survives. What fails is the premise that A's work can coexist with the retained service obligations.
+
+If the manager needs a remedy, the next question is **how can the service provide current guidance and cover the desk during this interval?** A different allocation or contributor would need to meet both requirements. The manager holds assignment authority. Use [OCE.11](../management-dpf-suite/oce/33-oce-11---coordinate-organization-change-work-with-continuing.md) when the proposed change competes with continuing service.
+
+Current guidance requires an adequate count and publication. Desk coverage requires someone at the desk. A competent relief checker could perform the round while the attendant remains at the desk. Establish whether the checker could obtain and publish the count in time with the required access and without leaving another necessary assignment. If the round would take the checker away from another service, who relies on that service? Find out what coverage they need while there is still time to revise the rota. Until then the proposed allocation is conditional.
+
+For a bounded continuation, suppose the manager assigns a competent relief worker for this interval, verifies that no other required assignment overlaps, and provides the permitted access and existing checking procedure. In the stipulated trial the relief worker obtains and publishes a count meeting the agreed freshness and accuracy conditions, while the attendant remains at the desk. Both required contributions are supplied in this interval. This is a third proposal, A with relief. Charge the extra staffing to that proposal. For the service comparison, compare B if installed with this staffed alternative, since A as initially staffed cannot cover both duties. If relief is available only today, retain today's result and reopen the staffing question before promising tomorrow's service; the earlier investment question remains open.
+
+A different candidate might change the update interval or the information promised to drivers. That changes the service requirement, so return to whether the altered guidance remains useful and acceptable. Do not weaken the criterion silently to make the diagram succeed. An incompatible candidate can be rejected without proving that all possible arrangements fail; an unsupported candidate stays conditional. The missing contribution changes the problem (§4.5).
+
+In the stipulated interval the original assignments conflicted and the revised allocation supplied both services. The initial conditional comparison leaves the replacement investment open. A repaired rota can settle allocation for the interval. A cost comparison contributes to an investment question, while assignment of a checker needs a separate authorized act. Return the staffing result with its interval and the investment question with the missing evidence (§4.6).
 
 ### PSDA.20:6 - Bias-Annotation
 
@@ -223,11 +239,11 @@ Use PSDA.3 when several model contributions must be reconciled and PSDA.8 when c
 
 ### PSDA.20:11 - SoTA-Echoing
 
-The iStar Guide defines a language; the [PoEM 2009 treatment](https://www.cs.toronto.edu/~jenhork/Papers/Horkoff_PoEM_2009l.pdf) develops interactive modeling and forward evaluation. The [ER 2010 procedure](https://www.cs.toronto.edu/~jenhork/Papers/ER_Horkoff.pdf) adds formal backward search with human judgements and backtracking under stated structural restrictions. The manual backward question used here is an adaptation, not an implementation of that algorithm. If a named solver is used, select compatible language and analysis versions and preserve their restrictions, rather than applying older propagation tables to iStar 2.0 without a justified mapping.
+The iStar Guide defines a language; the [PoEM 2009 treatment](https://www.cs.toronto.edu/~jenhork/Papers/Horkoff_PoEM_2009l.pdf) develops interactive modeling and forward evaluation. The [ER 2010 procedure](https://www.cs.toronto.edu/~jenhork/Papers/ER_Horkoff.pdf) adds formal backward search with human judgements and backtracking under stated structural restrictions. The ER procedure (pp. 7, 14–15) excludes cycles and allows at most one determining decomposition, dependency or means–ends relation per element. It does not supply a general completeness proof. §§4.4–5 adapt the backward question and forward check to the actual assignment. Tracing the work by hand costs time but can reveal a commitment that the calculation left out. For a fixed, adequately represented problem a compatible solver can cover more combinations. If a named solver is used, select compatible language and analysis versions and preserve their restrictions, rather than applying older propagation tables to iStar 2.0 without a justified mapping.
 
 The [subsequent systematic-versus-ad-hoc study](https://www.cs.toronto.edu/pub/eric/PoEM10-JH.pdf) gives reasons to attend to interpretation, coverage and training. It does not establish that a systematic procedure uniquely produces better understanding or more useful new questions. Use the model for the relationships and inferences it supports. Reliance on an operating fact or authorized decision requires evidence for that fact or decision.
 
-These comparisons concern manual inquiry guided by a working question. A formal-analysis claim or claim about consulting effectiveness needs its own basis.
+These comparisons concern manual inquiry guided by a working question. A formal-analysis claim or claim about consulting effectiveness needs its own basis. Revisit the comparison when feedback changes the possible assignments, a new interpretation changes how evidence travels along a link, or the commission requires finding every solution.
 
 | Source contribution or alternative | Adoption and limit for this Method |
 | --- | --- |

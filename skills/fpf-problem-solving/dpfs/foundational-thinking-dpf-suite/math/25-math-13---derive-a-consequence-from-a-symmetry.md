@@ -94,13 +94,13 @@ When the comparison in :4.2 fails, identify what changed: an allowed candidate, 
 
 An approximate symmetry can still help, but the allowed discrepancy must be related to the requested result. Establish the bound needed by that use. Small-looking changes are insufficient when they reverse a selection or destroy uniqueness.
 
-After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when it answers the current question. Add observations or input distinctions only when they can resolve the remaining choice; C.11.DUA supplies the cost-sensitive decision about further work.
+After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when you have answered the current question and completed any required checks. Before seeking more observations or changing the input, ask what this could add to the conclusion, its grounds or the choice, and at what cost (C.11.DUA §4.2).
 
 ### MATH.13:5 - Archetypal Grounding
 
 #### MATH.13:5.1 - A symmetric allocation and an asymmetric optimum
 
-Let `x1,x2>=0`, `x1+x2=10`, and minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
+Let x1 and x2 be nonnegative real numbers with `x1+x2=10`. Minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
 
 The cost is strictly convex on this feasible segment, and a minimizer exists because the segment is compact and the cost is continuous. Hence the minimizer is unique. The symmetry condition requires `(x1,x2)=(x2,x1)`, so the only possible optimum is `(5,5)`. The direct calculation `J(5+h,5-h)=50+2*h^2` confirms it for every feasible h.
 

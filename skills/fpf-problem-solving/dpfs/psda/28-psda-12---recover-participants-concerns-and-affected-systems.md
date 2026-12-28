@@ -55,13 +55,13 @@ Start with the question and the parties or Systems that could bear its consequen
 
 Use a current `PSDA.11` engagement question or identify the subject, recipient, intended use, horizon and relevant authority directly. Check whether an earlier account fits this inquiry. If the use or engagement is still unclear, use `PSDA.11` to bound it or state what remains undetermined.
 
-Identify whose circumstances, contribution, duty, interest or possible change could affect the answer. Distinguish what is already established from a possible effect and identify the evidence or assumptions supporting each. Affected parties need to participate only when their contribution is required.
+Identify whose circumstances, contribution, duty, interest or possible change could affect the answer. Distinguish what is already established from a possible effect and identify the evidence or assumptions supporting each. Ask separately what evidence a party could supply, whether they must have a chance to influence the proposal, and whether an actual answer or consent is required. Having the information already can settle the first question while leaving the others open. Use [PSDA.21 §4.2](37-psda-21---plan-whom-to-consult-before-giving-advice.md#psda2142---whose-contribution-could-we-need) to work back from what the person must still be able to change, including what to look for in the first place.
 
 #### PSDA.12:4.2 - Discover affected Systems before equating them with participants
 
-Start from the change the inquiry concerns and what would count as a material consequence for the receiving decision. Follow the use of the affected service into the work of its recipients, including people who did not participate. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
+Start from the change the inquiry concerns and what would count as a material consequence for the question or decision at hand. Follow the use of the affected service into the work of its recipients, including people who did not participate. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
 
-An affected System may be a participant, be represented by a participant, or have no feasible participation channel. Participation can reveal a bearer or path, but it does not prove System construction, a relation occurrence, a consequence, or authority. For a claim that a particular relation held, use the applicable relation criteria and evidence. Open `A.6.REL` only when later work must distinguish this occurrence from another occurrence of the same relation kind, including another episode with the same participants; a readable current relation assertion is otherwise enough.
+An affected System may be a participant, be represented by a participant, or have no feasible participation channel. Participation can reveal a bearer or path, but it does not prove System construction, a relation occurrence, a consequence, or authority. For a claim that a particular relation held, use the applicable relation criteria and evidence. If that finding suffices, stop there. For a count or a particular occurrence use [A.6.REL §4.2](../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/12-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md#a6rel42---apply-the-receiving-use-test). The same participants can take part on several occasions. See §§5.1–5.2.
 
 #### PSDA.12:4.3 - Recover participation positions and conditions
 
@@ -73,7 +73,7 @@ Establish representation when the finding relies on someone speaking or acting f
 
 Record each material concern in ordinary language with its holder or source and what it could change in the answer or in which consequences should be examined.
 
-Establish what the concern is about before joining it to another concern under the same word. Ask what is being done or changed, where that object or work begins and ends, and what would count as the relevant result. Participants saying “the trip is complete” may mean that the remote task is finished, the traveler has returned, or the expense case is closed. Those are different objects with different completion conditions. Recover how they are related and which result each participant needs. In other cases, participants do concern themselves with the same object: duration and cost can describe the same identified journey. Keep that common reference when it fits.
+Establish what the concern is about before joining it to another under the same term. Identify the work, its limits and what would count as completion for each reported result. Can the results occur separately? If so, which is required for which further use? Trace the dependency before transferring a conclusion about one to another. When several questions concern different properties of the same identified object, keep the common reference (§5.4).
 
 Use this recovery where ambiguity changes the inquiry; identify who or what may bear the consequence and how the bearer relates to the object being discussed. Distinguish the following claims.
 
@@ -101,7 +101,7 @@ Finish when the account is adequate for its intended use. If a missing contribut
 
 #### PSDA.12:4.6 - Use the account without making it decide
 
-Use the account where its contents matter. Different concerns can inform `PSDA.1`, scope questions `PSDA.2`, participation conditions `PSDA.13`, value inputs `PSDA.6` and interference between inquiries `PSDA.17`. Developing a formulation, choosing a priority or making a decision requires the relevant further work.
+Use the account where its contents matter. Different concerns can inform `PSDA.1`, scope questions `PSDA.2`, participation conditions `PSDA.13`, value inputs `PSDA.6` and interference between inquiries `PSDA.17`. Developing a formulation, choosing a priority or making a decision requires the relevant further work. To decide whom to approach before it is clear which advice you can give, [compare the consultations required for each possible recommendation](37-psda-21---plan-whom-to-consult-before-giving-advice.md#psda2142---whose-contribution-could-we-need).
 
 Reopen locally when a new bearer, consequence path, participant, concern, duty, interest, representation basis, dissent, participation condition, receiving use, horizon, or authority relation can change a dependent result.
 
@@ -133,7 +133,7 @@ A sponsor asks why business trips are failing. An employee has returned from a s
 
 The inquiry identifies the repair work and its intended result, the journey that enabled the visit, and the administrative provision and records. It examines how those activities connect. Timely travel and site access may enable the repair, while closing an expense case does not settle whether the repair is complete. The repair remains incomplete on this visit. Establish what the sponsor means by a failed trip and which visits the question covers. If the commission concerns repairs, investigate what prevents their completion and how travel or administration affects them. If several results were promised, return the findings for each and establish what their combination means under the agreement. One visit can identify a difficulty worth investigating across the programme.
 
-For an unlike case, “access granted” can mean that permission was issued while the account is still unable to open the needed system. Distinguish the issued permission, configured access and ability to use it. To report a completed use or failed attempt, check what happened. Conversely, an employee and administrator discussing the duration and reimbursable cost of the same identified journey can retain one common object with different concerns.
+For an unlike case, “access granted” can mean that permission was issued while the account is still unable to open the needed system. Distinguish the issued permission, configured access and ability to use it. To report a completed use or failed attempt, check what happened. Conversely, an employee and administrator discussing the duration and reimbursable cost of the same identified journey can retain one common object with different concerns. This distinction sets the limit on the inquiry under [PSDA.2 §4.2](19-psda-2---set-and-reopen-the-problem-boundary.md#psda242---state-the-boundary-through-decision-bearing-dimensions).
 
 ### PSDA.12:6 - Bias-Annotation
 
@@ -189,7 +189,7 @@ Use `A.1.CSD` to find who or what could be affected, distinguishing a supported 
 ### PSDA.12:12 - Relations
 
 - A compatible `PSDA.11` result or the established engagement terms can supply the subject, use, horizon, recipient and relevant authority. Clarify a missing or outdated condition when it limits the inquiry.
-- `A.1.CSD` supplies affected-System consequence discovery. The relevant direct relation pattern governs each obtaining claim; `A.6.REL` applies only when the receiving use must distinguish occurrences of the same relation kind.
+- `A.1.CSD` supplies affected-System consequence discovery. The relevant direct relation pattern governs each obtaining claim. Use `A.6.REL` §4.2 to establish how many times the relation held or which occurrence is at issue.
 - Material differences among concerns can inform problem formulations under `PSDA.1` or an assessment of scope under `PSDA.2`.
 - Use the participation conditions for a facilitation question under `PSDA.13`, attributed values under `PSDA.6`, and evidence about interference between inquiries under `PSDA.17`, where the receiving task needs that contribution.
 - Direct governance, conflict, representation, legal, ethical, safety, evidence, assignment, and authority patterns govern those claims. PSDA.12 neither replaces them nor authorizes the later choice.

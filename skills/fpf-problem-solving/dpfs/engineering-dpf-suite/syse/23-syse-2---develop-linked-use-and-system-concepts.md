@@ -4,48 +4,17 @@
 
 ### SYSE.2:1 - Problem frame
 
-Use this pattern when a project has selected an actual System, retained an intended System referent, or bounded
-another engineering subject, but the proposed concept cannot yet be defended through concrete use. The team may
-have, for example, an internal block diagram, requirement set, component list, product concept, or preferred
-technical solution while phrases such as *environment*, *suprasystem*, *using system*, *Concept of Operations*, *use case*,
-*scenario*, *requirement*, or *user story* stand in for several Systems, intended System referents, conditions,
-relations, and effects. A compatible `SYSE.16` use-context account supplies decision-relevant operational
-structures, neighbours, conditions, and outside changes. A compatible `SYSE.17` affected-system account supplies
-qualified consequence claims and identifies any bearers whose identity or existence remains unresolved. Use the claims that apply to this decision.
+**Use this pattern to design what a system will do in use.** In the **concept of use**, describe the operation of the larger system, the contribution of the system of interest and the effect expected for those who depend on it or are affected. Express this design directly as linked acceptance tests. Keep the system of interest a black box when specifying its contribution. Use the same programme to test the system built for service.
 
-Develop a **linked use-and-system concept proposal**. What change would help the user in a particular situation? How could the proposed System bring that change about? Give the grounds for each prediction and identify any uncertainty that could change the decision. One or more descriptions can carry these claims.
+[Acceptance test-driven development (ATDD)](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) connects these two uses of one description. A **system concept** explains how the system could produce that behaviour. You can start with a use and no design, or with a promising construction and a use still to find.
 
-Start by linking a consequential use claim to the candidate concept. For a decision about that use, the connection may be a complete answer. When the concept promises several effects, determine whether the same arrangement must provide them separately, under a choice of modes or together. Retain any distinction in operating history, configuration or available action that could change that conclusion.
-
-For example, a pump can pass a component test while its discharge worsens downstream flooding. A planning application can run successfully with data too old to support production decisions. A retrofit suitable for an empty building may be impossible to carry out while the building is occupied. Each case calls for tracing the proposed contribution through to its use.
-
-The payoff is a revisable account that keeps outside use connected to the concept for the selected subject.
-Evidence about use can change that concept, while architecture and realization findings can change the use,
-boundary, or affected-System claims.
-
-Use this pattern while a concrete use claim and a candidate System concept need to be developed together.
-Use `C.30` and `C.32` when the current question is grounded architecture and candidate synthesis, `A.3.4` when
-the question is whether one actual bounded change occurred, and the applicable Operations Management pattern
-for continuing Work. Return to `SYSE.1` when evidence changes which System should orient the project.
-
-When a source describes a feature, ask whose work or circumstances would change, how the System would contribute and who else could be affected. A ConOps, use case, scenario, requirements document, user story, diagram or model can supply part of that account. Recover the claims and check their grounds whatever the format.
-
-When participants disagree about the concrete use, `SYSE.54` helps them reconstruct the events together. Which result did the recipient rely on, and when could they know it was available? If the accounts describe different practices, check which uses the proposed System will support. If a proposed change calls for a new agreement, identify the decision still needed. Reuse a sufficient scenario directly.
+If the existing tests cover both the contribution and its use in the proposed arrangement, go to [§4.6](23-syse-2---develop-linked-use-and-system-concepts.md#syse246---return-the-linked-concept-to-its-receiving-decision-and-reopen-from-failed-support) to test a particular configuration. For a choice among architectures use [C.32.P2S](../../../sections/09-part-c---kernel-extension-specifications/81-c-32-p2s---problem-to-structure-architecturing-unfolding.md#c32p2s4---solution). For a release decision on established evidence use [SYSE.14](39-syse-14---make-a-release-decision-for-named-engineering-work.md).
 
 ### SYSE.2:2 - Problem
 
-A project-system choice does not determine the useful boundary or organization of the selected actual System or
-intended referent. The same desired effect can be achieved through different actual or proposed changes—for
-example, changes to the designated System, an external System, an interface, a
-Work arrangement, or several sides together. A containing System may matter, but parthood must be established
-directly. Use, interaction, placement, ownership, authority, affectedness, and shared environment are other
-relation kinds and require their own grounds.
+A system can behave exactly as its designers expected while the system that uses it fails. What did the designers assume about the interaction? Conversely, an agent can achieve the intended result by compensating for a defect. Where would we have to observe the work to tell?
 
-One-way handoffs make this worse. A supposedly complete use description is handed to concept development, then
-architecture or realization discovers that the use cannot be supported. Conversely, one attractive technical
-concept narrows the use description until only its successes remain visible. The recurring engineering problem
-is to develop the use claims and system concepts together while preserving the distinctions needed to return a
-failed claim.
+These questions arise before construction. We need to derive the behaviour to design for while several ways of producing it are still open. We also need a way to revise the proposed use when the design exposes an assumption we cannot sustain.
 
 ### SYSE.2:3 - Forces
 
@@ -60,237 +29,138 @@ failed claim.
 
 ### SYSE.2:4 - Solution
 
+#### SYSE.2:4.0 - Express the behaviour of the black box as acceptance tests (ATDD)
+
+**At engineering time**, design the system’s observable behaviour. Draw on knowledge of the use, of how to build the system and of how it could fail. Where those perspectives belong to different participants, develop the tests together. What must the larger system accomplish, for whom? Under what conditions will it call on this contribution? Under those conditions, what do we expect the system to do? Write the answer [directly as an acceptance test](../../../sections/09-part-c---kernel-extension-specifications/120-c-39-rq---derive-criteria-for-a-method-in-use.md#c39rq411---what-do-the-tests-specify), before implementing that behaviour. The scenario is the test. The test programme is the result of this design work.
+
+**For the system in operation**, use that description as the programme of trials. Reproduce the conditions, observe the behaviour and compare it with the expectation. The hypothesis is that the programme describes the intended use correctly.
+
+Apply this [at each relevant scale](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement). Where one system is part of another, the behaviour you design for the part is the contribution you count on when designing how the whole will work. [Section 4.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together) shows how to obtain that contribution; [§5.2](23-syse-2---develop-linked-use-and-system-concepts.md#syse252---manufacturers-erp-enabled-planning-change) follows it through to acceptance.
+
 #### SYSE.2:4.1 - Start with one decision-changing use situation
 
-Find out who or what depends on the result. Follow the work that produces it and the work that uses it. Use a reliable account, observe the work or ask the participants to show you. What can the recipient do when the work succeeds? What happens when it fails? A request may name a device or feature. The work itself can reveal a different need, including one nobody has put into words. Describe a situation in which the difference would be observable. Identify what the parties have already agreed, who has undertaken what and which rules apply to this use.
+Start from [the use](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement). Use a reliable account, watch the work, try it yourself or ask for a demonstration. Which operation takes up the result? Find where it would make a difference. What becomes possible with it? What goes wrong or takes extra work without it? That can reveal a need nobody mentioned. If a feature has been requested, try the work with exactly that feature, simulating it if necessary. What difficulty remains? Check separately what, if anything, has been promised.
 
-**Could the reported result stay the same while the work changes?** Start with the recipients’ work. Where would you expect them to use the system? Compare those occasions with the records of use. Did somebody use the system without leaving a record, find another way, give up before the first recorded step or cease to need the result? Find out which explanation fits before counting a missing entry as a failure. If you can see only recorded attempts, limit your conclusion to the attempts they cover.
+[Name the role in that work](03-syse-reference-2---one-system-can-appear-in-several-engineer.md). Locate the action in which the contribution matters, even if it will be automated. For a creator, work back from what its products must do to what the creator must do for them. For joint work [establish what the participants have undertaken](20-syse-1---choose-and-reopen-the-project-system-of-interest.md#syse1441---establish-enough-common-focus-for-the-current-coordination).
 
-When the work succeeds, follow the result back from the recipient. Who supplied each contribution, by what means and in time for which decision? Compare that with how the design was supposed to work. Someone may now be doing extra work to keep the result unchanged. Check whether that help made a difference and whether it will be available for the next use. Where competing explanations would lead to different changes, use `A.3.1.MI:4.5` to find an observation that could distinguish them.
+Where two interpretations lead to different designs, find an occasion that distinguishes them. What event or action must the system respond to? What should it do, to which object and by when? Where it takes the initiative, what should trigger it? Use the terms of the work and say how to recognise the result. Reuse any scenario that already gives the test. Keep a binding term and its source distinct from a hypothesis about use.
 
-Take the immediate engineering subject and its receiving purpose from the project-system choice account, or identify that bounded subject directly when no SoI question remains. For a creator, retain the product-use grounds while developing the creator's own use and System concepts. If that choice is
-needed but no compatible `SYSE.1` account is available for the same subject and decision, use a qualified direct
-source for the focus claim or record the missing project-focus result and stop only the linked claim
-it blocks. A contributor can explore a linked proposal from a provisional focus. When its use depends on
-joint action, use `SYSE.1:4.4.1` to establish the common referent and contribution connections for that action,
-or retain the unresolved coordination condition. For an actual System, describe an actual or possible-future
-situation in which it participates. For a not-yet-present referent, keep the
-intended participation in modal plan, decision or description content; do not report the intended System or
-participation as actual. State:
+**Which “-ilities” matter?** Express these expectations as tests too. Use [C.25](../../../sections/09-part-c---kernel-extension-specifications/47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2541---endpoint-split) to distinguish a single characteristic from a Q-Bundle. Start from the [architectural criterion](../../../sections/09-part-c---kernel-extension-specifications/83-c-32-acs---architecture-characteristic-criteria-set.md#c32acs4---solution) or the relevant property of the bundle and [construct the fitness function](../../../sections/09-part-c---kernel-extension-specifications/84-c-32-ace---architecture-characteristic-eval-programs.md#c32ace4---solution). State what to measure on which system or structure and how to judge it. Include load and duration where they matter. Which conditions must hold for the same result, and when? [Do the separate findings already establish success or failure](../../../sections/09-part-c---kernel-extension-specifications/47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2544---guard-reading)? If not, can you match the records or establish that each property held when needed? Take simultaneous readings only where necessary ([§5.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse253---occupied-building-heat-pump-control)).
 
-1. the subject that relies on, uses, changes, or is affected by the proposal;
-2. the direct relation by which that subject enters the use;
-3. the condition or change expected;
-4. the outside effect that matters to the current decision; and
-5. any uncertainty that could change the concept.
-
-Name the relying subject under the kind that applies to it. For example, the recipient may be an organization, a person or a technical System. State the
-direct relation by which it enters the use—for example, reliance, participation, performance of Work, or affectedness.
-Include affected Systems or intended System referents whenever their qualified consequence claims can change the
-decision; participation in or ownership of the designated System is not required.
+**What might the record hide?** Find occasions for use in the receiving work independently of the log. For each, what did the agent do and what reached the next operation? Where an entry is missing, did the agent use the system without leaving a record, find another way, give up before the first recorded step or cease to need the result? Where the explanations call for different changes, [find an observation that distinguishes them](../../../sections/05-part-a---kernel-architecture-cluster/29-a-3-1-mi---introduce-a-method-into-practice-and-decide-what.md#a31mi45---explain-a-changed-result-before-selecting-an-adaptation). If both success and failure fit the evidence, leave the outcome open. Should we test logging, access or the effort a workaround takes? For a success, find who supplied what in time. If help concealed a failure, would it still be available? If you know only the recorded attempts, limit the conclusion to them.
 
 #### SYSE.2:4.2 - Name the subjects and direct relations hidden by environment language
 
-Use current `SYSE.16` and `SYSE.17` results that support this use decision. For a result from another subject, configuration or interval, identify what carries over: for example, the same interface limit covers the new installation if its loads and connections remain within the qualified range. Recover the subjects and direct relations needed for any claim still open. Use `SYSE.16` when the decision needs several operational structures or a co-change boundary, and
-`SYSE.17` when it needs active discovery of consequence-bearing Systems. A neighbouring System may matter, for
-example, through constructive parthood, placement, interface, interaction, causal participation, use,
-transformation, collection membership, assignment, ownership, permission, authority, or affectedness. Distinguish
-supported actual relations from those proposed for this use. Apply the FPF pattern that defines or constrains each claim.
+At the proposed boundary, identify what acts on the system and what its behaviour changes. [SYSE.16](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md) supplies the operational relations and conditions. [SYSE.17](22-syse-17---find-systems-that-may-bear-engineering-consequence.md) helps discover effects beyond the intended use. Follow an effect even if the affected system takes no part in the work ([§5.1](23-syse-2---develop-linked-use-and-system-concepts.md#syse251---pumping-station-under-flood-risk)).
 
-Use `A.1.SCR` when the System status of a proposed participant or containing whole is unresolved. Use `A.22`
-when the current question selects an organization among independently identified constituents and obtaining
-relations for a named use. Keep several non-nested structures when one decomposition would hide a relevant
-claim—for example, an interaction, control relation, affected System, or source-return condition.
-
-Authority constrains who may change a System; it does not draw the System boundary. Ownership can matter to a
-decision without establishing containment. A containing whole matters when its actual or proposed proper-part
-relations and their consequences for the whole change the use or concept. Distinguish supported actual relations from
-proposed relations and qualified predictions; a future whole need not already exist for its proposed
-arrangement to affect the concept.
+Where the argument depends on the system being part of a larger one, establish that relation. Locate the system. Through which interfaces can the others act on it or use its result? What does that arrangement cost? Placement, interaction, ownership and authority can each matter without implying parthood. Keep the structures needed to explain both what can happen and who can change it. Distinguish proposed relations from observed ones.
 
 #### SYSE.2:4.3 - Develop the use claim and candidate system concept together
 
-Ask what contribution from the system could change that outcome. Work back from the point of use to what has to arrive there, when and under which conditions. Then ask what could provide it. Try varying the provider, the path to the recipient or the time at which the contribution is made. These give different proposals whenever they change what reaches the recipient or what it takes to deliver it.
+**What behaviour would suffice?** Take one situation from the test of the whole. Locate the interaction where the part contributes. [Vary its response](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement) with the rest of the design fixed. Let the other systems react. Which responses would yield the expected effect? Repeat for each situation.
 
-For each proposal, distinguish two predictions. If the contribution reaches the recipient as intended, how would that change what they can do? Can this arrangement actually deliver it? Identify an observation or calculation that could change each answer. Write the linked claims in terms the participants can check.
+**What can the part actually do?** Group the situations it cannot tell apart by the time it must act. It cannot choose a different response on the strength of a distinction it lacks. For a guarantee, keep only responses that work throughout each such group and [leave a way to finish](../../../sections/09-part-c---kernel-extension-specifications/120-c-39-rq---derive-criteria-for-a-method-in-use.md#c39rq411---what-do-the-tests-specify) on what can then be distinguished. If none survives, supply a distinguishing signal in time or change the interaction. For a target fraction, assess each proposed rule on the specified population with the same limits on what the part can tell. If the rule selects cases to serve, measure coverage from before selection and account for refusals as the test prescribes. State the conditions and acceptable behaviour, leaving the internal design open.
 
-When the proposed System is unavailable, you may still be able to check the first prediction. Find a comparable occasion when the recipient obtained the contribution another way, or arrange a representative exercise. Match the properties the recipient depends on, including timing. Compare what the recipient can do with and without the contribution. If the substitute also supplies expert judgement or extra time, would the benefit persist without that help?
+**Where will each test condition come from in use?** If another system must supply an input, work back through the connection. What must the other system provide, and when, for the right input to arrive? Test for that response at the supplying end under the conditions of the same use. Can both ends pass their tests and the whole still fail? Could a permitted response arrive too late? Check the connection and any reserve both rely on. If each test starts with the other system’s response already in place, try starting the pair from the actual initial state. What sets the exchange going? If the link fails, change the interaction or the arrangement and try the affected tests again (§5.2).
 
-Trace how the proposed System would deliver its contribution in those circumstances. Which System supplies each part of the contribution and what has to happen for the recipient to use it? A result arriving too late can defeat this arrangement even when receiving it in time would help. If the intended contribution arrives in full and the difficulty persists, reconsider what would help. If delivery failed, the question of usefulness may still be open. An existing observation can answer both questions when it covers both the delivery and its use.
+**What must the trial reproduce?** To try a contribution before the part exists, find a comparable use or supply it another way. Match what the recipient would get, including timing. Would the gain persist without extra help from the trial team? Where one response changes the next input, [reproduce that interaction](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression). A local test can settle the larger question when the established behaviour of the rest makes that implication hold throughout the intended use.
 
-```text
-Linked use-and-system concept proposal:
-  concrete use claim:
-  candidate system-concept claim:
-  what could change either prediction, and how to tell:
-  if commitments are affected, which ones this work would fulfil, what else would be due and who could agree to a change:
-  decision the linked concept supports, including an architecture question if one remains:
-  reopen condition:
-```
+Work in the other direction when a construction suggests the use. What contribution could it make, and under what conditions? Find a use where that contribution changes the outcome. Try the proposed arrangement there ([§5.2](23-syse-2---develop-linked-use-and-system-concepts.md#syse252---manufacturers-erp-enabled-planning-change)). If another system supplied the missing contribution during the trial, include it in the design or establish how the design would work without it.
 
-Use any readable form for this content. The use claim names participating or affected Systems,
-conditions, expected transformations or behavior, and outside effects only as far as the current decision
-needs. The system-concept claim names what the proposed concept needs—for example, a boundary, functioning,
-interface, resource, constraint, or placement—while leaving full architecture selection open.
-
-When an available construction starts the inquiry, ask who could use it, in what situation, and for what
-outside effect. Follow one consequential behaviour path from the triggering change through the participating
-Systems to that effect. Try the condition most likely to defeat the proposal. Use the resulting success or
-failure to revise the functioning, bearer, interface or use claim that made the difference. Expand the path
-when another condition could change the proposal, its grounds or the receiving decision.
-
-When one proposal is meant to deliver several results together, trace what providing each result would leave for the others. Could an action for one use rule out an action another use needs, even with time and capacity to spare? Could another use take up a resource between the availability check and the time of use? What would keep it available, or supply a substitute in time? For a service that depends on a response during operation, identify combinations of demands that could leave too little time or capacity to act. Test those that can actually occur together. Which responses would still work? Could the operator tell in time which to use? Where several situations would look the same, test whether one response would serve them all (`SYSE.17:4.1`).
-
-Compare changing the design with revising the offer. Start with the commitments in force. Suppose the team carried out the proposal exactly as described. Which promises would that work fulfil? For each remaining promise, find out what else would be due and whether the team could provide it as well. If the proposal would replace a commitment, who can agree to that change? When would it take effect and which work would it cover? Compare the extra work and resources each alternative would need. Check how the team could meet its current commitments while the proposal is under discussion or if it falls through.
-
-Use `A.6.F` when function-like wording carries a claim. State what the System would have to do for this use and which part or System could do it.
-Any remaining question—for example, about function, capability, Method, Work, module, interface, evidence, or
-architecture—stays under the pattern that defines or constrains it. Use `A.6.M` only when a module or interface claim is
-current. If no feasible bearer can provide the contribution, reconsider the arrangement. If delivering it would still leave the recipient unable to do the work, reconsider the contribution itself. Repeat the affected predictions and checks. Where an agreed condition remains out of reach, report the conflict to those entitled to change the terms before treating a different target as acceptable.
-
-To report an actual transformation under `A.3.4`, identify the continuing subject and its boundaries. Establish what happened before, during and after the change and how you know it was the same subject throughout. A prediction, an undertaking to make the change and a simulated outcome each call for different evidence. For a claim about the actual System, obtain evidence about that System.
-
-A functional or transformation-flow description of relevant environment structure can support the linked
-proposal by showing selected functioning or flow relations for a named use. The proposal also states which use situation matters, which Systems participate or are affected, which outside
-effect changes the decision, which candidate System concept is being considered, and any uncertainty that matters to the decision.
-Model only the environment structure needed by those claims.
+Where several uses must succeed together, retain the combinations of requests and operating modes that can actually arise. Check what each response leaves available until the others finish. Find what decides the next action. If it must act before the next request is known, [look for a response that works across the remaining possibilities](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1741---perform-the-move) ([§5.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse253---occupied-building-heat-pump-control)).
 
 #### SYSE.2:4.4 - Compare changes on either side of the boundary
 
-Develop alternatives when changing a different subject would change the engineering answer. Compare, for
-example:
+Compare the receiving operation with and without the proposed contribution from comparable starting conditions. To test the whole, start with the same means of support and apply the same rules for using them. Let the response vary with what happens. Would a substitute take over? What would remain for the [next use](27-syse-6---decide-and-reopen-the-engineering-architecture.md#syse641---perform-the-move)? Fix the help actually given only to isolate what the contribution adds with that help, where both trials are possible.
 
-- an actual or proposed change to the designated System;
-- a change to an external System or operating arrangement;
-- a changed interface, placement, or resource relation; or
-- coordinated changes on several sides.
+Failure to deliver does not by itself tell us what timely delivery would have enabled. What else did the trial establish about the receiving operation? If a necessary condition would still have been missing, even timely delivery could not have enabled that use. If the contribution arrived in full and in time but the difficulty remained, reconsider the proposed use. Which effect did we expect it to have, and what else would that take?
 
-Use a compatible `SYSE.8` provider-arrangement account when its supported claims
-or design constraints change the use, candidate System or intended referent, boundary, interfaces, realization
-needs, or evidence. Without a compatible current
-`SYSE.8` account, use a qualified direct source for the needed provider-arrangement claim or record the missing
-result and stop only the linked claim it blocks. Either account
-may need revision when a shared claim changes; that dependency does not prescribe the order of engineering Work.
-Obtain other decision-changing results from the specialist practice that owns them—for example, organization
-change, Operations Management, Platform Engineering, Governance, safety, security, ethics, law, or finance. Keep each result claim linked to the
-use or concept claim that depends on it.
+If what the part delivers falls short, compare changing the part with changing how the rest of the system uses it. What could change in the interface, placement or timing? A change on both sides can work where either alone would fail. Use [SYSE.5 §4.1.1](26-syse-5---develop-an-engineered-system-s-functional-organizat.md#syse5411---construct-the-joint-functioning) to construct alternatives. A change in the behaviour expected of the whole changes the proposal itself.
 
-For example, when source material names a product-service system, digital twin, digital thread, MBSE, PDM, PLM,
-eXperience platform, or Multi-D arrangement, recover the actual contribution before using the umbrella term. A
-concrete contribution—for example, a maintained model, configuration relation, simulation, observation return,
-integration capability, or change decision—can enter the linked proposal through its direct claim. The umbrella
-name alone does not decide whether this pattern, architecturing, realization, assurance, or a specialist practice
-is the next use.
+Would the new arrangement fulfil the existing promises? [Could everyone keep those promises and still leave the recipient without the result they need](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/04-a-6-c-contract-unpacking-for-boundaries.md#a6c431---could-everyone-keep-their-promises-and-still-leave-the-recipient-unable-to-decide)? For any outstanding commitment, establish what else would be due and whether it could still be provided. Compare the added work and resources with the cost of changing the offer ([SYSE.8](29-syse-8---develop-an-integrated-offering-and-provider-concept.md)). Identify who could agree to that change, when it could take effect and how to honour the terms in force meanwhile. Use a qualified specialist result for any premise the design team cannot settle.
 
 #### SYSE.2:4.5 - When to expand the account
 
-Start with the linked use and concept claims needed for the receiving decision and the uncertainties that matter to it. A single pair may suffice.
-Reuse an adequate scenario or use-case slice as the proposal: retain its compatible use and concept claims and
-add only the missing relation, consequence or uncertainty needed for this decision. The progressive-slice
-comparison in §11 helps choose when to continue toward implemented, tested behaviour.
+A single possible failure can rule out a guarantee. For [a target fraction](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression), how often could the design fail in use? To choose a design, compare alternatives against the same programme. Could they agree on every test so far and differ in an intended use? [Find a condition that separates them](42-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse442---reuse-current-evidence-or-choose-a-challenge-that-can-change-reliance). Establish what would count there from the receiving work. Where only a representative can speak for a future participant, treat the answer as a prediction to try. Add the distinction if it matters. A choice the use leaves open can stay open ([C.39.RQ §4.1.1](../../../sections/09-part-c---kernel-extension-specifications/120-c-39-rq---derive-criteria-for-a-method-in-use.md#c39rq411---what-do-the-tests-specify)).
 
-Expand where further content could change the concept, architecture question, evidence use or commitment. Consider
-another use situation, load, failure, participant, affected System, harm,
-benefit or representation. Add the relevant:
+**What would decide between the designs?** If the issue is how the system works in use, identify the interaction that should produce the effect. Which properties does it depend on? Work back from the required effect. Use the relevant theory to find values of those properties that would suffice under the expected conditions. Where parts set each other’s operating conditions, [find values that satisfy their laws and the constraints at their connections together](../../../sections/05-part-a---kernel-architecture-cluster/34-a-3-3-tr---construct-a-rule-for-state-change.md#a33tr43---combine-jointly-active-relations-and-alternative-actions). Which part or connection could you change to obtain them? Predict how the resulting designs would behave under the same external conditions. Where would the predictions differ? Check the assumptions there ([§5.1](23-syse-2---develop-linked-use-and-system-concepts.md#syse251---pumping-station-under-flood-risk)). What test could reveal the limit of that prediction?
 
-- environment structures and obtaining relations;
-- transformations, interactions, conditions, and effects;
-- functioning, interface, placement, resource, and constraint claims;
-- correspondence between a representation and the represented claims;
-- alternatives, assumptions, evidence limits, and specialist returns.
-
-If source words such as *operational system*, *system in operation*, *operations*, or *operational flow* are
-current, distinguish two questions. Use this pattern for a System's participation in use and the concept that
-supports it. Use Operations Management when the difficulty is managing continuing Work, queues, policies, or
-flows.
+If the issue is how to organise continuing work, ask which work to start, combine or defer. Use [OPS.10](../../management-dpf-suite/ops/40-ops-10---qualify-operating-capacity-under-variability.md#ops1043---choose-the-smallest-adequate-service-analysis) for the attainable service under those decisions. Where [both questions matter](02-syse-reference-1---choose-a-useful-result-and-combine-its-ne.md#sysereference12---one-capability-two-decisions), try each design with the unfinished work, concurrent demands and responses it would actually face. Can it still produce the effect in time? For a family of products use [SYSE.22](25-syse-22---coevolve-engineering-problems-and-system-family-op.md).
 
 #### SYSE.2:4.6 - Return the linked concept to its receiving decision and reopen from failed support
 
-Stop when the linked proposal answers the receiving concept question or identifies the missing premise that blocks it. If architecture work must follow, supply `C.30` or `C.32` with the required functioning, operating conditions, outside effects, relevant structures and evidence limits. A sound decision to retain a concept, or to set it aside because no permitted arrangement can supply the required use, can complete the commission here.
+**For a concept decision**, return the test, the proposed way to meet it and what remains in doubt. If it is unclear how the work changes or maintains a condition or what that lets others do, [trace the events and conditions back to their possible causes](24-syse-54---make-domain-behaviour-explicit-together-with-event.md#syse544---solution). When accounts differ about what happened or what the result permits, [compare them for the same case](24-syse-54---make-domain-behaviour-explicit-together-with-event.md#syse5442---recover-events-and-reconcile-the-stories). Revisit [the project focus](20-syse-1---choose-and-reopen-the-project-system-of-interest.md) only where its grounds change. If no permitted arrangement can supply the use, set the proposal aside. Otherwise take the behaviour, conditions, interactions and remaining uncertainties into the [choice of architecture](../../../sections/09-part-c---kernel-extension-specifications/81-c-32-p2s---problem-to-structure-architecturing-unfolding.md#c32p2s4---solution) when needed.
 
-If a use calls the shared design or permitted differences of a whole family into question, take the affected use and the proposed contribution to `SYSE.22` together with the reason for doubting it and any commitments that constrain the alternatives. If the question is whether specific recipients may now use a configuration, carry the evidence about that configuration to `SYSE.14` with the proposed use and any terms the parties have agreed.
+**For acceptance into service**, test the proposed configuration against the programme agreed for this use. Does the programme show how the contribution leads to the expected effect in the larger system? If the link is missing or has changed, return to [§§4.1–4.4](23-syse-2---develop-linked-use-and-system-concepts.md#syse241---start-with-one-decision-changing-use-situation). Reproduce each situation, including the interactions it entails. Compare the observed course with the expected one. Did the trial reach the stated conditions? Did the contribution reach the operation that needed it? Could the trial reveal the failure? [Check the criterion and the means of applying it separately](../../../sections/09-part-c---kernel-extension-specifications/144-c-41-qc---qualify-checklist-criteria-and-checking-means.md#c41qc42---construct-a-discriminating-challenge).
 
-Use `C.30.ASV` only when a structural description and its adequacy for a selected architecture use are current.
+For a guarantee, even after a pass, [could this design respond in a way that defeats the use](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement)? For each such response, work back to the load, timing or initial state that could bring it about. Use those conditions to design a [further test](23-syse-2---develop-linked-use-and-system-concepts.md#syse252---manufacturers-erp-enabled-planning-change). What would rule out the response even on occasions you did not observe? [SYSE.4 §4.2](42-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse442---reuse-current-evidence-or-choose-a-challenge-that-can-change-reliance) helps decide what prior results establish and what remains to be tried.
 
+On each change, run the fitness functions for affected characteristics alongside the functional tests. Keep the readings even on a pass. Check comparability before inferring a decline. [Test the criterion and the prediction separately](../../../sections/09-part-c---kernel-extension-specifications/84-c-32-ace---architecture-characteristic-eval-programs.md#c32ace4---solution). Is there enough margin for the next proposed change? If a result misses the target or contradicts the prediction, did the implementation follow the architectural decision? After correcting a departure, retest behaviour and characteristics and check the prediction again. Reconsider any prediction the readings contradict and any design that falls short when built as intended.
 
-Reopen the affected linked claims when:
+**What changed?** Keep a well-founded test where the intended use at that boundary stays the same. Rearranging the parts can change the tests of the parts while preserving the test of the whole. On replacing a participant, reproduce any interactions that may have changed, with only the help and authority available in operation.
 
-- the use claim and concept claim no longer support each other;
-- a candidate architecture lacks a feasible bearer or hides a harmful effect;
-- realization evidence defeats an interface, resource, placement, or capability assumption;
-- an observation in use calls an assumed contribution, condition or effect into question; or
-- a specialist result changes permission, feasibility, harm, value, or the participating Work arrangement.
+If the test misstates the intended use or what counts as success changes, revise the programme with those entitled to change it. Which situations are new? Which unsuitable units could the old test admit, or suitable ones exclude? Compare the units the two tests would select differently. [Who gains or loses](../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua43---appraise-a-disputed-criterion-and-establish-which-rule-applies)? Can the old verdict settle the revised question? If not, recover evidence of that run. [Scoring that performance again](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/13-a-6-0---u-signature---reusable-law-governed-declaration-epis.md#a604101---which-earlier-findings-still-settle-a-question-under-a-revised-rule) can answer a different question from predicting how the system would perform under a changed test procedure. Would the new procedure change what the system encounters or how far it runs? Leave each conclusion open where its evidence falls short. Run a new trial where another performance can answer the question. Keep the old verdict with its conditions. Changing an expectation does not discharge a commitment ([§5.2](23-syse-2---develop-linked-use-and-system-concepts.md#syse252---manufacturers-erp-enabled-planning-change)).
 
-**Which decisions relied on the assumption you now doubt?** A change in how the work is done can call for a different design, a different way of using the same system or a change to what the parties agree to supply. Follow the assumption into the tests and decisions that relied on it (`SYSE.19:4.1.2–4.1.3`). If today's unit still works, would the same test also pass an unsuitable one? Could it exclude a suitable alternative? Compare the units the old and proposed rules would select differently. Who would gain or lose by the change (`C.11.DUA:4.3`)? For a test that might miss the difference, check the criterion and the means of applying it separately (`C.41.QC:4.1–4.2`).
-
-Return to `SYSE.1` when the failed claim changes the immediate engineering subject or the product and use grounds. Distinguish those returns: a changed local scope can preserve the product SoI.
+Report which uses of this configuration the results support, which they rule out and which remain open. Give this assessment to [the release authority](39-syse-14---make-a-release-decision-for-named-engineering-work.md#syse1441---perform-the-move). Follow a disputed premise into [other decisions that relied on it](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse19413---find-the-engineering-consequences-and-the-boundary-of-propagation).
 
 ### SYSE.2:5 - Archetypal Grounding
 
-
 #### SYSE.2:5.1 - Pumping station under flood risk
 
+For the proposed station `PumpingStation-P1` in SYSE.1, replay the selected flood, including the downstream inflows. The water in the protected area must stay below the agreed level without exceeding the downstream limit. Both conditions hold over the *same* flood. The station has yet to be built. Can a proposed pump position, power supply and discharge control meet this test ([§4.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together))?
 
-This example tests whether a proposed contribution would help the intended users without shifting the loss elsewhere. In `SYSE.1` the engineer identified a proposed pumping station `PumpingStation-P1`. The station has yet to be built and downstream exposure is unresolved. The first proposal links the use and the design.
+**How much must we remove?** From the starting level and the shape of the basin, find the volume it can take before reaching the limit. For each time in the flood, subtract that volume from the cumulative inflow. If the pumps are the only outlet, they must have removed more than the difference by then. How much could they already have drawn? Count only water available by then, leaving enough to keep the intake submerged while pumping. Find a discharge over time within these bounds that the downstream reach could accept. Check the permitted starts and stops.
 
-```text
-use claim: during the selected flood, water in the protected area would stay below the level of concern without unacceptable harm downstream
-system-concept claim: the description assigns pumping, positioning, power, control, and discharge functioning to the intended station referent
-main uncertainty: downstream conditions may make the proposed discharge harmful
-architecture question: which selected structures and possible bearers could support the claim
-```
+**What could deliver that flow?** Test a design with one centrifugal pump running at fixed speed between two open pools through a full pipe with a submerged outlet. Take a period when flow is nearly steady and surface velocities are negligible. At each candidate flow add all head losses along the flow path outside the pump, including losses at entry and discharge, to the difference in water levels (receiving minus source). Find where this curve meets the pump’s head–flow curve. Suppose there is one operating point and pump head minus required head decreases strictly with flow. If the difference is zero at the proposed flow, the predicted flow matches it. A negative difference means the predicted flow falls short: the difference can reach zero only at a lower flow. How much more head must the pump supply, or how much loss must a different pipe avoid, to make up that deficit? A positive difference predicts more flow than proposed. Even at the same start times a rise in the receiving pool can reduce the flow. With several pumps, find the flow each supplies when they run together. For branches in parallel, try a common head difference between the junctions. Find each branch’s flow at that difference, allowing for its own losses. Add the flows. Adjust the common head difference until the rest of the circuit carries that sum. Count only the flow reaching the outlet. Recheck both limits as the levels change ([§4.5](23-syse-2---develop-linked-use-and-system-concepts.md#syse245---when-to-expand-the-account)).
 
-Start at the area to be protected. Would removing water at the proposed rate keep it below the flood level of concern? Follow the discharge to the downstream reach. At each relevant time compare capacity there with total arrivals, allowing for travel time and storage. Add the proposed discharge only to the extent absent from the baseline. A pump test can support the station flow estimate, while the receiving reach could already be full. In that case compare delaying part of the discharge in storage with changing its destination. Check each option for both upstream flooding and downstream exposure. If the protection sought is still out of reach, state what fails and take any proposed change of protection back to the responsible parties. Use `C.30` and `C.32` to develop the candidate structures. Reopen the project-system choice if the station referent no longer supports the project decision.
-
+Follow the discharge to the downstream reach. At each relevant time compare capacity there with total arrivals, allowing for travel time and storage. Add the proposed discharge only to the extent absent from the baseline. A pump test can support the station flow estimate, while the receiving reach could already be full. In that case compare delaying part of the discharge in storage with changing its destination. Check each option for both upstream flooding and downstream exposure. If the protection sought is still out of reach, state what fails and take any proposed change of protection back to the responsible parties. Use `C.30` and `C.32` to develop the candidate structures. Reopen the project-system choice if the station referent no longer supports the project decision.
 
 #### SYSE.2:5.2 - Manufacturer's ERP-enabled planning change
 
 This example starts with an available means. `ERP-Runtime-E3` can reschedule production after an order date changes. Could the manufacturer use the revised schedule to promise earlier delivery?
 
-The manufacturer keeps `PlanningSystem-P1` as the intended creator being engineered; actual System identity remains unestablished. As in `SYSE.1:5.2`, the product SoIs remain the water-supply and irrigation installations in their intended uses. The planning capability must support their different orders and commitments with shared production resources. Actual person Systems `Planner-A` and `Planner-B` perform `PlanningWork-PW1`.
-They use `ERP-Runtime-E3` and demand, capacity, material, and production-order records as resources and evidence.
-The records are epistemes; `PlanningAPI-PA2` and the user interface are separately identified interfaces.
-The common-focus exchange in `SYSE.1:5.2` has made the missing stock-information contribution visible.
+The manufacturer wants to improve `PlanningSystem-P1`, shared by the lines making water-supply and irrigation installations ([SYSE.1 §5.2](20-syse-1---choose-and-reopen-the-project-system-of-interest.md#syse152---manufacturer-and-erp-vendor)). Planners need to know what stock and capacity can still be committed to each order. Can they rely on what the planning screen and `PlanningAPI-PA2` show?
 
-The first proposal lets the software reschedule an order and commit the manufacturer to an earlier date. The proposal still needs the manufacturer’s decision on that authority. Who benefits from an earlier date? Suppose an installation team has a provisional booking. It can keep the slot if the manufacturer confirms delivery before the booking expires and delivers in time for installation. Check what happened on similar jobs when the planners arranged this by hand. Did the team keep the slot and complete the installation? Did the planners also have to arrange exceptional access? If access to the site was still blocked, earlier delivery alone would have been of little use.
+The installation team can keep a booking if the manufacturer confirms before it expires and delivers in time. Compare installations with and without early confirmation under the same access arrangements. Could the installers use the earlier slot? Repeat without any special access the trial crew arranged that installers would lack. An earlier delivery alone cannot open the site ([§4.4](23-syse-2---develop-linked-use-and-system-concepts.md#syse244---compare-changes-on-either-side-of-the-boundary)).
 
-Can the proposed planning system support that promise? Assume transport, site access and the effects on other orders have been checked. The planners still depend on current material and capacity information.
+**Before choosing who will confirm**, the team, planners and testers try the following changes to the order. For this trial transport, capacity, site access and authority are assured. No further stock can arrive in time.
 
-Follow the proposed behaviour. When an order needs six units, ten are recorded and available, and the
-needed capacity is available, the proposed schedule has support for those constraints. Now try a failure path:
-the imported record still shows ten unreserved units, but eight have since been allocated elsewhere. The moved
-order needs six, while only two remain unreserved. A successful date recalculation leaves the proposed commitment
-unsupported. The plan can still serve as a proposal while the planners seek current stock information.
+| Starting conditions and request | What the team must receive |
+| --- | --- |
+| Ten units in stock. Four are due elsewhere. The other six are held for this order and can move with it. Bring the order forward. | Confirmation before the booking expires. Deliver the six in time for installation. |
+| Same starting position. Deliver six *more*. | No commitment to the additional six. Keep the original promise. |
+| Ten free units on the display. Another line secures eight before this order can claim six. | The new date remains unconfirmed. Only two are available. |
 
-Before crediting any reservation, check what the recipient is requesting. Would early delivery fulfil the original order, or does the recipient want six more units? If checking and reserving stock are separate operations, the other line could claim eight units between them even when the stock reading was current. Make the check and reservation indivisible with respect to competing orders. Count only reservations that apply to the requested delivery. Allow for other promises, including those still awaiting reservations. Reserve the balance needed to reach six or report a shortfall.
+Try two timings for the last row. The competing order secures eight before the stock import, but the import shows an older balance. Or it secures eight after a fresh reading and before reservation. The expected reply is the same. If checking and reserving are indivisible, establish which orderings that excludes and try the remaining ones. Count the holds that apply to this delivery and protect all other commitments, including those awaiting reservations.
 
-For example, four of the ten units are due to the other line. The remaining six are already held for the original order and available in time. Moving that order forward takes no extra stock. A request for six additional units would leave a shortfall of six.
+Now vary production capacity on the same basis. Confirm the earlier date only if both resources are secured until use. Suppose the planners confirm only after production reserves capacity, and production reserves it only after confirmation. Supplying each with the message it awaits lets both pass in isolation. Now start with the change request alone, with capacity free but not reserved for that date. Neither acts. Can production make a provisional hold on that request and keep it until the decision?
 
-Check production capacity on the same basis. Confirm the earlier date only if both resources are secured until use. If the parties abandon a proposed change of date, preserve the original arrangements. Release a hold made for that proposal only if no remaining commitment needs it. A separate order for early delivery can still need its own reservations. The manufacturer could use `ERP-Runtime-E3` to propose a schedule and mark it unconfirmed. `Planner-A` would obtain the confirmations and reservations. Suppose the manufacturer authorizes `Planner-B` to make the promise once the planners have established that the manufacturer can meet the date. The software can convey an authorized decision. Letting it make that decision would call for the manufacturer to delegate it.
+If the parties abandon a proposed change of date, preserve the original arrangements. Release a hold made for that proposal only if no remaining commitment needs it. A separate order for early delivery can still need its own reservations. The manufacturer could use `ERP-Runtime-E3` to propose a schedule and mark it unconfirmed. `Planner-A` would obtain the confirmations and reservations. Suppose the manufacturer authorizes `Planner-B` to make the promise once the planners have established that the manufacturer can meet the date. The software can convey an authorized decision. Letting it make that decision would call for the manufacturer to delegate it.
 
 This changes the proposed arrangement from software alone to the runtime working with the two planners. Check whether their organization qualifies as the intended System `PlanningSystem-P1`. A list of the participants and their records leaves their interaction open.
 
-The resulting `C.32` question is which arrangement can secure both resources, get an authorized confirmation to the team before its booking expires and deliver in time for installation. Use `SYSE.5` to compare two designs. One uses updates as orders change, with interfaces to confirm and reserve materials and capacity. In the other the software proposes a schedule and the planners confirm availability and secure both reservations. Check how each arrangement handles a competing order during confirmation. Compare the time each takes, the contributions it needs and the work it leaves when reservations fail. That comparison remains open.
+Compare two designs ([SYSE.5](26-syse-5---develop-an-engineered-system-s-functional-organizat.md)). In one, the manufacturer authorises the runtime to reserve and confirm as orders change. In the other, it authorises the planners as above. Compare the time to a binding reply, the work left by failed reservations and what each design does with a competing order. The choice remains open.
 
-If confirmation cannot arrive in time, return to the timing claim or proposed allocation. If the planners cannot secure stock or lack authority to promise the earlier date, keep that date provisional. Check the effect on both existing commitments and revisit the affected concept claims or choice of the immediate engineering subject. Reopen the product SoI designation when its product, use or extended-enterprise agreement grounds change. A failed local arrangement or a new contract alone does not establish that the planning arrangement has become the product SoI.
+**At acceptance**, run the applicable changes on the proposed planning system. Can the installation scheduler distinguish a proposal from a commitment before the booking expires? If an automatic booking service replaces the scheduler, try the same exchange without an unplanned manual correction. Check that earlier commitments survive. A timely binding confirmation backed by stock and capacity can settle the planning question for this order. To judge installation, follow the order into that work. Give two sites the same timely delivery. A crew with access can start. A crew locked out cannot. The planning verdict stands in both cases. Revisit the assumption about access using [§4.4](23-syse-2---develop-linked-use-and-system-concepts.md#syse244---compare-changes-on-either-side-of-the-boundary) before promising the earlier installation.
+
+Suppose the original programme covered changes of date. Now include changes of quantity. A record saying only “six on time” cannot distinguish an amendment from an extra order. Recover the request and the commitments it left in force before reusing the result ([§4.6](23-syse-2---develop-linked-use-and-system-concepts.md#syse246---return-the-linked-concept-to-its-receiving-decision-and-reopen-from-failed-support)). If the earlier trial ended at confirmation, confirmation alone cannot tell us whether the crew would have installed all six.
 
 The independent ERP supplier can select its software product as its own SoI on the usable supply, decision and acceptance grounds in `SYSE.1:5.2`. The manufacturer's planning project can close its agreed capability result through representative order changes and operating conditions. Software installation or an organization chart alone does not establish that capability or the existence of the composite `PlanningSystem-P1`. Its System identity, qualified capability and later product consequences require their respective evidence; local acceptance need not wait for every later product outcome.
 
-
-
 #### SYSE.2:5.3 - Occupied building heat-pump control
-
 
 This example shows how a design choice can change the service the operator can offer. For the next heating season, what reduction in electrical load could the operator sustain on request while keeping occupied rooms within range? Three contributions inform `ArchitectureDecision-AD1` for `HeatPumpPlant-HP1` with proposed `ControllerConfig-C2`.
 
 - The use account in `SYSE.16` identifies the plant as a part of the building heating System, `BuildingHeatingSystem-BH1`. Electrical load can fall as the compressor reduces output. The effect on occupied rooms depends on heat transfer through the heating system, room losses and occupant action. Sensor delay, thermal response, insulation changes and cabinet clearance still need checking.
 - The `SYSE.17` account identifies who could experience noise, loss of comfort or difficulty reaching the cabinet, and how restoring heat could change the load on the grid. The noise increase is a model prediction. Cabinet clearance, the time needed for an override and the resulting room temperatures remain open.
-- Applying `SYSE.8`, the team finds that `HeatCare-7` has undertaken to supply the inspection result before the design decision. The building operator has granted access during specified windows. If the cabinet decision depends on a specialist’s assessment of a site measurement, allow time for that assessment when arranging delivery (`SYSE.16:5`). For remote monitoring, identify who can receive readings, who can intervene, and what communications and authority each needs.
+- Applying `SYSE.8`, the team finds that `HeatCare-7` has undertaken to supply the inspection result before the design decision. The building operator has granted access during specified windows. If the cabinet decision depends on a specialist’s assessment of a site measurement, allow time for that assessment. [When must the specialist receive the measurement](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse165---worked-case-upgrading-an-occupied-buildings-heat-pump-plant)? For remote monitoring, identify who can receive readings, who can intervene, and what communications and authority each needs.
 
-For a given reduction and duration, which occupied room could leave the selected range first? How soon must heat reach it? Work back through the time needed to detect cooling, decide on an override and deliver heat. Compare local and remote response on that basis. Would an override restore power demand before the requested interval ends? Before accepting, could the operator distinguish a room that needs early intervention from one that could wait? If the readings could be the same, try a reduction that would work in both situations and check the rest of the proposed offer on the same basis. The inspection arranged before the design decision concerns the existing installation. Who would notice cooling during operation, and who could intervene in time?
+For the [fitness test](23-syse-2---develop-linked-use-and-system-concepts.md#syse241---start-with-one-decision-changing-use-situation), how will the building operator and the grid company [establish a sustained reduction in net import](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse165---worked-case-upgrading-an-occupied-buildings-heat-pump-plant)? Compare readings at the building connection with the proposed baseline there. The compressor meter misses changes in battery discharge. A half-hour average can hide a shortfall. Could a shortfall go undetected between readings? If so, record interruptions or [bound the reduction over the gaps](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse16411---where-would-an-outside-contribution-change-the-verdict). Match the load trace to temperatures in each occupied room for the same request and recovery.
+
+What reduction, if any, can the building operator promise in all situations still possible when accepting a request? Which room could cool too far first? Compare local and remote overrides. The earlier inspection supplies no live readings. For each, work back from the latest time heat must reach the room. Allow for sensing, sending readings, deciding, transmitting a command and restoring heat. Count on different responses only where the local controller or remote service can distinguish the cases in time and has authority to act. Suppose heat must return within eight minutes of the alarm. In the local trial it returns in seven. That meets the deadline but refutes a [predicted upper bound](23-syse-2---develop-linked-use-and-system-concepts.md#syse246---return-the-linked-concept-to-its-receiving-decision-and-reopen-from-failed-support) of five. Two extra minutes for remote approval, with no overlap or other change, would make nine.
 
 ```text
-use claim: maintain the selected temperature range in occupied rooms. For each accepted request, also sustain the stated load reduction for its duration. Preserve access for maintenance and keep noise within any applicable nighttime limits.
+test of use: meet the proposed reduction from the proposed baseline throughout the requested interval. Keep occupied rooms within range through recovery. Before the trial set the recovery deadline and any limit on peak demand during restart with the grid company. Check both at recovery. Retain maintenance access and respect night noise limits.
 system-concept claim: with ControllerConfig-C2, the controller would estimate how long the rooms could stay within range at reduced power, limit cycling, allow quieter operation and support a local override. Compare cabinet positions for inspection access.
 existing commitments: HeatCare-7 owes the building operator the inspection result before the design decision. Allow time for any specialist assessment the operator needs. The operator and the grid company have yet to agree which requests for a reduction the operator will meet.
 main uncertainty: what the operator can establish before accepting a request, how quickly the override would work and whether it would end the reduction early. Check which noise limits apply and how much space the maintenance work needs. Night noise and cabinet clearance remain unmeasured. Remote monitoring is still a proposal.
@@ -298,11 +168,9 @@ architecture question: which sensors, controls, communications and equipment cou
 reopen condition: new evidence changes the feasible reductions, the thermal response or the provisions for noise, access or monitoring
 ```
 
-For a proposed service, identify at least one request the operator could accept on this basis. If the earliest necessary override would cut the reduction short, try a smaller reduction, a shorter interval or another means of supplying heat. Check which offers the grid company could use and how both parties would establish the reduction at the meter. If the parties have already agreed a service, establish who can change those terms. If a provider is to take responsibility for remote monitoring, establish which response it will undertake and whether it can deliver that response in the time available.
+Test [the proposed service](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together) on at least one request the operator would accept. Refusing them all could keep rooms comfortable without providing the service. Check the full range promised. If heat must return early, can the building maintain the reduction at the meter until the request ends? If not, try a smaller reduction, a shorter interval or [another way to supply heat](26-syse-5---develop-an-engineered-system-s-functional-organizat.md#syse55---worked-case-heat-pump-plant-control-and-protection). Could both parties establish the revised reduction for that duration? Could the grid company use it and accept the proposed recovery? Establish who can change any existing terms. For remote monitoring, check what response the provider would undertake and whether it can deliver it in time.
 
-Keep cabinet relocation, access preparation and tests in the realization proposal and WorkPlan. Revise the linked use and System concepts if the design cannot support them together. Reconsider the product SoI under `SYSE.1` if the grounds for selecting it have changed.
-
-Across these examples the two predictions lead to different revisions. If a recipient could use the contribution but the proposed arrangement might fail to supply it, try a different provider, interface or way of working. If full delivery would still leave the difficulty in place, return to the intended use. Keep any other recipients’ uses and the parties’ existing commitments in view when comparing the revisions.
+Plan the relocation, access and conduct of trials in the WorkPlan. Revise the proposal if it cannot meet the tests. Reconsider the product under [SYSE.1](20-syse-1---choose-and-reopen-the-project-system-of-interest.md) only if the grounds for its selection change.
 
 ### SYSE.2:6 - Biases to Watch
 
@@ -314,12 +182,12 @@ preferred concept always succeeds; keep the use claim open to revision and retur
 
 | ID | Condition for conformance |
 | --- | --- |
-| `CC-SYSE2-1` | A conforming use SHALL identify the intended use or range of uses, the expected contribution to it, how the candidate System could supply that contribution and any consequential uncertainty before requesting fuller documentation. Where several uses depend on one arrangement, a conforming use SHALL identify which results have to hold together, how the arrangement could provide them and any remaining conflict. When success depends on a choice during use, explain how the operator could choose a suitable action with the information and means available in time, or identify the remaining gap. |
+| `CC-SYSE2-1` | The concept of use SHALL give linked acceptance tests for the system’s contribution and its expected effect in the larger operation. Include the conditions of use and relevant architectural characteristics. Identify how the system could supply that contribution and any material uncertainty. For concurrent uses, establish how the same arrangement could support them together, including what each decision maker could distinguish and do in time, or identify the conflict. |
 | `CC-SYSE2-2` | It SHALL identify the participating and affected subjects as far as the decision needs and retain any uncertainty about their identities. It SHALL state each decision-changing relation through the applicable FPF pattern. |
 | `CC-SYSE2-3` | It SHALL distinguish parthood, placement, interaction, use, ownership, authority, and affectedness when more than one is current. |
 | `CC-SYSE2-4` | Function-like wording SHALL identify the functioning needed for the proposed use and proposed bearer through `A.6.F` before architecture use relies on it. |
 | `CC-SYSE2-5` | A conforming use SHALL distinguish intended changes, predictions, commitments and simulated results from actual transformations. If the proposal affects an existing commitment, show what would fulfil it, what else would be due and who could agree to any change. An actual transformation claim SHALL satisfy `A.3.4`. |
-| `CC-SYSE2-6` | A conforming use SHALL distinguish a ConOps, use case, scenario, requirements document, model, diagram or other representation from the claims it presents. |
+| `CC-SYSE2-6` | Distinguish the description from what it describes. For acceptance into service, use the applicable programme to compare observed and expected behaviour on the configuration in question. Identify which results still apply after a change, what failed and what remains open. A description of a test SHALL NOT count as its result. |
 | `CC-SYSE2-7` | Conditional expansion SHALL add only information that can change the current concept, architecture question, evidence use, commitment or return. |
 | `CC-SYSE2-8` | The stop SHALL return what the use–concept connection supports for the receiving question, including any material unresolved premise. When architecture work is needed, it SHALL expose the grounded `C.30` or `C.32` question. |
 | `CC-SYSE2-9` | A challenge from architecture, realization, observation or specialist evidence SHALL be applied to the use, concept or project-focus claims it affects. State which prediction it tests and which claims remain open. |
@@ -336,61 +204,23 @@ preferred concept always succeeds; keep the use claim open to revision and retur
 
 ### SYSE.2:9 - Consequences
 
-The project can compare designs as soon as it can explain what users would obtain from each and what is still uncertain. It can revisit a particular prediction when new evidence arrives. The same comparison can cover the product, its parts and the external Systems that interact with them.
-
-The cost is ongoing concept maintenance. A use claim, System concept and representation can diverge as new
-evidence arrives. Keep each description connected to the use or concept it represents, and revise or retire it
-when that connection no longer holds.
+The participants can compare designs without waiting for a prototype. A change in use now costs work on every dependent test, but the team maintains one description of the expected behaviour. Different rigs and programs can exercise it.
 
 ### SYSE.2:10 - Rationale
 
-A System concept becomes useful to an engineering decision through concrete relations with other Systems and
-conditions, while a chosen containing whole or representation can omit a consequential relation. Linking
-use and System concepts makes the outside reason and inside proposal inspectable while leaving architecture
-selection to the applicable FPF patterns.
-
-One use claim linked to one concept claim can reveal a
-missing bearer, harmful effect, or misplaced boundary. Fuller descriptions are justified by decisions they can
-change, not by a prescribed documentation sequence.
+An acceptance test can describe what the system must do without prescribing its construction. That leaves room to replace a design. If a proposed replacement passes by changing what the test exercises, the comparison has lost its basis. Restore the operating conditions or justify why the difference cannot affect the verdict.
 
 ### SYSE.2:11 - SoTA-Echoing
 
-The practice question is how much use description is needed to change the concept or expose the next
-architecture question. The selected approach develops a small linked proposal with progressive behavioural
-detail. Existing scenarios and slices can supply that content directly.
+**What should functional design produce?** Adopt [ATDD](https://agilealliance.org/glossary/atdd/) for joint design of acceptance tests before implementation. In [Byborg Engineering’s account](https://medium.com/byborg-engineering/implementing-acceptance-test-driven-development-atdd-ae7fc8365846) analysts translate business requirements into scenarios reused in development and manual and automated tests. Adopt Levenchuk’s *Systems Engineering* (R8, ch. 3 on the concept of use and ch. 8 on engineering assurance). In §§4.0–4.3 express the system’s role in the larger operation and the expected effects directly as tests. This removes a translation at which the parties could change the behaviour without noticing. Obligations still have their own grounds.
 
+**What if the function survives a change but performance suffers?** Adopt the fitness functions of R8, ch. 5, “Architectural characteristics”. In §§4.1 and 4.6 run them with the functional tests. Checking compliance with a design alone misses a poor design faithfully implemented. [C.25 §4.4](../../../sections/09-part-c---kernel-extension-specifications/47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2544---guard-reading) supplies the additional test when the characteristics have to hold together.
 
-| Current practice line | What changes in this pattern | Source and use | Adoption status |
-| --- | --- | --- | --- |
-| Current use-case practice starts from user goals, admits human and nonhuman participants and failure paths, and revises end-to-end slices as work proceeds. Model-based system-architecture practice connects use cases to candidate functional groupings and interfaces. | Start from a concrete use situation. As the use and the candidate System concept change, show how participants’ behaviour on success and failure paths connects the proposed use to the candidate concept. | Jacobson et al., *Use-Case 3.0: The Definitive Guide — Refreshed* (2024); Weilkiens et al., *Model-Based System Architecture*, 2nd ed. (2022). These are provider and textbook Methods, not comparative proof of one universal sequence. | **Adopt and adapt.** Use revisable slices and explicit links to candidate functioning; choose the representation form for the receiving engineering decision. |
-| Agile and continuing requirements research treats models, requirements, traceability, monitoring, and compliance links as maintained parts of changing work rather than one frozen preliminary package. | The linked proposal stays revisable, and representations are chosen for the decision and maintained only while they continue to carry useful claims. | Liebel and Knauss, [*Aspects of modelling requirements in very-large agile systems engineering*](https://doi.org/10.1016/j.jss.2023.111628) (2023; [author preprint](https://arxiv.org/abs/2209.01993)), report one Ericsson case, including model-maintenance and tool trade-offs. [SYSE.19:11](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1911---sota-and-source-use) gives the distinct source scopes and references for Hernández, Moros and Nicolás (2023), Norheim et al. (2024), and Kosenkov et al. (2025): DevOps requirements management, LLM requirements tasks, and regulatory compliance. | **Adapt.** Maintain useful claims and choose representations by use; let the receiving project determine how requirements Work is organized. |
-| Product-service system and servitization research treats useful offerings as configurations of products, service Work, provider and customer relations, capabilities, operations, digital support, and consequences. Reported performance is mixed and configuration-dependent. | The Solution compares actual or proposed changes to the designated System, external Systems, interfaces, and Work arrangements and asks for the specialist results that make those alternatives credible. | [Brambila-Macias, Sakao and Kowalkowski (2018)](https://doi.org/10.1017/dsj.2018.3), [Braga Junior, de Toledo and González (2020)](https://doi.org/10.4322/pmd.2019.017), [Kim (2020)](https://doi.org/10.1017/dsj.2019.30), [Brax et al. (2021)](https://doi.org/10.1108/IJOPM-08-2020-0535), [Åkesson et al. (2024)](https://doi.org/10.1108/JMTM-11-2021-0457), [Menon et al. (2024)](https://doi.org/10.1016/j.jclepro.2024.142459), and [Zhao et al. (2025)](https://doi.org/10.1016/j.jclepro.2025.146690). [SYSE.8:11](29-syse-8---develop-an-integrated-offering-and-provider-concept.md#syse811---sota-echoing) develops the bounded offering/provider comparison. | **Adapt.** Use the cross-boundary design pressure; establish each System, Work, provider relation, Method, and consequence directly in the receiving project. |
+**Keep an existing slice?** Yes, when it already supplies those tests. [Use-Case 3.0, pp. 6, 22 and 27](https://www.ivarjacobson.com/files/use-case_3.0_v1.0.pdf#page=6) develops testable slices, including failure paths. Use that work directly for an increment. Expand it in §§4.3–4.5 if the next interaction changes what counts as success or who can supply it. For the effects of changing the offer on the product and provider see [SYSE.8 §4.1](29-syse-8---develop-an-integrated-offering-and-provider-concept.md#syse841---perform-the-move) and the [grounds for broadening the comparison](29-syse-8---develop-an-integrated-offering-and-provider-concept.md#syse811---sota-echoing); for the effort and trade-offs of maintaining models see [SYSE.19 §11](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1911---sota-and-source-use) and [Liebel and Knauss’s Ericsson case](https://doi.org/10.1016/j.jss.2023.111628).
 
-A serious alternative is a progressive use-case slice following the
-[Use-Case 3.0 guide](https://www.ivarjacobson.com/files/use-case_3.0_v1.0.pdf). It starts with a user goal and can
-grow from a sketch through selected normal and failure paths toward a testable increment. It need not enumerate
-all scenarios before useful work starts.
+**How much of the system must take part?** Adapt [Vocke’s choice of test granularity](https://martinfowler.com/articles/practical-test-pyramid.html#AcceptanceTests) to the interaction in §4.3. A smaller trial can be easier to repeat. [Volvo Cars](https://www.volvocars.com/en-eg/news/stories/inside-the-software-test-centre-where-cars-meet-code/) distinguishes exercising a feature, signals across the electrical system and a complete vehicle. [Waymo, lesson 5](https://waymo.com/blog/2026/08/10ailessons/) shows the limit of replay when other participants respond. Reopen the scale or setup when a change can affect an interaction it leaves out. These practices inform the choice of trial; neither account establishes adoption of a particular development process.
 
-Compare the two on the same moved-order facts in §5.2, including the stale stock record. A small slice for
-rescheduling an order can reveal the unsupported commitment and supply a failure path that holds it.
-The linked proposal should reveal the same failure. Which planning functions, performers, runtime and interfaces
-would let the team receive confirmation before its booking expires and get the goods in time for installation?
-An adequate slice can supply those claims directly.
-
-The trade-off depends on the next result. This linked proposal leaves implementation and path-specific
-acceptance tests unprovided while the bearer and interface choices remain open. Progressive slice practice
-supplies the route toward implemented, tested behaviour when that is needed. Neither representation earns a
-general effort advantage from being called small. In the ERP case, the proposed confirmation and reservation
-arrangements still need comparison, so §§4.3–4.6 return the functional and bearer question to `C.32` and
-`SYSE.5`; a later testable slice can use that result.
-
-Reopen the choice of a thin linked proposal when it appears coherent but a consequential path changes the
-functioning or bearer—for example, when another order consumes the promised stock between proposal and
-commitment. Add the missing path or use the progressive slice directly. Prefer an available scenario treatment
-when it supplies the required architecture claims with less reconstruction or maintenance. These are selection
-conditions, not evidence that one description form has superior project outcomes.
-
-These current lines support continuing, use-led, model-linked revision in the settings examined. This pattern connects a use situation, subjects and relations, qualified consequences and a candidate concept, using compatible SYSE.16, SYSE.17 and SYSE.8 results. Relate evidence to the claim it can change. Assess transfer to another setting against the receiving use, Systems, relations and evidence.
+**What could a plan of work leave open?** In §5.1 adopt [KSB’s operating point](https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/operating-point-1117036). For [pumps in parallel](https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/parallel-operation-1116902), KSB adds flows at equal head. With different branch losses apply the same condition at the common junctions. The [HEC-HMS head-discharge pump model](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/pumps) accounts for intake elevation and can constrain run and rest times. It uses a constant allowance for losses. If [variation with flow](https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/system-characteristic-curve-1116274) could change the decision, include it. The comparison at a proposed flow in §5.1 follows from the stated decrease in the difference between the two heads. A steady operating point leaves transients open.
 
 ### SYSE.2:12 - Relations
 

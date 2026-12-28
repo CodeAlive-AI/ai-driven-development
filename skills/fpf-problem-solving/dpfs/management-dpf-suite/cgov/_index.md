@@ -25,12 +25,12 @@ The framework belongs to the [Management DPF Suite](../_index.md). To cite it, g
 | CGOV.Reference:1 | [Problem frame - Governing a corporation through particular acts](01-cgov-reference-1---problem-frame---governing-a-corporation-t.md) |  |
 | CGOV.Reference:2 | [Problem and forces - Joining competent contributions into an effective act](02-cgov-reference-2---problem-and-forces---joining-competent-co.md) |  |
 | CGOV.Reference:3 | [Solution - Choose the receiving result and connect the necessary methods](03-cgov-reference-3---solution---choose-the-receiving-result-an.md) |  |
-| CGOV.Reference:3.1 | [How actions combine in a corporate decision](03-cgov-reference-3---solution---choose-the-receiving-result-an.md#cgovreference31---how-actions-combine-in-a-corporate-decision) |  |
+| CGOV.Reference:3.1 | [How actions combine in a corporate decision](03-cgov-reference-3---solution---choose-the-receiving-result-an.md#cgovreference31---how-actions-combine-in-a-corporate-decision) | Who identified a reason to question the proposal, and how was it used? |
 | CGOV.Reference:4 | [Archetypal grounding - A bounded pilot commitment](04-cgov-reference-4---archetypal-grounding---a-bounded-pilot-co.md) |  |
 | CGOV.Reference:5 | [Bias, limitations and consequences](05-cgov-reference-5---bias-limitations-and-consequences.md) |  |
 | CGOV.Reference:6 | [Questions for use and recurrent failures](06-cgov-reference-6---questions-for-use-and-recurrent-failures.md) |  |
 | CGOV.Reference:7 | [Architectural Rationale](07-cgov-reference-7---architectural-rationale.md) |  |
-| CGOV.Reference:8 | [SoTA-Echoing - Source contributions and their limits](08-cgov-reference-8---sota-echoing---source-contributions-and-t.md) |  |
+| CGOV.Reference:8 | [SoTA-Echoing - Source contributions and their limits](08-cgov-reference-8---sota-echoing---source-contributions-and-t.md) | How can independent oversight draw on the people whose work it examines? |
 | CGOV.Reference:9 | [Relations, dependency and refresh](09-cgov-reference-9---relations-dependency-and-refresh.md) |  |
 
 ## Part I - Corporation, rights and powers
@@ -46,18 +46,18 @@ The framework belongs to the [Management DPF Suite](../_index.md). To cite it, g
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.4 - Design Board and Executive Contributions](14-cgov-4---design-board-and-executive-contributions.md) | Stable | board; executive; contribution design; information; monitoring. Who should prepare, challenge, decide and follow the matter? | CGOV.3 for powers; OCE.4 for contribution design and OCE.5 where positions need design. |
-| 2 | [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md) | Stable | committee; remit; oversight; independence; resources. What arrangement can supply the required oversight contribution? | CGOV.3 and CGOV.4 for powers and contributions; OCE.4 for arrangement design. |
+| 2 | [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md) | Stable | committee; remit; oversight; independence; resources. When can the board conduct the review itself? When does it need a committee? Can the same people cover all the permitted calls in time (§4.3)? | CGOV.3 and CGOV.4 for powers and contributions; OCE.4 for arrangement design. |
 | 3 | [CGOV.6 - Expose Conflicts and Related-Party Interests](16-cgov-6---expose-conflicts-and-related-party-interests.md) | Stable | conflict of interest; related party; duty; participation. Which interest affects this matter and what changes in its handling? | CGOV.1 and CGOV.3 for the matter and duties; FPF A.6.REL for participants and conditions. |
-| 4 | [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md) | Stable | independent review; valuation; eligibility; quorum. What review is needed, and who can make the decision? | CGOV.6 for the conflict; CGOV.8 for information; CGOV.11 for the subsequent corporate act. |
+| 4 | [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md) | Stable | independent review; valuation; eligibility; quorum. What review is needed, and who can make the decision? Whose participation or judgement must we revisit if an interest changes (§4.2)? | CGOV.6 for the conflict; CGOV.8 for information; CGOV.11 for the subsequent corporate act. |
 
 ## Part III - Information, control, assurance and decision
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.8 - Provide Corporate Information under Applicable Rights and Duties](18-cgov-8---provide-corporate-information-under-applicable-righ.md) | Stable | disclosure; information rights; confidentiality; timely access. What must this recipient receive, and has provision occurred? | CGOV.1 and CGOV.3 for the corporate basis. Where needed, ADM.2 identifies the parties and their relations, and ADM.8 tests permission to read or disclose the material. |
-| 2 | [CGOV.9 - Establish and Operate Internal Control](19-cgov-9---establish-and-operate-internal-control.md) | Stable | internal control; exposure; operation; response; effectiveness. How does this control change the exposure, and can it operate? | CGOV.3 for authority; OPS.18 where an operating-control contribution is needed. |
-| 3 | [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md) | Stable | audit; assurance; professional conclusion; independence; scope. Does this report support the conclusion needed here? | CGOV.8 for provision; specialist engagement methods and applicable standards. |
-| 4 | [CGOV.11 - Make and Record a Corporate Decision](21-cgov-11---make-and-record-a-corporate-decision.md) | Stable | corporate decision; deliberation; eligible participation; vote; resolution; record. How do authorized participants perform this decision? | CGOV.1 and CGOV.3 and any needed CGOV.6–CGOV.10 results; PSDA.14 may supply advice. |
+| 2 | [CGOV.9 - Establish and Operate Internal Control](19-cgov-9---establish-and-operate-internal-control.md) | Stable | internal control; exposure; operation; response; effectiveness. How does this control change the exposure, and can it operate? Which checks could expose an error in a shared record (§4.4)? | CGOV.3 for authority; OPS.18 where an operating-control contribution is needed. |
+| 3 | [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md) | Stable | audit; assurance; professional conclusion; independence; scope. Does this report support the conclusion needed here? What does a second report add (§4.3)? What still holds when the period or activity changes (§4.4)? | CGOV.8 for provision; specialist engagement methods and applicable standards. |
+| 4 | [CGOV.11 - Make and Record a Corporate Decision](21-cgov-11---make-and-record-a-corporate-decision.md) | Stable | corporate decision; deliberation; eligible participation; vote; resolution; record. How can authorized participants consider an objection and reach a decision in time? | CGOV.1 and CGOV.3 and any needed CGOV.6–CGOV.10 results; PSDA.14 may supply advice. |
 
 ## Part IV - Rights, consequences and renewal
 
@@ -65,9 +65,9 @@ The framework belongs to the [Management DPF Suite](../_index.md). To cite it, g
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [CGOV.12 - Protect Corporate Minority Holders' Rights and Enable Contest or Exit](22-cgov-12---protect-corporate-minority-holders-rights-and-enab.md) | Stable | minority; protection; contest; exit; deadline. What right can the holder exercise, and what must be done before it expires? | CGOV.2, CGOV.3 and CGOV.8 for relevant rights, powers and information; the applicable remedy or transaction method. |
 | 2 | [CGOV.13 - Monitor Corporate Performance and Require an Account](23-cgov-13---monitor-corporate-performance-and-require-an-accou.md) | Stable | performance; undertaking; accountability; denominator; response. What happened, who must account, and what response is permitted? | CGOV.3 and CGOV.11 for powers and undertakings; OCE.13 when organization-change comparison is needed. |
-| 3 | [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) | Stable | constitution; amendment; adoption; registration; effectivity. Which acts make the proposed arrangement effective and usable? | CGOV.3 and CGOV.11 for powers and corporate acts; OCE.14 for a substantive arrangement revision. |
+| 3 | [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) | Stable | constitution; amendment; adoption; registration; effectivity. Which acts make the proposed arrangement effective and usable? Who handles a pending objection through the change? | CGOV.3 and CGOV.11 for powers and corporate acts; OCE.14 for a substantive arrangement revision. |
 | 4 | [CGOV.15 - Decide Whether and How to Change Corporate-Governance Methods](25-cgov-15---decide-whether-and-how-to-change-corporate-governa.md) | Stable | method change; preparation; alternatives; variant; reuse. Which way of governing can meet the conditions of this class of matters, and what should be retained or changed? | C.32.MWA.PP when architectural alternatives need comparison; A.3.1.MV for variants; FPF C.11.DUA for optional inquiry. |
-| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md) | Stable | constituent work; encompassing work; capability; simultaneous enactment. Why can a competent local action fail its contribution to the whole? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
+| 5 | [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md) | Stable | constituent work; encompassing work; capability; simultaneous enactment. Why can a correct action fail to serve the decision? Who actually exercised judgement (§4.3)? | FPF B.1.5.EW for constituent/encompassing enactment; relevant corporate decision or operating method. |
 | 6 | [CGOV.17 - Deliberately Continue and Change Corporate-Governance Culture](27-cgov-17---deliberately-continue-and-change-corporate-governa.md) | Stable | culture; succession; transmission; access; assistance; receiving work; retention. How can participants obtain and use the governing method? | FPF C.36 and C.36.RP for cultural relations and continuation; CGOV.16 for a missing constituent contribution. |
 
 # Corporate Governance Principles Framework Readme
@@ -92,15 +92,17 @@ When involving a collaborator, commission the contribution your governance quest
 - **Question:** Which contributions must come together so that eligible participants can decide the actual proposal?
 - **First useful result or blocker:** A usable answer to the unresolved authority, conflict or information question; an actual corporate decision when that is the assignment and its conditions can be met.
 - **Start with:** [CGOV.1](11-cgov-1---frame-the-corporate-matter-and-its-governing-rules.md) to identify the act; use [CGOV.6](16-cgov-6---expose-conflicts-and-related-party-interests.md) for the interest and its consequences, [CGOV.7](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md) for warranted independent review and eligible participation, [CGOV.8](18-cgov-8---provide-corporate-information-under-applicable-righ.md) for information provision, and [CGOV.11](21-cgov-11---make-and-record-a-corporate-decision.md) for deliberation and decision. Existing sufficient contributions can be reused.
-- **Stop or return:** Stop the affected decision when its participation or other required condition fails. Return only the missing contribution; preparation may remain possible.
+- **Stop or return:** Stop the affected decision when its participation or other required condition fails. Recover the missing contribution and recheck the work that depends on it. Permitted preparation can continue.
 
 Suppose the supplied rules reserve the transaction to the board, exclude the interested director from deliberation and voting, and require both remaining directors to approve. They also require a shareholder summary before the decision. Those are this case's inputs, not universal corporate rules.
 
 The conflict account identifies the participation conditions. The information account specifies what the summary must convey and what confidential detail can be withheld. A specialist's valuation helps the directors judge terms under its assumptions. Under [CGOV.7](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md), the existing valuation can suffice when the directors have what they need to judge the terms and no rule requires another report.
 
-Now separate a preparatory commitment from a proposed live deployment. The case permits preparation but requires a technical release for deployment. The board may authorize preparation after the corporate conditions are met; the favourable valuation supplies neither the corporate act nor the technical release. If either of the two directors whose approval is required cannot participate, the existing advice remains usable while the decision awaits a permitted participation arrangement. If shareholder disclosure lacks a material assumption, repair that disclosure rather than commission a replacement valuation.
+Now separate a preparatory commitment from a proposed live deployment. The board may authorize preparation after the corporate conditions are met. Deployment needs its own authority and technical release. If one of the two eligible directors cannot participate, the board needs a permitted way for the required participants to decide. Retain the valuation if its grounds still hold. If a newly disclosed interest also calls the selection of evidence into question, [reconsider who can make that selection](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov742---choose-reviewers-and-eligible-decision-participants). If the only defect is an omission from the shareholder summary, correct the disclosure. The existing valuation can still suffice.
 
 After a decision, use [CGOV.13](23-cgov-13---monitor-corporate-performance-and-require-an-accou.md) to follow the undertaking and any required conditions. [CGOV.14](24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) is useful when the governing arrangement itself needs amendment.
+
+**Several reports agree. What could they have missed?** Take one reason for committing the company. Find out [who could question it](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov741---establish-the-required-contribution), [what might reveal a common error](19-cgov-9---establish-and-operate-internal-control.md#cgov944---examine-operation-and-interaction) and [what each provider examined](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md#cgov1043---enable-the-engagement-without-taking-over-its-conclusion). If the evidence is adequate but the objection cannot reach the board in time, [compare a direct hearing with committee review](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md#cgov541---identify-the-needed-contribution-and-permitted-alternatives). Check [how the board dealt with the objection](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md#cgov544---return-the-arrangement-and-its-use-conditions) even when the vote went as expected.
 
 ### CGOV-RECEIVING-WORK - Restore useful participation after a change of directors
 
@@ -112,7 +114,7 @@ After a decision, use [CGOV.13](23-cgov-13---monitor-corporate-performance-and-r
 
 A new director can interpret a forecast when given the papers, but a portal change delivers them after the vote. Restore timely access under the existing powers. More instruction does not repair that access failure.
 
-Now the papers arrive on time, yet the director treats revenue conditional on an unconfirmed renewal as secured. Check access to that premise and the opportunity to use it. If the director can repeat an explanation but cannot use the dependency in a new proposal, try targeted practice with permitted help. Look for its use in deliberation.
+Now the papers arrive on time, yet the director treats revenue conditional on an unconfirmed renewal as secured. Check access to that premise and the opportunity to use it. If the director can repeat an explanation but cannot use the dependency in a new proposal, try targeted practice with permitted help. Look for its use in deliberation. If the director needs to recognize such an assumption unaided, find out [who first spotted it](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md#cgov1643---recover-the-constituent-contributions-and-their-availability).
 
 Ask which actions contribute to the decision while it is being made and which supply results from earlier work. For example, identifying an assumption can be part of explaining a forecast while that explanation is part of deliberation on a corporate decision. The board's question determines which assumption matters; the director's ability to interpret it limits the contribution to the whole. Specialist analysis can help, while the director retains the participation and judgement required by the governing rules. [CGOV.16](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md) explains how to recover this connection.
 
@@ -129,13 +131,13 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [CGOV.Reference:1 - Problem frame - Governing a corporation through particular acts](01-cgov-reference-1---problem-frame---governing-a-corporation-t.md) (10 lines)
 - [CGOV.Reference:2 - Problem and forces - Joining competent contributions into an effective act](02-cgov-reference-2---problem-and-forces---joining-competent-co.md) (10 lines)
-- [CGOV.Reference:3 - Solution - Choose the receiving result and connect the necessary methods](03-cgov-reference-3---solution---choose-the-receiving-result-an.md) (31 lines)
-- [CGOV.Reference:4 - Archetypal grounding - A bounded pilot commitment](04-cgov-reference-4---archetypal-grounding---a-bounded-pilot-co.md) (18 lines)
+- [CGOV.Reference:3 - Solution - Choose the receiving result and connect the necessary methods](03-cgov-reference-3---solution---choose-the-receiving-result-an.md) (35 lines)
+- [CGOV.Reference:4 - Archetypal grounding - A bounded pilot commitment](04-cgov-reference-4---archetypal-grounding---a-bounded-pilot-co.md) (26 lines)
 - [CGOV.Reference:5 - Bias, limitations and consequences](05-cgov-reference-5---bias-limitations-and-consequences.md) (10 lines)
-- [CGOV.Reference:6 - Questions for use and recurrent failures](06-cgov-reference-6---questions-for-use-and-recurrent-failures.md) (20 lines)
+- [CGOV.Reference:6 - Questions for use and recurrent failures](06-cgov-reference-6---questions-for-use-and-recurrent-failures.md) (21 lines)
 - [CGOV.Reference:7 - Architectural Rationale](07-cgov-reference-7---architectural-rationale.md) (12 lines)
-- [CGOV.Reference:8 - SoTA-Echoing - Source contributions and their limits](08-cgov-reference-8---sota-echoing---source-contributions-and-t.md) (15 lines)
-- [CGOV.Reference:9 - Relations, dependency and refresh](09-cgov-reference-9---relations-dependency-and-refresh.md) (22 lines)
+- [CGOV.Reference:8 - SoTA-Echoing - Source contributions and their limits](08-cgov-reference-8---sota-echoing---source-contributions-and-t.md) (19 lines)
+- [CGOV.Reference:9 - Relations, dependency and refresh](09-cgov-reference-9---relations-dependency-and-refresh.md) (23 lines)
 - [CGOV.Reference:End](10-cgov-reference-end.md) (2 lines)
 
 ### Part I - Corporation, rights and powers
@@ -147,22 +149,22 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part II - Governing contributions and conflicts
 
 - [CGOV.4 - Design Board and Executive Contributions](14-cgov-4---design-board-and-executive-contributions.md) (108 lines)
-- [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md) (112 lines)
+- [CGOV.5 - Choose an Arrangement for Independent Corporate Oversight, with or without a Committee](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md) (136 lines)
 - [CGOV.6 - Expose Conflicts and Related-Party Interests](16-cgov-6---expose-conflicts-and-related-party-interests.md) (110 lines)
-- [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md) (111 lines)
+- [CGOV.7 - Arrange Independent Review and a Disinterested Corporate Decision](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md) (129 lines)
 
 ### Part III - Information, control, assurance and decision
 
 - [CGOV.8 - Provide Corporate Information under Applicable Rights and Duties](18-cgov-8---provide-corporate-information-under-applicable-righ.md) (120 lines)
-- [CGOV.9 - Establish and Operate Internal Control](19-cgov-9---establish-and-operate-internal-control.md) (124 lines)
-- [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md) (128 lines)
-- [CGOV.11 - Make and Record a Corporate Decision](21-cgov-11---make-and-record-a-corporate-decision.md) (145 lines)
+- [CGOV.9 - Establish and Operate Internal Control](19-cgov-9---establish-and-operate-internal-control.md) (152 lines)
+- [CGOV.10 - Obtain and Use a Scoped Audit or Assurance Conclusion for Corporate Governance](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md) (136 lines)
+- [CGOV.11 - Make and Record a Corporate Decision](21-cgov-11---make-and-record-a-corporate-decision.md) (153 lines)
 
 ### Part IV - Rights, consequences and renewal
 
 - [CGOV.12 - Protect Corporate Minority Holders' Rights and Enable Contest or Exit](22-cgov-12---protect-corporate-minority-holders-rights-and-enab.md) (143 lines)
 - [CGOV.13 - Monitor Corporate Performance and Require an Account](23-cgov-13---monitor-corporate-performance-and-require-an-accou.md) (152 lines)
-- [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) (157 lines)
+- [CGOV.14 - Decide Whether and How to Change Corporate Governing Instruments and Arrangements](24-cgov-14---decide-whether-and-how-to-change-corporate-governi.md) (161 lines)
 - [CGOV.15 - Decide Whether and How to Change Corporate-Governance Methods](25-cgov-15---decide-whether-and-how-to-change-corporate-governa.md) (177 lines)
-- [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md) (160 lines)
-- [CGOV.17 - Deliberately Continue and Change Corporate-Governance Culture](27-cgov-17---deliberately-continue-and-change-corporate-governa.md) (171 lines)
+- [CGOV.16 - Reconcile Constituent and Encompassing Corporate Governance Work](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md) (176 lines)
+- [CGOV.17 - Deliberately Continue and Change Corporate-Governance Culture](27-cgov-17---deliberately-continue-and-change-corporate-governa.md) (173 lines)

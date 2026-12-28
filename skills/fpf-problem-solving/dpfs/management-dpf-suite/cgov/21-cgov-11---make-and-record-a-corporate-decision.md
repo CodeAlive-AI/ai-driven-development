@@ -33,7 +33,7 @@ For an earlier decision, identify what the authorized holder actually did under 
 
 Use CGOV.3 when the power or its holder is unclear. Otherwise use the adequate existing answer. Establish the applicable procedure and cumulative conditions: for example, a board decision plus a class consent, rather than treating either as sufficient. A delegation may settle the route for a routine act.
 
-When a new decision is required and several procedures are permitted, compare their participation, information and agreement conditions before selecting one. For example, a written route may avoid convening a meeting but require unanimity; a meeting route may permit a majority but require notice and real participation. Choose a route that can meet this matter's conditions without unnecessary coordination.
+When several procedures are permitted, hold the matter and the time available fixed. For each procedure identify who can be reached, what they must learn from one another and whose agreement is needed. Allow time to answer an objection and put any resulting change to the required participants. A written procedure may save the work of convening a meeting but require every eligible director’s agreement. A meeting may permit a majority decision but require notice and actual participation. Choose a procedure that can meet the conditions (§5.3). Where several can, weigh what each lets the participants examine and resolve against the work and delay it entails.
 
 Identify how this procedure produces an effective decision. In one setting, votes at a meeting make the decision and minutes record it. In another, completion of a written resolution constitutes the decision.
 
@@ -43,15 +43,15 @@ Recover the participants entitled or required to receive notice, the information
 
 Give participants the proposal, material alternatives, reasons, uncertainties and conditions in a form they can use. Preserve the limits of a specialist recommendation or assurance conclusion. CGOV.8 supplies the needed information-provision work; CGOV.10 helps interpret a scoped assurance result when one is relevant.
 
-Resolve a missing condition only as far as the act needs. Preparation may continue while a required consent is pending. Where further analysis is discretionary, ask which available decision it could change and whether that gain warrants its burden.
+Resolve a missing condition only as far as the act needs. Preparation may continue while a required consent is pending. Where further analysis is discretionary, ask what it could add to the decision or its justification and whether that gain warrants its burden.
 
 #### CGOV.11:4.3 - Deliberate on the actual choice
 
-Put the proposed act and its alternatives before the eligible participants. Let them question the material premises and explain disagreement. Distinguish uncertainty about the consequences from disagreement over acceptable consequences or corporate purpose.
+Put the proposed act and its alternatives before the eligible participants. Give them the material objections as well as the reasons for proceeding. Where interests diverge, ask how the terms serve the company and whether the decision makers can accept them consistently with [their duties](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov741---establish-the-required-contribution). Ask which premise or term each objection challenges. Let participants examine the grounds, hear the answer and explain any remaining disagreement. Distinguish uncertainty about the consequences from disagreement over acceptable consequences or corporate purpose.
 
-Use adequate specialist work directly. Seek a further contribution when it answers a material unresolved question. Decision Design methods can help structure a difficult choice while the corporate participants retain their own judgement.
+Use adequate specialist work directly. For a gap in a required contribution, establish what can still go ahead. For an optional inquiry, apply §4.2. Decision Design methods can help structure a difficult choice while the corporate participants retain their own judgement.
 
-If the proposal changes during deliberation, check the changed scope against authority, notice, consent and information conditions. Approval of a lower amount, a trial or a different counterparty may be a different act from the one prepared. Reopen only the conditions the change affects.
+If the proposal changes during deliberation, check the changed scope against authority, notice, consent and information conditions. Approval of a lower amount, a trial or a different counterparty may be a different act from the one prepared. Carry forward the grounds that still hold. Even if the proposal stands, a change of interest may affect [who can take part](16-cgov-6---expose-conflicts-and-related-party-interests.md#cgov642---apply-the-relevant-related-party-and-participation-rules). Recheck [the reviewer’s independence](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov742---choose-reviewers-and-eligible-decision-participants) and [what the opinion still supports](20-cgov-10---obtain-and-use-a-scoped-audit-or-assurance-conclus.md#cgov1044---read-what-was-concluded) wherever their grounds have changed.
 
 #### CGOV.11:4.4 - Perform the permitted decision procedure
 
@@ -65,7 +65,9 @@ If a material procedural defect is discovered, identify the affected act and the
 
 Make the record the procedure requires or retain a suitable existing one. Preserve the decision, relevant participation, conditions, material reasons and dissent to the extent required for its use.
 
-Communicate the usable decision to those who must act on it. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration. Provide the follow-up conditions needed by CGOV.13.
+Communicate the usable decision to those who must act on it. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration.
+
+If an objection arrives after the decision, check what was known or required at the time and what can still be changed. Who can suspend implementation, address a defect or reconsider the decision? Establish which duties and permissions remain in force before continuing the affected work. Provide the follow-up conditions needed by CGOV.13.
 
 Distinguish what is now established: the decision made, its effective conditions, the record, communication and any later execution. Return the bounded unresolved question if one of these remains open.
 
@@ -75,7 +77,7 @@ Distinguish what is now established: the decision made, its effective conditions
 
 OrnaCo's supplied rules reserve purchases above 100 to its board. For this matter, one interested director is excluded; both other directors must participate and approve. Signing power does not by itself authorize a purchase. The two eligible directors have the notice and information required by the supplied rules.
 
-They consider a purchase of 120. The valuation depends on renewal of a customer contract. Both approve the purchase only if that renewal is obtained in writing before commitment, with a price ceiling of 120. Under the supplied meeting procedure, that vote makes the conditional decision. Renewal has not yet been obtained.
+They consider a purchase of 120. The valuation depends on renewal of a customer contract. One director asks whether the customer has committed. The sales manager can show only a forecast. Both approve the purchase only if that renewal is obtained in writing before commitment, with a price ceiling of 120. Under the supplied meeting procedure, that vote makes the conditional decision. Renewal has not yet been obtained.
 
 The draft minute says only “purchase approved”. Recovering the actual act exposes the missing condition. Correct the minute and the instruction to the authorized signatory to preserve renewal before commitment and the ceiling. Proceed only with preparation covered by existing authority. Commitment must wait. No new valuation is needed merely to restore the condition already used in deliberation.
 
@@ -87,6 +89,12 @@ Lena has effective authority to decide and sign ordinary purchases through 20 wi
 
 Lena compares the available offer as needed, decides and signs under the existing procedure, and makes the ordinary required purchase record. If the purchase becomes 24, its route must be reconsidered; the earlier limit cannot be replaced by a favourable business case.
 
+#### CGOV.11:5.3 - The same deadline under two procedures
+
+Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director is unavailable until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
+
+Now suppose all three can exchange views in writing, but no two can attend a meeting together before the deadline. If they can resolve their questions and agree to the same terms, they can approve in writing. If one proposes a change, check the new terms under §4.3 before relying on any earlier assent.
+
 ### CGOV.11:6 - Bias-Annotation
 
 Board meetings are conspicuous corporate occasions, but not every corporate act requires one. Written procedures, sole holders and delegated decisions have different conditions. The examples supply their own rules and do not establish those rules for another corporation.
@@ -97,19 +105,19 @@ A well-supported proposal can make procedural defects less noticeable. Conversel
 
 - For a new act, the proposed decision, holder, authority and applicable conditions are recoverable.
 - For a new decision, the participants and required consents are determined for this matter.
-- The participants in a new deliberation can use the material premises, alternatives and limits.
+- The participants in a new deliberation can use the material premises, alternatives and limits. They can consider material objections while they can still amend or reject the proposal.
 - For an existing decision, the evidence establishes the outcome and conditions of the act at the relevant date, or identifies what remains unresolved. For a new decision, the authorized procedure produces and preserves its outcome.
 - Where the assignment includes recording or communicating the outcome, the record or communication preserves the decision and distinguishes it from later execution.
 - An unresolved condition limits the dependent act without forcing unrelated preparation to stop.
 
 ### CGOV.11:8 - Common Anti-Patterns and How to Avoid Them
 
-| Anti-pattern | What fails | Useful correction |
+| Question | What can go wrong | Useful correction |
 | --- | --- | --- |
-| The recommendation is announced as approval. | The authorized holder has not performed the corporate act. | Use the recommendation in the applicable decision procedure. |
-| Everyone present is counted for every matter. | Conflict or participation conditions alter eligibility and quorum. | Establish the eligible participants for this act. |
-| The minute drops the condition. | Implementation follows an unconditional instruction the decision did not give. | Restore the condition the decision imposed and correct affected communication. |
-| A new meeting repeats sufficient delegation. | The delay supplies no missing authority or judgement. | Use the effective delegated route within its limits. |
+| Can we announce the recommendation as approval? | Check whether the authorized holder has performed the corporate act. | Use the recommendation in the applicable decision procedure. |
+| Does everyone present count for every matter? | Conflict or participation conditions can alter eligibility and quorum. | Establish the eligible participants for this act. |
+| Can the minutes omit a condition on the decision? | An implementer could miss the condition and treat the decision as unconditional. | Restore the condition the decision imposed and correct affected communication. |
+| Do we need another meeting if the existing delegation already suffices for this act? | Repeating the delegation adds no authority. | Use the effective delegated route within its limits. |
 
 ### CGOV.11:9 - Consequences
 
@@ -127,17 +135,17 @@ The method connects these contributions through the act being attempted. It acco
 
 The practice question is how prepared judgement becomes an effective corporate decision without unnecessary coordination. The selected line joins informed judgement to the procedure that can produce the required act. The [G20/OECD Principles, board responsibilities](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) supply the informed-judgement and differentiated-duty contribution. They do not supply a particular company's decision rule.
 
-A meeting decision, a permitted written decision and an act under effective delegation are alternatives. The [UK private-company model articles, 5 and 7–16](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares) provide a bounded comparison: delegation has stated limits; collective procedures have eligibility, conflict, quorum, participation and record conditions; the unanimous route can use writing. The constructed cases here supply different rules.
+Under the [UK model articles for private companies limited by shares, arts. 5 and 7–16](https://www.gov.uk/government/publications/model-articles-for-private-companies-limited-by-shares/model-articles-for-private-companies-limited-by-shares), the unanimous route can use writing. The eligible directors must be numerous enough to have formed a quorum had a meeting been held (art. 8(4)). The articles also address delegated powers, communication, conflicts and records. The examples here supply their own rules.
 
-Compare permitted routes for the same corporate matter under the same initial circumstances. Establish who must be available, how participants may exchange information and what consent or quorum each route requires. Written consent can avoid a meeting yet require a holder unavailable before the deadline. A meeting may permit a decision by a quorum and provide time for deliberation. Use the least burdensome permitted route that can provide the judgement and participation the matter needs.
+For a routine act within an effective delegation, using that power can spare the board a new decision (§5.2). Where the board must act, compare who could complete each permitted procedure in time (§4.1). Written exchanges can preserve reasons at little scheduling cost. A meeting can make questions and revisions easier, or allow a quorum to act when unanimity is out of reach (§5.3).
 
-The method adapts these distinctions by comparing the permitted procedures for the same matter and carrying the decision's conditions into its record and communication. Reopen when authority, eligibility, required participation, information or the proposed act changes.
+Reopen the affected participation and advice when interests, authority, information or the proposal change (§§4.2–4.3). Follow the resulting conditions through the record to the person who can act (§4.5).
 
 ### CGOV.11:12 - Relations
 
 CGOV.1–CGOV.3 establish the matter and needed rights or authority. CGOV.6–CGOV.8 supply relevant conflict, participation and information contributions. CGOV.10 contributes the propositions its engagement supports.
 
-PSDA.14 supplies a recommendation with its limits. The authorized corporate participants may use that recommendation in their decision. A.2.8.PER distinguishes permission from exercise; B.1.5.EW and CGOV.16 help recover how constituent actions enact the decision work when that connection fails.
+PSDA.14 supplies a recommendation whose limits the decision makers must consider. For a portfolio proposal, recover [which alternatives remain open and which commitments were authorized](../str/29-str-11---select-strategy-portfolio-commitments-and-assumptio.md#str1143---say-what-kind-of-set-is-being-retained-or-selected). A.2.8.PER distinguishes permission from exercise; B.1.5.EW and CGOV.16 help recover how constituent actions enact the decision work when that connection fails.
 
 CGOV.12 preserves affected minority protections. CGOV.13 follows implementation and consequences; CGOV.14 addresses a change to the governance arrangements themselves.
 

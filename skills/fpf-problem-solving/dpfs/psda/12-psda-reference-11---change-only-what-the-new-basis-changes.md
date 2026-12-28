@@ -1,6 +1,6 @@
 ## PSDA.Reference:11 - Change only what the new basis changes
 
-Retain the source and conditions behind each premise that a conclusion or recommendation relies on. When a source changes, revisit the advice that relied on it and state any revised limit. The [source responsibility and references](62-psda-sources-3---source-responsibility-and-references.md) below identify the qualified sources and explain which claims to reconsider.
+Retain the source and conditions behind each premise that a conclusion or recommendation relies on. When a source changes, revisit the advice that relied on it and state any revised limit. The [source responsibility and references](63-psda-sources-3---source-responsibility-and-references.md) below identify the qualified sources and explain which claims to reconsider.
 
 When a source, configuration or receiving condition changes:
 
@@ -11,4 +11,4 @@ When a source, configuration or receiving condition changes:
 
 For example, loss of a mobile pump's access premise reopens that branch, not independent fixed-option arithmetic. Loss of trained reviewers invalidates a staffing-dependent mixed probe, not an unrelated internal option or the tool evaluation within its own scope. A changed professional disclosure condition concerns the applicable service, even when the developing holder is not AI. An unsupported transfer from one learner or model configuration cannot be repaired by broadening the name of the original evidence.
 
-Keep earlier source states recoverable when revising this guidance. An updated description does not rewrite past Work, earlier advice, prior choices or their evidence. Changes that alter a recurring problem, useful result, boundary between practices responsible for a result or claim, or whole-field promise need the corresponding content decision; changed links or presentation alone do not create a new practice or prove improvement.
+Keep earlier source states recoverable when revising this guidance. Correct a mistaken account of past work without changing the record of which advice was given, what evidence was then available or what anyone decided. Changes that alter a recurring problem, useful result, boundary between practices responsible for a result or claim, or whole-field promise need the corresponding content decision; changed links or presentation alone do not create a new practice or prove improvement.

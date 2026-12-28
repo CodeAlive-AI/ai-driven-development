@@ -30,6 +30,8 @@ A first assisted success can justify bounded continuation while still depending 
 
 ### LDR.4:4 - Solution
 
+*Who needs the first result? → What might stop them using it? → Whose judgement could change the proposal? → What has each party agreed and put in place? → Can the participants rely on one another in time? → What did the receiver do, and what can the next participant do?*
+
 #### LDR.4:4.1 - Make the receiving work and proposed change examinable
 
 Recover the result someone will receive and use. Describe how the proposal produces it: the work products, operations, producer and receiver, tools, access, help and conditions needed. Select the extent of the comparison from the decision it must support. A decision about authority may turn on one mandate. To assess a change in joint work, follow the contributions that produce the receiver’s outcome, including any dependence on other deliveries.
@@ -40,7 +42,7 @@ Locate the first useful result and the authority needed to attempt it. A permitt
 
 Keep preparation's own resources visible: explanation, consultation, inquiry, demonstrations, revision and the decisions required before use. A future benefit does not supply those resources now. C.11.DUA helps compare further preparation with direct use, a smaller proposal, deferral or stopping.
 
-When people understand the proposed first action but keep putting it off because it takes too much work, compare making that action easier with extending the preliminary explanation. Use IS.3 to prepare a small complete contribution for an actual receiver: supply available inputs, remove avoidable search or copying, and arrange capable help at the difficult operation. Include that preparation and continuing assistance in the comparison. Invite the participant when these means are available, naming the action and the result the receiver can use.
+When people understand the proposed first action but keep putting it off because it takes too much work, compare making that action easier with extending the preliminary explanation. Use IS.3 to prepare a small complete contribution for an actual receiver: supply available inputs, remove avoidable search or copying, and arrange capable help at the difficult operation. Include that preparation and continuing assistance in the comparison. Invite the participant when these means are available, naming the action and the result the receiver can use. See §5.5.
 
 A permitted first use can precede the decision to adopt the larger arrangement. Return what the attempt reveals about benefit, burden and feared consequences to the participants and advisers in :4.2–:4.4. That result can change which further explanation or preparation is worth doing. Keep a concern about the larger commitment or another participant's loss attached to that decision; success of the small contribution answers only its own question. If the first action itself is not understood, construct it with qualified help or obtain the missing explanation before attempting it.
 
@@ -50,7 +52,7 @@ Participants often seek advice from people they trust before deciding about an u
 
 Make an explanation that recipients can examine and pass on without depending on the organizer's presence. Use the receiving work from :4.1: what would change, how the proposed arrangement would produce the result, why that is expected to work, and what would change for the performers and for those who receive their results. Include the grounds for the claimed benefit, significant burdens and uncertainties, and the decision still to be made. A before-and-after task can show what a change means in practice. Explain which features carry across the intended work and where a difference changes the decision. Use :4.3 to work out consequences that are not yet understood. A short account can point to the fuller reasoning and example where these are needed. When a worked illustration is needed and the real task contains restricted information, find a shareable case that retains the consequential choice. An available rule may already answer the recipient’s question.
 
-Put the explanation where participants can obtain it and give it to their advisers. Identify the current proposal and provide a practical way to return a question to someone able to examine it. This might be a shared note with a contact, an annotated demonstration with a discussion channel, or a briefing whose supporting material remains available afterwards. Choose the means by how the relevant people exchange information. A confidential consultation may need a permitted private route; a generally shareable account can travel beyond the original recipients.
+Put the explanation where participants can obtain it and give it to their advisers. Identify the current proposal and provide a practical way to return a question to someone able to examine it. Choose the means by how the relevant people exchange information, what they may disclose and how an answer or correction could reach those affected (§5.6).
 
 Scale this preparation to the change. For a small team, a short account circulated with the proposal and an available conversation may suffice. A change across sites, shifts or partner organizations may need explanations in their ordinary channels and people able to answer questions there. Where the change has wider public consequences or participants rely on advice outside the enterprise, communication or public-relations specialists may help make an appropriate explanation available beyond its boundaries. Decide what understanding this extra work can supply, for whom and at what cost.
 
@@ -65,11 +67,11 @@ Advice can improve a proposal while the decision maker retains the decision and 
 
 Follow the products and means that the proposed decision would change. A specific task can reveal an affected handover. When the question concerns a whole service, follow that dependency across its other affected uses, or give the common ground that covers them. Ask the participants where an extra operation appears, an input is missing, work is displaced, an obligation changes or an undesirable consequence becomes possible.
 
-Different findings need different responses. A participant may have misunderstood the proposed scope; explain it. The proposal may duplicate an existing report; find the report's receiver and determine whether the duplication is needed. A claimed benefit may lack technical grounds; obtain the subject construction through B.5.SD. An actual loss may need compensation, a different option or refusal. Do not rename all these findings “resistance.”
+Match the response to the missing ground. Clarify a misunderstood scope. Before removing apparent duplication, find out who uses each contribution, for what work and what conclusions. If a claimed benefit lacks technical grounds, seek the relevant professional judgement. Use B.5.SD when several participants must construct that answer together. A loss that persists after clarification can call for compensation, a different option or refusal. Carry the participant's own concern into the comparison (§5.1).
 
 Explain why the proposed arrangement works under its conditions and what remains uncertain. The agents that will produce and use the result can often identify a missing operational dependency. Include an external provider or later receiver when their work is material.
 
-Discuss what must be done before negotiating titles as rewards. At the same time, recover competence, authority and resources as soon as they affect feasibility. The specialist’s organization may be unable to release them for the first use. That fact cannot wait until after everyone has approved the technical concept.
+Work out the necessary contributions before negotiating titles as rewards. Establish competence, authority, availability and resources as soon as they affect feasibility. Which participant outside the discussion controls a contribution needed for the first use (§5.3)?
 
 If the work competes with ongoing service, OCE.11 supplies the organization-specific reconciliation. If it changes a product and its producing organization together, OCE.7 coordinates those decisions. In other settings, obtain the corresponding resource and delivery contribution directly.
 
@@ -77,11 +79,11 @@ If the work competes with ongoing service, OCE.11 supplies the organization-spec
 
 Let a participant state the claim or consequence they object to. Restate it in terms they recognize. Determine what would address it: an explanation, a qualified judgement, a bounded probe, an alternative arrangement, different terms or an effective decision under the applicable rule.
 
-For a subject uncertainty, B.5.SD obtains the connected answer. For incompatible contributions, LDR.2 constructs the feasible accepted whole. For an unavailable resource or permission, obtain that contribution from its actual owner. For conflicting values, use the relevant ethical or institutional decision method. If the proposal cannot meet a required condition, narrow or withdraw it.
+For a question of substance, use a sufficient professional answer or bring the necessary contributions together through B.5.SD. For incompatible contributions, LDR.2 constructs the feasible accepted whole. For an unavailable resource or permission, obtain that contribution from its actual owner. For conflicting values, use the relevant ethical or institutional decision method. If the proposal cannot meet a required condition, narrow or withdraw it.
 
-Revise the whole proposal after a consequential answer. Removing an unnecessary tracker can reduce burden; removing a tracker used by another team creates a new gap. A provider's support can make first use possible while adding cost and local effort. Check those effects before presenting the revised version as ready for commitment.
+Revise the whole proposal after a consequential answer. When removing work, who would lose a result? When adding support, who would have to supply it, when, and at whose expense? Check those effects with the people affected before requesting commitment.
 
-Compare further inquiry with its attainable decision value. A small test can be worthwhile if its result changes an expensive irreversible commitment. Repeating a familiar explanation to an informed person who legitimately declines supplies no new basis. A required unresolved condition remains a blocker; a non-blocking uncertainty remains a stated limit or observation for the authorized use.
+Carry out the required checks under the applicable rules. For an optional inquiry, compare what it could add to the decision or its grounds with its cost and delay. A small test can be worthwhile if its result changes an expensive irreversible commitment. Repeating a familiar explanation to an informed person who legitimately declines supplies no new basis. A required unresolved condition remains a blocker; a non-blocking uncertainty remains a stated limit or observation for the authorized use.
 
 The proposal need not end in consensus. Distinguish a participant's informed refusal, a decision made under a valid non-consensual rule, an unanswered concern and a matter resolved by evidence. Preserve each where it changes reliance.
 
@@ -91,9 +93,9 @@ Identify the acts needed to begin: permission for preparation or a trial, alloca
 
 In a corporation, CGOV.3 resolves the power and its limits and CGOV.11 supplies the decision procedure and usable result. Within an organizational assignment, OCE.6 supplies enabling relations. In a community, the relevant participant agreement or governing rule supplies the basis. Leadership preparation does not replace any of these acts.
 
-Distinguish who organizes the proposed change from who operates and receives the resulting work. One participant can do both jobs. For example, a development coordinator may arrange the new review service while a reviewer remains responsible for receiving and judging each package.
+Distinguish who organizes the proposed change from who will do and receive the work. Where one participant fills several roles, establish the authority and means for each contribution separately (§5.1).
 
-Obtain commitments to the same complete proposal and retain outstanding conditions. “I support this if someone funds it” is not a funded contribution. A volunteer's required contribution remains unavailable after refusal until an alternative is actually obtained. An authorized manager's decision can allocate work within its power; that does not imply the worker agrees with every rationale or that another unit's resources are committed.
+Use [LDR.2:4.5–4.6](09-ldr-2---agree-feasible-joint-contributions.md#ldr245---test-joint-performance-not-just-individual-promises) to obtain commitments to the same complete proposal and identify what can take effect first. Work back from the first use to when each act must take effect. An agreement reached before that date may still leave the work waiting for access or funds. A volunteer's required contribution remains unavailable after refusal until an alternative is actually obtained. An authorized manager's decision can allocate work within its power; that does not imply the worker agrees with every rationale or that another unit's resources are committed.
 
 Make the decision and its limits recoverable in the ordinary form that gives it effect or communicates it. Name what can happen now, what awaits another act and what requires reconsideration. A plan for later support is not support available for the first use.
 
@@ -103,7 +105,7 @@ Bring the effective decision and accepted proposal to those who rely on one anot
 
 The practical need is that a participant can reasonably rely on the other necessary contributions. It is not merely that everyone has received the same announcement. Establish the basis for relying on absent shifts, external providers and other dependent participants. An effective standing arrangement and available means can supply it. Obtain a response from a participant when the proposal needs a new commitment or their own judgement. A brief meeting may be efficient; a readable update with confirmations may be enough.
 
-Keep a changed proposal distinguishable from the earlier one. If a late objection exposes a consequential gap, reopen the affected inquiry, agreement or decision. Communicate the revision before others rely on the old terms. Independent authorized preparation can continue while a dependent start waits.
+Keep a changed proposal distinguishable from the earlier one. If a late objection exposes a consequential gap, reopen the affected inquiry, agreement or decision. Communicate the revision before others rely on the old terms. Independent authorized preparation can continue while a dependent start waits. If earlier terms may still be in use, find who can pause or correct the affected action in time. Before the start, what establishes that the recipient can distinguish the applicable version?
 
 Do not use a launch ritual to make disagreement invisible. The gathering can confirm an already prepared start and make its support apparent. It cannot supply missing technical grounds, resources or consent. Attendance, silence and a confident sponsor's announcement prove none of those conditions.
 
@@ -111,9 +113,9 @@ Where an effective rule permits starting despite a retained objection, state tha
 
 #### LDR.4:4.7 - Complete the first useful handover
 
-Put the actual product, access, means and capable help in place. Perform the work through its domain method and follow the result to the receiver's action. Opening a form, completing a briefing or marking a checklist is insufficient if the receiver still cannot use the contribution.
+Put the actual product, access, means and capable help in place. Perform the work through its domain method and follow the result to the receiver's action. What can the receiver now decide or do that preparation alone left open?
 
-A checklist can direct the performer's attention to a condition that changes the handover. C.41.OF helps fit the questions to that occasion. If an old test concerns another configuration, a qualified reviewer can determine whether it supports the present calculation. An explanation of why the test cannot support release completes an assignment to judge that evidence. An assignment to supply a calculation fit for release still calls for the missing calculation or other adequate grounds.
+A checklist can direct the performer's attention to a condition that changes the handover. C.41.OF helps fit the questions to that occasion. If the receiver needs a judgement, establishing that a proposed basis is inadequate may answer the question. If they need to act on an adequate basis, identify and obtain what is still missing (§5.2).
 
 Retain assistance that the first use needs. If a colleague supplies the decisive interpretation, report an assisted result and arrange the next use accordingly. The first result can be useful without establishing independent capability.
 
@@ -129,13 +131,13 @@ A first handover does not establish recurrent organizational provision; OCE.9 su
 
 After success, a subject pursuing continuing development needs a method for noticing and selecting the next worthwhile challenge. Return to the development practice that owns that result. Do not require another round of proposal preparation merely because this round has ended, and do not treat smooth current performance as proof that further development is unnecessary.
 
-When support, scope, evidence, authority or need changes, revisit the conclusions that depend on it. Losing the only available slot reopens the next handover date. The earlier handover and the adviser’s reasoning still stand on their own grounds.
+When support, scope, evidence, authority or need changes, revisit the conclusions that depend on it. Keep the earlier findings whose grounds still hold (§5.3).
 
 #### LDR.4:4.9 - Reconsider the whole introduction when capable AI changes the cost
 
 If qualified AI can prepare the subject reasoning, answer objections from permitted sources, obtain bounded commitments and execute the first contribution, compare that whole arrangement with the human-led introduction. It can remove a drafting handover, a meeting or a separate operational coordinator; it is not limited to accelerating the presentation.
 
-Establish the agent's actual remit. It may have authority to reserve a resource below a limit or agree a service slot, while lacking authority to bind another organization or disclose a protected example. An inference about what a person would probably accept is no substitute for the required response. Effective delegated decisions are real contributions; they need not be repeated by a human merely because the performer is an AI.
+Establish whom the agent represents and the actual scope, amount, duration and other limits of each delegated power. What information may the agent use or disclose? An inference about what a person would probably accept cannot supply a required response. Reuse effective delegated decisions within the mandate (§5.3).
 
 Apply C.11.DUA to setup, qualification, access, communication, compute, exception handling, maintenance and receiver burden. If a human review supplies a required independent judgement, include it as a constrained resource. If it adds no needed guarantee under the effective arrangement, compare removing it rather than crediting an efficiency that cannot be realized.
 
@@ -151,9 +153,9 @@ The lead wants advice from a former colleague outside the project. With permissi
 
 The engineer and reviewer trace a representative package whose calculation is already available. Preparing and checking the handover takes twenty minutes; copying its status to the new tracker takes another five. Only twenty minutes of the engineer's time are available. Producing a missing calculation and performing the independent review have separate allocations. Understanding the purpose does not make the twenty-five-minute handover fit.
 
-They ask who needs the second view. In this case no one uses it for a separate decision, and the responsible owner can retire it. The revised proposal keeps the existing package, places the questions at handover and makes status and unresolved issues visible to the reviewer. It needs twenty minutes. If the tracker had supplied another team's required input, removal would have needed a replacement or changed commitment.
+They ask who needs the second view. In this case the existing package covers every required use of that information, including the grounds for later review. The responsible owner can retire the second view. The revised proposal keeps the existing package, places the questions at handover and makes status and unresolved issues visible to the reviewer. It needs twenty minutes. If the tracker had supplied another team's required input, removal would have needed a replacement or changed commitment. Recheck all the affected uses under §4.4.
 
-The adviser has improved the proposal, not authorized it. The engineer and reviewer accept the revised contributions. The lead reserves the twenty-minute interval and authorizes one assisted handover. The organizer obtains source access and a capable colleague's help; that colleague's preparation and assistance have their own allocation.
+The adviser helped improve the proposal. Authority to start remains with the lead. The engineer and reviewer accept the revised contributions. The lead reserves the twenty-minute interval and authorizes one assisted handover. The organizer obtains source access and a capable colleague's help; that colleague's preparation and assistance have their own allocation. The organizer coordinates the introduction. The reviewer still receives and judges each package (§4.5).
 
 In a shared brief, participants confirm the same configuration, scope, contributions and response to a missing ground. The engineer can see that the reviewer will examine the return; the reviewer can see that the engineer has the interval and help. An absent support colleague receives the terms and confirms the help before it is relied on.
 
@@ -163,9 +165,11 @@ On the first attempt, the checklist draws attention to a test from C6 cited in t
 
 The reviewer receives the unresolved claim and withholds release on the existing evidence. The engineer has handed over the calculation and its open question within the agreed interval. The reviewer has answered whether the old test supports C7. Its failure to cover the changed parameter leaves C7's actual performance open.
 
-If the lead also needs a calculation on which release can proceed, the specialist estimates the correction and its checking. The lead arranges time with the people whose work would move. Without a feasible allocation the release waits. In this case the reviewer accepts a later window, the specialist supplies the C7 calculation and its grounds, and the engineer hands them over with assistance. The reviewer can now judge release on the new evidence.
+If the lead also needs a calculation on which release can proceed, the specialist estimates the correction and its checking. The lead arranges time with the people whose work would move. The permission and help for one assisted handover have already been used. Can the lead authorise another handover and obtain the help again? Without them or a workable alternative, the release waits.
 
-The first handover let the reviewer withhold an unsupported release. The second supplied evidence for a new release decision. To judge the effect of the checklist or the engineer’s ability to make the applicability judgement independently, the lead would need evidence about those outcomes.
+Here the lead authorises a second handover and reserves time for it. The qualified colleague confirms the new allocation for assistance and the reviewer accepts a later window. The specialist supplies the C7 calculation and its grounds. The engineer hands them over with assistance. The reviewer can now judge release on the new evidence (§§4.5–4.7).
+
+The first handover let the reviewer withhold an unsupported release. The second supplied evidence for a new release decision. To judge the effect of the checklist or the engineer’s ability to make the applicability judgement independently, the lead would need evidence about those outcomes. Apply §4.7 to the result actually requested at each handover.
 
 #### LDR.4:5.3 - Changed conditions select different repairs
 
@@ -175,7 +179,7 @@ Instead suppose the required specialist belongs to another unit. The lead's auth
 
 Or suppose another receiver reveals a required use of the supposedly redundant tracker. Recover that input, compare ways to supply it and obtain acceptance of the changed arrangement. The earlier no-use premise no longer holds.
 
-If access alone fails, restore access before the dependent check. If an autonomous qualified agent can now produce and route the applicable package under its effective mandate, compare that arrangement, including the independent review still required by this case. Do not retain the engineer's copying work solely to preserve the old process.
+If access alone fails, restore access before the dependent check. If an autonomous qualified agent can now produce and route the applicable package under its effective mandate, compare that arrangement, including the independent review still required by this case. Do not retain the engineer's copying work solely to preserve the old process. Suppose that agent may book a review slot within a price limit. It can confirm a qualifying slot, but the lead would still need a separate basis for sharing a protected calculation or committing the other unit (§4.9).
 
 #### LDR.4:5.4 - A routine proposal needs no preparation campaign
 
@@ -201,7 +205,7 @@ A shift lead forwards it to a trusted former maintenance colleague whom the orga
 
 The organizer checks a representative night-shift handover with the actual receiver and access provider. In this case the temporary account cannot open the necessary record. The earlier claim that the new arrangement covers both shifts is therefore unsupported. The provider can supply appropriately limited access before the proposed trial; the shift lead obtains the required allocation and the receiver checks that the record can be used. If access could not be supplied, this part of the proposal would need a different arrangement or a deferred start.
 
-The organizer revises the proposed access arrangement and the example, updates the places where the explanation is obtained, and tells the affected leads and partners what changed and why. The shift lead can return the answer to the former colleague. The authorized participants then commit to one supported night-shift handover. Its receiving technician uses the applicable record; subsequent adoption depends on the further work it requires.
+The organizer revises the proposed access arrangement and the example, updates the places where the explanation is obtained, and tells the affected leads and partners what changed and why. The shift lead can return the answer to the former colleague. The authorized participants then commit to one supported night-shift handover. Before the handover, the organizer asks the receiving technician to find the record and identify which version applies. If only the old instructions are available, the shift lead can still pause the change and get the correct version to the technician (§4.6). In this trial the technician identifies and uses the applicable record. Further adoption needs its own arrangements.
 
 The useful contribution was an examinable explanation that could travel, a return path for the question and an actual repair of the exposed dependency. The organizer did not need the adviser's identity in advance. The known-adviser conversation in :5.1 remains sufficient when that is the relevant preparation; the routine reading group in :5.4 can still proceed directly.
 
@@ -264,10 +268,10 @@ The added preparation is justified when it can change feasibility, acceptance, a
 
 ### LDR.4:12 - Relations
 
-B.5.SD supplies the substantive answer to an objection; LDR.2 obtains compatible accepted contributions; LDR.1 obtains capable help and later continuation. Each method can be used directly when its result is needed.
+Use a sufficient professional answer to an objection. Use B.5.SD when participants need to work out the answer together. LDR.2 obtains compatible accepted contributions; LDR.1 obtains capable help and later continuation. Each method can be used directly when its result is needed.
 
 [Corporate Governance (CGOV)](../cgov/_index.md), through CGOV.3 and CGOV.11, guides participants in identifying who holds the relevant decision power and what act makes a corporate decision effective. OCE.6 supplies organizational enabling relations; OCE.7 coordinates product and organization choices; OCE.9–OCE.11 supply organizational capability, participation, and reconciliation of change with continuing service. [OCE.18](../oce/34-oce-18---arrange-capability-development-and-receiving-work-i.md) supplies the complete career-to-work connection.
 
-[FPF C.41.OF](../../../sections/09-part-c---kernel-extension-specifications/129-c-41-of---fit-a-checklist-to-its-occasion-of-use.md) fits an execution aid to the actual occasion. The domain method still produces and judges the work. C.11.DUA appraises further preparation and inquiry. C.36 qualifies cultural-continuation claims; C.36.RP explains how to keep the practice's methods obtainable by later participants. The development practice owns the next worthwhile challenge after success.
+[FPF C.41.OF](../../../sections/09-part-c---kernel-extension-specifications/141-c-41-of---fit-a-checklist-to-its-occasion-of-use.md) fits an execution aid to the actual occasion. The domain method still produces and judges the work. C.11.DUA appraises further preparation and inquiry. C.36 qualifies cultural-continuation claims; C.36.RP explains how to keep the practice's methods obtainable by later participants. The development practice owns the next worthwhile challenge after success.
 
 ### LDR.4:End

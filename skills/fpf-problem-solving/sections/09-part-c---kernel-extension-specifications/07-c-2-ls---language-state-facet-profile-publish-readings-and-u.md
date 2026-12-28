@@ -8,7 +8,7 @@
 
 **Technical alias.** `LanguageStateFacetProfile` names the optional record form below. A filled profile is an assessment account governed by C.2.1.
 
-**Use this pattern when.** You need to interpret, compare or reuse several language-state readings together. Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
+**Use this pattern when.** You need to interpret, compare or reuse language-state readings and the conditions for using them. If a rule changed, does the old report distinguish the cases that matter now, including cases it omitted (§4.3)? Which judgement about a published `U.Episteme` is hidden in “ready” or “still forming”? A profile lets authors, reviewers and integrators recover the readings, sources and conditions together. Each facet keeps its own meaning and test.
 
 **When to stop.** Reuse an adequate description, reading or profile. Cite existing assessments. Include only what the receiving use needs.
 
@@ -60,7 +60,9 @@ When the receiving use relies on a threshold, make its condition and input readi
 Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
-For a diagnostic note, ask what the wording lets a reader identify and which explanations the observations still permit. A note can name two sensors, their readings and the time window precisely while leaving both a calibration fault and a sampling delay open. Cite the trace from which the readings were derived. If the decision also depends on how the sensor encodes them, inspect that encoding. A table listing the two readings can supply the user with symbolic labels while leaving the internal code unknown.
+Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what each explanation requires, then identify which requirements conflict with the observations. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
+
+**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different findings or decisions now ([C.2.2a §4.10](05-c-2-2a---language-state-chart-over-u-characteristicspace.md#c22a410---use-the-recovered-position))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](122-c-40---develop-branching-search-from-reusable-material.md#c404210---where-did-an-option-disappear-and-how-could-we-get-it-back) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](122-c-40---develop-branching-search-from-reusable-material.md#c4042---continue-without-losing-the-question-or-the-material))?
 
 #### C.2.LS:4.4 - Corridor map note
 For a map of the related language-state patterns, see `C.2.2a:15`.
@@ -143,9 +145,9 @@ The profile states:
 
 **Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
 
-If the limit rises to 95 instead, every old alert qualifies. Which other samples would have triggered it? Suppose an unlogged sample could have read either 91 or 96. Even exact readings in an alerts-only log leave that difference invisible. Seek a trace before filtering. To try the new rule on future samples, arrange access there before the next run (C.40 §4.2). Read each code under the rule then in force. Recheck what it communicates after a rule change.
+If the limit rises to 95 instead, every old alert qualifies. Suppose an unlogged sample could have read either 91 or 96. Even exact readings in an alerts-only log leave that difference invisible. To identify the additional alerts, seek a trace before filtering (§4.3).
 
-Back in your own work, trace the first choice that could have kept a needed case out of view. Who can change it and test the new version? Can the person or system choosing the next check also change what gets recorded?
+Can the operator who selects the next diagnostic check also change what the service records before filtering?
 
 #### C.2.LS:13.2 - Research cue before lexical repair
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
@@ -169,7 +171,7 @@ When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
 2. choose the facet readings and any conditions that could change that result, and cite the assessments that supply them;
-3. add threshold refs only when a threshold changes routing, repair, or another operative decision;
+3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 
 #### C.2.LS:14.2 - For assurance readers
@@ -199,7 +201,7 @@ To turn a selection into an assessment, retain its definition references. Add or
 A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 
 - the selected refs from :4, with the relevant readings or relation claims, stated here or cited;
-- any threshold refs that substantively affect routing, repair, bridge interpretation, or review load;
+- the thresholds required for the assessment or relied on in routing, repair, bridge interpretation or setting the review effort;
 - the relation to `F` when readers might otherwise treat `F` as a surrogate;
 - any missing or unknown reading or unresolved source or use condition that could change the receiving judgement.
 

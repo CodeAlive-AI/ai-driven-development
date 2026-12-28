@@ -7,7 +7,7 @@
 
 Use this pattern when a needed service contribution has become a proposal to acquire or modify an asset. A team has a preferred machine, supplier or design, but materially different ways of obtaining the contribution could change cost, risk or feasibility.
 
-Distinguish the required service contribution from the asset or provider first proposed to supply it. Return technically meaningful alternatives and the conditions needed to realize each one.
+Distinguish the required service contribution from the asset or provider first proposed to supply it. Show how the proposed arrangement or alternatives could supply that contribution and what each would require.
 
 ### EAM.7:2 - Problem
 
@@ -29,7 +29,7 @@ State the realization conditions and consequences for the same required service.
 
 Compare the set with the incumbent or a no-build response. Explain why withdrawal, demand change or another contribution is included or excluded in this case. If an option requires amending a service commitment, identify the separate decision on the amendment and whether the competent authority has made it.
 
-Return enough materially different alternatives to support comparison under [EAM.9](18-eam-9---compare-asset-alternatives-and-reconcile-decisions-w.md). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
+If asked for one workable way to supply the service, a qualified option can suffice. For a comparison, return enough materially different alternatives to apply [EAM.9](18-eam-9---compare-asset-alternatives-and-reconcile-decisions-w.md). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
 
 ### EAM.7:5 - Archetypal Grounding
 

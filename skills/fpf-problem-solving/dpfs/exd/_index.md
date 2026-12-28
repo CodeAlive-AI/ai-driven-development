@@ -37,7 +37,7 @@ Use the public units for orientation and source access. The pattern index below 
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) |  Stable  | question, purpose, contrast, changed condition. Which question needs explaining? Did the question change, or was the inference wrong? Establish or revise the question and identify a missing premise or policy choice if it matters. | FPF A.2.9; EXD.4 |
+| 1 | [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) |  Stable  | question, purpose, contrast, changed condition. What needs explaining, and compared with what, if anything? Has the question changed, or did an inference fail? Establish or revise the question and identify a missing premise or policy choice if it matters. | FPF A.2.9; EXD.4 |
 | 2 | [EXD.2 - Build and Bound an Explanatory Example](10-exd-2---build-and-bound-an-explanatory-example.md) |  Stable  | worked example, correspondence, analogy, counterexample. Which step needs illustration for this reader? Select or construct a case and explain how far the correspondence holds. | EXD.1; HCD.6 |
 | 3 | [EXD.3 - Coordinate the Expression of an Explanation](11-exd-3---coordinate-the-expression-of-an-explanation.md) |  Stable  | reasoning prerequisite, prose, table, diagram, demonstration, access, cognitive load. Is the missing contribution a relation, a usable form or help? How can the reader reason before we select the form (§4.1.1)? Which form would help the recipient recover the relation? A single form may suffice. Use complementary forms when their different contributions matter. | EXD.1; FPF C.37, C.2.8 |
 | 4 | [EXD.4 - Co-Construct and Repair an Explanation in Dialogue](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) |  Stable  | dialogue, feedback, changed question, diagnosis, close. What does the recipient’s contribution establish or change? Interpret the reply. That finding can answer a question about the exchange or guide a clarification, correction or close. | EXD.1; FPF A.2.9 |
@@ -62,14 +62,14 @@ Use these methods in the language of the work. A practitioner or service can pro
 
 **Possible result:** the answer to the revised question, a justified correction under the original question, or an account of the disputed premise, including any grounds still needed.
 
-**Start with** [EXD.4 - Co-Construct and Repair an Explanation in Dialogue](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) when an actual reply is available. Use [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) if the reply changes what the account must explain.
+**Start with** [EXD.4 - Co-Construct and Repair an Explanation in Dialogue](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) when an actual reply is available. Use [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) when the question itself needs work, even if the recipient is unavailable.
 
 **Stop or return** when the requested explanatory work is complete. Evidence of the recipient using the relation can settle a question about their understanding. A recipient who understands a recommendation may decline it. If the remaining issue is what to choose, identify who may make that choice.
 
-1. **Recover the relation the question needs.** In the [worked exchange](04-exd-reference-4---a-worked-exchange-and-its-consequential-re.md), an analyst asks why a report about people rejected an average computed over branches. To decide what to explain when the analyst replies, first establish what each calculation answers. Two people have mean 3 and six other people have mean 8. Their total is `2 × 3 + 6 × 8 = 54`. Dividing by eight people gives 6.75. Giving each branch equal weight gives 5.5.
+1. **Recover the relation the question needs.** In the [worked exchange](04-exd-reference-4---a-worked-exchange-and-its-consequential-re.md), an analyst clarifies that the difficulty is checking a figure. Why does the average over branches fail the requirement to average over people here? Two people have mean 3 and six other people have mean 8. Their total is `2 × 3 + 6 × 8 = 54`. Dividing by eight people gives 6.75. Giving each branch equal weight gives 5.5.
 2. **Show that correspondence.** Use [EXD.2 - Build and Bound an Explanatory Example](10-exd-2---build-and-bound-an-explanatory-example.md) to help the analyst see why the group size matters. By definition, count times mean recovers the group sum. Use [EXD.3 - Coordinate the Expression of an Explanation](11-exd-3---coordinate-the-expression-of-an-explanation.md) when a table showing these quantities and the weighting condition would help. A single clear form suffices. Adding the missing relationship between count, mean and sum changes the content.
 3. **Use the reply.** If the recipient says “Each branch should have equal influence regardless of size,” EXD.1 helps distinguish a new question from a change to the report. Equal branch weights give 5.5. Use that figure for the report if its agreed purpose gives each branch equal influence or the holder of that authority adopts it under the applicable decision rule. The result 6.75 still answers the individual-weighting question. If the target remains equal weight per individual but the recipient divides the sum of two branch means by two, EXD.4 helps locate the error. Explain how each group mean and count give its sum, then divide the total of those sums by the number of individuals. If the issue is which policy should govern the report, use the applicable policy or seek a choice from its holder when necessary.
-4. **When the learner’s own reasoning is at issue**, ask for it with [EXD.5 - Guide a Recipient's Own Explanation](13-exd-5---guide-a-recipient-s-own-explanation.md). Keep the initial answer and the help received. To distinguish a fixed weight from weighting by head count, change the groups’ relative sizes while keeping the means unequal (EXD.5 §5). Assess delayed independent use under those conditions.
+4. **When the learner’s own reasoning is at issue**, use [EXD.5 - Guide a Recipient's Own Explanation](13-exd-5---guide-a-recipient-s-own-explanation.md). Preserve the first attempt and the help received. If you need to see what the learner notices, let them try before you point it out, allowing time for any help due. To distinguish a fixed weight from weighting by head count, change the groups’ relative sizes while keeping the means unequal (EXD.5 §5). For later independent selection, include a task better served by another method. Could the learner guess which one from the [order of tasks](../nstd/23-nstd-8---design-a-narrative-learning-route-for-reconstructio.md#nstd841---check-what-the-learner-must-do-next-and-what-help-is-available)? Leave the choice open.
 
 In advising, “Why does this assignment fit my present strengths?” and “Why would it develop a missing capability?” call for different grounds. A change to the second question requires the rationale for expected development. If the recipient understands that rationale and prefers another setting, respect their preference and identify its bearing on the choice they actually face.
 
@@ -83,14 +83,14 @@ In advising, “Why does this assignment fit my present strengths?” and “Why
 
 **Start with** [EXD.6 - Compare Explanations for the Recipient's Use and Decide Whether a Repair Is Worthwhile](14-exd-6---compare-explanations-for-the-recipient-s-use-and-dec.md). Begin with what the recipient must understand or be able to do. Identify the connections needed for that use and what would count as a sufficient explanation.
 
-**Stop or return.** Keep an explanation that satisfies the intended use. A supported subject result can justify correcting an explicit false claim. For a mathematical error, the definitions may suffice. For a question about what a reader can recover, use suitable existing evidence or obtain an observation if its attainable contribution warrants the effort.
+**Stop or return.** Keep a sufficient explanation unless a change is worth its cost. A supported subject result can justify correcting an explicit false claim. For a mathematical error, the definitions may suffice. To assess what a reader can recover, use suitable evidence. Make any observation required by the task. Weigh the likely contribution of an optional observation against its cost.
 
 1. **Identify the required relation.** Consider a proposed explanation of active effort on one person’s task. The accounting rule counts time spent working on that task. The draft instead uses the elapsed time from start to handoff. On an uninterrupted task they agree, so that case cannot distinguish the rules.
 2. **Choose an example that distinguishes the rules.** Work from 09:00 to 10:00 and again from 11:00 to 12:00 gives two hours of active effort and three hours elapsed, provided the person does no task work in the intervening hour. Use EXD.2 to explain why the rules differ. If a table helps, use EXD.3 to show the intervals and label the two quantities. Correct the rule itself wherever it equates effort with elapsed time.
 3. **Identify any remaining difficulty.** If a recipient still counts the interruption, use EXD.4 to find out what their answer means. If they need practice, ask them to explain how each interval enters the calculation. Use EXD.5 to give feedback on that explanation and offer a changed case when useful. Keep any initial answer and the help received. A knowledgeable reader may have corrected the draft from prior knowledge. A later correct answer may depend on the help.
-4. **Choose the conclusion the evidence supports.** The accounting rule justifies correcting the draft. Faster reading or better learning with the table requires evidence about those outcomes. If accurate prose already serves the task, retain it. Repeated comparison of corresponding intervals might justify another form. When comparing forms, keep the claims and the available help comparable.
+4. **Choose the conclusion the evidence supports.** The accounting rule justifies correcting the draft. Faster reading or better learning with the table requires evidence about those outcomes. If accurate prose already serves the task, you can retain it. Repeated comparison of corresponding intervals might justify another form. When comparing forms, keep the claims and the available help comparable.
 
-If the task changes to concurrent work by several people, establish what total is wanted and how each person’s effort counts. The one-person example does not determine the answer. Use HCD.18 or HCD.19 to assess an instructional material and the relevant HCD method for claims about later human performance, transfer or retention. A correction to the explanation may already finish the present task.
+If the task changes to concurrent work by several people, establish what total is wanted and how each person’s effort counts. The one-person example does not determine the answer. Use HCD.19 to evaluate instructional material. If the evaluation criteria are missing or unsuitable, start with HCD.18. For the person’s later performance, transfer or retention use HCD.11, HCD.12 or HCD.13 respectively. A correction to the explanation may already finish the present task.
 
 ## Using the repertoire
 
@@ -109,7 +109,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [EXD.Reference:1 - The practice and the problem it solves](01-exd-reference-1---the-practice-and-the-problem-it-solves.md) (10 lines)
 - [EXD.Reference:2 - The distinctions that change the work](02-exd-reference-2---the-distinctions-that-change-the-work.md) (23 lines)
-- [EXD.Reference:3 - Obtain and Carry the Subject Explanation](03-exd-reference-3---obtain-and-carry-the-subject-explanation.md) (34 lines)
+- [EXD.Reference:3 - Obtain and Carry the Subject Explanation](03-exd-reference-3---obtain-and-carry-the-subject-explanation.md) (50 lines)
 - [EXD.Reference:4 - A worked exchange and its consequential returns](04-exd-reference-4---a-worked-exchange-and-its-consequential-re.md) (12 lines)
 - [EXD.Reference:5 - Why these Methods form a useful language](05-exd-reference-5---why-these-methods-form-a-useful-language.md) (10 lines)
 - [EXD.Reference:6 - Assurance, limits and practical consequences](06-exd-reference-6---assurance-limits-and-practical-consequence.md) (12 lines)
@@ -118,12 +118,12 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Patterns
 
-- [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) (137 lines)
-- [EXD.2 - Build and Bound an Explanatory Example](10-exd-2---build-and-bound-an-explanatory-example.md) (157 lines)
-- [EXD.3 - Coordinate the Expression of an Explanation](11-exd-3---coordinate-the-expression-of-an-explanation.md) (240 lines)
-- [EXD.4 - Co-Construct and Repair an Explanation in Dialogue](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) (164 lines)
-- [EXD.5 - Guide a Recipient's Own Explanation](13-exd-5---guide-a-recipient-s-own-explanation.md) (126 lines)
-- [EXD.6 - Compare Explanations for the Recipient's Use and Decide Whether a Repair Is Worthwhile](14-exd-6---compare-explanations-for-the-recipient-s-use-and-dec.md) (147 lines)
+- [EXD.1 - Establish and Revise What a Recipient Needs Explained](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) (153 lines)
+- [EXD.2 - Build and Bound an Explanatory Example](10-exd-2---build-and-bound-an-explanatory-example.md) (179 lines)
+- [EXD.3 - Coordinate the Expression of an Explanation](11-exd-3---coordinate-the-expression-of-an-explanation.md) (267 lines)
+- [EXD.4 - Co-Construct and Repair an Explanation in Dialogue](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) (176 lines)
+- [EXD.5 - Guide a Recipient's Own Explanation](13-exd-5---guide-a-recipient-s-own-explanation.md) (140 lines)
+- [EXD.6 - Compare Explanations for the Recipient's Use and Decide Whether a Repair Is Worthwhile](14-exd-6---compare-explanations-for-the-recipient-s-use-and-dec.md) (153 lines)
 
 ### Use profiles
 

@@ -49,6 +49,10 @@ Ask which whole carried or would carry the capability, responsibility or other p
 
 Begin with the recipient's use. Identifying what organized a practice at a particular time and deciding how to organize it for the next season can lead to different choices of whole. For the historical question, identify the period and the relations that made the practice possible then. For a project, work back from what performers, teachers, organizers or audiences must be able to do. Compare the arrangements still open, including continued use of an existing organization where it can meet the need. Identify the performers and other providers, commitments, repertoire or teaching relations each arrangement depends on and what would make the choice between them matter. A model can group different arrangements for a decision they all support. Preserve the distinction when it changes the choice or the reason for it.
 
+**Which commitments can remain local?** Start with what each organiser may actually promise. Consider which bookings the local promises allow together before anyone can reassign a shared teacher, room or service. Which requests can the same session satisfy? Which can wait? Include journeys, preparation and changes of programme. For each resource, try the heaviest demands that can coincide. Where one booking leaves a choice of teacher or room, check that the same allocation works across all the commitments due then. Can each organiser meet the undertaking even when the others exercise their rights in full?
+
+Try reserving enough time for each organiser in advance. If fixed shares would exclude a required occasion, compare a binding choice when the need becomes known. Who can see the outstanding claims, allocate the time and tell each organiser before they commit? Follow each permitted reassignment through the later bookings ([MDPE.25 §4.4](42-mdpe-25---renew-a-shared-music-or-dance-practice.md#mdpe2544---compare-whole-arrangements-including-who-bears-the-change)). If the news arrives too late, keep an allocation that works for the possibilities still open, find other provision or limit the promise. An existing producer can sometimes do this work. To identify a new whole, examine what actually holds the participants together.
+
 When the question is whether a different whole formed, identify the earlier whole and compare two explanations.
 
 - **Existing whole.** Changes in participants, capabilities, Methods, measurements, media, selection or architecture can account for the observed difference
@@ -135,7 +139,7 @@ When a prior whole is identified, ask whether a change within it explains the fi
 - measurement or recognition became more discriminating;
 - an architecture view omitted an already existing relation.
 
-A practicable change within the existing whole can answer whether it could continue. For a historical claim, establish which change occurred or show why all histories compatible with the evidence preserve the relevant identity. If both continuation and replacement fit, give any conclusion common to them and keep their difference open. If a change is
+A practicable change within the existing whole can answer whether it could continue. For a historical claim, establish which change occurred or establish that at least one history fits the evidence and all that fit preserve the relevant identity. If none fits, resolve the conflict or report it. If both continuation and replacement fit, give any conclusion common to them and keep their difference open. If a change is
 needed and commissioned, address the relevant system, Method, capability, memory or other
 relation. The novelty or importance of a change alone says little about the identity of the whole.
 
@@ -241,6 +245,12 @@ dissolving or replacing its internal organization. Its boundary, capacity and co
 satisfy this specified larger-assembly rule. It need not already have joined the season organization for that
 compatibility to hold.
 
+**Could the two producers book independently?** A visiting teacher has two slots before the festival deadline. Either city can use either slot, with travel time allowed between them. First suppose each booking needs one full slot for a separate session in one city, including preparation. The producers cannot combine sessions or defer them beyond the deadline. If each city needs one session, reserve the first for North and the second for South.
+
+Now suppose one city needs two sessions and the other needs none. Which city needs them becomes known only after the initial invitation. A fixed split fails. In a separate arrangement, the producers could authorise the teacher to allocate both slots once the need is known. That works if the invitation leaves this choice open and each producer learns the allocation before promising sessions.
+
+If each city needs two separate sessions, the teacher can cover only two of the four. Now allow a joint class to count for both groups. If both groups can attend both classes and the teacher and venue can accommodate them together, the same two slots suffice. These alternatives test the commitments. The evidence for Series Operations in the table concerns how the producers actually organise the work.
+
 Better booking software or an additional teacher could change Harbour Production while
 preserving its identity. Neither gives it the South production unit or joint control of
 the teacher pool. Harbour Production is sufficient for the North delivery claim. For
@@ -290,7 +300,7 @@ dynamic property defeats none of them.
 | Source or practice line | Contribution used here | Boundary |
 | --- | --- | --- |
 | [FPF `A.1 — Recognize a Whole with Parts`](../../sections/05-part-a---kernel-architecture-cluster/02-a-1---recognize-a-whole-with-parts.md) and [FPF `B.2 — Whole Reidentification`](../../sections/08-part-b---trans-disciplinary-reasoning-cluster/11-b-2---meta-holon-transition---whole-reidentification.md) | General construction, identity, existing-whole comparison, and whole-reidentification requirements. | They do not supply the Music-and-Dance candidate relations, observations, cases, or project consequences. |
-| [FPF `C.36 — Cultural Evolution and Cultural-Evolution Engineering`](../../sections/09-part-c---kernel-extension-specifications/93-c-36---cultural-evolution-and-cultural-evolution-engineering.md) | Separation of local intervention, cultural relations, new-whole claims, mediation, and distributed change. | A cultural-evolution case does not itself establish a new holon or authorize a project. |
+| [FPF `C.36 — Cultural Evolution and Cultural-Evolution Engineering`](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md) | Separation of local intervention, cultural relations, new-whole claims, mediation, and distributed change. | A cultural-evolution case does not itself establish a new holon or authorize a project. |
 | Music-and-Dance eco-evo-devo synthesis (unpublished source note) | Candidate-level probes: states, memory, transitions, selection, temporal persistence, and downward effects; music, dance, camp, and platform cases. | The transfer from multilevel-evolution models is a working hypothesis and does not replace FPF construction or kind criteria. |
 | [Vanchurin et al., *Toward a theory of evolution as multilevel learning*](https://doi.org/10.1073/pnas.2120037119) | A mathematical and theoretical source for multiscale learning-like dynamics. | A model scale, coarse-graining, or macrovariable is not by itself a world-side holon. |
 | [Czaplicka, Baumann, and Rahwan, algorithmic mediation and cumulative culture](https://doi.org/10.1098/rsif.2024.0686) | A source for asking how algorithmic mediation changes cultural transmission and accumulation. | A modelled mediator or observed influence does not establish that the platform, practice, or style is a new whole. |

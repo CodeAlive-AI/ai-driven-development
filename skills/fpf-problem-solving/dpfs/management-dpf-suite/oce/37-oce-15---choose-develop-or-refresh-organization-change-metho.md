@@ -105,7 +105,7 @@ Identify what the proposed work could establish for the requested conclusion, de
 
 #### OCE.15:4.2 - Record the Result
 
-| Result position | Required content |
+| Result position | What to establish where the requested result needs it |
 | --- | --- |
 | named use and branch | Organization, contribution, receiving OCE result, receiver, horizon, conditions for a sufficient result, any choice authority and any branch needed beyond an adequate existing answer. |
 | item identity/status/function | Method or candidate; separate intervention strategy, process model, determinant account, evaluation frame, description, carrier, tool, training, support, WorkPlan, actual Work, and local routine. |

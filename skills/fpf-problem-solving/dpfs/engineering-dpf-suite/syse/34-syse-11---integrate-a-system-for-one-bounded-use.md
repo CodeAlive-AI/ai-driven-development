@@ -41,16 +41,9 @@ remain with the practices that qualify them; the integration strategy connects t
 
 ### SYSE.11:1 - Problem Frame
 
-Engineering Work often produces local completion before it produces a usable whole. A manufactured part can
-match its drawing while failing an installed interface. Software can satisfy component-test conditions while, for
-example, its controller interface, sensor relation, physical plant, operator procedure, or evidence basis remains
-incompatible. A prototype can demonstrate one effect without supporting the configuration and operating envelope
-needed by the next decision.
+Component tests establish behaviour under their test conditions. What changes when you connect the parts? Identify which loads, signals or timing relations the connections change. Decide which interactions to exercise together and how far a prototype can reproduce them for the configurations and operating range in question.
 
-No one lifecycle or cadence governs all of these dependencies. Work on, for example, physical parts, software, evidence,
-platforms, suppliers, configuration, and operation can overlap at different cadences. Engineers
-identify the integration boundary, connect the contributing Work and transformations to it, and use observations
-of the System to assess the bounded use. Make further observations when the assessment needs them.
+Parts, software, support arrangements and evidence can change at different rates. For each proposed integration, check what will actually be available together. Which findings apply to that configuration? What else must you observe to judge whether it can serve the intended use?
 
 ### SYSE.11:2 - Problem
 
@@ -101,7 +94,7 @@ For a strategy, use the design operation in :4.1.1 and supply the conditions and
    Where the grouping or progression remains unsupported, use :4.1.1 to connect the needed behavior to the joint
    change, intermediate configurations, integration Work and checks.
 3. **Establish the inputs before relying on them.** Use realization, platform, coordination, configuration and specialist results within their supported scope. If an input concerns a different configuration, show what connects the pertinent interface, load or other property to this use. Retain a missing consequential connection as a blocker or use another qualified source. A result obtained later was unavailable to the earlier
-   decision. Resolve conflicting demands on shared equipment, access or the same performers before scheduling both uses.
+   decision. Resolve conflicting demands on shared equipment, access or the same performers before scheduling both uses. At receipt, identify the actual item and the conditions under which its owner checked it. Could transport, storage or a local setting have changed what matters at the interface? Inspect or requalify what the earlier check cannot cover. Before assembly, connection, activation and loading, find out separately which facilities, instruments and qualified people must be ready. A successful check before one operation need not clear the next.
 4. **Prepare the next integration and its test of progress.** Name the actual items, relations and starting
    conditions, available means, expected behavior, unacceptable result, stop and practical fallback. Select the
    specialist procedure and observations that can distinguish a successful integration from a consequential
@@ -129,7 +122,7 @@ Reliance requires the particular input to be established before the Work or deci
 
 **Derive the boundary from the behavior.** Follow the needed behavior through the available architecture and interaction account. What receives the demand, what acts, what does it act on, and what feedback or external participation makes the result possible? Locate where a proposed change invalidates an existing relation or assumption.
 
-For example, a controller change can call for a new sensor mapping and an amended operating procedure even when neither is listed as a feature. An additional diagnostic sensor can stay outside the change if the existing protection and evidence suffice for this use. Retain unchanged contributions on their applicable grounds. Check that the proposed combination covers every interaction needed for the intended behavior.
+Take each broken relation in turn. What would make it hold for the intended use? Which changes must accompany that repair because it alters another interaction or its grounds? Continue until every required interaction is covered. Keep alternative repairs open. Can one complete selection work? Try the proposed repairs together under the same conditions, including any shared limits. If one undoes another, return to the choice of repairs. If each relation can be restored separately but no combination works, revise the design or the terms of use. Retain unchanged contributions on their applicable grounds. A change belongs in every viable proposal only if no permitted way of meeting the requirements avoids it ([§5.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1151---the-use-determines-what-must-change-together)).
 
 If the behavior or an essential interaction is unknown, return that concrete question to the responsible
 design or specialist work. SYSE.3 can develop an unsupported realization branch; it does not turn an unknown
@@ -139,25 +132,39 @@ Keep the partial result's purpose explicit.
 
 **Choose what to bring together first.** Look for an interaction whose failure would defeat the use or make
 later rework costly. Select an available configuration sufficient to exercise that interaction meaningfully. Allow for availability, total preparation time and the cost of delaying other checks. It may be an actual subset, an existing test rig with a qualified substitute, or the whole System.
-Identify the behavior the substitute can reproduce. For example, a controller rig can expose reversed signal polarity while leaving hydraulic loading untested. Where that matters in use, obtain the missing result from an applicable assessment or plan a check that can establish it.
+**What will a substitute let us conclude?** For each way the installed interaction could violate the requirement, ask what would go wrong in the check. Does the substitute cover the relevant loads and timing? With feedback, follow the return signals that the tested equipment itself could elicit. Replaying a recorded input can miss a response to a changed output. Even a capable rig may never exercise that response.
+
+For a guarantee, transfer a pass to the installation only if you can show why each such violation would contradict a result established on the rig or by other means. A more severe test can serve if you can justify that direction of comparison. To refute that guarantee, establish at least one course possible in the installation on which the breach would occur. A rig can fail a design by demanding an impossible response. Where neither inference holds, keep the result for the tested interaction and arrange the missing check ([§5.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1152---expose-the-interaction-before-the-scarce-station-window)).
+
+**How often could this happen in use?** Repeating a fault on demand tells us how to provoke it. For a limit on the fraction of failures, identify the occasions the limit covers. Which could encounter the fault? On which would it defeat the use? [Count or bound the affected attempts](58-syse-36---measure-user-tasks-and-set-software-service-reliab.md#syse3646---build-a-reliability-model-and-an-executable-policy), allowing for recovery and other causes. For a prediction, weight the conditions by how often they will occur in service. If that is uncertain, vary those weights over the supported range. A rig can concentrate on the rarest conditions.
 
 Compare feasible progressions where the choice matters. One whole assembly can avoid the expense of substitutes
 and repeated setup when the few interactions are already well understood. Integration by functional subsets
 can expose an uncertain interaction sooner and allow independent Work to continue, but needs suitable tools,
-interfaces between subsets and a final check of their joint behavior. Adding items as they arrive can shorten
+interfaces between subsets and grounds for their joint performance. Adding items as they arrive can shorten
 waiting, yet lose that advantage if it hides the critical interaction or repeatedly dismantles scarce equipment.
 Use the architecture, expected fault localization, availability, safe access, total setup and correction burden,
 and the receiving deadline to choose.
 
+**Which order exposes the uncertainty?** Trace the required interaction in activation order. To learn whether the initiating part can direct the whole operation, start there and supply controlled responses for the absent parts. To locate errors in the parts it calls, start at their end and supply the missing inputs. In either direction, adding one part to a checked assembly helps locate the first discrepancy. Recheck earlier behaviour that the addition could disturb. Compare the cost of repeated checks and substitutes with the cost of finding the discrepancy late.
+
+To form the groups, mark the interfaces between each pair of participants. Try grouping closely connected items within the limits on access and test equipment. Which interfaces would the team still have to check across groups? Compare the burden, not only the number. Keep the interactions requiring several participants visible: all pairwise checks can pass while a shared limit is exceeded. Which group or joint test will exercise that combination early enough to act on the result?
+
+**When the parts are software changes**, keep the shared version usable. Integrate small changes frequently. Test each one against the current common version and run fast automated checks on the combined result. If the base changes, revisit the checks that relied on it. Make failures visible to the team and repair or revert the offending change promptly. Check the restored build ([SYSE.31 §§4.4–5](53-syse-31---keep-software-feedback-and-continuous-integration.md#syse3144---decide-who-repairs-which-failure)).
+
+Can you deliver on demand? Establish that [the tested build is the one the target will receive](54-syse-32---promote-verified-artifacts-without-rebuilding.md#syse3246---build-a-promotion-mechanism-whose-evidence-reaches-actual-use) and still qualifies for that target. Keep the means to install it, [check the actual operation and recover from partial failure](63-syse-41---deploy-a-verified-software-artifact-with-the-targe.md#syse4144---perform-the-deployment-test). Reverting a change to the source leaves open what has already happened at the target. Decide separately whether to release. For mixed systems use rapid feedback where the checks apply. What remains to be established on the installation ([§5.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1152---expose-the-interaction-before-the-scarce-station-window))?
+
 **Can the team still recover if the next check fails?** What service must continue during the change? If an interruption is agreed, when must service resume and at what capacity? For each stage where the answer could differ, check what the partly changed system can still do, what could take over and for how long. A change can remove the means of restoring the previous configuration.
 
-Work back from the time service is needed. Allow for the time to decide, mobilize, switch and check the fallback. If other teams could need the same support at that time, use `SYSE.12:4.1` to establish how much work the provider would have to complete before service resumes. From the proposed sequence, find when the deciding Agent would learn enough to proceed or switch (see `SYSE.18:4.1.4` for independently governed systems). What if the expected report never arrives? Agree who can initiate recovery and on what evidence or at what time. If the decision would come too late, bring the check forward, secure other coverage, change the order or defer the affected work.
+Work back from the time service is needed. From each state reachable at the decision, allow for the time to decide, mobilize, interrupt the current work safely, switch and check the fallback. Include any part that has to finish first ([SYSE.55 §4.3](41-syse-55---plan-a-change-to-a-system-in-service.md#syse5543---can-we-get-there-from-here)). If other teams could need the same support at that time, use `SYSE.12:4.1` to establish how much work the provider would have to complete before service resumes. From the proposed sequence, find when the deciding Agent would learn enough to proceed or switch (see `SYSE.18:4.1.4` for independently governed systems). What if the expected report never arrives? Agree who can initiate recovery and on what evidence or at what time. If the decision would come too late, bring the check forward, secure other coverage, change the order or defer the affected work.
 
-If a check or its meaning changes, [find where the team can resume the integration plan](43-syse-20---reconcile-overlapping-engineering-work-and-require.md#syse20417---change-a-system-in-service-when-the-grounds-for-the-next-step-change). A new preparation may let you keep the transfer sequence. Can you still restore service if the operator calls for it during that preparation?
+Allow for overlap only when the participants and resources permit it. For strictly successive tasks, subtract the sum of their upper bounds from the deadline. The resulting time suffices if finishing at the deadline is allowed. If completion must be earlier, decide earlier or show why the available bounds leave time to spare. To show that a safe decision time is the latest, for each later permitted start find a possible finish that violates the requirement. Finishing exactly at a strict deadline violates it. The sum suffices for this proof if the full durations can occur together and cause a violation at each such start. Otherwise bound the whole elapsed time on the courses still possible at each proposed decision. A delay in one task may reduce the work left for another. If a fallback needs a decision before the test can return a verdict, change the timing or decide on the evidence available then ([§5.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1152---expose-the-interaction-before-the-scarce-station-window)).
+
+If a check or its meaning changes, [find where the team can resume the integration plan](41-syse-55---plan-a-change-to-a-system-in-service.md#syse5542---where-can-we-resume-the-old-plan). A new preparation may let you keep the transfer sequence. Can you still restore service if the operator calls for it during that preparation?
 
 **Connect each step to the next.** For each consequential intermediate configuration, explain what it lets the
 engineers learn or perform, what counts as sufficient progress, and which later operation uses that result.
-Include the enabling means and any external commitments on which that step depends. Identify which interactions the check actually covered. For example, a software check can leave the installed wiring untested. Reuse a check result while its grounds hold. If integration can invalidate it, establish whether the new configuration meets the affected criterion. Repeat the check if it can settle the question at justified cost. Perform any separately agreed check on its terms, for example before the customer’s witness.
+Include the enabling means and commitments on which that step depends. Which interactions did the check actually cover? If integration can invalidate the result, establish whether the new configuration meets the affected criterion. Keep applicable results available. Reuse what the next decision needs while its grounds hold. Repeat a check if it can settle the question at justified cost. Perform any separately agreed check under its own terms, including any witnessing requirement.
 
 The resulting strategy needs only enough detail to guide the actual Work and justify its progression. When
 an existing strategy already makes these choices adequately, use it directly. When a delivery delay, changed
@@ -173,7 +180,9 @@ failure. Keep independent successful results available.
 
 Work along the interaction from a known input. Where do the accounts first differ? Check what is installed and connected, what each party takes the signal or material to mean, and how the test produced the observation. Before changing the equipment, ask what else could produce the discrepancy. Where would the explanations predict different observations? Check there or seek a specialist diagnosis. An incorrect description calls for correcting the account and revisiting the decisions that used it (`SYSE.7`, `SYSE.19`). A faulty test calls for a valid check. Repair the interaction where the observations establish an incompatibility. Several repairs can be necessary.
 
-Give the responsible engineering practice the demonstrated discrepancy and the behavior to restore. For example, correcting a mapping can be local, while a newly discovered pressure interaction can call for redesign and fabrication. Identify the resulting configuration. What does the correction change about the grounds for the earlier findings? Establish that the corrected interaction works and revisit the other findings that depend on the change. Repeat a check when the decision still needs it or the governing procedure or agreement calls for it. Use applicable evidence for the rest.
+**Did a failure escape the rig?** Compare the actual conditions and observations. Which interaction could the rig have missed? Can you reproduce the discrepancy with the original design by varying those conditions? Can that trial now distinguish a proposed correction? Check a new failure on its own evidence even if it appears at the same point.
+
+Give the responsible engineering practice the demonstrated discrepancy and the behavior to restore. Can the team correct the interaction with the existing design and components? If not, return to the design and realization choices that govern it ([§5.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1152---expose-the-interaction-before-the-scarce-station-window)). Identify the resulting configuration. What does the correction change about the grounds for the earlier findings? Establish that the corrected interaction works and revisit the other findings that depend on the change. Repeat a check when the decision still needs it or the governing procedure or agreement calls for it. Use applicable evidence for the rest.
 
 
 Proceed when the corrected interaction meets the next step's condition and no unresolved discrepancy can
@@ -186,9 +195,11 @@ another repetition of the same test.
 
 Start with what the system has to do in use. For each part of that performance, what did the team observe in the actual configuration, and what lets the engineer extend that finding to the proposed use? Apply SYSE.10 to the observations and the relevant specialist results. A result that already covers the whole use may settle the question.
 
-When combining results, try to find a case in which all the observations hold but the use fails. For example, a controller can pass a test on a rig while the wiring at the pumping station differs from the wiring on the rig. Inspect the installed connections or test the interaction there. Even when the station passes its trial, a service it relied on may be unavailable at the next event. Establish how the operator will confirm availability. In each case identify the premise that still needs support. Check that the evidence for the separate contributions applies together to the same configuration and operating conditions for as long as the user needs them.
+When combining results, try to find a case in which all the observations hold but the use fails. Which difference in installation, external participation or duty would allow that? Which inspection, trial or qualified inference could settle it? Check that the evidence for the separate contributions applies together to the same configuration and operating conditions for as long as the user needs them. For recurring use, what must someone confirm each time and what assures availability for every occasion ([§5.3](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1153---explain-the-trial-to-use-inference))?
 
-Give the recipient the supported use and describe any restriction. If the proposed use remains open, identify what would settle it. If the evidence establishes a failure, give the affected behavior and the circumstances in which it failed. When a premise changes, reconsider the conclusions that depended on it and retain independent findings. Use SYSE.4 for a separate assurance claim.
+For a required minimum, start with a lower bound on the tested performance over the required interval. Allow for measurement error and what could happen between readings. Subtract the required minimum. How much of this margin could the change from test to use consume? If a justified upper bound on that loss fits the margin, the minimum holds ([SYSE.10 §4.1.1](31-syse-10---assess-research-model-and-trial-results-for-an-eng.md#syse10411---explain-what-makes-the-results-sufficient)). A larger bound leaves the question open. To show a breach, find a permitted course where the actual loss exceeds the margin from the corresponding test performance. Do not assume that the worst measurement error, operating condition and change in external support can occur together. Count each contribution once.
+
+Give the recipient the supported use and describe any restriction. If the proposed use remains open, identify what would settle it. If the evidence establishes a failure, give the affected behavior and the circumstances in which it failed. When a premise changes, reconsider the conclusions that depended on it and retain independent findings. Use SYSE.4 for a separate assurance claim. See [§5.4](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1154---change-one-premise-and-keep-the-surviving-result).
 
 #### SYSE.11:4.2 - Record the Result
 
@@ -212,9 +223,9 @@ what a partial result permits, what needs repair after a mismatch, and whether t
 the selected use. Sufficient existing strategies and assessments remain usable directly. Finishing the
 increment does not depend on starting another modernization.
 
-### SYSE.11:5 - Worked Case: A Flood-Pump Station for Bounded Emergency Discharge
+### SYSE.11:5 - Archetypal Grounding
 
-This example illustrates how to choose an integration sequence and judge which uses a trial can support. The case stipulates the specialist procedures and their results. The numerical values belong to this example.
+**A Flood-Pump Station for Bounded Emergency Discharge.** This example illustrates how to choose an integration sequence and judge which uses a trial can support. The case stipulates the specialist procedures and their results. The numerical values belong to this example.
 
 #### SYSE.11:5.1 - The Use Determines What Must Change Together
 
@@ -224,12 +235,12 @@ updated configuration can discharge at least 0.75 m³/s during an attended emerg
 signal and the station's stop function are also required. The request for a month of readiness must distinguish
 conditional fitness for an episode from a guarantee of availability throughout that month.
 
-The new discharge manifold changes the hydraulic resistance. The selected controller package supplies the
-corresponding operating settings, and its pressure-input mapping must match the installed transmitter. Those
-three changes belong together: retaining the old settings or an incompatible mapping would defeat the hydraulic
-qualification for the new manifold. The operator's existing procedure receives the changed configuration and
+The new discharge manifold changes the hydraulic resistance. The former settings would no longer qualify.
+The replacement controller has the required operating settings. As the engineers discover in §5.2, its mapping assumes the pressure signal falls as
+pressure rises. The installed transmitter uses the opposite convention. For this choice the team must qualify
+the new manifold, settings and corrected conversion together. The operator's existing procedure receives the changed configuration and
 limits. The proposed bearing-temperature sensor remains outside: existing qualified protection and maintenance
-conditions already cover this bounded duty, and no required behavior currently depends on the added sensor.
+conditions already cover this bounded duty, and no required behavior currently depends on the added sensor. If the old instructions specify the previous settings, the operator must revise them too ([§4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression)).
 
 The engineers recover the realization arrangement, integration platform readiness, temporary collector-buffer
 commitment and current configuration basis. An earlier unsupported fixture-and-weld branch has been resolved
@@ -253,9 +264,9 @@ check costs half a day on the existing rig and can distinguish that incompatibil
 They choose the early rig check. A new full hydraulic simulator would add cost. The planned station trial and
 available hydraulic qualification can address the remaining hydraulic questions.
 
-**Example of finding the latest time to act.** Suppose the municipality covers the interruption for ten hours. By the end of that window, the station has to resume at least its former duty. Assume the team can restore C18 from each planned intermediate configuration in four hours, including checks and clearance for that duty. The old equipment and crew remain available. From the moment the agreed signal or deadline calls for reinstatement, allow up to half an hour for the operator to call and the crew to start work. The crew must therefore start restoring C18 by hour six, and the operator must know by hour five and a half whether to call them. Even a check that finishes at hour six can come too late.
+**Example of finding the latest time to act.** Suppose the municipality covers the interruption for ten hours. By the end of that window, the station has to resume at least its former duty. Assume the team can restore C18 within four hours from every reachable stage of installation or trial, even during an unfinished or failed check. This allows for a safe stop, reinstatement, checks and clearance for that duty. The old equipment and crew remain available. From the moment the agreed signal or deadline calls for reinstatement, allow up to half an hour for the operator to call and the crew to start work. The slowest mobilisation and the longest restoration can occur in succession at any call time. To guarantee service the crew must therefore start restoring C18 by hour six, and the operator must know by hour five and a half whether to call them. Even a check that finishes at hour six can come too late.
 
-The team can do the rig check during fabrication. Suppose this leaves time for installation, on-site checks, the trial and a release decision to reach the operator by hour five. The operator has authority to order reinstatement. The operator and crew agree to start the return if C19 fails during the trial or if clearance for the required service has not reached the operator by hour five and a half. At either trigger the operator calls the crew, which starts work within the half hour already allowed. If the municipality needs the higher discharge by hour ten, restoring C18 would leave that need unmet. The team would have to arrange other provision or reconsider the changeover.
+The team can do the rig check during fabrication. Suppose this leaves time for installation, on-site checks, the trial and a release decision to reach the operator by hour five. The operator has authority to order reinstatement. The operator and crew agree to start the return if C19 fails during the trial or if clearance for the required service has not reached the operator by hour five and a half. At either trigger the operator calls the crew, which starts work within the half hour already allowed. If the municipality needs the higher discharge by hour ten, restoring C18 would leave that need unmet. The team would have to arrange other provision or reconsider the changeover. The fallback protects only the agreed duty ([§4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression)).
 
 | Progression | Work, useful result and condition for continuing |
 | --- | --- |
@@ -264,7 +275,9 @@ The team can do the rig check during fabrication. Suppose this leaves time for i
 | Establish the installed configuration. | After fabrication acceptance, the team installs the manifold and corrected controller/mapping. Inspection confirms the hydraulic geometry used by the qualification; an installed signal check confirms the actual transmitter, wiring and mapping. The rig result alone would not cover that wiring. The independent station stop check also passes. |
 | Exercise the whole station in the bounded trial. | The municipality makes the temporary buffer available, the operator enacts the applicable procedure, and the engineering team observes discharge and control behavior in C19. The trial result and qualified extension in :5.3 support the assessment. |
 
-Each device could have passed its own test using its own signal convention. The comparison at the interface locates the error in the conversion. The team changes the mapping in the package to be installed. At the time of the rig correction the station is still in C18. The manifold geometry is unaffected. A hydraulic mismatch could instead send the team back to design or fabrication. The fabrication and controls teams record what each did and when. Follow the physical changes separately, from welding and cooling the manifold through any rework to the conversion of the station from C18 to C19.
+Each device could have passed its own test using its own signal convention. The comparison at the interface ([§4.1.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11412---correct-a-discrepancy-and-establish-progress)) locates the error in the conversion. The team changes the mapping in the package to be installed. At the time of the rig correction the station is still in C18. The manifold geometry is unaffected. A hydraulic mismatch could instead send the team back to design or fabrication. The fabrication and controls teams record what each did and when. Follow the physical changes separately, from welding and cooling the manifold through any rework to the conversion of the station from C18 to C19. At the next step ([§4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression)), a check on the software alone would leave the installed wiring open. If a witnessed run is due, the rig test cannot discharge that obligation unless it meets the agreed conditions.
+
+Had the rig alone reversed the signal, changing the controller to pass could have introduced a fault at the station. Suppose instead that, after the successful check, a second team changes the input scaling on the shared software branch. Test the corrected conversion with that scaling. The separate tests could miss a second conversion of the same value. Check the combined build on the rig, identify that build at installation and exercise the installed signal path. These are different checks even when no code changes again ([§4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression)).
 
 Correct range, direction and stop response permit the subsequent
 installed check, which then permits the whole-use trial under its own conditions. If the manifold arrives
@@ -280,16 +293,16 @@ The available specialist result H19 supplies the missing hydraulic extension. Fo
 controller settings and correct pressure mapping, it bounds the reduction from the trial's lower flow bound
 to any permitted episode in E at 0.03 m³/s. Its qualified scope includes the pump's allowed service condition
 and the stated one-month application window, with a current pre-use condition check and confirmation of the
-buffer relation. It includes the relevant interaction and model uncertainty; the trial's measurement bound is
+buffer relation for the entire episode. It includes the relevant interaction and model uncertainty; the trial's measurement bound is
 handled separately. How those hydraulic and service bounds were established remains the specialist's work,
 not a number inferred from the short trial. If H19 is unavailable or does not cover these conditions, that
 extension remains unsupported.
 
-Following SYSE.10:4.1.1, the engineers ask how much flow the station could lose from the trial lower bound and still meet 0.75 m³/s. The difference is 0.05 m³/s. The engineers compare the installed geometry, controller settings and signal mapping with those covered by H19. All three match. With the service condition and buffer confirmed, H19 allows a reduction of at most 0.03 m³/s. The resulting bound is 0.80 − 0.03 = 0.77 m³/s, a margin of 0.02 m³/s.
+Following SYSE.10:4.1.1, the engineers ask how much flow the station could lose from the trial lower bound and still meet 0.75 m³/s. The difference is 0.05 m³/s. The engineers compare the installed geometry, controller settings and signal mapping with those covered by H19. All three match. With the service condition and buffer confirmed, H19 allows a reduction of at most 0.03 m³/s. The resulting bound is 0.80 − 0.03 = 0.77 m³/s, a margin of 0.02 m³/s. This answers the flow question in [§4.1.3](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11413---turn-integration-evidence-into-a-bounded-use-assessment).
 
 What about control and stopping? Assume the controls specialists have separately qualified the pressure response and independent stop for C19 over E for that month, subject to the same service checks. Inspection identifies the control and stop arrangements they qualified, and the installed checks confirm that both respond as expected at the reference condition. If the specialists had checked only the reference condition, the engineers would still have to establish how control and stopping work over the rest of E before recommending the station for that range.
 
-Together the results support **an attended episode of at most 30 minutes in E during the named month, in unchanged C19, with its qualified service condition and buffer participation confirmed before use**. The municipal decision-maker can now judge fitness for such an episode. Readiness for every event that month also depends on station, power and buffer availability throughout the period. That question remains open. Greater head, longer operation and all-season reliability fall outside the assessment. Use SYSE.14 for the separate release decision and identify who can authorize operation.
+Together the results support **an attended episode of at most 30 minutes in E during the named month, in unchanged C19, with its qualified service condition and buffer participation confirmed before use for the whole episode**. The municipal decision-maker can now judge fitness for such an episode. Readiness for every event that month also depends on station, power and buffer availability throughout the period. That question remains open. Greater head, longer operation and all-season reliability fall outside the assessment. Use SYSE.14 for the separate release decision and identify who can authorize operation.
 
 #### SYSE.11:5.4 - Change One Premise and Keep the Surviving Result
 
@@ -367,45 +380,21 @@ continues the same System. Use evidence from each change in subsequent engineeri
 A specialist may already have supplied a suitable integration strategy and assessment. Where a consequential interaction remains
 unestablished, determine how to integrate and check it.
 
-The selected line combines use-driven integration progression with explicit assessment of the resulting
-whole. It adopts established interaction engineering rather than deriving a strategy from the vocabulary of
-Work or evidence alone. NASA's Product Integration and SEBoK's System Integration are substantive candidates
-for this work: they develop the choice and execution of an integration strategy. DORA's CI/CD line is a serious
-alternative for software changes, with a potentially reusable rapid-feedback contribution in mixed systems.
-The conditional choices below compare those complete arrangements under the same available inputs.
+**Where to test next?** [Zipline](https://www.zipline.com/newsroom/testing-program-zipline-flight) isolates design risks on prototypes, combines simulations with flight tests and checks each aircraft it builds. A question about the design can justify an early partial assembly. A question about a particular unit can require a check on that unit. [SpaceX’s investigations of Starship flights 7 and 8](https://www.spacex.com/updates/starship-2025) also show why to return from flight to the stand: a stronger response in flight called for varying operating conditions and hardware on the ground. Similar timing on the next flight did not establish the same cause. In §§4.1.1–2 choose the configuration for the interaction in doubt, in either direction.
 
 | Situation and receiving question | Selected complete arrangement and serious alternative | Consequence and accepted burden |
 | --- | --- | --- |
 | An established domain strategy and its qualified assessment already cover this configuration, use and interval. What remains to obtain the result? | Use those results directly for the assessment and perform any assembly or fresh trial separately ordered. The alternative is to reconstruct a separate SYSE.11 plan and repeat observations. | No missing engineering contribution justifies the latter. Sections :0 and :4.1 preserve the direct path; extra documentation or trials would add burden without answering another question. The source's terminology need not be replaced to use a sufficient result. |
-| The pump's fabrication plan and local controller checks exist, but the installed interaction and whole-use inference do not. How should the team use its one outage window? | Adapt the specialist integration-strategy line: check the available control interaction while fabrication proceeds, establish installed correspondence, then assess the whole trial using H19. The competent alternative is one planned whole-station assembly and trial, with the same protection, diagnostic capability, qualified assessment and restoration provision. | The latter saves the half-day rig setup and avoids substitute-to-installation transfer. Here it leaves a consequential uncertain signal interaction to the scarce outage. The selected arrangement accepts the setup and correspondence check to expose that fault earlier; :4.1.1–:4.1.3 and :5.2–:5.4 develop the decision, correction and inference. If the uncertainty is already resolved, or the rig cannot represent it, the extra stage loses this reason. |
-| A software change has a qualified automated integration and acceptance environment that represents the receiving use. How can small changes remain usable? | Use the established CI/CD arrangement, its feedback and restoration practices, and the applicable release decision. For a mixed physical change, retain that software contribution and supply the remaining physical integration and whole-use grounds. | Rebuilding a separate physical-style progression adds no value to the covered software use. Conversely, software deployability alone leaves the pump's hydraulic and external-buffer premises unanswered. The added physical Work follows those particular gaps, not a claim that CI/CD is merely a merge or demands deployment of every change. |
+| Which interaction justifies an extra stage before a scarce opportunity to assemble the whole? | Adapt the specialist integration strategy. Exercise a consequential uncertain interaction early if the available means can expose its failure. Compare one whole assembly with the same protection, diagnosis, qualified assessment and means of recovery. | A single assembly saves setup and the need to relate the substitute to the installation. Accept the extra work when the gain from earlier correction justifies it. If the uncertainty is already resolved or the rig cannot represent it, this reason disappears. See §§4.1.1–3 and the decision in [§5.2](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse1152---expose-the-interaction-before-the-scarce-station-window). |
+| A software change has a qualified automated integration and acceptance environment that represents the receiving use. How can small changes remain usable? | Use the established CI/CD arrangement, its feedback and restoration practices, and the applicable release decision. For a mixed physical change, retain that software contribution and supply the remaining physical integration and whole-use grounds. | Rebuilding a separate physical-style progression adds no value to the covered software use. Software deployability alone leaves the response of the installation and the availability of external support open. The added physical Work follows those particular gaps, not a claim that CI/CD is merely a merge or demands deployment of every change. |
 
-The source choices have bounded roles:
+**Which older techniques still help?** [NASA §5.2.1.2](https://www.nasa.gov/reference/5-2-product-integration/) addresses damage in transit, facilities for assembly and the order of connection and activation. Keep those checks where they can change the result. The order of assembly need not be the order in which we test interactions. [SEBoK, System Integration](https://sebokwiki.org/wiki/System_Integration) compares integration in activation order and in reverse, and groups parts by coupling. Use the alternatives in §4.1.1 to expose different faults. Minimizing the number of interfaces between groups need not expose the most consequential fault early or even exercise the combination that causes it.
 
-- **Adopt and adapt:** [NASA, Product Integration, §5.2.1.2](https://www.nasa.gov/reference/5-2-product-integration/)
-  supplies preparation, assembly/activation order, enabling means, interface checks and revision when delivery
-  conditions change. It supports the construction in :4.1.1–:4.1.2. Its programme documentation and lifecycle
-  organization are not mandatory outputs of this bounded pattern.
-- **Adopt and adapt:** [SEBoK, System Integration, Integration Strategy and Process Approach](https://sebokwiki.org/wiki/System_Integration)
-  supplies intermediate aggregates, strategy alternatives and their risk, availability and test burdens.
-  Its distinction between developmental integration and production assembly remains source-local. SYSE.11
-  instead follows the named actual System and receiving use, including a modification in operation; the
-  qualified assembly and design practices supply their own Methods.
-- **Adopt within software scope; adapt the feedback contribution where correspondence holds:**
-  [DORA, Continuous integration](https://dora.dev/capabilities/continuous-integration/) connects small integrated
-  changes with rapid tests and prompt repair or reversion after failure.
-  [Continuous delivery](https://dora.dev/capabilities/continuous-delivery/) develops deployability on demand,
-  supported by technical, organizational and architectural capabilities. It is distinct from deploying every
-  change. Reject transferring a software cadence or automated test's coverage to unrepresented physical use.
-- **Adopt the concurrent and iterative application principle:**
-  [SEBoK, Applying the Systems Approach, Application Principles](https://sebokwiki.org/wiki/Applying_the_Systems_Approach#Application_Principles)
-  supports concurrent, iterative and evolutionary work. Its lifecycle presentation does not establish a fixed
-  serial order of execution. Section :4.1 preserves overlap while making particular reliance
-  dependencies explicit.
+**What should stay ready?** In software, [DORA’s continuous integration](https://dora.dev/capabilities/continuous-integration/) combines at least daily integration with rapid checks and prompt repair or reversion. [Continuous delivery](https://dora.dev/capabilities/continuous-delivery/) calls for the ability to deploy on demand. Use these methods directly for the software they cover. In mixed systems, use rapid feedback where it can expose a mismatch. Decide separately how often to exercise the installation and when to deploy. [SEBoK’s application principles](https://sebokwiki.org/wiki/Applying_the_Systems_Approach#Application_Principles) allow work to overlap. Section 4.1 identifies which particular result another operation must wait for.
 
-The construction here connects the selected integration results to SYSE.10's ordinary assessment and,
-only when another choice is live, to C.11. The worked margin and changed buffer premise show the bounded
-consequence of that connection. They do not establish empirical superiority over a competent professional
+Our extension in §§4.1.1 and 4.1.3 tests transfer of a pass and of a failure separately. It connects the selected integration results to SYSE.10’s assessment and,
+only when another choice is live, to C.11. The applications in §§5.3–4 show how far the inference holds
+after a change in the conditions of use. They do not establish empirical superiority over a competent professional
 integration programme. Every arrangement depends on qualified domain models, equipment and tests where the use requires them. Include the cost of obtaining the
 qualification it needs.
 

@@ -103,13 +103,13 @@ For a claim about past performance, use evidence of what the person did and unde
 
 ### MDPE.28:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misreading | Consequence and repair |
+| Question | What to check or do |
 | --- | --- |
-| A possible reason for refusal is reported as the actual reason. | Report the answer and any reason the person gave. Where evidence of the reason is missing, leave it open. |
-| A courteous reply proves the whole task is complete. | Inspect whether pressure ceased and, if the person wants another action, whether it is available. |
-| The next action must be another invitation. | Let the person choose listening, rest, willing company, departure or another appropriate activity. |
-| The refusing participant is expected to help the inviter recover. | End the demand. If help is wanted, seek a separately willing source of it. |
-| Repeated staged refusals are credited with necessarily reducing distress. | Identify what was practised and observed. Use grounds suited to an emotional outcome before claiming it changed. |
+| Does a plausible reason explain this refusal? | Report the answer and any reason the person gave. Where evidence of the reason is missing, leave it open. |
+| Does a courteous reply show that the work is complete? | Inspect whether pressure ceased and, if the person wants another action, whether it is available. |
+| Must the person make another invitation? | Let the person choose listening, rest, willing company, departure or another appropriate activity. |
+| Does declining an invitation oblige the person to help the inviter? | No. End the demand. If help is wanted, seek a separately willing source. If none is available, check what the inviter can do without it (§4.2). |
+| Does rehearsing refusals guarantee less distress? | Identify what was practised and observed. Use grounds suited to an emotional outcome before claiming it changed. |
 
 ### MDPE.28:9 - Consequences
 

@@ -133,7 +133,7 @@ Identify the aspect of lineage the question concerns. Relevant histories can inc
 
 Could the later performer have learnt this feature from the proposed source in time? What traces distinguish borrowing from a shared predecessor or an independent response to the same constraint? Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
 
-Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question.
+Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question. For an inquiry into how an identified method changed and who took up a feature from whom, use [RMP.11](../rmp/42-rmp-11---explain-method-history-with-discriminating-evidence.md).
 
 #### MDPE.18:3.5 - Establish what surviving sources reveal about the practice
 

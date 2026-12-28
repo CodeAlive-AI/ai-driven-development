@@ -85,7 +85,7 @@ A coordination result can be a partial agreement plus an exact missing return.
 
 After authorized implementation, inspect the accepted result and the affected coupling assumptions. Reopen the relevant decision when a provider changes access, evidence applies to another configuration, an acceptance condition changes, a resource becomes unavailable or an affected party's commitment changes.
 
-When observation, actuation, supervision or feedback bears on the operating choice or its grounds, recover those relations and their delays through the current FPF control and temporal patterns.
+Where the work depends on coordination, [connect local decisions to changes of plan](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2342---what-can-we-leave-to-local-decisions-between-changes-of-plan). Establish the observation, action, supervision and feedback relations and their delays where the choice relies on them.
 
 An organization-design, capability-realization or product/service-engineering change returns to its owning practice. Keep a bounded operating adjustment local when that larger change is not needed.
 

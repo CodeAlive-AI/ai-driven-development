@@ -4,7 +4,7 @@
 
 A group uses a simple rule, `r(q,b) = q + q + b`, over real numbers. Here q is one supplied input value and b is a shared parameter. The immediate work is to obtain values, inspect dependence on b and change that parameter. Here we stipulate the arithmetic meaning. Applying the rule to a price or a measurement requires a separate subject interpretation.
 
-NOT.1 makes the operations explicit. A list of output values supports lookup at listed inputs. It does not necessarily support changing the rule or obtaining an answer at an unlisted input. NOT.2 fixes the references: both q occurrences use the same supplied value; b denotes the same parameter throughout this use. Parentheses or graph connections determine which operands each addition consumes.
+How should I draw the two occurrences of q? Try changing just one input. If the two places denote successive observations, a change to the second can leave the first intact. Here one supplied value must reach both places. Show the reader which uses a change to that value affects. The same b applies throughout this use of the rule. A list of outputs permits lookup at listed inputs. It can leave open how to change the rule or obtain a value at an unlisted input (NOT.1). Make the references and the grouping of the operands recoverable from parentheses or graph connections (NOT.2).
 
 For an operation graph, connect the input q to both inputs of one addition, then connect its result and b to a second addition. NOT.3 interprets those connections as addition of the supplied real values. With b=1 and q=0, 1 and 2, the outputs are 1, 3 and 5. A reader can obtain them by following the graph without a software implementation.
 
@@ -26,7 +26,7 @@ Now a participant asks that the output at q=1 become 4 while the coefficient 2 r
 
 If another participant also requires the old output at q=0 to remain 1, that requirement gives b=1. It conflicts with b=2 under the retained rule. The useful result is the conflicting pair of requirements and the assumption on which it depends. Silently choosing one edit would conceal the decision that the group must make.
 
-An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry.
+An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry. Suppose a note at q=1, b=1 says only “3”. The old formula and a reading of 3 could each account for it. Before replacing the entry, find the calculation that produced it or the observation it reports. If its origin remains open, enter the new prediction alongside the note and leave the question of agreement with observation open.
 
 ### NOT.Reference:4.4 - Change the operation and revisit the affected construction
 

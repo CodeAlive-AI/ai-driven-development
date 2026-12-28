@@ -10,7 +10,7 @@
 
 Use this method when attention, curiosity, identification, suspense or another reader experience matters to the work. It can also help identify why an account encourages misplaced confidence or directs attention away from a required distinction.
 
-Identify the intended effect, then examine a device in an existing passage or try it in the passage being composed. Compare what it adds, changes or removes. An available simpler treatment can help make the difference clear. For a choice or revision, weigh the contribution against its cost and preserve the relations the reader needs.
+Identify the intended effect. Where should the reader begin to feel or expect something, and where should that change? Try the passage with and without the device, or compare another way of inviting that response. For a choice or revision, weigh what the device adds against its cost and preserve the relations the reader needs.
 
 A reader may leave before the useful part, remember the wrong feature or take a vivid example for stronger evidence than it is. Each observation points to a different question about the passage.
 
@@ -54,9 +54,9 @@ For a design or an assessment, use the parts of this comparison that answer the 
 
 1. Identify the intended effect, such as attention, curiosity, emotional salience, identification, suspense, memory or willingness to continue.
 2. Identify the relations, qualifications or choices the reader still needs to recover.
-3. Identify the device at work or try one suited to the task. An analogy can introduce an abstract relation, an open question can invite attention, and repetition can keep a distinction available.
+3. What should the reader notice, wonder or still be able to do after the episode? At the point of need, find what is unfamiliar, easily missed or forgotten. Try an analogy for an unfamiliar relation, put an unresolved choice before its outcome to invite inquiry, or repeat a distinction just where it could be lost. If the experience itself fulfils the purpose, judge the device by that purpose. If the reader is to learn a method, [work back from the result](../exd/11-exd-3---coordinate-the-expression-of-an-explanation.md#exd3411---choose-how-the-reader-can-reason-before-writing) to the choice that the episode makes visible. Set the episode aside. How could the reader obtain the information needed to choose, and what change would call for a different choice? Give that reasoning where the reader will use it.
 4. For a comparison of devices, identify what each treatment adds, changes or removes in order, salience, wording or repetition. Use an available relevant alternative where it helps. For an actual response, establish what the reader reported or did. Examine prior knowledge and other conditions when they bear on a claim about change, independent understanding or the device’s contribution.
-5. Read the scenes together. After hearing one former library user describe the loss of a meeting place, an exhibition visitor can understand that person’s stakes. Placing the same testimony under “What every resident lost” extends the claim to other people. Examine what the sources establish about them. If the question concerns one person’s experience, the testimony may already suffice. Also examine consequential uncertainty, the limit of an analogy and any alternative the presentation conceals.
+5. Read the scenes together with their headings, transitions and repetitions. State the conclusion the arrangement suggests. Whom does it cover, with what certainty, and what alternatives might disappear from view? Compare that reach with the sources, including where an analogy ceases to hold. For example, one former library user’s testimony may explain that person’s loss of a meeting place. The heading “What every resident lost” needs grounds about the others.
 6. Report the finding. If an editorial choice is needed, keep, change or remove the device according to its contribution and cost. A sufficient simpler passage can be retained. Use `NSTD.6` for a qualified quality evaluation and `NSTD.8` for a learning question.
 
 Where voice matters, use NSTD.4’s speaking relationship and its selected examples or new treatment. A joke, intimate address or repeated question can change who seems to speak and how that speaker treats the reader. Compare the passage with its surroundings and the required voice. A device developed for an essay may need changing for an instruction or a decision notice.
@@ -75,7 +75,11 @@ When readers leave early, their responses or access conditions can help locate t
 
 Artistic language can carry atmosphere, felt experience or expression. A memorial may chiefly need that quality. A technical explanation may depend on a condition its metaphor obscures. Examine language-state facets when they help settle the relevant difficulty.
 
-Suspense may depend on an outcome that remains possible within the story, or on when the reader is given information about an outcome already fixed. Use NSTD.10 to construct a needed fictional or hypothetical alternative and NSTD.9 to assess competing readings. A withheld answer, a genuinely unsettled question and a missing premise offer different grounds for curiosity. A reader who knows the answer in advance may respond differently.
+Suspense may depend on an outcome that remains possible within the story, or on when the reader is given information about an outcome already fixed. Use NSTD.10 to construct a needed fictional or hypothetical alternative and NSTD.9 to assess competing readings.
+
+**What can the audience still wonder about?** Stop before the proposed revelation. Which possibilities have grounds in what the reader has encountered? What would each mean to someone they have been following? A reader can wonder what answer the narrator is withholding or how an unsettled question will turn out. If the outcome is known, try tracing how it could come about or when a participant might recognize it. If the reader has no reason to anticipate an alternative, look for an earlier sign of it that the material supports. To leave a question open, preserve the grounds for the competing readings. Where the evidence is simply missing, let the reader see the limit.
+
+Now reveal the same fact earlier. Which expectation changes, and what has the reader gained or lost in the intervening scenes? Keep the earlier disclosure if the experience it invites better serves the work. To establish what readers actually felt, examine their responses.
 
 ### NSTD.5:5 - Archetypal Grounding
 
@@ -257,7 +261,7 @@ Design engages the reader through particular choices of content and expression. 
 
 ### NSTD.5:11 - SoTA-Echoing
 
-Green and Brock's [transportation study](https://doi.org/10.1037/0022-3514.79.5.701) (2000) connects immersion with story-consistent beliefs. Dahlstrom and Ho's [science-communication analysis](https://journals.sagepub.com/doi/10.1177/1075547012454597) (2012) examines purpose, accuracy and whether narrative is suitable. These are historical anchors. Mengelkamp, Golke and Appel's [reading-goal experiments](https://doi.org/10.1002/acp.70036) (2025) found condition-dependent comprehension benefits, while overestimation remained across conditions. Georgiou et al.'s [narrative-memory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11852912/) (2025) distinguishes recall, recognition and summary. These findings motivate separate attention, recovery and confidence questions; they do not establish one universally superior engagement device.
+Green and Brock's [transportation study](https://doi.org/10.1037/0022-3514.79.5.701) (2000) connects immersion with story-consistent beliefs. Dahlstrom and Ho's [science-communication analysis](https://journals.sagepub.com/doi/10.1177/1075547012454597) (2012) examines purpose, accuracy and whether narrative is suitable. These are historical anchors. Mengelkamp, Golke and Appel's [reading-goal experiments](https://doi.org/10.1002/acp.70036) (2025) found that the effect on comprehension depended on the condition. In each condition, readers on average overestimated their performance (Tables 1 and 2). Georgiou et al.'s [narrative-memory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11852912/) (2025) distinguishes recall, recognition and summary. These findings motivate separate attention, recovery and confidence questions. The studies leave open which way of engaging a reader will work best for a particular task.
 
 Use these source contributions for the questions they address.
 

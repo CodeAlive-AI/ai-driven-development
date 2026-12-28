@@ -66,8 +66,8 @@ a project concerns a scene, ecology or niche, identify the participants, systems
 in that setting. If the claim is that these participants form a larger cultural whole, establish what holds them together (MDPE.24).
 
 When a formal assignment matters, use `A.2.1` to identify the assignment, its holder, the
-kind of relation the assignment establishes, the local role, relevant participants and scope. For attribution of particular work to a
-performer, use `F.6` with evidence of who did it. Where the question concerns capability,
+kind of relation the assignment establishes, the local role, relevant participants and scope. For a claim about a dated work occurrence,
+establish who performed it under `A.13` and the occurrence under `A.15.1`. Use `F.6` to test whether they performed that work under the particular assignment. Where the question concerns capability,
 authority, permission, participation or a resource instead, describe that relation directly.
 An existing role label may name a responsibility while leaving actual performance open.
 
@@ -136,12 +136,16 @@ Use relevant findings from `MDPE.12`, `MDPE.13`, `MDPE.17`, `MDPE.18` or `MDPE.1
 
 If a change is wanted, select the relation by its expected contribution and the cost of changing it, including effects on other work. A recurring social practice, another qualified teacher, instrument maintenance, an audience comparison or better access to one archive passage may address the need. Use an existing arrangement when it already supplies the requested relation.
 
+**Why was the opportunity unused?** Start with the people the occasion was meant to serve, including those missing from the attendance list. Could they learn about it, [gain admission](35-mdpe-13---design-how-music-or-dance-variants-are-recognized.md#mdpe1334---compare-existing-alternatives-or-develop-a-different-design) and use what was on offer when they needed it? A musician might get a place but miss the sound check. A dancer might find a willing partner only after the last suitable track. Trace a missed occasion to the first break, then ask what else would have prevented participation had that break been repaired. Seek evidence of interest and reasons for declining from those concerned. Empty places can leave demand unknown.
+
+If the same people could perform with some partners, compare a change of partners with a change of instruction. Keep track of who met whom and who lacked a partner. Follow the proposed exchanges in both directions. A new match can cost someone else their only chance to practise. Recheck what help each participant gives, what each learns and who could meet again after the extra support ends.
+
 #### MDPE.22:3.3 - Compare existing arrangements or develop alternatives
 
 For a choice, compare feasible ways to meet the need, including existing provision. Follow a participant through the proposed change. What else could still prevent the performance? Combine changes when neither works alone. For a dance practised only in class, options could include the following.
 
 - add a recurring social practice with suitable music and varied partners;
-- change the teaching Method so class Work includes partner response and uncued use;
+- change the teaching Method so dancers practise responding to each other in class without the teacher’s prompts;
 - develop another organizer and teacher rather than add more learner places;
 - partner with an existing event instead of creating a new venue; or
 - keep the class as a stage or fitness practice and stop claiming social-practice transfer.
@@ -180,7 +184,7 @@ cultural outcome, if any, the evidence establishes. Use evidence specific to a c
 | “The competition category was added.” | What differences does its rule permit participants to present or selectors to choose? For a question about its application or consequences, which entries were selected, and whose work or burden changed? |
 | “The robot performed.” | Can the configured performing whole, operator capability, maintenance, calibration, safety and event provision support another occurrence? |
 
-A completed trial may establish success, failure, no change or worsening, or leave a particular result unclear. If people attend a weekly event but learner pairs do not perform the intended action, report both facts and any extra help supplied. An event can function as an opportunity while the learner pairs still fail the specified performance criterion. A decision to keep, change or stop depends on the actual remit and costs. Choose another test only when it is feasible and its likely contribution warrants the work, including the design.
+A completed trial may establish success, failure, no change or worsening, or leave a particular result unclear. If people attend a weekly event but learner pairs do not perform the intended action, report both facts and any extra help supplied. An event can function as an opportunity while the learner pairs still fail the specified performance criterion. A decision to keep, change or stop depends on the actual remit and costs. Carry out any promised test or identify the obstacle. Choose an optional test only when it is feasible and its likely contribution warrants the work, including the design.
 
 A later difference may reflect the intervention, another simultaneous change or a
 change in the participants. For a claim that the intervention contributed, use
@@ -210,33 +214,36 @@ that effect through `C.28`. A report of an unsuccessful or inconclusive trial ca
 Use `MDPE.24` for a separate question about the identity or formation of a larger whole. To examine possible future
 trajectories of the practice, use `MDPE.20`. A local observation can contribute to either inquiry within its actual scope.
 
-A compact return can read:
+**Did the dancers need the teacher’s prompt?** Keep the music, contact and partner cues the dance calls for. Identify who chooses when to move and how the other dancer can tell. To distinguish following the partner from repeating a count, look for occasions when those give different entrances ([MDPE.15 §4.6](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1546---examine-or-design-a-representative-trial)). Check what each dancer could perceive, what they did and which cue they used. A prompt can be offered without being used.
 
-> A festival added a three-hour social-practice block, prepared two organizers, and changed the music and floor
-> arrangement for a named partner-Dance use. At the second event, twelve learners attempted uncued
-> partner-responsive work with varied partners. Eight completed it without cues and four needed teacher cues. The event
-> relation obtained and the mixed receiving result was observed under the changed arrangement. Causal contribution
-> was not tested. Suppose two further protected trials have available participants and a useful window, and their expected contribution warrants the design, teaching and participant burden; the project selects them to address the
-> remaining cue dependence.
+If it is safe to do so, give the pair time to complete an attempt before helping. A prompt that gives away the answer, even by its predictable timing, can leave independent performance untested. A missed response before help and a successful one afterwards establish that sequence for this attempt. Where help must stay in place, report what the pair did with it.
+
+To decide where to keep a teacher available, compare how the same dancers respond with and without prompts under the partner changes that matter. Repeated recovery with help after missed responses can justify keeping that help available while the dancers practise the exchange. If they already respond to those partners on their own, reconsider the extra provision (§3.4). To claim that a particular prompt is necessary, establish why the other ways of meeting the requirement would fail. Keep the decision as narrow as the comparison (§4.1).
+
+For a further trial, check whether the participants can take part in time. If the trial is due, say what the commitment requires and identify any obstacle. If it is optional, explain which finding or choice it could affect and why that warrants the work.
 
 ### MDPE.22:4 - Worked Cases
 
 #### MDPE.22:4.1 - A failed social-Dance support trial changes the next decision
 
-In this constructed example, two workshops teach a partner-Dance Method, but learners have no recurring setting for uncued use with varied
-partners. The project compares another workshop, a new guided practice, and a suitable music-and-practice block
+In this constructed example, two workshops teach a partner-Dance Method, but learners have no recurring setting for responding to varied partners without a teacher’s prompt. The project compares another workshop, a new guided practice, and a suitable music-and-practice block
 inside an existing social event. It chooses the block in the existing event because the hosts can arrange the music, floor, on-site hosting, admission
 and experienced partners without creating another venue.
 
-The host and DJ carry out the authorized event change. The advertised block runs with suitable music, a usable floor and the named host. Seven learners complete short dances with experienced partners. During the rotation, learner–learner pairs also try an uncued restart. Each observed pair has time to respond before the teacher intervenes. In those attempts the pair loses the response and the teacher restores timing. Experienced partners do more supporting work than planned. Attendance increases.
+The host and DJ carry out the authorized event change. The advertised block runs with suitable music, a usable floor and the named host. Seven learners complete short dances with experienced partners. When the learners rotate into pairs with one another, they also try to restart after a pause. One dancer chooses on which beat to ease the pressure through the contact. The other is to restart one beat later. The DJ keeps a steady pulse at a tempo that gives the dancers time to feel the change and prepare. The teacher waits through the intended restart. In every observed attempt between learners the response falls outside the agreed timing. The teacher then helps the pair recover the timing. Experienced partners do more supporting work than planned. Attendance increases.
 
-The organizers can report that the event provided the intended opportunity and that the learner pairs observed in the uncued restart did not meet the
-performance criterion. If the learners had danced only with experienced partners, their work together as learner pairs would still be untested. The teacher and experienced partners supplied extra help. The project did not test the causal
-contribution of the event. Providing the opportunity alone did not suffice for those pairs. The project can reserve the teacher and partners for one more protected trial. It chooses that trial because successful uncued partner response with the revised teaching and rotation would support keeping that combination. It adds uncued partner recovery to the
-teaching method and introduces guided rotation. Allow time for an uncued restart before anyone helps. If that combination still fails, the
-project can investigate the missing capability or revise the teaching method.
+Suppose the host now wants every learner to try a restart with another learner. In a single rotation with just these seven learners at most three such pairs can dance at once. A second rotation could include the seventh with a willing learner who dances twice. Check the time and what each would give up. Exchanging partners can extend the opportunity even if nobody has yet learnt to make the restart.
+
+The organizers can report that the event provided the intended opportunity and that the observed learner pairs missed the restart before the teacher helped. If the learners had danced only with experienced partners, their work together as learner pairs would still be untested. The teacher and experienced partners supplied extra help. The project did not test the causal
+contribution of the event. Providing the opportunity alone did not suffice for those pairs. The project can reserve the teacher and partners for one more protected trial. It adds practice in reading one another’s release and introduces guided rotation. The host arranges the changes of partner. Leave the choice of beat to the dancer giving the cue and time for the other to respond before anyone helps. If they can restart together without the teacher’s prompt, the project has grounds to keep that combination of teaching and rotation. If it still fails, check what each partner could detect and when, and whether the cue meant the same thing to both. Use the result to decide whether to change the conditions, develop a capability or revise the teaching.
 
 Consider the same failed result with no teacher and partner time left for a trial that could change the immediate choice. The project can stop treating provision of another event as a sufficient remedy. The documented opportunity, receiving failure and extra help already justify that conclusion. If a later question depends on distinguishing a skill gap from a problem in the teaching method and a useful comparison becomes feasible, the project may then choose it.
+
+**How would we report a mixed result?** Consider a different festival and use the same distinctions (§3.6).
+
+> We added a three-hour social practice session, prepared two organisers and changed the music and floor layout for social partner dancing. At the second event twelve learners danced with different partners. Their partners varied the moment of release across pauses while the count stayed the same. We gave each learner time to respond before offering help. Before any teacher prompt, eight adjusted their entrances to the changing releases and identified the partner’s release as their cue. Four failed to adjust before help, then came in on the teacher’s prompt and reported using it. We have yet to establish what difference the new support made.
+>
+> We have time and willing partners for two more protected trials. We want to decide when to have a teacher present next term. We will compare how the four manage changes of partner with and without the teacher’s prompts. Where they follow the new partners on their own we can consider withdrawing that help. Where they repeatedly miss the release on their own but can restart with help, we will keep the teacher available and work on the exchange. That choice warrants the effort of organising, teaching and taking part in the trials.
 
 #### MDPE.22:4.2 - Algorave needs more than live-coding software
 
@@ -288,7 +295,7 @@ Check the result against the question. An archive user may need only an access f
 2. What support was required, available or missing during the relevant period?
 3. For a comparison, which feasible ways to supply or retain support matter, and what does the comparison establish? For a recommendation or decision, what supports it?
 4. If a change is in question, what was proposed or authorized, and what work, if any, did a provider carry out?
-5. Which intended support was available, and who actually used it?
+5. Which intended support was available, and who actually used it? If independent response matters, could the partners choose and respond to each other before anyone helped?
 6. Which subsequent work or outcome is documented, including a teaching choice, failure, worsening or uncertainty?
 7. For a decision, what supports keeping, revising, branching, reversing or stopping? For a claim about cause, what evidence distinguishes the contribution of the change?
 
@@ -311,7 +318,7 @@ When checking those conclusions, consider whether
 | --- | --- |
 | “Build a community around the new style.” | Identify the practice and the surrounding participation, teaching, event, recognition or memory relation needed to sustain it. Establish what already supplies that relation. |
 | “The platform will solve distribution.” | Identify the publication, discovery, access, recommendation, payment, moderation or support service that the task requires. Use suitable evidence of actual uptake for a claim that someone received or used it. |
-| “Add another class.” | Establish what the existing arrangement already supplies and whether the question leaves a gap in capability, uncued transfer, opportunity, organizing work, partner mix, recognition or continuity. |
+| “Add another class.” | Establish what the existing arrangement already supplies and whether the question leaves a gap in capability, transfer using only the cues available in the intended performance, opportunity, organizing work, partner mix, recognition or continuity. |
 | “The event happened, so the practice changed.” | Report the event within its scope. Use suitable evidence about later performance, transmission, recognition, selection or reproduction for a claim about subsequent practice. A claim about what caused a change needs a further basis. |
 | “The infrastructure exists, so users can use it.” | Establish whether the relevant permission, time, configuration, capable provider and access were in place. For a claim of actual use, examine what the intended users did. Use a new test when the remaining question warrants it. |
 | “Copy the successful festival, school, or platform.” | Identify which relations were present in the earlier case and which can be supplied in the receiving setting. Support any claim that a particular relation caused the earlier result before relying on that causal explanation. |
@@ -375,7 +382,7 @@ or widely reported case for the claims its content and authority actually suppor
 
 | Related result | Use here |
 | --- | --- |
-| `E.10.ROLE`, `A.2.1`, and `F.6` | Use them to resolve ambiguous role wording, establish a formal assignment or attribute performed work where those distinctions matter. Ability, authority and actual performance each require grounds concerning the relevant participant. |
+| `E.10.ROLE`, `A.2.1`, and `F.6` | Use them to resolve ambiguous role wording, establish a formal assignment or test whether particular work was performed under that assignment (§0.1). Ability, authority and actual performance each require grounds concerning the relevant participant. |
 | `MDPE.21` | Use the style-development account to identify which supporting relation an existing or proposed practice arrangement needs, including support worth retaining. |
 | `MDPE.12` and `MDPE.13` | Use suitable observations of performance, recognition or selection to establish what the environment did or did not support. |
 | `MDPE.17` | Use `MDPE.17` to design a receiving arrangement or to establish provision, access, the receiver’s performance or a source’s contribution. A positive finding can establish adequate support. |

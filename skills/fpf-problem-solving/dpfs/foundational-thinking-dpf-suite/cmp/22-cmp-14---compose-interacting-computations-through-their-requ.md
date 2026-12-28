@@ -73,7 +73,7 @@ Construct a repair from the failed premise. Common choices have different costs:
 | An intervening write invalidates a read | Use a single indivisible operation if available, or validate and update atomically. On mismatch reread and recompute. | The primitive must cover the relevant state; retries have a progress cost. |
 | Intermediate state is observed inconsistently | Serialize the affected operation, protect its critical region or publish an immutable result. | Waiting, ownership or retained copies replace the former interference. |
 | A repeated message repeats an effect | Identify the logical request and combine effect application with remembering its result. | Keep the identifier and result while any attempt or duplicate can still arrive. Rely on repeatability alone only if intervening work cannot make the retry change the required effect or reply. |
-| Components wait in a resource cycle | Impose a shared acquisition order or another cycle-breaking protocol. | All participating acquisitions must follow the rule; starvation remains a separate question. |
+| Components wait in a resource cycle | Order all resources and require each new acquisition to rank strictly above every resource still held. In a cycle each wait would lead to a higher rank and eventually back to the starting rank. | Cover every participating acquisition. Fair access and eventual release need their own grounds. |
 | The cost of the proposed coordination threatens the intended use | Determine whether a cheaper implementation can still supply the promised observation. If the observation itself must change, establish what the existing commission already permits. For a change outside those terms, obtain the decision of whoever holds that right, including a joint decision when required. | Establish what the receiving algorithm can conclude under the agreed result specification. |
 
 For a repair, use the original failing trace to explain the changed behavior when that trace is available and informative. Justify the property over the interaction family the receiver needs. A new composition may admit a direct argument from its transition rules before any run has taken place.
@@ -92,9 +92,9 @@ Test the relevant lost-progress case: an unavailable participant, an indefinitel
 
 Relate the detailed execution to the promised higher-level operation. Some implementation steps may leave the chosen observation unchanged. That permits a coarser description, but hiding indefinitely many such steps can conceal lost progress; qualify the correspondence accordingly.
 
-For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Also check that any required outcomes remain available. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
+For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Also check that any required outcomes remain available. When another participant chooses the next operation, use CMP.12 §4.5 to check each promised option at every relevant decision, including after hidden steps. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
 
-Return the constructed coordination procedure, the result it supports and the assumptions the next user must retain. If a supplier changes its operation, memory rule, failure behavior or response promise, reopen the dependent composition. Use the common result-cost comparison and C.11.DUA when deciding whether another experiment, formal argument or alternative implementation would change the next move.
+Return the constructed coordination procedure, the result it supports and the assumptions the next user must retain. If a supplier changes its operation, memory rule, failure behavior or response promise, reopen the dependent composition. Provide the required evidence and run any prescribed experiment. For optional work, use the common result-cost comparison and C.11.DUA §4.2. What would another experiment, proof or implementation add to the answer, its grounds or its use?
 
 ### CMP.14:5 - Archetypal Grounding
 
@@ -179,7 +179,7 @@ Sequential intuition can hide an interleaving between a read and its use. An ato
 - Initial conditions and each relevant component or environment step support the shared invariant or protocol relation.
 - A proposed repair changes the offending interaction and its general transition family.
 - Progress uses named scheduling, delivery and failure assumptions; a finite timeout has its own qualified outcome.
-- A replacement preserves the observations and progress required by its receiving context, with physical realization checked where that correspondence matters.
+- A replacement preserves the observations, choices and progress required by its receiving context, with physical realization checked where that correspondence matters.
 
 ### CMP.14:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -212,7 +212,7 @@ When reasoning about a concurrent implementation by using an abstract atomic spe
 
 Which interference may a component assume? **Adopt** the memory-model parameterization demonstrated by [Lahav and colleagues' rely/guarantee treatment of causally consistent shared memory](https://arxiv.org/abs/2305.08486) as a boundary on :4.2–4.3. Sequential interleaving is a convenient comparator, while weaker visibility needs a compatible semantics and reasoning rules. Retaining the simpler model is justified when the implementation supplies its conditions. Otherwise synchronization, the algorithm or the claimed observation must change.
 
-When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol incurs persistence and recovery costs. It can be cheaper to allow an uncertain result or justify safe repetition under §4.4. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
+When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol incurs persistence and recovery costs. If the task permits an uncertain result, returning it can cost less. Another option is to justify safe repetition under §4.4. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
 
 ### CMP.14:12 - Relations
 

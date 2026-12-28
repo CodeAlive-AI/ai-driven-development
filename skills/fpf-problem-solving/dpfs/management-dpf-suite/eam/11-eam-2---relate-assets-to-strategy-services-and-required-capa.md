@@ -29,7 +29,7 @@ Compare the needed capability with an applicable account of the present arrangem
 
 If the choice of means is open, test whether the proposed asset is needed. A different provider, a shared service, an operating change or a permitted change in demand may supply the contribution. If the commission asks whether a specified arrangement can work, evaluate it on its own terms. A decision to change those terms belongs to the party with that authority.
 
-Return the supported relations and the next asset question. Stop when they are sufficient to generate or compare options. Reopen when the service, outcome priority or a relied-on capability changes.
+Give the supported answer about the required contribution. For a specified arrangement, this can settle whether it will serve. When alternatives are needed, identify what matters to generating or comparing them. Reopen when the service, outcome priority or a relied-on capability changes.
 
 ### EAM.2:5 - Archetypal Grounding
 
@@ -69,6 +69,6 @@ A serious starting alternative is to trace the investment through the organizati
 
 ### EAM.2:12 - Relations
 
-[EAM.1](10-eam-1---frame-the-engineered-assets-and-required-outcomes.md) supplies the asset question; [EAM.4](13-eam-4---assess-demand-and-service-need-for-asset-decisions.md) qualifies demand and [EAM.6](15-eam-6---assess-asset-capacity-resilience-and-interdependence.md) compares capability. [EAM.7](16-eam-7---generate-ways-to-supply-an-asset-dependent-service.md) develops alternatives. [OPS.1](../ops/29-ops-1---identify-the-operating-system-commitments-and-flow-u.md) supplies service and commitment facts; [SYSE.5](../../engineering-dpf-suite/syse/26-syse-5---develop-an-engineered-system-s-functional-organizat.md) supplies functional-organization and bearer alternatives. [FPF A.6.F](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/22-a-6-f---function-and-functional-precision-restoration.md) supports function-like claims when their meaning requires restoration.
+[EAM.1](10-eam-1---frame-the-engineered-assets-and-required-outcomes.md) supplies the asset question; [EAM.4](13-eam-4---assess-demand-and-service-need-for-asset-decisions.md) qualifies demand and [EAM.6](15-eam-6---assess-asset-capacity-resilience-and-interdependence.md) compares capability. [EAM.7](16-eam-7---generate-ways-to-supply-an-asset-dependent-service.md) develops alternatives. [OPS.1](../ops/29-ops-1---identify-the-operating-system-commitments-and-flow-u.md) supplies service and commitment facts; [SYSE.5](../../engineering-dpf-suite/syse/26-syse-5---develop-an-engineered-system-s-functional-organizat.md) supplies functional-organization and bearer alternatives. [FPF A.6.F](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/30-a-6-f---function-and-functional-precision-restoration.md) supports function-like claims when their meaning requires restoration.
 
 ### EAM.2:End

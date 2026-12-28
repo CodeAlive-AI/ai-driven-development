@@ -51,7 +51,7 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 ### A.11:2 - Solution
 
-Work back from the decision to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, stop unless a complete assessment is required. If it fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm45---choose-the-public-owner-by-problem-and-scale). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 
@@ -105,7 +105,7 @@ These are continuation alternatives, not a single admission-result vocabulary. A
 
 The proposal is to add a root `U.CoolingPumpInLoopL` with the same membership rule. The four gates give one result. Composition already expresses the selection without loss; the proposed extension coincides with the local kind; the new root admits no additional claim or maintenance action; and the P-18 boundary is already supplied by the local rule. Retain that local classification. If the proposal is carried into an E.24.UK decision, record `local-kind` through the existing C.3.2 declaration. If later work needs a claim the local classification cannot express, reopen that loss and the applicable admission test; the useful project label remains available in the meantime.
 
-A retained addition also needs a reopen condition. Reconsider the parsimony finding and admission under its governing rule when usage collapses, overlap is discovered, an existing expression becomes adequate, the boundary becomes fuzzy, or the name hides the underlying claim. A scheduled review is useful only when it helps detect such a change.
+**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
 
 ### A.11:4 - Bias-Annotation
 

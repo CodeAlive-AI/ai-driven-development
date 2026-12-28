@@ -45,6 +45,8 @@ Decide the strength of the needed conclusion. Transferring one equation, constru
 
 Specify the source objects' target counterparts and the operations or relations that interpret each required primitive. Give a construction rather than a matching name. If an operation is to be recovered through a defining condition, establish that a result exists and is determined to the degree required by the source.
 
+To find an interpretation, leave the images of the primitives open. Translate the defining laws into conditions on those images in the target. Use the target’s operations to solve them together. If several assignments satisfy the laws, ask which further requirements distinguish them. One assignment can witness existence. A conclusion meant to survive an unspecified choice must follow for every admitted assignment.
+
 Respect the domains and arities. A binary operation needs two admitted inputs; a relation needs the participants on which it is asserted. When the source uses equivalence classes, establish that different representatives give equivalent interpreted results. MATH.2 supplies the detailed quotient test.
 
 Extend the interpretation through constructed expressions. Interpret each input, then interpret the operation applied to those inputs. A composite expression is handled by repeating this rule through its construction. MATH.5 develops the extension from generators when the source is presented that way.
@@ -91,7 +93,7 @@ Carry the intended calculation, construction or argument into the receiving acco
 
 A changed primitive, quantifier range or allowed-map class can change the comparison. Revisit the affected construction and its argument. Keep conclusions whose ingredients and conditions are unchanged.
 
-For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For a computational or working-method application, C.29 and C.29.2 supply the further correspondence and execution questions. Mathematical agreement can then inform the application through those explicit connections.
+For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For an application, use C.29 to relate the mathematics to the subject, C.29.2 to develop a missing computation and C.29.3 to check its execution and interpret the result. Mathematical agreement can then inform the application through those explicit connections.
 
 ### MATH.18:5 - Archetypal Grounding
 

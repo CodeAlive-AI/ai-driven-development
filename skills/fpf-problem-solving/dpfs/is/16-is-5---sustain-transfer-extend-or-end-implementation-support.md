@@ -58,7 +58,7 @@ Use a sufficient current arrangement directly. Where provision remains open, ass
 | Continuation | What must be obtained | What would make the choice inappropriate |
 | --- | --- | --- |
 | Retain the present help | A dependable contribution under ordinary demand and agreed terms. | The provider cannot continue, the contribution no longer matters, or its burden exceeds its benefit. |
-| Reduce help or reserve it for exceptions | Remaining support suffices for routine work. The recipient or service can detect exceptions and secure help in time. | Unrecorded rescue still carries the work or exceptions can pass unnoticed. |
+| Reduce help or reserve it for exceptions | Remaining support suffices for routine work. The recipient or service can detect exceptions and secure help in time as required. | The reduced arrangement cannot meet a requirement for detecting exceptions or providing timely help, including any individual guarantee. |
 | Transfer provision | Another provider can obtain the required inputs, perform the operation and supply its result in a form the continuing work can use. | Only files or a role title have moved. |
 | Develop recipient capability | Development or provision appropriate to the holder, with evidence of performing the required operation under the intended conditions. | Acquisition by this holder is not wanted, or the necessary development, provision or time cannot be supplied. |
 | Replace the obtaining way | A different qualified source, tool, service or Method can supply the result. | Its limits or access exclude the actual cases. |
@@ -81,11 +81,11 @@ For late questions from earlier work, establish which obligations the governing 
 
 #### IS.5:4.4 - Qualify ordinary use and maintain the contributions that can change
 
-Use existing evidence when it answers the question under the relevant conditions. Obtain further evidence when it can change the finding, its grounds or a decision enough to warrant the work. For example, establish whether the recipient recognized the escalation condition without prompting, or whether the service met demand after its introductory subsidy ended.
+Use existing evidence when it answers the question under the relevant conditions. Check the terms of the undertaking (IS.3 §4.6). If a demonstration is still due, make sure it takes place on the agreed terms, even when earlier work establishes the capability. When further inquiry is optional, what could it change in the finding, its grounds or a decision? Seek that evidence if the gain warrants the effort, delay and work displaced. For example, establish whether the recipient recognized the escalation condition without prompting, or whether the service met demand after its introductory subsidy ended.
 
 Use evidence of the result and the help it required. Correct performance with repeated expert intervention can establish what the combined arrangement achieved. Determine which operations the recipient performed before attributing individual ability. One case can identify a missing input without yielding an estimate of the failure rate.
 
-Provide a correction route proportionate to the consequential change. The performer should know where to return a missing input, questionable answer or obsolete instruction; the responsible supplier must be able to receive that return. A low-risk personal practice may need only a maintained source and an available specialist. A service whose wrong result can harm others may require stronger monitoring, response and interruption arrangements from its governing professional practice.
+Provide a correction route proportionate to the consequential change. The performer should know where to report a missing input, question an answer or flag an obsolete instruction. In each case the responsible supplier must be able to receive the report. A low-risk personal practice may need only a maintained source and an available specialist. A service whose wrong result can harm others may require stronger monitoring, response and interruption arrangements from its governing professional practice.
 
 Different contributions need different maintenance. A target-specific explanation can become obsolete when the target Method changes. A local access instruction can fail after a software change. A support strategy can become unsuitable when recipient preparation or workload changes. A source of research evidence can change the claim about why the practice works. Establish which claim or provision the change affects. Make an authorized change within your remit or take the open question to the relevant holder.
 
@@ -131,7 +131,7 @@ The first proposal is to close support after a final webinar. Following actual u
 
 The source owner can maintain access. A specialist is available for unusual source interpretation on named days. The technical lead agrees to hold affected release recommendations until a qualified response arrives. Urgent work needs a separately qualified route. The plan assigns particular contributions now supplied by the outgoing specialist. The lead can decide to defer. The recommendation requiring specialist interpretation waits for the reply. For an urgent promise, inspect when the specialist and the lead would need to act, including any allowed coincidence of urgent requests. Separate reviews compete for time. A reusable interpretation can cover several cases if each case meets its conditions and the teams can use it by their deadlines.
 
-A representative transfer case includes an unavailable edition. The analyst returns the missing input, the source owner supplies the recoverable edition, the subject specialist interprets the consequential ambiguity, and the technical lead uses that result. This establishes receipt and use for that case. A failure rate or qualification across other technical subjects needs additional evidence.
+A representative transfer case includes an unavailable edition. The analyst reports which edition is unavailable. The source owner retrieves it from the archive and makes it available to the analyst. The subject specialist interprets the consequential ambiguity, and the technical lead uses that result. This establishes receipt and use for that case. A failure rate or qualification across other technical subjects needs additional evidence.
 
 The two learners continue their qualified practice under HCD. The other four continue ordinary reviews. The temporary provider transfers two unfinished queries to the agreed successors with their actual receiving uses, then ends its participation. If the source owner had no access to the archive, the transfer would remain incomplete despite the webinar and copied materials.
 
@@ -173,7 +173,7 @@ Recipients may reasonably prefer dependable provision to mastery of a rare opera
 
 | Misuse | Repair |
 | --- | --- |
-| Declare sustainability because supported performance was good. | Establish what support ordinary use requires and whether that support remains available. Use a new observation where existing evidence is insufficient and the result warrants its cost. |
+| Declare sustainability because supported performance was good. | Establish what support ordinary use requires and whether that support remains available. Use sufficient evidence already available. Add an optional observation if what it could settle warrants the cost. Meet any separate requirement to demonstrate the work (§4.4). |
 | Require every recipient to become self-sufficient. | Compare wanted capability with dependable external supply. |
 | Transfer a folder and assume the role has transferred. | Identify the action that assigns responsibility. For a continuing service, also establish how the successor can provide what receivers need. |
 | Scale a successful local strategy unchanged. | Recover the new receiving work and consequential differences. |

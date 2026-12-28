@@ -1,0 +1,15 @@
+## HCD.Application:4 - APP-HCD-03 - Constructed continuation, Method repertoire and culture
+
+This example stipulates the development and cultural evidence for Engineer-E27, `CapabilityDevelopmentTeam-E27` and `ReleaseWork-R9`. It illustrates conditional findings. To report participation, performed work, method status, achieved capability or cultural use in a real setting, establish the corresponding fact there.
+
+The intended later work is an independent review of AI-assisted mixed physical and software release claims. It includes checking configuration impact, challenging a plausible wrong AI output, returning auditable evidence, justifying action or refusal, and using safety and maintenance specialist contributions within their scope. The example supplies a compatible HCD.14 proposal to retain familiar trace and specialist-return practice and replace one cue-led correction exercise with action/refusal contrasts and a fresh uncued counter-hypothesis case.
+
+| Independent Method question | Constructed first result | Boundary preserved |
+| --- | --- | --- |
+| HCD.15: can development continue under relevant change? | Even with cases, coaching and a route to specialists, the learner and provider both need protected time. HCD.15 §5.1 returns `continuing-arrangement-blocked`. Secure the allocation and check what still applies after changes to sources, release requirements, configuration, support or authority (HCD.15 §5.3). | A proposed arrangement leaves participation, development and performance to establish. |
+| HCD.16: which repertoire claim changes? | Retain the trace and specialist return at their admitted scope. Withdraw the unsupported independent-learning claim. In HCD.16 §5.1 comparing helped corrections with performance on a fresh case after both practices needs three learner-hours and two provider-hours. Half a provider-hour leaves the comparison open. A later window can permit `further probe`. | Observing independent performance after both practices leaves their relative effects open. To apply findings from other fields to release engineering, establish the grounds for transfer. |
+| HCD.17: what cultural continuation is warranted? | In 2026-Q4 these trainers elicit a response before naming a particular rival, give feedback and arrange a retry. The session records support `continue` with materials and coaching. Before reducing refreshers, look for what the same trainers sustain on comparable tasks with less help (HCD.17 §5.1). | This leaves open what new trainers can acquire from the material, what learners can do without a cue, wider adoption and long-term retention. |
+
+An HCD.14 proposal can inform HCD.15 or HCD.17. Observed HCD.15 use can inform HCD.16, and its repertoire finding can inform HCD.17. For each use, check the person or population, later work, status, conditions, evidence period and authority. Use a suitably qualified substitute if the original result does not apply, or state the missing basis.
+
+These stipulated case inputs supply no observations for the ReleaseWork-R9 missing-value table below.

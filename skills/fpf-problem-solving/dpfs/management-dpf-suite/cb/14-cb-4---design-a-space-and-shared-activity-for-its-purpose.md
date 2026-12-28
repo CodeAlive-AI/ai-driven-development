@@ -13,7 +13,7 @@ The subject is the arrangement of an interaction: its participants, purpose, mat
 
 The organiser needs a credible purpose and relevant contributions, such as CB.1 and CB.2 supply, and an account of participants' access and preparation. CB.3 helps establish entry conditions. The activity's domain supplies the content and criteria for professional conclusions.
 
-**Ordinary non-use.** Keep an existing interaction that supplies its result at acceptable burden. Use a resource or individual service when it can answer the receiving need without mutual activity. A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
+**Ordinary non-use.** You can keep an interaction that delivers the result at acceptable cost to the participants. If a resource or individual service could meet the need, compare the effort and what participants would lose by working separately (CB.1). A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
 
 ### CB.4:2 - Problem
 

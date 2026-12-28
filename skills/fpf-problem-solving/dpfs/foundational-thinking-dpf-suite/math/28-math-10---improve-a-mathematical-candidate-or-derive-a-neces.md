@@ -44,7 +44,7 @@ These errors share a missing connection between what can vary, what the variatio
 
 State the candidate, the conditions to retain, the scalar quantity and the conclusion sought. Write the candidate as `x` and the quantity as `J(x)` when that notation helps. For minimization, smaller values of J are preferred; for maximization, reverse the comparisons below.
 
-Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior.
+Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior (PHY.7 §§4.1–4.3).
 
 Distinguish a search for one improving change from a claim of local or global optimality. Local optimality concerns a specified neighborhood of the candidate; global optimality concerns all candidates admitted by the problem.
 
@@ -154,7 +154,7 @@ Now include a restoring potential. In dimensionless variables, use the harmonic-
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 
-This example uses a supplied classical model. Constructing an appropriate action for an unfamiliar physical system is a further physical and mathematical modeling task.
+This example uses a supplied classical model. For an unfamiliar physical system, use PHY.7 §§4.1–4.3 to check whether such a principle applies, construct the action and establish which variations it allows.
 
 ### MATH.10:6 - Bias-Annotation
 

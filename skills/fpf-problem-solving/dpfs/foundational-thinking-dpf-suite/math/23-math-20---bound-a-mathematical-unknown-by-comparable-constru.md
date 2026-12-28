@@ -10,7 +10,7 @@ Use this pattern when obtaining a mathematical value or object is difficult, but
 
 Examples include bounding a best attainable value by a feasible construction and an inequality, enclosing a set between simpler sets, or converting an equation residual into a bound on solution error. The common method is to build and justify the comparison, then determine what it permits next.
 
-**First useful move:** name the unknown and one comparison that would change the next action. A single feasible construction can settle an existence question or one side of an optimum bound. A proved enclosure can exclude a region. Construct only the bound the current question needs.
+**First useful move:** name the unknown and one comparison that could settle the question or guide the next action. A single feasible construction can settle an existence question or one side of an optimum bound. A proved enclosure can exclude a region. Construct only the bound the current question needs.
 
 The reader needs elementary inequalities, sets and functions. The examples introduce their graph and set constructions; the residual example also uses linear equations and an inverse map. More specialized bounds require the properties of the mathematical objects involved.
 
@@ -60,7 +60,9 @@ Choose a construction whose relation to the unknown can be proved with available
 
 Other constructions can use symmetry, a conserved quantity, a norm inequality or a comparison theorem. Select the property that supplies the missing direction. A familiar shape or similar-looking value is a candidate for investigation until that relation is established.
 
-A comparator can be a different kind of object from the result. In :5.1 the edge inequalities give p(t)−p(s) as a lower bound on the length of every path from s to t.
+**How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To raise a whole set excluding s, use the edges entering it. A path attaining the bound proves optimality (§5.1).
+
+**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
 
 #### MATH.20:4.3 - Establish the bound over its claimed domain
 
@@ -184,7 +186,7 @@ For the comparison being used:
 - Propagation uses a justified order comparison or a bound on the entire image.
 - Shared variables and dependencies are retained when their loss matters.
 - The bound on a value is distinguished from an object attaining it.
-- The remaining gap identifies either sufficient precision or a useful refinement.
+- The comparison settles the question, points to a useful refinement or shows what the available information leaves open.
 - A changed premise reopens the comparison it invalidates, while unaffected results remain available.
 
 ### MATH.20:8 - Common Anti-Patterns and How to Avoid Them

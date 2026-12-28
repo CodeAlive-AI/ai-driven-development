@@ -61,7 +61,7 @@ Use direct relation patterns instead:
 | one episteme is used as evidence for one claim, effect, or bounded reliance use | The evidence-use relation under A.2.4:4.1; use `A.10` when its source-to-use account remains implicit or must be replayable. |
 | evidence is used by an actual named assurance claim | `B.3`, with the source/provenance and use grounds required by that claim; reuse an adequate account, or use A.10 when it needs recovery or replay. A.2.4 supplies the first-use classification. |
 | the episteme itself is being identified, versioned, or distinguished from publication faces and publication carriers | `C.2.1` |
-| the use is causal, counterfactual, intervention-facing, or simulation-only | `C.28`, with the A.10 descriptive source/provenance path and the A.2.4 first-use classification as inputs |
+| the claim concerns what caused an outcome, what a change would achieve or what would have happened, including a claim based on simulation | Use `C.28` with the A.2.4 first-use classification and any required A.10 evidence path. For a report of simulator output alone, identify the run and what it produced. |
 | the source says "status", "approved", "current", "valid", "stale", "ready", or another status-like value | `F.10` or the direct status, gate, permission, safety, or release pattern; A.10 for bounded reliance and B.3 for an actual named assurance claim |
 | the source is a publication face, view, description, source citation, standard, requirement, explanation, or specification-use case | `E.17`, `E.17.0`, `E.17.2`, `E.17.EFP`, `E.10.D2`, or the direct source-use pattern |
 | an admitted system is classified under an exact local system-role kind, holds an obtaining assignment, and performs or prepares Work | `A.2`, `A.2.1`, `A.15`, `A.15.1`, or `A.15.2` |
@@ -215,7 +215,7 @@ Suppose the measurement bounds the port pressure between 99 and 101 kPa, and the
 
 A release dashboard displays `Ready`. Suppose its current register issues that status for a build only after successful compilation of that build. The release engineer can count compilation as complete for that build and continue with the checks the release rule still requires. The cell displays the register’s claim. The source register, scope, window, status value, G.11 currentness, and provenance must be recoverable.
 
-A.21 governs any gate decision, C.11 any release decision, A.2.8.PER any permission, A.15.1 any performed Work, and B.3 any assurance claim. The cell's presence alone establishes none of them; its content may contribute to the argument under the applicable rule.
+A.21 governs any gate decision, C.11 a choice among available release options, A.2.8.PER any permission, A.15.1 any performed Work, and B.3 any assurance claim. The cell's presence alone establishes none of them; its content may contribute to the argument under the applicable rule.
 
 #### A.2.4:5.4 - Simulation-only output
 

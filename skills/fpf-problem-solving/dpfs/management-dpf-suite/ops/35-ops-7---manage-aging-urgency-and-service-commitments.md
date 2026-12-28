@@ -101,7 +101,7 @@ Use `C.11` only where several real admissible dispositions need comparison. Use 
 
 Return the decision the recipient needs, the period it covers and the grounds on which it can be used. Where coordination work follows, identify the relevant action, parties and conditions for review. Provide required notifications under the applicable arrangement. To report that a notice was received, establish the receipt the terms call for.
 
-Work back from when the remedy must take effect. Find its latest start, then allow for detection, notification and any prior decision. Add successive durations, account for overlap and uncertainty, and distinguish estimates from guaranteed bounds. If no useful interval remains, act or report the obstacle now.
+Work back from when the remedy must take effect. Find when it could still start. Does a start at the limit count (C.27.RTA §4.4.1)? Allow for detection, notification and any prior decision. Add successive durations, account for overlap and uncertainty, and distinguish estimates from guaranteed bounds. If no useful interval remains, act or report the obstacle now.
 
 #### OPS.7:4.7 - Return wider policy and specialist questions
 

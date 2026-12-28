@@ -5,11 +5,11 @@
 
 ### MKT.1:1 - Problem frame
 
-Use this pattern when a team must decide whose difficulty to address, which customers can reasonably receive the same offer, or whether an apparent market opportunity warrants further work. Start with a concrete activity and the participants whose circumstances can change the offer. A list of organisations or a demographic description is useful only insofar as it helps locate those conditions.
+Use this pattern to establish who faces a difficulty and under what conditions, or to decide whose difficulty to address, which customers can reasonably receive the same offer, or whether an apparent market opportunity warrants further work. Start with a concrete activity and the participants whose circumstances affect the difficulty or the offer. A list of organisations or a demographic description is useful only insofar as it helps locate those conditions.
 
-The first useful result is a bounded market hypothesis: a worthwhile customer difficulty, the relevant roles and circumstances, consequential differences between cases, and a justified next commercial move or inquiry. It can support a small offer test without claiming the size or permanence of a market.
+A supported account of which customers face which difficulty can answer the question. To develop a market hypothesis, explain why that difficulty is worth addressing, which roles and circumstances matter, how the cases differ and what would justify the next commercial move or inquiry. This can support a small offer test without claiming the size or permanence of a market.
 
-The intended reader knows the subject service or product and can obtain qualified accounts of customer work and feasible supply. If the difficulty is already understood for a known customer and a suitable offer exists, proceed directly to adapting the offer or arranging acquisition.
+The intended reader knows the subject service or product and can obtain qualified accounts of customer work and feasible supply. For a known customer whose difficulty is already understood, you can proceed directly to adapting a suitable offer or arranging acquisition when that is the task.
 
 ### MKT.1:2 - Problem
 
@@ -33,7 +33,7 @@ Qualify the difficulty and group cases only around differences that change a use
 
 Name the activity, the inadequate or unavailable result, the circumstances in which it matters and what presently happens instead. Use an actual account or an explicitly proposed case. “Need our platform” is a proposed answer. “A reporting operator must re-enter the same permitted data before the deadline” is a difficulty whose remedy remains open.
 
-Ask what would make addressing it worthwhile and for whom. Consider the result, transition effort, continuing burden and effects on users and other affected parties outside the purchasing decision. Use [FPF C.40.PC](../../../sections/09-part-c---kernel-extension-specifications/119-c-40-pc---construct-a-worthwhile-problem-and-proposed-contri.md) when the worthwhile problem or proposed contribution remains unresolved. It can return a supported problem, an attributed value claim, a hypothesis or rejection. Marketing must preserve that strength instead of treating every lead as established demand.
+If the question is who faces the difficulty, establish that from the work and the roles involved (§4.2). To assess an opportunity, ask what would make addressing it worthwhile and for whom. Consider the result, transition effort, continuing burden and effects on users and other affected parties outside the purchasing decision. Use [FPF C.40.PC](../../../sections/09-part-c---kernel-extension-specifications/129-c-40-pc---construct-a-worthwhile-problem-and-proposed-contri.md) when the worthwhile problem or proposed contribution remains unresolved. It can return a supported problem, an attributed value claim, a hypothesis or rejection. Marketing must preserve that strength instead of treating every lead as established demand.
 
 The scope must be large enough to retain the result and small enough to investigate. Separate performing the underlying work from finding and acquiring a means to perform it. A purchasing obstacle can coexist with a well-served operational activity; an urgent operational need can coexist with no attainable purchase.
 
@@ -45,17 +45,21 @@ For each consequential role, ask what useful result or protection matters, what 
 
 Compare feasible alternatives, including continuing the present way, using internal assistance, another supplier, a smaller change or deferring the task. Across the terms that matter to this customer, what would the proposed contribution add? Even a second suitable supplier may matter if supply can fail.
 
+Which of those alternatives did the customer know about and consider when the choice was open? Look for an enquiry, a previous order or an account of that decision. A newly discovered option can improve today's offer without explaining yesterday's refusal. If an earlier conversation or trial has already helped the customer, [find out what they could still do if they declined the next offer](21-mkt-6---jointly-shape-a-useful-result-and-help-achieve-it.md#mkt645---continue-from-evidence-of-progress-and-the-current-goal).
+
 Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) for the missing answer. Its result-investigation route can establish differences in desired execution outcomes; its choice-history route can explain a particular transition. Keep each result's activity coverage, uncertainty and population limits. When an unresolved omitted outcome could change the proposed grouping or contribution, obtain that answer or narrow the target hypothesis before relying on the comparison.
 
 #### MKT.1:4.3 - Construct and challenge useful groupings
 
 Derive the group boundary from what the customer and provider must be able to do. Compare actual cases where that can reveal a relevant difference. Ask whether the same contribution would address their difficulty under compatible conditions. Compare the activity, desired result, available alternative, access, preparation, buying arrangement and supply constraints. Keep a distinction only when it changes the offer, evidence needed, way to reach the people, acquisition route or capacity to supply.
 
-Propose a group in terms that make inclusion and exclusion intelligible. For example, “teams using compatible files for a periodic report, with permission for a bounded export and an operator available to inspect it” gives a testable use boundary. “Mid-sized innovative organisations” may help locate candidates but does not supply those conditions.
+State how someone could tell whether a customer belongs to the proposed group. What fact about the work, access or choice would put an otherwise similar customer outside it? A convenient way to locate prospects may leave that question open (§5.1).
 
-Try a credible exception to the proposed group. Evidence about the admitted formats, rights and access may already establish that the offer fits every member of a bounded group. Such a group can have no exceptions within it. If a similar organisation needs continuous integration rather than a periodic file exchange, decide whether it needs a different variant, a separate target group or no current offer. Do not widen the original group's meaning to retain every attractive lead. Conversely, a different industry need not require another group when the conditions that affect the offer match.
+What could defeat the proposed grouping? Try a credible exception unless the evidence already establishes that the offer fits every member of the group. Where an important condition fails, consider a different variant, a separate target group or no current offer. Widening the label does nothing to meet the condition. Conversely, customers in different industries can belong together when the same differences matter and the offer fits both (§5.1).
 
 Keep the observed cases, the hypothesis about a wider group and the estimate of its extent separate. A handful of cases can justify the next limited test while leaving the latter two uncertain. Larger population, pricing or investment decisions may require a different inquiry. A statistical cluster also needs an interpretable difference that a real offer or action can address.
+
+**Would we still be serving the same people?** If you are filling known orders, check those orders. If you are changing the offer, start [before the change could first affect what anyone does](../../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). For each version, who could recognise a need, find the offer, choose it and use it? Who would do so? If you need information to decide who qualifies, what could they disclose? A different name, fee or promise of help can change any of those answers. Where that could change the answer or decision, seek evidence about people who never applied as well as those who did. If accepting the terms is a condition for replying, [find another way to reach the people left out](18-mkt-3---reach-a-suitable-audience-and-obtain-a-meaningful-re.md#mkt342---find-a-fitting-place-of-attention-and-an-attainable-route). Where do those people already seek help? [Check why potential customers did not apply](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md#mkt1246---obtain-and-interpret-enough-evidence) before attributing their absence to the terms.
 
 #### MKT.1:4.4 - Select a target and a bounded next move
 
@@ -81,7 +85,9 @@ For example, the working result can say: “For teams with compatible periodic e
 
 Finding a missing access condition can change the offer. Ask what the offer team undertook. If its method includes establishing who can use the service, the inquiry can form part of constructing the offer. If the team receives an earlier independent access ruling, it uses that ruling in its design. The offer may be identical in both cases. Only the first arrangement assigns that inquiry to the offer team. If the encompassing programme reduces its support capacity, revisit the groups that require that support. If a customer changes its purchasing procedure, revise the affected acquisition route.
 
-Reopen the affected hypothesis when the activity, relevant roles, feasible alternative, supply arrangement or evidence of an important difference changes. Preserve unrelated qualified cases. A group is a maintained decision aid whose utility depends on its conditions, not an identity imposed on its members.
+Reopen the affected hypothesis when the activity, relevant roles, feasible alternative, supply arrangement or evidence of an important difference changes. Keep the cases for which the evidence still holds. The same customers can belong together for one decision and need separate treatment for another.
+
+Even with the same number of orders, [the mix of work can change](../cust/14-cust-1---manage-client-variation-and-develop-repeatable-offe.md#cust146---join-economics-responsibility-and-present-customers). Reconsider the target in light of each version’s likely customers and support needs (§4.4). For a firm promise, check [which calls for help the terms let customers make together](26-mkt-11---align-promises-partners-and-execution.md#mkt1143---join-the-contributions-and-resolve-the-whole-conflict). If you are unsure who would respond, compare plausible combinations of orders that could change your decision. What would you need to learn to choose between offers?
 
 ### MKT.1:5 - Archetypal Grounding
 
@@ -91,11 +97,13 @@ In a stipulated case, a file-transfer supplier considers Sever, Vector and Luch.
 
 The initial “three similar businesses” list cannot select an offer. The marketer recovers four activities and their roles. Reporting operators care about repeated entry and preserving an inspection step; purchasing staff care about expenditure and timing; access staff need an acceptable data arrangement. Sever's two departments cannot be assigned one condition merely because they share an organisation name.
 
-The first target hypothesis groups the two compatible reporting opportunities for a bounded trial. Each retains separate access and purchasing conditions. The two continuous integration opportunities remain worthwhile problem hypotheses with missing supply. They are not counted as file-trial demand. MKT.2 receives enough to construct the reporting offer; MKT.4 receives Vector's later purchasing window as a distinct issue.
+“Mid-sized innovative organisations” might help find prospects. Which ones can run a trial? Try “teams using compatible files for a periodic report, with permission for a bounded export and an operator available to inspect it” (§4.3). That gives a first hypothesis about whom to invite. Check the conditions before counting either reporting team as eligible. Suppose both teams can export files of this kind and provide a reviewer. Each still needs approval for the particular sample and its own purchasing decision. The two continuous integration opportunities remain worthwhile problem hypotheses with missing supply. They are not counted as file-trial demand. MKT.2 receives enough to construct the reporting offer. [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md#mkt451---a-user-wants-the-trial-the-organisation-is-not-yet-ready) takes up Vector’s later purchasing window and pending sample approval.
 
 #### MKT.1:5.2 - A change that splits one use without erasing the rest
 
 Suppose Vector can no longer export the required data. Its original inclusion condition fails. Ask whether a permitted local variant or another supplier can still supply the result. Retain Sever's supported reporting case; a changed rule at Vector does not establish that all periodic reporting customers are unsuitable.
+
+Return to the original two teams. Suppose both apply. The supplier now offers to take on inspection for a higher fee. One team that could inspect its own files drops out over the fee. A third team with no reviewer applies. Two teams still want the trial. Check which teams would permit outside inspection, who would do it and whether the supplier could cover their requests together. The old estimate of help per trial no longer answers the question (§§4.3–4.5).
 
 In a consumer repair service, one person may choose, pay and use the result. The role account then becomes smaller. Two otherwise similar households can still need different offers because one can wait and the other must restore an essential activity today. The discriminating condition is useful even when demographic descriptions are identical.
 
@@ -108,11 +116,11 @@ Descriptive categories can become stereotypes when inferred characteristics stan
 ### MKT.1:7 - Conformance Checklist
 
 - The difficulty and desired result are distinct from the proposed product or technology.
-- Action-changing roles, available alternatives and authority conditions remain separate.
+- The account distinguishes the roles, alternatives and authority conditions that affect the finding or action.
 - The basis for membership preserves the distinctions the offer requires. Any claimed exception or claim of suitability throughout the group has grounds at that reach.
-- Observed cases, a wider group hypothesis and a population estimate retain different evidence strength.
+- Observed cases, a wider group hypothesis and a population estimate retain different evidence strength. When the offer changes who can respond, the comparison includes those who could be lost or gained.
 - Target choice includes reachability, supply and full relevant burden under a declared horizon.
-- The result gives a practical basis for the next offer, inquiry, supplier request, deferral or decision to stop.
+- When a commercial choice is due, the result gives a practical basis for the next offer, inquiry, supplier request, deferral or decision to stop.
 
 ### MKT.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -138,6 +146,8 @@ Grouping is conditional reuse: it permits a common starting contribution while p
 For finding distinctions that change an offer, **adapt** [Strategyn's public ODI account](https://strategyn.com/outcome-driven-innovation/): executor, activity and differing poorly served results can reveal groups that a product list or demographic label conceals. Its useful contribution is the question-relative grouping in §4.3. A less costly alternative is an existing descriptive segment that already locates the decisive conditions. Retain that simpler grouping when it works; additional inquiry is worthwhile when it could improve selection, supply, or the grounds for treating these cases alike. Do not adopt permanent segment stability, exhaustive need coverage or a supplier's success rates. Reopen when the proposed common offer fails in a consequential included case.
 
 For qualifying the underlying opportunity, **adopt** C.40.PC's distinction between a supported problem, value claim and unconfirmed hypothesis, and **adapt** the comparison in [ECO.3](../../eco/13-eco-3---discover-an-exchange-between-different-plans.md) with each party's alternative. In §§4.1–4.4 this lets a practitioner use one contact’s account for the customer situation it describes. An inference about the organisation’s demand or the prevalence of the problem needs evidence at that scope.
+
+For a change to the offer itself, **adapt** [C.46 §§4.2–4.3](../../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make) in §4.3. Studying the existing buyers can reveal a useful distinction. It leaves out anyone who could take part only on different terms. Investigate the difference when it could alter the group, the promise or the work of serving it.
 
 ### MKT.1:12 - Relations
 

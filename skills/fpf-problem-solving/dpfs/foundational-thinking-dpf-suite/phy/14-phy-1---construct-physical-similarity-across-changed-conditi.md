@@ -199,7 +199,7 @@ The worked comparisons need the physical laws and the algebra that relates the t
 | Match one familiar number while another relevant effect changes. | Recover the physical terms behind the requested output and solve their conditions together. |
 | Treat all mathematically adjustable properties as independent apparatus settings. | Use the properties of an available material or arrangement, including changes induced by the same control. |
 | Transfer an entire field from a comparison designed for one total. | Retain the output-specific result and reconstruct the comparison for the newly requested field or location. |
-| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term changes the decision. |
+| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term could affect the required result or its use. |
 
 ### PHY.1:9 - Consequences
 

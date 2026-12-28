@@ -81,7 +81,7 @@ Report the comparison within the scope it supports, including any property still
 
 Consider two eight-unit cycles. A has onsets at 0, 1, 2 and 4, and B at 0, 1, 3 and 4. Their cyclic gaps are (1, 1, 2, 4) and (1, 2, 1, 4). In each gap distribution, length 1 has probability 1/2 and lengths 2 and 4 each have probability 1/4 when gaps are weighted equally.
 
-The Shannon entropy is 1.5 bits for both gap distributions. That equality leaves the order of the four gaps open.
+For each gap distribution the Shannon entropy is ½ × 1 + 2 × ¼ × 2 = 1.5 bits. That equality leaves the order of the four gaps open.
 
 For a third attack required at position 2, A meets the requirement and B places it at 3. The ordered onsets answer this question. A claim about a listener’s experience of either pattern needs evidence of that response.
 

@@ -29,41 +29,47 @@ Construct the connection from the recipient's situation through the message and 
 
 ### MKT.3:4 - Solution
 
-#### MKT.3:4.1 - Choose whose response could change the next action
+*Whose response would let us do what next? Where can we reach them in time? What could they take us to be offering in each version they might see? Can they respond on those terms, and can we act on the response? What did we learn, and which connection should we repair?*
 
-Start with the activity, difficulty and conditions that make the contribution useful. Identify who encounters that difficulty, who can authorize the next step, and who could introduce you to either. These can be different audiences with different invitations. An introduction from a trusted colleague does not establish that the recipient needs the offer.
+#### MKT.3:4.1 - “Choose whose response could change the next action”?
 
-State what response is useful now and why. A new service might need to learn whether a proposed input can be made available; an established offer might need an appointment with a qualified purchaser. Asking for a purchase before the parties understand a necessary condition can conceal the very information needed to construct the offer. If the useful result is still contested, use MKT.6 before making a definite promise.
+Someone’s answer can also settle a question while the action stays the same. Start with the activity, difficulty and conditions that make the contribution useful. Identify who encounters the difficulty, who can authorise the next step and who can introduce you to either. Establish each person's need and authority separately. They may need different invitations.
+
+Work back from the question to be answered or the next decision. Whose response could settle the question or change the decision? If it depends on a condition only a recipient can settle, ask for their answer while the proposal can still change. When the answer settles the question, report it. If a further invitation is needed and welcome, offer an attainable next step (§§4.4, 5.1). If the useful result is still contested, use MKT.6 before making a definite promise.
 
 Define the boundary of the attempt: which recipients, situation, period and volume can be served, what preparation is available, and what would warrant continuing or stopping. Base the boundary on the consequential uncertainty and capacity, not a standard number of messages. An existing answer can justify direct execution without a new probe.
 
 #### MKT.3:4.2 - Find a fitting place of attention and an attainable route
 
-Locate where the intended recipients already seek help, exchange relevant information or make the decision. Ask how the subject is encountered there: a requested email, professional meeting, search result, public explanation, referral or another appropriate contact. Recover evidence from customer accounts of how they encountered the subject, existing communication or a bounded inquiry; the team's preferred platform is only a candidate.
+Locate where the intended recipients already seek help, exchange relevant information or make the decision. How do they encounter this subject there? Recover evidence from their accounts, existing communication or a bounded inquiry. Include how they could find you and who could introduce you (§5.1).
 
 Compare candidate routes on the same receiving situation. Consider whether the intended recipients can be reached, whether the context makes the message intelligible and credible, what explanation the format permits, what contact is allowed, and what effort a response requires. Include preparation, distribution and the work of receiving replies. A route with fewer contacts can be preferable when it reaches the participants who can respond at a useful time.
 
-Select one adequate route or a small set whose roles are clear. A public explanation may enable later recognition while a requested conversation resolves a specific condition. Do not force every recipient through both. If no available route reaches an appropriate recipient, return a concrete access question or reconsider the audience; broader distribution does not repair missing access by itself.
+Choose an adequate route. When the attainable results are the same, compare the burden of obtaining them. If routes contribute different things, ask where each contribution is needed and how the recipient can continue from one to another. Where no available route reaches an appropriate recipient, return the missing access question or reconsider the audience.
 
-Distinguish the route of attention from the route of acquisition and provision. A useful advertisement may direct a customer to a retailer or service intermediary whose availability, terms or support differ from the provider's own offer. Obtain that arrangement's supported answer through MKT.11 and communicate the attainable next step. A media placement and a distribution agreement can involve the same organisation while requiring different contributions and observations.
+Follow the proposed path from notice to acquisition and provision. Identify who performs each part, which offer the recipient can actually obtain and what part of the next step the intermediary controls. The same organisation can perform several of these functions. Confirm availability, terms and support through MKT.11 before inviting the recipient to rely on them (§5.1).
 
 #### MKT.3:4.3 - Construct a message whose inferred promise is supportable
 
 Build the message around a recognizable situation and a supported contribution. Give the recipient enough context to understand why it may matter, why the claim deserves consideration and what to do next. Keep a consequential limitation with the claim it qualifies. A short invitation can link to details, but it must not depend on those details to reverse its main promise.
 
-Check the actual expression in its intended format. A heading, illustration, category or omitted condition can imply more than the literal sentence. Compare what the recipient is likely to infer with the offer and supplier's actual ability. Replace an overstated implication or change the contribution through its responsible practice. Presenting an assisted trial as unattended automation changes the inferred offer even when the small print mentions assistance.
+Check the actual expression in its intended format. A heading, illustration, category or omitted condition can imply more than the literal sentence. Compare what the recipient is likely to infer with the offer and supplier's actual ability. Replace an overstated implication or change the contribution through its responsible practice. See §5.1.
+
+Which versions can the recipient act on? Find a condition whose omission or reassignment changes what they can reasonably expect. For each point of decision, trace the claim and its qualification through every permitted selection, omission, substitution and ordering up to that point. Include what the recipient can already know. Can a version still invite reliance on the claim without giving them the condition in time?
+
+For each such version, find what lets it through. Can you require the qualification wherever the claim appears, prevent the combination or narrow the claim? If you only restrict the available choices, exclude every way to produce a misleading version and keep a usable invitation. One surviving way to produce it defeats the assurance. When you rewrite material, examine the new meanings as well. Check the recipient's grounds after the last transformation before each action (§5.1).
 
 When an intermediary combines, omits or generates material, use [the intermediary application](32-mkt-application-2---app-mkt-media---keep-a-supportable-offer.md) to construct a supportable family of expressions with actual controls, observations and receiving work. Approval of separate elements or one preview does not qualify every permitted combination.
 
-Adapt the explanation to the role without inventing different commitments. A purchaser may need scope and consideration, a user may need the required work, and an access authority may need the conditions of a trial. Each should be able to recover a compatible proposal. When an important distinction is unfamiliar, use a concrete comparison rather than more promotional adjectives.
+Adapt the explanation to the role. Work back from what each recipient must judge or do to the details they need. Could they all act on their accounts of the proposal together? Where their interpretations differ, ask them what each version would let them do (§5.2).
 
 #### MKT.3:4.4 - Make the invitation and its receiving work usable
 
-Specify one proportionate next action and what follows it. Explain the information needed, an attainable way to provide it, the expected effort and timing, and who will respond. Provide an appropriate way to decline or defer. Do not request sensitive working material in a public reply when an agreed protected means is needed for the next stage.
+Specify a proportionate next action and what follows it. Explain the information needed, a permitted way to provide it, the expected effort and timing, and who will respond. Provide an appropriate way to decline or defer. Match the means of contact to what the recipient may disclose there (§5.1).
 
-Arrange the receiving contribution before distributing the invitation: whoever will receive and handle the replies, access to the necessary information, capacity, and a fallback when the proposed next step cannot occur. A message promising a consultation needs available consultations. If only a later place is available, state that timing and let the recipient decide whether it is still useful.
+Before distributing the invitation, arrange who can receive and act on replies, access the necessary information and offer an alternative if the proposed step fails. Check the capacity needed to honour the choices left to recipients. If the earliest attainable action would come later than advertised, change the invitation and let the recipient decide whether it is still useful (§5.1).
 
-Test the response path in the form the recipient will encounter. An inaccessible form, missing appointment or unexplained account requirement can defeat an otherwise suitable message. [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md) develops the subsequent choice and acquisition; this method must at least make the offered transition possible.
+Try responding with the access, information and time the recipient will have. Can they complete the offered transition? [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md) develops the subsequent choice and acquisition.
 
 #### MKT.3:4.5 - Observe the attempt without merging different answers
 
@@ -77,11 +83,11 @@ Before the attempt, decide which observations can answer the live question. Use 
 | Reply, request or refusal | A particular response occurred, with its stated grounds when available. | The unstated reason for everyone else's silence. |
 | Later action | The named appointment, acquisition or use occurred. | That the message caused it or the promised benefit followed. |
 
-When the question concerns a change in how a person values the offer, compare their judgement on the feature or choice in question before and afterwards. Someone can buy as soon as a budget becomes available while holding the same opinion throughout. To attribute a change in judgement to the message, use the causal comparison in MKT.10.
+When the question concerns a change in how a person values the offer, compare their judgement on the feature or choice in question before and afterwards. Check whether changed circumstances could explain a different action with the same judgement. To attribute a change in judgement to the message, use the causal comparison in MKT.10 (§5.1).
 
-Observe meaning by asking a fitting recipient to explain what would be supplied and what they would need to do, or by using another suitable direct task. Do not teach the missing explanation during the probe and then credit the original message with the repaired understanding. A friendly colleague familiar with the product can help with drafting but may not expose the intended audience's inference.
+Observe meaning by asking a fitting recipient to explain what would be supplied and what they would need to do, or by using another suitable direct task. Do not teach the missing explanation during the probe and then credit the original message with the repaired understanding. What did the recipient already know before the attempt?
 
-Retain the unit, denominator, period and selection conditions of any count. Distinguish ten replies from ten suitable recipients, and distinct recipients from repeated exposures. If two routes reach different populations at different times, their response rates do not isolate the effect of the route. Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) for a missing evidence question and MKT.10 when a causal contribution or cost comparison is needed. A bounded communication attempt does not automatically require either inquiry.
+Retain the unit, denominator, period and selection conditions of any count. Count replies, distinct respondents, suitable recipients and exposures separately. To infer one count from another, establish which units correspond and how often they can recur (§5.1). If two routes reach different populations at different times, their response rates do not isolate the effect of the route. Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) for a missing evidence question and MKT.10 when a causal contribution or cost comparison is needed. A bounded communication attempt does not automatically require either inquiry.
 
 #### MKT.3:4.6 - Repair the connection indicated by the evidence
 
@@ -93,19 +99,19 @@ Continue, revise or stop at the scale the evidence supports. Retain working part
 
 #### MKT.3:5.1 - An invitation to an assisted reporting trial
 
-A provider can help an operations team map one approved file into a periodic report. A staff member at Sever has asked about reducing repeated entry. The provider wants to establish whether an approved sample and an operator's time can be available before offering a trial date. Its first draft says, “Automate your reporting; book a demo.” A purchaser reads that as a promise of unattended recurring reports.
+A provider can help an operations team map one approved file into a periodic report. A staff member at Sever has asked about reducing repeated entry. The provider wants to establish whether an approved sample and an operator's time can be available before offering a trial date. Its first draft says, “Automate your reporting; book a demo.” A purchaser reads that as a promise of unattended recurring reports. Mentioning assistance only in the details leaves the same problem whenever the purchaser can book from the heading alone (§4.3).
 
-The team changes the invitation to an assisted file-mapping trial for a periodic report. It states that the trial uses one approved sample, needs an operator for one agreed session and does not include continuous integration. The requested reply is whether those conditions can be met or which one needs discussion. A named person can receive the answer and offer an available session. A public upload is unnecessary; sample transfer will use the agreed means if the trial proceeds.
+The team changes the invitation to an assisted file-mapping trial for a periodic report. It states that the trial uses one approved sample, needs an operator for one agreed session and does not include continuous integration. The requested reply is whether those conditions can be met or which one needs discussion. A named person can receive the answer and offer an available session. A public upload is unnecessary; sample transfer will use the agreed means if the trial proceeds. Suppose an intermediary displays the heading and takes bookings. Could it drop “assisted” or place the sample requirement after the booking button? Use a heading that keeps the condition with the claim and a format that displays both before booking. If the intermediary cannot keep these conditions with the invitation, the provider can send the complete invitation directly. Check who can actually reserve the session and what the purchaser and operator each understand before opening bookings (§§4.2–4.4).
 
 In a constructed probe, the provider uses requested email so contacts can clarify the conditions with colleagues before scheduling a session. It sends individually relevant invitations to eight contacts who have agreed to receive this information. Delivery is confirmed for six addresses. Four people send substantive replies: two say they can provide the required contributions, one needs access approval, and one declines because continuous integration is essential. Two intended recipients who discuss the message can explain the assisted scope. The remaining contacts' understanding and reasons for silence are unknown. Four substantive replies out of eight invitations describe this attempt; they do not establish market demand or a superior channel.
 
-For the two offers of inputs and time, establish which opportunity each reply concerns and who can commit the customer’s work before promising a trial. Both replies could concern one trial. For two separately authorised trials, find appointments that the provider and the respective operators can keep. If each needs the same specialist for a separate session in the same hour, that hour supports only one. The provider can clarify the pending access condition and close the unsuitable invitation while retaining the offer’s qualification in later messages.
+For the two offers of inputs and time, establish which opportunity each reply concerns and who can commit the customer’s work before promising a trial. Both replies could concern one trial. For two separately authorised trials, find appointments that the provider and the respective operators can keep. If each needs the same specialist for a separate session in the same hour, that hour supports only one. The provider can clarify the pending access condition and close the unsuitable invitation while retaining the offer’s qualification in later messages. If a purchaser who previously declined now books when funds are released, the purchase is consistent with an unchanged opinion of the offer (§4.5).
 
 #### MKT.3:5.2 - Learning to recognize an altered promise
 
 A team preparing messages repeatedly adds unsupported implications to a factual service description. An instructor uses [HCD.6.1](../../human-capability-engineering-dpf-suite/hcd/23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md): the learner compares the original with a promotional rewrite, decides what a recipient could reasonably expect from each and whether the change requires a correction. Enthusiasm can leave an undertaking intact. A new deadline, a guarantee of success or a promise of individual assistance can change what the provider owes. The examples make the consequential difference visible, such as assistance becoming a guarantee of independent success.
 
-The instructor then changes a superficial cue and presents another pair, so success cannot depend solely on the word “guaranteed.” The learner must explain the consequence for this offer. Producing the exercise is different from demonstrating that the learner can make the distinction; success here does not establish general immunity to persuasion, retention or transfer to every kind of message. When no learning problem exists, a competent author can simply correct the expression.
+The instructor then changes a superficial cue and presents another pair, so success cannot depend solely on the word “guaranteed.” The learner must explain the consequence for this offer. Producing the exercise is different from demonstrating that the learner can make the distinction; success here does not establish general immunity to persuasion, retention or transfer to every kind of message. When no learning problem exists, a competent author can simply correct the expression. Return to §4.3 to test the versions the recipient could actually see.
 
 ### MKT.3:6 - Bias-Annotation
 
@@ -122,13 +128,13 @@ Teams can overvalue the channel they know, treat every reply as interest, or att
 
 ### MKT.3:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misuse | Repair |
+| Question | What to check or do |
 | --- | --- |
-| Select a popular platform before identifying a receiving situation. | Compare where the intended recipients can encounter and use this invitation. |
-| Hide a material qualification behind an attractive main claim. | Repair the inferred promise where the expectation is formed. |
-| Count any click as demand or meaningful understanding. | Obtain the observation needed for the actual decision. |
-| Increase distribution while replies remain unanswered. | Restore the receiving work or reduce the invitation to available capacity. |
-| Treat nonresponse as an informed refusal or permission to keep contacting. | Preserve the unknown and the applicable conditions of further contact. |
+| Should we choose a popular platform before we know who could use the invitation and when? | Compare where the intended recipients can encounter and use this invitation. |
+| Can we hide an important qualification behind an attractive main claim? | Repair the inferred promise where the expectation is formed. |
+| Does any click prove demand or understanding? | Check what the person selected. Opening the invitation alone establishes neither demand nor understanding (§4.5). Obtain any further evidence the claim or decision needs. |
+| Should we reach more people if we cannot answer earlier replies in time? | Restore the receiving work or reduce the invitation to available capacity. |
+| Does silence mean an informed refusal or permission to keep contacting someone? | Preserve the unknown and the applicable conditions of further contact. |
 
 ### MKT.3:9 - Consequences
 

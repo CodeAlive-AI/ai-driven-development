@@ -98,7 +98,7 @@ Name the signal, command, setpoint, transformation output, or resulting value th
 
 #### F.11:6.5 - Which evidence and status claim?
 
-Keep approval or validity claims about a MethodDescription distinct from observations of Work and verdicts about Work outcomes in a window. Keep actual use, following, deviation, and conformance claims separate and cite the pattern that defines or tests each one; return A.6.RCD `missing-governor` when such a pattern is absent. Use C.16 for observations and measurements, A.10 and B.3 for evidence use and reliance, and F.10 and F.12 for status or promise evaluation.
+Keep approval or validity claims about a MethodDescription distinct from observations of Work and verdicts about Work outcomes in a window. For conformance, recover the requirements in force at the time, including alternatives and exceptions. Compare what they required in the circumstances with what the performer did. For actual use of a particular edition, trace what reached the performer in time and how it informed the work (B.1.5.EW §§4.2, 4.4). Several editions can prescribe the same action. State which findings the evidence supports. For each claim use the rule that tests it. If no such rule exists after the claim has been made explicit, return A.6.RCD `missing-governor`. Use C.16 for observations and measurements, A.10 for evidence use and B.3 for a named assurance claim, and F.10 and F.12 for status or promise evaluation.
 
 ### F.11:7 - Source-local harmonisation map
 
@@ -127,7 +127,7 @@ Use F.17 only when these local meanings need stable addresses. Use F.9 only if a
 
 For each dated Work named here and in §11, take independent A.13/A.15.1 admission as a case premise. Its actual performers and obtaining assignments are recovered through that basis. Add F.6 only when a case also needs precise assignment-bound attribution.
 
-1. **Data pipeline deployment.** Method: delta-load transformation. MethodDescription: `etl_delta.py@v3` plus its documented rules. Work: the nightly run on 2025-07-14. No control output is material. Approval of the description and measured rows processed are separate claims.
+1. **Data pipeline deployment.** Method: delta-load transformation. MethodDescription: the account of this transformation expressed by `etl_delta.py@v3` and its documented rules. Work: the nightly run on 2025-07-14. No control output is material. Approval of the description and measured rows processed are separate claims.
 2. **Valve control.** To judge settling time, look for temperature observations. To establish tuning, look for the work of choosing the gains (§11.2).
 3. **Clinical assay.** Robot commands are outputs. The batch verdict needs assay observations (§11.3).
 
@@ -144,8 +144,8 @@ For each dated Work named here and in §11, take independent A.13/A.15.1 admissi
 | **A7** | Source-word collapse | *Task*, *activity*, and *process* are interchanged by label. | Source-local claims vanish. | Recover exact meanings; use F.9 only for an actual semantic relation. |
 | **A8** | Recipe as system role | A description is said to assign responsibility. | MethodDescription and system-role assignment collapse. | Use A.2 for the local system-role kind and A.2.1 for the assignment; F.4 only for a separately needed kind description and F.6 only for precise performed-Work attribution. A.3.2 governs the MethodDescription. |
 | **A9** | `System-in-Role` shorthand | The acting participant is a mask-like pseudo-object. | System, kind, assignment, and Work attribution disappear. | Name those four claims separately where material. |
-| **A10** | Retroactive description | A new description version is assumed to change past Work. | Historical occurrence claims become unstable. | Keep past Work and its actual description-use evidence unchanged. |
-| **A11** | Signal-only compliance | Commands are treated as proof of outcome. | Intended influence replaces observed result. | Use observations under C.16 and evidence relations under A.10 and B.3. |
+| **A10** | Retroactive description | A new description version is assumed to change past Work. | Historical occurrence claims become unstable. | Keep the edition used at the time identifiable. Correct an earlier account when new evidence warrants it. |
+| **A11** | Signal-only compliance | Commands are treated as proof of outcome. | An intended effect is taken for an actual one. | Check what issuing the command itself settles. For a later effect establish what happened (§12, step 8). |
 | **A12** | MethodDescription as kind | A description vocabulary is treated as a taxonomy of Methods. | Description and kindhood collapse. | Establish any kind claim through C.3 and A.3 and keep the description separate. |
 
 ### F.11:11 - Worked examples
@@ -159,7 +159,7 @@ For each dated Work named here and in §11, take independent A.13/A.15.1 admissi
 * **Agency:** the deploying System and its A.13 core, including the exact local agential kind, classification and obtaining assignment, are part of the independent Work-admission premise. Add F.6 only for a precise attribution through that same assignment. Any responsibility claim keeps its own governor.
 * **Evidence:** latency and error-rate observations about the Work; the plan’s approval is separate.
 
-For Tuesday's release the engineer uses CanaryGuide-v3 as the description of the prescribed method because the plan selects that edition. If the guide prescribes restoring the prior traffic share when a declared threshold is crossed, the engineer can settle what Tuesday's procedure required. To establish whether rollback occurred, check that rollout's observations and traffic allocation. A second rollout may reuse its traffic decision if that decision actually determines the later allocation. Both deployments can also use the same guide independently. F.12 evaluates the service promise from outcomes in its stated window.
+Tuesday's effective plan selects CanaryGuide-v3. The guide requires restoring the prior traffic share when a declared threshold is crossed. To check conformance in that event, establish the crossing and compare the actual allocation afterwards with the required share and timing. If the previous guide gives the same instruction here, restoration alone leaves open which edition the engineer used. A second rollout may reuse its traffic decision if that decision actually determines the later allocation. Both deployments can also use the same guide independently. F.12 evaluates the service promise from outcomes in its stated window.
 
 #### F.11:11.2 - Industrial furnace control
 
@@ -185,11 +185,11 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 2. **Keep design and occurrence apart.** A design claim does not establish a Work outcome.
 3. **Check membership.** Identify the episteme’s one admitted Method as its exact `EntityOfConcern` and at least one substantive claim it makes about that Method as a way of doing. For this A.3.2 judgement, say that the episteme *describes* the Method.
 4. **State enactment only when supported.** Name the Work, Method, and basis for the enactment claim.
-5. **State description use separately.** Say whether and how the Work or performing System used, followed, deviated from, or conformed to the versioned description, and cite the rule that defines or tests that claim; otherwise return the bounded missing-governor result.
+5. **State description use separately.** Say whether and how the Work or performing System used, followed, deviated from, or conformed to the versioned description, and cite the rule that defines or tests that claim; if no such rule exists return the bounded missing-governor result. If the rule exists but the evidence leaves the question open, identify what would settle it (§6.5).
 6. **Locate outputs.** Relate a signal or changed value to the Work through its direct pattern.
 7. **Bind agency at the scale claimed.** Use A.13 for the performer of the job or the contributors whose work is in question and A.15.1 for the actual Work. To credit a participant with choosing the Method, determine which options or advice were supplied and what that participant chose. Use F.6 for a precise attribution of a contribution under its performer's obtaining assignment.
-8. **Use evidence of the outcome in question.** Check who issued the command or approval and whether the rule gives that act the force of authorization. Follow it to a changed state, completed work or usable result only where the records or governing relation support that further conclusion.
-9. **Preserve history.** A new description does not alter past Work or its evidence.
+8. **Use evidence of the outcome in question.** Check who issued the command or approval and whether the rule gives that act the force of authorization. Follow it to a changed state, completed work or usable result only where the evidence or governing relation supports that further conclusion.
+9. **Preserve history.** Use the edition that governed the action to judge conformance at the time. New information can correct our account of what happened.
 10. **Recover words locally.** Use F.9 only when a relation between local meanings is part of the question.
 
 ### F.11:13 - Relations
@@ -230,13 +230,13 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 #### F.11:15.2 - Regression
 
-* **RSCR-F11-E01 (description update).** Earlier Work and its actual description-use claims remain unchanged.
+* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Can the reader still tell what grounds any claim about the edition actually used?
 * **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.
 
 ### F.11:16 - Didactic distillation
 
-> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`? Which substantive claim does it make about the Method? A precondition can suffice. Which edition, if any, did the performer use? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. Use observations for outcome claims, and use F.9 only for a real relation between source-local meanings.”
+> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`? Which substantive claim does it make about the Method? A precondition can suffice. Which edition, if any, did the performer use? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
 
 ### F.11:End

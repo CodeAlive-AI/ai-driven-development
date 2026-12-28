@@ -23,17 +23,17 @@ Integration must preserve specialist limits while giving the decision maker a us
 
 Name the decision and recipient. Establish whether the practitioner is asked to recommend an option, select it within delegated scope or authorize a specified action. Recover the actual basis and limits of the relevant authority when the requested conclusion relies on it.
 
-For each specialist result used, match the asset, configuration, receiving service, horizon and proposed intervention. Extract the part that changes this decision: a condition account, qualified capacity, intervention scope, cost estimate, funding allocation or outage arrangement. Use the specialist’s result for this case when applying the framework guidance.
+For each specialist result used, match the asset, configuration, receiving service, horizon and proposed intervention. Use the part the decision or its justification needs: a condition account, qualified capacity, intervention scope, cost estimate, funding allocation or outage arrangement. Use the specialist’s result for this case when applying the framework guidance.
 
 Resolve conflicting assumptions before combining conclusions. If engineering supports one duty and the operating proposal requires another, obtain an applicable result or keep that option conditional. If two estimates include the same expense, count it once. Preserve material uncertainty and missing results in the recommendation.
 
 Distinguish advice from the conditions it uses. A finance practitioner can estimate cost and assess affordability against a funding allocation; the allocation sets the spending limit. A service mandate states the required delivery; engineering evidence supports what an arrangement can deliver. Identify who has the authority to change the allocation or mandate. A revised allocation or mandate alone does not establish that the proposed arrangement can deliver the service under the conditions of use.
 
-Give the commissioned recipient the supported option, reasons, conditions and displaced alternatives. Submit them to the decision holder when submission is part of the assignment or required by an applicable duty. A concise recommendation can be sufficient. When uncertainty can change the decision, identify the missing result and the inquiry worth undertaking to obtain it.
+Give the commissioned recipient the supported option, reasons, conditions and displaced alternatives. Submit them to the decision holder when submission is part of the assignment or required by an applicable duty. A concise recommendation can be sufficient. When uncertainty affects the decision or its grounds, identify the missing result and what, if anything, warrants further inquiry.
 
-The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
+The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. If asked whether a specified action is authorized, check which rule or decision applies, to whom and on what terms. If entrusted with granting or withholding permission, apply those terms within your authority and make the decision known as required. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
 
-State whether you are giving advice, reporting an authorized choice or identifying a decision still to be made. Reopen the affected choice when a relied-on result, authority, configuration, duty or condition changes.
+State whether you are giving advice, making or reporting a choice or permission decision, or identifying a decision still to be made. Reopen the affected choice when a relied-on result, authority, configuration, duty or condition changes.
 
 ### EAM.12:5 - Archetypal Grounding
 

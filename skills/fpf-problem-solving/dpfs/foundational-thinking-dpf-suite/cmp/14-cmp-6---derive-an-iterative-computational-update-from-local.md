@@ -6,7 +6,7 @@
 
 ### CMP.6:1 - Problem frame
 
-**Use this when** a desired result is hard to construct directly, but the current candidate reveals a computable improvement: a beneficial local replacement, a derivative, a violated condition or feedback about a proposed change. You need to turn that information into an update rule and determine what repeated updates can establish.
+**Use this when** a desired result is hard to construct directly, but local information suggests a change you can compute. It might come from a possible replacement, a derivative, a violated condition or feedback about a proposed change. You need to turn that information into an update rule and determine what repeated updates can establish.
 
 This is an algorithmic design problem. It occurs in discrete local search, iterative equation solving, optimization and learning procedures. The input need not be numerical: swapping two choices or changing one symbol can be the available operation. The difficulty is connecting an accessible local signal to a useful change of the whole candidate.
 
@@ -71,11 +71,11 @@ on the relevant region, with known `L>0`. Choosing `s=-grad J(x)/L` gives
 
 `J(x+s)≤J(x)-||grad J(x)||²/(2L)`.
 
-This derives a finite descent step from a bound on the local model's error. When that bound is unavailable, an adaptive step rule needs its own termination or acceptance conditions. One unsuccessful trial can justify reducing or changing the step; it does not establish that the direction never helps.
+This derives a finite descent step from a bound on the local model's error. There is also a way to proceed without that bound. Suppose the directional derivative is negative and all sufficiently small positive steps are feasible. Try a positive step, multiplying it by a fixed factor strictly between zero and one until the step is feasible and yields a decrease. With exact tests this terminates. The difference quotient tends to a negative number, so every sufficiently small positive step decreases the objective. At finite precision require a decrease large enough to distinguish from evaluation error. A trial limit or unresolved comparison can leave the direction useful even when no step has been accepted.
 
 For constrained problems, use an admissible parameterization, projection or other constraint-preserving update. Reestablish the progress account for that update. Simply clipping a coordinate can change the original unconstrained argument.
 
-With noisy feedback, first choose what the next action must establish. A comparison of two fixed candidates can support accepting a particular change; a noisy direction can instead support progress in expectation over a sequence. These require different constructions. Repeating a measurement or taking a larger sample is useful only when the additional information changes the step or its warranted use. A deterministic monotone-descent statement cannot be inferred from a noisy sign alone.
+With noisy feedback, first choose what the next action must establish. A comparison of two fixed candidates can support accepting a particular change. A noisy direction can support progress in expectation over a sequence. These require different constructions. Follow the required sampling plan. For an optional repeat or a larger sample, ask what the additional information could establish about the comparison, the step or its warranted use. A noisy sign alone cannot establish deterministic monotone descent.
 
 ##### CMP.6:4.3.1 - Decide a proposed change from uncertain comparisons
 
@@ -87,7 +87,7 @@ Choose a useful decrease threshold tau >= 0 before inspecting the comparison. Ac
 
 Repeated adaptation needs error control across comparisons as well as within each comparison. Number proposed comparisons j=1,2,..., assign failure budgets `delta_j=delta/(j*(j+1))`, and let CMP.9 construct a simultaneous interval using delta_j for each. Choose that comparison's candidates from the earlier history, then collect fresh observations satisfying its stated law conditional on that history. The conditional failure bound is at most delta_j; summing these bounds gives probability at least `1-delta` that all comparisons used in the adaptive sequence are covered. Reusing observations to select the proposal and then treating them as fresh comparison evidence needs a different valid argument.
 
-On this joint event, every accepted move decreases the same J. A finite candidate set cannot revisit a candidate through such moves. This does not guarantee that each noisy comparison resolves in finite time, especially at equality. A tau-local conclusion additionally needs every neighbor's comparison to rule out a decrease greater than tau at the returned candidate, or a bound covering the remaining neighbors. Without that coverage, return an improved candidate and the unresolved alternatives. A changed objective, admissible set or feedback law reopens the affected comparisons.
+On this joint event, every accepted move decreases the same J. A finite candidate set cannot revisit a candidate through such moves. This does not guarantee that each noisy comparison resolves in finite time, especially at equality. A tau-local conclusion additionally needs every neighbor's comparison to rule out a decrease greater than tau at the returned candidate, or a bound covering the remaining neighbors. Without that coverage, return the current candidate, any improvement you established and the alternatives still open. A changed objective, admissible set or feedback law reopens the affected comparisons.
 
 ##### CMP.6:4.3.2 - Construct progress from a noisy direction
 
@@ -135,9 +135,9 @@ Derive the test from the wanted conclusion. Exhausting a discrete neighborhood e
 
 For a constrained optimum, the full gradient need not vanish. Use the absence of a feasible improving variation, a suitable projected update or the relevant constrained condition. Report that condition at the scope it establishes.
 
-For noisy comparisons, distinguish a resolved interval test from an exhausted sampling budget. For stochastic directions, the fixed budget in :4.3.2 supports its expected result for the selected output, not an observed certificate for a particular last iterate. An additional assessment can supply a different result when its cost is justified; keep the assessment conditions separate from the update samples used to select that result.
+For noisy comparisons, distinguish a resolved interval test from an exhausted sampling budget. For stochastic directions, the fixed budget in :4.3.2 supports its expected result for the selected output, not an observed certificate for a particular last iterate. If a separate assessment is required, perform it under the specified conditions. Otherwise weigh its possible contribution against its cost. Distinguish the evidence for the assessment from the samples used to choose the update.
 
-When time runs out, return the best admissible candidate or current approximation together with any supported bound. A tolerance or resource limit belongs to the use that needs the result.
+When time runs out, return the best admissible candidate you can identify so far or your current approximation. Give any supported bound and the limits of the comparison. A tolerance or resource limit belongs to the use that needs the result.
 
 #### CMP.6:4.6 - Revisit the source of a failed improvement
 

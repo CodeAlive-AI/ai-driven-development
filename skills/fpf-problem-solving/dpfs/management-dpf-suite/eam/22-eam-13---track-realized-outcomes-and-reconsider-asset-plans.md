@@ -35,7 +35,7 @@ Report what the observations establish. If a decision about the plan is due, exp
 
 In a constructed later observation, annual expenditure for the selected policy is €1.95 million against the planned €1.85 million. Applicable bills show a €0.12 million tariff effect, while the remaining expenditure is €0.02 million below the comparison basis: 1.85 + 0.12 − 0.02 = 1.95.
 
-These records explain the €0.10 million variance for that period. To use the tariff in a future comparison, establish that it will apply to the relevant work and dates. To judge service, use observations of what reached the specified recipients under the applicable conditions. A bill can supply those observations when it records the service as well as its price. The monetary variance alone leaves equipment performance open.
+These figures reconcile the €0.10 million variance for that period. The reason for the other €0.02 million reduction remains open. To use the tariff in a future comparison, establish that it will apply to the relevant work and dates. To judge service, use observations of what reached the specified recipients under the applicable conditions. A bill can supply those observations when it records the service as well as its price. The monetary variance alone leaves equipment performance open.
 
 If C's installation is complete but measured usable North capability is below the required wet-season delivery, the practitioner reports the shortfall to those responsible for the operating and engineering decisions. Expenditure within budget does not settle it. The continuing supported options and response conditions remain explicit while the cause is examined.
 
@@ -45,7 +45,7 @@ Reports can favor easily counted expenditure and completed jobs over difficult s
 
 ### EAM.13:7 - Conformance Checklist
 
-Are work completion, resulting configuration and realized outcomes distinct? Does the comparison preserve the links between recipients, service and periods on which this requirement depends? Does the proposed action follow from the observed difference, and is any stronger causal claim supported? Is further inquiry worth its attainable contribution?
+Are work completion, resulting configuration and realized outcomes distinct? Does the comparison preserve the links between recipients, service and periods on which this requirement depends? Does the proposed action follow from the observed difference, and is any stronger causal claim supported? Have you made the required checks? Would further optional inquiry justify its cost?
 
 ### EAM.13:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -37,7 +37,7 @@ In a completed inspection card, the claims about the inspected subject can const
 
 These relations connect separately identified objects. E.24.PUB defines exact publication through expression and bearing, and reusable-form conformance when a form is selected. It also supplies form-mediated claims and broader availability for uses that do not require one fixed expression. Ordinary publication can be stated in one sentence.
 
-Plain `published episteme` names an episteme while it participates as the selected edition in a current publication occurrence. C.2.1 continues to govern that episteme's identity. If the receiving use needs classification by publication participation, use C.3.2 with its declared criterion and slice. E.24.UK:5.0 rejects the additional public kind `U.EpistemePublication` for the availability-only use; a different classification need follows its admission tree.
+Plain `published episteme` names an episteme while it participates as the selected edition in a current publication occurrence. C.2.1 continues to govern that episteme's identity. If the receiving use needs classification by publication participation, use C.3.2 with its declared criterion and slice. [E.24.UK §4.2c](71-e-24-uk---u-kind-admission-and-ontic-settlement.md#e24uk42c---open-prerequisites-blocked-candidates-and-non-admission-results) rejects the additional public kind `U.EpistemePublication` for the availability-only use; a different classification need follows its admission tree.
 
 Here a publication occurrence is an occurrence of `EpistemePublicationRelation`: an availability relation that can endure. It is not the instantaneous rendering, printing, uploading, or access-control work that may establish or restore that availability.
 
@@ -211,6 +211,8 @@ For a joint log, identify the agreed record and its accepted starting version. C
 
 One established route suffices wherever it meets the joint requirement, even with an unknown backup. A failover guarantee with established starting conditions, capacity and transitions can cover the interval, including the switch. If only unverified alternatives remain and no other grounds settle coverage, leave it open for the affected reader and time. Established failure of every allowed route for that reader at that time refutes continuous access for everyone. Retain the readers, uses and times for which access is established.
 
+**Can the readers switch in time?** For each possible failure, work back from when access is required. Who can notice the failure, initiate a switch and make the alternative usable? Allow for detection, permission, waiting and transfer. If the routes must be chosen before failures can be distinguished, [find a choice for each participant](../09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence) that works across the situations that participant cannot yet tell apart. Check the choices together against the shared capacity. For uninterrupted access the replacement must be usable by the time the previous route ceases to serve. An alternative available after a delay may still meet a deadline.
+
 Availability establishes an opportunity to act. If actual delivery, receipt, reading or amendment is commissioned, establish the specified event. For an agreed final log, verify the specified content in the accepted version. If a particular edit or author matters, check the amendment and any required attribution. These cases use the ordinary publication relations without a new kind.
 
 #### E.24.PUB:4.3 - Use progressive explicitness
@@ -381,7 +383,7 @@ The practical question is what an audience can obtain for a stated use, and whic
 
 For form-mediated availability, one and the same X must satisfy expression, bearing and form conformance. An adequate expression elsewhere and a different conforming expression on C do not establish that C makes E available. This shared witness is the binding that the two separate existential support claims leave open.
 
-A change of X or C gives a different exact occurrence. The broader claim survives when the permitted routes still cover the promised work for every required reader and time. Loss of one reader’s only permitted route breaks a guarantee to everyone even while others can still read. For a claim about an actual delivery or edit, identify evidence of that event.
+A change of X or C gives a different exact occurrence. The broader claim survives when the permitted routes still cover the promised work for every required reader and time, including any switch that readers or providers must make (§4.2.1). Loss of one reader’s only permitted route breaks a guarantee to everyone even while others can still read. For a claim about an actual delivery or edit, identify evidence of that event.
 
 The cost of the exact comparison is selecting the expression domain and equality, carrier identity, and relevant time interval before comparing publications. A continuing managed file and an immutable snapshot answer different identity questions. For ordinary use, the readable publication sentence suffices; recover this detail when its alternatives can change the answer.
 

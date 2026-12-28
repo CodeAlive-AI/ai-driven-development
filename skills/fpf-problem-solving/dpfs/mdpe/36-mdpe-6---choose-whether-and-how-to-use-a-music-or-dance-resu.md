@@ -115,7 +115,7 @@ Where a choice is needed, examine the following alternatives as they apply.
 | **Branch** | Both versions have a use, or keeping them separate preserves a distinction that matters in the changed conditions. State their derivation and limits. |
 | **Stop or defer this use** | The holder can decline a feasible use when its contribution would not justify the work it displaces, or defer commitment while a necessary condition is unsettled. To rule out the use, establish why every permitted treatment fails at least one necessary condition. Permission can rule out one treatment and a performance constraint can rule out another. One condition can also rule them all out. |
 
-Use options feasible under the stated conditions. If a new arrangement or action still needs designing, identify the missing contribution and use the relevant creation method, MDPE.9 or C.18. Reframe an unresolved next action through the applicable FPF method when needed. Following an authorized decision, the responsible practitioner can implement a chosen change through the relevant domain work. For an inquiry about an earlier occasion, use the evidence to distinguish the change selected from the change carried out.
+Use options feasible under the stated conditions. If a new arrangement or action still needs designing, identify the missing contribution and use the relevant creation method, MDPE.9 or C.40 §4.1. To recover earlier variants use C.18 §4.3. Reframe an unresolved next action through the applicable FPF method when needed. Following an authorized decision, the responsible practitioner can implement a chosen change through the relevant domain work. For an inquiry about an earlier occasion, use the evidence to distinguish the change selected from the change carried out.
 
 #### MDPE.6:3.4 - Apply a Music-or-Dance comparison rule
 
@@ -124,7 +124,7 @@ Identify the criteria that matter to the receiving use. If comparing treatments,
 1. Eliminate an option that fails a binding condition, such as consent, safe performance, a necessary performer capability, an audible cue or a stage constraint.
 2. Compare the remaining options on the uses they support, the work required, known losses and uncertainty, how well their origins are established, and any useful version they would displace.
 3. Show ties or conflicting advantages when the available criteria do not settle an ordering.
-4. Consider another observation when it could change feasibility or the choice, and its expected contribution warrants the time and cost.
+4. Consider an optional observation when it could affect feasibility, the choice or a finding you need to support, and its expected contribution warrants the time and cost.
 
 The relevant relations are case-specific. Music can require range, articulation, timbre, phrasing, pulse, balance, ensemble cueing, or recording behavior. Dance can require effort, weight transfer, spine, focus, timing, contact, partner readability, floor use, consent, or spatial safety.
 
@@ -132,7 +132,7 @@ Use an existing characteristic or contribution result where it applies. C.17 can
 
 #### MDPE.6:3.5 - Decide whether to probe again
 
-When a consequential question remains, consider whether a feasible observation could narrow it enough to affect the answer. It might be a rehearsal, partner trial, instrument comparison, recognition task or safety check. Compare the likely value with the cost, delay and work displaced. Use an adequate prior check directly. Report a limit when it affects the answer.
+Make any separately required check or report what prevents it. For optional work, when a consequential question remains, consider whether a feasible observation could narrow it enough to affect the answer. It might be a rehearsal, partner trial, instrument comparison, recognition task or safety check. Compare the likely value with the cost, delay and work displaced. Use an adequate prior check directly. Report a limit when it affects the answer.
 
 A useful observation may distinguish viable options, resolve a tie, support rejecting the set or show that a different question requires attention. If it would only refine implementation of an already justified treatment, finish the present choice and leave that detail to the implementation work when commissioned.
 
@@ -228,7 +228,7 @@ Assess the answer against the source result and evidence it uses. A filmed perfo
 | --- | --- |
 | “It has the same name, so use it unchanged.” | Compare the decision-bearing Music or Dance relations under the receiving conditions. |
 | “It looks different, so it is a new style.” | Establish the relevant difference in use or derivation. A claim about style identity or population recognition needs evidence about the practice concerned. |
-| “Adapt it somehow.” | Identify what might need revision and the relation it should preserve or restore. If an option is missing, develop one through the relevant practice, `MDPE.9` or `C.18`. |
+| “Adapt it somehow.” | Identify what might need revision and the relation it should preserve or restore. If an option is missing, develop one through the relevant practice, `MDPE.9` or `C.40` §4.1. |
 | “The prototype works, so the repertoire transfers.” | Separate the engineered System and capability evidence from the musical or movement result being considered. |
 | “A successful trial proves transmission.” | State what the receiving performer did and what assistance, if any, they used. For a transmission claim, establish the contribution of the source as well as the relevant receiving enactment, using MDPE.17 where needed. |
 | “The decision authorizes the change.” | Use authority, permission, consent or commitments already in force within their scope. Obtain what is missing when action requires it. If implementation is commissioned, plan the work separately. |
@@ -271,6 +271,6 @@ Reconsider a live choice if changes in the source, receiving conditions, intende
 | `A.15.7`, `C.11`, and the applicable direct Music-or-Dance Method | Govern a next action during current Work, an already formed bounded choice, and the later selected change respectively. |
 | MDPE.17, MDPE.18 and MDPE.19 | Address transmission, usable cultural memory and evidence of lineage, and continuation or loss, respectively. |
 | `C.36`, `C.36.P` | Keep population-level cultural claims separate from one receiving-use choice. |
-| `C.24` and applicable planning Methods | Use a suitable existing plan when implementing a choice, or plan the work when it is commissioned. |
+| A.15.2, `C.24` and applicable planning Methods | Use a suitable existing plan or plan the commissioned work. Use C.24 when you need to plan tool or service calls for a fixed action. |
 
 ### MDPE.6:End

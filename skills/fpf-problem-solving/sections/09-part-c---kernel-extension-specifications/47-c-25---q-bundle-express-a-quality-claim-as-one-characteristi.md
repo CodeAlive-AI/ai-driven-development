@@ -17,14 +17,14 @@
 
 - `C.17-C.19` for quality-related measurement families;
 - `C.16.P` when characteristic/scale/score wording is not yet recoverable;
-- `A.15` for method, work-plan, or work-occurrence gating;
+- `A.15` to distinguish the Method, WorkPlan and performed Work, and `A.21` for a decision at a gate;
 - `C.16.Q` for quality/evaluative-characterization wording before the endpoint is one explicit characteristic, Q-Bundle-shaped claim content, objective, or another governing pattern.
 
 **Use this pattern when** an engineering quality such as availability, resilience, security or maintainability may depend on several contributors that a reader must distinguish.
 
-**First useful move.** For which decision about which system or other subject? Hold a proposed measure fixed. What could still change the answer? If one measure on one declared Scale settles it, state the Characteristic and stop. If the answer depends on several measures, or on a measure together with a scope, window or mechanism to be checked, keep those contributors together in one Q-Bundle.
+**First useful move.** What do you need to establish about which system or other subject? Hold a proposed characteristic’s value fixed. What could still change the answer or its required grounds? If one Characteristic on one declared Scale settles the question, state it and stop. If several contributors must hold together, express their connection in one Q-Bundle.
 
-**First result.** Write one readable quality claim about one exact bearer and include only the contributors on which its truth or the next receiving action depends. Ordinary prose can express that structure; no separate template is required. Omit an optional slot unless changing it could change the current claim or receiving action.
+**First result.** Write one readable quality claim about one exact bearer and include only the contributors needed to establish it, explain it or act on it. Ordinary prose can express that structure; no separate template is required. Before dropping several contributors, check what the proposed shorter account still tells its reader (§13).
 
 **Nearest non-use.** Stay with the direct Characteristic pattern when one measure and Scale carry the claim. Use the direct scope, measurement, evidence, assurance, gate, publication, viability-envelope, or temporal pattern when that neighboring question—not quality-family decomposition—is the current work.
 
@@ -51,19 +51,19 @@ A family name such as *resilience* can hide a measurement, a scope of applicatio
 
 #### C.25:4.1 - Endpoint split
 
-Use the **single-characteristic branch** when one exact `U.Characteristic`, one declared Scale, and the ordinary CHR laws carry the quality claim. The claim-bearing result is still one `C.2.1` episteme about its exact bearer; C.25 adds no bundle record.
+**Could the same reading mean success in one admissible case and failure in another?** Hold fixed everything the recipient will still know. Vary the rest together, respecting dependencies ([§13](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2513---decision-test-single-characteristic-or-bundle)). Use the **single-characteristic branch** if one `U.Characteristic` on its declared Scale, under the CHR laws, settles the question. Its claim is one `C.2.1` episteme about the bearer.
 
-Use the **Q-Bundle branch** when the claim requires contributors with distinct roles, even several measures on the same scale. The ClaimGraph of one C.2.1 episteme then contains the following structure.
+What did the reading leave open? If the uncertainty concerns the value of that one characteristic, [check the measurement](27-c-16---measurement-metrics-characterization.md#c16531---construct-the-measurement-relation). If the claim needs several contributors together, retain each with its own role, even when their measures use the same scale. State how to combine them. Express this **Q-Bundle** within the ClaimGraph of one `C.2.1` episteme.
 
 #### C.25:4.2 - Q-Bundle shape and identity boundary
 
 The full escalation form is:
 
-`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR], QualificationWindow?, Mechanisms?, Status?, Evidence?>`
+`Q-Bundle := <Name, QualityBearer, ClaimScope?, WorkScope?, Measures[CHR]?, QualificationWindow?, Mechanisms?, Status?, Evidence?>`
 
 `Q-Bundle` names a C.25-local record-shaped portion of one episteme's claim content. It is not a new Kernel kind, an independently identified world object, or a second identity beside the enclosing episteme. That episteme supplies the claim content, one independently identified `QualityBearer` as its EntityOfConcern, and the effective reference scheme under which the quality claim is read.
 
-The `?` marks an optional slot: omit that slot unless changing it could change the current claim or receiving action. A bundle may therefore contain only Name, QualityBearer, Measures, and one load-bearing scope or window. The full tuple is an escalation aid, not a form every author must fill.
+The `?` marks an optional slot. Omit it only if the other information retained suffices for the claim and its intended use. Recheck after each omission (§13). Use only the slots you need.
 
 Changing any bundle content that changes the quality claim changes the ClaimGraph and therefore identifies another episteme under `C.2.1`. A changed layout, form, publication occurrence, or carrier can leave that episteme unchanged.
 
@@ -71,23 +71,25 @@ A gate, publication, proxy, comparison, or roll-up cites the exact episteme or o
 
 #### C.25:4.3 - Field meanings
 
-- **Name.** The engineering quality family label inside the claim content, such as `Availability`, `Resilience`, or `Security`; it is not an identity key.
+- **Name.** The engineering quality family label. It need not identify a particular claim.
 - **QualityBearer.** The one independently identified EntityOfConcern of the enclosing claim episteme. It may be a `U.System`, `U.PromiseContent`, `U.Episteme`, or another entity under its direct identity pattern. When selected organization is the subject, use one `A.22` `U.Structure` with exact constituents, selected obtaining relations, applied constraints, and one selection-use frame. A list of local system-role kinds and assignment occurrences does not by itself identify a bearer.
 - **ClaimScope / WorkScope.** USM sets over `U.ContextSlice` describing where the claim holds or where the capability's deliverability claim may be evaluated. These are **set-valued scope objects**, not characteristics.
-- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale.
+- **Measures[CHR].** One or more admissible CHR characteristics, each bound to one declared scale. Include them whenever the claim involves measurement. If it depends solely on a mechanism and a status, state how they must hold together.
 - **QualificationWindow.** The temporal policy under which the quality claim is judged.
 - **Mechanisms / Status.** References to realizations of operation families declared in `U.Mechanism` epistemes, control presences, certification states, or other named gating prerequisites. They are not measurements.
 - **Evidence.** Anchors that justify the measures, mechanisms, or scope claims.
 
 #### C.25:4.4 - Guard reading
 
-Read the rule that combines the conditions. For a conjunction, check coverage of the target, the measures on their own scales and each required prerequisite. For alternatives, trade-offs or partial orders, apply the governing decision rule.
+**What would count as passing?** For an intended quality in use, state the conditions and expected result [as a test](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse241---start-with-one-decision-changing-use-situation). For each measured contribution give the operation that obtains the value and the rule for judging it. For architecture, [construct the fitness function](84-c-32-ace---architecture-characteristic-eval-programs.md#c32ace4---solution). Check coverage of the intended use and any required mechanism or status separately. Apply the agreed rule, including any permitted substitution or trade-off. If it ranks some results only partially, keep incomparable results distinct from ties.
 
-**Where must the conditions coincide?** A supplier may promise a prompt reply. A recipient may need a reply that is both prompt and current for the same request. A late fresh reply and a quick stale reply can each meet one limit. Does the promise concern a designated reply, or would any one usable reply do? In either reading check that the same reply meets both limits. For a service target over many requests, try the bounds in §19.3 before asking for paired records.
+**Where must conditions coincide?** What counts as one success? Find which contributions must serve the same task and which conditions must hold on a single result. If the rule designates a result, test that result. If any one reply may serve, apply all the conditions for a qualifying reply to each candidate in turn. Count a request with at least one qualifying reply once. Where different contributions are required, check each on its own terms and establish how they work together on that occasion.
 
-Two separate targets for speed and freshness may each be settled by a separate count. To establish that both properties held together, tests at different times can suffice if you can show the properties persisted to the relevant moment. Simultaneous readings of different versions can still leave the question open. Before gathering more evidence, check which observations would foreclose others (C.24:4.1).
+Separate totals can settle separate targets. For a joint target, could the failures fall on different requests? [Bound the number affected](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c25193---roll-up-caution) before asking for matched records ([§5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding)).
 
-For a guarantee before work begins, find one permitted arrangement that supplies the required combination (C.40.JF:4.3). A tool can finish every test within its space allowance yet leave too little space to use the result. Ask who can change the order, release space or choose a different test (C.24:4.1).
+Measurements taken at different times can suffice if the properties persisted to the relevant occasion. Simultaneous readings can concern different versions. Check what the observations establish about the same subject in the required interval.
+
+For a guarantee before work begins, [find one arrangement](131-c-40-jf---qualify-dependencies-and-joint-reachability.md#c40jf43---test-the-combination-not-just-its-ingredients) that supplies the combination under the conditions promised. Could one test prevent another, or leave too little to use the result? [Check the order and what each step leaves available](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2441---owned-planning-operations) ([§5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding)).
 
 ### C.25:5 - Archetypal Grounding
 
@@ -97,7 +99,15 @@ Under `ServiceQualityScheme-v4`, the claim says: *CheckoutAPI maintained at leas
 
 Its Q-Bundle has `Name: Availability`, `QualityBearer: CheckoutAPI`, `ClaimScope: customer-facing request handling`, `Measures: AvailabilityRatio[%] >= 99.9`, and `QualificationWindow: rolling 30 days`. The other slots do no work in this claim.
 
-If evidence reliance, a failover prerequisite, or a gate later becomes current, add only the direct relation or slot that question needs. If the receiving question instead asks only for AvailabilityRatio under an already fixed scope and measurement window, the single-Characteristic branch is sufficient.
+If evidence reliance, a failover prerequisite, or a gate later becomes current, add only the direct relation or slot that question needs. If the receiving question instead asks only for AvailabilityRatio under an already fixed scope and measurement window, the single-Characteristic branch is sufficient. A latency percentile over a fixed window can likewise settle a promise about that percentile ([§13.1](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c25131---use-one-ucharacteristic-when)).
+
+**What did we count?** Suppose CheckoutAPI must also give at least 99 of 100 requests a reply both prompt and current. Each has one designated reply. One arrived late and one was stale. Of 200 checks, 198 passed. If both failures concerned one reply, 99 replies qualified. If they concerned two, 98 qualified. Both runs have a 99% pass rate across checks. For this decision ask whether the late reply was stale ([§4.4](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2544---guard-reading), [§19.3](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c25193---roll-up-caution)).
+
+Change the test route. Only the 99 prompt replies reach the freshness test. One fails it. Exactly 98 pass both. Change the service instead. If every request gets a quick stale reply and a late fresh one, every request has a prompt reply and every request has a fresh reply. None has both in the same reply. If the agreement accepts any two of promptness, freshness and a valid signature, a quick signed reply can qualify even when stale. One check passed on each of two different replies still cannot qualify either one.
+
+Suppose instead that CheckoutAPI must acknowledge receipt promptly and later deliver an up-to-date total. A prompt acknowledgement and a later up-to-date total can now suffice. Check that both belong to the same checkout. A second customer’s total cannot complete the first customer’s transaction ([§4.4](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2544---guard-reading)).
+
+**Can the next operation still run?** Two diagnostic calls give equivalent answers. One needs eight blocks and retains one, the other needs five and retains four. For a one-block repair they need eight and five blocks overall. For a five-block repair they need eight and nine. By [§18.2](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c25182---narrow-slice-versus-whole-family), if all repairs need between one and four blocks, checking one and four suffices. At four, each route needs eight. Across that range the second route never needs more space. The time it takes remains a separate question.
 
 **Escalation examples.** See §15 for families in which a scenario, control or recovered state can change the verdict.
 
@@ -141,16 +151,17 @@ Engineering quality language is useful because it groups recurring concerns unde
 
 ### C.25:11 - SoTA-Echoing
 
-The comparison below selects lines by the quality-family problem they can solve.
+Which properties must we keep distinct when deciding whether the quality has been achieved?
 
 | Current problem-solving line | What it solves well | Remaining limit or effort cost | C.25 disposition |
 | --- | --- | --- | --- |
-| [ISO/IEC 25010:2023 product quality model](https://www.iso.org/standard/78176.html) | Provides a current reference model of nine product-quality characteristics and their subcharacteristics for specification, measurement, evaluation, and acceptance criteria. It prevents one undifferentiated word *quality* from doing all the work. | Its reference taxonomy does not identify one local claim episteme, its exact bearer, use-bounded scope, window, mechanism prerequisite, or evidence reliance. A domain may also need qualities outside its ICT-product boundary. | Adopt characteristic decomposition and explicit measures; do not import the taxonomy as a universal bundle schema or bearer identity. |
-| [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) and [Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Couples an indicator and objective to an explicit time window, error budget, stakeholder decision, and actionable response; multiwindow and multi-burn-rate alerts expose the precision/recall and management trade-off. | It is a mature service-reliability line, not a general ontology of resilience, security, maintainability, or assurance. It assumes measurement and operational-policy work whose cost is justified only for the receiving use. | Adapt the explicit measure/window/action boundary and the rule that engineering effort should match the decision; do not make an SLO or error budget mandatory for every quality family. |
-| [NIST SP 800-160 Vol. 2 Rev. 1, *Developing Cyber-Resilient Systems*](https://doi.org/10.6028/NIST.SP.800-160v2r1) | Treats cyber resilience through distinct goals, objectives, techniques, approaches, and design principles for anticipating, withstanding, recovering from, and adapting to adverse conditions. It keeps resilience from becoming one score. | The line is security-specific and intentionally broad; applying its life-cycle and risk constructs can be expensive. It does not provide one lightweight local claim identity or universal aggregation law. | Adopt the separation of scenario, measures, mechanisms, and outcomes when they are load-bearing; reject a universal resilience scalar. |
-| [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Separates structured claims, argument links, artifact references, counter-evidence, and interchange packages, making an assurance case inspectable across tools. | A complete assurance case and its interchange structure can be much heavier than an ordinary quality claim. SACM does not decide which quality contributors make the claim true or whether one bundle guard is admissible. | Keep quality claim content distinct from evidence and assurance. Open `A.10` or `B.3` only on their own trigger instead of embedding an assurance case in C.25. |
+| [ISO/IEC 25010:2023 product quality model](https://www.iso.org/standard/78176.html) | The ICT product taxonomy can suggest an overlooked characteristic. | A category leaves the local bearer, operating conditions and success rule open. | Use it for that search. Test proposed contributors by §4.1 before keeping them. |
+| [Google SRE Workbook, Implementing SLOs](https://sre.google/workbook/implementing-slos/) and [Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Separate the service outcome from the observations available. A short window alongside a longer one can distinguish continuing loss from a past burst. | At low volume a single failure can dominate. Timely warning and achievement over the agreed period answer different questions. | Adopt the distinction in §§4.4 and 14.3. Revisit coverage if failures can escape observation or traffic changes. |
+| [GitLab, Engineering Error Budgets](https://handbook.gitlab.com/handbook/engineering/error-budgets/), availability calculation | The formula pools satisfactory Apdex observations and error-free operations over the sum of the two totals. | This can track the chosen budget. For a promise about both properties on one operation we also need to know how the two populations correspond. | Keep the pooled measure for its own objective. For a joint promise, derive what the totals can settle before paying for more detail (§§4.4, 5 and 19.3). |
+| [NIST SP 800-160 Vol. 2 Rev. 1](https://doi.org/10.6028/NIST.SP.800-160v2r1), cyber resilience | Separates the outcomes sought from the techniques used. | The presence of a technique can leave recovery under a particular disruption untested. | Adapt that separation in §§4.3 and 15.2. Keep a mechanism as a condition when the promise requires it. |
+| [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Distinguishes claims, arguments and evidence for interchange. | Their separation leaves the rule for joint success open. | Keep the distinction in §4.3. Use A.10 or B.3 for reliance or assurance when needed. |
 
-**FPF-local synthesis.** Keep the family name, distinguish the contributors and derive the recipient's conclusion at the scope where they must coincide.
+**What we derive here.** Identify the unit on which the properties have to coincide. For a given summary, vary the overlap it leaves open. Make any required checks. For extra work, weigh what it can add to the answer or its grounds against its cost (C.11.DUA §4.2).
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 
@@ -165,15 +176,15 @@ The comparison below selects lines by the quality-family problem they can solve.
 
 **C.27 temporal-claim relation.**
 
-Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm changes action. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
+Consult C.27 when effort, braking, redirection, stabilization, recovery rate or rhythm matters to an explanation or a choice. Include such a factor here only when it contributes to the quality claim. Temporal adequacy alone can leave other failure modes open.
 
 **Other relations.**
 
 - **Builds on:** `A.2.6` for scope algebra, `A.6.1` for operation-declaration references when current, and `C.16 / A.18` for CHR legality.
 - **Coordinates with:**
-  - `C.2.2a`, `A.16.0`, `A.10` for ordinary reliance on a bounded cross-context use;
+  - `C.2.2a` for a language-state position, `A.16.0` for its history when needed, and `A.10` for ordinary reliance on a bounded cross-context use;
   - `B.3` only when a named assurance claim is current;
-  - `A.15` for gate use;
+  - `A.15` for role, Method and Work alignment, `A.21` for a gate decision;
   - `C.16.P` for unresolved characteristic, scale, score, metric, or proxy wording inside a quality-family statement;
   - `C.16.Q` for overloaded quality or evaluative-characterization wording;
   - `C.33`, `C.34`, and `C.35` when captured structure, lost structure, preservation, or generated-result adequacy becomes part of a composite architecture quality family;
@@ -183,19 +194,21 @@ Consult C.27 when effort, braking, redirection, stabilization, recovery rate or 
 
 #### C.25:12.1 - Endpoint function in evaluative classification
 
-Enter directly when the quality and its contributors are clear (§2). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
+When the quality is clear, test which contributors the claim needs (§4.1). If you used `qualityTermAscription(...)`, follow it to the resulting Characteristic, Q-Bundle or objective under its own pattern.
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-For the intended use, hold the proposed reading fixed and vary an admissible condition. Could it change the decision? A different use may require different contributors.
+Write the quality question the recipient must answer. Compare admissible arrangements that agree on **all** the information you propose to keep. Could the answer or required justification change? If so, find a feasible difference that explains why and retain a means of recognizing it. If the change matters only to another use, keep the narrower claim. To show sufficiency, derive the answer from the retained contributors and the conditions the recipient can rely on.
+
+Vary linked contributors together when the arrangements require it. Two measures may determine each other. Varying either alone is then impossible, yet losing both can erase the only way to tell success from failure. Try each further omission with previous omissions still in effect.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 
-One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion. For example, a latency percentile can settle the specified response-time question for a fixed window.
+One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion.
 
 #### C.25:13.2 - Use a `Q-Bundle` when
 
-A second measure, a scope to verify, a required mechanism, a status or a qualification window can independently change the conclusion. State how. A score that hides which component failed may be inadequate for deciding a repair.
+Several contributors must remain recoverable together. State how their combination changes the conclusion. A score settling acceptance can still hide which component failed and what can be repaired.
 
 #### C.25:13.3 - Borderline cases
 
@@ -215,7 +228,7 @@ Redundancy may be required for resilience and certification for publication. Che
 
 #### C.25:14.3 - Declare windows that affect the claim
 
-Include the rolling window, observation period, maintenance interval or disruption horizon when changing it could change the truth of the claim.
+Retain any observation period, rolling window, maintenance interval, disruption horizon or recovery time that can change the verdict. For an early warning, [work back from when an intervention could still help](55-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta441---how-long-can-we-still-wait-for-a-report). If even the quickest warning could arrive too late, what protection could be in place before the loss? When a longer window shows excessive loss, test a recent interval for continuing loss. Could one earlier burst account for both readings? Check the timing and volume of relevant work. Test the original objective over its own interval.
 
 #### C.25:14.4 - Report-only summary proxies
 
@@ -290,8 +303,8 @@ Translate *resilience must be high* into the acceptance conditions of this decis
 
 Keep a familiar label such as *security requirement* when its content already makes the intended claim clear. If the label hides what is required, recover the endpoint:
 
-- fix the decision and subject, then choose the endpoint by what can still change the answer (§13),
-- state whether the value is a proposed target, a prediction, a condition of acceptance or the subject of a commitment. Identify the basis that gives it that status for this use.
+- fix the question and subject, then choose the endpoint by what can still change the answer or its required grounds (§13),
+- distinguish a proposed target, a prediction, an acceptance condition and a commitment by their grounds. For design, [express the intended quality as a test](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c2544---guard-reading) while the means of achieving it are still open.
 
 `C.16.Q` may still be the entry repair for overloaded quality wording, and `C.16.P` may repair characteristic, scale, score, metric, or proxy wording inside the same statement; `C.25` is the resting place only after the engineering quality family has been made explicit.
 
@@ -322,13 +335,13 @@ This boundary matters because the same word *quality* appears across those zones
 Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the decision differs, keep the distinction or restrict the use. To justify the reduction, show why the decision is determined throughout the proposed range.
+Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
 
-For example, compare diagnostic calls that give equivalent usable answers and leave the same repair to do (C.24:4.1). If the repair needs `k` free blocks, a test with peak `h` and retention `d` requires `max(h, d + k)` blocks for the whole route. Assume exact requirements, the same `k` after either test and a fixed pair for each test throughout the family.
+**Can one service replace another across different continuations?** Compare services supplying the same usable result, followed by the same work requiring `k` free units of an interchangeable resource. Each service needs `h` units at its peak, then keeps `d` of them through the remaining work, with `0 ≤ d ≤ h`. With sequential use and these as the only limits, the requirement is `max(h, d + k)` (C.24 §4.1). Assume exact requirements and a fixed pair for each service throughout the family.
 
-**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest repair because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. With only outer bounds on size, passing at both bounds suffices. Failure at an unreachable size leaves the decision open. With no upper limit, test the peak at the minimum size and compare retention directly. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
+**Will a replacement ever need more space?** Compare at the smallest and largest required `k` in the family. Let `F(k)` be the old requirement. The replacement fits within it exactly when its peak is at most `F(k)` and its retention is at most `F(k) − k`. The first limit is tightest at the smallest continuation requirement because `F` never decreases. The second is tightest at the largest because `max(h − k, d)` never increases. Gaps between sizes do not matter. At an omitted finite endpoint that allowed sizes approach arbitrarily closely, use the limiting value. Both limits are continuous and allow equality. With only outer bounds on size, passing at both bounds suffices. Failure at a loose outer bound alone leaves the decision open. Check whether the family reaches or approaches sizes where the replacement fails. With no upper limit, test the peak at the lower endpoint, taking the limit if needed, and compare retention directly. If all nonnegative sizes are allowed, neither peak nor retention may increase. At zero only the peak matters and beyond both peaks the difference in requirements equals the difference in retention. With only upper estimates of the pairs, this compares sufficient reserves. The actual minima may rank differently.
 
-In the example, replacing the eight-block diagnostic by the five-block one saves space for a one-block repair but costs a block for a five-block repair. If every repair needs one to four blocks, the replacement never needs more, even though it retains more. For unrestricted nonnegative sizes, testing zero and a size at least as large as both peaks gives the familiar two conditions. Neither peak nor retention may increase. These comparisons cover space only.
+For an application where peak and retention move in opposite directions, see [§5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding).
 
 #### C.25:18.3 - Cross-context family comparison
 Begin with §18.1 and establish which contributors the receiving comparison needs.
@@ -354,13 +367,17 @@ Count each affected request once in the union. Its size lies between the largest
 
 `max(0, N − Σ fᵢ) ≤ joint successes ≤ N − maxᵢ fᵢ`.
 
-With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use C.2.2:4.3.1 when a specified number of passes suffices.
+With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use [C.2.2 §4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests) when a specified number of passes suffices.
 
-A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
+A required minimum at or below the lower bound is met. Above the upper bound it is missed. Between them, ask whether the union exceeds the allowed number of unsuccessful requests. For confirmed success include in the union every request lacking confirmation on any required test.
 
-**Can any one reply qualify?** Check for one usable reply meeting all conditions. A count of requests with a quick reply and a count with a fresh reply bound how often both kinds arrived. Even if both counts equal `N`, quick stale replies and late fresh replies could account for every request. Establish coincidence on the same reply or show why the protocol guarantees it. Count each request with at least one qualifying reply once.
+For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. An upper bound is `N` less the largest count of known failures on any one test. If the bounds leave the decision open, try matching records or resolving unknowns. Missing confirmation alone cannot establish failure.
 
-**Return to a designated reply.** Two stages test the same designated reply for each of 100 requests. Each stage fails one reply. At least 98 pass both. For 99, check whether they failed the same reply. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+**What if we know only the pooled total?** Suppose each of `N` requests has one designated result, each with `m ≥ 1` definite checks. Of the `mN` checks, `F` fail. The failures must affect at least `⌈F/m⌉` requests and at most `min(N,F)`. Pack them into as few requests as possible or give one to each distinct request before assigning a second. Thus `max(0,N − F)` to `N − ⌈F/m⌉` results pass all checks. These bounds are sharp given only those counts. If we know more, use it. With two tests and `d` double failures, exactly `N − F + d` pass both ([§5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding)). If at most `B` requests may fail, it suffices to establish whether `d ≥ F − B`. Check the denominators before using a pooled ratio.
+
+**When only successful results advance**, count first failures along that route. If every request enters once, all and only those passing each stage proceed to the next required stage, and all tests reached yield definite results, the first-failure groups are disjoint. Subtract their sum from the original total. A later test describes the survivors it received. A change in order can expose other requests to it.
+
+**Can any one reply qualify?** Totals of requests with some passing reply per test bound the number with all the kinds of reply. To count requests with one reply passing all tests, establish coincidence on that reply or show why the protocol guarantees it. Count each qualifying request once ([§5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding)).
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 
@@ -368,15 +385,15 @@ Before losing access, ask which revised requirements the next developer must han
 
 ### C.25:20 - Review Matrix and Repair Tests
 
-1. Could one Characteristic settle this use? Could a different case with the same figure reverse the decision?
+1. Could one Characteristic settle this use? Could a different case with the same figure change the answer or its required justification?
 2. Have scope, mechanisms, status and measures kept their distinct roles?
 3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
 4. Can the reader apply the gate without the family label or a report-only proxy?
-5. Where comparison needs cross-context correspondence, has the separate F.9 Bridge predicate been tested?
+5. If the comparison needs a semantic correspondence across different interpretation bases, have you tested the F.9 Bridge predicate and checked the proposed use separately (§18.3)?
 
 ### C.25:20a - Viability-envelope, quantum-like, and temporal-claim relation note
 
-Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence affects action. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
+Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence matters to an explanation or a choice. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
 For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
 
@@ -386,7 +403,7 @@ Useful outputs:
 
 - one `C.2.1` quality-claim episteme with Q-Bundle-shaped content when the issue is quality decomposition;
 - a `C.26.3` supported envelope diagnosis or conditional regulation proposal, with the grounds required by that result;
-- a `C.27` temporal-claim adequacy card when a claim used to change action says that an intervention changes a rate, recovery, or cadence; state its effort, window, and resistance where load-bearing;
+- a `C.27` assessment in prose or on a card when an intervention is said to change a rate, recovery or cadence. State the effort, window and resistance where they matter.
 
 #### C.25:20b - Architecture-decision Q-Bundle boundary
 

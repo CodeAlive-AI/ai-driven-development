@@ -92,7 +92,7 @@ First establish what a user of the declaration or suite must be able to obtain a
 Classify each change by its governing definition:
 
 1. **New declared operation family or archetypal grounding.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus.
-2. **New mechanism declaration or semantic edition.** One A.6.1 `U.Mechanism` episteme receives new identity-bearing content or a new effective reference scheme.
+2. **New mechanism declaration or semantic edition.** Identify the resulting A.6.1 declaration from its content, subject and effective reference scheme. For a revision, use the new-declaration criterion below.
 3. **Neighboring mechanism-relation change.** A realization, refinement, conservative extension, equivalence, bridge, evaluation, evidence-use, or publication relation changes while the mechanism content does not.
 4. **Suite change** (membership, conditions, spec pins, or suite protocols).
 5. **Planned-baseline change** (new or revised declaration-local planned-filling rows inside one `U.WorkPlan`, or changes to their pins).
@@ -106,7 +106,7 @@ Classify each change by its governing definition:
 
 An operation index may be derived from the declaration-local `operationDesignator` values; it is not another content group. Each operation's arguments and results remain A.6.1 `ArgumentDeclaration` and `ResultDeclaration` content. A.6.5 SlotSpecs remain exclusive to a `RelationSignature` for an already governed direct relation. Realization, refinement, extension, bridge, evaluation, evidence-use, and publication relations are governed separately.
 
-**New-declaration criterion.** Treat a change as a new declared operation family when `EntityOfConcernRef` changes. Treat changed mechanism content or effective reference scheme as a new semantic edition. A changed neighboring relation alone does not create a new mechanism identity. It may reopen reliance on the current declaration.
+**New-declaration criterion.** A different `EntityOfConcern` gives a different declared operation family here. Resolve a changed `EntityOfConcernRef` before drawing that conclusion. A change to the claim content or effective interpretation gives a distinct declaration. To treat it as [a later edition](../09-part-c---kernel-extension-specifications/02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c2145---relate-distinct-episteme-editions-explicitly), establish that its authoring used the earlier declaration as the source for this revision and that what changed and what stayed fixed meet the applicable continuity rule. A changed neighboring relation alone can reopen reliance while leaving the declaration unchanged.
 
 One MIP-run MAY span several classes. The author SHALL assign each changed item to its governing definition below.
 
@@ -174,7 +174,7 @@ An operation index may be derived from the declaration-local operation designato
 
 Refinement, conservative extension, equivalence, bridge use, mechanism realization, evaluation, evidence use, method use, dated work, description, representation, and publication remain neighboring objects or relation occurrences. A MIP-run names their subject patterns. It does not copy the neighboring objects or relations into the mechanism declaration.
 
-Create a new semantic edition when content, `EntityOfConcernRef`, or effective reference scheme changes. Keep the current edition when only a neighboring relation occurrence or publication changes. Use the current numbered A.6.1 conformance checklist. E.20 has no separate checklist-ID family.
+Identify a distinct episteme when its claim content, EntityOfConcern or effective reference scheme changes. Apply [C.2.1 §4.5](../09-part-c---kernel-extension-specifications/02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c2145---relate-distinct-episteme-editions-explicitly) to any claim of succession. A change confined to a neighboring relation occurrence or publication preserves that identity. Use the current numbered A.6.1 conformance checklist. E.20 has no separate checklist-ID family.
 
 If a suite or family claims shared operation-member vocabulary across several mechanism declarations, apply E.20:4.5.
 
@@ -207,7 +207,7 @@ If the introduction changes a suite (`MechSuiteDescription` or specialization):
 If the mechanism introduction changes what one `U.WorkPlan` pins, the WorkPlan edition is the identifiable planning object. Examples of pins that may change include selected comparator specifications, method descriptions, a time selector and guard pins.
 
 1. For a future use of an existing declaration member, introduce or revise `SlotFillingsPlanItem` rows as declaration-local ClaimGraph content inside that WorkPlan edition under A.15.3. Use ordinary A.15.2 plan content when only a method or suite choice is being stated.
-2. Give no row an independent kind, record identity, edition, specialization lineage, canonical target, or successor relation. Changing identity-bearing row content changes the WorkPlan's claim content and is handled as a WorkPlan-edition change under C.2.1 and A.15.2.
+2. Give no row an independent kind, record identity, edition, specialization lineage, canonical target, or successor relation. Changing identity-bearing row content changes the WorkPlan's claim content and requires identifying the resulting WorkPlan under A.15.2. Establish edition continuity separately under C.2.1 §4.5.
 3. Keep the declaration-local planned-filling content planning-only:
    * positive intentions for planned values or designations, using the selected member's ValueKind, designation rule and semantic cardinality under A.15.3;
    * no launch values;

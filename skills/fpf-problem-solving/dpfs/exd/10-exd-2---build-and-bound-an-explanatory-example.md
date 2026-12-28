@@ -7,7 +7,7 @@
 
 Use this method when a particular instance could help a recipient see how a principle, definition or claim applies. A calculation, comparison, analogy or counterexample can expose a connection that the general statement leaves hard to use. The task may be to assess an existing example or to construct one.
 
-Name the relation the instance must show. When a competing rule matters, choose conditions under which its consequences differ from those of the intended rule. Return the worked correspondence and its conditions, or identify what the available example leaves undetermined.
+Name the relation the instance must show. Establish what the inputs mean independently of the answer under examination. When a competing rule matters, find out whether the rules could lead to different conclusions and under what conditions. Return the worked correspondence and its conditions, or identify what the available example leaves undetermined.
 
 Stop at a direct explanation when the recipient can already follow it. Even a complete derivation may leave a reader unsure how to recognise a step in their own work. Illustrate that step. Establish separately what a calculation, observation or counterexample in the passage warrants ([E.7 §4.1](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)).
 
@@ -32,9 +32,17 @@ Show how the instance relates to the claim and, where a plausible alternative wo
 
 Use [EXD.1](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) if the current question needs clarification. For a definition, derivation, causal account or recommendation premise, see the [supplied-account entry](03-exd-reference-3---obtain-and-carry-the-subject-explanation.md). Use the available subject basis directly when sufficient.
 
-Start with the inference your reader finds hard to follow. To distinguish two explanations, look for a change that affects the answer under one and leaves it intact under the other. Try the converse. If both answers change, compare the results and the grounds for them (EXD.3 §5). For example, an analyst can calculate a mean but doubts that the unit of weighting matters. When would equal weights for groups and equal weights for people give different answers? Take two nonempty groups partitioning the population. Let their means be $a,b$ and the first group’s share of people be $p$. From the definition of the mean, the pooled figure is $pa+(1-p)b$. Giving each group half the weight changes it by $(1/2-p)(a-b)$. So choose groups with **both unequal counts and unequal means**. Vary one at a time to help the analyst see why both matter (§5). [Change the proposed weight](13-exd-5---guide-a-recipient-s-own-explanation.md#exd55---archetypal-grounding) to design another contrast.
+Start with the inference your reader finds hard to follow. If another reading could matter, stop just before that step. Try using the most readily available grouping, comparison or operation the reader already knows. Which shortcut might seem to work here? Look for a rule that could give the same answer for a different reason. To say which reading the recipient actually used, look for evidence in their work.
 
-For a nonempty population partitioned into finitely many nonempty groups, divide the sum of their reconstructed sums by the sum of their counts. Use exact group means to reconstruct exact sums. Averaging the group means gives each group equal weight. With more than two groups, check that the chosen figures actually distinguish the two rules. If people appear in several groups, establish which single value to use for each person. Sum those values and divide by the number of distinct people, or use other sufficient figures. When a person has the same value in every appearance, subtract all extra appearances from the count and their corresponding values from the sum. Check that premise before using the subtraction.
+Put both rules on the same inputs. Establish what each input stands for from the work, its records or the assumptions of a constructed case. If you can justify an interpretation only by the answer you expect, keep the alternatives open and find what else could settle it.
+
+For a yes-or-no judgement, combine the conditions for a yes under one rule with those for a no under the other. Try the converse. For a quantity, express the difference in terms of what the practitioner can vary. Find what makes it vanish. Choose a feasible combination outside those conditions if there is one (§5).
+
+**Which change reveals the dependence?** Start where the answers agree. Look for a change that leaves one answer fixed and alters the other. What can you vary while preserving the grounds for the first answer? Try the reverse. If both answers change, compare the results and how each was obtained. Where possible, vary one factor at a time. If the answers agree throughout the allowed range, check whether the grounds or intermediate choices still differ ([EXD.3 §5](11-exd-3---coordinate-the-expression-of-an-explanation.md#exd35---archetypal-grounding)).
+
+**What if the facts are incomplete?** Keep the evidence fixed. Find a case that fits. If the evidence is inconsistent, settle the conflict or state the limit. For a decision the reader already faces, look for another compatible case that changes the answer. A bound or an argument covering the whole range may settle the decision without giving the exact value.
+
+To show when another fact matters, look for two questions about the same range. For a threshold you are free to choose, try one that some values meet and others miss. Compare it with one that all meet, where such thresholds exist. What further evidence would settle the first question (§5)?
 
 If you draw on an actual occurrence, say what the observations establish. For a constructed situation, give the assumptions and derive what follows. A reader can find the same inference easier to follow in either setting.
 
@@ -42,23 +50,25 @@ Which step should the reader be able to recognise or perform elsewhere? Select a
 
 #### EXD.2:4.2 - Work the correspondence, not only the answer
 
-Write the worked example for someone who knows its field and wants to learn a way of reasoning. Let the opening question show where that reasoning helps. For an archive seminar, ask what agreement between two transcriptions warrants about the spelling of a surname in the original letter. Both transcriptions give the same spelling. Before treating the second as corroboration, the archivist traces its reading to the first transcription. An error in that reading can therefore appear in both. The archivist can report what the transcriptions say. To check the spelling in the letter, they can inspect the original or seek other evidence that bears on its wording. E.7:4.1 develops this example. In your own account, show where each essential relation holds between the particular source, claim or action and how it changes the inference. If the task is for the learner to discover a relation, reserve that choice for their exercise.
+**Which part of the reasoning needs a demonstration?** Start with the question a reader familiar with the field could ask. Show how to obtain a consequential fact before using it. If the recipient must discover a relation, leave that choice open in the exercise and teach the way to find it in the explanation.
 
-Match each consequential object, relation and operation to the step it illustrates. Show why each inference follows. In the weighting problem, the analyst multiplies a count by a mean to recover a sum. The explainer chooses unequal counts and means to make the competing rules disagree. If the reader must learn to design such a contrast, give the reason for that choice (§4.1).
+Match each consequential object, relation and operation to the step it illustrates. Show why each inference follows. Distinguish what the practitioner does in the case from what the explainer did in choosing it. If the reader must learn to design such a contrast, show how to find the conditions that make it work (§§4.1, 5).
 
-Consider a different commission. A trainer wants analysts to recognise when several apparent confirmations have a common source. A correct archival result can still leave a newcomer guessing which question would uncover that relation elsewhere. Make the search audible: identify the claim whose reliability matters, trace each apparent confirmation to the observation or report that produced it, and ask whether the same error could reach both by that route. Then let the analyst try an unfamiliar case without naming the relation. Two visitor guides give the same afternoon opening hours for a museum. What would the analyst want to know before directing a visitor there? For the trainer, the deciding facts include which entrance and date each listing covers and how each guide obtained its information. One guide may have copied the other. Alternatively, each reporter may have checked the relevant entrance on the relevant day. Independent reports may still be mistaken. [E.7, work the inference with its field evidence](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
+**How could the reader find that connection?** Show what would prompt the search before the connection was known. Which question would direct attention to the relevant evidence? Follow it through the operations of the field. For corroboration, [trace each apparent confirmation to its source](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule). Could one error have reached both? What would still be warranted? To check the disputed claim, seek evidence independent of that step (§5.1).
 
-For an explanation that teaches a transferable way of thinking, put the instance and the category to which the explainer assigns it together in the practical inference. “The signed sheet records that valve V17 passed the seat-leak test. V17 is the **subject of that result**. We installed V28, and our release rule requires the installed valve to have passed. I therefore need an applicable result for V28.” The serial recorded in the sheet’s *valve tested* field identifies the object that was tested. The sheet can answer what happened to V17. Which valve the rule covers determines its use in today’s decision. A reader in another field can take the same question to a different record without assuming the answer. A colleague who only needs a serial number can ask for it directly.
+To observe recognition, offer an unfamiliar decision before naming the relation. Check what the reader noticed, traced and used, including the possibility of error even if the grounds are independent (§5.1).
+
+**Whose result can I use?** Establish which object a rule covers, which object the evidence identifies and what would justify carrying the result between them. Put the object and its role together in the inference. When the evidence concerns a different object and the rule permits no substitution, seek evidence about the required one. If the question only asks which object the record identifies, that identification can suffice (§5.1).
 
 For a calculation, name the units and what each numerator or denominator counts. For a causal example, separate the observations and the inferred mechanism. For an analogy, identify the relation that carries over and a consequential condition or difference that limits it. Two things can look alike while the relation needed for this inference differs.
 
-When the task turns on what a recipient can supply, use any adequate initial answer with its assistance conditions. For a new diagnostic attempt, ask for a small mapping before supplying the step to be assessed, for example how to recover the total represented by a group mean. Then offer guidance where needed. When the purpose is to explain the relation to a beginner, showing the worked relation first may be appropriate.
+When the task turns on what a recipient can supply, use any adequate initial answer with its assistance conditions. For a new diagnostic attempt, ask for a small mapping before supplying the step to be assessed. Then offer guidance where needed. When the purpose is to explain the relation to a beginner, showing the worked relation first may be appropriate.
 
 #### EXD.2:4.3 - Vary the condition that matters
 
 When the reader needs another case, use §4.1 to find the distinction it should reveal. What should stay the same, what should change and why?
 
-Compare the rule as well as the number. With equal group counts, the mean of the two group means agrees with the pooled mean. With equal group means, the two results coincide even when counts differ. The intended unit of weighting still determines which rule answers the question.
+When two rules agree, ask whether the inputs give the rules the same grounds for that answer or only the same result. Can one factor mask the effect of another? If so, remove the masking condition and try again (§5).
 
 Use [EXD.5](13-exd-5---guide-a-recipient-s-own-explanation.md) when the learner’s own account, guidance or correction is the teaching task. Use [EXD.4](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) to establish what a reply shows and whether the question, a premise or the next explanatory contribution needs to change.
 
@@ -68,7 +78,7 @@ A worked instance can reveal a missing condition or suggest a wider explanation.
 
 #### EXD.2:4.4 - Bound the example and stop at its useful result
 
-State the relation the example preserves and where a claimed correspondence ends. In one aggregation a branch is the equally weighted unit. In another, each individual has the same weight across the population. The same data can therefore answer two different questions.
+State the relation the example preserves and where the correspondence ends. What does each rule take as its unit? A change of unit can change the question even when the data and the answer stay the same (§5).
 
 Check the range of the argument and the job of each example. A derivation can establish the result for every admissible grouping while one worked case helps the reader recognize when it applies. If the explanation promises to teach the selection of units or treatment of shared cases, give the reader the grounds and an opportunity to make that choice. When a choice is already settled for the specified use, explain how to apply it.
 
@@ -78,9 +88,9 @@ Where does the explanation establish the relation, its grounds and the condition
 
 ### EXD.2:5 - Archetypal Grounding
 
-To build an example about weighting, vary the group sizes while keeping their means fixed. The reader can then see which result follows from equal influence for each individual.
+**Why these figures?** An analyst can average a list but doubts that the unit of weighting matters. Apply §4.1. Take two nonempty groups partitioning the population. Let their means be $a,b$ and the first group’s share of people be $p$. From the definition of the mean, the pooled figure is $pa+(1-p)b$. Giving each group half the weight changes it by $(1/2-p)(a-b)$. Choose groups with **both unequal counts and unequal means**. [Change the proposed weight](13-exd-5---guide-a-recipient-s-own-explanation.md#exd55---archetypal-grounding) to design another contrast.
 
-A recipient can average a list but combines group means without considering counts. The question is the mean across eight distinct people. Each person appears in exactly one of the two groups.
+For the analyst, the key step is to recover each sum by multiplying the exact group mean by the count (§4.2). The question asks for the mean across eight distinct people. Each belongs to exactly one group.
 
 | Group | Count | Mean | Reconstructed sum |
 | --- | ---: | ---: | ---: |
@@ -90,19 +100,27 @@ A recipient can average a list but combines group means without considering coun
 
 For each group, count multiplied by mean gives its sum. The sums add to 54 and the counts to eight, so the mean across individuals is 6.75. Assigning equal weights to the two branches instead gives `(3 + 8)/2 = 5.5`.
 
-Now reduce B to two values of 8. Each branch contains two observations. The combined sum is 22, the count is four and the mean is 5.5. Here equal group influence gives equal individual influence, so the shortcut agrees. A teaching task may ask the learner to explain that correspondence.
+Vary one condition at a time (§4.3). First reduce B to two values of 8. Each branch contains two observations. The combined sum is 22, the count is four and the mean is 5.5. Here equal group influence gives equal individual influence, so the shortcut agrees. A teaching task may ask the learner to explain that correspondence.
 
-Now keep the unequal counts and give both groups mean 3. Both summaries equal 3 because the weighted terms share the same mean. Equal results for this data do not establish that the weighting rules are identical or that unequal counts always give different answers.
+Return to the original counts and give both groups mean 3. Both summaries equal 3 because the weighted terms share the same mean. Equal results for this data do not establish that the weighting rules are identical or that unequal counts always give different answers.
+
+For more groups, divide the sum of the reconstructed sums by the total count, provided the groups still partition the population. Compare with the unweighted mean of the group means. Different contributions can cancel. If the groups overlap, establish which value to count for each person. Sum those values and divide by the number of distinct people, or use other sufficient figures. When each person has the same value at every appearance, we can remove all but one appearance per person and subtract the corresponding contributions (§4.4).
 
 **When is a bound enough?** To design this contrast, allow a repeated entry whose value differs from the mean of all entries. Removing the duplicate then changes the mean. Ask what the recipient can report from two lists, one containing 0 and 12 and the other containing 12 and 12. Each list has one entry per person. If anyone appears on both lists, their value is the same on each. The mean of the four entries is 9. For a mean per distinct person, only a person with value 12 could be on both lists. If the lists are disjoint, the answer is 9. If one person occurs on both, the sum after removing the duplicate is 24 for three people, giving 8. These exhaust the possible overlaps. Choose one threshold both answers meet and another between them. A mean of at least 8 is certain. Deciding whether it exceeds 8.5 requires another fact. Confirmation of overlap would suffice without identifying anyone by name. Use this contrast if the analyst needs to decide whether to seek further records before answering a threshold question.
 
-In the first design choose inputs where two rules disagree. In the second, vary the question until the remaining uncertainty matters. Which choice did the learner make? Look at their work and the help they received.
+In the first contrast we varied the inputs to make two rules disagree. In the second we varied the question until the remaining uncertainty mattered (§4.1). Which choice did the learner make? Look at their work and the help they received.
 
 If you need to show how fidelity to a source and the ability to use a guide on its own can come apart, start with one correct entry. A manual gives a batch price of 30 for twelve parts, and the guide shows `30/12 = 2.50` per part. In one version remove the count and give only the documented batch price. The reader who has no manual can no longer calculate the unit price. In another, keep the count but replace the documented price with 36. The reader can follow `36/12 = 3`, using a false premise. The first guide needs the missing count, the second the documented price. These variations let the explainer show which correction serves which purpose.
 
 #### EXD.2:5.1 - Keep the explanatory Method visible across different subject grounds
 
 In the averaging example, the explainer chooses conditions that distinguish two rules, works the correspondence and varies an important condition. The mathematical definition supplies the answer criterion. Use another subject when the audience needs to recognize the same choice under different kinds of evidence. The next cases show how the choice of contrast depends on the ground for the answer.
+
+**Where did the agreement come from (§4.2)?** Two transcriptions give the same spelling of a surname. Which spelling appears in the letter? An archivist traces the second transcription to the first. An error there could reach both. The archivist can report their agreement. To establish the spelling in the letter, inspect the original or seek independent evidence of its wording.
+
+Can the analyst recognise that dependence elsewhere? Give just the decision. Two visitor guides agree on a museum’s afternoon hours. What would the analyst check before directing a visitor there? Look for the entrance and date each listing covers and how the guide obtained its information. One guide might copy the other. Each might have checked separately. Even independent checks can be mistaken.
+
+**Which object passed (§4.2)?** “The signed sheet records that valve V17 passed the seat-leak test. The *valve tested* field makes V17 the **subject of that result**. We installed V28, and our release rule requires the installed valve to have passed. I therefore need an applicable result for V28.” For a question confined to the serial number, give the number.
 
 Suppose both pumps need power throughout the interval and share their only supply. Why can’t the second keep pumping when that supply fails? Trace the two feeds on a sketch to help the reader see the common dependence. Now give the second pump a supply that survives that failure. This removes one cause of loss. To conclude that it will pump, what else must work? The engineer must establish the available supply and operating conditions on the installation.
 
@@ -120,13 +138,17 @@ Expert familiarity can hide an intermediate relation a recipient needs. Check th
 
 Recognition asks whether a particular instance or comparison can make the needed connection usable.
 
-To assess the explanation, identify the inference that covers its promised range and the conditions that inference uses. In each worked example inspect the subject basis, correspondence and result. Which part of the argument did the author supply? What could the reader recognize or construct using it? One derivation inside one example can cover a whole class. Several examples can leave the same premise unstated. When interpreting a response, account for the help the recipient used and the part they supplied. A correct number reached by the wrong rule can identify a gap in the explanation or the recipient’s inference.
+For any explanation, check what warrants the claim and under which conditions. In each demonstration check the subject grounds, the correspondence and the result. What does the example make easier to follow? A proof, observation or counterexample in the same passage may also supply grounds. What does each establish?
+
+For a method the reader must use elsewhere, set aside the illustrations, including their questions, hints and worked answers. Can the reader derive the choice and its limits from the general account and the stated prerequisites? Make the grounds and the assumptions they need available in that account. An argument for an arbitrary member can cover a class even when introduced through a particular case.
+
+When interpreting a response, identify which choices the author supplied and which the recipient made. Account for other help. A correct number reached by an inapplicable rule can reveal a gap in the explanation or the recipient's inference.
 
 ### EXD.2:8 - Common Anti-Patterns and How to Avoid Them
 
 | Failure | Repair |
 | --- | --- |
-| Using only equal-sized groups to teach why counts matter | Give the argument relating counts to weights. If the learner also needs to see the answers diverge, choose two groups with unequal counts and unequal means. |
+| Using only equal-sized groups to teach why counts matter | Give the argument relating counts to weights. If the learner also needs to see the answers diverge, partition the population into two nonempty groups with unequal counts and unequal means (§5). |
 | Treating one correct number as evidence of the correct relation | Look for the mapping in the answer or its working. If the available work leaves the rule uncertain, report that limit. Use a changed case when the distinction matters and a further comparison can supply it. |
 | Asking for an independent explanation when the task omits a required input | Identify the missing input and what the existing answer can establish. For a task that requires the missing component, supply it or a worked correspondence when feasible. If the recipient then uses it, interpret the response with that help. |
 | Extending an analogy through surface resemblance | State the supported relation and the consequential non-correspondence. |
@@ -141,11 +163,11 @@ An instance and its bounded correspondence can be a complete design result. Use 
 
 ### EXD.2:11 - SoTA-Echoing
 
-The [2023 relational-mapping study](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1241873/full) examined principle–example and example–example mapping in probability topics, including free mapping followed by guided mapping of components. The procedure suggests how to expose a correspondence or guide a learner where help is needed. The comparison supports using component guidance in its tested conditions. A choice for different learners or tasks needs grounds for that use; this study does not establish a format that is generally superior.
+[Hsinmei Liao, 2023](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1241873/full) compared mapping a probability principle to a worked example with mapping two worked examples. In free mapping, students made more comparisons of relations when matching the complex principle to an example than when matching two examples of that principle. For the simple principle the counts were similar. Gains in conceptual and structural knowledge were broadly similar, with differences depending on complexity. All groups tried free mapping before guided mapping. The comparison cannot isolate the effect of adding guidance. In §4.2 we use a first attempt to see which connections a learner makes on a supplied pair. To see who would choose the pair, [start earlier](../../sections/08-part-b---trans-disciplinary-reasoning-cluster/25-b-5-wn---develop-lines-of-thought-with-notes.md#b5wn43---make-the-connection-do-reasoning-work).
 
 When a person needs to learn the reasoning, use representative tasks from Human Capability Development and vary the conditions that affect the inference. [Fiorella, 2023](https://link.springer.com/article/10.1007/s10648-023-09769-7) distinguishes the contributions and guidance needs of generated explanations, visualizations and enactments.
 
-For two nonempty groups partitioning the people, different counts and different means make the two weighting rules give different figures. With equal counts the two rules give the same number. Use the derivation in §4.1. Where a step is hard to follow, illustrate just that step. Revise the construction if a needed application exposes a different plausible rule, a missing component or an unsupported analogy.
+When the reader needs to construct a comparison, show how to derive it (§4.1). The [weighting example](10-exd-2---build-and-bound-an-explanatory-example.md#exd25---archetypal-grounding) uses the definition of the mean. Revise the construction if a needed application exposes a different plausible rule, a missing component or an unsupported analogy.
 
 ### EXD.2:12 - Relations
 

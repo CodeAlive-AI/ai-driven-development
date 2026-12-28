@@ -73,9 +73,9 @@ A boundary needs a minimal, stable classification that:
 
 #### A.6.B:4.1 - Four claim jobs and their grounds
 
-The **Boundary Norm Square** distinguishes four jobs in a boundary account. A definition can remain fixed while a gate changes; a duty can obtain while its bearer fails to perform it. An earlier observation may still be valid evidence when a changed admission condition leads to refusal. Establish the observation’s fitness for the new check, then apply that condition to decide admission. Keeping those claims distinct makes their dependencies available for a change or audit decision.
+The **Boundary Norm Square** distinguishes four jobs in a boundary account. A definition can remain fixed while a gate changes. A duty can obtain while its bearer fails to perform it. An earlier observation may still be valid evidence when a changed admission condition leads to refusal. Establish the observation’s fitness for the new check, then apply that condition to decide admission. Keeping those claims distinct makes their dependencies available for a change or audit decision.
 
-Classify what the sentence asserts, then establish its grounds. For example, a declared entry predicate belongs in A and the result of applying it to one request belongs in E. A claim that a grant currently permits an action belongs in D; the instituting act, an evaluation of that grant and an actual exercise of it have their own E claims. The predicate definition and the individual claims remain description content, with different subjects and adjudication conditions.
+Classify each assertion by what would settle it. Vary the facts of performance while holding the definition, the admission rule and the terms in force fixed. Which assertion could change? Next keep the facts fixed and change one of those grounds. A finding can depend on a rule while still reporting the result of applying it. Identify the subject and basis of each assertion in the description. [Follow the same grant from its institution to a later entry decision](03-a-6-b-boundary-norm-square.md#a6b8454---filled-permission-case-each-sentence-classified).
 
 #### A.6.B:4.2 — The square
 
@@ -94,7 +94,7 @@ Classify what the sentence asserts, then establish its grounds. For example, a d
 
 **Normative rule (single quadrant).** Each **atomic** boundary claim **MUST** be assigned exactly one job under L/A/D/E. Recover an unresolved meaning before assigning it. A condition or reference within one coherent claim does not by itself add another asserted claim.
 
-**Normative rule (mixed claims).** A conforming boundary text **SHALL** separate independently asserted claims with different jobs. For example, a duty to enforce an entry rule and a report of one enforcement result have separate D and E claims referring to the A rule. Preserve the logical connection when splitting the wording. When one duty can be fulfilled in any of several ways, keep those alternatives within the duty. Making each way mandatory would change the claim.
+**Normative rule (mixed claims).** A conforming boundary text **SHALL** separate independently asserted claims with different jobs. Preserve the logical connection when splitting the wording. When one duty can be fulfilled in any of several ways, keep those alternatives within the duty. Making each way mandatory would change the claim. Keep the conditions on combining the alternatives and the right to choose among them. [Separate what the rule requires from what the handler did](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems).
 
 #### A.6.B:4.3 — Canonical placements in the Signature Stack
 
@@ -111,19 +111,23 @@ A publication face **MUST NOT** introduce new semantic claims outside this L/A/D
 
 Start with the boundary passage, its available sources and the reader's question. The square helps recover what each claim contributes and what would settle it. The explanation connects the claims needed for the reader to interpret, use or change that boundary.
 
-**1. Recover the question and the claims already made.** Establish which understanding or decision the text must support. Interpreting a metric, deciding whether a request may enter and determining whether a duty was fulfilled need different answers. Recover the draft's asserted content, modality and scope. If a word such as *guarantees* leaves the intended assertion open, use A.6.C:4.3 with the author or source to resolve that meaning. Keep a consequential unresolved meaning explicit until its source is available.
+**1. Recover the question and the claims already made.** What would the reader need to interpret, decide or establish? Recover the draft’s asserted content, modality and scope. Where two readings would call for different grounds, [recover the intended claim](04-a-6-c-contract-unpacking-for-boundaries.md#a6c43--guarantee-disambiguation) from the author or source. State what remains open if the difference matters and the source cannot yet settle it. [Which claims does the reader need for a dated result?](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade)
 
 **2. Establish the grounds of the answer.** Split independently asserted jobs and classify them through §§4.1–4.3. Use §4.5 for permission wording and §8.4.1 for help with the rewrite. Recover the definition for a meaning claim, the declared predicate for an entry condition, the normative or constitutive basis for a duty or right, and the facts for an occurrence or finding. Preserve the source's conditions and qualifications. A missing ground requires a targeted return to the source or the responsible practice. If the work calls for a new rule or commitment, develop and establish it through its governing practice before treating it as current boundary content.
 
-**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. A reported measurement needs its quantity, population, conditions and interpretation; judging fulfilment of a commitment additionally needs that commitment and its comparison rule. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
+When [designing behavior at a boundary](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd), express the intended use as a test. Keep the hypothesis that the test captures that use open to challenge. Classify what is actually asserted. What counts as satisfying the test is a definition (L). If the outcome governs entry, identify the rule for that decision (A). Who, if anyone, owes the performance or the test (D)? What happened under the test conditions, and on what evidence (E)? Changing the proposed test leaves an earlier undertaking in force unless its own terms or an effective change provide otherwise. [Which population does a latency figure describe?](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade)
+
+**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. Which facts would the conclusion require and under what interpretation? For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a6411---assurancelane-skeleton-informative). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
 
 **4. Compose the explanation around that reasoning.** State the answer in the reader's working terms, connect its supporting claims, and make the conditions that limit its use recoverable. Place a definition beside the claim that needs it and an observation beside the inference it supports. IDs or canonical locations preserve material dependencies under §6.1; the accompanying explanation supplies their meaning for this reader. Use a Claim Register or separate Tech and Plain forms when the reuse or publication conditions call for them. Selection and recomposition preserve the source claims; a new semantic constraint first needs its own canonical claim.
 
-**For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? In either case restore the missing possibility or restriction. Where the parties can choose, check who chooses and by when (A.2.3 §4.1.1). Then ask whether every way of fulfilling the duty would give the recipient what they need (A.6.C §4.3.1).
+**For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? Check in both directions for whole combinations of actions. At each choice compare who can still choose what, by when and on what information ([A.2.3 §4.1.1](../05-part-a---kernel-architecture-cluster/11-a-2-3---u-promisecontent-promised-outcomes-and-acceptance-cr.md#a23411---outcomespec---promised-work-a-state-at-an-agreed-time-or-both)). The same final outcomes can be possible with the choice in different hands. Restore any lost option or restriction. [Try changing who chooses the record](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems).
+
+**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first establish that the parties can meet the terms together in every case the agreement must cover. For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](04-a-6-c-contract-unpacking-for-boundaries.md#a6c431---could-everyone-keep-their-promises-and-still-leave-the-recipient-unable-to-decide)). If we need to [restrict the reporting options](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro45---what-agreement-would-let-several-suppliers-choose), who can [make the new terms effective](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro46---can-we-use-the-agreement)? Distinguish a proposed restriction from a duty already in force.
 
 **5. Return the text to the reader's work.** Follow the intended interpretation or decision using the explanation. Identify any consequential premise the reader would have to invent, obtain that premise or state the precise unresolved question, and revise the affected connection. Consider a relevant change of condition: show which claim must be reconsidered and which grounds remain usable. Stop when the text supports the assigned understanding or decision with its limits. A later question can require a different selection from the same canonical claims.
 
-The cases in §8.4 show these authoring choices. Their claims about latency, coaxiality and project entry are the material being explained; the reusable operation is selecting and connecting that material for a reader's question.
+[§8.4](03-a-6-b-boundary-norm-square.md#a6b84--worked-rewrite-kit-informative-recommended) shows how changing the reader’s question changes which claims to connect.
 
 #### A.6.B:4.5 - What does “approved” allow?
 
@@ -138,7 +142,11 @@ The cases in §8.4 show these authoring choices. Their claims about latency, coa
 | **Conflict** `A6-AW-CONFLICT` | Which norm governs where their effects conflict? | **E** for the finding | State where the rules overlap, what conflicts and which rule or authorized decisions settle the use. For a grant use `PermissionNormConflictFinding@Context` (A.2.8.PER §4.6). Establish all required decisions and authority. An unresolved conflict blocks reliance. A settled one can bar the action. |
 | **Source or display only** `A6-AW-SOURCE` | Does the sentence only say that a permit, badge, registry entry, message, or carrier exists, displays, or evidences something? | **E** for an observed carrier/evidence claim; **L** for its definition | Use §5.4's evidence-use route and the applicable publication or carrier pattern for the relation being claimed. Visibility or publication alone establishes no grant, exercise, finding or resolution. |
 
-For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. A displayed approval can help locate the grounds. Establish what it changes under the governing rule.
+For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. Determine whether the communication reports a decision or helps institute a right, or does both. In the latter two cases establish what takes effect, for whom and when, under the grant row above. Count only rights effective for the intended action.
+
+**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
+
+For one immediate choice, take the actions common to all the remaining situations. Any such action works throughout. Every other action fails in at least one situation the successor cannot rule out. If each situation allows action but none works throughout, [work out what the sender can tell the successor](16-a-6-3---episteme-viewing---entityofconcern-preserving-episte.md#a6341---identify-both-epistemes-independently). Check again after any change to the rights themselves. When later decisions depend on the first one, retain a first action only with a way to continue on what each participant can then tell. [What does a refusal still leave open?](03-a-6-b-boundary-norm-square.md#a6b8454---filled-permission-case-each-sentence-classified)
 
 ### A.6.B:5 — Quadrant specifications
 
@@ -166,13 +174,13 @@ EntityOfConcern need not itself be a description and may be Work.
 
 #### A.6.B:5.2 — Quadrant A: Admissibility & Gates
 
-**Intent.** Specify when a named action or application is admissible under its governing rule: for example, runtime entry predicates, validity gates, and applicability checks that require context or execution environment. An `A-*` predicate may consume a separately established result as one input, but it does not create or settle that result. If the sentence uses permission wording, choose its job with the branch in §4.5.
+**Intent.** Specify when a named action or application is admissible under its governing rule. State the context or execution environment when it affects entry. An `A-*` predicate may consume a separately established result as one input. It neither creates nor settles that result. If the sentence uses permission wording, choose its job with the branch in §4.5.
 
-**Applicability and admissibility.** Signature `Applicability` scopes intended use and bounded context; a mechanism's runtime entry predicates belong in `U.Mechanism.AdmissibilityConditions` as `A-*`. If prose says “clients must satisfy the applicability”, first recover whether it means the declared scope or an entry condition. State the generic `D-*` prescription, or the independently instituted individual duty, separately and reference the condition it requires. Classify that condition as `A-*` only when it is an entry predicate.
+**Applicability and admissibility.** Signature `Applicability` scopes intended use and bounded context. A mechanism's runtime entry predicates belong in `U.Mechanism.AdmissibilityConditions` as `A-*`. If the wording admits both readings, recover which one governs the use ([§8.2](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems)). State the generic `D-*` prescription, or the independently instituted individual duty, separately and reference the condition it requires. Classify that condition as `A-*` only when it is an entry predicate.
 
 **Adjudication.** Inspect the declared entry rule and its inputs to establish the A claim. Evaluating that predicate establishes whether the condition holds for the named action or application. To report an entry decision in E, establish the result of the applicable decision rule for that action and window. The predicate evaluation can suffice when the rule makes it the decision.
 
-**Canonical form.** Predicate style, e.g.:
+**Canonical form.** State the predicate in words or symbols.
 
 * “A request is admissible iff …”
 * `admissible(x) iff P(x)` (conceptual form; no particular syntax is required)
@@ -201,10 +209,7 @@ An individual-duty D claim names the actual bearer and `U.Commitment`; a system-
 
 A responsibility claim uses an admitted domain responsibility predicate and its actual participants, or returns its missing governor. A permissive-looking word does not by itself select D; use §4.5 for the grounds of a permission.
 
-Examples:
-
-* Generic: “`APIEntryPolicy-v4` requires covered clients to include `X` in every request (`A-…`).” No individual commitment is asserted.
-* Individual: “Actual bearer `ClientIntegrator-A` has commitment `COM-17` to include `X` in every request (`A-…`).”
+[§8.2](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems) follows the two routes through the same entry rule.
 
 **Canonical assertion (recommended; lintable).** Use a `CommitmentAssertion` only when an individual-duty claim must be reused or audited. It concerns one separately obtaining `U.Commitment` and makes explicit:
 
@@ -282,18 +287,13 @@ These patterns are valid (and common). The square becomes operational when these
 
 ##### A.6.B:6.2.1 - (D → A) Prescription-or-duty-to-gate linkage
 
-When governance says that a gate must be satisfied or enforced:
-
-* generic `D-*` — “`Policy-P` requires covered providers to reject each request lacking `X` (`A-*`).”
-* individual `D-*` — “Bearer `S` has commitment `C` to reject each request lacking `X` (`A-*`).”
+Identify the `A-*` predicate and who, if anyone, has to satisfy or enforce it. For a generic `D-*` claim cite the applicable prescription and whom it covers. For an individual `D-*` claim name the bearer and establish the commitment ([§8.2](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems)).
 
 This separates **what is admissible** (A) from generic normative content and any separately instituted individual duty (D). If responsibility is also claimed, state its admitted direct domain predicate or missing governor rather than inferring it from the duty.
 
 ##### A.6.B:6.2.2 - (E → A) Evidence-for-gate linkage
 
-When a claim reports actual observability of a gate decision:
-
-* `E-*`: “For the stated rejection or acceptance due to `A-*`, carrier `C` was produced or observed under conditions …”
+For an `E-*` claim about observing a decision, identify the decision, the `A-*` predicate it applied and which carrier was produced or observed under what conditions ([§8.2](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems)).
 
 This separates **gate semantics** (A) from the **actual observation or result** (E).
 A prescription to produce or retain a carrier belongs in D; an expectation or
@@ -301,11 +301,7 @@ plan alone supplies no actual E result.
 
 ##### A.6.B:6.2.3 - (D → E) Prescription-or-duty-to-evidence linkage
 
-When governance prescribes evidence production, retention, exposure, or a
-measured property and a separate `E-*` claim states the related result:
-
-* generic `D-*`: “`Policy-P` requires covered subjects to retain or expose carrier class `C` used by `E-*` …”; or
-* individual `D-*`: “Actual bearer `S` has commitment `CMT` to meet the criterion evaluated by `E-*` under the stated exclusions …”
+For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. Identify the separate `E-*` claim that reports what happened. Does it cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade).
 
 This separates a **generic prescription or individual duty** (D) from its **adjudication** (E).
 
@@ -327,7 +323,7 @@ This keeps governance text from accidentally redefining semantics in prose.
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 
-When entry depends on a current grant or a separately established finding, reference that D or E claim and state how its subject enters the predicate. For example, `A-CAL-01` in §8.4.5.4 requires the grant stated by `D-CAL-01` to cover the plan and time, together with the required conflict finding. The grant, finding and entry decision retain their own obtaining conditions. A changed input reopens the admission evaluation that consumed it.
+When entry depends on a current grant or a separately established finding, reference that D or E claim and state how its subject enters the predicate. The grant, finding and entry decision retain their own obtaining conditions. A changed input reopens the admission evaluation that consumed it ([§8.4.5.4](03-a-6-b-boundary-norm-square.md#a6b8454---filled-permission-case-each-sentence-classified)).
 
 #### A.6.B:6.3 — The “triangle decomposition” for mixed sentences
 
@@ -404,6 +400,14 @@ An effect interface declares operations; handlers supply computation behavior. T
 * **E:** ties “what happened” to observable carriers (traces, logs, metrics, and events) so commitments can be adjudicated.
 
 The square prevents accidentally writing handler obligations as laws or treating observability as a definition.
+
+**Who had to do what?** A draft says “clients must satisfy the applicability”. Is the specification limited to clients using this interface, or does the handler test each request? The author recovers the declared scope and a distinct entry rule. Within that scope the handler admits a request exactly when it includes field `X` ([§5.2](03-a-6-b-boundary-norm-square.md#a6b52--quadrant-a-admissibility--gates), A). The rule says nothing yet about what any particular client owes.
+
+`APIEntryPolicy-v4` requires covered clients to include `X` in every request. This is the generic D claim. For `ClientIntegrator-A`, establish the separate commitment `COM-17` to include `X` before asserting the individual duty. Likewise, the policy requires covered providers to reject requests lacking `X`. Provider `S` has taken that duty under commitment `C`. Each D claim refers to the same A rule ([§6.2.1](03-a-6-b-boundary-norm-square.md#a6b621---d--a-prescription-or-duty-to-gate-linkage)).
+
+Yesterday the handler rejected a request missing `X`. Its log records the failed check and the rejection for that request. These E claims can support a judgement about that enforcement. Recover the actual work and the link to the log before relying on it ([§6.2.2](03-a-6-b-boundary-norm-square.md#a6b622---e--a-evidence-for-gate-linkage)). A separate policy requires covered providers to retain those logs. The observation from yesterday leaves retention through the audit date open ([§6.2.3](03-a-6-b-boundary-norm-square.md#a6b623---d--e-prescription-or-duty-to-evidence-linkage)).
+
+**Who chooses the record?** Change the rule for the next audit. A request now qualifies exactly when it includes both `X` and `Y`. The auditor knows the handler applies the rule correctly and exactly one of those two fields was missing from a rejected request. The auditor has no other information about which one. Suppose `S` must supply either the request trace or the rejection notice, at its own choice. The revised terms let the auditor choose which record is due. Either record can arrive under either version. If the auditor requests the trace in time and `S` supplies only the notice on time, `S` fulfils the original duty but fails the revised one. Both records identify the request. The notice says only that it was rejected. The trace also identifies the missing field. With the notice alone either omission is still possible. Even timely fulfilment under the original terms can leave the auditor unable to name the field. Return to [§4.4](03-a-6-b-boundary-norm-square.md#a6b44---develop-a-boundary-explanation-for-its-receiving-use) before proposing a different duty.
 
 #### A.6.B:8.3 - Show #2: ML evaluation protocol boundary (reproducibility discipline)
 
@@ -529,12 +533,12 @@ Recover the measurement definition, admitted operating envelope, actual evaluati
 **Explain the dated measurement.** Under steps 2–3 of §4.4, the observed value requires its computation meaning, operating conditions and actual basis. The author therefore selects these claims:
 
 **L-API-01 (Definition).**
-`p95_latency(window W, population P, unit U, method M)` is defined as … (formal measurement definition).
+For a nonempty set of requests P in the five-minute window W, measure elapsed time in whole milliseconds from receipt of each request to the end of its response. In this test all requests complete within W. Sort the times in increasing order. For n requests take the value at rank ⌈0.95n⌉, starting at one. The declared method M uses an exact histogram with one bin per millisecond.
 *(Lives in Signature.Laws or a referenced measurement definition pack.)*
 
 **A-API-01 (Gate predicate: admissibility).**
 In this expanded case, the evaluation mechanism admits assessment of “p95 < 200ms” only under its declared load profile, deployment region, sampling method and window. Its entry predicate is:
-`AdmissibleLatencyClaim := (region=US) ∧ (concurrency≤X) ∧ (payload≤Y) ∧ (W=5m) ∧ (M=HDRHistogram@v…) ∧ (P=requests that match filter F)`
+`AdmissibleLatencyClaim := (region=US) ∧ (concurrency≤X) ∧ (payload≤Y) ∧ (W=5m) ∧ (M=declared exact histogram method) ∧ (P is a stated nonempty subset of requests matching F) ∧ (all requests complete in W)`
 *(References L-API-01 for definition.)*
 
 **E-API-01 (Evidence / carriers).**
@@ -542,12 +546,12 @@ For `LatencyEvaluation-T1` over `Γ_time=[t1..t2]`, carriers `TraceBatch-T1`, `H
 *(References `A-API-01` and `L-API-01` for the operating conditions and metric definition.)*
 
 **E-API-02 (Observed value claim).**
-For interval `Γ_time = [t1..t2]` under conditions pinned to `A-API-01` and using carriers in `E-API-01`, `LatencyEvaluation-T1` produced `LatencyResult-T1` with observed `p95_latency = 173ms` (computed per `L-API-01`).
+For interval `Γ_time = [t1..t2]` under conditions pinned to `A-API-01` and using carriers in `E-API-01`, `LatencyEvaluation-T1` produced `LatencyResult-T1` with observed `p95_latency = 173ms` (computed per `L-API-01`). Here P includes only the recorded requests matching F.
 *(References A-API-01, L-API-01 and E-API-01.)*
 
 **Return to the measurement question.** The author writes: “During `[t1..t2]`, the observed p95 latency was `173ms` under the operating and sampling conditions in **A-API-01**, using the definition in **L-API-01** and the evaluation evidence in **E-API-01** (**E-API-02**).”
 
-This connects the value to the conditions under which the reader can interpret it. Here `P` already identifies the sampled requests. A conclusion about all covered endpoints also needs the coverage check below. If the reader asks about another region or sampling method, return to the applicability of **A-API-01** and the basis of the corresponding evaluation.
+Each of the twenty recorded requests has one timing. In increasing order, the nineteenth was 173 ms and the twentieth was 240 ms. The test for this set passes. If the reader asks about another region or sampling method, return to **A-API-01**. What if a client relies on all the endpoints together?
 
 **A wider question about the same service.** Which interface does the undertaking cover? Who owes the latency performance and who must publish incident notes? Could the auditor count on access to the evidence throughout the audit window? For this question, suppose the author recovers the following interface declaration and commitments.
 
@@ -556,8 +560,8 @@ This connects the value to the conditions under which the reader can interpret i
 *(Signature-level structure.)*
 
 **D-API-01 (Commitment).**
-Under the separately obtaining `LatencyCommitment-API-01 : U.Commitment`, the admitted service-maintaining system `ServiceOperations-A` SHALL keep p95 latency below 200 ms for pooled requests at the endpoints in `L-API-02` in every window meeting `A-API-01`, as measured under `L-API-01`.
-*Check the filter and observations for coverage of this population. The records in `E-API-01` concern one window.*
+Under the separately obtaining `LatencyCommitment-API-01 : U.Commitment`, the admitted service-maintaining system `ServiceOperations-A` SHALL keep p95 latency below 200 ms for the full pool of requests selected by F across the endpoints in `L-API-02`. Apply `A-API-01` with P set to that entire pool and M to the method in `L-API-01`. The duty applies in every window qualifying on those terms, even if the collector loses some or all of the timings.
+*Check coverage under [§4.4](03-a-6-b-boundary-norm-square.md#a6b44---develop-a-boundary-explanation-for-its-receiving-use).* Suppose an independent count at entry establishes that exactly one more request belonged to the pool in this window. The collector lost its timing after selection. The load, region and window still qualify. For twenty-one, rank twenty decides. A missing time of 180 ms would put twenty requests below 200 ms. A time of 200 ms would leave only nineteen below it. The recorded result alone cannot settle compliance. Even without the exact time, an independent record of whether this request took less than 200 ms would settle this window. [When is a count enough?](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a6411---assurancelane-skeleton-informative)
 
 **D-API-02 (Operational duty).**
 Admitted operations system `SRE-A` is the duty bearer of separately obtaining `IncidentNoteCommitment-API-02 : U.Commitment`; it SHALL publish incident notes when `LatencyCommitment-API-01` is violated and SHALL avoid claiming compliance outside `A-API-01`.
@@ -573,7 +577,7 @@ For that assurance question, the author uses §6 to connect the declared conditi
 
 * **A-API-01** is “the predicate”.
 * **D-API-01 → A-API-01** states the commitment under the gate or envelope.
-* **E-API-01 → A-API-01** identifies the operating conditions under which the evidence was obtained. The auditor can compare them with the entry rule and use the evidence to assess the latency duty.
+* **E-API-01 → A-API-01** identifies the operating conditions under which the evidence was obtained. Check the predicate for the requests measured. To assess the duty, check it again for the full pool. Which outcomes are still possible for the requests with missing timings?
 * **D-API-03 → E-API-01** identifies the carriers that `TelemetryOperations-A` must retain or make available for the audit window.
 
 ###### A.6.B:8.4.3.4 - Readable recomposition
@@ -592,7 +596,7 @@ The broader assurance question uses the following selection. The earlier measure
 * `E-API-02` reports observed performance under `A-API-01` for `Γ_time=[t1..t2]`.
 
 **Plain recomposition (one paragraph, readable):**
-“For the API endpoints and parameters in **L-API-02**, the latency target uses the p95 definition in **L-API-01**. The mechanism admits evaluation only under the operating conditions in **A-API-01**. `ServiceOperations-A` must keep p95 latency below `200ms` for the pooled requests in each qualifying window (**D-API-01**). `SRE-A` must publish incident notes for violations of **D-API-01** and avoid claiming compliance outside **A-API-01** (**D-API-02**). To assess this window, check the coverage of the records in **E-API-01**. `TelemetryOperations-A` must retain those records or make them available for the audit window (**D-API-03**). Under those operating conditions the observed p95 over `Γ_time=[t1..t2]` was `173ms` (**E-API-02**).”
+“For the API endpoints and parameters in **L-API-02**, the latency target uses the p95 definition in **L-API-01**. The mechanism admits evaluation only under the operating conditions in **A-API-01**. `ServiceOperations-A` must keep p95 latency below `200ms` for the full pool selected by F in each window qualifying for that pool, even if no timings survive (**D-API-01**). `SRE-A` must publish incident notes for violations of **D-API-01** and avoid claiming compliance outside **A-API-01** (**D-API-02**). To assess this window, check the coverage of the records in **E-API-01**. `TelemetryOperations-A` must retain those records or make them available for the audit window (**D-API-03**). Under those operating conditions the recorded requests had an observed p95 over `Γ_time=[t1..t2]` of `173ms` (**E-API-02**).”
 
 **Can the auditor count on access?** Suppose `TelemetryOperations-A` keeps the records throughout the audit window and makes none available to the auditor. That would satisfy **D-API-03**. Writing “retain **and** provide access” would turn this performance into a violation. Writing just “retain” would rule out the other way of meeting the terms. To establish a duty to give the auditor timely access, find the term that requires it and who bears that duty. For the audit itself, which records could the auditor retrieve in time? Which did the auditor use?
 
@@ -604,7 +608,7 @@ The broader assurance question uses the following selection. The earlier measure
 
 ###### A.6.B:8.4.4.2 - Atomize + Classify
 
-First recover which assertion *ensures* is meant to express. In this constructed case, a reader initially needs to interpret the geometric requirement at the shaft–bushing boundary. The author obtains the declared datum, tolerance and measurement convention, then uses steps 2–3 of §4.4 to select the two definitions that make that requirement interpretable:
+First recover which assertion *ensures* is meant to express. In this constructed case an assembly engineer wants to know what to measure in the test of the shaft–bushing fit. Steps 2–3 of §4.4 lead to two definitions.
 
 **L-FIT-01 (Definition).**
 `coaxiality` is defined relative to a declared base axis and measurement method (datum scheme, instrument, tolerance zone).
@@ -614,7 +618,7 @@ First recover which assertion *ensures* is meant to express. In this constructed
 The boundary relation involves shaft, bushing, datum axis, tolerance class, temperature window, assembly procedure class.
 *(Signature-level arity recovery / slots.)*
 
-**Return to the interpretation question.** The author writes: “Interpret the coaxiality requirement for the shaft–bushing boundary using its declared datum scheme, measurement method and tolerance zone (**L-FIT-01**), with the participants and applicable temperature and assembly conditions in **L-FIT-02**.” The reader can now locate what the geometric requirement means. A measured claim about a particular lot needs a further answer.
+**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. Measure as specified and compare the result with that zone. Whether the assembly works in use also depends on whether this test captures the needed behavior. [Test that assumption in the enclosing system](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together).
 
 **Changed question: determine what was established for lot L123.** The author obtains the evaluation rule and the dated measurement facts. The admissible process envelope and actual evaluation connect the geometric meaning to this lot. Their source recovery supplies the next three claims:
 
@@ -657,7 +661,7 @@ For this broader question the author connects the definition, admissibility, dut
 * `E-FIT-01` identifies the evidence for the observation in `E-FIT-02`. `QualityEngineer-A` must retain or expose the records (`D-FIT-02`).
 
 **Plain paragraph:**
-“Interpret the coaxiality requirement using the definition and datum in **L-FIT-01** for the boundary described in **L-FIT-02**. The evaluation is admissible only under the manufacturing and assembly conditions in **A-FIT-01**. `ProcessEngineer-A` must ensure those conditions hold and withhold release if they fail (**D-FIT-01**). For lot `L123` over `Γ_time=[t1..t2]`, the evaluation found coaxiality within tolerance (**E-FIT-02**). `QualityEngineer-A` must retain the measurement and process records used for that finding (**E-FIT-01**) or make them available (**D-FIT-02**).”
+“Interpret the coaxiality test using the definition and datum in **L-FIT-01** for the boundary described in **L-FIT-02**. The evaluation is admissible only under the manufacturing and assembly conditions in **A-FIT-01**. `ProcessEngineer-A` must ensure those conditions hold and withhold release if they fail (**D-FIT-01**). For lot `L123` over `Γ_time=[t1..t2]`, the evaluation found coaxiality within tolerance (**E-FIT-02**). `QualityEngineer-A` must retain the measurement and process records used for that finding (**E-FIT-01**) or make them available (**D-FIT-02**).”
 
 ##### A.6.B:8.4.5 - Example 3 — Management (project “approved or aligned”)
 
@@ -756,6 +760,8 @@ The result records `decisionValue=block`, action consequence “hold `Calibratio
 
 **Rejected classification.** “The visible permit is D, so the grant exists, the Work exercised it, and the Work was non-violating” is not one atomic claim and is false as a classification shortcut. The carrier observation is `E-CAL-07`; the grant, exercise, evaluation finding, and `E-CAL-08` gate result remain the separately classified claims above.
 
+**What should the next shift do?** Apply [§4.5](03-a-6-b-boundary-norm-square.md#a6b45---what-does-approved-allow). Suppose the next shift receives only the block for plan 17C and knows the grant is current. Its other evidence leaves open both the unresolved conflict and a settlement upholding the prohibition. Keeping 17C outside entry satisfies the immediate instruction in both situations. The same message may fail for the next decision. Suppose procedure requires the shift to refer an unresolved conflict to the coordinator and to close a settled refusal without referral. By the reporting deadline it must do exactly the prescribed one. Neither response works for both. If disclosure is permitted, receiving the current conflict finding in time tells the shift which response it owes. To carry it out, the shift must also have the authority and means to do so by the deadline. Reporting that finding does nothing to settle the conflict. For a new entry decision follow the changed input back through `A-CAL-01` ([§6.2.6](03-a-6-b-boundary-norm-square.md#a6b626---a--de-normative-or-evaluated-input-to-a-gate)).
+
 ##### A.6.B:8.4.6 - A compact recomposition aid
 
 Select the source claims needed for the receiving question through §4.4. Cite
@@ -822,9 +828,9 @@ For a small boundary, ordinary atomic prose and its existing contract or policy 
 
 ### A.6.B:14 — Source contributions
 
-A.6:11 gives the source contributions and their limits. Effects and handlers distinguish declared operations from handler semantics; contract and behavioral-subtyping work supplies preservation questions; session types supply protocol-specific conditions. ISO/IEC/IEEE 42010 supports concern-oriented descriptions and correspondences. OpenTelemetry and SRE distinguish the observations available from the service property being examined; Cedar gives an explicit rule-evaluation and decision construction.
+[A.6 §11](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a611---sota-echoing) compares handlers, contracts, interaction protocols, views, observations and authorization. Use those comparisons for the question each can settle. A handler may implement an entry check without anyone having promised to enforce it (§8.2). An account organized by concern, as in ISO/IEC/IEEE 42010:2022 §5, can still conflate an admission rule and its application. Use §4.4 to trace each to its grounds even when both appear in one view.
 
-FPF uses these contributions to organize boundary claims. The four jobs, their FPF placements and §6.4's dependency rules are the construction explained here. In particular, provider duties require their governing normative source or individual instituting basis, and replayable evidence-provenance accounts use A.10. A source's typing or telemetry guarantees retain their own stated scope.
+**Can the measured service level settle compliance?** Adopt the [Google SRE Workbook’s latency comparison](https://sre.google/workbook/implementing-slos/) by the fraction faster than a threshold. For the rank definition in §8.4.3 it settles the same comparison if the population and strict limit agree. A reported percentile alone hides coverage. [OpenTelemetry, Summary](https://opentelemetry.io/docs/specs/otel/metrics/data-model/#summary-legacy) warns of limits to merging quantile summaries. Check coverage and recover counts for disjoint groups under one definition ([A.6 §4.1.1](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a6411---assurancelane-skeleton-informative)). Reopen the inference when the filter, timing convention, definition of rank or promise changes. The extra evidence may be unnecessary for reporting the sample itself. The four claim jobs and §6.4’s rules for relating their grounds are FPF’s contribution. Use A.10 when the evidence must be traceable to its use.
 
 ### A.6.B:15 — Relations
 
@@ -856,9 +862,9 @@ Action classification:
 4. Apply `A.6.P` when a relation or its participants remain unclear; use `F.18` only when recovered terms
    need durable names. Use §5.4's evidence-use route for needed support, `B.3` for a named
    assurance question, `C.16` for measurement, and `F.9` for a Bridge question.
-   Use `C.26.1` for the residual probe-coupled question only when the interaction
-   participates in the represented state and its output is being used as a
-   passive read or export despite that decision-relevant effect.
+   Use `C.26.1` when the interaction could change the state
+   or what the output conveys and its interpretation remains in question.
+   Check the effect before accepting or rejecting a passive reading.
 5. Use a Claim Register when the claim set needs persistent reuse, dispute resolution or cross-face citation; otherwise keep the atomic prose.
 
 For a local working note, atomize the sentence mentally and write one or more

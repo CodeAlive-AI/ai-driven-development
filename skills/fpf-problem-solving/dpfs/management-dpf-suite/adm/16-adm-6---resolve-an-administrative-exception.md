@@ -18,7 +18,7 @@ A handler is working on a particular request for an administrative condition. Th
 
 The obstacle belongs to a particular question. A missing identity result, an unresolved eligibility rule, an unavailable authorized decider and an unknown payment effect call for different work. They can occur in one case without becoming interchangeable reasons to “escalate”.
 
-Resolution also has several possible stopping points. Finding the competent source creates an actionable request; receiving its answer may settle the condition; actual provision, when required, remains with its authorized provider. The handler states which result is actually available.
+Resolution also has several possible stopping points. The handler may know whom to ask before the request is ready. A request is ready when the handler can put an answerable question to that source through a permitted channel and arrange for the answer to reach whoever needs it (§4.4). A person challenging a reply may need only its reference to request a review without learning whether a source record exists. Check that the authorized reviewer can trace the reply and recover its grounds in time even for a challenge at the end of the allowed period ([SIE.9 §4.1, step 8](../../engineering-dpf-suite/sie/29-sie-9---connect-a-receiving-use-through-a-semantic-interface.md#sie941---pattern-use-unfolding)). The source’s answer may settle the condition. Actual provision, when required, remains with its authorized provider. The handler states which result is actually available.
 
 ### ADM.6:2 - Problem
 
@@ -80,7 +80,7 @@ Independent work can continue when its own permissions and prerequisites hold. A
 
 On return, check that the answer concerns this subject, action, scope and time. Apply a settled condition under the service instruction. Check that a new authorization is effective for the proposed use. If the service owes provision, the provider must perform it under those terms.
 
-For a refusal, explain the reason the applicable rule gives and the correction, alternative or challenge route that the applicable arrangement actually provides. A competent refusal may be the correct case disposition while the requested condition remains unprovided. Do not report the beneficiary's service as supplied merely because the administrative inquiry ended.
+For a refusal, give the reasons due to this recipient within the applicable disclosure rules. Explain any available correction, alternative or challenge. Where reasons must be withheld, let the recipient identify the reply for any review and keep its grounds accessible in time to the authorized reviewer (§1). A competent refusal may be the correct case disposition while the requested condition remains unprovided. Do not report the beneficiary's service as supplied merely because the administrative inquiry ended.
 
 If the answer or effect is still unavailable, preserve the specific uncertainty, the responsible next action and any applicable time or stop condition. The useful completed result may be an actionable resolution request, with the dependent provision still unfinished.
 

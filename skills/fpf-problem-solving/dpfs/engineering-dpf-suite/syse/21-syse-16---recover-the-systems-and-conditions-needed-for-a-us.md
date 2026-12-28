@@ -4,18 +4,11 @@
 
 ### SYSE.16:0 - Use This When
 
-Use this pattern when an engineering decision concerns an actual System or intended System referent selected for engineering, but everything outside it
-has been reduced to one box called *environment*, *stakeholders*, *users*, *the business*, or *the platform*.
-The decision needs to know which larger Systems contain it, which other Systems interact with it, which
-transformation flows and interfaces matter, and which outside conditions can change the result.
+Use this when “the environment”, “the platform” or “the business” hides a condition that could change your design. What have you left inside one box on the context diagram? Which whole must work with this system in place? What else could supply, divert or interrupt the result? Where would a change show up?
 
-Begin with the receiving engineering decision and the uses it covers. One use situation is enough for a question confined to it. For several uses, establish whether each must succeed separately, whether they depend on one another, or whether the same configuration must support them together. Recover the Systems, relations, conditions and evidence needed for that decision.
+Start with the [test of use](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). Return the **bounded engineering-use account**: the systems, relations and conditions the answer depends on, why they matter, what supports it and what could reopen it. Show how the actual or proposed arrangement would meet the test or where the answer is still open.
 
-The first useful result is a **bounded engineering-use account**. It describes how an actual System participates, or how an intended System would participate, in the use or uses on which this decision depends. The account is an episteme. Actual Systems, their containing wholes and the relations obtaining in use are its world-side subjects.
-
-Stop with the relations that answer the use decision. Use the governing FPF
-pattern directly when one known relation—such as parthood, interface, interaction, flow, or an architecture
-relation—answers the question. Use `SYSE.1` when the relation between that engineering subject and the product SoI is unclear. A creator retains its own engineering-use question while serving the product use.
+Use a sufficient existing account or a single established relation directly. For a disputed product choice use [SYSE.1](20-syse-1---choose-and-reopen-the-project-system-of-interest.md#syse14---solution). A creator has its own use to investigate.
 
 #### SYSE.16:0.1 - Terms and Distinctions
 
@@ -25,7 +18,7 @@ relation—answers the question. Use `SYSE.1` when the relation between that eng
 | use situation | A bounded actual situation in which the System participates, or a described possible-future situation in which the intended referent would participate. A scenario or diagram is a description of that situation. |
 | containing whole | An actual System of which the selected System is a proper part under a stated relation, or a possible-future whole in a proposed proper-part claim. One System can belong to several relevant wholes under different relations. |
 | suprasystem | Optional source wording for a containing whole. Use it only when the proper-part claim is stated. |
-| other System in the use situation | An actual System, or intended referent, connected by a named non-part relation that matters to the decision. Examples include an interaction or transfer between named Systems; observation of one System by another; access granted by a provider System to a receiving System; supply of a named result from provider to receiver; receipt or use of that result; a commitment between named Agents; or a consequence relation. |
+| other System in the use situation | A System or intended referent connected by a relation other than parthood that matters here. Name the participants and the interaction, transfer, observation, permission, provision, commitment or consequence that connects them. |
 | operating condition | A fact or assumption about the use situation that could change the answer. For example, state the load on a feeder, the temperature in a room or the available hours of a service. Identify any Systems involved separately. Check which price, rule or agreement applies when the decision depends on it. |
 | functional organization | Selected transformation flows, interactions, and contributions, with the Systems that contribute or are proposed to do so. |
 | constructive organization | Selected actual or proposed parts, bearers, modules, interfaces, and connections. Establish its parthood and connection relations independently of functional contribution. |
@@ -33,22 +26,11 @@ relation—answers the question. Use `SYSE.1` when the relation between that eng
 
 ### SYSE.16:1 - Problem Frame
 
-Engineering choices—such as choices about System functions, architecture, interfaces, offerings, assurance,
-or change—depend on larger working situations. Teams nevertheless often begin with an inside representation,
-such as a product boundary, organization chart, component list, list of requested features or model repository. Outside
-Systems appear only as labels around a box.
-
-Distinguish the functional transformation and interaction, constructive parts and interfaces, boundary relations,
-operating conditions and possible changes that matter to the decision. Use representations that keep these
-distinctions usable.
+The team may know every part of the design and still be unable to say where to test what it delivers. A local result can disappear on the way to the operation that needs it. Equally, that operation can succeed because another system made up a shortfall.
 
 ### SYSE.16:2 - Problem
 
-Which outside System can the engineer count on for each contribution? A single box labelled *environment* hides the relations that would answer that question. For example, the customer may own the System while another Agent operates it. An operator can interact with the System without having it as a part. A building can house a device whose output goes to a different System. A cloud service outside the product boundary can be part of the offer. A regulator can constrain Work from outside the operating System.
-
-When those relations remain implicit, a plausible concept can fail in use, an interface can be assigned to the
-wrong bearer, a provider can promise a result no arrangement can deliver, or later evidence can have no clear
-decision to reopen.
+Which outside contribution can the engineer count on, under what conditions and on what evidence? A building can house a device whose output goes elsewhere. Its owner, the agent controlling it and the party accepting the result can all be different. A service can be part of the offer even when the provider is outside the product. Which difference would change the design, the offer or the decision to rely on it?
 
 ### SYSE.16:3 - Forces
 
@@ -59,43 +41,44 @@ Recurring tensions include:
 - One System can participate in several wholes and selected structures at once.
 - Functional transformation and constructive structure must correspond without being collapsed.
 - Design choices concern possible futures; claims about actual participation or observed conditions concern what has happened or currently holds.
-- Relevant surroundings continue to change—for example, providers, users, infrastructure, rules, competing
-  offerings, or operating conditions.
+- The systems that receive the result and those that supply it can change independently or in response to one another.
 - Existing vocabulary helps communication but can import ownership, lifecycle, or stakeholder assumptions that do
   not match the current relation.
 
 ### SYSE.16:4 - Solution
 
-**Work back from the result in use.** What will the recipient need the System to do, where and when? Identify what has to be available outside it for that to happen. Follow each exchange to what supplies the contribution and to what uses it. If a part contributes to the result of a larger System, establish how that whole works, including the other parts on which the result depends.
+**Try to change the verdict while keeping the description true.** Keep the local result fixed. What else could happen before the receiving operation uses it? Now keep the reported result of the whole fixed. What could vary at a part or at one recipient? Two possible situations with the same description and different verdicts show where the description falls short. Trace the difference to a connection or condition that the engineer can establish, reproduce or change.
 
-**Try the same arrangement in use.** When several results are needed, can the same System in the proposed configuration provide them? Which combinations can arise together? Work through a shared demand at its most restrictive. Three concurrent uses can exhaust a resource even when any two fit. Find out whether the operator can tell when to change modes, how long the change would take and who can authorize it. If different configurations can serve the uses separately, identify when each is due. Where the System must switch between them, check what has to continue during the switch.
-
-Return the supported answer or identify what still prevents the decision. A discovery about another System can also change the proposed use. Take that consequence to `SYSE.17` and return to the choice that depends on it.
-
-Reuse an adequate existing account or direct relation result for the same decision and conditions.
-Use the bounded recovery below when a missing connection prevents that answer. If the operating situations
-themselves need development or agreement, use a suitable scenario or concept-of-operations Method;
-obtain any missing specialist result from its domain before relying on it.
+Use the [systems mantra](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement) to follow the work and [A.22](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/51-a-22---structure-and-structural-views.md#a2241---base-ustructure-identity-and-selection) to select the structure that matters. If the parties still have to establish which situations to support, [develop the tests with them](23-syse-2---develop-linked-use-and-system-concepts.md#syse241---start-with-one-decision-changing-use-situation), including disrupted operation and recovery. Obtain any needed specialist judgement. Reuse what already settles the choice.
 
 #### SYSE.16:4.1 - Perform the Move
 
-1. **Bound the use and decision.** State which actual or intended System is being engineered, the use or uses, the decision, configuration, place, period and sources. For a creator, show which product uses call for this contribution and what counts as local acceptance. Which differences could change the answer? Hold the reported result for a part fixed and change how it works with the other parts. Then hold the reported result for the whole fixed and change who receives how much and when. Trace a difference that matters back to the arrangement or operation. Stop where the same supported answer covers the alternatives.
-2. **Find the containing and receiving Systems that bear on the decision.** Identify the larger Systems whose part–whole relations matter and those whose receipt or use of a result could change the answer. Account for every recipient when complete coverage is commissioned. For each relevant connection, establish whether it is actual or proposed.
-3. **Recover functional organization.** Identify the transformation flows, interactions, and contributions in
-   which the System participates, including the changed or receiving Systems and conditions. Use `A.6.F` for
-   function-like claims and `E.18.NET` when a transformation-flow network is needed.
-4. **Recover constructive organization.** Identify the structures that matter to this use—for example, parts,
-   bearers, modules, interfaces, or connections. Use `A.22` for each selected structure and `A.6.M` only when
-   module or interface claims obtain. Do not infer constructive parthood from a functional contribution.
-5. **Identify who can provide what the use depends on.** What could interrupt a transfer, restrict access or take up capacity? For each contribution that could change the answer, identify the supplying and receiving Systems, what passes between them, and how the receiver uses it. What is already available? What, if anything, has the provider undertaken to supply, to whom and by when? Who has permission to act? Who can actually gain access? Check the terms that apply to this use. If the work is planned, identify the proposed performer and Method and the grounds for expecting the performer to succeed. For completed Work, establish who did what, when and by which Method. Check production, delivery, receipt and use of the result separately where they affect the choice. Include any further operating condition that could change the result.
-6. **Work back from use to the contribution needed.** What work will the recipient have to do with the result? Identify what each operation needs from the provider and when. For a delivery, work back from the time the recipient needs to finish, allowing time for the work that depends on it. For a continuing service, identify any periods when an interruption would prevent the use. Compare what the provider can supply with what the recipient needs. Where a commitment exists, could the provider meet its terms and still leave the recipient unable to finish? Consider changing the offer, moving some work between the parties (`SYSE.8`) or changing the design if that would close the gap.
-   Establish what supports each claim. Check the basis for any commitment or permission separately from the grounds for expecting successful performance. Distinguish what has been observed from what the design proposes. For a proposed interface or containing whole, which connections already exist? What assumptions support the prediction that the arrangement will work?
-7. **Test the uses together and vary the surroundings.** Cover the permitted combinations in the same configuration over the relevant period. Identify conflicts, the response available to the operator and its effects on the other uses. What change outside the System could overturn the result? Consider, for example, a changed connection, a withdrawn service or a new regulation. Identify what would reveal it and which concept, architecture, offering, assurance or configuration decision to reopen.
-8. **Return the result needed by the decision.** Supply the supported relations and conditions, or the material
-   mismatch, alternative, evidence need or unresolved assumption, to the receiving engineering Work.
+1. **Where must the result appear?** Name the actual or intended system, the decision, use, configuration, place and period. Who controls what, who receives the result and who can accept it? What must happen for each recipient and what must continue? For a [creator](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm411---develop-a-creator-from-the-use-its-products-must-support), which product uses impose those conditions and what would settle local acceptance?
+2. **Which whole, which recipient?** For each result find what receives it and what it then enables. Separately establish each relevant whole of which the system is a part. Include every recipient when the decision calls for complete coverage. Mark what exists and what is proposed.
+3. **Follow the transformation.** Trace the work from each necessary input to the result. Where can another contribution join it or take its place? Where could some of the result go instead? What controls the exchange? Which state can carry the effect of earlier work into this use? Use A.6.F for functions and E.18.NET for a network of flows. [Establish the actual connections](../../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/60-e-18-net---network-of-transformation-flow-structures.md#e18net45---preserve-the-direct-cross-flow-relations) before relying on a reported transfer.
+4. **Locate the means.** What could perform each operation, through which interface, at which location? Trace each material dependency to the parts, connections and access it would need. Establish parthood separately. Use A.6.M for modules and interfaces. For each selected structure check the constituents, relations and constraints that apply to this use.
+5. **Who can supply what?** Identify the actual or proposed performers and methods. What is available already? Can you get access in time? Are you allowed to use it? If you rely on another party, check separately what they can supply, what they may do and what they owe to whom and when. Where it matters, establish who produced, transmitted, received and used what and when. For a future contribution, what evidence supports the prediction? Which other work could deprive it of the means?
+6. **What exactly must arrive?** Work back from completion through the operations still to perform. What does each need, in what form, how much, where and by when? Compare this with what is available there. For continuous provision find each interval in which interruption would defeat the use. For an agreed service, [could the parties keep their promises and still leave the recipient unable to finish?](20-syse-1---choose-and-reopen-the-project-system-of-interest.md#syse1441---establish-enough-common-focus-for-the-current-coordination) Consider changing the offer, the division of work (SYSE.8) or the design.
+7. **Which uses can coincide?** Distinguish uses that can be tested separately from those that change one another. Test the full permitted combinations in one configuration where required. Satisfying each smaller group can leave too little capacity for the whole. When different modes are allowed, can the deciding agent recognise the need, obtain authority and switch in time? Check what must continue through the change. Where an action affects the next input, [allow the surroundings to respond](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression).
+8. **What could reverse the decision?** Compare observed uses and trial results with what the design and its surroundings allow. Which situation could reverse the verdict but has occurred in neither? Try jointly possible changes to the connections, demands and terms of use. Vary what the system does as well as what it encounters. Recalculate the consequences of each change. Which observation would tell us to revise the concept, architecture, service, evidence or configuration? Take effects beyond the intended use to [SYSE.17](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse174---solution). Return an answer or the missing grounds to the decision that needed them.
 
-The numbered steps explain the Method. Determine Work order from the dependencies and conditions of the work. Observation,
-concept development, architecture development and trials can overlap and recur while outside Systems change.
+Start wherever the uncertainty lies. Keep the source and grounds for each answer. Follow [a request for a reduction in load and the work of inspecting the installation](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse165---worked-case-upgrading-an-occupied-buildings-heat-pump-plant).
+
+##### SYSE.16:4.1.1 - Where would an outside contribution change the verdict?
+
+**Which test could the reading settle?** Take the situations compatible with the readings, their accuracy and the operating conditions. Check first that at least one fits. A reading settles a pass or fail question when every such situation gives the same verdict. If two differ, find what separates them. Could you observe it in time, hold it fixed in the test or change the design so the difference ceases to matter? Holding it fixed supports only that restricted conclusion unless you can establish why it carries over.
+
+**How much of a change reaches the recipient?** Compare the same quantity over the same interval with a stated reference. If flows add, [balance the flows](../../../sections/05-part-a---kernel-architecture-cluster/07-a-1-stm---connect-project-reasoning.md#a1stm41---establish-the-project-system-of-interest-its-use-and-the-participants-agreement) at the boundary where the change is owed. Count each contribution once, with its sign. Include any change in losses or withdrawal from storage. Take the difference between the two balances, choosing the sign so that improvement is positive.
+
+Call the improvement at the selected part *x* and the net offset elsewhere *b*, positive when it erodes that gain. The improvement at the receiving boundary is *x − b*. To deliver at least *d* we can afford at most **x − d** of offset. Trace where a larger offset could arise. A bound on the combined offset can suffice without measuring every contribution. Before specifying an extra instrument, ask whether two courses on opposite sides of the limit could still give the same readings with it. If so, the instrument cannot guarantee an answer. For each possible reading keep the courses it still permits. Which readings would settle the choice in time? Could you still resolve the others before having to act?
+
+For a known *x*, if every possible *b* is at most *x − d*, the test passes. If every *b* exceeds it, the test fails. Otherwise seek a reading that separates the two verdicts, or measure at the receiving boundary itself. If the two changes depend on one another, compare *x − b* on each feasible course. The smallest *x* and largest *b* may never occur together. Do the comparison for every interval covered by the promise. For a peak or a response that does not add, apply the actual test to each possible joint history.
+
+**Can we reason back from the total?** The same subtraction works in reverse. From a total *T* deduct the signed contributions of all the others. If the total is uncertain, do this on each course consistent with the evidence. A selected contribution must reach *d* if the others together can account for at most *T − d*. Check each recipient separately if each is owed a minimum.
+
+For a mean *M* over a period divided into *n* equal intervals, the interval means sum to *nM*. If none exceeds *U*, each must be at least **nM − (n − 1)U**. The bound is attained exactly when all the other intervals reach *U* on the same course with mean *M*. A constraint on their joint behaviour can improve it. An interval mean still leaves fluctuations within it open. If a quantity must stay at or above a minimum throughout, subtract the actual value from that minimum. Could this difference [rise above zero between readings](../../../sections/09-part-c---kernel-extension-specifications/53-c-27---temporal-claim-adequacy-state-readings-temporal-trend.md#c2735---did-the-limit-hold-between-readings)? To use a bound on the rate of change, justify it for the difference you are testing.
+
+**What caused the result?** To [attribute the change](../../../sections/09-part-c---kernel-extension-specifications/57-c-28-cm---construct-and-challenge-a-causal-model.md#c28cm41---fix-the-contrast-and-the-time-that-matter), establish what would have happened without the intervention. An agreed reference used to settle a service obligation can answer a different question ([§5](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse165---worked-case-upgrading-an-occupied-buildings-heat-pump-plant)).
 
 #### SYSE.16:4.2 - Record the Result
 
@@ -105,7 +88,7 @@ concept development, architecture development and trials can overlap and recur w
 | containing and receiving Systems | Each larger or receiving System and the proper-part, transfer, interaction, or other direct relation that matters. |
 | functional organization | What each participant supplies or changes, which flows and interactions connect them, and how one configuration could support the uses due together or during a change of mode. |
 | constructive organization | Selected parts, bearers, interfaces, modules, and connections needed by the use. |
-| other Systems and conditions | Providers, users, resources, constraints, and their stated obtaining or possible-future relations. |
+| other Systems and conditions | What supplies, constrains, diverts or replaces a contribution. Which relations obtain? Which are proposed? |
 | decisions and terms | What is proposed or already chosen, what each party has undertaken or authorized, and where those terms apply. |
 | grounds for reliance | What the use calls for, what the proposed arrangement would provide and any shortfall. Give the observations and other evidence for each claim, the predictions they support and any unsupported assumptions. |
 | co-change and return | Outside changes that reopen the decision, evidence that would reveal them, and the supported result, mismatch, alternative, or missing result supplied to receiving Work. |
@@ -118,9 +101,7 @@ Engineers can now identify the outside contribution on which a choice depends, w
 
 ### SYSE.16:5 - Worked Case: Upgrading an Occupied Building's Heat-Pump Plant
 
-A systems engineer tracing the surroundings of a proposed change starts with the result the change must deliver. What outside the item can help produce that result, prevent it or experience another consequence? Follow the relevant transfers and interactions across the item boundary. Check who can supply information or work needed for the decision. A possible consequence, a promise to inspect it and an observation of it each support a different conclusion.
-
-For example, the operator of an existing heat-pump plant, `HeatPumpPlant-HP1`, is considering a controller upgrade, `ControllerConfig-C2`, for the next heating season. The grid company would like the plant to reduce its electrical load on request. How much could it reduce the load and for how long while keeping occupied rooms within the selected temperature range? Define the proposed reduction relative to the load the plant would otherwise draw at the same meter. The parties have yet to agree which requests the operator would accept.
+Should the grid company rely on the heat-pump meter or the building meter? The operator of an existing plant, `HeatPumpPlant-HP1`, is considering `ControllerConfig-C2` for the next heating season. What reduction in electrical load could the plant sustain on request while keeping occupied rooms within the selected temperature range? Compare demand with its reference at the selected boundary. At the plant measure its draw. At the building measure the net exchange with the grid. The parties still have to agree which requests to accept and where the reduction is due.
 
 - **Actual System and containing whole.** The plant is part of the building heating System, `BuildingHeatingSystem-BH1`. The team is considering a new controller for the plant. Its design calls for a response to grid signals. To predict the effect on the rooms, follow how the heating System works in the occupied building.
 - **Functional transformation and transfers.** An electricity-distribution System transfers electrical energy
@@ -135,15 +116,19 @@ For example, the operator of an existing heat-pump plant, `HeatPumpPlant-HP1`, i
   an observed effect.
 - **What remains uncertain.** The team still needs to establish the sensor delay and how occupants might override the controls during a proposed load reduction. After the planned insulation work the rooms may cool more slowly. Revisit the thermal model if that could change the offer. A drawing gives an estimate of cabinet clearance. The team has yet to check it in the plant room.
 
-Follow a request during a cold period. Reducing compressor power can lower heat input. How long can the heating System maintain the occupied rooms within range at that power? At what point would restoring heat also restore the electrical load? If the only way to maintain the rooms within range calls for restoring the previous electrical load before the requested interval ends, that response would protect the rooms at the cost of cutting the grid service short. Establish which requests the operator could accept and which would call for a different way to supply heat or a change in the offer. Retain the uncertainty about thermal response and the time needed to intervene.
+**Which offer can the meters support?** Suppose the operator can sustain a reduction of 6 kW at the plant over a half-hour, compared with its reference. The grid company wants 4 kW less net import at the building, averaged over that half-hour against a consistent reference. At most 2 kW of the gain may disappear elsewhere ([§4.1.1](21-syse-16---recover-the-systems-and-conditions-needed-for-a-us.md#syse16411---where-would-an-outside-contribution-change-the-verdict)).
 
-For the cabinet location, work out the space needed to install the equipment, open the cabinet and reach the service points. Compare it with the space available at that position. A current drawing can settle the question if it represents the actual obstacles with adequate accuracy. If a discrepancy could reverse the choice, find out which measurement on site would settle it and who could interpret the result.
+Measure battery power at the connection to the building. Keep other loads, generation and network losses fixed. A battery with enough charge supplies the same power as in the reference case. The building imports 6 kW less. Now suppose it was discharging at 5 kW and its controller reduces that to 2 kW in response to the lower plant demand. The same plant reading goes with a reduction of only 3 kW at the building. Replaying the original discharge would hide the shortfall. Find out how the installed controller responds and who can change the schedule. For the half-hour test alone, a reading of net import and a justified reference can suffice if their combined uncertainty leaves the verdict clear. Conversely, a 4 kW reduction there could come entirely from extra battery discharge. It would not show that the plant responded.
 
-Suppose the operator will decide on the upgrade, including the cabinet position, at 14:00. The promised inspection result includes the measurement. To use it in that decision, the operator needs a specialist’s assessment. The specialist needs 20 minutes to assess the measurement and report back. The latest start is 13:40 if the operator can act immediately on the assessment. Allow earlier time for interpreting it, forwarding the measurement and securing the specialist’s availability. Receipt by the operator at 13:50 would meet the promise to deliver before the decision but leave only ten minutes. Can the technician gain access, measure and send the result early enough? If the timing is uncertain, compare arranging earlier delivery, asking the provider to supply the assessment as well and postponing the choice.
+**For how long?** Take the case with no change elsewhere. After 25 minutes at a reduction of 6 kW the operator restores full heating. Five minutes at the reference load bring the average reduction down to 5 kW. A steady reduction of 5 kW gives the same average. Divide the half-hour into six five-minute periods. If the average reduction in each is at most 6 kW, the lower bound for any one period is 6 × 5 − 5 × 6 = 0 kW. The first run reaches it. Both runs pass the half-hour test. Of the two, only the steady response meets a 4 kW minimum throughout the interval. [SYSE.2 §5.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse253---occupied-building-heat-pump-control) uses this form of test.
+
+**Can both services continue?** Reducing compressor power can reduce heat input. During a cold period, when would the first occupied room need heat again? Would an override restore the electrical load before the promised interval ended? Check the rooms and import through the same request and recovery. If more discharge now would leave too little charge for a later request, [check the balance](../../../sections/09-part-c---kernel-extension-specifications/64-c-29-bb---construct-a-balance-across-a-boundary.md#c29bb43---combine-the-local-balances) before offering both. Could we [supply heat earlier and retain it](26-syse-5---develop-an-engineered-system-s-functional-organizat.md#syse5411---construct-the-joint-functioning)? Compare [alternative heat paths](26-syse-5---develop-an-engineered-system-s-functional-organizat.md#syse55---worked-case-heat-pump-plant-control-and-protection) with restricting the offer. Retain uncertainty about thermal response and intervention time. [Test the proposed control](23-syse-2---develop-linked-use-and-system-concepts.md#syse253---occupied-building-heat-pump-control) and [trace the effects of restoring heat](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1751---quiet-consequence-bearers-of-a-heat-pump-upgrade).
+
+For the cabinet location, work out the space needed to install the equipment, open the cabinet and reach the service points. Compare it with the space available at that position. A current drawing can settle the question if it represents the actual obstacles with adequate accuracy. If a discrepancy could reverse the choice, find out which measurement on site would settle it and who could interpret the result. A large clearance could settle the choice even allowing for measurement error. Near the limit, could the technician take a more precise measurement during the same visit?
+
+Suppose the operator will decide on the upgrade, including the cabinet position, at 14:00. The promised inspection result includes the measurement. To use it in that decision, the operator needs a specialist’s assessment. The specialist needs 20 minutes to assess the measurement and report back. Even after a second measurement the specialist must have the evidence and be free to start by 13:40 if the operator can act immediately on receipt of the assessment. Allow earlier time for interpreting it, forwarding the measurement and securing the specialist’s availability. Receipt by the operator at 13:50 would meet the promise to deliver before the decision but leave only ten minutes. Can the technician gain access, measure and send the result early enough? If the timing is uncertain, compare arranging earlier delivery, asking the provider to supply the assessment as well and postponing the choice.
 
 In this example the time needed to use the inspection result changes the service the operator may need to arrange (`SYSE.8`). The team can investigate who could experience nighttime noise or lose maintenance access (`SYSE.17`) and compare quieter operation or a different cabinet location (`SYSE.2`). Where occupant actions or grid requests remain unclear, develop the operating scenarios before relying on the proposed response. Remote monitoring would add a separate service. Establish who could supply it, what authority they would need and what they would undertake.
-
-The general test is whether the outside contribution enables the intended use. When the proposed arrangement would suffice, establish whether the participants can carry it out. When even full performance would leave the recipient unable to finish, revisit the division of work or the design.
 
 **When the full pattern is unnecessary.** If the current question is only whether one already identified sensor
 is a proper part of one known controller under an admitted relation, use the direct System and parthood patterns.
@@ -165,7 +150,7 @@ environmental, or financial practice. Agents with the relevant authority make th
 - [ ] *Suprasystem* is used only with a stated actual or possible-future proper-part relation.
 - [ ] Functional transformation remains separate from constructive parts, bearers, and interfaces.
 - [ ] Other Systems and conditions appear only when a named relation can change the decision.
-- [ ] When the decision depends on several uses, the account explains whether one arrangement supports them together or what separates them, including any change of mode. It identifies any conflict still open.
+- [ ] When the decision depends on several uses, the account explains whether one arrangement supports them together or what separates them, including any change of mode. Could the boundary reading stay the same while the answer changes for a part or for one recipient? Explain any unresolved conflict and its effect on the decision.
 - [ ] The engineer distinguishes proposed and adopted designs, identifies what supports each forecast or claim about current practice, and names unsupported assumptions.
 - [ ] Where the decision relies on a provider’s contribution, the account identifies any commitments and permissions and their basis. Does the proposed or agreed contribution leave the recipient enough information, resources and time to finish? Can the participants do their work in time? The account gives the grounds for each answer or identifies the missing evidence.
 - [ ] Outside changes and evidence that reopen the decision are stated.
@@ -205,31 +190,13 @@ architecture, offering, assurance, configuration, or continuing development.
 
 ### SYSE.16:11 - SoTA and Source Use
 
-**Working question:** Which Method should an engineer use when different relations hidden inside an
-"environment" label prevent one use decision?
+**What must we reproduce outside the system under test?** Use a known relation directly if it answers the question. **Adopt** [A.22 §4.1](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/51-a-22---structure-and-structural-views.md#a2241---base-ustructure-identity-and-selection) to identify the constituents, relations, constraints and use for each structure. In §4.1 we connect those selections through the operation the engineer must support. A drawing may settle cabinet clearance. It cannot settle how a resident will intervene.
 
-The selected answer depends on what is missing. Use an adequate existing account or the direct relation
-Method when it settles the question. Use this bounded recovery when the needed result depends on connecting
-several Systems, relations and conditions. A developed concept-of-operations (ConOps) Method is an
-alternative when operational situations or agreement about intended use still need to be constructed.
-It develops and challenges scenarios; identifying a few relations cannot supply that broader result.
+**How do we find an omitted condition?** **Adapt** the comparison of disrupted as well as ordinary operation, including support, from [NASA §4.1.1.2.4](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/). Where use is still in dispute develop those situations with the parties as [acceptance tests](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). **Adapt** Waymo’s [Collision Avoidance Testing](https://waymo.com/research/collision-avoidance-testing-of-the-waymo-automated/) and [scene variation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/) in §4.1, steps 7–8. Seek decisive situations absent from observations and previous trials. A recorded input can serve where it stays independent of the tested action. For interactions follow [the response to that action](https://waymo.com/blog/2026/08/10ailessons/) (lesson 5). These examples show how to construct trials. The engineer still has to justify which responses the simulation represents.
 
-The bounded connection accepts limited coverage in exchange for concentrating the account on one decision.
-It needs the applicable evidence and specialist contributions. Section :4 makes this choice at entry;
-steps 1–6 recover the missing connections, and steps 7–8 return changed conditions to the affected decision.
-The bounded result in :4.2 is sufficient only within that use. In :5, cabinet location returns a spatial-evidence
-question, whereas unsettled occupant/grid behaviour returns scenario development. An adequate earlier answer
-can be reused in either branch.
+**Can we test the part instead of the whole?** **Adopt** the separate measurements in the Centre for Net Zero and Nesta [HeatFlex trial, findings 1–4](https://www.centrefornetzero.org/papers/heatflex-the-untapped-potential-of-automated-heat-pump-flexibility). The trial used [half-hourly readings of grid imports and separate heat-pump monitors](https://www.nesta.org.uk/documents/3135/HeatFlex_-_the_untapped_potential_of_heat_pump_flexibility.pdf#page=12). The estimated changes differed. The small trial establishes neither the cause of the difference for a given house nor temperatures in every occupied room. [Octopus Energy](https://octopus.energy/intelligent-flux-faqs/) describes separate control of battery charging and discharge. **Adapt** that possibility in §5. The response to the load change there is hypothetical.
 
-| Source answer and comparison role | Disposition, operative contribution and limit |
-| --- | --- |
-| Current FPF `A.22:4.1`, with the direct subject patterns named in :12: a supplying Method and a direct-use alternative | **Adopt** independent constituent, relation, constraint and use identification. **Adapt** that selection to the engineering decision in steps 1–6 and the :4.2 account. A spatial condition keeps its own meaning even when the same decision also needs a bearer or interface. The engineering-use account connects these selections to the receiving decision. |
-| [NASA Systems Engineering Handbook, §4.1.1.2.2–4.1.1.2.5](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/): a developed professional alternative | **Adapt** elicitation, operational scenarios and agreement about use when those results are missing at :4's entry. Follow significant nominal and off-nominal situations into interfaces and operator/support contributions. The handbook's mission-specific organization is not imposed on every thin account. |
-
-Reopen the Method choice when
-a sufficient account becomes available, an omitted condition defeats the receiving use, the question expands
-to other scenarios, or a supported alternative offers a preferable combination of coverage and effort.
-Retain qualified evidence for unaffected claims while revising the dependent conclusions.
+Our test in §4.1.1 asks how much of the local gain could be lost on the way to the receiving boundary. It can spare a measurement where a bound suffices. If an omitted response would change the answer, extend the trial or limit the conclusion. Reopen the choice when the arrangement, the conditions of use or the cost of establishing them changes. Keep independently supported results.
 
 ### SYSE.16:12 - Relations
 

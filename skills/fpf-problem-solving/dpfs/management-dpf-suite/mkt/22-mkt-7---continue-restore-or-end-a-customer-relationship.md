@@ -5,7 +5,7 @@
 
 ### MKT.7:1 - Problem frame
 
-Use this pattern when the next useful contribution in a customer relationship is uncertain, an expected continuation does not occur, or a failure requires recovery. It covers continuing a suitable arrangement, changing it, pausing, restoring a damaged contribution and ending the relationship or a particular part of it.
+Use this pattern when the next useful contribution in a customer relationship is uncertain, an expected continuation does not occur, or a failure requires recovery. It covers continuing a suitable arrangement, changing it, pausing, responding to a complaint, restoring a damaged contribution and ending the relationship or a particular part of it.
 
 The result is a justified, permissible next contribution or ending, agreed to the extent the parties' decisions require, with responsibilities, remaining obligations and evidence of what happened. A completed one-off contribution can end well; a continuing relationship can contain a long interval without a purchase.
 
@@ -22,7 +22,7 @@ Recover what the relationship is for now, distinguish the reason for the uncerta
 | Tension | What must remain distinct |
 | --- | --- |
 | The provider values continuity; the customer's need can end or change. | Useful continuation and renewal pursued for its own sake. |
-| A complaint can reveal a failure or a changed expectation. | Restoring a promised contribution and negotiating a different one. |
+| A complaint can reveal a failure, a changed expectation or a new injury in the way it was handled. | Delivering what was promised, responding fairly and negotiating a different contribution. |
 | Commercial history informs the decision; past expenditure cannot be undone. | Historical economics and the consequences of today's alternatives. |
 | Several relations can involve the same parties. | Distinguish paid service, voluntary cooperation and community participation by the agreements or rules governing each. |
 | A relationship can end while obligations remain. | Future optional work, unfinished commitments and evidence that the ending took effect. |
@@ -41,7 +41,9 @@ Use [Account for Customer and Product Economics Over Time (MA.8)](../ma/_index.m
 
 Establish what useful result the customer still seeks, whether the contribution is helping, what changed and what continuation the customer wants. Combine the customer's account with relevant performance and commitment evidence. Distinguish an observation from an interpretation: an unused feature may be unnecessary, difficult, inaccessible or no longer suited to the goal. Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) for a consequential unknown that existing information cannot settle.
 
-Select the needed depth. An explicit request to end an optional service can settle that decision without a compulsory interview. A serious ambiguous service failure may need competent investigation before a remedy is promised. A known scheduling gap can need only a later agreed contact. Ask for information when an attainable answer could justify its cost by changing a legitimate next action or strengthening the grounds for it.
+For a complaint, reconstruct what happened before and after the customer sought help. What did the offer lead them to expect, what did the parties agree to and what could the customer actually use? Where do the accounts differ? Check the disputed point against what each could see at the time. A mistaken expectation can reveal a misleading [offer](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt245---test-the-uncertain-connection). Even where delivery met the terms, the response to the complaint may give the customer good reason to leave.
+
+Select the needed depth. An explicit request to end an optional service can settle that decision without a compulsory interview. A serious ambiguous service failure may need competent investigation before a remedy is promised. A known scheduling gap can need only a later agreed contact. Carry out the checks you owe, using information already supplied where permitted. For further inquiry, weigh what an attainable answer could add to the finding, its grounds or a legitimate next action against the cost of obtaining it.
 
 Separate the following working situations, allowing more than one where the evidence supports them:
 
@@ -51,21 +53,28 @@ Separate the following working situations, allowing more than one where the evid
 | The contribution is useful but a temporary condition blocks it. | Arrange a feasible pause or limited continuation and a meaningful return condition. |
 | The customer's goal or situation has changed. | Reconsider the result and offer through MKT.6 or MKT.2. |
 | A promised contribution failed. | Restore what can be restored and resolve the remaining consequences through the responsible operation and authority. |
+| The customer could not get a fair hearing or was treated poorly. | Review how the decision was reached and communicated, even if the original service was delivered in full. |
 | The work is complete, unsuitable or no longer wanted. | End the relevant part clearly and fulfil remaining obligations. |
 
 If the cause is unknown, return that uncertainty rather than selecting a persuasive response by default. Several paths can proceed together: an old failure can require resolution even when the customer declines all future work.
 
 #### MKT.7:4.3 - Construct the relevant continuation, recovery or ending
 
-For continuation, connect the current useful result to the next feasible contribution. Confirm the needed customer work, provider capacity, support, access, terms and time. A familiar name for the service does not establish that its conditions are unchanged. Let a changed contribution reopen the offer and its dependent promises.
+For continuation, connect the current useful result to the next feasible contribution. Confirm the needed customer work, provider capacity, support, access, terms and time. A familiar name for the service does not establish that its conditions are unchanged. Let a changed contribution reopen the offer and its dependent promises. After a trial, [check what the customer keeps if they stop](21-mkt-6---jointly-shape-a-useful-result-and-help-achieve-it.md#mkt645---continue-from-evidence-of-progress-and-the-current-goal). A second purchase needs a reason of its own.
 
 For a pause, identify what pauses and what continues: access, reserved capacity, communication, charges or support can have different arrangements. State the return condition, such as a resumed work cycle or a customer request, and who may initiate it. Avoid turning a pause into repeated unsolicited invitations. If an indefinite pause cannot be supplied, explain the feasible alternatives instead of silently retaining an unavailable arrangement.
 
-For recovery, first identify the failed commitment and the affected result. Distinguish an immediately attainable correction, remaining harm or inconvenience, and any question that needs a competent decision. Arrange the restorative work and communicate its supported scope and timing. [OPS.6](../ops/34-ops-6---continue-cases-and-handle-exceptions.md) can supply a concrete continuation with performer, conditions, evidence and fallback, or return the exact unmet condition. An apology or concession may matter but does not perform a missing service.
+**What would put matters right for this customer?** Identify any failed commitment and the result at risk. Include what it cost the customer to seek help. Check which questions remain open, even if nobody has complained.
 
-Do not make restoration conditional on buying more when the restoration is already owed under the applicable arrangement. A new useful proposal can be considered separately after its conditions are clear. If the original result cannot be restored, obtain the appropriate decision about an alternative or remedy instead of promising a fictional repair. Legal or specialist questions go to their competent source.
+- **Outcome.** What can still be restored in time to be useful? Find the last opportunity to protect it. Where authorised, arrange an available correction or alternative while the rest is investigated. Compare what each available remedy gives back with what the customer lost. Identify any loss that would remain and who can decide on redress.
+- **Procedure.** Could the customer reach someone able to act, give their account and correct a mistake before the decision took effect? If a review is due or their evidence could change the decision, find out who can reconsider it and make that route usable. Use information already supplied where permitted.
+- **Treatment.** What was said to the customer and about them? Check the reasons they were given. Acknowledge the consequences and explain the decision on the evidence. If anyone was wrongly blamed, correct the account with those who heard it. Say what is still unknown.
 
-For ending, distinguish the part that ends from work that must still be completed. Arrange any required handover, return or export, final communication, access change, support and other outstanding contributions under the governing terms. Identify who performs each necessary action and what will establish completion. Check whether closing the record triggered any required action and whether it took effect, such as returning working material or stopping a charge.
+Several changes may be needed. Ask which remedy the customer would find useful when there is a real choice. Spare them a further negotiation when their choice is already clear. Arrange the restorative work and communicate its supported scope and timing. [OPS.6](../ops/34-ops-6---continue-cases-and-handle-exceptions.md) can supply a concrete continuation with performer, conditions, evidence and fallback, or return the exact unmet condition. An apology or concession may matter but does not perform a missing service.
+
+Provide the restoration already owed, including when the customer declines a new purchase or an optional discussion. A new useful proposal can be considered separately after its conditions are clear. If the original result cannot be restored, obtain the appropriate decision about an alternative or remedy. Legal or specialist questions go to their competent source.
+
+For ending, distinguish the part that ends from work that must still be completed. Arrange any required handover, return or export, final communication, access change, support and other outstanding contributions under the governing terms. Identify who performs each necessary action and what will establish completion. Where closing a record is meant to trigger an action, check that it happened. Did the customer receive the material due back? Did recurring charges stop when agreed? Before withdrawing access, check which remaining actions depend on it. Arrange those actions first or provide another permitted way to complete them.
 
 #### MKT.7:4.4 - Compare prospective consequences and respect different relations
 
@@ -73,7 +82,7 @@ Compare only the alternatives that are appropriate and feasible. Consider the cu
 
 Keep past acquisition expenditure in the historical account without making it a new avoidable cost. Conversely, do not remove a prior support obligation from the ending alternative merely because no future sale occurs. These distinctions can change whether continuation is feasible or worthwhile for the provider; they do not override a customer's decision to decline it.
 
-When the same parties also cooperate in a community or another shared activity, use [ECO.8](../../eco/18-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) to preserve the relations and their authority. A volunteer's willingness to help does not amend a paid service obligation, and purchasing a course does not oblige someone to participate in a community. Choose the actual agreement or rule that governs each contribution instead of using personal loyalty to blur the boundary.
+When the same parties also cooperate in a community or another shared activity, use [ECO.8](../../eco/19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) to preserve the relations and their authority. A volunteer's willingness to help does not amend a paid service obligation, and purchasing a course does not oblige someone to participate in a community. Choose the actual agreement or rule that governs each contribution instead of using personal loyalty to blur the boundary.
 
 #### MKT.7:4.5 - Agree and perform the next action
 
@@ -81,13 +90,15 @@ Present the relevant alternatives, material conditions and practical consequence
 
 Arrange the selected work with those responsible for carrying it out, attainable timing and fallback. Tell the customer what will happen, what they need to do, what remains uncertain and how to obtain a relevant update. The amount of communication follows the actual work; a simple confirmed cancellation does not need a series of retention conversations.
 
-After performance, establish what changed. Use the terms and the event they specify to establish an effective pause or ending. An actual handover, a restored result and a change in the customer’s circumstances each need evidence of what occurred. A request for advice about the next step can finish before that step is taken. Ask about the customer's resulting situation when it matters and is appropriate. Do not infer restored trust from a completed ticket or treat acceptance of a refund as a request to resume the service.
+After performance, establish what changed. For each service or duty that was to pause or end, check which event the terms require and whether it occurred. Receipt of notice may suffice for one, while another continues until the customer accepts the handover. An actual handover, a restored result and a change in the customer’s circumstances each need evidence of what occurred. A request for advice about the next step can finish before that step is taken. Ask about the customer's resulting situation when it matters and is appropriate. Do not infer restored trust from a completed ticket or treat acceptance of a refund as a request to resume the service.
+
+If the next step depends on the customer relying on the provider again, [distinguish their experience from the service events](20-mkt-5---develop-and-align-a-customer-experience-concept.md#mkt545---test-the-arrangement-and-investigate-the-response-separately). How do they judge the outcome and the way they were treated? What risk would they take by relying on the provider again? Compare their explanation of the failure with what you can establish about its cause. Show what has changed and how they can check it. If they still want to proceed, they may prefer a smaller commitment with a way out. Respect a decision to leave even if the customer gives no reason.
 
 #### MKT.7:4.6 - Return the result and improve the affected arrangement
 
 Return the relationship's current practical condition: what continues or ends, what was fulfilled, what remains to be done and what event could justify another decision. Keep unknown reasons unknown. A legitimate refusal or a completed useful result can close the present work without predicting whether the customer will return.
 
-When evidence reveals a material mismatch, send its substance to the owning method. MKT.2 can narrow a misleading offer, MKT.5 can repair contradictory experience conditions, MKT.6 can reconsider the useful result, and MKT.11 can restore the contributor arrangement. Population-level economics or a causal claim about a retention intervention needs its own adequate comparison through MA.8 or MKT.10. One recovered relationship does not establish that a general programme works.
+Look back over the period in which the customer needs the result. Have small interruptions and the effort of getting each one corrected together consumed the benefit? Could the same cause still disrupt the next use? One serious failure or a succession of lesser ones can change the decision. When a mismatch matters, take it to whoever can change the arrangement. MKT.2 can narrow a misleading offer, MKT.5 can repair contradictory experience conditions, MKT.6 can reconsider the useful result, and MKT.11 can restore the contributor arrangement. Use [MA.8](../ma/15-ma-8---account-for-customer-and-product-economics-over-time.md#ma84---solution) to compare the costs and returns for the customers concerned over time. To find out whether the intervention changed retention, [compare it with a credible alternative](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md#mkt1043---construct-the-causal-contrast-and-its-credible-comparison). If the economic decision depends on that effect, carry the estimate and its uncertainty into the comparison. One recovered relationship does not establish that a general programme works.
 
 ### MKT.7:5 - Archetypal Grounding
 
@@ -97,9 +108,11 @@ Consider a constructed assisted reporting trial at Vector. The agreed mapping an
 
 The provider asks the limited question that can change the next action: whether a later contact about the next reporting cycle would be useful. The customer agrees to one contact near that cycle. The parties clarify that no current session or paid reservation continues. Work already owed under the trial, including the agreed handover, still has to finish. The provider then completes the agreed handover, which settles the remaining trial work. The temporary absence of a new need and permission for one later invitation have their own grounds.
 
-For an illustrative comparison over the next service period, suppose continuation would bring 300 monetary units of receipts and require payments of 190 for delivery and 40 for new support. Ending would require a payment of 20 for closure work. A payment of 15 for an old support commitment remains under both alternatives. With these amounts falling within the period and no other flows assumed, the forecast net cash flows are 55 for continuation and −35 for ending, a difference of 90. Earlier acquisition expenditure of 600 belongs in the historical account and is not added again to either future alternative. These assumptions help the provider assess a possible offer; they do not create current need or authorize charging the customer during the pause.
+For an illustrative comparison over the next service period, suppose continuation would bring 300 monetary units of receipts and require payments of 190 for delivery and 40 for new support. Ending would require a payment of 20 for closure work. A payment of 15 for a separate earlier support commitment remains under both alternatives. With these amounts falling within the period and no other flows assumed, the forecast net cash flows are 55 for continuation and −35 for ending, a difference of 90. Earlier acquisition expenditure of 600 belongs in the historical account and is not added again to either future alternative. These assumptions help the provider assess a possible offer; they do not create current need or authorize charging the customer during the pause.
 
 When the customer later chooses a new period, a provider error makes the agreed mapping unavailable. A new sales offer does not repair that failure. The provider identifies the failed contribution, obtains an attainable restoration from Operations and communicates its timing. If restoration cannot support the customer's actual reporting deadline, the responsible people must consider a feasible alternative or remedy under the agreement. Once an irrevocable deadline is missed, timely delivery under the original promise has failed. The outstanding obligation may now be late delivery, correction or another remedy under the agreement.
+
+Suppose the correction arrives in time and the operator’s receipt shows the provider got the file before the agreed cut-off. Compare two responses to Vector’s complaint. In one, support checks the receipt and explains the provider’s error. In the other, support tells the operator and the supervisor that the operator was late and closes the complaint without looking at the same receipt. What still needs repair in the second case? Have the person authorised to review the complaint check the receipt. Correct the account with both recipients and explain how to challenge a mistake next time. This can matter even if the provider met every delivery deadline. Find out what the operator would now be willing to entrust to the service if that matters to the next decision (§§4.3, 4.5).
 
 Suppose the customer chooses to end after the incident. The provider completes the required handover and outstanding support, makes the ending effective and records what actually occurred. The customer can decline a new offer while still receiving the owed contribution. A closed sales record or an apology alone would not establish this result.
 
@@ -114,7 +127,7 @@ Past effort can make a team overvalue continuation; a visible complaint can make
 ### MKT.7:7 - Conformance Checklist
 
 - The relationship, contribution, parties and period are specific enough to interpret the event.
-- Current usefulness, wanted continuation, failed supply and changed goals remain distinguishable.
+- Current usefulness, wanted continuation, failed supply and changed goals remain distinguishable. The response addresses any harm from the handling of a complaint as well as the service itself.
 - The selected action has a feasible performer, conditions, timing and appropriate authority.
 - Future consequences preserve dated costs and receipts, uncertainty and obligations under each alternative.
 - Customer choice and separate paid or voluntary relations are respected in the actual arrangement.
@@ -138,11 +151,15 @@ Continuation can follow the customer’s current need, and recovery can restore 
 
 A customer relationship contains contributions over time, changing circumstances and obligations that need not coincide with a sales period. Its continuation therefore requires an account of current purpose, actual work and permissible future contributions.
 
-Restoration and renewal can be connected but answer different questions. The former addresses a failed commitment; the latter concerns a possible next contribution. Keeping them distinct allows the customer to end future work without making the provider's unfinished work disappear.
+Restoration and renewal can be connected but answer different questions. Recovery can address a lost result, an unfair decision or damage to trust in the provider. Renewal concerns a possible next contribution. Keeping them distinct allows the customer to end future work without making the provider's unfinished work disappear.
 
 ### MKT.7:11 - SoTA-Echoing
 
-For a continuing useful result, **adapt** the joint goal identification and revision in [Customer success management, 2025, Goal framing](https://link.springer.com/article/10.1007/s11747-025-01121-5). It supports asking what the relationship should now contribute instead of treating use or renewal as the whole outcome. The qualitative B2B and predominantly SaaS basis, including willingness to collaborate, limits transfer. It does not establish a universal retention effect or a complete remedy method.
+For a continuing useful result, **adapt** the joint goal identification and revision in [Gehring et al., *Customer success*, online 2025, “Goal framing”](https://link.springer.com/article/10.1007/s11747-025-01121-5). It supports asking what the relationship should now contribute instead of treating use or renewal as the whole outcome. The qualitative B2B and predominantly SaaS basis, including willingness to collaborate, limits transfer. It does not establish a universal retention effect or a complete remedy method.
+
+For service recovery, **adapt** [Tax, Brown and Chandrashekaran, 1998, pp. 61–63, 73](https://doi.org/10.1177/002224299806200205). Compare the fairness of the outcome, procedure and personal treatment (§§4.2–4.5). An immediate correction can suffice where the loss is reversible and the handling has caused no further difficulty. Even generous compensation can leave an unfair decision in force. [Das et al., 2026, *Online service failure and recovery*](https://doi.org/10.1016/j.jbusres.2025.115752) bring customers’ explanations of online failures together with judgements of fairness. Check both before assuming what would restore trust. Their pooled findings cannot establish who caused a particular failure or which remedy this customer will accept.
+
+**Adapt** [Maxham and Netemeyer, 2002, study of successive failures](https://doi.org/10.1509/jmkg.66.4.57.18512) in §4.6. What happened on the previous occasion can change the significance of a satisfactory correction. The study follows complainants’ judgements and intentions after two failures. It supplies no fixed number of incidents at which to end a relationship.
 
 For temporal and economic judgement, **adopt** MA.8's distinction between observed customer or product histories, eligible continuation, conditional forecasts and prospective alternatives. It improves a single lifetime-value label when later support or closure work changes the decision. Its additional accounting is unnecessary for an ordinary settled ending whose economics do not affect the action.
 

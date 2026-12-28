@@ -7,7 +7,7 @@
 > **Plain-English headline.**
 > B.3 helps a practitioner state what an assurance claim is about, which argument and results support it, what use they support, what remains unsupported, and what would reopen the conclusion. A visible label or artifact contributes only through the claim and basis the argument uses.
 
-**Use this when.** Use B.3 when a named assurance claim is current: for example, a claim that a model claim is credible for one decision, or that a safety claim is adequately supported for one release use.
+**Use this when.** Can we rely on this prediction for the comparison we have to make? How could we tell in future cases? Use B.3 to assess the argument for a specific claim and use or to design that assessment.
 
 **First useful move.** Identify the conclusion its recipient must assess, how it will be used and the work entrusted to the assessor. A sufficient existing argument can settle a question about one claim. To design an assessment, work back from the recipient’s decision to the distinctions the assessment must make (§4.1). To establish how someone actually used a result, identify the decision and the evidence about its use (§4.6). The domain rule governs the resulting action.
 
@@ -15,7 +15,7 @@
 
 **What this buys.** A result the recipient can inspect and reopen. Each characteristic keeps its own scale.
 
-**Not this pattern when.** Stay with `A.2.4` for the classification of an episteme as evidence, `A.10` and `G.6` for source recovery and bounded reliance, `G.11` for currentness, `F.10` for a status value and its use, `A.21` for a gate decision, and the domain pattern for safety, permission, access, responsibility, release, compliance, or controlled action. Apply B.3 when there is a claim to assess (§4.7).
+**Not this pattern when.** Stay with `A.2.4` for the classification of an episteme as evidence, `A.10` and `G.6` for source recovery and bounded reliance, `G.11` for currentness, `F.10` for a status value and its use, `A.21` for a gate decision, and the domain pattern for safety, permission, access, responsibility, release, compliance, or controlled action. Use B.3 for the separate question of what warrants reliance on a claim for this use (§4.7).
 
 **First output.** Return the bounded `AssuranceResult` for each question and the joint conclusion where needed (§4.2). For future cases supply the way to reach it under the permitted conditions.
 
@@ -54,6 +54,8 @@ Five failures recur:
 
 ### B.3:4 - Solution
 
+*What claim must hold for this use? What would show that it does, and what could defeat the argument? Which grounds can stand together? If one changes, what can we still establish? What remains for the decision maker?*
+
 #### B.3:4.1 - Start from one assurance question
 
 State these three things before choosing measures or a record:
@@ -62,7 +64,7 @@ State these three things before choosing measures or a record:
 2. the named assurance use;
 3. the conclusion that must be supported, narrowed, or refused for that use.
 
-When a recipient relies on the assessor’s independence, establish who may frame the assessment, who supplies its material and who may decide on the result. Recover the target from the governing commission and subject evidence. A producer can suggest an excellent test. It answers for the whole claim when the assessor can establish that connection independently. An interested party may control the question, the alternatives considered, access to evidence or who sees the finding. Identify the duty and the interest that could pull in different directions on this matter. Give the assessor access to the original terms and the evidence needed to challenge the selection, and a way to report a consequential omission to the entitled recipient. Where the requisite independence cannot be obtained, give the finding its supported scope and identify the unsettled reliance. The interest establishes a reason to examine that influence. A finding of interference needs evidence of what occurred.
+When a recipient relies on the assessor’s independence, establish who may frame the assessment, who supplies its material and who may decide on the result. Recover the target from the governing commission and subject evidence. For a test suggested by the producer, establish independently which part of the claim its result can settle. An interested party may control the question, the alternatives considered, access to evidence or who sees the finding. Identify the duty and the interest that could pull in different directions on this matter. Give the assessor access to the original terms and the evidence needed to challenge the selection, and a way to report a consequential omission to the entitled recipient. Where the requisite independence cannot be obtained, give the finding its supported scope and identify the unsettled reliance. The interest establishes a reason to examine that influence. A finding of interference needs evidence of what occurred.
 
 When you must choose the argument, start from a difference that could matter to the recipient. Hold a test result fixed and vary the assembly in which the tested part is used. Hold the reported performance of the assembly fixed and vary which part supplied it. If the assurance judgement changes, trace the relevant part, its connection or its enclosing system until the evidence reaches the subject of the claim. Choose the extent of each other inquiry by the same test. The operations required by an assessment Method can differ from the work performed on one occasion. A report may identify the work that supplied a premise. Establish the relation on which the inference depends.
 
@@ -97,7 +99,7 @@ AssuranceResult:
 
 `targetClaimRef` identifies the C.2.1 episteme or one C.2.1 `ClaimAddress` when the use concerns one addressed claim inside a larger episteme. `basisRefs` cite the results, evidence-use relations, provenance paths, argument claims, or domain rules used. A compact result is complete when these fields decide the named use and its basis and limits are recoverable.
 
-Make the **assurance case** readable beside the result or through its references. Explain why the cited basis supports this claim for this use, including assumptions, limitations and contrary results. Revise the argument as you uncover faulty premises or inferences. A paragraph may suffice. Add detail as needed for review, transfer or reconsideration.
+Make the **assurance case** readable beside the result or through its references. Explain what the cited basis establishes for this use, including assumptions, limitations and contrary results. If reliance is blocked, say whether the claim itself has been refuted, a requirement for reliance has failed or the grounds remain insufficient. Revise the argument as you uncover faulty premises or inferences. A paragraph may suffice. Add detail as needed for review, transfer or reconsideration.
 
 Use C.2.1 to identify the epistemes whose claims make up the case. A claim about a system retains that system as its subject. For an assurance-result episteme, the EntityOfConcern is the target claim content or episteme whose support is being judged; `targetClaimRef` locates that subject.
 
@@ -105,7 +107,7 @@ A case can bring several such epistemes together, preserving their identities an
 
 An unfinished argument remains useful working material: identify the missing support and return the appropriate unresolved disposition. A positive assurance result requires an argument sufficient for the named use under the applicable domain rules.
 
-Give the scope, conditions, interpretation, audience and time window where they affect the conclusion. Keep design and run conclusions separate when their inputs or conditions differ (§4.8). An optional note may cite the result and its basis. For assessment Work see §4.5.
+Give the scope, conditions, interpretation, audience and time window where they affect the conclusion. See §6.3 for a compact argument. Keep design and run conclusions separate when their inputs or conditions differ (§4.8). An optional note may cite the result and its basis. For assessment Work see §4.5.
 
 #### B.3:4.3 - Name each characteristic by its bearer and scale
 
@@ -143,9 +145,9 @@ B.3 supplies no default fold. When the assurance argument combines quantitative 
 5. the calculation or ordered comparison;
 6. any rival rule that is plausible at comparable effort and could change the result or its warranted use.
 
-Use `min` when the subject model explains what it means for the target quantity. For a bottleneck model it may give the value itself. For a probability of joint success, the smaller marginal probability gives an upper bound. State the direction of the bound before using it to decide a threshold.
+**What does a necessary condition tell us about success?** Every success counts towards each necessary event on the same occasions. Its probability therefore cannot exceed the smallest of their probabilities. For two conditions [bound the overlap from their probabilities and any evidence of dependence](04-b-1-3---knowledge-aggregation-synthesis-and-target-scheme-co.md#b1343---invariant-standard-how-the-quintet-applies). To get the probability of success, subtract from that overlap the probability that both hold and the work still fails. An upper bound on this remaining loss and a lower bound on the overlap give a lower bound on success (§6.1). For a required minimum, an upper bound below it rules out meeting it. A lower bound at or above it establishes that part of the claim. To use the smallest upper bound as the value itself, establish a matching lower bound (§6.1).
 
-When unlike quantities have no common aggregation rule, keep their meanings and use the criterion for the decision. Separate limits on accuracy and response time can support one conclusion when both limits hold in the required operating conditions. A direct observation, bound or qualitative argument can settle a question without assigning an overall score. State which part of the conclusion remains open when the available grounds run out.
+When unlike quantities have no common aggregation rule, keep their meanings and use the criterion for the decision. For a conjunction of requirements, establish that the separate limits hold together under the conditions of the intended use (§6.3). A direct observation, bound or qualitative argument can settle a question without assigning an overall score. State which part of the conclusion remains open when the available grounds run out.
 
 Several independent evidence lines may strengthen an argument only through the rule that states how their dependence and coverage are handled. Claim-scope intersection or union follows A.2.6 and the evidence model; it is not an assurance arithmetic shortcut.
 
@@ -173,7 +175,15 @@ Cite each governing rule as a premise or limitation. If it requires assurance, s
 
 State the window only when time changes the assurance conclusion. Monitoring, drift, incidents, evidence refresh, version change, policy change, gate change, or a newly discovered defeater can narrow, reopen, or withdraw a result while the target fact and target-claim identity remain unchanged.
 
+**Can we rely on the result without knowing which premise was lost?** Identify the possible changes consistent with what the recipient can establish. Check that at least one possibility remains. Apply all the changes in each possibility together, including any change in the scope of the evidence. For each possible loss, can we find at least one surviving argument? If so, a proof by cases can establish continued support. If even one possibility defeats every sufficient argument on the stated basis, that basis cannot guarantee continued support. Failure to find a surviving argument can leave the question open. If none leaves an argument, the stated grounds no longer suffice. If the recipient must name a valid argument now, can they identify one that survives every possible loss?
+
+For a finite list of sufficient arguments under pure withdrawals, this is a test on their premises. Suppose the list is complete, the requirements on each argument stay fixed and withdrawal only removes support. A loss defeats the claim’s support exactly when it removes at least one required premise from **each** argument. To find one argument that is safe to name now, collect all premises that could be lost and seek an argument needing none of them. That collection may itself be an impossible loss (§6.3). For changing time limits, [work out when each argument holds](19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3442---state-what-each-date-bounds). For changed rules or new contrary evidence, [reassess the affected inferences](../07-cluster-a-v---constitutional-principles-of-the-kernel/08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md#a10144---confirm-direct-reliance-before-following-reach).
+
 An argument about a design can establish what follows if its assumptions hold. Evidence from an implementation can establish that specified assumptions held for a given run. Combine the two when the design, implementation and conditions match in the respects the receiving claim uses. A successful run can demonstrate an attainable result or bear on a wider claim to the extent its selection and the domain argument warrant. Preserve the conclusions supported for each scope.
+
+**Can we check a warning after a change of plan?** Recover the proposal and the assumptions behind the [forecast used in planning](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality). To assess a claim that failure was unavoidable, derive what success would have required. Which of those requirements could the original plan meet together? A conflict between a necessary condition and the terms of the plan establishes failure under those terms. For a capacity warning, bound from below what the commitments jointly require in the same interval and from above what could be supplied there. If the first bound exceeds the second, the commitments cannot all be met. In the other direction a fit requires a feasible arrangement. Check which premises held and which were known at the decision. A prediction of risk calls for an estimate over the relevant possible outcomes instead.
+
+Check which premise the revision changed. A result obtained under the new terms can still test a premise common to both plans. Success after revision alone tells us neither whether the old plan would have failed nor whether the warning made the difference. For that last question trace the response from the first effect of reporting, including any action before formal approval (§4.6). Compare the consequences with what would have happened without the warning (§4.9). See §6.4 for a change of order after a warning.
 
 #### B.3:4.9 - Use causal-use and method-structure results
 
@@ -181,7 +191,7 @@ When an assurance argument depends on a causal-use claim, consume the `C.28` res
 
 When Method composition, fallback, selection or family organization matters to the assurance argument, first use B.1.5, G.5 or the predicate for the relied-on fact.
 
-**Which descendants does a failure rule out?** Find a requirement each must meet and an input on which the parent violates it. Check the actual input and conditions, the observed answer and the source of the required answer. Who chose the test, who produced each answer, who compared them and who used the finding? For instance, a service that copies the running program’s answer into the test can make the comparison pass even at a wrong boundary. A reviewer with that input, the raw answer and the requirement can still detect the error. A list of discrepancies can hide it.
+**Which descendants does a failure rule out?** Find a requirement each must meet and an input on which the parent violates it. Check the actual input and conditions, the observed answer and the source of the required answer. Who chose the test, who produced each answer, who compared them and who used the finding? Could the same error affect the answer under test and the reference answer? Establish the required answer independently where that would invalidate the comparison (§6.4).
 
 For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, which combinations of retained parts establish a failure? Find an allowed combination that avoids them all. Can permitted edits reach it under the rules for intermediate results? Several parts may need changing together. Include any further grounds as they emerge. For failures inherited from either parent, C.40 §4.11.2 tests escape under its pair restrictions and edit limits, allowing failed intermediates. The child still needs grounds for acceptance.
 
@@ -213,7 +223,7 @@ A calculated result also names every bearer, characteristic, scale, applicable u
 
 A replayable result adds only the Work and performance facts needed by the receiving use. Follow the §4.5 replay route for each assessment Work. Add its Method, application binding, witness, timing fact, or separate F.6 assignment check only when competence, independence, reproducibility, contest, or redress depends on that fact. No record field stands in for an obtaining relation.
 
-### B.3:6 - Worked cases
+### B.3:6 - Archetypal Grounding
 
 #### B.3:6.1 - Calculated case: two necessary independent conditions
 
@@ -225,7 +235,7 @@ The domain model requires both sensor detection and actuator response. Separate 
 0.9 × 0.9 = 0.81
 ```
 
-On the independence assumption, treating `min(0.9, 0.9) = 0.9` as the joint probability would overstate it. Even with unknown dependence, joint success cannot be more likely than either necessary event. On these marginal estimates its probability is at most `0.9`. For a more demanding decision, establish the dependence or obtain other sufficient bounds.
+On the independence assumption, treating `min(0.9, 0.9) = 0.9` as the joint probability would overstate it. Even with unknown dependence, joint success cannot be more likely than either necessary event. On these marginal estimates its probability is at most `0.9`. For a more demanding decision, establish the dependence or obtain other sufficient bounds. A different question asks how many items a series of stages can pass per hour. If every item must pass every stage, each capacity bounds throughput from above. To use the smallest capacity as the rate itself, show how to run all stages together at that rate, with the required inputs, timing and transfers (§4.4).
 
 Return to the protection function. Success requires both events, so its probability is at most `0.81` under the stated model and estimates. This rules out a required minimum above `0.81`. For a minimum of `0.80`, the assessor needs to bound the remaining failures. If the probability that both events occur and the function still fails is at most `0.01`, the model gives a lower bound of `0.80` for success. With no such bound, the upper bound alone leaves that acceptance open. To claim equality with `0.81`, establish zero probability of failure with both conditions present. For a decision about the actual design, establish how well the estimates and the dependence assumption apply to its demand class, including uncertainty that could change the decision.
 
@@ -239,13 +249,21 @@ An engineer wants to use model edition M’s prediction of response Y in a rever
 
 Return `supported-for-use` for this comparison within that region and validity window. Cite the claim, validation, A.2.4 first-use classification and direct support relation, A.10 provenance path and expiry condition. A correction to the validation reopens the dependent conclusion. Insufficient coverage or tolerance calls for a narrower or unresolved result. Release, safety and operation remain open. Here the engineer can inspect the inference through `basisRefs` without knowing who performed the validation.
 
-To design the assessment for future comparisons, ask what the prediction must decide. For a strict ranking, a predicted advantage greater than the absolute error bound on the difference establishes its sign. A common offset cancels. For an absolute limit that offset can matter. Check whether the validation covers the quantity and range needed in each case (B.3.3 §3.4).
+To design the assessment for future comparisons, ask what the prediction must decide. For a strict ranking, a predicted advantage greater than the absolute error bound on the difference establishes its sign. A common offset cancels. For an absolute limit that offset can matter. Check whether the validation covers the quantity and range needed in each case (B.3.3 §3.3, worked case in §9).
+
+Suppose the comparison is useful only if results arrive before the design meeting. The accuracy evidence alone leaves timeliness open. Check the timing under the very conditions for which the error bound holds (§4.4).
+
+**Which validation can we cite?** For the original error claim suppose two laboratories have independently provided adequate validations and the rule accepts either. We learn that exactly one was withdrawn without any adverse finding. The notice leaves both identities possible. The error claim still has support under that rule. We cannot name a particular report as current. To meet an additional requirement to supply a current validation by name, recover the identity in time. If the two validations relied on the same calibration and that calibration is withdrawn, check both arguments again (§4.8).
 
 #### B.3:6.4 - Order-sensitive Method case
 
 An assurance argument relies on a manufacturing sequence whose result can change when two steps are reversed. To establish what a specified order would achieve, recover the order, any applicable joins and the rule that gives their consequence. For a claim about an actual batch, an applicable final inspection may answer directly. To establish how the batch was produced, use A.15.1 to identify the relevant work, its order and its contribution. To establish which steps are constituents of one reusable Method, use B.1.5.
 
 Use A.22 only if a separately selected organization contributes another needed premise; then identify its constituents, obtaining relations, applied constraints and use frame. The assurance result cites only the results and structure it relies on.
+
+**Was the warning about the original sequence justified?** The two operations require 40 and 30 minutes of the same operator’s exclusive attention, with no shared work. The original plan allows one hour and requires both in that hour. Under these terms 70 minutes of work cannot fit. The team then moves the first operation to an earlier shift and succeeds. This leaves the original calculation intact. To credit the warning for the change, ask what the team would have done without it (§4.8).
+
+**Can a passing test hide a wrong boundary?** A service takes the running program’s answer as the reference answer. The program accepts equality where the requirement calls for a strict inequality. The service reports no discrepancy. A reviewer with the boundary input, raw answer and requirement can still establish the error. A revised program that retains that response on the same input fails the same requirement, even if it too passes the copied test (§4.9).
 
 ### B.3:6.5 - Bias annotation
 
@@ -266,7 +284,7 @@ Use A.22 only if a separately selected organization contributes another needed p
 | `CC-B3-3` | Every characteristic has one bearer, property, scale and unit where applicable, interpretation, and basis. |
 | `CC-B3-4` | Formality is not treated as monotone truth, empirical adequacy, or warrant. |
 | `CC-B3-5` | Aggregation cites the domain model, dependencies, required assumptions, applicable units, calculation or ordered comparison, and any relevant rival; no default `min`, mean, penalty, or ordinal arithmetic is used. |
-| `CC-B3-6` | Design and run results remain separate when their conditions or evidence differ. |
+| `CC-B3-6` | Design and run results remain separate when their conditions or evidence differ. For a forecast that affected the plan, use the outcome to check only what the executed plan can establish (§4.8). |
 | `CC-B3-7` | Target fact, target claim, evidence use, assessment Work, input results, assurance result, witness, note, publication, and later reliance or decision remain recoverable separately. |
 | `CC-B3-8` | A label, dashboard, card, provenance mark, attestation, or publication contributes only the property established through a cited relation. |
 | `CC-B3-9` | Safety, rights, access, responsibility, contest, redress, status, permission, release, and controlled action remain with their patterns. |
@@ -318,7 +336,7 @@ Assurance-case practice supports explicit claims, arguments, evidence, and maint
 
 ### B.3:11 - Relations
 
-- **Builds on:** `C.2.1` for target and assurance-result epistemes; `A.2.4` for evidence-use classification; `A.10` and `G.6` for source-provenance paths and bounded reliance; `A.2.6` for ClaimScope; `C.16` and `C.16.Q` for characteristic and scale discipline; and the domain patterns for every input result.
+- **Builds on:** `C.2.1` for target and assurance-result epistemes; `A.2.4` for evidence-use classification; `A.10` and `G.6` for source-provenance paths and bounded reliance; `A.2.6` for ClaimScope; `A.17` and `A.18` for characteristics and scales, `C.16` for measurements, `C.16.Q` for ambiguous evaluations; and the domain patterns for every input result.
 - **Coordinates with:** `A.15.1` and `A.6.1` only when assessment Work and applications matter; `G.11` for currentness; `F.10` for status; `A.21` for gates; permission, commitment, release, access, responsibility, contest, redress, safety, and controlled-action patterns for their results; and `E.17`, `E.24.PUB`, and `C.29` for publication and representation.
 - **Coordinates with:** `C.28` for causal-use results; `B.1.5`, `G.5` or the pattern for the relied-on Method fact; `A.22` only for an independently selected organization needed by the assurance argument.
 - **Used by:** a pattern or project decision that consumes one assurance result. The consumer applies its decision, permission, gate, status, or work rule.

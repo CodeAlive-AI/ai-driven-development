@@ -113,7 +113,7 @@ Each `P_*` variable must be bound to one C.2.1 episteme that independently gains
 
 Reuse an adequate viewpoint. For new ones start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
 
-Choose the structured branch for a new P under E.17.0:4.6.2.
+Use the structured branch only when the test in E.17.0:4.6.2 calls for it.
 
 To establish any of the four positions for a new P:
 

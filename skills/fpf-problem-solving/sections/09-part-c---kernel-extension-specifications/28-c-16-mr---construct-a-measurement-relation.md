@@ -14,7 +14,7 @@ The Method constructs a measurement relation: how sought values, the measuring a
 
 The worked constructions concern quantities and event counts; they require elementary algebra and, in the assessment case, conditional probabilities. Subject Methods supply the physical laws, instrument response, assessment meaning or computational operations. C.16 supplies the Characteristic, Scale and performed-measurement account. This construction can return a conditional relation before any measurement is performed.
 
-When a usable relation already supplies the needed answer under the current procedure and conditions, use it. If the relation is available but several sought values fit the indication, the next work is to determine what that indication can resolve. If an existing measurement disagrees with a prediction, compare possible changes to the models and arrangements.
+If the available relation settles the question under the current procedure and conditions, use it. If you need to know what the indication can resolve, use C.16.IR. If the measurement disagrees with a prediction or cannot answer the question, compare possible repairs to the models and arrangements (C.16.RM).
 
 ### C.16.MR:2 - Problem
 
@@ -43,7 +43,7 @@ Fix the property and conditions of interest. Follow the production of the indica
 
 Specify the subject, Characteristic, Scale and conditions needed to distinguish the sought value. Include timing, location, population or averaging interval where they change the question. Use C.16:5.1-:5.2 for that specification.
 
-Distinguish values that can differ across stages of the procedure. The open-circuit voltage before connecting a meter and the terminal voltage during measurement are different sought quantities. Either can be a legitimate target; choosing one determines the required relation.
+At what step could the property change? Locate the target on the appropriate side of that step and determine which state the instrument can register. Either state may be the one we need. If the state observed differs from the one sought, establish the relation between them (§5.1). Decide what must be observed while the original state is still available (§5.2).
 
 Name the receiving question. Estimating a value, deciding whether it exceeds a limit and detecting a change can tolerate different remaining uncertainty. This choice helps decide which influences are consequential.
 
@@ -51,7 +51,9 @@ Name the receiving question. Estimating a value, deciding whether it exceeds a l
 
 Trace the interactions, transformations and sampling that lead to the indication. Use a supplied law, operation, conversion or calibration where it applies. Recover a missing construction (B.5.RC), develop a first model (B.5.FM) or identify the empirical relation still needed.
 
-**What changed on the way?** Separate a change in the subject from the response to its resulting state. In §5.1 both equations use the same current. In §5.2 use the fraction able after help in the response equation only if its rates refer to ability then. A calibration against the original property can cover both stages at once.
+**What changed on the way?** Follow the subject from the requested state to its state during measurement, then follow the instrument or observer from that state to the indication. Identify the quantity shared at each connection. For simultaneous interactions solve the relations together (§5.1). For successive stages substitute the result of one into the next. If calibration already relates the final indication to the original state under this procedure, applying the intervening change again would count it twice.
+
+**Could the procedure do part of the work we meant to measure?** If the property concerns a choice, identify the alternatives the participant could still take after each instruction or demonstration. Could the procedure supply the same indication even if someone else made that choice? Trace what the participant could observe before committing, including the preparations for the test. Preserve evidence of [who made the choice](50-c-26-2---enacted-distributed-state-evidence.md#c262431---did-the-next-participant-use-the-result) while it is still available. A later attempt can address a different question if the first one changed what the participant could do.
 
 For a statistical procedure distinguish the expected response from a realized sample. Establish how the probabilities depend on the property and conditions. Estimating or transferring them calls for the relevant subject methods.
 
@@ -63,7 +65,7 @@ Describe a consequential effect where it enters the relation. An offset at an in
 
 Retain an unknown influential value as unknown. Available bounds or a justified probability model can support a useful conditional answer. Do not assign zero solely because the influence has not been measured.
 
-What would including the influence change for this use? An ideal limit may check the relation. For actual operating conditions, establish or bound the combined effect of the proposed omissions, including interactions. Would the estimate still meet the accuracy requirement with the remaining uncertainties? Could a decision change? Retain the conditions and tolerance.
+To judge an omission, bound how far the answer could move if the omitted influences acted together under the conditions of use. Include interactions. If the bound is smaller than the distance to a decision boundary in the same units, these influences alone cannot carry the result across it. Include remaining uncertainty before relying on that decision. An estimate requested in its own right must also meet its accuracy requirement.
 
 #### C.16.MR:4.4 - Compose the relation and obtain a first result
 
@@ -71,7 +73,22 @@ Combine relations only after their shared quantities, units, stages and conditio
 
 A direct formula for the sought value is convenient but not required. Keep an implicit relation when solving it needs additional information or when several sought values remain compatible. A computational procedure can express the relation when its steps and interpretation are available.
 
-Derive the sought value, compatible set or remaining limitation from the known inputs and the relation. Use substitution or an informative limit where it tests the construction. In §5.2, for instance, does the expected positive fraction still distinguish the populations when the two response rates coincide?
+**How much of the distinction survives?** Take two proposed values of the sought property. Derive the difference they would make to the indication. For a stage with fixed relation `y = a + b x`, subtracting the outputs gives `b Δx`. Along a chain of such stages multiply the slopes. A zero slope erases the distinction along that path. Given a guaranteed error of at most `ε` on each final value, a separation greater than `2ε` keeps the possible reports disjoint. At or below that separation the ranges can overlap. With variable influences, compare the jointly possible indications directly ([C.16.IR §4.2](29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir42---construct-the-jointly-compatible-cases)).
+
+For a fraction `p` of a population having a property, split the population into those with and without it. If the corresponding positive response rates are `s` and `f`, their contributions give `q = sp + f(1 − p)`. The slope is `s − f` while the rates stay fixed. Apply this once per stage, matching each rate to the population and time at which the property was assessed. With conditional probabilities this gives the expected fraction. With actual proportions the counts in each group must be possible, and an empty group contributes zero.
+
+For the same population before and after a change, suppose at most a fraction `u` of those without the property gained it, and at most a fraction `v` of those with it lost it. The later fraction includes at least those who must have retained the property and at most all who had it plus all possible gains. Thus `(1 − v)p_before ≤ p_after ≤ p_before + u(1 − p_before)`. Use bounds on actual transitions for actual counts. Probabilities alone bound expectations instead (§5.2).
+
+**Can we wait until after the change to count?** Suppose we need to know whether at least `k` of `N` had the property *before* the change, with `1 ≤ k ≤ N`. We will have only the exact later count. Can the change carry a population across the threshold?
+
+* With `i` initially positive, at most `i + u(N − i)` can be positive later. This bound increases or stays level as `i` increases. For all counts below the threshold, check it at `k − 1`. If `u(N − k + 1) < 1`, even there the count cannot reach `k`.
+* At least `(1 − v)i` remain positive. For counts at or above the threshold, check this bound at `k`. If `v × k < 1`, the count cannot fall below `k`, since it is a whole number.
+
+When both conditions hold, apply the same threshold to the later count. When every starting count and every combination of gains and losses within the bounds is possible, we need both conditions. If the first fails, one gain from `k − 1` gives the same count as no change from `k`. If the second fails, one loss from `k` gives the same count as no change from `k − 1`. If other constraints rule out a history, [compare the cases that still fit](29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question).
+
+**Could we inspect just some items early?** If a single gain or loss across the threshold is possible, which item could change? Work out whether two earlier states that differ on that item alone could leave the same later evidence. If so, what [must we still check before the change](30-c-16-rm---repair-a-measurement-model-or-arrangement.md#c16rm43---compare-changes-by-their-predicted-contribution)? What if the user chooses the threshold after the change? For an exact guarantee at all integer thresholds consider two different original counts. Use the larger count as the threshold. The verdicts differ. So the evidence must determine the original count. Conversely the count answers all those questions. What can we [leave for the later observer to resolve](59-c-28-ie---intervene-and-keep-the-evidence-needed-later.md#c28ie45---whose-note-would-settle-it)?
+
+A repeating display poses a different problem. If one unit is added per event and the display repeats every `m` increments through distinct positions with no other changes, number the positions from `0` to `m − 1` in the order of advance. Subtract the initial position number from the final one. Add multiples of `m` to that difference and keep the sums in the admissible range of event counts. Every full period leaves the same display. With no other constraints, all remaining counts fit. To distinguish them, obtain a tighter bound or count the transitions from position `m − 1` to `0` (§5.3).
 
 Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretation requirements; the mathematical propagation Method depends on the relation. Algebraic solvability alone does not determine whether a near-threshold decision is resolved.
 
@@ -79,7 +96,7 @@ Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretat
 
 Return the relation with the meanings of its inputs and sought value, the conditions that make it applicable, and the first result it supports. Preserve this information in the calculation, model or explanation being used; a new record is needed only when the receiving work requires one.
 
-If the relation leaves a consequential ambiguity, name the indistinguishable values or the missing contribution. The next measurement should be selected for how it can resolve that distinction. C.11.DUA helps compare the value and cost of obtaining it.
+Can one estimate cover the compatible values within the requested tolerance? Even when the decision is settled, an estimate or explanation may still be due. If needed distinctions are missing, locate the first stage that loses them. Could an earlier observation survive that stage, or could a change in the procedure keep the responses apart? If the difference survives but falls within uncertainty, bound the reduction needed. Compare the attainable gain and cost with C.11.DUA.
 
 When a discrepancy calls for repair, keep open the distinct possibilities of changing the subject model, the measurement model, the subject arrangement or the measuring arrangement. Additional mathematical detail is one option. Removing an unwanted interaction or restoring the specified procedure can be simpler.
 
@@ -89,7 +106,7 @@ Reopen the affected part when the target conditions, measuring procedure, calibr
 
 #### C.16.MR:5.1 - Recover an open-circuit voltage from a loaded indication
 
-An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. For their common current I,
+Do we want the voltage with the meter connected or the voltage before we connected it (§4.1)? An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. Assume the source parameters at the two times agree. For their common current I,
 
     E = I*Rs + I*Rm
     V = I*Rm
@@ -117,13 +134,19 @@ Thus p = (q − f)/(s − f) when s differs from f. At equality the expected fra
     p_after = g*(1-p_before) + (1-d)*p_before
     p_before = (p_after-g)/(1-d-g)    if d+g differs from 1.
 
-Use actual fractions of gains and losses with whole counts. An empty group contributes zero. With transition probabilities these equations concern the **expected** later fraction. One observed count generally cannot determine that expectation. If the same g and d apply to all starting fractions compared and g + d = 1, all give g. This later fraction alone cannot distinguish them.
+With fixed transition probabilities this relation gives the expected later fraction. One observed count generally cannot determine that expectation. With fixed actual rates it relates actual proportions (§4.4). When the same g and d apply to all the starting fractions compared and g + d = 1, all give g.
 
-**How much difference survives?** With fixed g and d, a difference Δ between earlier fractions becomes (1 − d − g)Δ. Substitute into the response equation with fixed rates for the later assessment. The difference in expected responses is (s − f)(1 − d − g)Δ. If an estimate of each expected fraction has a guaranteed error at most ε, the ranges are disjoint when |(s − f)(1 − d − g)Δ| > 2ε.
+**How much difference survives?** Hold g and d fixed across the starting fractions compared. Use the same later response rates s and f throughout. An initial difference Δ gives a later difference (1 − d − g)Δ and hence a difference (s − f)(1 − d − g)Δ in the expected fraction of positive responses. Apply §4.4 to compare its magnitude with twice the error bound on each estimate. When the rates can vary, compare the possible responses under their joint limits. Even a perfect count of present ability cannot restore a distinction erased from that count during learning.
 
-For example, three of four can now do the work. Nobody lost the ability and at most half the initially unable **actually gained** it. Thus p_before ≤ 0.75 and 0.75 ≤ p_before + (1 − p_before)/2, so p_before ≥ 0.5. Three with no gain or two with one gain fit. At least half could do it before help. We cannot tell whether at least two thirds could.
+With three of four able now, no losses and at most half of the initially unable gaining, §4.4 gives `0.5 ≤ p_before ≤ 0.75`. Two initially able with one gain and three with no gain both fit. At least half could do it before help. The two-thirds threshold remains open.
 
-A learning probability of 1/2 supplies no such bound. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir4---solution)).
+**Could we have promised to tell whether at least half were able before help?** With no losses, apply §4.4 at `k = 2`. If just one learner could do the work, one of the other three could learn it. We would then count two. We could get the same result if two were able from the start and nobody gained the ability, or if all four started as beginners and two learned to do the work. Even a perfect test afterwards might leave the question open. If we need that guarantee, [arrange to keep evidence before the change](30-c-16-rm---repair-a-measurement-model-or-arrangement.md#c16rm43---compare-changes-by-their-predicted-contribution). Which part of the work can you let the learner attempt unaided? Could the preparation itself [give away the choice](../07-cluster-a-v---constitutional-principles-of-the-kernel/27-a-15-11---make-methods-noticeable-in-work.md#a151143---place-the-cue-where-it-can-be-encountered)?
+
+Suppose for the moment we could establish each learner’s earlier ability exactly without affecting anyone. We have checked three and found one able. If the fourth was initially able, two could remain able. If the fourth was unable, that same learner could gain the ability. Even identifying both learners afterwards need not settle the question. If the first three had already included two able, we could have stopped. In an actual assessment, what does a first attempt establish about ability? Could watching another learner change it before the attempt? If a learner follows a partner’s gesture, what did the gesture leave them to decide? Could repeating the same interval after every beat also have passed the test?
+
+If the question is which thresholds the original count reached, a record saying only “at least two” can fail even with the later count. Two initially able and three initially able could both give three later. [Can the observer keep a short note and still stop early](59-c-28-ie---intervene-and-keep-the-evidence-needed-later.md#c28ie53---how-much-of-the-first-assessment-should-survive-the-lesson)?
+
+A learning probability of 1/2 does not limit actual gains to half the group that started without the ability. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir4---solution)).
 
 Three in four leaves open which three. Individual assessment needs individual evidence. The fractions alone establish neither first choices nor causes.
 
@@ -156,7 +179,7 @@ The construction can be shared across human, organizational and machine measurem
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
 - **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
 - **CC-C16.MR-6 - Interpretation.** A statistical expectation, sample estimate and obtained measurement retain the qualifications needed by the use.
-- **CC-C16.MR-7 - Useful return.** Further work addresses a distinction that can change the receiving result.
+- **CC-C16.MR-7 - Useful return.** Respect required checks. Further optional work must contribute enough to the requested finding, its grounds or the decision to justify its cost.
 - **CC-C16.MR-8 - Changed conditions.** The construction identifies which relation must be reconsidered when the procedure, range or target changes.
 
 ### C.16.MR:8 - Common Anti-Patterns and How to Avoid Them
@@ -167,7 +190,7 @@ The construction can be shared across human, organizational and machine measurem
 | Copy a correction without its measurement relation | Its direction, magnitude or range can be wrong for the current arrangement. | Recover where the effect enters and derive its contribution. |
 | Fill an unknown influence with zero | A numerical answer hides unresolved alternatives. | Keep the influence unknown and use available bounds or a justified distribution. |
 | Treat expected response as an error-free observed proportion | The inferred population property loses sampling uncertainty. | Keep the response model and sampling inference distinct. |
-| Repeat measurements to remove structural ambiguity | The same indication can still fit different sought values. | Change the relation or observation that distinguishes those values. |
+| Repeat measurements to remove structural ambiguity | The same indication can still fit different sought values. | If the difference matters, find a constraint or observation that distinguishes the values (C.16.RM §4). |
 | Continue modeling an influence once its contribution has been shown to be negligible for the intended use | The work expands without changing the result. | Test the consequence of the influence for the intended use and stop with an adequate result. |
 
 ### C.16.MR:9 - Consequences
@@ -192,7 +215,7 @@ Use a direct calibration when it already connects the indication to the requeste
 
 [Dounas-Frazer and Lewandowski (2018), §2](https://arxiv.org/pdf/1805.10334), distinguishes the investigated phenomenon, measuring equipment and their models. **Adapt:** :4.1-:4.2 recover the measurement contribution, while :4.5 preserves the separate model and arrangement repairs. The source studies experimental physics education.
 
-For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification and the distinction between [performance and learning in knowledge tracing](https://www.educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.2/index.html). Here a population balance allows losses too. It supplies no training rates.
+For §5.2 adapt the [Rogan–Gladen correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/) for a binary classification. It uses sensitivity and specificity relative to a particular state. [Knowledge tracing](https://www.educationaldatamining.org/edm2024/proceedings/2024.EDM-long-papers.2/index.html) separates producing an answer from acquiring a skill. In §§4.2 and 4.4 ask which state the rates describe before correcting for change. Applying a second correction when the first already covers learning would change the answer. Our count argument allows losses too and requires bounds on actual changes. The probabilistic models supply no such guarantees. The balance alone gives no rate of learning.
 
 Track what the procedure changes in the subject and then how the instrument responds. In a circuit this separates loading from indication. In assessment it separates learning during a task from evidence about earlier ability. Use an adequate calibration directly. Reopen the relation when another interaction matters. Use specialist methods for calibration, uncertainty propagation and model identification.
 

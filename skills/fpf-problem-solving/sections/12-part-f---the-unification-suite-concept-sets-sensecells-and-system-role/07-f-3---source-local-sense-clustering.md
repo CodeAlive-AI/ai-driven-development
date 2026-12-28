@@ -10,7 +10,7 @@
 
 ### F.3:1 - Intent & applicability
 
-**Intent.** Consolidate the expressions recovered by F.2 into a small set of source-local meaning claims under an explicit source and edition and an effective reference scheme. Merge aliases that the source uses interchangeably; split uses whose argument patterns, entailments, or practical consequences differ. The result stays local to its stated interpretation basis.
+**Intent.** Consolidate the expressions recovered by F.2 into a small set of source-local meaning claims under an explicit source and edition and an effective reference scheme. Merge aliases that the source uses interchangeably; split uses when the source gives them different meanings that matter to the question. Check which differences follow from the words and which from the facts of the case. The result stays local to its stated interpretation basis.
 
 **Use this when.** Several expressions or uses from a selected source may carry one meaning, or one expression may carry several meanings that matter to the receiving question. Repeat when a changed passage, edition, or interpretation basis changes that partition.
 
@@ -41,7 +41,7 @@ Test how each expression is used under the exact source basis. Counting strings 
 **Cluster by source use, not by spelling.** Under one explicit interpretation basis:
 
 * **Same local meaning:** expressions are interchangeable in the relevant source passages and no source-grounded test makes them support different conclusions.
-* **Different local meanings:** their argument patterns, entailments, temporal stance, or practical consequences differ.
+* **Different local meanings:** the wording changes the required roles or kinds of participants, what is asserted about time, or what the source permits you to conclude in the same circumstances.
 
 The cluster’s outcome is a **LocalSenseClaim**, with supporting expressions, any labels needed by the receiving use, and an optional counterexample. If durable reuse needs an address, use F.17’s `SchemeSenseCell = <ReferenceScheme, LocalExpression, LocalSenseClaim>`. The address preserves the claim's local interpretation basis.
 
@@ -77,7 +77,7 @@ If one use entails occurrence in time and another entails a design structure or 
 
 #### F.3:6.4 - Prefer the coarsest adequate partition
 
-Merge candidates when the recovered source uses establish that they are interchangeable for the receiving question and preserve every relevant conclusion. A failed attempt to find a distinction is insufficient when the source basis is too weak to decide. State which comparison remains unresolved. Split when a concrete counterexample would otherwise be admitted; do not split merely to fill a taxonomy.
+Merge candidates when the recovered source uses establish that they are interchangeable for the receiving question and preserve every relevant conclusion. A failed attempt to find a distinction is insufficient when the source basis is too weak to decide. State which comparison remains unresolved. Test the proposed grouping across all the uses it would cover. If it admits a counterexample, narrow the claim or split the uses where the source supports distinct meanings.
 
 Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. A work order fixes the target at 20, and the observed value happens to be 20. A different observation changes the comparison while the order keeps the same target. One decision can use that comparison while keeping the two meanings distinct.
 
@@ -168,7 +168,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 **Activity.** Consolidate the prefixed name and its full IRI: both address the class whose Tech label is **activity (PROV-O)** and Plain label is **occurrence over time that acts on or with entities**. LocalSenseClaim: an occurrence over an interval that acts on or with entities. A sorting algorithm as a reusable way of doing is not thereby such an occurrence.
 
-**Agent.** Keep a separate local meaning. Tech **agent (PROV-O)**; Plain **responsible participant**. LocalSenseClaim: something responsible for an activity, an entity's existence or another agent's activity. An RBAC permission role is not thereby a PROV agent.
+**Agent.** Keep a separate local meaning. Tech **agent (PROV-O)**; LocalSenseClaim in plain language: who or what bears responsibility for an activity, an entity’s existence or another agent’s activity. An RBAC permission role is not thereby a PROV agent.
 
 The namespace expansion supports the alias consolidation; the temporal-occurrence and responsibility meanings remain separate. These two local claims answer the receiving question; add an F.17 address only when a later use needs that stable address.
 
@@ -226,7 +226,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 ### F.3:15 - Migration notes
 
 1. **Usage clarifies.** Merge only when the recovered source uses support interchangeability for the receiving question; lack of a decisive comparison leaves it unresolved.
-2. **Usage diverges.** Split and add a counterexample when argument patterns or entailments pull apart.
+2. **Usage diverges.** Show which difference in the source’s meaning requires a split. Check it with a counterexample, keeping the relevant facts fixed.
 3. **Edition changes.** Recover the changed basis and claim.
 4. **Labels drift.** Repair Tech or Plain without silently changing the claim.
 5. **Dormant claim.** Omit it from the active comparison when it no longer changes the receiving answer; do not fold it into another claim without evidence.
@@ -246,7 +246,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 #### F.3:16.2 - Regression
 
 * **RSCR-F3-E01 (merge soundness).** Every merge has source-grounded support for the same relevant meaning and preserves the receiving conclusions.
-* **RSCR-F3-E02 (split necessity).** Every split cites an argument, entailment, temporal, or counterexample difference.
+* **RSCR-F3-E02 (split necessity).** Every split shows how a difference in meaning affects the required arguments, what follows or the interpretation of time.
 * **RSCR-F3-E03 (edition honesty).** Changed editions are not silently absorbed into an old claim.
 * **RSCR-F3-E04 (label stability).** Label changes do not change the claim unnoticed.
 * **RSCR-F3-E05 (downstream continuity).** After a split or merge, direct citations and any F.17 cells remain unambiguous; no silent aliasing occurs.

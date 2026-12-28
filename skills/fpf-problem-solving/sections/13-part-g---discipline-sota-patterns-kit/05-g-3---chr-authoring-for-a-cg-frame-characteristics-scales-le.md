@@ -4,16 +4,16 @@
 
 **Tag.** Architectural pattern (CHR kit; publishes lawful measurement primitives; constrains CAL authoring and selector/dispatch use)
 **Stage.** *design‑time* (authoring & publication; enables admissible run-time consumption by `G.4` / `G.5`)
-**Primary output.** `CHR Pack@CG‑Frame` — a notation‑independent, UTS‑published CHR bundle that provides: typed Characteristics/Scales/Levels/Coordinates, legality + guard surfaces, aggregation/comparison specs, RSCR hooks/tests, and provenance pins.
+**Primary output.** `CHR Pack@CG‑Frame` — a notation‑independent, UTS‑published CHR bundle that provides typed characteristics, scales and coordinates, levels where required, legality and guard conditions, any published aggregation or comparison rules, RSCR hooks and tests, and provenance pins.
 
 
 
 ### G.3:1 - Problem frame
 
-A team defining or revising a `CG‑Frame` (`G.1`) draws on competing SoTA traditions and constructs (`G.2`). Its CHR publication tells downstream users which measurements and operations the frame supports:
+**What are we measuring, and which comparisons will the numbers support?** To publish reusable measurements in a comparison frame, start in §4.3 S1 with the result someone needs to distinguish. Use `G.0` for comparison rules, `G.1` when building the generator kit and `G.2` for the contributions of competing traditions. A CHR publication tells users which measurements and operations the frame supports.
 
 * **CAL authoring (`G.4`)** needs typed, admissible operands and guard/legality surfaces to build admissibility and acceptance rules (thresholds and policy cut‑offs remain governed by CAL).
-* **Selector/dispatch (`G.5`)** needs CHR‑typed quantities and explicit provenance pins so selection can remain set-returning and auditable under admissible orders.
+* **Selector/dispatch (`G.5`)** uses CHR definitions and their provenance when selection depends on these quantities. Declaring an already chosen set (`G.5-6`) can require no measurement.
 * **Reuse beyond the defining source or use** must name the exact characteristic and scale editions, bearer, scope and any temporal qualification required by the definition or receiving use, reference plane, evidence, and intended downstream use. Cite an `F.9` relation only when it actually obtains between the named `F.17` cells; any claim that relies on the relation for this use remains a separate bounded-use claim under `C.2.1` and `F.9`; its evidence-bearing reliance follows `A.10` and any applicable `B.3` assurance requirement.
 
 The resulting publication is a **CHR Pack** that is **CG‑Frame‑scoped**, **notation‑independent**, and **UTS‑published**, with explicit edition/policy pins sufficient for reproducibility and RSCR.
@@ -69,7 +69,7 @@ UTSRowId[],                      // required: CHR terms are public ids (Name Car
 PathId[]?/PathSliceId[]?,        // when G.6 paths are used or required by the receiving contract
 ReferencePlane,                  // required: definitional claims are plane-scoped
 Φ/Ψ/Φ_plane policy-ids?,         // when the applied loss/assurance model uses them or an applicable rule for the receiving use requires them (G.Core:4.2.3)
-ΓFoldRef.edition?                // iff an explicit Γ-fold artefact is pinned (otherwise use DefaultId)
+ΓFoldRef.edition?                // iff an explicit Γ-fold artefact is pinned (use the DefaultId only in the case below)
 // NOTE: method-/discipline-specific pins (e.g., DescriptorMapRef/DistanceDefRef/DHCMethodRef/InsertionPolicyRef)
 // are declared only inside Extensions (e.g., `G.3:Ext.QD_OEE_Wiring`) to keep core linkage universal.
 },
@@ -106,7 +106,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 * `CHR.Coordinate[]` *(encodings + legality annotations; never an implicit “upgrade” of measurement structure)*
 * `CHR.Guards` *(guard macro surface; semantics governed by cited definitions; see `G.Core` and `A.18`)*
 * `CHR.LegalityMatrix` *(admissible operations per scale type / unit / polarity regimes)*
-* `CHR.AggregationSpecs` *(typed aggregators/comparators + proof hooks + edition pins where applicable)*
+* `CHR.AggregationSpecs` *(when published, with typed aggregators or comparators, proof references and applicable editions, §4.3 S7)*
 * `UTS` publication bundle: Name Cards with designations under F.17/F.18, public-id continuity notes, and (when applicable) bridge and loss notes
 * RSCR artefacts: `RSCRTestId[]`, worked examples and their source/proof/measurement provenance, with applicable plane, path and policy pins
 
@@ -123,7 +123,8 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-Name the entity and what one observation represents. A library reader may care how long one request takes. Measure time until the book is ready or recover it from the actual sequence, including waits. Concurrent and sequential work can take different elapsed times for the same operations. Switching from minutes to seconds leaves the request as the unit of observation. For staff hours instead sum each contributor’s time, counting shared work once across requests. Keep the population, period and dependencies for either decision.
+**What should count as one observation?** Start with the occasion on which the recipient can judge the result. Which events belong to that same occasion? What could make an eligible occasion leave no record or several? Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](../09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md#c16531---construct-the-measurement-relation) for the chosen quantity.
+
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
 If evidence-lane tags are used, declare the lane regime and its meanings here so downstream evidence discipline can remain lane-pure. `B.3` and `B.3.3` govern the assurance claim, receiving use and selected contributions; `C.2.2:4.6` defines the KD-CAL `TA`/`VA`/`LA` lanes when that regime is selected. Evidence-path representation and audit remain governed by `G.6`; this pattern records wiring.
@@ -206,6 +207,8 @@ Represent the distinctions needed by the measurement. A scale type may be combin
 * **Interval:** differences are meaningful. Under x′ = ax + b with a > 0 a difference and its limit scale by a alone. Ratios of differences with nonzero denominator persist. Justify a mean separately.
 * **Ratio:** changing the common unit by a positive factor preserves ratios with nonzero denominator. Check units for products and sums. For sums establish additivity and account for overlap.
 * **Counts and rates:** define what counts and the exposure or time base. Convert to comparable units. Divide only by positive exposure. Combine counts and exposure on the same basis before computing a pooled rate.
+
+  **Could a change of mix explain a change of rate?** Divide the exposure into disjoint groups covering the population. Each group contributes its rate times its exposure to the total count. Dividing by total exposure gives a sum of group rates weighted by their shares of exposure. Keep the rates fixed and change the shares. Moving a share `s` from group A to group B changes the total rate by `s × (rate B − rate A)`. To compare rates at a common mix, apply the same agreed shares to both sets of group rates. Establish that each rate applies at that mix before predicting the effect of changing the work. Use the actual mix for the rate experienced across the whole population. A group with no observed exposure supplies no rate. It contributes nothing at zero target share. At a positive target share, bound its contribution using any justified limits on the rate. Check whether the comparison holds throughout the remaining possibilities (for proportions, see Library.Reference §1.1.9). If several rates or shares are uncertain, keep their joint constraints, including that the shares sum to one.
 * **Cyclic:** state the period and principal interval. Choose directed displacement or shortest separation and account for wraparound.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
@@ -370,7 +373,7 @@ All blocks below are `GPatternExtension` modules (PatternScopeId-scoped; **not**
 * separate treatment of small groups (uncertainty), empty cells (rate undefined) and unreliable reference labels (assess misclassification),
 * legality surfaces and guard surfaces that forbid illicit cohort mixing and require explicit proof hooks for aggregation across cohorts.
 
-*Downstream:* CAL acceptance binds thresholds and failure behavior; selector remains set‑returning under partial orders and may treat “defer/abstain” as a first‑class outcome (tri‑state semantics pinned through `G.Core`).
+*Downstream:* CAL acceptance sets thresholds and failure behavior. A classifier can defer a decision in the measured population. Independently, a G.5 selector may return a set or abstain from selecting classifiers when the evidence is inadequate. Keep eligibility and the returned set distinct under `G.Core`.
 
 **AG‑2 — Clinical diagnostics.**
 
@@ -389,6 +392,8 @@ An analyst wants to compare the observed sensitivity in two evaluation cohorts t
 A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. The phrases agree on this coordinate. Other descriptors can put them in different archive cells. An editor can use the onset rate to estimate how many cuts a minute might allow. To synchronize them, recover the event times.
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
 *CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
+
+**AG‑4 — Library requests.** A reader waits from placing a request until the book is ready. Two staff members can prepare the book and arrange access at the same time. Starting both preparations together can shorten the wait while using the same staff hours. Changing minutes to seconds leaves the unit of observation unchanged.
 
 ### G.3:6 - Bias‑Annotation
 
@@ -419,7 +424,7 @@ CHR authoring is where many biases become “baked in” as measurement choices.
 | CC‑G3‑12          | Thresholds/guard‑bands are not embedded in CHR artefacts; they remain governed by CAL acceptance clauses (`G.4`).                                                                                                                        |
 | CC‑G3‑13          | When method‑role declarations are present (via `RoleDecls` and/or `QD.Role` alias), each declaration is **docked** to its governing pattern via a corresponding `G.3:Ext.*` module, and the edition and policy pins required by the governing pattern are surfaced to make downstream interpretation reproducible. *(QD/OEE governing patterns: `C.18` and `C.19`; wiring via `G.3:Ext.QD_OEE_Wiring`.)* |
 | CC‑G3‑14 | **Evidence wired.** Each `CHR.Characteristic` cites the grounds of its legality and guard claims through A.10 source/carrier references, or G.6 paths when shared path citation or a receiving contract requires them. The chosen representation preserves the actual claim and support relations. |
-| CC‑G3‑15 | The archetypal grounding shows how a reader can derive a characteristic for its intended use, establish its lawful operations and leave acceptance thresholds to CAL. Cover materially different cases where an inference or choice changes. A general derivation within one case can establish the applicable range. |
+| CC‑G3‑15 | The archetypal grounding shows how a reader can derive a characteristic for its intended use, establish its lawful operations and leave acceptance thresholds to CAL. Cover materially different cases where an inference or choice changes. State the derivation and its range in the method so that readers can use it without the examples. |
 | CC‑G3‑16 | If `EvidenceLanes` are used, declare their tags with the selected regime’s definitions and pin any lane-dependent tolerances/proof requirements. Cross-lane comparison or aggregation requires both a governing policy that permits the use (typically `G.4`) and grounds for the operation on these measurements. Cite both, with G.6 paths when used or required. |
 | CC‑G3‑17          | When CHR outputs are bound into a planned baseline, identify the `A.15.2` WorkPlan and its local baseline locator. If the plan fills an independently declared operation argument or relation position under `A.15.3`, also use `CHRMechanismSuiteSlotFillingsPlanItem` with its governing declaration reference, member designator and plan-local filling-row locator, as governed by `A.19.CHR:4.1.2` (wiring via `G.3:Ext.SuiteBoundaryLinkage`). |
 | CC‑G3‑18 | **Use-qualified currentness.** A claim whose receiving use depends on currentness retains its B.3.4 basis and any applicable validity window or decay policy. Named models/policies are pinned through `G.3:Ext.DecayWiring`. Changes to relied-on windows, policies or other support conditions participate in RSCR under `G.3:4.1`. |
@@ -437,7 +442,7 @@ CHR authoring is where many biases become “baked in” as measurement choices.
 
 * **Legality becomes checkable.** Downstream patterns can reject illegal operations and rely on explicit legality surfaces rather than implicit conventions.
 * **Comparability without semantic flattening.** Plural traditions remain representable because CHR preserves local meaning while making lawful relations explicit.
-* **Reproducible downstream behavior.** Edition/policy pins make “why did this change?” answerable and RSCR actionable.
+* **Reproducible downstream behavior.** Edition and policy references let a reviewer check which rules changed. To explain a changed result, check the inputs and the work that used those rules as well.
 * **Authoring overhead.** The pattern shifts effort to up‑front authoring: explicit cards, pins, and tests are non‑optional when CHR becomes a public kit surface.
 
 ### G.3:10 - Rationale
@@ -457,7 +462,7 @@ The pattern connects these evaluation practices to measurement authoring:
 
 ### G.3:12 - Relations
 
-**Builds on:** `G.Core`, `G.1`, `G.2`, `G.6` when EvidenceGraph/Path citation is used or required, `A.19.CHR`, `A.15.2` (WorkPlan baselines), `A.15.3` (planned fillings of independently declared positions), `A.17–A.18/C.16` (MM-CHR), `F.0.1` (source-local meaning), `F.1` (source selection), `F.9` (actual relations between local-sense cells), `F.17` (scheme-sense cells), `F.18` (naming settlement), `C.2.1` (bounded-use claims), `B.3` / `B.3.4`, `A.10`, `E.10`, `E.5.1–E.5.3`.
+**Builds on:** `G.Core`, `G.0` for comparison rules, `G.1` when building a generator kit, `G.2`, `G.6` when EvidenceGraph/Path citation is used or required, `A.19.CHR`, `A.15.2` (WorkPlan baselines), `A.15.3` (planned fillings of independently declared positions), `A.17–A.18/C.16` (MM-CHR), `F.0.1` (source-local meaning), `F.1` (source selection), `F.9` (actual relations between local-sense cells), `F.17` (scheme-sense cells), `F.18` (naming settlement), `C.2.1` (bounded-use claims), `B.3` / `B.3.4`, `A.10`, `E.10`, `E.5.1–E.5.3`.
 **Uses (via Extensions):** `G.0` (promotion/linkage to `CG‑Spec`), optional `C.18 and C.19` (QD/OEE wiring).
 **Publishes to:** `G.4` (typed measurements, their permissible operations, any published aggregation or comparison specs, guard macros and applicable freshness pins), `G.5` (role declarations and pins for reproducibility), `UTS` (Name Cards and public-id continuity notes), RSCR tests and hooks.
 **Constrains:** any CAL/LOG/selector usage that consumes CHR (must treat CHR artefacts as typed/legal surfaces, not as prose hints).

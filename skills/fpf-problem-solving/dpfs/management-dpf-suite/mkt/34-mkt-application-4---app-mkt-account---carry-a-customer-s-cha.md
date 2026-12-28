@@ -1,6 +1,6 @@
 ## MKT.Application:4 - APP-MKT-ACCOUNT - Carry a customer's changing question from first contact into useful work
 
-Use this application when work with one organisation spans several people, meetings and decisions, and a locally successful conversation leaves the next contribution unclear. The result sought is a supported customer choice and useful receiving work, including a justified refusal or ending. Use MKT.4 directly for a settled ordinary purchase; a single adequate contact needs no account programme.
+Use this application when work with one organisation spans several people, meetings and decisions, and a locally successful conversation leaves the next contribution unclear. The result sought is a supported customer choice and useful receiving work, including a justified refusal or ending. Use the ordinary purchase route when the terms are understood and accepted and the purchase can proceed. For a single choice or acquisition that still needs help, use MKT.4 directly.
 
 The [Reference explanation of understanding, agreement and ensuing work (Engineering.Reference:21)](../../engineering-dpf-suite/suite-reference/23-engineering-reference-21---they-understand-or-agree-why-does.md) develops the shared distinction between explanation, judgement, contribution and performance. This application adds how to prepare and revise the commercial work across encounters, carry its case through other people, and connect criterion work and negotiation to implementation. Constituent methods remain independently usable.
 

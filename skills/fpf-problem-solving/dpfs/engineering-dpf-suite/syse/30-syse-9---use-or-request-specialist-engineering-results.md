@@ -4,7 +4,7 @@
 
 ### SYSE.9:0 - Use This When
 
-Use this pattern when an engineering decision needs a result from another professional practice. A request such as *ask the electrical team* can leave the necessary claim, scope and use unclear. Recover the requested result and any separately promised document, meeting or performance. An existing specialist judgement can answer the technical question while a required signed report or session remains due.
+Use this pattern when an engineering decision needs a result from another professional practice. What do you need the specialist to establish? Under which conditions would the finding support that decision? Recover the requested result and any separately promised document, meeting or performance. An existing specialist judgement can answer the technical question while a required signed report or session remains due.
 
 First ask what the project could do if it already had the specialist's answer. Would that answer settle the choice? What would still have to be supplied, performed or authorized? Use an existing result where it suffices. A narrower conclusion can settle the engineering question. Compare the value of further inquiry with its full cost through A.15.9 and C.11.DUA. If the order calls for a new test, establish what to test, how and what to return. The parties can use an earlier answer while arranging the test or obtaining an authorized change to the order.
 
@@ -43,19 +43,9 @@ Work; discipline and profession names help find Methods and candidate Agents.
 
 ### SYSE.9:1 - Problem Frame
 
-Whole-System decisions combine results from unlike practices. For example, controller selection may depend on
-refrigeration performance, electrical protection, control stability, maintainability, acoustics, and safety.
-Each specialist result can concern a different boundary, configuration, interval, characteristic, evidence
-standard, and authority relation.
+Can the system operate as intended within the limits that the specialists have established? Compare the boundaries, configurations and operating intervals behind their findings. A result for one characteristic may hold only where a second one has yet to be established. Check whether the conditions hold together and what each source can substantiate there.
 
-A project loses these differences when it exchanges department names and documents. Recurring examples are
-an *architect* assumed to decide every cross-cutting question, a safety specialist asked to approve a design
-beyond the available evidence, an AI Agent's report treated as the decision, and a scheduled review treated as
-completed Work.
-
-The opposite failure is administrative overload. For example, a small calculation acquires a responsibility
-matrix, fixed role catalogue, approval workflow, and document template, yet the receiving engineer cannot
-say what result would change the decision. Start with the engineering question.
+What can the specialist establish, and who can decide on that evidence? Do not infer approval authority from a job title or authorship of a report. Check what work was actually done, including any performed by an AI agent. Keep the exchange as simple as the decision allows.
 
 
 ### SYSE.9:2 - Problem
@@ -112,9 +102,7 @@ the supplier's Method, enable a capable Agent, and assess the return before rely
 4. **Retain the supplier's Method and evidence.** For a selected acquisition, the specialist practice
    identifies the method and source used, any shared source dependency that affects reliance, inputs, observations, uncertainty, and non-use boundary. A missing
    Method limits the promised result; investigating it is another acquisition choice under step 2.
-5. **Choose and enable the performing Agent.** Check current capability and the conditions that affect this Work,
-   such as access, workload, conflicts, resources, and tools. Establish an assignment only when it matters.
-   Establish permission, authority, commitment, or responsibility separately and from its own governing relation.
+5. **Who can do this work under the proposed conditions?** Check access, workload, tools and conflicts of interest. [Assess capability](68-syse-46---test-an-agent-and-its-support-in-representative-wo.md#syse4642---construct-representative-contrasts) with the assistance actually available. Before generalising from completed assessments, ask which cases were never submitted, declined or left unfinished. Could the missing cases change your choice of specialist or method? Trace each consequential choice to the point where its effects can be recognised. Who can judge them in time to act? Establish any assignment needed and check permission, authority and responsibility separately.
 6. **Perform and identify the Work.** Keep planned Work distinct from dated Work. Record the enacted Method,
    inputs, performer, relevant assignment, and production of the result. A ticket, calendar entry or tool label
    alone does not establish that the Work occurred. An activity trace supports that claim only under its stated
@@ -194,7 +182,7 @@ trial or the architecture decision. The missing connection is from the proposed 
 applicable stability assessment and observations, to the claim that the named controller configuration may
 enter trial. Recovering that connection identifies the needed contribution.
 
-Is it worth commissioning a controls assessment now? The refrigeration team reports that the supplier's data and available tests leave operation at low ambient temperature with a nearly charged store unresolved. The engineer checks whether that omission also blocks the proposed trial. For this trial the engineers want to find out how well the controller follows a change in heat demand while the store is charging. They can make that change well before the store is full. Suppose the test team can monitor the charge and end the trial in time to stay within the region the refrigeration assessment covers. That trial could tell the team whether to adjust the controller before testing at higher charge. If the question depended on operating in the unresolved region, the engineer would first find out whether the missing assessment could be obtained in time.
+Is it worth commissioning a controls assessment now? The refrigeration team reports that the supplier's data and available tests leave operation at low ambient temperature with a nearly charged store unresolved. The engineer checks whether that omission also blocks the proposed trial. For this trial the engineers want to find out how well the controller follows a change in heat demand while the store is charging. They can make that change well before the store is full. Suppose the test team can monitor the charge and end the trial in time to stay within the region the refrigeration assessment covers. A charge indicator available only in a report after the trial would not suffice. Check who can interrupt the test and how far the charge could rise before the interruption takes effect. The bounded trial could tell the team whether to adjust the controller before testing at higher charge. If the question depended on operating in the unresolved region, the engineer would first find out whether the missing assessment could be obtained in time.
 
 An existing controller is available as a fallback. A controls specialist offers a stability check and a controller-in-the-loop assessment for the proposed trial region. The team can complete preparation, execution, interpretation and delivery in six hours with an exclusive bench reservation. Suppose the specialist and bench are available in time. The project estimates the full cost, including displaced work, at EUR 900. Its budget covers the expenditure and the deciding engineer has authority to commission the assessment.
 
@@ -282,32 +270,7 @@ new Methods over years. A project may select one of those Methods for intended u
 
 ### SYSE.9:11 - SoTA and Source Use
 
-The working question is: **for this engineering decision, what specialist answer can be used now, what additional
-contribution is worth obtaining, and does obtaining it require a change to the work arrangement?** The selected
-line is proportionate decision support with an explicit connection from specialist result to receiving use.
-Use an adequate established review directly; recover a consequential missing connection; take an unsettled
-contribution arrangement to the Method that can change it.
-
-A serious alternative is a competent specialist review using applicable reports, understood limitations and
-established decision rights. [NASA's Systems Engineering Handbook, Revision 2 (2016), §6.8](https://www.nasa.gov/reference/6-0-crosscutting-technical-management/)
-already scales decision analysis to the problem and considers whether uncertainty reduction warrants its cost
-and delay. **Adapt** its proportionate use of evidence to specialist requests, retaining its wider analysis
-when the whole comparison of engineering alternatives needs it. The table applies both answers to the same
-heat-pump conditions.
-
-| Receiving situation from :5 | Complete answer and burden of a competent existing review | Selected use of this pattern |
-| --- | --- | --- |
-| E17 already supports the electrical contribution. | Inspect applicability and use the supported constraints. Additional analysis and new organization design add no ground for this question. | Use the same answer in :5.1. The account is optional; no new request or reconstruction is required. |
-| Parameter search is complete, but trial-entry qualification is missing. | Identify the unsupported claim, compare the useful additional check with the fallback and obtain it only within the stated cost, time and resource conditions. A competent review does not treat a *verified* label as that check. | Recover the missing connection between result and receiving use in :5.2. Both paths select the same six-hour contribution under the EUR 900/EUR 1,600 assumptions and await its qualified return. |
-| Shared capacity and decision rights are unsettled across projects. | Report that the assumed contribution arrangement does not hold. Further decision analysis must compare arrangements as well as technical alternatives; another specialist report alone leaves the shared constraint unresolved. | Use :4.3 and :5.3 to return the work-design need while retaining independently usable results. Role or work design supplies the changed arrangement; its evidence, transition and continuing burden belong in that comparison. |
-
-The local constructive move connects the receiving claim to the specialist's Method, performed Work, returned
-result and permitted reliance, adding detail only where that connection is missing. This makes the next useful
-action recoverable when files or title-shaped requests obscure it. An established review that already supplies
-the connection achieves the same result without extra apparatus. The trade-off is narrow scope:
-this pattern exposes and coordinates the needed contribution; specialist analysis, ranking whole engineering
-alternatives and changing organizations remain substantive supplying work. The worked comparison supports this
-conditional choice, not a measured general advantage in speed or project success.
+[NASA’s Systems Engineering Handbook §6.8](https://www.nasa.gov/reference/6-0-crosscutting-technical-management/) weighs what a reduction in uncertainty could change against the cost and delay of obtaining evidence. A competent review may already cover this. Reuse an applicable answer (§5.1). When a claim depends on a further check, establish what it could settle before commissioning it (§5.2). If the obstacle is the way projects share a capability or a decision right, another report may leave it intact (§5.3). A specialist still has to establish the technical result. Nothing in that comparison measures a general advantage in speed or project success.
 
 Three further source contributions change that choice or its limits:
 

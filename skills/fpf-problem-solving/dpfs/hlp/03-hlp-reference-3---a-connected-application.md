@@ -1,0 +1,3 @@
+## HLP.Reference:3 - A connected application
+
+A worker can resume an evening class because a lift replaces the stairs. She can now reach the class at a time when she previously could not. This gain does not establish that she can climb the stairs. She now travels twice a week rather than once. Check the return route after the building closes and how the later journey affects the following day. If the lift is shut down before class ends, moving the class or changing the operating hours might restore access for several learners. Learning to climb might serve the same aim if feasible and wanted. It need not be a condition of access. A follow-up at the old daytime class would miss everyone who successfully switched.

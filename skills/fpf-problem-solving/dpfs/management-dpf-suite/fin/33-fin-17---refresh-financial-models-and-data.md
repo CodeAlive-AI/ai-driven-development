@@ -30,22 +30,22 @@ When the relevant financial grounds are adequate, the six steps in §4.1 can suf
 
 
 1. Identify the changed fact or source and the financial use that may depend on it. Recover the previously supported result and its relevant assumptions.
-2. Trace the consequence through affected cash dates, amounts, values, ratios, constraints and advice. Distinguish correction of a description, a new expectation, an amended agreement and an actual event.
+2. Trace the consequence through affected cash dates, amounts, values, ratios, constraints and advice. Distinguish a corrected description, a new expectation, an amendment, a change in what is due under existing terms and actual performance.
 3. Revise the affected model or projection with the new grounds and recompute the dependent result. Retain unchanged accounts and current supported comparisons. When the changed assumption requires a different method, return that specific choice to FIN.18.
-4. Which changes, alone or together, could reverse the recommendation or alter funding, value, covenant access or the hedge amount? Check those dependencies. Correct any inconsistency introduced by the update.
+4. Which changes, alone or together, could reverse the recommendation or alter funding, value, covenant access or the hedge amount? Check those dependencies. Correct any inconsistency introduced by the update. Compare with what each recipient still uses.
 5. Return the updated model, projection or financial conclusion with its conditions for use. If the needed fact is missing, state the specific reliance limit and what remains usable.
-6. Arrange ongoing observation only for a continuing use, with a source and trigger that can change action. A one-time calculation does not by itself require continuous monitoring.
+6. Identify any continuing use or required observation. Arrange for the relevant changes to be noticed in time. A one-time calculation does not by itself require continuous monitoring.
 
 
 
 #### FIN.17:4.2 - Identify the change before replacing the number
 
 
-Recover the source, effective time and meaning of the new information. A corrected invoice amount says the earlier description was wrong. A customer's expected payment date changes a forecast. An agreed extension changes the contractual due date. A settled, usable bank receipt changes cash and may discharge a claim under its actual terms. These changes can refer to the same invoice while requiring different model operations. FDM supplies the position, term and event interpretation when it is unclear.
+Recover the source, effective time and meaning of the new information. Correcting a copying error in an invoice schedule changes the recorded amount. A customer's expected payment date changes a forecast. An extension that takes effect changes the contractual due date. A rate fixing or exercise of a right under existing terms can change the amount due before anyone pays or amends the agreement. A settled, usable bank receipt changes cash and may discharge a claim under its actual terms. These changes can refer to the same invoice while requiring different model operations. Use FDM.3 to derive the contractual consequence and FDM.4 to establish what took effect.
 
 Compare the new information with the ground previously used. Check the entity, claim, currency, units, period and whether the value is gross, net, cumulative or a movement. A cumulative collection of 60 does not add another 60 to a model that already included the first 40. A percentage stated per year cannot replace a monthly input without the appropriate conversion. A revised reporting classification may leave cash unchanged while altering a ratio whose definition uses that classification.
 
-Establish whether the source is adequate for the current use. A sales team's revised expectation can be enough to run a liquidity scenario but cannot establish that a lender has changed its repayment date. A bank feed may establish a posting while leaving value date or availability unresolved. Obtain the specific missing interpretation where it changes action. Preserve usable parts of the account instead of waiting for every description to become equally certain.
+Establish whether the source is adequate for the current use. A sales team's revised expectation can be enough to run a liquidity scenario but cannot establish that a lender has changed its repayment date. A bank feed may establish a posting while leaving value date or availability unresolved. Obtain the specific missing interpretation where the action, the finding or its grounds depend on it. Preserve usable parts of the account instead of waiting for every description to become equally certain.
 
 Keep an earlier forecast available when it will be used to understand error or assess a method. The current operating view should use the supported new grounds, while the earlier decision remains interpretable on what was known then. This need can be met by an existing dated forecast or retained output; it does not require duplicating every workbook after every edit.
 
@@ -82,7 +82,7 @@ If evidence of an important event is late, use the best-supported present positi
 
 Apply the changed inputs through the owning calculation. Recalculate the dependent account, then reconcile the outputs to its financial identities: opening cash plus dated inflows less dated outflows; opening debt plus draw, accrual or amendment less repayment; or the applicable asset, claim and ownership bridge. Distinguish an inconsistent model from a model that correctly reports a shortage, negative value or breached constraint. Changing an input to make a warning disappear can destroy the information the update was meant to reveal.
 
-Explain the movement from the earlier answer in terms the receiver can use. Separate the effect of events that have occurred, a revised forecast and a changed valuation or policy premise when those differences matter. A rate-only recomputation can isolate one change under otherwise fixed assumptions. It cannot establish that the rate change caused an observed market outcome. If the effect of changing one input depends on another, reversing those steps can change the amount attributed to each. State the order or show the joint effect.
+Explain the movement from the earlier answer in terms the receiver can use. Separate the effect of events that have occurred, a revised forecast and a changed valuation or policy premise when those differences matter. A rate-only recomputation can isolate one change under otherwise fixed assumptions. It cannot establish that the rate change caused an observed market outcome. If the effect of changing one input depends on another, reversing those steps can change the amount attributed to each. Recalculate the intervening accounts in the stated order, including any resulting funding changes. Where the intermediate assumptions cannot hold together, show the joint effect. If you need to explain the cause or the response depends on it, test competing explanations against operating evidence and the terms in force (MA.7 §§4.2–4.3).
 
 Reconnect shared assumptions. A new sales expectation can change variable expense, inventory provision, customer collections and tax, while a fixed capacity payment may remain unchanged. Scaling every line by revenue imports a method change without examining its grounds. If the current construction cannot express the new business relation, return the particular choice to FIN.18 or the supplying operating method. A different coefficient within a still adequate relationship can remain a routine refresh.
 
@@ -123,9 +123,9 @@ For continuing reliance, connect observation to the time needed to respond. A we
 
 The source's delay limits what monitoring can achieve. A daily report built from last month's customer expectations does not create daily knowledge. Improve the needed source, retain a conditional buffer or narrow the reliance when the observation cannot support the required response. The financial value and burden of obtaining more timely information belong in the receiving comparison.
 
-Avoid turning every numerical movement into a full refresh. A materiality rule can retain an adequate current result when a change is within a supported tolerance and does not cross an action boundary. Test the threshold near the boundary and under combined changes; two individually small movements can exhaust a narrow margin together. A new entity, business model or contractual structure can invalidate the rule itself.
+Avoid turning every numerical movement into a full refresh. A materiality rule can retain an adequate current result when a change is within a supported tolerance and does not cross an action boundary. Test the threshold near the boundary and under combined changes; two individually small movements can exhaust a narrow margin together. A new entity, business model or contractual structure can invalidate the rule itself. Compare with the basis still in use. A change you left out of yesterday’s advice still counts today. For each affected recipient, carry forward the net revision since the last result they adopted, retaining any intervening breach or obligation even if the total has since returned to its earlier level.
 
-End monitoring when no continuing decision depends on further observations or another process takes over. Check for remaining uses even after settlement. Preserve the historical result needed for explanation or method evaluation. A completed one-time appraisal does not become an ongoing surveillance obligation solely because it used a model.
+End monitoring when no further observation is needed or required, or when another process takes over the remaining work. Check for remaining uses even after settlement. Preserve the historical result needed for explanation or method evaluation. A completed one-time appraisal does not become an ongoing surveillance obligation solely because it used a model.
 
 ### FIN.17:5 - Archetypal Grounding
 
@@ -144,6 +144,8 @@ An obtainable bridge can supply net 20 before the supplier payment and require 2
 
 Move the expected remaining collection again, to day 25. The same bridge no longer has a funded day-20 repayment: cash would be 10 before repayment and −11 afterward, a gap of 21 including the reserve. The refresh identifies a day-20 funding need. FIN.10 can help compare a later maturity or another funding path if the decision requires a remedy. Reliance on replacement finance needs evidence that it is obtainable.
 
+Even small revisions can require a return. Suppose a payer expects to have 5 above reserve at the payment date. Two successive downward revisions of 3 each to the amount collectible by that date leave 2 and then a shortfall of 1. A rule that revisits funding only for single changes over 4 misses that shortfall. If treasury still relies on the first forecast, tell it that expected receipts have fallen by 6 and that the resulting funding need is 1. A later recovery of receipts cannot undo a payment already missed.
+
 
 
 #### FIN.17:5.2 - A changed value premise reaches the purchase advice
@@ -151,7 +153,7 @@ Move the expected remaining collection again, to day 25. The same bridge no long
 
 Another constructed appraisal compares an immediate outlay of 100 with two annual cash receipts of 60. On a supplied matching annual rate of 10%, value is about 104.13 and NPV is +4.13. The recommendation is therefore sensitive to changes in the expected receipts and the rate.
 
-Suppose a newly supported risk basis raises the matching rate to 12%, while an operating change reduces each receipt to 55. Rate-only recomputation on the original flows gives value about 101.40 and NPV +1.40. Applying the changed cash at 12% gives value about 92.95 and NPV −7.05. That sequential bridge explains a rate contribution of about −2.73 followed by a cash contribution of about −8.45. Reversing the sequence changes the attributed intermediate contributions; the combined final result is the same.
+Suppose a newly supported risk basis raises the matching rate to 12%, while an operating change reduces each receipt to 55. Rate-only recomputation on the original flows gives value about 101.40 and NPV +1.40. Applying the changed cash at 12% gives value about 92.95 and NPV −7.05. That sequential bridge explains a rate contribution of about −2.73 followed by a cash contribution of about −8.45. Changing the cash first gives 95.45 at 10%, so the cash contribution is about −8.68 and the rate contribution about −2.50. Both orders give 92.95. These intermediate valuations explain the arithmetic. Whether a change in the operation also raised the required return needs separate evidence.
 
 FIN.5 supplies the changed return basis and FIN.4 and FIN.6 supply the altered flows. FIN.17 carries them together to the relied-on value, while FIN.16 revises the purchase advice. If the purchase is still optional, the prior positive-NPV recommendation is no longer supported at price 100. If it is already binding, the remaining decision concerns its attainable continuation; recalculating NPV cannot by itself release the buyer from the commitment.
 
@@ -161,7 +163,7 @@ A convenient new datum can be adopted before its meaning or reliability is under
 
 ### FIN.17:7 - Conformance Checklist
 
-Is the changed fact distinguished from the financial event or agreement it describes? Does the return identify the affected uses and distinguish the reported consequence from any correction actually made? For each revision or notice entrusted to this performer, what establishes its completion or what obligation remains open? Are unaffected results still usable? Is any ongoing observation justified by continuing use?
+Which change does the new information establish? Have the parties amended the agreement? Did the amount due change under existing terms? Has anyone paid? Did only the forecast or description change? Does the return identify the affected uses and distinguish the reported consequence from any correction actually made? For each revision or notice entrusted to this performer, what establishes its completion or what obligation remains open? Are unaffected results still usable? Is any ongoing observation justified by continuing use?
 
 ### FIN.17:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -179,7 +181,7 @@ Trace the changed input through the existing financial method to the comparison 
 
 [MA][MA] supplies purpose-qualified forecasts and account differences; [FDM][FDM] distinguishes descriptions from financial positions and events. FIN.17 adopts these distinctions to update relied-on finance conclusions. Compared with blanket refresh or input-only replacement, it follows the action-changing consequence; a changed method basis invokes FIN.18.
 
-[ICAEW's Financial Modelling Code, 2024][ICAEW-MODEL] develops readable model flows, separation of actual and forecast data, and checks directed at possible errors. FIN.17 uses those contributions for updating a relied-on financial result and its consumers. For models implemented outside spreadsheets, retain the applicable principles and choose checks that fit that implementation. Actual financial terms and effects remain supplied through FDM and the direct FIN Methods; MA.4–MA.6 supply account and forecast meanings. A changed model assumption, contractual condition or receiving use can reopen the refresh.
+[ICAEW's Financial Modelling Code, 2024][ICAEW-MODEL] develops readable model flows, separation of actual and forecast data, and checks directed at possible errors. FIN.17 uses those contributions for updating a relied-on financial result and its consumers. For models implemented outside spreadsheets, retain the applicable principles and choose checks that fit that implementation. Actual financial terms and effects remain supplied through FDM and the direct FIN Methods; MA.4–MA.6 supply account and forecast meanings. MA.7 explains the choice of intermediate comparisons and the limits of assigning differences to their causes. A changed model assumption, contractual condition or receiving use can reopen the refresh.
 
 ### FIN.17:12 - Relations
 

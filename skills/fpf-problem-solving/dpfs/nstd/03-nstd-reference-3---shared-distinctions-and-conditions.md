@@ -8,4 +8,4 @@ When the source is an architecture description or view, preserve the decision, t
 
 A displayed sequence may show one route through a branching or constrained structure. Preserve alternatives, loops, exits and stops that affect what the reader can understand or do, or provide a usable return to them through A.22.CGUS, E.18.3 or the defining source.
 
-Voice and focalization concern the presentation. The writer, listener and organizational participant have roles in actual work. When attributing an act, authority or responsibility, establish the participant and any relevant assignment. Use the precise system-role or Work description where attribution depends on it.
+Voice and focalization concern the presentation. The writer, listener and organizational participant have roles in actual work. To say who did what, trace the act to the participant through drafts or other evidence of the work (NSTD.1 §4). For authority or responsibility, check the terms of the assignment or other basis for the claim. Use the precise system-role or Work description where attribution depends on it.

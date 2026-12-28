@@ -42,7 +42,7 @@ Represent an uncertain location as an interval or a spread of responses when app
 
 #### RHY.4:4.3 - Compare positions under compatible observations
 
-To combine instrumented positions, put them on a usable common time reference. Account for material recording or delivery delays. If a consequential delay is unknown, use a comparison that cancels it or identify which physical relation remains unresolved.
+To combine instrumented positions, put them on a usable common time reference. Account for material recording or delivery delays. If a consequential delay is unknown, use a comparison that cancels it or identify which physical relation remains unresolved. To judge placement within a beat, [which timing errors cancel and how much can the others matter](27-rhy-14---observe-and-compare-rhythmic-performance-and-respon.md#rhy1442---match-events-without-concealing-omissions-or-additions)?
 
 A listener can adjust a reference click to match a repeated sound. In a synchronization task the listener taps with it, so the result includes the performed response. Preserve the observing task. Use its result to estimate the sound’s perceived location only to the extent the procedure supports that inference.
 

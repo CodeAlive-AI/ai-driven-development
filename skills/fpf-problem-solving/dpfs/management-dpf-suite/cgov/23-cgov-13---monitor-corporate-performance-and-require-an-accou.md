@@ -146,6 +146,6 @@ A corporate decision made using CGOV.11 supplies the undertaking and follow-up c
 
 Use OCE.13 for consequences of an organization change. Operating-management methods supply allocation and correction within existing arrangements. Use CGOV.14 when a finding warrants a change to governing instruments or arrangements. CGOV.16 helps when constituent actions fail to enact the required account or governing response.
 
-C.11.DUA guides discretionary inquiry by the difference its result can make to action. It does not remove an applicable duty to obtain or provide information.
+C.11.DUA guides discretionary inquiry by what it can add to the finding, its grounds or the action. It does not remove an applicable duty to obtain or provide information.
 
 ### CGOV.13:End

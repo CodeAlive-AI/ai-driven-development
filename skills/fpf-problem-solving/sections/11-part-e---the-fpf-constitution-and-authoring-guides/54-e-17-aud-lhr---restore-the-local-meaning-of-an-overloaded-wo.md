@@ -145,7 +145,7 @@ Do not use it to rescue a unit whose publication-unit reading still shifts, and 
 Use this order when one local lexical head is carrying too much:
 1. name the overloaded word;
 2. restore the lexical-head kind;
-3. recover the supported reading. If several remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work;
+3. [recover the supported readings](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning). For each, [state what is related to what](../06-cluster-a-iv-a---signature-stack-boundary-discipline/24-a-6-p---relational-precision-restoration---recovering-direct.md#a6p41---recover-the-objects-before-choosing-relation-notation) and who or what can take each place. If several readings remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work.
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore the carried action or question under repair, if any;
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;

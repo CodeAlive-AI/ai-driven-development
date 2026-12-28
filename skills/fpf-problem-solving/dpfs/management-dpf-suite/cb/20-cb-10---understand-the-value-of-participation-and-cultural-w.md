@@ -7,11 +7,11 @@
 
 Use this pattern when you need to decide whether a cultural or community arrangement is useful, what to change, or what support to continue, and visible activity does not answer that question. Meetings may be well attended while the intended help remains absent. A quiet reader may use a guide successfully without posting. An employer may ask what changed in practice after staff spent time together.
 
-The subject is the value and burden of the arrangement for its participants, contributors, independent users and supporters. The move is to recover particular experiences and uses, connect them with relevant observations, and obtain an account that informs a practical decision. This includes cultural work whose carriers do not communicate with one another.
+The subject is the value and burden of the arrangement for its participants, contributors, independent users and supporters. The move is to recover particular experiences and uses, connect them with relevant observations, and establish what the evidence supports and how it bears on any decision at hand. This includes cultural work whose carriers do not communicate with one another.
 
-The first useful result states what those affected received or did, what changed, which contribution the evidence supports, any material uncertainty and which condition to keep or change. A useful conversation or sense of welcome can be a result in its own right. A promise of improved work also needs evidence from that work.
+The first useful result states what those affected received or did, what changed, which contribution the evidence supports, and any material uncertainty. When a recommendation is needed, explain what the evidence supports keeping or changing. A useful conversation or sense of welcome can be a result in its own right. A promise of improved work also needs evidence from that work.
 
-The intended user can use accounts from those affected and obtain or commission the observations needed for the decision. The pattern develops practical inquiry and feedback. A causal estimate, specialist capability judgement or formal method trial requires the corresponding method and evidence.
+The intended user can use accounts from those affected and obtain or commission the observations needed for the inquiry. The pattern develops practical inquiry and feedback. A causal estimate, specialist capability judgement or formal method trial requires the corresponding method and evidence.
 
 **Ordinary non-use.** When the result is already established at the needed scope and the only difficulty is allocating the agreed support, use CB.9. A routine attendance count needed to book a suitable room can remain a routine count. Return here when its interpretation or the activity's usefulness is in question.
 
@@ -36,21 +36,21 @@ How can an organiser investigate the contribution and its limits well enough to 
 
 ### CB.10:4 - Solution
 
-Begin with the decision and what could settle it. A record or bound can answer a question about coverage. To find out what someone experienced or did with a contribution, investigate the relevant occasion. If later use matters to the decision, trace what the recipient did with the contribution as far as the evidence allows. Compare the account with observations that could support, limit or contradict it, and state what the missing cases leave unknown. Deliver the supported result to those entitled to receive it and give contributors the return agreed with them. If the commission concerns the effect of a later change, establish what followed and what the observations can support.
+Begin with the question and any decision the account must inform. A record or bound can answer a question about coverage. To find out what someone experienced or did with a contribution, investigate the relevant occasion. If later use matters to the finding or decision, trace what the recipient did with the contribution as far as the evidence allows. Compare the account with observations that could support, limit or contradict it, and state what the missing cases leave unknown. Deliver the supported result to those entitled to receive it and give contributors the return agreed with them. If the commission concerns the effect of a later change, establish what followed and what the observations can support.
 
 
 
 #### CB.10:4.1 - Name whose decision and whose value matter
 
-Recover the question with whoever will use the result. Continuing a monthly exchange, correcting an invitation, funding a guide and claiming reduced service cost require different evidence. Name the period and the change being considered, including leaving an adequate arrangement alone.
+Recover the question with whoever will use the result. Continuing a monthly exchange, correcting an invitation, funding a guide and claiming reduced service cost require different evidence. Name the period. Where a change is under consideration, include the option of leaving an adequate arrangement alone.
 
 Establish whose benefit or burden the question concerns. An agreed service criterion and a complete register may settle how many members received a timely answer. Seek participants’ own accounts when their experience, judgement or preferences matter and the evidence leaves them open. Keep differences visible. A participant may value a dependable answer, an organiser a manageable workload, and a sponsor a competent workforce. A gain for one party can coexist with a loss for another.
 
-Distinguish the claims before selecting observations. Useful questions can concern experience and inclusion, relationships, access to a resource, ability to perform a practice, actual use, results in that use, or the provision and governance of the arrangement. Choose the question that matters to the receiving decision.
+Distinguish the claims before selecting observations. Useful questions can concern experience and inclusion, relationships, access to a resource, ability to perform a practice, actual use, results in that use, or the provision and governance of the arrangement. Identify the question the recipient needs answered.
 
-For a cultural result, use the distinctions in CB.1 and [FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/93-c-36---cultural-evolution-and-cultural-evolution-engineering.md): those who carry a practice, their opportunities to enact it and the continuation of the practice are related but different subjects. A registration or download count alone does not establish a carrier’s capability or later use.
+For a cultural result, use the distinctions in CB.1 and [FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md): those who carry a practice, their opportunities to enact it and the continuation of the practice are related but different subjects. A registration or download count alone does not establish a carrier’s capability or later use.
 
-Choose further inquiry only when an attainable answer could improve the decision enough to justify the burden of obtaining and using it. An account of the last failed entry may suffice to repair a confusing invitation. For a programme-wide decision, identify whose results count, what a recorded occurrence means and how cases entered the record. One complete register or a sufficient bound can settle a threshold. A claim about each participant’s own experience needs grounds covering the people in question. State the scope before a vivid case becomes a statement about everyone.
+Use sufficient existing evidence where permitted. Make any required observations and, before evidence is lost, preserve what you need and may retain. Choose additional inquiry when an attainable answer could improve the finding or decision enough to justify the burden of obtaining and using it. An account of the last failed entry may suffice to repair a confusing invitation. For a programme-wide decision, identify whose results count, what a recorded occurrence means and how cases entered the record. One complete register or a sufficient bound can settle a threshold. A claim about each participant’s own experience needs grounds covering the people in question. State the scope before a vivid case becomes a statement about everyone.
 
 #### CB.10:4.2 - Choose observations and people who can answer
 
@@ -62,7 +62,7 @@ When personal accounts could resolve the question, use activity patterns to find
 
 Provide an appropriate way to answer. People may need a private conversation, an accessible format or someone other than their organiser to receive criticism. Explain how the account will be used, obtain permission for attributed reuse and retain only detail needed for the inquiry. A refusal or missing response remains missing evidence.
 
-Keep collection proportionate. Use the evidence already sufficient for the decision. Collect more where the plausible alternatives still differ in a consequential respect. If the question needs specialist sampling or causal identification, obtain that contribution instead of treating more informal interviews as an equivalent.
+Keep collection proportionate. For optional collection, compare what the remaining differences could change with the cost of finding out (§4.1). If the question needs specialist sampling or causal identification, obtain that contribution instead of treating more informal interviews as an equivalent.
 
 #### CB.10:4.3 - Recover the path from experience to use
 
@@ -77,7 +77,7 @@ For social learning, the Guidebook's four basic value cycles help ask different 
 | Applied use | How did you use it? Did it change or confirm a decision? | An account of adoption or adaptation, including failed use. |
 | Realised difference | What changed in the receiving situation, and what was that worth to those affected? | A reported or observed result and burden, qualified by the other evidence. |
 
-Follow each consequential connection. If someone says the meeting improved a repair, ask which contribution they used and how it changed the action. If they received an idea but have not had an occasion to use it, keep that as potential value. Agree a later return only when it can answer the decision.
+Follow each consequential connection. If someone says the meeting helped with a repair, ask which contribution they used, under what conditions, and what it changed or confirmed. If they received an idea but have not had an occasion to use it, keep that as potential value. Arrange any later report due. For optional follow-up, consider what the answer could add to the finding or decision (§4.1).
 
 Recover the conditions that enabled or altered the path. The Guidebook distinguishes enabling value, such as obtaining time and support for practice, from strategic value, such as a conversation that connects the community's contribution with a stakeholder's decision. Understanding a relevant external development can provide orienting value. Transformative value concerns a change in participants' identity or the systems and culture around their practice, such as an adopted change to an organisation's rules. Follow these additional contributions when they help explain the use or its limits.
 
@@ -95,23 +95,23 @@ Use stories to interpret indicators and indicators to challenge stories. An unex
 
 Treat absent links explicitly. When a result is known but the supposed community contribution cannot be recovered, report the result without attributing it. When a contribution was used but no later outcome can yet be observed, return the use and the remaining question. Lack of a record is not automatically lack of value; it limits what the account can support.
 
-[A.3.1.WT (FPF A.3.1.WT:4)](../../../sections/05-part-a---kernel-architecture-cluster/24-a-3-1-wt---design-and-interpret-a-method-work-trial.md#a31wt4---solution) supplies a formal method-trial contribution when the question requires it, distinguishing intended work, what occurred, conditions, burdens and evidence reach. Its result can feed the community inquiry; retain the evidence scope of any ordinary accounts used alongside it.
+[A.3.1.WT (FPF A.3.1.WT:4)](../../../sections/05-part-a---kernel-architecture-cluster/25-a-3-1-wt---design-and-interpret-a-method-work-trial.md#a31wt4---solution) supplies a formal method-trial contribution when the question requires it, distinguishing intended work, what occurred, conditions, burdens and evidence reach. Its result can feed the community inquiry; retain the evidence scope of any ordinary accounts used alongside it.
 
 #### CB.10:4.5 - Decide what the evidence warrants
 
 State the strongest claim supported at the relevant scope. A report establishes what a person says they experienced. A checked occurrence can establish the action and result observed there. A connected and corroborated account can show which resource a participant used and what the recipient could then do. If that account is used to explain why an outcome changed, examine its causal support.
 
-Recover the causal question: the effect of an intervention, an explanation of an observed difference or a counterfactual. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/55-c-28---causaluse-cal-causal-use-questions-identification-and.md) helps determine the supported statement, its limits and the next useful evidence question. [RMP.1 (RMP.1:4)](../../rmp/31-rmp-1-decide-whether-a-question-needs-research-and-when-to-s.md#rmp14---solution) first tests whether an adequate existing source answers that question and then whether the remaining inquiry warrants research. A persuasive story or a correlation between membership and performance does not provide missing identification.
+Recover the causal question: the effect of an intervention, an explanation of an observed difference or a counterfactual. [FPF C.28](../../../sections/09-part-c---kernel-extension-specifications/56-c-28---causaluse-cal-causal-use-questions-identification-and.md) helps determine the supported statement, its limits and the next useful evidence question. [RMP.1 (RMP.1:4)](../../rmp/31-rmp-1-decide-whether-a-question-needs-research-and-when-to-s.md#rmp14---solution) first tests whether an adequate existing source answers that question and then whether the remaining inquiry warrants research. A persuasive story or a correlation between membership and performance does not provide missing identification.
 
 Consider competing explanations that matter here. New participants, seasonal demand, another service, changed incentives or easier cases can alter the interpretation. Compare the conditions that could change the present explanation.
 
-Keep the population claim within the evidence. A useful case can justify trying a repair without establishing how often the problem occurs. Several positive cases selected by an enthusiastic host still leave unsuccessful and nonresponding people outside the conclusion. Name a missing observation only when it affects reliance or the next decision.
+Keep the population claim within the evidence. A useful case can justify trying a repair without establishing how often the problem occurs. Several positive cases selected by an enthusiastic host still leave unsuccessful and nonresponding people outside the conclusion. Report missing observations when required or when they affect the finding, reliance on it or the next decision.
 
 Include burdens and distribution in the judgement. More answers can coexist with exhausted experts; a helpful resource can be inaccessible to newcomers. MA can supply a missing cost account, and HCD can supply a needed judgement about human capability. Do not collapse these unlike consequences into an overall “community health” number unless a warranted decision rule actually requires and supports that aggregation.
 
 #### CB.10:4.6 - Change the condition that the inquiry exposes
 
-Turn the account into a proposed action with a responsible receiver. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
+When a proposal is needed, identify a change the account supports and who could act on it. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
 
 Compare a change with a credible alternative, including retaining the current arrangement. Ask what useful result should appear, what burden it adds and what would make the change unsuitable. Return a recommendation with its grounds when that is the order. Before committing to implementation, establish the necessary permissions, people and resources.
 
@@ -121,11 +121,11 @@ If the inquiry exposes a different purpose, return to CB.1 with the affected par
 
 #### CB.10:4.7 - Return the result and keep the learning loop useful
 
-Deliver the commissioned finding to its recipients. Where participants supplied accounts, return what was agreed with them, using information they are entitled to receive. Explain the supported benefit or failure, the limit on the conclusion and the decision the result supports. Use the detail needed by each receiver while preserving consequential uncertainty and permission for reuse.
+Deliver the commissioned finding to its recipients. Where participants supplied accounts, return what was agreed with them, using information they are entitled to receive. Explain the supported benefit or failure, the limit on the conclusion and any decision the result supports. If the finding is to inform a decision, get it to whoever can decide in time for them to consider it and act. Use the detail needed by each receiver while preserving consequential uncertainty and permission for reuse.
 
 Let participants use the account to improve their own practice. A failed application can become a correction to shared guidance; a successful adaptation can become a candidate for another context. CB.14 and Core's Method-development family qualify any wider method claim. A sponsor's summary can draw on that same grounded account without replacing it with an unsupported impact total.
 
-Choose a next observation only when the question remains live. Follow an unfinished story when application becomes possible, or check the result of the chosen repair. Stop or simplify collection when it no longer affects decisions or learning. Preserve meaningful longitudinal comparisons when they are still used.
+Make any required observation and arrange any return still due. When useful, follow an unfinished story once application becomes possible, or check the result of the chosen repair. Stop or simplify optional collection once it no longer serves the inquiry, decision or learning. Preserve meaningful longitudinal comparisons when they are still used.
 
 ### CB.10:5 - Archetypal Grounding
 
@@ -169,14 +169,14 @@ Positive stories are easier to elicit when the collector controls access, fundin
 
 ### CB.10:7 - Conformance Checklist
 
-For the intended decision, check that:
+For the intended use, check that:
 
-- The receiving decision, the period, the claimed value and those who may benefit or bear the burden are clear.
+- The question, any decision it informs, the period, the claimed value and those who may benefit or bear the burden are clear.
 - Observations have meanings and populations suitable for that claim.
-- The available accounts, observations or records establish the connections that matter for the receiver’s decision, at the extent claimed.
+- The available accounts, observations or records establish the connections that matter for the recipient’s question or decision, at the extent claimed.
 - Useful contrary observations, burdens and unsuccessful uses are included where they can change the judgement.
 - Reports, observed occurrences, contribution explanations and causal claims retain their different evidence requirements.
-- A recommendation reaches the intended decision maker. When the change is to be tried or introduced, its permissions, people and resources are available.
+- Any commissioned recommendation reaches its recipient with its grounds. If it is to inform a decision, the decision maker can use it in time. When the change is to be tried or introduced, its permissions, people and resources are available.
 - The recipient obtains the commissioned finding. Where people contributed accounts, give them the agreed return. Further collection has a reason.
 
 A coherent local account can support a bounded improvement. A broader claim needs evidence with the corresponding reach.
@@ -190,8 +190,8 @@ A coherent local account can support a bounded improvement. A broader claim need
 | Call an available guide an acquired capability | Obtain the relevant capability or use evidence, or retain the weaker access claim. |
 | Attribute an outcome because the person belongs to the community | Recover the contribution and use a causal method when the causal difference is the question. |
 | Explain a trend after the population or definition changed | Compare like observations or retain the change as a limit. |
-| Make every participant file a complete value story after every event | Collect what can change the live decision and use voluntary, proportionate returns. |
-| Measure indefinitely without changing anything | Make the receiving decision, revise the inquiry or stop collection that no longer helps. |
+| Make every participant file a complete value story after every event | Meet observation requirements and use voluntary, proportionate accounts for the finding or decision (§4.1). |
+| Measure indefinitely without changing anything | If a choice is due, decide within your authority or take the finding to whoever can decide. Revise the inquiry or end unnecessary collection (§4.7). |
 
 ### CB.10:9 - Consequences
 

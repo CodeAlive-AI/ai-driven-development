@@ -6,7 +6,7 @@
 
 ### MA.6:0 - Use this when
 
-Use this pattern when one number is expected to predict demand, express ambition and secure resources at the same time. Negotiation can then make the expected outlook hard to see.
+Use this pattern when you need to distinguish what people expect, what they aim for, what they request or what they may commit. One number may be doing several of these jobs. Negotiation can then make the expected outlook hard to see.
 
 The pattern governs the connected meanings and uses of forecasts, targets and requested or authorized resources. It returns distinguishable accounts and the gap or decision they expose.
 
@@ -40,11 +40,13 @@ Read each number according to how it is used. A document called “forecast” c
 
 #### MA.6:4.2 - Give the meanings their own revision and decision rules
 
-Construct the forecast from adequate evidence and assumptions through MA.5. Use [OPS.21](../ops/55-ops-21---choose-operating-aims-targets-and-comparisons.md) when the responsible management practice needs to construct the operating aim, target or comparison; reuse a sufficient supplied basis. Use the resource decision already in force. If the commission requires a new decision, take it to those authorized to make it, with [OPS.13](../ops/46-ops-13---align-commitments-resources-and-service-outcomes.md) for supported service commitments and [OPS.19](../ops/53-ops-19---reconcile-simultaneous-operating-work-across-cases.md) when contributions compete for shared provision. State how each result is revised and who can make the relevant decision.
+Construct the forecast from adequate evidence and assumptions through MA.5. Use [OPS.21](../ops/56-ops-21---choose-operating-aims-targets-and-comparisons.md) when the responsible management practice needs to construct the operating aim, target or comparison; reuse a sufficient supplied basis. Use the resource decision already in force. If the commission requires a new decision, take it to those authorized to make it, with [OPS.13](../ops/47-ops-13---align-commitments-resources-and-service-outcomes.md) for supported service commitments and [OPS.19](../ops/54-ops-19---reconcile-simultaneous-operating-work-across-cases.md) when contributions compete for shared provision. State how each result is revised and who can make the relevant decision.
 
-Separate a request from a granted resource amount and from actual usable provision. A forecast revision does not itself authorize spending.
+**What should the request buy?** Start with what must be covered, including when the organization will know which work is due. Compare the provision already secured with the additional rights needed on each plan. Use MA.2 to cost an advance reservation, a purchase after a signal or a right to choose later on agreed terms. Show the commitment due now, any later amount the buyer may have to incur and the dates of payment. How much authority is being sought, who could grant it and what has already been approved? A supported forecast of average spending can be smaller than the authority needed for a purchase that must go through in full.
 
-The distinction can be made in one small table.
+Check what the authorization actually limits. If it caps commitments, subtract commitments already charged to it, restoring amounts only as the rule permits. If it caps payments in a period, charge each payment against that period. An unused balance can still be restricted to a different purpose. Trace the grant to the person who can order or amend the supply and find what the supplier has agreed to provide. A revised forecast by itself grants no authority. If an existing decision allows the buyer to order when a forecast reaches a threshold, check its trigger and limits. Otherwise take the proposed change to the person entitled to decide.
+
+A small table can hold the separate figures. When a proposed arrangement fails, is the missing step a change in the grant, a timely order, or the supply itself?
 
 #### MA.6:4.3 - Explain the consequential gaps
 
@@ -79,6 +81,10 @@ Suppose changed market activity raises mean demand to 115. It exceeds the author
 
 For a forecast of unserved requests, suppose each request requires one unit and the service will fulfil every request up to 110 by the deadline, with no other provision. If demand is certainly 115, five go unserved. If 100 and 130 requests are equally likely, the corresponding counts are zero and twenty, giving an expected ten unserved. Both outlooks have mean demand of 115. The difference between that mean and 110 answers the level comparison in either case.
 
+**What must the buyer be able to commit?** Take the equally likely demands of 100 and 130. An extra block for twenty units would bring 110 to 130. Suppose the supplier offers it for 180 before demand is known, payable next month without refund. Suppose management wants guaranteed cover and this is the only way to obtain it. The buyer needs permission to commit 180 now. A commitment ceiling of 200 with 50 already committed leaves only 150. We need 30 more under that ceiling and must check the full 180 against next month’s payment provision. The service target of 120 changes neither calculation.
+
+Now suppose the supplier guarantees the same block at the same price after the orders arrive, with no fee for waiting. The buyer would order only at 130. If this response is authorized and carried out, expected additional payment falls to 90. The buyer still needs authority for 180 in the high case. If that approval must be sought then and may arrive too late, the guarantee remains open. Retain the demand forecast while exploring conditional approval or earlier booking.
+
 The response can matter even with fixed demand and enough capacity. Suppose all 100 requests could be served on time. Under the operating rule the team will serve 100 by the deadline in one condition and 90 in another. If the conditions are equally likely, the unserved counts of zero and ten give an expectation of five. If all 100 are served in both conditions, the expectation is zero.
 
 ### MA.6:6 - Bias-Annotation
@@ -89,7 +95,7 @@ A controller may interpret separation as loss of control. Distinguishing an expe
 
 ### MA.6:7 - Conformance Checklist
 
-Check each number’s use, period, unit and assumptions. Does the comparison answer the stated question? For expected unserved work, check the demand due, the service expected under the operating response, and how the resulting shortfalls were weighted. If only maximum attainable service is known, state the bound it supports. For a resource change, establish the applicable revision rule and decision authority.
+Check each number’s use, period, unit and assumptions. Does the comparison answer the stated question? For expected unserved work, check the demand due, the service expected under the operating response, and how the resulting shortfalls were weighted. If only maximum attainable service is known, state the bound it supports. For a resource change, establish the applicable revision rule and decision authority. Can the buyer commit the whole amount when required, and what provision has actually been secured?
 
 Different labels alone do not establish the separation in practice. Actual use and incentives can combine the meanings.
 
@@ -117,10 +123,10 @@ A conventional budget remains usable when it preserves those distinctions for th
 
 The selected line adopts the purpose separation explained by Bogsnes (2016), printed pp.139–142, and retained in the Beyond Budgeting principles. It changes §§4.1–4.3 by allowing different numbers with connected uses and decision rules.
 
-Compare the ambition with expected demand and usable provision. Who can revise the target, change the operating response or grant the request? Reopen the arrangement when use merges the meanings or a changed organisational context requires a wider method.
+Compare the ambition with expected demand and usable provision. Who can revise the target, change the operating response or grant the request? In §4.2 we also price the right to respond. A rolling forecast can make the need visible in time while leaving permission to commit the money unresolved. A conventional budget can supply that permission when its scope and revision rules fit. Reopen the arrangement if the uses merge again, for example when a target becomes the only forecast anyone can report. A change of organization may call for a wider method.
 
 ### MA.6:12 - Relations
 
-MA.5 constructs the expectation. MA.1–MA.2 translate workload into adequate resource quantities. MA.9 examines behavioral effects. [OPS.21](../ops/55-ops-21---choose-operating-aims-targets-and-comparisons.md) constructs operating aims and comparisons; [OPS.22](../ops/56-ops-22---interpret-operating-performance-and-decide-the-resp.md) interprets later performance. OPS.13 and OPS.19 establish supported promises and compatible provision with the actual holders of the decisions. Organization Change Engineering supplies a needed change in authority or consequences and its realization.
+MA.5 constructs the expectation. MA.1–MA.2 translate workload into adequate resource quantities. MA.9 examines behavioral effects. [OPS.21](../ops/56-ops-21---choose-operating-aims-targets-and-comparisons.md) constructs operating aims and comparisons; [OPS.22](../ops/57-ops-22---interpret-operating-performance-and-decide-the-resp.md) interprets later performance. OPS.13 and OPS.19 establish supported promises and compatible provision with the actual holders of the decisions. Organization Change Engineering supplies a needed change in authority or consequences and its realization.
 
 ### MA.6:End

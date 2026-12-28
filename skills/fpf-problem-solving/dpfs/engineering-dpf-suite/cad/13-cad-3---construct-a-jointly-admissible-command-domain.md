@@ -66,7 +66,7 @@ Separate invariant sets for the frozen modes are not sufficient by themselves. W
 
 #### CAD.3:4.2 - Translate error into planner and actuator constraints
 
-With $x=Pz+e$ and $u=Qz+Rv+Ke$, require
+The inclusions below use $x=Pz+e$ and applied input $u=Qz+Rv+Ke$. If the law gives a request instead, allow for execution error in the error dynamics and in every affected input limit (CAD.5 §4.6). For the stated applied input require
 
 $$
 Pz+E\subseteq X,\qquad Qz+Rv+KE\subseteq U.
@@ -105,14 +105,22 @@ When a bound is conservative, try retaining command correlation, phase-dependent
 
 For a finite duty, show that a permitted policy reaches the agreed terminal condition by its deadline and satisfies the constraints required along the way. Start with the admitted initial errors and bound the errors reachable at each successive instant under that policy. Check the applicable command and physical limits using the corresponding bound at each instant. The final bound may be sufficient even when it cannot be preserved for another step. Include a safe handover or shutdown if the duty requires one. Work may finish at a terminal state with no successor in the previous operating mode. For continuing operation, each decision must leave an admissible continuation. For the nominal update $z^+=A_pz+B_pv$, seek a set Z such that every admitted z has at least one permitted v with $z^+\in Z$.
 
-One construction repeatedly removes states without such a successor:
+Start with a set $Z_0$ of nominal states. To retain all feasible continuations, start for instance with all states appearing in $S$. Repeatedly remove states without such a successor:
 
 $$
 Z_{n+1}=
 \lbrace z\in Z_n:\exists v,\ (z,v)\in S,\ A_pz+B_pv\in Z_n\rbrace.
 $$
 
-At an exact fixed point $Z$, check initialization in $Z$. At each step restrict the planner to commands $v$ satisfying both $(z,v)\in S$ and $A_pz+B_pv\in Z$. Choosing among them preserves a next choice by induction. When $z$ is only partly known, find a common command on the available information and verify continuation after each possible observation. A finite iteration gives an outer candidate. Check the successor condition before relying on it. Gridding requires an error bound.
+At an exact fixed point $Z$, check initialization in $Z$. At each step restrict the planner to commands $v$ satisfying both $(z,v)\in S$ and $A_pz+B_pv\in Z$. Choosing among them preserves a next choice by induction. A finite iteration gives an outer candidate. Check the successor condition before relying on it. Gridding requires an error bound.
+
+**Which differences must reach the planner?** Let $\mathcal C(z)$ contain exactly the commands that pass both tests at $z$. Suppose the planner must choose using only a report. For each possible report take the intersection of $\mathcal C(z)$ over all states in $Z$ that could give it. Any command in that intersection keeps the next nominal state in $Z$. A command outside it loses this justification in at least one possible state. A conservative domain can exclude commands that a sharper argument would admit.
+
+* For **one command**, a nonempty intersection suffices at this decision. Which commands leave a common choice after **each** possible next report? Repeat for as long as required. For indefinite operation exhibit a family of information sets covering initialization. In each, give a common command that returns to the family after every possible report. If a device instead leaves several commands available, [check the choices actually left open](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca46---construct-the-exchange-that-makes-the-parts-work-together).
+* For **every command in the original set** to remain available without admitting others, states sharing the report must have identical sets. Otherwise a command in just one set would have to be both offered and withheld. Reporting which set applies suffices at this decision. Can the source obtain and deliver that distinction in time?
+* **What if we have to update that report ourselves?** Suppose the nominal states and commands are finite, any of those states can be the known starting state and the only new information is the command applied to the nominal model. Start by grouping states with the same command set. If one command from a group leads to different groups, [split the original group by destination and repeat](../../foundational-thinking-dpf-suite/math/15-math-2---treat-objects-as-the-same-while-preserving-operatio.md#math2431---find-the-coarsest-classes-that-preserve-answers-after-every-change). Members separated by a split need different answers after that command or a further common sequence. Keep the final group as the report. It gives both the present command set and the next group for each offered command.
+
+With observations arriving during operation, use [CAD.5 §4.4](10-cad-5---choose-observations-and-internal-state-for-control.md#cad544---preserve-the-information-needed-by-the-next-update) to recover what the planner can tell after each update. Before ruling out a design from initialization, [check whether earlier choices could prevent the conflict](10-cad-5---choose-observations-and-internal-state-for-control.md#cad546---establish-control-under-that-information).
 
 An alternative is to exhibit a smaller terminal set T and an explicit admissible terminal law. A finite plan ending in T then has a feasible continuation by appending that law. For receding-horizon use, the standard shift argument also needs the actual next nominal state, retained feasible tail, modeled uncertainty and implementation to match the argument. A measurement-based reset must preserve the initialization and feasibility conditions or use an independently qualified recovery.
 
@@ -153,7 +161,7 @@ A decrease condition that applies only outside a threshold does not, in discrete
 
 For the held-reference case of CAD.2, $a=1/2,N=4,\delta=0.1$ give $E=8/75$. Since $|u|=(1-a)|e|$, a sufficient input bound is $4/75\approx0.05333<0.06$. Requiring $|r|\leq1-E=67/75$ also suffices for $|x|\leq1$. This position tightening is conservative: the scalar convex update can support less restrictive position arguments. It is not claimed to be the maximal command domain.
 
-Now double the requested average progression from 0.025 to 0.05 per fast tick while retaining four-tick held updates. Then $\delta=0.2$, $E=16/75$, and the sufficient input bound is $8/75\approx0.10667$. An initial jump from $x=r=0$ to $r=0.2$ commands $u=0.1$, which violates the limit. Saturating u changes the error dynamics and requires a new analysis.
+Now allow the reference to jump by up to 0.2 in either direction at the start of each four-tick block. Hold it constant for the rest of the block. This permits an average change of 0.05 per fast tick within each block. Then $\delta=0.2$, $E=16/75$, and the sufficient input bound is $8/75\approx0.10667$. An initial jump from $x=r=0$ to $r=0.2$ commands $u=0.1$, which violates the limit. Saturating u changes the error dynamics and requires a new analysis.
 
 For continuous joined segments with $|d_k|\leq0.05$, $E=0.1$ and $|u|\leq0.05$. Choose $|r_k|\leq0.9$ and initialize $|x_0-r_0|\leq0.1$. Then the stated state and input limits hold at every fast sample. Generate the next reference by clipping $r_k+d_k$ to the interval $[-0.9,0.9]$, with $|d_k|\leq0.05$. The choice $d=0$ is always available, so the reference domain has an explicit continuation. This proves model feasibility even at a boundary; it does not promise arrival at every requested target or continuous physical safety between samples.
 
@@ -169,7 +177,7 @@ Robust envelopes can be unnecessarily restrictive, especially when correlations 
 - Every claimed constraint is tied to the instants or continuous intervals covered by the bound.
 - Nominal commands leave justified correction authority.
 - The command/error dependence closes without a circular assumption.
-- There is a feasible continuation or an explicit limit on the duration of the claim.
+- The permitted choices and information available at each update support the required continuation or an explicit limit on the duration of the claim.
 - Physical reliance is no broader than the model and implementation evidence.
 
 ### CAD.3:8 - Common Anti-Patterns and How to Avoid Them
@@ -186,7 +194,7 @@ The lower guarantee and upper assumption concern the same connected behavior. Er
 
 ### CAD.3:11 - SoTA-Echoing
 
-**How can a command domain support continued constrained operation?** Sections :4.1–4.4 combine robust error containment, constraint tightening and a separate continuation argument. This construction adapts [Stamouli and colleagues' constraint-propagation construction, §§4–5](https://arxiv.org/html/2504.10461). Their reported output-constraint guarantee is at slow samples; the all-fast-sample input extension has an additional condition. Here each claimed time interval is explicit, and direct set inclusion establishes invariance without extending a decrease-only condition into a global bound. The price is a sufficient domain that may exclude useful commands.
+**How can a command domain support continued constrained operation?** Sections :4.1–4.4 combine robust error containment, constraint tightening and a separate continuation argument. This construction adapts [Stamouli and colleagues' constraint-propagation construction, §§4–5](https://arxiv.org/html/2504.10461). Their Proposition 1 establishes output and input limits at the slow samples. To extend the input guarantee to every fast sample in (16), they set $Q=0$, eliminating the feedforward term $Q\bar{x}_\ell$ in (11). The state of the planning model still enters the tracking error. Here each claimed time interval is explicit, and direct set inclusion establishes invariance without extending a decrease-only condition into a global bound. The price is a sufficient domain that may exclude useful commands.
 
 An alternative for a fixed qualified loop is a governor's joint state-command admissible set ([CAD.Reference:4.5.1](04-cad-reference-4---the-layered-planning-and-feedback-branch.md#cadreference451---keep-a-qualified-loop-and-govern-its-commands)). It can retain relations discarded by one common error envelope. [Castroviejo-Fernandez and colleagues, §§4–6, especially Proposition 2](https://arxiv.org/html/2401.02054v1) further use observer-error bounds and a sequence of admissible sets with a proved successor relation. Adapt that idea when a worst-case constant disturbance envelope is unnecessarily restrictive; the extra assumptions on estimation and disturbance variation, and the set computation, must be worth the enlarged domain. This motivates the return in :4.3 rather than weakening a hard constraint.
 

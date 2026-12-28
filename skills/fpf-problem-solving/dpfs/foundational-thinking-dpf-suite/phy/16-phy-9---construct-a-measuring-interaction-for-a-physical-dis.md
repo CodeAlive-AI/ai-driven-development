@@ -14,7 +14,7 @@ C.16.MR constructs the relation between a sought property and an indication. Thi
 
 You need to interpret the relevant physical theory and the conditions under which its effect occurs. For a measurement design, establish which physical distinction matters and what observation could reveal it under attainable conditions. Determine who can choose the distinction, design the interaction or make the observation when that contribution is entrusted or the feasibility of the design depends on its provider. A laboratory may be entrusted to decide which temperature matters for a reading and how the sensor response can establish it. If the commission calls for the learner’s own choice of the quantity, leave that choice to the learner with the agreed help. The examples supply their additional mechanical, fluid and quantum premises.
 
-Use an existing arrangement and calibration when they resolve the question. If the physical arrangement is suitable and only inference from its records remains, use C.16.IR or MMP.7.
+Use an existing arrangement and calibration when they resolve the question. If the physical arrangement is suitable, use C.16.IR to establish what the records distinguish. For statistical inference use MMP.13, with MMP.7 if the law of the records still needs constructing.
 
 ### PHY.9:2 - Problem
 
@@ -49,19 +49,21 @@ Include the conditions the work permits you to change. A prepared reference, imp
 
 #### PHY.9:4.2 - Choose an effect that carries the distinction into a response
 
-Find a physical interaction through which the sought difference changes a state, transition, force, flow or other observable response. Derive that dependence far enough to see whether the proposed readout retains it. PHY.4 can constrain an unknown law; PHY.6 or PHY.7 can construct the relevant physical evolution.
+Change the sought property in the physical account. Which interaction would then transfer a different amount, change a transition or alter the motion of something you can observe? Follow that dependence through the coupled equations. If the same property also enters the opposing effect, substitute both dependences before selecting the probe. When they cancel, look for a source you can impose independently on one side of the balance. PHY.4 can constrain an unknown law. PHY.6 or PHY.7 can construct the relevant physical evolution.
 
 For a proposed arrangement, ask what differs in the complete predicted record, including reference readings, between the selected physical possibilities under the same preparation. Reject an arrangement whose whole record is insensitive for this question even if it uses a well-established effect. When another available arrangement could change the choice, compare the distinctions it can resolve and the resources it requires. The falling-body case in :5.1 shows why the occurrence of a quantity in one equation is insufficient.
 
 Identify what supplies a reference. A known imposed quantity, a second preparation or a stable response can make the comparison interpretable. State the physical relation that allows the reference to be transported into this measurement. Numerical labels on two devices do not establish that relation.
 
-If the coupling is unknown, keep the proposed response conditional. An available bound or calibration may settle the question. Select new characterization only when it can change the intended use.
+If the coupling is unknown, keep the proposed response conditional. An available bound or calibration may settle the question. Carry out any characterization required. Weigh further work against what it could establish about the coupling or the grounds for using the result.
 
 #### PHY.9:4.3 - Construct the preparation and comparison
 
 Specify how the subject, probe and reference are prepared before coupling. Then choose what is held fixed, what is varied and what is read. Include the order when the first interaction changes the next state.
 
-Use a differential, reversed, ratio or null comparison when its physical invariance removes a consequential influence. Derive the cancellation from the arrangement. For example, reversing a known applied force while preserving a common force offset changes the wanted response but leaves the offset shared. A reversal that also changes the offset does not support that subtraction.
+**How can I remove an unknown influence?** Seek two preparations in which it is the same and the wanted effect responds differently. For an additive offset, subtract the responses. For a common nonzero factor, a ratio can do the work if the denominator is nonzero and the ratio still depends on the target. A null comparison adjusts a reference until the difference vanishes. Work out which target values can give that balance.
+
+For a linear response `rᵢ = aᵢ x + bᵢ z`, let `x` be the target and `z` a common unknown influence. With known coefficients, multiply each reading by the other reading’s coefficient of `z` and subtract. Then `b₂ r₁ − b₁ r₂ = (b₂ a₁ − b₁ a₂) x`. If the influence enters, seek preparations for which this last coefficient is nonzero. A small coefficient can amplify error beyond what the user can accept. Recalculate the uncertainty after cancellation. Establish physically what keeps `x` and `z` common. Reversing an applied force can preserve a shared offset or change it too.
 
 For a quantum probe, choose a prepared state, the parameter-dependent interaction and the measurement together. The physical interaction may be described by a channel taking rho to rho_theta; measurement operators E_k give outcome probabilities `P(k|theta)=Tr(rho_theta E_k)`. Here rho is the prepared state, theta the sought parameter, and the positive operators E_k sum to the identity. If those probabilities do not change with theta, those outcomes alone supply no information about it.
 

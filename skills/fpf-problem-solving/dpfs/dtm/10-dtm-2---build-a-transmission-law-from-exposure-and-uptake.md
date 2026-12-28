@@ -60,6 +60,8 @@ Track those who have yet to adopt. If, in each of n periods, the conditional pro
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
+For a threshold, group the possible histories by whether they reach it. Within each group add the probabilities of mutually exclusive histories, weighting each by the probability of uptake given that history to predict uptake. To predict only whether the threshold is reached, sum the probabilities of the qualifying histories alone. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
+
 For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
 To construct the population flow, count the eligible recipients once. In an illustrative fixed population of N participants, with fraction f already using the variant, homogeneous mixing may support an eligible recipient's hazard h=βf. Then:
@@ -100,9 +102,9 @@ Stop when the law supports the intended comparison. Return to the event path if 
 
 #### DTM.2:5.1 - Transmission can reconstruct the practice
 
-Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Among these first uses, 60% carry A and 40% carry B. The expected flows are 18 and 12.
+Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Given uptake, suppose the source uses A with probability 0.6 and B with probability 0.4. We expect 30 first uses in all, 18 from A sources and 12 from B sources.
 
-Assume the recipient retains A after an A encounter with probability 0.9, while a B encounter yields A with probability 0.2. The other outcomes yield B. The receiving flows are:
+Among first uses from A, suppose the recipient retains A with probability 0.9. Among first uses from B, the probability of producing A is 0.2. The other outcomes yield B. The receiving flows are:
 
 ~~~text
 A: 0.9 × 18 + 0.2 × 12 = 18.6

@@ -6,7 +6,7 @@
 
 **Plain-name.** Language-state closure degree.
 
-**Use this pattern when.** Use C.2.5 when a `U.Episteme` publication must say how fixed its candidate space, route space, or frame space has become before endpoint use, reopening, or retreat.
+**Use this pattern when.** Has the note named alternatives, ruled some out or fixed a choice? What would reopen it? Use C.2.5 to establish how firmly the account settles an answer, route or framing for the intended use.
 
 **What goes wrong if missed.** A confident tone is mistaken for closure, closure is mistaken for truth or gate authority, or a closure drop leaves readers unable to tell which endpoint uses and route commitments remain supported.
 
@@ -40,7 +40,7 @@ Which choice matters? To establish narrowing, show what reduced a wider field. T
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
-C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. New evidence or a changed use can instead reopen one choice while other commitments remain fixed. Preserve the supported observations and surviving choices, then revise only the conclusions affected by the change, using A.16.2 when a publication move is needed.
+C.2.4 assesses how explicit this content is. Writing out the alternatives and the decision rule can improve articulation without changing closure. When information changes, apply the rule that fixed the choice. Does it select afresh on the new information, or give someone grounds to reconsider a decision that still stands? In the latter case, who can revise it, and when could a revision still take effect ([C.43 §4.5](146-c-43---control-a-process-coordinate-planning-and-correction.md#c4345---connect-choice-to-an-effect-that-can-occur-in-time))? It is possible to discover that the selected action has become infeasible while the order to perform it still binds. Preserve the supported observations and surviving commitments. Use A.16.2 when the published account needs revision.
 
 #### C.2.5:4.1 - Characteristic specification
 - **Assessed subject:** the identified episteme edition, with the candidate space, assessment scope and receiving use stated.
@@ -55,7 +55,7 @@ C.2.4 assesses how explicit this content is. Writing out the alternatives and th
 | `CD1` | weakly stabilized | some contrasts are present, but rival routes remain normal |
 | `CD2` | narrowed candidate space | explicit rivals remain, but the field is meaningfully reduced |
 | `CD3` | selected route or framing | one route is chosen, though reopening remains routine |
-| `CD4` | publication- or operation-fixed under guard | changes require named justification |
+| `CD4` | publication- or operation-fixed under guard | changing the selected answer, route or framing requires named justification. A rule restricting who may choose can still leave the choice open |
 | `CD5` | strongly fixed under an explicit retreat rule | the applicable rule requires an explicit `A.16.2` move to relax the fixation; make its governance basis, reason and changed commitments recoverable, adding a note only when the existing publication content is insufficient |
 
 #### C.2.5:4.3 - Non-collapse rules
@@ -102,7 +102,7 @@ The benefit is admissible handling of stabilization, commitment, and reopening. 
 Closure describes how fixed the candidate space is; articulation describes how explicit its meaning is. `A.16.0` and its related patterns can use both when each affects the move condition.
 
 ### C.2.5:11 - SoTA-Echoing
-Identify the source of narrowing (§4.5). Expressing a diagnostic question fully can leave every rival live. A new observation can exclude a rival (§13.1). A policy can close a choice without settling the cause (§13.2).
+If you only need to know which routes remain live or which one was chosen, the selection and its status in B.4.1 §4 can suffice. To compare how firmly the same choice stands under different orders, recover what would allow each to change (§4.5). A policy can fix who receives an alert while the cause remains open (§13.2). An explicit diagnostic question can leave every rival live until an observation excludes one (§13.1).
 
 ### C.2.5:12 - Relations
 - Builds on: `A.18`, `C.2.2a`, `C.2.LS`.
@@ -162,7 +162,7 @@ A publishable `CD` claim should name what has narrowed:
 A bare claim such as "now settled" is insufficient when closure affects routing or authority.
 
 #### C.2.5:16.2 - Narrowing-source rule
-What narrowed the field? New evidence can exclude an explanation. A rule can bind a route for a shift or require a choice under time pressure. Distinguish the event that warrants a revision, the information that can reach the decision maker, and the act that changes the commitment. Find the last opportunity for each (C.27.RTA §4.4).
+What narrowed the field? New evidence can exclude an explanation. A rule can bind a route for a shift or require a choice under time pressure. Distinguish the event that warrants a revision, the information that can reach the decision maker, and the act that changes the commitment. Work back from when the change could still take effect. Check whether the boundary itself is in time (C.27.RTA §4.4).
 
 #### C.2.5:16.3 - Partial-closure rule
 Closure may be local rather than global. A note can be closed enough for one route while remaining open about broader explanation or classification; a prompt may be fixed enough to hold one question steady while still open enough that rival answers remain live. Publish that locality explicitly.

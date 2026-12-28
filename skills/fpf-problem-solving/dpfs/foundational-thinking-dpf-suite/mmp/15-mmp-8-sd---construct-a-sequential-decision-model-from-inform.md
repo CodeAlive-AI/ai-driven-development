@@ -128,6 +128,8 @@ When the available information is a set of possible circumstances, evaluate a po
 
 A stage-by-stage worst-case calculation is justified only if the retained description preserves which continuations remain possible. In particular, one unknown parameter fixed throughout a run cannot silently take a different worst value at each stage. Retain the possible parameters coupled to the costs already incurred under each, even when those costs were unobserved. Keep whole trajectories if needed. :5.4 shows a choice reversed by losing this dependence.
 
+**Who can act on the next observation?** A technician can change the next test after seeing a reading. A colleague who gets only the final report may have to use the same rule after several different readings. Plans made separately after each reading can rely on the colleague interpreting the same report in two incompatible ways. For a guarantee, [keep track of which rules for the colleague still work](22-mmp-16---design-observations-to-separate-mathematical-model.md#mmp16451---which-tests-and-what-report-will-let-someone-else-decide).
+
 Likewise, a terminal threshold depends on the accumulated amount. Retain that amount if it is observed; otherwise retain the uncertainty about it together with the other relevant state. In :5.3, current expected gain is enough to compare one objective but insufficient for another.
 
 For a compressed or learned state, separate three possible claims: performance of a specified restricted policy; an optimum within that policy class; and an optimum among all policies allowed by the available history. Convergence for one memory representation establishes only the result justified for that representation and the policies considered. Evaluate the returned policy under the original information and consequence account, with the uncertainty or approximation relevant to its intended use.
@@ -238,7 +240,7 @@ A model with one decision maker can also conceal information held separately by 
 - The accumulated consequence includes the relevant terminal contribution, resource constraint or remembered progress.
 - The continuation relation preserves the order of observation, choice and aggregation over uncertainty.
 - The derivation, applicable result or comparison establishes the requested policy consequence, bound or unresolved distinction. A changed premise is followed to the decision it affects.
-- Additional data or computation is selected for its possible effect on the decision. A sufficient result can be used directly.
+- Meet any required checks. A sufficient result can be used directly. Weigh optional data or computation against what they could add to the required comparison, explanation or choice.
 - The mathematical model, computed policy and subject performance have distinct claims and required contributions.
 
 ### MMP.8.SD:8 - Common Anti-Patterns and How to Avoid Them

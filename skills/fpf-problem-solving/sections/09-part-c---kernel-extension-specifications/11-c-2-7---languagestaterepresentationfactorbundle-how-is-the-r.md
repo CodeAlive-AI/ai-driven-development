@@ -13,7 +13,7 @@
 **What this buys.** Find which units carry the distinction a recipient needs, even when the rule for acting on it will be chosen later (§4.1.2).
 
 ### C.2.7:1 - Problem frame
-Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
+What must a reader distinguish, and can the available signals tell those cases apart? Published position claims in the declared language-state chart over `U.CharacteristicSpace` must keep representation factors such as locality, sparsity, and symbolicity distinct.
 
 ### C.2.7:2 - Problem
 Using `EncodingBasis` without its underlying factors collapses several independent choices. That makes comparison brittle and encourages one-factor stories such as distributed = informal or local = precise.
@@ -39,11 +39,9 @@ Each factor has its own Characteristic and Scale, bound in the chart under A.18/
 | `Sparsity` | What share of the declared units is active or used for the value being represented? | sparse / mixed / dense |
 | `Symbolicity` | How explicit are the symbolic structures and tokens? | symbolic / mixed / subsymbolic |
 
-Before comparing factors, identify the representation and the units being described. A model-side code and its written summary need not have the same factors.
+**Which units carry the distinction?** Fix the code, unit order and decoder. Suppose the recipient must recover one specified function of the codeword from exact readings at preselected positions alone. Take any two admissible codewords that require different answers. Mark the positions where they differ. The selection must include at least one marked position for every such pair. This suffices too. Among codewords matching the readings, all then give the same answer. To prepare for several rules, include a pair whenever any one of the rules distinguishes it. If the source reports active addresses instead, compare what those messages distinguish. Finding an active unit and reading a preselected unit are different operations.
 
-For example, four lights can represent four states with one light on. Eight lights can represent 28 states with a different pair on for each state. The active fractions agree, `1/4 = 2/8`. Neither sets a universal sparsity threshold. One active address identifies the first code’s state. One fixed light read as off leaves three states open. In the second code you need both active addresses or equivalent information. Yet if you route alarms with light 2 on to one queue and all others to another, reading light 2 alone suffices. **Locality for which distinction?**
-
-The list `{2,7}` and the vector `[0,1,0,0,0,0,1,0]` express the same pair. If decoder D1 assigns that pair to S and D2 assigns it to T, the interpretation changes even with the same list. Preserve access to the unit order and applicable decoder. Rewriting the vector as a list leaves the underlying code and its factors intact. Counting written marks would change the comparison.
+For a binary code with exactly *k* active units among *n* positions, the active fraction `k/n` says how many units are on. The pair test says where to look. To call the code sparse, state the local criterion. To interpret a symbolic report, identify what the symbols designate and how the decoder uses their combination. Apply these judgements to the representation being compared. A list of active positions and a full vector can describe the same code even when their written lengths differ. If the source chooses which active address to send, compare the codewords compatible with its selection rule. The choice itself can reveal more than the state of that one position ([§5](11-c-2-7---languagestaterepresentationfactorbundle-how-is-the-r.md#c275---archetypal-grounding)).
 
 ##### C.2.7:4.1.1 - Why begin with these factors?
 
@@ -51,21 +49,17 @@ The three questions separate where to look, how many units are active and what r
 
 ##### C.2.7:4.1.2 - Which positions must we record before we know the rule?
 
-The designer can wire a fixed selection of lights to a recorder. Later the operator will choose a routing rule. Which positions let the operator apply **any of the proposed rules** to a past alarm? Count exact on/off readings. Assume every set of *k* lights among *n* can occur, exactly *k* are on in each snapshot and there is no other source.
+Choose a fixed set of binary positions to record before a decision rule is selected. **How few positions will support every proposed rule on every admissible input?** Assume exactly *k* of the *n* positions are active, that every such combination is possible, that position readings are exact and that no other information about this input will be available.
 
-Each rule asks whether at least *h* lights are on in a specified set *S*, for a whole number *h*. For *r* positions in *S*, the count ranges from `max(0, k + r − n)` to `min(k, r)`. At most `n − r` lights can be on outside. Ignore rules with constant answers.
+Each rule asks whether at least *h* positions are active in a specified set *S*, for an integer *h*. Write *r* for the size of *S*. Its active count ranges from `max(0, k + r − n)` to `min(k, r)`. Fill the outside positions first to reach the lower end, the inside ones first for the upper. Ignore rules with constant answers.
 
-**Start with all positions together. For each remaining rule split each group into positions inside and outside its set. With free wiring, leave a largest final group unrecorded.** If its size is *b*, wire the other `n − b` positions. Subtract their active count from *k*. This gives the count in the omitted group, which each rule includes in full or ignores. The splits take at most one membership test per position per rule. Verify that the chosen positions can be read together.
+**Start with all positions together. For each remaining rule split each group into positions inside and outside its set. With unrestricted selection, leave a largest final group unrecorded.** If its size is *b*, record the other `n − b` positions. Subtract their active count from *k*. This gives the count in the omitted group, which each rule includes in full or ignores. The splits take at most one membership test per position per rule. Verify that the chosen positions can be read together.
 
-**Could fewer readings suffice?** Suppose two omitted positions fell on opposite sides of a split. Turn on `h − 1` other lights inside that set and `k − h` others outside. The count bounds for a nonconstant rule ensure room on both sides. Turn on either omitted light. The recordings agree and the routes differ. So all omitted positions must belong to one group. Under wiring restrictions omit as many positions in one group as possible subject to reading all others together. If no such wiring exists, the requested coverage is impossible. A feasible wiring attaining `n − b` is already optimal.
+**Could fewer readings suffice?** Suppose two omitted positions fell on opposite sides of a split. Activate `h − 1` other positions inside that set and `k − h` others outside. Nonconstant means `max(0, k + r − n) < h ≤ min(k, r)`, so these counts fit even with the two positions set aside. Activate either omitted position. The recordings agree and the decisions differ. All omitted positions must therefore belong to one group. Any feasible selection of `n − b` positions meeting the rules is optimal. With access restrictions omit as many positions in one group as possible subject to reading all others together. If no such selection exists, the requested coverage is impossible.
 
-With free wiring, if the designer learns the rule before wiring, a single nonconstant test splits the positions into just two groups. Record the smaller, using `min(r, n − r)` positions. To be equipped for whichever test comes first, allow the largest such minimum if you can choose the wiring then. Constant answers cost no readings.
+**What if we learn the rule first?** With unrestricted access, a single nonconstant test splits the positions into just two groups. Record the smaller, using `min(r, n − r)` positions. If we can select positions after learning which test is required, the largest of these minima suffices and the most demanding test requires it. Constant answers need no readings.
 
-For the pair code, take “any light in 1–4” and “any light in 3–6”. Either rule known in advance needs four fixed positions. Together they split the panel into four pairs. Record, for instance, positions 1–6. **Six** are necessary even though only two lights are on. If the supplier can instead send both active addresses, the operator can also try a rule outside this family. That changes the operation at the source. Compare its cost and availability before changing the recorder.
-
-The supplier might send just the two verdicts. Together they tell us whether any light in 1–6 was on. Can we tell whether light 1 was on? A negative first answer rules it out. But “yes, no” fits both `{1,7}` and `{2,7}`.
-
-**Can I change the rule after recording individual positions?** For the same code a new nonconstant threshold works on *all* recordings exactly when its set keeps the omitted positions together. Splitting 7 from 8 can lose an answer. Yet on one recording you may know both are off. Let *b* now count the positions actually omitted and *m* those lit among them. If the new set contains *u* omitted positions, add between `max(0, m + u − b)` and `min(m,u)` to the observed count inside the set. Both ends are possible by filling outside or inside first. If the answers agree, use that answer. Otherwise the recording leaves this case open.
+**Can I change the rule after recording individual positions?** Under the same assumptions the split argument applies to any new nonconstant threshold. We can guarantee its verdict exactly when its set keeps all omitted positions together. For one recording we may know more. Let *b* count the positions omitted and *m* those active among them, found by subtraction from *k*. If the new set contains *u* omitted positions, add between `max(0, m + u − b)` and `min(m,u)` to the observed count inside the set. Both ends are possible by filling outside or inside first. If the answers agree, use that answer. Otherwise the recording leaves this case open. To compare the cost of recording fixed positions with that of receiving an answer from the supplier, [check what the supplier must observe and transmit](11-c-2-7---languagestaterepresentationfactorbundle-how-is-the-r.md#c275---archetypal-grounding).
 
 #### C.2.7:4.2 - Non-collapse rules
 
@@ -76,6 +70,12 @@ Authors may add extra local representation factors only if the extension is publ
 
 ### C.2.7:5 - Archetypal Grounding
 A model-state cue can use a highly distributed representation and be obtained from an identified recorded state; a symbolic note can be low articulation if its semantics are still vague.
+
+**An announced address or a reading I choose?** Four lights can encode four states by lighting one. Eight can encode `8 × 7 / 2 = 28` states by lighting a different pair for each state. Both use a quarter of the lights. One active address identifies the first code’s state, while one fixed light read as off leaves three states open. In the second code, learning only that one specified light is on leaves seven possible partners. If the source always sends the lower address, receiving 7 identifies the other as 8. Yet to route alarms according to whether light 2 is on, that position alone suffices. The list `{2,7}` and vector `[0,1,0,0,0,0,1,0]` name the same pair in this order. Its meaning still depends on the decoder. Apply [§4.1.2](11-c-2-7---languagestaterepresentationfactorbundle-how-is-the-r.md#c27412---which-positions-must-we-record-before-we-know-the-rule) to the two rules below.
+
+For the pair code, take “any light in 1–4” and “any light in 3–6”. Either rule known in advance needs four fixed positions. Together they split the panel into four pairs. Record, for instance, positions 1–6. **Six** are necessary even though only two lights are on. If the supplier can instead send both active addresses, the operator can also try a rule outside this family. That changes the operation at the source. Compare its cost and availability before changing the recorder.
+
+The supplier might send just the two verdicts. Together they tell us whether any light in 1–6 was on. Can we tell whether light 1 was on? A negative first answer rules it out. But “yes, no” fits both `{1,7}` and `{2,7}`.
 
 Suppose a decision aid uses the eight-position code above. Lights 2 and 7 together denote one alarm state. The operator looks up the pair, then reads the procedure for that state. On a panel where each light announces an independent fault, the same two lit positions could call for two separate checks. The codebook tells the operator which reading applies here.
 
@@ -116,7 +116,7 @@ The triple is an FPF starting choice for :4.1.1, with bounded external compariso
 ### C.2.7:13 - Worked Examples and Factor Interaction Notes
 
 #### C.2.7:13.1 - Distributed but explicit
-The pair code in :4.1 is distributed. Publishing its unit order and complete decoding rule can make its interpretation highly articulated without changing the code's locality. A symbolic wrapper with an unspecified decoder would leave that interpretation unresolved.
+The pair code in §5 distributes the identity of the complete state across the two active positions. Together they identify one of 28 states. Knowing only that a particular light is on leaves seven possible partners. If the sender always reports the lower address, receiving 7 identifies the pair (§5). Publishing its unit order and complete decoding rule can make its interpretation highly articulated without changing the code's locality. A symbolic wrapper with an unspecified decoder would leave that interpretation unresolved.
 
 #### C.2.7:13.2 - Symbolic but still low-articulation
 A shift card tells the dispatcher to send the alert to `R2`. Two crew lists use that code, one for North and one for West. The symbol is legible on the card. To direct the call, the dispatcher needs the list in force for this shift and its entry for `R2`.
@@ -146,7 +146,7 @@ Check expression, closure, source and use on their own grounds (§4.2).
 A new factor needs its own question. Test it under §18.2.
 
 #### C.2.7:15.2 - Migration from alias-heavy prose
-Expand aliases before comparisons, Bridge claims or later use (§16.3).
+Recover the factors behind an alias when the comparison, Bridge claim or later use depends on them (§16.3, §18.3).
 
 #### C.2.7:15.3 - Boundary reminder
 A change of code can leave the permitted use unchanged. Check its conditions (§17.2).

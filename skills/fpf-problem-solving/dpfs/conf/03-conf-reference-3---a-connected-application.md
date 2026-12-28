@@ -1,0 +1,3 @@
+## CONF.Reference:3 - A connected application
+
+A funder wants to know whether at least eight of ten participants reached both agreed outcomes. Each outcome occurred for nine of the same ten. At most two missed either one. The funder can establish the minimum without learning anyone's pair of outcomes. For a minimum of nine the overlap matters. An authorised evaluator could return the threshold decision if it and prior reports together respect the terms. When one participant leaves and only their result is in doubt, that same decision may reveal it. Reconsider the question, audience and subsequent reporting before making a new promise. See [HLP.3 §4.3](../hlp/08-hlp-3---choose-prevention-that-preserves-participation.md#hlp343---compare-harm-and-opportunity-together).

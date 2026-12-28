@@ -15,7 +15,7 @@ Return the result the recipient needs. Who may act now can be decided from curre
 
 Before acting, establish the permission and conditions for the proposed work. At the next return, establish the subject’s state from evidence for that time. An event outside the selected work can change the state in the meantime.
 
-Do not use OPS.6 to design one universal workflow or case lifecycle, reconstruct a reusable Method from event data, or revise priority merely because the case is old. A change of label can leave the work untouched. An entry that enacts an authorized decision or records an established result can supply grounds for the change of state it reports. Use `A.15.7` for the general situation-responsive next-action Method, `A.3.1.MR` when reusable Method recovery from several performances is the actual question, and `OPS.7` when temporal or consequence evidence can change priority or an existing commitment.
+Do not use OPS.6 to design one universal workflow or case lifecycle, reconstruct a reusable Method from event data, or revise priority merely because the case is old. A change of label can leave the work untouched. An entry that enacts an authorized decision or records an established result can supply grounds for the change of state it reports. Use `A.15.7` for the general situation-responsive next-action Method, `A.3.1.MR` when the question is what reusable way the performance evidence supports, and `OPS.7` when temporal or consequence evidence can change priority or an existing commitment.
 
 #### OPS.6:0.1 - Working Distinctions
 
@@ -153,7 +153,7 @@ The continuation contract may authorize one bounded diagnostic, test, or repair 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
 | workflow transition equals progress | A representation substitutes for changed case state. | Establish what the transition means under the applicable rule. Use an authorized transition for an effect it brings about. For a claim about other work, establish its performance from suitable evidence. |
-| selected action equals Work | A choice or instruction becomes a performance claim. | Name performer and admit the dated Work separately. |
+| selected action equals Work | A choice or instruction becomes a performance claim. | Identify the performer and establish from evidence what they did and when. |
 | agent ran, therefore case advanced | Invocation and output hide authority, integration, and subject evidence. | Preserve episode, Work, artifact, test, integration, decision, and state distinctions. |
 | generic exception handler | One fallback overrides domain Methods and specialist returns. | Recover the applicable Method and exact unmet condition. |
 | chooser-performer collapse | Decision authority, assignment, capability, and performance become one relation. | Name and support each relation independently. |
@@ -178,7 +178,7 @@ The decision is how to continue a case after new facts while reporting a defensi
 
 In I73, such an arrangement can authorize log inspection, execute a diagnostic activity and route a failed or unavailable live verification. If its case contract already states the capture identity, evidence interval, external subject claim and receiving authority, it produces the same adequate continuation as OPS.6. A second contract would only add synchronization work. The residual arises when an engine's successful diagnostic activity is used as evidence that the physical installation is now restored. Sections 4.5–4.7 bind the operation's observation to its warranted subject-state claim: the capture shows a discrepancy; present field condition remains unresolved. Loss of contact stops the dependent action without invalidating independent laboratory work.
 
-That addition costs the domain mapping from execution outcome to observation and subject claim, a check of current permission, and a return the next participant can use. Use a sufficient direct procedure and its existing evidence. Additional logging is warranted when the receiving decision needs it and the cost or delay is acceptable within the applicable requirements.
+That addition costs the domain mapping from execution outcome to observation and subject claim, a check of current permission, and a return the next participant can use. Use a sufficient direct procedure and its existing evidence. Keep required records. For additional logging, weigh what it could contribute to the finding or decision against the work and delay.
 
 FPF `A.15.7` supplies situation-responsive steering and `C.11` the conditional comparison branch. DEMO helps distinguish production and coordination; software-runtime sources inform bounded automation and stopping. Their execution semantics, source-local roles and software evidence do not grant external domain authority. Reopen when the incumbent already preserves the same physical-subject and permission distinctions more cheaply, or changed evidence, permission or execution semantics defeats the current continuation.
 

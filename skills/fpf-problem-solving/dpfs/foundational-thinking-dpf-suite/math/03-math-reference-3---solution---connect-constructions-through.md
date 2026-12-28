@@ -6,7 +6,7 @@
 
 [MATH.1](14-math-1---build-a-mathematical-structure-of-composable-paths.md) starts with permitted elementary connections and constructs finite paths, identities and composition. Retaining a path can preserve the order and history that its final effect forgets. [MATH.5](16-math-5---extend-a-generator-assignment-while-preserving-oper.md) starts with assigned values for generators and obtains values for their composites while preserving the operations.
 
-When several descriptions should count as the same input, [MATH.2](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. A failed test supplies a distinction to restore.
+When several descriptions should count as the same input, [MATH.2](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) tests whether the required operation is independent of the representative. For a partially available operation, its availability can matter as much as its output. Follow the further equalities forced by the operations. If they conflict with a required answer or with availability, trace the conflict back to the identifications that forced it. Separate the inputs and retest where you have that freedom. Otherwise decide which requirement, if any, you can revise.
 
 [MATH.7](17-math-7---transport-a-mathematical-structure-through-a-biject.md) addresses a reversible change of representation. It constructs the operations in the new representation and carries results back. Renaming the elements while keeping an unsuitable operation can change the problem; the transported operation supplies the repair.
 

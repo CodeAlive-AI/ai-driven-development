@@ -37,12 +37,12 @@ Compose claims only after their meanings, subjects, scopes, intervals, authority
 
 #### SIE.6:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiving question and action.** State what the composed answer may change and which outcomes are acceptable: one qualified row, several rows, conflict, non-comparability, unresolved, or stop.
+1. **Name the receiving question and any action the answer must support.** State what the composed answer may change and which outcomes are acceptable: one qualified row, several rows, conflict, non-comparability, unresolved, or stop.
 2. **Identify the source claims.** Reference `SIE.2` rows and `SIE.4` correspondences. Record each proposition or data-derived claim, scope, interval/effectivity, units, status, uncertainty, derivation, source, and authority.
 3. **Bind the subject relation needed by the use.** Reference `SIE.5` when composition depends on claims concerning the same entity. For separately attributed claims about distinct subjects, preserve their subjects and attribution. Keep an explanation of unused identity only when it affects interpretation or later reliance. A correspondence alone does not establish subject identity.
 4. **Test comparability.** Decide whether claims use compatible concepts, subjects, grains, units, intervals, and observation/decision roles. Preserve non-comparability as a result.
 5. **Classify the claim relation.** Distinguish compatible conjunction, refinement, overlap, duplication, supersession under a justified rule, contradiction, non-comparability, and unresolved relation. For refinement, compare what the two claims permit for the same receiving question under the established interpretation. Match their subjects, meanings and applicable times or conditions. Show a case the proposed refinement admits and why every such case satisfies the earlier claim. To establish a strictly narrower answer, identify an answer to the receiving question that has been ruled out. A later report about a different time can instead supersede an earlier report for a current decision under the applicable rule.
-6. **Choose a bounded composition rule.** Examples include retaining all qualified claims, selecting one claim under an explicit domain authority/effectivity rule, deriving a new claim through a stated calculation, or returning conflict. Choose from the receiving operation. For a threshold, use the admissible joint values to bound the quantity that actually matters. For a common action, check that the same option is admissible across the cases the receiver cannot distinguish in time. For a list of individual claims, retain the distinctions needed to settle membership. Explain any loss that affects reliance.
+6. **Choose a bounded composition rule.** Examples include retaining all qualified claims, selecting one claim under an explicit domain authority/effectivity rule, deriving a new claim through a stated calculation, or returning conflict. Choose from the receiving operation. For a threshold, use the admissible joint values to bound the quantity that actually matters. For a common action, keep options the receiver can take under the terms in every case still indistinguishable at the decision. Check what evidence of the claims the receiver can pass on with that action. For a guarantee, require success in each of those cases. For a target fraction, apply the [same test as the recipient](21-sie-1---bound-the-receiving-use-and-semantic-contract.md#sie141---pattern-use-unfolding) to the results of the rule over the agreed population. [Which of those options can the participants carry out together?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain) For a list of individual claims, retain the distinctions needed to settle membership. Explain any loss that affects reliance.
 
    **Can one claim settle just one side of the question?** For the same subject and time, work out what must be true whenever the receiving test succeeds. A source that rules out a necessary condition can rule out a candidate even if it could never justify acceptance. To see what you still need, keep the source answer fixed and vary what the two rules treat differently. Which fact would separate all the cases that pass from those that fail? Check whether the receiver needs that distinction before seeking it (F.9:4.2, SIE.4).
 7. **Construct the qualified output.** Include the source claims or stable references, applied rule, any relied-on identity premise, derived value if any, provenance/trace, authority boundary, uncertainty, conflict/non-comparability status, and permitted receiving use.
@@ -53,7 +53,7 @@ Compose claims only after their meanings, subjects, scopes, intervals, authority
 
 | Composition position | Required content |
 | --- | --- |
-| receiving use | question, action changed, acceptable output branches |
+| receiving use | question, any action served, acceptable output branches |
 | source claims | propositions or data claims, meanings, subjects, scopes, intervals/effectivity, units, status, uncertainty, source and derivation |
 | identity premise | referenced `SIE.5` disposition when composition relies on identity; an explanation of unused identity only when it affects interpretation or later reliance |
 | comparability | compatible dimensions and any difference that prevents comparison |
@@ -141,6 +141,8 @@ The best-known line combines claim individuation, provenance, authority-aware da
 | MDM survivorship and golden-record practice | adapt only under direct authority | May supply an authoritative-value result for a bounded domain; SIE preserves its source and scope rather than generalizing it. |
 | last-write, average, or global source-rank defaults | reject as universal | Each may be a justified local rule, but none is semantically safe without compatible claims and authority. |
 
+**How much agreement does the buyer need?** In §5 one authoritative figure for free stock would let the buyer check several thresholds for the same product, pool and time. For one threshold, a bound can save the work of obtaining that figure. When the bound leaves the order open, ask about the reservations that could change the answer. Even agreement on eligibility can leave a choice of provider open. [Can the buyer give one instruction that will work?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain)
+
 Reopen when a source claim, identity premise, authority rule, interval, uncertainty model, or receiving use changes, or when representative conflict cases cannot be expressed without hiding action-changing information.
 
 ### SIE.6:12 - Relations
@@ -149,7 +151,7 @@ Reopen when a source claim, identity premise, authority rule, interval, uncertai
 - `SIE.4` supplies the qualified correspondences needed to compare claim predicates or values.
 - `SIE.5` supplies load-bearing subject identity dispositions; claim conflict does not alter those identities by itself.
 - `SIE.7` may implement the qualified composition rule but must preserve its branches and trace.
-- `SIE.9` exposes qualified views, plural claims, conflict, non-comparability, and incomplete-source states to the receiver.
+- `SIE.9` determines how to report qualified views, plural claims, conflict, non-comparability and incomplete information from a source under each recipient’s disclosure terms.
 - `SIE.10` tests the composition rule and negative branches. MDM, domain, and application owners retain truth, value, preference, authorization, and action.
 
 ### SIE.6:End

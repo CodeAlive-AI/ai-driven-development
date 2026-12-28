@@ -134,7 +134,7 @@ The Board authorizes four internal preparation days from the eight-day trial env
 
 If the service arrangement goes ahead, it needs the corresponding results from the platform provider, learning participants and service owner. OCE.9 can help obtain a complete organizational capability increment. Use the applicable HCD method and performance evidence for the required learning or transfer. Tool availability and course attendance alone establish neither transfer nor service delivery.
 
-A complete economic appraisal also needs customer time, vendor charges, financing and consequences for affected parties. Check the separate conditions on data use. If complete costing already makes the feasible service alternatives unattractive, the device-only course can settle the choice before a trial.
+A complete economic appraisal also needs customer time, vendor charges, financing and consequences for affected parties. Check the separate conditions on data use. If the cost comparison already favours device continuation over every feasible version of the proposed twelve-month service and the [comparison with licensing and exit](36-str-application-1---app-str-01---choose-sensorco-s-response.md#strapplication12---frame-the-uncertainty-and-preserve-a-serious-rival) still holds, the device-only course can settle the choice before a trial.
 
 #### STR.14:5.2 - A future provider does not solve today's conflict
 

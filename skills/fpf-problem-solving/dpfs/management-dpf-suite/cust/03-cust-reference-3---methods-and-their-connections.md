@@ -1,6 +1,6 @@
 ## CUST.Reference:3 - Methods and Their Connections
 
-The framework is a repertoire of related Methods, including a large immediately usable composition. CUST.1 supplies the whole customer-case continuation. CUST.2 through CUST.8 can be used independently when their problem is already bounded; they also supply developed contributions to CUST.1. Their numbers are addresses, not a compulsory production sequence.
+The framework is a repertoire of related Methods, including a large immediately usable composition. CUST.1 supplies the whole customer-case continuation. CUST.2 through CUST.9 can be used independently when their problem is already bounded; they also supply developed contributions to CUST.1. Their numbers are addresses, not a compulsory production sequence.
 
 | Current difficulty | Contribution and receiving connection |
 | --- | --- |
@@ -11,6 +11,7 @@ The framework is a repertoire of related Methods, including a large immediately 
 | Repetition depends on its author | CUST.6 establishes the method, preparation and support for another performer. For completed transfer check what that performer actually did. Failure may reveal a false family assumption. |
 | Growth appears attractive but its burden is unclear | CUST.7 compares complete provision over a stated population and period. The result can change the family, assistance, differentiation point or growth decision. |
 | A common change affects current users | CUST.8 constructs compatible customer continuations and an attainable transition. Its result changes the family and its support burden. |
+| Customers need to make changes themselves | [CUST.9](22-cust-9---let-customers-adapt-what-you-supply.md) works back from the changed result to the means of adaptation, the conditions of approval and the service the supplier must provide. Return the terms to family and delivery design. |
 
 Start with what the recipient needs to know or decide about the customer’s work. What must the provider supply if an input is missing? It may be responsible for establishing the input, entitled to request it from its owner, or able to use an earlier qualified result. This determines how far back to trace the operations in the delivery method. For a change to the shared offer, also trace which uses of that input in other configurations would be affected. Keep the distinctions that could change the decision or the reason the recipient must give. The actual work of one delivery and the method proposed for future deliveries can then be related through what was performed and what the method requires.
 

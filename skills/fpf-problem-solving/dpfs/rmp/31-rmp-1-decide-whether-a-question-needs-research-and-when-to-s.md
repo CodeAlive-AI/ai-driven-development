@@ -127,7 +127,7 @@ Use F.1 to select sources that bear on the answer. For a best-known current answ
 
 Recover the assumptions, conditions and support for each proposed answer. For a claimed improvement, compare the earlier limitation with what the new approach repairs and what it leaves open. Consult the earlier source if the comparison depends on it. Historical influence and evidence that the current approach works answer different questions. State trade-offs where alternatives improve different characteristics or identify what would distinguish them.
 
-Give the conclusion of the comparison and its consequences for the answer, applicability, remaining research question or stopping point. Use RMP.7 if a new corpus conclusion needs appraisal and synthesis. Use F.0.2 when the conclusion depends on a relationship between the concepts used in the sources. Recover what each means where it was used, establish which relationships hold, and follow their consequences for this research question. For a task to select a study design, use that conclusion to choose what must be observed or held constant. G.2 serves a broader, repeatedly refreshed SoTA collection under its declared CG-Frame. A sufficient comparison can finish here.
+Give the conclusion of the comparison and its consequences for the answer, applicability, remaining research question or stopping point. Use RMP.7 if a new corpus conclusion needs appraisal and synthesis. Use F.0.2 when the conclusion depends on a relationship between the concepts used in the sources. Recover what each means where it was used, establish which relationships hold, and follow their consequences for this research question. For a task to select a study design, use that conclusion to choose what must be observed or held constant. G.2 serves a broader, refreshable SoTA collection under its declared CG-Frame. A sufficient comparison can finish here.
 
 #### RMP.1:4.4 - Nearest Non-Members and Exact Returns
 
@@ -337,7 +337,7 @@ Apply the questions relevant to the branch taken. Use the membership and knowled
 | “One scientific method fits every question” | Historical, qualitative, observational, computational, experimental and synthesis questions can expose different errors. | State what criticism the answer must withstand. Use RMP.2 if the design still has to be selected. |
 | “The research result decides the action” | Evidence about a subject does not allocate decision authority. | Give the supported knowledge contribution to its user. For a decision, apply the values, conditions and authority governing it. |
 | “Not research” | The label leaves the useful work or available answer unspecified. | Give the relevant ordinary result, or identify the question, material and contribution needed. State what could reopen research membership when that is relevant. |
-| “Apply Frascati as a legal or prestige gate” | Its R&D-statistics purpose and sector rules do not define all holder-neutral research practice. | Use the five criteria as explicitly adapted assurance questions with stated limits. |
+| “Apply Frascati as a legal or prestige gate” | Its R&D-statistics purpose and sector rules do not define all holder-neutral research practice. | Use the four questions in §4.2. Section 4.6 explains how the five Frascati criteria inform them and where the comparison ends. |
 
 ### RMP.1:9 - Consequences
 

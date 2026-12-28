@@ -6,7 +6,7 @@
 
 ### MA.7:0 - Use this when
 
-Use this pattern when a cost, margin or other account differs from a comparison value and the explanation could change a response. Begin with the difference between those values before attributing it to performance.
+Use this pattern to explain a difference in cost, margin or another account, or to decide how to respond. Differences between components can offset one another even when the totals agree. Start with the values to compare and the question about them before attributing a change to performance.
 
 The pattern governs an explanation of an accounting difference. It returns a comparable basis, an adequate decomposition and supported or unresolved explanations of the causes that matter.
 
@@ -22,7 +22,7 @@ An arithmetic decomposition helps locate the difference. It does not by itself e
 
 Calling every adverse difference “inefficiency” can direct action at the wrong cause. Comparing unlike periods or definitions can create a variance that has no performance meaning.
 
-A decomposition with many small terms can also hide the consequential explanation. The task is to recover the comparison and investigate the causes that can change the response.
+A decomposition with many small terms can also hide the consequential explanation. Recover the comparison. Which components do you need to explain, and what difference could their causes make to the account you give or the action you take?
 
 ### MA.7:3 - Forces
 
@@ -40,7 +40,7 @@ Separate a genuine work or price change from a changed measurement or account bo
 
 #### MA.7:4.2 - Construct the intermediate accounts
 
-Choose the relationship producing both totals. For materials use output, resource requirement and price by product. For margin use recognised revenue less included costs on the same basis (MA.1, MA.3–MA.4). From plan to actual, [change one factor at a time](../../../sections/09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question) in a stated order and take adjacent differences.
+Choose the relationship producing both totals. To explain the cost of materials used in production, you may need output by product, material requirements per unit and the price of each material. For a purchase at a single rate per kilogram, multiply the quantity bought in kilograms by the rate in each account. For margin use recognised revenue less included costs on the same basis (MA.1, MA.3–MA.4). From plan to actual, [change one factor at a time](../../../sections/09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question) in a stated order and take adjacent differences.
 
 **Which intermediate accounts can we reconstruct?** For product mix, start from planned quantities, requirements and prices.
 
@@ -55,7 +55,7 @@ Recalculate paid blocks, reserves and commitments at each step. A change of mix 
 
 Ask what changed each consequential component. Compare operating evidence, terms and relevant conditions. Higher material use per accepted unit might follow a harder product mix, failed attempts, a measurement change or a process defect.
 
-Distinguish association and assigned arithmetic effect from a supported causal explanation. Investigate the rival explanations that would lead to different actions. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
+Distinguish association and assigned arithmetic effect from a supported causal explanation. Test plausible alternatives that could change the explanation you owe, the response or its justification. What would distinguish them in the operating records? If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
 
 #### MA.7:4.4 - Return the explanation and appropriate response question
 
@@ -100,7 +100,7 @@ The planned and actual totals are still 600 and 1,200, but the intermediate acco
 
 Thus 120 + 180 + 0 + 300 = **600**. At reference requirements the change in output mix accounts for the entire 180 aggregate usage component in the earlier calculation. The measured total of 300 equals the reference total for the actual mix. An overrun on A could still offset a saving on B. To judge usage by product, obtain a product-level observation or other grounds for the attribution.
 
-Now change actual consumption to **324** materials on that same actual mix. At the reference price, consumption costs 972, so usage contributes 972 − 900 = **72**. Actual price gives 1,296 and a price component of **324**. The total difference is 1,296 − 600 = **696**, reconciled as 120 volume + 180 mix + 72 usage + 324 price. Investigate the additional twenty-four materials through the operating records and competing explanations; their arithmetic cost does not establish a defect or assign responsibility.
+Now change actual consumption to **324** units of material on that same actual mix. At the reference price, consumption costs 972, so usage contributes 972 − 900 = **72**. Actual price gives 1,296 and a price component of **324**. The total difference is 1,296 − 600 = **696**, reconciled as 120 volume + 180 mix + 72 usage + 324 price. This settles the amount. To explain the extra 24 units of material, test competing explanations against evidence such as operating records (§4.3). The calculation alone establishes neither a defect nor responsibility for it.
 
 If evidence supports a persistent move toward product B, MA.5 can update the future composition and its resource consequences. The earlier forecast remains available for learning. A different decomposition order can move interaction amounts between components, while the total and the need for causal evidence remain.
 
@@ -128,13 +128,13 @@ A zero residual means the components account for the whole numerical difference 
 
 The user can respond to a difference with a more specific question and can avoid mistaking account changes for operating performance. A provisional explanation can support useful inquiry.
 
-The result may stop short of a causal conclusion. Its next evidence demand should be proportionate to the decision the explanation can change.
+The result may stop short of a causal conclusion. Carry out any required investigation. For additional work, [weigh what you could learn for the explanation or decision against the cost, delay and work displaced](../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua42---compare-attainable-inquiry-with-its-receiving-value).
 
 ### MA.7:10 - Architectural Rationale
 
 Comparison, decomposition and explanation are separated because each can fail independently. An account can be comparable yet poorly decomposed, or perfectly decomposed yet causally misunderstood.
 
-A routine variance report is sufficient when its definitions and explanations remain adequate. A deeper resource model or inquiry is justified when a plausible alternative would change the response.
+A routine variance report is sufficient when its definitions and explanations remain adequate. A more detailed resource model or further inquiry may be needed to distinguish causes even when the response is settled. If the question concerns only the amount, a reconciliation can suffice.
 
 ### MA.7:11 - SoTA-Echoing
 
@@ -142,7 +142,7 @@ The selected line combines resource-based accounting with explicit numerical dec
 
 ACCA's [flexible-budget treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html) develops the reference account at actual activity while retaining fixed and stepped behavior. Its [materials mix and yield treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/mat-yield.html) develops intermediate accounts and the relation of a variance to its subdivisions. That treatment concerns the mix of input materials; §5.2 applies the accounting construction to the mix of output products. The objects and reference requirements must remain explicit.
 
-§§4.1–4.3 separate comparable values, the construction of arithmetic components and supported explanations. The intermediate accounts identify the mix contribution to the aggregate difference. A zero net residual leaves possible offsetting changes within the individual products. Their construction warrants the numerical division, while a cause or responsibility judgement requires further evidence. Reopen the explanation when changed mix, definitions or operating evidence defeats its comparison or cause.
+§§4.1–4.3 separate comparable values, the construction of arithmetic components and supported explanations. The intermediate accounts show how much of the difference comes from the change in output mix under the chosen convention. For the actual output mix, an overrun on one product may offset a saving on another, leaving zero net usage variance at reference prices. The calculation establishes the amounts. A claim about cause or responsibility needs further evidence. Reopen the explanation if a change in mix, definitions or operating evidence undermines the comparison or the proposed cause.
 
 ### MA.7:12 - Relations
 

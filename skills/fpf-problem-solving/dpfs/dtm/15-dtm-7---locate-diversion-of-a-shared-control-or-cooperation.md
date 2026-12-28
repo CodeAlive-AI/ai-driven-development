@@ -75,6 +75,8 @@ Only the first warrants the diversion account as stated. The others can still re
 
 Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
+Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. If their outcomes are missing, could the possible results for them reverse the comparison? A difference among reported successes alone cannot answer that question.
+
 Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
 The comparison must not assume the distinction it is meant to establish. If the only reason a method is labeled unreliable is that it is unfamiliar, filtering that label cannot validate the diagnosis.

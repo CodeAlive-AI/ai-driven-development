@@ -91,7 +91,7 @@ Compare the obtained exchange against the joint conditions and the required resu
 
 #### MMP.18:4.5 - Combine uncertainty without duplicating information
 
-When components are probabilistic, identify the joint event or quantity the recipient needs. Construct enough of the dependence between shared and component-specific quantities to obtain or bound it. Marginals determine the sum of expectations for integrable contributions regardless of their dependence. A probability that both exceed their limits can depend on their joint law. Use a supported mechanism, conditional law or bound for the dependence that matters.
+When components are probabilistic, identify the joint event or quantity the recipient needs. Construct enough of the dependence between shared and component-specific quantities to obtain or bound it. Marginals determine the sum of expectations for integrable contributions regardless of their dependence. A probability that both exceed their limits can depend on their joint law. Use a supported mechanism, conditional law or bound for the dependence that matters. For finite possibilities, place one weight on each jointly possible combination. Sum over combinations to recover each given marginal, then bound the total weight of combinations meeting the joint requirement (MMP.19:4.5).
 
 For components sharing z, one possible factorization is:
 

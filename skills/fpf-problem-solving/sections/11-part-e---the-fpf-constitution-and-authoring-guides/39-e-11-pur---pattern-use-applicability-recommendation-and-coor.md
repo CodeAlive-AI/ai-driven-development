@@ -159,7 +159,7 @@ The candidate pattern use, the earlier result episteme, a later reliance relatio
 
 #### E.11.PUR:4.3 - Coordination without forced order
 
-For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Two uses in the right order can concern different versions of the object. The order answers the sequencing question. Version compatibility can decide whether the resulting conclusion is usable. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
+For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Match the subject, version, conditions and time of each result to the next use. Could producing one input consume a resource or alter the evidence needed for another? Check that the participants can obtain the combination in time. Two uses in the right order can still concern incompatible versions. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
 
 ```text
 PatternUseOrderingModeValue = unordered | partialOrder | totalOrder
@@ -243,16 +243,16 @@ A changed closure can change readiness without changing the prospective dependen
 3. Inspect all five fit aspects. In ordinary use, keep them in one compact rationale. Under `relianceBearing`, materialize five separate findings and one applicability finding.
 4. Establish the aggregate applicability under `4.1`. A known `misfit` ends the applicability inquiry for that candidate under the inspected conditions.
 
-   If the aggregate is `insufficientBasis`, obtain missing information only when an attainable answer can change a worthwhile continuation; otherwise return the missing-basis boundary.
+   If the aggregate is `insufficientBasis`, make any required checks. For further inquiry, weigh what an attainable answer could add to the finding, its grounds or the decision against the full cost. State what remains unresolved.
 
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
-5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the receiving decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
+5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the required finding or decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
 6. Check whether each contribution is available or still to be obtained.
 7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
-   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result before requiring another use.
+   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result where it suffices. Check separately any fresh or independent work owed (§4.2.1).
 8. Return the applicability judgement, recommendation, reused result or coordination to its intended recipient in a form that recipient can use. When that is what the recipient asked for, the work can finish here. If a wider commission remains, apply the result in that work and obtain the remaining contributions. When a premise is missing, distinguish the work it prevents from work that can proceed.
 
    If proceeding without a new use serves best, existing obligations remain in force. A separate refusal document is unnecessary.

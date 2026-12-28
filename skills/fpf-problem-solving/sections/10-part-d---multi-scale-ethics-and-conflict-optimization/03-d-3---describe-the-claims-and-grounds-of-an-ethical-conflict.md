@@ -4,7 +4,7 @@
 > **Status:** Stable
 
 
-**Use this when.** A decision puts ethical claims about affected parties, activities or uses in tension and their incompatibility, trade-off or unresolved priority needs explaining. The claims can concern different constituents, overlapping populations or different uses of the same arrangement. State each concern in ordinary language.
+**Use this when.** You need to explain why meeting one ethical claim could put another at risk or why their priority remains unsettled. The claims can concern different constituents, overlapping populations or different uses of the same arrangement. State each concern in ordinary language.
 
 **Not this pattern when.** If only the ethical value frame is missing, use `D.1`. If only entry recognition is needed, use `D.2`. If D.3 has already described the conflict and the question is mediation or decision use, use `D.4`. If the question is bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance, use `D.5`. To decide which aim and arrangement to support before any conflict has been identified, use `D.6`.
 
@@ -64,7 +64,7 @@ Apply the C.2.1 identity test:
 - **ClaimGraph:** the claims about the affected entities, the conflicting sides and their tension, and the question for the next use. Where the description limits the cases to which those claims apply, identify its ClaimScope.
 - **effective ReferenceScheme:** the designation, interpretation, measurement, comparison, and evaluation rules needed to read those claims.
 
-Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Say that a later description revises or supersedes an earlier one only when a C.2.1 `EpistemeEditionRelation` is asserted. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
+Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Use `EpistemeEditionRelation` (C.2.1 §4.5) to establish that a later description continues the earlier one as an edition. To establish which description now governs a particular use, check the applicable rule or decision. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
 
 Use this content shape when a reusable record helps:
 
@@ -100,7 +100,7 @@ When a restriction on the whole description matters, `descriptionClaimScopeRef` 
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
-The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. Give positive grounds for parity if you claim it. An unsettled preference can leave the ordering unknown. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
+The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. If you claim two options are on a par, explain what gives sufficient reason for each, why they bear comparison on the matter at hand and why neither superiority nor equal worth describes their relation. Missing information alone leaves the comparison open. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
 
 #### D.3:2.3 - Add detail only when it changes the conflict or its next use
 
@@ -140,18 +140,18 @@ For a claim involving an episteme, trace how its claims, its use of sources, its
 
 ### D.3:5 - Archetypal Grounding (Worked Slices)
 
-**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness.
+**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness. Suppose the client has undertaken to reach people who request help.
 
 ```text
 Case: whether to accept the named consulting plan
 Scope: the proposed consulting work and the intended deployment it would enable
-Side A: the design could help the client project locate more of the intended population
-        value frame: client delivery edition 3;
+Side A: locating more of those who requested help could enable the client to serve them.
+        value premise (client delivery edition 3): each requester has a claim to the help the client undertook to deliver.
         consequence and horizon: greater reach during operation under the proposed design.
 Side B: the same capability risks disclosing the whereabouts of people who need protection
-        affected entity: the named affected population; value frame: project ethics edition 2;
+        value premise (project ethics edition 2): people at risk have a claim against revealing their location to those who could harm them.
         consequence and horizon: risk to rights and safety over the service life.
-Tension: wider coverage helps the client find people and can expose them to others. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
+Tension: the capability that helps the client reach more requesters could also reveal protected locations. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 
@@ -163,11 +163,11 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 
 **Joint incompatibility.** Three neighborhoods each have a claim to a separate hour-long visit from the same mobile clinic at their own site, under a stated equal-access rule. One crew has 150 minutes, including travel and setup. Each two-site itinerary needs at most 30 minutes for travel and setup, so the crew can serve any pair. The three visits alone require 180 minutes. No itinerary can provide them all within the window. Choosing which visit to defer needs an ethical and decision basis. If a common session is proposed, establish whether it would count under the rule and whether residents from the affected sites could use it.
 
-**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Add the exact fleet-membership relation because it locates the subfleet. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
+**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Identify which vehicles belong to the fleet and which operate under those conditions during the period in question. For a proposed deployment, state what use you assume. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
 
 
 
-**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. One side claims lower integration cost; the other claims unjust exclusion of affected suppliers under a named value-frame edition and horizon. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
+**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. Suppose the buyer must conserve a limited integration budget and give qualified suppliers a fair opportunity in this tender. A single interface could save integration work but exclude suppliers whose alternatives meet the stated need. Is the restriction necessary for that saving? Identify any value-frame edition used. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
 
 ### D.3:5.1 - Bias-Annotation
 
@@ -184,7 +184,7 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | CC-D3-1 | A reusable result is one C.2.1 episteme with one exact EntityOfConcern, ClaimGraph, and effective ReferenceScheme. Edition, form, carrier, and publication remain separate. | Makes the reference used by D.4 reidentifiable. |
-| CC-D3-2 | At least two sides each connect one ethical claim, affected entity, relevant relation such as membership, composition or exposure, or the applicable scope, value premise, consequence, and horizon. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
+| CC-D3-2 | Describe every side needed to explain the tension, at least two. Connect its ethical claim to the party affected, the way the effect reaches them, any relevant limits, the value premise and the consequence over the period concerned. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
 | CC-D3-3 | Any ClaimScope on the whole description remains separate from side-specific ClaimScopes and Work extents. | Prevents the description's coverage from replacing the scope of a side. |
 | CC-D3-4 | The tension names the sides and explains the incompatibility, trade-off, parity or unresolved tension relevant to the next use. A direct relation claim retains its predicate, participants, polarity or modality, and case basis or unresolved condition. An affirmative occurrence claim needs its obtaining basis; cite occurrence identity only when the receiving use needs it. | Prevents a reference field from manufacturing a fact in the situation. |
 | CC-D3-5 | Classification assertion, Method, Work, relation definition, relation occurrence, evidence episteme, evidence use, publication, form, and carrier remain separately typed when used. | Prevents the conflict description from absorbing neighboring objects. |
@@ -228,7 +228,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** ISO/IEC/IEEE 24748-7000:2022, Edition 1, published 2022-11, *Standard model process for addressing ethical concerns during system design* (`https://www.iso.org/standard/84893.html`; IEEE 7000-2021 remains the earlier lineage edition).
 
-**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. Its full life-cycle process and organizational apparatus are much heavier than one D.3 map, and official status does not make it the default method.
+**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. For a single conflict, an existing link between a value and the design choice it affects can suffice. Establish separately which processes the project must follow.
 
 **Decision, receiving locus, and reopen.** **Adapt** traceability from each value-frame claim to the affected design move and receiving decision in D.3:2.2-2.3; **reject** compulsory transfer of the full process. Reopen on a new edition or evidence that a lighter method gives better traceability.
 
@@ -236,7 +236,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** Atay Kozlovski, “Parity and the Resolution of Value Conflicts in Design,” *Science and Engineering Ethics* 28, 22 (2022), DOI `10.1007/s11948-022-00375-4`.
 
-**Selected contribution and limit.** The paper compares three VSD conflict approaches and argues that incommensurable values may stand in parity rather than in a better, worse, or equal ordering. It is a proposed repair, not a universal conflict-resolution procedure.
+**Selected contribution and limit.** The paper compares three VSD approaches to conflict and considers how qualitatively different designs favoured on different grounds can be on a par. Treat this as a proposal whose applicability needs an argument in the case at hand.
 
 **Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing all values onto one scale of evaluation in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
 

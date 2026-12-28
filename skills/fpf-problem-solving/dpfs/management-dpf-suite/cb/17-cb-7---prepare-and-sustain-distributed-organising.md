@@ -252,6 +252,6 @@ Reopen the arrangement when a relied-on relationship, participant commitment, ac
 - **CB.8** supplies usable participation rules and incident handling. **CB.13** establishes or repairs a missing shared decision mandate.
 - [OCE.2:4](../oce/24-oce-2---recover-current-organization-work-and-arrangement.md#oce24---solution) recovers actual work and relations. [LDR.1:4](../ldr/08-ldr-1---obtain-and-continue-the-leadership-contribution-need.md#ldr14---solution) develops the concrete enabling conversation, preparation and next episode.
 - [OCE.6](../oce/28-oce-6---establish-holder-assignments-and-enabling-relations.md) supplies effective assignments and enabling relations when needed; [HCD](../../human-capability-engineering-dpf-suite/hcd/_index.md) supplies the specific human learning or assessment contribution.
-- [ECO.7:4](../../eco/17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution) supplies rules for an actually constrained shared resource or maintenance contribution.
+- [ECO.7:4](../../eco/18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution) supplies rules for an actually constrained shared resource or maintenance contribution.
 
 ### CB.7:End

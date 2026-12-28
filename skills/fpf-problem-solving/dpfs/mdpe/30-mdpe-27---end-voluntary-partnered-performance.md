@@ -86,12 +86,12 @@ To assess the learner’s own cue or stop, distinguish what the learner supplied
 
 ### MDPE.27:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misreading | Consequence and repair |
+| Question | What to check or do |
 | --- | --- |
-| Finish the phrase before honouring a stop. | Honour the present choice immediately and use the stopping action available. |
-| Release every contact instantly, whatever its role. | A lift or dependent lean needs its practiced disengagement. Obtain the technique before attempting the action if the pair lacks it. |
-| A good final shape proves the encounter ended. | Check whether the demand ceased, unwanted contact ended and each person had an onward choice. |
-| Rehearse the participant when the exit is missing. | Identify a usable route or have the responsible organizer address the obstacle. |
+| May I finish the phrase if my partner asks to stop now? | No. Honour the request immediately and use the stopping action available. |
+| Should all contact end at once? | Release unwanted contact as soon as bodily support permits. A lift or dependent lean needs its practised disengagement. Obtain the technique before attempting the action if the pair lacks it. |
+| Does a good final shape show that the encounter ended? | Not by itself. Check whether the demand ceased and unwanted contact ended. Separately, could each person move on as they wished? |
+| Can more rehearsal clear a blocked exit? | No. If a way out is needed, identify a usable route or have the responsible organizer address the obstacle. |
 
 ### MDPE.27:9 - Consequences
 

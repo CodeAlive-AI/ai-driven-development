@@ -70,7 +70,7 @@ For each feasible alternative, compare the received contribution, the burden on 
 
 Separate the resource comparison from the funding mechanism. Membership dues, voluntary contributions, grants, paid services and commercial sponsorship can fund similar work while changing who can enter and whose interests receive attention. Explain these effects to affected participants. A group can choose mutual provision without becoming a business, and a commercial programme can pay for work while retaining a voluntary discussion space.
 
-Use [OPS.14 (OPS.14:4)](../ops/47-ops-14---relate-throughput-cash-and-operating-consequences.md#ops144---solution) for an unresolved operating and financial comparison. It follows the alternatives through actual resource use, displaced work, payment timing and funding. MA supplies the cost relations. A favourable total at the end of a quarter does not pay an earlier room deposit.
+Use [OPS.14 (OPS.14:4)](../ops/48-ops-14---relate-throughput-cash-and-operating-consequences.md#ops144---solution) for an unresolved operating and financial comparison. It follows the alternatives through actual resource use, displaced work, payment timing and funding. MA supplies the cost relations. A favourable total at the end of a quarter does not pay an earlier room deposit.
 
 Choose with the authorised parties. State any loss the parties accept: fewer sessions, paid coordination, a narrower response promise or less sponsor reporting, for example. Keep the alternative or missing decision that would reopen the choice. Participation in an activity alone does not authorise the organiser to accept a new obligation on members' behalf.
 
@@ -82,7 +82,7 @@ Distinguish an invitation to contribute from an accepted assignment. Ask what a 
 
 Agree how benefits and costs are shared. Explain who can use the result, whether someone pays for privileged access, what a sponsor receives and how contributors are credited. Bring a contested distribution to those with the relevant mandate. Agreement can include an accepted asymmetry, such as an employer paying while independent practitioners receive open guidance; equal contributions are not a prerequisite.
 
-When use and renewal of a shared resource are the difficulty, use [ECO.7 (ECO.7:4)](../../eco/17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution). Its arrangement connects access, use, upkeep, observation, response and adaptation. CB.13 supplies a missing community mandate; resource owners retain their actual rights. A majority vote among users cannot grant access that the owner has not provided.
+When use and renewal of a shared resource are the difficulty, use [ECO.7 (ECO.7:4)](../../eco/18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution). Its arrangement connects access, use, upkeep, observation, response and adaptation. CB.13 supplies a missing community mandate; resource owners retain their actual rights. A majority vote among users cannot grant access that the owner has not provided.
 
 Make sponsor influence legible. Agree who selects activities, who controls contributed material and what information may be returned. Provide a way to raise a conflict without risking loss of ordinary participation. If a proposed condition changes the original offer, return it to affected people before relying on their earlier agreement.
 

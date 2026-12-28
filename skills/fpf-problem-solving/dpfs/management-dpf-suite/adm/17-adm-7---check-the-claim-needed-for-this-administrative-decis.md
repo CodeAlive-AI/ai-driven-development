@@ -44,11 +44,11 @@ Specify what needs to be true, for whom or what, under which relevant rule and t
 
 Consider the consequences of a mistaken positive or negative answer for this use. That consequence helps identify the applicable evidence requirement and any needed specialist contribution; it does not authorize the handler to invent a numerical confidence threshold.
 
-For example, proving that a claimant has an effective assignment does not prove that a particular expense falls under it. Checking the expense's category does not establish that it has not already been reimbursed. Select only the claims actually required for the receiving action.
+For example, proving that a claimant has an effective assignment does not prove that a particular expense falls under it. Checking the expense's category does not establish that it has not already been reimbursed. Select the claims needed for the requested finding, action or prescribed check.
 
 #### ADM.7:4.2 - Match available evidence to the claim
 
-Use an applicable existing result when it suffices. Before commissioning another check, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns this person, expense, grant or provider attempt.
+Use an applicable existing result when it suffices. Carry out any prescribed check. Before commissioning an additional one, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns this person, expense, grant or provider attempt.
 
 Distinguish the source's identity from the truth of its content. A signed record can support an origin claim while leaving scope, effective date or substantive correctness disputed. [FPF A.10][A10] supplies source recovery and bounded reliance when that account needs to remain inspectable; it does not perform the domain check.
 
@@ -72,7 +72,7 @@ Return the substantive result in ordinary language and retain distinctions the r
 | Evidence supports the negative condition | Apply the service rule's response to that established negative result. |
 | The evidence is insufficient or conflicting | Report what remains uncertain. Use any directly obtainable evidence or seek the specific competent contribution that would resolve it. |
 | The chosen check is inapplicable | Choose the check that actually answers the claim, or return the missing method; an irrelevant test supplies no positive or negative answer. |
-| The check cannot currently be performed | Use an adequate existing result or separately permitted alternative if available; otherwise report the unavailable check and dependent action. |
+| The check cannot currently be performed | Use an adequate existing result or alternative if the governing procedure allows it; otherwise report the unavailable check and dependent action. |
 
 An unavailable mechanism is a fact about checking, not a negative answer about the claimant. A policy may prescribe refusal or deferral when evidence is missing, but that disposition still differs from proof that the claim is false.
 
@@ -94,7 +94,7 @@ The existing appointment decision covers Elena and the trip date. The handler re
 
 The payment log contains an earlier instruction for the same expense, but its effect is unknown. The missing claim is now precise: was that expense already reimbursed by this attempt? A bank or payment-provider effect inquiry can answer it. Another receipt upload cannot.
 
-The provider confirms that the earlier instruction failed before any credit. That result supports the negative answer to “already reimbursed by this attempt”; the handler still checks the actual policy's required coverage of any other possible reimbursement. Suppose the adequate case records establish none. The finance approver can now make the required decision. The provider then performs any authorized payment.
+The provider confirms that the attempt failed before any credit. That answers the question about this attempt so far. The handler also checks for reimbursement by any other route the policy covers. Suppose the records establish none. Before authorizing a new payment, the finance approver establishes that no earlier instruction can still pay for this expense ([ADM.10 §4.4](20-adm-10---reconcile-administrative-obligations-performance-an.md#adm1044---select-the-correction-that-matches-the-discrepancy)). The provider performs the authorized payment.
 
 If the earlier effect remains unknown, the handler preserves that uncertainty. A potentially duplicate payment waits for recovery under ADM.9–ADM.10.
 
@@ -124,7 +124,7 @@ The pattern assumes access to applicable criteria and qualified sources. It cann
 
 **Unknown means false** turns unavailable evidence into an accusation or an incorrect case account. Preserve uncertainty while applying the policy's actual response to missing evidence.
 
-**Check everything again** ignores adequate existing results. Recheck only a claim whose receiving use or relevant condition has changed.
+**Check everything again** ignores adequate existing results. Perform any required repeat. Otherwise reuse an adequate result while its grounds still hold for this use.
 
 ### ADM.7:9 - Consequences
 

@@ -56,7 +56,9 @@ Choose a feasible comparison: continuing the present arrangement, using an avail
 
 A difference is meaningful only against that comparison. If a provider bears a conversion cost in one arrangement and the customer bears it in another, keep both allocations visible. Do not place the cost in an unnamed total and then attribute the resulting advantage to each participant.
 
-When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. A new investigation is useful only if its result could improve the receiving decision enough to warrant its cost.
+For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use.
+
+When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. Complete any required check. For optional investigation, weigh what it could add to the finding or decision against its cost.
 
 #### DTM.1:4.4 - Relate continuation to consequences
 

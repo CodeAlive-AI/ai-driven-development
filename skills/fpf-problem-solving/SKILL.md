@@ -1,13 +1,13 @@
 ---
 name: fpf-problem-solving
-description: "Apply the First Principles Framework (FPF) Library, Core and 36 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Check what a score or progress signal guarantees, why the same settings give different results, whether replacing a slow component will help, or why an urgent fix did not hold. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
+description: "Apply the First Principles Framework (FPF) Library, Core and 38 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Check what a score or progress signal guarantees, why the same settings give different results, whether replacing a slow component will help, or why an urgent fix did not hold. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
 ---
 
 # First Principles Framework (FPF) Library
 
 ## When to use
 
-Use the local Core (`sections/`) and 36 domain frameworks (`dpfs/`) to do any of the following.
+Use the local Core (`sections/`) and 38 domain frameworks (`dpfs/`) to do any of the following.
 
 - Apply or explain a named pattern, check a source, or revise reasoning after a correction
 - Choose between real alternatives, test a cause, reconsider a decision or make advice actionable
@@ -66,11 +66,11 @@ A DocID shows entries and methods. For a whole Suite try `Management`, `Engineer
 | **Strategy and goals** | STR — direction, investment, business models, STR.18 · GOALS — OKR/CFR, achievement evidence (GOALS.2), shared capacity (GOALS.3), revision (GOALS.4), agent assignments (GOALS.7) |
 | **Operations and business** | OPS — service, queues, capacity · ADM — requests, permissions, obligations · CGOV — governance · MA — accounting, costs, forecasts · FIN — corporate finance · MKT — markets, offers, distribution · CUST — repeatable offerings · EAM — asset renewal |
 | **People and organizations** | LDR — leadership · CB — communities · OCE — organizational change · HRM — workforce, selection, reward |
-| **Engineering** | SYSE — system and use concepts, architecture, build/buy/reuse (SYSE.24), integration · KCAE — documentary knowledge and search · SIE — semantic integration · CAD — control architecture, planning, feedback · MNT — maintenance and restoration |
+| **Engineering** | SYSE — system and use concepts, architecture, build/buy/reuse (SYSE.24), integration · KCAE — documentary knowledge and search · CONF — protect confidentiality in shared work · SIE — semantic integration · CAD — control architecture, planning, feedback · MNT — maintenance and restoration |
 | **Software** | SYSE.6:4.1 architecture decision · SYSE.6:4.4 compare software styles by mechanism · SYSE.54 EventStorming · SYSE.Reference:5.2 delivery and recovery across stages · SYSE.31 CI and flaky feedback · SYSE.34 migration · SYSE.35 release exposure · SYSE.36–SYSE.37 objectives and alerts · SYSE.38 restoration · SYSE.40 overload · SYSE.41 deployment |
 | **AI agents** | SYSE.44 split and recombine work · SYSE.46 evaluate an agent with its support · SYSE.47 repair a procedure · SYSE.52 working material · SYSE.42 tool use · SYSE.43 external memory |
 | **Foundational thinking** | MATH — mathematical objects, proofs · MMP — mathematical modeling of a subject question · PHY — physical accounts and idealizations · CMP — algorithms under correctness and resource conditions · NOT — notation: tables, diagrams, formulas people can read, trace and change |
-| **Human capability** | HCD — human capability development: what to teach for later work, programmes, feedback, assessment, transfer · SOM — somatic movement, effort and coordination |
+| **Human capability** | HCD — human capability development: what to teach for later work, programmes, feedback, assessment, transfer · SOM — somatic movement, effort and coordination · HLP — health and participation in meaningful life |
 | **Decisions and research** | PSDA — decision design: reformulate the problem, construct alternatives, compare consequences and uncertainty · RMP — research method: frame and design research, criticize evidence, synthesize studies (RMP.7) |
 | **Explanation and narrative** | EXD — explanation design: what the recipient needs explained, examples, repair in dialogue · NSTD — followable narratives and working accounts that keep relations, uncertainty and source returns |
 | **Economics and finance modeling** | ECO — exchange, commitments, incentives, shared resources, coordination · FDM — financial positions, rights, obligations, payment flows |
@@ -177,7 +177,7 @@ citations and editions, and `library/CHANGELOG.md` for upstream changes.
 ## Attribution and license
 
 Adapted from the *FPF Library* by Anatoly Levenchuk ([ailev/FPF](https://github.com/ailev/FPF), upstream
-commit `891e266e252832781c8ffc078cddff0eb0a77958`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+commit `e63a5140c4c2a88a604bbf739677adb742bd0ecc`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 split into section files with generated indexes and local links; routing and an extended Map C based on
 Anatoly Levenchuk's cheatsheet added. Not endorsed by the FPF author. Full
 notice and the list of changes: [README.md](README.md#license). Skill packaging and scripts: MIT.

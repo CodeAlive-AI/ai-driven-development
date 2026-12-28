@@ -41,7 +41,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-Distinguish what holders can do alone or together. To show that a holder can block an otherwise attainable act, establish a route with their support and rule out every permitted route without it. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
+Distinguish what holders can do alone or together. Is the proposed outcome attainable? If so, is a holder’s support necessary? Identify the act that would count as support. Could any permitted route succeed without that act? To show that the holder can block an otherwise attainable outcome, find one course of action open to them that prevents it whatever the others may permissibly do. Each choice must be possible in time on the information then available. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 

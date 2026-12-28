@@ -1,6 +1,6 @@
 ## DTM.Reference:5 - What counts as a useful result
 
-A first result can be a bounded relation with a discriminating next observation. More detailed modeling is useful when it changes a feasible choice.
+A first result can be a bounded relation with a discriminating next observation. More detailed modeling can help when it changes the explanation, prediction or choice.
 
 For a connected use, ask:
 

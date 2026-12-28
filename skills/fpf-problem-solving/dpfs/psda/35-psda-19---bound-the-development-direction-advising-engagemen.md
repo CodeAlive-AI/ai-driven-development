@@ -49,7 +49,7 @@ A consultant can supply this advising contribution or perform a different profes
 
 Distinguish client, sponsor, developing subject, recipient and holder of a choice where the difference affects service, disclosure, protection or action. One participant may fill several positions. Establish those positions from the terms and actual circumstances. Payment or a signature may establish one fact while leaving another open.
 
-A useful question might be: “For Mira's own development choice over four months, help her compare directions for contributing to cross-disciplinary review; her employer's later assignment decision remains separate.” If the recipient or intended use is unknown, report the gap. If the task is a direct inquiry, return its result to the relevant use.
+If the recipient or intended use is unknown, report the gap. If the task is a direct inquiry, return its result to the relevant use. See §5.1.
 
 #### PSDA.19:4.2 - Bound the service by competence and applicable duties
 
@@ -59,7 +59,9 @@ Apply the professional and local requirements governing this service, jurisdicti
 
 Identify what the adviser is qualified to judge and which specialist premises the advice needs. Reuse applicable results, including those the adviser can competently establish. For missing human-development, organizational, technical, safety, legal, financial or other specialist work, use A.15.9 to establish what the engagement requires. Use C.11.DUA for the decision to extend the inquiry. For a question about the service boundary, return that boundary. When advice is requested and permitted, give the conclusion supported by current premises and identify any material gap. Attribute a supplied conclusion to its qualified source.
 
-For human career services, [NCDA's 2024 Code of Ethics, A.2, A.10, and E.2](https://www.ncda.org/aws/NCDA/asset_manager/get_file/3395) addresses informed participation, competent assessment and interpretation, and referral or closure. Apply the provisions governing the service in question. If a consent or capacity question exceeds the adviser’s competence, use an applicable qualified result or seek the needed help before relying on that condition.
+For human career services, [NCDA's 2024 Code of Ethics, A.2, A.10, D.2.d and E.2](https://www.ncda.org/aws/NCDA/asset_manager/get_file/3395) addresses informed participation, competent assessment and interpretation, and referral or closure. Apply the provisions governing the service in question. If a consent or capacity question exceeds the adviser’s competence, use an applicable qualified result or seek the needed help before relying on that condition.
+
+Under A.2.a, as appropriate before starting the working relationship, go over both parties’ rights and responsibilities with the client orally and in writing. Continue to discuss and document consent as the work develops. D.2.d requires both forms of review in consultation. Explain the purpose, costs, possible benefits and harms and the limits of confidentiality to everyone involved. Revisit consent before relying on a change in purpose or recipient (§5.1).
 
 #### PSDA.19:4.3 - Agree participation, information use, and disclosure
 
@@ -73,17 +75,21 @@ When a client declines an optional assessment or service, state what advice rema
 
 #### PSDA.19:4.4 - Treat conflicts before relying on the advice
 
-Identify material financial, provider, employment, organizational, or other interests that can distort the requested service. Make their treatment explicit under the applicable relationship: disclosure, changed scope, independent assessment, recusal, referral, or another qualified response.
+Identify material financial, provider, employment, organizational, or other interests that can distort the requested service. Address each before it can affect the work. If discovered later, check which proposals may have been omitted and which judgements need independent reconsideration. Choose the response under the applicable relationship: disclosure, changed scope, independent assessment, recusal, referral, or another qualified response.
 
 Check whether disclosure resolves the conflict under the applicable relationship. A sponsor’s instruction to conceal a material interest or exclude a serious alternative may prevent an independent comparison. State which service is blocked. The technical properties of the excluded direction need their own evidence.
 
-For management consulting, [ICMCI's competence framework v4.0, C.1.1–2, C.2.1, and E.3.5](https://www.cmc-global.org/sites/default/files/public/icmci_cmc002_competence_framework_version_4.0_1.pdf) addresses engagement scope, client involvement and financial conflicts. Apply the requirements governing the actual consulting relationship.
+For management consulting, [ICMCI's competence framework v4.0, C.1.1–2, C.2.1, and E.3.5](https://www.cmc-global.org/sites/default/files/public/icmci_cmc002_competence_framework_version_4.0_1.pdf) addresses engagement scope, client involvement and financial conflicts. Apply the requirements governing the actual consulting relationship. Ask how the client will participate in selecting the options and how to preserve objectivity during the assignment as well as in later approval, assessment or verification. See §5.2 and [PSDA.14 §4.1](30-psda-14---prepare-and-return-a-decision-support-recommendati.md#psda1441---recover-the-receiving-use-and-the-right-to-provide-this-advice).
 
 Preserve an independently qualified domain result within its established scope when a relationship conflict changes who may advise or how the result may be used.
 
 #### PSDA.19:4.5 - Distinguish AI assistance from an AI development subject
 
-When an adviser uses AI assistance, establish the permitted information use and the review required of the responsible professional. Under the [ICMCI AI Code v1.0, May 2026](https://www.cmc-global.org/sites/default/files/public/code_of_responsible_use_of_artificial_intelligence.pdf), sections 1.2, 2.2, 3.1–3.4, 5 and 7, the consultant retains professional responsibility and communicates material AI use and its limits to the client. Qualify specialist claims using evidence and competence relevant to their subject.
+When an adviser uses AI assistance, establish the permitted information use and the review required of the responsible professional. Under the [ICMCI AI Code v1.0, May 2026](https://www.cmc-global.org/sites/default/files/public/code_of_responsible_use_of_artificial_intelligence.pdf), sections 1.2, 2.2, 3.1–3.4, 5, 7 and 8, the consultant retains professional responsibility. Qualify specialist claims using evidence and competence relevant to their subject.
+
+Under §7.1 explain to the client when AI materially affects the advice, analysis or deliverables, what part the tools play, the risks and limits of their output, and how the client’s data will be used and protected. For uses involving personal data, profiling, automated decisions or other high-impact applications, §7.2 recommends explicit client agreement in advance. Address the use, the data and safeguards, and how the client can object or withdraw consent within the applicable obligations.
+
+Even with agreement, which data does the work require? Check that the proposed use is permitted and proportionate. Under §§8.1–3 protect personal data, limit retention and reuse, and check whether the processing could materially affect individuals’ rights or interests. In that case the code recommends a proportionate risk assessment and oversight. Keep confidential information out of a tool if its provider could store, reuse, train on or expose it without contractual and technical safeguards that prevent this. If a condition for the proposed use cannot be met, assess what assistance remains possible without it (§5.3).
 
 When AI is the developing subject, identify the model, scaffold, tools, allocation or composite arrangement being changed and its receiving environment. Establish who receives the advice and who can choose. Qualify the proposed change with applicable AI, engineering, operating and governance evidence. Use A.15.9 for an external result when needed.
 
@@ -101,15 +107,15 @@ PSDA.14 supplies the bounded recommendation when that question is current. The l
 
 #### PSDA.19:4.7 - Return the boundary and preserve actual closure duties
 
-Lead with the help available and its main limit. In Mira’s case, distinguish what the adviser can offer her from what the employer may receive.
+Lead with the help available and its main limit. For each recipient, derive what may be disclosed from the purpose of their involvement, the agreed service and the authority for that disclosure. Check what outstanding work or access survives closure. Where the sponsor and the person receiving help differ, state separately what each can expect.
 
-> We can help Mira compare review-development directions for her own four-month choice; the employer receives only the agreed service summary, not her private assessment material. A recommendation remains conditional on the missing representative-practice and transfer results, while the employer retains its separate assignment decision.
+**What choice can the client make after the help ends?** In career coaching or consultation, work with the client to clarify the problem, the change sought and the expected consequences of the proposed course. Which part of the next decision does the client want to handle personally? Work through what they can recognise, compare and reconsider with the support they will still have. What change would prompt them to revise their choice or seek help again? If independent judgement is at issue, let them try before suggesting the comparison. Distinguish deciding when to seek a specialist’s opinion from being able to produce that opinion (§5.1).
 
 If the service is blocked, identify the particular condition, such as mandate, competence, consent, conflict or disclosure. Name any limited help available and a qualified recipient for a referral when one is needed and known. A service blocker leaves the subject’s development possibilities a separate question. If evaluating them is also requested and permitted, use evidence about the subject and directions.
 
 Fit the explanation to the recipient’s use. Use PSDA.14 and the applicable receiving-use guidance when preparing an intelligible recommendation. Establish subsequent understanding, consent, choice, implementation or effect from evidence of each when the task calls for it.
 
-After delivering the return, continue contact, referral, confidentiality, protection and closure duties where the professional relationship requires them. Use PSDA.15 for any needed follow-up. Existing evidence may settle a reassessment. If a new observation is needed, establish a feasible arrangement, including support for its timing. Reopen the affected condition when the recipient, purpose, competence, conflict, information use or professional basis changes in a way that matters.
+After delivering the return, continue contact, referral, confidentiality, protection and closure duties where the professional relationship requires them. Use PSDA.15 for any needed follow-up. Existing evidence may settle a reassessment. If a new observation is needed, establish a feasible arrangement, including support for its timing. Reopen the affected condition when the recipient, purpose, competence, conflict, information use or professional basis changes in a way that matters. For a transfer or referral under NCDA A.10.d, arrange the required handover with the client and the receiving practitioner, keep communication open and obtain the client’s written release for a transfer of records. Naming a possible provider alone does not complete that work.
 
 **Recognition and assurance.** Identify the recipient, subject, adviser, use, horizon and service limits, including the holder of any choice at issue. To rely on the engagement, establish the competence, participation, protection, information-use and authority conditions it requires. A proposal or statement of terms may leave compliance with one of those conditions open.
 
@@ -119,7 +125,7 @@ After delivering the return, continue contact, referral, confidentiality, protec
 
 This is a constructed case. Mira's employer funds four months of career-development advice. Mira asks a separate adviser whether to pursue cross-disciplinary review capability or a specialist engineering direction. The employer also wants information for a later staffing decision.
 
-The adviser first separates the intended uses.
+The adviser asks Mira what each direction would let her do and what would make her reconsider. They agree to compare both for the next four months. Her employer’s later choice of who will perform the work is a different commission (§4.1).
 
 | Participant or use | Bounded position |
 | --- | --- |
@@ -129,7 +135,11 @@ The adviser first separates the intended uses.
 | Personal assessments | Use within the qualified purpose and permitted disclosure basis. Employer funding leaves access to assessments a separate question. |
 | Employer-facing return | An agreed service summary, with no private assessment content unless a separate applicable basis permits it. |
 
-In this case the adviser is competent for the bounded career service. Specialist development and transfer assessments lie outside that competence. Mira accepts the service and the employer agrees to the disclosure limit. Existing information identifies both directions. The proposed transfer to independent review lacks qualified support. The adviser can return the service boundary in `:4.7` with that substantive limit. Obtain any HCD assessment the service agreement requires. For a proposed extension weigh its attainable contribution against the cost. A course recommendation still needs its own grounds.
+In this case the adviser is competent for the bounded career service. Specialist development and transfer assessments lie outside that competence. Before the service starts, the adviser goes over the terms with Mira orally and in writing (§4.2). Mira accepts the service and the employer agrees to the disclosure limit. Existing information identifies both directions. The proposed transfer to independent review lacks qualified support. By §4.7 the adviser can distinguish what Mira receives from what the employer may learn. Obtain any HCD assessment the service agreement requires. For a proposed extension weigh its attainable contribution against the cost. A course recommendation still needs its own grounds.
+
+> We can help Mira compare coordinating reviews across disciplines with developing her engineering specialty. She will choose. Recommending one over the other still depends on evidence about practice and transfer. The employer receives only the agreed service summary, not her private assessments, and retains the staffing decision.
+
+Suppose Mira later loses access to cross-team assignments. Can she identify which benefit now lacks support and compare the remaining opportunities? Ask what she would reconsider before naming the missing practice. She may decide to request a specialist assessment. Her choice to seek one would not establish that she could perform it herself (§4.7).
 
 The employer then requests raw assessment notes for staffing. That use and audience fall outside the agreed summary. The adviser withholds release until an applicable basis permits it and revisits the affected terms. Mira’s earlier assessments retain their established scope. Mira holds her development choice and the employer its staffing decision.
 
@@ -139,7 +149,7 @@ If the sponsor refuses any service except undisclosed assessment transfer, the c
 
 In a constructed organization case, a committee asks a consulting team to compare internal development, a provider arrangement, and mixed support for a ninety-day reliability need. The committee is the intended recipient and assumed authorized choice owner.
 
-One consultant has a material payment interest in the named provider. There is an independently qualified technical result about internal development. The consulting team has yet to recommend a course across the whole set. Apply the relevant conflict requirements before relying on that advice. Disclosure and independent comparison may suffice under one relationship. Another may require recusal or referral.
+One consultant has a material payment interest in the named provider. There is an independently qualified technical result about internal development. The consulting team has yet to recommend a course across the whole set. Apply the conflict rules before the consultant helps decide which providers to compare. If the list is already drawn up, would another offer have qualified? Disclosure and independent comparison may suffice under one relationship. Another may require recusal or referral.
 
 If the sponsor demands a concealed provider preference, identify the independent comparison as blocked under those terms. Retain the technical result about internal development. Technical feasibility of any other direction remains a separate question.
 
@@ -147,7 +157,7 @@ If the sponsor demands a concealed provider preference, identify the independent
 
 In a constructed AI case, an authorized operations team asks a separate advisory arrangement whether to tune a model, change its retrieval support, or alter human–AI allocation. The team receives the advice; the changed model or composite arrangement is the subject. The advisory service still needs its own scope and qualified technical inputs.
 
-The evaluation covers configuration A. The proposed configuration B changes tools and oversight. Return the supported result for A and identify the evaluation and safety conditions still unverified for B. Obtain any evaluation of B already owed. For extra work, weigh its contribution against the cost. A deployment recommendation needs grounds for that configuration. The adviser’s drafting tool leaves the client’s information-use restrictions in force.
+The evaluation covers configuration A. The proposed configuration B changes tools and oversight. Return the supported result for A and identify the evaluation and safety conditions still unverified for B. Obtain any evaluation of B already owed. For extra work, weigh its contribution against the cost. A deployment recommendation needs grounds for that configuration. The adviser’s drafting tool leaves the client’s information-use restrictions in force. Suppose the adviser plans to enter named employees’ performance records into that tool. Under the code in §4.5 the consultant should first seek explicit client agreement, explaining the data handling and how to object. If the client declines, or agrees but the provider may train on those confidential records, leave those records out of the tool and check whether the work can be done another way. Excluding those records says nothing about whether B can meet the service requirement.
 
 For contrast, “tell this unmanaged biological lineage which direction it should choose” supplies no lineage-local recipient or chooser. Return that attribution gap to the evolutionary account. A research team asking about a proposed intervention is a different recipient-owned case requiring its scientific, ethical, safety, and governance basis.
 
@@ -169,7 +179,7 @@ Identify whose question the advice serves, what disclosure is permitted and what
 2. **MUST** separate sponsor, client, recipient, subject, and chooser where the difference changes service, disclosure, protection, or authority.
 3. **MUST** bound the offered service, actual competence, applicable professional conditions, exclusions, and referral or closure requirements.
 4. **MUST** establish the grounds for the participation and information use in question. Where an authorization records the responsible person’s decision, check what it covers, who gave it and the conditions for relying on it. Assess any required capacity or understanding on grounds appropriate to that claim.
-5. **MUST** address a material conflict under the rule governing the relationship before relying on the requested advice. Disclosure is sufficient where that rule and the circumstances make it so.
+5. **MUST** address a material conflict under the rule governing the relationship before it can affect the service. If it has already done so, reassess the affected work before relying on it. Disclosure is sufficient where that rule and the circumstances make it so.
 6. When AI assists a performer, **MUST** identify the applicable professional and information-use conditions. When an AI configuration is the development subject, **MUST** qualify the technical claim about that configuration. Both questions can arise together.
 7. **MUST** support specialist premises with suitably qualified work and identify which claim a missing premise limits. Where a stronger conclusion needs work beyond the adviser’s competence, use a qualified external result or report the limit if it is unavailable.
 8. **MUST** distinguish an admissible engagement question from a warranted recommendation and each later authorized choice or realization.
@@ -208,9 +218,9 @@ Use PSDA.11’s receiving-use question with the professional conditions governin
 
 **Serious alternative and trade-off.** Generic authorization and a technically sound comparison can suffice for an ordinary local choice. They do not settle who receives Mira's assessment or how a provider interest affects the consulting relationship. At comparable intake effort, a question about the intended recipient and disclosure exposes that defect. An exhaustive diagnostic or facilitation engagement can be useful when it is the actual service, but adds burden without resolving a formed question more directly. The selected boundary trades a small amount of explicit agreement for a more usable and contestable service; the constructed cases do not establish measured effectiveness.
 
-**Professional source returns.** NCDA's 2024 Code, A.2, A.10, and E.2, informs the human career-service participation, assessment, and referral limits in `:4.2`–`:4.3`. ICMCI v4.0's identified engagement clauses inform client involvement and conflict treatment in `:4.1` and `:4.4`. These are bounded source contributions, not one universal professional code or a complete current certification standard.
+**Professional source returns.** NCDA's 2024 Code, A.2, A.10, D.2.d and E.2, informs the human career-service participation, assessment, and referral limits in §§4.2–4.3 and 4.7. [NCDA D.2.b–c](https://www.ncda.org/aws/NCDA/asset_manager/get_file/3395#page=16) calls for a shared understanding of the problem, aims and predicted consequences in coaching or consultation, and encourages self-direction. Asking what the client can reconsider later (§§4.7, 5.1) is our application, not a requirement to manage without help. ICMCI v4.0's identified engagement clauses inform client involvement and conflict treatment in `:4.1` and `:4.4`. We adapt these provisions to test whether the service can proceed and what can already be returned. These are bounded source contributions, not one universal professional code or a complete current certification standard.
 
-Section 4.5 of this method draws on the ICMCI AI Code v1.0 for the consultant’s responsibility, content review, information use and communication of material AI assistance. Apply those conditions in their professional scope. An evaluation of the developing AI configuration requires evidence about that configuration in its intended use.
+Section 4.5 of this method draws on the ICMCI AI Code v1.0 for the consultant’s responsibility, content review, information use, communication of material AI assistance (§7.1) and the distinct recommendation to seek prior agreement for specified uses (§7.2). Sections 8.1–3 govern what may be entrusted to a provider even with agreement. Apply those conditions in their professional scope. An evaluation of the developing AI configuration requires evidence about that configuration in its intended use.
 
 **Limits and reopen.** Apply the professional sources only where their scope or adoption is established, together with the actual local requirements. Reopen the affected boundary when those requirements, the service purpose, recipient, competence, conflict, or information-use conditions change, or when a less burdensome arrangement preserves the same protections and useful return.
 

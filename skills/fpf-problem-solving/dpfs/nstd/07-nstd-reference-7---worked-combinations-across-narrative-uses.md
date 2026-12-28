@@ -17,9 +17,9 @@ Order the teaching by the prerequisites learners need at each task. The sequence
 One possible construction follows.
 
 1. With NSTD.1, select content for the learner’s task. A first-use lesson may need the recognizable difficulty, the first operation and its result. Introduce another method when the result needs further work.
-2. With NSTD.2, place the necessary distinctions before an exercise relies on them, or provide the reference the learner is expected to use. Keep a usable return to source conditions omitted from the lesson.
+2. With NSTD.2, work back from the first inference the exercise requires. Supply what the learner needs by then, including any reference they are expected to use. If they must find a distinction themselves, let them try with that evidence before you name the distinction. Keep a usable return to source conditions omitted from the lesson.
 3. Use NSTD.3 to identify the connections learners need. When the session teaches application, have them use a pattern on a working question and produce the answer, recommendation or other result that question requires.
-4. Use NSTD.5 to choose an example or expression that draws attention to that connection. Preserve any source return needed for the task.
+4. Use NSTD.5 to choose an example or expression that draws attention to that connection. If noticing the connection is part of the task, save the cue for after the attempt. Preserve any source return needed for the task.
 5. Use NSTD.8 to design a short sequence around a recurring case, the application task and any reconstruction it requires, and the support required at that point. While drafting a slide, check whether its task uses a term or distinction before the lesson has made it available. An existing trial can supply separate evidence about what a learner encountered. Try the sequence where the learning question warrants it. Keep the route accessible when others need it for teaching or revision.
 6. With NSTD.6, assess whether the result answers the learner’s working question, and which parts of the work the learner did with the permitted help. To assess reconstruction as a separate objective, examine the connections the learner recovered. If an essential relation is missing, inspect the source selection, expression and return to the source.
 

@@ -8,13 +8,13 @@
 
 > **One-sentence summary.** Recover what one expression means in one exact source passage before comparing, translating, or reusing it elsewhere.
 
-Use `F.0.1` when a word in an already selected source may be read in more than one way and the reading can change the present answer or action. Name the exact source and edition, state the source-local meaning in ordinary language, and point to what in the passage supports it over the alternative. If both survive, check whether that affects the decision.
+Use `F.0.1` when a word in an already selected source may be read in more than one way and the reading can change the present answer or action. Name the exact source and edition, state the source-local meaning in ordinary language, and point to what in the passage supports it over the alternative. If several readings survive, check which answers or actions still depend on the difference.
 
 One sentence can answer a question about meaning. “In OMG BPMN 2.0.2, §10.1, *Process* names the flow elements describing how work is to proceed.”
 
 **What changes in practice.** The meaning and its source are inspectable from one statement. Add a formal result only when a named receiving use needs it.
 
-**Not this pattern when.** Use an already clear source claim directly when no lexical distinction changes the work. Use `F.1` when the open question is which sources can change the answer, `F.0.2` when several source ontologies must be compared for one receiving claim, and `F.18` when the problem is selecting an FPF term after the subject is settled. When the problem is not lexical, use the rule that defines or tests the exact entity, relation, claim, measurement, permission, or Work question. Use `F.9` only when an actual relation between already recovered source-local meanings is current.
+**Not this pattern when.** Use an already clear source claim directly when no lexical distinction changes the work. Use `F.1` when the open question is which sources can change the answer, `F.0.2` when several source ontologies must be compared for one receiving claim, and `F.18` when the problem is selecting an FPF term after the subject is settled. When the problem is not lexical, use the rule that defines or tests the exact entity, relation, claim, measurement, permission, or Work question. Use `F.9` to test a correspondence between recovered local meanings when the question depends on that relation.
 
 ### F.0.1:2 - Problem
 
@@ -39,8 +39,8 @@ Requiring a full source survey, durable cell, provenance record, reliance dispos
 1. **Name the question.** What does the reader need to understand or do, and what would reading this expression differently change? The question may concern the wording itself or something the passage describes.
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
-4. **Test the readings.** For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
-5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, carry them to the decision or name what would distinguish them. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
+4. **Find and test the readings.** If the meaning is uncertain, [find the action or relation in the source](06-f-2-source-local-term-harvesting-normalisation.md#f261---move-a--recover-the-basis). What could occupy the expression’s place in it? Recover [who or what can play that part](07-f-3---source-local-sense-clustering.md#f362---split-incompatible-argument-patterns), when and under what conditions. Does the passage describe what happens, what can happen or what someone must do? Substitute each plausible reading in the passages that rely on it, including any exceptions. For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
+5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, give any conclusion they all support. State what still depends on the reading and what would distinguish the alternatives. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.
 
@@ -54,9 +54,9 @@ When a source fixes a designed-versus-performed distinction or another time stan
 
 #### F.0.1:4.3 - Relate different local meanings only when the relation is current
 
-A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. A change of wording alone can concern designation. Compare the interpreted claims even within one source. Use F.9 for a proposed correspondence between two F.17 cells.
+A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. A change of wording alone can concern designation. Compare the interpreted claims even within one source. If the question requires an exact correspondence and the cells differ in their ReferenceScheme or LocalSenseClaim, test it with F.9. Two designations under the same scheme and sense claim need no such relation.
 
-The F.9 result states which two cells are related, what kind of relation obtains, how its endpoints are oriented, and what relation profile makes it true. When a receiving use is current, state a separate C.2.1 claim: what action is proposed, in which direction, under which correspondence rule, how much loss it tolerates, and whether the Bridge is suitable for that use. Changing this use claim does not change the Bridge. Neither the relation nor the claim by itself permits translation, substitution, or row membership, establishes reliance or authorization, or shows that the action occurred. A chain alone does not establish a direct relation between its endpoints.
+F.9 can leave the relation open or rule it out. For an established relation, identify the two cells, the kind of relation, the orientation of its endpoints and the profile under which it holds. When a receiving use is current, state a separate C.2.1 claim: what action is proposed, in which direction, under which correspondence rule, how much loss it tolerates, and whether the Bridge is suitable for that use. Changing this use claim does not change the Bridge. Neither the relation nor the claim by itself permits translation, substitution, or row membership, establishes reliance or authorization, or shows that the action occurred. A chain alone does not establish a direct relation between its endpoints.
 
 #### F.0.1:4.4 - Recover old Context-shaped artifacts only for a current reliance
 
@@ -88,7 +88,7 @@ When a current claim or action relies on it, recover only the values that use ne
 #### F.0.1:4.7 - Readable reasoning moves
 
 - **Local reading.** “This source passage uses *t* to mean *m*.”
-- **Durable address.** “This receiver will reuse that reading, so record it as an F.17 cell under the effective source scheme.”
+- **Durable address.** “This receiver needs to cite that exact reading independently of the text around it. Give it an F.17 cell under the effective source scheme.”
 - **Basis.** “This exact source episteme supports the cell through a current `LocalSenseBasisRelation`.”
 - **Cross-source relation.** “The two recovered cells stand in this stated F.9 relation under this relation profile.” When a receiving use is current: “A separate C.2.1 claim says whether that Bridge is suitable for this action, direction, correspondence rule, and tolerated loss.”
 - **No transitive shortcut.** Two established relations through an intermediate meaning do not establish a direct third relation.
@@ -157,14 +157,14 @@ Keep the formal reading and the open question separate.
 - **Direction check.** Preserve the direction and limits of the actual relation; a reverse or broader reading needs its own support.
 - **Chain check.** Keep intermediate meanings and accumulated loss visible; test a direct endpoint relation separately when needed.
 - **Contradiction check.** Incompatible relation claims about the same cells remain explicit rather than being averaged into a vague alignment.
-- **Row check.** A Concept-Set row needs the relation and bounded receiving-use judgment required by F.7 and F.9; a label or confidence level cannot admit a member.
+- **Row check.** A teaching contrast in F.7 can keep the entries distinct without asserting a relation. For a claim that relies on an F.9 relation, establish it and assess the intended use separately. Neither a shared label nor a confidence score can do that work.
 
 #### F.0.1:5.4 - Quick reference
 
 - **Ordinary result:** a plain account of the supported reading or the alternatives still open.
 - **Durable local meaning:** an optional F.17 `SchemeSenseCell`.
 - **Current support:** an optional obtaining `LocalSenseBasisRelation`.
-- **Different local meanings:** separate cells; use F.9 only for an actual relation.
+- **Different local meanings:** keep the readings distinct. Use separate cells when exact addresses are needed and F.9 to test a required correspondence.
 - **Source selection:** F.1; **synthesis:** F.0.2; **naming:** F.18; **subject reasoning:** the defining or testing rule for the recovered claim.
 
 > What does the reader need from this passage? Identify its source and edition, locate the expression and give the reading or readings the passage supports. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.
@@ -204,7 +204,7 @@ Keep the formal reading and the open question separate.
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Global term | A load-bearing word has no recoverable source reading. | Name the exact source and passage and state the local meaning. |
-| String-match identity | The same label in two sources is treated as one meaning. | Recover both meanings and use F.9 to test whether a relation obtains. |
+| String-match identity | The same label in two sources is treated as one meaning. | Recover both meanings. Test a correspondence under F.9 if the answer relies on one. |
 | Edition blur | A source is cited without the edition that fixes the reading. | Identify the edition and reopen only affected uses when it changes. |
 | Domain equals source | “Control” or another shelf label is treated as one vocabulary. | Identify the source or practice behind the label and state its claim. |
 | Time-stance confusion | A design description and a performed occurrence are treated as the same thing. | State the source-local distinction and any supported relation. |
@@ -217,7 +217,7 @@ Keep the formal reading and the open question separate.
 
 Local meanings become inspectable and revisable without forcing a global vocabulary. A reader sees when source selection, synthesis, naming, subject reasoning, or a cross-local relation is the next question. When one sentence and a citation answer the question, the reader can stop before preparing a reusable cell.
 
-Making the source, edition, passage, and meaning explicit takes judgment. Creating a reusable cell or establishing a relation takes additional work. Undertake it only when a later receiver needs it.
+Making the source, edition, passage, and meaning explicit takes judgment. Creating a reusable cell or establishing a relation takes additional work. Undertake it only when a present or later use needs it.
 
 ### F.0.1:10 - Rationale
 

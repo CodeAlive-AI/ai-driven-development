@@ -14,7 +14,7 @@ What mathematical result would answer the working question? Use MP-FRAME in the 
 
 The reference code **MATH** names this DPF. Its numbers are stable pattern addresses; § shows position in this edition. References such as B.5.RA and C.29.1 name patterns in [FPF](../../../sections/03-first-principles-framework-readme/_index.md). Use those patterns when the cited question arises.
 
-When a mathematical result changes a working method, FPF Core provides two further methods: [FPF B.1.5.CM](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/09-b-1-5-cm---construct-and-qualify-a-composite-method.md) helps resolve a proposed composition of methods; [FPF A.3.1.CC](../../../sections/05-part-a---kernel-architecture-cluster/25-a-3-1-cc---check-the-coherence-of-a-method-claim.md) helps locate an inconsistency between a method, its descriptions, the work performed and its supporting means.
+When a mathematical result changes a working method, FPF Core provides two further methods: [FPF B.1.5.CM](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/09-b-1-5-cm---construct-and-qualify-a-composite-method.md) helps resolve a proposed composition of methods; [FPF A.3.1.CC](../../../sections/05-part-a---kernel-architecture-cluster/26-a-3-1-cc---check-the-coherence-of-a-method-claim.md) helps locate an inconsistency between a method, its descriptions, the work performed and its supporting means.
 
 Open the cited publications for those pattern bodies. When using another edition, revisit your conclusion if a cited operation or condition has changed.
 
@@ -52,7 +52,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Thinking DPF*, [FPF Libra
 | 1 | [MATH.16 - Choose a Mathematical Construction from Its Required Maps (Universal Property)](12-math-16---choose-a-mathematical-construction-from-its-requir.md) | Stable | universal property; product; coproduct; pullback; function object; currying. What maps should a new object support, and how can that requirement select a construction? | MATH.2 for quotients; MATH.5 for generator extensions; MATH.7 for reversible representations; C.29 for interpretation in another subject. |
 | 2 | [MATH.17 - Construct Mathematical Spaces of Operations and Operations on Them](13-math-17---construct-mathematical-spaces-of-operations-and-op.md) | Stable | operations as objects; admissible functions; closure; higher-order operation; transformation law. How can a rule be constructed, combined or changed while retaining the consequence its use needs? | MATH.16 for function objects; MATH.1/.2 for retained steps or identification; MATH.18 for interpretation between accounts; C.29 for a working-method application. |
 | 3 | [MATH.1 - Build a Mathematical Structure of Composable Paths](14-math-1---build-a-mathematical-structure-of-composable-paths.md) | Stable | generators; paths; endpoints; identity; associativity. Which elementary steps can be composed? When do different sequences need to remain distinct? | MATH.2 when paths will be identified; C.29 when the construction represents another subject. |
-| 4 | [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) | Stable | quotient; congruence; equivalence; partial operation; refinement. Can these objects be treated as the same without losing a later operation or result? | MATH.1 when paths first need construction; MATH.6 for a counterexample to the proposed identification. |
+| 4 | [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) | Stable | quotient; congruence; equivalence; partial operation; refinement. Can these objects be treated as the same without losing a later operation or result? How much must I remember to keep answering after each change? | MATH.1 when paths first need construction; MATH.6 for a counterexample to the proposed identification. |
 | 5 | [MATH.5 - Extend a Generator Assignment While Preserving Operations (Homomorphism)](16-math-5---extend-a-generator-assignment-while-preserving-oper.md) | Stable | generators; relations; homomorphism; free structure; extension. How can a choice on generators determine an operation-preserving map on everything they generate? | MATH.1 for paths; MATH.2 when an extension must descend to a quotient. |
 | 6 | [MATH.7 - Transport a Mathematical Structure Through a Bijection](17-math-7---transport-a-mathematical-structure-through-a-biject.md) | Stable | bijection; transport; inverse map; isomorphism; domain of operation. How can a useful operation, law and answer be carried through a change of representation? | MATH.2 when identification is proposed instead of a bijection; C.29 for interpretation in another subject. |
 | 7 | [MATH.18 - Compare Mathematical Accounts through Interpretations](18-math-18---compare-mathematical-accounts-through-interpretati.md) | Stable | interpretation; primitive operation; preservation; reflection; round trip; equivalence. Which constructions, equations and maps transfer between two mathematical descriptions, and what can be recovered? | MATH.5 for generated interpretations; MATH.7 for bijective transport; MATH.2 for quotients; MATH.17 for transformations of operations. |
@@ -148,13 +148,13 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part A - Choose and relate constructions
 
-- [MATH.16 - Choose a Mathematical Construction from Its Required Maps (Universal Property)](12-math-16---choose-a-mathematical-construction-from-its-requir.md) (254 lines)
+- [MATH.16 - Choose a Mathematical Construction from Its Required Maps (Universal Property)](12-math-16---choose-a-mathematical-construction-from-its-requir.md) (248 lines)
 - [MATH.17 - Construct Mathematical Spaces of Operations and Operations on Them](13-math-17---construct-mathematical-spaces-of-operations-and-op.md) (203 lines)
 - [MATH.1 - Build a Mathematical Structure of Composable Paths](14-math-1---build-a-mathematical-structure-of-composable-paths.md) (185 lines)
-- [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) (252 lines)
+- [MATH.2 - Treat Objects as the Same While Preserving Operations (Quotient)](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md) (255 lines)
 - [MATH.5 - Extend a Generator Assignment While Preserving Operations (Homomorphism)](16-math-5---extend-a-generator-assignment-while-preserving-oper.md) (232 lines)
 - [MATH.7 - Transport a Mathematical Structure Through a Bijection](17-math-7---transport-a-mathematical-structure-through-a-biject.md) (212 lines)
-- [MATH.18 - Compare Mathematical Accounts through Interpretations](18-math-18---compare-mathematical-accounts-through-interpretati.md) (211 lines)
+- [MATH.18 - Compare Mathematical Accounts through Interpretations](18-math-18---compare-mathematical-accounts-through-interpretati.md) (213 lines)
 
 ### Part B - Construct and criticize arguments
 
@@ -162,7 +162,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MATH.4 - Construct a Witness by Induction](20-math-4---construct-a-witness-by-induction.md) (199 lines)
 - [MATH.12 - Extract a Construction from a Proof](21-math-12---extract-a-construction-from-a-proof.md) (243 lines)
 - [MATH.6 - Refute a Mathematical Claim with a Countermodel](22-math-6---refute-a-mathematical-claim-with-a-countermodel.md) (195 lines)
-- [MATH.20 - Bound a Mathematical Unknown by Comparable Constructions](23-math-20---bound-a-mathematical-unknown-by-comparable-constru.md) (238 lines)
+- [MATH.20 - Bound a Mathematical Unknown by Comparable Constructions](23-math-20---bound-a-mathematical-unknown-by-comparable-constru.md) (240 lines)
 
 ### Part C - Change a construction and develop its theory
 
@@ -171,6 +171,6 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MATH.8 - Generate a Solution Family by Symmetry](26-math-8---generate-a-solution-family-by-symmetry.md) (205 lines)
 - [MATH.9 - Determine Whether and How a Choice Rule Can Respect Symmetry](27-math-9---determine-whether-and-how-a-choice-rule-can-respect.md) (244 lines)
 - [MATH.10 - Improve a Mathematical Candidate or Derive a Necessary Condition by Admissible Variation](28-math-10---improve-a-mathematical-candidate-or-derive-a-neces.md) (224 lines)
-- [MATH.21 - Construct an Object through Convergent Approximations](29-math-21---construct-an-object-through-convergent-approximati.md) (203 lines)
+- [MATH.21 - Construct an Object through Convergent Approximations](29-math-21---construct-an-object-through-convergent-approximati.md) (205 lines)
 - [MATH.22 - Change Axioms and Trace Their Consequences](30-math-22---change-axioms-and-trace-their-consequences.md) (206 lines)
 - [MATH.23 - Develop a Conjecture by Changing a Construction](31-math-23---develop-a-conjecture-by-changing-a-construction.md) (240 lines)

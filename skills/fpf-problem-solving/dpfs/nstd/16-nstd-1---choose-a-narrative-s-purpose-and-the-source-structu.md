@@ -39,6 +39,8 @@ Suppose an automatic valve is designed to open when pressure exceeds a threshold
 
 When the reader needs an interpretation the material does not yet supply, use NSTD.9 to construct or compare accounts of the events, participants and meanings. Use an adequate diagram, chronology or interpretation directly. For fiction or a hypothetical scenario with undecided events, use NSTD.10 to develop what could happen under the selected premises. A discovered ambiguity or new possibility can change what the account needs to make available to this reader.
 
+**Which details earn a place?** Keep the events you have selected. Try changing when the reader learns what a participant knew, or whose view of the events comes first. Could the two tellings leave the reader with different grounds for the next inference, different expectations about a character or different choices about what to do? Work back to the first point in the telling where the difference matters. Look in the material for a detail that could distinguish the competing readings, even if it counts against your preferred one. Try bringing it forward, leaving a question open or making room for both readings. If uncertainty is part of the intended experience, which possibilities should the reader still see at that point? Compare what the resulting passage invites the reader to infer with what the source or the fictional premises allow (NSTD.3).
+
 The optional intake below can preserve the choices needed by a collaborator, a comparison of alternatives or a maintained collection. Include the details that change that use. The examples show how the same fields can serve different tasks.
 
 ```text
@@ -71,7 +73,11 @@ Use the following prompts where a choice remains open.
 
 1. Start with a difference the reader needs to recognize, an experience the work should invite or a choice the reader will face. Select material and relations that bear on it. For a factual or hypothetical account, make past events, live observations and proposals distinguishable wherever that matters. For fiction, keep the premises the brief fixes and make the creative choices it leaves open.
 2. If the narrative uses an architecture description, decision or observation, let the reader find the source whose structure or claim matters to that use. A direct explanation can refer straight to the subject material.
-3. Identify who will use the account and what needs to be known about its preparation. A role in `renderingContribution` can identify whom the plan considers eligible to prepare part of the account. To decide who can deliver it under the actual conditions, consider the access, time and skill the work requires. An agreed assignment can identify who is to prepare a particular part. To say who supplied a finished passage, trace the passage to the actual contributor and identify any tool that helped produce it. A finished text can warrant a judgement about its content while leaving its author open. Use `NSTD.4` for a consequential choice of voice or viewpoint and `NSTD.7` for planning or inspecting generated text. Use `A.2` or `A.2.1` for a precise system-role or assignment claim. Use A.13 and A.15.1 when the claim needs precise attribution of a dated Work occurrence.
+3. Identify who will use the account and what needs to be known about its preparation. In `renderingContribution`, distinguish an eligible contributor from one assigned to prepare a passage. To judge who can deliver it, check the access, time and skill it requires.
+
+   To attribute the passage, trace what each contributor supplied. Compare the instructions and source material with drafts and revisions or use other evidence of the work. If a tool contributed, identify it and trace its inputs and outputs. Which choices and words survived, and who made any selection or revision? Leave the attribution open where the evidence runs out. You can judge the finished account on its content even when its production history is unknown.
+
+   Use `NSTD.4` for a consequential choice of voice or viewpoint and `NSTD.7` for planning or inspecting generated text. Use `A.2` or `A.2.1` for a precise system-role or assignment claim. Use A.13 and A.15.1 when attributing a particular occurrence of Work to its performer on a given occasion.
 4. Test the selection against the reader’s purpose. Hold a reported part fixed and change how it fits the whole. Then keep the summary fixed and vary what it leaves out. Try changes together when they interact. If either change alters the requested answer or the grounds the reader needs, include the relevant relationship, establish it from a usable source or mark the limit. Stop when you can support the required answer over the promised range (Reference §1.1). Revisit these choices if the purpose or material changes.
 5. Read the draft with the listener's or reader's purpose in mind. What would a reader who followed it successfully be ready to understand or do? Compare that result with the original purpose, including any question about a whole, its parts or the relation between them. This can reveal a change of subject even when readers report no difficulty. If the work depends on a particular reading, establish what that reader understood and what else they knew or used. Apply `F.19:4.4` to a proposed warning. The optional `likelyMisreading?` field can preserve a consequential inference and its grounds for a collaborator.
 6. Identify where to find an omitted relation or what still needs investigation if the reader requires a stronger conclusion.
@@ -199,39 +205,41 @@ A seminar author is asked to tell a motivating story about trying FPF. What deci
 
 ```text
 NarrativePurposeIntake@FPFSeminarOrientation:
-  sourceBasisRefs: selected FPF pattern bodies and relation records
+  sourceBasisRefs: A.2.2 §§2.1, 3 and 7, applied to an invented case
   selectedSourceStructureRefs:
-    - EntityOfConcern discipline
-    - Problem frame and forces
-    - Solution as admissible move under conditions
-    - neighboring-pattern exits
-    - quality and improvement loop entry
+    - whether the order requires the team to work unaided or with a specialist
+    - pressure to accept an order on the strength of an earlier delivery
+    - the choices the team can make with the help available this time
+    - return to the work record to find out who made a choice
+    - reconsider the assignment when support changes
   sourceStructureSelectionRationale: the story needs a decision its audience cares about and a reason the selected method could help
-  sourceTemporalPosture: prospective planned learning route over current FPF source corpus
+  sourceTemporalPosture: a proposed seminar using the current capability pattern
   renderingMediationMode: direct-source-structure
   renderingContribution: the seminar author selected the team's decision about its next order as the opening
   intendedReaderOrListener: new FPF practitioner; team lead evaluating local adoption
   readerInterestOrUseHypothesis: reader wants a first usable route through FPF without learning every pattern first
   intendedReaderOrListenerUse: decide whether this method is worth trying on a question in their own work
   narrativePurpose: show how consulting a pattern could change a consequential decision
-  sourceReturn: selected FPF pattern body and relation record
+  sourceReturn: A.2.2 §2.1 for the contribution of assistance, §3 for the next assignment and §7 for a change in conditions
   additionalClaimQuestion: none unless the seminar makes assurance, policy, or affected-party claims
   refreshCondition: pattern conditions or audience work change, or the story loses its connection to the reader’s decision
 ```
 
-The story opens as the team accepts an order completed with a specialist. The lead is ready to assign the next one to the team. A colleague opens the capability pattern and asks which choices the team made this time and who will be available for the next order. On a comparable job the team made one of two choices unaided. Before assigning the next job, the lead checks whether the specialist can cover the other choice. The audience has a reason to try the pattern wherever a good delivery leaves the next assignment in doubt.
+The team has just filled an order with a specialist’s help. The lead is about to promise the same turnaround on the next one. A colleague opens A.2.2 and asks, “Who chose the material and the cutting speed last time?” The specialist chose both. On an earlier comparable job the team chose the material unaided. The only time the specialist can spare next week is a short call. Before assigning the order, the lead defers the promise. Can the team make both choices together this time, with advice on speed if the specialist can call in time?
+
+Who made the choices? Without that detail the same delivery fits a second story in which the specialist only checked the team’s decisions. Keep the events fixed. Open with the postponement and disclose the specialist’s part afterwards. We can now explain the delay. Tell us who chose the speed while the lead is still considering the request and pause there. We can try the pattern before we know what the lead did.
 
 For the motivating story, examine whether its audience can recognize the decision at stake and see what using a pattern might change for them. A reader can have good reason to leave the pattern aside. If the question is whether readers actually chose to try it, use evidence of their choices. A seminar can also be asked to teach application. For that additional purpose, have learners use the pattern to produce the result their task requires. Supply the pattern or the case when the later work supplies it. Leave selection to the learner when that choice belongs to the later work. Assess the result with the help the learner had.
 
-For a seminar draft produced with an LLM, specify the relevant contributions separately.
+Suppose the seminar author asks a language model to draft this opening. The author supplies the situation, including the next order and the specialist’s limited availability. The material and instructions given to the model contain no suggestion that the colleague should ask who made the choices. The first draft returned by the model introduces that question. The author keeps the question and adds the detail about the comparable job. With only the instruction and the final passage, we could not tell whether the model or the editor proposed the question.
 
 ```text
-renderingContribution: the generator supplied a draft. Attribute selection of passages or revision of the draft to a particular participant when the production history establishes it
-narrativeVoiceOrViewpoint: teacher-facing explanatory voice under NSTD.4
-generatedDraftInspectionRef: the NSTD.7 case that identifies the generated draft, source comparison and acceptance for its intended use; C.35 applies only when the result informs architecture work
+renderingContribution: the author chose the opening and added the detail about the earlier job. The language model proposed the question that the author retained.
+narrativeVoiceOrViewpoint: a seminar speaker addressing team leads (NSTD.4)
+generatedDraftInspectionRef: compare this draft with the source and the seminar purpose above. NSTD.7 §5.3 examines an outline for a different task, learning to select and apply a pattern.
 ```
 
-The same participant may operate the tool, choose the voice and be authorized to select the result. To judge fidelity, compare the draft with the selected material or use an adequate comparison already made.
+The same participant may operate the tool, choose the voice and be authorized to select the result. For fidelity to the source, use an earlier comparison if it covers this draft and the claims at issue. Apply C.35 when the generated result will inform architecture work.
 
 
 
@@ -335,9 +343,9 @@ Audience, purpose and source material jointly shape a narrative. The author can 
 
 Narratology distinguishes the story’s selected and organized events, the discourse through which it is told and its presentation. Cognitive studies examine event models, perspective and memory. Natural language generation distinguishes content planning, discourse planning and realization. These traditions help pose different questions about selecting material, ordering it, anticipating a possible reading or producing wording. Use their terms in their own domains and FPF distinctions where the claim needs them.
 
-For an incident explanation, selecting only events that support the desired conclusion can produce a fluent but misleading story. Selecting the reader's question together with the relevant events, including an unresolved alternative, yields a draft that can be compared with its source. This DPF combines the source-selection and communication distinctions above for that use. The extra comparison costs effort, so keep it to relations that could change the account or its use. A free fictional invention has a different source obligation: preserve its chosen premises rather than pretend to report an actual event.
+Hoffmann follows attempts to explain a scientific result. Schmid distinguishes the events selected from the way the account presents them. In the model of Castricato et al., an audience’s information can change as the narrator discloses more. Where a rival explanation could change a judgement, keep the events fixed and vary when the reader learns of the alternative. Could the reader still recognize it as a possibility at the point of judgement? This test can reveal an observation worth including. The comparison takes time. Concentrate on alternatives that would change the account or its use. For a factual claim, check those alternatives against the subject evidence. For a fictional invention, check what the chosen premises allow. A comparison of tellings can establish what each discloses. To establish whether an actual reader considered the alternative, examine their response.
 
-Hoffmann’s “The Tensions of Scientific Storytelling” examines how a scientific account can organize attempts, mechanisms and unresolved questions. Schmid’s *Narratology: An Introduction* and Chihaia’s *Introductions to Narratology: Theory, Practice and the Afterlife of Structuralism* offer source-specific accounts of presentation and narratological traditions. Castricato et al.’s “Towards a Model-Theoretic View of Narratives” models a narrator’s information, changes in a reader’s story model and uncertainty. Dahlstrom and Ho’s “Ethical Considerations of Using Narrative to Communicate Science” examines the ethical issues of persuasion. Use these works for their respective claims about scientific communication, interpretation, modeling and influence. Where timing, intervening sources or participant roles change the narrative’s use, make those conditions explicit.
+Chihaia compares traditions in teaching narratology. Dahlstrom and Ho examine how aims of understanding and persuasion bear on the ethics of science communication. When an account aims to persuade, look for omitted evidence that might change the reader’s judgement. To attribute an omission to a participant, find out what evidence reached that participant in time and who decided what to include. For evidence of how a passage was written, see [CoAuthor](https://arxiv.org/pdf/2201.06796#page=5). Lee, Liang and Yang recorded suggestions, selections and edits. Such a record can show which wording a writer adopted. To identify who originated an idea, look for it in the material and instructions available before that suggestion. Leave its origin open if the evidence runs out.
 
 ### NSTD.1:12 - Relations
 

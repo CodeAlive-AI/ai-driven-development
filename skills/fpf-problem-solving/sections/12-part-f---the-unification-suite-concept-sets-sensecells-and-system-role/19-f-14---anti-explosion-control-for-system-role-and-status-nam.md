@@ -29,7 +29,7 @@ For a single expression, F.8 uses this judgement on the recovered subject and pr
 
 **What goes wrong if missed.** System-role-kind labels become capability models, status labels become system-role families, access-control labels become work-facing kinds, and every local wording difference acquires a card, sense cell, row, or identifier. The corpus then contains many near-duplicate naming objects whose apparent precision hides different kinds and uses.
 
-**What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression whenever one suffices. Otherwise use the smallest justified durable naming object.
+**What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression when it preserves the distinctions readers need at no greater total cost over the intended uses. Count the work of explaining it each time. Otherwise use the smallest justified durable naming object.
 
 **For one naming decision**, use F.8 with the recovered value or relation, kind, governing pattern and proposed use. Carry this sufficiency judgement into it. Revisit it if the need changes.
 
@@ -69,8 +69,8 @@ Use this sequence before minting a durable name or any supporting naming object:
 
 1. **Identify what the reader would name.** Start with the reader’s task. Distinguish a name for each of several values from a name for their governed relation or an independently admitted whole. For the latter, recover what makes the constituents one whole for this use. Trace the intended value to its exact kind and defining or constraining pattern. Separate genuinely different naming decisions. Ordinary wording can stay local.
 2. **Set the naming scope.** State the proposed use and effective naming rules (`ReferenceScheme`). A request for a name already in use can be answered from its naming settlement. When the choice is yours, test whether cases the proposed expression groups together require the reader to distinguish values. An independently selected `BoundedModelUseStructure` matters here only if its organization changes the naming use.
-3. **Select the lightest sufficient treatment.** Use adequate ordinary wording, an existing designation, an alias, a local expression, a direct-pattern name or a current public row. Compare the effort of learning, resolving and maintaining adequate alternatives (F.8 §4). Will another author need the same designation across independent documents? Check whether existing names or aliases preserve that distinction there.
-4. **Create only the next object that pays for itself.** Resolve the `SchemeSenseCell` when the exact sense matters, including both ends of an F.9 test. Give it a separate address where needed. A NameCard is useful only when the naming settlement itself must endure. Create an F.17 row only for public, Core-facing, durable, or cross-local reuse. Use E.24.PUB only when the selected row edition must actually be made available. None implies the next.
+3. **Select a sufficient treatment.** Try ordinary wording, an existing designation, an alias, a local expression, the subject pattern’s name or a current public row in the proposed uses. What will another author have to look up or explain again? What will someone have to maintain as a result? Try the names together in the same instruction and the same lookup. Can a reader still tell which value is meant? Use F.8 §4 to compare adequate choices over the expected repetitions and changes. Count any shared teaching or maintenance work once.
+4. **What does the next object add?** Resolve the `SchemeSenseCell` when the exact sense matters, including both ends of an F.9 test. Give it a separate address where needed. For a durable name, reuse the applicable F.18 settlement or record a new one in a NameCard. Try the later citation before adding a term row (F.17 §6). To establish availability for an audience, check E.24.PUB.
 5. **Use exact relations instead of fused names.** Bundles and incompatibilities among system-role kinds remain A.2.7 relations; assignment claims remain A.2.1.
 
    A review panel may have performed the review even when the author of an individual observation is unknown. Use A.13 and A.15.1 for the performance being named. If a naming use attributes that observation to a particular member under an assignment, establish the member's contribution and the F.6 link.
@@ -78,7 +78,7 @@ Use this sequence before minting a durable name or any supporting naming object:
    Status families and windows remain F.10; qualifiers remain with their direct patterns.
 6. **Treat cross-local wording as a relation question only when one is current.** Resolve the exact local senses first. Same spelling proves nothing; different local-sense projections only open F.9. Cite a Bridge only when its predicate obtains, then state the proposed use and reliance separately. A Bridge does not merge governed values or require a public row.
 
-The result is the smallest naming disposition that preserves the governed value and supports the named use. It does not establish the independently recovered subject or any neighboring relation.
+Give the lightest treatment that meets the need when the comparison establishes one. If one choice saves readers time and another reduces work for maintainers, identify who can settle that trade-off. Each choice depends on the subject and relations established under their own rules.
 
 ### F.14:5 - Minimal vocabulary
 
@@ -142,7 +142,7 @@ A field is omitted when its object is not independently current; filling the rec
 
 #### F.14:7.2 - Reuse before minting
 
-Reuse only when the exact recovered value, kind, direct pattern, proposed use and admitted naming scope match. Before creating a card, cell, row, policy id or new U-kind candidate, establish the receiving need that adequate ordinary wording or an existing designation would not meet. Reuse available grounds for that decision.
+Reuse only when the exact recovered value, kind, direct pattern, proposed use and admitted naming scope match. Before creating a card, cell, row, policy id or new U-kind candidate, ask which use ordinary wording or an existing designation would prevent, or which work a new name would save. Compare the burden of repeated explanation with that of introducing, learning and maintaining a name over [the same expected uses](12-f-8---mint-or-reuse-decision-for-a-name.md#f84---solution). Reuse available grounds for that decision.
 
 Local-sense reuse does not imply sameness with another local sense; row reuse does not widen the row's admitted use.
 
@@ -162,18 +162,18 @@ Time, location, object type, seniority, permission, Method, capability, evidence
 
 #### F.14:7.6 - Stop before a naming-object cascade
 
-A candidate can justify one object without justifying all later objects. Durability alone requires no cell. A stable local sense may need a cell but no NameCard. A durable naming settlement may need a NameCard but no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
+A candidate can justify one object without justifying all later objects. Durability alone requires no cell. A stable local sense may need a cell but no NameCard. An F.18 NameCard can record a durable settlement with the exact local meaning stated directly and no public row. A row may exist without a current publication occurrence. Publication availability creates neither row truth nor governed-value truth. Apply the next gate only when its own use is current.
 
 ### F.14:8 - Invariants
 
 1. **Governed value first.** No durable naming object is added until the exact value or relation, kind, proposed use, and the pattern contribution that defines, constrains, or tests each needed claim are recoverable.
-2. **Lightest sufficient disposition.** Prefer the dispositions `no durable name`, existing designation, alias, or local expression whenever one supports the use without hiding a distinction.
+2. **Lightest sufficient disposition.** Prefer the dispositions `no durable name`, existing designation, alias, or local expression whenever one supports the expected uses within their limits without hiding a distinction and at no greater overall burden than the proposed alternative.
 3. **No status roles.** Status, evidence, clause, source, publication, and access uses do not become system-role kinds by suffix.
 4. **No assignment by name.** A designation, `SystemRoleKindDescription`, system-role-kind relation expression, card, cell, or row assigns no system and proves no Work.
-5. **No hybrid kind by convenience.** Exact A.2.7 relations remain relations unless A.2 with C.3 independently admits a different local system-role kind.
+5. **No hybrid kind by convenience.** Exact A.2.7 relations remain relations even if A.2 with C.3 independently admits a different local system-role kind.
 6. **No capability or authority by label.** System-role-kind and status names prove no capability, skill, permission, assurance, evidence use, Method validity, or publication authority.
 7. **Local senses do not globalize.** Same spelling and different local-sense projections establish neither governed-value identity nor an F.9 Bridge.
-8. **Naming objects remain optional and distinct.** Expression, designation, alias, cell, NameCard, row, identifier, publication occurrence, form, and carrier neither imply nor replace one another.
+8. **Check the requirements for each object.** Keep expression, designation, alias, cell, NameCard, row, identifier, publication occurrence, form and carrier distinct. A term row can require a NameCard without every NameCard needing a row.
 9. **Selected structure is conditional.** A `BoundedModelUseStructure` is cited only when its organization changes the naming use under consideration and never becomes a locality slot or naming identity field.
 10. **Lineage is not ontology.** Historical spelling may be recorded as lineage without carrying its former fused commitments forward.
 
@@ -185,8 +185,8 @@ candidateExpression(e) and recoveredGovernedValue(e, v) and proposedUse(u)
 ```
 
 ```text
-existingDesignationOrLocalExpression(v, u) is sufficient
-  -> mint no further name. Use F.8 if a choice among adequate names remains. Resolve exact cells for any separate semantic test.
+existingDesignationOrLocalExpression(v, u) is sufficient and no more burdensome over the intended uses
+  -> keep it. Use F.8 for the comparison and resolve exact cells for any separate semantic test.
 ```
 
 An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
@@ -241,7 +241,7 @@ A service display proposes the labels `Compliant`, `AtRisk`, `Grace`, `Breached`
 Result:
 
 * On those meanings the labels concern the service, its evaluation or a policy decision. To interpret one, identify the target and the rule under which that value applies.
-* F.10 recovers status family, status value, status window, confidence, or deontic or policy use.
+* Use F.10 for the status family, value and window. For a waiver check who could grant it, what they actually waived and how the policy treats the measured shortfall (F.10 §4.5).
 * Presentation labels may stay local or be named by the direct status pattern. They do not become a system-role kind, `SystemRoleKindDescription`, or relation structure among system-role kinds.
 
 #### F.14:10.4 - Evidence and clauses in proposed role names
@@ -258,7 +258,7 @@ Result:
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-For local use, keep the existing expressions and stop. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. For readers who encounter both meanings, check whether they can distinguish them where it matters. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 
@@ -268,7 +268,7 @@ A project says: "Vasya is an engineer, he works on musical robots, and he is als
 
 Result:
 
-* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the sentence is clear and no FPF claim relies on either noun as an exact classification. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
+* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
 * If the sentence supports a load-bearing FPF claim, apply E.10.ROLE and recover only the supported branch: for example, a local system-role kind and classification, an assignment occurrence, a capability, a participation or contribution relation, a Method or Work claim, or a finding that no pattern yet defines the needed claim. Do not infer two kinds from the two nouns.
 * Any claim about an engineering or music-teaching Method, robot-training Work, or performed music Work stays under its direct pattern and remains separate from the ordinary phrase. Such a claim does not by itself justify a system-role-kind name.
 * A durable qualified system-role-kind name becomes a candidate only after A.2 with C.3 independently admits that exact local kind through its candidate domain, operative work-facing membership condition, member/non-member boundary, and continuity rule.
@@ -282,7 +282,7 @@ Result:
 | AP-1 | Hybrid-system-role minting | `RequestApproverSystemRole` becomes one kind. | Use exact A.2.7 relations; admit a new kind only under A.2 with C.3 and later naming gates. |
 | AP-2 | Modifier-as-system-role | Every circumstance yields `NightOperatorSystemRole` or `RemoteOperatorSystemRole`. | Recover schedule, location, state, plan, or policy qualifier. |
 | AP-3 | Status or evidence role | `ReadyReviewerSystemRole` or `EvidenceRole` becomes a system-role family. | Use F.10 for the recovered status claim. Route bounded evidence reliance to A.10, an actual assurance claim to B.3, description-use ambiguity to E.10.D2 for recovery only, and publication occurrence, form, or carrier to E.24.PUB. Route every other recovered request, clause, standard, source, access, or policy claim to its direct pattern, or return `missing-governor`. |
-| AP-4 | Prestige bypass | `SeniorReviewer` substitutes for assurance or separation. | Keep the system-role kind fixed and recover capability, state, assurance, policy, or assignment checks. |
+| AP-4 | Prestige bypass | `SeniorReviewer` substitutes for assurance or separation. | Recover the relevant capability, state, assurance, policy or assignment checks. Keep the existing kind unless a distinct membership rule is independently established (§10.2). |
 | AP-5 | Row duplication | Another row is added for an already admitted name and use. | Reuse the exact row within its admitted use; retain old wording as lineage when useful. |
 | AP-6 | Assignment hidden in a name | `AliceReviewerSystemRole` looks like a kind but encodes one assigned system. | Use A.2.1 to recover the exact assignment occurrence. Use F.6 only when a separate claim attributes dated Work to that assignment; keep the local system-role kind separate. |
 | AP-7 | Method hidden in a system-role name | `PressureTestReviewerSystemRole` fuses a Method and a kind. | Keep the Method and system-role kind under their direct patterns; name either only after recovery. |
@@ -295,7 +295,7 @@ Result:
 | Check | Question |
 | --- | --- |
 | CC-F14-01 | Does the naming decision concern the value or relation the reader needs to distinguish, including an independently established whole when that is the subject? Is each retained candidate grounded for that use or left local? |
-| CC-F14-02 | Does a proposed stronger naming object meet a receiving need left unmet by adequate ordinary wording or an existing designation? |
+| CC-F14-02 | What unmet need or saving over the expected uses justifies the proposed naming object? Does it meet the conditions for that kind of object? |
 | CC-F14-03 | Are the system-role-kind designation, local kind, `SystemRoleKindDescription`, exact relation among kinds, assignment, capability, Method, and performed Work distinct? |
 | CC-F14-04 | Are status family, value, window, use relation, evidence, and presentation distinct? |
 | CC-F14-05 | Are effective naming ReferenceScheme and exact local-sense basis used instead of a generic context slot? |
@@ -307,7 +307,7 @@ Result:
 
 ### F.14:13 - Regression checks
 
-Reopen only the affected naming use when candidate expressions grow faster than recovered values, when a name starts carrying assignment, capability, method, Work, evidence, status, source, publication, equivalence, or authority, when a row is reused beyond its admitted use, when local wording is silently globalized, or when one naming object begins to imply the next. A changed spelling alone does not require a new governed value or full family replay.
+Recheck the affected choices if the audience, workload, shared costs or possible confusion changes. Reopen only the affected naming use when candidate expressions grow faster than recovered values, when a name starts carrying assignment, capability, method, Work, evidence, status, source, publication, equivalence, or authority, when a row is reused beyond its admitted use, when local wording is silently globalized, or when one naming object begins to imply the next. A changed spelling alone does not require a new governed value or full family replay.
 
 ### F.14:14 - Relations
 
@@ -334,6 +334,6 @@ F.14 does not import access-control, terminology, credential, or modeling-langua
 
 ### F.14:16 - Didactic distillation
 
-When names multiply, recover the exact values and the proposed use. Keep adequate ordinary wording or an existing designation; compare other treatments when the choice remains unresolved. Keep relations among system-role kinds, status windows, capability, Method, Work, evidence, source, policy and publication under their direct patterns. Create a cell, NameCard, row, identifier or publication only for the named use that needs it.
+When names multiply, recover the exact values and the proposed use. Compare the work of explaining, learning and maintaining the alternatives over the same uses. Keep adequate ordinary wording or an existing designation when it costs no more overall. Keep relations among system-role kinds, status windows, capability, Method, Work, evidence, source, policy and publication under their direct patterns. Create a cell, NameCard, row, identifier or publication only for the named use that needs it.
 
 ### F.14:End

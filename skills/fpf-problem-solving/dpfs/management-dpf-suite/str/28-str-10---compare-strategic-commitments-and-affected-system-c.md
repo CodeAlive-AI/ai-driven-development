@@ -9,7 +9,7 @@ Use this pattern when a strategic option looks attractive but the obligations it
 
 The working result is a comparison of bounded commitments and their material consequences. It identifies sacrifices, irreversible effects, affected people and systems, protected conditions and unresolved professional questions. It can establish a consequence or support a later choice.
 
-A recommendation, an option description and a commitment are different results. A commitment binds specified resources or conduct through an authorized decision. For a proposed commitment, state what its terms would bind. For a commitment already made, use the decision that authorized it to establish its scope.
+A recommendation, an option description and a commitment are different results. A commitment binds specified resources or conduct. For a proposal, state what its terms would bind. For a commitment in force, establish its scope from the authorized act or the standing terms and the event that triggered it, including any required assent ([STR.11 §4](29-str-11---select-strategy-portfolio-commitments-and-assumptio.md#str114---solution)).
 
 Use an existing comparison when the configuration, horizon and commitments fit. Qualified direct evidence may settle a narrow consequence question. Use a relevant professional finding where the conclusion depends on it. A new legal, financial, ethical or safety judgement belongs to the qualified practice and authority for that question.
 
@@ -49,7 +49,7 @@ For example, a new support promise may divert staff from existing customers; end
 
 Use FPF A.1.CSD when discovering an omitted consequence-bearing system is the missing contribution. Use a qualified domain discovery result when it already covers the question. For a claimed effect on a community or ecosystem, identify what would experience the effect and through which pathway.
 
-Stop extending the search when further attainable discovery would not change the present comparison enough to warrant its burden. State what remains unknown and how it limits the conclusion.
+Investigate the consequences the task requires. Stop optional exploration when what it could add to the finding or comparison no longer warrants the burden. State what remains unknown and how it limits the conclusion.
 
 #### STR.10:4.3 - Compare the full consequence profiles
 
@@ -74,6 +74,8 @@ For a proposed switch, identify what could be restored, what would be lost, who 
 For a retained fallback, identify the enabling contribution and the sacrifice made to keep it available. STR.9 can compare its option value. If the required capability, permission or observation cannot be available in time, state the resulting limit on adaptation.
 
 A temporary trial also needs responsible closure. Ending inquiry does not cancel an obligation already incurred. Compare a smaller commitment where it could preserve the worthwhile contribution and avoid an exposure the present basis cannot justify.
+
+Try ending the trial when withdrawal would put the greatest strain on the participants. Who can notify customers, restore the old service and honour obligations incurred up to then? What other work needs those same people or assets? A different date may leave less notice or coincide with a different peak in demand. For a promise covering any permitted withdrawal, check all such differences, including what happens if a participant can decline at the outset. A smaller offer can leave the full cost of being ready to restore service. Carry the remaining obligations into [the joint comparison](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str1644---build-the-joint-resource-account-and-repair-the-whole).
 
 In STR.4:5.3 the provider can still restrict the interface after announcing that it will maintain it. The stipulated prior-transfer arrangement removes restriction for the required window. Compare the work, rights and opportunity costs of the actual arrangement, including any credible alternative that changes the provider's incentives. A favorable calculation establishes neither the transfer nor the other party's agreement. Verify that the interface can be used where the result depends on it.
 
@@ -105,7 +107,7 @@ Only six qualified platform days are available at the required time. Of these, t
 
 The consequence comparison also asks who bears trial participation time, travel, incident coverage and any transition burden. Establish those costs separately from the team-day balance. A proposal to license customer data needs the separately established right; apparent low operating cost does not make the missing right available.
 
-The supported immediate recommendation remains four-day preparation under the supplied criterion, with viable device-only continuation retained. If complete costing already excludes every relevant permitted service arrangement, continuing devices is the useful result without a trial. A larger commitment needs the comparison for that larger scope.
+While costing can still change the choice, the supplied trade-off favours four-day preparation with viable device-only continuation retained. If [costing already excludes every proposed twelve-month service offer](25-str-7---decide-whether-and-how-to-experiment-while-preservin.md#str751---sensorco-can-obtain-a-sufficient-negative-answer-without-a-trial), check what is still due under existing agreements and what preparation time remains. That exclusion and the [stated comparison with exit and licensing](36-str-application-1---app-str-01---choose-sensorco-s-response.md#strapplication12---frame-the-uncertainty-and-preserve-a-serious-rival) together support recommending device continuation without a trial. A larger commitment needs the comparison for that larger scope.
 
 #### STR.10:5.2 - Reconsidering a reserve is not spending it first
 
@@ -142,7 +144,7 @@ Attention can also overextend into speculative remote harm. Qualify the path and
 
 **One small line item, one large promise.** An initial fee is compared with a full-service benefit. Recover the continuing obligations before judging the larger commitment.
 
-**Savings outside the sponsor's view.** Work is shifted to customers and called efficiency. Include their contribution, consent and burden where they affect the choice.
+**Savings outside the sponsor's view.** Work is shifted to customers and called efficiency. Include their contribution, consent and burden where they affect the finding or choice.
 
 **Reserve as idle time.** Protected capacity is allocated before its purpose is examined. Compare an actual authorized change in protection, not a silently emptied reserve.
 
@@ -164,7 +166,7 @@ Separating requirement merits from present force preserves both responsible crit
 
 **How can affordable action remain accountable to its actual consequences?** Adapt the judgement requirement in [Rapp, Olbrich and Packard's 2026 article](https://doi.org/10.1007/s11846-025-00926-6) to the full commitment: available means and affordable loss still need appraisal. This changes sections 4.1, 4.3 and 4.5. Counting only the sponsor’s immediate spending misses resources others supply or forgo. The article develops a conceptual argument. Valuing an affected party’s loss requires grounds suited to that loss.
 
-PSDA.6 and PSDA.8 supply attributed values and compatible consequence comparison. Their distinctions separate protected conditions from compensable objectives and claims about consequences from effects observed. C.11.DUA adds the requirement-merits comparison without removing present force; this changes section 4.4 and the reserve example. A simple direct comparison remains preferable when it already covers the consequential differences.
+PSDA.6 and PSDA.8 supply attributed values and compatible consequence comparison. Their distinctions separate protected conditions from compensable objectives and claims about consequences from effects observed. Use C.11.DUA to examine the merits of a requirement while respecting it as long as it remains in force (§4.4 and the reserve example). A simple direct comparison remains preferable when it already covers the consequential differences. When restoration relies on a shared team, the cost of checking the combined work (§4.5) can be warranted even for a short pilot. A separate estimate for each participant could promise that team twice.
 
 The [OECD's 2025 policy-experimentation discussion](https://www.oecd.org/en/publications/oecd-science-technology-and-innovation-outlook-2025_5fe57b90-en/full-report/tools-for-agility-actionable-strategic-intelligence-and-policy-experimentation_288971cb.html) informs the separation of temporary inquiry from later continuation or phase-out. Section 4.5 uses that distinction to account for obligations that survive the end of a trial. Reopen the method choice when an omitted bearer, transferred cost, protected condition or exit effect can reverse the comparison.
 

@@ -6,7 +6,7 @@
 
 ### C.3.2:0 - Use This When
 
-Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or recover a list or count after the rule changes.
+Use this pattern to declare a reusable kind criterion, judge one entity or value in a particular slice, or find which candidates qualify or how many do, including after the rule changes.
 
 **What goes wrong if missed.** A kind is confused with its declaration, a practice label splits one kind, a measurement or schema label creates membership, an out-of-domain request becomes `unknown`, missing information becomes `false`, a set becomes ontology, or a guard decision rewrites the classification.
 
@@ -14,7 +14,7 @@ Use this pattern to declare a reusable kind criterion, judge one entity or value
 
 **Primary EntityOfConcern.** One classification use: candidate, kind, `KindSignature` edition, context slice, pre-judgment admissibility, and—only when admissible—the judgment value.
 
-**First useful move.** In C.3 §0 only the running pump could have supplied the verified flow. Is that pump an admissible candidate in this interval? Use §6 to establish a judgement. For a reusable criterion or a judgement someone must retrace, recover the declaration (§5). A query can also require the extension (§7).
+**First useful move.** Ask what has to be true of this candidate at the time in question. Does the criterion apply? If so, could the available evidence be the same if the candidate qualified and if it did not? Use §6 to make the judgement. For a reusable criterion or a judgement someone must retrace, recover the declaration (§5). A query may also require the extension (§7).
 
 **Other questions.** Establish the candidate and criterion-bearing condition under their direct patterns. See §18 for collection membership, distinct-kind correspondence, mathematical transfer and public admission.
 
@@ -106,17 +106,15 @@ Materialize `KindExtension(k, slice)` only when a named query, quantification, c
 
 Candidate state or a later slice can change an extension without changing the signature or kind. An extension row cannot repair an inconsistent declaration or subkind fact.
 
-**Do you need the population total?** In a complete inventory, count the confirmed members for a lower bound. Add all others who might qualify for an upper bound. A population cap may bound even an incomplete inventory. Joint conditions can do better. If exactly one of two units qualifies, together they contribute one even if neither can be named. Stop when the bounds settle a requested threshold. For a complete list establish both coverage and identities.
+**Do you need the population total?** Count distinct confirmed members for a lower bound. For a complete inventory add everyone else who might qualify to obtain an upper bound. For an incomplete inventory allow for omissions as well. A cap on the population bounds the number omitted once we know how many distinct candidates are listed. Find the smallest and largest counts compatible with **all** the conditions together when separate allowances are too wide. First check that at least one assignment is possible. For an inclusive minimum, a lower bound reaching it suffices and an upper bound below it rules it out. To show that the answer is still open, establish a possible count on each side. To list the members, check which identities could change even at a fixed count.
 
 **Who is missing after the rule changes?** Ask who supplied the candidates and what made each appear. A complete list of old confirmations can omit an unexamined case or an `unknown`. Neither means the case failed. On the common domain, if the new condition implies the old one, a known old failure still fails. If the old implies the new, an established old member still qualifies. Reuse only facts that still hold. Check new admissions separately (§8).
 
 For example, a maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey found every pump that circulated coolant then, check seals on the pumps it identified. But suppose the supplier checked only the day shift. A pump might circulate coolant only at night. Ask who can recover its night use. A fresh run might settle what it can do now without settling what it did last night.
 
-**Can totals identify the members?** Suppose we know the identity of each pump, its circuit and its model. The supplier gives exact counts of pumps that circulated coolant, once by circuit and once by model, for those 24 hours. We already know which pumps have replaceable seals. Which of those circulated coolant?
+**Can totals identify the members?** Establish what was counted. If reports count confirmations, apply the reconstruction below to confirmations. What would establish coverage of actual membership? For two exact breakdowns of one finite inventory, check that each candidate occurs in exactly one group in each breakdown. Both reports must count the same yes-or-no result for that candidate over the same interval. Subtract each known contribution from both totals that include it. A group with one candidate left settles that candidate. Repeat from either grouping.
 
-* If a circuit has one pump, its count settles that pump. Subtract its contribution from the model count. Now a model may have just one pump left. Continue from either side.
-* With two circuits, each containing one pump of each of two models, suppose all four counts are one. Make a table with circuits as rows and models as columns. Suppose the plant permits either pair of pumps on a diagonal to do the work. If only the two pumps on one diagonal have replaceable seals, either both ran or neither did. Recover one pump’s result for that interval to tell. Repeating a circuit count adds nothing.
-* If only the pumps in the first circuit have replaceable seals, we know one ran but may not know which. [C.29.1 §4.4.1.1](59-c-29-1---mathematical-result-transfer.md#c2914411---which-individual-results-must-i-keep-alongside-two-sets-of-totals) shows which individual readings to secure before losing access. If the reports count **confirmations**, the same calculation recovers confirmations. What would establish coverage of actual operation?
+If this stops early, use [C.29.1 §4.4.1.1](61-c-29-1---mathematical-result-transfer.md#c2914411---which-individual-results-must-i-keep-alongside-two-sets-of-totals) to construct a membership assignment consistent with the totals, or locate an inconsistency. Which candidates can exchange places while keeping every total fixed? A name is settled if it belongs in every admissible assignment or in none. For a new selection, look at how many of the qualifying candidates fall inside it. Exchanging two names can preserve this count. Check any further restrictions on who can qualify together before relying on an exchange. C.29.1 §4.4.1.1 also derives which individual results to keep **before** seeing the totals, when the choice must work for every possible report. See [§9.1](16-c-3-2---kind-intent-membership-judgment-and-extension.md#c3291---physical-pump) for what the totals can settle about a selected group.
 
 ### C.3.2:8 - Subkind Comparison and Change
 
@@ -145,6 +143,12 @@ Keep these changes distinct:
 #### C.3.2:9.1 - Physical pump
 
 `CoolingPumpSignature-2` admits physical pump candidates and applies in plant slice `S-14`. Pump #14 is independently identified as a physical pump, so the request is admissible. Governed flow, heat-transfer, and operating-state conditions satisfy the criterion; a calibrated measurement result supports that claim without becoming the pump or its performance. The result is `true`. A maintenance-query extension may represent Pump #14 but does not create its classification.
+
+**Can we identify which pumps circulated coolant?** Use [§7](16-c-3-2---kind-intent-membership-judgment-and-extension.md#c327---extension-as-representation). We know each pump’s circuit and model and which pumps have replaceable seals. We have exact counts of pumps that circulated coolant through the required part of their circuit in the last 24 hours, once by circuit and once by model. Which pumps with replaceable seals circulated coolant?
+
+* A circuit with one pump settles that pump. Subtract its contribution from the model count.
+* With two circuits, each containing one pump of each of two models, suppose all four counts are one. Make a table with circuits as rows and models as columns. Suppose the plant permits either pair of pumps on a diagonal to do the work. If only the two pumps on one diagonal have replaceable seals, either both circulated coolant or neither did. Recover one pump’s result for that interval to tell. Repeating a circuit count adds nothing.
+* If only the pumps in the first circuit have replaceable seals, its total tells us that one of these pumps circulated coolant. The two possible diagonals disagree on which one.
 
 #### C.3.2:9.2 - Episteme and publication form
 

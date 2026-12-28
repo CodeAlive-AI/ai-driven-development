@@ -119,9 +119,9 @@ Carry the accepted specification through the pattern in practitioner order. “B
 | Protect a useful result from false improvement | `ProtectedTradeoffSet`. Include `DominanceOrComparisonRule` whenever the accepted specification declares a comparison rule. |
 | Continue, stop, or leave this evaluation | `StatusValueSet`, `StopOrReopenCondition`, `NeighborPatternExitSet`, `E22QuestionFrameUse` when selected, and `E23StartCondition`. |
 
-The fields may be expressed in plain language, tables, or worked cases, preserving the accepted `ResultRowShape` and any serialization required by the receiving use.
+Express the fields in the Solution in prose or tables. Preserve the accepted `ResultRowShape` and any serialization required by the receiving use. Show how an evaluator gets from the available evidence to a value and when it must remain open.
 
-Keep them close to the practitioner action they qualify. Do not hide required values in conformance rows, source notes, or review evidence.
+Place each rule where it affects the practitioner’s judgement. Where adjacent values are easy to confuse, use a worked comparison to make the distinguishing evidence easier to recognise.
 
 ### E.8.ECSPF:5 - Archetypal Grounding
 

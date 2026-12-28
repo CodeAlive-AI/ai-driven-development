@@ -47,7 +47,7 @@ Establish whether the next use requires a change. If a reference has moved, rest
 
 Specify the receiving result and horizon for the comparison. A completed task and a promise of later mastery can have different value to the recipient. Compare them against the declared requirements and preferences, and use the appropriate decision authority if a trade-off must be settled.
 
-**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](../../sections/09-part-c---kernel-extension-specifications/137-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). Can a person who never attends discover the need and get a suitable contribution in time?
+**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). Can a person who never attends discover the need and get a suitable contribution in time?
 
 #### IS.3:4.2 - Generate alternatives by changing the obtaining way
 
@@ -102,7 +102,7 @@ Use C.32.MWA.PP to compare materially different arrangements for performance and
 
 Check demand at the times people or resources are needed. Count shared preparation once per arrangement and include recurring case-specific interpretation and help. Include separate demands together when the agreement lets them fall in the same interval. They can both be met if their full work fits the interval under a feasible assignment. A single joint review may supply service and coaching. Count its time once for each person involved, include any additional preparation and instruction, and assess the service and learning results separately. A replacement provider, including a qualified AI system, is an option when it can meet the receiving conditions. Where recipients can use the same prepared answer separately, test delivery and time for local use at each site. Where attendance at the same activity is required, establish an interval common to everyone whose presence matters. Different tasks may place demands on the same person even when the sites can otherwise act independently.
 
-Use the commitments and permissions already in force. Obtain any additional access, staff time, voluntary participation or provider response window the selected work needs. Where continuing service competes with the change, use a sufficient coexistence arrangement or develop one with OCE.11. For a recurring promise, identify how the shared contribution is allocated, which decisions have already been fixed and what each decision maker can know when the remaining choices are due. Separate reservations for two shifts or a common service using current requests may supply a workable arrangement. Check that the allocation covers the permitted requests, including later work that an early commitment could displace.
+Use the commitments and permissions already in force. Obtain any additional access, staff time, voluntary participation or provider response window the selected work needs. Where continuing service competes with the change, use a sufficient coexistence arrangement or develop one with OCE.11. For a recurring promise, identify how the shared contribution is allocated, which decisions have already been fixed and what each decision maker can know when the remaining choices are due. Separate reservations for two shifts or a common service using current requests may supply a workable arrangement. Which requests can coincide? What later work could an early commitment displace? Look for one plan that meets the agreed terms across the permitted combinations. At each choice, keep the same commitment in situations the decision maker cannot yet distinguish. If every request is guaranteed, show how to meet them all. For a promised proportion, check the share of eligible requests the plan can meet on time over the agreed period. For a limit on risk, assess the likelihood of the specified event under the agreed conditions. Check any individual guarantees as well.
 
 If a required condition remains unavailable, compare a smaller slice, another provider, staggered work, another strategy or a revised promise. An option that violates a binding protection or authorization condition is ineligible while that condition applies.
 
@@ -114,7 +114,7 @@ Exclude options known to violate a required condition. Keep unresolved feasibili
 
 When results differ, make the trade-off explicit. A temporary expert service can be preferable for immediate continuity while a learning arrangement remains necessary for the promised later independence. For a combined offer, establish that the additional work and transition can be supplied. To report a completed service or learning outcome, use evidence of each promised result.
 
-Select further inquiry only when its attainable answer could change the strategy, finding or grounds for reliance enough to justify its full burden. A bounded first attempt can be the comparison when its protection, recovery and receiving conditions are available. When a useful comparison cannot be obtained, retain the alternatives and state what remains unresolved.
+For a required check, establish what is due to whom and when. Use adequate existing evidence where permitted and follow any prescribed procedure. Choose an optional inquiry only when its attainable answer could change the strategy, finding or grounds for reliance enough to justify its full burden. A bounded first attempt can be the comparison when its protection, recovery and receiving conditions are available. When a useful comparison cannot be obtained, retain the alternatives and state what remains unresolved.
 
 #### IS.3:4.7 - Provide the bounded start and its return
 
@@ -154,7 +154,7 @@ The target requires identifying whether a source revision changes the support fo
 
 A walkthrough shows that the analyst cannot find the source pair and that the technical lead receives only an unqualified approval flag. The local instruction is changed:
 
-> When a package cites a revised source, open the cited edition and the proposed current edition. Locate the passage supporting the claim. State whether the change affects that support, with the relevant passage. Send an unresolved or changed-support case to the technical lead before release recommendation. If either edition is unavailable, return the missing source instead of marking the claim checked.
+> When a package cites a revised source, open the cited edition and the proposed current edition. Locate the passage supporting the claim. State whether the change affects that support, with the relevant passage. Send an unresolved or changed-support case to the technical lead before release recommendation. If you cannot open one or both editions, name each unavailable edition in your message to the technical lead and state which comparison remains open. Keep any finding that has independent support.
 
 The source owner supplies the two-edition route. The technical lead agrees the receiving response and timing. The learning provider uses representative pairs to teach the missing comparison where needed. The instruction is a local explanation of the selected operation.
 
@@ -180,7 +180,7 @@ The arithmetic case favors a small initial slice because that is the stated rece
 - An adequate existing service or strategy can supply the requested result.
 - Target changes and changes to its introduction or support are distinguishable.
 - Local instructions preserve the decisive operation and its input and receiving conditions.
-- Have you established who can act with the means, access, authority and information available at each choice? Distinguish a demonstrated shortfall from an unresolved question of feasibility.
+- Have you established who can act with the means, access, authority and information available at each choice? Can the parties meet their commitments together when requests overlap or an early commitment limits later work (§4.5)? Check any individual guarantees alongside a promised proportion or limit on risk. Distinguish a demonstrated shortfall from an unresolved question of feasibility.
 - A comparison includes the additional work of each alternative and distinguishes the results each promises.
 - If a start is promised, it has a defined scope, effective protection and suitable observations. Report a start as completed when the work has begun.
 - Where an unavailable Method or provider leaves a required contribution missing, its effect on the result is explicit.

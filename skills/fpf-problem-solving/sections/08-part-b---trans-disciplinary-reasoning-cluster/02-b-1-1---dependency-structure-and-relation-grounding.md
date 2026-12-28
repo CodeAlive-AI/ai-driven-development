@@ -8,7 +8,7 @@
 
 Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-**First useful move.** What change could reverse the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
+**First useful move.** What change could alter the conclusion, its grounds or the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
 **What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 
@@ -118,7 +118,7 @@ For a narrower job, start with its actual inputs and ask for the required output
 
 **What could get us started?** Suppose we can obtain extra inputs once and keep them. Mark everything we can make unaided. Still short of the goal? Start with the goal and collect a group of missing products. For every way to make a member, include at least one missing input. Repeat for newly included inputs. Include things with no maker if needed. We must supply something in that group. Otherwise what could we make first?
 
-Consider **all** groups of missing items that contain a required product and in which every way to make a member needs a member as input. Supplying at least one member of each group suffices. Otherwise all the items still missing at a standstill form a group we missed. For independently available extra inputs, try adding one obtainable member of the group just found. Mark again. Branch over alternatives at each impasse. Every sufficient provision must enter that group, so we can find one if any works. Stop a branch at success or when entry is impossible. Search can be exponential. [Combine sufficient sets](30-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md#b5rr431---which-losses-would-remove-every-ground-for-a-conclusion) when several products share inputs. [What if the very way of making things must change?](../09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent)
+Consider **all** groups of missing items that contain a required product and in which every way to make a member needs a member as input. Supplying at least one member of each group suffices. Otherwise all the items still missing at a standstill form a group we missed. For independently available extra inputs, try adding one obtainable member of the group just found. Mark again. Branch over alternatives at each impasse. Every sufficient provision must enter that group, so we can find one if any works. Stop a branch at success or when entry is impossible. Search can be exponential. [Combine sufficient sets](31-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md#b5rr431---which-losses-would-remove-every-ground-for-a-conclusion) when several products share inputs. [What if the very way of making things must change?](../09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent)
 
 **Which alternatives must we compare?** Sometimes we already know the sufficient combinations. Think of several lists of inputs. The supply suffices exactly when it includes every item on at least one list. How can we replace the lists without ruling out any supply that used to suffice?
 
@@ -144,7 +144,7 @@ Suppose the edge means “represents.” The maintenance planner can follow it f
 
 Source graph: `Prep -> Weld -> Paint`.
 
-The shop foreman needs to know whether this bracket can go to paint. In the routing sheet the arrow means that welding must precede painting. Suppose that sheet releases the bracket to paint upon weld completion. A completion entry for the weld on this bracket then lets the foreman send it on. In an execution view, link the dated entries to the work they report.
+The shop foreman needs to know whether this bracket can go to paint. In the routing sheet the arrow means that welding must precede painting. Suppose the route releases the bracket to paint on completion of welding and accepts the welder’s entry as confirmation. With that entry for this bracket the foreman can send it on. In an execution view, link the dated entries to the work they report.
 
 **Change the route.** Suppose the welding station also translates the job's colour code into a mixing recipe. A supplier now delivers welded brackets with the code alone. The shop no longer has its welding station. The shop can translate between two recipe formats in either direction. Suppose these conversions are all it has. Can it start mixing? Neither conversion gives it the first recipe. Secure a recipe for this job or a way to derive it from the code. A supplied recipe can cover today's order. A translation from codes can serve new orders throughout its range.
 
@@ -174,7 +174,7 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 | --- | --- | --- |
 | DependencyGraph as ontology | The graph is treated as the thing being built. | Name the dependency structure and relations first. |
 | External supplier as part | Drawing a supplier inside the product is used to justify parthood. | Apply §4.3. To unpack contract wording use `A.6.C`. |
-| Mapping as parthood | A model, dashboard, or digital twin is a node inside the asset. | Use the representation, publication, architecture-description, or evidence relation. |
+| Mapping as parthood | A model, dashboard or digital twin is counted as a part solely because it represents the asset. | Recover the representation, publication, architecture-description or evidence relation. Check any parthood claim separately (§4.3). |
 | Order as component | A subsequent step is represented as a component of an earlier step. | Use the pattern that defines the order, method, description, or Work-occurrence claim. |
 | Acyclicity as adequacy | The graph has no cycles, so the model is accepted. | Check whether the selected relation is grounded and whether graph checks answer the current concern. |
 

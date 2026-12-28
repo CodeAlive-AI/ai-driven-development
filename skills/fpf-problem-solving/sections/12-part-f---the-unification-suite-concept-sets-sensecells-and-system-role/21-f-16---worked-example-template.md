@@ -67,9 +67,11 @@ A compact worked example can make these nine contributions visible:
 
 > Each item is a thought the reader needs, not a mandatory form field.
 
-1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Choose material that makes the grounds for that inference or action visible. If the reader must distinguish two possibilities, select an instance that shows what difference matters and why. A derivation within one case can also show why an answer stays the same throughout the stated conditions. When a particular case is the subject, its supported answer can complete the work.
+1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Find the inference they may have difficulty following. When a particular case is the subject, its supported answer can complete the work.
 
-2. **Worked claim.** State the decision the reader can make in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. You can do this within the story. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
+   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. If the rules instead prescribe different frequencies or orders for the same answers, compare those over the relevant series of choices. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. If you can list every answer open to the practitioner, fix the summary. For each answer seek an admissible situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, can the reader make the necessary distinctions in time? If so, show how. Otherwise explain what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
+
+2. **Worked claim.** State what the reader can establish or decide in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. Put this reasoning in a passage readers can use without the story, or lead directly to the relevant method. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
 
 3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 
@@ -77,7 +79,7 @@ A compact worked example can make these nine contributions visible:
 
 5. **Exact source basis.** Cite the source and edition. Resolve wording that affects the answer under its effective scheme. For an F.9 test identify both F.17 cells by value or by a reference resolving to that value.
 
-6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the receiving action. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
+6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the recipient’s conclusion, action or grounds for either. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
 
    Use the applicable patterns for membership, enactment, Work, measurement, evidence, fulfilment, kind, assignment, publication and transformation. Test direct measurement before treating a reading as an indicator. Use C.16.P for a distinct indicator. If its rule is missing, return A.6.RCD `missing-governor` for the dependent inference. Preserve direct measurements and established bounds.
 
@@ -95,7 +97,7 @@ A compact worked example can make these nine contributions visible:
 
 ### F.16:6 - Invariants
 
-1. **Question first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
+1. **Question first.** The reader can identify the worked claim and its practical use. For a reusable method the reader can find, independently of the example, what to do as the inputs change, which premises must still hold and why they suffice.
 2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
 3. **Direct relations.** Identify grounds for each decisive relation. Test a proposed correspondence under F.9. Calling something a *proxy* leaves its relation to the target to establish.
 4. **Reading aids.** Distinguish resolving a necessary meaning from displaying it. No layout supplies evidence.
@@ -142,7 +144,7 @@ With 40 confirmed minutes lost and four unobserved, the rest available, both ver
 
 **Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
 
-**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations use the full allowance per day. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
+**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations even forty minutes can fit if distributed evenly. Each day would lose 1⅓ minutes, within the 1.44-minute limit. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
@@ -154,7 +156,7 @@ The following is an application sketch. Supply the named source passages, exact 
 
 **Actual subjects and routes.** The agreed promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
 
-To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Name the edition here only when it changes the evaluation result or replay.
+To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Identify the edition where the claim or its replay depends on it. If the question is which runbook staff used, seek evidence of that use (F.11).
 
 **Source basis.** Cite the applicable agreement and its availability clause, the log definitions, and the observation procedure. Where a party has adopted an ITIL definition or an IEC convention, give the relevant edition and passage and show how it applies here. Identify which adoption or agreement gives it effect.
 
@@ -196,7 +198,7 @@ Create a verdict episteme only if another use needs it. State whether the promis
 | **AP-1** | Architecture before question | The page opens with cells and routes but no recognizable problem. | Reader cannot tell what changes in practice. | Lead with situation, gain, and worked claim. |
 | **AP-2** | Mandatory row | Every example must span two sources and contain a Concept-Set row. | Ceremony replaces the simplest adequate explanation. | Make the table optional; use direct prose when enough. |
 | **AP-3** | Row-created sameness | Entries are “the same for this claim” because they share a row. | Layout becomes an ontological assertion. | State the actual relation and evidence, or show a contrast. |
-| **AP-4** | Cell as subject | A RoleDescription, promise, Work, observation, result, or status is anchored to one cell as though the cell were that value. | Lexical address replaces the subject. | Name the actual value; cite a cell only for local wording. |
+| **AP-4** | Cell as subject | A `SystemRoleKindDescription`, promise, Work, observation, result, or status is anchored to one cell as though the cell were that value. | Lexical address replaces the subject. | Name the actual value; cite a cell only for local wording. |
 | **AP-5** | Generic Bridge | All cross-domain relations are labelled Bridges. | MethodDescription membership, description use, enactment, indicator, evidence, assignment, and fulfilment collapse. | Use each defining or testing pattern; recover unsupported indicator wording through C.16.P and A.6.RCD, and reserve F.9 for local-meaning relations. |
 | **AP-6** | Global trigger word | *Role*, *function*, *process*, or *service* appears without recovering its subject. | Polysemy hides objects and relations. | Apply E.10 and F.0.1 and then choose precise plain wording. |
 | **AP-7** | Design-time and run-time blur | A design description is narrated as Work. | Plan and occurrence collapse. | Use F.11, A.3, and A.15 and state the actual relation. |
@@ -221,7 +223,7 @@ Identify the products returned by each query under its own rules and match the p
 
 Recover the local system-role kind under A.2 with C.3 and the exact assignment under A.2.1. For claimed dated Work, recover the performer's A.13 core and independently admit the Work under A.15.1; add F.6 only for precise attribution through that same obtaining assignment. F.4 supplies a kind description only when one is needed.
 
-Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 for the trigger word, and the direct rule for any separation-of-duties constraint. A table row or shared spelling establishes neither sameness nor disjointness.
+Resolve *role* under E.10.ROLE and F.0.1 §5.2.5. Apply the governing access policy to the grouping and A.2.8.PER to each claim of granted permission before and after the handover. Check any separation-of-duties constraint. Whether either person actually has access is a further question (F.9 §12.2). A table row or shared spelling establishes neither sameness nor disjointness.
 
 #### F.16:12.3 - Method description, Work, and service promise
 
@@ -229,7 +231,7 @@ Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 
 
 Use A.3.2 for MethodDescription membership, A.15 and B.1.5 for delivery Work and any claimed evaluation Work or Method enactment, C.16 for observations and measured values, and A.2.3 with F.12 for promise evaluation. Use A.6.1 when the exact evaluation application and result binding are current; use A.10 for a descriptive account of independently established evidence relations and bounded reliance, and B.3 only for an actual named assurance claim.
 
-Cite the MethodDescription edition only if it changes the result or replay, and state separately whether the Work used it. A comparison table may show promised and observed values, but it establishes neither Work, result, status, nor a verdict episteme.
+Identify the MethodDescription edition where the claim or its replay depends on it. To show which edition the performer used, identify evidence of use (F.11). The same duration can fit two editions. A comparison table may show promised and observed values, but it establishes neither Work, result, status, nor a verdict episteme.
 
 ### F.16:13 - Safe reasoning moves
 
@@ -264,7 +266,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 * **RSCR-F16-E01 (edition drift).** Changed editions reopen only affected local claims and relations; no silent rewrite.
 * **RSCR-F16-E02 (relation change).** A changed relation updates dependent conclusions and limits, not unrelated parts of the page.
 * **RSCR-F16-E03 (sense split).** A changed local claim leaves no ambiguous F.17 address or table entry.
-* **RSCR-F16-E04 (window change).** Changed cadence or population creates an explicit new evaluation boundary.
+* **RSCR-F16-E04 (window change).** If the cadence or population changes, check what follows for the evaluation window, eligible cases and coverage. More frequent observation can improve coverage under the same weekly promise.
 * **RSCR-F16-E05 (plain-language guard).** Repairing ontology does not replace readable sentences with avoidable symbolic or bureaucratic language.
 * **RSCR-F16-E06 (choice).** Withhold the particular solution and the author's choice of inputs. Starting with the information the practitioner had, what in the explanation would guide that choice? If the lesson promises only execution with supplied inputs, assess that operation on its own terms.
 

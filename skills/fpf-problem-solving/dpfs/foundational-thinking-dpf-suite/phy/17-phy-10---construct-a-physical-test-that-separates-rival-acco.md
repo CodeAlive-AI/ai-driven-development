@@ -51,7 +51,11 @@ Identify the auxiliary premises on which the comparison turns. For a driven spec
 
 #### PHY.10:4.2 - Find a physical change that makes the accounts diverge
 
-Trace the disputed difference forward to an observable consequence. Then ask which feasible change exposes it. For example:
+Trace the disputed difference to an observable consequence. Under what preparation could both accounts produce the same record? Equate their responses, allowing for the effects of the instrument and the parameters still free in each account. Keep the controllable part of the preparation open. Search outside the conditions that permit equality (MMP.16:4.5).
+
+When a free coefficient can absorb the difference on one drive, keep that coefficient fixed across the next drive if the physical state permits. What relation between the inputs was needed for the compensation? Preserve one contribution and suppress the other or change their ratio. The compensating value demanded by one part of the record must now serve both. Use §4.4 to check what survives the uncertainty in the whole record.
+
+Choose what to vary from the dependence at issue.
 
 - Change an amplitude, scale or operating regime when the accounts predict different dependence on it.
 - Change the time course of a drive when the earlier input made different response laws coincide.

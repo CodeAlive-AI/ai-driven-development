@@ -8,6 +8,6 @@ Refresh the affected contribution when new failure behaviour changes a policy, a
 
 A new source date alone need not reopen a completed maintenance answer. Conversely, an old but applicable source can remain useful with its stated limits. For a specialist legal use, recover the law and procedure in force for that use instead of relying on the dated illustrations in this edition.
 
-The framework can help a reader give a smaller supported answer while a stronger question remains open. Continuing that stronger inquiry is a separate practical choice with its own attainable value, burden and authority.
+Give the part of the answer that the evidence supports. If the request ends there, the work can be complete. If another finding or action is due, say what remains to be done and on what terms. For an optional inquiry, weigh what it could establish against its burden and check who can authorize it.
 
 For source qualifications, citation and edition information, see the [Sources and Edition Notes](_index.md#maintenance-engineering-and-management-principles-framework-sources-and-edition-notes).

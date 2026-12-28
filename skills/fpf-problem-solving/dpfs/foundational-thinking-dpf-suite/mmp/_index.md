@@ -57,13 +57,13 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) | Stable | observation; recorded data; selection; missing records; censoring; noise; probability law. What distribution does the recording procedure produce from the modeled possibilities? | C.16.IR for interpretation and inference; MMP.11 for unknown relations; MMP.8 when the record informs a choice. |
+| 1 | [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) | Stable | observation; recorded data; selection; missing records; censoring; noise; probability law. What distribution does the recording procedure produce from the modeled possibilities? | C.16.IR for what an indication resolves. MMP.11 for unknown relations. MMP.13 for statistical inference and prediction. MMP.8 when the record informs a choice. |
 | 2 | [MMP.12 - Formulate an Inverse Problem and Choose Whether and How to Use Regularization](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) | Stable | inverse problem; identifiability; conditioning; regularization; restriction; penalty; target. Which unknowns can the records resolve, and what improvement and loss does a stable reconstruction introduce? | C.16.IR for compatible cases; MMP.11 and MMP.7 for the forward and recording relations; MMP.13 for inferential uncertainty; CMP for solving the formulated problem. |
 | 3 | [MMP.13 - Infer Unknowns Statistically under a Stated Observation Model](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) | Stable | estimator; confidence coverage; prior; posterior; predictive uncertainty; dependence; target propagation. Which inferential construction supports the statement the receiver needs? | MMP.7 for the record law; MMP.12 and C.16.IR for ambiguity; CMP.8 and CMP.9 for numerical computation; MMP.14 and MMP.8 for prediction checks and decisions. |
 | 4 | [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) | Stable | model criticism; predictive comparison; residual; conditional response; selection; repair; held-out prediction. Which discrepancy changes the use, what assumption can repair it, and what consequence must be recalculated? | MMP.7, MMP.11 and MMP.13 for comparable predictions; B.5.RR for affected revision; CMP.8 and CMP.9 for numerical error; C.11.DUA for worthwhile further checking. |
 | 5 | [MMP.15 - Identify an Intervention Effect from Available Data](20-mmp-15---identify-an-intervention-effect-from-available-data.md) | Stable | causal identification; intervention; adjustment; mediation; population transfer; support; partial identification. Which intervention consequence follows from the available laws and causal assumptions? | C.28.MR for intervention meaning; MMP.7 and MMP.13 for recording and estimation; C.16.IR for compatible possibilities; MMP.16 for worthwhile distinguishing observations. |
 | 6 | [MMP.19 - Construct and Bound a Mathematical Counterfactual Comparison under a Causal Model](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) | Stable | counterfactual; same case; factual inference; common input; joint response; pathway; bounds. What would happen to the same case under another action, and what does the available information determine? | C.28.MR for changed mechanisms; MMP.7 and MMP.13 for factual records and inference; MMP.15 for identification; MMP.10 and MMP.16 for bounds and useful observations. |
-| 7 | [MMP.16 - Design Observations to Separate Mathematical Model Alternatives](22-mmp-16---design-observations-to-separate-mathematical-model.md) | Stable | observation design; discrimination; nuisance; recording law; value of information; feasible design. Which obtainable observation separates a consequential ambiguity, and can its benefit repay its burden? | MMP.7, MMP.11, MMP.12 and MMP.13 for predicted record laws; MMP.8 and MMP.8.SD for decisions; C.11.DUA for worthwhile further work; subject methods for realization. |
+| 7 | [MMP.16 - Design Observations to Separate Mathematical Model Alternatives](22-mmp-16---design-observations-to-separate-mathematical-model.md) | Stable | observation design; discrimination; nuisance; recording law; value of information; feasible design. Which obtainable observation separates a consequential ambiguity, and can its benefit repay its burden? Which tests will suffice if I can send only a short report (§4.5.1)? | MMP.11 for model alternatives. MMP.12 for remaining ambiguity or bounds. MMP.7 for predicted record laws. MMP.13 for inference. MMP.8 and MMP.8.SD for decisions. C.11.DUA for worthwhile further work. Subject methods for realization. |
 
 ## C. Change the model while retaining its use
 
@@ -79,7 +79,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) | Stable | order; interaction; shared capacity; retained observation; composition; schedule; counterexample. Which arrangement preserves the receiving result, and what do its joint constraints permit? | MMP.10 for formulation; MMP.18 for exchanges; MATH.17 and MATH.18 for operations and preservation; C.32.MWA.PP for the practical comparison. |
-| 2 | [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) | Stable | mathematical redesign; factorization; reordering; shared preparation; dependence; reusable rule. Which changed operations can realize the derived mathematical gain in the circumstances of this work? | MATH.17 and MATH.18 for transformation; MMP.21 for comparison; C.39.RQ and C.32.MWA.PP for criteria and practical arrangements; A.3.1.MV for a Method variant. |
+| 2 | [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) | Stable | mathematical redesign; factorization; reordering; shared preparation; dependence; reusable rule. Could we do without an expensive step? How can we realise the gain from a mathematical transformation in this work? | MATH.17 and MATH.18 for transformation; MMP.21 for comparison; C.39.RQ and C.32.MWA.PP for criteria and practical arrangements; A.3.1.MV for a Method variant. |
 
 # Mathematical Modeling - Readme
 
@@ -96,7 +96,7 @@ Use an adequate model, theorem or argument where its premises hold. Which choice
 You can ask an assisting agent: “Explain the result and give feedback in the language of my work, without framework jargon.”
 
 
-If a composed physical model cannot continue after a diode switches or a rope becomes taut, use [MMP.20](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md). Start with the old and new equations and the values inherited at the event. The result is a consistent next state and computable segment, or the specific physical law still needed. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
+If a composed physical model cannot continue after a diode switches or a rope becomes taut, use [MMP.20](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md). Start with the old and new equations and the values inherited at the event. Obtain a consistent next state and computable segment, or identify what prevents continuation, such as a missing law or incompatible constraints. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
 
 ### MMP-OBSERVATION-TO-ACTION - Turn an observing model into a workable instruction
 
@@ -118,17 +118,17 @@ Use [FPF B.1.5.CM](../../../sections/08-part-b---trans-disciplinary-reasoning-cl
 - **Question:** Which conclusion do the records warrant, and what must be revised when a consequential assumption fails?
 - **First useful result or blocker:** A conclusion warranted by the records for the intended use. This can be an estimate of a determined target, a bound sufficient for the decision despite ambiguity, or a difference the available records leave unresolved.
 - **Start with:** [MMP.7](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) for the record law, [MMP.12](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) for recovery and ambiguity, [MMP.13](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) for inference, and [MMP.14](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) when a prediction needs repair.
-- **Stop or return:** Use a sufficient result under its stated assumptions. Additional diagnostics or observations are needed only when they can change the warranted use. A changed target, recording rule or dependence returns to the contribution it affects.
+- **Stop or return:** Use a sufficient result under its stated assumptions. Make any required checks. Consider further observations or diagnostics if they could change the warranted conclusion, its grounds or its use. A changed target, recording rule or dependence returns to the contribution it affects.
 
 #### Worked connection for MMP-RECORDS-TO-ANSWER
 
 **1. Construct what can be observed.** Suppose two nonnegative contributions, u and v, produce only a total T=u+v in a measuring procedure. The task is to determine whether T is below 10.5 in the stated units. Initially the measuring practice supplies the model y_i=T+e_i for nine complete readings, with independent normally distributed errors of mean zero and known standard deviation 3. Their observed mean is 8.
 
-MMP.7 turns that account into the joint law of what the measuring procedure records. If it samples until it has enough in-range readings and supplies only those values, use the included-reading law under those sampling conditions. If it makes nine known attempts and retains four values plus five out-of-range indications, those indications also bear on T. Include the counts or flags and the reporting rule. An unexplained blank may have another cause. MMP.11 is needed earlier if the relation between the unknowns and the observations has yet to be constructed.
+MMP.7 turns that account into the joint law of what the measuring procedure records. A change of sampling plan would change the calculation. If the procedure samples independent readings until it has enough in range and supplies only those values, use the included-reading law. If it makes nine known attempts and retains four values plus five out-of-range indications, those indications also bear on T. Include the counts or flags and the reporting rule. An unexplained blank may have another cause. MMP.11 is needed earlier if the relation between the unknowns and the observations has yet to be constructed.
 
-**2. Ask what the law can distinguish.** MMP.12 examines changes that leave the records unchanged. Replacing (u,v) by (u+h,v-h), while both remain nonnegative, leaves T and the record law unchanged. No increase in the number of these total readings identifies the two contributions separately. The present target T remains identifiable, so its estimation need not wait for that unresolved decomposition. A question about u alone would require a restriction, another observation relation or a sufficient bound.
+**2. Ask what the law can distinguish.** MMP.12 examines changes that leave the law of all possible records unchanged. Replacing (u,v) by (u+h,v-h), while both remain nonnegative, leaves T and the record law unchanged. No increase in the number of these total readings identifies the two contributions separately. Under the original plan, different totals give different expected readings. T remains identifiable, so its estimation need not wait for that unresolved decomposition. A question about u alone would require a restriction, another observation relation or a sufficient bound.
 
-**3. Construct the claim needed for the decision.** Under the supplied law, MMP.13 gives the sample mean standard deviation 3/sqrt(9)=1. The rule “mean plus or minus 2” has about 95.45% repeated-sampling coverage for T. Applied here it gives [6,10]. Its upper end is below 10.5. Whether this is sufficient for the intended action depends on the consequence of a wrong answer and the accepted uncertainty; the interval itself supplies no permission to act. The confidence level describes the rule across repetitions, not a posterior probability for this realized interval.
+**3. Construct the claim needed for the decision.** Return to the original nine complete readings. Under their stated law, MMP.13 gives a standard deviation of 3/sqrt(9)=1 for the sample mean. The rule “mean plus or minus 2” has about 95.45% repeated-sampling coverage for T. Applied here it gives [6,10]. Its upper end is below 10.5. Whether the interval warrants acting depends on the consequences of a wrong answer and the uncertainty the recipient accepts. Authority to act is a separate condition. The confidence level describes the rule across repetitions, not a posterior probability for this realized interval.
 
 This inference uses the total that MMP.12 found recoverable and the dependence assumptions that MMP.7 made explicit. A different requested claim, such as a posterior probability or the distribution of the next reading, needs the corresponding MMP.13 construction. A regularized split of u and v supplies neither of those claims.
 
@@ -168,8 +168,8 @@ To apply the bound to another population or physical decay process, establish th
 
 - **Situation:** Several actions have different consequences in circumstances that the current record does not fully distinguish.
 - **Question:** What can the available data establish about those actions, and is another observation worth obtaining before acting? When the observation supplies a training label, which request and continuation improve the rule's further use enough to justify their cost?
-- **First useful result or blocker:** A justified action comparison and a contingent instruction, or an assumption, distinction or timing condition still needed.
-- **Start with:** [MMP.15](20-mmp-15---identify-an-intervention-effect-from-available-data.md) to identify the intervention consequences; [MMP.16](22-mmp-16---design-observations-to-separate-mathematical-model.md) to compare obtainable information; [MMP.8.SD](15-mmp-8-sd---construct-a-sequential-decision-model-from-inform.md) when observing and acting form successive choices.
+- **First useful result or blocker:** A justified action comparison and an instruction for acting now or after an observation, or an assumption, distinction or timing condition still needed.
+- **Start with:** [MMP.15](20-mmp-15---identify-an-intervention-effect-from-available-data.md) if the intervention effects still need identifying. For a training label, check [how the rule will use the answer](_index.md#obtain-labels-for-a-rule-that-will-be-used-on-further-cases). Use [MMP.16](22-mmp-16---design-observations-to-separate-mathematical-model.md) to compare obtainable information; [MMP.8.SD](15-mmp-8-sd---construct-a-sequential-decision-model-from-inform.md) when observing and acting form successive choices.
 - **Stop or return:** Use the sufficient existing instruction when further information cannot repay its burden. A changed recording law, effect of observing or available action reopens the affected construction.
 
 #### Worked connection for MMP-INTERVENTION-AND-INFORMATION
@@ -252,7 +252,7 @@ The example's expected losses are conditional on its supplied class, probabiliti
 - **Question:** What must each replacement supply, and which errors or shared dependencies can change the combined result?
 - **First useful result or blocker:** A sufficient coupled answer with propagated approximation limits, or the component contribution that still needs refinement.
 - **Start with:** [MMP.17](24-mmp-17---construct-a-surrogate-for-selected-model-responses.md) for the replacement's target and use region; [MMP.18](25-mmp-18---couple-models-with-compatible-exchanges-and-scales.md) for the exchanged quantities and dependencies; MATH.20 for the needed bound.
-- **Stop or return:** Keep a sufficient approximation. Return to the affected source model or interface when the bound no longer settles the question, or to MMP.14 when an observed discrepancy needs diagnosis.
+- **Stop or return:** Keep a sufficient approximation. If the bound leaves the answer open, can the known relations tighten it? Otherwise revisit the affected source model or exchange. Use MMP.14 if observations challenge the model.
 
 #### Worked connection for MMP-REPLACE-AND-COUPLE
 
@@ -295,29 +295,29 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### A. Formulate the subject question
 
-- [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md) (197 lines)
-- [MMP.11 - Construct a Mathematical Model Family from Known Relations](13-mmp-11---construct-a-mathematical-model-family-from-known-re.md) (210 lines)
-- [MMP.8 - Formulate Information-Dependent Choices Mathematically](14-mmp-8---formulate-information-dependent-choices-mathematical.md) (206 lines)
-- [MMP.8.SD - Construct a Sequential Decision Model from Information and Consequences](15-mmp-8-sd---construct-a-sequential-decision-model-from-inform.md) (296 lines)
+- [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md) (205 lines)
+- [MMP.11 - Construct a Mathematical Model Family from Known Relations](13-mmp-11---construct-a-mathematical-model-family-from-known-re.md) (230 lines)
+- [MMP.8 - Formulate Information-Dependent Choices Mathematically](14-mmp-8---formulate-information-dependent-choices-mathematical.md) (234 lines)
+- [MMP.8.SD - Construct a Sequential Decision Model from Information and Consequences](15-mmp-8-sd---construct-a-sequential-decision-model-from-inform.md) (298 lines)
 
 ### B. Infer, distinguish and revise
 
-- [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) (195 lines)
-- [MMP.12 - Formulate an Inverse Problem and Choose Whether and How to Use Regularization](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) (239 lines)
-- [MMP.13 - Infer Unknowns Statistically under a Stated Observation Model](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) (290 lines)
-- [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) (275 lines)
-- [MMP.15 - Identify an Intervention Effect from Available Data](20-mmp-15---identify-an-intervention-effect-from-available-data.md) (359 lines)
-- [MMP.19 - Construct and Bound a Mathematical Counterfactual Comparison under a Causal Model](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) (218 lines)
-- [MMP.16 - Design Observations to Separate Mathematical Model Alternatives](22-mmp-16---design-observations-to-separate-mathematical-model.md) (251 lines)
+- [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) (223 lines)
+- [MMP.12 - Formulate an Inverse Problem and Choose Whether and How to Use Regularization](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) (283 lines)
+- [MMP.13 - Infer Unknowns Statistically under a Stated Observation Model](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) (292 lines)
+- [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) (281 lines)
+- [MMP.15 - Identify an Intervention Effect from Available Data](20-mmp-15---identify-an-intervention-effect-from-available-data.md) (363 lines)
+- [MMP.19 - Construct and Bound a Mathematical Counterfactual Comparison under a Causal Model](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) (222 lines)
+- [MMP.16 - Design Observations to Separate Mathematical Model Alternatives](22-mmp-16---design-observations-to-separate-mathematical-model.md) (290 lines)
 
 ### C. Change the model while retaining its use
 
-- [MMP.9 - Derive a Reduced Mathematical Model of State Evolution](23-mmp-9---derive-a-reduced-mathematical-model-of-state-evoluti.md) (233 lines)
-- [MMP.17 - Construct a Surrogate for Selected Model Responses](24-mmp-17---construct-a-surrogate-for-selected-model-responses.md) (272 lines)
+- [MMP.9 - Derive a Reduced Mathematical Model of State Evolution](23-mmp-9---derive-a-reduced-mathematical-model-of-state-evoluti.md) (276 lines)
+- [MMP.17 - Construct a Surrogate for Selected Model Responses](24-mmp-17---construct-a-surrogate-for-selected-model-responses.md) (274 lines)
 - [MMP.18 - Couple Models with Compatible Exchanges and Scales](25-mmp-18---couple-models-with-compatible-exchanges-and-scales.md) (253 lines)
-- [MMP.20 - Obtain a Computable Continuation When Physical Constraints Change](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md) (375 lines)
+- [MMP.20 - Obtain a Computable Continuation When Physical Constraints Change](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md) (377 lines)
 
 ### D. Compare and construct ways of working mathematically
 
-- [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) (282 lines)
-- [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) (225 lines)
+- [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) (305 lines)
+- [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) (242 lines)

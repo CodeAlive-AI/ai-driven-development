@@ -150,7 +150,7 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Reuse smaller solutions without checking the new edges.** Check the new edges. Invert subtree colours or construct the subtrees with the required root colour.
+**Reuse smaller solutions without checking the new edges.** Where a child has the same colour as the new root, invert all colours in that child’s subtree or construct it with the opposite root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 

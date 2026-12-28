@@ -14,6 +14,8 @@ OPS.16:11 compares its exact Method or candidate-account return with competent P
 
 OPS.11.1 draws on conceptual modeling to choose scope and detail while representing shared resources and order completion. OPS.15.1 uses relationships between events and their participants to construct intervals and aggregates. Their source discussions distinguish finite event histories from steady means, and modeled capacity from the work and resources available for the required interval.
 
+OPS.11.2 uses the rules for repeated requests to find out who could still need a job. Its [comparison with batching](45-ops-11-2---decide-which-requests-can-share-a-job.md#ops11211---sota-echoing) asks which operations would remain to put in a batch. Changes in rights of reuse, available times and notice can alter the grouping.
+
 Queueing and scheduling provide complementary constructions in OPS.10.1 and OPS.10.2. Mean residence time including waiting can favour slower, more predictable service. It leaves individual deadlines open. A finite schedule can establish attainability under shared resources and calendars; protection against uncertain delay additionally needs a disturbance or probability account. The bodies compare these source contributions at the question they answer, retaining the cost and limits of a richer model.
 
 OPS.8.1 compares release signals while retaining known visits and possible returns. OPS.8.2 distinguishes capacity left over after protection from temporarily used reserve, then constructs its return to service. Factory Physics, TameFlow, workload-control studies, interruption research and computational preemption contribute different mechanisms and limits. Together, the two bodies connect the release decision to feasible recovery; they do not make final acceptance a universal release signal or idle time universally available for development.
@@ -54,7 +56,7 @@ These sources explain why the operating methods are organised this way. To estab
 
 Competent improvement and adoption practices are also reusable sources. [IHI's PDSA testing guidance](https://www.ihi.org/library/model-for-improvement/testing-changes) and [implementation guidance](https://www.ihi.org/library/model-for-improvement/implementing-changes) supply the improvement comparison in OPS.16. [Google SRE's incident management](https://sre.google/sre-book/managing-incidents/) and [organizational-change account](https://sre.google/workbook/organizational-change/) supply maintained coordination and adaptive receiving support for OPS.4 and OPS.20. Use these contributions directly when they suffice. Add an operating distinction when it could change the decision or what its recipient can justifiably conclude.
 
-The [bibliographic returns](61-ops-sources-1---bibliographic-returns-for-shared-sources.md) give edition and publication details for shared works cited here.
+The [bibliographic returns](62-ops-sources-1---bibliographic-returns-for-shared-sources.md) give edition and publication details for shared works cited here.
 
 ### OPS.Reference:19.3 - Grounds for the disciplinary account
 

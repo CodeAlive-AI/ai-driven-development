@@ -29,7 +29,7 @@ If the action, alternatives, parties and comparison basis are already adequate, 
 #### FIN.1:4.1 - Turn the request into an answerable choice
 
 
-Begin with the action that someone could take, refuse, change or postpone. “Can we afford the acquisition?” may ask whether its value exceeds the price, whether payment can be made at closing, whether debt service can be sustained afterward, or whether the commitment would crowd out a better use. Those questions need connected answers, but none answers all the others. Recover which choice the receiver faces and what result could change it.
+Begin with the action someone could take, refuse, change or postpone. What result could change that decision? One binding constraint can rule out a proposal on its present terms. When several conditions must hold, test them for the same alternative. For instance, “Can we afford the acquisition?” may concern value relative to price, payment at closing, subsequent debt service or a better use the purchase would displace. If the buyer can change the terms, check what changes in each answer the buyer needs.
 
 Identify the alternatives the decision maker can actually choose. Include continuing without the proposal when that course is permitted and workable. A baseline for measuring consequences can describe what would happen without an action even where existing obligations rule out choosing that course. An alternative should describe enough action to have consequences: “build” needs a scope and timing; “wait” needs a way to retain access; “do nothing” may still require maintenance, contractual payments or eventual closure. Do not make the proposed action look attractive by comparing it with a fictitious frozen business. FIN.6 constructs incremental project cash against the feasible baseline; FIN.8 develops decisions that can change after information arrives; FIN.9 compares whole combinations.
 
@@ -101,7 +101,7 @@ A shareholder-value question can omit effects on creditors, employees or counter
 
 ### FIN.1:7 - Conformance Checklist
 
-Can a second practitioner identify the proposed action, receiver, entities, claim perspective, dates, currency, baseline and binding conditions? If an institutional question remains open, is it specific enough to obtain a useful answer? Does the conclusion preserve the difference between advice, decision and performance?
+Who needs the result and for what purpose? Which entities would act and whose interests are being assessed? Can another practitioner identify the proposed action, the relevant claims, dates, currency, baseline and binding conditions? A benchmark can serve to measure a difference even if nobody can choose it. For a choice, which alternatives are attainable and by what criterion will the recipient compare them? Is any unresolved institutional question specific enough to obtain a useful answer? Does the conclusion distinguish advice, decision and performance?
 
 ### FIN.1:8 - Common Anti-Patterns and How to Avoid Them
 

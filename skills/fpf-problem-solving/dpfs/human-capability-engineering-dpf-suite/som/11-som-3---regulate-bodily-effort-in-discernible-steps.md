@@ -65,11 +65,11 @@ Identify the distinguishable change, suitable conditions and increments relevant
 
 **The increment becomes too small to distinguish.** Return to a contrast the performer can recognize. Use an observable change and its effect to assess control.
 
-**A constant-effort report certifies constant output.** Compare the report with the task's external result. When feedback is removed, observe the resulting performance rather than carrying over the supported conclusion.
+**Did the output stay constant when the effort felt constant?** Compare the report with the task's external result. When feedback is removed, observe the resulting performance rather than carrying over the supported conclusion.
 
 ### SOM.3:9 - Consequences
 
-Incremental practice can produce a usable change or identify its present limit. A contrast can also expose a mistaken model. The resulting range applies under the observed conditions. Choose training duration or progression from the task and the performer’s response. Seeking finer resolution after the criterion is met can consume attention without improving the movement.
+Incremental practice can produce a usable change or identify its present limit. A contrast can also expose a mistaken model. Report what worked under the observed conditions. What supports extending the finding to untried steps (§4.2)? Choose training duration or progression from the task and the performer’s response. Seeking finer resolution after the criterion is met can consume attention without improving the movement.
 
 ### SOM.3:10 - Architectural Rationale
 

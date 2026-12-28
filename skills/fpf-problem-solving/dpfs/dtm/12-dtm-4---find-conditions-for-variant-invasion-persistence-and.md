@@ -56,6 +56,12 @@ Find admissible stationary or recurring regimes and determine their relevant sta
 
 Where reinforcement or compatibility matters, examine finite initial amounts as well as rarity. A rare variant can decline while a sufficiently established variant persists. In that case, identify what separates the continuations and whether the proposed action can cross that boundary.
 
+Could the partners needed for that start actually switch? When a participant's gain depends on which partners switch, [compare individual and joint starts](14-dtm-6---model-competition-and-facilitation-between-variants.md#dtm643---build-the-dependence-from-the-relation) before using a proposed initial state. A feasible start can still lead to decline when temporary help ends. [Who could still gain by continuing together](14-dtm-6---model-competition-and-facilitation-between-variants.md#dtm643---build-the-dependence-from-the-relation)?
+
+**Which way will the practice move?** For a single share with a continuous net rate depending only on that share, take a closed bounded interval it cannot leave and assume unique solutions. Subtract the rate of losses from the rate of gains. A starting share at a zero of this net rate stays there. Mark every zero. Between zeros the sign cannot change, and a trajectory cannot pass through a stationary solution. Follow the sign from the starting share towards the next zero. A nonzero rate at a proposed limit would keep the share moving by an amount bounded away from zero per unit time nearby. Thus the limiting share is a zero. For temporary support start the calculation again at the share reached on withdrawal, using the law that then applies.
+
+With several amounts growing at rates `xᵢ gᵢ(x)`, a stationary candidate has each amount zero or its per-unit rate zero. Solve those conditions together. Reject inadmissible candidates. Test a feasible small return of each missing contribution as well as perturbations of those present. A strictly positive continuous per-unit rate at the candidate implies growth from a small reintroduction while the state stays nearby. A zero rate there leaves the response to a perturbation open.
+
 Use analytical reasoning, validated numerical calculation or a justified qualitative argument at the formality needed by the decision. A solver's last point alone is not evidence of an attracting regime; check the event law, feasible region and behavior under relevant nearby conditions.
 
 #### DTM.4:4.4 - Distinguish a temporary displacement from a changed law

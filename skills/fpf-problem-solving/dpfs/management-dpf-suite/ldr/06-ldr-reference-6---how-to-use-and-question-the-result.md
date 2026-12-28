@@ -1,6 +1,6 @@
 ## LDR.Reference:6 - How to use and question the result
 
-Consult the method for the open choice. Where a case supplies the reasoning, check that its premises hold in your work. Obtain missing contributions from the named practices. Follow performance into use when commissioned. A declined proposal, retained arrangement or precise unresolved condition can also answer the question.
+For the open choice, use the method’s account of who can make each contribution and what would make it effective. What can those participants already do under the terms in force? A case can illustrate the change a new agreement enables. Establish the grounds for relying on each contribution in your own work. Obtain missing contributions from the named practices. Follow performance into use when commissioned. A declined proposal, retained arrangement or precise unresolved condition can also answer the question.
 
 The examples are constructed situations. Their stipulated capacities, rules, acceptances and technical results show how the methods work and which changes alter the conclusion.
 

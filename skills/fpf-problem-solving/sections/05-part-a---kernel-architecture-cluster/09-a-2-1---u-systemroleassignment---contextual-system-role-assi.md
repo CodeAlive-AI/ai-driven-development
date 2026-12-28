@@ -86,43 +86,13 @@ The `HolderSystemSlot` and `AssignedSystemRoleKindSlot` names are declaration-lo
 
 #### A.2.1:4.1 - Simple Direct Species
 
-A simple species has only the two common participants:
-
-```text
-JournalReviewAssignmentRelation <: U.SystemRoleAssignment
-
-RelationSignature:
-  HolderSystemSlot: U.System, U.EntityRef
-  AssignedSystemRoleKindSlot: JournalReviewSystemRoleKindDomain, ByValue
-
-predicate:
-  the admitted holder is selected to supply the contribution denoted by
-  the assigned system-role kind under JournalReview assignment conditions
-
-applicability:
-  JournalReview-2026 assignment episodes
-```
-
-`JournalReviewSystemRoleKindDomain` is the local C.3 domain defined by A.2. Check the contribution too. A circulation role can have a stable membership rule and still fail the journal’s requirement for a review function.
+When the holder and assigned kind exhaust the participants, establish what selects this system to supply the contribution in the kind’s definition. A stable test for membership alone leaves selection open. Could two appointments still differ? If so, use §4.2 ([§5.5](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2155---two-review-commissions)).
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
-When an appointment, organizational position, installation locus, or work commission changes the predicate or occurrence identity, the domain species declares that participant. For example, conditional on a domain pattern already admitting `ProjectReviewCommission` and its appointment predicate:
+Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2153---motor-assigned-as-drive) and [5.5](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2155---two-review-commissions)).
 
-```text
-ProjectReviewAppointmentAssignment <: U.SystemRoleAssignment
-
-RelationSignature:
-  HolderSystemSlot: U.System, U.EntityRef
-  AssignedSystemRoleKindSlot: ProjectReviewSystemRoleKindDomain, ByValue
-  ReviewCommissionSlot: ProjectReviewCommission, U.EntityRef
-
-predicate:
-  the holder is appointed under the identified commission to supply the
-  contribution denoted by the assigned system-role kind
-```
-
-The commission is a participant because this admitted species makes it one. A decision episteme, roster row, or evidence item about the appointment is not thereby the commission or another participant.
+The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Check separately whether the record itself plays any part in constituting the assignment.
 
 If no current pattern admits the proposed participant kind or direct predicate, return `A.6.RCD missing-governor` for that specialized assignment. Do not hide the gap in an optional field.
 
@@ -134,7 +104,7 @@ A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef con
 
 An assignment assertion or occurrence description can state `assignmentInterval` with a temporal reference, start, end or explicit open end, and continuity claim. A later assertion may close an open interval while referring to the same world-side occurrence when obtaining was uninterrupted. Changed claim content is separately identified under C.2.1.
 
-A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`.
+A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`. Seek evidence of what kept the assignment in force or ended it during the gap ([§5.2](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2152---repeated-assignment-episodes)).
 
 Keep ordinary interval content here. When a positive temporal aspect itself becomes a relied-on object—its temporal reference, validity or currentness window, duration, cadence, rhythm, or interval structure—use `C.27.TA` for that aspect and keep the assignment occurrence separate. Use `C.27` only for the different question of whether a temporal claim is adequate.
 
@@ -142,9 +112,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-If the appointment predicate holds for Alice under each of the overlapping commissions `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
-
-“Alice is the reviewer” is a readable existential projection over any qualifying occurrence. It is not a third assignment occurrence. Do not create a generic two-participant assignment beside either appointment simply to support that sentence or F.6.
+For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. It cannot tell us which one or how many. To find out, recover the distinguishing participants and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2155---two-review-commissions)).
 
 Every admitted species supplies the common projection:
 
@@ -159,16 +127,11 @@ The projection does not erase additional participants or assert that another occ
 
 A C.3.2 judgment classifies one system under one local system-role kind for one signature edition and slice. An assignment occurrence relates participants under its species predicate. Either can be current without the other.
 
-An assignment can be one membership feature only when the exact local `KindSignature` explicitly cites that independently obtaining predicate. `RoboticsAssignment-1` alone establishes neither a `RoboticsEngineerSystemRole` nor an `EngineerSystemRole` membership judgment. A later `U.SubkindOf` result records monotonic implication among independently evaluated judgments; it creates no broader assignment.
+An assignment can be one membership feature only when the exact local `KindSignature` explicitly cites that independently obtaining predicate. A later `U.SubkindOf` result records monotonic implication among independently evaluated judgments; it creates no broader assignment. See [§5.1](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2151---robot-assigned-for-one-inspection-shift).
 
 #### A.2.1:4.6 - Demand-Driven Materialization
 
-Ordinary use can stop at:
-
-```text
-During Shift-17, Robot-7 is assigned as inspector under
-MaintenanceInspectionAssignment.
-```
+For a simple claim you can stop after stating which system was assigned, in what kind and under what conditions for the period in question ([§5.1](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2151---robot-assigned-for-one-inspection-shift)).
 
 Expose an occurrence identifier only when a receiver must distinguish episodes, cite the assignment as a participant, compare assertions, or preserve provenance. If a required participant or predicate is unresolved, state that missing basis and limit the claim. Use A.6.P to recover unclear relation meaning; return `A.6.RCD missing-governor` only when the recovered relation lacks an applicable governor. Never insert a dummy value or broaden the assigned-kind domain.
 
@@ -182,7 +145,7 @@ Expose an occurrence identifier only when a receiver must distinguish episodes, 
 | Which Method admits or organizes the Work? | `A.3`, `A.15` | Method and MethodDescription do not assign a holder. |
 | Was Work performed under this assignment? | `A.13`, `A.15.1`, `F.6` | Use A.13 to identify the actual performer and A.15.1 to admit the dated Work independently. Because this question explicitly asks under which assignment the Work was performed, F.6 then checks that separate relation against the assignment already used by A.13. |
 | Does a decision or installation help constitute this species? | the direct domain relation and species predicate | It matters only when the admitted species says so; an episteme is not a generic participant. |
-| Is the holder responsible, committed, permitted, authorized, or able to access something? | the admitted direct domain predicate, `A.2.8`, `A.2.8.PER`, or `missing-governor` | Evaluate the claim about the holder using the direct predicate and its declared participants. The assignment can supply an applicability ground where specified. |
+| May I still sign off? Is the holder responsible, committed, permitted, authorized, or able to access something? | the admitted direct domain predicate, `A.2.8`, `A.2.8.PER`, or `missing-governor` | Evaluate the claim about the holder using the direct predicate and its declared participants. If the holder takes up the same role again, [does the permission name this holder, a kind or the former assignment?](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md#a28per42---use-the-closed-beneficiary-reference-family) [Is it still in force?](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md#a28per44---declare-the-strong-granted-permission-relation) |
 | What supports use of the assignment claim? | evidence, reliance, provenance, source-use, or publication pattern | Support concerns the assertion; it does not make the relation obtain. |
 | Does a model-use structure change this receiving interpretation? | `A.1.1` plus the receiving assertion or use | It is not an optional participant of the assignment family. |
 
@@ -203,38 +166,47 @@ F.6 is needed only for a **precise assignment-bound attribution**—when the cur
 
 The projection exposes the assignment holder only for comparison with `S`; it identifies neither assignment nor performer. A missing or failed F.6 check alone leaves independently admitted Work intact; recheck an admission premise only when the same finding questions it.
 
-`SystemRoleAssignmentSlot` in F.6 accepts any admitted assignment species because its `ValueKind` is the family `U.SystemRoleAssignment`. It is not a union of a generic relation and stronger non-assignment values. `ReviewWork-A` can be attributed to `ReviewAssignment-A`, and `ReviewWork-B` to `ReviewAssignment-B`, without creating generic duplicates.
+`SystemRoleAssignmentSlot` in F.6 accepts any admitted assignment species because its `ValueKind` is the family `U.SystemRoleAssignment`. It is not a union of a generic relation and stronger non-assignment values.
 
 Assignment does not prove that Work occurred. Work and assignment have separate identity rules; whether performed Work ends an assignment depends on the species predicate. For wording such as `RoleEnactment`, establish the actual performer under A.13, including the assignment in force. Use A.15.1 to admit the dated Work independently of F.6. When the question also asks whether the performer did this work under that assignment, test `performedUnderAssignment` separately (F.6). Do not create a duplicate run-time kind or occurrence.
+
+**Which requests did the performances satisfy?** Start with the requests in force, including any for which no response arrived. For each one, establish whether it calls for a new performance, an existing result or both. Trace what actually supplied it. One performance can serve several requests when their terms allow it. If they require separate performances, can you match each request to a qualifying occurrence without using one twice? For a finite list with one performance due per request and eligibility decided per pair, try [matching requests to occurrences](../09-part-c---kernel-extension-specifications/89-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp471---can-we-assign-the-work-before-we-know-who-will-have-access). If sharing is restricted to certain groups, test the permitted groupings together. A successful match establishes possible coverage. Failure rules it out only if the search covers all eligible occurrences and pairings or otherwise excludes every completion. Use the performance history to establish [which request each occurrence actually served](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2155---two-review-commissions). Distinguish [performance under an assignment](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/10-f-6---systemroleassignment-and-performed-work-attribution-ch.md#f642---obtaining-and-occurrence-identity), [fulfilment of an order](../07-cluster-a-v---constitutional-principles-of-the-kernel/16-a-15-1---u-work-dated-performed-work-occurrence.md#a15112---existing-work-log-repair-applications) and [fulfilment of a plan item](../07-cluster-a-v---constitutional-principles-of-the-kernel/17-a-15-2---u-workplan-plan-content-for-coordinating-future-wor.md#a15245---how-workplan-meets-work).
 
 #### A.2.1:4.9 - Source Context Shorthand
 
 `Holder#Role:Context@Window` is source notation, not the assignment ontology. Apply E.10.ROLE to recover the system-role kind or another meaning. Recover the object denoted by `Context` and its direct relation separately. It can be an actual system or Work locus, a claim scope, or a selected `BoundedModelUseStructure`; these have different kinds and uses.
 
-If one assignment species depends on a structure or locus, its direct pattern declares that participant and stronger identity law. Otherwise keep the recovered object in the receiving assertion or use; never invent a generic context participant.
+If one assignment species depends on a structure or locus, its direct pattern declares that participant and stronger identity law. Otherwise keep the recovered object in the receiving assertion or use; never invent a generic context participant. To check who set the terms used in an exchange and what the receiver took them to mean, trace each distinction across the boundary ([A.1.1 §4.6](04-a-1-1---bounded-model-use-structure-applicability-use-and-ex.md#a1146---recover-ddd-context-mapping-by-direct-object), [§5.4 below](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2154---ddd-model-use-structure-changes-a-receiving-interpretation)).
 
 ### A.2.1:5 - Archetypal Grounding
 
 #### A.2.1:5.1 - Robot Assigned for One Inspection Shift
 
-The maintenance domain declares a simple species. Its participant slots and one occurrence are shown below:
+For this shift, selection by the duty controller assigns a robot to supply the inspection function while the selection is in force. The controller selected `Robot-7` for the whole shift and left that selection in force. With the simple species in [§4.1](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2141---simple-direct-species) the supervisor can say (§4.6)
+
+```text
+During Shift-17, Robot-7 is assigned as inspector under
+MaintenanceInspectionAssignment.
+```
+
+To cite this occurrence later, give the declaration and the description separately.
 
 ```text
 MaintenanceInspectionAssignment <: U.SystemRoleAssignment
   HolderSystemSlot: U.System, U.EntityRef
   AssignedSystemRoleKindSlot: MaintenanceSystemRoleKindDomain, ByValue
 
-InspectionAssignment-17:
+InspectionAssignment-17 : MaintenanceInspectionAssignment
   HolderSystemSlot: Robot-7
   AssignedSystemRoleKindSlot: InspectorSystemRole
   assignmentInterval: [2026-07-13T09:00, 2026-07-13T17:00]
 ```
 
-The two fields designate the species participants. The interval is assertion content about the occurrence extent. `MaintenanceSystemRoleVocabulary-2026`, its effective scheme, and the relevant `KindSignature` can be cited to interpret the claim without becoming participants. Sensor capability, assignment state, inspection Method, and any performed inspection Work remain separate.
+The two fields designate the species participants. The interval is assertion content about the occurrence extent. `MaintenanceSystemRoleVocabulary-2026`, its effective scheme, and the relevant `KindSignature` can be cited to interpret the claim without becoming participants. Sensor capability, assignment state, inspection Method, and any performed inspection Work remain separate. By the same reasoning, `RoboticsAssignment-1` alone establishes neither `RoboticsEngineerSystemRole` nor `EngineerSystemRole` membership ([§4.5](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2145---assignment-and-classification-are-independent)). Check the classification rule separately.
 
 #### A.2.1:5.2 - Repeated Assignment Episodes
 
-Robot-7 is assigned again on the next day under the same species and kind. The predicate does not obtain continuously across the two shifts, so the second shift is another `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes.
+Robot-7 is assigned again on the next day under the same species and kind. The predicate does not obtain continuously across the two shifts, so the second shift is another `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes. Now suppose the log is missing overnight. A binding end to the first appointment and a new appointment next day still establish two episodes. Without evidence of either interruption or continuation, the two entries alone leave their number open ([§4.3](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2143---occurrence-identity)).
 
 #### A.2.1:5.3 - Motor Assigned as Drive
 
@@ -244,15 +216,49 @@ The separate claim “Motor-M1 drives PumpAssembly-A during PumpRun-17” is not
 
 #### A.2.1:5.4 - DDD Model-Use Structure Changes a Receiving Interpretation
 
-Two software contexts each use `ApproverSystemRole`. `ApprovalService-2` can hold an assignment that obtains in the fulfilment context; name both the occurrence and its declared species. A receiving interpretation use can cite both the assignment-occurrence reference and `Orders-Fulfilment-ModelUseStructure` when the selected structure changes that use.
+Orders uses `ApproverSystemRole` for accepting an order. Fulfilment uses that label for releasing a shipment. Suppose `ApprovalService-2` holds `ShipmentApproval-8` under the `ShipmentReleaseAssignment` species. This can settle who is assigned to release the shipment. It leaves open who was assigned to accept the order or who did either job. If the question turns on the model and translation in use along the route from Orders to Fulfilment, cite the independently established `Orders-Fulfilment-ModelUseStructure` with the occurrence in the receiving claim ([§4.9](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2149---source-context-shorthand)).
 
-The structure was independently recovered under A.1.1. It qualifies the receiving interpretation and is not a generic assignment participant. A future species that depends on it must declare the structure as a required participant and state the stronger predicate and identity law.
+The structure qualifies this interpretation. An assignment species that depends on it must declare that participant and state the stronger predicate and identity law.
 
 #### A.2.1:5.5 - Two Review Commissions
 
-Alice is independently admitted as `U.System`. `Commission-A` and `Commission-B` satisfy the admitted `ProjectReviewCommission` kind. Two overlapping `ProjectReviewAppointmentAssignment` occurrences have the same holder and `ReviewerSystemRole` but different commission participants.
+**What identifies a journal appointment?** If selection of the holder for the review contribution fully determines the assignment, the two participants in §4.1 suffice.
 
-Suppose each commission requires a separate review. Start with both requests, even if only one reply arrived. Follow the work that answered each request (F.6 §7.2). In this example the two histories establish `ReviewWork-A` under `ReviewAssignment-A` and `ReviewWork-B` under `ReviewAssignment-B`. “Alice is the reviewer” can remain a recognition sentence. The shared name neither merges the appointments nor tells you which review fulfilled each request.
+```text
+JournalReviewAssignmentRelation <: U.SystemRoleAssignment
+
+RelationSignature:
+  HolderSystemSlot: U.System, U.EntityRef
+  AssignedSystemRoleKindSlot: JournalReviewSystemRoleKindDomain, ByValue
+
+predicate:
+  the admitted holder is selected to supply the contribution denoted by
+  the assigned system-role kind under JournalReview assignment conditions
+
+applicability:
+  JournalReview-2026 assignment episodes
+```
+
+`JournalReviewSystemRoleKindDomain` is the local C.3 domain defined by A.2. Check the contribution too. A circulation role can have a stable membership rule and still fail the journal’s requirement for a review function.
+
+**What if one appointment can end while another continues?** Here the domain admits `ProjectReviewCommission` and appoints reviewers by commission ([§4.2](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2142---a-stronger-species-retains-its-real-participants)).
+
+```text
+ProjectReviewAppointmentAssignment <: U.SystemRoleAssignment
+
+RelationSignature:
+  HolderSystemSlot: U.System, U.EntityRef
+  AssignedSystemRoleKindSlot: ProjectReviewSystemRoleKindDomain, ByValue
+  ReviewCommissionSlot: ProjectReviewCommission, U.EntityRef
+
+predicate:
+  the holder is appointed under the identified commission to supply the
+  contribution denoted by the assigned system-role kind
+```
+
+Alice is independently admitted as `U.System`. `Commission-A` and `Commission-B` satisfy the admitted `ProjectReviewCommission` kind. Two overlapping `ProjectReviewAppointmentAssignment` occurrences have the same holder and `ReviewerSystemRole` but different commission participants. The same predicate holds for the two commissions. We have two assignments. The shorter statement about the reviewer adds no third occurrence (§4.4).
+
+Suppose each commission requires a separate review. Start with both requests, even if only one reply arrived. Follow the work that answered each request (F.6 §7.2). In this example the two histories establish `ReviewWork-A` under `ReviewAssignment-A` and `ReviewWork-B` under `ReviewAssignment-B`. “Alice is the reviewer” can remain a recognition sentence. The shared name neither merges the appointments nor tells you which review fulfilled each request. If Alice instead sends the same report twice, the second delivery supplies no second review. A request for the earlier finding alone can be met by supplying it without reviewing again ([§4.8](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2148---performed-work-attribution)).
 
 #### A.2.1:5.6 - Reviewer and Review Report
 
@@ -340,9 +346,9 @@ Predicate obtaining, assertion, explicit individuation, identifier assignment, e
 
 | Practice line | Source and status | FPF mutation | Practical consequence |
 | --- | --- | --- | --- |
-| Current foundational ontology distinguishes role-like classification, relation aspects, and explicit relation occurrences. | Almeida, Guizzardi, Sales, and Fonseca, [gUFO](https://arxiv.org/abs/2603.20948), 2026 preprint; current comparator, not imported hierarchy. | Keep local system-role kinds, direct assignment species, SlotKinds, and performed Work distinct under FPF identity laws. | The same system can receive several assignments without becoming several systems. |
-| Relation modeling distinguishes a family from concrete relation signatures with different participant laws. | Current A.6.0, A.6.5, and A.6.REL line. | Let directly declared species carry the exact participant and predicate law while the family provides the common ValueKind used by receivers. | A commission-sensitive appointment remains usable by F.6 without a duplicate generic relation. |
-| DDD makes interpretation local to an actual model-use organization. | Evans, *Domain-Driven Design Reference* (2015) and current context-mapping practice. | Cite a selected `BoundedModelUseStructure` only in a receiving claim it changes, unless a separately admitted species requires it. | Ordinary physical and organizational assignments gain no fabricated context participant. |
+| Does the same role name imply one appointment? | Almeida et al., [gUFO](https://arxiv.org/html/2603.20948v1), §§4.2.3, 5.1, distinguish relationally dependent types and individuals that mediate relations. | **Adapt** the distinction. Keep classification, the assignment relationship and actual work separate (§§4.1–4.5). FPF uses the declared participants and uninterrupted tenure to count occurrences. | A system can hold simultaneous commissions or resume after a break. Revisit the participant rule if two appointments still collapse. The continuity rule here is FPF’s. |
+| How much of the appointment must the reader recover? | [W3C ORG §2.2](https://www.w3.org/TR/vocab-org/) supports both a direct membership statement and an explicit membership with further qualifications. | **Adapt.** The projection in §4.4 is enough for an existence claim. Under A.6.0, A.6.5 and A.6.REL a species declares any participants needed for a stronger claim. | Recover them for precise attribution in F.6. This costs more than a holder lookup but preserves the choice between commissions (§5.5), without requiring an organization for a motor (§5.3). |
+| Which contribution does a shared term denote? | Evans, [*Domain-Driven Design Reference*](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf), pp. 2, 29, on the limits of a model and actual exchanges. | **Adapt.** Recover the two meanings before relying on a common title (§§4.9, 5.4). Cite the joint organization only if it changes the interpretation. | Check again when the task or the translation changes. An assignment gains a participant only through the rule of its own species. |
 
 ### A.2.1:13 - Relations
 

@@ -2,7 +2,7 @@
 
 The field combines knowledge about customization and productization with practices that can correct that knowledge. Its recurring claims include the dependence of local results on their conditions; the relation between family invariants and variation; the work and support needed for repetition; the effect of volume, variety and time on burden; and the consequences of common changes for current obligations.
 
-Those claims guide the eight Methods. Their application, in turn, can expose a false or too-broad claim. Compare explanations of the contrary case, qualify what the evidence supports and revise the general claim or the method's conditions when warranted. This is different from quietly adding a customer-specific exception while leaving the general claim untouched.
+Those claims guide the nine Methods. Their application, in turn, can expose a false or too-broad claim. Compare explanations of the contrary case, qualify what the evidence supports and revise the general claim or the method's conditions when warranted. This is different from quietly adding a customer-specific exception while leaving the general claim untouched.
 
 The characteristic of **CUST.1's result** is the coherence of repeatable customer commitments: the selected customer path, common contribution, delivery, resources and obligations fit together and can be reconstructed. The characteristic of **the discipline as a whole** is practice-constrained revisability of customization and productization knowledge: general claims and working Methods remain open to correction by qualified practice results. The first can hold for one case while the second fails.
 

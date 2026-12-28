@@ -7,15 +7,15 @@
 
 Use this pattern when one card, ticket, order, object identifier, case file, event row, or status label is being asked to stand for several different things. Enter when the subject of a measure or the item waiting in a queue is unclear, an incident record is treated as the incident, a resource is treated as its availability, or two views cannot agree because they identify their subjects differently.
 
-The first useful move is to resolve one decision-bearing subject and the claim needed about it. An existing account or a short explanation can carry this result:
+The first useful move is to identify one subject the operating question concerns and the claim needed about it. An existing account or a short explanation can carry this result:
 
-> Subject `S` has identity condition `I`. The decision-bearing claim `Q` about `S` and its relations `R` is qualified for time or horizon `T` and supported by `E`. State a formal kind, represented view, governing rule or missing condition when the receiving use depends on it.
+> Subject `S` has identity condition `I`. The claim `Q` about `S` and its relations `R` is qualified for time or horizon `T` and supported by `E`. State a formal kind, represented view, governing rule or missing condition when the receiving use depends on it.
 
 Repeat for distinctions that can change the decision or the grounds for a conclusion the user needs. Stop with an account of the relevant subjects and their relations.
 
 Use the method when a record label, metric denominator, queue item, or “work object” has several plausible referents. Assurance is claim-specific: entity kinds, Work, relations, commitments, state, evidence, event occurrence, control participation, resource availability, and representation each retain their FPF or specialist tests.
 
-Use an existing subject pattern or an adequate subject account when it answers the identity or relation question. Add the Operations correspondence needed for this decision. For example, a ticket number may identify the record while the field installation and the incident have separate identities.
+Use an existing subject pattern or an adequate subject account when it answers the identity or relation question. Add the Operations correspondence needed to answer the question. For example, a ticket number may identify the record while the field installation and the incident have separate identities.
 
 #### OPS.3:0.1 - Working Distinctions
 
@@ -32,7 +32,7 @@ Use an existing subject pattern or an adequate subject account when it answers t
 | record or trace | A claim-bearing episteme about subjects, Work, events, relations, or decisions, recorded on an identified carrier. Its claims have stated sources and scope limits. |
 | state claim | A qualified claim about one subject at a stated time or horizon with provenance, uncertainty and conditions; include authority where the claimed state or receiving action depends on it. A status label is one possible representation. |
 | control participant meaning | Observer, controller, plant or supervisor as the participant meaning in an actual control relation. Qualify a selected control structure when that claim is needed. The label does not establish that the relation obtains. |
-| operating-subject account | A decision-specific set of identities, direct relations, records, state claims, and any limits the decision maker needs to know. |
+| operating-subject account | The identities, direct relations, records, state claims and limits needed to answer the operating question. |
 
 ### OPS.3:1 - Problem Frame
 
@@ -63,7 +63,7 @@ Use or develop a small operating-subject account that preserves the identities, 
 
 #### OPS.3:4.1 - Pattern-Use Unfolding
 
-1. **Name the receiving decision and suspected compression.** Identify the subjects or relations that may have been treated as the same, the measure, queue, case continuation, commitment, control question, or account use that depends on that identity assumption, and what fails if the assumption is false.
+1. **Name the operating question or decision and suspected compression.** Identify the subjects or relations that may have been treated as the same, the measure, queue, case continuation, commitment, control question, or account use that depends on that identity assumption, and what fails if the assumption is false.
 2. **Select the primary subject.** Identify the entity or relation the action or conclusion depends on, and how to recognize it across time. Use its subject pattern when the answer depends on its kind.
 3. **Separate case, Work, and Work item.** Name the case subject and closure conditions; establish which Work occurred from evidence that identifies the performance; define each coordination Work item by start, finish, subject/result relation, and receiving use.
 4. **Recover queue and buffer relations.** Name eligible item, queue or buffer, membership interval, order or protective purpose, policy, resource/service relation, and evidence. If the decision uses a position shown in a view, establish which of those relations it represents.
@@ -72,7 +72,7 @@ Use or develop a small operating-subject account that preserves the identities, 
 7. **Recover commitments and direct relations.** Use `A.6.REL` or the direct governor for each relied-on relation. Keep promise, obligation, fulfilment, responsibility, authority, assignment, and evidence distinct.
 8. **Distinguish proposed supervision from supervision in use.** If the choice depends on supervision, identify the participants, what the supervisor can learn from the work and how its decision can influence that work (`B.2.5`). In an account of actual work, establish the observation or report and the returned influence or constraint for the same arrangement. Establish which observation informed the returned choice. A standing constraint can govern several decisions. To establish its use, trace its effect on the permitted or chosen action. A question confined to who received the report can be settled from sufficient evidence of receipt.
 9. **Reconcile records by subject and claim, not by row.** When a relation or timestamp is disputed, identify the source that can settle that particular meaning and who or what is authorized to correct the account. Preserve the original observation and explain the correction. Recompute only the state, elapsed time, queue membership or other decision that used the defective relation. Keep an unresolved association unusable for that inference; do not guess a replacement. Retain independently supported claims and ongoing work. A correction to a record does not itself change permission or undo performed Work.
-10. **Stop when the account suffices.** Return the subjects, relations, state claims and support needed by the decision, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
+10. **Stop when the account suffices.** Return the subjects, relations, state claims and support needed for that answer, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
 
 #### OPS.3:4.2 - Carry the Result
 
@@ -131,7 +131,7 @@ When participants need a shared or maintained account, use these subjects, recor
 
 ### OPS.3:7 - Conformance Checklist
 
-- [ ] The account begins from one receiving decision and a named suspected compression.
+- [ ] The account begins from an operating question or decision and a named suspected compression.
 - [ ] Each decision-bearing subject has an identity condition and direct subject governor when needed.
 - [ ] Case, actual Work, Work item, queue membership, buffer membership, resource, event, record, and state claim remain distinct.
 - [ ] Work items state start, finish, subject/result relation, and receiving use.

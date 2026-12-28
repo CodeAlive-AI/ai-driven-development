@@ -16,7 +16,7 @@ Typical moments:
 - a collection needs characteristics of the whole without becoming an acting collective system;
 - an aggregation claim is being used for architecture, assurance, evidence, or MHT reasoning.
 
-**First useful move.** Start with the decision and the evidence already available. An accepted measurement of the identified whole can settle a question about its value. If the answer depends on constituents or their arrangement, distinguish part-whole construction, collection membership and grounding the collection as a whole. For other meanings of composition use §4.2.
+**First useful move.** Start with the question about the whole or its parts and the evidence already available. An accepted measurement of the identified whole can settle a question about its value. If the answer depends on constituents or their arrangement, distinguish part-whole construction, collection membership and grounding the collection as a whole. For other meanings of composition use §4.2.
 
 **What this buys.** You can explain which change to a part or connection would change what the whole can do. For instance, a list of available performers can hide a missing interaction. A successful joint performance can hide a contribution you will lose at handover.
 
@@ -55,11 +55,11 @@ When these distinctions are missed:
 
 ### B.1:4 - Solution
 
-Which objects make up the whole? How does their arrangement support the claim you need to make?
+What must we establish about the whole? If we have to infer it from the parts, which of their contributions can occur together? Which effects follow from the connections between them?
 
 #### B.1:4.1 - Holon Aggregation Claim Frame
 
-When part-whole construction is current, recover:
+Start with the whole and the particular claim. If it depends on how the whole is made up, use these questions to recover the relevant objects and relations.
 
 ```text
 HolonAggregationClaim@Context:
@@ -78,11 +78,11 @@ HolonAggregationClaim@Context:
   mathLensOrRepresentationRef?
 ```
 
-This claim frame identifies the objects, relations, and qualifications needed to rely on the aggregation claim. Include optional fields when they change that claim or its use.
+Keep the qualifications that can change the claim or its use. Start with the evidence for the whole. If it settles the question in the relevant conditions, no further decomposition is needed for that purpose.
 
-Choose the model from the condition the whole must meet. For example, the carrier’s dispatch limit in §5.1 calls for the skid’s assembled mass. The lifting engineer needs the load at each support. A layout change tests the simplification. Moving the pump leaves the mass unchanged but may alter a support reaction.
+**Which details must the model retain?** Hold fixed everything the proposed description tells you. Vary the arrangement in ways the work permits. If two arrangements fit the description and require different answers, find the first omitted relation that could distinguish them. Add it or obtain a bound that settles the choice. To use a simpler account, show why every permitted change it hides preserves the answer. A rule can do this for a whole class at once (§4.4).
 
-If maintenance also depends on how the skid was assembled, identify the prescribed Method and the actual assembly Work independently. Use the inspection record for the arrangement it documents. Follow each composition only as far as the decision needs it.
+A description may suffice for one use and omit what another requires (§5.1). When the history of construction matters, identify the prescribed Method and the assembly Work independently. Use a record for the arrangement and time it documents.
 
 #### B.1:4.2 - Distinguish part-whole claims from other claims
 
@@ -98,7 +98,7 @@ If maintenance also depends on how the skid was assembled, identify the prescrib
 
 #### B.1:4.3 - Work Occurrence Holarchy
 
-A dated Work can have temporal or operational parts under A.15.1. Establish each occurrence independently of the Method's composition. C.27 addresses timing, B.1.4 combines order or temporal relations and B.1.6 combines resources. To compose effects, establish their relation and rule of composition. Neither these calculations nor a role assignment establish Work parthood.
+A dated Work can have temporal or operational parts under A.15.1. Establish each occurrence independently of the Method's composition. C.27.TA states timing, C.27 assesses what it supports, B.1.4 combines order or temporal relations and B.1.6 combines resources. To compose effects, establish their relation and rule of composition. Neither these calculations nor a role assignment establish Work parthood.
 
 
 #### B.1:4.4 - Use mathematical and other representations
@@ -107,19 +107,23 @@ Before using Γ notation or another representation, name the object and selected
 
 **Infer across the composition scales the question needs.** Name the whole, the characteristic under investigation and the constituent conditions on which the answer depends. For an existing whole, use its established constitution. For a proposed assembly, identify the parts, their intended arrangement and the conditions stipulated in the design. Report the consequence as conditional until evidence of realization warrants an actual-system claim. For a system this can be an interaction between components. For an episteme, B.1.3 traces a joint conclusion to the claims, meanings and sources being combined. For a method, B.1.5 identifies which Methods are constituents, what they contribute and under which conditions their organization can achieve the intended result or maintain a required condition. One constituent may supply a result to the next. Several may jointly satisfy a requirement without a prescribed order. For an occurrence of work, A.15.1 and B.1.5.EW distinguish its actual constituent work from work elsewhere that supplies a result. C.20 identifies what joins reusable practice and knowledge in one discipline.
 
-**What carries the inference across scales?** Apply an established rule to known values. To test sensitivity, vary a condition. Can the whole still behave as before? Does it retain its identity? In the reverse direction, an observed result constrains the possible arrangements. A prescribed result constrains design. For instance, a mass budget can leave several allocations open.
+**From the parts to the whole.** Identify the rule that relates the contributions to the result under the conditions in question. Which inputs refer to the same occurrence, resource or population? In a total of distinct occurrences count a shared performance once. In assessing fulfilment, check every requirement it could serve. When a contribution is consumed, allow for what remains available to the others. Follow interactions that change what a part can deliver. An intermediate assembly needs its own analysis only where the rule for the whole leaves that dependence open.
 
-A law covering the full range can carry the inference in one step. Where an intermediate arrangement matters, establish its contribution. On the skid in §5.1, swapping two masses can preserve the total and change the loads on the supports.
+**What follows from incomplete information?** Find the combinations consistent with the arrangement and evidence. If none fits, resolve the conflict before drawing a conclusion. Otherwise apply the rule to those combinations or bound the results together. A guarantee follows if every possibility meets the requirement. One attainable violation defeats it. An interval that straddles the limit leaves the guarantee open unless you can establish an attainable violation or a tighter bound. When the same contribution can enter several totals, recover the possible overlaps. For two finite sets counted on the same basis, the sum of the counts includes their intersection twice. Subtract the overlap once for the union. The overlap lies between zero and the smaller count, so the union lies between the larger count and the sum. Other constraints can narrow that range. Could learning the overlap change the requested finding, the decision or its grounds ([§5.2](01-b-1---holon-aggregation-and-part-whole-construction.md#b152---evidence-corpus))?
 
-**Whose capability will survive a change?** What did each participant receive ready for use? For instance, could the team test the next version (§5.2)? Follow each dependency back to a contribution at risk. Could the remaining team produce it, obtain it another way or succeed without it? Trace how the team would put the contributions together (B.1.1 §4.4). For a collective, establish the acting system (A.1, A.15) and its capability under those conditions (A.2.2 §§2.1, 8). To attribute a past choice, recover who could still choose and what they actually used (A.22 §4.5).
+**From the whole back to the parts.** For an observed result, retain combinations that could have produced it. Attribute a necessary contribution only if all of them require it. For a design, keep arrangements that can deliver the required result under the specified conditions. To promise that result, establish how to choose and carry out an arrangement with what will be known in time (C.43 §§4.2–4.3). What does fixing one part or connection then require of the rest? An option for each part taken from a different workable arrangement can give an impossible combination. Before assigning the choices separately, establish that they will still fit together or agree how the participants will coordinate them (C.32.LCA §4.4).
+
+**When this whole is itself a part, what can change inside it?** Take two ways to obtain the same contribution. Put each into the same larger assembly. Would either change what the other parts can do together? Look for a shared resource, a timing condition or a requirement to keep this very part. A difference can matter even when today's result is unchanged. Use the [construction rule for the larger whole](../05-part-a---kernel-architecture-cluster/02-a-1---recognize-a-whole-with-parts.md#a1421---how-do-i-find-the-whole) to establish what belongs to it and [derive the conditions on replacements](../09-part-c---kernel-extension-specifications/75-c-31---modularity-and-reusable-structure-characteristics.md#c31411---which-choices-can-remain-independent) from the uses that must remain possible.
+
+**Whose capability survives a handover?** Separate what each participant received ready for use from what they produced. Remove the departing participant’s future contributions, including any decisions they made about what the others would see (§5.2). Keep what will still be available. Starting there, can the remaining team supply the missing contributions in time, obtain them elsewhere or reach the result without them? Follow the dependencies through the next use (B.1.1 §4.4). To assess independent revision, start before the first choice the team must make for itself. For a collective, establish the acting system (A.1, A.15) and its capability under those conditions (A.2.2 §§2.1, 8). To attribute a past choice, recover who could still choose and what they actually used (A.22 §4.5).
 
 When you assert an actual encompassing whole, identify its obtaining part relation. A.1:4.2 gives the separate constructive test for possible participation in a larger assembly.
 
-**Keep the question fixed when comparing abstractions.** A model of the complete assembly can be more or less abstract for the same question. Compare the feasible answers that each model admits under the same interpretation. Under B.5.MR a strict refinement preserves the earlier requirements, admits at least one answer and excludes at least one previously admitted answer. If models answer different questions, explain how their results fit together for the receiving use, such as the mass distribution of this skid and the loads its particular supports can carry.
+**Keep the question fixed when comparing abstractions.** A model of the complete assembly can be more or less abstract for the same question. Compare the feasible answers that each model admits under the same interpretation. Under B.5.MR a strict refinement preserves the earlier requirements, admits at least one answer and excludes at least one previously admitted answer. If models answer different questions, explain how their results fit together for the receiving use. Identify the result each model must supply, check whether the results can hold together and apply the rule that connects them to the required judgement ([§5.1](01-b-1---holon-aggregation-and-part-whole-construction.md#b151---pump-skid)).
 
 #### B.1:4.5 - Consider explanations within the existing whole
 
-Could better parts, a corrected part relation, improved measurement or a change of functional or architectural structure explain the gain? Check also the role or Method relations, the evidence for performed Work and any correction to the source, publication or representation.
+First ask whether the gain survives comparison on the same basis. Could a change of measurement, source, publication or representation account for it? Then hold the identity of the whole fixed. Follow changes in the parts, their connections, the methods and who actually did the work. Derive what each proposed explanation would change in the result. Where two fit, look for evidence on a connection on which they disagree.
 
 If a supported explanation is sufficient for the receiving use, keep the existing whole and stop. Use B.2 when changed facts leave a consequential question about whether that whole remains sufficient or a new whole is required; retain an unresolved comparison when its deciding grounds are missing.
 
@@ -131,11 +135,11 @@ A pump skid can be a `U.System` holon whose parts include pumps, valves, control
 
 B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries characteristics of the whole such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
-A certified gross mass may settle the dispatch condition (§4.1). For lifting, use a certified load or applicable bound at each lifting point if that settles the comparison. Otherwise locate components and supports. Apply the force and moment balances for the specified conditions. If several load distributions fit, use a sufficient bound or obtain the support characteristics or measurements needed to decide. For a range of layouts, use load bounds first. Distinguish layouts that could require different lifting decisions.
+Moving the pump on the skid preserves the assembled mass but can change the load at each support. A certified gross mass may settle the dispatch condition (§4.1). For lifting, use a certified load or applicable bound at each lifting point if that settles the comparison. Otherwise locate components and supports. Apply the force and moment balances for the specified conditions. If several load distributions fit, use a sufficient bound or obtain the support characteristics or measurements needed to decide. For a range of layouts, use load bounds first. Distinguish layouts that could require different lifting decisions. The model of mass distribution helps predict the loads. The support specifications give the loads the supports can carry. A precise answer to either question still leaves the comparison in [§4.4](01-b-1---holon-aggregation-and-part-whole-construction.md#b144---use-mathematical-and-other-representations) to be made for the same layout.
 
 #### B.1:5.2 - Evidence Corpus
 
-A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness and evidential diversity can already describe the collection. To see what integrating claims adds, ask what a reader can establish from their connection. Suppose two studies report 20 and 30 distinct visitors to two exhibitions. An editor who knows only those counts cannot tell how many people visited at least one exhibition. If a third source establishes that nobody visited both, a synthesis can establish the total of 50 for the two exhibitions. That inference uses a relation between the two sets of visitors. Recognition of the synthesis as a holon also requires the other A.1 conditions.
+A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness and evidential diversity can already describe the collection. To see what integrating claims adds, ask what a reader can establish from their connection. Suppose two studies report 20 and 30 distinct visitors to two exhibitions. Did any of them attend both? By [§4.4](01-b-1---holon-aggregation-and-part-whole-construction.md#b144---use-mathematical-and-other-representations), the number who visited at least one is 50 less the number who visited both. It ranges from 30 to 50 if every overlap is possible. A target of at least 30 is already met. A target of 40 is met exactly when at most 10 attended both. A source establishing no overlap settles the total at 50. Recognition of the synthesis as a holon also requires the other A.1 conditions.
 
 The corpus does not become an acting system. A review board, running review tool, or research team may instead be admitted as a System. If the current claim says only that it takes part in ordinary review or analysis, state the participation relation and stop there.
 
@@ -162,7 +166,7 @@ For the steps a machining method prescribes, use B.1.5. For the operations compl
 
 | Check | Requirement |
 | --- | --- |
-| `CC-B1-1` | The result answers the question at its required scope. Identify the claim under §4.2. When choosing the composition or its model, explain which distinctions can change that answer and how the selected relations support it. |
+| `CC-B1-1` | The result answers the question at its required scope. Identify the claim under §4.2. When choosing the composition or its model, show how the contributions can occur together, how the answer follows and which changes could invalidate it. |
 | `CC-B1-2` | Part-whole claims name the whole and part participants, identity or recognition rule, part relation, constructional predicate and its defining pattern, plus any aggregation policy, selected structure, ClaimScope, or qualification window that changes the claim. |
 | `CC-B1-3` | A.14 defines the relation vocabulary used here; C.13 defines the construction accounts. |
 | `CC-B1-4` | Relations among local system-role kinds, classifications, assignments, participation relations, and Method relation structures are not treated as holonic parts merely because a label, graph, algebra, or naming convention composes them. `A.2.7` is used only for the first of those branches. |

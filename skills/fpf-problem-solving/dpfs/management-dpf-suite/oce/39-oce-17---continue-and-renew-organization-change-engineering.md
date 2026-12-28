@@ -47,7 +47,7 @@ To examine a performance, choose an episode in which an OCE move should matter. 
 
 Inspect the permitted work products and, where needed, a work observation or the practitioner's explanation. Establish the difficulty, the distinction used, what was done and what result the recipient could use. Consult the practitioner where their account would supply a missing ground. For an OCE.2 case, “we drew the process” is not yet the answer. Recover a particular input, its supplier and user, the occasion of its use, and the evidence or decision relation that mattered.
 
-Compare that occurrence with the relevant OCE Method and any declared local adaptation. Keep three possibilities open: the same operative move in different words; a genuinely different variant; and a familiar name with no evidence of the required move. A missing account can also be an observation gap rather than an absent practice. Use available evidence that distinguishes them or report the remaining limit. Seek a further observation when obtaining it is permitted and worthwhile.
+Compare that occurrence with the relevant OCE Method and any declared local adaptation. Keep three possibilities open: the same operative move in different words; a genuinely different variant; and a familiar name with no evidence of the required move. A missing account can also be an observation gap rather than an absent practice. Use available evidence that distinguishes them or report the remaining limit. Arrange any required observation within the permitted scope. Seek an additional one when the gain warrants the work.
 
 Assess whether the work supplies the OCE result its recipient needs. If a short conversation and work trace make the relation recoverable, a missing chart does not defeat the result. If a polished chart cannot support the receiving decision, its presence does not supply it.
 
@@ -63,7 +63,7 @@ Keep observed cultural selection separate from the group's decision about an int
 
 #### OCE.17:4.3 - Distinguish the difficulty before choosing a remedy
 
-Identify which explanation matters to the requested finding or to the next work. Use the evidence already available; request another contrast only when its possible answers can change the intervention or the scope of the conclusion.
+Identify which explanation matters to the requested finding or to the next work. Use the available evidence and check which comparisons are required. For another comparison, ask whether its possible results would improve the intervention or the grounds for the finding enough to justify the work.
 
 | What the case suggests | Discriminating next move |
 | --- | --- |
@@ -88,7 +88,7 @@ Name only the contribution still unavailable under those conditions. For example
 
 Compare the full work needed to supply the same receiving result in each continuation. Keep the ordinary OCE case work, service protection and qualified support in both lines. Follow what each additionally asks of the case owner, practitioner, helper and later recipient: obtaining and protecting material; preparing and explaining the relevant case; designing and performing critique or a recognition change; arranging the later opportunity; interpreting its result; and keeping the necessary help and explanation available. Credit an existing usable result without charging its reconstruction again. Include displaced work, the timing of the burdens and who can accept them. Two inspected cases do not price the response that follows.
 
-Choose an addition only for a useful difference it can attain in that window, or for an explicit trade-off those bearing the burden accept. A possible earlier clarification can justify more preparation without making the whole response cheaper or establishing that it will work. If current provision already gives that clarification, cancel duplicate work. If permission, support or the opportunity disappears or arrives too late, remove the dependent payoff and retain the adequate continuation, supported observations and useful partial material. Reopen only a later use that gives the remaining work a reason.
+Choose an addition only for a useful difference it can attain in that window. Check that those bearing the extra burden accept the trade-off. A possible earlier clarification can justify more preparation without making the whole response cheaper or establishing that it will work. If current provision already gives that clarification, cancel duplicate work. If permission, support or the opportunity disappears or arrives too late, remove the dependent payoff and retain the adequate continuation, supported observations and useful partial material. Reopen only a later use that gives the remaining work a reason.
 
 Use an existing response when it addresses the established difficulty. If it falls short, consider materially different ways to supply the missing contribution. The following moves apply under different conditions.
 
@@ -225,7 +225,7 @@ The OCE-specific construction connects the actual domain move and its receiving 
 
 ### OCE.17:12 - Relations
 
-[FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/93-c-36---cultural-evolution-and-cultural-evolution-engineering.md) supplies cultural-case, transmission, recognition, selection and memory distinctions, including the difference between an intervention and observed cultural change. [FPF C.36.RP:4.2–C.36.RP:4.5](../../../sections/09-part-c---kernel-extension-specifications/139-c-36-rp---sustain-and-renew-shared-ways-of-working.md) supplies locating the missing contribution, choosing provision or acquisition and making it obtainable; OCE.17 retains the domain case and cultural-continuation question. A.10 supports evidence provenance; C.28 governs stronger causal reliance.
+[FPF C.36](../../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md) supplies cultural-case, transmission, recognition, selection and memory distinctions, including the difference between an intervention and observed cultural change. [FPF C.36.RP:4.2–C.36.RP:4.5](../../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md) supplies locating the missing contribution, choosing provision or acquisition and making it obtainable; OCE.17 retains the domain case and cultural-continuation question. A.10 supports evidence provenance; C.28 governs stronger causal reliance.
 
 OCE.2, OCE.3, OCE.5 and other OCE Methods supply the actual domain moves recognized in cases. [OCE.15](37-oce-15---choose-develop-or-refresh-organization-change-metho.md) receives a reusable-Method or repertoire problem and uses current Method Engineering for qualification, fit, trial and variants.
 

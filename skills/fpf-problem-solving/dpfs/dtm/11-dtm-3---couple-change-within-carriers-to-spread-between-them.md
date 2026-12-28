@@ -52,7 +52,7 @@ Aggregate first-uptake probabilities over distinct eligible recipients, not enco
 
 Use DTM.2's conditional factors and resulting-variant rule where needed. Give the readiness scale on which a response law holds. Recoding readiness can change the shape of that law. Do not multiply a capability score by a contact count without explaining how that score changes the selected event probability or rate.
 
-Then name the observation that could establish or challenge the proposed state-to-event relation. If two mechanisms predict different outcomes for the same state, retain both until the receiving decision warrants discrimination by MMP.16.
+Then name the observation that could establish or challenge the proposed state-to-event relation. If two mechanisms still fit but predict different outcomes for the same state, keep both in view. Use MMP.16 if distinguishing them matters to the requested explanation, prediction or decision. Complete required checks. Weigh the gain from any optional test against its full cost.
 
 #### DTM.3:4.3 - Recover the feedback from wider spread
 
@@ -69,6 +69,8 @@ C.32.MWA helps keep the structures separate: the actions that make up one perfor
 Choose among individual states, a few relevant classes, a distribution over state or age since adoption, and a justified common state. Use the least detail that preserves the comparison.
 
 Choose the population result from the question. For a mean event contribution q(x), average the contributions over the relevant events with their appropriate weights. A total requires their sum. For a practice that two groups must carry out together, establish whether their conditions hold together. Separate averages can describe the groups while leaving their ability to act together open. Weights come from the modeled events: an individual making many demonstrations can contribute more exposure than an individual making none. Population shares alone need not be the weights.
+
+Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---intervention-card)).
 
 To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
 
@@ -164,7 +166,7 @@ Connect change within a participant to spread among participants when a change i
 
 The historical [Katz–Shapiro model of compatibility and network effects (1985)](https://idv.sinica.edu.tw/kongpin/teaching/io/KatzShapiro1.pdf) supplies a contrasting mechanism in which others' adoption changes a user's outcome. Its equilibrium approach does not by itself provide the adoption or learning dynamics used here.
 
-MMP.18 provides general coupling and reduction methods. C.32.MWA preserves distinctions between structures. DTM adds the construction connecting participant state, transmission contribution and conditions changed by spread.
+MMP.18 connects the models. MMP.9 tests what a simpler description of their evolution would retain. C.32.MWA preserves distinctions between structures. DTM adds the construction connecting participant state, transmission contribution and conditions changed by spread.
 
 ### DTM.3:12 - Relations
 

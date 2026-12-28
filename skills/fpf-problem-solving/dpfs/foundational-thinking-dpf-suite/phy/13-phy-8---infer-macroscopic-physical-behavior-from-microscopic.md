@@ -55,6 +55,10 @@ Then say what supports the weights. A controlled preparation can supply frequenc
 
 For an equilibrium construction, identify what the surroundings hold fixed and what can be exchanged. If a weakly coupled subsystem exchanges energy with a large equilibrated reservoir, a canonical distribution may be appropriate. If the total energy is fixed, begin with that restriction instead. Retain state multiplicities: several distinct states with one energy contribute separately. Check equivalence of proposed ensembles for the observable and regime being used before substituting one for another.
 
+**Obtain the weights from the reservoir.** Suppose the combined system is equally likely to occupy each microstate in a narrow shell of total energy `E`. With negligible interaction energy and no other shared constraint, a subsystem microstate of energy `e` has as many completions as there are reservoir states in the corresponding shell at `E − e`. Give it that count as weight. For the weight of an energy, sum over its microstates. Divide by the sum of all weights for probabilities.
+
+Write the reservoir count as `exp(S_R/k_B)` with entropy `S_R` and Boltzmann constant `k_B`. Relative to a reference energy, increasing the subsystem energy by `Δe` lowers the reservoir energy by `Δe`. Since `dS_R/dE_R = 1/T`, the ratio of microstate weights is approximately `exp(−Δe/(k_B T))` when the variation of the inverse temperature over that exchange changes the exponent negligibly. Otherwise retain the counts or the full entropy difference.
+
 A maximum-entropy inference selects a distribution relative to specified alternatives, a reference measure and constraints. It can provide a useful conditional prediction. Its inferential grounds remain distinct from an argument that this preparation physically equilibrates to that distribution.
 
 For a quantum account, use the prepared state and the relevant observable or measurement operators. A density operator can represent a subsystem correlated with its environment. Its decomposition into weighted pure states need not identify a unique physical preparation. Compute the probabilities of the chosen measurement using the theory; do not replace the state by presumed simultaneous values for incompatible measurements.
@@ -115,7 +119,7 @@ Use a finite enumeration, analytical calculation or numerical sampler appropriat
 
 A Monte Carlo sampler can deliberately use artificial transitions to obtain a distribution. Interpret its steps as physical time only when a separate physical transition law and time calibration justify that use. Convergence of a numerical estimate, statistical concentration of the physical observable and adequacy of the microscopic account are different questions.
 
-Make the comparison that can change the work decision. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
+Make the comparison needed for the finding or decision, including any comparison the assignment requires. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
 
 Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. The next question may concern controlling fluctuations, constructing a different preparation or choosing a more informative observable.
 

@@ -172,7 +172,7 @@ A comparison sheet already keeps one stable primary subject and one clear outsid
 
 #### E.17.AUD:5.4 - Explanation-laundering case
 
-An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when explanation-class ambiguity still changes the next action.
+An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when ambiguity about the class still affects what the reader can conclude or do.
 
 #### E.17.AUD:5.5 - Downstream decision and reliance case
 

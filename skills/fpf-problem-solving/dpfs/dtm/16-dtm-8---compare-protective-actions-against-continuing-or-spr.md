@@ -5,7 +5,7 @@
 
 ### DTM.8:1 - Problem frame
 
-**Use this when** several proposed protective actions promise a similar improvement but act on different parts of a continuing or spreading practice.
+**Use this when** you need to know what a protective action changed, could change or might leave unresolved in a continuing or spreading practice. Several proposals may promise a similar improvement but act on different parts of the practice.
 
 Reducing exposure does not necessarily stop an already established activity. Reducing its consequences does not necessarily stop its further transmission. Restoring a useful function does not necessarily restore the old arrangement. These differences determine what the action can accomplish and what must accompany it.
 
@@ -30,7 +30,7 @@ Treating these as interchangeable produces false completion claims. A local impr
 
 ### DTM.8:4 - Solution
 
-**Identify the protected function, separate the intervention targets, follow their remaining effects and compare feasible combinations.**
+*Whose work must continue? → Where would we intervene? → What could still happen? → What else depends on the contribution we would remove? → How can we keep those commitments and find out when to reconsider?*
 
 #### DTM.8:4.1 - Restore the reference of protection
 
@@ -59,25 +59,29 @@ One action can affect several targets. Record those actual connections rather th
 
 For each feasible action, specify which relation in DTM.2/.3 or the subject model changes. Keep the comparison at the same recipient, horizon and relevant initial conditions.
 
-For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare rates of new impairment and recovery in like units. From the starting backlog derive what will remain at the date of use and which functions should then be available.
+For reduced contact, retain what happens in already affected participants. For reduced established activity, retain earlier consequences and possible return. For reduced consequence, check whether the variant can still be transmitted. For restoration, compare rates of new impairment and recovery in like units. From the starting backlog derive what will remain at the date of use and which functions should then be available (§5.2).
 
-When a numerical model is warranted, vary the corresponding parameters or operations rather than replacing every protective action with a common reduction factor. MMP supplies the model change and analysis. DTM.4 examines persistence or return; DTM.9 includes response formation and indirect effects.
+Carry the unfinished amount forward period by period. Add newly impaired work and subtract what was actually restored by the end of the period. Limit restoration to work already available for repair and the capacity remaining after other commitments. Subdivide the period if the order of arrivals and repairs matters. A small remainder can still prevent a required function if the unresolved work includes an indispensable part. For a maximum tolerable remainder at a deadline, subtract that maximum from the initial backlog plus new impairment up to the deadline. If the difference is positive, at least that much must be restored. Check when that work actually becomes available and whether the necessary parts can be restored in time. Check again at any earlier deadline.
+
+In a quantitative model, change the particular operation or relation the action affects. A common reduction factor can conceal the differences above (§5.1). MMP supplies the analysis. Use DTM.4 for persistence or return and DTM.9 when the protective response itself changes.
 
 #### DTM.8:4.4 - Which operations belong to the current job, and which results can it reuse?
 
 Start from the work to be protected and follow how the proposed action would preserve the result. Identify which operations are part of the current job, what can be obtained from earlier work, and which other obligations call on the same performers or resources. Use C.32.MWA where several contributions must operate together.
 
-For example, “exclude an unreliable procedure” requires an available way to distinguish it under relevant conditions, authority to change admission, and an alternative means to continue needed work. A hypothetical perfect distinction is a model assumption, not an implemented capability.
+**Can we distinguish what we mean to exclude?** Find the last point at which the person responsible can recognise it and still act. What can they establish by then? Check the action on everything they still have to treat alike. Is there a way to protect the work throughout that group? If no common action suffices, seek an earlier observation, change what is admitted or find another way to carry out the work. Establish who may change admission and when that change takes effect (§5.3).
 
-Use the existing development and operational methods to obtain missing contributions. Restoring a capability can use a different tool, partner or division of work; C.36.RP helps avoid equating cultural recovery with a return to the old arrangement.
+**What will replace a lost contribution?** Work back from each remaining obligation to the latest time a replacement could take over. Can those who depend on it get access and use it by then? Check the transition itself and the resources needed to support the old and new arrangements together. Follow the records and permissions needed for later service, inquiry or [reconsideration](17-dtm-9---model-damage-and-feedback-from-protective-responses.md#dtm945---compare-regimes-transients-and-changed-variants). Use the existing development and operational methods to obtain missing contributions. A different tool, partner or division of work may suffice (C.36.RP).
 
 #### DTM.8:4.5 - Compare combinations and the unchanged option
 
 Pass the distinct outcomes, costs, uncertainties and feasibility conditions to the existing portfolio and decision methods. Retain the unchanged option and a smaller bounded change.
 
-Check combinations for shared resource use and inconsistent assumptions. A result-checking operation can both stop faulty work and consume capacity needed for valid work. A repair activity can fail to catch up if new impairment continues faster than it restores function.
+Check combinations for shared resources and inconsistent assumptions. Which valid work must still go through while checking takes place? Find the capacity left for that work at each time it is needed. Compare the work that becomes newly impaired with what can be restored in the same interval (§§5.1–2).
 
-For example, an organizer must ensure that no valid booking can require the discontinued workshop to hold a session after a given date. Ending new invitations suffices if all existing bookings end by then and no outstanding invitation or other booking route permits a later session. An outstanding invitation that entitles its holder to a session after the cutoff defeats this guarantee, even if no one takes it up. If the invitation’s terms are unknown, establish whether they still confer that right. Establish which commitments and routes remain effective before deciding what else to change.
+To rule out a demand after a cutoff, follow outstanding obligations and each still effective right through its possible exercise and renewal. Can one permitted sequence create a later demand? Stopping new admissions settles the question only if all remaining routes also end in time.
+
+If a later demand remains possible, trace one sequence that creates it. Which steps could still be changed by agreement, by an authorised transfer or by timely fulfilment? Check whose acceptance each change requires. A transfer may preserve service while ending the original provider’s obligation. Establish separately whether the customer may still make the request. Repeat for other permitted sequences, keeping the same arrangements wherever the responsible participants cannot yet tell which sequence will occur. If every permissible arrangement leaves at least one conflicting sequence, revise the cutoff or the promise (§5.4).
 
 ### DTM.8:5 - Archetypal Grounding
 
@@ -94,7 +98,7 @@ The following actions address different targets:
 
 Combining the halving of established runs with review of every remaining result leaves 100 runs, 25 expected generated errors and 5 expected erroneous deliveries per week. This requires capacity to review all 100 results at the stated performance without displacing other needed work. If capacity permits only 50 uniformly selected reviews, expected detections are 50×0.25×0.8=10, leaving 15 erroneous deliveries rather than 5. Use OPS to resolve that capacity question.
 
-The error probability and review performance are assumptions for illustration, not empirical claims. If review changes future learning or recommendations, that additional feedback belongs in the model.
+To promise at most five erroneous deliveries **in expectation** from the hundred remaining runs, the review must prevent at least twenty expected errors. Each uniformly chosen review prevents `0.25 × 0.8 = 0.2` on average. We need all hundred reviews. Uniformly choosing fewer cannot meet the promise under these assumptions. This gives neither a bound on this week’s actual errors nor a reason to expect the same rates if review changes learning or recommendations (§§4.3–4.5).
 
 #### DTM.8:5.2 - The same unresolved stock can hide a different source
 
@@ -102,15 +106,23 @@ Let L be the expected number of unresolved erroneous results, e the expected arr
 
 At e=50 per week and r=1 per week, the stock is 50. Halving e or doubling r gives a stationary stock of 25, but through different actions. In the latter case 50 new erroneous results still arrive each week.
 
-The approximation assumes the resolution capacity supports a rate proportional to L. If a fixed-capacity correction team becomes saturated, that assumption fails; an OPS model is needed. The equal stationary stocks do not establish equal cost, delay, external consequence or further spread.
+The approximation assumes the resolution capacity supports a rate proportional to L. If a fixed-capacity correction team becomes saturated, an OPS model is needed. The equal stationary stocks do not establish equal cost, delay, external consequence or further spread.
+
+For a deadline, start instead with 30 unresolved results. Ten more arrive before Friday’s count. At that count at most five may remain unresolved. At least 35 corrections must be completed by then (§4.3). If the ten arrive after the last correction session, even 40 places in earlier sessions cannot meet the limit. Check whether any of the five that can remain would block the customer’s work.
 
 #### DTM.8:5.3 - Protecting exchange without rejecting a useful new method
 
-A group receives work represented in a new format. Restricting admission of incompatible records can preserve the current exchange function while also obstructing a useful method.
+A group receives work in a new format. Some submissions lose the units on conversion. A rule to exclude the unreliable procedure needs a usable distinction, authority to act and another way to continue required exchanges (§4.4). Suppose the format name alone is visible before acceptance and both procedures use that name. A ban covers both. Could an authorised reviewer obtain the conversion record in time and tell which procedure produced the submission? If either procedure can lose the units, test the correspondence with the original.
 
-Possible changes include a verified adapter, a more informative compatibility check or a bounded migration of the receiving work. Their subject engineering methods establish whether exchange succeeds. DTM.2/.6 examine how compatibility affects adoption; DTM.9 becomes relevant if the checking response itself changes useful participation.
+Compare a verified adapter, a more informative check and a change in the receiving work. Can the reviewer use the original and complete the check while the submission can still be corrected? The engineers must establish whether the exchange succeeds. DTM.2 and DTM.6 examine the effect on adoption. If the check itself changes participation or prevents the next assessment, return to [DTM.9 §5.4](17-dtm-9---model-damage-and-feedback-from-protective-responses.md#dtm954---memory-can-outlast-the-condition-that-formed-it).
 
 Calling the new format an infection would conceal the actual problem. Continuing the old arrangement, converting at the boundary and changing the arrangement are alternatives with different costs and consequences.
+
+#### DTM.8:5.4 - Can the workshop close on the promised date?
+
+An organiser must ensure that no valid booking can require the workshop to hold a session after June. Ending new invitations suffices if all existing bookings end by then and no outstanding invitation, renewal or other route permits a later session. An outstanding invitation entitling its holder to a July session defeats this guarantee even if nobody exercises it. If the terms are unknown, recover them before declaring the June closure assured (§4.5).
+
+Suppose that invitation is the only remaining route. A second workshop can offer a July session. Under the invitation the holder must agree to the replacement and release the first workshop. A refusal would leave the first workshop committed to provide the session. If the holder agrees and the second workshop undertakes the session in time, verify that the holder can use the booking with the replacement, including access to the required materials. The customer retains a July session while the first workshop can close. Who will still hold the booking and acceptance records if the customer later needs a correction (§4.4)?
 
 ### DTM.8:6 - Bias-Annotation
 
@@ -147,11 +159,13 @@ The location of an intervention determines which relations it can change. Keepin
 
 ### DTM.8:11 - SoTA-Echoing
 
-[Medzhitov, Schneider and Soares, *Disease Tolerance as a Defense Strategy* (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/) are a historical source for distinguishing reduction of an agent's amount from reduction of its damaging consequences. This pattern adapts the causal distinction to named activities and functions; it does not equate disease tolerance with social tolerance.
+**Which consequence would change?** We **adapt** the distinction in [Medzhitov, Schneider and Soares (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3564547/) between reducing an amount and reducing the resulting damage. In §§4.2–4.3 compare the effect on the protected function at a given level of activity with the effect of reducing that activity. Counting the activity alone misses one route in §5.1. The distinction carries no biological explanation over to social practice.
 
-[Tang, Mou and Xu, *Defense strategies for plant health: Disease resistance and tolerance* (2025)](https://academic.oup.com/plcell/article/37/8/koaf186/8215596) also distinguish protective effects from damage caused by the response. That distinction informs the comparison of residual effects and response costs in :4.3–.5; the receiving practice must establish the effects of its actual actions.
+[Tang, Mou and Xu (2025)](https://academic.oup.com/plcell/article/37/8/koaf186/8215596) distinguish protection from damage caused by the response. We **adapt** that question by including displaced useful work in §§4.3–4.5. Reconsider a favourable comparison when other commitments draw on the same support.
 
-Compared with one generic suppression target, the four-target account can show why a locally successful action leaves spread or impaired function unresolved. Compared with a complete protection model, it can stop after the smallest relation sufficient to distinguish feasible choices. Existing subject methods establish intervention effects; existing decision methods compare their outcomes.
+**What must survive withdrawal?** We **adapt** the attention to dependent systems, continuity and necessary records in [NIST AI RMF Playbook, GOVERN 1.7](https://airc.nist.gov/airmf-resources/playbook/govern/). The guidance concerns retirement of AI systems. In §§4.4–4.5 we follow outstanding choices through their possible exercise. A list of present users can miss a right that nobody has exercised (§5.4). Check again when an agreement can be renewed or the replacement loses access.
+
+Comparing the four targets costs more than counting a single reduction. Stop once the supported differences answer the question and any required checks are complete. For a choice, establish how the differences bear on the feasible actions. The receiving practice establishes actual effects, and decision methods compare their consequences.
 
 ### DTM.8:12 - Relations
 

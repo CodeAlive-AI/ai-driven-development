@@ -67,11 +67,13 @@ Use the relevant capability-development or explanation method when acquisition i
 
 When the method itself must change, CGOV.15 helps compare and maintain the alternatives. When the governing arrangement must change, use CGOV.14. A known repair within existing powers can proceed without another corporate act. If an act is required, use its applicable procedure.
 
-C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Preserve applicable duties while limiting optional inquiry to the decision it can change.
+C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Meet applicable duties. For optional inquiry, ask what the answer could change in the account of the practice, the decision or the grounds for either.
 
 #### CGOV.17:4.5 - Carry the contribution into receiving work
 
 For an undertaking to make support available, establish that participants can obtain capable help when needed. For a requested contribution to a particular matter, establish that the agreed analysis, answer or other work reached the recipient as promised. For an assignment to put the practice into use, trace its use in the receiving matter. Give participants the information and participation conditions needed for that work.
+
+As soon as a gap becomes apparent, identify the matters that depend on the missing contribution. Include matters already decided without it. Which contributions can we [secure together by their respective deadlines](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md#cgov543---make-membership-and-support-workable)? If information is missing, who could provide it by [another permitted means](18-cgov-8---provide-corporate-information-under-applicable-righ.md#cgov843---resolve-access-and-confidentiality-together)? [Check what reached each recipient](18-cgov-8---provide-corporate-information-under-applicable-righ.md#cgov844---provide-the-information-and-establish-the-relevant-completion). Establish what remains due in each matter and what the governing rules require if a deadline has passed (§5.2).
 
 Observe the contribution relevant to the original difficulty. Can newcomers recover the assumption and use it in deliberation? Does an exception reach a participant able to respond? Does an eligible participant take part in the collective act? For a claim about the whole course of a matter, link the contributions to that matter. If an authenticated outcome already settles the commission, stop at that outcome.
 
@@ -133,10 +135,10 @@ Continuity can protect valuable practice or exclusionary habits. Compare whose c
 | Failure in the situation | Repair |
 | --- | --- |
 | Training attendance is used as evidence that directors can use the method. | Examine the operation in the receiving work when that claim matters. |
-| A capability problem is assumed while the necessary information is inaccessible. | Restore the information contribution. |
+| A capability problem is assumed while the necessary information is inaccessible. | Check which matters are at risk, went unheard or were decided without that information. Who can provide timely access or supply the information another permitted way (§4.5)? |
 | A specialist's competent analysis is treated as the director's required judgement. | Preserve the supplied analysis and the director's separate participation. |
 | A code revision is reported as adoption across the profession. | Distinguish publication, distribution and the uses observed. |
-| Every continuity problem starts a whole-company culture programme. | Locate the missing contribution and make the smallest sufficient repair. |
+| Every continuity problem starts a whole-company culture programme. | Find where the practice broke down. Identify the matters already affected. Where you are responsible for restoring the practice, use a sufficient local remedy within your powers if one is available (§§4.3–5). |
 
 ### CGOV.17:9 - Consequences
 

@@ -30,11 +30,11 @@ The design problem is to change the organization of decisions while retaining en
 
 #### CAD.1:4.1 - Formulate the unsplit question
 
-State the controlled quantities, objective or preference, hard constraints, operating domain, relevant disturbances, measurements and available actions. Distinguish three time quantities: the dynamics and disturbance times, the horizon over which a choice matters, and the time needed to obtain and execute that choice. A fast update is useful only if observations, computation and actuation support it.
+[Express the behavior of the whole in acceptance tests](../syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse24---solution). State the controlled quantities, objective or preference, hard constraints, operating domain, disturbances, measurements and available actions. Distinguish how fast the dynamics and disturbances evolve, how long a choice matters and how long it takes to make and execute. Faster updates help only if observation, computation and actuation support them.
 
 Use a centralized mathematical formulation when it helps reveal coupling, even if that formulation is too expensive to run. It can be a finite-horizon objective with dynamics and constraints, a reach-and-avoid problem, or a reference-following requirement. It is the common comparison basis, not a promise that one optimizer must solve everything.
 
-When a qualified simple controller is available, establish what it achieves under the stated requirements. If it already suffices, it can answer a request for a workable architecture. For a comparison, identify the benefit another arrangement would have to provide and its cost. Use a bound, analysis, operating record or trial that can settle the remaining difference.
+Test a qualified simple controller against the same conditions. If it already suffices, it can answer a request for a workable architecture. For a comparison, identify the benefit another arrangement would have to provide and its cost. Use a bound, analysis, operating record or trial that can settle the remaining difference.
 
 When a qualified existing loop has adequate tracking and disturbance rejection but requested commands violate constraints, compare adding a reference or command governor before redesigning that loop. Use the joint plant-controller model, admissible initial conditions and qualified command-update rule described in [CAD.Reference:4.5.1](04-cad-reference-4---the-layered-planning-and-feedback-branch.md#cadreference451---keep-a-qualified-loop-and-govern-its-commands). Check whether the resulting command delay or distortion meets the task. If it does, retain that candidate; if it does not, identify the unmet requirement that a different interface, planner or controller must address.
 
@@ -42,13 +42,13 @@ When a qualified existing loop has adequate tracking and disturbance rejection b
 
 For each consequential decision, ask what it changes, which information it needs, how long its effect persists, how quickly a wrong choice becomes harmful, and what resources its computation consumes. Group decisions when their information, effects and timing support one useful calculation or law. For each proposed group, distinguish the control function, the operations that implement it and the equipment that executes them. Several functions may share a processor, and one function can depend on operations performed by several devices. Check the control or execution relation that matters to the original problem before drawing a part–whole conclusion from the layer diagram.
 
-**Would faster decisions help?** A planner might choose a route or reference, a tracker correct disturbances. [Work back from the last effective correction](../../../sections/09-part-c---kernel-extension-specifications/134-c-43---connect-observation-choice-and-action-in-control.md#c4347---recover-specialized-theories-without-flattening-their-differences). A tracking model can need actuator dynamics the planning model omits.
+**Would faster decisions help?** [Work back from when the correction must take effect](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4345---connect-choice-to-an-effect-that-can-occur-in-time). Which observation could reach the decision in time? Which dynamics can the planner omit that the tracker must keep?
 
-When choosing an architecture, consider a single loop. Allow for communication as well as computation. Do the delays justify [separating the decisions](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)? Could faster computation bring a joint decision back within time? On an inherited hierarchy, trace the interactions its guarantees must cover. An incompatibility can finish an assessment. For a redesign derive [which commands the tracker can accept](12-cad-2---construct-the-planning-and-feedback-interface.md#cad243---add-the-clock-held-values-and-reset-events).
+When choosing an architecture, consider a single loop. Allow for communication as well as computation. Do the delays justify [separating the decisions](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)? Could faster computation bring a joint decision back within time? On an inherited hierarchy, trace the interactions its guarantees must cover. An incompatibility can finish an assessment. For a redesign derive [which commands the tracker can accept](12-cad-2---construct-the-planning-and-feedback-interface.md#cad243---add-the-clock-held-values-and-reset-events).
 
 #### CAD.1:4.3 - Expose what the split removes
 
-A useful way to derive a candidate is to introduce separate variables for decisions that were coupled in the whole problem. Initially constrain them to agree. For example, let a planner choose a nominal trajectory z while the plant state is x; keep the relation that says what plant behavior z represents. Only then relax that relation to obtain separately solvable subproblems.
+To construct a split, give the formerly coupled decisions separate variables. State exactly how the quantities on the two sides must agree to solve the original problem. Only then relax that relation to obtain separately solvable subproblems (§5).
 
 For each relaxation, recover its price. Replacing equality by tracking allows an error; removing full dynamics requires a realizability condition; replacing continuous interaction by periodic exchange introduces stale information and intersample evolution. Removing future disturbance information requires a prediction or uncertainty treatment.
 
@@ -60,23 +60,29 @@ The first candidate is complete enough to continue when every removed interactio
 
 Do not optimize the slow part as if the faster part were free. Eliminate or approximate the fast response inside the slow objective when the model permits it.
 
-For example, suppose a linear design starts at x = 0 and keeps x at zero by choosing a fast action f after observing w, while a slow action s remains fixed for a block. Holding zero requires $0=B_s s+B_f f+w$ at each step. If the fast input matrix is invertible, the required correction is
+For each proposed slow action, insert it into the fast dynamics. Work back from the required response to fast commands that can still achieve it, given the information and limits at each decision. Put their effects, delays and costs back into the slow comparison. If several responses remain, establish who can select one. Where the slow plan relies on a guarantee, retain only responses enforceable by a single feasible rule across the unresolved conditions. Recheck the margins during the transient and over the admitted forecast errors.
+
+**When can the fast loop cancel every disturbance?** Start at zero. In a linear model, holding the state at zero requires $0=B_s s+B_f f+w$ at each step. Keep $s$ fixed for a block. If $B_f$ is invertible and the fast controller knows $s$ and the current disturbance $w$ in time, the only possible correction is
 
 $$
 f=-B_f^{-1}(B_s s+w).
 $$
 
-Substitution gives a slow objective containing both the cost of s and the anticipated cost of these corrections. With a block of k forecast values, a possible norm-cost objective is
+For a proposed $s$, the least fast input bound in the chosen norm is the supremum of the required magnitudes over the admitted steps and disturbances. Keep $s$ only if that bound fits. This suffices for exact cancellation when each such correction can be made immediately and independently at every step. If the fast controller cannot distinguish two cases requiring different corrections, even more actuator capacity cannot restore exact cancellation.
+
+**Which feasible action costs least under the forecast?** Charge both input norms at each step. Among feasible slow actions minimize the cost for the $k$ forecast disturbances $\widehat w_i$ in the block.
 
 $$
 k\lVert s\rVert_s+\sum_{i=1}^{k}\lVert B_f^{-1}(B_s s+\widehat w_i)\rVert_f.
 $$
 
-The derivation uses the linear model above. Saturation or delay can prevent the assumed fast correction. When fast actions are limited, check feasibility over the admitted deviations from the forecast as well as cost. When an exact elimination is unavailable, use a qualified response model, a bound or joint optimization; label the remaining approximation and compare the actual combined result.
+**How much could the forecast change the choice?** Put $D=\sum_i\lVert B_f^{-1}(w_i-\widehat w_i)\rVert_f$. By the triangle inequality the cost for each fixed $s$ changes by at most $D$. A forecast advantage greater than $2D$ survives. The forecast minimizer costs at most $2D$ more than the best action for the realized block in the same feasible set. If twice the bound on $D$ already fits the permitted cost excess, this comparison needs no finer prediction. A larger bound alone cannot show that a new forecast would pay.
+
+For coupled inputs, delay or saturation, check the whole sequence and what the controller can tell in time. When exact elimination fails, use a qualified response model, a bound or joint optimization. State what the approximation leaves open and test the combined result.
 
 #### CAD.1:4.5 - Preserve the whole question through the next design move
 
-Pass each candidate's controlled behavior, separation reason and lost interactions to CAD.2. A command's type alone is insufficient: a target position, a timed trajectory and a velocity segment imply different problems for the tracking layer.
+Pass each candidate's controlled behavior, reason for separation and lost interactions to CAD.2. Specify what the receiving controller is to achieve at and between command times.
 
 Keep candidates comparable under the same task, disturbance class and resource limits. A slower update with a smaller demanded reference change may look better only because the task was weakened. Retain a whole alternative until its decisive incompatibility or disadvantage is understood.
 
@@ -84,9 +90,17 @@ Keep candidates comparable under the same task, disturbance class and resource l
 
 A constructed actuator model is $x_{k+1}=x_k+u_k$, with $|x|\leq1$ and $|u|\leq0.06$. An existing fast law follows a reference. A planning calculation takes two fast sampling periods on a dedicated resource that finishes one plan before starting the next, so it cannot produce a new result every fast tick. Planning remains useful because it chooses future reference segments; the fast law supplies inexpensive execution.
 
+Let the planner choose a trajectory $z$ and the tracker correct deviations. First require $x=z$ at every tick. A target position alone leaves the time of arrival open. A timed trajectory fixes the requested positions. A velocity segment needs a starting position and timing to determine those positions. If tracking error is allowed, how much can we admit while keeping the plant within its limits (§4.3)?
+
 One candidate sends a new held value every four ticks. Another sends a timed segment whose intermediate values the fast task can generate. They differ in the interaction removed by planning: the first assumes a jump can be tracked within the input limit; the second assumes a known continuous segment and a reliable clock. CAD.2 derives those consequences. Neither candidate has yet earned a safety claim.
 
-Suppose the only task is stabilization around one fixed equilibrium and the existing fast law meets every limit. A slow planner adds no demonstrated decision benefit; keep the simpler controller.
+Suppose the only task is stabilization around one fixed equilibrium and the existing fast law meets every limit. Keep the simpler controller until a slower decision offers a benefit.
+
+**How large a fast actuator would we need?** Start at $x_0=0$ and hold zero for four ticks. Use $x_{i+1}=x_i+s+f_i+w_i$. The added input $s$ stays fixed. At each tick the fast controller learns $w_i$ before setting $f_i$. Permit any $s$ between $-0.08$ and $0.08$ and each $w_i$ between 0 and $0.10$. For a forecast of zero throughout, charge $|s|/2+|f_i|$ per tick. Choosing $s=0$ would cost nothing under the forecast but demand $|f_i|=0.10$ at the upper extreme.
+
+With the original fast input limit $|f|\le0.06$, §4.4 requires both $|s|\le0.06$ and $|s+0.10|\le0.06$. The endpoints suffice because every intermediate correction lies between them. This leaves $-0.06\le s\le-0.04$. The forecast cost is $6|s|$, least at $-0.04$. If all four disturbances turn out to be $0.10$, the cost becomes $0.40+2s$, least at $-0.06$. Both decisions keep the state at zero.
+
+To minimize the required fast capacity instead, take $s=-0.05$. The extreme corrections differ by $0.10$, so one must have magnitude at least $0.05$. Centering them attains it.
 
 ### CAD.1:6 - Bias-Annotation
 
@@ -116,7 +130,7 @@ The method starts from coupled behavior because a decomposition is a change to t
 
 **When should the decisions be separated?** Sections :4.1–4.3 derive the split from the whole problem. The alternatives include retaining a qualified loop, adding a governor if needed, or using a single constrained controller. Separation earns its additional interface and assurance work when differences in information, prediction horizon or execution resources prevent those simpler arrangements from meeting the same demand. If a single MPC formulation can retain the relevant coupling and meet the deadline, decomposition still has to offer a gain that outweighs maintaining its interfaces.
 
-The method adopts the problem-decomposition and coupling-relaxation move in [Matni, Ames and Doyle, §2.2](https://arxiv.org/html/2401.15185), while treating its layer arrangement as a choice. It adapts [Goel, Chen and Wierman's construction, §§II–IV](https://arxiv.org/html/1704.07785v2) in :4.4 to include fast consequences in the slow decision. That fixed two-rate, prediction-dependent cost result does not select a layer count or cover actuator limits. A split that saves computation requires a derivation of its error behavior and feasibility.
+**Adopt** [Matni, Ames and Doyle, §2.2](https://arxiv.org/html/2401.15185) on decomposing the problem and relaxing coupling. Check what the split can lose (§4.3). **Adapt** [Goel, Chen and Wierman, §§II–IV, equations (4)–(5)](https://arxiv.org/html/1704.07785v2) to charge the slow decision for the fast corrections it entails. Their two-rate performance bound does not determine a layer count or cover actuator limits. In §4.4 we test feasibility first. Our forecast comparison keeps the same feasible actions and exact cancellation on both sides. It gives no comparison with an unrestricted controller that can let the state depart from zero.
 
 A contemporary alternative is to keep the stabilized dynamics fixed and combine online optimization of references with a governor. [Nonhoff, Al Torshan and Müller, 2026 preprint, §§II–IV](https://arxiv.org/html/2601.23160v1) construct this combination for disturbed linear systems under strong convexity of the steady-state costs, compact convex constraints and their bounded-disturbance and initialization assumptions. Their performance statement concerns regret against varying optimal steady states; it is not a solution for arbitrary trajectory or mission objectives. Retain that alternative when changing costs, rather than preview-dependent motion, create the upper decision. The governor comparison in [CAD.Reference:4.5.1](04-cad-reference-4---the-layered-planning-and-feedback-branch.md#cadreference451---keep-a-qualified-loop-and-govern-its-commands) explains when the existing loop can remain.
 

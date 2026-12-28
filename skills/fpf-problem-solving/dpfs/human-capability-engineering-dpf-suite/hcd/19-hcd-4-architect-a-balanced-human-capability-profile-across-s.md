@@ -86,7 +86,7 @@ For each selected capability claim, record:
 | contribution and interface | What the human contribution supports in representative later Work and which simultaneous contributions, tools, or specialist returns it interfaces with. |
 | current disposition | Current evidence, conditions, support dependence, date, uncertainty, and any critical-error observation; `unsupported` is preferable to an invented level. |
 | target disposition | The contribution and result boundary demanded by representative later Work, with its source and horizon. |
-| intermediate disposition | The intermediate contribution, result boundary, and conditions, only when they help this decision. Keep a proposed next action separate from the state description. A threshold may define an intended result boundary, but a claim that it was reached needs observations. |
+| intermediate disposition | The intermediate contribution, result boundary, and conditions, when the comparison or decision needs them. Keep a proposed next action separate from the state description. A threshold may define an intended result boundary, but a claim that it was reached needs observations. |
 | discriminating evidence | The representative task or other adequate source, the observation or work product, how it supports the claim under the stated conditions, and the result or consequence the contribution must protect. |
 | trade-off and conflict | What time, workload, autonomy, support, evidence burden, or other claim could be harmed by prioritizing this one. |
 | next change point | Where the claim may need reconsideration, the next observation, result, decision or changed condition that could affect it or its grounds. |
@@ -123,7 +123,7 @@ For each relation used to select a pathway, state its grounds, which may include
 
 Make a proposed transition concrete: **for a learner showing this starting response under these conditions, this activity and help are expected to make this different response attainable, because this learning process addresses the observed difference; this observation would weaken or redirect that expectation.** HCD.5 compares development Methods for that process. HCD.6 constructs the actual learning and observation tasks. If the mechanism or starting evidence is too uncertain for a useful proposal, identify the missing account and which inference the missing evidence prevents.
 
-Keep more than one route when the evidence supports materially different starts, supports or mechanisms. A route can revisit an earlier distinction, maintain an already acquired action while developing another, or use renewed guidance in a harder task class. Retain only relations that matter to the receiving decision.
+Keep more than one route when the evidence supports materially different starts, supports or mechanisms. A route can revisit an earlier distinction, maintain an already acquired action while developing another, or use renewed guidance in a harder task class. Retain the relations that matter to the comparison or decision.
 
 ##### HCD.4:4.2.3 - Preserve Different Proposals for Learning a Method
 
@@ -166,7 +166,7 @@ When a bounded choice is requested, establish or use the inputs and conditions r
 | `OutcomeModel` | How the options and uncertainty map to the consequences that matter for this choice. |
 | dependence layer | Evidential by default; causal, counterfactual, subjunctive, or other heavier dependence requires its own current support. |
 | `ChoiceRule` | The condition under which `choose now`, `reject current set`, `probe again`, or `reroute` is lawful. |
-| probe-worthiness | When inquiry is live under `C.11`—through a current proposal, consequential uncertainty or an applicable requirement that could change the choice or warranted use—obtain the relevant `ProbeActionSet`, `ProbeBudget`, `CostToProbe`, and value of information or computation. Otherwise these fields do not apply to finishing the supported choice. |
+| probe-worthiness | When inquiry is live under `C.11`—through a current proposal, consequential uncertainty or an applicable requirement that could change the choice or warranted use—obtain the relevant `ProbeActionSet`, `ProbeBudget`, `CostToProbe`, and value of information or computation. For an optional test, [compare what you could do now with what you could do after each possible report](../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md#c11422---probe-worthiness-rule). Include the best other use of the time. When no inquiry is at issue these fields do not apply. |
 | governance | Holder participation and the chooser's applicable authority; authorization, commitment, and later execution remain separate. |
 
 If a required input, condition, or necessary current/target evidence is absent, keep the profile comparison and recommendation if they are supported, then return `profile-decision-blocked` with the missing value, blocked choice, safe boundary, and retry condition.
@@ -193,12 +193,12 @@ Use the same pump-controller review to decide which abilities the engineer must 
 
 `ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The observations and decision conditions below are stipulated case data.
 
-The human holder is Engineer-P14. The later-Work demand is independent review of AI-proposed change-impact claims under a forty-five-minute case limit, current source/configuration access, auditable evidence, and bounded safety and maintenance specialist returns. The work permits a routine reminder to construct and test an alternative hypothesis, while the engineer must supply the case-specific rival and its test. The explicit probe prompt in HCD.3:5.1 names that operation without supplying its answer. Self-initiated recall remains a separate question. HCD.4 keeps four claim rows:
+The human holder is Engineer-P14. The later-Work demand is independent review of AI-proposed change-impact claims under a forty-five-minute case limit, current source/configuration access, auditable evidence, and bounded safety and maintenance specialist returns. The work permits a routine reminder to construct and test an alternative hypothesis, while the engineer must supply the case-specific rival and its test. In [HCD.3 §5.1](18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md#hcd351---constructed-positive-case-impactreview-17) the request to review is common to both attempts. Only the second names the operation. HCD.4 keeps four claim rows:
 
 | Claim in the constructed profile | Current evidence | Target and trade-off disposition |
 | --- | --- | --- |
 | source/configuration trace | 8/8 under the stipulated configuration | Preserve; do not trade traceability for speed. |
-| independent AI-output challenge | 2/4 planted-error cases; both misses are unfamiliar variants | Observed gap in these cases. Proposed priority — identify unsupported claims independently. On fresh cases, check whether P14 detects all planted errors and still completes the trace and evidence return within forty-five minutes. Establish how much time remains for the challenge. |
+| independent AI-output challenge | P14 rejected two of four faulty claims. The reasons are unknown. On both unfamiliar misses P14 proposed no alternative explanation. | Consider prioritising independent challenge. On fresh cases, how did P14 test the claim? Check detection of every planted error, with trace and evidence returned within 45 minutes. How much time did the audit leave? |
 | bounded specialist return | 2/2 relevant cases | Preserve the authority boundary; do not internalize specialist judgement. |
 | auditable evidence return | 8/8 | Preserve; no aggregate may hide a missing critical-error record. |
 
@@ -216,15 +216,15 @@ Engineer-P14 can choose a self-development focus within a separately authorized 
 | `OutcomeModel` | A two-case prompt comparison can still change which of `O2` or `O3` survives, while differences between the cases remain unresolved. This supplies evidential input rather than an isolated causal prompt effect. `O1` leaves the observed critical-error gap unchanged. |
 | dependence layer | Evidential baseline only; no causal intervention or capability-change claim is used. |
 | `ChoiceRule` | Choose a profile-change priority only if the evidence warrants it against the live alternatives. Use `probe again` if a feasible comparison worth the cost could change the choice. If neither is supported, leave the decision open. |
-| `ProbeActionSet` | Two further unfamiliar seeded-error cases, with one first attempt per case: the first uses a neutral prompt, the second an explicit counter-hypothesis prompt. Observe whether P14 generates and tests a rival and rejects the wrong AI claim. In each attempt also check the source and configuration trace, the specialist's authority, the audit record, time spent on it and when the whole return was complete. Keep the same sources, tools, specialist routes and forty-five-minute limit per case. |
+| `ProbeActionSet` | Two further unfamiliar seeded-error cases, with one first attempt per case: the first uses the review request alone, the second adds the reminder. Observe whether P14 generates and tests a rival and rejects the wrong AI claim. In each attempt also check the source and configuration trace, the specialist's authority, the audit record, time spent on it and when the whole return was complete. Keep the same sources, tools, specialist routes and forty-five-minute limit per case. |
 | `ProbeBudget` | Two hours remaining for this pre-choice probe inside the twelve-hour allocation. |
 | `CostToProbe` | Up to ninety minutes for the two attempts, plus thirty minutes reserved for preparation and comparison: two hours in total. |
-| value of information | If only the reminder yields both the correct challenge and all the required returns on time, that result supports considering `O3` for those conditions. If P14 can challenge only by omitting the audit or missing the deadline, the joint task remains unresolved. Misses under both prompts count toward `O2` to the extent the evidence supports sufficient time and access for the full task. Interpret the comparison with case and order effects still open. The seeded critical-error boundary makes this possible change in choice worth the bounded cost. |
-| probe-worthiness | Feasible and worth its cost. |
+| value of information | If only the second attempt shows both the correct challenge and all the required returns on time, that result supports considering `O3` for those conditions. If P14 can challenge only by omitting the audit or missing the deadline, the joint task remains unresolved. Misses in both attempts count toward `O2` to the extent the evidence supports sufficient time and access for the full task. Interpret the comparison with case and order effects still open. |
+| probe-worthiness | Both attempts fit. For this exercise assume that using the reports to choose the next step would reduce the expected number of accepted critical omissions on subsequent cases more than any other available use of the two hours, with all other obligations met and no additional burden. |
 | `ChoiceResult` | **`probe again`** with this two-case comparison, one attempt per prompt condition. No profile option is selected yet. |
 | next question and authority | Return the new observations to HCD.3 and the updated comparison to HCD.4. The accountable manager owns time allocation, Work assignment, and employment consequences; safety and release owners retain their authority. |
 
-Engineer-P14 applies the stated rule and selects the two-case comparison under the existing time allocation. Each case receives one prompt condition, so the result must be interpreted with the unresolved differences between cases. The manager’s allocation and the separate safety, release and employment authorities remain in force.
+Under that assumption Engineer-P14 selects the two-case comparison. To check it, start with the best use of those two hours without another test. What could P14 do after each possible report, including an inconclusive one? How many critical omissions would P14 expect to accept on the same subsequent work under each approach? Compare the estimates, allowing for case and order effects and the loss of time for practice. If the tool owner could no longer act, reconsider the value of a report favouring `O3`. Without grounds for the comparison, leave the decision open (§4.4). The manager’s allocation and separate safety, release and employment authorities remain in force.
 
 #### HCD.4:5.2 - Missing Case: ReleaseWork-R9
 
@@ -292,7 +292,7 @@ The two candidate orderings lead to different observations: noticing duplicate s
 - [ ] When a model is used, identify an observation that could challenge each consequential relation. Distinguish a new judgement about the person’s position from a change to the model, task or help. A supported comparison or choice can finish without an additional model.
 - [ ] Any source structure used for the profile is justified by the contributions and mutual constraints in representative Work.
 - [ ] Supported claims to preserve are visible alongside gaps and trade-offs.
-- [ ] An aggregate is used only when it removes no decision-bearing identity, asymmetry, critical-error, support, or uncertainty value.
+- [ ] An aggregate is used only when it preserves the distinctions the question requires, including whose work it was, any uneven performance, critical errors, support and uncertainty.
 - [ ] The profile gives its recipient the supported comparison and any relevant priorities, trade-offs, gaps or remaining questions. A requested recommendation identifies the appropriate decision holder where known.
 - [ ] For any bounded choice, the chooser has applied the `ChoiceRule` to the required current `C.11` inputs; the record includes chooser granularity, pre-existing options, comparison basis, belief, outcome model, rule, applicable inquiry values, result, participation and authority. Keep a reason or limit needed for this or a later use in the substantive result.
 - [ ] A missing decision or evidence value required for the affected conclusion produces `profile-decision-blocked` with the affected finding or choice, safe boundary and condition for reconsideration.
@@ -304,12 +304,12 @@ The two candidate orderings lead to different observations: noticing duplicate s
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
 | “Overall mastery: 72%” | The aggregate can hide a critical error and unsupported claim. | Restore the distinctions the receiving question needs. A verified summary may itself settle a threshold. |
-| “Complete level 2 before level 3” | A convenient ladder becomes an unsupported Work or learning sequence. | Show simultaneous contributions. Use a local intermediate target only when the current decision needs it, and judge its achievement from observations rather than course position. |
+| “Complete level 2 before level 3” | A convenient ladder becomes an unsupported Work or learning sequence. | Show simultaneous contributions. Use a local intermediate target when the comparison or decision needs it, and judge its achievement from observations rather than course position. |
 | “The platform predicts mastery” | A model output depends on its data, item representation, task, and support assumptions. | Keep it as one evidence source and require direct claim-task-observation-inference trace. |
 | “The target profile is the current profile” | Intention is mistaken for current evidence or transformation. | Record current, target, difference, and evidence dates separately. |
 | “Improve the weak dimension” | The decision can damage a strong claim, authority boundary, or protected consequence. | State preserved claims and moved trade-offs before recommending priority. |
 | “The profile chose the programme” | A comparison neither generates alternatives nor supplies an HCD.2 Method. | Return the supported profile, recommendation, blocker or `C.11` choice over already-available non-programme options. |
-| “More data” | The next observation has no decision-changing purpose or bounded cost. | Name the exact probe, budget, cost, value, and reversal condition—or close now. |
+| “More data” | Uncertainty alone gives no reason to collect more. | Meet any requirement for evidence. For an optional probe, what could it change in the comparison or choice, at what full cost? If neither a choice nor further inquiry is justified, say what remains open. |
 | “The manager is the subject” | Manager authority over allocation does not erase the human holder's participation or transfer clinical, safety, or release authority. | Keep `DecisionSubject`, participation, and direct-owner authorities explicit. |
 
 ### HCD.4:9 - Consequences

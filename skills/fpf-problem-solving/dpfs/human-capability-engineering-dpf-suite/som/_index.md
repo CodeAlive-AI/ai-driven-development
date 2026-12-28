@@ -29,9 +29,9 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [SOM.1 - Model the Bodily Contribution to a Movement](09-som-1---model-the-bodily-contribution-to-a-movement.md) | Stable | bodily correction; sensation and action; failed movement; external conditions | FPF A.6.P.RI, B.5.EA, B.1.5.EW; SOM.2–SOM.5 when their contribution is needed |
-| 2 | [SOM.2 - Make a Bodily Change Distinguishable](10-som-2---make-a-bodily-change-distinguishable.md) | Stable | cannot feel the difference; direction; support; contrast | SOM.1; HCD.6.1 |
-| 3 | [SOM.3 - Regulate Bodily Effort in Discernible Steps](11-som-3---regulate-bodily-effort-in-discernible-steps.md) | Stable | effort increment; release; control; feedback | SOM.1, SOM.2; HCD.9 |
+| 1 | [SOM.1 - Model the Bodily Contribution to a Movement](09-som-1---model-the-bodily-contribution-to-a-movement.md) | Stable | bodily correction; sensation and action; failed movement; external conditions; can I keep the change when the cue stops? | FPF A.6.P.RI, B.5.EA, B.1.5.EW; SOM.2–SOM.5 when their contribution is needed |
+| 2 | [SOM.2 - Make a Bodily Change Distinguishable](10-som-2---make-a-bodily-change-distinguishable.md) | Stable | Which contrast could help me feel the difference? Did I notice the change of direction or did the cue tell me? | SOM.1; HCD.6.1 |
+| 3 | [SOM.3 - Regulate Bodily Effort in Discernible Steps](11-som-3---regulate-bodily-effort-in-discernible-steps.md) | Stable | Can I adjust or release effort in small steps as I move? Does my control change without feedback? | SOM.1, SOM.2; HCD.9 |
 | 4 | [SOM.4 - Build and Recall a Coordinated Bodily Change](12-som-4---build-and-recall-a-coordinated-bodily-change.md) | Stable | serial control interrupts movement; combined action; recall; attention | SOM.1–SOM.3 as needed; HCD.6, HCD.10 |
 | 5 | [SOM.5 - Adapt Bodily Coordination to Changing Support and Load](13-som-5---adapt-bodily-coordination-to-changing-support-and-lo.md) | Stable | transition fails; changing support; load; transfer | SOM.1–SOM.4 as needed; HCD.6, HCD.9, HCD.10 |
 
@@ -49,7 +49,7 @@ An agent can help interpret a description, compare observations or formulate a q
 - **Question:** What comparison would let you notice the required bodily difference?
 - **First useful result or blocker:** A comparison ready to try when its design is commissioned. For a question about performance, a difference you can notice again under stated conditions, or a finding about what prevents a supported conclusion.
 - **Start with:** [SOM.2](10-som-2---make-a-bodily-change-distinguishable.md), using the working question from SOM.1.
-- **Stop or return:** Noticing the difference and controlling it are separate results. Return to the task if noticing it answers the question or the distinction has no further use there. Work on regulation when the movement requires control the performer still lacks.
+- **Stop or return:** Noticing the difference and controlling it are separate results. Return to the task if noticing it answers the question or the distinction has no further use there. If deliberate control is needed, check what the performer can regulate (SOM.3). If the change works on its own, can they use it during the action (SOM.4)?
 
 The following entries combine several patterns. Use the contributions you need and retain skills already available for the movement.
 
@@ -58,7 +58,7 @@ The following entries combine several patterns. Use the contributions you need a
 - **Situation:** A correction works in preparation, but applying it interrupts the movement or another required action.
 - **Question:** What supports or interrupts the correction during the whole movement? Which change, if any, does the task require?
 - **First useful result or blocker:** An account of the difficulty in the movement. For an order to propose a correction, give a suitable change or identify what is still needed to choose one. For a claim that the correction worked, use evidence of the result under the required conditions.
-- **Start with:** [SOM.1](09-som-1---model-the-bodily-contribution-to-a-movement.md) to locate the failed interval and connect experience, attempted change and result. Use SOM.2 for a missing distinction, SOM.3 for unavailable regulation, or [SOM.4](12-som-4---build-and-recall-a-coordinated-bodily-change.md) when available contributions interrupt one another. Preserve what must continue, then return to the whole action.
+- **Start with:** [SOM.1](09-som-1---model-the-bodily-contribution-to-a-movement.md) to locate the failed interval and connect experience, attempted change and result. Can you make the correction in time for your next step or your partner’s response? Use SOM.2 for a missing distinction, SOM.3 for unavailable regulation, or [SOM.4](12-som-4---build-and-recall-a-coordinated-bodily-change.md) when available contributions interrupt one another. If changing support or load affects the correction, use SOM.5. Preserve what must continue, then return to the whole action.
 - **Stop or return:** Retain a simpler effective task cue. Reopen the model when a bodily improvement fails to produce the required action.
 
 ### TRANSITION — Keep coordination through changing support
@@ -89,7 +89,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Patterns
 
-- [SOM.1 - Model the Bodily Contribution to a Movement](09-som-1---model-the-bodily-contribution-to-a-movement.md) (119 lines)
+- [SOM.1 - Model the Bodily Contribution to a Movement](09-som-1---model-the-bodily-contribution-to-a-movement.md) (131 lines)
 - [SOM.2 - Make a Bodily Change Distinguishable](10-som-2---make-a-bodily-change-distinguishable.md) (91 lines)
 - [SOM.3 - Regulate Bodily Effort in Discernible Steps](11-som-3---regulate-bodily-effort-in-discernible-steps.md) (91 lines)
 - [SOM.4 - Build and Recall a Coordinated Bodily Change](12-som-4---build-and-recall-a-coordinated-bodily-change.md) (101 lines)

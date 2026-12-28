@@ -5,7 +5,7 @@
 
 ### SOM.4:1 - Problem frame
 
-Use this Method when the performer can make the necessary bodily changes separately but checking them one by one disrupts an action that requires them together. The aim is a coordination the performer can recall as it unfolds.
+Use this Method to combine bodily changes the performer can make separately or to recall the combination in motion. Checking each part in turn may interrupt the action. The aim is a coordination the performer can recall as it unfolds.
 
 An ensemble is the combination of bodily changes the task requires. Its contributing regions may be separate, including regions that are not anatomically adjacent. Judge the combined change by its result in the receiving movement under the conditions examined.
 
@@ -35,7 +35,7 @@ If the whole combination is already available, practise recalling it in the requ
 
 If checking every part during one movement interrupts it, distribute observations over comparable attempts. Attend to a bodily relation in one attempt and observe a concurrent contribution or movement result in another. Retain differences between attempts and identify any help received from an observer.
 
-Use these accounts to guide preparation. To accept a combined action in one attempt, an unbroken trace of the whole effect may suffice. To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
+Use these accounts to guide preparation. An unbroken trace of the effect can establish the combination in one attempt if it shows that the required actions occurred together. Could the same trace have been produced with one of them missing? To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
 
 When an added change disrupts the combination, locate the failure before adding another. Prepare the missing relation, adjust support within the practice’s limits or obtain a demonstration that makes the change available to investigate. Recall practice starts once the performer can produce a workable combination.
 

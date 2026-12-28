@@ -6,11 +6,11 @@
 
 ### A.1.RI:1 - Problem frame
 
-Use this pattern when the next calculation or action depends on whether observations concern the same continuing object, and the available identification does not yet settle that question. A moving object appears again after an observation gap. Two tracks compete for one detection. A process number appears in reports made before and after a restart.
+Use this pattern when a finding, calculation or action depends on whether observations concern the same continuing object, and the available identification does not yet settle that question. A moving object appears again after an observation gap. Two tracks compete for one detection. A process number appears in reports made before and after a restart.
 
 The subject practice supplies what counts as continuation of that object: permitted motion, a process lifetime, a material continuity rule or another applicable criterion. The Method constructs and compares the connections that the observations and those rules allow.
 
-**First useful move.** Name the object whose continuation matters and the use that depends on it. Then examine one available observation for a feature that distinguishes continuation from a live competing account. For a process run, a changed start time can settle a question that an unchanged process number leaves open.
+**First useful move.** Name the object whose continuation matters and the use that depends on it. Then examine one available observation for a feature that distinguishes continuation from a live competing account. For a process run, different start times on a common clock can settle a question that an unchanged process number leaves open.
 
 The result is an identification or exclusion supported by the available premises, or the remaining alternatives relevant to the next use. It can be conditional on a stated motion or observation account. An adequate existing identification can be used directly.
 
@@ -131,9 +131,9 @@ Now increase the displacement limit to 3 cm. This admits A-S. Changing the propo
 
 #### A.1.RI:5.3 - Separate a process run from a reused number
 
-An operator wants to compare resource use in two reports carrying the same process number. The object of interest is one process run. Both reports concern the same machine boot and PID naming scope; their fields are assumed to describe the indicated process consistently.
+An operator wants to compare resource use in two reports carrying the same process number. The object of interest is one process run. Both reports concern the same machine boot and PID naming scope. Assume reliable reports and a fixed start time for each run. Do the two observers measure time from the same origin in the same units (§4.1)?
 
-The first report gives start time 1,000 ticks after boot; the second gives 2,400 ticks. Linux exposes such a start-time field in `/proc/pid/stat`. The changed start time excludes continuation of the earlier run, despite the repeated number. Keep the two runs' resource totals separate; subtracting the earlier total from the later one would not measure one run's interval use.
+The reports give start times of 1,000 and 2,400 ticks after boot. On Linux the value in `/proc/pid/stat` can depend on the reader’s time namespace. At 100 ticks per second a 14-second difference between clock offsets could account for the entire gap. Until the clocks are related, the gap alone cannot rule out one run. Suppose instead that both observers use the same clock and tick rate. The different start times exclude continuation of the earlier run. Keep the two runs’ resource totals separate. Subtracting them would give no measure of interval use by one run.
 
 If the reports contain only the number and executable name, they can fit either continuation or termination followed by reuse. An available lifecycle event may distinguish them. For ongoing supervision, a retained process reference such as a Linux PID file descriptor can make a fresh number-based inference unnecessary.
 
@@ -189,7 +189,7 @@ A.1 supplies the general individuation question. This member develops observatio
 
 **Adapt** the explicit association operation in Bewley et al., [*Simple Online and Realtime Tracking*](https://arxiv.org/abs/1602.00763), §3.3, as a historical computational comparator. It combines predicted states, an association cost and a globally solved assignment for online tracking. The present synthesis keeps subject constraints, ranked selection and the strength of an identifying conclusion separate. SORT's benchmark results do not establish the performance of this general Method, and the finite displacement comparison above is an authored case rather than its image-overlap algorithm.
 
-**Adopt** the relevant lifecycle meanings from the current Linux manuals for [process start time](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html) and [PID file descriptors](https://man7.org/linux/man-pages/man2/pidfd_open.2.html) in :5.3. They supply a nonspatial continuation case and a direct-use alternative to reconstructing identity from repeated numbers.
+**Adopt** the relevant lifecycle meanings from the current Linux manuals for [process start time](https://man7.org/linux/man-pages/man5/proc_pid_stat.5.html) and [PID file descriptors](https://man7.org/linux/man-pages/man2/pidfd_open.2.html) in §5.3. They supply a nonspatial continuation case and a direct-use alternative to reconstructing identity from repeated numbers. For the effect of the observer’s clock see [Linux 6.12, reporting the start time](https://github.com/torvalds/linux/blob/v6.12/fs/proc/array.c#L554-L556) and [applying the reader’s offset](https://github.com/torvalds/linux/blob/v6.12/include/linux/time_namespace.h#L74-L79).
 
 Reopen the chosen construction when a changed subject or observation model admits a consequential omitted association, an available reference makes reconstruction unnecessary, or a cheaper procedure supplies the distinction needed for use. A new tracking algorithm's practical gains belong to its stated object, data and decision conditions.
 

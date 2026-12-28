@@ -461,12 +461,12 @@ If none fits, establish what is missing. Seek missing facts from their source. W
 
 ##### E.10:0.2c.18 - `strong`, `stronger`, `weak`, `weaker`, `support`
 
-Use strength wording only when the sentence makes the comparison dimension clear. Examples of more precise wording:
+Use strength wording only when the sentence makes the comparison dimension clear. What does the change affect?
 
 - For the content of a claim, would establishing one establish the other under the same assumptions? Check both directions. A guarantee over more conditions may entail the earlier guarantee without the converse.
 - For the evidence, specify the support class, need for world contact or authority, or threshold for admission. Raising the threshold can leave the claim unchanged.
 
-When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a decision, state what the evidence permits or when to abstain or reopen.
+When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a substitution, hold the subject, assumptions and use fixed. Could one rendering warrant a conclusion or action the other leaves open? Check in both directions, including conditions for abstaining or reopening the decision. If the original entails the revision but the revision leaves an earlier conclusion open, name what the reader can still infer and where to find the omitted grounds. A promise to preserve meaning also requires the same referents and interpretation (§6.2.2).
 
 Treat `support` as a cue to write the concrete subject, predicate, object, and use. If that sentence states a clear direct relation, use the pattern that defines or constrains it. If the predicate or a participant remains unclear, use `A.6.P`; if both are clear and no current pattern supplies the rule, use `A.6.RCD`. Use `A.6.6` when the claim concerns basedness.
 
@@ -536,9 +536,9 @@ Do not perform a global string replacement. Use search only to locate candidates
 
 ##### E.10:0.2c.23 - `case`, `scenario`, `example`, `pilot`, `anti-case`
 
-Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. When starting from a case, make the question clear in time to interpret it and return to it. If a list could pass for a complete classification, justify its coverage or mark it as open. A single argument can cover the range. When readers must choose a case or construct the explanation, show how.
+Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. If a case introduces the question, return to the question with an argument the reader can follow without the illustration ([E.7 §4.1](20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)). Give the grounds for choosing among cases when the practitioner must choose. If a list could pass for a complete classification, justify its coverage or mark it as open.
 
-If the word also carries an exact FPF use, name that use directly—for example a project situation, worked example, pilot, negative control, evidence case, comparison case, or source example—and apply its subject pattern. Do not reproduce this menu in the repaired prose.
+Give the material its actual role in the sentence. Did the author observe the event, propose a way to proceed, or construct a comparison to explain a choice? Where the role has a precise FPF meaning, apply the corresponding pattern.
 
 When a case also supplies a premise, evidence, source, test or counterexample, retain what warrants that use even if the recommended action stays the same.
 
@@ -819,7 +819,7 @@ Use the exact subject pattern as soon as the governed object and claim become cl
 > **Rule V‑0 (Strata).** Every technical token whose lexical stratum is being governed belongs to exactly one **stratum**:
 
 1. **Kernel** — admitted `U.*` names, core relation kinds, and invariants (for example `U.Holon`, `U.SystemRoleAssignment`, `U.Method`, `U.Work`, and `U.PromiseContent`).
-2. **Extension patterns** — CAL, LOG, and CHR exports (e.g., **Sys‑CAL**, **KD‑CAL**, **Agency‑CHR**) that **extend** but do not override Kernel.
+2. **Extension patterns** — CAL, LOG, and CHR exports (e.g., **KD-CAL** in C.2, **Method‑SoS‑LOG** in C.23 and **MM‑CHR** in C.16) that **extend** but do not override Kernel.
 3. **Local use** — the exact source or practice boundary, effective scheme, local meaning statements, aliases, local kind distinctions and classification rules that the use needs; cite an F.9 Bridge only when an exact relation between distinct local senses obtains.
 4. **Instance** — concrete identifiers for admitted holder Systems, exact `U.SystemRoleAssignment` occurrences, Work occurrences, and carriers.
 
@@ -979,7 +979,7 @@ A plain twin (reader-friendly label) preserves the named value, local meaning, s
 Each Tech designation has **at most one** plain twin for one stated local meaning and didactic use; that plain twin points to at most one Tech designation in the same use.
 
 **CC‑TWIN‑2 - Sense‑equivalence proof.**
-A plain twin names the **same value under the same local meaning claim and effective scheme** as its Tech designation. When an F.17 `SchemeSenseCell` exists for that use, both expressions resolve to that cell. The registry notes include at least one counterexample showing how the twin could be misread and why the stated use still passes.
+A plain twin names the **same value under the same local meaning claim and effective scheme** as its Tech designation. If the naming decision cites an F.17 `SchemeSenseCell`, both designations must lead the reader to that sense under that scheme. When addressing each expression in its own right, retain its exact `LocalExpression` in the cell. Distinct expressions give distinct cells even for the same local meaning. The registry notes include at least one counterexample showing how the twin could be misread and why the stated use still passes.
 
 **CC‑TWIN‑3 - Head‑term discipline (HND).**
 The plain twin preserves the **head term** of the Tech name or appends an explicit bracketed head on **first use**:
@@ -1011,10 +1011,10 @@ Use Tech names in **Conformance Checklists, predicates, type signatures, and acc
 **At most one** plain twin per Tech designation for one stated local meaning and didactic use. Synonym piles are non-conformant because they create uncontrolled vocabulary sprawl (see F.14).
 
 **CC‑TWIN‑10 - Registry entry and DRR.**
-Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, **SenseFidelity = {3,2,1,0}**, ambiguity notes, counterexamples, and DRR id. A change opens a **DRR**.
+Every admitted plain twin has a **registry entry** recording `tech`, `plain`, `referenceScheme`, `localSenseClaim`, `sourceOrPracticeBoundary`, `didacticUse`, `head`, `SenseFidelity`, ambiguity notes, counterexamples, and DRR id. For `SenseFidelity`, record the grounds for the equivalence required by CC‑TWIN‑2. Resolve each expression in its intended passage, including the first-use gloss. Which other reading could change what the reader identifies or believes they may do? Show what in the passage rules it out. If it remains possible, revise the wording or keep the Tech designation. A change opens a **DRR**.
 
 **CC‑TWIN‑11 - Tests.**
-Twin entries pass the **Twin Harness** (see F.15): *Head term*, *Kind consistency*, *same value and local meaning*, *Stop-list compliance*, and *First-use gloss*. When a `SchemeSenseCell` is current, the harness also checks the exact cell.
+Apply the [twin-register checks in F.15 §10](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/20-f-15---static-and-regression-conformance-harness-for-naming.md#f1510---twin-register-checks) to the expressions as readers encounter them. Check the head, kind, named value, local meaning, placement and conditions of reuse. Apply the stop-list and first-use gloss rules above. When a `SchemeSenseCell` is current, check the exact cell.
 
 ### E.10:7 - Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous
 
@@ -1143,7 +1143,7 @@ Do **not** mint *ETLService* at kernel level. Recover the ETL claim first: the w
 
 **RSCR‑LEX‑E02 (Metaphor hygiene).** If a metaphor is used, show the pattern that defines it; otherwise rename.
 
-**RSCR‑LEX‑E03 (Strategy token minting).** Reject new Kernel tokens named **Strategy** or **Policy** as kinds. Recover the subject first: use a **lens**, **flow**, or **composition** inside **G.5** when that is the construction, or use a subject-specific **…Description** or **…Spec** under the exact project profile and effective scheme when that construction's admission gate passes. (Prevents kernel overloading; aligns with C.22 “no minted Strategy head”.)
+**RSCR‑LEX‑E03 (Strategy token minting).** Reject new Kernel tokens named **Strategy** or **Policy** as kinds. Recover the subject first: use a **lens**, **flow**, or **composition** inside **G.5** when that is the construction, or use a subject-specific **…Description** or **…Spec** under the exact project profile and effective scheme when that construction's admission gate passes. For a selection strategy recover the actual selector and policy (C.22 §7).
 
 ### E.10:8 - Morphology and Lexical Form (LEX.Morph)
 
@@ -1377,7 +1377,7 @@ A missing or failed attribution alone leaves independently admitted Work intact;
 
 **Notes.**
 1) Scope-sensitive guards preserve every selector declared for their admission use. Add a **Gamma_time** point, interval or policy when time changes membership; do not invent a temporal selector for an atemporal slice.
-2) Proper names of patterns and components that already include “Agent” or “Agency” (e.g., *Agency‑CHR*, *Agent‑Tools‑CAL*) are permitted as **titled terms**; recover a bare “agent” when its precise agency claim is unresolved.
+2) Proper names of patterns and components that already include “Agent” or “Agency” (e.g., *The Agential Role & Agency Spectrum* in A.13 and *C.Agent-Tools-CAL* in C.24) are permitted as **titled terms**; recover a bare “agent” when its precise agency claim is unresolved.
 
 #### E.10:8.9 - LEX-CHR-STRICT — Reserve *Characteristic* for CSLC-measurable aspects
 
@@ -1403,7 +1403,7 @@ A missing or failed attribution alone leaves independently admitted Work intact;
 **Authoring choice:**
 - Keep ordinary praise or quoted wording ordinary when it carries no FPF-governed claim; use C.16.Q if the evaluative meaning remains hidden.
 - Use one named `U.Characteristic` and its declared CSLC Scale when that one measure carries the engineering quality claim.
-- Use C.25 Q-Bundle-shaped claim content only when several differently typed contributors jointly determine the claim or receiving action. Include only the load-bearing measures, scopes, windows, mechanisms, statuses and evidence.
+- Use C.25 Q-Bundle-shaped claim content when the claim, its required grounds or its use depend on several contributors together. Preserve their distinct roles even when they use the same scale. Include only the load-bearing measures, scopes, windows, mechanisms, statuses and evidence.
 
 **Rationale.** Scope is **set-valued** (USM) and **not** a CHR measurement. Q-Bundle mechanism and status fields carry mechanism references, control presences, certification states, or other status values admitted by their specific patterns; they are not generic governance records or measurements. Claim scope, work scope, CHR measures, qualification window, mechanisms, status values, and evidence keep their own kinds even when one Q-Bundle authoring structure coordinates them. (A.2.6 § 6.2; A.6.1; C.16, A.18, and C.25).
 
@@ -1497,7 +1497,7 @@ A text **passes** LEX if all answers are **Green**:
 5. **LEX‑CC‑5 (MG-DA).** New tokens pass **MG-DA** tests, including **full‑text collision** and **Reserved‑Names** checks.
 6. **LEX‑CC‑6 (Service, acceptance, and evidence).** Service or access wording establishes neither **Work** nor acceptance. An acceptance claim names the selected criterion episteme, any evaluation or acceptance Work that applied it, the returned value or result episteme, and the acceptance predicate with its participants under the applicable acceptance pattern; delivery Work, evidence, or a positive display proves none by itself. Evidence use is a relation over an **Episteme**, target claim or use, the scope, polarity, temporal conditions and provenance required by the evidence use.
 7. **LEX‑CC‑7 (USM compatibility).** Apply the token-class policy to the individual use or proposed range of uses (§7.5).
-8. **LEX-CC-8 (Naming discipline).** If overload cleanup yields one local replacement phrase, the text records the repaired phrase and applicable local repair pattern. If cleanup yields one durable reusable name, the text first records the applicable **F.8** decision for the already identified value, then completes an **F.18** NameCard; public, Core-facing, durable, or cross-local publication also supplies the **F.17** term row. Intuition-first labels, partial NameCards, and naming acts that substitute for value or kind admission are non-conformant.
+8. **LEX-CC-8 (Naming discipline).** If overload cleanup yields one local replacement phrase, the text records the repaired phrase and applicable local repair pattern. If cleanup yields one durable reusable name, the text first records the applicable **F.8** decision for the already identified value, then cites a current **F.18** NameCard covering this use or completes one. For public, Core-facing or cross-context reuse, apply **F.17 §6**. Where the publication or the reader requires a term row, reuse a suitable one or supply it. Intuition-first labels, partial NameCards, and naming acts that substitute for value or kind admission are non-conformant.
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
@@ -1521,7 +1521,7 @@ procedure wording first recovers one exact `U.Method`; a separately identified c
 
 **Semioarchitecture.**
 ✗ “`projection` has one meaning in routing and bridge prose.”
-✓ `A.16` keeps `projection` as a move name for route-bounded partialization; `F.9.1` keeps `projection` as a bridge stance label. If one durable reusable replacement name is needed, recover the value and use that need a name, record the applicable **F.8** decision, and then use **F.18** plus **F.17** when public publication is current; otherwise retain the source expression or local phrase rather than flattening both interpretations into one umbrella rewrite.
+✓ `A.16` keeps `projection` as a move name for route-bounded partialization; `F.9.1` keeps `projection` as a bridge stance label. If one durable reusable replacement name is needed, recover the value and use that need a name, record the applicable **F.8** decision, and use **F.18**. For public, Core-facing or cross-context reuse, check under **F.17 §6** whether the publication or the reader requires a term row. Where a local phrase suffices, keep each meaning clear in its own use.
 
 **Related lexical rules.**
 Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Characteristic` and `CharacteristicSpace` only when one named Characteristic has that enumeration as its declared CSLC scale; collision checks) and section 8 **LEX.Morph** (suffix, prefix, and casing). For the CHR distinction use **CHR:ReferencePlane** and its derived operators **CL^plane** and **Phi_plane**. Identify a policy flag by the policy condition it records. A geometric plane in a domain example takes its meaning from the geometry used there. To distinguish pre-operational and operational states within **ReferencePlane=world**, use **WorldRegime in {prep | live}**.
@@ -1529,7 +1529,7 @@ Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Charac
 #### E.10:9.7 - Guarded-head cross-reference *(normative lexical caution)*
 When one wording head already carries several FPF-governed local interpretations, lexical cleanup should prefer a **guarded-head note** over silent flattening. The note may record that the head remains risky, name the cited texts or patterns that define or constrain the local interpretations, and point readers to the local canonical interpretation in each cited text.
 
-If cleanup reveals that no admissible existing token can carry the needed meaning, use the local repair pattern for one-off wording. If the change needs one durable reusable name, first recover the value and its kind and record the applicable **F.8** decision, then use **F.18** for the NameCard and **F.17** when public, Core-facing, durable, or cross-local publication is current. Do not invent an ad hoc synonym or let naming settle an unresolved object.
+If cleanup reveals that no admissible existing token can carry the needed meaning, use the local repair pattern for one-off wording. If the change needs one durable reusable name, first recover the value and its kind and record the applicable **F.8** decision, then use **F.18** for the NameCard. For public, Core-facing or cross-context reuse, check any requirement to publish a term row (**F.17 §6**). Otherwise, can readers recover the value, its kind, the governing rule and any naming grounds they need from the designation and reference alone? Do not invent an ad hoc synonym or let naming settle an unresolved object.
 
 This cross-reference is lexical only. It does **not** create a new repair-side definition site, does **not** establish global or cross-local equivalence, and does **not** overrule cited local definitions. It keeps overloaded heads from being normalized into one false global interpretation.
 
@@ -1741,7 +1741,7 @@ Re-review your prose when any of these happen:
 * **New token minted** → ensure `LEX.TokenClass` is declared and perform collision checks. If an enumeration is current, name its closed value set, classified kind, and classification rule; add a `CharacteristicSpace` only when the enumeration is the declared CSLC scale of one named `U.Characteristic`.
 * **Suffix drift** (e.g., `…Work` on a plan) → fix via **LEX.Morph**.
 * **A label is reused across local sources, practices, or schemes** → preserve the local meanings. Is an F.9 Bridge claimed? If so, establish what correspondence it supports between which exact cells. Check proposed transfer and reliance separately.
-* **A guarded head needs a new label** → prefer a guarded-head note first; if no admissible existing token remains for one durable reusable name, settle the value and its use, record the applicable **F.8** decision, and use **F.18** plus an **F.17** row when public publication is current.
+* **A guarded head needs a new label** → prefer a guarded-head note first; if no admissible existing token remains for one durable reusable name, settle the value and its use, record the applicable **F.8** decision, and use **F.18**. For public, Core-facing or cross-context reuse, check the need for a term row under **F.17 §6**.
 
 ### E.10:20 - Quick card
 

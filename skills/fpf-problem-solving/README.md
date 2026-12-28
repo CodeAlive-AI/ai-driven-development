@@ -3,7 +3,7 @@
 [Русская версия (README-RU.md)](README-RU.md)
 
 AI coding agent skill for the FPF Library by [Anatoly Levenchuk](https://github.com/ailev):
-[First Principles Framework (FPF)](https://github.com/ailev/FPF) Core plus 36 domain frameworks (DPFs),
+[First Principles Framework (FPF)](https://github.com/ailev/FPF) Core plus 38 domain frameworks (DPFs),
 all stored locally.
 
 FPF is a transdisciplinary reasoning architecture for systems engineering, knowledge coordination, and
@@ -78,12 +78,12 @@ scripts/            split_spec.py (regenerate), find_pattern.py (resolve), check
 | 02 | Table of Contents | 0 |
 | 03 | FPF Readme | 12 |
 | 04 | Architectural Reference | 22 |
-| 05 | Part A — Kernel Architecture | 38 |
-| 06 | A.IV.A — Signature Stack & Boundary | 29 |
-| 07 | A.V — Constitutional Principles | 50 |
-| 08 | Part B — Trans-disciplinary Reasoning | 44 |
-| 09 | Part C — Kernel Extensions | 140 |
-| 10 | Part D — Ethics & Conflict | 6 |
+| 05 | Part A — Kernel Architecture | 39 |
+| 06 | A.IV.A — Signature Stack & Boundary | 37 |
+| 07 | A.V — Constitutional Principles | 52 |
+| 08 | Part B — Trans-disciplinary Reasoning | 45 |
+| 09 | Part C — Kernel Extensions | 155 |
+| 10 | Part D — Ethics & Conflict | 7 |
 | 11 | Part E — Constitution & Authoring | 71 |
 | 12 | Part F — Unification Suite | 24 |
 | 13 | Part G — SoTA Patterns Kit | 15 |
@@ -100,7 +100,7 @@ content-free `FPF.Reference:End` boundary marker.
 | Engineering | SYSE, KCAE, SIE, CAD, MNT |
 | Foundational Thinking | MATH, MMP, PHY, CMP, NOT |
 | Human Capability Engineering | HCD, SOM |
-| Standalone | PSDA, RMP, EXD, NSTD, IS, ECO, FDM, DTM, RHY, MDPE |
+| Standalone | PSDA, RMP, EXD, NSTD, IS, ECO, FDM, DTM, RHY, MDPE, CONF, HLP |
 
 `dpfs/_index.md` is the upstream catalogue with what each framework works on.
 
@@ -127,7 +127,7 @@ change: unresolved IDs, unmapped frameworks, counts, the upstream commit. See
 
 Skill packaging and scripts: MIT. Adapted from the *FPF Library* by Anatoly Levenchuk — *First
 Principles Framework (FPF)* Core, its domain frameworks and Library documents —
-[ailev/FPF](https://github.com/ailev/FPF), upstream commit `891e266e252832781c8ffc078cddff0eb0a77958`.
+[ailev/FPF](https://github.com/ailev/FPF), upstream commit `e63a5140c4c2a88a604bbf739677adb742bd0ecc`.
 The Library text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the
 [upstream licensing scope](https://github.com/ailev/FPF/blob/main/LICENSING.md). Changes: the
 publications were split into section files with generated navigation indexes, their links were rewritten

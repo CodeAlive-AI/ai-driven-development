@@ -30,13 +30,19 @@ The opposite failure is to demand that every internal detail remain identical. T
 
 ### B.1.5.RS:4 - Solution
 
+*What do we hope to gain by the change? Which methods use this operation, and which only need its result? What choice could change first? What does each use still require? Who must be able to choose? Can we meet those requirements together? Where does the replacement work as it stands, where would we need an adaptation and what would that cost?*
+
 Compare the candidate against what the encompassing work needs, then carry the changed contribution through that work. State the direction and conditions of the result.
 
 #### B.1.5.RS:4.1 - Name the proposed change
 
-Identify the constituent, its candidate replacement and the gain: for example, reduced delay, effort or dependence on a scarce specialist. State what changes in the operation, its inputs, outputs, interactions or realization.
+Identify the constituent and its candidate replacement. What must improve, for whom, by how much and under which conditions? State what changes in the operation, its inputs, outputs, interactions or realization.
 
-Keep a proposed replacement separate from one already performed. Use A.3.1 to settle any needed identity claim: exposing a hidden step, changing an implementation within an admitted variation and proposing another Method need not have the same answer.
+Distinguish a proposal from a change already made. [What does the method allow](../05-part-a---kernel-architecture-cluster/21-a-3-1---u-method-reusable-way-of-doing-with-explicit-applica.md#a3147---semantic-identity-and-variants)? A clearer description can reveal an existing operation. A different implementation can fall within the variation it allows.
+
+**Which method would change?** Suppose the proposed substitute is a different method. Does the [rule for combining the parts](06-b-1-5---gamma-method---order-sensitive-method-composition-an.md#b1541---recover-parts-before-composition) already admit both for this contribution? Choosing between them under that rule can preserve the encompassing method. If admitting the substitute requires a different rule, identify the resulting method anew. The same applies when the rule changes to exclude a previously admissible method. A supplier can withdraw an offer while the rule continues to allow that method. If the rule is unclear, leave that judgement open. When we only need a supplied result, a change in how the supplier obtains it can affect availability or fitness without changing our method. Check those effects too.
+
+**Who gets to choose the submethod?** Find the choices the provider can narrow and the choices the caller retains. If the rule for the whole gives the caller the right to choose on each occasion, providing just one of several permitted methods can violate that rule. If only a separate agreement confers that right, the provider could follow the method and still break the agreement. For every choice that must stay open, work back from its requirements to what the provider would have to prepare before learning the caller’s decision. Can one preparation support them all (§5.1)?
 
 #### B.1.5.RS:4.2 - Recover the receiving wholes
 
@@ -55,7 +61,7 @@ Use plain statements or an existing interface or contract that lets you make the
 
 #### B.1.5.RS:4.3 - Compare the contribution under those conditions
 
-Under those conditions, follow what the replacement supplies through the whole. Include any interaction before final output that the whole relies on.
+When could the replacement first change a choice? Start there, even if the only change so far is an estimate made during planning (C.43 §4.1.1). Follow the responses it could prompt, including any reservations and changes to what others will see. Compare what each arrangement could deliver under the same initial commitments. For a change during work, begin with the actual commitments still in force.
 
 Use an available argument, calculation or counterexample when it settles the decision. One violation defeats a guarantee. A targeted trial may resolve a remaining question or show how to do the job in that case.
 
@@ -63,39 +69,47 @@ Use an available argument, calculation or counterexample when it settles the dec
 
 `time(B) − time(A) ≥ saving(B,J) − saving(A,J)`.
 
-Check feasibility for every required J. If the saving lost with any such partner is bounded by the gain in isolation, the time guarantee holds throughout. For example, saving one minute in isolation but losing five in shared setup costs four minutes with that partner. If the only added delay is a wait before J, use each pair’s net saving, the setup time still saved after waiting minus the wait. If you can change the partner too, compare the attainable combinations (C.18 §4.4.3).
+Check feasibility for every required J. If the saving lost with any such partner is bounded by the gain in isolation, the time guarantee holds throughout (§5.3). If the only added delay is a wait before J, use each pair’s net saving, the setup time still saved after waiting minus the wait. If you can change the partner too, compare the attainable combinations (C.18 §4.4.3). [Compare the same two operations with different partners](../09-part-c---kernel-extension-specifications/34-c-18---open-ended-search-archive-and-front-stewardship.md#c1863---what-did-the-slower-test-leave-ready).
 
 **Can we keep the way the recipient decides?** A replacement may tell the recipient enough to succeed and still cause a failure with the rule now in use. For one decision, suppose the reports can vary with the situation but the recipient’s rule does not affect which reports arrive. Group the cases possible after replacement by what the recipient can distinguish in time (C.27.RTA §4.3). Include what they remember and the timing or absence of an expected report. Which actions can the recipient take in time that work in every case in the group? An empty set rules out a guarantee. Otherwise check whether the recipient can implement one rule that makes a suitable choice in each group. This answers whether a way exists.
 
 For a known rule, follow what it prescribes in each group. If several rules fit the record, keep each one whole. On an input missing from the record, allow every response still consistent with the implementation and the earlier observations, including a missed deadline or no response where possible. Check that at least one rule fits and that the alternatives cover the behaviour in question. For a guarantee without changing or identifying the rule, follow each one through the cases possible with it. One possible failure defeats that guarantee. Whether the actual recipient will fail may remain open. Different actions can all work. Conversely, picking a suitable action from one rule here and another there may silently design a new rule.
 
-**What would we learn from another trial?** Find a situation the replacement admits in which the rules that fit the records disagree on whether the job succeeds. Inspect the active procedure or reproduce that situation where the response can be observed safely. If the new setting also changes the recipient’s behaviour, establish what can carry over before using the old records.
+**Does receiving a report earlier always help?** Recover what its timing alone told the recipient. Which combinations of arrival time and contents could the old arrangement never present at the point of choice? Under the replacement, derive how the active rule treats each newly possible combination. A recipient free to change rules can still use an old distinction if the new information lets them recover it in time. An unchanged rule can respond to the new input in a way the earlier arrangement precluded (§5.4).
+
+**What would we learn from another trial?** First compare the possible rules on the situations the replacement admits. If they disagree about success, find an input that would make the difference in action observable. When could we still use the result? Inspect the active procedure or reproduce that situation safely. If the new setting also changes the recipient’s behaviour, establish what can carry over before using the old records.
 
 **Can we adapt the input when we cannot inspect the rule?** Group the cases by what the adapter can tell apart in time. Include a missing report where possible. For each group try a signal the adapter is allowed and able to deliver in time throughout that group.
 
 In each case follow that signal to the recipient. What else does the recipient know then from memory or independent observations? Take each rule possible in that case and derive what the recipient could do then, including a late or missing response. Keep the signal only if all those outcomes meet the requirement in the cases where they occur.
 
-For example, an adapter might announce only that a test is complete. The recipient can read the result independently and act differently on a pass and a failure. The same announcement can work in both cases. If the independent result arrives too late, check what the recipient can do on the announcement alone.
+The same signal may therefore work across cases in which the recipient must act differently. What distinguishes those cases for the recipient? When would they learn it? Recheck the signal if that information can arrive late (§5.4).
 
 Can one adapter make a suitable choice in time for every group? Check constraints shared across groups and other uses of the same information. For a conversion meant to serve a whole class of jobs, see C.32.LCA §4.4.1.
 
 If a request affects what arrives, follow each rule through the requests and responses it can produce. For later choices, carry forward the same rule, including how it learns or adapts (C.43 §4.3).
 
-**Can the same test results lead to a different parent?** A developer chooses which methods to develop further after receiving k of n test reports. Replacing the test service changes the possible orders of arrival. For each service assume the same eligible candidates, one report each, and allow exactly the orders respecting required precedence, without ties (B.1.4 §2.1). Keep the preference between candidates fixed. Among candidates reported so far select all undominated ones, or the best under a total ranking with ties settled. For a particular parent X, identify every rival that beats X under that rule (C.18 §4.4).
+**Can the same test results lead to a different parent?** Compare the orders of arrival under each service. Suppose a developer chooses which candidate methods to develop further after receiving k of n test reports. For each service assume the same eligible candidates, one report each, and allow exactly the orders respecting required precedence, without ties (B.1.4 §2.1). Establish that the requirements admit an order. Keep the preference between candidates fixed. Among candidates reported so far select all undominated ones, or the best under a total ranking with ties settled. For a particular parent X, identify every rival that beats X under that rule (C.18 §4.4).
 
-Use the next three tests with **that fixed ranking**. The reports may arrive in different orders.
+Use the next three tests with **that fixed ranking**. In each, X is selected exactly when its report has arrived and no report of a rival that beats it has arrived. Only the order can vary (§5.5).
 
 * **Possible at k?** Require X among the first k and exclude every such rival. Try exactly those requirements in B.1.4 §2.1. Even one rival can make selection impossible if its report must precede X’s.
 * **Certain at k?** Let L be the latest position of X and F the earliest of any such rival, or n + 1 if none (B.1.4 §2.1). X is selected in every order exactly for `L ≤ k < F`. Outside those bounds some order leaves X out or lets a rival in.
-* **Can we decide when to stop as reports arrive?** Suppose we can stop after any count from a through b, recognize X on receipt and keep every result in play. We need `L ≤ b` and `a < F`. Otherwise X can arrive too late or a rival by the first permitted stop. X must also precede each such rival in **arrival**. Otherwise some allowed order puts a rival before X. No stop in that order selects X. Together these conditions suffice. Stop as soon as at least a reports are in and X is present. No such rival can be present at a or arrive while we wait for X.
+* **Can we decide when to stop as reports arrive?** Suppose we can stop after any count from a through b (1 ≤ a ≤ b ≤ n), recognize X on receipt and keep every result in play. We need `L ≤ b` and `a < F`. Otherwise X can arrive too late or a rival by the first permitted stop. X must also precede each such rival in **arrival**. Otherwise some allowed order puts a rival before X. No stop in that order selects X. Together these conditions suffice. Stop as soon as at least a reports are in and X is present. No such rival can be present at a or arrive while we wait for X.
 
-**Example.** Only one parent will be used. Rank four candidates A, B, C, D from best to worst. Choose after two reports. B must arrive before A and D, and C before A. B is certain by two and A impossible before three. Now remove just the requirement that B precede D. The latest B and earliest A now both have position three, in different orders. No fixed count guarantees B. In the order C, D, B, A the first two give C. In B, C, A, D the first three give A. Yet choosing at two if B is present and at three otherwise guarantees B. Could two observers of the same stream have found C best at two and A best at three? No. If C won at two, C and D arrived first. B must then arrive before A, leaving A fourth.
+**What if the ranking could depend on arrival?** For a fixed count, take each feasible combination of order and findings. At the decision, can X be absent or any candidate present outrank it under the comparisons that then apply? Either possibility defeats the guarantee. Testing more combinations than can occur gives a sufficient test for preservation. A failure needs a feasible combination to establish a loss (§5.5).
 
-**What if the ranking could depend on arrival?** With unknown results, excluding every potential rival while ensuring X is reported suffices. To disprove a guarantee, exhibit an allowed order **and** results that can occur with it. For example, X must precede B and always beats B. A beats X exactly when A arrives last. After two of these three reports X is certain to win, even though A can arrive first and can beat X on another occasion.
+**Could a different stopping rule preserve X?** Use the streams of reports and findings that can actually occur. Required precedences alone may admit too many (§5.5). Let one participant decide after each report from a through b. Suppose they remember what they have learned, know the count and can only stop or wait. Waiting allows the same stream of reports to continue. For each history they could observe at an allowed stop, ask whether stopping would select X in **every** situation still possible on that history. If someone else selects the parent, first fix how they respond to a stop. Apply that rule to what **they** can tell when they must choose. Include every response it leaves open.
+
+Try stopping at the first such opportunity. Does every possible stream reach one by b? If so, this rule works. Otherwise, along a stream with none, any stop by b would also stop in a situation where X could be lost. An opportunity on each stream, identifiable only afterwards, would not suffice. If the participant sees the selection that would follow a stop, they can act the first time it meets the requirement. If seeking more results can alter the stream, follow each request through its consequences (C.43 §4.3, C.27.RTA §4.4).
+
+**Who can use the stop as a signal?** If we can choose both rules, take each possible stopping rule based on what the first participant can tell. Follow it through all possible streams. Group the resulting stops by what the selector can tell, including the time or count at the stop if available. Even different beginnings may look the same now. For each group, which permitted selections would keep X in every situation in it? If there is no common selection, try another stopping rule. Changing when the signal arrives may distinguish the situations (§5.5).
+
+If the choices for different groups are independent, one such selection per group supplies the second rule. Otherwise find choices that also meet the shared conditions. This search covers every solution for finite histories and choices. Any successful pair uses one of the stopping rules and must give compatible responses on the groups that rule produces.
 
 **Back to replacement.** With a fixed acceptance threshold, a candidate assessed in both arrangements keeps its verdict if its result stays on the same side under the stated equality rule. Early stopping can leave it unassessed. If arrival order can change the result, check that verdict too, even when the parent stays the same. Check the cost and authority to change the stopping rule (§§4.4–4.5), including any deadline in clock time. To try the other parent, restore the state before the first changed observation or choice (C.40 §4.8.3). If the parent was already lost there, go back to where it could still be kept or regenerated. Can the successor vary it and test the new child? Rescoring the old children leaves that open.
 
-For an approximation identify what must survive, such as a bound, ordering, feasible action or error limit. Agreement after rounding in one case may leave that open.
+**How accurate must the replacement be?** Work back from the decision. For “strictly above a limit”, a lower bound above it establishes yes, an upper bound at or below it establishes no. For a strict ordering bound the **difference** under the same conditions. If the estimates have absolute error bounds `a` and `b`, subtracting can put the two errors in opposite directions. An estimated lead greater than `a + b` guarantees a positive lead. At equality a tie is still possible if the opposing extremes can occur together. A shared error can cancel. Where the bounds leave two decisions open, check which joint values are attainable before requiring a more expensive estimate (§5.2).
 
 Check shared and individual requirements for the permitted combinations over time. Even successive uses can exhaust a supply. Can one configuration serve them all? If an authorized participant must choose, what will they know before committing? For a single use, follow the dependencies it needs.
 
@@ -107,7 +121,7 @@ Check shared and individual requirements for the permitted combinations over tim
 | Preservation holds only under a narrower condition. | Identify the condition of compatibility and the uses requiring another solution. |
 | An adapter or changed combination can restore the needed contribution. | Treat that adaptation as part of the candidate and check its burden and behavior. |
 | A required contribution is lost. | Reject the replacement for that whole, change the requirement through the relevant decision, or choose another candidate. |
-| Information does not distinguish compatibility from failure. | State what the supplied evidence establishes and which condition would decide compatibility. Seek further evidence when the decision warrants that inquiry or when obtaining the evidence is itself commissioned. |
+| Information does not distinguish compatibility from failure. | State what the supplied evidence establishes and which condition would decide compatibility. Obtain any evidence required. Weigh further inquiry by what it could add to the finding or decision and what it would cost (C.11.DUA §4.2). |
 
 This is a directed conclusion. Replacing A by B in one use does not show that A can replace B, that they are the same Method, or that B is preferable in all uses.
 
@@ -115,7 +129,7 @@ This is a directed conclusion. Replacing A by B in one use does not show that A 
 
 If you are commissioned to recommend or choose an alternative, compare the compatible options at the supported scope, including adaptation, learning, operation and maintenance costs. Separate variants can be worthwhile when their different strengths justify their cost. Return a commissioned recommendation to its intended recipient. For adoption, establish who may decide and whether an existing authorization already covers the replacement. A service acting under that authorization can introduce the change when its conditions hold.
 
-For an ongoing operation, use its ordinary rules for introducing change and retaining continuity. State the condition that would require reconsideration: changed inputs, another receiving whole, a tighter timing limit, lost support or a newly relevant result property.
+For an ongoing operation, use its ordinary rules for introducing change and retaining continuity. If users may switch at different times, can the old and new parts work together in every combination that could arise? If an order or a temporary connection is necessary, who can secure it (C.32 §4)? State the condition that would require reconsideration: changed inputs, another receiving whole, a tighter timing limit, lost support or a newly relevant result property.
 
 Return the decision in the form its receiver needs. Where the conclusion is only recognition of a plausible substitute, say so. A claim of guaranteed preservation needs an argument appropriate to that claim. Use B.3 when a named assurance claim about its support is current; a local decision under uncertainty uses C.11 and C.11.DUA.
 
@@ -129,7 +143,9 @@ One whole counts records at each key. Internal order among equal keys leaves tho
 
 Another whole orders requests by arrival and then stably sorts by priority. The second sort must preserve arrival order at equal priority. One permitted reversal of two such requests with different arrival times defeats the guarantee. The implementation might pass every random benchmark.
 
-Keep the stable Method or try a compound key of priority and arrival. The latter changes the operation. Compare its behavior and cost before use.
+Keep the stable sort or try one sort on a compound key. Compare priority first, breaking ties by position in the original arrival sequence. Given that sequence, this puts each request where the two sorts would put it. Using timestamps alone to break ties could leave the order of two equal-priority requests open if they share a timestamp. Does the encompassing method allow any way to produce the required order, or does it call for the two specified operations? In the latter case adopting the single sort would change the method even if every request kept the same position. Compare the cost of obtaining the positions as well as the cost of sorting.
+
+Now suppose both implementations meet every result and timing requirement, including the time to obtain the positions. If both the method and the agreement leave the choice to the service, it may use the faster implementation throughout. If the agreement gives each caller the choice, withdrawing the two sorts breaks the agreement even if the ordered requests remain the same. To leave that choice open, can the service keep both implementations available and preserve the arrival sequence until the caller decides (§4.1)?
 
 #### B.1.5.RS:5.2 - A bounded estimate and a threshold decision
 
@@ -137,13 +153,15 @@ A constituent estimates a quantity with absolute error at most 2. A receiving wh
 
 Another whole must decide whether the quantity exceeds 100. At an estimate of 99 the error bound alone gives the enclosing interval [97, 101]. It leaves the decision open. A separate bound on admissible values may settle the threshold even without a more accurate estimate. At an estimate of 95, the same error bound puts the whole interval below 100 and can settle that decision.
 
-The change from “estimate the quantity” to “support this decision” makes the scope of replacement explicit. The threshold is stipulated in this constructed example; the pattern does not supply a rule for choosing it.
+The change from “estimate the quantity” to “support this decision” makes the scope of replacement explicit. The threshold is stipulated in this constructed example; the pattern does not supply a rule for choosing it. Return to §4.3 to decide how much accuracy the next use requires.
 
 #### B.1.5.RS:5.3 - A quicker observation during coordinated work
 
 Could snapshots replace continuous observation as a group responds to its leader? A snapshot can show the pose at the instant of capture. Establishing that the group held it throughout the interval requires further grounds.
 
-Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. Compare each proposed replacement under the whole task’s requirements (§4).
+Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. Compare each proposed replacement under the whole task’s requirements (§4.3).
+
+Suppose either way of observing the group gives the evidence needed. Recording snapshots saves one minute in isolation. But continuous recording leaves the camera ready for the next test, saving five minutes of setup there. With the tests back to back and no other change, switching to snapshots costs four minutes overall. If the next test uses another camera either way, the one-minute saving remains. Which test must follow (§4.3)?
 
 #### B.1.5.RS:5.4 - Can a faster report spoil a correct decision?
 
@@ -156,6 +174,22 @@ Suppose instead that the shop can adapt the input but cannot inspect or test the
 Now allow either verdict to arrive late, with no earlier clue to the outcome. A blank would require a start in one case and a hold in the other. Even rewriting the rule could not guarantee both.
 
 A successor who inherits only “all failed proofs were held” may repeat every recorded test without ever trying the new input. Preserve what the recipient could observe at commitment, what made other inputs impossible and what was learned later. When that earlier restriction changes, try to generate a case it used to exclude (C.40 §4.2).
+
+**Must the adapter send different messages (§4.3)?** Suppose instead that the controller starts a check on receiving a completion notice and reads the verdict directly from the inspection record. One notice can serve both results if that record already holds the current verdict and the controller acts on it correctly. If the same notice and an empty record at ten are possible on both a pass and a failure, with no other clue, the notice alone cannot tell it which command to issue.
+
+#### B.1.5.RS:5.5 - Which parent can we keep when the reports arrive in a different order?
+
+A developer will use one candidate method as the parent of the next proposal. Rank four candidates A, B, C, D from best to worst. Choose after two reports. B must arrive before A and D, and C before A. B has two required successors, so it is certain by two. A has two required predecessors, so it cannot arrive before three. B wins.
+
+Now remove just the requirement that B precede D. The latest B and earliest A now both have position three, in different orders. No fixed count guarantees B. In the order C, D, B, A the first two give C. In B, C, A, D the first three give A. Yet choosing at two if B is present and at three otherwise guarantees B. Since B still precedes A, we can stop as soon as B is present at an allowed count (§4.3).
+
+Could two observers of the same stream have found C best at two and A best at three? No. If C won at two, C and D arrived first. B must then arrive before A, leaving A fourth. To check several claims about one stream, use B.1.4 §2.1.
+
+**Could the stop itself guide a second participant (§4.3)?** Keep the ranking. Suppose only B, C, A, D and C, B, D, A can occur. The developer sees the names and may stop at two or three. Only a colleague can choose the parent. The colleague knows the two possible orders and sees the count at the stop, but has to choose by position without seeing the names or learning anything else about the order. As before, the choice must be the highest ranked candidate then present, and we want to keep B.
+
+Stopping at two whenever B is present would always stop at two. B could be first or second. Instead stop at two if B came first, at three otherwise. In the second order A is still absent at three. The colleague takes the first report at two and the second at three. Now admit C, B, A, D as well. In this order and in B, C, A, D we must stop at two to keep B. No choice of position on that signal can work in both. The colleague needs another distinction or the team must change the arrangement.
+
+**When does the order affect the ranking itself?** Consider three reports. X must precede B and always beats B. A beats X if it arrives last and loses to X otherwise. After two reports X must be present. If A is present then, it cannot be last and X beats it. X therefore wins at two. Treating an early A and its best result as independently available would have ruled out this guarantee (§4.3).
 
 ### B.1.5.RS:6 - Bias-Annotation
 

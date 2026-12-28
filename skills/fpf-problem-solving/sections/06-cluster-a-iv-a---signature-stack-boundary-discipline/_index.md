@@ -2,32 +2,40 @@
 
 ## Contents
 
-- [A.6 - Signature Stack: Classify and Place Boundary Claims](01-a-6---signature-stack-classify-and-place-boundary-claims.md) (615 lines) — Type: Architectural (A)
-- [A.6.RSIG - Recognition Signatures: Find the Defining Episteme for a Description](02-a-6-rsig---recognition-signatures-find-the-defining-episteme.md) (343 lines) — Type: Architectural pattern
-- [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](03-a-6-b-boundary-norm-square.md) (892 lines) — Type: Architectural (A)
-- [A.6.C — Contract Unpacking for Boundaries](04-a-6-c-contract-unpacking-for-boundaries.md) (465 lines) — Type: Architectural (A)
-- [A.6.REL - Relation Obtaining and Individuation: Distinguish Occurrences When Needed](05-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md) (475 lines) — Type: Architectural (A)
-- [A.6.0 - U.Signature - Reusable Law-Governed Declaration Episteme](06-a-6-0---u-signature---reusable-law-governed-declaration-epis.md) (566 lines) — Type: Architectural (A)
-- [A.6.1 - U.Mechanism - Reusable Law-Governed Operation Declaration](07-a-6-1---u-mechanism---reusable-law-governed-operation-declar.md) (611 lines) — Pattern kind. Ontic declaration pattern.
-- [A.6.2 - Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes](08-a-6-2---effect-free-episteme-morphing-laws-for-mathematical.md) (469 lines) — Type: Definitional pattern
-- [A.6.3 - Episteme viewing - EntityOfConcern-preserving episteme construction](09-a-6-3---episteme-viewing---entityofconcern-preserving-episte.md) (256 lines) — Use this when. You need to derive a smaller, reorganized, or differently expressed body of claims from existing claims while keeping the same thing under discussion. In FPF terms, the source and...
-- [A.6.3.CSC - Controlled Semantic Coarsening: Shorten an Account for a Bounded Use](10-a-6-3-csc---controlled-semantic-coarsening-shorten-an-accoun.md) (372 lines) — Type: Architectural (A)
-- [A.6.3.CR - ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression](11-a-6-3-cr---conservativeretextualization-entityofconcern-pres.md) (377 lines) — Type: Specialization pattern
-- [A.6.3.RT - Representation Transition: Change Representation of the Same EntityOfConcern](12-a-6-3-rt---representation-transition-change-representation-o.md) (519 lines) — Type: Specialization pattern
-- [A.6.3.RT.OE - Construct an Operative Expression](13-a-6-3-rt-oe---construct-an-operative-expression.md) (436 lines) — Normativity: Normative
-- [A.6.3.NAR - Structure-to-Narrative Rendering](14-a-6-3-nar---structure-to-narrative-rendering.md) (466 lines) — Type: Specialization pattern
-- [A.6.4 - EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities](15-a-6-4---entityofconcern-retargeting-judge-a-bounded-use-acro.md) (259 lines) — Type: Definitional pattern
-- [A.6.P - Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](16-a-6-p---relational-precision-restoration---recovering-direct.md) (562 lines) — Type: Architectural (A)
-- [A.6.P.RI - Recover Agent-Relative References for Action](17-a-6-p-ri---recover-agent-relative-references-for-action.md) (196 lines) — Normativity: Normative unless marked informative
-- [A.6.P.WMR - Relation Recovery for Method and Work Claims](18-a-6-p-wmr---relation-recovery-for-method-and-work-claims.md) (477 lines) — Plain label: recover the relation hidden by input, result, and handoff wording
-- [A.6.RCD - Relation Claim Derivation and Relation-Kind Admission](19-a-6-rcd---relation-claim-derivation-and-relation-kind-admiss.md) (401 lines) — Type: Kernel relation-foundation pattern
-- [A.6.RSIR - Relation, Signature, Interface, Role, and Slot Precision Restoration](20-a-6-rsir---relation-signature-interface-role-and-slot-precis.md) (251 lines) — Type: FPF precision-restoration pattern
-- [A.6.A - Affordance and Action-Invitation Precision Restoration (ACT-INV)](21-a-6-a---affordance-and-action-invitation-precision-restorati.md) (621 lines) — Type: Architectural (A)
-- [A.6.F - Function and Functional Precision Restoration (RPR-FUNCTION)](22-a-6-f---function-and-functional-precision-restoration.md) (419 lines) — Type: Architectural pattern
-- [A.6.M - Module and Interface Claim Repair](23-a-6-m---module-and-interface-claim-repair.md) (409 lines) — Type: Architectural pattern
-- [A.6.5 - Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline](24-a-6-5---relation-declaration-slot-discipline---slotkind-valu.md) (359 lines) — Type: Architectural (A)
-- [A.6.6 - Base Declaration Discipline: Say What Something Depends On](25-a-6-6---base-declaration-discipline-say-what-something-depen.md) (441 lines) — Type: Definitional relation-discipline pattern
-- [A.6.7 - MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms](26-a-6-7---mechsuitedescription-shared-conditions-for-joint-use.md) (455 lines) — Type: Architectural pattern.
-- [A.6.9 - Cross-Context Sameness Disambiguation - Restoring the claim behind "same", "equivalent", and "align" (RPR-XCTX)](27-a-6-9---cross-context-sameness-disambiguation---restoring-th.md) (364 lines) — Type: Relational precision-restoration pattern; Architectural (A) — A.6.P specialisation (RPR)
-- [A.6.S - TargetSignature and optional ConstructorSignature - demand-driven signature engineering](28-a-6-s---targetsignature-and-optional-constructorsignature.md) (293 lines) — Type: Architectural (A)
-- [A.6.H - Wholeness Language Unpacking — RPR-WHOLE](29-a-6-h---wholeness-language-unpacking-rpr-whole.md) (316 lines) — Type: Relational-precision specialization
+- [A.6 - Signature Stack: Classify and Place Boundary Claims](01-a-6---signature-stack-classify-and-place-boundary-claims.md) (691 lines) — Type: Architectural (A)
+- [A.6.RSIG - Recognition Signatures: Find the Defining Episteme for a Description](02-a-6-rsig---recognition-signatures-find-the-defining-episteme.md) (354 lines) — Type: Architectural pattern
+- [A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)](03-a-6-b-boundary-norm-square.md) (898 lines) — Type: Architectural (A)
+- [A.6.C — Contract Unpacking for Boundaries](04-a-6-c-contract-unpacking-for-boundaries.md) (536 lines) — Type: Architectural (A)
+- [A.6.CO - Design Cooperation Between Autonomous Agents](05-a-6-co---design-cooperation-between-autonomous-agents.md) (135 lines) — Use this when each participant can choose how to contribute or how to use another's work. An offer goes unused, the work never starts, or everyone performs as agreed and the result still disappoints....
+- [A.6.CO.NET - Design an Offer Through a Group or Intermediary](06-a-6-co-net---design-an-offer-through-a-group-or-intermediary.md) (119 lines) — Use this when you need to obtain or offer a result through a group or an intermediary. Start with a choice the recipient needs or a contribution that could become a new service. Follow a possible...
+- [A.6.CO.AL - Align What Participants Can Conclude About an Undertaking](07-a-6-co-al---align-what-participants-can-conclude-about-an-un.md) (106 lines) — Use this when an event can change what participants owe or can rely on, even if none of them has noticed. Who needs grounds for which conclusion or action, and by when?
+- [A.6.CO.ST - Coordinate Through the Work Itself](08-a-6-co-st---coordinate-through-the-work-itself.md) (97 lines) — Contributors can work on the same object without meeting or even knowing who will come next. What one changes can make another contribution possible and draw attention to it. This way of coordinating...
+- [A.6.CO.FIX - Make Local Corrections Work Together](09-a-6-co-fix---make-local-corrections-work-together.md) (108 lines) — Different agents keep restoring conditions on which others depend. Each may be able to finish its own correction in one go. You need to know what will happen when all keep doing so.
+- [A.6.CO.RE - Decide What to Rely On and What to Check](10-a-6-co-re---decide-what-to-rely-on-and-what-to-check.md) (99 lines) — An agent has a record of keeping a promise. You could count on that agent, inspect the contribution, keep a substitute ready or arrange the work differently. The record came from work done under the...
+- [A.6.RO - Choose Which Reporting Options to Offer Together](11-a-6-ro---choose-which-reporting-options-to-offer-together.md) (250 lines) — Normativity: Guidance within the stated applicability
+- [A.6.REL - Relation Obtaining and Individuation: Distinguish Occurrences When Needed](12-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md) (481 lines) — Type: Architectural (A)
+- [A.6.0 - U.Signature - Reusable Law-Governed Declaration Episteme](13-a-6-0---u-signature---reusable-law-governed-declaration-epis.md) (571 lines) — Type: Architectural (A)
+- [A.6.1 - U.Mechanism - Reusable Law-Governed Operation Declaration](14-a-6-1---u-mechanism---reusable-law-governed-operation-declar.md) (643 lines) — Pattern kind. Ontic declaration pattern.
+- [A.6.2 - Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes](15-a-6-2---effect-free-episteme-morphing-laws-for-mathematical.md) (469 lines) — Type: Definitional pattern
+- [A.6.3 - Episteme viewing - EntityOfConcern-preserving episteme construction](16-a-6-3---episteme-viewing---entityofconcern-preserving-episte.md) (262 lines) — Use this when. You need to derive a smaller, reorganized, or differently expressed body of claims from existing claims while keeping the same thing under discussion. In FPF terms, the source and...
+- [A.6.3.CSC - Controlled Semantic Coarsening: Shorten an Account for a Bounded Use](17-a-6-3-csc---controlled-semantic-coarsening-shorten-an-accoun.md) (372 lines) — Type: Architectural (A)
+- [A.6.3.CR - ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression](18-a-6-3-cr---conservativeretextualization-entityofconcern-pres.md) (377 lines) — Type: Specialization pattern
+- [A.6.3.RT - Representation Transition: Change Representation of the Same EntityOfConcern](19-a-6-3-rt---representation-transition-change-representation-o.md) (526 lines) — Type: Specialization pattern
+- [A.6.3.RT.OE - Construct an Operative Expression](20-a-6-3-rt-oe---construct-an-operative-expression.md) (510 lines) — Normativity: Normative
+- [A.6.3.RT.OE.LR - Express and Reconstruct a Line of Reasoning](21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md) (154 lines) — Normativity: Guidance within the stated applicability
+- [A.6.3.NAR - Structure-to-Narrative Rendering](22-a-6-3-nar---structure-to-narrative-rendering.md) (476 lines) — Type: Specialization pattern
+- [A.6.4 - EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities](23-a-6-4---entityofconcern-retargeting-judge-a-bounded-use-acro.md) (275 lines) — Type: Definitional pattern
+- [A.6.P - Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](24-a-6-p---relational-precision-restoration---recovering-direct.md) (562 lines) — Type: Architectural (A)
+- [A.6.P.RI - Recover Agent-Relative References for Action](25-a-6-p-ri---recover-agent-relative-references-for-action.md) (196 lines) — Normativity: Normative unless marked informative
+- [A.6.P.WMR - Relation Recovery for Method and Work Claims](26-a-6-p-wmr---relation-recovery-for-method-and-work-claims.md) (491 lines) — Plain label: recover the relation hidden by input, result, and handoff wording
+- [A.6.RCD - Relation Claim Derivation and Relation-Kind Admission](27-a-6-rcd---relation-claim-derivation-and-relation-kind-admiss.md) (424 lines) — Type: Kernel relation-foundation pattern
+- [A.6.RSIR - Relation, Signature, Interface, Role, and Slot Precision Restoration](28-a-6-rsir---relation-signature-interface-role-and-slot-precis.md) (251 lines) — Type: FPF precision-restoration pattern
+- [A.6.A - Affordance and Action-Invitation Precision Restoration (ACT-INV)](29-a-6-a---affordance-and-action-invitation-precision-restorati.md) (621 lines) — Type: Architectural (A)
+- [A.6.F - Function and Functional Precision Restoration (RPR-FUNCTION)](30-a-6-f---function-and-functional-precision-restoration.md) (419 lines) — Type: Architectural pattern
+- [A.6.M - Module and Interface Claim Repair](31-a-6-m---module-and-interface-claim-repair.md) (415 lines) — Type: Architectural pattern
+- [A.6.5 - Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline](32-a-6-5---relation-declaration-slot-discipline---slotkind-valu.md) (361 lines) — Type: Architectural (A)
+- [A.6.6 - Base Declaration Discipline: Say What Something Depends On](33-a-6-6---base-declaration-discipline-say-what-something-depen.md) (441 lines) — Type: Definitional relation-discipline pattern
+- [A.6.7 - MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms](34-a-6-7---mechsuitedescription-shared-conditions-for-joint-use.md) (455 lines) — Type: Architectural pattern.
+- [A.6.9 - Cross-Context Sameness Disambiguation - Restoring the claim behind "same", "equivalent", and "align" (RPR-XCTX)](35-a-6-9---cross-context-sameness-disambiguation---restoring-th.md) (364 lines) — Type: Relational precision-restoration pattern; Architectural (A) — A.6.P specialisation (RPR)
+- [A.6.S - TargetSignature and optional ConstructorSignature - demand-driven signature engineering](36-a-6-s---targetsignature-and-optional-constructorsignature.md) (350 lines) — Type: Architectural (A)
+- [A.6.H - Wholeness Language Unpacking — RPR-WHOLE](37-a-6-h---wholeness-language-unpacking-rpr-whole.md) (318 lines) — Type: Relational-precision specialization

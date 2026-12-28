@@ -44,15 +44,9 @@ identities and need not be Agents.
 
 ### SYSE.14:1 - Problem Frame
 
-One controller change can alter actual Systems, interfaces, and behaviour; change needed manufacturing or service
-Work; and invalidate descriptions or supporting evidence. A release for realization may precede implementation
-under the applicable release rule. A release to service normally concerns an actual System in an observed configuration after
-implementation. Treating both as one generic approval loses the decision subject and its evidence.
+What does *approved* allow next? A release for realization can authorize building to a design before the product exists. A release to service normally concerns a particular configuration of the actual system. A change in interfaces, behaviour, production or servicing can invalidate descriptions and evidence for both decisions.
 
-Workflow tools can coordinate records and checks, but a status label can denote several different engineering results.
-*Approved* can denote, for example, acceptance for analysis, technical selection, permission, release for build,
-a gate result, an installed-state claim, or acceptance for use. Those results have different Agents, authority,
-evidence, subjects, and consequences.
+Check what each approval establishes and for whom. Acceptance for analysis, selection of a design, permission to build, passage of a gate, installation and acceptance for use can appear under the same label. Recover the subject, authority, evidence and consequences of each before relying on it.
 
 ### SYSE.14:2 - Problem
 
@@ -91,15 +85,11 @@ What work is waiting for this release? Find out what the recipient needs to use 
 
 Decide what may enter the named work or use, on what evidence, under whose authority and with which permissions. Trace what the decision would change for the recipient and others affected.
 
-Use an established professional release result or qualified software-delivery result directly when it already
-answers this subject's next-use question with the required evidence and permissions. When a needed connection
-is absent, construct that addition: for example, connect an installed unit's evidence and a separate service
-permission to the current choice. An existing change account may carry the result.
+**What can be checked while the change is still open?** Before committing to it, ask those who will make, test, install or maintain it what they need to start. Which units in production or in service can stay as they are? Which need rework or a retrofit? Include those options and their costs in the decision.
 
-Compare a focused addition to the existing records with a workflow that maintains those connections. Hold the
-release subject, next use and required assurance constant; include the work of checking the connection now and
-keeping it valid after corrections. Repeated releases may justify maintained integration. One bounded decision
-may justify a checked addition without a new standing workflow.
+For software, check that the results of repeatable tests and a knowledgeable peer’s review of what the tests could miss cover the combination you propose to deliver. Arrange any missing or required checks. Who can resolve a conflict between uses or accept the remaining risk? Obtain the decisions and permissions that the next operation needs. It may be possible to start some work on an authorised change before all descriptions have been updated. Check which instructions will govern that work.
+
+Use an existing release decision if it covers this use, configuration, evidence and authority. If a connection is missing, compare checking it now with maintaining it for repeated use. Include the cost of keeping it valid after corrections. Hold the next use and assurance needed constant.
 
 #### SYSE.14:4.1 - Perform the Move
 
@@ -122,14 +112,11 @@ may justify a checked addition without a new standing workflow.
 5. **Name the Agents and governing relations.** Identify the deciding and receiving Agents, who grants any required permission, and
    who is assigned to perform later Work when that assignment bears on this decision. State the applicable assignments,
    authority, permissions, conflicts of interest and abstention conditions separately.
-6. **Qualify the evidence.** Connect each evidence result—for example, a test result, model evaluation, trial
-   observation, specialist result, or assurance result—to the claims, configurations, conditions, and uses it
-   supports. When a relied-on source changed, use a compatible `SYSE.19` result or reopen the affected claim
-   directly.
-7. **Compare the current options.** Establish which alternatives qualify for this use. Identify the losses each would prevent or cause, the characteristics to protect and the uncertainty the decision maker would accept. Hold the alternatives and grounds of comparison fixed while applying `C.11`. If more evidence could change the decision or what the recipient can rely on, weigh the value of the next feasible observation against its cost and delay. Preserve the grounds and limits the recipient needs. Where the present evidence suffices, decide on that basis.
+6. **Qualify the evidence.** For acceptance into service, go back to [the design for use expressed as acceptance tests](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). Which expected behaviours and architectural characteristics have been demonstrated for the configuration and use now proposed? Resolve any change of programme [before carrying a verdict across](23-syse-2---develop-linked-use-and-system-concepts.md#syse246---return-the-linked-concept-to-its-receiving-decision-and-reopen-from-failed-support). Use [SYSE.19](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md) where a source has changed. For each remaining claim, establish which results support it, under what conditions and for which units.
+7. **Compare the current options.** Establish which alternatives qualify for this use. Identify the losses each would prevent or cause, the characteristics to protect and the uncertainty the decision maker would accept. Follow any prescribed response and carry out required checks. Where a choice remains, hold the alternatives and grounds of comparison fixed while applying `C.11`. If additional, optional evidence could change the decision or what the recipient can rely on, weigh the value of the next feasible observation against its cost and delay. Preserve the grounds and limits the recipient needs. Where the present evidence suffices, decide on that basis.
 8. **State and return the release decision.** Name the selected disposition, subject, effectivity, conditions, evidence, authority and
    any required permissions. State the permitted next Work, any unresolved risks or withheld scope, and what would reopen the decision.
-   Apply each acceptance rule to the matter it governs. For example, if the terms permit return when a document is missing at the deadline, the authorized party can then choose whether to return the item. Other terms can prescribe a return. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. One attainable failure refutes the guarantee. A gap in coverage can leave it open. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
+   Apply each acceptance rule to the matter it governs. When a required document or other evidence is missing at the deadline, distinguish the right to return the item from a duty to return it. Establish who may choose, who must act and what the terms require. To judge a claim that the item will perform throughout a stated range, ask whether any operating situation within that range can produce a failure. One attainable failure refutes the guarantee. A gap in coverage can leave it open. To report an actual failure, establish what happened to the item. For a narrower use, check every applicable technical condition and permission and determine who can agree to that use.
 
    **What could change before the next use?** Which assumption, if false, would change what the recipient could do under this release? Who or what could detect the change? Who could authorize a response and who could carry it out? Work back from when a restriction, extra support or a fresh decision would have to take effect. Allow time to notice the change, pass on the information, check it and act. If the first sign would come too late, look for an earlier one. For each choice, identify the Agent who makes it. Which situations could they distinguish in time? Try a response they could use in all the situations that would still look the same to them. Check the responses together, including any messages they depend on. Can each participant still do the other work that must continue (`C.44:4.4`)?
 
@@ -138,7 +125,7 @@ may justify a checked addition without a new standing workflow.
    Now consider what you have learned since. If the service succeeded, check how the recipient obtained the result (`SYSE.2:4.1`). Which findings change what you would authorize now? Which also tell you what happened earlier?
 9. **Connect later realization.** Establish the configuration and properties on which the next use depends. To report implementation or integration Work, establish who did what, when and by what Method (`A.15.1`). State what is known about the resulting configuration. To report a change, establish what happened to the same subject before, during and after the intervention. To credit the change to that Work, show how the Work brought it about (`A.3.4:4.2.4`). Keep any records the agreement or procedure calls for. Update the descriptions and notify affected recipients.
 
-   **Example of deciding what to verify.** A reviewer who can open the release archive and verify its contents can establish that the files needed for review are available. If the choice of operating instructions depends on the version running on a unit, check that version. The operator can identify it even when the installation record omits the installer’s name, provided the unit reliably reports its running version. Suppose the old version is running. The installer could have stopped before activating the new version or activated it and then restored the old one. To report a rollback, look for evidence of both switches on that unit. Let the claim at issue guide the checks.
+   Work back from the claim you need. Could a different sequence of changes leave the unit in the same state? For a decision that depends on the sequence, [look for traces of the transitions that distinguish it](39-syse-14---make-a-release-decision-for-named-engineering-work.md#syse145---worked-case-cold-start-protection-for-ten-pump-controllers).
 
 A release for realization can occur before implementation; release to service can depend on later implementation
 and observation; emergency containment Work can precede a full technical choice under its own authority. The case
@@ -206,6 +193,8 @@ and residual field uncertainty for this bounded interval. If monitoring is unava
 response lacks support, this rule favours withholding; permission alone cannot settle the choice.
 
 The board releases S006–S008 to monitored service for that range and interval. The installation is complete. The next work is monitoring the operating units. S005 and S009–S010 remain withheld pending the checks above. S001–S004 would need a different way to obtain the change. If the manufacturer has promised the change for all ten, releasing three leaves seven to address under that agreement. A request alone leaves the extent of that undertaking open. A sensor replacement, firmware change, calibration-source change, cold-start failure or change in operating range reopens the decisions that depend on it.
+
+**Which version ran on S009?** Opening the release archive and checking its contents establishes that the files are available for review. To choose operating instructions, the operator needs the version running on the controller. Suppose S009 reliably reports the old version. That settles which instructions to consult even if the installation record omits the installer’s name. Did someone roll back the change? The installer might have stopped before activating the new version. To establish a rollback, look for evidence that S009 switched to the new version and then back to the old one.
 
 Now vary the terms. Suppose the order permits the board to return an individual unit if it lacks an applicable calibration certificate by noon. S005 still has none at noon. The board may return it or wait for the certificate. The board still has no grounds to release S005 for service. To assess the separate claim that S005 meets the protected response throughout the operating range, check the response at temperatures within the range. One reliable observation of a failure there refutes that claim. Neither finding changes the decision on S006–S008 while its grounds hold.
 
@@ -290,29 +279,13 @@ reconsideration.
 **Working question:** How should an engineer obtain a justified release for named Work or use without adding
 approval and record-keeping work that cannot change that decision?
 
-An adequate professional release process or qualified software-delivery path can supply the bounded decision.
-A competent configuration-management process can already relate affected-function contributions,
-implementation costs, dependencies, effectivity and release. A software path can combine peer review, automated
-feedback, recorded authorization and additional scrutiny for material risk. Use the result directly when
-it covers this release subject and next use; construct a missing connection only when that decision needs it
-(:4).
+A configuration management process or software delivery system can already supply the release decision. In §4 we use the result as far as the checks and authority extend. [GitHub’s merge queue](https://github.blog/engineering/engineering-principles/how-github-uses-merge-queue-to-ship-hundreds-of-changes-every-day/) tests candidate groups of changes together. This covers interactions absent from isolated tests. It cannot by itself establish which physical units are fit for operation or who may put them into service.
 
-For the controllers in :5, installation and package approval leave a separate question:
-may these units enter monitored service? Steps 2 and 5–8 connect unit-qualified evidence
-and independent permission to the board's comparison. The stated priority, evidence
-and accepted monitoring burden explain why the board prefers monitored service to
-withholding. Eligibility alone leaves that preference unresolved.
-
-A workflow can maintain the connections needed for the bounded decision. Compare it with
-a checked addition to existing records for the same service question and assurance needs.
-The team accepts manual checking and revalidation for one subset release. An integrated workflow
-can become preferable when repeated releases justify its construction and upkeep.
-Both paths are judged by the same evidence criteria and permission rules. This example illustrates the trade-off; it supplies no measured comparison
-of their performance or general basis for preferring either path.
+Section 5 compares releasing some units to monitored service with withholding them. The decision still needs an agreed priority and a judgement about the burden of monitoring. Maintaining the connection between evidence and permissions can pay off over repeated releases. The comparison supplies no measured cost advantage.
 
 | Source answer considered | Disposition in this Method | Scope and limit |
 | --- | --- | --- |
-| Frank B. Watts, *Configuration Management for Senior Managers* (2015), request evaluation, technical release and change implementation | **Adopt** early contributions from affected functions, alternatives and implementation costs; **adapt** the technical-release/incorporation distinction to the named next use in :4.1 and :5. A professional arrangement that already supplies the bounded result is sufficient. | This historical practitioner treatment includes coordination, online processing and limited signatures. Its specific departmental and payback rules, and its claim that release ends technical uncertainty, are not conditions of this Method. |
+| Frank B. Watts, *Configuration Management for Senior Managers*, pp. 52–53, 130–134 | Before technical release resolve how to build and test the change and decide on retrofits. Distinguish authorising implementation from incorporating the change. | Watts expects low risk at this point and normally handles a later correction as another change. Retain the distinction without prescribing his division of responsibilities, deadlines or approval rules. |
 | [DORA, Streamlining change approval](https://dora.dev/capabilities/streamlining-change-approval/), updated 2025-10-30, especially implementation and improvement guidance | **Adapt** peer review, automated feedback and risk-sensitive scrutiny for the software path admitted by :4 and the direct-use case in :5. Retain recorded authorization and consequential cross-team trade-offs. | The page points to the 2019 research; its maintenance date is not new empirical evidence. Software guidance alone does not qualify physical effectivity or the separate service permission in the controller case. A path that supplies those results can suffice. |
 | [Beibl and Krause 2024](https://doi.org/10.1017/pds.2024.253), §§1–5, changes from development, production and customer-owned viewpoints | **Adapt** consequence tracing to the receiving context in :4.1 step 4, including testing windows and downstream work. This limits transfer of a release arrangement between contexts. | The observations come from one manufacturer. They supply a context-sensitive constraint on the comparison, not a complete release Method, universal prevalence or a preferred release frequency. |
 | [Zampetti et al. 2022](https://doi.org/10.1145/3571854), mixed cyber-physical delivery practices and challenges | **Adapt** the combination of software feedback, physical qualification and specialist contributions when constructing the alternative release path. Keep their needed results connected while allowing different cadences. | The qualified cases support heterogeneous simulation, hardware-in-the-loop and deployment arrangements. They establish neither one universal pipeline nor equivalence between software feedback and physical release evidence. |

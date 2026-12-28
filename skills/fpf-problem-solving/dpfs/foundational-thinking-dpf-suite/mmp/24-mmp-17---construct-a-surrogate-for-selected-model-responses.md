@@ -78,6 +78,8 @@ $$
 
 The rule supplies a response between distinct neighboring inputs. It needs no iterative training. Its adequacy between the cases still depends on the response's variation and the receiving tolerance.
 
+**How far apart may the evaluations be?** On an interval $[a,b]$ suppose $r$ is continuous and twice differentiable in the interior with $|r''|\le M$. Subtract the chord through the true endpoints to obtain an error $e$ that vanishes at both ends. Put $u(x)=M(x-a)(b-x)/2$. Both $e-u$ and $-e-u$ have nonnegative second derivative, so each lies below or on its zero chord. Hence $|e(x)|\le u(x)\le M(b-a)^2/8$. With uncertain endpoint values, add their error bounds using the same nonnegative interpolation weights. For a uniform nonnegative allowance $\epsilon$ left after that addition and $M>0$, a spacing at most $\sqrt{8\epsilon/M}$ suffices. If the endpoint uncertainty alone exhausts the allowance, moving nodes closer may leave the question open.
+
 For a field or a large output vector, one can instead construct
 
 $$

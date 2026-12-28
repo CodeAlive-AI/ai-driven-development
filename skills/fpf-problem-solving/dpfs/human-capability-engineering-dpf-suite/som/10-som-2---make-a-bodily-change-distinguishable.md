@@ -5,7 +5,7 @@
 
 ### SOM.2:1 - Problem frame
 
-Use this Method when a bodily instruction is hard to act on because the performer cannot distinguish the location, direction or developing change it names. If the assignment is to design the comparison, explain why the proposed variants could reveal the required distinction. If the assignment concerns what the performer can actually distinguish, report the observed result under its conditions. Identify what prevented recognition when the evidence supports that explanation. Assess control from evidence of regulation.
+Use this Method to find out whether the performer can distinguish a change in the movement, or to help them notice where it occurs, in which direction and how it develops. If the assignment is to design the comparison, explain why the proposed variants could reveal the required distinction. If the assignment concerns what the performer can actually distinguish, report the observed result under its conditions. Identify what prevented recognition when the evidence supports that explanation. Assess control from evidence of regulation.
 
 Start with the distinction the movement requires. Use SOM.1 if its relevance is uncertain. If the performer already distinguishes the change, use that finding and address any regulation or combination the movement still needs. For practice, choose familiar comfortable conditions or obtain suitable instruction from a teacher before using unfamiliar loading.
 
@@ -23,7 +23,7 @@ Choose a contrast large enough for the performer to notice and suitable for the 
 
 For a new comparison, choose comfortable conditions that give the performer an opportunity to experience the relevant difference. The performer can make a familiar change themselves, or suitable support or an instructor can supply a change that the performer is being asked to recognize. Vary the support, intended direction or amount as needed to make that contrast accessible. Keep other conditions alike where possible and note any differences that could also explain the observation.
 
-A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Seek evidence of the movement actually made. Keep any support that belongs in the task.
+A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Check what the performer actually did. If intention and action always agree, a correct answer alone may still reflect the intention. What could distinguish the two explanations? Keep any support that belongs in the task.
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
@@ -43,7 +43,7 @@ To establish whether the difference is available in the receiving movement, use 
 
 If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
 
-Use SOM.3 if the performer recognizes a needed change but cannot yet regulate it. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
+Use SOM.3 to check or develop control of a change the performer can distinguish. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 
 ### SOM.2:5 - Archetypal Grounding
 

@@ -10,7 +10,7 @@ Use this pattern when you need to establish, assess or repair how several provid
 
 Start where one provider depends on another. What does the receiver need for its next action, and which contribution is available? Identify the working connection and any responsibility for recovery. If the service cannot yet deliver, identify the missing contribution or undertaking and, where known, who can provide it.
 
-Use an adequate existing connection directly. If the open question is which complete arrangement a project should use to obtain provision, use SYSE.24 with the relevant administrative conditions; this pattern supplies those conditions and identifies gaps.
+Use an adequate existing connection directly. If you need to compare complete ways to supply the administrative result, take the provider conditions and gaps to [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md) as described in §4.5. Use [SYSE.24][SYSE] if the project must choose how to obtain a supporting engineering result.
 
 ### ADM.11:1 - Problem frame
 
@@ -68,9 +68,9 @@ Identify the failure that can defeat the combined result: a missing specialist a
 
 Keep completed contributions available within the conditions they still meet. Independent work can proceed under its own permission, as when a price inquiry is ready while booking authority is pending.
 
-For a proposed service, establish the combinations recipients may request and who controls each timely response. For a promise to complete each eligible request, find one preparation that works until the provider can tell which response is due. Follow each distinction to a timely response, satisfying all requirements that apply together. For a period-level proportion or accepted risk, assess the timely responses against that criterion and retain any individual obligations that also apply. For overlapping cases, account for resource windows, priorities, repeated work and existing commitments. OPS.8 supplies operational joins and protection; OPS.12–OPS.13 supply material burden and promise questions. A shared specialist already committed elsewhere is not additional simultaneous capacity.
+For a proposed service, establish the combinations recipients may request and who controls each timely response. At each choice, find one permitted step across cases still indistinguishable to whoever must commit the work (ADM.5 §4.6). Check what the providers can still do as they learn more. If each eligible request is guaranteed, show how to meet all the requirements that apply together in time. For a period-level proportion or accepted risk, assess the timely responses against that criterion and retain any individual obligations that also apply. For overlapping cases, account for resource windows, priorities, repeated work and existing commitments. OPS.8 supplies operational joins and protection; OPS.12–OPS.13 supply material burden and promise questions. A shared specialist already committed elsewhere is not additional simultaneous capacity.
 
-If the effect of an earlier attempt is unknown, use ADM.9–ADM.10 to look for evidence of the effect. If it remains unknown and another action could duplicate it, hold that action and report the unresolved condition, even if individual providers have closed their tasks.
+If an earlier effect is uncertain, use ADM.9–ADM.10 to identify what the available evidence settles. Seek evidence for any effects you still need to verify. If another action could duplicate an unresolved effect, hold that action and report the unresolved condition, even if individual providers have closed their tasks.
 
 #### ADM.11:4.5 - Establish what the connection supports
 
@@ -78,7 +78,7 @@ Terms and capacity can settle feasibility. Trace the handoff where the connectio
 
 A bounded operational trial can establish actual transfer, performance and use under its observed conditions. A reliability claim needs evidence covering the providers and conditions to which it applies.
 
-Return the usable join, its governing undertakings and limitations, or the missing provider result. If the existing arrangement cannot supply the condition and a complete obtaining choice is now live, pass these administrative facts to [SYSE.24][SYSE]. That comparison may retain, adapt or replace the arrangement; the join diagnosis does not predetermine centralization or outsourcing.
+Report which join works, under what undertakings and with what limitations, or identify the result a provider still needs to supply. If a missing contribution calls for alternatives or a comparison is due, use [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md#c384---solution) to compare complete ways to supply the same administrative condition. Work back from the recipient’s need. For each option, establish who may do what, include any work that cannot be delegated and check that the providers can meet the terms together in time. If the project must choose how to obtain an engineering result such as the supporting platform, use [SYSE.24][SYSE] for that choice and carry its result back into the comparison of administrative options along with the remaining service work. If only an appraisal was requested, return it with any unresolved conditions. If a choice among available options is due, use [C.11](../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md) where it applies. Distinguish advice to the decision maker, the authorized act or procedure that makes a choice effective, and actual provision. The parties may retain, adapt or replace the arrangement. A failed join alone does not settle whether to centralize or outsource provision.
 
 ### ADM.11:5 - Archetypal Grounding
 
@@ -143,7 +143,7 @@ The working question is how separate providers supply one administrative conditi
 
 [SYSE.8][SYSE] distinguishes ways to arrange provision. [OPS.8][OPS] relates readiness to the receiving action, and [OPS.13][OPS] distinguishes forecasts, objectives and commitments. [GOV.UK Service Standard point 2][GOVUK] offers a comparison with solving a whole user problem. The authority and commitments for a particular service come from its participants and governing rules.
 
-Use an adequate direct provider arrangement. A central portal can improve entry but does not necessarily repair result correspondence or failure responsibility. Sections 4.2–4.4 retain those joins; use SYSE.24 when choosing how to obtain the complete service.
+Use an adequate direct provider arrangement. A central portal can improve entry but does not necessarily repair result correspondence or failure responsibility. Sections 4.2–4.4 retain those joins. Where a comparison is needed, §4.5 uses [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md) for complete ways of providing the service and [SYSE.24][SYSE] for the project’s choice of how to obtain an engineering result.
 
 Reopen an affected join when a provider, required input, permission, commitment, capability or recipient use changes. The examples illustrate the supplied arrangements. Establish any cost saving from the resources and work compared in the service concerned.
 
@@ -151,6 +151,6 @@ Reopen an affected join when a provider, required input, permission, commitment,
 
 ADM.1 supplies the administrative condition; ADM.2–ADM.4 supply participants, effectivity and correspondence when unsettled. ADM.5 carries reusable handling, and ADM.6 returns a provider gap to its competent resolver. The authorized providers use ADM.7–ADM.10 for needed checks, permission, provision and reconciliation.
 
-[SYSE.8][SYSE] develops provider concepts, [OPS.8][OPS] supplies operational joins, and [SYSE.24][SYSE] helps the responsible participant compare complete ways to obtain the service when that choice is needed. ADM.15 examines the resulting consequences; ADM.16 governs an actual institutional transition.
+[SYSE.8][SYSE] develops provider concepts for engineered results and [OPS.8][OPS] supplies operational joins. Use [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md) to compare complete ways to supply the administrative result (ADM.11 §4.5). Use [C.11](../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md) when comparing available options can change the choice. Use [SYSE.24][SYSE] if the project must choose how to obtain an engineering result. ADM.15 examines the resulting consequences. ADM.16 governs an actual institutional transition.
 
 ### ADM.11:End

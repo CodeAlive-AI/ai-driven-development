@@ -64,11 +64,11 @@ Keep test qualification, implementation and authority distinct. A software provi
 
 #### ADM.14:4.4 - Provide an intelligible response for each consequential outcome
 
-Specify what the handler or mechanism returns when the condition is satisfied, contradicted, unsupported, inapplicable or currently uncheckable. Preserve the distinctions that affect the finding or response in the interface that returns the result.
+Specify what the handler or mechanism returns when the condition is satisfied, contradicted, unsupported, inapplicable or currently uncheckable. Check which distinctions each recipient needs and may see. If several cases require one reply, can the recipient act on it while an authorized reviewer can still tell the cases apart?
 
 For each failure or uncertainty, name the permitted correction, competent review, existing alternative or reasoned refusal. If the applicable rule blocks an action, limit the block to that action. An unrelated permitted inquiry or evidence-recovery request can proceed.
 
-Connect the returned reason to the source and condition the participant can act on. “Rejected by validation” is insufficient when the participant needs to correct a specific mismatch or challenge the relevant rule. ADM.6–ADM.8 supply the case-level resolution, check and permission uses.
+Give each participant the explanation they need and may receive. Connect it to any condition they can correct. If they may challenge a reply without learning its source, make sure an authorized reviewer can recover the grounds in time from a reference to the reply (ADM.6 §4.5). “Rejected by validation” is insufficient when the participant needs to correct a specific mismatch or challenge the relevant rule. ADM.6–ADM.8 supply the case-level resolution, check and permission uses.
 
 #### ADM.14:4.5 - Compare retaining or changing the control
 
@@ -82,7 +82,7 @@ Retain the present arrangement when the comparison supports it. For a justified 
 
 Reuse adequate results where the control claim, relevant conditions and receiving use still match. For the claims affected by a selected change, exercise the supported, violating, uncertain or unavailable-check cases needed to settle the remaining questions. Include a changed subject or post-check change when it can defeat reliance. Use the qualified domain procedure for the assurance claim at issue.
 
-For a claim about operating use, establish that the participant making the decision receives the required result and that any required failure response reaches a participant able to act. A desk comparison supports the design account; a trial of the real implementation supports only the behavior actually observed.
+For a claim about operating use, establish that the decision maker receives the required result and can use it when deciding. For each failure or uncertainty (§4.4), check that the required response reaches someone authorized and able to [act in time for the intended effect](../../../sections/09-part-c---kernel-extension-specifications/55-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta44---work-back-from-the-effect-then-forward-with-the-evidence). A desk comparison supports the design account. A trial of the real implementation supports only the behavior actually observed.
 
 Return the supported judgement about the control, the grounds and any remaining gaps. Distinguish a proposed repair from one authorized or put into use. Use ADM.5 for an affected reusable handling instruction and ADM.16 when the authorized change alters open cases, grants or records.
 

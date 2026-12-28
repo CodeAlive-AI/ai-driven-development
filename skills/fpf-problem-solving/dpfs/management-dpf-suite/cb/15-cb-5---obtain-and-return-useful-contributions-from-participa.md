@@ -33,7 +33,7 @@ How can an organiser connect the need, suitable voluntary or agreed work, its re
 
 ### CB.5:4 - Solution
 
-Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Where the exchange calls for a response, return the recipient’s decision and grounds, or explain what is still open. Use the applicable professional judgement and authority.
+Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Give contributors any assessment, decision or reasons they were promised. Make clear what remains open. Use the applicable professional judgement and authority.
 
 
 
@@ -83,7 +83,7 @@ When a contribution spans institutions, make sure the needed contributions and p
 
 Choose a construction that fits the question, available experience and time. The following adaptations from the Communities of Practice Guidebook retain different results.
 
-**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. Arrange a later response when actual use can be observed.
+**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. If a later report is due, agree when and how the owner will report what they tried, what it enabled or what prevented a trial. The owner can also offer feedback to help refine the advice.
 
 For a complex case, the work may require substantial clarification and more time than a short round permits. Divide the question or obtain separate preparation when needed. With a large group, CB.4 can provide a speaking circle or smaller groups with a return. A facilitator protects the question and turn-taking; domain contributors supply technical judgement. If advice conflicts, recover the differing conditions or the missing evidence rather than choosing the most popular answer.
 
@@ -195,9 +195,9 @@ A plausible match is enough to begin a bounded invitation. Reliance on correctne
 | Ask for “engagement” or “content” without a receiving use | Name the question, recipient and usable result. |
 | Treat every volunteer as available production capacity | Agree the bounded work and obtain missing resources or another provider. |
 | A popular answer becomes the accepted technical result | Inspect its basis and applicability through the domain criteria. |
-| A short design clinic is presented as a completed decision | Establish what the clinic added, if anything, and obtain the remaining comparison or acceptance. |
+| A short design clinic is presented as a completed decision | Correct the claim. State what the clinic added, if anything. Obtain any comparison or acceptance still due and give contributors any reply they were promised. |
 | A guest delivers a standard lecture unrelated to participants' questions | Prepare the guest around the receiving problem and connect interaction to later use. |
-| Suggestions disappear into a receiving team's inbox | Establish inspection and a reasoned response before soliciting more work. |
+| Suggestions disappear into a receiving team's inbox | Before inviting more suggestions, arrange for someone to assess them and tell contributors what reply, if any, to expect and how to obtain it. |
 | A one-case answer becomes a timeless general instruction | Preserve its conditions and obtain a maintained, qualified reusable explanation. |
 
 ### CB.5:9 - Consequences
@@ -235,6 +235,6 @@ The clinic and external-contribution variants are analytical adaptations of the 
 - **Uses [SYSE.2 (SYSE.2:4.3)](../../engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together):** connected use and system-concept proposals for co-design contributions.
 - **Uses [MNT.1 (MNT.1:4)](../../engineering-dpf-suite/mnt/12-mnt-1---identify-the-maintained-system-use-and-permission-bo.md#mnt14---solution):** the bounded technical-maintenance question, operating conditions and relevant control.
 - **Uses [HCD](../../human-capability-engineering-dpf-suite/hcd/_index.md) and Learning Product LPF:** HCD guides learning design where needed. Learning Product LPF gives the production method for commissions that require this local practice.
-- **Returns to [Method development in Core (FPF C.39)](../../../sections/09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md) or [Research Method Practice (RMP)](../../rmp/_index.md):** an unavailable professional method or an unresolved inquiry needed by the contribution.
+- **Returns to [Method development in Core (FPF C.39)](../../../sections/09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md) or [Research Method Practice (RMP)](../../rmp/_index.md):** an unavailable professional method or an unresolved inquiry needed by the contribution.
 
 ### CB.5:End

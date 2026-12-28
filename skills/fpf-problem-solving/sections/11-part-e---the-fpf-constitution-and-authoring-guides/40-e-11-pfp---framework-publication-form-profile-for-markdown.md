@@ -224,9 +224,9 @@ At a narrower scope, state what changes in the situation, contribution, combinat
 
 A profile can shorten the account of a Method, describe one of its constituents, or leave open some of the choices about how to carry it out. For the third move, which new answer does the less constrained model allow for the practitioner's question? Allowing a second report format, for instance, changes the answer about formats. It may leave intact both the required check and the answer about when it has passed. Keep the relationships and distinctions the promised use requires.
 
-Develop a missing instruction in the underlying account through E.8:4.2.1.1 before choosing how to present it. Then follow the promised use through the resulting publication, including any return to a supplying explanation. The reader must still obtain the input meanings, necessary operation, intermediate result and action-changing conditions that make the continuation possible.
+Develop a missing instruction in the underlying account through E.8:4.2.1.1 before choosing how to present it. Then follow the promised use through the resulting publication, including any return to a supplying explanation. The reader must still obtain the input meanings, necessary operation, intermediate result and conditions needed to justify the answer or carry out the next step.
 
-A short entry may rely on its reachable developed destination; it must keep any condition needed before taking its first action. A full explanation elsewhere does not close a gap if the reader cannot find or use it under the declared access conditions.
+A short entry may rely on its reachable developed destination. Keep any condition a reader needs before drawing the first conclusion or acting on it. A full explanation elsewhere does not close a gap if the reader cannot find or use it under the declared access conditions.
 
 Restore missing content at its source or repair its presentation and return, then revalidate the affected connected reading under F.19. A sound file structure or resolved link alone does not establish that the instruction survived.
 
@@ -236,7 +236,7 @@ Restore missing content at its source or repair its presentation and return, the
 | Problem | Which inquiry, intended transformation, opportunity, or recurring difficulty needs an answer? What remains unresolved with the available approach? |
 | Forces | Which competing requirements, resource limits, evidence conditions, or values shape the choice of Methods? |
 | Solution | Which Methods and pattern contributions answer the problem? How do their results connect, which choices change the route, and where can the reader enter directly? |
-| Archetypal Grounding | How can the practitioner use the rule to draw the required conclusion or make the choice entrusted to them? A direct argument, a comparison or a worked case can show how. If a branch or limit matters to that work, what lets the practitioner recognize it? |
+| Archetypal Grounding | Which step in the explanation does the reader need help recognising or carrying out? Show how a practitioner applies it, including how to recognise a consequential branch or limit. Can the reader still find the reasoning in the method without the illustration? |
 | Bias-Annotation | Which assumptions, perspectives, exclusions, or access conditions affect whose work the language serves and where its claims travel? |
 | Conformance Checklist | Which substantive questions establish correct use at this scope? Which answers can be inherited, and which changed conditions need their own judgement? |
 | Common Anti-Patterns and How to Avoid Them | Which documented failures, text-invited misreadings, or consequential neighbouring cases need a practical correction? Apply the grounded-guard rule in E.8 and F.19. |
@@ -326,7 +326,7 @@ Treat a compact order as a teaching unfolding of the connected reasoning. Explai
 
 Check what the reader can reconstruct from the publication. Can the reader explain the needed grounds, recognize locally plausible but jointly incompatible answers, and determine which answers a consequential change reopens? Use materially different circumstances when they expose a hidden restriction.
 
-A worked example can answer these questions when its reasoning covers the choices and conditions promised to the reader. If it shows what happened on one occasion, identify what the reader would still need in order to use the method elsewhere. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
+Answer these questions first from the explanation and its public sources. If a worked example is where the author supplied a missing condition or choice, restore how to find and use it in the method. For a mnemonic, recalling the sequence with the stated cues supports a claim about recall under those conditions. Reading a displayed sequence supplies different evidence. Claims about improved learning, memory or field performance require evidence of the particular gain.
 
 ### E.11.PFP:5 - Archetypal Grounding
 

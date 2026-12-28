@@ -33,16 +33,20 @@ When these objects collapse, semantic review happens after implementation and ca
 
 ### SIE.7:4 - Solution
 
+*What must one result mean? Which records may support it together? What should count once? What meaning could the transformation lose? How can the receiver tell what happened and trace the result back?*
+
 Specify semantic mapping rules separately from their implementation. Bind every rule to a receiving-use contract, the source and target schemes, accepted correspondence premises, and any identity or claim-composition premise on which that rule depends. Make selection, cardinality, conversions, defaults, errors, loss, trace, and tests explicit. Require implementations to preserve these behaviors or return a named discrepancy.
 
 #### SIE.7:4.1 - Pattern-Use Unfolding
 
-1. **Name the output claim and receiver.** State the target field or proposition, its meaning, grain, interval/effectivity, and the action it supports.
+1. **Name the output claim and receiver.** State the target field or proposition, its meaning, grain, interval/effectivity, and any action it supports.
 2. **Bind source and target schemes.** Reference the `SIE.2` source rows and target interface/model definitions, editions, profiles, units, codes, identifiers, and access assumptions.
-3. **Bind semantic premises.** Identify the accepted `SIE.4` rows that warrant a positive mapping and any `SIE.5` identity or `SIE.6` composition or conflict results it needs. An unresolved premise stops the dependent assertion. Use the reported dispositions to specify the response.
-4. **Specify selection and extraction.** State source records, predicates, joins, windows, configuration/effectivity filters, ordering, and behavior for missing or duplicate inputs.
+3. **Bind semantic premises.** Identify the accepted `SIE.4` rows that warrant a positive mapping and any `SIE.5` identity or `SIE.6` composition or conflict results it needs. An unresolved premise stops the dependent assertion. Use the reported dispositions to specify the response. [Can the requested conclusion still hold across all the admissible matches?](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together)
+4. **Specify selection and extraction.** State source records, predicates, joins, windows, configuration/effectivity filters, ordering, and behavior for missing or duplicate inputs. For a negative answer, specify how the rule distinguishes no event from no visible record. What must the source cover? Which [corrections](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1354---which-receipt-can-we-cite) must the extraction still find if it filters on an earlier event date?
 5. **Specify transformation.** State direction, construction, decomposition, aggregation, unit/code conversion, normalization, derivation, and required external lookup. Name the authority for any conversion or code table.
-6. **Specify cardinality and identity preservation.** State one-to-one, one-to-many, many-to-one, or conditional behavior; keep source identifiers and disposition references when rows combine or split.
+6. **Specify cardinality and identity preservation.** State one-to-one, one-to-many, many-to-one, or conditional behavior. Keep source identifiers and disposition references when rows combine or split.
+
+   **What counts once?** Start with what counts as one result for the receiver. For an admissible input, form the combinations allowed by identity, role and time together. Where the links remain uncertain, derive the result separately for each way the records can fit. Pooling possible joins can count mutually exclusive links together. Several combinations may justify one result, describe separate results or leave the match open. Vary allowed omissions, repeats and overlaps. Which required result would be lost or counted twice? If several paths supply evidence for one occurrence, preserve each required source link even when the occurrence counts once. To obtain the exact count by counting the returned occurrences, establish that each occurrence in scope contributes once and only those in scope contribute. If some identities remain open, can you [establish the same total across all admissible correspondences](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together)? That can settle a request for a number while leaving a request to name the occurrences open. [What would joining every matching row count?](27-sie-7---specify-semantic-extraction-and-transformation-mappi.md#sie75---archetypal-grounding---ap242qif-mapping-rules)
 7. **Specify defaults and errors.** Distinguish absent, unknown, not applicable, inaccessible, stale, incompatible, unresolved, source failure, and actual zero or empty value. When several failures coincide, preserve every distinction needed to act, repair or establish the result. If one failure prevents a check, leave that check open. Permit a default only when the contract and semantic warrant state its meaning and loss.
 8. **State information loss and forbidden reuse.** Name omitted distinctions, coarsening, precision, interval, provenance, or conflict and the use for which the loss is accepted.
 9. **Specify trace and expected behaviour.** Identify each rule and how to trace its input to its output. State the expected response where different inputs or source conditions could change a promised use. Use a discriminating example, boundary or error case when it makes the required behaviour testable.
@@ -78,7 +82,9 @@ The AP242/QIF package needs a row set for the configuration-bound inspection que
 | `MAP-SIE-APQ-04` | Convert units only through the contract-approved code/unit table and retain original value, unit, conversion rule, precision, and loss. An unknown unit stops that result row. |
 | `MAP-SIE-APQ-05` | Report the applicable reasons together (SIE.9:5). When both objects are identified, distinguish an incomplete plan excerpt leaving assignment unknown from a governing plan establishing no assignment at this revision and effectivity. |
 
-Positive examples cover one known configuration/feature/characteristic/result chain. Boundary cases cover one-to-many characteristics and repeated results. Negative cases cover an obsolete revision, incompatible feature, unresolved identity, unknown unit, contradictory result status, and absent QIF plan. A SQL view, R2RML mapping, QVT transformation, or application code may implement the rules; none changes the specification without reopening the affected rule.
+Suppose two distinct observations concern one characteristic and two plan excerpts each confirm the same assignment. Joining each observation to each excerpt produces four rows. The receiver asks for observations. On evidence of the two observation identities and full coverage, return two observations and preserve both plan references for each. Counting the rows would count supporting combinations. Counting distinct values could lose an observation when both readings agree. For a question about the number of characteristics the same evidence gives one ([§4.1, step 6](27-sie-7---specify-semantic-extraction-and-transformation-mappi.md#sie741---pattern-use-unfolding)).
+
+Positive examples cover one known configuration/feature/characteristic/result chain. Boundary cases cover one-to-many characteristics and repeated results. Negative cases cover an obsolete revision, incompatible feature, unresolved identity, unknown unit, contradictory result status, and absent QIF plan. A SQL view, R2RML mapping, QVT transformation, or application code may implement the rules. None changes the specification without reopening the affected rule.
 
 ### SIE.7:6 - Bias-Annotation
 
@@ -112,7 +118,7 @@ Positive examples cover one known configuration/feature/characteristic/result ch
 | Crosswalk equals transformation | Add selection, direction, cardinality, conversions, defaults, errors, trace, and examples. |
 | Null for every failure | Define distinct semantic and operational states and their receiver behavior. |
 | Latest record wins | Use the direct configuration/effectivity or justified interval rule. |
-| Normalize identifiers | Keep the original entries and how they were resolved. Preserve the context for a rule and the issuer for an assignment. Reference the identity disposition. |
+| Replace the source entries with a normalized identifier and lose their meaning | Keep the original entries and how they were resolved. Preserve the context for a rule and the issuer for an assignment. Reference the identity disposition. |
 | Hidden unit conversion | Record source/target units, authority, precision, loss, and counterexample tests. |
 
 ### SIE.7:9 - Consequences
@@ -128,6 +134,8 @@ A semantic correspondence states a relation; an executable mapping states how so
 ### SIE.7:11 - SoTA-Echoing
 
 The best-known line combines declarative mapping languages, model transformation, traceability, and representation-preservation checks. The serious default is code-first ETL that leaves semantic premises and loss implicit. SIE.7 makes the receiving-use mapping contract independently recoverable, including its negative states. Code and its documentation can carry that contract when the semantic requirements and their grounds remain distinguishable from the implementation being tested.
+
+**Where should we remove duplicates?** If an occurrence has a reliable key, grouping by that key before a join can reduce repeated work. Keep the evidence the receiver may need from each row. If one key covers assertions with different effects, apply the source rules for those assertions first ([EPCIS error declarations](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1354---which-receipt-can-we-cite)). Reopen the grouping rule when the source changes what the key identifies.
 
 | Source line | Adopt, adapt, or reject | Role and limit |
 | --- | --- | --- |
@@ -145,7 +153,7 @@ Reopen when an input or target scheme changes, a correspondence/identity/composi
 - `SIE.2` supplies source and target semantics, editions, identifiers, units/codes, provenance, and gaps.
 - `SIE.4` supplies accepted correspondence premises; `SIE.5` and `SIE.6` supply identity and composition results when a rule relies on them.
 - `SIE.8` consumes rule behavior and implementation conditions to compare realization alternatives.
-- `SIE.9` exposes the rule outputs and error branches to the receiver.
+- `SIE.9` determines which outputs and error branches each recipient needs and may receive. Keep the distinctions needed to trace the rules even when several branches share a reply.
 - `SIE.10` tests both specification semantics and implementation conformance. Data Engineering supplies methods for pipeline construction, operation, observability, reliability and recovery. Use the actual service arrangement to identify the responsible providers.
 
 ### SIE.7:End

@@ -31,9 +31,9 @@ State where the service must be delivered and which population or function it pr
 
 Identify the asset contributions and the dependencies that can change the answer. Follow shared power, control, providers, access, storage or another asset's functioning to the service they enable. Explain which contributions cease, degrade or remain usable when a selected dependency is lost. Include a common dependency even when it crosses the portfolio's ownership boundary.
 
-Test a fallback against that same loss. A second pump on the failed feeder supplies no replacement flow until its needed power is restored. An alternative is independent of that feeder loss only when its power, control, connection and other necessary support remain usable under the stated scenario. This is a dependency claim for the named disturbance; a separate statistical independence claim needs its own evidence.
+Test a fallback under the same disturbance. Which support does it still need? Count its contribution only while its power, control, connections and other necessary support are available. Independence from this failure is a claim about those dependencies (§5.2). Statistical independence needs separate evidence.
 
-Choose adverse conditions for the decision being made. A stated feeder outage may settle a question about that outage. For a service promised across a range of disturbances, establish which calls on the same reserve can coincide and which conditions require different allocations. Follow changes of demand and recovery through the period for which each recipient is owed service.
+Choose adverse conditions for the decision being made. An assessment of one loss can settle a question confined to that loss. For a service promised across a range of disturbances, establish which calls on the same reserve can coincide and which conditions require different allocations. Follow changes of demand and recovery through the period for which each recipient is owed service.
 
 Compare the alternatives under the disturbance and service criterion they must meet. An alternative may remove a dependency or introduce a new one. If the dispatcher must commit reserve before knowing which call will arrive, try the allocation against the calls still possible at that time. To guarantee the service, there must be an allocation that works across those calls, or timely information and authority to act differently when needed. Finding a successful allocation after each outcome is known leaves that question open.
 
@@ -71,7 +71,7 @@ A separate constructed water system must continuously deliver 400 m³/h. Two uni
 
 A feeder loss removes both 250 contributions. One returns after one hour and the other after two. During the first hour, only 100 m³/h remains, so preserving service requires (400 − 100) × 1 = 300 m³. The reserve is exhausted at one hour. During the next hour, 250 + 100 = 350 m³/h leaves another 50 m³/h deficit. The arrangement fails the continuous-service requirement despite normal capability of 600 m³/h.
 
-Now consider a qualified additional 250 m³/h supply that can operate independently of this feeder loss and is usable after half an hour. The example assumes that its support and connection remain available.
+Adding another pump on the failed feeder would give no replacement flow until power returned (§4.2). Now consider a qualified additional 250 m³/h supply that can operate independently of this feeder loss and is usable after half an hour. The example assumes that its support and connection remain available.
 
 | Interval after loss | Available contribution, m³/h | Required reserve rate, m³/h | Required reserve volume, m³ |
 | --- | ---: | ---: | ---: |

@@ -89,7 +89,7 @@ Once you know the participants, state the claim you need about them. Follow A.6.
 
 #### A.1.SCR:4.3 - Apply A.1 only when systemhood remains load-bearing
 
-When the decision still depends on systemhood, A.1 requires the following six components together with acting eligibility. Establish them all for recognition. Reject the proposed reading as soon as a necessary condition fails or the conditions cannot hold together. If the evidence permits both answers, identify what remains unresolved.
+When the decision still depends on systemhood, apply [A.1 §4.2](02-a-1---recognize-a-whole-with-parts.md#a142---uholon-and-context-independent-recognition). Check that at least one account fits the evidence. Test the following six components and acting eligibility together for this same entity. Reject the proposed reading when a necessary condition fails or the conditions cannot hold together. If both answers remain possible, identify the difference that would settle the question.
 
 | A.1 component | Practical recovery question |
 | --- | --- |
@@ -126,9 +126,11 @@ After the first result, add only claims consumed by the decision. Shared extent,
 
 When the wording leaves the meaning of service or access open, begin with A.6.P §4.11a. Identify what is offered, who participates, what is done or which entity is in question. Return here for a claim that depends on whether the bearer or the arrangement providing access is a System.
 
-For example, “My service stopped” might report that work ceased, equipment failed or a provider missed an availability target. The customer might want to know whether an access arrangement still works after a change of equipment. A test of one device may locate the equipment failure while leaving the availability claim open.
+Which failure would each reading imply? Follow the work through the change of provider or equipment. What would the recipient still get? Check the ability to provide it and the obligation to do so separately ([§5.1](05-a-1-scr---finding-the-acting-or-changed-system.md#a1scr51---recognizing-systems-at-different-scales)).
 
-**Which system must now perform the operation?** Locate the choice or change on which the result depends. Could the same System continue to exist while another participant takes over that operation? In the dispatch example in §5.1, a reconnect can preserve the running instance. Suppose an external provider matched each reply to a request. Its replacement forwards replies for the running instance to match. To find out who made a match, trace the work on that request (A.15 §4). To decide whether the instance can take over, specify what it will receive in time and check that ability under the changed conditions (A.2.2 §2.1).
+**Which system must now perform the operation?** Locate the choice or change on which the result depends. If a provider changes, compare what reaches the recipient before and after the change. Which choices will the provider already have made? Which will the recipient have to make from what arrives? To find out who actually made a choice, trace that work (A.15 §4). To decide whether someone else can take over, [check what they can do with the information and time they will have](10-a-2-2---system-capability-conditions-measures-and-fit.md#a2221---method-relative-capability-the-structure-the-holder-can-use).
+
+Group the situations the new decision maker cannot distinguish in time. Does each group admit a choice that works throughout it? If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for the missing distinction to reach it in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](05-a-1-scr---finding-the-acting-or-changed-system.md#a1scr51---recognizing-systems-at-different-scales)).
 
 #### A.1.SCR:4.7 - Connect recognition to the project SoI
 
@@ -145,7 +147,7 @@ A plan or decision can designate the project SoI or select a local subject. Reco
 5. test any technical system-role classification and A.2.1 assignment separately; a local `SystemOfInterestSystemRole` criterion using this Library meaning must express the product's role in the named extended enterprise and its agreed undertaking, rather than select any system being investigated or engineered; and
 6. use A.1.STM when the recognized System or a local result must be connected to the common SoI's intended use. If that basis is already supported, its section 4.4 retains the narrower route: locate the first unsupported dependency, use its subject pattern, and return the answer or a named stop.
 
-For example, a production team can recognize the factory as the actual System whose layout and capabilities it is changing. That recognition supports organizational engineering without making the factory the SoI of those works. The machines that its extended enterprise is organized to supply remain the product SoIs. The project can close when sufficient evidence supports the factory's agreed capability under A.1.STM:4.1.1. A prospective factory design still describes an intended system, and recognition remains open until its actual identity grounds hold.
+Can a project changing the creator close before a product exists? Return to the agreed contribution and its acceptance test. What evidence about the creator operating under the intended conditions would suffice? What would still depend on the product itself ([A.1.STM §4.1.1](07-a-1-stm---connect-project-reasoning.md#a1stm411---develop-a-creator-from-the-use-its-products-must-support), [§5.1 below](05-a-1-scr---finding-the-acting-or-changed-system.md#a1scr51---recognizing-systems-at-different-scales))?
 
 A future SoI or a series of intended instances can likewise be described before any actual holder exists. Agreement about the SoI role and required kind of holder is not recognition of an individual System. A.1.STM:4.2 keeps these prospective and actual claims distinct.
 
@@ -157,7 +159,7 @@ Infer no project designation from system recognition, affectedness, familiar wor
 
 #### A.1.SCR:4.8 - Use physical grounding without cross-kind identity
 
-Ask how the proposed whole is physically realized, how its constituents interact, where its boundary lies, and what preserves or ends its identity. This pressure helps test a proposed system reading and reject description-only substitutes.
+Ask how the proposed whole is physically realized, how its constituents interact and where its boundary lies. Compare the histories of the proposed whole and its parts. Which replacements or interruptions preserve the whole? Which leave a similar successor? If the evidence fits both histories, follow [A.1.RI §4](03-a-1-ri---reidentifying-an-object-across-observations.md#a1ri4---solution) before attributing earlier work or a continuing role to the present holder.
 
 ### A.1.SCR:5 - Archetypal Grounding — Seven Heterogeneous Worked Cases
 
@@ -193,6 +195,12 @@ Use the six A.1 components and acting eligibility (§4.3). `true` indicates join
 | `InternetAccessArrangement-CA17`, beside promise, permission, state, bearer, Work, and evidence readings | `true`: `CustomerTerminal-CA17`, `Gateway-7`, `ProviderEdge-CA17`, `LinkCarrier-CA17`, and `RouteController-CA17` are constituents under obtaining part/link relations and one operational assembly; circuit/account continuity plus allowed failover reidentifies the arrangement; end-to-end packet exchange belongs to the whole. `ProviderDeliveryAssembly-CA17` requires continuity of circuit and account across the five interfaces through allowed failover. They retain both and jointly meet its measured limits of availability at least 99.9%, latency at most 60 ms and throughput at least 100 Mb/s. This working arrangement can act. A bare access-availability state has no constituents or assembly and fails only if substituted as the proposed whole; its bearer and state claim remain separately governed. | Use `A.6.P` for service/access recovery. `Gateway-7` remains a separately identified constituent and bearer. |
 
 Across all rows, first preserve the entity named by the proposed system reading.
+
+**After the reconnect (§4.6).** The same dispatch instance used to receive replies already matched to requests. A replacement provider forwards the replies alone. Two requests are outstanding. Either order of replies is possible and nothing available to the instance tells it which request each reply concerns. Swap their origins. It sees the same replies but must route them differently. Keeping the instance and reconnecting both succeed. Matching still fails. Have the provider return a distinct request identifier with each reply and let the instance retain the correspondence until the reply arrives. Test both orders and check that the instance can still use the correspondence after reconnecting.
+
+For example, “My service stopped” might report that work ceased, equipment failed or a provider missed an availability target. The customer might want to know whether an access arrangement still works after a change of equipment. A test of one device may locate the equipment failure while leaving the availability claim open.
+
+**Changing the creator (§4.7).** A team changes the layout of a factory. The factory is the system in hand. The machines its extended enterprise supplies remain the product SoIs. A proposed layout can describe a future factory before we can identify it as an actual system. Suppose the team agreed to demonstrate that two lines can feed one test station at their promised rates. A trial with equivalent loads can settle that capability if it reproduces the joint demand, changeovers and staffing conditions that matter. The team can close on those terms while the machines’ own performance remains to be tested ([A.1.STM §4.1.1](07-a-1-stm---connect-project-reasoning.md#a1stm411---develop-a-creator-from-the-use-its-products-must-support)).
 
 ### A.1.SCR:6 - Bias-Annotation
 
@@ -251,11 +259,11 @@ Extent-sensitive identity remains useful because it forces the practitioner to s
 
 | External source | Contribution used here | A.1.SCR use and boundary |
 | --- | --- | --- |
-| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://ceur-ws.org/Vol-3882/foust-5.pdf), JOWO/FOIS 2024, CEUR Workshop Proceedings 3882, §1, pp. 1–3, and §3, p. 4 | Construction choices affect identity and require constructors, inputs, and construction-sensitive distinctions. | Only the system-dependent branch in A.1.SCR:4.3 applies the six-component test. Return `unknown` when missing information prevents determining either satisfaction or failure. |
-| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4 | Possible transformations depend on substrate attributes and constructor conditions. | At A.1.SCR:4.3 and 5.1, test whether facts about the proposed assembly satisfy the applicability and compatibility conditions of a governed larger-assembly construction rule. |
-| Chris Partridge, [*BORO Ontology*](https://research.borosolutions.net/boro-ontology/), C-FORS Summer School, University of Oslo, 23 May 2025, slides 19, 22–24 and 28 | Four-dimensional identity pressure asks what exists through change and across extent. | Use A.1.SCR:4.8 for the entity and kind distinctions; shared extent alone does not establish identity. |
+| Florio and Linnebo, [*Introduction to Constructional Ontology*](https://ceur-ws.org/Vol-3882/foust-5.pdf), JOWO/FOIS 2024, CEUR Workshop Proceedings 3882, §1, pp. 1–3, and §3, p. 4 | Construction choices affect identity and require constructors, inputs, and construction-sensitive distinctions. | **Adapt.** For system recognition use §4.3. A change of wording alone gives no reason to change the proposed bearer. A change of construction can require a fresh identity test (§4.8). |
+| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4 | Possible transformations depend on substrate attributes and constructor conditions. | **Adapt** the possibility question in §§4.3 and 5.1. Compatibility with a larger assembly can survive a change that defeats a required operation. Test the capability separately (§4.6). |
+| Chris Partridge, [*BORO Ontology*](https://research.borosolutions.net/boro-ontology/), C-FORS Summer School, University of Oslo, 23 May 2025, slides 19, 22–24 and 28 | Four-dimensional identity pressure asks what exists through change and across extent. | **Adapt** the question of extent in §4.8. FPF uses a kind-specific continuation rule. Shared extent alone does not establish identity across kinds. |
 
-The conditional method is an FPF synthesis.
+Use the less costly direct route in §4.2 when the decision concerns only what was done or promised. Reopen recognition when the decision turns on **which system** did the work or must still be capable of it. A full system inventory cannot settle an attribution by itself (§5.1).
 
 ### A.1.SCR:12 - Relations
 

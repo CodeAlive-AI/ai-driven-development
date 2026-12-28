@@ -52,6 +52,8 @@ Look for a manageable comparison that preserves the relevant conditions. If a ne
 
 Work out what the contrast would establish. For a sequence or grouping question, recover the events and their order. If the sequence matches, keep it and the other relevant conditions fixed while comparing entrances under changed grouping or accent cues. For timing, compare the physical event with the moment the receiver can use the cue intended for that action. A late event directs a correction towards production or delivery. If the event is on time and its cue becomes usable later, examine receiving timing. Drift in both versions calls for examining pace or reference correction. If one timbre sounds late at the same physical start time, examine the envelope and listener’s alignment in RHY.4. If an accent interrupts an otherwise continuous motion, use RHY.3 to examine their coexistence.
 
+**The pace holds. Which entrance failed?** Ask the players to locate the intended entry in the phrase and show what leads into it. Compare their answers before giving a count. If they choose different returns, settle the grouping or the [intended displacement](23-rhy-10---establish-a-shared-rhythmic-reference-and-coordinat.md#rhy1042---distinguish-placement-pace-and-grouping-before-correcting). If they agree, find the last point at which the player could have prepared that entry. Could they already tell which return was coming? Check [the cue from the player’s position](22-rhy-9---arrange-rhythmic-actions-and-timing-cues.md#rhy943---make-the-information-usable-before-the-dependent-action). If they could tell in time, try the same preparation with the preceding part still going. Losing the entry only then gives you a reason to [change the overlap](24-rhy-11---coordinate-simultaneous-rhythmic-layers.md#rhy1143---check-simultaneous-demands-not-just-separate-schedules).
+
 Keep the conditions needed to reproduce or interpret the difficulty. Success in a slow isolated action leaves performance at the required speed open. A simpler, comfortable comparison is enough when it answers the question.
 
 #### RHY.1:4.4 - Select the next result, with its limits
@@ -83,7 +85,7 @@ For practice, work on the constituent coordination under the rotational demand a
 
 #### RHY.1:5.3 - A count no longer needs investigation
 
-An ensemble agrees that the entrance follows the fourth audible stroke. The player entered after the third. That answers a question about the missed entrance. To correct it in rehearsal, practise entering after the fourth stroke.
+An ensemble agrees that the entrance follows the fourth audible stroke. The player enters after the third. That settles whether the entry met the agreement. In rehearsal, try entering after the fourth stroke. If the player had aimed for the third, the agreed count gives them a correction. If they already aimed for the fourth and came in early, the same recording leaves the choice of correction open (§4.3).
 
 ### RHY.1:6 - Bias-Annotation
 

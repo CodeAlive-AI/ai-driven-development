@@ -68,6 +68,8 @@ The endpoint values used to derive an equation need not be known future observat
 
 Distinguish position constraints from restrictions on velocity that cannot be integrated into position constraints. For such a restriction, varying entire constrained histories and requiring zero work of ideal reactions on selected instantaneous virtual displacements can give different equations. A *virtual displacement* here is a comparison of configurations at one fixed time used to state that reaction condition. Obtain the reaction or allowed-variation rule from the physical constraint model before using either construction.
 
+At a fixed time consider the work of each interaction on all allowed virtual displacements. For point forces and a linear space of variations it suffices to use a basis. For each force form its scalar product with the virtual displacement of its point of application. Add these contributions, expressing all displacements through the same independent variations. Their coefficients give the generalized forces on those variations. Zero power along the actual motion tests only one velocity. Dropping an interaction requires zero contribution on all the variations used, or accounting for it elsewhere.
+
 For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q contains the other forces and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
 
 #### PHY.7:4.4 - Derive the interior and boundary conditions together
@@ -98,7 +100,7 @@ When an interaction changes, revise its action term or force contribution. When 
 
 Equivalent expressions can describe the same motion. In the ordinary fixed-endpoint principle, adding `dF(q,t)/dt` changes the action only by endpoint values, so it preserves the interior equations. A use with different endpoint freedoms must also carry the changed boundary term. Distinguish this redescription from introducing another physical interaction.
 
-If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Seek additional physical evidence only where its possible result could alter the decision or action; a useful conditional derivation can be used within its stated limits.
+If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Use a conditional derivation within its limits. Obtain any required evidence. Seek more if what it could establish about the explanation or choice justifies the effort.
 
 ### PHY.7:5 - Archetypal Grounding
 

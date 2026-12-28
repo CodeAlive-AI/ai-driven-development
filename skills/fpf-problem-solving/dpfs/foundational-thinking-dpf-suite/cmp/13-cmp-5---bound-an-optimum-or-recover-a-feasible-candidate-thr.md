@@ -39,7 +39,7 @@ The designer must construct both directions of use: how original candidates are 
 
 Name the original feasible set `F`, objective `f`, and whether it is minimized or maximized. Include the conditions that make a candidate usable in the receiving activity. An abstract numerical optimum can leave implementation, uncertainty or other subject conditions outside this particular problem; keep that boundary visible through C.29 and MMP.10.
 
-State what would change the present decision: a better candidate, an infeasibility conclusion, a bound on possible improvement, or an answer within a given tolerance. This selects how much work to spend on the relaxation and recovery.
+What must you establish about the original problem? You may need a better candidate, a proof of infeasibility, a bound on possible improvement or an answer within a given tolerance. That requirement guides how much work to spend on the relaxation and recovery.
 
 If several criteria matter, use the existing characterization and Pareto methods to preserve their trade-offs. The scalar constructions below address the chosen optimization question.
 
@@ -75,6 +75,8 @@ Give an effective recovery operation when a candidate is needed. Rounding, selec
 
 Rounding upward can violate a capacity limit, while rounding downward can leave coverage incomplete. Derive the direction and any subsequent repair from the constraints.
 
+For a covering problem, suppose each requirement lists at most `k` eligible items and requires at least one. In the relaxation the fractions on that list sum to at least one. Select each item with fraction at least `1/k`. Every list contains such an item, since otherwise the sum would be below one. For nonnegative additive costs, each selected item costs at most `k` times its fractional cost. Summing once per item gives the same factor for the total. This secures coverage. Check any further restrictions on the joint selection separately.
+
 Track objective change through recovery. If every recovered candidate has cost at most `α` times an attained minimizing relaxation value `R*`, then `C≤α*R*≤α*original optimum` for nonnegative costs and the stated approximation factor. If the relaxed solver returns only a feasible value `P`, the first inequality may still hold with `P`, but the comparison to the original optimum needs a separate bound on `P` or a direct comparison of `C` with a justified lower bound.
 
 Recovery can fail or produce no better candidate. Retain an already admissible better candidate. A useful bound alone can still guide search or show that further improvement is too small to matter.
@@ -83,7 +85,7 @@ Recovery can fail or produce no better candidate. Retain an already admissible b
 
 Return the conclusion the bound supports about the original objective. A bound on a relaxed problem can decide a threshold for every original candidate. If the commission requires an admissible candidate, return one and establish its feasibility. If it also requires a performance guarantee, supply the corresponding bound. For minimization, an additive gap `C-L` bounds how much the candidate can still improve. A ratio uses additional conditions, such as a positive denominator; a zero or negative lower bound does not support a generic ratio claim.
 
-Use the result to adopt the candidate, stop at an adequate gap, guide a branch of CMP.4, tighten the relaxation, revise recovery or choose a different algorithm. The stronger relaxation is worthwhile only if its expected contribution warrants the extra work.
+Use the result to adopt the candidate, stop at an adequate gap, guide a branch of CMP.4, tighten the relaxation, revise recovery or choose a different algorithm. When the choice is open, weigh what a stronger relaxation could establish or save against the extra work.
 
 When the question or allowed operations change, recheck the representation `i`, bound direction and recovery. A bound from a more restrictive former problem may cease to constrain the new one. A bound that remains valid may also become too weak to be useful.
 
@@ -119,7 +121,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 
 ### CMP.5:7 - Conformance Checklist
 
-- The original feasible candidates, objective and useful next decision are stated.
+- The original feasible set, objective and question to be answered are clear.
 - Every original candidate has the required representation in the relaxed problem, with the inequality in the needed direction.
 - The relaxed solver's returned candidate, optimum, bound or estimate is used at its actual strength.
 - Recovery is effective and its feasibility is established under the original conditions when an original candidate is promised.
@@ -135,7 +137,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 | Return the relaxed point as the original answer | Fractions or forbidden transitions can make it unusable. Construct and check recovery under the original conditions. |
 | Round without examining the constraint | Coverage or capacity can fail. Derive the rounding direction and repair from the constraint. |
 | Reuse the old relaxation after adding allowed operations | A former lower bound can become an overestimate, as with diagonal moves. Rebuild the problem comparison. |
-| Tighten a bound after the decision is settled | Additional optimization consumes resources without changing the next action. Stop or redirect effort according to the receiving use. |
+| Tighten a bound after it has answered the only question at issue | What would further work establish for the required finding, its justification or a decision? Complete any required checks. Refine further only if the gain warrants the cost. |
 
 ### CMP.5:9 - Consequences
 
@@ -157,7 +159,7 @@ The primary [SCIP 10.0 report](https://optimization-online.org/wp-content/upload
 
 The connection with relaxed path costs shows another use of the same construction. Here recovery is a separate route search, while the relaxed result supplies an optimistic cost.
 
-For :4.2–4.5, compare relaxation and recovery with a direct algorithm, a cheaper feasible-candidate heuristic, and an already available valid bound. Prefer the lighter construction when it supplies the required candidate or comparison. Solving a relaxation more accurately is worthwhile when a tighter bound changes the search or when its recovered candidate improves the original result enough to repay the effort. Check the recovered choice separately. In §5.1 a change can leave the relaxed bound valid and the recovered cover infeasible. Reconsider the selection when a new feasible-set relation, recovery guarantee, competing construction or resource limit changes that trade-off.
+For :4.2–4.5, compare relaxation and recovery with a direct algorithm, a cheaper feasible-candidate heuristic, and an already available valid bound. Prefer the lighter construction when it supplies the required candidate, bound or comparison. A tighter bound may itself settle the question. For further refinement, compare what it could save in the search or add to the recovered result with the work it takes. Check the recovered choice separately. In §5.1 a change can leave the relaxed bound valid and the recovered cover infeasible. Reconsider the selection when a new feasible-set relation, recovery guarantee, competing construction or resource limit changes that trade-off.
 
 ### CMP.5:12 - Relations
 

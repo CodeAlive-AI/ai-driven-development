@@ -5,7 +5,7 @@
 
 **Use this when** a method selector needs to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
 
-**Boundary.** Use C.23 to define the rule itself. An ordinary G.5 selection can use the established registry rows directly. Create a G.8 bundle when the selector needs this package of rules and evidence.
+**Boundary.** Use C.23 to define the rule itself. An ordinary G.5 selection can use the established registry rows directly. Create a G.8 bundle when the selector needs this package of rules and evidence. To find out what an earlier family rating established, start with §4.5.1.
 
 
 
@@ -97,7 +97,7 @@ DefaultId.GammaFoldForR_eff
 ```
 
 *(RSCR payload pins typically include: `SoS‑LOGBundleRef`, `SoSLogRuleId[]`, `DirectEvidenceRefs[]?`, `AdmissionEvidenceRef[]?`, and `EvidenceGraphId/PathId/PathSliceId?`.
-Crossing payload pins follow the actual sense, kind or plane correspondence and receiving use under G.Core:4.2.3; F.9 sense reuse uses `G.8:Ext.BridgeReuseWiring`. CL and loss-policy pins are required only by the actual calibration or separate named assurance use.
+Crossing payload pins follow the actual sense, kind or plane correspondence and receiving use under G.Core:4.2.3; F.9 sense reuse uses `G.8:Ext.BridgeReuseWiring`. Keep the CL and loss-policy pins required for the actual calibration, receiving rule, loss calculation or named assurance use.
 Method-/generator‑specific payload pins are listed only inside the relevant `GPatternExtension` blocks in `G.8:5`.)*
 
 Include `DefaultId.GammaFoldForR_eff` in `DefaultsConsumed` **only if** the bundle or ledger exports aggregated `R_eff` summaries. Otherwise apply nil-elision.
@@ -203,8 +203,8 @@ SoS-LOGBundle@Context :=
 **Binding obligations B1–B5**
 
 * **B1 — Evidence wiring.** At packaging time identify the evidence required by the rule and cite direct sources or published evidence accounts for findings already used. At run time retain the source and scope of the premise for the branch reached. Cite `PathId/PathSliceId` when that evidence is addressable under G.6. A direct A.10 source remains usable without constructing a graph.
-* **B2 — CL/plane routing pins.** When reuse depends on a sense, kind or plane correspondence, the bundle/ledger MUST cite its obtaining relation and receiving-use grounds under G.Core:4.2.3. An F.9 use keeps its separate bounded-use claim and reliance basis through `G.8:Ext.BridgeReuseWiring`; kind and plane uses retain their direct governing conditions. The bundle/ledger MUST pin the Bridge/CL/Φ/Ψ/Φ_plane references required by that use (reference-only; policy ids resolvable per `F.8:8.1`). CL and loss-policy pins are mandatory only when required by the calibration or separate named assurance account. Any numerical assurance penalty MUST satisfy `CC‑GCORE‑PEN‑1`, including its model applicability and declared-result conditions.
-* **B3 — Retention policy and QD fields.** Record `PortfolioMode` and dominance inputs under CC-G8-5 and their G.5 definitions. When the bundle or ledger binds a QD or QD-using generator branch, pin the descriptor, distance, insertion and emitter definitions required for that use under CC-G8-6. `PortfolioMode=Archive` alone preserves evidence and requires no QD definitions. Any illumination telemetry remains report-only unless a `G.4` governing-pattern policy authorises its dominance contribution and that policy id is recorded in the run-time trace.
+* **B2 — CL/plane routing pins.** When reuse depends on a sense, kind or plane correspondence, the bundle/ledger MUST cite its obtaining relation and receiving-use grounds under G.Core:4.2.3. An F.9 use keeps its separate bounded-use claim and reliance basis through `G.8:Ext.BridgeReuseWiring`; kind and plane uses retain their direct governing conditions. The bundle/ledger MUST pin the Bridge/CL/Φ/Ψ/Φ_plane references required by that use (reference-only; policy ids resolvable per `F.8:8.1`). Include the pins required by the actual calibration, receiving rule, loss calculation or named assurance account. Any numerical assurance penalty MUST satisfy `CC‑GCORE‑PEN‑1`, including its model applicability and declared-result conditions.
+* **B3 — Retention policy and QD fields.** Record `PortfolioMode` and dominance inputs under CC‑G8‑5 and their G.5 definitions. When the bundle or ledger binds a QD or QD-using generator branch, pin the descriptor, distance, insertion and emitter definitions required for that use under CC‑G8‑6. `PortfolioMode=Archive` alone preserves evidence and requires no QD definitions. Any illumination telemetry remains report-only unless a `G.4` governing-pattern policy authorises its dominance contribution and that policy id is recorded in the run-time trace.
 * **B4 — Generators.** Bind `GeneratorFamilyRowRef` whenever used. For open-ended use add `TransferRulesRef.edition`, the applicable validity region and any coupler policy. With transfer validity unknown, apply C.23 R0, any applicable R0.QD and R7. Allow `degrade(scope-narrow)` only when the governing rule chooses one declared branch meeting its prerequisites and all restrictions together. Recheck the gates and eligibility for the changed use under R2. Abstain under R3 if none qualifies or the choice remains unresolved. Record the unknown and the grounds for the branch.
 * **B5 — Telemetry hooks.** On any material telemetry event (illumination increase, archive insertion, probe accounting update, open‑ended coverage/regret proxy update), the emitted telemetry pins SHOULD include the controlling policy ids plus the relevant edition pins (e.g., `DescriptorMapRef.edition`, `DistanceDefRef.edition`, `TransferRulesRef.edition`) and, when available, `PathSliceId` to keep RSCR planning auditable.
 
@@ -216,7 +216,7 @@ A conforming ledger is a UTS-published view (or a view-projection of a Work/Audi
 
 The bundle, ledger and any separate admission evidence description bind one exact G.5 `MethodFamilyRowRef = <MethodFamilyId, rowEdition>`; a use of a generator row also binds `GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>`. Their publication `Edition` does not replace a registry-row edition. Resolve an earlier result against the row edition it cites.
 
-Retain every premise established or validly reused for the branch, with its applicable evidence profile, claim scope, qualification window, intended use and policy editions. Use `ReportQualifications` (C.23:4.2.1) when a basis is missing or a judgement was not reached. Identify the affected premise or judgement, the required reference if known, the reason and the stopping rule. Cite any available basis for that conclusion. Leave the dependent result unfilled. Identify an applicable earlier result as reused.
+Retain every premise established or validly reused for the branch, with its applicable evidence profile, claim scope, qualification window, intended use and policy editions. Use `ReportQualifications` (C.23:4.2.1) when a basis is missing or a judgement was not reached. Identify the affected premise or judgement, the required reference if known, the reason and the stopping rule. Cite any available basis for that conclusion. Leave the dependent result unfilled. Identify an applicable earlier result as reused. Before reusing a decision check that it answers the present question, its conditions still hold and no fresh decision is required (G.5 §4.4d, `G.5:Ext.SoSLOG`). A finding can still supply a premise for a new decision.
 
 These report qualifications add no guard status. `pass` requires the complete admission basis, and `degrade` requires the permitted branch and its prerequisites.
 
@@ -230,6 +230,8 @@ Use `EvidencePathRefs` to cite the relevant `PathId[]` or `PathSliceId[]` when t
 #### G.8:4.5 - Publish the evidence used by the rule
 
 Start with the work for which the family might be used. What finding about that work will someone else need to look up or reuse? A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, any `GeneratorFamilyRowRef` used, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
+
+**When does the evidence cover the combination?** [Trace each handover](../08-part-b---trans-disciplinary-reasoning-cluster/09-b-1-5-cm---construct-and-qualify-a-composite-method.md#b15cm41---pattern-use-unfolding) in the range of uses claimed. Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
 
 Suppose a catalogue service recommends a method that transcribes a record and reconciles it with an index. Each operation has been replicated with prepared inputs. The combined method also depends on whether the entries actually produced by transcription meet the reconciliation conditions. A rule covering that handover may settle compatibility. A purchaser requiring independent replication of the complete method needs evidence of that replication, which an existing applicable study can supply. For the transcription task alone, the narrower finding can suffice.
 
@@ -315,8 +317,8 @@ Publish method- or generator-specific requirements in `GPatternExtension` blocks
 **RequiredPins/EditionPins/PolicyPins (minimum; conditional on the stated use):**
 
 * `BridgeId/BridgeCardId` *(the obtaining Bridge used; a `BridgeCardId` is needed only when that Card is relied on)*
-* `CL/CL^k/CL^plane` *(when cited; the applicable values are mandatory when required by the `G.7` calibration or named `B.3` assurance account)*
-* `Φ/Ψ/Φ_plane policy-ids` *(only the policy ids and editions required by the actual `G.7` calibration or named `B.3` assurance account; reference‑only and resolvable per `F.8:8.1`)*
+* `CL/CL^k/CL^plane` *(when cited, including whenever required by the calibration, receiving rule or named `B.3` assurance account)*
+* `Φ/Ψ/Φ_plane policy-ids` *(references to policy ids and editions required by the calibration, receiving rule, loss calculation or named `B.3` assurance account, resolvable per `F.8:8.1`)*
 * `BridgeCalibrationTableId?`, `RegressionSetId?` *(both required when calibration evidence is cited, together with the row locator and active policy pins required by `G.7` `CC‑G7‑SCRLinkage‑1`)*
 
 **RSCRTriggerSetIds:** `{GCoreTriggerSetId.BridgeCalibrationKit}` *(only if the bundle/ledger explicitly binds calibration records by id)*
@@ -383,7 +385,7 @@ Publish method- or generator-specific requirements in `GPatternExtension` blocks
 ### G.8:6 - Archetypal Grounding (System / Episteme)
 
 **Which alternatives survive when two criteria favour different choices?**
-Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. Suppose these are the only eligible alternatives and the rule retains all non-dominated families on missed cases and running time, both to be minimized. Neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathSliceId` (for path-addressable evidence) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
+Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. Suppose these are the only eligible alternatives and the rule retains all non-dominated families on missed cases and running time, both to be minimized. Neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathId` for an applicable whole path or `PathSliceId` for the relevant slice (for path-addressable evidence) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
 
 **Which archive supplies a qualifying design?**
 A workshop admits a run if it produced a handle meeting both the dimensional and load requirements. Production records link one handle to run B. Both passing results concern that handle. Admit B. A’s archive fills more shape cells. An inherited entry could account for a cell. To admit A, establish that A produced at least one handle meeting both requirements.
@@ -397,7 +399,7 @@ For an open-ended generator, including POET-style or PAIRED-style regimes, recor
 
 If the evidence profile is missing at R0, report that missing prerequisite. Record the later Acceptance judgement as not reached; assigning it `false` would invent a result. Retain any previously established finding that is applicable and was actually reused. Coverage/regret telemetry remains report-only unless its governing policy promotes it into dominance.
 
-Suppose the rule for using a tune-up method at press P4 requires a profile of trials on that press. The run can use Tuesday's signed trial sheet as the required profile if it identifies P4, the settings tested, the measured results and the applicable tolerance limits. If the sheet is missing, an admissible trial log with the same required grounds can still supply the profile. Acceptance remains unassessed at R0 when no admissible profile is available. If those prerequisites were met and the trials show an out-of-tolerance result at the proposed setting, the declared test can return a failure for that use. A supported setting within a narrower range is available for selection only if the rule permits the branch and the proposed use meets its combined limits, R0, any applicable R0.QD and the branch conditions.
+Suppose the rule for using a tune-up method at press P4 requires trials on that press. Suppose the cited G.4 evidence profile accepts current signed records that identify P4, the settings tested, the measured results and the applicable tolerance limits. Tuesday’s signed sheet can supply those observations while current. If it is missing, an admissible trial log with the same required grounds can do so. If the profile itself cannot be resolved, abstain at R0 and report Acceptance as unassessed. If those prerequisites were met and the trials show an out-of-tolerance result at the proposed setting, the declared test can return a failure for that use. A supported setting within a narrower range is available for selection only if the rule permits the branch and the proposed use meets its combined limits, R0, any applicable R0.QD and the branch conditions.
 
 ### G.8:7 - Bias‑Annotation
 
@@ -422,7 +424,7 @@ A general readiness label can hide which claim was tested and for which work. Ke
   Any cross-Context or cross-plane reuse asserted by the bundle/ledger SHALL satisfy the core crossing visibility and penalty routing invariants (delegation to `CC‑GCORE‑CROSS‑1` and `CC‑GCORE‑PEN‑1`).
 
 * **CC‑G8‑5 (PortfolioMode/dominance hygiene; delegated).**
-  The bundle/ledger SHALL treat `PortfolioMode` and dominance fields as pinned inputs and SHALL cite the governing definition for each omitted default through `G.Core.DefaultGoverningDefinitionIndex` (delegation to `CC‑GCORE‑DEF‑1` and `CC‑GCORE‑SET‑1`; governing definitions include `CC‑G5.23` for `DefaultId.PortfolioMode` and `CC‑G5.28` for `DefaultId.DominanceRegime`). It MUST NOT restate default values locally.
+  The bundle/ledger SHALL treat `PortfolioMode` and dominance fields as pinned inputs and SHALL cite the governing definition for each omitted default through `G.Core.DefaultGoverningDefinitionIndex` (delegation to `CC‑GCORE‑DEF‑1` and `CC‑GCORE‑SET‑1`; governing definitions include `CC-G5.23` for `DefaultId.PortfolioMode` and `CC‑G5.28` for `DefaultId.DominanceRegime`). It MUST NOT restate default values locally.
   If the bundle/ledger records telemetry that could influence dispatch (e.g., illumination/QD/OEE/open‑ended proxies), such telemetry SHALL remain report‑only unless explicitly promoted by a `G.4` governing-pattern policy id that is pinned and recorded in the run‑time trace.
 
 * **CC‑G8‑6 (QD/OEE edition discipline).**
@@ -431,7 +433,7 @@ A general readiness label can hide which claim was tested and for which work. Ke
 
 * **CC‑G8‑7 (Evidence for the admitted use).**
   The package SHALL bind the findings it relies on to their sources and covered use, directly or by editioned `AdmissionEvidenceRef`. An external class used by an AcceptanceClause retains its applicable input declaration, subject, scope, scheme edition, assessment basis and comparison rule.
-  When a finding or its applicability changes, identify the dependent decisions and reopen their affected premises.
+  When a finding, its applicability or a governing rule changes, identify which uses depend on it. Recheck the affected premises for those uses, keeping earlier decisions on their original basis.
 
 * **CC‑G8‑8 (Spaces ≠ Maps).**
   `CharacteristicSpace` and `DescriptorMap` SHALL remain distinct kinds; naming and twin‑register discipline must be respected.
@@ -453,7 +455,7 @@ A general readiness label can hide which claim was tested and for which work. Ke
 * **Anti‑pattern:** Treating illumination/QD telemetry as a hidden scalar score that changes dominance.
   **Avoid:** keep telemetry report‑only unless explicitly promoted by a governing-pattern policy pin.
 
-* **Anti‑pattern:** Publishing a bundle that implies a correspondence or receiving-use conclusion without its required grounds, or omits CL/Φ pins required by the actual calibration or named assurance use.
+* **Anti‑pattern:** Publishing a bundle that implies a correspondence or receiving-use conclusion without its required grounds, or omits CL/Φ pins required by the actual calibration, receiving rule, loss calculation or named assurance use.
   **Avoid:** retain the actual channel and receiving-use grounds under G.Core:4.2.3, using `G.8:Ext.BridgeReuseWiring` for F.9 reuse. Missing required grounds block the dependent use.
 
 * **Anti‑pattern:** Re‑defining `PortfolioMode`/`DominanceRegime` defaults in the bundle text.
@@ -476,7 +478,7 @@ A general readiness label can hide which claim was tested and for which work. Ke
 
 ### G.8:12 - SoTA-Echoing
 
-What should accompany a decision so that another buyer can reconsider it? A verdict alone may leave open whether two tests concerned the same handle (§6). Retain the linked findings (§§4.4–4.5) when that distinction can change admission. This costs more than keeping the verdict alone. Compare any cheaper record that preserves the required decision. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
+What should accompany a decision so that another buyer can reconsider it? A verdict alone may leave open whether two tests concerned the same handle (§6). Retain the linked findings (§§4.4–4.5) when the distinction matters to admission or to the grounds the buyer must establish. A reference to an accessible record can preserve both. Compare any cheaper means of retaining what the recipient will need. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
 
 
 
@@ -492,7 +494,7 @@ What should accompany a decision so that another buyer can reconsider it? A verd
 * [ ] Can the selector recover which task and family the evidence covers, and the C.23 rule editions applicable to that admission? Resolve each ID in `SoSLogRuleId[]` to the edition used.
 * [ ] Any numeric gates/thresholds are `G.4` Acceptance artefacts cited by id (no thresholds embedded in LOG or evidence descriptions).
 * [ ] Evidence is citable: at run time use `PathId/PathSliceId` when available; at packaging time identify required evidence and provide resolvable references for the findings already used.
-* [ ] Every actual sense, kind or plane correspondence retains its relation and receiving-use grounds under G.Core:4.2.3. For F.9 reuse, `G.8:Ext.BridgeReuseWiring` keeps the Bridge, separate bounded-use claim and reliance basis citable. `CL/CL^k/CL^plane` and `Φ/Ψ/Φ_plane` ids and editions are pinned when the calibration or named assurance account requires them; policy ids resolve under `F.8:8.1`.
+* [ ] Every actual sense, kind or plane correspondence retains its relation and receiving-use grounds under G.Core:4.2.3. For F.9 reuse, `G.8:Ext.BridgeReuseWiring` keeps the Bridge, separate bounded-use claim and reliance basis citable. `CL/CL^k/CL^plane` and `Φ/Ψ/Φ_plane` ids and editions are pinned when required by the calibration, receiving rule, loss calculation or named assurance account. Policy ids resolve under `F.8:8.1`.
 * [ ] `PortfolioMode` and dominance defaults are not restated: cite each default's governing definition through `G.Core.DefaultGoverningDefinitionIndex` (governing definitions live outside `G.8`, typically `G.5`).
 * [ ] When the bundle binds a QD use, its required descriptor, distance, insertion and emitter definitions are edition/policy pinned (`DescriptorMapRef.edition`, `DistanceDefRef.edition`, insertion/emitter policies); the exact space and its separate description-episteme reference are pinned iff cell boundaries/de-dup/parity depend on the space definition; **Spaces ≠ Maps**. `PortfolioMode=Archive` alone does not activate these QD fields.
 * [ ] Pin any `GeneratorFamilyRowRef` used. For open-ended use add `TransferRulesRef.edition`, the applicable validity region and coupler policies. With transfer unresolved, use B4 to select and recheck a jointly feasible restriction or abstain. Report unavailable grounds and skipped judgements under C.23:4.2.1.

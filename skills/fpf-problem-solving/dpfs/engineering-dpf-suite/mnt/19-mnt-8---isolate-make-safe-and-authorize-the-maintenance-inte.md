@@ -39,9 +39,9 @@ A request to assess a proposed protection arrangement can be completed before th
 
 ### MNT.8:5 - Archetypal Grounding
 
-In the constructed PS17 case, the specialist part return has arrived and the planned outage is feasible. The authorized personnel establish the applicable isolation and access conditions for the actual configuration before the bearing intervention.
+In the PS17 case the team has received the required specialist confirmation for R607 in time. The plan fits the agreed outage on the assumption that the planned isolation will work. Before the bearing intervention, authorized personnel check the actual configuration to determine how to secure protection and access.
 
-Suppose they discover that a shared path can reintroduce energy and the assumed isolation does not control it. The protected work does not begin. They refer the discrepancy to whoever is qualified to decide how to address it and revise the outage arrangement if necessary. The earlier replacement recommendation remains a completed answer.
+Suppose a shared path can reintroduce energy and the planned isolation does not control it. The team does not begin the affected work. It refers the discrepancy to those qualified and authorized to decide how to address it. Check the effect of any change in protection on standby service and the time left for the job. The earlier advice answered the original question. If its conditions no longer hold, reconsider whether to replace the bearing at this outage.
 
 In the successful case, authorized personnel establish and verify protection under the applicable procedure. The permission covers the selected bearing work, not unrestricted work on neighbouring equipment. A later test that requires a changed operating state uses its applicable controlled transition. Successful testing and final hand-back remain separate results.
 

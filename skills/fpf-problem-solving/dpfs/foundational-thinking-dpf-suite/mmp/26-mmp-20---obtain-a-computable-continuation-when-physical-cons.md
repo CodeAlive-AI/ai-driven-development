@@ -59,7 +59,9 @@ A cold initializer chooses values satisfying the initial specification and these
 
 #### MMP.20:4.2 - Preserve the preceding state while constructing the event
 
-Establish that there is a first enabled event and locate it with its specified direction of crossing. At that instant, retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
+Substitute the trajectory of the current mode into each enabling condition. Check initial activation, the required direction and which conditions can hold first. For a continuous strictly monotone event function with opposite signs at the ends of an interval, a unique zero lies inside. Halve the interval, keeping the part that brackets the zero until the required time accuracy is reached or an exact zero is found. To use it as the first event, exclude earlier activations of this or any competing condition. Equal endpoint signs alone can hide a contact or several crossings. Overlapping time bounds can leave the order open. Refine them, apply the rule for established simultaneous events or carry forward the orders still possible.
+
+At the event retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
 
 Derive continuity from the balances. With bounded current, charge is continuous. With fixed positive capacitance, so is the voltage. An impulse of current can change both. Similarly bounded net force preserves continuity of momentum and, for fixed positive mass, of velocity. A force impulse can change them.
 

@@ -1,0 +1,5 @@
+## CONF.Reference:1 - The work that creates the disclosure
+
+A protected fact may concern a person, a relationship, a method, a plan or the source of a contribution. The observer may be an individual, a service that acts on information or several parties able to combine what they know. Find what would count as disclosure under the actual undertaking. Knowing, using, retaining and passing on information are different acts. A use can be forbidden even if nobody new learns the fact.
+
+Start with the decisions the work must enable. Find which distinctions the participants need to make. Several different sets of distinctions may preserve their options. Follow those distinctions into actions. The party entitled to decide need not be entitled to every underlying fact. A visible decision can nevertheless settle such a fact. Trace the decisive observation back to the earlier choice that produced it. On transfer follow the observers across the change, even when the rules now assign them different roles.

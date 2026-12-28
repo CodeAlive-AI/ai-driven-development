@@ -7,13 +7,13 @@
 
 ### C.21:0 - Use This When
 
-Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for a practical decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
+Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for an assessment or decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
 
 **What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, one reads entropy as concentration, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
-**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which difference in practice would change that answer or its explanation? Choose a Characteristic that can reveal it, the population or corpus it concerns and the relevant period. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can finish the work when it decides the question.
+**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which difference in practice would change that answer or its explanation? Choose a Characteristic that can reveal it, the population or corpus it concerns and the relevant period. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
 
 **Not this pattern when.** Use C.20 to decide whether the candidate is a discipline, C.16 to construct a measurement, A.19 for comparison or aggregation work, F.9 only when the use relates distinct local senses, E.24.PUB for audience availability, G.12 for a reusable dashboard view, and G.4 for a selected formal acceptance interface. C.21 supplies none of those results merely by naming a health Characteristic.
 
@@ -80,13 +80,13 @@ Every persisted, compared, aggregated or published C.16 measurement coordinate m
 
 Each bullet below names one exact Characteristic and Scale family. A DHC use selects only the coordinates needed by its question.
 
-1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once (§6.1). Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims.
+1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To assess the ability to reproduce a body of work, turn the question around. Hold the team fixed across the claims, with the preparation and help its proposed work allows. Count the teams meeting the joint requirement. If only the success count per claim survives, [C.2.2 §4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
 
 2. **FormalRecognitionStatus** — nominal by default. Values such as `none`, `draft`, `approved`, `withdrawn`, or another lifecycle vocabulary belong to one named standards body and exact status scheme. Use an ordinal only when that scheme itself supplies a lawful order. There is no general `de facto < de jure` ladder and no default health polarity.
 
-3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others.
+3. **PracticeAdoptionRate** — ratio in `[0,1]`, Unit `adopting_units/eligible_units`, for a nonempty eligible population. Identify the eligible units and state which units enter each reported denominator. Give the adoption criterion, window and treatment of partial adoption. With incomplete observations, distinguish confirmed adopters, confirmed non-adopters and units whose status is unknown. A rate calculated over respondents answers a question about those respondents. To estimate adoption across the eligible population, account for how units were observed and what is known about the others. For a threshold of `t` adopters, count confirmed adopters `a` and unresolved units `u`. The threshold holds if `a ≥ t` and fails if `a + u < t`. Otherwise both answers remain possible if the unresolved statuses are unrestricted. When recovering statuses, update both bounds after each inquiry. A bound or a shared constraint can settle the threshold before all statuses are known. If that was the whole request, stop. Check any other required conclusion or observation separately.
 
-4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. A higher value means denser declared alignment for that set; any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
+4. **AlignmentDensity** — ratio; Unit `obtaining_relations/100_compared_cells`. For `c > 0` compared F.17 cells and `r` distinct obtaining directed F.9 relations in that set use `100r/c`. For each counted relation, state its orientation and admitted-use qualifier; keep observed loss in its evidence account, separate from any bounded-use claim under section 4.2. Count the directed relations themselves, not directions of use (F.9 §4). A higher value means more such relations per 100 cells. A receiving policy can select a subset for a particular use (G.7). Report that selection separately. Any preferred health band needs a receiving criterion, using G.4 when formal acceptance is selected.
 
 5. **DisruptionBalance** — interval reading over one exact disruption/consolidation method and corpus. A receiving use may select target-is-best polarity with an explicit target band and distance rule. The raw reading supplies no preferred band; use G.4 when formal acceptance is required.
 
@@ -96,9 +96,11 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
 
-9. **TraditionShareEntropy** — one exact entropy Characteristic and Scale, with log base, normalization, category set, and population fixed. For normalization by the logarithm of the number of categories, require at least two. Higher entropy means greater dispersion on that scale. Any desired band is separate.
+9. **TraditionShareEntropy** — How uncertain is the tradition of one randomly selected contribution? For mutually exclusive, exhaustive categories with shares `pᵢ`, average the information `−log₂ pᵢ` over the draw. This gives Shannon entropy `−Σ pᵢ log₂ pᵢ` bits over positive shares. For a fraction of the maximum divide by `log₂ K` for a fixed set of `K > 1` categories. Hold the population definition, categories, log base and normalization fixed. Higher entropy means greater dispersion on that scale.
 
-10. **TraditionShareConcentration** — HHI or another exact concentration Characteristic, normally ratio in `[0,1]`; higher HHI means greater concentration on that measure. Entropy need not fall when HHI rises (§6.4). Do not place it in the entropy field. `1 - HHI` may be introduced only as an explicit transformation to a separately declared receiving Scale. Comparing that result with normalized entropy still requires an explicit common comparison rule.
+10. **TraditionShareConcentration** — How often will two independent draws from the same distribution come from the same tradition? They both come from category `i` with probability `pᵢ²`. Sum over the disjoint possibilities for a match to obtain the Herfindahl–Hirschman index `HHI = Σ pᵢ²`. Its complement `1 − HHI` measures the probability of different traditions. Name the chosen Scale and direction. An alternative concentration measure needs its own definition. A preferred band for either question and a rule for comparing answers across measures require separate grounds.
+
+    A large share contributes quadratically to matches. A very small share contributes little to matches but can have high information per occurrence. In fact both HHI and entropy can rise. Take shares `a > 2b > 0` and an empty category. Move `2ε < b` from the smaller share, half to the larger and half to the empty category. Expanding the squares gives an increase of `2ε(a − 2b) + 6ε²`. The changes in entropy from the two occupied categories are bounded in magnitude by a constant times `ε` for sufficiently small transfers, since their slopes stay finite. The gain `−ε log₂ ε` from the new category then outweighs both. See §6.4 for a finite change.
 
 #### C.21:4.1a - Engineering-grade extension Characteristics
 
@@ -112,12 +114,16 @@ When either extension is active, explain the claim kind or use boundary and the 
 
 #### C.21:4.2 - Comparison and legality rules
 
-1. **Direct same-semantics comparison.** Compare readings under the same Characteristic and compatible Scale semantics and scope. Measured readings also retain C.16's applicable measurement-definition, model, calibration, Unit and time or population conditions. State the basis used; different source labels or editions alone require no Bridge. For a claim about the whole field based on part of it, give the sampling or measurement assumptions that support the extension, or report what holds for every admissible status of the unobserved units. Restricting a report to the observed population changes the population it describes. A new observation may settle an answer under the existing model. For strict model refinement under B.5.MR, the new model must preserve the earlier assertions under the shared interpretation, admit at least one possible case and exclude an answer the earlier model allowed for the same inquiry.
-2. **Cross-local comparison.** When a comparison relies on a semantic relation between distinct F.17 local senses, cite the exact obtaining F.9 Bridge only after its predicate and dependencies hold. Keep its separate C.2.1 bounded-use claim, with the use, direction, correspondence rule, permitted-loss tolerance, and polarity, distinct from observed loss and current reliance. Follow F.9's A.10 reliance branch or, for a named assurance claim, its B.3 branch for the same bounded use. If the assurance use requires an R adjustment, cite the applicable domain model and keep the adjustment in that use's AssuranceResult. The relation supplies none of ClaimScope, measurement, comparison, or acceptance semantics.
+1. **Direct same-semantics comparison.** Compare readings under the same Characteristic and compatible Scale semantics and scope. Measured readings also retain C.16's applicable measurement-definition, model, calibration, Unit and time or population conditions. State the basis used; different source labels or editions alone require no Bridge. For a claim about the whole field based on part of it, give the sampling or measurement assumptions that support the extension, or show that at least one account of the population fits the records and report what holds for every such account. Vary eligibility and outcome together when they depend on the same facts (G.12 §4.2). Restricting a report to the observed population changes the population it describes. A new observation may settle an answer under the existing model. For strict model refinement under B.5.MR, the new model must preserve the earlier assertions under the shared interpretation, admit at least one possible case and exclude an answer the earlier model allowed for the same inquiry.
+2. **Cross-local comparison.** When a comparison relies on a semantic relation between distinct F.17 local senses, cite the exact obtaining F.9 Bridge only after its predicate and dependencies hold. Keep its separate C.2.1 bounded-use claim, with the use, direction, correspondence rule, permitted-loss tolerance, and polarity, distinct from observed loss and current reliance. To rely on this relation for the comparison, establish an affirmative claim for that use. Follow F.9's A.10 reliance branch or, for a named assurance claim, its B.3 branch for the same bounded use. If the assurance use requires an R adjustment, cite the applicable domain model and keep the adjustment in that use's AssuranceResult. The relation supplies none of ClaimScope, measurement, comparison, or acceptance semantics.
 3. **Reference-plane crossing.** When a reading is used across distinct world, concept, or episteme planes, cite the exact crossing basis. Any R adjustment follows the named assurance-use and domain-model condition in rule 2. A dashboard row or source label does not establish the crossing.
 4. **Cross-scale transformation.** A conversion, normalization, distance, or aggregate names its exact Method, Scale, legal operation, and loss or uncertainty. No common scale is inferred from similar labels.
 5. **Freshness.** A persisted or reused coordinate carries its observation window and applicable currentness rule. Staleness leads to the receiving pattern's degrade, abstain, or reopen result; it does not rewrite the historical measurement.
 6. **Target bands.** “Target-is-best” is not “higher-is-better.” A comparison to a band uses an explicit distance-to-band rule and keeps the receiving acceptance criterion separate from the raw reading.
+
+**Did practice change within the field?** A pooled rate can rise when work shifts toward traditions with higher rates. Split the eligible work into disjoint groups covering the field under the same definitions in both periods. Write the pooled rate in each period as the sum of the group rates multiplied by their shares of the denominator. To ask how the later rates would fare on the earlier mix, weight both sets of rates by the earlier shares. The difference is the contribution of changing rates on that mix. The remaining difference comes from changing the shares at the later rates. To establish a change in the practice of the same units, follow them across the two periods or bound the change despite membership differences. A group with a positive reference share and no later observation leaves the first comparison open unless other evidence or a bound suffices.
+
+If the decision concerns the field as it now operates, retain the effect of the changed mix. If it concerns where the exchange between knowledge and practice broke down, locate which work stopped drawing on a claim or stopped returning evidence for its revision ([C.20 §4.5](39-c-20---composition-of-u-discipline.md#c2045---require-a-composition-grounded-whole-characteristic)). Neither rate comparison identifies a cause.
 
 | Scale family | Lawful ordinary operations | Prohibited shortcut |
 | --- | --- | --- |
@@ -135,7 +141,7 @@ State the discipline, intended use, one Characteristic, the ClaimScope, comparis
 
 #### C.21:5.2 - Measurement, comparison, or aggregation
 
-Open C.16 when an actual measurement is claimed. Make the DHC replay basis recoverable, identify measurement Work and result separately, and apply A.18 legality. For direct comparison use the same-semantics branch in section 4.2. For a comparison that relies on a cross-local semantic relation, add the exact F.9 branch. Open G.0, A.19, normalization, distance, evidence-reliance, or assurance only when the operation or receiver consumes it.
+Apply A.18 to the operations on each Scale. For measured readings use C.16, make the DHC replay basis recoverable and identify measurement Work and result separately. For direct comparison use the same-semantics branch in section 4.2. For a comparison that relies on a cross-local semantic relation, add the exact F.9 branch. Open G.0, A.19, normalization, distance, evidence-reliance, or assurance only when the operation or receiver consumes it.
 
 #### C.21:5.3 - Reusable series, dashboard, or publication
 
@@ -169,9 +175,9 @@ Count that directed relation once in the numerator of AlignmentDensity and the c
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-Draw twice independently from the same distribution of traditions. The probability of a match is HHI, the sum of squared shares (`TraditionShareConcentration`). `1 − HHI` gives the probability of different traditions. For uncertainty about one draw use Shannon entropy `−Σ pᵢ log₂ pᵢ` over positive shares. Here `TraditionShareEntropy` divides this value by `log₂ K` for a fixed set of `K > 1` categories.
+For two independent selections of work, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
 
-**Both can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
+**Both HHI and entropy can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. HHI reaches `19/32`, so the probability of drawing different traditions falls to `13/32`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 
@@ -184,7 +190,7 @@ Draw twice independently from the same distribution of traditions. The probabili
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
 4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
 5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.
-6. If repeated windows matter, construct a series episteme from exact result refs.
+6. If the recipient needs an ordered account across windows, construct a series episteme from exact result refs. A local comparison or view can use the refs directly (§§5.2–5.3, G.12 §4.2).
 7. Use G.12 when the needed dashboard represents measured DHC coordinate results.
 8. If audience availability matters, establish E.24.PUB publication separately.
 
@@ -260,12 +266,12 @@ Minimal DHC claim
   Characteristic(s) and Scale(s): <definitions needed for this question>
   For a joint claim: <what connects the observations for the relevant units and period, or a sufficient bound>
   Comparison or observation basis: <population/corpus/cohort/window>
-  Ordinary result: <what is supported; what is not>
+  Ordinary result: <answer, grounds and limits>
 
 Only if measurement, comparison, or aggregation is current
   DHC replay basis: <for measured inputs, active exact refs and editions from C.21:4.0a>
   TargetSlice: <optional; only if consumed, with relation to ClaimScope>
-  Comparison branch: <direct compatible semantics | exact F.9 relation + separate use/direction/rule/tolerance claim + loss evidence + current reliance>
+  Comparison branch: <direct compatible semantics | exact F.9 relation + separate affirmative claim for this use, direction, rule and tolerance + loss evidence + current reliance>
   Legal operation or target-distance rule: <exact ref>
 
 Only if a reusable series, dashboard, or publication is current

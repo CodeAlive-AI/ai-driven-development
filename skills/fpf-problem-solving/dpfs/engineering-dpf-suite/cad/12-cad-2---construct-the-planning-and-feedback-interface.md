@@ -72,7 +72,7 @@ Use MMP.9 to construct and qualify a reduced model before relying on it here. A 
 
 Specify the fast interval, slow update interval, which variables evolve between slow updates, and the event order at a shared instant: observation, computation, command acceptance and actuation. Derive the state just before and just after each event.
 
-For example, if z and v are held for N fast steps, first derive the held-z mode by setting $A_p=I, B_p=0$ in the residual equation. With F, H and G for that mode, repeated substitution gives
+When $z$ and $v$ are held for $N$ fast steps, derive the dynamics for constant $z$ by setting $A_p=I, B_p=0$ in the residual equation. With F, H and G for that mode, repeated substitution gives
 
 $$
 e_N=F^Ne_0+\sum_{i=0}^{N-1}F^i(Hz+Gv+w_{N-1-i}).
@@ -86,7 +86,24 @@ $$
 
 A reset is an error input even for a stable tracker. For a planning state propagated every fast step, use :4.2 instead of the held model.
 
-**How far may the planner move the target?** At reset the target moves and the plant stays put. In one coordinate let `e` be the signed tracking error just before the jump (state minus target), `d` the target shift and `E` the allowed error magnitude just after. To keep `|e − d| ≤ E`, choose a shift between `e − E` and `e + E`. If the planner only knows that `e` lies in `[l,u]` with both ends possible, the largest error sets the lower limit and the smallest sets the upper. This leaves `[u − E, l + E]`. [Reverse the design](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence) for a planner free to choose any shift in `[a,b]`. The tracker must first bring the error into `[b − E, a + E]`. Reversed bounds leave no common choice. To use an earlier reading, carry its uncertainty through the motion up to the jump. Would measuring closer to the jump narrow the range in time to use it?
+**How far may the planner move the target?** At reset the target moves and the plant stays put. In one coordinate let `e` be the signed tracking error just before the jump (state minus target), `d` the target shift and `E` the allowed error magnitude just after. To keep `|e − d| ≤ E`, choose a shift between `e − E` and `e + E`. If the planner only knows that `e` lies in `[l,u]` with both ends possible, the largest error sets the lower limit and the smallest sets the upper. This leaves `[u − E, l + E]`. [Reverse the design](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence) for a planner free to choose any shift in `[a,b]`. The tracker must first bring the error into `[b − E, a + E]`. Reversed bounds leave no common choice.
+
+**How old can the tracker’s report be at the jump?** Let `[l,u]` now bound the error at the instant the report describes. Count the age `t` up to application of the new target. Suppose the proposed shift does not affect the timing or the motion before the jump. Over this interval let the error change by a known amount `c` plus a remainder bounded in magnitude by `rt`, with `r ≥ 0`. Use [the input actually applied](10-cad-5---choose-observations-and-internal-state-for-control.md#cad544---preserve-the-information-needed-by-the-next-update) where known. Include uncertain execution in the bound.
+
+The error just before the jump lies in `[l + c − rt, u + c + rt]`. The shifts covering that interval therefore satisfy `u + c + rt − E ≤ d ≤ l + c − rt + E`.
+
+A known change `c` moves both limits equally. Check the required shift against both. For **some** real shift to cover the interval, the lower limit must not exceed the upper. This gives `(u − l) + 2rt ≤ 2E`. If `u − l > 2E`, even a fresh report gives too wide a bound. Otherwise this test allows an age up to `(2E − (u − l))/(2r)` for positive `r` and imposes no age limit for zero `r`.
+
+For a shift command, intersect the intervals for the update phases still possible at the decision. Taking only the longest delay can miss a different `c`. An empty intersection may reflect loose bounds. Two possible errors more than `2E` apart at the jump, indistinguishable to the planner, rule out every common shift. No interval of radius `E` can contain both.
+
+**Could we change the command instead of waiting for confirmation?** When planning changes hands, the successor may be unsure which target the regulator is following. Suppose the receiver applies the command exactly once. For each history the successor cannot yet rule out, take the plant coordinate `x` and the active target `s` **together**, just before application.
+
+* Sending a shift `d` gives the target `s + d`. The shift must lie within `E` of `x − s`.
+* Sending an absolute target `q` leaves error `x − q`. The value sent must lie within `E` of `x`.
+
+Intersect the intervals for the **value to send**. When the bounds on `x − s` or on `x` are at most `2E` apart, their midpoint meets the corresponding error limit. The plant could have followed several targets closely, leaving little spread in `x − s` even when `x` varies widely. Conversely, uncertainty about the target alone can rule out a common shift while leaving an absolute command available.
+
+Check which values the interface admits and which meet the plan in every history. One shift can produce different targets. If the format changes the delay, or if we wait for an acknowledgement, derive the possibilities again. This test covers the jump alone. [Check the motion up to it and the continuation afterwards](13-cad-3---construct-a-jointly-admissible-command-domain.md#cad344---construct-a-continuation-not-only-one-permitted-command).
 
 Model a known delay through the state and commands available to the controller. Replacing $x_k$ by $x_{k-\tau}$ changes the law for a delay of $\tau$ steps. Augmenting the state with the necessary history lets us derive the resulting dynamics. If an estimator supplies x, include estimation error and its qualification. A full-state result cannot simply be relabeled output feedback.
 
@@ -150,6 +167,7 @@ A common output makes unlike models appear interchangeable. Check the mapping an
 - The error dynamics include the mismatches, updates, resets and transitions admitted during the duty covered by the claim.
 - The stated initial set and timing class match the implementation being considered.
 - Estimation or delay is represented wherever the law uses it.
+- For a guaranteed reference change, the command works across the histories indistinguishable to the planner. The bound covers the age of the report at application and uncertainty about which commands have taken effect.
 
 ### CAD.2:8 - Common Anti-Patterns and How to Avoid Them
 

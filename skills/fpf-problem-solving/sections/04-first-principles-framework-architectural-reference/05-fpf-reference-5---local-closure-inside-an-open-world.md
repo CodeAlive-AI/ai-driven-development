@@ -4,7 +4,7 @@ FPF assumes an open world. New evidence can arrive. A better mathematical model 
 
 Engineers and managers still need to decide when to proceed with a release, experiment, purchase, safety case or architecture review. Establishing what the evidence settles for that use and where the conclusion stops gives you *local closure*.
 
-**Where may I stop comparing?** For example, you may have been asked to compare three offers. An evaluation of all three on the agreed terms can settle the question. If you have to find the cheapest eligible offer on the market, the same list leaves a question. What rules out a cheaper offer among those you have yet to examine? Absence from your list leaves open whether another offer exists.
+**Where may I stop comparing?** What defines the alternatives you owe the recipient? A request can name them or give conditions for inclusion. In the latter case you also need grounds for leaving out anything else that qualifies. For instance, comparing three specified offers can settle a request about those three. For a claim about the cheapest eligible offer on the market, what rules out a cheaper offer elsewhere?
 
 To close the question for the intended use:
 

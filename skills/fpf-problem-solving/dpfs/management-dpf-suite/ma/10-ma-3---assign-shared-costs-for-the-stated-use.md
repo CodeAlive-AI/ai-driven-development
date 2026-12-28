@@ -8,7 +8,7 @@
 
 Use this pattern when a shared cost must be assigned to products, customers or units, or when an assigned amount is being interpreted as something its recipient caused or can avoid.
 
-For a shared-cost assignment, return the requested charges under the applicable source pool and rule. For a claim that a payment will disappear if one activity stops, establish what the provider’s terms and resource decisions would actually change. A full allocation is due when the recipient needs charges for the whole pool.
+For a shared-cost assignment, return the requested charges under the applicable source pool and rule. For a claim that a payment will disappear if one activity stops, establish what the provider’s terms and resource decisions would actually change. A full allocation is due when the recipient needs charges for the whole pool. When the rule itself is open, design the charges for what recipients must decide and test which terms they could accept together (§4.3).
 
 If the current assignment is adequate for its use, retain it. An incremental choice can often use actual changed flows without allocating every shared cost.
 
@@ -32,23 +32,35 @@ Recipients can influence both the rule and recorded use. An apparently technical
 
 ### MA.3:4 - Solution
 
+*Whose work used what? Which amount must we explain or divide? What follows from use, and where do the terms or a convention determine a charge? What would each party still pay after a change? Could a group obtain the same service for less? What would still be owed by those who stay?*
+
 #### MA.3:4.1 - Establish the receiving purpose and source total
 
-Start with the decision and the amount in question. If the manager asks how much of a supplier payment would disappear, follow the payment terms through the proposed change. A fixed payment throughout the horizon can settle that question. To assign a charge to a product, customer or unit, identify the rule, source pool, period and resource meaning relevant to that assignment.
+Start with the decision and the amount in question. For an avoidable payment, trace what would be due with and without the proposed change, including the period over which existing terms continue. To assign a charge, identify the rule, source pool, period and resource meaning relevant to that assignment (§5).
 
-Separate pools where their cost behavior or accounting treatment matters. To distribute an entire pool, reconcile its total and account for any residual. For an individual charge, apply the governing rule to the facts it actually uses. A contract can fix a charge per member, per unit used or as a share of the pool. Each basis calls for different information.
+Separate pools where their cost behaviour or accounting treatment matters. To distribute an entire pool, reconcile its total and account for any residual. For an individual charge, identify what triggers it and how the governing rule sets its amount. Obtain the facts the calculation actually needs.
 
 #### MA.3:4.2 - Trace what the evidence supports
 
-Trace the consumption attributable to each recipient when the inquiry or charging rule uses consumption. A fixed charge for connection can be established from the agreement and membership alone. Use MA.1 for missing resource dependencies and MA.2 for a disputed supply or capacity meaning.
+Trace consumption to each recipient when the question or charging rule uses consumption. If the charge depends solely on membership and the agreed rate, establish those facts. Use MA.1 for missing resource dependencies and MA.2 for a disputed supply or capacity meaning.
 
-Retain joint or sustaining costs at the level their explanation supports when the receiving purpose allows it. A sales-value percentage can be an allocation convention; it does not establish resource consumption merely because it correlates with a recipient's size.
+Retain joint or sustaining costs at the level their explanation supports when the purpose allows it. An allocation basis that tracks a recipient's size can distribute a total consistently. To establish consumption, match the actual services or issues to the recipient. What might change that recipient’s sales without changing service hours (§5)?
 
 #### MA.3:4.3 - Make a necessary convention explicit
 
-When the receiving purpose requires distribution beyond supported tracing, select or obtain the rule appropriate to that purpose. State the basis and why it is usable here. An applicable agreement or reporting rule may determine it.
+When the receiving purpose requires distribution beyond supported tracing, select or obtain the rule appropriate to that purpose. State the basis and why it is usable here. An applicable agreement or reporting rule may determine it. For a proportional rule, remove any amounts already charged directly. Multiply the remaining amount to distribute by each recipient’s share of the agreed base. Use the same recipients, dates and units in the denominator. When the total hours are zero, use an agreed fallback or leave the amount unassigned. For missing hours, first seek the records or an estimate permitted by the rule. For a charge per service unit use the agreed rate and that recipient’s count. This can leave a balance even with all the charges correct.
 
-When the task is to design the rule, start from the decisions the recipients of the account will make. Establish which resource use can be traced to particular work and which costs remain shared. Construct alternative ways of assigning the shared amount. Hold the total fixed to see what each rule transfers. Then recalculate use and payment under the responses the rule encourages. What might participants stop reporting? Recover what the joint service needs from all of them. Use MA.9:4.0 for the operating consequences. Give the proposal to the recipient of the design work and identify whose agreement would make the changed terms effective. Seek that agreement when it is due. For a charge already governed by an applicable rule, the rule and facts can settle the amount.
+**Must the next request bear a share of past commitments?** If recipients decide whether to order more, find the change in the whole account an extra request would cause. A charge per use can reflect extra materials or outside processing. If a fixed bill must also be recovered, try a separate periodic charge for access based on rights reserved or another agreed basis. Hold that charge fixed for the decision it is meant to leave open. Show when it can be revised. Dividing the same bill by current usage instead makes one recipient’s charge depend on what others request.
+
+Test two changes. Hold other users’ choices fixed and change one request. How does the requester’s charge change? What does the organization gain or lose? Then let the other users respond. A charge that encourages useful orders in slack periods can encourage overbooking when a new block is needed or a valuable job is displaced. Try a reservation charge, a limit or a separate choice about the block. If payment depends on reported hours, compare requests, service records and reports. A fall in reported hours can leave use unchanged. Use MA.9:4.0 for the consequences of the rule in practice.
+
+For a report required on another basis, apply its rule and reconcile the total separately. For a proposed change show what each rule transfers at unchanged use, then recalculate use and payment under the responses it encourages. Give the proposal to the person who requested it. Identify whose agreement would put it into effect and seek it when due. For a charge already governed by an applicable rule, the rule and facts can settle the amount.
+
+**Could several recipients pay less by leaving together?** At the time they could leave, identify the charges they would escape under the current terms and what support they could keep. Compare those charges with the full additional cost of obtaining equivalent service elsewhere. Suppose the members can redistribute payments freely in time, compensating any member who would otherwise lose and giving each a positive part of any saving. Then any strictly positive group saving can benefit every member. Transfers among members cancel in the total, so without such a saving they cannot all gain this way.
+
+One such exit suffices to show that the current terms allow it. To rule it out, compare each group that could leave with its available alternatives. For a new division, subtract any amount each group would still owe on exit from its bill to find what it would escape. To rule out a strict saving for every member through transfers, require the amount escaped to be no greater than the least additional cost of equivalent replacement on the same basis. One costly quote need not be the cheapest. Combine those limits with the total to recover and any restrictions on individual charges. With two members who can each escape their whole charge, subtract one member’s outside cost from the bill. The other must contribute at least that much. Keep any minimum charges as well. Check their joint option too (§5).
+
+[ECO.11 §4.3](../../eco/17-eco-11---set-contributions-when-participants-can-leave-toget.md#eco1143---find-one-division-that-covers-the-bill) shows how to find a division for a fixed bill with divisible nonnegative charges that members could avoid in full and fixed outside costs. If exit leaves charges behind, compare the part each group can actually escape. If other parties’ responses affect its options, establish those effects before fixing a limit. For restricted transfers or differences in service, use [ECO.11 §4.2](../../eco/17-eco-11---set-contributions-when-participants-can-leave-toget.md#eco1142---turn-each-alternative-into-a-limit-on-contributions). A tie leaves departure possible. Check which obligations and costs would remain with those who stay and repeat the comparison at renewal. A reporting rule can still serve its purpose when the participants need different terms.
 
 Apply the rule consistently to the defined source total and recipients. Retain rounding, excluded items or residuals where they affect reconciliation. Distinguish a change in the total from a change in its assignment.
 
@@ -62,13 +74,19 @@ If someone proposes an avoidance or closure conclusion, identify which payments 
 
 ### MA.3:5 - Archetypal Grounding
 
-A shared support arrangement costs 1,200 per period. Its supplied terms keep the payment unchanged if either segment closes during this horizon. A required internal charge is proportional to observed support hours, six for A and four for B. The agreed assignment is therefore **720 to A and 480 to B**.
+A shared support arrangement costs 1,200 per period. Its supplied terms keep the payment unchanged if either segment closes during this horizon. A required internal charge is proportional to observed support hours, six for A and four for B. The agreed assignment is therefore **720 to A and 480 to B**. Under §§4.1–4.3 the observed hours settle usage and the rule assigns the bill. With the revenues below as sales values, that basis would assign 1,200 × 900 / 1,600 = 675 to A and 525 to B without changing the hours. For a flat connection charge per member we would need the membership and rate instead.
 
-A has revenue 900 and other avoidable payments of 300. B has revenue 700 and other avoidable payments of 200. After the shared assignment, A shows **−120** and B **20**; together they show **−100**.
+**What does A see on the next request?** Suppose an extra support hour would bring A a benefit of 30. It would fit within unused capacity, displace nothing and leave all outside payments unchanged. With B still using four hours, A’s charge would rise from 720 to 1,200 × 7 / 11, about 764. The extra charge exceeds the benefit. B would pay correspondingly less. If A decides on its own result after charges, it has a reason to decline. Fixing access charges of 720 and 480 for this period lets A keep the benefit of ordering. If an extra outside fee of 4 arises only with that hour, charging it to A leaves a benefit of 26. The agreement would need revision if another call forced a costly expansion (§4.3).
+
+**What would closing A save?** Return to the original six and four hours without the extra request. A has revenue 900 and other avoidable payments of 300. B has revenue 700 and other avoidable payments of 200. After the shared assignment, A shows **−120** and B **20**. Together they show **−100**.
 
 If A closes and all other conditions remain unchanged, the group loses its 600 contribution while the shared payment remains 1,200. B's remaining account is **700 − 200 − 1,200 = −700**. The assigned loss of 120 did not identify a 720 payment saving.
 
 If a permitted supply change instead avoids 300 of the shared payment in the relevant horizon, include that changed amount. The comparison now differs by **−600 + 300 = −300**, under the stated remaining premises. Use OPS.14 to make the choice with any further displacement, timing and feasibility consequences. Reallocating the same 1,200 does not supply this change.
+
+**Can the same split keep the participants together at renewal?** Suppose A and B can now contract jointly without the incumbent and avoid all 1,200. They can get equivalent support elsewhere for 1,100 including the changeover. With freely transferable payments they could pay 670 and 430, saving 50 each against 720 and 480. Any split covering the old bill still leaves a joint saving of 100. Renaming the internal charges cannot remove it. Return to §4.3 to reconsider the price or service. This alternative at renewal leaves the earlier calculation for closing A during the original term intact.
+
+Suppose the incumbent cuts the renewal bill to **1,080**. Either segment alone can leave without further payment. The least costs for equivalent service are 620 for A, 490 for B and 1,100 for both, including switching and any effects of the other party’s response. A’s charge must be at most 620. To cover the bill with B paying at most 490, A must pay at least 590. The six-to-four rule would charge A 648. A split of **600 and 480** covers the bill within both limits. Leaving together would cost 20 more. Neither member can save by leaving alone. The two cannot both save by leaving together. The parties still decide whether to renew.
 
 ### MA.3:6 - Bias-Annotation
 
@@ -78,7 +96,7 @@ A recipient can prefer a driver that lowers its charge. An analyst can prefer me
 
 For a charge, can the recipient establish the period, the rule and the facts that determine its amount? For a full distribution, do the assigned amounts and explicit residuals reconcile to the pool?
 
-For a proposed allocation rule, can the parties see how its effects on their decisions support the shared service, which transfers it makes and who can agree it? Several rules can reconcile to the same total and leave different incentives to report or request work.
+For a proposed allocation rule, can the parties see how its effects on their decisions support the shared service, which transfers it makes and who can agree it? Several rules can reconcile to the same total and leave different incentives to report or request work. If the terms must withstand joint exit, can one division recover the amount and meet all applicable group limits at the decision in question?
 
 For a question about an avoidable payment, does its amount or a sufficient bound follow from the change in the relevant terms and work? Making a decision about closing a whole activity can require additional consequences.
 
@@ -106,10 +124,12 @@ A single stable driver is adequate when it serves the agreed purpose. A more det
 
 The selected line uses managerial costing's separation of supported consumption from attribution and the throughput-accounting warning about average or allocated amounts in an incremental choice. Bragg's *Throughput Accounting* (2007), printed pp.44–47, supplies historical pricing and allocation examples; MA.1 supplies the quantitative resource construction used here.
 
+[ACCA on transfer pricing][TRANSFER] distinguishes a charge for additional work from a periodic transfer to cover fixed costs and discusses contribution lost at a constraint. In §4.3 the periodic charge stays fixed while the recipient chooses the next request. If that request also changes the periodic charge, include both effects. Use [ECO.11](../../eco/17-eco-11---set-contributions-when-participants-can-leave-toget.md) for the further problem of recovering the total when groups can leave. Its test of transferable savings needs equivalent service and feasible compensation. An internal reporting allocation need meet such a test only if it governs that choice.
+
 The adaptation retains an allocation when the receiving purpose needs it, while withholding an unsupported avoidance interpretation. In the segment example, compare the contribution lost on closure with any shared payment that can be avoided. The assigned charge alone gives neither amount. Reopen the assignment when its purpose, source pool, consumption evidence or applicable rule changes.
 
 ### MA.3:12 - Relations
 
-MA.1–MA.2 supply consumption and capacity meanings. MA.4 reconciles different accounts; MA.7 explains a changed assignment or cost; MA.9 examines resulting incentives. OPS.14 uses actual incremental consequences for the operating comparison.
+MA.1–MA.2 supply consumption and capacity meanings. MA.4 reconciles different accounts; MA.7 explains a changed assignment or cost; MA.9 examines resulting incentives. OPS.14 uses actual incremental consequences for the operating comparison. ECO.11 supplies the comparison of group alternatives and terms for staying together.
 
 ### MA.3:End

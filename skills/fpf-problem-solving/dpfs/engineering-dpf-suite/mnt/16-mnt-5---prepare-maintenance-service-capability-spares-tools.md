@@ -7,7 +7,7 @@
 
 Use this pattern when a maintenance policy or intervention depends on support that may not be ready at the required time. The spare is in stock, but its applicability is unresolved; the tool is available, but no competent provider can use it in the outage.
 
-Establish the support that makes the selected maintenance task feasible, or return the deficiency that changes the choice. This is maintenance readiness for a stated task and use. Designing a changed workshop, service platform or supply arrangement uses [SYSE.12](../syse/35-syse-12---develop-or-retain-an-engineering-platform-for-prac.md) where needed. A recommendation can be complete while readiness for its performance remains incomplete.
+Establish the support that makes the selected maintenance task feasible, or state which support is missing or unconfirmed. This is maintenance readiness for a stated task and use. Designing a changed workshop, service platform or supply arrangement uses [SYSE.12](../syse/35-syse-12---develop-or-retain-an-engineering-platform-for-prac.md) where needed. A recommendation can be complete while readiness for its performance remains incomplete.
 
 ### MNT.5:2 - Problem
 
@@ -39,11 +39,11 @@ Return the task-specific readiness result with the condition that can invalidate
 
 ### MNT.5:5 - Archetypal Grounding
 
-In APP-MNT-01, a replacement bearing for PS17 is physically available. The case's governing conditions require a specialist applicability/certification return for that replacement in configuration C41. Until that return arrives, the proposed replacement cannot begin. The planner's supported recommendation remains complete.
+In APP-MNT-01 the team has bearing R607 in stock. Before relying on it for the planned PS17 outage, the team must receive the specialist’s confirmation, in the form required for this job, that R607 is suitable to replace R551 in configuration C41. Until then, the team cannot begin that replacement. The planner can already give a recommendation conditional on this confirmation.
 
-The team uses the available time to prepare the applicable instruction, reserve the qualified provider and check the required tools without entering the protected work area. When the specialist return arrives, it closes the part question only; the actual isolation and permission remain [MNT.8](19-mnt-8---isolate-make-safe-and-authorize-the-maintenance-inte.md)'s result.
+The team uses the available time to prepare the applicable instruction, reserve the qualified provider and check the required tools without entering the protected work area. The confirmation settles the part question. The team still needs to establish isolation and permission under [MNT.8](19-mnt-8---isolate-make-safe-and-authorize-the-maintenance-inte.md).
 
-A late return can invalidate the intended outage even though the part becomes acceptable. [MNT.7](18-mnt-7---coordinate-maintenance-intervention-and-continuing-o.md) then compares another window or another supported response. Entering the outage first and hoping the return will arrive would turn a support uncertainty into service exposure.
+If confirmation arrives too late to finish preparation before shutdown, the team may lose this opportunity even though the part is suitable. Use [MNT.7](18-mnt-7---coordinate-maintenance-intervention-and-continuing-o.md) to assess another window or return to the choice of response. Entering the outage first and hoping confirmation will arrive would turn a support uncertainty into service exposure.
 
 For a fleet of obsolete components, a different result may be necessary: a repairable pool with a credible turnaround arrangement or an engineering-approved replacement design. Purchasing more unusable legacy stock does not establish readiness.
 

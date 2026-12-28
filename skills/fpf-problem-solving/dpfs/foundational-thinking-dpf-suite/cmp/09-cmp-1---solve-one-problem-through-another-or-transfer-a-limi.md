@@ -71,6 +71,8 @@ Then the B-answer is the A-answer. If recovery reverses or otherwise changes the
 
 When several queries are needed, construct the calling algorithm. State how a returned answer determines the next query and retained state, why every query is admitted, and why correct target answers lead to termination with the required A-answer. An adaptive reduction is a procedure using the solver, rather than one fixed input map.
 
+**Recover a witness from existence answers.** Can you ask the same question after restricting the possible answers? Establish existence, then cover the remaining candidates by a finite list of permitted restrictions. Ask which restriction still admits a solution. Keep the first positive one. Coverage ensures some query succeeds, so the retained set always contains a solution. Choose restrictions that strictly decrease a nonnegative integer measure of what remains to specify until you can read off a witness. Include the cost of constructing and answering the restricted queries. An existence answer on the original input alone need not support this construction.
+
 Compose reductions by composing their conversions and recovery procedures. Intermediate answers must satisfy the next procedure's conditions. MATH.17 and MATH.18 support the mathematical composition and interpretation questions; the present work additionally establishes effective execution under the selected computational model.
 
 #### CMP.1:4.4 - Follow the direction of the consequence
@@ -86,7 +88,7 @@ Keep the scope of a limit. An impossibility for a total decision procedure on an
 
 For a complexity consequence, use a reduction with the required resource bound. An unboundedly expensive input conversion supplies no efficient A-algorithm merely because B has one.
 
-#### CMP.1:4.5 - Derive the cost that can change the choice
+#### CMP.1:4.5 - Derive the resource cost of the reduction
 
 When cost matters, include input conversion, query size, solver calls and answer recovery under a named computational model. If conversion costs `T_f(n)`, its output has size at most `m(n)`, B and recovery cost at most `T_B(m(n))` and `T_r(n,m(n))` over all sizes up to that limit including the returned answer size relevant to it, the one-query construction has the corresponding total bound:
 
@@ -96,13 +98,13 @@ If the answer size is not bounded through these arguments, include it explicitly
 
 The representation matters. A quantity written with n bits can have a value exponential in n; enumerating that many states changes the cost claim. Exact rational operations also have costs depending on operand length when bit complexity is the model.
 
-Use the result to choose or reject the reduction for the current resources. Another solver, a smaller representation or a different computational construction can preserve the answer while changing cost. C.29.2 supplies the surrounding resource and accuracy formulation.
+Report the cost under those assumptions. If a choice is due, use it to judge whether the reduction fits the available resources. Another solver, a smaller representation or a different computational construction can preserve the answer while changing cost. C.29.2 supplies the surrounding resource and accuracy formulation.
 
 #### CMP.1:4.6 - Return a usable construction or a bounded limit
 
 For solver reuse, return the input construction, solver conditions, recovery and relevant cost. A user should be able to follow an input through to its original answer.
 
-For a limit, return the reduction argument, its computational assumptions and the excluded guarantee. Use that result to revise the question or allocation of work. A failed implementation attempt supplies neither this limit nor a reason to stop searching for a valid reduction.
+For a limit, return the reduction argument, its computational assumptions and the excluded guarantee. If a usable alternative is also needed, consider revising the question or allocation of work. A failed implementation attempt supplies neither this limit nor a reason to stop searching for a valid reduction.
 
 When the input class, answer guarantee, representation or available solver changes, revisit the affected connection. Retain the earlier consequence for the conditions under which it was established.
 
@@ -184,7 +186,7 @@ For the reduction being used:
 - The correctness argument covers the needed directions and termination conditions.
 - The consequence follows the direction of the constructed solver reuse.
 - A resource claim includes conversion, calls, recovery and relevant representation sizes.
-- The result supplies an algorithm, a useful restricted alternative or a limit with a specific effect on the next move.
+- The result supplies the requested construction, a useful restricted alternative, a cost estimate with its assumptions or a bound identifying the guarantee it excludes.
 
 ### CMP.1:8 - Common Anti-Patterns and How to Avoid Them
 

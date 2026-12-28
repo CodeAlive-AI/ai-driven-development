@@ -3,7 +3,7 @@
 [English version (README.md)](README.md)
 
 Skill для AI coding agent по FPF Library [Анатолия Левенчука](https://github.com/ailev):
-ядро [First Principles Framework (FPF)](https://github.com/ailev/FPF) и 36 доменных фреймворков (DPF),
+ядро [First Principles Framework (FPF)](https://github.com/ailev/FPF) и 38 доменных фреймворков (DPF),
 всё хранится локально.
 
 FPF — трансдисциплинарная архитектура рассуждения для системной инженерии, координации знаний и
@@ -83,12 +83,12 @@ scripts/            split_spec.py (регенерация), find_pattern.py (п�
 | 02 | Table of Contents | 0 |
 | 03 | FPF Readme | 12 |
 | 04 | Architectural Reference | 22 |
-| 05 | Part A — Kernel Architecture | 38 |
-| 06 | A.IV.A — Signature Stack & Boundary | 29 |
-| 07 | A.V — Constitutional Principles | 50 |
-| 08 | Part B — Trans-disciplinary Reasoning | 44 |
-| 09 | Part C — Kernel Extensions | 140 |
-| 10 | Part D — Ethics & Conflict | 6 |
+| 05 | Part A — Kernel Architecture | 39 |
+| 06 | A.IV.A — Signature Stack & Boundary | 37 |
+| 07 | A.V — Constitutional Principles | 52 |
+| 08 | Part B — Trans-disciplinary Reasoning | 45 |
+| 09 | Part C — Kernel Extensions | 155 |
+| 10 | Part D — Ethics & Conflict | 7 |
 | 11 | Part E — Constitution & Authoring | 71 |
 | 12 | Part F — Unification Suite | 24 |
 | 13 | Part G — SoTA Patterns Kit | 15 |
@@ -105,7 +105,7 @@ scripts/            split_spec.py (регенерация), find_pattern.py (п�
 | Engineering | SYSE, KCAE, SIE, CAD, MNT |
 | Foundational Thinking | MATH, MMP, PHY, CMP, NOT |
 | Human Capability Engineering | HCD, SOM |
-| Отдельные | PSDA, RMP, EXD, NSTD, IS, ECO, FDM, DTM, RHY, MDPE |
+| Отдельные | PSDA, RMP, EXD, NSTD, IS, ECO, FDM, DTM, RHY, MDPE, CONF, HLP |
 
 `dpfs/_index.md` — каталог upstream с описанием, над чем работает каждый фреймворк.
 
@@ -132,7 +132,7 @@ Splitter заменяет `sections/`, `dpfs/`, `library/` и `PATTERN-INDEX.md`
 
 Упаковка скилла и скрипты: MIT. Адаптировано из *FPF Library* Анатолия Левенчука — ядра *First
 Principles Framework (FPF)*, доменных фреймворков и документов библиотеки —
-[ailev/FPF](https://github.com/ailev/FPF), коммит источника `891e266e252832781c8ffc078cddff0eb0a77958`.
+[ailev/FPF](https://github.com/ailev/FPF), коммит источника `e63a5140c4c2a88a604bbf739677adb742bd0ecc`.
 Текст библиотеки распространяется под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); см.
 [область действия лицензии источника](https://github.com/ailev/FPF/blob/main/LICENSING.md). Изменения:
 публикации разделены на файлы секций с генерируемыми навигационными индексами, их ссылки переписаны на

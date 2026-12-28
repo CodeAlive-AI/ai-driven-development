@@ -50,7 +50,7 @@ A recurring service price may already include maintenance, response or replaceme
 #### EAM.8:4.3 - Reconcile horizon and ending
 
 
-Place the alternatives on a common service and analysis horizon. If their technical lives differ, describe the further work needed to cover that horizon or obtain an applicable value of remaining service. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
+Place the alternatives on a common service and analysis horizon. Where a technical life falls short, establish how service can continue to the required horizon. Where useful life remains, account for it on the applicable ending premise. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
 
 Distinguish the end of the study from the end of use. If the asset continues beyond the explicit account, account for the remaining value and support on the basis of that continued use. Equal remaining amounts may cancel in a comparison. If their possible difference is too small to alter the choice, a justified bound can settle it. Estimating the remaining value itself requires grounds for the amount requested. [FIN.7](../fin/20-fin-7---value-assets-and-the-corporation.md) develops valuation under a stated continued-use or disposal premise. If the asset will be withdrawn, use realizable proceeds and the dated cost of disconnection, disposal, closure or replacement service as applicable. Book value alone supplies neither answer. Do not add liquidation proceeds for resources whose continuing use is already included in the terminal value.
 
@@ -63,7 +63,7 @@ Use constant prices with a real discount rate, or a consistent current-price bas
 #### EAM.8:4.4 - Return comparable choices and their conditions
 
 
-Compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](19-eam-10---compare-engineered-asset-portfolio-combinations.md) can then combine them without losing a later funding need or counting shared work twice.
+When a comparison is due, compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](19-eam-10---compare-engineered-asset-portfolio-combinations.md) can then combine them without losing a later funding need or counting shared work twice.
 
 Return the alternatives needed for the requested decision. Showing one feasible way requires grounds for that policy. Recommending a best policy requires a comparison or other grounds covering the permitted choices. Obtain more diagnosis or costing when its attainable answer can change eligibility, preference or another part of the commission enough to justify its burden. If EAM.13 reports a change in duty, price or support, revise the affected policies and inform those who use them.
 

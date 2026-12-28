@@ -108,7 +108,7 @@ If a proposal is due, specify a first attempt that the available contributors ca
 
 Return what the mathematical inquiry asked for. A conjecture under development needs its basis and a worthwhile next operation. A verified counterexample can finish a request to decide whether a stated claim holds. An attainable new conjecture about a restricted class can then be worth proposing in its own right. If a characterization is due, identify the implication the counterexample settles and the part still to be established.
 
-Use B.5.QD and C.40.CD when several questions and ways must develop together. E.10.INT helps distinguish the interest of further possible work from surprise, fame or a search score. C.36.RP supplies retention of the reconstructible method when continuing capability is at stake. Obtain further observations or checking only when their possible outcomes can change the next move enough to justify the effort.
+Use B.5.QD and C.40.CD when several questions and ways must develop together. E.10.INT helps distinguish the interest of further possible work from surprise, fame or a search score. C.36.RP supplies retention of the reconstructible method when continuing capability is at stake. Perform any checks the task requires. For optional observations or checks, weigh what they could establish for the claim or the next step against their cost (C.11.DUA §4.2).
 
 ### MATH.23:5 - Archetypal Grounding
 
@@ -205,7 +205,7 @@ For the conjecture being developed:
 
 A result becomes material for developing another mathematical problem. A failure can yield a condition, a construction or a new object of study. A success can reveal a family of operations and a way to transfer the result.
 
-The method can stop with a well-formed conjecture and first attempt. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
+A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
 
 ### MATH.23:10 - Architectural Rationale
 

@@ -28,23 +28,29 @@ Use what the recipient contributed to decide whether a new explanation, a correc
 
 ### EXD.4:4 - Solution
 
+*What does the recipient need to explain or decide? → What could their reply mean here? → Which difference would change my response? → What can we establish together? → What remains for each of us to do?*
+
 #### EXD.4:4.1 - Offer a contribution tied to the current question
 
 Use the question and subject grounds already available. If the target remains uncertain, use [EXD.1](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) to identify the distinction that matters. Use [Obtain and Carry the Subject Explanation](03-exd-reference-3---obtain-and-carry-the-subject-explanation.md) when the proposed connection needs a derivation, causal account or other subject basis.
 
 For a new contribution, offer the claim with the ground, condition or correspondence needed for the inference. Match its detail to the task and the recipient’s preparation. A short derivation may suffice. A demonstration may need an intermediate step that the recipient can identify. In an existing exchange, identify what the participants supplied and whether its detail allowed the intended inference.
 
+Who has the next useful contribution? When participants need a connected argument, complete the part they can use together. When a response casts doubt on what they understood or what they wanted, take up that response before extending the argument. Either participant can change the course of the explanation (§5.1).
+
 Make the explanation accessible through an available channel. A pause, an editable example or access to the underlying account can help the recipient contribute. If a live exchange is unavailable, a one-way explanation can still supply the warranted account and its conditions. Give access to the fuller grounds when the recipient needs them.
 
 #### EXD.4:4.2 - Interpret the recipient's contribution in context
 
-Attend to what the contribution changes. “I could not hear the number,” “I do not see why you multiplied,” “I want a different average,” and “I understand, but I reject that policy” invite different responses.
+Start with the recipient’s actual words or actions. What could they have heard or seen? What did they make of it? Which premise, inference, purpose or decision do they question? Use the preceding exchange to identify the readings still possible. A person can understand a proposal and oppose it.
 
-Address the point the recipient raised. If a number was inaudible, restore access to it. If a step in the derivation is unclear, inspect the relation and how it was expressed. Examine a challenged premise against its subject grounds. If the intended use has changed, reconsider the question. Distinguish agreement or willingness to act from a response that shows understanding.
+Address the point they raised. Restore access to a missing contribution. For a disputed step, check both the relation and how it was expressed. Examine a challenged premise against its subject grounds. If the intended use has changed, reconsider the question. Treat understanding, agreement and willingness to act as separate conclusions.
 
-When a recipient says their concern was misrepresented, use their correction if it is clear. Recover the kind of work their question calls for and the reach of the explanation. Carry that work through in the reply. Merely naming where an earlier reply changed its subject answers a request to locate the change. Explaining why it recurs or helping change the practice requires a further contribution. If a consequential ambiguity remains, restate what you understood and invite correction. Identify what you agree on and what remains disputed or uncertain. Express genuine uncertainty without weakening a warranted claim merely to sound receptive. If the exchange is itself the obstacle, a different time or channel, a pause or closure can serve the explanatory purpose.
+When a recipient says their concern was misrepresented, use their correction if it is clear. Recover the kind of work their question calls for and the reach of the explanation. Carry that work through in the reply. What would the recipient still need to establish or change after this reply? If the reply only locates a difficulty, what evidence could explain it or guide a different response next time (§5.1)? If a consequential ambiguity remains, restate what you understood and invite correction. Identify what you agree on and what remains disputed or uncertain. Express genuine uncertainty without weakening a warranted claim merely to sound receptive. If the exchange is itself the obstacle, a different time or channel, a pause or closure can serve the explanatory purpose.
 
-If plausible readings would lead to different repairs, seek a distinguishing clue in the exchange or ask a focused question. “Which quantity should receive equal influence here?” can reveal a change of weighting target. “What sum does this group mean represent?” can reveal a missing mean-to-sum relation. If the available answer leaves the diagnosis open, state what remains uncertain.
+**Which question would help?** For each reading still possible, ask what you could say or do that would address the concern (§4.3). If one contribution serves them all, offer it. Otherwise find the difference on which the responses depend. Look for the recipient’s own account of that difference. If it is missing, ask them to describe the choice, the step they took or what they were trying to establish (§5).
+
+Try the replies your question could elicit. For each, keep every reading compatible with that reply and the earlier exchange. Can you now choose a contribution that works for all the readings left? If the same reply still fits incompatible needs, ask about the remaining difference when another question is worthwhile. A partial answer can narrow the difficulty. With no further answer, state what is established and what still depends on the recipient’s intended meaning. Do not attribute to them a step you supplied in the question.
 
 #### EXD.4:4.3 - Change the part that prevents the next useful move
 
@@ -61,41 +67,47 @@ Choose a further contribution when the exchange reveals a need for one.
 
 When help affects interpretation, identify what was available, what was supplied or used, and what the recipient contributed at each response. If the recipient repeats a step the explainer supplied, that shows what happened with the step available. To claim later independent use, examine performance under the corresponding conditions.
 
-Any participant can supply a missing relation or correct a claim. Check the contribution against the subject evidence. In a shared explanation, one participant may recover a record, another draw an inference and a third decide which account to issue. The completed account can settle the subject question. To establish who developed the reasoning or how the group produced it, follow those contributions through the exchange or other evidence of the work.
+If you are unsure what a response establishes, trace the last point of contact. Was a contribution offered, could the recipient perceive it and what did they take it to mean? Acknowledging the message can leave its interpretation open. To check understanding, invite a consequence in the recipient’s own terms or use one they have already supplied. Give them room to reject what they understand (§5).
+
+Any participant can supply a missing relation or correct a claim. Check the contribution against the subject evidence. To establish who developed the reasoning or how a group produced an account, trace each contribution from the grounds available to its author through the work that used it. The completed account can settle the subject question while that history remains open (§5).
 
 #### EXD.4:4.4 - Close with the result the exchange supports
 
-State what the exchange supports about the question and the conditions of that conclusion. Give access to the relevant source passage where needed. Identify any unresolved choice or missing connection. Use another inference or action when the evidence is insufficient, its outcome could distinguish the live possibilities and obtaining it is feasible and worthwhile.
+State what the exchange supports about the question and the conditions of that conclusion. Give access to the relevant source passage where needed. Identify any unresolved choice or missing connection. Carry out any required check. If the evidence is insufficient, consider another inference or action that could distinguish the live possibilities. Weigh the gain from optional work against its full cost.
 
-Conclude the exchange when the participants have addressed the commissioned work, including when the recipient understands the grounds and disagrees. Earlier correspondence may settle the subject question. If today's handover calls for discussing it with the incoming team, use what is known in that discussion. To report the team’s response, establish how it actually responded. For a learning task, select practice or a later independent case when the specific learning question and available evidence warrant it.
+Conclude when the exchange has addressed the commissioned work, including when the recipient understands and disagrees. Use earlier correspondence for what it establishes. Where the commission requires discussion with a new participant, bring the established grounds to that discussion and obtain the participant’s own response before reporting it. For a learning task, select practice or a later independent attempt when the specific learning question and available evidence warrant it.
 
-If the exchange ends with a gap, report the established part and the missing input. For example, “Both calculations are available. The report still needs a choice of which unit receives equal weight.”
+If a gap remains, give the supported part of the answer, the missing input or decision, and what resolving it would change (§5).
 
 ### EXD.4:5 - Archetypal Grounding
 
-When the listener changes the reporting purpose, the explainer must reconsider the calculation. With the same two groups the listener can follow what changes when each branch, instead of each person, has equal influence.
+**Which correction would help the listener?** If the listener says “I couldn’t hear the number,” restore it. If they say “I understand, but I reject that policy,” find out which choice they dispute. “I don’t see why you multiplied” calls for a different contribution from “I want a different average.” If they have only said “That average is wrong,” use §4.2 to decide what to ask.
 
-In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals.
+In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals. Suppose the explainer may share all the figures and both calculations below with the recipient and the incoming team, taking account of what each could infer using information already available to them.
 
 | Contribution | What it changes or establishes |
 | --- | --- |
-| Recipient: “Why is my average of 3 and 8 wrong?” | The live question concerns the difference between averaging two means and averaging all individuals. |
+| Recipient: “Why is my average of 3 and 8 wrong?” | The task gives us grounds to compare the two calculations. What the recipient meant to average remains open. |
 | Explainer: “For the average across all eight people, reconstruct the totals: 2 × 3 = 6 and 6 × 8 = 48. Then 54 / 8 = 6.75. Averaging the two means gives each group half the influence.” | Supplies the mathematical connection and the condition under which the stated answer applies. |
 | Recipient: “But for my branch report I want each branch to count equally, regardless of its number of people.” | Introduces a purpose and weighting rule that differ from the initial task. |
 | Explainer: “Then the mean of the branch means is (3 + 8) / 2 = 5.5. Label it as giving each branch equal weight. The 6.75 figure is the mean across individuals.” | Answers the revised question and retains the earlier result with its own condition. |
 | Recipient: “I will label 5.5 as the equally weighted branch-mean summary.” | The recipient identifies the statistic. Using it in place of a commissioned individual mean requires authority to change the report. The analyst may also present it as a separate answer. |
 
-The recipient asked a new weighting question. The result is 5.5 for equal influence per branch and 6.75 for equal weight per individual. Further detail on the pooled mean would answer the earlier question.
+Here the recipient supplied a new weighting rule. With equal influence per branch the answer is 5.5. With equal weight per individual it is 6.75. If the purpose had remained unclear, “What should have equal influence in the report?” would test for the change. “Every person” would retain the original purpose but leave open how the recipient used the means. “What sum does this group mean represent?” could then locate a missing step. A reply of “I didn’t hear how many people there were” still leaves that step untested.
 
 A different recipient says, “I still need the average across individuals, but I do not see why multiplying the count by the mean gives the total.” Use the definition of the mean to show why six values with mean eight sum to 48. If the learning question calls for a further attempt, ask for the total of four values with mean five. A response of 20 gives the correct total under the conditions of that exchange. The learner's working and the help used show which part of the calculation they supplied. For a claim about subsequent independent use, use evidence from that later condition.
 
-In advisory work, a recipient might say, “I understand why the assignment fits my present strengths. I prefer the course because I value its social setting.” The response identifies a different value that may affect the decision. If the request was to explain the recommendation, that explanation can end here.
+Suppose one participant recovers the group counts, another derives the total and a third decides which account to issue. Under §4.3 the published figure alone cannot tell us who supplied the reasoning. If the decision is still open, the team can say “Both calculations are available. We still need to decide which unit receives equal weight.” If a handover requires discussion with the incoming team, take both calculations to them and establish their response (§4.4).
+
+In advisory work, a recipient might say, “I understand why the assignment fits my present strengths. I prefer the course because I value its social setting.” The response identifies a different value that may affect the decision. If the request was to explain why the assignment fits, the exchange can end here. If the question was why the adviser preferred it to the course, recover the adviser’s grounds for that comparison or say what remains unknown.
 
 #### EXD.4:5.1 - Recover the concern before adding another explanation
 
 An engineer explains that a proposed service reduces response time from eight minutes to five. A colleague replies: “You keep treating my objection as resistance to speed. I need somebody available throughout the night.” The comparison of response times does not answer that staffing concern.
 
 Take up the correction the colleague supplied. “You need someone available throughout the night. Let’s look at who can take the call during each shift and at the handover.” Compare the coverage the colleague needs with the duty arrangement. That gives the colleague a way to accept the coverage, identify a gap or ask for a different arrangement.
+
+If asked where the conversation went off course, point to the substitution of speed for coverage. If asked why that substitution recurs, examine the grounds for it across the relevant exchanges. A request to change the practice calls for finding what would bring the staffing question into the next decision. Agree who will do that and check whether the question entered the decision. Use the correction in §4.2 to select the work the colleague actually requested.
 
 ### EXD.4:6 - Bias-Annotation
 
@@ -122,7 +134,7 @@ These criteria support conclusions about the exchange. Retention, transfer and a
 
 | Failure visible in the exchange | Repair |
 | --- | --- |
-| Repeating the original derivation after the recipient changes the statistic | Use the new weighting rule if it is clear, or clarify it where needed. Supply the result for that rule. |
+| Repeating the original derivation after the recipient changes the statistic | Use the new weighting rule if it is clear, or clarify it where needed. Can you give both averages, just one or neither? Check permission for this request. What could the recipient infer from your whole reply, including both figures if sent together, and other information available to them (EXD.1 §4.4, CONF.1 §4.3)? Supply the new result within those limits. Keep any earlier answer still due. |
 | Treating “yes” as proof of an inference the reply does not show | Use an existing response that shows the inference, or ask a focused question when its answer can change the conclusion. |
 | Correcting a recipient who understands the account but rejects its policy | Recover the decision or preference disagreement and return it to the appropriate work. |
 | Making an unsupported AI explanation more fluent | Check the facts or mechanism against a qualified source. Give the supported account and identify any unresolved premise. |
@@ -144,11 +156,11 @@ Identify the question before or during the exchange as needed. Check a proposed 
 
 The *Social Explainable AI* chapters on [Practices, §5.3](https://link.springer.com/chapter/10.1007/978-981-96-5290-7_5), [Incremental Communication, §§12.3.1–12.3.3](https://link.springer.com/chapter/10.1007/978-981-96-5290-7_12) and [Adaptation, §§13.2–13.3](https://link.springer.com/chapter/10.1007/978-981-96-5290-7_13) describe explaining through situated contributions that the participants can adjust together. §§4.1–4.4 apply this account to the question, each response and any needed repair. Claims about learning require evidence for the recipients and conditions at issue.
 
-[Fisher et al., 2022](https://link.springer.com/article/10.1007/s13218-022-00787-1) analyzed eleven natural consultations. They observed phases alternating and both sides contributing to how the exchange was organized. The observed variation rules out treating one fixed phase order as necessary across these exchanges. A preferred schedule for other consultations requires a separate comparison. Determining whether that organization improves understanding would require evidence of its effect.
+[Fisher et al., 2022](https://link.springer.com/article/10.1007/s13218-022-00787-1) found a common opening in eleven recorded consultations. The explainer began with a monologue. Monologue and dialogue alternated, but the phases varied in duration, when they occurred and who initiated them. A script assigning every transition to the explainer would miss some of these exchanges. In §4.1 either participant can make the next contribution. Choosing a preferred sequence for other consultations or claiming a gain in understanding requires further evidence.
 
-[Axelsson, Buschmeier and Skantze, 2022, §2](https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.744574/full) distinguish feedback about contact, perception, understanding and attitude. In §4.2 the context and content of the response help identify what an acknowledgement supports.
+[Axelsson, Buschmeier and Skantze, 2022, §2](https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.744574/full) distinguish feedback about contact, perception, understanding and attitude. We adapt these distinctions in §§4.2–4.3 to choose between restoring access, repairing an inference and examining a disagreement.
 
-[Fichtel et al., 2025, §§5–6](https://aclanthology.org/2025.sigdial-1.1/) found more co-constructive behavior with enhanced prompting in their Llama 3.1 70B study. The study found no statistically significant difference in mean objective understanding. The behavioral change and the understanding measure answer different questions about that interaction.
+[Fichtel et al., 2025, §§5.4 and 6.4–6.5, Table 3](https://aclanthology.org/2025.sigdial-1.1.pdf#page=8) found more co-constructive behavior with enhanced prompting in their Llama 3.1 70B study. They report no significant difference between settings on either overall measure of objective understanding in their rank tests. Similar averages concealed differences in how the scores were distributed. In §4.4 we therefore ask what the recipient understood and could do. More interaction alone cannot establish either a gain or its absence.
 
 [Yeomans et al., 2020](https://www.mikeyeomans.info/papers/receptiveness.pdf), Study 4 and §6.2, examined how acknowledgement and engagement in written messages affected perceived receptiveness, persuasiveness and intentions to collaborate. §4.2 uses a participant’s correction to identify the particular concern before adding a rebuttal. State genuine agreement, disagreement and uncertainty. The correctness of the account, the recipient’s understanding and later cooperation have their own grounds. Reconsider the response when the participant’s concern is still misrepresented.
 

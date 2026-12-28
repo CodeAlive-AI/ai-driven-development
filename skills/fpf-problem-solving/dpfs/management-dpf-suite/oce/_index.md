@@ -61,16 +61,16 @@ Search the Keywords & Search Queries column for a difficulty, subject, or result
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [OCE.1 - Identify the Changed Organization and Intended Contribution](23-oce-1---identify-the-changed-organization-and-intended-contr.md) | Stable | *Keywords:* change focus, organization boundary, enterprise, internal enterprise, extended enterprise, shared service, product use. *Question:* Which organization are we creating or changing, and which contributions and obligations should guide its design? | FPF A.1.SCR, A.1.CSD, A.15.6 |
 | 2 | [OCE.2 - Recover Current Organization Work and Arrangement](24-oce-2---recover-current-organization-work-and-arrangement.md) | Stable | *Keywords:* current organization, actual Work, formal and informal arrangements. *Question:* How does the organization get work done, and which relations support or obstruct it? | OCE.1; FPF A.22, A.2.1, A.13, A.15.1 |
-| 3 | [OCE.3 - Generate and Compare Organization Concepts](25-oce-3---generate-and-compare-organization-concepts.md) | Stable | *Keywords:* organization concepts, alternatives, coordination, independent decisions, economic mandate, initiative. *Questions:* Which materially different organization concepts are worth comparing? What authority, preparation and support let participants make independent decisions whose contributions remain usable together? | OCE.1, OCE.2; FPF A.22, C.17, conditional C.18, C.11 |
+| 3 | [OCE.3 - Generate and Compare Organization Concepts](25-oce-3---generate-and-compare-organization-concepts.md) | Stable | *Keywords:* organization concepts, new service, professional roles, alternatives, coordination, independent decisions, economic mandate, initiative. *Questions:* Which roles does a new service need? Which ways of organizing them are worth comparing? What authority, preparation and support let participants make independent decisions whose contributions remain usable together? | OCE.1, OCE.2; FPF A.22, C.17, conditional C.18, C.11 |
 
 **Part II - Design Organization Relations and Work Arrangements**
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 4 | [OCE.4 - Design an Organization's Contribution Architecture](26-oce-4---design-an-organization-s-contribution-architecture.md) | Stable | *Keywords:* contribution architecture, specialization, boundary crossings. *Question:* How should contributions be distributed and connected across specialization boundaries? | OCE.1-OCE.3; FPF A.22, C.30, C.32.PAD |
+| 4 | [OCE.4 - Design an Organization's Contribution Architecture](26-oce-4---design-an-organization-s-contribution-architecture.md) | Stable | *Keywords:* contribution architecture, specialization, organizational units, boundary crossings. *Questions:* Which units, if any, should we form? How should contributions be distributed and connected across specialization boundaries? | OCE.1-OCE.3; FPF A.22, C.30, C.32.PAD |
 | 5 | [OCE.5 - Define Organization Positions](27-oce-5---define-organization-positions.md) | Stable | *Keywords:* institutional position, vacancy, continuity. *Question:* Is a stable organization position needed, and what establishes its identity? | OCE.1; conditional OCE.4; FPF A.2.1, A.6.REL |
 | 6 | [OCE.6 - Establish Holder Assignments and Enabling Relations for Organization Change](28-oce-6---establish-holder-assignments-and-enabling-relations.md) | Stable | *Keywords:* assignment, holder, authority, access, responsibility. *Question:* Who is assigned to contribute, with what authority and access, and which enabling relations are missing? | OCE.4; conditional OCE.5; FPF A.2.1, A.2.2, A.6.REL |
-| 7 | [OCE.7 - Coordinate Product-or-Service and Organization Architecture Decisions](29-oce-7---coordinate-product-or-service-and-organization-archi.md) | Stable | *Keywords:* product and organization architecture, Conway, alignment, mismatch. *Question:* How should the two architecture decisions constrain one another, including an intentional mismatch? | OCE.3, OCE.4; FPF C.30, C.32.CONWAY, C.32.PAD |
+| 7 | [OCE.7 - Coordinate Product-or-Service and Organization Architecture Decisions](29-oce-7---coordinate-product-or-service-and-organization-archi.md) | Stable | *Keywords:* product and organization architecture, Conway, alignment, mismatch. *Question:* Which designs might the division of work exclude? What should the owners change together or deliberately keep different? | OCE.3, OCE.4; FPF C.30, C.32.CONWAY, C.32.PAD |
 | 8 | [OCE.8 - Compare Human, AI, Robotic, and Provider Arrangements for the Same Organizational Work Result](30-oce-8---compare-human-ai-robotic-and-provider-arrangements-f.md) | Stable | *Keywords:* train, hire, provider, AI, robot, hybrid, whole work arrangement. *Question:* Which complete arrangement enables participants to obtain the same bounded result? | OCE.1-OCE.3; FPF A.15.8, A.2.2, E.23.CDI, C.38, C.11 |
 
 **Part III - Realize Change While Work Continues**
@@ -80,7 +80,7 @@ Search the Keywords & Search Queries column for a difficulty, subject, or result
 | 9 | [OCE.9 - Realize a Bounded Organization-Capability Increment](31-oce-9---realize-a-bounded-organization-capability-increment.md) | Stable | *Keywords:* capability increment, representative work, integration, exception return. *Question:* How can the organization obtain the selected contribution beyond an isolated demonstration? | decision from OCE.4 or OCE.8; OCE.6; qualified integration, learning and service results |
 | 10 | [OCE.10 - Choose a Response to Participation or Working Culture Difficulties in the Target Organization](32-oce-10---choose-a-response-to-participation-or-working-cultu.md) | Stable | *Keywords:* participation, resistance, working culture, intervention. *Question:* Why is a needed contribution not occurring, and what response is warranted by the available evidence? | OCE.6; applicable results from HCD.1, HCD.3 and HCD.4, or direct professional results; C.36; conditional C.28 |
 | 11 | [OCE.11 - Coordinate Organization-Change Work with Continuing Service](33-oce-11---coordinate-organization-change-work-with-continuing.md) | Stable | *Keywords:* continuing service, capacity, dual operation, recovery, hand-back. *Question:* How can change work overlap with service without breaching its protected conditions? | C.32.MWA.PP; applicable OPS admission, resource and service results; OPS.11.1, OPS.19, OCE.8 and OCE.16 as needed; direct protection results |
-| 12 | [OCE.18 - Arrange Capability Development and Receiving Work in an Organizational Transition](34-oce-18---arrange-capability-development-and-receiving-work-i.md) | Stable | *Keywords:* receiving work, career transition, qualified preparation, shared obligations, later use, appointment. *Question:* How can a person prepare for and use a new work contribution while the organization supplies the opportunity and preserves continuing commitments? | HCD capability-development and support Methods; OCE.6, OCE.9 and OCE.11; Leadership for a missing leadership contribution |
+| 12 | [OCE.18 - Arrange Capability Development and Receiving Work in an Organizational Transition](34-oce-18---arrange-capability-development-and-receiving-work-i.md) | Stable | *Keywords:* receiving work, career transition, qualified preparation, shared obligations, later use, appointment. *Questions:* How can someone prepare for a new role and get a chance to do the work while we keep existing commitments? Can a colleague get ready to take over without giving away the answer (§4.2)? | HCD capability-development and support Methods; OCE.6, OCE.9 and OCE.11; Leadership for a missing leadership contribution |
 
 **Part IV - Observe Consequences and Revise the Organization**
 
@@ -112,7 +112,7 @@ The cases are constructed illustrations. Their authority, service, learning and 
 - **Situation:** A new unit, shared service or outsourced reorganization is proposed, but its structure and budget are clearer than the products and uses it must support.
 - **Question:** What must this organization be able to provide, who can make the necessary decisions, and what finite result can its change project accept?
 - **First useful result or blocker:** A bounded organization-change focus with the relevant product uses, obligations, capability and local acceptance; or the specific product, authority or evidence question still open.
-- **Start with:** [OCE.1:4.1.1](23-oce-1---identify-the-changed-organization-and-intended-contr.md#oce1411---derive-the-organization-change-focus-from-product-use) for that focus. Use [OCE.3:4.1.1.2](25-oce-3---generate-and-compare-organization-concepts.md#oce34112---make-an-economic-mandate-work-through-actual-authority) when economic authority changes the arrangement. The [shared-laboratory case](25-oce-3---generate-and-compare-organization-concepts.md#oce354---keep-two-product-lines-in-a-shared-laboratory-decision) shows a resource conflict resolved without erasing either product.
+- **Start with:** [OCE.1:4.1.1](23-oce-1---identify-the-changed-organization-and-intended-contr.md#oce1411---derive-the-organization-change-focus-from-product-use) for that focus. If the service does not yet exist, [find the roles each way of providing it would require](25-oce-3---generate-and-compare-organization-concepts.md#oce3411---derive-an-organizational-combination). Use [OCE.3:4.1.1.2](25-oce-3---generate-and-compare-organization-concepts.md#oce34112---make-an-economic-mandate-work-through-actual-authority) when economic authority changes the arrangement. The [shared-laboratory case](25-oce-3---generate-and-compare-organization-concepts.md#oce354---keep-two-product-lines-in-a-shared-laboratory-decision) shows a resource conflict resolved without erasing either product. If the unit could deliver the current design but nobody can propose a different one, try [OCE.7 §4.0](29-oce-7---coordinate-product-or-service-and-organization-archi.md#oce740---one-first-paired-decision) before fixing the division of work.
 - **Stop or return:** Reuse an adequate existing focus. A routine capacity decision can finish in Operations; enter organization design only when a changed arrangement is needed. When a new contractor or contract supplies the same organizational work, retain the requirements of the products that work still serves.
 
 ### OCE-PUMPWORKS - Compare weekly AI-inspection work arrangements while service continues
@@ -220,39 +220,39 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [OCE.1 - Identify the Changed Organization and Intended Contribution](23-oce-1---identify-the-changed-organization-and-intended-contr.md) (212 lines)
 - [OCE.2 - Recover Current Organization Work and Arrangement](24-oce-2---recover-current-organization-work-and-arrangement.md) (210 lines)
-- [OCE.3 - Generate and Compare Organization Concepts](25-oce-3---generate-and-compare-organization-concepts.md) (367 lines)
+- [OCE.3 - Generate and Compare Organization Concepts](25-oce-3---generate-and-compare-organization-concepts.md) (395 lines)
 
 ### Part II - Design Organization Relations and Work Arrangements
 
-- [OCE.4 - Design an Organization's Contribution Architecture](26-oce-4---design-an-organization-s-contribution-architecture.md) (224 lines)
+- [OCE.4 - Design an Organization's Contribution Architecture](26-oce-4---design-an-organization-s-contribution-architecture.md) (247 lines)
 - [OCE.5 - Define Organization Positions](27-oce-5---define-organization-positions.md) (222 lines)
 - [OCE.6 - Establish Holder Assignments and Enabling Relations for Organization Change](28-oce-6---establish-holder-assignments-and-enabling-relations.md) (214 lines)
-- [OCE.7 - Coordinate Product-or-Service and Organization Architecture Decisions](29-oce-7---coordinate-product-or-service-and-organization-archi.md) (222 lines)
+- [OCE.7 - Coordinate Product-or-Service and Organization Architecture Decisions](29-oce-7---coordinate-product-or-service-and-organization-archi.md) (274 lines)
 - [OCE.8 - Compare Human, AI, Robotic, and Provider Arrangements for the Same Organizational Work Result](30-oce-8---compare-human-ai-robotic-and-provider-arrangements-f.md) (299 lines)
 
 ### Part III - Realize Change While Work Continues
 
-- [OCE.9 - Realize a Bounded Organization-Capability Increment](31-oce-9---realize-a-bounded-organization-capability-increment.md) (219 lines)
-- [OCE.10 - Choose a Response to Participation or Working Culture Difficulties in the Target Organization](32-oce-10---choose-a-response-to-participation-or-working-cultu.md) (191 lines)
+- [OCE.9 - Realize a Bounded Organization-Capability Increment](31-oce-9---realize-a-bounded-organization-capability-increment.md) (229 lines)
+- [OCE.10 - Choose a Response to Participation or Working Culture Difficulties in the Target Organization](32-oce-10---choose-a-response-to-participation-or-working-cultu.md) (212 lines)
 - [OCE.11 - Coordinate Organization-Change Work with Continuing Service](33-oce-11---coordinate-organization-change-work-with-continuing.md) (213 lines)
-- [OCE.18 - Arrange Capability Development and Receiving Work in an Organizational Transition](34-oce-18---arrange-capability-development-and-receiving-work-i.md) (192 lines)
+- [OCE.18 - Arrange Capability Development and Receiving Work in an Organizational Transition](34-oce-18---arrange-capability-development-and-receiving-work-i.md) (235 lines)
 
 ### Part IV - Observe Consequences and Revise the Organization
 
-- [OCE.13 - Observe and Compare Organization-Change Consequences](35-oce-13---observe-and-compare-organization-change-consequence.md) (228 lines)
+- [OCE.13 - Observe and Compare Organization-Change Consequences](35-oce-13---observe-and-compare-organization-change-consequence.md) (247 lines)
 - [OCE.14 - Decide Whether and How to Revise the Organization from Qualified Results](36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md) (255 lines)
 
 ### Part V - Sustain Methods, Cross-Change Coordination, and OCE Practice
 
 - [OCE.15 - Choose, Develop, or Refresh Organization-Change Methods](37-oce-15---choose-develop-or-refresh-organization-change-metho.md) (261 lines)
-- [OCE.16 - Reconcile Simultaneous Organization-Change Work](38-oce-16---reconcile-simultaneous-organization-change-work.md) (230 lines)
+- [OCE.16 - Reconcile Simultaneous Organization-Change Work](38-oce-16---reconcile-simultaneous-organization-change-work.md) (247 lines)
 - [OCE.17 - Continue and Renew Organization-Change Engineering Practice](39-oce-17---continue-and-renew-organization-change-engineering.md) (237 lines)
 
 ### Cross-Pattern Application
 
-- [OCE.Application:1 - APP-OCE-01 - PumpWorks weekly AI-inspection releases](40-oce-application-1---app-oce-01---pumpworks-weekly-ai-inspect.md) (57 lines)
+- [OCE.Application:1 - APP-OCE-01 - PumpWorks weekly AI-inspection releases](40-oce-application-1---app-oce-01---pumpworks-weekly-ai-inspect.md) (65 lines)
 - [OCE.Application:2 - APP-OCE-02 - Public hospital emergency-flow change](41-oce-application-2---app-oce-02---public-hospital-emergency-f.md) (20 lines)
-- [OCE.Application:3 - APP-OCE-03 - Distributed member-governed standards association](42-oce-application-3---app-oce-03---distributed-member-governed.md) (20 lines)
+- [OCE.Application:3 - APP-OCE-03 - Distributed member-governed standards association](42-oce-application-3---app-oce-03---distributed-member-governed.md) (21 lines)
 - [OCE.Application:4 - APP-OCE-04 - OCE practice across a practitioner population](43-oce-application-4---app-oce-04---oce-practice-across-a-pract.md) (6 lines)
 - [OCE.Application:End](44-oce-application-end.md) (3 lines)
 

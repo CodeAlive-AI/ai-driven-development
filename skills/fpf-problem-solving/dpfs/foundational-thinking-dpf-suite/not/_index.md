@@ -49,28 +49,30 @@ To cite this edition: Anatoly Levenchuk, *Notational Engineering DPF*, [FPF Libr
 | 1 | [NOT.1 - Choose the Distinctions and Operations a Notation Must Support](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md) | Stable | notation design; reader operation; consequential distinction; expression gallery; requirement. What must a reader distinguish, infer or change using this notation? | C.2.8 for recovered structure; A.6.3.RT.OE for an expression under available rules; NOT.2/.3/.7 for construction and repair. |
 | 2 | [NOT.2 - Define Expression Rules for Recoverable Binding and Composition](11-not-2---define-expression-rules-for-recoverable-binding-and.md) | Stable | syntax; grammar; grouping; binding; scope; reference; composition. Which rules let users form expressions and recover their grouping, name bindings and connections? | NOT.1 for the operation; A.6.3.RT for relation and expression distinctions; NOT.3/.4 and CMP.12 for interpretation and transformation. |
 | 3 | [NOT.3 - Give Expressions an Operative Interpretation](12-not-3---give-expressions-an-operative-interpretation.md) | Stable | semantics; interpretation; tacit operation; diagram reading; consequence; evaluator. Which operations let a prepared reader obtain a result from these signs? | NOT.2 for formed expressions; MATH.18 for mathematical interpretation; CMP.12 when an effective interpreter is needed. |
-| 4 | [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](13-not-4---construct-transformations-of-expressions-that-preser.md) | Stable | rewrite; substitution; graph transformation; side condition; preserved observation; equality saturation. Which expression changes preserve the receiving use, and under what conditions? | NOT.2/.3 for binding and meaning; MATH.17/.18 for composition and interpretation; CMP.12 for executable transformation. |
+| 4 | [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](13-not-4---construct-transformations-of-expressions-that-preser.md) | Stable | rewrite; substitution; graph transformation; side condition; preserved observation; equality saturation. Can I replace this part in context or postpone a repeated correction? | NOT.2/.3 for binding and meaning; MATH.17/.18 for composition and interpretation; CMP.12 for executable transformation. |
 
 ## Part B - Translate, combine and improve notations
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [NOT.5 - Translate between Notations while Tracking Lost Distinctions](14-not-5---translate-between-notations-while-tracking-lost-dist.md) | Stable | translation; abstraction; many-to-one mapping; information loss; complement; round trip. What can the receiver recover, and which discarded distinctions must accompany the translation? | NOT.3 for the interpretation; MATH.2/.7/.18 for identification and preserved relations; NOT.6 for continued joint use. |
-| 2 | [NOT.6 - Coordinate Complementary Representations through Shared References](15-not-6---coordinate-complementary-representations-through-sha.md) | Stable | multiple representations; shared reference; linked view; synchronization; update intent; constraint conflict. Which correspondences let readers combine results and propagate an intended change between representations? | NOT.5 for translation limits; MATH.18 and C.29 for correspondence; C.37.MP when representations describe a working method. |
+| 1 | [NOT.5 - Translate between Notations while Tracking Lost Distinctions](14-not-5---translate-between-notations-while-tracking-lost-dist.md) | Stable | translation; abstraction; many-to-one mapping; information loss; complement; round trip. Which answers, arguments and operations survive translation? What must I keep for a later request? | NOT.3 for the interpretation; MATH.2/.7/.18 for identification and preserved relations; NOT.6 for continued joint use. |
+| 2 | [NOT.6 - Coordinate Complementary Representations through Shared References](15-not-6---coordinate-complementary-representations-through-sha.md) | Stable | multiple representations; shared reference; linked view; synchronization; update intent; constraint conflict. Do we still need both views? How do I combine views, recover the intended edit and preserve independent observations? | NOT.5 for translation limits; MATH.18 and C.29 for correspondence; C.37.MP when representations describe a working method. |
 | 3 | [NOT.7 - Redesign a Notation around the Reader's Difficult Operations](16-not-7---redesign-a-notation-around-the-reader-s-difficult-op.md) | Stable | notation redesign; cognitive dimensions; dependency; editing burden; preparation; comparison. Which change makes the difficult operation easier, and where does it move effort? | NOT.1–.6 for requirements and operative rules; C.2.8, EXD and HCD for recovery, explanation and capability questions. |
-| 4 | [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](17-not-8---construct-temporal-or-embodied-notation-with-a-readi.md) | Stable | temporal notation; embodied notation; rhythm; gesture; frame; segmentation; replay; enactment. How can order, duration or movement be expressed with a usable reading procedure? | NOT.1–.7 for design and interpretation; CMP.12 for an effective interpreter; B.5.MPC for physical realization. |
+| 4 | [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](17-not-8---construct-temporal-or-embodied-notation-with-a-readi.md) | Stable | temporal notation; embodied notation; rhythm; gesture; frame; segmentation; replay; enactment. How can I record and read movement or rhythm in time to act? When may I give a cue? | NOT.1–.7 for design and interpretation; CMP.12 for an effective interpreter; B.5.MPC for physical realization. |
 
 # Notational Engineering - Readme
 
 A notation should let its users do something with an expression: derive a consequence, follow a dependency, change an assumption or instruct another performer. The methods in this language connect that work to the expression's structure and interpretation, then help carry the result between forms and through changes. They apply to symbolic, graphical, verbal, gestural and executable expressions. The subject practice supplies what the expressed distinctions mean and which consequences matter.
 
-Bring the work the reader must do and what they will have in hand. An existing expression can locate a reading or editing difficulty. When you are designing a notation from scratch, start from the items the reader will work on and the result they must obtain. Vary how the items are assembled or used, and see which differences a sign or a combination of signs must let the reader recover. Obtain needed subject knowledge from a collaborator where appropriate. Keep conventions that already work. A.6.3.RT.OE supports constructing an expression under adequate existing rules.
+Bring the work the reader must do and what they will have in hand. An existing expression can locate a reading or editing difficulty. When you are designing a notation from scratch, start from the items the reader will work on and the result they must obtain. Vary how the items are assembled or used, and see which differences a sign or a combination of signs must let the reader recover. Obtain needed subject knowledge from a collaborator where appropriate. Keep conventions that already work. If several forms work, [is each worth keeping?](15-not-6---coordinate-complementary-representations-through-sha.md) A.6.3.RT.OE supports constructing an expression under adequate existing rules.
 
 You can ask an assisting agent, “Explain this and give me your comments in the language of my work, without framework jargon.” For an existing expression, ask for the reading or change and the convention that supports it. If the task is to develop a notation, a capable designer or service can choose the signs, their referents and the operations readers need. Identify what it developed and what the recipient still has to interpret or decide. To practise choosing the conventions yourself, bring the recipient's task and try a representation before requesting a design. Ask the agent to find what a reader could miss with that representation under the actual conditions of use.
 
 ## Practical entries
 
 These selected connections show how results pass between methods. Enter where the difficulty occurs and stop when the needed result is available. The Table of Contents and each pattern's `Use this when` provide direct access for other questions. The [Architectural Reference](_index.md#notational-engineering-dpf-architectural-reference) explains the repertoire and develops the first connection in greater detail.
+
+When shortening a calculation or a score, find the first point at which someone might need the missing detail. For a familiar step on the shortened record, try [NOT.4 §4.3](13-not-4---construct-transformations-of-expressions-that-preser.md#not443---establish-where-replacement-preserves-the-needed-consequence). For a new way to do the work from what remains, try [NOT.5 §4.4](14-not-5---translate-between-notations-while-tracking-lost-dist.md#not544---expose-distinctions-the-target-collapses). If several people can change the record, first establish which change each meant ([NOT.6 §4.5](15-not-6---coordinate-complementary-representations-through-sha.md#not645---propagate-the-intended-change-and-expose-conflicts)).
 
 ### NT-CHANGE-TOGETHER - Carry a changed request through several representations
 
@@ -120,7 +122,7 @@ This connection applies whenever changing medium or reader can remove references
 
 ## Continue with the contribution the work needs
 
-A notation can support thinking by keeping an assumption, dependency or alternative available for another operation. It can support methodology by making the descriptions of a working method usable together. When those descriptions serve different users, [FPF C.37.MP - Maintain a Method Representation Profile](../../../sections/09-part-c---kernel-extension-specifications/95-c-37-mp---maintain-a-method-representation-profile.md) selects and relates the claims those uses need; NOT.6 constructs their notational correspondence.
+A notation can support thinking by keeping an assumption, dependency or alternative available for another operation. It can support methodology by making the descriptions of a working method usable together. When those descriptions serve different users, [FPF C.37.MP - Maintain a Method Representation Profile](../../../sections/09-part-c---kernel-extension-specifications/100-c-37-mp---maintain-a-method-representation-profile.md) selects and relates the claims those uses need; NOT.6 constructs their notational correspondence.
 
 A missing inference belongs to the mathematical, physical, computational or other subject method that supplies it. A reader who lacks an available operation may need explanation or capability development. Change the notation when its form, references or interpretation cause the difficulty; obtain the other contribution when that is what prevents the next result.
 
@@ -135,7 +137,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [NOT.Reference:1 - Problem frame and the work of designing a notation](01-not-reference-1---problem-frame-and-the-work-of-designing-a.md) (10 lines)
 - [NOT.Reference:2 - Forces that shape the choice](02-not-reference-2---forces-that-shape-the-choice.md) (13 lines)
-- [NOT.Reference:3 - The methods and their connections](03-not-reference-3---the-methods-and-their-connections.md) (22 lines)
+- [NOT.Reference:3 - The methods and their connections](03-not-reference-3---the-methods-and-their-connections.md) (32 lines)
 - [NOT.Reference:4 - Worked connection - A formula, graph and table must change together](04-not-reference-4---worked-connection---a-formula-graph-and-ta.md) (40 lines)
 - [NOT.Reference:5 - Conditions of use, checks and recurring failures](05-not-reference-5---conditions-of-use-checks-and-recurring-fai.md) (12 lines)
 - [NOT.Reference:6 - Consequences and Architectural Rationale](06-not-reference-6---consequences-and-architectural-rationale.md) (12 lines)
@@ -145,14 +147,14 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part A - Design what can be expressed and done
 
-- [NOT.1 - Choose the Distinctions and Operations a Notation Must Support](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md) (193 lines)
+- [NOT.1 - Choose the Distinctions and Operations a Notation Must Support](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md) (210 lines)
 - [NOT.2 - Define Expression Rules for Recoverable Binding and Composition](11-not-2---define-expression-rules-for-recoverable-binding-and.md) (222 lines)
-- [NOT.3 - Give Expressions an Operative Interpretation](12-not-3---give-expressions-an-operative-interpretation.md) (188 lines)
-- [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](13-not-4---construct-transformations-of-expressions-that-preser.md) (203 lines)
+- [NOT.3 - Give Expressions an Operative Interpretation](12-not-3---give-expressions-an-operative-interpretation.md) (195 lines)
+- [NOT.4 - Construct Transformations of Expressions That Preserve Their Use](13-not-4---construct-transformations-of-expressions-that-preser.md) (236 lines)
 
 ### Part B - Translate, combine and improve notations
 
-- [NOT.5 - Translate between Notations while Tracking Lost Distinctions](14-not-5---translate-between-notations-while-tracking-lost-dist.md) (225 lines)
-- [NOT.6 - Coordinate Complementary Representations through Shared References](15-not-6---coordinate-complementary-representations-through-sha.md) (192 lines)
-- [NOT.7 - Redesign a Notation around the Reader's Difficult Operations](16-not-7---redesign-a-notation-around-the-reader-s-difficult-op.md) (209 lines)
-- [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](17-not-8---construct-temporal-or-embodied-notation-with-a-readi.md) (204 lines)
+- [NOT.5 - Translate between Notations while Tracking Lost Distinctions](14-not-5---translate-between-notations-while-tracking-lost-dist.md) (265 lines)
+- [NOT.6 - Coordinate Complementary Representations through Shared References](15-not-6---coordinate-complementary-representations-through-sha.md) (214 lines)
+- [NOT.7 - Redesign a Notation around the Reader's Difficult Operations](16-not-7---redesign-a-notation-around-the-reader-s-difficult-op.md) (223 lines)
+- [NOT.8 - Construct Temporal or Embodied Notation with a Reading Procedure](17-not-8---construct-temporal-or-embodied-notation-with-a-readi.md) (232 lines)

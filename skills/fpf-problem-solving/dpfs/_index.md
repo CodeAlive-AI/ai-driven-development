@@ -1,6 +1,6 @@
 # Domain Principle Frameworks
 
-**Find a field's methods for the result you need.** These 36 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development.
+**Find a field's methods for the result you need.** These 38 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development.
 
 Together with FPF Core, these domain frameworks can provide the repertoire for a **shared human–AI culture of thinking and acting**, oriented toward open-ended development. Each field contributes its own methods and standards of judgement. Participants select and connect them for their work, develop the capabilities they need, and return useful improvements to the shared repertoire. The [Library Architectural Reference](../library/reference/02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference13---a-canon-for-shared-humanai-culture) explains this cultural use.
 
@@ -19,29 +19,31 @@ A Suite brings together constituent disciplines and explains how their knowledge
 
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.353 |
-| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 202 | 5.932 |
-| [Foundational Thinking](foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.106 |
-| [Human Capability Engineering](human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.356 |
+| [Engineering](engineering-dpf-suite/_index.md) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 101 | 3.654 |
+| [Management](management-dpf-suite/_index.md) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 206 | 6.650 |
+| [Foundational Thinking](foundational-thinking-dpf-suite/_index.md) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.297 |
+| [Human Capability Engineering](human-capability-engineering-dpf-suite/_index.md) | Human learning and somatic change, connected to capability in later work. | 2 | 35 | 1.477 |
 
 For a goal or OKR question, open [GOALS](management-dpf-suite/goals/_index.md) directly within Management. Its complete language includes organizational OKR/CFR, human professional goals and AI work.
 
 ## Further domain frameworks
 
-These ten standalone frameworks have their own files here. A shared folder groups publications; a Suite connects the knowledge and practices of a composite discipline.
+These twelve standalone frameworks have their own files here. A shared folder groups publications; a Suite connects the knowledge and practices of a composite discipline.
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Decision Design (PSDA)](psda/_index.md) · [Markdown](psda/_index.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 19 | 0.861 |
-| [Research Method Practice (RMP)](rmp/_index.md) · [Markdown](rmp/_index.md) | Frame and design research, obtain and criticize evidence, synthesize sources and return a warranted knowledge claim. Choose units and comparisons to suit the question. Design studies that can challenge one another. | 12 | 0.621 |
-| [Explanation Design (EXD)](exd/_index.md) · [Markdown](exd/_index.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.208 |
-| [Narrativization and Narrative Studies (NSTD)](nstd/_index.md) · [Markdown](nstd/_index.md) | Develop and interpret factual, hypothetical or fictional narratives. For a commissioned explanation, connect the subject grounds to what readers can infer or decide as the narrative unfolds. | 10 | 0.440 |
-| [Implementation Facilitation (IS)](is/_index.md) · [Markdown](is/_index.md) | Help participants introduce, adapt or continue a practice under local conditions. Arrange support they can use and help them develop their capacity to lead future changes when that is their aim. | 7 | 0.216 |
-| [Economic Reasoning and Coordination (ECO)](eco/_index.md) · [Markdown](eco/_index.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 10 | 0.158 |
-| [Financial Domain Modeling (FDM)](fdm/_index.md) · [Markdown](fdm/_index.md) | Model financial positions, rights and obligations. Derive conditional contract flows, assess funds available by a due date, and establish what occurred or what incomplete records still determine. | 5 | 0.122 |
-| [Defense and Transmission Modeling (DTM)](dtm/_index.md) · [Markdown](dtm/_index.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.166 |
-| [Embodied Rhythmics (RHY)](rhy/_index.md) · [Markdown](rhy/_index.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.304 |
-| [Music and Dance Practice Engineering (MDPE)](mdpe/_index.md) · [Markdown](mdpe/_index.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.134 |
+| [Decision Design (PSDA)](psda/_index.md) · [Markdown](psda/_index.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 20 | 0.960 |
+| [Research Method Practice (RMP)](rmp/_index.md) · [Markdown](rmp/_index.md) | Frame and design research, obtain and criticize evidence, synthesize sources and return a warranted knowledge claim. Choose units and comparisons to suit the question. Design studies that can challenge one another. | 12 | 0.688 |
+| [Explanation Design (EXD)](exd/_index.md) · [Markdown](exd/_index.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.232 |
+| [Narrativization and Narrative Studies (NSTD)](nstd/_index.md) · [Markdown](nstd/_index.md) | Develop and interpret factual, hypothetical or fictional narratives. For a commissioned explanation, connect the subject grounds to what readers can infer or decide as the narrative unfolds. | 10 | 0.475 |
+| [Implementation Facilitation (IS)](is/_index.md) · [Markdown](is/_index.md) | Help participants introduce, adapt or continue a practice under local conditions. Arrange support they can use and help them develop their capacity to lead future changes when that is their aim. | 7 | 0.238 |
+| [Economic Reasoning and Coordination (ECO)](eco/_index.md) · [Markdown](eco/_index.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 11 | 0.212 |
+| [Financial Domain Modeling (FDM)](fdm/_index.md) · [Markdown](fdm/_index.md) | Model financial positions, rights and obligations. Derive conditional contract flows, assess funds available by a due date, and establish what occurred or what incomplete records still determine. | 5 | 0.160 |
+| [Defense and Transmission Modeling (DTM)](dtm/_index.md) · [Markdown](dtm/_index.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.191 |
+| [Confidentiality Design (CONF)](conf/_index.md) · [Markdown](conf/_index.md) | Keep a fact from being inferred from the work itself while preserving the means to do and check it. Reconsider what can be protected when a participant leaves. | 2 | 0.024 |
+| [Health and Life Participation (HLP)](hlp/_index.md) · [Markdown](hlp/_index.md) | Preserve, restore or develop an ability to take part. Relate a change in activity or support to health, recovery and prevention, including outcomes lost to follow-up. | 3 | 0.036 |
+| [Embodied Rhythmics (RHY)](rhy/_index.md) · [Markdown](rhy/_index.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.368 |
+| [Music and Dance Practice Engineering (MDPE)](mdpe/_index.md) · [Markdown](mdpe/_index.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.187 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. Suite totals sum their constituent frameworks and exclude the separate Suite Reference.
 
@@ -49,7 +51,7 @@ These ten standalone frameworks have their own files here. A shared folder group
 
 Suppose a group choosing between two proposals needs a research finding, a local model and an explanation of how the model bears on the choice. A published finding may already apply. A modeling text may give a method that still needs local observations. An existing explanation may give the group the grounds it needs before the choice. For an undertaking to explain the grounds at a meeting, arrange for the speaker and the evidence in time. Afterwards establish whether the agreed speaker gave that explanation there. Use the relevant publications for what is still needed to make the choice or fulfil the undertaking.
 
-When the purpose is to expand an agent's capabilities and continue to further attainable problems, use [Core's connected development method (C.40.OD)](../sections/09-part-c---kernel-extension-specifications/124-c-40-od---construct-and-continue-open-ended-development.md) with the relevant domain methods. The particular changes needed by a person, AI, team or organization differ.
+When the purpose is to expand an agent's capabilities and continue to further attainable problems, use [Core's connected development method (C.40.OD)](../sections/09-part-c---kernel-extension-specifications/134-c-40-od---construct-and-continue-open-ended-development.md) with the relevant domain methods. The particular changes needed by a person, AI, team or organization differ.
 
 Every full framework has one home in the Library. Using its methods elsewhere does not add a second membership. An embedded Framework Architectural Reference explains its pattern language; Suite References explain the larger disciplinary assemblies. The [Library Architectural Reference](../library/reference/_index.md) explains the boundaries and connections across them.
 

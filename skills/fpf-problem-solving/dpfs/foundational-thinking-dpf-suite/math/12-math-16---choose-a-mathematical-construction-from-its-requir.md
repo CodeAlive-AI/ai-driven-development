@@ -66,7 +66,7 @@ Turn the use into a requirement by comparing the proposed object with arbitrary 
 3. Seek an object P with the maps through which it will be used. Ask how an allowed instance should relate to P: should its data assemble into P, or should processing extend from P to a destination? Draw that comparison map in the corresponding direction.
 4. Combine the comparison map with P's use maps in the order their domains require, and equate the resulting routes with the original maps. Require a comparison map for every allowed instance, and uniqueness when the supplied data should determine it completely.
 
-This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. The prepared-function case in :5.4 follows these steps for a use beyond pairing or tagging.
+This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. Section 4.3 derives the prepared function from its later use. Section 5.4 shows how to apply it.
 
 Suppose the question requires two recoverable components in A and B, and those components must determine the entire result. A and B are fixed; a trial source X supplies maps to both. Seek an object P with projections `pA:P -> A` and `pB:P -> B`.
 
@@ -109,6 +109,10 @@ For a coproduct of sets, distinguish the two input branches with tags 0 and 1:
 `S=({0} x A) union ({1} x B)`.
 
 The injections are `iA(a)=(0,a)` and `iB(b)=(1,b)`. Define `[f,g](0,a)=f(a)` and `[f,g](1,b)=g(b)`. Every element has one of these forms, which establishes existence and forces the rule uniquely. Even when A and B are the same set, the tags keep the two branches distinct. For `A=B={0}`, handlers `f(0)=0` and `g(0)=1` therefore extend to a function taking `(0,0)` to 0 and `(1,0)` to 1.
+
+**How do I construct an object I can apply later?** In sets, suppose a setting x in X and an input a in A give the result `eX(x,a)` in B. After receiving x we want to pass on the prepared operation. Two operations count as the same here when they give the same result on every input. This tells us what to retain for x, namely the function taking a to `eX(x,a)`.
+
+Take `E=B^A`, the set of all functions from A to B, and define evaluation by `ev(k,a)=k(a)`. For every `eX:X × A → B`, set `h(x)(a)=eX(x,a)`. Then `ev(h(x),a)=eX(x,a)`. This equation specifies the value at every argument, so h is unique. This conversion is called **currying**. If cost or the manner of obtaining an answer matters, recover that part of the procedure separately (MATH.17, CMP.12).
 
 **Additional structure -- groups and topology.** Establish that the object and maps have the chosen structure. For groups, define product multiplication componentwise. If f and g preserve multiplication, then their paired map does too, because each coordinate does. For a pullback of group homomorphisms, the compatibility equation is preserved by multiplication and inverses. A construction with continuous maps requires the appropriate topology and continuity arguments.
 
@@ -180,17 +184,7 @@ If the connection imposes a 2 V drop from the first terminal to the second, a pa
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
-A function can be prepared by supplying a setting, then used with different inputs. We want a mathematical object representing the prepared function. Fix the input set A and output set B. A possible set of settings X supplies behavior `eX:X x A -> B`: it returns an output for a setting x and input a. Different X and eX describe different ways to prepare such behavior.
-
-Seek a set E of prepared functions and an evaluation rule `ev:E x A -> B` for applying them. Preparing from a setting should give a map `h:X -> E`. To retain the original behavior, require:
-
-`ev(h(x),a)=eX(x,a)` for every x and a.
-
-Here prepared functions are equal when they give the same answer for every input. Thus the behavior specified by eX should determine h completely. Require a unique such h for every X and eX.
-
-Construct `E=B^A`, the set of all functions from A to B. Define `ev(k,a)=k(a)`, and let `h(x)` be the function sending a to `eX(x,a)`. The required equation follows by evaluation. Any other proposed value for `h(x)` must give that same answer at every a, so it is the same function. This proves uniqueness.
-
-For example, take A, B and X to be the integers and `eX(n,a)=n+a`. Then `h(3)` is the function that adds 3; `ev(h(3),6)=9`. The construction allows us to pass, apply and compare that function as an object. The conversion from a two-input function to a function returning a function is called **currying**. Distinguishing procedures with the same answers but different costs requires a further computational description of those procedures.
+Take integers for X, A and B. For `eX(n,a)=n+a`, preparing at `n=3` gives `h(3)`, the function that adds 3. The recipient can use it at any input. Applying the evaluation rule of §4.3 gives `ev(h(3),6)=9`. A table could supply the same answers on a restricted domain. A finite table by itself leaves its values at other integers open.
 
 ### MATH.16:6 - Bias-Annotation
 

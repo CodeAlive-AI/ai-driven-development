@@ -78,7 +78,7 @@ A long list of scenarios can leave the question unresolved. Give the serious mec
 
 ### MDPE.20:3 - Solution
 
-Identify the practice, population, period, horizon and question. Use applicable observations, models or qualified estimates, including an existing forecast where it suffices, to assess or develop the serious trajectories and their implications. Include drift, branching or absence of a stable attractor where relevant. To assess an earlier forecast on its original grounds, use the information available at the time. To test what happened subsequently, compare the dated expectations with relevant later observations. For an empirical update, identify the observation taken into account and what it supports, weakens or leaves open. A forecast can be complete on existing grounds. If a decision is requested, assess the feasible actions. Select further observation only when its expected contribution is worth its cost and delay.
+Identify the practice, population, period, horizon and question. Use applicable observations, models or qualified estimates, including an existing forecast where it suffices, to assess or develop the serious trajectories and their implications. Include drift, branching or absence of a stable attractor where relevant. To assess an earlier forecast on its original grounds, use the information available at the time. To test what happened subsequently, compare the dated expectations with relevant later observations. For an empirical update, identify the observation taken into account and what it supports, weakens or leaves open. A forecast can be complete on existing grounds. If a decision is requested, assess the feasible actions. Meet separate observation commitments or identify what prevents this. Select optional observation only when its expected contribution is worth its cost and delay.
 
 
 
@@ -150,9 +150,9 @@ For a forecast, give each serious trajectory’s mechanism, conditions, expected
 
 #### MDPE.20:3.5 - Derive observations that distinguish the trajectories
 
-What observation would count differently under these explanations? Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Select new work only if an observation is needed and feasible.
+What observation would count differently under these explanations? Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Identify any observation due and check feasibility before proposing more work.
 
-First use any adequate observation already available. To obtain another, establish that the expected result justifies the design, acquisition, participant effort and delay and that capability, consent, access, resources and timing make it feasible. For a selected observation, specify
+First use any adequate observation already available. For an optional observation, ask whether the expected result justifies design, acquisition, participant effort and delay. For any observation, check capability, consent, access, resources and timing. For a selected observation, specify
 
 - which prediction the observation tests and whether rival trajectories make its possible outcomes more or less likely,
 - who or what will supply the observation, the relevant work and the music, dance, research, event, platform or engineering method needed to obtain it,
@@ -161,13 +161,13 @@ First use any adequate observation already available. To obtain another, establi
 - what each result would imply for retaining, narrowing, rejecting, replacing or adding a trajectory, and
 - any decision that could change as a result.
 
-For a comparison between mechanisms, prefer an observation whose outcomes differ in likelihood across them. Identify its source, time, interpretation and limits. Use `A.10` when a source-to-claim connection is unclear or must be recoverable by another reader, `C.16` for a needed measurement method or interpretation and `C.27` for a material timing question. A comparison can remain inconclusive. State what the comparison establishes or leaves unresolved. Further observation depends on the remaining question and its cost.
+For a comparison between mechanisms, prefer an observation whose outcomes differ in likelihood across them. Identify its source, time, interpretation and limits. Use `A.10` when a source-to-claim connection is unclear or must be recoverable by another reader, `C.16` for a needed measurement method or interpretation and `C.27` for a material timing question. A comparison can remain inconclusive. State what the comparison establishes or leaves unresolved. Optional observation depends on the remaining question and its cost.
 
 #### MDPE.20:3.6 - Use the forecast and obtain further evidence when it is worth the work
 
-A forecast can be returned on its existing grounds. If ongoing work requires a next action, use `A.15.7` within the current method or `C.11` for a bounded choice among feasible options. Compare the expected information from another observation with the total cost, delay and displaced work. If the relevant performer, access, authority, resources and time are available and the inquiry is justified, obtain the observation through its domain method. Use the result to revise or retain the forecast. If it changes the grounds of a decision, identify what the authorized holder should reconsider.
+A forecast can be returned on its existing grounds. If ongoing work requires a next action, use `A.15.7` within the current method or `C.11` for a bounded choice among feasible options. Compare the expected information from an optional observation with the total cost, delay and displaced work. If the relevant performer, access, authority, resources and time are available and the inquiry is justified, obtain the observation through its domain method. Use the result to revise or retain the forecast. If it changes the grounds of a decision, identify what the authorized holder should reconsider.
 
-A project may compare events under different teaching, network or selection conditions, prepare for developments that remain plausible, maintain alternatives through `MDPE.16`, choose a reversible response through `MDPE.14`, change an environmental condition through `MDPE.22`, or stop when further work would add too little. Use an adequate existing finding for the question it covers.
+A project may compare events under different teaching, network or selection conditions, prepare for developments that remain plausible, maintain alternatives through `MDPE.16`, choose a reversible response through `MDPE.14`, change an environmental condition through `MDPE.22`, or end optional inquiry when it would add too little. Use an adequate existing finding for the question it covers.
 
 For a proposed intervention, identify the subject, purpose, who may authorize the work, affected participants and systems, burdens, intended local result and possible wider consequences. State which observations would strengthen or weaken any causal claim relied upon. A later effect needs evidence of what happened.
 
@@ -200,7 +200,7 @@ A result can be qualitative or inconclusive. State the subject, relations, scope
 
 #### MDPE.20:4.1 - A rhythmic family: complete one forecast update
 
-During its current term, a city social-dance school notices that one rhythm family appears increasingly often in adult beginner and intermediate classes and social events. It must decide whether to standardize a central pattern for the next term, keep teaching several variants, or first change how it observes transmission.
+During its current term, a city social-dance school notices that one rhythm family appears increasingly often in adult beginner and intermediate classes and social events. How has the share of dancers who use it changed over time? How has the share of appearances featuring it changed ([MDPE.12 §2.6](33-mdpe-12---observe-and-compare-music-or-dance-performance-and.md#mdpe1226---compare-without-inventing-one-universal-score))? Could more frequent appearances by the same dancers explain some or all of the increase? The school must decide whether to standardize a central pattern for the next term, keep teaching several variants, or first change how it observes transmission.
 
 It starts with four serious trajectories:
 
@@ -248,7 +248,7 @@ Depending on the finding and the task, the school may vary practice, develop a m
 
 A dance school sees short camera-facing clips gaining views while its partner-response and long-form improvisation material appears less often in classes. It considers increasing short-form production.
 
-The clips may aid discovery, favor camera-facing movements, or reach a different population from social dancers. Teachers might counter their influence with uncued partner work. Comparing views with actual performance might also account for the apparent change in practice. Identify what each explanation predicts under the school's conditions.
+The clips may aid discovery, favor camera-facing movements, or reach a different population from social dancers. Teachers might counter their influence with practice in which dancers respond to one another without prompts from the teacher. Comparing views with actual performance might also account for the apparent change in practice. Identify what each explanation predicts under the school's conditions.
 
 Look for distinguishing observations in classes and on the social floor, partner recognition, curriculum, continued performance or comparable settings with different exposure. Use existing records, or obtain more when it is feasible and worth the effort. The forecast can finish there. If the school chooses to act, `MDPE.22` can address the support environment and `MDPE.14` a proposal to separate uses. Establish any cultural effect from evidence of what happened after implementation and the grounds for attributing it.
 
@@ -318,7 +318,7 @@ A practitioner can use the comparison in the following ways.
 - Compare a popular prediction with other developments that have a credible basis.
 - structural, perceptual, motor, teaching, media, recognition, selection, and retention mechanisms can compete without being collapsed;
 - drift, branching, and no-attractor possibilities remain visible;
-- Select a new observation or intervention when the result it could supply is worth its burden and the work is feasible.
+- Make required observations or report the obstacle. Select an additional observation or intervention when the result it could supply is worth its burden and the work is feasible.
 - expert judgement remains usable with its limits distinguished from population measurement;
 - forecasts can prepare a project for several developments; and
 - Use the relevant music, dance, teaching, research, event, platform or engineering method for the work required.

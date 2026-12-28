@@ -6,4 +6,4 @@ An observation says what was measured or inspected. A diagnosis explains the con
 
 A policy is the reusable selection of task and applicability conditions. An intervention decision selects a response now. A Method is a reusable way of obtaining a result; this framework's pattern prose explains those ways. A plan describes intended work, while the performed work and its effects require evidence of what occurred.
 
-These distinctions matter where they change action. Ordinary equipment and maintenance language is enough elsewhere. FPF supplies the general recognition, evidence, comparison, permission and assurance Methods. MNT adds the failure, task, support, operating and restoration reasoning that those general contributions do not decide by themselves.
+Use these distinctions when they affect what the evidence establishes or what someone needs to do. Ordinary equipment and maintenance language is enough elsewhere. FPF supplies the general recognition, evidence, comparison, permission and assurance Methods. MNT adds the failure, task, support, operating and restoration reasoning that those general contributions do not decide by themselves.

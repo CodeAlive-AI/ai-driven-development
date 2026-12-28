@@ -48,7 +48,7 @@ The financial relations of corporate activity and methods for valuing investment
 | 6 | [FIN.6 - Value Capital Projects](19-fin-6---value-capital-projects.md) | Stable | capital project; NPV; opportunity cost; payback | FIN.4–FIN.5; FIN.7 for continuing value; FIN.8 when needed |
 | 7 | [FIN.7 - Value Assets and the Corporation](20-fin-7---value-assets-and-the-corporation.md) | Stable | enterprise value; equity value; DCF; comparables | FIN.4–FIN.5; FIN.8 when needed |
 | 8 | [FIN.8 - Value Financial and Real Options](21-fin-8---value-financial-and-real-options.md) | Stable | real option; defer; expand; abandon; binomial | FIN.5; FDM when needed |
-| 9 | [FIN.9 - Compare Capital Investments and Allocations](22-fin-9---compare-capital-investments-and-allocations.md) | Stable | capital rationing; acquisition; divestment; synergy; price | FIN.6–FIN.8; FIN.10–FIN.12 and FIN.21 when needed |
+| 9 | [FIN.9 - Compare Capital Investments and Allocations](22-fin-9---compare-capital-investments-and-allocations.md) | Stable | capital rationing, shared funds, joint cash flows, acquisition, divestment, synergy, price | FIN.2, FIN.6–FIN.8, FIN.10–FIN.12, FIN.19 and FIN.21 as needed |
 
 **Part C - Financing, distributions and recovery**
 
@@ -83,9 +83,9 @@ The financial relations of corporate activity and methods for valuing investment
 
 ## Practical entries
 
-The connected cases below follow a financial question through the results it needs: dated cash into funding and execution, the value of an acquired interest into a transaction comparison, and a changed receipt into a treasury response. Enter where the missing result lies and reuse adequate supplied accounts. The short project-value example at the end also shows where a direct calculation can finish.
+Start with the result you need. The entries below follow a cash shortage through funding and payment, a purchase price through the buyer's decision, competing proposals through a common fund and a changed receipt through a treasury response. Reuse adequate accounts. The short project example at the end shows where a direct calculation can finish.
 
-These are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When entrusting work to a colleague or service, describe the payment, investment or exposure and what you need to decide. An authorized service may calculate a draw or carry out a payment. A valuation engagement may require the appointed valuer’s own judgement. Use the terms and actual capabilities to decide which work can be supplied by someone else.
+The numerical cases are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When entrusting work to a colleague or service, describe the payment, investment or exposure and what you need to decide. An authorized service may calculate a draw or carry out a payment. A valuation engagement may require the appointed valuer’s own judgement. Use the terms and actual capabilities to decide which work can be supplied by someone else.
 
 ### FIN-E1 - A profitable order leaves a day-7 cash gap
 
@@ -121,7 +121,11 @@ In FIN.7's constructed case, operating enterprise value is 100. Debt with market
 The buyer-specific benefits have present value 30, while integration and other incremental costs have present value 15, on the same date, currency and after-tax basis. At price 100, buyer value is 80 + 30 − 15 − 100 = −5. At price 90, it is +5.
 The +5 is a conditional financial result. [FIN.2](15-fin-2---assess-liquidity-and-funding-needs-by-date.md) uses the purchase payments and their dates in the buyer's cash account. The acquired cash of 10 becomes available after closing and cannot fund a payment due before then. If the buyer needs external funds, [FIN.10](23-fin-10---design-financing-instruments-and-terms.md) compares obtainable terms by net proceeds, availability and later payments. A material change to debt and equity mix calls for [FIN.11](24-fin-11---select-capital-structure.md); a relied-on borrowing restriction calls for [FIN.12](25-fin-12---preserve-covenant-headroom-and-financing-flexibilit.md). These results can change whether the purchase is available and what financing effects enter the valuation. Count any such effect once on a matching basis.
 
-[FIN.16](32-fin-16---prepare-a-finance-recommendation-and-return-it-for.md) combines the value comparison with those funding results for the buyer's decision. It can return a price-conditioned recommendation or the funding condition preventing action. If the expected benefits change, [FIN.17](33-fin-17---refresh-financial-models-and-data.md) returns their consequences to FIN.9; if the acquired debt or cash differs from the valued interest, return to FIN.7 before retaining the +5 conclusion. Using the recommendation for action still depends on the assumed consents and ability to realize benefits. When the buyer must compare the acquisition with a capital project and a paid expansion right, use the [connected capital-use example in FIN.9](22-fin-9---compare-capital-investments-and-allocations.md#fin951---a-project-an-acquisition-and-an-expansion-choice). It constructs the values and feasible combinations at one date.
+[FIN.16](32-fin-16---prepare-a-finance-recommendation-and-return-it-for.md) combines the value comparison with those funding results for the buyer's decision. It can return a price-conditioned recommendation or the funding condition preventing action. If the estimate of buyer benefits relies on another deal, [check what produced the earlier result and whether those conditions hold here](22-fin-9---compare-capital-investments-and-allocations.md#fin944---build-the-buyers-acquisition-comparison). If the expected benefits change, [FIN.17](33-fin-17---refresh-financial-models-and-data.md) returns their consequences to FIN.9. If the debt or cash included in the deal differs from what the valuation assumed, return to FIN.7 before retaining the +5 conclusion. Using the recommendation for action still depends on the assumed consents and ability to realize benefits. When the buyer needs to compare the acquisition with a capital project and a paid expansion right, use the [connected capital-use example in FIN.9](22-fin-9---compare-capital-investments-and-allocations.md#fin951---a-project-an-acquisition-and-an-expansion-choice). It compares values at one date and funding when payments fall due.
+
+### FIN-PORTFOLIO - Can we fund both proposals?
+
+Compare [what we can fund together](22-fin-9---compare-capital-investments-and-allocations.md#fin942---compare-value-under-interactions-and-dated-constraints). Start with what would be paid and received under the combination. Check what each payer can commit and pay at each date, including the first payment and the obligations left after it. If an advance would leave a shortfall, find how much the payer could advance on the proposed terms and check that the supplier can still do the work. If each team may commit without asking again, [test the choices they can make together](22-fin-9---compare-capital-investments-and-allocations.md#fin943---align-service-lives-and-preserve-later-choices). A common fund that lets management pick either proposal may be too small to leave that decision with both teams.
 
 ### FIN-E3 - A currency hedge meets a partial customer payment
 
@@ -177,7 +181,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [FIN.Reference:1 - Problem frame](01-fin-reference-1---problem-frame.md) (56 lines)
 - [FIN.Reference:2 - Problem](02-fin-reference-2---problem.md) (6 lines)
 - [FIN.Reference:3 - Forces](03-fin-reference-3---forces.md) (4 lines)
-- [FIN.Reference:4 - Solution](04-fin-reference-4---solution.md) (28 lines)
+- [FIN.Reference:4 - Solution](04-fin-reference-4---solution.md) (29 lines)
 - [FIN.Reference:5 - Archetypal Grounding](05-fin-reference-5---archetypal-grounding.md) (10 lines)
 - [FIN.Reference:6 - Bias-Annotation](06-fin-reference-6---bias-annotation.md) (6 lines)
 - [FIN.Reference:7 - Conformance Checklist](07-fin-reference-7---conformance-checklist.md) (6 lines)
@@ -191,44 +195,44 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part A - Cash and decision accounts
 
 - [FIN.1 - Frame the Corporate Finance Decision, Corporation, Jurisdiction, and Time](14-fin-1---frame-the-corporate-finance-decision-corporation-jur.md) (131 lines)
-- [FIN.2 - Assess Liquidity and Funding Needs by Date](15-fin-2---assess-liquidity-and-funding-needs-by-date.md) (177 lines)
-- [FIN.3 - Manage Working Capital and Cash Conversion](16-fin-3---manage-working-capital-and-cash-conversion.md) (195 lines)
-- [FIN.4 - Prepare Accounts and Forecasts for the Finance Decision](17-fin-4---prepare-accounts-and-forecasts-for-the-finance-decis.md) (151 lines)
+- [FIN.2 - Assess Liquidity and Funding Needs by Date](15-fin-2---assess-liquidity-and-funding-needs-by-date.md) (181 lines)
+- [FIN.3 - Manage Working Capital and Cash Conversion](16-fin-3---manage-working-capital-and-cash-conversion.md) (203 lines)
+- [FIN.4 - Prepare Accounts and Forecasts for the Finance Decision](17-fin-4---prepare-accounts-and-forecasts-for-the-finance-decis.md) (159 lines)
 
 ### Part B - Investment and value
 
-- [FIN.5 - Estimate Cost of Capital and Financing Constraints](18-fin-5---estimate-cost-of-capital-and-financing-constraints.md) (164 lines)
+- [FIN.5 - Estimate Cost of Capital and Financing Constraints](18-fin-5---estimate-cost-of-capital-and-financing-constraints.md) (170 lines)
 - [FIN.6 - Value Capital Projects](19-fin-6---value-capital-projects.md) (167 lines)
-- [FIN.7 - Value Assets and the Corporation](20-fin-7---value-assets-and-the-corporation.md) (161 lines)
-- [FIN.8 - Value Financial and Real Options](21-fin-8---value-financial-and-real-options.md) (198 lines)
-- [FIN.9 - Compare Capital Investments and Allocations](22-fin-9---compare-capital-investments-and-allocations.md) (208 lines)
+- [FIN.7 - Value Assets and the Corporation](20-fin-7---value-assets-and-the-corporation.md) (173 lines)
+- [FIN.8 - Value Financial and Real Options](21-fin-8---value-financial-and-real-options.md) (204 lines)
+- [FIN.9 - Compare Capital Investments and Allocations](22-fin-9---compare-capital-investments-and-allocations.md) (266 lines)
 
 ### Part C - Financing, distributions and recovery
 
-- [FIN.10 - Design Financing Instruments and Terms](23-fin-10---design-financing-instruments-and-terms.md) (223 lines)
-- [FIN.11 - Select Capital Structure](24-fin-11---select-capital-structure.md) (156 lines)
-- [FIN.12 - Preserve Covenant Headroom and Financing Flexibility](25-fin-12---preserve-covenant-headroom-and-financing-flexibilit.md) (152 lines)
+- [FIN.10 - Design Financing Instruments and Terms](23-fin-10---design-financing-instruments-and-terms.md) (225 lines)
+- [FIN.11 - Select Capital Structure](24-fin-11---select-capital-structure.md) (164 lines)
+- [FIN.12 - Preserve Covenant Headroom and Financing Flexibility](25-fin-12---preserve-covenant-headroom-and-financing-flexibilit.md) (160 lines)
 - [FIN.21 - Decide How Much Capital to Retain or Return](26-fin-21---decide-how-much-capital-to-retain-or-return.md) (164 lines)
-- [FIN.22 - Compare Financial Restructuring and Recovery Routes](27-fin-22---compare-financial-restructuring-and-recovery-routes.md) (193 lines)
-- [FIN.23 - Construct Financing Arrangements Across Group Entities](28-fin-23---construct-financing-arrangements-across-group-entit.md) (138 lines)
+- [FIN.22 - Compare Financial Restructuring and Recovery Routes](27-fin-22---compare-financial-restructuring-and-recovery-routes.md) (197 lines)
+- [FIN.23 - Construct Financing Arrangements Across Group Entities](28-fin-23---construct-financing-arrangements-across-group-entit.md) (142 lines)
 
 ### Part D - Exposure and treasury action
 
-- [FIN.13 - Identify and Measure Financial Exposures](29-fin-13---identify-and-measure-financial-exposures.md) (216 lines)
-- [FIN.14 - Decide Whether and How to Hedge or Transfer Financial Risk](30-fin-14---decide-whether-and-how-to-hedge-or-transfer-financi.md) (226 lines)
+- [FIN.13 - Identify and Measure Financial Exposures](29-fin-13---identify-and-measure-financial-exposures.md) (222 lines)
+- [FIN.14 - Decide Whether and How to Hedge or Transfer Financial Risk](30-fin-14---decide-whether-and-how-to-hedge-or-transfer-financi.md) (230 lines)
 - [FIN.15 - Execute Treasury and Liquidity Decisions](31-fin-15---execute-treasury-and-liquidity-decisions.md) (223 lines)
 
 ### Part E - Advice, renewal and continuing practice
 
-- [FIN.16 - Prepare a Finance Recommendation and Return It for a Decision](32-fin-16---prepare-a-finance-recommendation-and-return-it-for.md) (200 lines)
-- [FIN.17 - Refresh Financial Models and Data](33-fin-17---refresh-financial-models-and-data.md) (189 lines)
-- [FIN.18 - Choose Whether and How to Change Corporate-Finance Methods](34-fin-18---choose-whether-and-how-to-change-corporate-finance.md) (208 lines)
-- [FIN.19 - Reconcile Simultaneous Corporate-Finance Work Across Claims and Horizons](35-fin-19---reconcile-simultaneous-corporate-finance-work-acros.md) (221 lines)
-- [FIN.20 - Deliberately Continue and Change Corporate-Finance Culture](36-fin-20---deliberately-continue-and-change-corporate-finance.md) (198 lines)
+- [FIN.16 - Prepare a Finance Recommendation and Return It for a Decision](32-fin-16---prepare-a-finance-recommendation-and-return-it-for.md) (204 lines)
+- [FIN.17 - Refresh Financial Models and Data](33-fin-17---refresh-financial-models-and-data.md) (191 lines)
+- [FIN.18 - Choose Whether and How to Change Corporate-Finance Methods](34-fin-18---choose-whether-and-how-to-change-corporate-finance.md) (216 lines)
+- [FIN.19 - Reconcile Simultaneous Corporate-Finance Work Across Claims and Horizons](35-fin-19---reconcile-simultaneous-corporate-finance-work-acros.md) (223 lines)
+- [FIN.20 - Deliberately Continue and Change Corporate-Finance Culture](36-fin-20---deliberately-continue-and-change-corporate-finance.md) (202 lines)
 
 ### Corporate Finance Principles Framework Sources and Edition Notes
 
 - [Corporate Finance Principles Framework Sources and Edition Notes](37-corporate-finance-principles-framework-sources-and-edition-n.md) (6 lines)
 - [FIN.Sources:1 - Edition record](38-fin-sources-1---edition-record.md) (11 lines)
-- [FIN.Sources:2 - Source guidance](39-fin-sources-2---source-guidance.md) (112 lines)
+- [FIN.Sources:2 - Source guidance](39-fin-sources-2---source-guidance.md) (115 lines)
 - [FIN.Sources:End](40-fin-sources-end.md) (1 lines)

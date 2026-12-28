@@ -6,7 +6,7 @@
 
 ### MA.8:0 - Use this when
 
-Use this pattern when a current unit margin hides acquisition, later service, retention, returns or other consequential flows. Begin with the customer cohort or product use and the decision the account must support.
+Use this pattern when a current unit margin hides acquisition, later service, retention, returns or other consequential flows. Begin with the customer cohort or product use. What must the account explain? Is there a decision it must support?
 
 The pattern governs a time-related customer or product account. It returns observed and conditional resource and monetary flows over a stated horizon, with the assumptions needed to interpret acquisition, continuation and scale.
 
@@ -32,7 +32,7 @@ A detailed lifetime model can look more authoritative than a modest period accou
 
 ### MA.8:4 - Solution
 
-#### MA.8:4.1 - Define the unit, population and decision time
+#### MA.8:4.1 - Define the unit, population, observation date and any decision date
 
 State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Preserve differences in acquisition channel, tenure or use when they can change the answer.
 
@@ -52,7 +52,7 @@ State whether a reported margin includes allocated costs, resource consumption v
 
 #### MA.8:4.3 - Put cohort activity on calendar time
 
-For an observable subscription renewal, count the customers eligible for that renewal and those who renew. For the final observed rate, establish the eligible population and its outcomes over the agreed window. A threshold may be decided earlier. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. Preserve age, channel or other group distinctions where pooling would change the result.
+For an observable subscription renewal, count the customers eligible for that renewal and those who renew. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
 
 To project a cohort under supplied or supported successive renewal rates, multiply each period's remaining population by the rate for its next renewal. For example, a 100-customer cohort at 80% and then 70% gives 80 and then 56 under the stated rates. When the rates are estimated renewal probabilities for the corresponding survivors, these are expected counts. When they specify realized fractions in one scenario, the resulting counts hold in that scenario. An existing cohort begins with its current active population and tenure. Applying a new-customer lifetime formula to it would repeat time that has already passed.
 
@@ -72,7 +72,7 @@ Check how scale changes acquisition and resource supply. A larger audience may c
 
 Calculate the observed and conditional period results on the stated basis. Preserve the acquisition boundary, relevant survival or purchasing assumptions and timing. If a limited horizon is used, state what lies outside it; do not call a three-month total a complete lifetime value.
 
-Test the plausible changes that could alter the decision: retention, service intensity, refunds, collection, acquisition cost or a supply threshold. A valuation use obtains the applicable discounting and risk treatment from the relevant financial method.
+Which assumptions about retention, service intensity, refunds, collection, acquisition cost or a supply threshold matter to the account or the decision? Test plausible changes in those assumptions. A valuation use obtains the applicable discounting and risk treatment from the relevant financial method.
 
 For a continuation or expansion choice, establish the future baseline without the proposed action, including obligations already created. Construct the alternative with its changed quantities, supply and obligations at the same dates. Subtract the baseline from the alternative to obtain the future difference. Historical development, acquisition or production can explain cumulative recovery without becoming an avoidable payment. An obligation common to both futures cancels from their difference but remains in each whole cash account.
 
@@ -96,7 +96,7 @@ The three-month service total is **2,440**, leaving **440 after acquisition spen
 
 Before month 2, the original acquisition payment is already spent. Count the original 2,000 once in the cumulative account. Compare continuation with stopping using the future flows that change and the applicable obligations.
 
-Suppose a proposed new cohort costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
+Suppose a proposed new cohort of 100 subscribers costs 35 per customer to acquire, contributes only 6 per active customer per month and has a supplied 60% monthly renewal scenario. Its corresponding three-month service flow is **600 + 360 + 216 = 1,176** against **3,500** acquisition, leaving **−2,324** on the same limited basis. Copying the earlier cohort's ratio would conceal the changed expansion conditions.
 
 #### MA.8:5.2 - Carry a product through sales and later obligations
 
@@ -130,9 +130,9 @@ A short account can understate later value or cost. Extending the horizon withou
 
 ### MA.8:7 - Conformance Checklist
 
-Check the unit, cohort, decision time, horizon and accounting basis. Align each cohort’s age to calendar periods. For a lifetime account, include acquisition and later obligations on their own dates. For a choice made today, recover the future flows and constraints that differ between the alternatives. A sufficient observed count or bound can settle a threshold. Check the grounds or limits of assumptions about continuation and scale, and distinguish historical spending from the future flows the choice can change.
+Check the unit, cohort, observation date, horizon and accounting basis. For a decision, establish when it must be made. Align each cohort’s age to calendar periods. For a lifetime account, include acquisition and later obligations on their own dates. For a choice made today, recover the future flows and constraints that differ between the alternatives. Does the recipient need a threshold result or the final renewal rate? A count or bound can settle a threshold while the final rate still depends on outstanding renewals. Check the grounds or limits of assumptions about continuation and scale, and distinguish historical spending from the future flows the choice can change.
 
-A conditional account supports the stated scenario. Actual retention, causal marketing effects and financial valuation require their corresponding evidence and methods.
+A conditional account supports the stated scenario. Actual retention, [causal marketing effects](../mkt/25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md#mkt1043---construct-the-causal-contrast-and-its-credible-comparison) and financial valuation require their corresponding evidence and methods.
 
 ### MA.8:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -154,9 +154,9 @@ Longer horizons increase dependence on behavioral and resource assumptions. A qu
 
 ### MA.8:10 - Architectural Rationale
 
-The method organizes flows around the population and time of the decision because acquisition and continuation do not concern identical future consequences. Resource modeling reveals when serving more customers changes capacity needs and payments.
+Past acquisition and development costs help explain how much the business has recovered over time. To compare the financial effects of continuing or stopping, calculate the flows the choice can still change. To check whether the business can pay on time, include the payments due either way (§4.5). Modeling resource use reveals when serving more customers changes capacity needs and payments.
 
-A simple cohort table is adequate for a bounded scenario. A richer purchasing, retention or product-life model is justified when its distinctions can change the use and can be supported. Use the account as an input to valuation or financing when the decision calls for it.
+A simple cohort table can suffice when it preserves the distinctions the question needs. For a service commitment, check which groups can need the same resource at the same time and under what terms. Even for a short horizon, average renewals can hide demand for an extra block of service (§4.3). Use a richer model of purchasing, retention or product life when its distinctions matter to the result and have support. Use the account as an input to valuation or financing when the decision calls for it.
 
 ### MA.8:11 - SoTA-Echoing
 

@@ -4,7 +4,7 @@ An explicit question, a needed connection and clear conditions of use can be eno
 
 A correct number, an approving response or a fluent paraphrase may leave the inference the recipient used uncertain. Look for the part of the answer that shows how they related the facts. A recipient may understand a recommendation and decline it. Preserve what they actually said or did and the help they received. Keep an observed response distinct from a stipulated example or an expected benefit.
 
-Weigh the detail required against the recipient’s effort, guidance against the independent contribution sought, and the value of another question against its interruption. When a change is needed, prefer the smallest change that addresses the difficulty, weighing its gain and burden against the available explanation. Keep a sufficient explanation.
+Weigh the detail required against the recipient’s effort, guidance against the independent contribution sought, and the value of an optional question against its interruption. Allow time for any required check. Compare the smallest effective change with keeping the available explanation. Keep the existing explanation if it suffices and the gain would not justify a change.
 
 The examples emphasize explicit relations and short exchanges. Tacit, affective, embodied or culturally situated understanding may call for other forms and criteria. Account for unfamiliar terminology and access requirements before drawing a conclusion about the recipient’s capability. The human–AI profile explains what a system’s output can establish under the stated conditions.
 

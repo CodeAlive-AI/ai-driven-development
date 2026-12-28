@@ -5,9 +5,9 @@
 
 ### CUST.6:1 - Problem frame
 
-Use this method when a successful deployment or service should become obtainable by another prepared performer, but repetition still depends on tacit judgement, improvised help or materials whose use is unclear.
+Use this method to make a deployment or service repeatable by another prepared performer. A first success can depend on tacit judgement, improvised help or materials whose use is unclear.
 
-Begin with the next recipient's useful result and reconstruct the work needed to obtain it. Develop the method, arrange the preparation and make the support available before judging whether the deployment pack is complete.
+Begin with the next recipient's useful result and work back to what the performer must be able to do. Reconstruct earlier work when the assignment depends on it. Develop the method, arrange the preparation and make the support available before judging whether the deployment pack is complete.
 
 Use an existing adequate delivery method directly when its conditions fit. Repeatability can include funded specialist help; it does not require total automation or the elimination of every human contribution.
 
@@ -31,7 +31,7 @@ A collection of scripts, templates and slides can preserve visible artifacts whi
 
 State what the next customer or recipient should be able to obtain and how adequate completion will be recognized. Identify the class of situations in which the result can be obtained. Recover the family’s common conditions and permitted variations from CUST.3 when available.
 
-Describe the intended performer’s preparation, decision authority, means and access. “Any consultant” is not a usable condition. “A practitioner who can interpret the customer's status policy, operate the supported deployment tools and obtain the named security contribution” is more informative. Distinguish skills expected beforehand from preparation the offering provides.
+Describe the intended performer’s preparation, decision authority, means and access. Which decisions could this practitioner make, what work could they complete and whom could they call upon? Establish the capability needed at the start and the preparation the offering itself provides ([§5](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust65---archetypal-grounding)).
 
 Name the support intended to remain available. An assisted service can be repeatable when that assistance is scheduled, funded and capable of handling the intended cases. A method described as independent cannot depend on unrecognized rescue by its author.
 
@@ -39,7 +39,7 @@ Name the support intended to remain available. An assisted service can be repeat
 
 For a reconstruction of the first delivery, trace its performance from preparation to the use in question. Recover inputs, decisions, corrections, acceptance and exceptions from the participants, records or other evidence that can establish them. For a commission to construct the next delivery method, start with the result and the choices of means left open. The first delivery can reveal hidden work. Another qualified method can also meet the order when the earlier performance is unknown.
 
-Trace the difficult joins. A technically installed tool may still need interpreted inputs, a trained operator, an agreed acceptance task with its expected outcome or a recovery route. Include receiving work: the customer may need to produce a monthly file, retain a local administrator or change a workflow.
+Trace the handovers. From the inputs needed for each operation, recover the work, access and preparation that make them usable. Include work on the receiving side, from arranging the first inputs to operating, accepting and restoring the service. Which of these contributions must continue throughout the agreed term?
 
 Separate the recurring operation from incidental facts. Keep a local fact as an input when the method can explain how to use it. Keep a distinct branch when it changes the operation. Exclude the case when neither treatment preserves the result.
 
@@ -51,9 +51,9 @@ For each contribution, compare explaining it, preparing the performer through pr
 
 Help performers recognise when an unfamiliar rule applies, then let them practise its use. A perceptual or interpersonal skill cannot always be replaced by a written step. A computation may be automated after its input meaning and conditions are settled. Rare, consequential exceptions may be better served by an expert than by a much larger general tool.
 
-Construct the joining operation where an output is not yet usable. If a mapping service returns a qualified correspondence, explain how the deployment performer applies it to the actual input and checks that its conditions still hold.
+Where an output is not yet usable, establish the conditions under which the next performer can apply it. Construct the conversion or check that supplies what is missing. Who will recognise a departure from those conditions, and what could they do then? If customers [try a design themselves](22-cust-9---let-customers-adapt-what-you-supply.md#cust942---start-from-the-service-after-the-change), what would the producer have to do again to obtain the result they chose?
 
-Retain the full supplying method where it already explains the contribution. For platform use, [SYSE.26 — Design a Supported Platform-Use Path](../../engineering-dpf-suite/syse/46-syse-26---design-a-supported-platform-use-path.md) supplies the supported use path; [SYSE.27 — Evolve Platform Interfaces and Contribution Paths](../../engineering-dpf-suite/syse/47-syse-27---evolve-platform-interfaces-and-contribution-paths.md) supplies interface and contribution-path evolution. Receive their qualification, support and compatibility boundaries. CUST explains how those results join the customer's complete delivery.
+Retain the full supplying method where it already explains the contribution. For platform use, [SYSE.26 — Design a Supported Platform-Use Path](../../engineering-dpf-suite/syse/47-syse-26---design-a-supported-platform-use-path.md) supplies the supported use path; [SYSE.27 — Evolve Platform Interfaces and Contribution Paths](../../engineering-dpf-suite/syse/48-syse-27---evolve-platform-interfaces-and-contribution-paths.md) supplies interface and contribution-path evolution. Receive their qualification, support and compatibility boundaries. CUST explains how those results join the customer's complete delivery.
 
 #### CUST.6:4.4 - Assemble a usable delivery method and its means
 
@@ -69,7 +69,7 @@ Supply the means required by that account: accessible tools, permitted templates
 | An exception requires author rescue | Explain the repair, prepare a qualified helper or exclude the condition from ordinary use. |
 | A result cannot be accepted | Obtain any missing grounds or evidence. If the result fails the agreed test, repair it or report the unmet condition. |
 
-When material comes from a customer case, receive the permitted common contribution through MKT.14:4.3 within [MKT.14 — Develop and Change a Programme for Selected Customer Organisations](../mkt/29-mkt-14---develop-and-change-a-programme-for-selected-custome.md). Check the next recipient and purpose. Replace restricted material through a permitted route and requalify the affected properties. Renaming data or removing obvious identifiers does not by itself establish the right to reuse it.
+For material from a customer case, establish what may be shared ([CUST.3 §4.5](16-cust-3---develop-a-repeatable-offering-family.md#cust345---separate-what-can-transfer-from-what-may-transfer)). For common preparation across organisations see [MKT.14 §4.3](../mkt/29-mkt-14---develop-and-change-a-programme-for-selected-custome.md#mkt1443---construct-the-reusable-contribution-and-its-permitted-adaptations). Check the next recipient and purpose. Replace restricted material through a permitted route and requalify the affected properties. Renaming data or removing obvious identifiers does not by itself establish the right to reuse it.
 
 #### CUST.6:4.5 - Perform the receiving connection
 
@@ -79,6 +79,8 @@ Record how the result was obtained, which method the performer used and what hel
 
 To promise adaptation, establish how the performer can handle the promised variations, including combinations that change the response or compete for help. Use a sufficient prior comparison, a justified property of the method or a trial of the operation whose transfer remains open. A separately ordered fresh trial belongs to the delivery. If several teams will depend on the same specialist, check that assistance can reach each under their service terms.
 
+**Who can call for help?** If the teams must call under an agreed rule, which needs could look alike to each team when it has to call? A team that must not miss a need may have to call even when no visit will be needed. [Find which requests the specialist could have to honour together](../../../sections/09-part-c---kernel-extension-specifications/89-c-32-mwa-pp---construct-and-compare-method-performance-and-p.md#c32mwapp473---can-several-teams-rely-on-the-same-help). For each combination of local observations that could actually coincide, count the calls forced by what each team knows, even if the needs are mutually exclusive ([§5](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust65---archetypal-grounding)). Where teams have the right to choose, include every combination their terms allow. What will still be due after a refusal? A team may decline help and take over part of the work, or leave the provider with more to do. Check [what teams can do with their local changes](22-cust-9---let-customers-adapt-what-you-supply.md#cust944---can-the-customer-secure-a-usable-change) and who is responsible for completing each job.
+
 [IS.5 — Sustain, Transfer, Extend or End Implementation Support](../../is/16-is-5---sustain-transfer-extend-or-end-implementation-support.md) supplies the full transfer and continuation method. Its result includes what the receiving practice can obtain and what support must remain. Use that result to decide whether the delivery method is ready for the proposed ordinary use, still assisted, restricted or unavailable. Do not claim universal transfer from a single constructed or rehearsed case.
 
 #### CUST.6:4.6 - Make continued provision attainable
@@ -87,19 +89,21 @@ Identify who maintains the method, tools, examples and assistance when their ass
 
 CUST.7 receives the actual recurring work, help and maintenance burden. If the specialist remains the bottleneck, adding partners may increase coordination without increasing the constrained capacity. CUST.8 receives the installed configurations and obligations affected by later changes.
 
-When repetition exposes a family assumption rather than a delivery gap, return it to CUST.3. For example, two environments may require different kinds of acceptance evidence. Do not keep adding instructions to preserve a false claim that they are one ordinary route.
+When repetition exposes a family assumption rather than a delivery gap, return it to CUST.3. Can the proposed ordinary method cover the differences, or must the family distinguish separate conditions of supply ([§5](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust65---archetypal-grounding))?
 
 ### CUST.6:5 - Archetypal Grounding
 
-The first private analytical deployment was successful, but its author performed four hidden actions: interpreted an ambiguous status code, requested temporary network access, corrected a data export and explained the acceptance result to the customer's operator.
+The first private analytical deployment was successful, but its author performed four hidden actions: interpreted an ambiguous status code, requested temporary network access, corrected a data export and explained the acceptance result to the customer's operator. Under [§4.1](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust641---define-the-repeatable-result-and-performer-conditions) “any consultant” will not do. The next team must be able to interpret the customer's status policy, operate the deployment tools and secure help with the access decision.
 
-A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Specify what determines a valid status. Show how to recognise the difference between two easily confused inputs. Network access becomes a customer preparation condition. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning.
+A template archive preserves none of those actions. The delivery lead reconstructs their different functions. Specify what determines a valid status. Show how to recognise the difference between two easily confused inputs. Network access becomes a customer preparation condition. Export correction becomes an explicit repair operation for a bounded error class. Acceptance explanation becomes part of the operator handover, with an escalation for disputed meaning. The customer must arrange a monthly export and keep its administrator available. For the qualified status mapping, the team checks that the supplied codes and policy still have the agreed meaning before applying the mapping to that export.
 
 A second qualified team interprets the statuses and obtains network access but stops at an undocumented export error. The scheduled specialist repairs the export, and the team completes the handover. Retain the specialist’s measured contribution when offering assisted delivery. Independent delivery remains open.
 
-Now suppose the second team cannot distinguish a semantic error from a formatting error. A script can flag an unknown code against an authoritative list. Detecting a valid code assigned to the wrong record also needs independent information about that record. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered.
+Now suppose the second team cannot distinguish a semantic error from a formatting error. A script can flag an unknown code against an authoritative list. Detecting a valid code assigned to the wrong record also needs independent information about that record. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered. If one customer requires local witnessed acceptance while the other accepts remote evidence, establish whether ordinary delivery provides for both. Without a qualified route for the new requirement, return to family design ([§4.6](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust646---make-continued-provision-attainable)).
 
 In a public literacy programme, ask what the second branch must be able to deliver. Suppose each participant is to read an unfamiliar notice aloud and receive individual feedback from a facilitator. Both branches have permission to use the same set of notices. Sending the slides supplies the reading material at both sites. Who will hear each participant and respond? One qualified facilitator can cover both groups if they meet at different times, the facilitator can hear them from both sites, and the sessions leave enough time for everyone. The same staffing cannot serve two simultaneous groups that each need the facilitator’s undivided attention for the whole session. Change the schedule or arrange another qualified facilitator before promising both sessions. Check that each participant actually reads a notice new to them and receives individual feedback.
+
+Suppose now that only one branch will need a specialist, for the whole session, and both meet at once. Each branch has to book in advance if it may need the specialist. A booking commits exclusive attendance for the session and cannot be withdrawn. At booking time each branch knows only whether it received a local warning. It can receive that warning with or without an actual need. If both can receive it together, both must book to avoid missing a need, although only one will need help. Under [§4.5](19-cust-6---establish-repeatable-deployment-and-service-deliver.md#cust645---perform-the-receiving-connection), promising to honour both bookings takes two specialists. If a dispatcher learns the actual need in time and has the right to assign help instead, one can suffice.
 
 ### CUST.6:6 - Bias-Annotation
 
@@ -111,7 +115,7 @@ If an operation appears to depend on the original expert, establish why. A skill
 
 - Is the next useful result and intended performer preparation explicit?
 - Which operations must be supplied for the next assignment? Where the commission depends on the first delivery, what establishes how it was performed?
-- Is each necessary contribution explained, taught, automated, supplied or excluded?
+- How will each necessary contribution be explained, taught, automated or otherwise supplied? Which cases must the offer exclude if the contribution is unavailable?
 - Are inputs, examples, access and support available and permitted?
 - For the named next assignment, what establishes that the receiving performer can obtain the result with the assistance available there?
 - For promised variation, what establishes the adaptation or the point of return, and which unresolved difference calls for a new trial?

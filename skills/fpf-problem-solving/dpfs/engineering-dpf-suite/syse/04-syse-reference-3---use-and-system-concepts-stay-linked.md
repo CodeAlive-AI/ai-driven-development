@@ -1,20 +1,13 @@
 ## SYSE.Reference:3 - Use and System concepts stay linked
 
-A concept of use says how actual or intended Systems participate in an operating situation and what effects are
-expected. A System concept says what engineered System arrangement could participate that way. Either can expose
-a defect in the other. `SYSE.2` therefore guides an Agent in developing linked use-concept and System-concept
-candidate families. Keep the use claim open to evidence that could rule out the preferred technical solution.
-An available construction can also start the inquiry: develop a plausible use, follow its consequential
-behaviour, and let the failed assumption change the required functioning or proposed bearer. The next result
-can be a grounded architecture question while the proposed use remains conditional.
+The **concept of use** describes how the larger system works with the system of interest in it. Where does the latter fit, what does it exchange with the other parts and what difference should that make to whom? Design its behaviour as a black box. Express the design directly as [linked acceptance tests](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) of that behaviour and the operation that relies on it.
+
+**Change the scale, keep the method.** In the system concept for a whole, we explain how its parts interact to produce its behaviour. The behaviour assigned to a part in that explanation is the starting point for the concept of use of that part. Open this black box in turn to compare ways its parts could produce that behaviour. Conversely, a new way to build a part can suggest a new use for the whole. Where systems interact without one containing the other, follow the exchange ([§2](03-syse-reference-2---one-system-can-appear-in-several-engineer.md)).
+
+For how to obtain this behaviour by design see [SYSE.2 §4.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). For which trial can settle an engineering question see [SYSE.4 §4.2](42-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse442---reuse-current-evidence-or-choose-a-challenge-that-can-change-reliance). For transfer from a substitute to the actual installation see [SYSE.11 §4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression).
 
 The form of provision can also change which concept is obtainable. [SYSE.8:4.4](29-syse-8---develop-an-integrated-offering-and-provider-concept.md#syse844---connect-the-offering-to-conditional-finance) connects a promised result and its technical acceptance to the financial events needed for realization. A changed acceptance milestone or temporary operating method returns to the provider, capability and engineering choices, while finance retains its own calculation and commitment questions.
 
-Functional organization and constructive organization answer different questions. A function claim concerns a
-contribution under conditions. A bearer claim identifies what could supply it. Use `SYSE.5` to examine the allocation and interfaces. When a design choice remains open, develop the relevant alternatives and use `SYSE.6` to compare candidates
-for the current engineering use, record the selected result, and state the evidence and conditions that would
-reopen the choice.
+Which functions does the enterprise perform? If you need to discover how an outcome comes about or accounts of the work differ, [reconstruct the behaviour with EventStorming](24-syse-54---make-domain-behaviour-explicit-together-with-event.md#syse544---solution). Evidence can settle what happened. Different practices may call for different tests. Only the parties with authority can agree a new promise.
 
-If available records leave a consequential disagreement about behaviour, follow a case with the participants (`SYSE.54`). What did each know when deciding? What did the next participant receive? A disagreement about events may call for evidence. Different practices may both work in their own settings. A new promise needs a decision by the parties who can make it. Return the supported explanation and any changed proposal to `SYSE.2` before choosing functions or software boundaries. For software architecture candidates, SYSE.6:4.4 explains
-why different arrangements change performance, state coordination and release coupling; `SYSE.6:4.4.4` shows a
-bounded choice and its reconsideration. Start with the relevant method when one of those questions is open.
+Use [SYSE.5](26-syse-5---develop-an-engineered-system-s-functional-organizat.md) to find what could perform the functions and [SYSE.6](27-syse-6---decide-and-reopen-the-engineering-architecture.md) to compare architectures for the same use. A software boundary affects performance, state coordination and the freedom to release changes independently. See [which decisions must take effect together](27-syse-6---decide-and-reopen-the-engineering-architecture.md#syse6444---which-decisions-must-take-effect-together) and [how to reconsider the boundary](27-syse-6---decide-and-reopen-the-engineering-architecture.md#syse652---booking-equipment-without-distributing-the-reservation-invariant).

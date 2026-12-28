@@ -18,7 +18,7 @@ Keep three questions separate:
 - **Which mechanisms explain the waits?** Consider approval delay, missing input, or both, with initial complexity and workload affecting them.
 - **What would the additional-approver arrangement change?** This needs a justified comparison of intervention versions and outcomes.
 
-[Constructing and challenging a causal model (FPF C.28.CM)](../../sections/09-part-c---kernel-extension-specifications/56-c-28-cm---construct-and-challenge-a-causal-model.md) helps specify the proposed mechanisms and their observable implications. Use the evidence to judge the connections drawn in a diagram.
+[Constructing and challenging a causal model (FPF C.28.CM)](../../sections/09-part-c---kernel-extension-specifications/57-c-28-cm---construct-and-challenge-a-causal-model.md) helps specify the proposed mechanisms and their observable implications. Use the evidence to judge the connections drawn in a diagram.
 
 
 
@@ -52,7 +52,7 @@ Under the stated table model, absence raises the predicted probability of latene
 
 To compare approval delay, missing input and their combined contribution, identify which observations differ in expectedness under the accounts. Use likelihoods when the model supports them or a weaker contrast the available records permit. Equal predicted means can hide outcomes that distinguish the accounts. Suppose both predict a mean delay of two days. One predicts two days on every request. The other predicts one or three days with equal probability. An observed three-day wait distinguishes them under those assumptions. If both accounts give an observation the same positive likelihood, that observation leaves their relative odds unchanged. Include plausible coexisting mechanisms and give any mixture of alternatives a justified composition.
 
-Use [statistical inference under an observation model (MMP.13)](../foundational-thinking-dpf-suite/mmp/18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) for the probability model and update, [observations that distinguish model alternatives (MMP.16)](../foundational-thinking-dpf-suite/mmp/22-mmp-16---design-observations-to-separate-mathematical-model.md) for the alternatives an obtainable observation can distinguish, and [intervention-effect identification (MMP.15)](../foundational-thinking-dpf-suite/mmp/20-mmp-15---identify-an-intervention-effect-from-available-data.md) for identification of the stated intervention effect. The manager can use the result relevant to the staffing question. The decision owner with authority to commit the resources decides under the applicable criteria.
+Use [MMP.7](../foundational-thinking-dpf-suite/mmp/16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) if the observation model needs constructing, [MMP.13](../foundational-thinking-dpf-suite/mmp/18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) for inference under that model, [MMP.16](../foundational-thinking-dpf-suite/mmp/22-mmp-16---design-observations-to-separate-mathematical-model.md) to find an obtainable observation that distinguishes the accounts and [MMP.15](../foundational-thinking-dpf-suite/mmp/20-mmp-15---identify-an-intervention-effect-from-available-data.md) to establish whether the intervention effect is identifiable. The manager can use the result relevant to the staffing question. The decision owner with authority to commit the resources decides under the applicable criteria.
 
 
 

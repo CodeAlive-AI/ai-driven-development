@@ -141,7 +141,7 @@ Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, kee
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
-For `x1,x2 ≥ 0` with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. The exchange must fix a unique optimum. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
+For nonnegative real allocations x1 and x2 with `x1+x2=10`, exchanging the two allocations preserves `J=x1²+x2²`. If the optimum is unique, the exchange must fix it. MATH.13 §5.1 establishes uniqueness for the minimum, giving `(5,5)`, and derives the two maxima that the exchange interchanges. The fixed point alone cannot tell you which problem you solved.
 
 Change the cost to `x1²+2x2²`. Exchange no longer preserves it. Substitute `x2=10−x1` to obtain `3*(x1−20/3)²+200/3`. The unique minimum moves to `(20/3,10/3)`. For a more general way to vary the allocation within the constraints see MATH.10.
 

@@ -220,7 +220,7 @@ Reopen the selected approach when the useful task cannot be made small enough, a
 - **CB.14** organises development and maintenance of a shared repertoire. **CB.13** supplies a common mandate; **CB.16** carries a collective external voice when needed.
 - [LDR.1:4.4](../ldr/08-ldr-1---obtain-and-continue-the-leadership-contribution-need.md#ldr144---perform-the-smallest-sufficient-working-conversation) supplies working conversations; [OCE.11:4](../oce/33-oce-11---coordinate-organization-change-work-with-continuing.md#oce114---solution) supplies coexistence with continuing commitments.
 - [FPF F.9:4](../../../sections/12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/13-f-9---relate-local-meanings-across-contexts.md#f94---solution) supplies exact semantic comparison and the separate bounded-use question. Its relation is distinct from the connection between the communities.
-- [FPF A.3.1.FT](../../../sections/05-part-a---kernel-architecture-cluster/26-a-3-1-ft---qualify-method-fit-and-transfer.md) supplies method fit and transfer; **HCD** supplies a learning contribution when a person needs to prepare for later performance.
+- [FPF A.3.1.FT](../../../sections/05-part-a---kernel-architecture-cluster/27-a-3-1-ft---qualify-method-fit-and-transfer.md) supplies method fit and transfer; **HCD** supplies a learning contribution when a person needs to prepare for later performance.
 - **CB.8** addresses conduct that prevents the exchange; **CB.10** helps judge the relationship's value and **CB.11** helps decide its continuation.
 
 ### CB.15:End

@@ -34,7 +34,7 @@ A faster operation can still produce an unneeded result, repeat an error or leav
 | How do we make a changing body of knowledge usable in work? | [Knowledge-Corpus Access Engineering](kcae/_index.md). |
 | How can systems exchange usable meaning when their sources disagree or change? | [Semantic Integration Engineering](sie/_index.md). |
 | Which methods does a service require, and which actions constituted a particular performance? | [Method composition and the work performed (Engineering.Reference:25.1)](suite-reference/27-engineering-reference-25---combine-results-and-handle-a-miss.md#engineeringreference251---which-parts-of-a-method-must-work-together): a worked explanation with links to the full methods. |
-| How do we change an AI agent's execution procedure and test it in work? | [Construct and revise the procedure (SYSE.47)](syse/68-syse-47---construct-and-revise-an-agent-s-execution-procedur.md), then use [representative work to test the agent and its support (SYSE.46)](syse/67-syse-46---test-an-agent-and-its-support-in-representative-wo.md) when that evidence is needed. |
+| How do we change an AI agent's execution procedure and test it in work? | [Construct and revise the procedure (SYSE.47)](syse/69-syse-47---construct-and-revise-an-agent-s-execution-procedur.md), then use [representative work to test the agent and its support (SYSE.46)](syse/68-syse-46---test-an-agent-and-its-support-in-representative-wo.md) when that evidence is needed. |
 
 The [Engineering Architectural Reference](suite-reference/_index.md) helps when the question spans several contributions. It explains their connections and leads to full methods; a known sufficient pattern can be used directly.
 
@@ -42,11 +42,11 @@ The [Engineering Architectural Reference](suite-reference/_index.md) helps when 
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 2.272 |
-| [Maintenance Engineering and Management (MNT)](mnt/_index.md) · [Markdown](mnt/_index.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.289 |
-| [Knowledge-Corpus Access Engineering (KCAE)](kcae/_index.md) · [Markdown](kcae/_index.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.269 |
-| [Semantic Integration Engineering (SIE)](sie/_index.md) · [Markdown](sie/_index.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.361 |
-| [Control Architecture Design (CAD)](cad/_index.md) · [Markdown](cad/_index.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.162 |
+| [Systems Engineering (SYSE)](syse/_index.md) · [Markdown](syse/_index.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 55 | 2.322 |
+| [Maintenance Engineering and Management (MNT)](mnt/_index.md) · [Markdown](mnt/_index.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.346 |
+| [Knowledge-Corpus Access Engineering (KCAE)](kcae/_index.md) · [Markdown](kcae/_index.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 12 | 0.353 |
+| [Semantic Integration Engineering (SIE)](sie/_index.md) · [Markdown](sie/_index.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.433 |
+| [Control Architecture Design (CAD)](cad/_index.md) · [Markdown](cad/_index.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.200 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals.
 

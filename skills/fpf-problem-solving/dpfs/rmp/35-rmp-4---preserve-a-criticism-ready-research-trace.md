@@ -43,7 +43,7 @@ Specify the examination, preserve the material it needs while that is possible, 
 
 #### RMP.4:4.1 - Name the examination and choose the entry
 
-State the question the examination should answer. For instance, the investigator may need to explain an exclusion, establish whether a comparison took place, inspect the basis for an interpretation or find the inputs to a calculation. Identify the relevant design and material where they are known.
+What must the critic be able to establish? Identify the choice, action or inference in question and what would count as evidence for it. Locate the relevant design and material where they are known.
 
 During preparation, identify what will later show whether the comparison took place and what material the proposed analysis needs. If a result is reported later, connect it to the material used to obtain it. An examination of an earlier plan can finish before any result or ClaimCandidate exists.
 
@@ -58,7 +58,9 @@ Identify the part of the study, sources, encounters, specimens or computation in
 
 #### RMP.4:4.2 - Preserve what the critic needs to distinguish the accounts
 
-Ask which different accounts the critic would have to distinguish and what surviving material could do so. Consider proposed omissions together. If records substitute for each other, retain an adequate available source. To minimise what you keep, specify the cost and show why no less costly option suffices. If records work only together, preserve their connection, including the identifiers, timing or definitions the comparison needs. Examples include which specimen was measured, which document was inspected, why a source was excluded, or whether an outcome was already visible when a choice was made.
+Work back from each claim that the critic must assess. Could the plan, the information available at the time, the work done or the reason for a choice have differed while leaving the same records? Which difference would matter to this examination? Find what would reveal it to that critic. A record that identifies the source may leave its use open. A record of use may leave open why someone relied on it.
+
+Consider proposed omissions together. If records substitute for each other, retain an adequate available source. If they work only together, preserve their connection, including identifiers, times and definitions. To minimise what you keep, compare the permitted ways of [distinguishing the relevant accounts](33-rmp-12---design-studies-that-can-challenge-one-another.md#rmp1244---protect-the-comparison-before-committing-the-work). Specify what retention costs and show why no less costly arrangement suffices. Check the deadline for each part of the record. When a choice determines which traces will survive, establish what to record before making that choice. [What would let a critic distinguish a missed observation from one later excluded?](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp452---pump-p4-distinguish-absence-exclusion-and-interpretation)
 
 For ongoing work, capture the event or choice while it can be observed. If a suitable laboratory or data practice already preserves it, cite the record with its relevant qualifications.
 
@@ -73,7 +75,7 @@ Distinguish how each part of the account is supported.
 | Surviving sources support a reconstruction. | Mark the reconstructed part, its sources, reasoning and uncertainty. |
 | The relevant conduct, reason or timing is unknown. | Say what is unknown and which examination depends on it. |
 
-A single notebook can contain all four kinds of account. Date any reconstruction and identify the evidence that places an intention before or after access to the data. If its timing cannot be established, leave it open.
+Classify each assertion by its grounds, even when all four kinds of account appear in a single record. Date any reconstruction and identify the evidence that places an intention before or after access to the data. If its timing cannot be established, leave it open ([§5.1](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp451---residentstream-s17-preserve-a-useful-trace-after-losing-the-comparison)).
 
 Apply the retention, access and destruction requirements that govern the material. Where permitted, preserve evidence of loss and explain its effect on the examination.
 
@@ -83,11 +85,11 @@ Follow a consequential reported result back to the observations, sources, encoun
 
 For observations, retain the identity of the specimen, case, participant, site or sample at the permitted level of detail and the conditions needed to interpret it. Distinguish instrument indications, qualified measurements and derived values. Use FPF C.16 when an examination depends on units, uncertainty or qualification that the recorded values alone leave unclear.
 
-For documentary sources, identify what material supported the finding and, when the inquiry concerns conduct, who examined it. A catalogue description may answer the question directly. A custodian with access to the original may establish its date for a researcher who receives only the custodian’s report. To attribute direct inspection to the researcher, establish which source they examined. Preserve the edition, locator, dating, provenance, reasons for selection and any relevant transcription or translation. Identify contrary evidence and unexamined collections where they affect the answer.
+For documentary sources, identify what material supported the finding and, when the inquiry concerns conduct, who examined it. Determine what a description alone establishes, what required inspection of the original and who received only an account of that inspection. To attribute direct inspection to the researcher, establish which source they examined. Preserve the edition, locator, dating, provenance, reasons for selection and any relevant transcription or translation. Identify contrary evidence and unexamined collections where they affect the answer. See [§5.4](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp454---historical-and-interpretive-records-support-different-criticisms).
 
 For transformations, show which operation produced the relevant output from which input. Record filtering, recoding, deduplication, aggregation, translation, corrections or computational steps that affect the examination, with versions and parameters where they matter. Use FPF A.10 when a claim needs its evidence and provenance made explicit.
 
-For a reported computation, link the output to the particular run, its inputs, code and relevant environment, parameters and random seeds. Include failures and manual interventions that affect interpretation. A folder that contains several input versions may leave the version used in the run unknown.
+For a reported computation, link the output to the particular run, its inputs, code and relevant environment, parameters and random seeds. Include failures and manual interventions that affect interpretation. Check whether the records distinguish the version used from others available at the time.
 
 For qualitative work, retain the material and interpretive choices on which the findings depend. Explain a change in the researcher’s position or questioning when it matters. Apply a coding-agreement criterion when the selected approach and examination warrant it.
 
@@ -99,7 +101,7 @@ In a mixed inquiry, preserve how each component contributed and how the investig
 
 When a change from an earlier intention matters, identify the earlier plan, what changed, who made the choice, when it was made, and what material it affected. Give the supported reason and the data or results available at the time. Identify any part of that history that remains uncertain.
 
-A missed observation, an excluded case, a failed run, an inaccessible source and a revised interpretation have different consequences. Identify the event. For example, an intact record may have been excluded from an analysis, whereas a missed observation has no recorded value to exclude.
+Distinguish a missed observation from a recorded value that was later excluded. A failed run, an inaccessible source and a revised interpretation each call for different evidence. Trace where the intended contribution became unavailable or changed meaning ([§5.2](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp452---pump-p4-distinguish-absence-exclusion-and-interpretation)).
 
 If the outcome was known when a choice was made, retain that timing and the grounds for the choice under the method used. An advance commitment needs earlier evidence. Date any later sensitivity analysis or independent criticism separately.
 
@@ -109,9 +111,9 @@ Identify the researchers, teams, AI agents or service providers that actually co
 - The relevant input context and the output used, to the extent permitted by the applicable protection and access conditions.
 - What was checked against which source, who or what performed the check, what was accepted, rejected or revised, and how that affected the work. Where applicable guidance assigns responsibility to a human researcher, distinguish what that researcher was required to verify or decide from what the available evidence establishes they did. Include delegated checks and how their results were used when that matters to the requirement.
 
-Preserve the wording of a prompt when it can change how a reader understands the research choice. Routine spelling assistance usually contributes nothing to that question. If a service withholds its internal state, describe what can be examined from the inputs and outputs that survive.
+Preserve the wording of a prompt when it can change how a reader understands the research choice. Determine which assistance affected that choice. If a service withholds its internal state, describe what can be examined from the inputs and outputs that survive.
 
-If a service suggests a nonexistent source, preserve the suggestion, the check and the resulting decision when they affect the examination. These records can establish the service’s contribution and the response to it. Any scientific claim that relied on that citation still needs a source that exists and supports the claim.
+Distinguish evidence of a suggestion, its examination and the resulting decision from evidence for the scientific claim. Recover the actual source used and what it supports. [Whose check can we establish?](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp453---a-computation-with-a-research-shaping-ai-suggestion)
 
 #### RMP.4:4.5 - Determine actual access and the consequences of loss
 
@@ -127,7 +129,7 @@ For the proposed examination, determine what each available source or view suppo
 | A needed record was never made, was lost or can no longer be retained. | Identify the affected examination, what can still be established and any narrower use of the remaining material. | Report the gap when that answers the question. If further work depends on missing evidence, identify what it would need. New observations or a new run have their own design and trace. |
 | Loss of evidence or access defeats a design premise or changes the research question. | Identify the affected relation and what the remaining material supports. | Reconsider the design under RMP.2 or the question under RMP.1 when further work depends on it. Preserve what was established about the original inquiry. |
 
-A custodian’s qualified inspection can answer a question within its stated scope. To establish that another reader has access, check that reader’s permission and ability to inspect the material.
+A custodian’s qualified inspection can answer a question within its stated scope. To establish that another reader has access, check that reader’s permission and ability to inspect the material. If the reader needs only a conclusion about the restricted material, [derive what to ask before seeking access](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md#rmp5421---what-can-we-conclude-without-seeing-all-the-material).
 
 #### RMP.4:4.6 - Return the trace with a truthful receiving scope
 
@@ -143,7 +145,7 @@ One record can support several parts of the account. Link to suitable records an
 
 Trace the connections the particular examination needs. One record can establish a result directly. If the critic must join observations of two stages, ensure the surviving material still connects the right stages of the same work. For a reported value or interpretive excerpt, locate the source and the choices that shaped the result. For a planned comparison, identify what material it would need and what is already available. If a needed record or access is missing, explain which part of the examination remains possible.
 
-A limited package can answer a question about the surviving record. For example, “The downstream measurements and handling decisions can be inspected. The reference reach was inaccessible, and we have found no comparable reference measurement for the same thaw.”
+A limited record can answer a narrower question. Name the surviving comparison or description, the missing evidence and what finding it could still change ([§5.1](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp451---residentstream-s17-preserve-a-useful-trace-after-losing-the-comparison)).
 
 ### RMP.4:5 - Archetypal Grounding
 
@@ -163,11 +165,11 @@ During the event, downstream observations are made, but the reference reach beco
 | Preparation of a later chart | Each downstream value can be traced to its measurement record. The chart identifies the missing reference observation and the resulting limit on comparison. |
 | Effect on the inquiry | With no comparable reference observation available, the planned comparison lacks one member. The downstream observations remain available for a narrower question. If the inquiry needs a different design, use RMP.2. |
 
-The reader can inspect the downstream measurement and handling history. In this case the team’s visit was missed and no other comparable observation of the reference reach during the same thaw is available. If a suitably qualified measurement from that reach and event were found, the reader could reassess the original comparison.
+Applying [§4.6](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp446---return-the-trace-with-a-truthful-receiving-scope), the team reports, “The downstream measurements and handling decisions can be inspected. The reference reach was inaccessible, and we have found no comparable reference measurement for the same thaw.” In this case no such observation is available. If a suitably qualified measurement from that reach and event were found, the reader could reassess the original comparison.
 
 A reference sample taken later in dry weather documents a different hydrological condition. To use it for a comparison, establish the particular relation that makes it comparable and state which question that comparison answers.
 
-If volunteers started sampling before recording a protocol, their labels, instrument logs and later accounts may establish parts of the sampling procedure. Date the reconstruction, identify its grounds, and distinguish a reconstructed action from evidence that the volunteers had committed to it in advance.
+If volunteers started sampling before recording a protocol, their labels, instrument logs and later accounts may establish parts of the sampling procedure. Date the reconstruction, identify its grounds, and distinguish a reconstructed action from evidence that the volunteers had committed to it in advance. Their notebook could contain all four kinds of account in [§4.2](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp442---preserve-what-the-critic-needs-to-distinguish-the-accounts).
 
 Apply the existing permissions to private land-access details. The public account can identify what role those details played and which questions the published material supports.
 
@@ -175,15 +177,15 @@ Apply the existing permissions to private land-access details. The public accoun
 
 On the valid-marker branch of the seal study, specimen P4-07 is damaged during handling before one planned observation. The trace retains its allocation and material identity, the handling record, the time and basis of the reported damage, the absent observation, the applicable prior exclusion intention and the decision actually taken.
 
-The comparison dataset links each remaining observation to its specimen and explains why P4-07 contributes no value at that point. Three readings from a second seal provide repeated measurements on that single specimen.
+The comparison dataset links each remaining observation to its specimen and explains why P4-07 contributes no value at that point. Three readings from a second seal provide repeated measurements on that single specimen. Compare an intact reading later excluded because its specimen fell outside the agreed material range. Both absences could look the same in the analysis file. The allocation, handling and measurement records and the reasons for exclusion distinguish them ([§4.2](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp442---preserve-what-the-critic-needs-to-distinguish-the-accounts)).
 
 A critic can now assess the effect of the missing observation or exclusion on the comparison. Changing the pump’s maintenance interval would require grounds for that change and the applicable authority.
 
 #### RMP.4:5.3 - A computation with a research-shaping AI suggestion
 
-A researcher uses an AI service to suggest a preprocessing change for a model comparison. In this constructed case, the retained account identifies the supplied design, original data and code version, the relevant proposal and input context, and the researcher's decision to revise and use the change. The actual run connects the changed code, environment and parameters to its output.
+A researcher uses an AI service to suggest a preprocessing change for a model comparison. In this constructed case, the retained account identifies the supplied design, original data and code version, the relevant proposal and input context, and the researcher's decision to revise and use the change. The actual run connects the changed code, environment and parameters to its output. If the project folder holds several versions of the input, the run record identifies which one was used. Routine spelling help would add nothing to this examination.
 
-The service also suggests a nonexistent article. The researcher checks the reference, rejects it and preserves the source actually used. This evidence can establish how the suggestion was handled. The scientific claim depends on what the source used supports.
+The service also suggests a nonexistent article. The researcher checks the reference, rejects it and preserves the source actually used. This evidence can establish how the suggestion was handled. The scientific claim depends on what the source used supports. The researcher keeps the suggestion, the check and the decision to reject the article ([§4.4](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp444---explain-consequential-changes-and-contributions)).
 
 Suppose an automated service instead checked the reference and the only other surviving record is an authenticated approval of the code change. The records establish the service’s check and the approval. If the commission required the named researcher to inspect the reference personally, that inspection remains unestablished. A commission that permits reliance on the service’s check can be assessed on its own terms.
 
@@ -191,7 +193,7 @@ When the original service version becomes unavailable, the retained suggestion, 
 
 #### RMP.4:5.4 - Historical and interpretive records support different criticisms
 
-When asking whether a directive preceded a change in factory practice, preserve the identifiers, editions, dates and provenance of documents inspected, the relevant catalogue entries, contrary evidence and transcription choices. In this case the unavailable earlier series leaves the rival chronology open. An earlier decision could have occurred without leaving evidence in the surviving series.
+When asking whether a directive preceded a change in factory practice, preserve the identifiers, editions, dates and provenance of documents inspected, the relevant catalogue entries, contrary evidence and transcription choices. In this case the unavailable earlier series leaves the rival chronology open. An earlier decision could have occurred without leaving evidence in the surviving series. The catalogue can settle which series the archive lists. A custodian who inspects an original can establish its date for the researcher. The researcher can cite that finding without claiming to have inspected the original ([§4.3](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp443---connect-actual-conduct-transformations-and-uses)).
 
 To study how former workers understood the closure, retain the encounters, permitted excerpts, the researcher’s position and the grounds for changes to prompts or interpretation. A new prompt may still address the same question. Estimating population prevalence would require a different design. Judge the interpretation by the selected approach and its grounding, including a coding-agreement criterion only where it applies.
 

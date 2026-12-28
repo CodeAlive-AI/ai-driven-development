@@ -27,7 +27,7 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [CB.1 - Choose a Useful Cultural or Community Contribution](11-cb-1---choose-a-useful-cultural-or-community-contribution.md) | Stable | Who needs what? Community, resource, learning or service? | STR.5; C.36; learning provision when selected |
+| 1 | [CB.1 - Choose a Useful Cultural or Community Contribution](11-cb-1---choose-a-useful-cultural-or-community-contribution.md) | Stable | Who needs a resource, a service or a chance to learn? What could we do together? | STR.5; C.36; learning provision when selected |
 | 2 | [CB.2 - Arrange the First Useful Exchanges](12-cb-2---arrange-the-first-useful-exchanges.md) | Stable | Joined, but no useful exchange; unanswered request | CB.1 when the offer remains uncertain |
 | 3 | [CB.3 - Make Entry and Changes of Participation Workable](13-cb-3---make-entry-and-changes-of-participation-workable.md) | Stable | First action; newcomer entry; return, reduce or leave | The actual participation opportunity and its support |
 
@@ -37,9 +37,9 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 | :--- | :--- | :--- | :--- | :--- |
 | 4 | [CB.4 - Design a Space and Shared Activity for Its Purpose](14-cb-4---design-a-space-and-shared-activity-for-its-purpose.md) | Stable | Meeting, platform or shared space; activity and next use | The intended contribution; professional inputs when needed |
 | 5 | [CB.5 - Obtain and Return Useful Contributions from Participants](15-cb-5---obtain-and-return-useful-contributions-from-participa.md) | Stable | Case clinic, demonstration, joint work, project review | Prepared work and capable contributors; domain methods |
-| 6 | [CB.6 - Recognise a Contribution and Choose a Meaningful Response](16-cb-6---recognise-a-contribution-and-choose-a-meaningful-resp.md) | Stable | Thanks, recognition, unwanted award; meaningful response | A contribution and what is known of its use |
+| 6 | [CB.6 - Recognise a Contribution and Choose a Meaningful Response](16-cb-6---recognise-a-contribution-and-choose-a-meaningful-resp.md) | Stable | Whom should we thank and how? Unwanted awards and work a prize might discourage | A contribution and what is known of its use |
 | 7 | [CB.7 - Prepare and Sustain Distributed Organising](17-cb-7---prepare-and-sustain-distributed-organising.md) | Stable | Founder overload; prepare hosts; shared attention; absence and backup | Willing performers, access and preparation |
-| 8 | [CB.8 - Make Participation Rules Usable and Resolve Incidents](18-cb-8---make-participation-rules-usable-and-resolve-incidents.md) | Stable | Rules, incident, reporting, correction and appeal | Actual authority; CB.13 when mandate is missing |
+| 8 | [CB.8 - Make Participation Rules Usable and Resolve Incidents](18-cb-8---make-participation-rules-usable-and-resolve-incidents.md) | Stable | Rules, reporting an incident, appeal and correction. Is return still possible? | Actual authority; CB.13 when mandate is missing |
 
 ## Part C - Provide, sustain and govern the arrangement
 
@@ -55,7 +55,7 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 14 | [CB.14 - Develop and Maintain a Shared Repertoire of Practice](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md) | Stable | Shared repertoire; documentation, benchmarking and renewal | Core Method-development patterns and RMP when the work requires method development |
+| 14 | [CB.14 - Develop and Maintain a Shared Repertoire of Practice](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md) | Stable | Documentation, benchmarking and renewal. Whose experience could change our method? When should we exchange findings? | Core Method-development patterns and RMP when the work requires method development |
 | 15 | [CB.15 - Connect Practices through a Useful Joint Contribution](25-cb-15---connect-practices-through-a-useful-joint-contributio.md) | Stable | Cross-community work; visits, translation and received use | Relevant practitioners, access and receiving conditions |
 | 16 | [CB.16 - Form and Carry a Collective Voice into a Decision](26-cb-16---form-and-carry-a-collective-voice-into-a-decision.md) | Stable | Joint response; collective voice, dissent and representation | CB.13 for mandate; the receiving decision |
 
@@ -80,7 +80,7 @@ Choose an entry or a method in the [Table of Contents](_index.md#table-of-conten
 - **Situation:** You have been asked to start or grow a community, but people may need an existing resource, independent practice, expert help or company with one another.
 - **Question:** Which contribution is worth making for these people under the available conditions?
 - **First useful result or blocker:** A credible offer and a bounded action to obtain a response, or the particular missing contribution that prevents an honest offer.
-- **Start with:** [CB.1](11-cb-1---choose-a-useful-cultural-or-community-contribution.md). Its comparison includes ways to develop carriers of a practice without requiring mutual communication.
+- **Start with:** [CB.1](11-cb-1---choose-a-useful-cultural-or-community-contribution.md). People can learn a shared practice without exchanging messages or meeting one another. If you already solve the problem, what might someone else's way let you try? See [CB.14 §4.2](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md#cb1442---use-differences-to-find-a-useful-exchange) for choosing a comparison.
 - **Stop or return:** Keep an adequate existing arrangement. When the offer is sound and the remaining task is a first exchange, move to CB.2; when a professional method or permission is missing, obtain it from a source that can provide the method or grant the permission.
 
 ### EXCHANGE — Make one request lead to useful help
@@ -116,8 +116,8 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [CB.Reference:1 - Useful participation and its wider contributions](01-cb-reference-1---useful-participation-and-its-wider-contribu.md) (14 lines)
 - [CB.Reference:2 - What makes the choice difficult](02-cb-reference-2---what-makes-the-choice-difficult.md) (10 lines)
-- [CB.Reference:3 - Connect the methods through the contribution needed next](03-cb-reference-3---connect-the-methods-through-the-contributio.md) (20 lines)
-- [CB.Reference:4 - Two ways to carry a practice, and why the distinction matters](04-cb-reference-4---two-ways-to-carry-a-practice-and-why-the-di.md) (14 lines)
+- [CB.Reference:3 - Connect the methods through the contribution needed next](03-cb-reference-3---connect-the-methods-through-the-contributio.md) (22 lines)
+- [CB.Reference:4 - Two ways to carry a practice, and why the distinction matters](04-cb-reference-4---two-ways-to-carry-a-practice-and-why-the-di.md) (16 lines)
 - [CB.Reference:5 - The work being performed, and the support it needs](05-cb-reference-5---the-work-being-performed-and-the-support-it.md) (14 lines)
 - [CB.Reference:6 - Recognise the problem, then establish the result](06-cb-reference-6---recognise-the-problem-then-establish-the-re.md) (19 lines)
 - [CB.Reference:7 - What this publication preserves and where to return](07-cb-reference-7---what-this-publication-preserves-and-where-t.md) (10 lines)
@@ -127,7 +127,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part A - Choose the contribution and make entry possible
 
-- [CB.1 - Choose a Useful Cultural or Community Contribution](11-cb-1---choose-a-useful-cultural-or-community-contribution.md) (205 lines)
+- [CB.1 - Choose a Useful Cultural or Community Contribution](11-cb-1---choose-a-useful-cultural-or-community-contribution.md) (218 lines)
 - [CB.2 - Arrange the First Useful Exchanges](12-cb-2---arrange-the-first-useful-exchanges.md) (223 lines)
 - [CB.3 - Make Entry and Changes of Participation Workable](13-cb-3---make-entry-and-changes-of-participation-workable.md) (196 lines)
 
@@ -135,9 +135,9 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [CB.4 - Design a Space and Shared Activity for Its Purpose](14-cb-4---design-a-space-and-shared-activity-for-its-purpose.md) (218 lines)
 - [CB.5 - Obtain and Return Useful Contributions from Participants](15-cb-5---obtain-and-return-useful-contributions-from-participa.md) (241 lines)
-- [CB.6 - Recognise a Contribution and Choose a Meaningful Response](16-cb-6---recognise-a-contribution-and-choose-a-meaningful-resp.md) (213 lines)
+- [CB.6 - Recognise a Contribution and Choose a Meaningful Response](16-cb-6---recognise-a-contribution-and-choose-a-meaningful-resp.md) (222 lines)
 - [CB.7 - Prepare and Sustain Distributed Organising](17-cb-7---prepare-and-sustain-distributed-organising.md) (258 lines)
-- [CB.8 - Make Participation Rules Usable and Resolve Incidents](18-cb-8---make-participation-rules-usable-and-resolve-incidents.md) (233 lines)
+- [CB.8 - Make Participation Rules Usable and Resolve Incidents](18-cb-8---make-participation-rules-usable-and-resolve-incidents.md) (249 lines)
 
 ### Part C - Provide, sustain and govern the arrangement
 
@@ -145,11 +145,11 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [CB.10 - Understand the Value of Participation and Cultural Work](20-cb-10---understand-the-value-of-participation-and-cultural-w.md) (231 lines)
 - [CB.11 - Continue, Change, Transfer or End a Community Arrangement](21-cb-11---continue-change-transfer-or-end-a-community-arrangem.md) (239 lines)
 - [CB.12 - Support a Useful Repeated Action of Participation](22-cb-12---support-a-useful-repeated-action-of-participation.md) (247 lines)
-- [CB.13 - Establish a Workable Mandate for Shared Decisions](23-cb-13---establish-a-workable-mandate-for-shared-decisions.md) (274 lines)
+- [CB.13 - Establish a Workable Mandate for Shared Decisions](23-cb-13---establish-a-workable-mandate-for-shared-decisions.md) (280 lines)
 
 ### Part D - Develop practice and connect its contributions
 
-- [CB.14 - Develop and Maintain a Shared Repertoire of Practice](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md) (256 lines)
+- [CB.14 - Develop and Maintain a Shared Repertoire of Practice](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md) (306 lines)
 - [CB.15 - Connect Practices through a Useful Joint Contribution](25-cb-15---connect-practices-through-a-useful-joint-contributio.md) (227 lines)
 - [CB.16 - Form and Carry a Collective Voice into a Decision](26-cb-16---form-and-carry-a-collective-voice-into-a-decision.md) (228 lines)
 
@@ -160,7 +160,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [CB.Application:2 - Application 2 - Keep a voluntary garden workable through conflict and succession](29-cb-application-2---application-2---keep-a-voluntary-garden-w.md) (18 lines)
 - [CB.Application:3 - Application 3 - Extend a practice without a discussion group](30-cb-application-3---application-3---extend-a-practice-without.md) (14 lines)
 - [CB.Application:4 - Application 4 - Separate customer help, learning and provider commitments](31-cb-application-4---application-4---separate-customer-help-le.md) (16 lines)
-- [CB.Application:5 - Connect an external development community with independent workplaces](32-cb-application-5---connect-an-external-development-community.md) (18 lines)
+- [CB.Application:5 - Connect an external development community with independent workplaces](32-cb-application-5---connect-an-external-development-community.md) (26 lines)
 - [CB.Application:End](33-cb-application-end.md) (4 lines)
 
 ### Community Management Principles Framework Sources and Edition Notes

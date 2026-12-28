@@ -19,9 +19,11 @@ A participant may have grounds to act even when a novel venture has no complete 
 
 ### ECO.4:4 - Solution
 
+*Whose contribution is missing? → What could release it? → Who could act first, or which acts could take effect together? → What would each party have at stake? → Which combinations could they honour?*
+
 #### ECO.4:4.1 - Recover the missing contribution and the reason it is missing
 
-Start at the delivery or commitment the recipient is asking about. Work backward to what must already be available when each party acts. A lender may need a signed order by the date funds are released. The customer may need a demonstration before signing. This identifies two different acts, the producing work, and the conditions under which each result can serve the next party. Identify who can supply an order, access, funds, capability or permission where it is needed. Use an applicable OPS or MA account for production and resources. Keep what is available, what has been offered or reserved and what a party has bound itself to supply distinct.
+Start at the delivery or commitment the recipient is asking about. Work back to what must already be available when each party acts. Distinguish the act of committing, the work to supply the contribution and the event on which the next party may rely. Follow each of these back to the contribution it needs in turn (§5.1). Identify who can supply an order, access, funds, capability or permission where needed. Use the applicable OPS or MA account for production and resources. Keep available means, offers, reservations and binding commitments distinct.
 
 If a contribution is unavailable, establish what prevents it. A record may already identify the reason. Ask the party when its understanding, decision or account is needed. For an unclear proposal, use EXD to supply a relevant explanation. For disagreement, consider whether different terms or participants could help. For missing means or capability, establish what can be obtained or developed. A supported finding of the obstacle can answer a diagnostic question.
 
@@ -29,15 +31,21 @@ If a contribution is unavailable, establish what prevents it. A record may alrea
 
 For each material commitment, identify what is promised, by whom, to whom, when it can take effect and on what terms it can be released or withdrawn. Use the effective agreements where they supply these facts. Check the party’s ability to supply the contribution and its authority to commit it.
 
-Trace which commitments depend on others. If the supplier needs payment to start and the investor pays only after delivery, there is no first action unless someone can fund the start or an available mechanism can satisfy the conditions together. For simultaneous commitments, establish the parties’ resources, authority and means of execution. If those conditions fail and another design is needed, consider a deposit, limited funded trial, staged supply, reservation, another provider or a smaller result. Establish whether a smaller step supplies a prerequisite for the existing order or would change what the customer receives. A change of the promised result needs the customer's agreement. Compare who bears the exposure and what would be lost if the venture stops.
+**Can the combination take effect?** For each promised contribution, distinguish what has to happen first from what can happen at the same time. Begin with the conditions in force. Find a contribution whose prerequisites hold and whose provider can act. Include an agreed set of simultaneous acts as one choice only if the parties have a way to put them into effect together. Identify what the choice makes available, what it uses up and when each change takes effect. Use the resulting conditions to look for the next choice.
 
-Use a demonstration when it can answer a needed question, such as whether a process handles a customer’s sample or a service fits the customer’s work. Establish any funding, order or authority from the relevant terms and commitments.
+If every remaining way to start requires something that only a later act in the same group can supply, none of those acts can be first. Check for a release from outside the group, a permitted simultaneous start or a change in the terms. A stalled sequence can also result from an earlier choice. Where an act can consume a resource, foreclose an alternative or let an opportunity lapse, return to that choice and try the other feasible starts. Include waiting for a timely contribution already assured. An unsuccessful sequence rules out that sequence. To rule out the proposal, account for every allowed way of starting and continuing.
+
+**What change would allow a start?** Take one missing prerequisite. Who needs it, by when and for what purpose? If it supplies evidence for a decision, ask the decision maker which uncertainty the evidence must resolve. Look for a test within the means already available that could settle that question in time. If the missing contribution is needed to perform the work, start with what the next party has agreed to use. Work back to the operations and quantities required to supply just that. Which of these could a party perform or reserve under the terms already in force? For a result short of what was agreed, ask whether the party would release the next contribution on that basis. Otherwise the smaller undertaking can leave the same difficulty intact.
+
+Work through the proposed terms again, including the cost of the first step, who bears that exposure and what happens if the venture stops. A smaller step may satisfy a condition of the original order. A change in what the customer receives needs the customer's agreement.
+
+For a proposed demonstration, ask what the recipient could conclude from each outcome. Which condition would that conclusion settle? Which decisions would still belong to the recipient or to someone else? Establish any funding, order or authority from the relevant terms and commitments (§§5.1–2).
 
 #### ECO.4:4.3 - Commit only what the combination can support
 
 Check combined obligations against available resources and timing. A provider can be overcommitted even when each obligation fits separately. Use OPS.13 when the feasibility account is missing, and FIN.10 when financial terms are needed.
 
-Find out who controls the choice of service, quantity and date. When a coordinator may schedule two orders, one jointly feasible schedule can support that plan. When each buyer may call independently, include their permitted coincidences. For a guarantee covering every permitted request, if the provider must choose before the requester is revealed, its action must still work whichever eligible request arrives. A schedule chosen afterwards for each buyer can hide a conflict. For a stated service probability use the demand and service assumptions on which that promise depends.
+Find out who controls the choice of service, quantity and date. One feasible schedule can suffice when the parties can fix it. If they retain choices, include all demands their choices could produce together. Before a participant can distinguish the demands, their action must allow a feasible continuation for each on what they can learn in time. Check this at every decision through delivery ([OCE.3 §4.1.1.1](../management-dpf-suite/oce/25-oce-3---generate-and-compare-organization-concepts.md#oce34111---derive-coordination-and-the-scope-of-independent-decisions)). For a stated service probability use the demand and service assumptions on which that promise depends.
 
 Report the attainable combinations, the conditions that remain open or the reason the venture cannot proceed. If a decision is needed, the party authorized to make it can choose a combination, keep a conditional plan or stop. When asked for advice, give the recommendation and its grounds to the intended recipient. For a proposed next step, identify what releases it and who bears the remaining exposure. Reassess an affected conclusion when contributions, understanding, alternatives or dependencies change. Seek further evidence when its likely value to the requested result justifies the inquiry.
 
@@ -45,17 +53,17 @@ Report the attainable combinations, the conditions that remain open or the reaso
 
 #### ECO.4:5.1 - Breaking a circular funding condition
 
-Suppose a customer wants to see a working demonstration before ordering a pilot service. The specialist needs €6,000 to prepare it. A successful demonstration could meet the customer’s technical condition for ordering. The signed order would meet the funder’s condition for contributing. Under the proposed terms, no one can pay for the demonstration that would start this sequence.
+Suppose a customer wants to see a working demonstration before ordering a pilot service. The specialist needs €6,000 to prepare it. A successful demonstration could meet the customer’s technical condition for ordering. The funder needs a signed order to release the money. Under the proposed terms no one can pay for the demonstration that would start this sequence (§4.2).
 
 The entrepreneur can risk €1,000. Using an available test facility, the specialist can demonstrate one limited operation for that amount. The customer agrees that successful handling of its sample would settle the outstanding technical question. Price and delivery terms are stated separately. The entrepreneur can commission the limited demonstration from the available €1,000.
 
-If the demonstration succeeds, establish what the customer decides and whether the funder’s order condition is met. If the customer cannot allocate a budget even after technical success, the demonstration cannot resolve that barrier. The diagnosis may suffice. To proceed, the venture would need another customer, a financing arrangement or a different scope.
+If the demonstration succeeds, establish what the customer decides and whether the funder’s order condition is met. If the customer cannot allocate a budget even after technical success, the demonstration cannot resolve that barrier. The diagnosis may suffice. To proceed, the venture would need another customer, a financing arrangement or a different scope. Testing whether the service fits the customer's daily work would require a trial that covers that use.
 
-In another case, each of two sponsors authorizes the release of €500 provided the other €500 is released at the same time. The administrator holds both sums and can release them together once both authorizations arrive, or return them after the deadline. Those resources and powers make simultaneous release possible. Neither sponsor needs to receive the other payment first.
+In another case, each of two sponsors authorizes the release of €500 provided the other €500 is released at the same time. The administrator holds both sums and can release them together once both authorizations arrive, or return them after the deadline. Those resources and powers make simultaneous release possible. Neither sponsor needs to receive the other payment first. Return to §4.2 if either sponsor requires the other payment to have arrived earlier.
 
 #### ECO.4:5.2 - An AI service can explain but cannot commit
 
-An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account.
+An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account. If two buyers may call on the same funds, ask whether the holder can choose their dates. One agreed sequence may allow receipts from the first job to finance the second. If each buyer can independently require the same early date, include the possibility that both do so before relying on those receipts (§4.3).
 
 ### ECO.4:6 - Bias-Annotation
 

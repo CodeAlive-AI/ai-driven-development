@@ -2,7 +2,7 @@
 
 Recognizing cognitive biases—such as confirmation bias, availability bias, planning fallacy, fixation and groupthink—can help diagnose recurring failures in judgement.
 
-When the same error recurs, ask how the work could produce it even with a careful performer. Where could someone prevent it or discover it while it still matters?
+When the same error recurs, ask how the work could produce it even with a careful performer. Where could someone prevent it or discover it while it still matters? Work back from a missing alternative. Could the method have produced it? Given that alternative, could it have survived selection alongside its rivals? Would the recipient have recognised its use? Where possible, supply the missing input to the next operation to examine it separately. This can reveal a second obstacle hidden by the first.
 
 For example, a reviewer always recommends the incumbent design. Which alternatives reached the reviewer? A program may have generated only variants of the incumbent. A filter may have suppressed its rivals. Or the reviewer may have received the other designs and dismissed them. All three accounts fit the same recommendation. The incumbent might even deserve to win.
 

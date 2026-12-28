@@ -12,7 +12,7 @@
 
 **Intent.** Turn usage in an exact source and edition into a small, auditable set of source-local expressions and meaning claims. Keep the source's idiom and the explanation the intended reader needs, while leaving cross-source conclusions to their own comparison.
 
-**Use this when.** A source is known and the reader needs its own expressions to understand or use its contribution. Use F.1 if choosing which sources to retain is still part of the work. Re-enter when the selected edition, passage, language, or interpretation basis changes enough to change meaning.
+**Use this when.** You need a glossary or a short account of a source’s own expressions, their meanings and where each is used. For one disputed reading, F.0.1 may already give you enough. Use F.1 if choosing which sources to retain is still part of the work. Re-enter when the selected edition, passage, language, or interpretation basis changes enough to change meaning.
 
 **Do not use this when.** The words are already recovered precisely enough for the receiving question, or the current task is to relate two local meanings; use F.9 for that relation. F.2 creates no global term, kind, assignment, behaviour, obligation, or storage scheme.
 
@@ -59,7 +59,7 @@ The ordinary result is a source-local lexical note. When later work needs a dura
 
 Ask which expressions in this source could change the answer the reader needs. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
 
-Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. If the basis cannot be identified, leave the interpretation unresolved.
+Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. Keep each supported reading. If the basis leaves a choice open, say which distinction it fails to resolve.
 
 #### F.2:6.2 - Move B — Name the local meaning faithfully
 
@@ -107,7 +107,7 @@ A local reading establishes what the expression denotes in its source. For a pro
 
 | # | Anti-pattern | Symptom | Why harmful | Remedy |
 | --- | --- | --- | --- | --- |
-| **A1** | Global normal form | One canonical label is reused across sources. | It erases source-local meaning. | Keep an LNF per recovered source use; relate meanings only in F.9. |
+| **A1** | Global normal form | One canonical label displaces the expressions used in the sources. | Readers lose distinctions or the means to find the passage. | Keep an LNF for each source use, even when the forms coincide. Use F.9 for a relation between distinct meanings. |
 | **A2** | String = meaning | Identical spelling is treated as one concept. | Homonyms such as *role* and *process* collapse. | State source, scheme, and LocalSenseClaim before comparison. |
 | **A3** | Over-normalisation | Case, hyphens, or modifiers are removed for consistency. | Source cues and citations become unreliable. | Make only minimal edits. |
 | **A4** | Headless multiword | *Service-level objective* becomes *objective*. | Scope disappears. | Preserve the meaningful compound. |
@@ -118,7 +118,7 @@ A local reading establishes what the expression denotes in its source. For a pro
 | **A9** | Tail chasing | Hundreds of unused terms are harvested. | Signal and working memory are diluted. | Keep terms that change the receiving answer. |
 | **A10** | Fake Plain label | Tech and Plain repeat the same jargon. | The cold reader gains nothing. | Explain the use without widening it. |
 | **A11** | Design-time and run-time blur | A design expression is glossed as an occurrence, or conversely. | MethodDescription and Work collapse. | State the claim supported by the source passage and route the distinction through F.11, A.3, and A.15. |
-| **A12** | Cross-language collapse | Bilingual expressions are merged because a dictionary aligns them. | Normative and idiomatic differences vanish. | Recover each source use; assert a relation only when one obtains. |
+| **A12** | Cross-language collapse | Bilingual expressions are merged because a dictionary aligns them. | Normative and idiomatic differences vanish. | Recover each source use. If distinct meanings need to be related, use F.9. |
 | **A13** | Alias inflation | A new technical term is invented “for clarity”. | It competes with the source and hides provenance. | Keep inventions, if needed, only as bounded Plain labels. |
 | **A14** | Role–status conflation | RBAC *role* is glossed as an acting system role. | Permission and agency claims mix. | Say **access role (RBAC)** and use E.10.ROLE and F.4 for any system-role claim. |
 
@@ -136,7 +136,7 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 * **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
-For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, use the schedule or another record that establishes it. For a contractual question about the response clock, apply its agreed start condition.
+For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, establish whether this outage was the scheduled stop. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
 
 #### F.2:11.3 - Kind, method, and knowledge sources
 
@@ -179,7 +179,7 @@ Classifying an FCA concept as a root kind or identifying a Method from a procedu
 
 1. **New edition.** Recover the changed passage and scheme; keep the earlier note if its source use remains relevant.
 2. **Idiomatic correction.** Repair the LNF without silently changing the LocalSenseClaim.
-3. **Ambiguity in one source.** Recover two claims when selectional frames or entailments differ; F.3 tests the split.
+3. **Ambiguity in one source.** If the arguments or conclusions differ, use F.3 to test whether the meaning changed or just the facts of the case.
 4. **Language change.** Determine whether the language edition changes source wording, reference scheme, or both; do not merge by translation alone.
 5. **Tail pruning.** Remove working notes that do not affect an active question; preserve cited source evidence elsewhere as required.
 6. **Tool dialect.** Keep it as one exact source basis and do not let it define other sources’ idiom.

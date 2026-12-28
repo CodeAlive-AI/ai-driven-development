@@ -11,6 +11,8 @@
 - [Beyond Budgeting principles][BB]: the current source for the separate management purposes used in MA.5–MA.6.
 - ACCA, [Budgeting](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html) and [Materials mix and yield variances](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/mat-yield.html): the flexible reference and intermediate-account construction qualified in MA.7.
 - ACCA, [Target costing and life-cycle costing][TARGET]: the product-time construction in MA.8 and the economic requirement directed design question in MA.10.
+- Robert S. Kaplan and Steven R. Anderson, [*Time-Driven Activity-Based Costing*][TDABC], Harvard Business School working paper 04-045, discussion of practical capacity and “Time Equations”. MA.1 and MA.2 use the time and capacity calculations.
+- ACCA, [*Transfer pricing*][TRANSFER], discussion of variable cost plus a lump sum and of lost contribution. MA.3 applies the two charges to a shared service.
 - Peter S. Fader and Bruce G. S. Hardie, [What's Wrong With This CLV Formula?][CLV] (2014), and Fader, Hardie, Liu, Davin and Steenburgh, [How to Project Customer Retention Revisited: The Role of Duration Dependence][RETENTION] (preprint page updated 2018): the bounded population, horizon and retention qualifications in MA.8.
 
 - IMA, [*Conceptual Framework for Managerial Costing*][CFMC] (2014), particularly the conceptual model, information use, implementation guidance and limitations: a historical costing foundation used within the broader field account.
@@ -42,3 +44,5 @@ The [Architectural Reference](_index.md#management-accounting-principles-framewo
 [GMAP]: https://www.aicpa-cima-cn.com/upload/file/File20230710170611.pdf
 [TARGET]: https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/target-lifestyle.html
 [FIN2]: ../fin/15-fin-2---assess-liquidity-and-funding-needs-by-date.md
+[TDABC]: https://www.hbs.edu/ris/download.aspx?name=04-045.pdf
+[TRANSFER]: https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/transfer-pricing.html

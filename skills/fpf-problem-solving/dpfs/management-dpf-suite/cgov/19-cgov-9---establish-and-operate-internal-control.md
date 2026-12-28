@@ -25,29 +25,33 @@ Some controls are required by applicable rules. Others are design choices. Their
 
 ### CGOV.9:4 - Solution
 
+*What must go right? → How could it go wrong? → Who could still prevent or contain the loss? → Which signal would reach them in time? → Could one error defeat several checks? → How will we know the control worked and who can correct it?*
+
 Connect the objective, failure mechanism, control action and response. When establishing the control, put that action and response into operation in the corporation.
 
 #### CGOV.9:4.1 - Identify the objective and exposure
 
-State the objective in terms that let practitioners recognize success and failure. For example, pay the entitled counterparty once, report the corporation's commitments faithfully or prevent an unauthorized release.
+Recover the objective from what the company has undertaken, the work entrusted to management and what the governing body must oversee. State it in terms that let practitioners recognize success and failure. Who must receive what, which consequences must be prevented and by when? Include any commitment to report the result accurately (§5.1).
 
 Follow a representative operation through its participants, information, decisions and resulting change. Identify where an error, misuse, collusion or override could defeat the objective. Use existing knowledge and incidents where they answer the question. A complete risk inventory is unnecessary before correcting a known, consequential weakness.
 
-Retain the conditions that matter: transaction population, authority, technology, timing and the consequence of a failure. A control appropriate for a reversible small purchase may be inadequate for an irreversible large payment.
+**What could disappear from the board’s view?** Trace who can make an exception, who must account for it and who can decide whether the remaining exposure is acceptable. Could a manager authorize a departure and keep it out of the report by which the board monitors that power? Check how the board could learn of the departure even if the company suffered no loss (§§4.4, 5.3).
+
+Retain the conditions that govern the exposure, including which transactions are covered, who may act, the means used, the timing, the size of the loss and whether it can be reversed (§5.2).
 
 #### CGOV.9:4.2 - Choose a useful control and response
 
-For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. Cover the permitted timing of releases, detection and response delays.
+For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. For each permitted course, find when the responder could detect the problem, obtain authority and act. A permitted course in which no effective response could arrive in time defeats the guarantee. Where several courses remain indistinguishable, find a response that still works for all of them, or arrange earlier warning. If no such protection is available, restrict the exposed work where authorized and bring the remaining exposure to whoever can decide (§5.2).
 
 Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Before dropping discretionary controls, check the protection and information left after all proposed removals together.
 
-Where duties should be separated, check the actual access and influence. Two names on a chart do not provide separation if the same agent controls both approvals. Trace who can exercise each permission, including when a service submits an approval on behalf of a unit. When separation is impractical, identify an allowed alternative and the exposure it leaves. If an applicable rule requires separation, a cheaper alternative needs the appropriate authorized change before it can replace that requirement.
+Where duties should be separated, trace who can exercise or direct each permission, including through agents acting for someone else. Could a single participant still control the contributions that must be independent? When separation is impractical, identify a permitted alternative and the exposure it leaves. Obtain any required change of rule before replacing a mandatory safeguard.
 
 #### CGOV.9:4.3 - Establish the ability to perform it
 
 Fit the chosen control into the work that produces the exposure. Provide the needed authority, competent participants, access, time and supporting information. Recover dependencies on software configuration or outside providers where a failure there would disable the control.
 
-Use the method for the work that performs the control. ADM can establish entitlement, authorization and reconciliation for administrative provision; OPS.18 can manage an operating-quality or reliability problem. The corporate control question is whether those contributions address this objective together, under an accountable arrangement.
+Use the method for each contribution. For an administrative obligation, reconcile entitlement and authorization with [what the recipient actually received and what is still due](../adm/20-adm-10---reconcile-administrative-obligations-performance-an.md#adm1044---select-the-correction-that-matches-the-discrepancy). Use OPS.18 for an operating-quality or reliability problem. Establish whether the contributions address this objective together, under an accountable arrangement.
 
 Make exception handling usable. A performer needs to know what can continue, what must be held and who may decide an unresolved case. A monitoring message without a capable recipient and response leaves the exposure untreated.
 
@@ -58,6 +62,12 @@ A design may be the first useful result when implementation has not been assigne
 Establish what warrants reliance in the intended circumstances. A walkthrough can reveal a missing step or access conflict. An observed action establishes performance on that occasion. Sustained effectiveness needs grounds covering continued use.
 
 Examine combinations as well as individual steps. Does the first operation give the next one usable information? Could one participant bypass both controls? Does the response arrive within the interval in which it can still help? Does the incentive arrangement encourage participants to hide the exception?
+
+**What could overturn the finding?** State what the recipient intends to rely on. Follow a possible failure forward from where it could first occur. Work back from each check to the events it covers, who selected them, who made or could alter the records and how corrections reached the checker. Compare what the responder would learn in time with and without the failure. A second reviewer can recalculate from the same entries and expose an arithmetic error while accepting the same wrong input. To look for an omitted event, start where it would leave a trace even if it never entered the list being checked.
+
+For each failure the control must detect, show how the check would reveal it to someone able to act in time. Two plausible findings may contradict each other when compared for the same event. Establish who can make that comparison, get a discrepancy heard and secure a response. Try failures that can occur together, including a change that can conceal its own trace. If all timely observations could be the same when different responses are required, obtain evidence outside that dependence, prevent the failure or withhold the commitment that depends on distinguishing the cases (§5.1).
+
+To test for missed warnings, select cases independently of the alerts. Look for occasions on which a response was due but none was reported. Follow the evidence through any challenge to the action taken and the resulting exposure. If you can only rehearse a failure, identify which links the exercise actually tested and which you still have to observe.
 
 Reuse adequate observations and current results. Select another test only when it can change the control or the conclusion about it and warrants its burden, or when the governing requirement calls for it. Preserve unresolved exposure instead of treating absent failures as proof that the arrangement is effective.
 
@@ -73,17 +83,33 @@ Return which controls are operating, the conditions under which they are relied 
 
 #### CGOV.9:5.1 - Two approvals that use one unverified instruction
 
-In a constructed payment operation, a clerk can change a supplier's bank details. A second employee approves the payment but checks only the invoice amount. Both rely on the same incoming message for the new account. The identified exposure is payment to an account that the supplier did not designate.
+In a constructed payment operation, a clerk can approve and enter a change to a supplier’s bank details. A second employee approves the payment but checks only the invoice amount. Both rely on the same incoming message for the new account. The identified exposure is payment to an account that the supplier did not designate. The wider objectives include paying the entitled supplier once, preventing an unauthorized release and reporting outstanding commitments correctly. The narrower question here is which control can catch a wrong destination (§4.1).
 
-Adding a third amount approval leaves that exposure. The selected control instead confirms a bank-detail change through a previously established supplier contact and separates that confirmation from release of the payment. The confirmer needs the established contact information and authority to hold the change; the releaser needs the confirmed result.
+First check whether one employee can issue both approvals. Separate approvals still leave the source of the new details in question. Recalculating the invoice from its lines could catch a wrong total. Even a correct total tells neither approver who designated the account. The team assigns confirmation of a bank-detail change to someone other than the releaser. The confirmer must use a previously established supplier contact. The confirmer needs the established contact information and authority to hold the change. The releaser needs the confirmed result.
 
-A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observations of confirmations can show whether the established contact is used.
+A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observations of confirmations can show whether the established contact is used. Trace the two paths again under §4.4. An error confined to the current message can now be challenged using evidence that did not come from it. Whether the supplier actually confirms the instruction in time still has to be established.
+
+Suppose the supplier names a different account. Each account number looks valid in isolation. The confirmer compares the designations for this payment, holds the change and alerts the releaser. Resolving the discrepancy requires establishing which instruction the supplier authorized. If instead the supplier cannot be reached by the deadline, keep the unconfirmed change on hold and alert the person responsible for timely payment.
+
+To check the control, start with actual payments as well as reported holds. Include payments that could have bypassed the change procedure. For each payment examined that went to a changed account, compare the account actually credited with what the supplier confirmed before release. Limit the finding to what the selection and the evidence support.
 
 #### CGOV.9:5.2 - Detection after the useful response window
 
 A small organization reviews payment discrepancies monthly. Its new service accepts payments on any working day, including immediately after that review. A payment becomes irreversible within hours, and the monthly review is the only current means of detecting a discrepancy. It can explain an earlier discrepancy. It cannot guarantee containment before every permitted payment becomes irreversible.
 
-Retain the review for the retrospective use. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required.
+Retain the review for the retrospective use. For early containment, compare when authorized payments may be released, when a discrepancy can be detected and when someone can stop it. A review tied to the release of every batch might suffice. Where permitted payments can escape that window, consider a pre-release control or a timely alert with an available responder. Report the exposure if no permitted arrangement provides the protection required. A small reversible purchase might allow correction at the next monthly review. The present payment needs the earlier response in §4.2.
+
+#### CGOV.9:5.3 - The supplier was paid. Was the exception reported?
+
+Vary the rule in §5.1. A manager may release a payment instruction to a changed account without prior supplier confirmation only in an emergency. In this company the manager must report each such release to the board for the month in which the instruction was sent for execution.
+
+Suppose the manager sent an emergency instruction under this rule on 31 March. The bank credited the supplier’s new account on 2 April and the supplier confirmed receipt in full. The manager omitted the exception from the March report. The same March credits and report would be possible if the manager had never sent the instruction. Even if the bank had rejected it, the manager would still owe the board an account of that March release.
+
+**Could the board find all the exceptions?** Follow each way of releasing instructions. Where would a release leave evidence even if execution failed (§4.4)? Obtain records the manager cannot filter. Bank records can supply the list if they reliably identify every instruction released through every route and when it was sent. Could an instruction have left the company without reaching the bank? Check dispatch evidence where needed. One verified omission, such as the March release, disproves completeness. If all the exceptions found were reported but other releases could have escaped examination, limit the finding to those examined. The board still needs to establish whether it heard about every exception.
+
+Compare each instruction’s destination with the supplier’s previously established details. For a changed account, check whether the supplier confirmed it before release. If money moved, also check the account actually credited. For each release to a changed account without prior confirmation, examine the grounds for urgency and who authorized it. Match each exception to what reached the board by the reporting deadline.
+
+A permitted exception omitted from the monthly report calls for correction of the report. A reported payment outside the delegation calls for examination of the act itself. If a record is missing, establish what other evidence can settle the question before attributing a breach ([CGOV.13 §4.3](23-cgov-13---monitor-corporate-performance-and-require-an-accou.md#cgov1343---require-the-account-needed-for-the-response)).
 
 ### CGOV.9:6 - Bias-Annotation
 
@@ -91,7 +117,7 @@ Visible paperwork can make a weak control look reliable. Recent absence of loss 
 
 ### CGOV.9:7 - Conformance Checklist
 
-Is the objective clear? Does the control address a specified failure mechanism? Can the assigned participants perform it and respond within the useful interval? Do the controls work together? Are design, implementation, observed operation and stronger effectiveness claims supported separately? Is the remaining burden justified?
+Is the objective clear? Does the control address a specified failure mechanism? Can the assigned participants perform it and respond within the useful interval? Do the controls work together? Can the same error escape every check? Who would learn of it if the expected alert never came? Are design, implementation, observed operation and stronger effectiveness claims supported separately? Is the remaining burden justified?
 
 ### CGOV.9:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -110,9 +136,11 @@ A control is valuable through its effect in the work and its connection to a cor
 
 ### CGOV.9:11 - SoTA-Echoing
 
-[COSO's Internal Control—Integrated Framework, Executive Summary](https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf) distinguishes design, operation and interacting components, recognizes limits on assurance and allows elimination of ineffective controls.
+How much reliance can several checks support? [COSO’s Internal Control—Integrated Framework, Executive Summary, 2013, pp. 8–9](https://www.coso.org/_files/ugd/3059fc_1df7d5dd38074006bce8fdf621a942cf.pdf) requires attention to how components function together and to limits such as override. A control catalogue helps locate intended safeguards. A walkthrough can expose a common dependence quickly. To judge operation, examine work that could have escaped every report. [PCAOB inspectors, April 2024, p. 5](https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/data-and-reports-spotlight.pdf#page=5) found insufficient testing of completeness in information used to select items for audit.
 
-This method concentrates those concerns on a selected exposure and its operating response. A policy catalogue can aid discovery, while a matter-specific walkthrough exposes how the chosen control is supposed to work. Changed operations, objectives, access or failure mechanisms reopen the affected control.
+[PCAOB AS 1105, .10–.10A and .29](https://pcaobus.org/oversight/standards/auditing-standards/details/as1105) distinguishes testing information from testing the controls over it and addresses conflicting evidence. For the corporate control in §4.4, use reliable existing controls where they cover the failure. Seek a separate source when required or when a material question remains open and the answer warrants the cost. The audit standard governs its own engagements. The response deadline and the authority to hold a payment come from the operation. Revisit the choice when the source, access, failure or time to respond changes.
+
+The [G20/OECD Principles, V.D.7–8](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) connect oversight of conflicts and controls with the integrity of reporting. Sections 4.1 and 5.3 apply that connection to a delegated power.
 
 ### CGOV.9:12 - Relations
 

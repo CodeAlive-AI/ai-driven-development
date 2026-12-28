@@ -20,7 +20,7 @@ Clinical diagnosis, choice of intervention, claims of development, surveillance,
 | --- | --- |
 | diagnostic question | A bounded question about which live explanation best accounts for an observed later-Work gap and would affect the warranted conclusion or the next Work. Clinical diagnosis belongs to the clinical practice. |
 | rival branch | A materially different explanation whose plausibility matters to the diagnosis, choice of observation, responsible source or development question. |
-| human limitation | A difficulty this person has in making a required contribution under the named later-Work conditions. Current evidence supports treating that difficulty as changeable and relevant to the decision. |
+| human limitation | A difficulty this person has in making a required contribution under the named later-Work conditions. Current evidence supports treating that difficulty as changeable and relevant to the diagnosis or decision. |
 | qualified intervention target | A specific supported human limitation, with evidence, any still-plausible rivals, conditions, intended observation, specialist boundary, and reopen condition. “Intervention target” names what a later choice might try to change; it selects no intervention. |
 | non-training return | A finding that identifies an external constraint, a question outside the demand envelope or missing evidence for a human target. If another practice must supply a result, return the question there when known. |
 | protected condition | A condition held stable or bounded so that an observation can discriminate rivals without quietly changing the holder, task, tool, authority, or support arrangement. |
@@ -65,13 +65,13 @@ Name:
 3. the observed gap and the finding or development decision it could affect;
 4. the evidence collector, declared use, access conditions, privacy or worker-governance boundary, and the responsible parties where these conditions require their action;
 5. the protected conditions and safe probe limit; and
-6. the point at which a clinical, safety, legal, employment, target-domain, or other specialist owner must take over.
+6. the point at which a clinical, safety, legal, employment, target-domain, or other specialist owner must take over (§5.3).
 
 If the demand is absent or incompatible, stop the diagnosis and return the missing scope or evidence needed to consider this person's difficulty. A role label, population profile or imagined task does not establish the demand.
 
-#### HCD.3:4.2 - Compare Decision-Changing Rivals
+#### HCD.3:4.2 - “Compare Decision-Changing Rivals”?
 
-Consider explanations that are plausible for this gap and could affect the diagnosis or the next Work. The table gives examples.
+Even if the next action is settled, which explanations could change your finding? Use the questions below to identify plausible explanations for the gap. Include any that could affect the diagnosis or the next action, even beyond this list. Compare §§5.1–5.2 for the difference it makes to have observations from the work.
 
 | Rival branch | Question that keeps it live |
 | --- | --- |
@@ -88,11 +88,11 @@ Use evidence about an actual condition or a consequential gap to decide which ex
 
 Too few or poorly linked observations, coupled conditions, contamination, or unsafe collection can prevent this comparison from distinguishing the live branches. Narrow the conclusion or give a non-training return that names the evidence limit, what observation could distinguish the remaining explanations and any conditions for obtaining it safely.
 
-Look for a missing intermediate performance, not just an absent basic skill or an unknown whole procedure. FPF B.1.5.EW can help identify how the necessary parts work together. In a stipulated dance case, the person has sufficient strength, holds the axis when stationary and recalls the figure, but loses balance during its rotation. Those observations locate a coordination question between the muscular actions and the figure; they do not establish a general lack of strength or memory. If existing observations already distinguish the decision-changing rivals, use them. If the cause affects the choice of help, examine the viable explanations. A comparison with the rotation in isolation may distinguish some of them. When the partner’s cue could account for the difficulty, preserve the cue, its timing and the dancer’s response in the comparison. Return the supported limitation or the unresolved alternative rather than prescribing more of whichever exercise is easiest to name.
+**Where do the parts stop working together?** If the person can supply the parts yet cannot complete the task, look for a missing intermediate performance. Use [B.1.5.EW](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md#b15ew4---solution) to recover which actions have to work together, with what cues from others and at what pace. Find the first combination on which plausible explanations predict different responses. Compare it with the operation on its own and in the whole task. Who noticed the occasion? Who chose the operation? Check who supplied the cue, [what it revealed and when](27-hcd-9---perform-deliberate-practice-with-feedback.md#hcd944---give-feedback-the-learner-can-use), and what the person did before and after it. A [fresh attempt](22-hcd-6---design-representative-practice-tasks.md#hcd643---separate-demonstration-first-attempt-and-help) can show what they choose now. Removing a partner can remove the very difficulty to be explained. Use adequate observations already available. Return the limitation they establish or the alternatives still open (§5.4).
 
 #### HCD.3:4.3 - Probe Before Declaring Capability Loss
 
-When a prior qualified capability or result exists and the differential can change the next Work, use an applicable `E.23.CAE` disposition before declaring loss or prescribing more practice. Use an applicable reference observation when it establishes the contrast. If a further probe is needed and can be made safely, return to the reference conditions without intervening development, vary the smallest consequential condition, and distinguish applicability, access, adaptation, enactment and result.
+When a prior result, reference test or current capability claim is at issue and distinguishing the causes could change the finding or the next action, use `E.23.CAE` before declaring loss or prescribing more practice. Use an applicable reference observation when it establishes the contrast. If a further probe is needed and can be made safely, return to the reference conditions without intervening development, vary the smallest consequential condition, and distinguish applicability, access, adaptation, enactment and result.
 
 A recovered response under the reference conditions weakens the claim of loss across all conditions. Transfer requires evidence in the target conditions. Failure across reference and target conditions may warrant capability-claim revision only after demand, configuration, support, and measurement rivals have been addressed. If the probe teaches, primes, fatigues, changes exposure, or cannot be run safely, narrow the conclusion or return an unresolved differential that states the observation limit and its effect on the conclusion.
 
@@ -133,23 +133,23 @@ Ask which explanation affects the warranted conclusion or the next Work, which e
 
 #### HCD.3:5.1 - Constructed Positive Case: ImpactReview-17
 
-The engineer sometimes accepts an unsupported impact claim. Compare the baseline review with neutral probes to distinguish a missing skill from a mistaken inference or a difficulty acting under these conditions.
+The engineer sometimes accepts an unsupported impact claim. What did the request to review it already tell the engineer? What did the engineer still have to work out?
 
-`ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The baseline observations and neutral-probe results below are stipulated case data.
+`ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The baseline observations and probe results below are stipulated case data.
 
 For human holder Engineer-P14, the constructed HCD.1 account demands independent review of AI-proposed change-impact claims under a forty-five-minute limit with current sources, configuration trace, auditable evidence, and bounded safety and maintenance specialist returns. The baseline stipulates correct source/configuration trace and evidence return in eight of eight cases, correct specialist routing in two of two relevant cases, and rejection of two of four plausible wrong AI claims. Both misses occur in unfamiliar variants and are labelled safety-critical only by the constructed oracle.
 
-The case supplies the applicable MethodDescription, sources, tool, forty-five-minute allowance, assignment, authority and specialist route. In a neutral probe under those conditions, P14 recognizes the need for an independent check and omits the competing configuration hypothesis on both unfamiliar misses. Whether the audit and the additional check could both fit the time remaining, and what the prompt led P14 to examine, still matter when deciding between changing the work arrangement and practising the skill.
+The check on the two unfamiliar misses preserves the method, sources, tool, time allowance, assignment, authority and specialist route. Asked to review the AI claim against the current configuration, P14 recognises the need for an independent check but omits the competing hypothesis both times. The request itself identifies the occasion and names the configuration.
 
-The two misses identify an operation to investigate. To decide whether a limitation in P14’s capability accounts for the omission, examine what time the audit left for the check and what P14 could supply with the reminder permitted in this work.
+How much time did the audit leave? Could the engineer still complete the following operation with the reminder allowed on the job?
 
 > Generate and test an independent configuration counter-hypothesis before accepting plausible AI output in unfamiliar variants.
 
-The stipulated review permits an ordinary reminder to construct and test a competing hypothesis, but the engineer must supply the case-specific rival and its test. In the proposed comparison, the neutral prompt is “Review this AI claim against the current configuration.” The other prompt adds “Before accepting it, construct and test a competing configuration hypothesis.” Neither supplies the alternative or tells the engineer which claim to reject.
+Use two fresh unfamiliar cases with a plausible wrong claim in each. Give P14 one attempt at each under the same conditions. First ask only “Review this AI claim against the current configuration.” Does P14 choose to construct and test a rival? On the second case add “Before accepting it, construct and test a competing configuration hypothesis.” That names the operation. In both cases P14 must devise the rival and its test, then judge the claim.
 
-The evidence is narrow: two unfamiliar misses inside eight constructed cases. A prompt-design rival remains live because the neutral prompt may have suppressed the counter-hypothesis move. The protected conditions are the same source, configuration, AI assistant, time limit, authority, and specialist routes. The intended observation is whether Engineer-P14 produces and tests a competing configuration hypothesis and rejects the planted wrong claim in each of two further unfamiliar cases: one first attempt with a neutral prompt, and one first attempt on the other case with an explicit counter-hypothesis prompt. Success with the reminder supports performance under that permitted condition and may justify returning prompt design to the Method/tool owner; it does not establish self-initiated use of the operation. Different cases and learning from the first attempt can affect the second. To observe selection before the reminder, give the neutral prompt first. This still leaves the reminder’s causal contribution open. Reopen when the prompt, configuration, case family, source access, tool posture, time, observation count, or target-domain oracle changes.
+How did P14 reach each verdict? Two rejections alone would also fit a policy of rejecting everything. To test discrimination, [include a claim the evidence supports](22-hcd-6---design-representative-practice-tasks.md#hcd644---design-decision-bearing-variations). To test whether P14 notices the need for review, observe work before anyone calls for a check. Neither observation is part of the two-case comparison. Starting without the reminder protects the first choice from that hint. The wording of the request, differences between cases and learning on the first attempt can all affect the comparison.
 
-The case supports investigating this operation. If the required work cannot fit the allowance, take the resource question to the work owner. Evidence that P14 still needs help constructing the rival when the required work fits and the permitted support is available can support a personal development target. Operational use requires current domain criteria and evidence for the actual engineer and work.
+If the challenge and audit cannot both fit, take the resource question to the work owner. Success only with the permitted reminder can justify reconsidering the prompt with the method or tool owner. If the work fits and P14 still needs help devising or testing a rival, consider practice. Reassess when the instructions, configuration, cases, access, tools, timing, sample size or criteria change. Operational use requires current domain criteria and evidence from the actual work.
 
 #### HCD.3:5.2 - Missing Case: ReleaseWork-R9
 
@@ -165,14 +165,18 @@ When an adult seeks treatment for social anxiety, return that question to qualif
 
 HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment choice, exposure or CBT content, clinical safety, consent, provider competence, or clinical outcome interpretation is current. A separately posed, non-clinical question about later participation can remain. Report what participation was observed and with what support. A claim about participation in another setting or a later outcome needs evidence from that use. Retry HCD only when the person and clinical owner supply a bounded non-clinical Work question whose evidence can be used safely without taking clinical authority.
 
+#### HCD.3:5.4 - Keeping balance during a turn
+
+A dancer has sufficient strength, holds the axis when stationary and recalls the figure, but loses balance during its rotation. Where could the coordination fail (§4.2)? Can the dancer stay on axis through a turn at the required pace outside the figure? If so, put the turn back in the figure. Observe the partner’s cue, its timing and the response together. A late cue can leave too little time for the turn that the dancer can perform on time. When the observations separate the alternatives, use [HCD.2 §5.5](20-hcd-2---compose-and-compare-human-capability-development-pro.md#hcd255---what-has-to-change-before-the-next-attempt) to consider what to change. The initial observations alone give no reason to prescribe more strength work or another rehearsal of the sequence from memory.
+
 ### HCD.3:6 - Bias-Annotation
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| training-default bias | A poor result becomes a course or practice assignment. | Compare explanations that would call for different action. Report the supported target, any external constraint or evidence gap, or both. |
+| training-default bias | A poor result becomes a course or practice assignment. | Compare explanations that could change the finding or the action. Report the supported target, any external constraint or evidence gap, or both. |
 | dispositional bias | A configuration-dependent observation becomes a stable trait, attitude, or motivation label. | Bind holder, Work, conditions, horizon, observations, and any still-plausible rivals. |
 | tool-blame or human-blame bias | Responsibility is assigned to the AI tool or person before the joint arrangement is separated. | Distinguish the contributions of the person, tool, Method, prompt, authority and specialists. Vary a condition in an authorized comparison if that would provide needed evidence. |
-| familiar-mechanism bias | “Forgot,” “misconception,” or “not motivated” substitutes for a controlled differential. | Use `E.23.CAE` where applicable and retain any still-plausible explanation that could change the next decision. |
+| familiar-mechanism bias | “Forgot,” “misconception,” or “not motivated” substitutes for a controlled differential. | Use `E.23.CAE` where applicable and retain any still-plausible explanation that could change the diagnosis or the next decision. |
 | target-rhetoric bias | Naming autonomy, confidence, motivation, or practice is treated as evidence that it is limiting. | Require holder-specific evidence for the proposed target. A later claim that an intervention worked through that target also needs target-engagement evidence. |
 | clinical appropriation bias | A disorder or treatment process is recast as development. | Return diagnosis, treatment, provider, safety, consent, and clinical outcomes to qualified clinical ownership. |
 | surveillance bias | More data collection is assumed to be harmless and authorized. | Name declared use, participation, access, privacy or worker-governance conditions, and direct authority before collection. |
@@ -183,7 +187,7 @@ HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment ch
 - [ ] The person whose work is in question and a compatible HCD.1 account or equivalent qualified later-Work input are recoverable.
 - [ ] The observed gap, configuration, horizon, evidence window, receiving question or decision, and protected conditions are explicit.
 - [ ] The comparison covers the credible explanations that could change the finding or the next Work.
-- [ ] An applicable `E.23.CAE` disposition is used before capability loss or more practice is declared when its differential can change the decision.
+- [ ] An applicable `E.23.CAE` disposition is used before capability loss or more practice is declared when the distinction could change the finding or the next action.
 - [ ] Method, tool, AI, cue, information, access, environment, workload, recovery, assignment, authority, organization, provider, specialist, and human-target branches keep their own kinds.
 - [ ] Any qualified target names the person's difficulty with the required contribution and a specific supported change under the named conditions.
 - [ ] The result explains how the evidence supports its finding, which alternatives were considered, which remain plausible and which conditions were protected. It identifies any observation or specialist contribution still needed, the limits of HCD's judgement and what would reopen the conclusion.
@@ -197,7 +201,7 @@ HCD.3 returns a **non-training clinical route** whenever diagnosis, treatment ch
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| “The score is low, so train the skill” | The score does not identify the required contribution, where the person has difficulty, or the rival explanations. | Recover the later-Work account and compare decision-changing branches. |
+| “The score is low, so train the skill” | The score does not identify the required contribution, where the person has difficulty, or the rival explanations. | Recover the later-Work account and compare explanations that could change the finding or response. |
 | Prompted success is treated as evidence of required unaided use | The prompt may have supplied the selection the person was supposed to make. | Record what the prompted performance supports. Probe an unresolved contribution only when the receiving use requires it and the observation is safe and worthwhile. |
 | “They missed twice, so capability was lost” | Small, configuration-bound evidence cannot eliminate support, prompt, envelope, or measurement rivals. | Preserve uncertainty and any still-plausible rival; narrow or return the target. |
 | “Motivation is the cause” | Naming motivation supplies neither an observation of change nor a causal explanation. | Specify the proposed target and observe it. A claim that an intervention changed it and thereby changed a later result needs grounds for both links. |
@@ -231,7 +235,7 @@ Human mechanism and intervention claims still require a direct source matched to
 ### HCD.3:12 - Relations
 
 - **`HCD.1`:** supplies a same-holder demand account and evidence needs. HCD.3 may instead use an equivalent qualified later-Work input.
-- **`E.23.CAE`:** supplies differential dispositions when apparent loss, access, expression, adaptation, or enactment would change the next Work. Its result is evidence, not an intervention choice.
+- **`E.23.CAE`:** supplies differential dispositions when apparent loss, access, expression, adaptation, or enactment could change the diagnosis or the next action. Its result is evidence, not an intervention choice.
 - **`E.23.CDI`:** governs development-intervention and transfer evidence only after development is separately selected; HCD.3 does not perform that selection.
 - **[Melanson and Fahmie’s review (2023)](https://doi.org/10.1002/jaba.983) (`BEH-01`):** supplies only the bounded “differentiate before intervening” warning; its clinical procedure and population remain outside HCD.
 - **Meta-analyses by Sheeran and colleagues ([2020](https://doi.org/10.1037/ccp0000501), [2021](https://doi.org/10.1037/hea0001111); `MOT-01`, `MOT-02`):** supply target-engagement and intervention-to-target-to-result evidence boundaries; they do not make motivation the default cause.

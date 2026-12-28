@@ -3,7 +3,7 @@
 > **Type:** D-family ethical boundary pattern
 > **Status:** Stable
 
-**Use this when.** The value basis of an ethical claim or proposed action is unclear.
+**Use this when.** You need to identify the value behind an ethical claim or explain what would justify an action, such as requiring someone’s participation.
 
 Use `A.1.CSD` when the judgement depends on who could bear a consequence and the affected systems are still unclear. A conditional value premise can be examined for a class of participants. To apply it to a proposed action, establish whom the action reaches and which conditions of the premise hold. Retain a missing participant or consequence as an open question when it could change the judgement.
 
@@ -36,7 +36,7 @@ Ethically loaded FPF claims often arrive as ordinary technical, architectural, m
 
 ### D.1:2 - Solution
 
-Start with the ethical claim or question, the affected EntityOfConcern, the value concern, and the present use of the answer. Name evidence and material uncertainty when the answer relies on them. If the task is to recognize the concern, a short statement of the value concern and next question completes that task; use `D.3` when its sides and tension need description.
+Start with the ethical claim or question, the affected EntityOfConcern, the value concern, and the present use of the answer. Name evidence and material uncertainty when the answer relies on them. If asked only to recognize the concern, state what matters and what question it raises. Use `D.2` to trace who could benefit or suffer harm. Use `D.3` to explain a tension between claims.
 
 To judge a use ethically admissible, explain how the value premises and available evidence support that judgement and where it remains limited. When the judgement depends on expected benefits or harms, identify the period over which they count and what the evidence supports over that period. Recognizing a concern supplies neither that judgement nor permission to act.
 
@@ -96,7 +96,7 @@ For this argument, accept a second premise: comparable persons have the same pre
 
 ##### D.1:2.2.2 - Use reciprocity to expose a missing justification
 
-Suppose a designer claims that knowing how to improve a project permits imposing its work on another person, while denying that the other person may impose work on the designer under comparable conditions. With the equal-standing premise, the designer's identity cannot justify this asymmetry. A relevant difference must do the work: for example, an applicable commitment or a justified authority limited to that decision. If no such difference is established, either the special permission must be withdrawn or the equal-standing premise must be rejected and the alternative defended.
+Suppose a designer claims that knowing how to improve a project permits imposing its work on another person, while denying that the other person may impose work on the designer under comparable conditions. With the equal-standing premise, the designer's identity cannot justify this asymmetry. A relevant difference must do the work: for example, an applicable commitment or a justified authority limited to that decision. If no such difference is established, withdraw the claim to special permission or explain why you reject equal standing and defend the alternative premise.
 
 This is the force of the reciprocal question: what would justify the same rule when the positions are exchanged? Preserve the facts that matter to the rule, including a mandate, vulnerability and effects on others.
 
@@ -112,7 +112,7 @@ Examine the information and understanding needed for this choice, the person's d
 
 An agreement to contribute gives the recipient only the authorization it supplies. Agreeing to a defined task need not authorize a new purpose, wider disclosure or another person's participation. The applicable basis must also establish the conditions for changing or ending a commitment; permission to begin does not by itself answer every question about withdrawal. Some protections may remain non-waivable under that basis. Consent between two parties cannot by itself dispose of a third party's rights or settle harm imposed on that party.
 
-When consent is absent or insufficient, retain the unmet condition. A narrower task, different terms, supported voluntary participation or another provider can sometimes meet the project's purpose. Where the question is which alternative to choose or how to resolve a conflict with another duty, use `D.3` and `D.4`.
+When consent is absent or insufficient, retain the unmet condition. A narrower task, different terms, supported voluntary participation or another provider can sometimes meet the project's purpose. If ethical claims conflict, use `D.3` to describe the tension and `D.4` to compare responses. For a question about which aim or means to support or whether to take part, use `D.6`. When the terms are settled, compare the alternatives against the practical requirements.
 
 ##### D.1:2.2.4 - Keep system structure and rights separate
 
@@ -130,7 +130,7 @@ Other value frames can give different reasons for the same decision. A consequen
 
 Locate the disagreement: the standing assigned to persons, the priority of a duty, the validity of an authorization, a predicted consequence or the interpretation of a rule. That tells the practitioner what could change the judgement. A conditional argument for voluntary cooperation establishes neither that all public projects fail nor that every collective decision needs unanimous consent. Whether an artificial system has moral standing is also a separate question from whether it can pursue goals or perform a task.
 
-The practical result is an explained boundary on a proposed action: which contribution may be requested or required under which premises, which agreement or authority supports it, and what remains unresolved. `D.3` describes a resulting value conflict; `D.4` develops and compares ways to continue.
+The practical result is an explained boundary on a proposed action: which contribution may be requested or required under which premises, which agreement or authority supports it, and what remains unresolved. If a value conflict arises, use `D.3` to describe it and `D.4` to develop and compare responses.
 
 ### D.1:3 - Boundaries
 
@@ -219,7 +219,7 @@ These sources supply developed treatments in medicine and research; their requir
 - Coordinates with `A.10` when the source-to-use relation behind a relied-on claim is implicit or needs a replayable account.
 - Coordinates with `C.11.DUA` when a proposed ethical record or evidence demand needs appraisal of its contribution, feasibility, burden, or requirement merits.
 - Coordinates with `B.3` when an assurance claim is current.
-- Use `D.2` to identify who may benefit or bear harm, `D.3` to describe conflicts, `D.4` to develop and compare continuations, and `D.5` to select and interpret an ethical audit.
+- Use `D.2` to identify who may benefit or bear harm, `D.3` to describe conflicts, `D.4` to develop and compare responses to those conflicts, and `D.5` to select and interpret an ethical audit.
 - Coordinates with `C.28` for causal fairness use and with `C.30.ILC` when an architecture residual is current.
 
 ### D.1:End

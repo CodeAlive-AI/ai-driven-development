@@ -46,6 +46,8 @@ Keep the first construction as small as that question permits. For a question ab
 
 Ask which physical effects the source must supply. It might, for example, retain or transfer a quantity, oppose or amplify a response, or constrain a motion. Then choose physical processes that can perform those contributions under known laws.
 
+**What must the connection do?** Express the target law in the proposed source quantities, including the conversion of time. Substitute the contributions already realised. In a balance, move them to the other side to expose the missing term. Recover its required signs and sizes at both ends of the connection. If the term depends on earlier motion, derive how it must change and what initial value it needs. Which available process stores such a quantity and changes it in response to those inputs? Substitute its law back into both balances. Matching one end can leave an unintended load on the other.
+
 For example, a mass retains motion while a force changes it; a deformable body stores energy under loading; a capacitor accumulates charge while current flows; a dissipative interaction converts organized motion into less accessible energy. A driven body can maintain motion by drawing on an energy supply. A stochastic transition account can express unresolved switching between physically different states. Choose among such mechanisms from the target relation and the proposed source conditions.
 
 Write or explain the law of each chosen interaction, its participants and its regime. Include direction and sign: a coupling can restore a displacement or increase it. Identify what is being approximated when a law is linearized or treated as instantaneous. When no suitable law is available, retain the interaction as the physical contribution still to be found.
@@ -80,7 +82,7 @@ Trace the obtained consequence back through its physical and mathematical premis
 
 If the target mechanism remains proposed, use the result as a consequence of that hypothesis. Ask what change would make competing mechanisms disagree. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
 
-Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. G.5 distinguishes alternatives retained for later choice, non-dominated candidates and a set whose members contribute together. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
+Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. C.18 §4.4 checks which candidates are non-dominated under the declared comparison. Use G.5 to state whether the retained members are alternatives for later choice or all included for a named use. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
 
 #### PHY.2:4.6 - Return to the target and change the useful part
 
@@ -140,7 +142,7 @@ The motion supplies a useful qualitative consequence. Starting at x=0, a shuttle
 
 Release all the shuttles at the origin on an unbounded line, equally likely to start in either direction. The mean position stays zero. Let X be a shuttle’s position, S its direction (+1 or −1), and M(t) its mean squared displacement. Between reversals the shuttle moves at `dX/dt=u*S`. Thus `M′=2*u*E[X*S]`: spreading depends on how far the shuttles have gone and which way they now travel.
 
-Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the density and current from the same motion.
+Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the evolution equations for the density and current from the same motion.
 
 ~~~text
 M''(t) + 2*lambda*M'(t) = 2*u^2

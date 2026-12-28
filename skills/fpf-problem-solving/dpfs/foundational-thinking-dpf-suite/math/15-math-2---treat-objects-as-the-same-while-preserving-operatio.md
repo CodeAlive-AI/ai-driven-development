@@ -6,9 +6,9 @@
 
 ### MATH.2:1 - Problem frame
 
-Use this pattern when you want to treat several mathematical objects as one because a working question appears not to distinguish them. You still intend to apply operations to the resulting classes. The recurring difficulty is that two apparently interchangeable inputs can produce different classes of output, or permit different next operations.
+Use this pattern when you want to treat several mathematical objects as one because a working question appears not to distinguish them. You still intend to apply operations to the resulting classes. The recurring difficulty is that two apparently interchangeable inputs can produce different classes of output, or permit different next operations. You can also start with the operations and answers you must preserve and [find how much you need to remember](15-math-2---treat-objects-as-the-same-while-preserving-operatio.md#math2431---find-the-coarsest-classes-that-preserve-answers-after-every-change).
 
-Start with the proposed identification and one operation the receiver will use. Find two identified inputs and apply that operation. A differing output class, or availability after only one input, is already a useful counterexample. Repair the identification or change the intended use before calculating with the classes.
+If you have a proposed identification, start with it and one operation the receiver will use. Find two identified inputs and apply that operation. A differing output class, or availability after only one input, is already a useful counterexample. Find out which condition, if any, you may change (§4.3).
 
 The method constructs a quotient: a set of equivalence classes with operations inherited from the original objects. You need elementary sets, relations and functions. It applies to specified total operations, and to partial operations under the additional domain condition in :4.3. When individual objects already support the question economically, use them directly.
 
@@ -29,7 +29,7 @@ There is a second loss to check: even a mathematically sound quotient may discar
 
 ### MATH.2:4 - Solution
 
-**Local mantra:** choose what may be identified; test the operations; repair the distinction; form the classes; answer only what those classes determine.
+**Local mantra.** What must count as the same? Which answers and operations must survive? Follow the equalities they force. Revise an optional identification or show which requirements conflict. Form the classes and use the answers they preserve.
 
 #### MATH.2:4.1 - Specify the carrier, operations and receiving question
 
@@ -61,9 +61,11 @@ For a partial operation, first require agreement about whether it can be applied
 
 Where both tuples are in the domain, require equivalent outputs as above. This pattern uses the resulting quotient convention in which availability is independent of the representative. A set-valued or approximate account that deliberately combines differing possibilities is another construction.
 
-Use an algebraic argument for a general claim, or exhaustive checking when the specified carrier is finite. A few successful examples can suggest the relation; one failure is enough to refute compatibility.
+**Which equalities do the proposed identifications force?** For total operations of finite arity, start with the pairs that must be equal. Add identical pairs, reversals and pairs joined by chains. Whenever the corresponding arguments are related, relate the outputs of the same operation. Respect the sorts throughout. Continue to closure. Every congruence containing the starting pairs must contain each added pair. Conversely the closure satisfies the equivalence and operation laws, so it is the least such congruence. For a finite set of possible pairs and a finite list of operations the additions stop. In general, the pairs with finite derivations already form the closure, since each rule uses only finitely many premises.
 
-If the test fails, keep the distinguishing information in the objects or narrow the operation/question being claimed. For a finite partition, split the failing class using the exposed distinction and retest the affected operations. This is a local repair.
+For partial operations, add output pairs only where both applications are defined. If forced equalities ever identify tuples with different availability, no further merging can restore the required agreement. Likewise a difference in an answer that must be preserved can rule out a proposed identification. One such failure suffices. For a positive claim give an argument for arbitrary equivalent inputs, or check every relevant tuple for every operation when the tables are finite and available.
+
+If a required equality or one forced by it conflicts with a required answer or with availability, trace the conflict back to the requirements. Splitting the class would break at least one of them. Which identification, operation or question, if any, can you change? When the identification was optional, keep the distinguishing information. For a finite partition, split the failing class along that distinction and retest the affected operations. If you narrow the intended use instead, state which operations and answers the construction still supports.
 
 ##### MATH.2:4.3.1 - Find the coarsest classes that preserve answers after every change
 
@@ -83,7 +85,7 @@ Thus the number of groups is the least number of distinct memory states for this
 
 A partition is sufficient if every group has a response that works for all its records. Ask two questions. How few groups will do? Is there a sufficient partition I could recover from **every** sufficient partition just by merging groups?
 
-A cover is a set of responses offering at least one workable response for each record. Group records by assigning each to one such response. Conversely, one response per sufficient group gives a cover. Thus the two minima coincide. For a finite menu, start with any cover. To seek a smaller one, branch on a record with few available responses. Try each, setting aside the records it covers. Among the records still uncovered, find a set no two of which share a response. Each needs a different additional response. Stop a branch when that bound plus the responses chosen cannot improve the cover ([C.39:4.3.4.1](../../../sections/09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394341---which-question-can-i-afford-to-leave-until-later)). An unfinished search can leave the minimum open. Even the minimum alone cannot settle the second question.
+A cover is a set of responses offering at least one workable response for each record. Group records by assigning each to one such response. Conversely, one response per sufficient group gives a cover. Thus the two minima coincide. For a finite menu, start with any cover. To seek a smaller one, branch on a record with few available responses. Try each, setting aside the records it covers. Among the records still uncovered, find a set no two of which share a response. Each needs a different additional response. Stop a branch when that bound plus the responses chosen cannot improve the cover ([C.39:4.3.4.1](../../../sections/09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394341---which-question-can-i-afford-to-leave-until-later)). An unfinished search can leave the minimum open. Even the minimum alone cannot settle the second question.
 
 1. Join two records whenever some response works for both. A partition grouping just this pair and leaving all other records separate would be sufficient.
 2. A coarsest sufficient partition would have to keep every joined pair together. Follow the joins. The entire connected component would have to stay together.
@@ -100,9 +102,9 @@ A cover is a set of responses offering at least one workable response for each r
 
 Records 1 and 4 force a and c. With just two groups, 2 must join 1 and 3 must join 4. This is the only partition with two groups that works. Yet I can also put 2 and 3 together and use b, leaving 1 and 4 separate. Given that middle group's mark I cannot tell which of the two marks I would have received in the unique minimum. The chain connects all four records and no response works for all four.
 
-**Back to the assumptions.** If I must recover **every** permitted response, different lists must stay distinct ([C.32.LCA:4.4](../../../sections/09-part-c---kernel-extension-specifications/77-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)). If a response is a way to finish later, include how to interpret each later observation. Check that the recipient can still follow the selected rule. Losing the mark can put earlier choices back together. A rule for each group in isolation might then be impossible to follow ([A.6.3.RT.OE:4.5](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/13-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe45---perform-the-operation-and-repair-the-expression)). With restrictions on what can be sent, test which partitions can actually be made. Even step 1 relied on freedom to group just one pair.
+**Back to the assumptions.** If I must recover **every** permitted response, different lists must stay distinct ([C.32.LCA:4.4](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)). If a response is a way to finish later, include how to interpret each later observation. If any needed information can disappear, pool the histories that leave the same evidence at the decision. You may still know the mark but have forgotten which question it answered. The earlier choices must permit one finish in each resulting group. Otherwise the separate rules cannot be used together ([A.6.3.RT.OE:4.5](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/20-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe45---perform-the-operation-and-repair-the-expression)). A [different early action](../../../sections/09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3943412---design-the-action-and-the-grounds-for-continuing-together) may remove the need to remember the difference. With restrictions on what can be sent, test which partitions can actually be made. Even step 1 relied on freedom to group just one pair.
 
-**Which pairs did you join?** Here a link means that one response works for both records. In [C.29.1:4.4](../../../sections/09-part-c---kernel-extension-specifications/59-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer) a link means that two observations need **different** marks for an exact answer given a later report. If several responses are acceptable, each pair of records can share a response without any one response working for all of them. Check each proposed group as a whole.
+**Which pairs did you join?** Here a link means that one response works for both records. In [C.29.1:4.4](../../../sections/09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer) a link means that two observations need **different** marks for an exact answer given a later report. If several responses are acceptable, each pair of records can share a response without any one response working for all of them. Check each proposed group as a whole.
 
 #### MATH.2:4.4 - Define the quotient operation and show that it is well defined
 
@@ -188,11 +190,12 @@ Compression can also look like improvement simply because there are fewer classe
 ### MATH.2:7 - Conformance Checklist
 
 - Are the carrier, the receiving query and the operations that must remain available on its classes grounded in the intended use? For an answer on a single supplied class, can the requested conclusion already be obtained there?
-- Does the relation used to form classes satisfy equivalence, rather than only resemblance or proximity?
+- Does the relation used to form classes satisfy equivalence, rather than only resemblance or proximity? Does it contain every required identification, including those forced by the operations?
 - Do equivalent input tuples give equivalent outputs for every operation claimed on the quotient?
 - For each retained partial operation, is availability also independent of the representative?
 - Does the quotient definition return one class without requiring an unstated representative choice?
 - Is the requested value constant on each relevant class, or can an action permitted across that class already settle the question? Where required distinctions were lost, is there enough information to restore them or to return the requested range?
+- If you claim a minimum, what rules out fewer classes or memory states with the same information and freedom of action?
 - Has a changed operation or query been checked at the condition it changes?
 
 A counterexample closes a failed proposed identification. It does not require a completed replacement quotient before it can be useful.
@@ -229,7 +232,7 @@ Test the proposed identification. Broader search for an optimal quotient, automa
 
 **Question:** when can operations be inherited by classes without depending on an arbitrary representative?
 
-**Adopt** congruence and quotient algebra from Burris and Sankappanavar, [*A Course in Universal Algebra*, corrected 2012 edition](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf), Chapter II §5, pp.35-36. The compatibility condition and quotient definition supply :4.3-:4.4 for total operations.
+**Adopt** congruence and quotient algebra from Burris and Sankappanavar, [*A Course in Universal Algebra*, corrected 2012 edition](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf), Chapter II §5, pp. 35–38. The compatibility condition and quotient definition supply §§4.3–4.4 for total operations. See Theorem 5.5 and Definition 5.6 for closure on pairs and generated congruences. The additional check of availability in §4.3 concerns partial operations.
 
 The serious alternative is an equivalence relation chosen only by a shared property. It costs less to state, but the absolute-value example cannot support the required addition. The compatibility argument adds work where the quotient operation is claimed and resolves that ambiguity.
 

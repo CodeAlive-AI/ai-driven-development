@@ -8,4 +8,4 @@ An implementer can use A.3.1.MI to introduce a practice without a separate helpi
 
 Obtain the relevant technical Method, learning contribution, organizational arrangement or development direction from the practice that can provide it. Preserve its conditions of use and identify any gap for the recipient. If the available expertise cannot support the promise, identify the affected work. Those who control the undertaking can agree different terms or arrange another qualified source.
 
-The short entries identify the receiving work and a contribution that could help. Use the relevant Method or the supplying practice in IS.Reference:1 when an operation, condition or evidence claim remains unresolved. The examples show selected combinations.
+The short entries identify the receiving work and a contribution that could help. Use the relevant Method or the supplying practice in [IS.Reference §8](08-is-reference-8---obtain-the-external-contribution.md) when an operation, condition or evidence claim remains unresolved. The examples show selected combinations.

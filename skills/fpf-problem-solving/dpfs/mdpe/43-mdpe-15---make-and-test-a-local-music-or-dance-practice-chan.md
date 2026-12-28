@@ -32,7 +32,7 @@ Use the direct domain method or its existing result when it answers the question
 
 - For a choice still to be made, use `C.11`, `MDPE.6`, `MDPE.7` or the direct decision method.
 - For a conflict between practice aims, use `MDPE.14`. Use this method when a feasible change has been selected and its implementation or examination is wanted.
-- For planning or arranging calls to tools, use the applicable planning method, `A.15.2` or `C.24`.
+- Use the applicable planning method or `A.15.2` for intended work. Use `C.24` to plan tool or service calls once the action is fixed.
 - Use `MDPE.10` for performing capability and Human Capability Development when the skill belongs to a person.
 - Use `MDPE.17` to investigate or design how another performer takes up a method.
 - Use `C.36` and the relevant MDPE method for recognition, selection, retention, spread or loss in a population.
@@ -138,7 +138,7 @@ For a proposed change, plan at the detail the work needs. Use `A.15.2` if a `U.W
 - the observations and evidence to retain; and
 - any later decision that depends on the result.
 
-Use `C.24` when the work needs a plan for tools or their calls.
+Use `C.24` to plan calls to tools or services for the chosen action.
 
 #### MDPE.15:4.4 - Carry out the change or identify the earlier work
 
@@ -162,7 +162,13 @@ Report the change the evidence supports. If the plan changed, identify the revis
 
 #### MDPE.15:4.6 - Examine or design a representative trial
 
-When the claim calls for performance evidence, use evidence suited to it, including a representative earlier trial or an observation of ordinary practice. If a new trial is warranted, choose a safe passage that brings out the intended effect of the change. For a change in a cue, does the partner still recognise what to do? Could the partner still get the right turn by counting? If so, vary the cue while keeping the count fixed where the task allows. Identify
+When the claim calls for performance evidence, use evidence that can answer the question. A representative earlier trial or an observation of ordinary practice can suffice. Report any obstacle to a required trial. For a required or otherwise worthwhile trial, choose a safe passage in which success would reveal the difference at issue. With a changed cue, does the partner still recognise what to do? Could the partner get the turn right by counting? If so, vary the cue against the same count where the task allows.
+
+**Could one response always pass?** Start with the responses that would count as success on the first occasion. Which of them would still pass on each further occasion? Include tolerances, possible preparations and the return to the phrase. To rule out a fixed time, two playable occasions with no acceptable time in common can suffice ([RHY.13 §4.2](../rhy/26-rhy-13---test-transfer-retention-and-support-dependence-of-r.md#rhy1342---build-a-rhythmic-contrast-that-can-answer-the-question)). Check that the player can still distinguish them in time. If one placement works throughout, it may serve the performance perfectly. A change of movement at that time can still answer a question about technique.
+
+Where the task allows, keep other guides the same across occasions that require different responses. Could the order of trials, an earlier breath or the teacher’s entrance identify the answer? Vary the order or separate the cues if needed. In an earlier performance, look for evidence of what the partner actually used. A new trial can establish what works now while leaving the earlier choice open.
+
+For the claim at hand identify
 
 - the subject and configuration tested or proposed for testing;
 - the intended performer and observer for a planned trial, or who or what performed and observed the work in a completed trial,
@@ -178,7 +184,9 @@ Use the performed work to determine which account fits. `A.15.1` and `B.1.5.EW` 
 - A trial forms part of a change attempt when carrying it out is among the actions that constitute that attempt. An earlier independent rehearsal may supply evidence the team uses in making the change.
 - Other work may overlap or follow the attempt, or supply evidence about it. Editing an arrangement today and rehearsing it tomorrow are separate occurrences.
 
-Sera and Dima spend forty seconds adjusting the size of Sera's torso cue in a constructed partner exercise. They keep the agreed phrase, music, comfortable contact and stop signal. Sera reduces the cue, Dima responds within the phrase and both report comfortable continuation. The pair adjust the cue and observe Dima’s timely response in the same forty elapsed seconds. Together the two dancers contribute eighty person-seconds. If the count gives away the turn, that response alone leaves readability open. The changed cue and the observations are distinct results. A claim about durable skill or the independent effect of the adjustment would require other evidence.
+If changing the cue also gives a chance to observe the response, measure the elapsed time once. For total effort, add the time each person spends, including preparation and follow-up. The same passage can give a new cue and evidence of how a partner responded (§5.7).
+
+Allow for observation error when deciding whether the response could have stayed the same. If the partner did vary the timing, which of the possible signals can you rule out?
 
 Identify a constituent or separate occurrence when its extent, performer, result, resource use or correction matters. Determine which actions overlapped or followed others and which were parts of a larger performance. Two simultaneous actions can be independent.
 
@@ -284,6 +292,12 @@ Amal uses the new cue explanation, and Noor and Li produce mutually readable res
 
 In [the preceding lesson](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1555---teaching-change-test-performance-under-changed-conditions), Amal’s observation of Noor and Li answers who practised together when Teo was absent. If that is the school’s question, Amal can report the pair directly.
 
+#### MDPE.15:5.7 - Did the partner follow the changed cue?
+
+Sera and Dima spend forty seconds adjusting the size of Sera's torso cue in a constructed partner exercise. They keep the agreed phrase, music, comfortable contact and stop signal. Sera reduces the cue, Dima responds within the phrase and both report comfortable continuation. The pair adjust the cue and observe Dima’s timely response in the same forty elapsed seconds. Together the two dancers contribute eighty person-seconds. If the count gives away the turn, that response alone leaves readability open. The changed cue and the observations are distinct results. A claim about durable skill or the independent effect of the adjustment would require other evidence.
+
+Suppose the next question is whether Dima can vary the time of the response with Sera’s cue. If the acceptable times in two passages are 1.0–1.2 and 1.1–1.3 seconds after the same beat, a response at 1.15 seconds would fit both. Try a second passage requiring 1.4–1.6 seconds instead, if both can move comfortably and the changed cue is readable early enough. Keep the music the same and let Sera give both cues in an order Dima cannot predict. Could both observations still come from one response time, allowing for their errors together? With readings of 1.2 and 1.4 seconds, each independently uncertain by up to 0.1 seconds, the same 1.3 seconds fits both readings and misses both targets. If no single time fits the observations, Dima varied the timing. To credit both responses, establish that each met its own target. A breath that always predicts the cue would still leave the part played by the torso movement open. Return to [§4.6](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1546---examine-or-design-a-representative-trial) to test whether one response could pass throughout.
+
 ### MDPE.15:6 - Bias Annotation
 
 | Bias risk | Likely distortion | Repair |
@@ -358,7 +372,7 @@ The accounts drawn from mutable web sources refer to 26 August 2026. Reconsider 
 - If `MDPE.16` supplies alternatives to retain, keep applicable source access, stepping stones and archive records when changing or testing a branch.
 - Return observations to `MDPE.16` when they change which alternatives are available to performers, worth retaining or useful as steps toward another option. Include any new grounds for suspension or removal.
 - Use `E.10.ROLE` for ambiguous role wording, `A.2.1` for the actual assignment of a specified kind and `F.6` for precise attribution of dated work under it. Establish agency, capability, authority, permission, consent or resources from the grounds for the particular claim.
-- Use `A.15.2` for a required work plan, `C.24` for planning tools or calls, `A.15.1` for performed work and `A.3.4` for the actual bounded change.
+- Use `A.15.2` for a required work plan, `C.24` for planning tool or service calls once the action is fixed, `A.15.1` for performed work and `A.3.4` for the actual bounded change.
 - Use `A.15.7` for the next action when current conditions change a real choice within the identified method. A different overall change needs the relevant larger decision.
 - A local finding can inform `MDPE.7` for a question about an earlier choice or a recommendation or decision about further work.
 - Return findings to `MDPE.14` when they alter the conflict, a candidate, comparison, burden, remaining incompatibility or representative test.

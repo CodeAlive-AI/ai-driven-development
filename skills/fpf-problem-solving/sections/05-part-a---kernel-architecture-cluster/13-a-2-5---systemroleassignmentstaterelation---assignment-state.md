@@ -8,7 +8,7 @@
 
 **Plain designations.** Say “this assignment to a system role satisfies this state condition” for the relation and “state condition for an assignment to a system role” for the predicate.
 
-Use this pattern to work out which condition an assignment to a system role must satisfy for a given operation, or to determine whether a particular assignment satisfies that condition when required. The terms may permit reserving work before its holder is named.
+**Can an assignment remain in force while readiness lapses?** Establish what keeps the assignment in force and what makes the holder ready for this operation. A change in one can leave the other intact. Identify each uninterrupted period in which the condition holds for that assignment. The terms may permit reserving work before its holder is named.
 
 **When must the condition hold, and what decision is due now?** For a prospective arrangement, derive the holder, state and timing requirements from the receiving work. State what can be arranged now and when the outstanding conditions must be secured or checked (§4.5). For a claim about an actual assignment, identify it and establish whether the specified `SystemRoleAssignmentStateRelation` obtains in the relevant window. An unresolved determination can identify the evidence still needed. Add an assertion and evidence-use relation when a later decision must rely on that result.
 
@@ -42,7 +42,7 @@ Typical working moments include these:
 4. its applicability conditions; and
 5. the semantic basis whose edition changes meaning, including a `KindSignature`, reference scheme, bridge, or model-use structure only when the clauses depend on it.
 
-A displayed name such as `InspectionReady` can designate the predicate. The name alone does not identify it. `Ready@InspectorSystemRole` and `Ready@ApproverSystemRole` are different predicate values unless one separately declared predicate has one common domain and identical clauses, temporal reading, applicability, and semantic basis.
+A displayed name can designate the predicate. It cannot identify one by itself. To use one predicate across assignments, establish one declared domain covering them and the same clauses, temporal reading, applicability and semantic basis. For genuinely different role kinds, even identical tests can express separate predicates. With one common predicate and two qualifying assignments there are still two state relations ([§6.4](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2564---two-approval-predicates)).
 
 A compatible semantic-basis edition preserves the predicate only through an explicit predicate-continuity decision showing that those identity-bearing facts continue. A changed system-role kind, truth clause, temporal reading, applicability condition, or meaning-bearing semantic basis yields another predicate.
 
@@ -56,7 +56,7 @@ A representation episteme may describe predicates, possible configurations, and 
 
 An occurrence of a declared `U.SystemRoleAssignment` species assigns an admitted System to one local system-role kind and supplies any other values required by that species. It does not establish that the assignment satisfies a condition needed by a Method or Work claim in the evaluated interval.
 
-`Robot-7` can remain under `InspectionShiftAssignment-17` throughout an eight-hour shift while calibration expires at noon. The assignment continues. The `InspectionReady` state occurrence ends when its predicate ceases to hold. Recalibration can start another occurrence under the same assignment without creating another assignment.
+`Robot-7` keeps `Robot7InspectionShiftAssignment-17` for eight hours. Its calibration expires at noon. The first episode of `InspectionReadyAt` ends then. Recalibration can start another under the same assignment. Was the robot ready throughout the required inspection interval ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration))?
 
 The same distinction appears in social and computational Work. An on-call person can remain assigned while conflicted or fatigued. A service can remain assigned to `ApproverSystemRole` while one predicate concerns fulfilment approval and another concerns payment authorization. A tool-using agent can expose a capability while a concrete action remains inadmissible for the current task and inputs.
 
@@ -86,9 +86,7 @@ Without a direct assignment-state relation ontology, six recurring failures appe
 
 ### A.2.5:4 - Solution
 
-Start from a readable assertion:
-
-> `Robot-7`'s current assignment to `InspectorSystemRole` satisfies `InspectionReady` throughout the inspection window.
+What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2545---work-admission-use). For an actual assignment, establish which condition held and when ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration)).
 
 When a receiving use needs reusable participant typing, use the declared `RelationSignature`. When it needs occurrence identity, apply the world-side identity rule in section 4.3.
 
@@ -119,7 +117,7 @@ One `SystemRoleAssignmentStatePredicate` value names:
 
 This content defines one predicate value. The direct qualities and relations keep their own kinds and subject patterns.
 
-Predicates need not be mutually exclusive. `Calibrated`, `Synchronized`, and `InRange` can hold simultaneously; `InspectionReady` may be a conjunction over them. Use an exclusive state configuration only when the subject-domain model needs one.
+Several predicates can hold at once. If the receiving decision depends on their conjunction, check them at the times required together. For a fixed window, distinguish the episodes that meet the underlying condition from the verdict about the whole window. Losing the condition partway through can defeat that verdict for the entire window. Use an exclusive state configuration only when the subject model needs one ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration), [6.4](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2564---two-approval-predicates)).
 
 A shared label does not establish shared meaning. Cross-context reuse needs the same predicate identity or an explicit comparison or bridge stating which truth and admission effects are preserved. A bridge or scheme enters the predicate's semantic basis only when the predicate clauses depend on it.
 
@@ -129,7 +127,7 @@ Do not replace the identity rule with a tuple key. One `SystemRoleAssignmentStat
 
 An affirmative assertion or occurrence description may state the currently known `systemRoleAssignmentStateExtent`. Recording an end boundary for a previously open extent refines the description of the same occurrence when assignment obtaining and predicate truth were uninterrupted. A demonstrated predicate gap separates occurrences. Thus `true → false → true` produces two state occurrences inside one continuing assignment.
 
-Correcting an assertion, its evidence, display or edition while truth continues creates no new state occurrence. Keep what the evidence settles. Even with a gap, a documented lower bound can settle a minimum share of time. It may leave continuity open. A gap in the record establishes neither a break in the episode nor a third assertion polarity.
+Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, seek an observation that distinguishes them. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
 
 #### A.2.5:4.4 - Assertion and Evidence Use
 
@@ -152,7 +150,7 @@ The actual state extent, target evaluation window, and evidence-relevance interv
 
 #### A.2.5:4.5 - Work-Admission Use
 
-A.2.5 defines the assignment-state relation and guides recognition of its occurrences and formulation of assertions. Use the direct subject patterns when Method selection, a gate decision, authority, or a claim that Work occurred is needed.
+Use [A.15.5 §4.2](../07-cluster-a-v---constitutional-principles-of-the-kernel/20-a-15-5---work-entry-readiness-and-full-kit-preparation.md#a15542---readiness-criterion-and-full-kit-inputs) to establish what it takes to start the work. Here, settle the condition on the assignment that this decision uses.
 
 Start from the decision or operation that uses the state. Separate the authority needed to reserve or assign work now from the condition a performer must satisfy when the operation takes place. A warranted conditional reservation can leave that later condition open.
 
@@ -161,7 +159,15 @@ Start from the decision or operation that uses the state. Separate the authority
 3. For an account of actual performance, establish coverage from the extents of the relevant state occurrences. For a proposed assignment, establish what can be assured for the required times or make admission conditional on the outstanding state check. Each occurrence retains its own assignment, predicate and uninterrupted extent. For continuous service, cover the required interval. If service relies on a handover, establish who takes over, what must reach them and whether service is maintained across the transition. A permitted substitution can remain unused.
 4. Use the evidence and currency required for the decision and establish the other admission conditions under their direct patterns. An adequate ground for a decision about future work can support admission on stated terms. A later claim that the predicate actually held at the required times needs grounds for those times.
 
-The consumer's direct pattern defines any admit, deny, defer or unresolved outcome. Return the assignment-state claim at the times its decision uses.
+**Whose state has to last?** The same holder, the same assignment and one uninterrupted episode are three different demands. Read the predicate first. Apply a condition on the window as a whole once. For a minimum share, establish whose qualifying episodes count. If succession is allowed, test continuity of the service across the handover separately from readiness on either side ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration)).
+
+Count only periods when the required combination holds. [Combine the intervals](../08-part-b---trans-disciplinary-reasoning-cluster/05-b-1-4---specify-order-sensitive-or-temporal-aggregation.md#b1421---two-aggregation-modes) without counting overlaps twice. Use the same measure for the covered part and the whole positive window. Compare the covered amount with the required share times the window measure. Test required instants separately. Full duration can miss an endpoint.
+
+With incomplete records, establish that at least one history fits. If certain coverage suffices, the minimum holds. If even possible coverage falls short, it fails. Otherwise [test the threshold across the compatible histories](../09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question). Different histories can each cover enough without covering any common instant.
+
+For service by successive holders, test the proposed handovers even when readiness never changes. If different courses are possible, [which transitions can actually be secured?](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4343---construct-possible-continuations-including-conditional-future-actions) Return the state claim for the times the decision uses. The governing rule for that use determines whether to admit, refuse, defer or leave the matter open.
+
+**May this action proceed?** Check [who holds the permission](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md#a28per42---use-the-closed-beneficiary-reference-family) and [which action, arguments, resource, time and conditions it covers](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md#a28per44---declare-the-strong-granted-permission-relation). Compare the proposed use with those terms. For [actual exercise](17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md#a28per45---declare-actual-exercise), check what happened. For an agent acting on instructions, whose objective is authorized? Does this action serve it? Which inputs directed it, who could give those instructions and where may the data go? Apply the governing decision rule, including its treatment of missing information. A refusal can leave readiness unresolved. Use [A.21 §4.1](../07-cluster-a-v---constitutional-principles-of-the-kernel/49-a-21---gate-decisions-from-independent-check-results.md#a2141---the-decision-result) for a gate decision when one is required.
 
 #### A.2.5:4.6 - System-Role-Kind Relation Use
 
@@ -177,7 +183,7 @@ A conjunction for one Work claim creates no composite system-role kind, assignme
 
 Use statecharts or state machines when mutually exclusive configurations, orthogonal regions, guarded changes, or event handling improve the subject-domain model. The notation describes possible configurations and changes; it does not replace the direct relation occurrence.
 
-A change arrow represents a proposed or observed change in predicate truth; it is not the world-side change by form. Recover the exact changed object or relation, then use the direct pattern governing that change. Use the Method description for any prescribed Method order.
+A change arrow can describe a possible or observed change. If the model runs, which transitions and actions actually ran? Establish what connects those actions or observations to the truth of the predicate. Recover the changed object or relation under its subject pattern. Any prescribed order of work belongs to the Method description.
 
 When the model needs continuous coordinates rather than discrete labels, use `A.19` for the characteristic space and let the by-value state predicate select a region, band, ordering condition, or other condition. Measurement and evaluation stay with `C.16` and their direct patterns.
 
@@ -185,35 +191,36 @@ When the model needs continuous coordinates rather than discrete labels, use `A.
 
 Use directly governed truth-condition clauses when they suffice for the state claim.
 
-When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` changes the meaning of a predicate clause, include its edition in `SystemRoleAssignmentStatePredicate` semantic basis and therefore in predicate identity. When it changes only how a separate receiving assertion, comparison, or Work use presents or consumes an unchanged predicate, cite it in that receiving use instead. The generic relation signature remains the two-participant declaration in §4.1.
+When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` changes the meaning of a predicate clause, include its edition in `SystemRoleAssignmentStatePredicate` semantic basis and therefore in predicate identity. When it changes only how a separate receiving assertion, comparison, or Work use presents or consumes an unchanged predicate, cite it in that receiving use instead. The generic relation signature remains the two-participant declaration in §4.1. See [§6.4](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2564---two-approval-predicates).
 
 ### A.2.5:5 - Working Guidance
 
 1. For future work establish what may be reserved now, by whom and when the holder and state must be confirmed (§4.5). For actual work name the assignment and state condition. Specify the window if the receiving check uses one.
 2. Recover the predicate by value: system-role kind, normalized truth-condition clauses, temporal reading, applicability, and only meaning-bearing semantic-basis editions.
-3. Test the required instants, interval or share of time. Establish actual coverage or state the grounds and remaining conditions for a prospective decision. When the identity of a state occurrence matters, §4.3 determines its maximal uninterrupted extent.
+3. Which conditions must hold together, for which assignment or permitted succession, and when? Test the required instants, interval or share. Respect any requirement for a single holder or episode (§4.5). Establish actual coverage or give the grounds and outstanding conditions for a prospective decision. For occurrence identity use §4.3.
 4. Ask whether the receiving use needs occurrence identity and whether it relies on the state claim. If both answers are no, keep the readable assertion and stop.
 5. For relied-on use, make the assertion episteme, polarity, direct claim-family reference, and required evidence-use relation explicit. Record supported, refuted, or unresolved reliance separately; absent evidence is neither negative polarity nor world-side non-obtaining.
 6. Leave capability fit, Method selection, gate outcome, authority, assurance, and performed Work with their subject patterns.
 7. Put a meaning-changing semantic basis in predicate identity and a merely use-qualifying selection in the receiving use, never in the generic relation signature.
 
-### A.2.5:6 - Worked Slices
+### A.2.5:6 - Archetypal Grounding
 
 #### A.2.5:6.1 - Robot Inspection After Recalibration
 
 The robot can keep its inspection assignment while its readiness to inspect a bearing changes. Follow `Robot-7` across recalibration to see which of those claims the shift schedule settles.
 
-`Robot-7` already holds this A.2.1 assignment:
+On 10 August the shift controller has assigned `Robot-7` to inspect bearings until 17:00. This is a separate shift from [A.2.1 §5.1](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2151---robot-assigned-for-one-inspection-shift). The domain declares the species. The following description gives the two participants of the occurrence and its interval.
 
 ```text
-Robot7InspectionShiftAssignment-17 : InspectionShiftAssignment
 InspectionShiftAssignment <: U.SystemRoleAssignment
+
+Robot7InspectionShiftAssignment-17 : InspectionShiftAssignment
   HolderSystemSlot: Robot-7
   AssignedSystemRoleKindSlot: InspectorSystemRole
   assignmentInterval: [2026-08-10T09:00, 2026-08-10T17:00]
 ```
 
-The bearing-inspection method description declares `InspectionReady`, whose clauses require current calibration, clock synchronization inside tolerance, operating-envelope fit, and no active quarantine relation throughout the inspection window.
+The bearing-inspection method requires `InspectionReady` throughout the declared inspection interval. The robot must have current calibration, stay within clock tolerance and its operating envelope, and be free of quarantine. Test the conjunction at each instant under `InspectionReadyAt`. The `InspectionReady` test for the full interval uses that coverage. The temporal readings distinguish these two predicates (§4.2). All but synchronization hold at 09:00. The clock first meets tolerance at 09:20. All four hold together from then until calibration expires at noon. This supports an affirmative assertion about the first episode of `InspectionReadyAt`.
 
 ```text
 SystemRoleAssignmentStateAssertion:
@@ -226,14 +233,18 @@ SystemRoleAssignmentStateAssertion:
       and ClockSynchronizationWithinTolerance(Robot-7)
       and InspectionOperatingEnvelopeFit(Robot-7)
       and no ActiveQuarantineRelation(Robot-7)
-    TemporalReading: continuous truth over the declared inspection interval
+    TemporalReading: conjunction at the instant tested
     Applicability: bearing inspection Work under InspectionShiftAssignment
     SemanticBasisRefs: omitted; these clauses use the direct subject predicates without another meaning-bearing edition
   assertionPolarity: affirmative
   systemRoleAssignmentStateExtent: [2026-08-10T09:20, 2026-08-10T12:00)
 ```
 
-A calibration report is a separate `U.Episteme`; an A.2.4 evidence-use relation can support reliance on this assertion. Calibration expires at noon. The first interval of readiness excludes noon, although the assignment continues. If an inspection requires readiness up to and including noon, this interval falls short. If recalibration at 12:30 makes the same predicate true again, a second occurrence begins under that assignment.
+A calibration report can support this assertion through A.2.4. It cannot supply all four grounds. Consider the claim that the assignment satisfies `InspectionReady` **throughout** an inspection window from 09:20 to noon inclusive. The first episode covers all 160 minutes by duration but misses noon. The claim fails. The continuous test passes on `[09:20,12:00)`. At 12:30 recalibration can start a second episode under the same assignment and predicate if all the other conditions still hold ([§4.3](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2543---occurrence-identity-and-repeated-episodes)).
+
+**Both inspectors were ready. Was the inspection covered?** Both assignments remain in force and ready for all 600 minutes. Coverage requires one inspector in charge. The first must open the inspection and the second must close it. The handover must begin at minute 300. The first relinquishes responsibility then. If the second takes charge immediately, the inspection is covered throughout. If the second takes charge at 310, only 590 minutes are covered, below the 594 required for 99%. The two readiness histories are identical in both cases ([§4.5](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2545---work-admission-use)).
+
+**An incomplete log.** We know the required state held for exactly one half of a shift, either the first or the second, with the midpoint belonging only to the second half. These histories share no covered instant. Both histories satisfy a half-shift minimum ([§4.5](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2545---work-admission-use)).
 
 #### A.2.5:6.2 - Drive Motor in a Pump Assembly
 
@@ -249,9 +260,9 @@ The accepted decision relation helps constitute the predicate because the creden
 
 #### A.2.5:6.4 - Two Approval Predicates
 
-`ApprovalService-2` holds an assignment to `ApproverSystemRole`. `FulfilmentApprovalReady` concerns fulfilment-state change; `PaymentApprovalReady` concerns payment authorization. Their truth clauses and applicability differ, so they are different `SystemRoleAssignmentStatePredicate` values even if one interface displays both as `Ready`.
+`ApprovalService-2` holds an assignment to `ApproverSystemRole`. `FulfilmentApprovalReady` concerns fulfilment-state change; `PaymentApprovalReady` concerns payment authorization. Their truth clauses and applicability differ, so they are different `SystemRoleAssignmentStatePredicate` values even if one interface displays both as `Ready`. Both can hold at once. If the service is assigned again after a break, test the predicate on that new occurrence. The earlier finding alone is insufficient (§§4.2–4.3).
 
-If an independently selected model-use structure changes the meaning of one predicate's clauses, its edition belongs in that predicate's semantic basis. If it only selects which already identified predicate a view presents, it remains a receiving-use qualification.
+If an independently selected model-use structure changes the meaning of one predicate's clauses, its edition belongs in that predicate's semantic basis. If it only selects which already identified predicate a view presents, it remains a receiving-use qualification. Return to [§4.8](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2548---semantic-basis-and-receiving-use-qualification).
 
 #### A.2.5:6.5 - Approved Standard or Evidence Dataset Is a Different Relation
 
@@ -259,11 +270,11 @@ For an approved standard, use [the status-use relation](12-a-2-4---episteme-evid
 
 ### A.2.5:7 - Archetypal Grounding and Bias Control
 
-**Physical system.** A motor, robot, laboratory instrument, or production cell can hold an assignment while its state predicate changes as physical relations and measured characteristics change.
+**Physical system.** Loss of calibration can end a ready episode without changing the assignment or the predicate (§6.1).
 
-**Human or organizational system.** A person, team, or organization can remain assigned while a current conflict, credential, fatigue, resource, or decision relation changes the predicate relevant to one Work claim.
+**Human or organizational system.** A conflict can arise and be resolved while the appointment and the rule excluding conflicts stay in force. Changing which conflicts matter changes the predicate.
 
-**Computational system.** A service or agent can expose a capability while each concrete action still needs current assignment, state predicate, task relation, and direct authorization or gate evaluation. This is one specialization, not the universal meaning of assignment state.
+**Computational system.** Keep the same assigned service, task and tool. Change only the destination of an export from one the task permits to one it forbids. The service can still be ready. The second action fails the destination check (§4.5).
 
 **Episteme boundary.** A representation or evidence episteme can describe or support a state claim.
 
@@ -278,7 +289,7 @@ For a prospective arrangement, check which operation needs the assignment, which
 | `CC-A2.5-01` | Does the claim concern whether the exact assignment satisfies the identified state predicate, with an occurrence named only when obtaining is established? |
 | `CC-A2.5-02` | Does `SystemRoleAssignmentSlot` use a `U.RelationRef` constrained to `U.SystemRoleAssignment` and resolve to the exact assignment occurrence being evaluated, with its declared species, holder, and extent established under A.2.1? |
 | `CC-A2.5-03` | Is `StatePredicateSlot` present by value with system-role-kind domain, normalized truth clauses, temporal reading, applicability, and only meaning-bearing semantic-basis refs? |
-| `CC-A2.5-04` | Is each actual state extent derived from uninterrupted predicate truth while its assignment obtains, and does the receiving check apply the required instants, interval or share to the right holder or permitted succession of holders? |
+| `CC-A2.5-04` | Is each episode based on uninterrupted predicate truth while the assignment holds? Which conditions must hold together for the required assignment or permitted succession? Do they hold at the required times, with the required holder (§4.5)? |
 | `CC-A2.5-05` | When occurrence identity is needed, does it use the fixed assignment, fixed predicate value, and maximal continuous truth interval rather than a representation key? |
 | `CC-A2.5-06` | Are a demonstrated predicate gap and a mere evidence gap distinguished? |
 | `CC-A2.5-07` | Does `SystemRoleAssignmentStateAssertion` keep polarity, predicate, direct claim-family ref, known actual extent, target window, reliance posture, and evidence relations distinct? |
@@ -331,14 +342,14 @@ Assignment state is neither capability nor Work. Capability says what operations
 
 | Current or mature line | What it contributes | Practical use in A.2.5 |
 |---|---|---|
-| [W3C SCXML 1.0](https://www.w3.org/TR/scxml/), a mature 2015 Recommendation rather than current competitive SoTA | Explicit states, parallel regions, guarded transitions, events, and executable state-machine semantics. | Keep statecharts available when the subject-domain model needs them, but type them as mathematical or description lenses rather than the world-side relation occurrence or universal Method order. |
-| Esparza and Fischer, [Runtime Verification for LTL in Stochastic Systems](https://arxiv.org/abs/2508.07963), 2025 | Runtime monitoring distinguishes true, false, and inconclusive results; finite observations do not settle every temporal property. | Preserve the temporal reading. Leave open only what incomplete evidence fails to settle. Silence alone cannot close the occurrence. |
-| [Cedar Policy Language current reference](https://docs.cedarpolicy.com/policies/syntax-policy.html) | Fine-grained decisions evaluate a concrete principal, action, resource, current attributes, and request-time conditions rather than a system-role label alone. | Require the system performing consumer decision Work to combine current assignment, exact predicate, state window, and action-specific relations. Keep this as an implementable software specialization rather than the ontology of every assignment state. |
-| Zuvic, [Capability Gates Are Not Authorization](https://arxiv.org/abs/2606.28679), 2026 preprint | A current agent-framework audit distinguishes exposed capability from per-call, value-sensitive authorization and reports fail-closed enforcement experiments. | Keep capability in A.2.2 and require the consumer to evaluate the concrete state and action claim before side effects; do not infer authorization from tool exposure. The empirical scope remains the audited software frameworks. |
-| Liu et al., [A Framework for Formalizing LLM Agent Security](https://arxiv.org/abs/2603.19469), 2026 preprint | Task alignment, action alignment, source authorization, and data isolation require runtime checks over the current task and action. | In agentic cases, require the consumer's governing claim to name the current task and action relations; A.2.5 defines the state relation and assertion form, while A.10 provides the rules for evidence use; the applicable evaluation or assurance pattern separately establishes any reliance posture. |
+| [W3C SCXML §§3–4](https://www.w3.org/TR/scxml/), 2015 | Concurrent regions can be active together. A transition can run actions. | **Adapt** for executable models in §4.7. A single current label may hide simultaneous conditions. Recover the transition and its effects before inferring a change of readiness. For a static test use §4.2 directly. |
+| Bauer, Leucker and Schallhart, [LTL₃ semantics, Def. 2.4](https://christian.schallhart.net/publications/2011--tosem--runtime-verification-for-ltl-and-tltl.pdf#page=11), and Esparza and Fischer, [§1](https://arxiv.org/html/2508.07963v1), 2025 | The former test continuations of a finite word. The latter give a binary verdict with confidence for an unknown finite Markov chain under stated transition assumptions. | **Adapt** the first comparison in §§4.3 and 4.5 to all histories consistent with observations, including gaps. **Reject** confidence alone as proof of uninterrupted truth. If the rule accepts a risk of error, check whether the stochastic assumptions and confidence suffice for that decision. |
+| [Cedar authorization algorithm](https://docs.cedarpolicy.com/auth/authorization.html) | Evaluates the principal, action, resource and context. With no satisfied permit it denies. A policy with an evaluation error is skipped and the error reported. | **Adopt** the distinction in §4.5 between the decision and what was established about the assignment. Neither an error alone nor a role label determines every decision. Recheck how the consumer handles errors when the policy changes. |
+| David Mellafe Zuvic, [*Capability Gates Are Not Authorization*, §III-A](https://arxiv.org/abs/2606.28679), 2026 preprint | The audit separates access to a tool from control over the values passed in a call. | **Adapt.** Keep capability in A.2.2. Apply §4.5 to the actual arguments before the effect. Check the deployed configuration when it differs from the audited versions. |
+| Siu et al., [*A Framework for Formalizing LLM Agent Security*, §4.3](https://arxiv.org/html/2603.19469v1), 2026 preprint | Task alignment, action alignment, source authorization and data isolation are separate tests. The model assumes oracles. | **Adapt** the four questions in §4.5. For each material check establish what the agent or authorizer can actually determine in time. Reopen the decision on a change of source or recipient (§7). |
 | `A.6.REL`, `A.2.1`, `A.19`, `A.2.4`, and `A.10` | FPF already separates relation obtaining, occurrence identity, assignment episodes, characteristic-space predicates, assertions, and evidence use. | Use §4.3 to distinguish state episodes; record an assertion and evidence use only when the receiving use requires them. |
 
-The sources' transferable contribution is bounded: current action decisions need exact participants and predicates; temporal monitoring can remain unresolved; capability and action admission differ; and state-machine notation is optional modeling machinery.
+These comparisons guide the choice of checks. A.10 governs reliance on the evidence. A.2.5 supplies the state claim, leaving authority, evaluation and any required assurance to their own rules.
 
 ### A.2.5:13 - Relations
 
@@ -354,6 +365,6 @@ The sources' transferable contribution is bounded: current action decisions need
 | `A.19` and `C.16` | Govern characteristic spaces, predicates over measured coordinates, measurement, and comparability when used by a state predicate. |
 | `A.15`, `A.15.1`, `A.15.2`, and `A.21` | Govern Method participation, performed or planned Work, and gate outcomes that consume state claims. |
 | `A.1.1` | Use for any selected `BoundedModelUseStructure`; A.2.5 includes its edition in predicate identity only when meaning depends on it. |
-| `C.27` and `G.11` | Govern temporal currentness, decay, and evidence refresh when those claims are current. |
+| `C.27.TA`, `C.27`, `B.3.4` and `G.11` | State currentness for the use in question. Check the reach of that temporal claim, evidence decay and any refresh needed. |
 
 ### A.2.5:End

@@ -4,7 +4,7 @@ Use [MDPE.29](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md
 
 ### MDPE.Application:3.1 - Make the source useful to a composition
 
-Decide whether the source constrains physical realization, suggests an artistic operation, or serves both in different parts. [MDPE.29:4](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md#mdpe294---solution) shows how to compose the phrase, develop variations, join them and revise the whole for the chosen relation.
+What does the source rule out physically, help the performer feel or suggest for the composition? It may do several of these. Ask what a change between the same two positions would do to the phrase and to a partner who takes a cue from it. [MDPE.29:4](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md#mdpe294---solution) shows how to compose the phrase, develop variations, join them and revise the whole for the chosen relation.
 
 ### MDPE.Application:3.2 - Case A — Keep an apex in the music without demanding a longer flight
 
@@ -12,7 +12,7 @@ Decide whether the source constrains physical realization, suggests an artistic 
 
 ### MDPE.Application:3.3 - Case B — Use relativity to generate a spatial duet, not to explain the dancers' bodies
 
-[MDPE.29:5.2](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md#mdpe2952---case-b--use-relativity-to-generate-a-spatial-duet-not-to-explain-the-dancers-bodies) takes compression along one spatial axis as an artistic rule. It develops two phrases, their transition and a thirty-two-second duet. The score changes the prescribed paths according to the chosen rule. The physical principle that prompted the rule has its own domain of application.
+[MDPE.29:5.2](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md#mdpe2952---case-b--use-relativity-to-generate-a-spatial-duet-not-to-explain-the-dancers-bodies) takes compression along one spatial axis as an artistic rule. It develops two phrases and a transition for a thirty-two-second duet. For a required change of width, the score in the table specifies both parts through the compressed ending. If either width will do at the end, B can choose at 8 s whether to begin the change and A can answer at 16 s. Check what A can distinguish in time. Both versions last thirty-two seconds. The physical principle that prompted the rule has its own domain of application.
 
 ### MDPE.Application:3.4 - Adapt the construction without losing its distinction
 

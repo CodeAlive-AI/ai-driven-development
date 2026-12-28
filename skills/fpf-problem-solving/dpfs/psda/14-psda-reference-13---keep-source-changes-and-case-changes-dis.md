@@ -6,4 +6,4 @@ Revise the reusable method when new evidence or a better approach changes its se
 
 When using advice, establish which subject, configuration, purpose, period and source conditions it covers. The professional relationship determines applicable duties of consent, confidentiality, competence, referral and closure. Apply those duties. Use an existing qualified result or obtain the missing professional or technical evidence before relying on the claim that needs it.
 
-The [source responsibility and references](62-psda-sources-3---source-responsibility-and-references.md) identify the relied-on sources, while the [subject-specific supplier account](13-psda-reference-12---obtain-the-result-needed-for-the-develop.md) identifies the contribution whose local use may need to change.
+The [source responsibility and references](63-psda-sources-3---source-responsibility-and-references.md) identify the relied-on sources, while the [subject-specific supplier account](13-psda-reference-12---obtain-the-result-needed-for-the-develop.md) identifies the contribution whose local use may need to change.
